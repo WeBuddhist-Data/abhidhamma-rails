@@ -26,6 +26,10 @@ chapters: preamble + Mātikā + Cittuppādakaṇḍa (5 files) + Rūpakaṇḍa 
 split_chapters: AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters
 generated: 2026-11-15
 status: draft
+text_id: hIKsraRVUPJJU0XbCBMc6
+edition_id: ULsxs1nRnBrJLYSgzlhri
+toc_id: gY9Wbopg41qrOxVUCpb4j
+aligned_to_edition_id: VYail1lkMeu0V2IDqxRlm
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]

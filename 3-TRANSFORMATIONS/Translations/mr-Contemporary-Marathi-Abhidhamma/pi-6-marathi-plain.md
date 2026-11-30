@@ -26,6 +26,10 @@ chapters: preamble + 10 yamakas in 44 files (Mūlayamaka … Indriyayamaka)
 split_chapters: AI_translation/marathi/pi-6-marathi-plain-rails_split_chapters
 generated: 2026-11-12
 status: draft
+text_id: dyNjgxOvKLqYpgelI07rh
+edition_id: TMN7zTwn6G7SzrUO9ZMsq
+toc_id: 3OlaFJpa1Jbr2ZGUg8N3D
+aligned_to_edition_id: vYtNelE9z5AWQ0jAv82cC
 ---
 
 ![[1-SOURCES/Text/pi-6.md#^T-1]]

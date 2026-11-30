@@ -26,6 +26,10 @@ chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
 split_chapters: AI_translation/marathi/pi-4-marathi-plain-rails_split_chapters
 generated: 2026-11-10
 status: draft
+text_id: JrFevXBEMvtsRylzsWoDx
+edition_id: 3hpYY7ZPDYI9wpfqYK2t3
+toc_id: gO3Ylgwt9tyAJ2dsHUUqf
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 
 ![[1-SOURCES/Text/pi-4.md#^T-1]]

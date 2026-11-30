@@ -26,6 +26,10 @@ chapters: preamble + 31 sections (Puggalakathā … Tevīsatimavagga)
 split_chapters: AI_translation/marathi/pi-5-marathi-plain-rails_split_chapters
 generated: 2026-11-11
 status: draft
+text_id: JEAbOQsRoBXfED9d4cqrX
+edition_id: v8dZnha1SsRI40G50orIF
+toc_id: BNNto8BaVjtSsD1HMvSLD
+aligned_to_edition_id: WjnE60LMIzQETFlXoh9Hd
 ---
 
 ![[1-SOURCES/Text/pi-5.md#^T-1]]

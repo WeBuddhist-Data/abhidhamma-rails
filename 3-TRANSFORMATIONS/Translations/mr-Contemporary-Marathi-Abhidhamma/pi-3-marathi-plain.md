@@ -26,6 +26,10 @@ chapters: preamble + 15 sections (Uddeso, Paṭhamanayo … Cuddasamanayo)
 split_chapters: AI_translation/marathi/pi-3-marathi-plain-rails_split_chapters
 generated: 2026-11-09
 status: draft
+text_id: N0YSSNzHWSz8OUVgjrful
+edition_id: PgxpELc9T65ZvLITICAxB
+toc_id: JcfRlTrkY4ucuPOVZqudF
+aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
 ---
 
 ![[1-SOURCES/Text/pi-3.md#^T-1]]
