@@ -1,0 +1,1 @@
+![[21st ITCC_Invitation Card_2026_page-01_left.jpg]]
