@@ -1,0 +1,71 @@
+chapter	pali	block	n	term
+1-matika	abyākata	1-M1-1	1	अव्याकृत
+1-matika	hetu	1-M1-9	2	हेतुओं
+1-matika	sekkha / asekkha	1-M1-11	3	शैक्ष
+1-matika	gantha (kāyagantha)	1-M2-26	4	ग्रन्थ
+1-matika	yoga	1-M2-38	5	योग
+1-matika	parāmāsa	1-M2-50	6	परामर्श
+1-matika	upādā(ya) rūpa	1-M2-67	7	उपादाय
+2-01-cittuppadakandam	hetu	1-58	8	हेतु
+2-02-cittuppadakandam	hetu	1-161	9	हेतु
+2-03-cittuppadakandam	hetu	1-337	10	हेतु
+2-03-cittuppadakandam	uddhacca	1-363	11	औद्धत्य
+2-04-cittuppadakandam	parāmāsa	1-381	12	परामर्श
+2-04-cittuppadakandam	yoga	1-390	13	योग
+2-04-cittuppadakandam	hetu	1-397	14	हेतु
+2-04-cittuppadakandam	uddhacca	1-427	15	औद्धत्य
+2-04-cittuppadakandam	abyākata	1-431	16	अव्याकृत
+2-05-cittuppadakandam	abyākata	1-505	17	अव्याकृत
+2-05-cittuppadakandam	uddhacca	1-553	18	औद्धत्य
+2-05-cittuppadakandam	kiriya	1-566	19	क्रिया
+2-05-cittuppadakandam	hetu	1-575	20	हेतु
+3-01-rupakandam	abyākata	1-583	21	अव्याकृत
+3-01-rupakandam	kiriya	1-583	22	क्रिया
+3-01-rupakandam	upādā(ya) rūpa	1-584	23	उपादाय रूप
+3-01-rupakandam	hetu	1-584	24	हेतु
+3-01-rupakandam	gantha (kāyagantha)	1-584	25	ग्रन्थों
+3-01-rupakandam	yoga	1-584	26	योगों
+3-01-rupakandam	parāmāsa	1-584	27	परामर्श
+3-01-rupakandam	sekkha / asekkha	1-584	28	शैक्ष
+3-01-rupakandam	viññatti	1-U1	29	विज्ञप्ति
+3-02-rupakandam	upādā(ya) rūpa	1-595	30	उपादाय
+3-02-rupakandam	viññatti	1-595	31	विज्ञप्ति
+3-02-rupakandam	abyākata	1-635	32	अव्याकृत
+3-03-rupakandam	upādā(ya) rūpa	1-744	33	उपादाय
+3-03-rupakandam	viññatti	1-749	34	विज्ञप्ति
+3-03-rupakandam	abyākata	1-847	35	अव्याकृत
+4-01-nikkhepakandam	abyākata	1-987	36	अव्याकृत
+4-01-nikkhepakandam	kiriya	1-987	37	क्रिया
+4-01-nikkhepakandam	sīlabbataparāmāsa	1-1006	38	शीलव्रतपरामर्श
+4-01-nikkhepakandam	parāmāsa	1-1007	39	परामर्श
+4-01-nikkhepakandam	hetu	1-1013	40	हेतुओं
+4-01-nikkhepakandam	sekkha / asekkha	1-1023	41	शैक्ष
+4-01-nikkhepakandam	yoga	1-1065	42	योग
+4-01-nikkhepakandam	gantha (kāyagantha)	1-1065	43	ग्रन्थ
+4-01-nikkhepakandam	upādā(ya) rūpa	1-1097	44	उपादाय रूप
+4-01-nikkhepakandam	macchariya	1-1118	45	मात्सर्य
+4-02-nikkhepakandam	yoga	1-1157	46	योग
+4-02-nikkhepakandam	uddhacca	1-1158	47	औद्धत्य
+4-02-nikkhepakandam	abyākata	1-1169	48	अव्याकृत
+4-02-nikkhepakandam	parāmāsa	1-1180	49	परामर्श
+4-02-nikkhepakandam	viññatti	1-1201	50	विज्ञप्ति
+4-02-nikkhepakandam	upādā(ya) rūpa	1-1215	51	उपादाय
+4-02-nikkhepakandam	kiriya	1-1218	52	क्रिया
+4-02-nikkhepakandam	sīlabbatupādāna	1-1219	53	शीलव्रतोपादान
+4-02-nikkhepakandam	gantha (kāyagantha)	1-1236	54	ग्रन्थ
+4-02-nikkhepakandam	sīlabbataparāmāsa	1-1261	55	शीलव्रतपरामर्श
+4-02-nikkhepakandam	hetu	1-1268	56	हेतुओं
+4-03-nikkhepakandam	upādā(ya) rūpa	1-1317	57	उपादाय रूप
+5-atthakathakandam	abyākata	1-1386	58	अव्याकृत
+5-atthakathakandam	kiriya	1-1386	59	क्रिया
+5-atthakathakandam	uddhacca	1-1406	60	औद्धत्य
+5-atthakathakandam	hetu	1-1408	61	हेतुओं
+5-atthakathakandam	sekkha / asekkha	1-1414	62	शैक्ष
+5-atthakathakandam	upādā(ya) rūpa	1-1461	63	उपादाय रूप
+5-atthakathakandam	sīlabbataparāmāsa	1-1477	64	शीलव्रतपरामर्श
+5-atthakathakandam	macchariya	1-1477	65	मात्सर्य
+5-atthakathakandam	gantha (kāyagantha)	1-1489	66	ग्रन्थ
+5-atthakathakandam	yoga	1-1502	67	योग
+5-atthakathakandam	parāmāsa	1-1515	68	परामर्श
+5-atthakathakandam	viññatti	1-1535	69	विज्ञप्ति
+5-atthakathakandam	sīlabbatupādāna	1-1553	70	शीलव्रतोपादान

@@ -1,0 +1,87 @@
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/1-matika.md segments 181 ERRORS
+   trailing lines without id: 7
+   1-M1-1: brackets 0 vs 1
+   1-M1-9: brackets 0 vs 1
+   1-M1-11: brackets 0 vs 1
+   1-M2-26: brackets 0 vs 1
+   1-M2-38: brackets 0 vs 1
+   1-M2-50: brackets 0 vs 1
+   1-M2-67: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/2-01-cittuppadakandam.md segments 164 ERRORS
+   trailing lines without id: 1
+   1-58: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/2-02-cittuppadakandam.md segments 143 ERRORS
+   trailing lines without id: 1
+   1-161: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/2-03-cittuppadakandam.md segments 96 ERRORS
+   trailing lines without id: 2
+   1-337: brackets 0 vs 1
+   1-363: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/2-04-cittuppadakandam.md segments 149 ERRORS
+   trailing lines without id: 5
+   1-381: brackets 2 vs 3
+   1-390: brackets 0 vs 1
+   1-397: brackets 0 vs 1
+   1-427: brackets 0 vs 1
+   1-431: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/2-05-cittuppadakandam.md segments 99 ERRORS
+   trailing lines without id: 4
+   1-505: brackets 0 vs 1
+   1-553: brackets 0 vs 1
+   1-566: brackets 0 vs 1
+   1-575: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/3-01-rupakandam.md segments 29 ERRORS
+   trailing lines without id: 9
+   1-583: brackets 0 vs 2
+   1-584: brackets 1 vs 7
+   1-U1: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/3-02-rupakandam.md segments 151 ERRORS
+   trailing lines without id: 3
+   1-595: brackets 0 vs 2
+   1-635: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/3-03-rupakandam.md segments 250 ERRORS
+   trailing lines without id: 3
+   1-744: brackets 0 vs 1
+   1-749: brackets 0 vs 1
+   1-847: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/4-01-nikkhepakandam.md segments 179 ERRORS
+   trailing lines without id: 10
+   1-987: brackets 0 vs 2
+   1-1006: brackets 0 vs 1
+   1-1007: brackets 1 vs 2
+   1-1013: brackets 0 vs 1
+   1-1023: brackets 0 vs 1
+   1-1065: brackets 5 vs 7
+   1-1097: brackets 0 vs 1
+   1-1118: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/4-02-nikkhepakandam.md segments 155 ERRORS
+   trailing lines without id: 11
+   1-1157: brackets 0 vs 1
+   1-1158: brackets 1 vs 2
+   1-1169: brackets 0 vs 1
+   1-1180: brackets 0 vs 1
+   1-1201: brackets 0 vs 1
+   1-1215: brackets 0 vs 1
+   1-1218: brackets 0 vs 1
+   1-1219: brackets 1 vs 2
+   1-1236: brackets 0 vs 1
+   1-1261: brackets 0 vs 1
+   1-1268: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/4-03-nikkhepakandam.md segments 82 ERRORS
+   trailing lines without id: 2
+   1-1317: brackets 0 vs 1
+   1-1344: brackets 1 vs 2
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/5-atthakathakandam.md segments 249 ERRORS
+   trailing lines without id: 13
+   1-1386: brackets 0 vs 2
+   1-1406: brackets 0 vs 1
+   1-1408: brackets 0 vs 1
+   1-1414: brackets 0 vs 1
+   1-1461: brackets 0 vs 1
+   1-1477: brackets 0 vs 2
+   1-1489: brackets 0 vs 1
+   1-1502: brackets 0 vs 1
+   1-1515: brackets 0 vs 1
+   1-1535: brackets 0 vs 1
+   1-1553: brackets 0 vs 1
+AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters/preamble.md segments 3 OK

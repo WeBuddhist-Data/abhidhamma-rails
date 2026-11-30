@@ -1,0 +1,3 @@
+second copy: same content and payload
+pi-1-hindi-plain.md: 70 footnotes, content 540035 code points, 1782 segments, positions 105…521142
+VALID

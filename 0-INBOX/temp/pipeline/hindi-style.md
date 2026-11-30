@@ -78,6 +78,17 @@ Audience: AI_translation\audience_profile\plain.md. Readers have little or no Bu
   - vīriya (उत्साह) vs padhāna / vāyāma (प्रयास).
 - samudaya = उत्पत्ति. yoni = जन्म का प्रकार, distinct from saṃsāra = जन्म-मरण का चक्र.
 
+## Standard Buddhist terms (2026-11-30, pi-1 onwards)
+
+From pi-1 onwards the Hindi translation takes the standard Buddhist terms (`standard-terms-hi-mr-brief.md`). Where this section and the rules above differ, this section wins.
+- **Profile:** `AI_translation/audience_profile/tipitaka-practitioner.md` governs; it replaces `plain.md` for this revision.
+- **Term forms:** Sanskrit-form standard terms (वेदना, संस्कार, संज्ञा, स्कन्ध, कुशल, विपाक, विज्ञान, आस्रव, आलम्बन …), except धम्म and कम्म, always in their Pāli form (never धर्म, कर्म); निर्वाण stays in its Sanskrit form.
+- **Pāli brackets:** the Pāli form in brackets at the first use of a term in each chapter, where the two forms differ: «संस्कार (सङ्खार)». Not in headings.
+- **Footnotes:** only for the approved few (`pi-1-std-terms/footnotes-hi.tsv`), at the first use in each chapter, as `[^n]`, numbered through the book in reading order; the definitions `[^n]: …` at the end of each chapter file, after its last block.
+- **Term list:** `0-INBOX/temp/pipeline/pi-1-std-terms/term-list.md` plus the approved termbases (`pi-1-std-terms/pi-1-pali-hindi-termbase-std.md`; re-approvals in `pi-1-std-terms/APPROVED.md`).
+- **…pe…:** the source's *…pe…* (and *…Pe…*) becomes «…पे०…», as the Devanāgarī editions mark it, block by block as in the Pāli. This replaces the "…" rule under Typography.
+- **Word stock:** no Urdu-Persian or English loans where an established word exists: सफ़ेद → श्वेत, आवाज़ → घोष (*ghosa*) / ध्वनि (*sadda*), मुलायम → मृदु, चीज़ → वस्तु, जोश → उत्साह, सलाह → उपदेश, and so on (`pi-1-std-terms/hi/loans.py`). Common words with no better established equivalent stay (तरह, यानी, बल्कि).
+
 ## Verify (must pass)
 ```
 python -I 0-INBOX\temp\pipeline\check_chapter_ids.py <pali_split_dir> <hindi_split_dir> <ch>.md

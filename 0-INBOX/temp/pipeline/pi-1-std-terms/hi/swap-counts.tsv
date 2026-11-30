@@ -1,0 +1,147 @@
+kind	rule	changes	expected	pali_count_in_changed_blocks
+family	kāmāvacara	181	181	181
+family	rūpāvacara	139	139	139
+family	arūpāvacara	105	105	105
+family	kusala	786	786	786
+family	akusala	298	298	298
+family	abyākata	344	344	344
+family	āyatana	950	950	967
+family	indriya	901	901	901
+family	cetasika	25	25	25
+family	āsava	184	184	195
+family	kilesa	352	352	354
+family	ekaggatā	85	85	85
+family	citta	1189	1189	739
+family	mano	52	52	55
+family	mānasa	26	26	26
+family	khandha	716	716	706
+family	rūpa	1753	1753	1796
+family	vedanā	372	372	372
+family	saññā	327	327	327
+family	saṅkhāra	144	144	144
+family	phassa	657	657	657
+family	cetanā	138	138	148
+family	vitakka	160	160	160
+family	vicāra	174	174	174
+family	pīti	94	94	94
+family	upekkhā	137	137	137
+family	samādhi	202	202	202
+family	sati	176	176	173
+family	vīriya	185	185	185
+agr	agr: cetanā/pīti/upekkhā are feminine (were इरादा, उल्लास, समभाव: masculine)	102	102	
+family	vipāka	351	351	354
+family	kiriya	184	184	192
+family	ārammaṇa	368	368	411
+family	saṃyojana	256	256	267
+family	gantha	148	148	159
+family	ogha	35	35	47
+family	yoga	35	35	50
+family	nīvaraṇa	238	238	249
+family	upādāna	251	251	262
+family	parāmāsa	133	133	144
+agr	agr: gantha/ogha/yoga/nīvaraṇa/upādāna/parāmāsa are masculine (were गाँठ, बाढ़, जकड़न, बाधा, आसक्ति, ग़लत धारणा: feminine)	184	184	
+family	hetu	311	311	311
+family	paṭiccasamuppāda	3	3	3
+family	paṭiccasamuppanna	123	123	123
+family	paccaya	27	27	27
+family	dhātu	588	588	593
+family	samatha	63	63	63
+family	vipassanā	36	36	36
+family	anottappa	66	66	66
+family	ottappa	39	39	69
+family	alobha	51	51	51
+family	adosa	51	51	51
+family	amoha	70	70	70
+family	avijjā	101	101	101
+family	vicikicchā	79	79	79
+family	uddhacca	89	89	89
+family	kukkucca	14	14	16
+family	thīna	28	28	28
+family	middha	14	14	14
+family	muditā	2	2	2
+agr	agr: samatha, ahirika, anottappa, uddhacca, middha are masculine (were शांति, निर्लज्जता, … की वृत्ति, बेचैनी, तंद्रा)	41	41	
+agr	agr: avijjā, vicikicchā are feminine (were अज्ञान, संशय)	10	10	
+agr	agr: dhātu is feminine (was तत्व)	453	453	
+family	dhamma	2612	2612	2454
+family	phoṭṭhabba	172	172	172
+family	manasikāra	9	9	9
+family	sampajañña	45	45	45
+family	anabhijjhā	22	22	22
+family	abhijjhā	28	28	28
+family	abyāpāda	22	22	22
+family	byāpāda	22	22	22
+family	macchariya	14	14	16
+family	bhava	49	49	49
+family	sambojjhaṅga	33	33	33
+family	viññatti	124	124	124
+family	puthujjana	4	4	4
+family	sekkha	24	24	24
+family	nāma	5	5	8
+family	upādā rūpa	149	149	149
+family	paṭigha	17	17	22
+family	kasiṇa	74	74	74
+family	sīlabbataparāmāsa	30	30	30
+family	sīlabbatupādāna	8	8	8
+family	sīla	16	16	16
+family	sakkāyadiṭṭhi	14	14	14
+agr	agr: sampajañña, byāpāda, macchariya, paṭigha, sīlabbata- are masculine (were स्पष्ट समझ, दुर्भावना, कंजूसी, चिढ़, … धारणा / आसक्ति)	17	17	
+agr	agr: abhijjhā, anabhijjhā are feminine (were लालच, लालच का अभाव)	15	15	
+agr	map: चित्त की एकग्गता → चित्त की एकाग्रता	85	85	
+agr	map: एकग्गता → एकाग्रता	0	0	
+agr	map: पटिच्चसमुप्पन्न → प्रतीत्यसमुत्पन्न	123	123	
+agr	map: पटिच्चसमुप्पाद → प्रतीत्यसमुत्पाद	3	3	
+agr	map: पटिच्च → प्रतीत्य	0	0	
+agr	map: समुप्पन्न → समुत्पन्न	0	0	
+agr	map: अकुसल → अकुशल	298	298	
+agr	map: कुसल → कुशल	786	786	
+agr	map: अब्याकत → अव्याकृत	344	344	
+agr	map: खन्ध → स्कन्ध	702	702	
+agr	map: सञ्ञा → संज्ञा	327	327	
+agr	map: सङ्खार → संस्कार	144	144	
+agr	map: फस्स → स्पर्श	657	657	
+agr	map: वितक्क → वितर्क	160	160	
+agr	map: पीति → प्रीति	94	94	
+agr	map: उपेक्खा → उपेक्षा	137	137	
+agr	map: सति → स्मृति	176	176	
+agr	map: विरिय → वीर्य	185	185	
+agr	map: किरिय → क्रिया	184	184	
+agr	map: आरम्मण → आलम्बन	368	368	
+agr	map: गन्थ → ग्रन्थ	148	148	
+agr	map: किलेस → क्लेश	352	352	
+agr	map: आसव → आस्रव	184	184	
+agr	map: परामास → परामर्श	103	103	
+agr	map: पच्चय → प्रत्यय	27	27	
+agr	map: समथ → शमथ	63	63	
+agr	map: विपस्सना → विपश्यना	36	36	
+agr	map: अनोत्तप्प → अनपत्राप्य	66	66	
+agr	map: ओत्तप्प → अपत्राप्य	39	39	
+agr	map: अदोस → अद्वेष	51	51	
+agr	map: अविज्जा → अविद्या	101	101	
+agr	map: विचिकिच्छा → विचिकित्सा	79	79	
+agr	map: उद्धच्च → औद्धत्य	89	89	
+agr	map: कुक्कुच्च → कौकृत्य	14	14	
+agr	map: थीन → स्त्यान	28	28	
+family	kāyagantha	30	30	30
+family	passaddhi	40	40	40
+family	kusalatā	59	59	59
+family	sañcetanā	10	10	14
+family	cetayitatta	10	10	10
+family	paccavekkhaṇā	6	6	6
+family	micchatta	19	19	19
+family	micchāpatha	14	14	14
+family	sammatta	5	5	5
+family	sammā	247	247	247
+family	sammāsambuddha	1	1	1
+family	cetaso	16	16	16
+family	dhamma: mind-object	122	122	122
+family	dhamma: Teaching	31	31	31
+family	dhamma: title	2	2	2
+family	formless spheres	49	49	49
+agr	agr: kusalatā is masculine (कौशल, was कुशलता)	10	10	
+agr	agr: sañcetanā is feminine (संचेतना, was इरादा करना)	0	0	
+agr	respell इंद्रिय → इन्द्रिय	250	250	
+agr	respell संप्रजन्य / संबोध्यंग / स्कंध / आलंबन	0	0	
+agr	जीवन-इन्द्रिय → जीवितेन्द्रिय	142	142	
+agr	धर्म → धम्म	0	0	
+agr	कर्म → कम्म	320	320	
+agr	ग़लत → मिथ्या	126	126	

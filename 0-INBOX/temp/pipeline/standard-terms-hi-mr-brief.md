@@ -15,6 +15,7 @@ Revise the existing plain Hindi and Marathi translations of the seven books (pi-
 - **Our own term list.** Take the terms from general Buddhist usage. The existing translations (Pathak & Gaur, print, in copyright) may only be used to check, never as a source.
 - **Method: replace, then rework.** Do not retranslate. Swap the term, then check the sentence and rewrite it only where it needs it.
 - **Draft not used:** `AI_translation/audience_profile/tipitaka-practitioner.md` is not used (draft, kept for reference).
+- **2026-11-30:** the user replaced `plain.md` with `AI_translation/audience_profile/tipitaka-practitioner.md` as the audience (the two points above on `plain.md` and the draft no longer hold).
 
 ## Files
 

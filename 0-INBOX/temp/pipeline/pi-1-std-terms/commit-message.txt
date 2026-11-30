@@ -1,0 +1,11 @@
+pi-1 Hindi and Marathi: standard Buddhist terms (tipitaka-practitioner profile)
+
+- Hindi and Marathi pi-1 (Dhammasaṅgaṇī) now use the approved standard terms instead of plain
+  paraphrases, following standard-terms-hi-mr-brief.md and AI_translation/audience_profile/tipitaka-practitioner.md:
+  Sanskrit-form terms with धम्म / कम्म, the Pāli form in brackets at first use per chapter, footnotes
+  for the approved few, …पे०… for the source's …pe…, no Urdu-Persian loans where a literary word exists.
+- Pāli-anchored, count-checked swap and rework (agreement, merged terms split, Marathi meaning fixes),
+  two independent reviews with all corrections applied; termbases approved and re-approved (APPROVED.md).
+- Book files, termbases and track copies rebuilt; 1,782 root-text links verified in each language.
+- Work folder 0-INBOX/temp/pipeline/pi-1-std-terms/ (scripts, logs, reports, footnote converter);
+  style rules in hindi-style.md / marathi-style.md; the profile marked in use.

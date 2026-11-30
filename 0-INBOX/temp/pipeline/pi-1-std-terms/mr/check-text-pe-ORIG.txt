@@ -1,0 +1,14 @@
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/1-matika.md: line count 384 vs 393
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/2-01-cittuppadakandam.md: line count 195 vs 196
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/2-02-cittuppadakandam.md: line count 174 vs 175
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/2-03-cittuppadakandam.md: line count 109 vs 111
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/2-04-cittuppadakandam.md: line count 169 vs 174
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/2-05-cittuppadakandam.md: line count 129 vs 133
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/3-01-rupakandam.md: line count 159 vs 170
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/3-02-rupakandam.md: line count 157 vs 160
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/3-03-rupakandam.md: line count 271 vs 274
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/4-01-nikkhepakandam.md: line count 187 vs 199
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/4-02-nikkhepakandam.md: line count 161 vs 172
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/4-03-nikkhepakandam.md: line count 83 vs 85
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/5-atthakathakandam.md: line count 255 vs 270
+AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters/preamble.md: OK (3 lines, dashes match)

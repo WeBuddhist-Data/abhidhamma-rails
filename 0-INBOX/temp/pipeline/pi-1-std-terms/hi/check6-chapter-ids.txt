@@ -1,0 +1,14 @@
+1-matika.md: 7 trailing lines after last ID
+2-01-cittuppadakandam.md: 1 trailing lines after last ID
+2-02-cittuppadakandam.md: 1 trailing lines after last ID
+2-03-cittuppadakandam.md: 2 trailing lines after last ID
+2-04-cittuppadakandam.md: 5 trailing lines after last ID
+2-05-cittuppadakandam.md: 4 trailing lines after last ID
+3-01-rupakandam.md: 9 trailing lines after last ID
+3-02-rupakandam.md: 3 trailing lines after last ID
+3-03-rupakandam.md: 3 trailing lines after last ID
+4-01-nikkhepakandam.md: 10 trailing lines after last ID
+4-02-nikkhepakandam.md: 11 trailing lines after last ID
+4-03-nikkhepakandam.md: 1 trailing lines after last ID
+5-atthakathakandam.md: 13 trailing lines after last ID
+preamble.md: OK (3 segments)

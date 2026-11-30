@@ -1,0 +1,3 @@
+second copy: same content and payload
+pi-1-marathi-plain.md: 79 footnotes, content 534074 code points, 1782 segments, positions 107…516126
+VALID

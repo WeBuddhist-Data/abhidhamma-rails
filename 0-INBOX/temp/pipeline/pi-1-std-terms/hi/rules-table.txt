@@ -1,0 +1,148 @@
+| # | rule | kind | changes (= expected) | Pāli count in changed blocks | step |
+|---:|---|---|---:|---:|---|
+| 1 | kāmāvacara | family | 181 | 181 | 3 phrase-long |
+| 2 | rūpāvacara | family | 139 | 139 | 3 phrase-long |
+| 3 | arūpāvacara | family | 105 | 105 | 3 phrase-long |
+| 4 | kusala | family | 786 | 786 | 2 simple swap |
+| 5 | akusala | family | 298 | 298 | 2 simple swap |
+| 6 | abyākata | family | 344 | 344 | 3 phrase-long |
+| 7 | āyatana | family | 950 | 967 | 2 simple swap |
+| 8 | indriya | family | 901 | 901 | 3 phrase-long |
+| 9 | cetasika | family | 25 | 25 | 3 phrase-long |
+| 10 | āsava | family | 184 | 195 | 3 phrase-long |
+| 11 | kilesa | family | 352 | 354 | 3 phrase-long |
+| 12 | ekaggatā | family | 85 | 85 | 3 merged term split |
+| 13 | citta | family | 1189 | 739 | 3 merged term split |
+| 14 | mano | family | 52 | 55 | 3 merged term split |
+| 15 | mānasa | family | 26 | 26 | 3 gender change |
+| 16 | khandha | family | 716 | 706 | 2 simple swap |
+| 17 | rūpa | family | 1753 | 1796 | 2 simple swap |
+| 18 | vedanā | family | 372 | 372 | 2 simple swap |
+| 19 | saññā | family | 327 | 327 | 2 simple swap |
+| 20 | saṅkhāra | family | 144 | 144 | 3 gender change |
+| 21 | phassa | family | 657 | 657 | 3 merged term split |
+| 22 | cetanā | family | 138 | 148 | 3 gender change |
+| 23 | vitakka | family | 160 | 160 | 3 phrase-long |
+| 24 | vicāra | family | 174 | 174 | 3 phrase-long |
+| 25 | pīti | family | 94 | 94 | 3 gender change |
+| 26 | upekkhā | family | 137 | 137 | 3 gender change |
+| 27 | samādhi | family | 202 | 202 | 3 merged term split |
+| 28 | sati | family | 176 | 173 | 2 simple swap |
+| 29 | vīriya | family | 185 | 185 | 2 simple swap |
+| 30 | agr: cetanā/pīti/upekkhā are feminine (were इरादा, उल्लास, समभाव: masculine) | agr | 102 | – | 3 agreement |
+| 31 | vipāka | family | 351 | 354 | 3 phrase-long |
+| 32 | kiriya | family | 184 | 192 | 3 phrase-long |
+| 33 | ārammaṇa | family | 368 | 411 | 2 simple swap |
+| 34 | saṃyojana | family | 256 | 267 | 2 simple swap |
+| 35 | gantha | family | 148 | 159 | 3 gender change |
+| 36 | ogha | family | 35 | 47 | 3 gender change |
+| 37 | yoga | family | 35 | 50 | 3 gender change |
+| 38 | nīvaraṇa | family | 238 | 249 | 3 gender change |
+| 39 | upādāna | family | 251 | 262 | 3 gender change |
+| 40 | parāmāsa | family | 133 | 144 | 3 gender change |
+| 41 | agr: gantha/ogha/yoga/nīvaraṇa/upādāna/parāmāsa are masculine (were गाँठ, बाढ़, जकड़न, बाधा, आसक्ति, ग़लत धारणा: feminine) | agr | 184 | – | 3 agreement |
+| 42 | hetu | family | 311 | 311 | 3 merged term split |
+| 43 | paṭiccasamuppāda | family | 3 | 3 | 3 gender change |
+| 44 | paṭiccasamuppanna | family | 123 | 123 | 3 phrase-long |
+| 45 | paccaya | family | 27 | 27 | 2 simple swap |
+| 46 | dhātu | family | 588 | 593 | 3 gender change |
+| 47 | samatha | family | 63 | 63 | 3 gender change |
+| 48 | vipassanā | family | 36 | 36 | 2 simple swap |
+| 49 | anottappa | family | 66 | 66 | 3 gender change |
+| 50 | ottappa | family | 39 | 69 | 3 phrase-long |
+| 51 | alobha | family | 51 | 51 | 3 phrase-long |
+| 52 | adosa | family | 51 | 51 | 3 phrase-long |
+| 53 | amoha | family | 70 | 70 | 3 phrase-long |
+| 54 | avijjā | family | 101 | 101 | 3 gender change |
+| 55 | vicikicchā | family | 79 | 79 | 3 gender change |
+| 56 | uddhacca | family | 89 | 89 | 3 gender change |
+| 57 | kukkucca | family | 14 | 16 | 2 simple swap |
+| 58 | thīna | family | 28 | 28 | 2 simple swap |
+| 59 | middha | family | 14 | 14 | 3 gender change |
+| 60 | muditā | family | 2 | 2 | 3 phrase-long |
+| 61 | agr: samatha, ahirika, anottappa, uddhacca, middha are masculine (were शांति, निर्लज्जता, … की वृत्ति, बेचैनी, तंद्रा) | agr | 41 | – | 3 agreement |
+| 62 | agr: avijjā, vicikicchā are feminine (were अज्ञान, संशय) | agr | 10 | – | 3 agreement |
+| 63 | agr: dhātu is feminine (was तत्व) | agr | 453 | – | 3 agreement |
+| 64 | dhamma | family | 2612 | 2454 | 3 gender change |
+| 65 | phoṭṭhabba | family | 172 | 172 | 3 merged term split |
+| 66 | manasikāra | family | 9 | 9 | 2 simple swap |
+| 67 | sampajañña | family | 45 | 45 | 3 gender change |
+| 68 | anabhijjhā | family | 22 | 22 | 3 gender change |
+| 69 | abhijjhā | family | 28 | 28 | 3 gender change |
+| 70 | abyāpāda | family | 22 | 22 | 3 phrase-long |
+| 71 | byāpāda | family | 22 | 22 | 3 gender change |
+| 72 | macchariya | family | 14 | 16 | 3 gender change |
+| 73 | bhava | family | 49 | 49 | 2 simple swap |
+| 74 | sambojjhaṅga | family | 33 | 33 | 3 phrase-long |
+| 75 | viññatti | family | 124 | 124 | 3 phrase-long |
+| 76 | puthujjana | family | 4 | 4 | 3 phrase-long |
+| 77 | sekkha | family | 24 | 24 | 3 phrase-long |
+| 78 | nāma | family | 5 | 8 | 3 phrase-long |
+| 79 | upādā rūpa | family | 149 | 149 | 3 phrase-long |
+| 80 | paṭigha | family | 17 | 22 | 3 gender change |
+| 81 | kasiṇa | family | 74 | 74 | 3 phrase-long |
+| 82 | sīlabbataparāmāsa | family | 30 | 30 | 3 gender change |
+| 83 | sīlabbatupādāna | family | 8 | 8 | 3 gender change |
+| 84 | sīla | family | 16 | 16 | 2 simple swap |
+| 85 | sakkāyadiṭṭhi | family | 14 | 14 | 3 phrase-long |
+| 86 | agr: sampajañña, byāpāda, macchariya, paṭigha, sīlabbata- are masculine (were स्पष्ट समझ, दुर्भावना, कंजूसी, चिढ़, … धारणा / आसक्ति) | agr | 17 | – | 3 agreement |
+| 87 | agr: abhijjhā, anabhijjhā are feminine (were लालच, लालच का अभाव) | agr | 15 | – | 3 agreement |
+| 88 | map: चित्त की एकग्गता → चित्त की एकाग्रता | agr | 85 | – | 2 (form map) |
+| 89 | map: एकग्गता → एकाग्रता | agr | 0 | – | 2 (form map) |
+| 90 | map: पटिच्चसमुप्पन्न → प्रतीत्यसमुत्पन्न | agr | 123 | – | 2 (form map) |
+| 91 | map: पटिच्चसमुप्पाद → प्रतीत्यसमुत्पाद | agr | 3 | – | 2 (form map) |
+| 92 | map: पटिच्च → प्रतीत्य | agr | 0 | – | 2 (form map) |
+| 93 | map: समुप्पन्न → समुत्पन्न | agr | 0 | – | 2 (form map) |
+| 94 | map: अकुसल → अकुशल | agr | 298 | – | 2 (form map) |
+| 95 | map: कुसल → कुशल | agr | 786 | – | 2 (form map) |
+| 96 | map: अब्याकत → अव्याकृत | agr | 344 | – | 2 (form map) |
+| 97 | map: खन्ध → स्कन्ध | agr | 702 | – | 2 (form map) |
+| 98 | map: सञ्ञा → संज्ञा | agr | 327 | – | 2 (form map) |
+| 99 | map: सङ्खार → संस्कार | agr | 144 | – | 2 (form map) |
+| 100 | map: फस्स → स्पर्श | agr | 657 | – | 2 (form map) |
+| 101 | map: वितक्क → वितर्क | agr | 160 | – | 2 (form map) |
+| 102 | map: पीति → प्रीति | agr | 94 | – | 2 (form map) |
+| 103 | map: उपेक्खा → उपेक्षा | agr | 137 | – | 2 (form map) |
+| 104 | map: सति → स्मृति | agr | 176 | – | 2 (form map) |
+| 105 | map: विरिय → वीर्य | agr | 185 | – | 2 (form map) |
+| 106 | map: किरिय → क्रिया | agr | 184 | – | 2 (form map) |
+| 107 | map: आरम्मण → आलम्बन | agr | 368 | – | 2 (form map) |
+| 108 | map: गन्थ → ग्रन्थ | agr | 148 | – | 2 (form map) |
+| 109 | map: किलेस → क्लेश | agr | 352 | – | 2 (form map) |
+| 110 | map: आसव → आस्रव | agr | 184 | – | 2 (form map) |
+| 111 | map: परामास → परामर्श | agr | 103 | – | 2 (form map) |
+| 112 | map: पच्चय → प्रत्यय | agr | 27 | – | 2 (form map) |
+| 113 | map: समथ → शमथ | agr | 63 | – | 2 (form map) |
+| 114 | map: विपस्सना → विपश्यना | agr | 36 | – | 2 (form map) |
+| 115 | map: अनोत्तप्प → अनपत्राप्य | agr | 66 | – | 2 (form map) |
+| 116 | map: ओत्तप्प → अपत्राप्य | agr | 39 | – | 2 (form map) |
+| 117 | map: अदोस → अद्वेष | agr | 51 | – | 2 (form map) |
+| 118 | map: अविज्जा → अविद्या | agr | 101 | – | 2 (form map) |
+| 119 | map: विचिकिच्छा → विचिकित्सा | agr | 79 | – | 2 (form map) |
+| 120 | map: उद्धच्च → औद्धत्य | agr | 89 | – | 2 (form map) |
+| 121 | map: कुक्कुच्च → कौकृत्य | agr | 14 | – | 2 (form map) |
+| 122 | map: थीन → स्त्यान | agr | 28 | – | 2 (form map) |
+| 123 | kāyagantha | family | 30 | 30 | 3 phrase-long |
+| 124 | passaddhi | family | 40 | 40 | 2 simple swap |
+| 125 | kusalatā | family | 59 | 59 | 3 gender change |
+| 126 | sañcetanā | family | 10 | 14 | 3 gender change |
+| 127 | cetayitatta | family | 10 | 10 | 3 phrase-long |
+| 128 | paccavekkhaṇā | family | 6 | 6 | 3 phrase-long |
+| 129 | micchatta | family | 19 | 19 | 3 phrase-long |
+| 130 | micchāpatha | family | 14 | 14 | 3 phrase-long |
+| 131 | sammatta | family | 5 | 5 | 3 phrase-long |
+| 132 | sammā | family | 247 | 247 | 2 simple swap |
+| 133 | sammāsambuddha | family | 1 | 1 | 3 phrase-long |
+| 134 | cetaso | family | 16 | 16 | 3 merged term split |
+| 135 | dhamma: mind-object | family | 122 | 122 | 3 phrase-long |
+| 136 | dhamma: Teaching | family | 31 | 31 | 3 gender change |
+| 137 | dhamma: title | family | 2 | 2 | 3 phrase-long |
+| 138 | formless spheres | family | 49 | 49 | 3 phrase-long |
+| 139 | agr: kusalatā is masculine (कौशल, was कुशलता) | agr | 10 | – | 3 agreement |
+| 140 | agr: sañcetanā is feminine (संचेतना, was इरादा करना) | agr | 0 | – | 3 agreement |
+| 141 | respell इंद्रिय → इन्द्रिय | agr | 250 | – | 2 (spelling / धम्म, कम्म / word stock) |
+| 142 | respell संप्रजन्य / संबोध्यंग / स्कंध / आलंबन | agr | 0 | – | 2 (spelling / धम्म, कम्म / word stock) |
+| 143 | जीवन-इन्द्रिय → जीवितेन्द्रिय | agr | 142 | – | 2 (spelling / धम्म, कम्म / word stock) |
+| 144 | धर्म → धम्म | agr | 0 | – | 2 (spelling / धम्म, कम्म / word stock) |
+| 145 | कर्म → कम्म | agr | 320 | – | 2 (spelling / धम्म, कम्म / word stock) |
+| 146 | ग़लत → मिथ्या | agr | 126 | – | 2 (spelling / धम्म, कम्म / word stock) |

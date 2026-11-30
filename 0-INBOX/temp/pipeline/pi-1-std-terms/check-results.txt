@@ -1,0 +1,6 @@
+[hi] parse check: 2487 lines, 0 errors
+[hi] agreement scan: 1111 term occurrences in changed entries, 0 flagged
+[hi] leftover forms: none
+[mr] parse check: 2489 lines, 0 errors
+[mr] agreement scan: 813 term occurrences in changed entries, 0 flagged
+[mr] leftover forms: none

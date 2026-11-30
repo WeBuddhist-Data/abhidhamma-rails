@@ -129,6 +129,17 @@ Audience: AI_translation/audience_profile/plain.md. Readers have little or no Bu
 - ātāpī = उत्कट प्रयत्नशील (not तळमळ, which is lālappa); padhānasaṅkhāra = «निकराच्या प्रयत्नाची रचना»; tiracchānayoni = पशुयोनी; iriyāpatha = शरीराची स्थिती; manussarāhasseyyaka = माणसांच्या नजरेआड असलेले.
 - Edition punctuation that misplaces quotation marks: keep the marks, translate the words by their meaning (the «na vattabbo – "A"ti, "B"» dyad lines).
 
+## Standard Buddhist terms (2026-11-30, pi-1 onwards)
+
+From pi-1 onwards the Marathi translation takes the standard Buddhist terms (`standard-terms-hi-mr-brief.md`). Where this section and the rules above differ, this section wins.
+- **Profile:** `AI_translation/audience_profile/tipitaka-practitioner.md` governs; it replaces `plain.md` for this revision.
+- **Term forms:** Sanskrit-form standard terms, the same as the Hindi (वेदना, संस्कार, संज्ञा, स्कन्ध, कुशल, विपाक, विज्ञान, आस्रव, आलम्बन …), except धम्म and कम्म, always in their Pāli form (never धर्म, कर्म); निर्वाण stays in its Sanskrit form.
+- **Pāli brackets:** the Pāli form in brackets at the first use of a term in each chapter, where the two forms differ, after the whole word: «संस्कारांचा (सङ्खार)». Not in headings.
+- **Footnotes:** only for the approved few (`pi-1-std-terms/footnotes-mr.tsv`), at the first use in each chapter, as `[^n]`, numbered through the book in reading order; the definitions `[^n]: …` at the end of each chapter file, after its last block.
+- **Term list:** `0-INBOX/temp/pipeline/pi-1-std-terms/term-list.md` plus the approved termbases (`pi-1-std-terms/pi-1-pali-marathi-termbase-std.md`; re-approvals in `pi-1-std-terms/APPROVED.md`).
+- **…pe…:** the source's *…pe…* (and *…Pe…*) becomes «…पे०…», as the Devanāgarī editions mark it, block by block as in the Pāli. This replaces the "…" rule under Typography.
+- **Word stock:** no Urdu-Persian or English loans where an established word exists: आवाज → ध्वनी (*sadda*), सल्ला → उपदेश, जबाबदारी → धुरा, नुकसान → अहित, ताकद → शक्ती, and so on (`pi-1-std-terms/mr/loans.py`). Common words with no better established equivalent stay (बाबत, कमी in «कमी करणे»).
+
 ## Verify (must pass)
 ```
 python3 -I -X utf8 0-INBOX/temp/pipeline/check_chapter_ids.py <pali_split_dir> <marathi_split_dir> <ch>.md

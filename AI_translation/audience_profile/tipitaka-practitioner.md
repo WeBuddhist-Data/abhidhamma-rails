@@ -1,6 +1,6 @@
 # Audience Profile: Indian Tipiṭaka Practitioners (Hindi and Marathi)
 
-Status: draft, not in use. The plain Hindi and Marathi take the standard terms instead (see `0-INBOX/temp/pipeline/standard-terms-hi-mr-brief.md`).
+Status: in use for the Hindi and Marathi standard-term revision, from pi-1, approved 2026-11-30; footnotes per `0-INBOX/temp/pipeline/standard-terms-hi-mr-brief.md`.
 
 ## Audience
 

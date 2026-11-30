@@ -1,0 +1,289 @@
+Hindi: entries 2487, changed 1047
+  dhamma: 266
+  GLOBAL ऀ-ॣॱ-ॿ])धर्म: 264
+  citta: 79
+  dhātu: 50
+  phassa: 43
+  saṃyojana: 40
+  rūpa: 39
+  upādāna: 37
+  kusala: 35
+  GLOBAL ऀ-ॣॱ-ॿ])कर्म: 33
+  hetu: 32
+  nīvaraṇa: 31
+  ārammaṇa: 29
+  āsava: 29
+  practitioner TB_FIX: 27
+  akusala: 27
+  vipāka: 26
+  āyatana: 25
+  gantha: 25
+  indriya: 23
+  kilesa: 23
+  parāmāsa: 22
+  vedanā: 21
+  kiriya: 20
+  vicāra: 19
+  GLOBAL इंद्रिय: 19
+  abyākata: 18
+  khandha: 18
+  vitakka: 17
+  upekkhā: 16
+  KEYRX kusalatā|kosall: 15
+  saññā: 14
+  pīti: 14
+  uddhacca: 13
+  avijjā: 12
+  kāyagantha: 11
+  GLOBAL (?:ग़लत|ग़लत): 10
+  upādā rūpa: 9
+  ogha: 9
+  yoga: 9
+  KEYRX dhātu: 9
+  anottappa: 8
+  vicikicchā: 8
+  sīlabbataparāmāsa: 8
+  sati: 7
+  cetanā: 7
+  kāmāvacara: 7
+  rūpāvacara: 7
+  arūpāvacara: 7
+  byāpāda: 7
+  bhava: 7
+  samādhi: 6
+  phoṭṭhabba: 6
+  abhijjhā: 6
+  samatha: 5
+  cetasika: 5
+  saṅkhāra: 5
+  sekkha: 5
+  kukkucca: 5
+  sampajañña: 4
+  paṭiccasamuppanna: 4
+  vīriya: 4
+  ottappa: 4
+  manasikāra: 4
+  sambojjhaṅga: 4
+  paṭigha: 4
+  macchariya: 4
+  thīna: 4
+  middha: 4
+  GLOBAL संप्रजन्य: 4
+  GLOBAL संबोध्यंग: 4
+  bojjhaṅga: 3
+  viññatti: 3
+  sīla: 3
+  paccaya: 3
+  sīlabbatupādāna: 3
+  nāma: 3
+  FIX Dhamma: 3
+  GLOBAL लव्रत-उपादान: 3
+  alobha: 2
+  adosa: 2
+  kammavipāka: 2
+  FIX sammā: 2
+  KEYRX passaddh: 2
+  vipassanā: 1
+  anabhijjhā: 1
+  amoha: 1
+  abyāpāda: 1
+  ekaggatā: 1
+  kasiṇa: 1
+  mānasa: 1
+  muditā: 1
+  sakkāya: 1
+  sakkāyadiṭṭhi: 1
+  sīlabbata: 1
+  puthujjana: 1
+  paṭiccasamuppāda: 1
+  KEYFIX: 1
+  FIX Dhammasaṅgaṇī: 1
+  GLOBAL ीवन-इन्द्रिय: 1
+  FIX cetayitattaṃ: 1
+  FIX sañcetanā: 1
+  FIX cetaso: 1
+  FIX dhammāyatanaṃ: 1
+  FIX dhammadhātu: 1
+  FIX bahiddhā: 1
+  FIX viññāṇañca: 1
+  FIX viññāṇañcāyatanaṃ: 1
+  FIX ākiñcañña: 1
+  FIX dhammārammaṇaṃ: 1
+  FIX micchāpatho: 1
+  FIX micchattaṃ: 1
+  FIX paccavekkhanā: 1
+  FIX dhammārammaṇā: 1
+  FIX dhammāyatana: 1
+  FIX sīla: 1
+  FIX dhammassa: 1
+  FIX dhamme: 1
+  FIX Ito: 1
+  FIX dhammā micchattaniyatā: 1
+  FIX micchatta: 1
+  FIX sammatta: 1
+  FIX dhammā sammattaniyatā: 1
+  FIX paccavekkhaṇā: 1
+  FIX Sahadhammike: 1
+  FIX dhammaṃ: 1
+  FIX kiriyāhetukamanoviññāṇadhātu: 1
+  FIX sammāsambuddhassa: 1
+Marathi: entries 2489, changed 1058
+  dhamma: 258
+  GLOBAL ऀ-ॣॱ-ॿ])धर्म: 258
+  citta: 73
+  dhātu: 52
+  viññāṇa: 50
+  lokuttara: 42
+  phassa: 41
+  rūpa: 40
+  GLOBAL इंद्रिय: 40
+  saṃyojana: 39
+  kusala: 35
+  upādāna: 34
+  GLOBAL ऀ-ॣॱ-ॿ])कर्म: 33
+  hetu: 32
+  nīvaraṇa: 31
+  āsava: 29
+  gantha: 29
+  ārammaṇa: 28
+  GLOBAL आलंबन: 28
+  akusala: 27
+  āyatana: 25
+  vipāka: 25
+  vedanā: 21
+  vicāra: 19
+  kiriya: 19
+  abyākata: 18
+  khandha: 18
+  GLOBAL स्कंध: 18
+  vitakka: 17
+  indriya: 17
+  upekkhā: 16
+  kāyagantha: 15
+  GLOBAL -ॿ])कायग्रंथ: 15
+  saññā: 14
+  pīti: 14
+  GLOBAL -ॣॱ-ॿ])ग्रंथ: 14
+  uddhacca: 13
+  parāmāsa: 12
+  avijjā: 12
+  upādā rūpa: 9
+  ogha: 9
+  yoga: 9
+  bhava: 9
+  KEYRX dhātu: 9
+  vicikicchā: 8
+  sīlabbataparāmāsa: 8
+  sati: 7
+  cetanā: 7
+  kāmāvacara: 7
+  rūpāvacara: 7
+  arūpāvacara: 7
+  byāpāda: 7
+  samādhi: 6
+  phoṭṭhabba: 6
+  abhijjhā: 6
+  anottappa: 6
+  KEYRX dhamm: 6
+  samatha: 5
+  saṅkhāra: 5
+  sekkha: 5
+  lokiya: 5
+  kukkucca: 5
+  sampajañña: 4
+  paṭiccasamuppanna: 4
+  vīriya: 4
+  ottappa: 4
+  sambojjhaṅga: 4
+  paṭigha: 4
+  mahābhūta: 4
+  cetasika: 4
+  macchariya: 4
+  thīna: 4
+  middha: 4
+  GLOBAL संप्रजन्य: 4
+  GLOBAL संबोध्यंग: 4
+  KEYFIX: 3
+  bojjhaṅga: 3
+  viññatti: 3
+  sīla: 3
+  paccaya: 3
+  sīlabbatupādāna: 3
+  nāma: 3
+  manasikāra: 3
+  FIX Dhamma: 3
+  GLOBAL लव्रत-उपादान: 3
+  alobha: 2
+  adosa: 2
+  kilesa: 2
+  FIX sammā: 2
+  KEYRX passaddh: 2
+  paṭicca: 1
+  vipassanā: 1
+  anabhijjhā: 1
+  amoha: 1
+  abyāpāda: 1
+  ekaggatā: 1
+  kasiṇa: 1
+  mano: 1
+  muditā: 1
+  sakkāya: 1
+  sakkāyadiṭṭhi: 1
+  sīlabbata: 1
+  puthujjana: 1
+  paṭiccasamuppāda: 1
+  FIX Dhammasaṅgaṇī: 1
+  GLOBAL ीवन-इन्द्रिय: 1
+  FIX Kusalavipāka: 1
+  FIX cetayitattaṃ: 1
+  FIX sañcetanā: 1
+  FIX cetaso: 1
+  FIX dhammāyatanaṃ: 1
+  FIX dhammadhātu: 1
+  FIX bahiddhā: 1
+  FIX viññāṇañca: 1
+  FIX viññāṇañcāyatanaṃ: 1
+  FIX ākiñcañña: 1
+  FIX samaye micchāājīvā ārati: 1
+  FIX micchā: 1
+  FIX dhammārammaṇaṃ: 1
+  FIX diṭṭhigata: 1
+  FIX micchāsamādhi: 1
+  FIX micchāvāyāmo: 1
+  FIX micchāsaṅkappo: 1
+  FIX micchāpatho: 1
+  FIX micchādiṭṭhi: 1
+  FIX micchattaṃ: 1
+  FIX paccavekkhanā: 1
+  FIX diṭṭhigatavippayuttaṃ: 1
+  FIX Kusalavipākāni: 1
+  FIX Kusalavipākā: 1
+  FIX dhammārammaṇā: 1
+  FIX upādiṇṇaṃ: 1
+  FIX dhammāyatana: 1
+  FIX kammassa katattā: 1
+  FIX sakkāya: 1
+  FIX sakkāyadiṭṭhi: 1
+  FIX sīla: 1
+  FIX dhammassa: 1
+  FIX dhamme: 1
+  FIX Ito: 1
+  FIX dhammā micchattaniyatā: 1
+  FIX micchatta: 1
+  FIX sammatta: 1
+  FIX dhammā sammattaniyatā: 1
+  FIX upādiṇṇā: 1
+  FIX paccavekkhaṇā: 1
+  FIX vuccati bhavadiṭṭhi: 1
+  FIX vuccati vibhavadiṭṭhi: 1
+  FIX Sahadhammike: 1
+  FIX siyā: 1
+  FIX diṭṭhigatavippayuttā: 1
+  FIX kiriyāhetukamanoviññāṇa: 1
+  FIX kiriyāhetukamanoviññāṇadhātu: 1
+  FIX diṭṭhigatavippayutta: 1
+  FIX rāgasaṃyojanaṃ: 1
+  FIX parāmāsasaṃyojanaṃ: 1
+  FIX parāmāso kāyagantho: 1
+  FIX sammāsambuddhassa: 1
+leftovers (entries whose key has the term and whose rendering still has a plain word): hi 0, mr 2

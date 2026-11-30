@@ -1,0 +1,30 @@
+---
+title: धम्मांची गणना - सोपी मराठी
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Dhammasaṅgaṇīpāḷi
+root_text: 1-SOURCES/Text/pi-1.md
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
+source_split: AI_translation/pali/pi-1_split_chapters
+source_text_id: BzOXhiRUQM4MOT6affzmO
+source_edition_id: VYail1lkMeu0V2IDqxRlm
+translation_of: BzOXhiRUQM4MOT6affzmO
+language: Marathi
+lang_tag: mr
+file_type: translation
+audience_profile: AI_translation/audience_profile/tipitaka-practitioner.md
+termbase: AI_translation/marathi/pi-1-pali-marathi-termbase-plain.md
+termbase_approved: 2026-11-30
+pipeline: "zeroshot-translator -> keyword-equivalence-mapper (Pāli keywords from AI_translation/pali/pi-1-keywords-by-reference-pali-plain.md; keyword extraction skipped) -> word-sense-grouper -> termbase-builder -> rails-verse-translator"
+approach: "zero-shot built by generator scripts from shared formula frames and a synonym table (sample first, remaining files in parallel), then a book-wide consistency pass in the generators; rails = the harmonised text with the locked termbase applied by an audited rule script (0 genuine termbase misses); independent bilingual review with fixes applied; the Pāli is translated as written, source slips flagged; dashes only where the Pāli has them (user rule)"
+zeroshot_split: AI_translation/marathi/pi-1-marathi-plain-zeroshot_split_chapters
+keyword_map: AI_translation/marathi/pi-1-keywords-by-reference-pali-marathi-plain.md
+senses: AI_translation/marathi/pi-1-pali-word-marathi-senses-plain.md
+segment_ids: "^T-1 … ^1-1616 (1930 blocks, matching the source)"
+chapters: preamble + Mātikā + Cittuppādakaṇḍa (5 files) + Rūpakaṇḍa (3 files) + Nikkhepakaṇḍa (3 files) + Aṭṭhakathākaṇḍa
+split_chapters: AI_translation/marathi/pi-1-marathi-plain-rails_split_chapters
+generated: 2026-11-15
+revised: "2026-11-30: standard Buddhist terms (approved termbase 0-INBOX/temp/pipeline/pi-1-std-terms/pi-1-pali-marathi-termbase-std.md), with the Marathi meaning fixes the Hindi got on 2026-11-27, first-use Pāli brackets per chapter and 15 footnotes; then the step-6 review corrections (mr/review6-mr.md); rules, counts and report in 0-INBOX/temp/pipeline/pi-1-std-terms/mr/; 2026-11-30: …pe… marked …पे०… and the remaining Urdu-Persian loans replaced (finish brief; mr/loans.py, pe.py)"
+status: draft
+---
