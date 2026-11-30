@@ -26,6 +26,10 @@ chapters: preamble + 10 yamakas (Mūlayamaka … Indriyayamaka) in 43 files
 split_chapters: AI_translation/hindi/pi-6-hindi-plain-rails_split_chapters
 generated: 2026-11-13
 status: draft
+text_id: XqSTk9o1UJuTUdq5RoJPX
+edition_id: 58bXCpdOMP3rAjMBO7EmI
+toc_id: H4pn1S9HlLD0jFClff2Ki
+aligned_to_edition_id: vYtNelE9z5AWQ0jAv82cC
 ---
 
 ![[1-SOURCES/Text/pi-6.md#^T-1]]

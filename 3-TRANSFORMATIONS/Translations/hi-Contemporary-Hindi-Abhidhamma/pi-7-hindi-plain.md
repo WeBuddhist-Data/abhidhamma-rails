@@ -26,6 +26,10 @@ chapters: preamble + 1-00-paccaya + 73 files (Tikapaṭṭhāna … Dhammapaccan
 split_chapters: AI_translation/hindi/pi-7-hindi-plain-rails_split_chapters
 generated: 2026-11-14
 status: draft
+text_id: vVgWRFpJfd2KtLWT7CPts
+edition_id: roD3jfO8OIi4SHHzv2P5O
+toc_id: yQl8edQ2Bx6fOAkbwzSb4
+aligned_to_edition_id: 03TkdCHL1y2qqnI0aVBNG
 ---
 
 ![[1-SOURCES/Text/pi-7.md#^T-1]]

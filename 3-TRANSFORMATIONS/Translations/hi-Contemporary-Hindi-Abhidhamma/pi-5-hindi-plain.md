@@ -26,6 +26,10 @@ chapters: preamble + 31 sections (Puggalakathā … Tevīsatimavagga)
 split_chapters: AI_translation/hindi/pi-5-hindi-plain-rails_split_chapters
 generated: 2026-11-10
 status: draft
+text_id: Po2JgAdicUq6k36OZ72cK
+edition_id: SoIclmuy8133DsmDPNIO1
+toc_id: A28BHr1OaT6eJmRSCkTeA
+aligned_to_edition_id: WjnE60LMIzQETFlXoh9Hd
 ---
 
 ![[1-SOURCES/Text/pi-5.md#^T-1]]

@@ -27,6 +27,10 @@ split_chapters: AI_translation/hindi/pi-1-hindi-plain-rails_split_chapters
 generated: 2026-11-11
 revised: "2026-11-27: verification fixes (viññāṇa = विज्ञान, paṭicca, sīlabbataparāmāsa, sakkāyadiṭṭhi, siyā and others); rules and counts in 0-INBOX/temp/pipeline/pi-1-hi-fix/fix_pi1_hi.py"
 status: draft
+text_id: kzYkU3XEwNSnRBMr4xu1B
+edition_id: BBvPRgCXOxB6psixzXTHs
+toc_id: xDvwb0EpkgyXR7Y8xYV8q
+aligned_to_edition_id: VYail1lkMeu0V2IDqxRlm
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]
