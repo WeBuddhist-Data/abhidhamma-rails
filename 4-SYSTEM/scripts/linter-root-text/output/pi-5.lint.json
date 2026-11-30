@@ -1,14 +1,13 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/pi-5.md",
-  "validated_at": "2026-11-05T03:18:14.898977+00:00",
+  "validated_at": "2026-11-30T08:12:28.840092+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
     "date: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
-    "tag_ids: not set (optional)",
     "source: source = 'https://tipitaka.org/romn/cscd/abh03m3.mul.xml'",
     "toc: 481 headers found"
   ],
@@ -30,6 +29,9 @@
     "category_id": "MZUUxphQ0yFwLBon3Vng8",
     "license": "cc0",
     "contributions": null,
-    "tag_ids": null
+    "tag_ids": [
+      "296WZOr8MXWteSqBBI7pl",
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
   }
 }

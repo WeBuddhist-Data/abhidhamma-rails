@@ -4,6 +4,7 @@ language: Pali
 script: Roman (PTS diacritics)
 file_type: root-text
 lang_tag: pi
+tag_ids: [296WZOr8MXWteSqBBI7pl, FZ5STsdU0eLvo7Nb2CpvH]
 verse_id_format: book-verse
 pitaka: abhidhamma
 layer: mula

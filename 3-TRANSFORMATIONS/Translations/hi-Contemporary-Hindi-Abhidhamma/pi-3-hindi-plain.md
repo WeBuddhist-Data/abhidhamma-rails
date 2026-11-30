@@ -26,6 +26,10 @@ chapters: preamble + 15 sections (Uddeso, Paṭhamanayo … Cuddasamanayo)
 split_chapters: AI_translation/hindi/pi-3-hindi-plain-rails_split_chapters
 generated: 2026-11-07
 status: draft
+text_id: YntZnI5PDFdshKJHSK4u0
+edition_id: XvUmPyocqCn1JlXa8I60u
+toc_id: YCGdYxPSZUjuWqXtQ6vLq
+aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
 ---
 
 ![[1-SOURCES/Text/pi-3.md#^T-1]]

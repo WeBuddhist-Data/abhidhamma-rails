@@ -26,6 +26,10 @@ chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅg
 split_chapters: AI_translation/hindi/pi-2-hindi-plain-rails_split_chapters
 generated: 2026-11-12
 status: draft
+text_id: 7q51ZzwViK5YrBaOrjI0i
+edition_id: 3LISDA7YdayuKcgk4rsdI
+toc_id: 4JvuyYbafH48Q94EQ9jBC
+aligned_to_edition_id: KAoqSlcxrqMtx3VRwmnPX
 ---
 
 ![[1-SOURCES/Text/pi-2.md#^T-1]]

@@ -26,6 +26,10 @@ chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
 split_chapters: AI_translation/hindi/pi-4-hindi-plain-rails_split_chapters
 generated: 2026-11-09
 status: draft
+text_id: ztsOJn2lANeJNBOj0H8Dk
+edition_id: SBb1PQPmVyp4hKeq63e1k
+toc_id: 8l1K6ZckFBgbKIgmnMy5d
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 
 ![[1-SOURCES/Text/pi-4.md#^T-1]]
