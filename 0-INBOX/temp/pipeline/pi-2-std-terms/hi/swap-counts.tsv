@@ -1,0 +1,183 @@
+kind	rule	changes	expected	pali_count_in_changed_blocks
+family	cakkhuviññāṇa	73	73	73
+family	sotaviññāṇa	52	52	52
+family	ghānaviññāṇa	50	50	50
+family	jivhāviññāṇa	50	50	50
+family	kāyaviññāṇa	72	72	72
+family	cakkhuindriya	29	29	29
+family	sotaindriya	16	16	16
+family	ghānaindriya	15	15	15
+family	jivhāindriya	15	15	15
+family	kāyaindriya	20	20	20
+family	manoviññāṇa	224	224	224
+family	manindriya	74	74	74
+family	cakkhu (organ)	139	139	142
+family	sota (organ)	121	121	121
+family	ghāna (organ)	120	120	120
+family	jivhā (organ)	120	120	120
+family	kāya (organ)	154	154	154
+family	ākāsānañcāyatana	20	20	20
+family	viññāṇañcāyatana	19	19	19
+family	ākiñcaññāyatana	34	34	34
+family	nevasaññānāsaññāyatana	28	28	28
+family	kāmāvacara	155	155	155
+family	rūpāvacara	120	120	126
+family	arūpāvacara	107	107	107
+family	kāma compounds	210	210	210
+family	kāma	167	167	167
+family	kusala	540	540	548
+family	akusala	397	397	396
+family	abyākata	275	275	275
+family	saḷāyatana	31	31	31
+family	āyatana	908	908	1068
+family	indriya	772	772	941
+family	cetasika	35	35	115
+family	āsava	577	577	646
+family	kilesa	184	184	618
+family	ekaggatā	45	45	45
+family	dhamma: mind-object	202	202	218
+family	cetovimutti	43	43	43
+family	cittiddhipāda / cittānupassanā (citta)	34	34	34
+family	citta (implied)	91	91	0
+family	citta	1128	1128	1230
+family	mano	86	86	89
+family	mānasa	74	74	78
+family	dhammavicaya	104	104	104
+family	sambojjhaṅga	254	254	289
+family	nāmarūpa	126	126	126
+family	nāma	322	322	330
+family	asaññasatta	7	7	7
+family	dukkhakkhandha	129	129	129
+family	khandha	1345	1345	1345
+family	rūpa	449	449	612
+family	vedanā	1327	1327	1303
+family	saññā	787	787	823
+family	abhisaṅkhāra	15	15	15
+family	padhānasaṅkhāra	58	58	66
+family	saṅkhāra	780	780	799
+family	kenaci (viññeyya)	52	52	52
+family	viññāṇa	771	771	771
+family	phoṭṭhabba	96	96	96
+family	phassa	1143	1143	1143
+family	manosañcetanā	8	8	10
+family	sañcetanā	64	64	62
+family	cetayitatta	46	46	46
+family	cetanā	195	195	195
+family	vitakka	367	367	425
+family	vicāra	361	361	373
+family	pīti	231	231	259
+family	upekkhā	353	353	442
+family	samāhita	18	18	20
+family	samādhi	188	188	242
+family	sati	189	189	296
+family	sato / satimā	65	65	78
+family	vīriya	161	161	218
+family	kammavipāka	26	26	26
+family	vipāka	338	338	340
+family	kiriya	40	40	42
+family	ārammaṇa	835	835	899
+family	saṃyojana	374	374	425
+family	gantha	316	316	363
+family	ogha	81	81	85
+family	yoga	81	81	94
+family	nīvaraṇa	311	311	354
+family	sīlabbatupādāna	6	6	6
+family	upādāna	585	585	624
+family	sīlabbataparāmāsa	5	5	5
+family	parāmāsa	217	217	257
+family	kusala / akusala / abyākata hetu	62	62	62
+family	hetu	976	976	998
+family	paṭiccasamuppanna	13	13	13
+family	paṭiccasamuppāda	4	4	4
+family	paṭicca	0	0	44
+family	paccaya	1529	1529	1536
+family	sappaccaya	22	22	21
+family	dhātu	948	948	1106
+family	samatha	4	4	4
+family	vipassanā	1	1	1
+family	anottappa	11	11	11
+family	alobha	28	28	28
+family	adosa	28	28	28
+family	amoha	88	88	88
+family	avijjā	254	254	254
+family	vicikicchā	64	64	64
+family	uddhacca	46	46	46
+family	kukkucca	21	21	21
+family	thina	29	29	50
+family	middha	24	24	34
+family	macchariya	34	34	38
+family	muditā	74	74	78
+family	anabhijjhā	2	2	2
+family	abhijjhā	65	65	65
+family	abyāpāda	9	9	9
+family	byāpāda	46	46	46
+family	paṭigha	19	19	28
+family	sakkāyadiṭṭhi	5	5	5
+family	sakkāya	0	0	0
+family	sīlabbata	3	3	3
+family	sīla	32	32	44
+family	upādā rūpa	73	73	114
+family	viññatti	2	2	2
+family	puthujjana	8	8	8
+family	sekkha	125	125	125
+family	passaddhi	9	9	27
+family	micchatta	24	24	24
+family	sammatta	23	23	25
+family	micchā	71	71	70
+family	sammā	406	406	412
+family	micchācāra	12	12	12
+family	kusalatā	9	9	9
+family	manasikāra	47	47	46
+family	sampajāno	47	47	47
+family	sampajañña	54	54	54
+family	kasiṇa	25	25	25
+family	siyā	2292	2292	2292
+family	fourth truth	46	46	56
+family	samudaya	238	238	238
+family	nirodhagāminī (other)	10	10	10
+family	nirodha	109	109	109
+family	vibhavataṇhā / bhavataṇhā	17	17	17
+family	vibhava	5	5	19
+family	bhava	279	279	285
+family	sammappadhāna	22	22	22
+family	padhāna	20	20	44
+family	iddhipāda	108	108	108
+family	iddhi	19	19	19
+family	anupassanā	83	83	89
+family	appamaññā	21	21	21
+family	vimokkha	5	5	14
+family	vimutti	2	2	47
+family	samāpatti	87	87	117
+family	anusaya	27	27	29
+family	māna	155	155	155
+family	vipariyāsa	16	16	39
+family	vihiṃsā	27	27	30
+family	nekkhamma	7	7	7
+family	sikkhāpada	69	69	69
+family	paṭisambhidā	309	309	309
+family	sotāpatti	2	2	2
+family	sakadāgāmi	2	2	2
+family	anāgāmi	2	2	2
+family	arahatta	3	3	3
+family	sasaṅkhārika	66	66	138
+family	paṭipadā formula	93	93	93
+family	abhiññā	31	31	133
+family	paṭipadā	13	13	162
+family	vāyāma	81	81	81
+family	chandarāga	8	8	8
+family	chanda	133	133	144
+family	somanassa	94	94	117
+family	domanassa	81	81	130
+family	agati	9	9	7
+family	jarāmaraṇa	118	118	118
+family	parideva	6	6	6
+family	upāyāsa	14	14	14
+family	aṭṭhaṅgika	20	20	20
+family	cuti	4	4	7
+family	dhamma: Teaching	39	39	110
+family	dhamma	803	803	901
+agr	word stock (profile): the remaining ग़लत → मिथ्या (diṭṭhigata «ग़लत दृष्टि», the 62 views, «ग़लत ढंग से», «ग़लत रास्ता»: blocks whose Pāli has no micchā; pi-1's global rule)	21	21	
+agr	word stock (profile): the remaining सही → सम्यक (diṭṭhibyasana «सही दृष्टि की हानि», sammattaniyāma)	8	8	
+agr	respell इंद्रिय → इन्द्रिय	1	1	
+agr	धर्म → धम्म	0	0	
+agr	कर्म → कम्म	387	387	

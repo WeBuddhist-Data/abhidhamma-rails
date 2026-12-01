@@ -1,0 +1,38 @@
+== 1-khandhavibhango.md
+OK
+== 10-bojjhangavibhango.md
+OK
+== 11-maggangavibhango.md
+OK
+== 12-jhanavibhango.md
+OK
+== 13-appamannavibhango.md
+OK
+== 14-sikkhapadavibhango.md
+OK
+== 15-patisambhidavibhango.md
+OK
+== 16-nanavibhango.md
+OK
+== 17-khuddakavatthuvibhango.md
+OK
+== 18-dhammahadayavibhango.md
+OK
+== 2-ayatanavibhango.md
+OK
+== 3-dhatuvibhango.md
+OK
+== 4-saccavibhango.md
+OK
+== 5-indriyavibhango.md
+OK
+== 6-paticcasamuppadavibhango.md
+OK
+== 7-satipatthanavibhango.md
+OK
+== 8-sammappadhanavibhango.md
+OK
+== 9-iddhipadavibhango.md
+OK
+== preamble.md
+OK

@@ -1,0 +1,2 @@
+/private/tmp/claude-501/-Users-lobsangtseten-Desktop-Abhidhamma-rails-abhidhamma-rails/dc1a3a3b-932a-40b3-bfd2-a095ac02e53f/scratchpad/pi2-hi-body.md segments 1543 ERRORS
+   2-187: brackets 0 vs 1

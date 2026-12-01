@@ -1,0 +1,23 @@
+# fix6 notes (Marathi pi-2 step-6 corrections)
+
+- 2026-12-01: started (resumed after stall). Read brief.
+- Read review6-mr.md: 4 major, 26 minor rows. Plan: take recommendations (^2-768 क्षेत्र, कार्य, singular नामरूप/षडायतन/जरामरण); §4 listed unchanged as open items.
+- Groups planned in rework.py FIXES kind fix6 (text), finish.py (footnote/bracket placement), postfix.py (bracket-content edits). Helper ctx.py in scratchpad. Baseline finish.py --stage4 running.
+- ^2-768: only overreach; titthāyatana/kammāyatanena elsewhere already non-āyatana (पंथीय मतांची आधारस्थाने, व्यवसायाने).
+- Extra recurrences found: ^2-220 «मन-इन्द्रिय अशी असते» (6, n → असे); ^2-469 also «जे मानसिक वीर्य असते, तोही»; ^2-545.3 «हे चित्त हे व्यापाद», ^2-556.3 «ही औद्धत्ये व», ^2-553 «ती औद्धत्ये व कौकृत्याचा» (oblique determiner → या / त्या).
+- Baseline finish.py --stage4: 0 errors, 732 brackets / 188 footnotes (8 min wall, I/O bound). Copied to scratchpad stage4-base.
+- Causes found: हेतू note missed «काही हेतूंसह» because FN_HX has (?<!ही ) which also blocks «काही»; प्रतिपदा missed «प्रतिपदेविषयी» (SUFX excludes व); [^180] after «(5)» because the after-bracket skip takes «(5)»; double (मिच्छा) because मिथ्या matches inside मिथ्याचार.
+- fix6 rules written in rework.py (FIX6 + apply_fix6), hooked in finish.py after loans; placement fixes in finish.py (hetu «काही», paṭipadā hx, micchā bare-word, list-number skip). Quick test on the now-copy (scratch t6.py): all rules hit; major 1 = 153 forms (dhatu.py left 32 = the n viññāṇa clauses, correct); ^2-761 = 33.
+- fm.yaml revised note: step-6 pass added (title unchanged).
+- Real build started: finish.py --stage3 --stage4 (fin1.txt in scratchpad).
+- Review scans on the test copy: half.py 25 (was 43; rest = mixed-subject verb lists and FP the review accepted); headscan 6 (all FP: हेतू, संज्ञा नसलेले देव …; ^2-173–177 and ^2-1031 gone); gscan: all table hits gone; new ^2-469.3 «जी वितर्क व विचार असलेली प्रीती» (FP: जी = प्रीती), ^2-947/^2-U67 «ही … सहा सौमनस्य / दौर्मनस्य» (n pl, right); plscan 71 FP unchanged; dhatu.py 32 = the n viññāṇa clauses of ^2-345, ^2-352 (right).
+- While the build runs: extra scans for धातू / neuter subjects with wrong predicates: only FP (^2-1037 «तेरा धातू पाहिलेले नाहीत» pl, ^2-485 «सहा बोध्यंग … जोडलेली आहेत» pl).
+- Approved hashes before the write: all equal APPROVED.md (latest: mr termbase 25eddb2b…, plain termbase = std); backup SHA256SUMS check running.
+- Backup SHA256SUMS: 21/21 OK.
+- fin1 (stage4) read: all fix6 counts as in the test (major 1 153, ^2-761 33, singular 118 …); placement diff vs baseline: हेतू note moved to ch 2 ^2-161, ch 3 ^2-184, ch 5 ^2-220; प्रतिपदा note+bracket to ch 6 ^2-226, 11 ^2-487, 15 ^2-719, 16 ^2-754 (first line), new in ch 17 ^2-909; (मिच्छा) off मिथ्याचार in ^2-205/^2-487/^2-703, re-placed on the bare मिथ्या in ch 4, 11 (ch 14 has none); [^180] after «योग». Brackets 732 (+1 ch17, −1 ch14), footnotes 189. All 148 distinct text changes read: only the intended ones.
+- frozen.py: footnotes 189 and the 51 fix6 counts frozen. Next: finish.py --write then postfix.py --write.
+- finish.py --write: 0 errors (732 brackets, 189 footnotes, 1569 …पे०…); postfix.py --write: 9 rules, 0 count errors. Next: checks.sh, fn_convert.
+- Final chapters: footnote pairs 189, 1..N in order, one definition each; vs pre-fix copy 183 blocks / 148 distinct changes (= stage4 diff). Term scans: धर्म 0, कर्म 0 (कर्मान्त 16), चुकीच 0, nuqta 0, तत्त्व/क्षमता/अनुभूती/मानसिक रचना/अहंकार 0; डोळा/कान/नाक only body parts and the idiom.
+- review6 scripts on the final text: dhatu 32 (n viññāṇa, right); half 25 (accepted FP); headscan 6 FP; gscan 54 (table hits gone; ^2-469.3, ^2-947, ^2-U67 FP); plscan 71 FP; counts: pe 1569=1569, siyā 2292=2292, घटना 0; dist unchanged FP; fnfirst: प्रतिपदा, हेतू ch 2/3/5 and ch16 काम (^2-768) resolved, left = human items 3, 4 and ch 6 हेतू (cause sense, by rule); brk: (पटिपदा) LATE gone, new «(मिच्छा) LATE» ch 4, 11 = मिथ्याचार before the bare मिथ्या (by the rule).
+- checks.sh: merge FAIL on the chapter files only (footnote definitions as trailing lines, as in step 5), merge-fn OK 1543 segments / 2366 dashes; chapter ids fn copies 19/19 OK; text_pe 19 OK (chk-pe gone); marks 19 OK; align 81 (brackets) / 24 (nobr); align_hidden 0 unmatched; adherence 32514 checked, 916 misses (was 942). fn_convert: VALID, 189 footnotes, 1113 segments. Book rebuilt (frontmatter step-6 note). Scope: only MR chapters, the book, fn-out/mr, mr/. Approved hashes unchanged.
+- Report section "Step-6 corrections applied" appended to report.md. Done.

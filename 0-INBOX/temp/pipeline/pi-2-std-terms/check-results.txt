@@ -1,0 +1,20 @@
+[hi] parse check (build_std, hindi_termbase_adherence.py and adherence_loose.py readings): 4969 lines, 0 errors
+[hi] agreement scan: 2 term occurrences in changed senses, 0 flagged
+[hi] leftover forms (any key): none
+[hi] plain words of the term list left in entries whose Pāli has the term: 0
+[hi] pi-1 forms (keys matched case-insensitively): senses with the approved pi-1 rendering 1200 (of them 72 under a key that differs from pi-1's only in case); changed from the approved pi-1 form by a 2026-11-30 decision or review fix (decided-backport-hi.tsv) 0; new pi-2 terms in senses pi-1 left plain (backport-hi.tsv) 0; NOT the approved form otherwise 1; another plain wording and another rendering 138 (pi1-differences-hi.tsv)
+   NOT the approved pi-1 form: 4267 Natthi: «व्यर्थ» vs pi-1 «नहीं»
+[hi] review leftovers (Pāli-anchored, all senses): 0
+[hi] feminine gāminī agreement: 0 masculine
+[hi] collisions the review found (two Pāli terms, one word): 0
+[hi] standard words in entries whose Pāli lacks the term (collisions-hi.tsv, to read; most are implicit terms or another word's sense): काम 3, गति|गती 2, विज्ञान 1
+[mr] parse check (build_std, hindi_termbase_adherence.py and adherence_loose.py readings): 4971 lines, 0 errors
+[mr] agreement scan: 1068 term occurrences in changed senses, 0 flagged
+[mr] leftover forms (any key): none
+[mr] plain words of the term list left in entries whose Pāli has the term: 0
+[mr] pi-1 forms (keys matched case-insensitively): senses with the approved pi-1 rendering 1228 (of them 79 under a key that differs from pi-1's only in case); changed from the approved pi-1 form by a 2026-11-30 decision or review fix (decided-backport-mr.tsv) 93; new pi-2 terms in senses pi-1 left plain (backport-mr.tsv) 12; NOT the approved form otherwise 0; another plain wording and another rendering 23 (pi1-differences-mr.tsv)
+[mr] review leftovers (Pāli-anchored, all senses): 0
+[mr] feminine gāminī agreement: 0 masculine
+[mr] collisions the review found (two Pāli terms, one word): 0
+[mr] standard words in entries whose Pāli lacks the term (collisions-mr.tsv, to read; most are implicit terms or another word's sense): चित्त 4, गति|गती 3, विज्ञान 1
+[both] term list: a standard word that is the standard of two rows: 0

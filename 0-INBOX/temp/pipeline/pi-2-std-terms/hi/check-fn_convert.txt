@@ -1,0 +1,2 @@
+pi-2-hindi-plain.md: 162 footnotes, content 965118 code points, 1113 segments, positions 669…888275
+VALID

@@ -1,0 +1,19 @@
+1-khandhavibhango.md: 8 trailing lines after last ID
+10-bojjhangavibhango.md: 9 trailing lines after last ID
+11-maggangavibhango.md: 9 trailing lines after last ID
+12-jhanavibhango.md: 11 trailing lines after last ID
+13-appamannavibhango.md: 9 trailing lines after last ID
+14-sikkhapadavibhango.md: 9 trailing lines after last ID
+15-patisambhidavibhango.md: 12 trailing lines after last ID
+16-nanavibhango.md: 13 trailing lines after last ID
+17-khuddakavatthuvibhango.md: 10 trailing lines after last ID
+18-dhammahadayavibhango.md: 3 trailing lines after last ID
+2-ayatanavibhango.md: 7 trailing lines after last ID
+3-dhatuvibhango.md: 8 trailing lines after last ID
+4-saccavibhango.md: 11 trailing lines after last ID
+5-indriyavibhango.md: 7 trailing lines after last ID
+6-paticcasamuppadavibhango.md: 8 trailing lines after last ID
+7-satipatthanavibhango.md: 10 trailing lines after last ID
+8-sammappadhanavibhango.md: 9 trailing lines after last ID
+9-iddhipadavibhango.md: 9 trailing lines after last ID
+preamble.md: OK (3 segments)

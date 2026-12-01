@@ -1,0 +1,10 @@
+chk-fn markers 189 definitions 189 brackets 0 …पे०… folded 1569
+chk-fn-nobr markers 189 definitions 189 brackets 732 …पे०… folded 1569
+merge:  AI_translation/marathi/pi-2-marathi-plain.md: FAIL; 1543 segments; dashes 2366; double-blank False
+merge-fn: 0-INBOX/temp/pipeline/pi-2-std-terms/mr/merge-fn/book.md: OK; 1543 segments; dashes 2366; double-blank False
+chapter ids: 1 OK on the chapters; fn copies OK 19
+text_pe: 19 OK lines; marks: 19 OK
+align: repeated Pāli sentences: 626; with differing Marathi: 81; lines compared whole: 54
+align nobr: repeated Pāli sentences: 626; with differing Marathi: 24; lines compared whole: 54
+align hidden: uneven lines 54 | unmatched repeated sentences: 0
+adherence: checked 32514; misses 916

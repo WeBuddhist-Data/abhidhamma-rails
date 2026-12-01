@@ -1,0 +1,474 @@
+Hindi: entries 4969, changed 1688
+  CARRY (pi-1 kept the plain rendering): 827
+  CARRY (approved pi-1 rendering): 409
+  D15b sense names: 87
+  citta: 68
+  viññāṇa: 65
+  indriya: 59
+  vedanā: 53
+  dhātu: 51
+  saññā: 45
+  ārammaṇa: 45
+  dhamma: 43
+  āyatana: 33
+  āsava: 32
+  D21 kāma: 31
+  kusala: 30
+  phassa: 30
+  akusala: 27
+  hetu: 27
+  vicāra: 26
+  khandha: 24
+  anupassanā: 24
+  sambojjhaṅga: 24
+  saṅkhāra: 23
+  paccaya: 23
+  rūpa: 22
+  vitakka: 21
+  upekkhā: 19
+  D26 paṭiccasamuppāda links: 19
+  abyākata: 18
+  D22 domanassa: 18
+  upādāna: 17
+  D15a abhiññā: 17
+  GLOBAL कम्म: 16
+  pīti: 16
+  samādhi: 16
+  vipāka: 15
+  D21 chanda: 15
+  māna: 15
+  sati: 14
+  D15b bare sense organs: 14
+  NEW TERM in a sense pi-1 left plain (back-port item): 13
+  samāpatti: 13
+  saṃyojana: 13
+  iddhipāda: 12
+  anusaya: 12
+  gantha: 11
+  kilesa: 11
+  nirodha: 11
+  D15a paṭipadā: 11
+  vicikicchā: 11
+  ceto: 10
+  D22 somanassa: 10
+  nevasaññānāsaññāyatana: 10
+  padhāna: 9
+  vīriya: 9
+  nīvaraṇa: 9
+  abhijjhā: 9
+  vimutti: 8
+  D28 samāhita: 8
+  samudaya: 7
+  phoṭṭhabba: 7
+  paṭisambhidā: 7
+  bhava: 7
+  KEYRX [aā]gati: 7
+  nāma: 7
+  uddhacca: 7
+  middha: 7
+  kukkucca: 7
+  manasikāra: 6
+  vipariyāsa: 6
+  sekkha: 6
+  kāmāvacara: 6
+  D20 cetovimutti: 6
+  KEYRX dukkhapaṭipad: 6
+  thīna: 6
+  ākāsānañcāyatana: 6
+  sīla: 6
+  satipaṭṭhāna: 5
+  kiriya: 5
+  rūpāvacara: 5
+  sikkhāpada: 5
+  ogha: 5
+  yoga: 5
+  vihiṃsā: 5
+  ākiñcaññāyatana: 5
+  muditā: 5
+  LOAN वस्तुओं: 5
+  sammappadhāna: 4
+  LOAN समान: 4
+  cetanā: 4
+  cetasika: 4
+  KEYRX  siyā$: 4
+  avijjā: 4
+  D29 dhammavicaya: 4
+  abhisaṅkhāra: 4
+  passaddhi: 4
+  viññāṇañcāyatana: 4
+  ariya puggala (paths): 4
+  LOAN शीघ्र: 4
+  D16 title: 3
+  appamaññā: 3
+  GLOBAL मिथ्या: 3
+  D23 vibhava: 3
+  anottappa: 3
+  KEYRX micchatt: 3
+  byāpāda: 3
+  LOAN वस्तु: 3
+  D17 vāyāma: 3
+  LOAN प्रतिभान: 3
+  vimokkha: 3
+  LOAN निष्पन्न हुआ: 2
+  upādā rūpa: 2
+  bojjhaṅga: 2
+  macchariya: 2
+  D23 bhavataṇhā: 2
+  sīlabbatupādāna: 2
+  FIX gāmī: 2
+  arūpāvacara: 2
+  parāmāsa: 2
+  LOAN कोलाहल: 2
+  LOAN रक्त: 2
+  abyāpāda: 2
+  nekkhamma: 2
+  D28 sampajāno: 2
+  D28 aṭṭhaṅgika: 2
+  D28 sato, satimā: 2
+  review #19 micchācāra: 2
+  dukkhakkhandha: 2
+  paṭigha: 2
+  LOAN स्मरण \1\2: 2
+  nirutti / paṭibhāna (paṭisambhidā members): 2
+  KEYRX paccavekkhaṇ: 2
+  KEYRX sammāsambuddh: 2
+  LOAN अल्पश्रुत: 2
+  sīlabbata: 2
+  LOAN परिवर्तित हो चुका: 1
+  paṭicca: 1
+  FIX Sammappadhānavibhaṅgo: 1
+  iddhi: 1
+  FIX kiriyā: 1
+  FIX samuppādavāro: 1
+  SYNC Nemittikatā: 1
+  SYNC paḷāso: 1
+  SYNC aṅgaṇāni: 1
+  sampajañña: 1
+  FIX saddhammaṃ: 1
+  FIX asaddhammā: 1
+  FIX kenaci: 1
+  LOAN तट: 1
+  SYNC jīvhindriya: 1
+  KEYRX ^amanuss: 1
+  LOAN स्वादहीन: 1
+  FIX dhātudvayaṃ: 1
+  LOAN आर्द्रता: 1
+  LOAN उष्णता: 1
+  FIX āghāto: 1
+  SYNC abhinibbatti: 1
+  FIX cavanatā: 1
+  SYNC maccu: 1
+  FIX cuti: 1
+  SYNC paridevo: 1
+  FIX kusalākusalānaṃ dhammānaṃ vipākā: 1
+  FIX khandhassa: 1
+  SYNC nibbatti: 1
+  KEYRX sañcetayitatt: 1
+  SYNC abhinibbati: 1
+  D5b sasaṅkhāra: 1
+  kasiṇa: 1
+  SYNC nibbatteti: 1
+  LOAN पूरा बल लगाना: 1
+  SYNC adhipatiṃ: 1
+  ekaggatā: 1
+  D28 sampajānakārī: 1
+  SYNC sināna: 1
+  LOAN चाटुकारिता: 1
+  SYNC ādīnava: 1
+  D28 sato sampajānakārī: 1
+  LOAN प्रासाद: 1
+  SYNC surāmerayamajjapamādaṭṭhānā veramaṇī: 1
+  SYNC surā: 1
+  FIX abbhutadhammaṃ: 1
+  paṭiccasamuppanna: 1
+  FIX kusalato: 1
+  FIX apacayagāminī: 1
+  FIX ācayagāminī: 1
+  FIX gāminiṃ: 1
+  FIX bhūmīsu kusalābyākate paññā: 1
+  FIX Kāmāvacarakusalābyākate paññā: 1
+  FIX ārabbha: 1
+  KEYRX ^sammā|sammāsaṅkapp|: 1
+  FIX rūpāvacarārūpāvacarakusalābyākate: 1
+  SYNC sammaggatā: 1
+  FIX kāmasahagatā saññāmanasikārā: 1
+  vedayita: 1
+  SYNC diṭṭhisampanno: 1
+  FIX saṅkhāraṃ: 1
+  SYNC diṭṭhisampanno puggalo: 1
+  SYNC sammattaṃ: 1
+  FIX cuto: 1
+  SYNC sahassampi: 1
+  SYNC āroha: 1
+  FIX maññanā: 1
+  FIX maññitattaṃ: 1
+  SYNC ārohaṃ: 1
+  FIX chandatā: 1
+  FIX anāsevanā: 1
+  SYNC bhesajja: 1
+  LOAN बहुश्रुत: 1
+  SYNC parikkhārānaṃ: 1
+  SYNC Pantesu: 1
+  KEYRX ^mucch: 1
+  SYNC pāribhaṭayatā: 1
+  SYNC yugaggāho: 1
+  SYNC anuttānīkammaṃ: 1
+  FIX Natthi: 1
+  SYNC Natthi: 1
+  SYNC chadanaṃ: 1
+  FIX āghāto jāyati: 1
+  sakkāya: 1
+  FIX Sakkāya: 1
+  KEYRX ^assutav: 1
+  GLOBAL इन्द्रिय: 1
+  SYNC akammañño: 1
+  FIX arūpī: 1
+  FIX manosañcetanāhāro: 1
+  FIX asaññasattānaṃ: 1
+  SYNC sahassaṃ: 1
+  SYNC kappasahassāni: 1
+  SYNC Kappasahassaṃ: 1
+  SYNC sahassāni: 1
+  FIX sārammaṇārammaṇā: 1
+  FIX anārammaṇārammaṇā: 1
+  FIX upādinnā: 1
+  SYNC aṅgaṇaṃ: 1
+Marathi: entries 4971, changed 1677
+  CARRY (pi-1 kept the plain rendering): 844
+  CARRY (approved pi-1 rendering): 472
+  D15b sense names: 85
+  citta: 65
+  vedanā: 53
+  viññāṇa: 48
+  indriya: 47
+  ārammaṇa: 44
+  saññā: 43
+  dhātu: 42
+  dhamma: 38
+  GLOBAL इन्द्रिय: 37
+  āyatana: 33
+  phassa: 31
+  āsava: 30
+  D21 kāma: 30
+  kusala: 29
+  akusala: 26
+  hetu: 26
+  saṅkhāra: 25
+  vicāra: 25
+  anupassanā: 24
+  khandha: 23
+  paccaya: 23
+  sambojjhaṅga: 23
+  vitakka: 21
+  rūpa: 20
+  D26 paṭiccasamuppāda links: 19
+  upekkhā: 18
+  GLOBAL कम्म: 18
+  abyākata: 17
+  upādāna: 17
+  D22 domanassa: 17
+  D15a abhiññā: 17
+  pīti: 16
+  D21 chanda: 15
+  samāpatti: 15
+  māna: 15
+  samādhi: 15
+  sati: 14
+  D15b bare sense organs: 14
+  saṃyojana: 13
+  vipāka: 12
+  NEW TERM in a sense pi-1 left plain (back-port item): 12
+  anusaya: 12
+  dhātu (implied): 12
+  iddhipāda: 11
+  gantha: 11
+  nirodha: 11
+  ceto: 10
+  bhava: 10
+  D22 somanassa: 10
+  D15a paṭipadā: 10
+  nevasaññānāsaññāyatana: 10
+  vicikicchā: 10
+  padhāna: 9
+  vīriya: 9
+  nīvaraṇa: 9
+  vimutti: 8
+  D28 samāhita: 8
+  middha: 8
+  samudaya: 7
+  phoṭṭhabba: 7
+  paṭisambhidā: 7
+  uddhacca: 7
+  abhijjhā: 7
+  kukkucca: 7
+  LOAN ध्वनी: 6
+  sekkha: 6
+  KEYRX saṃkilesik: 6
+  D20 cetovimutti: 6
+  thīna: 6
+  ākāsānañcāyatana: 6
+  sīla: 6
+  satipaṭṭhāna: 5
+  rūpāvacara: 5
+  sikkhāpada: 5
+  manasikāra: 5
+  kāmāvacara: 5
+  ogha: 5
+  yoga: 5
+  vihiṃsā: 5
+  upādānakkhandha: 5
+  nāma: 5
+  ākiñcaññāyatana: 5
+  muditā: 5
+  sammappadhāna: 4
+  kiriya: 4
+  LOAN समान: 4
+  KEYRX micch|diṭṭhigat|diṭṭ: 4
+  cetanā: 4
+  cetasika: 4
+  KEYRX  siyā$: 4
+  avijjā: 4
+  D29 dhammavicaya: 4
+  abhisaṅkhāra: 4
+  vedanā (implied): 4
+  ariya puggala (paths): 4
+  D16 title: 3
+  appamaññā: 3
+  D23 vibhava: 3
+  KEYRX [aā]gati: 3
+  kilesa: 3
+  KEYRX micchatt: 3
+  lokiya: 3
+  byāpāda: 3
+  D17 vāyāma: 3
+  passaddhi: 3
+  viññāṇañcāyatana: 3
+  vimokkha: 3
+  LOAN शीघ्र: 3
+  upādā rūpa: 2
+  bojjhaṅga: 2
+  D27 kodha: 2
+  macchariya: 2
+  D23 bhavataṇhā: 2
+  FIX gāmī: 2
+  arūpāvacara: 2
+  parāmāsa: 2
+  LOAN कोलाहल: 2
+  abyāpāda: 2
+  nekkhamma: 2
+  D28 sampajāno: 2
+  D28 aṭṭhaṅgika: 2
+  D28 sato, satimā: 2
+  review #19 micchācāra: 2
+  dukkhakkhandha: 2
+  paṭigha: 2
+  LOAN वीर्याचा आरंभ करणे: 2
+  KEYRX sammāsambuddh: 2
+  LOAN अल्पश्रुत: 2
+  LOAN परिवर्तित झालेला: 1
+  iddhi: 1
+  FIX samuppādavāro: 1
+  SYNC Nemittikatā: 1
+  FIX ātimāno: 1
+  SYNC paḷāso: 1
+  D23 bhavadiṭṭhi (parallel): 1
+  FIX Sīla: 1
+  SYNC aṅgaṇāni: 1
+  sampajañña: 1
+  FIX saddhammaṃ: 1
+  FIX parihāniyā: 1
+  FIX gehasitāni domanassāni: 1
+  FIX asaddhammā: 1
+  FIX pahātabbahetuko: 1
+  FIX kenaci: 1
+  SYNC jīvhindriya: 1
+  FIX dvayaṃ: 1
+  FIX pīta: 1
+  FIX cavanatā: 1
+  FIX jīvitindriyassupacchedo: 1
+  FIX cuti: 1
+  SYNC paridevo: 1
+  FIX diṭṭhigatānaṃ pahānāya: 1
+  FIX diṭṭhigatānaṃ: 1
+  LOAN धुरा: 1
+  FIX rūpīnaṃ: 1
+  FIX khandhassa: 1
+  FIX nāmapaccayā: 1
+  vipariyāsa: 1
+  FIX diṭṭhigataṃ: 1
+  KEYRX sañcetayitatt: 1
+  D5b sasaṅkhāra: 1
+  kasiṇa: 1
+  FIX paṭipadaṃ dandhābhiññaṃ: 1
+  FIX dhammānupassī: 1
+  FIX kāyānupassī: 1
+  FIX abhijjhādomanassa: 1
+  FIX cittānupassī viharati: 1
+  FIX uppannassa satisambojjhaṅgassa: 1
+  FIX kāmacchandassa uppādo: 1
+  FIX upekkhāsambojjhaṅgassa uppādo: 1
+  FIX satisambojjhaṅgassa uppādo: 1
+  LOAN वीर्याचा आरंभ करतो: 1
+  FIX samannāgataṃ iddhipādaṃ: 1
+  ekaggatā: 1
+  FIX sambojjhaṅgaṃ bhāveti: 1
+  lokuttara: 1
+  D28 sampajānakārī: 1
+  FIX vigatābhijjhena: 1
+  FIX vigatābhijjhena cetasā: 1
+  FIX bhikkhā: 1
+  LOAN शेष न ठेवता: 1
+  D28 sato sampajānakārī: 1
+  FIX saṅkapparāgo: 1
+  FIX kāmo: 1
+  FIX muditāsahagatena: 1
+  FIX mudito: 1
+  FIX muditāyitattaṃ: 1
+  FIX muditāyanā: 1
+  FIX muditāsahagataṃ: 1
+  SYNC surāmerayamajjapamādaṭṭhānā veramaṇī: 1
+  SYNC surā: 1
+  FIX vīmaṃsādhipateyyaṃ: 1
+  nirutti (paṭisambhidā member): 1
+  FIX abbhutadhammaṃ: 1
+  KEYRX ^sammā|sammāsaṅkapp|: 1
+  SYNC sammaggatā: 1
+  FIX vītarāgo: 1
+  FIX kāmasahagatā saññāmanasikārā: 1
+  KEYRX paccavekkhaṇ: 1
+  SYNC diṭṭhisampanno puggalo: 1
+  FIX anuseti: 1
+  KEYRX sammatt: 1
+  FIX Rūpī: 1
+  FIX cuto: 1
+  SYNC sahassampi: 1
+  FIX gatāni: 1
+  FIX anāsevanā: 1
+  FIX guṇesu: 1
+  FIX guṇehi: 1
+  sīlabbata: 1
+  SYNC yugaggāho: 1
+  FIX mānana: 1
+  SYNC Natthi: 1
+  FIX rūpataṇhā: 1
+  FIX Sakkāya: 1
+  FIX pātabyataṃ āpajjati: 1
+  FIX appatisso: 1
+  anottappa: 1
+  mahābhūta: 1
+  FIX arūpī: 1
+  FIX manosañcetanāhāro: 1
+  FIX asaññasattānaṃ: 1
+  SYNC sahassaṃ: 1
+  SYNC kappasahassāni: 1
+  SYNC Kappasahassaṃ: 1
+  SYNC sahassāni: 1
+  FIX sārammaṇārammaṇā: 1
+  FIX anārammaṇārammaṇā: 1
+  FIX upādinnā: 1
+  SYNC aṅgaṇaṃ: 1
+  FIX mohāgatiṃ: 1
+  FIX Chandāgatiṃ: 1
+  FIX bhayāgatiṃ: 1
+  FIX dosāgatiṃ: 1
+leftovers (entries whose key has the term and whose rendering still has a plain word): hi 0, mr 0

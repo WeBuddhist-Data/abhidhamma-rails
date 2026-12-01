@@ -1,0 +1,10 @@
+hi 4614 f-before-m Kañci dhammaṃ anavakāriṃ | किसी धम्म को … अलग किए बिना
+mr 433 f-before-m/n saddhammaṃ | खरी धम्म
+mr 1907 f-before-m/n indriyā sappaṭighā | आघात करणारी इन्द्रिय
+mr 2242 f-before-m/n pahīnassa kāmacchandassa | सोडलेली इन्द्रियसुखांची इच्छा
+mr 2247 f-before-m/n uppannassa kāmacchandassa | उत्पन्न झालेली इन्द्रियसुखांची इच्छा
+mr 2252 f-before-m/n kāmacchandassa uppādo | उत्पन्न न झालेली इन्द्रियसुखांची इच्छा
+mr 2280 f-before-m/n anuppannassa kāmacchandassa | उत्पन्न न झालेली इन्द्रियसुखांची इच्छा
+mr 2827 m-before-n/f senāsanānaṃ adhivacanaṃ | निवासस्थानांचा नामनिर्देश
+mr 2836 m-before-n/f salomahaṃsānametaṃ senāsanānaṃ | हा अंगावर काटा आणणाऱ्या निवासस्थानांचा नामनिर्देश
+mr 2839 m-before-n/f pariyantānametaṃ senāsanānaṃ | हा सीमेवरील निवासस्थानांचा नामनिर्देश

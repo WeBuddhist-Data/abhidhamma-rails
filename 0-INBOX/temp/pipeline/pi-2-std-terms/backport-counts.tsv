@@ -1,0 +1,67 @@
+item	lang	pi-1 entries	pi-1 entry keys (first 12)	pi-1 text occurrences of the old form	pi-2 plain text occurrences
+D15b sense names	hi	91	manindriyaṃ, vipākamanoviññāṇadhātu, manoviññāṇa, manoviññāṇadhātu, Kiriyāmanoviññāṇa, Kiriyāmanoviññāṇadhātu, manoviññāṇadhātusomanassasahagatā, manoviññāṇadhātuupekkhāsahagatā, cakkhuviññāṇaṃ, cakkhuviññāṇa, cakkhuviññāṇadhātu, kāyaviññāṇaṃ	712	820
+D15b bare sense organs	hi	14	kāya, kāyena, sota, cakkhu, ghāna, jivhā, cakkhunā, cakkhuṃ, sotena, sotaṃ, ghānena, ghānaṃ		
+D5b sasaṅkhāra	hi	1	sasaṅkhārikesu	23	66
+D15a paṭipadā	hi	8	paṭipadā, Suddhikapaṭipadā, mūlakapaṭipadā, dukkhapaṭipadaṃ, paṭipadaṃ, paṭipadaṃ khippa, sukhapaṭipadaṃ, paṭipadaṃ dandha	278	162
+D15a abhiññā	hi	6	abhiññaṃ, dandhābhiññaṃ, khippābhiññaṃ, abhiññanti, dandhābhiññanti, abhiññā	254	124
+D16 title	hi	0		2	2
+D17 vāyāma	hi	2	vāyāmo, micchāvāyāmo	47	64
+D20 cetovimutti	hi	0		0	43
+D21 kāma	hi	18	kāma, kāmehi, vivicceva kāmehi, kāmarāga, kāmāsavo, vuccati kāmāsavo, kāmesu, kāmarāgo, kāmarāgasaṃyojanaṃ, vuccati kāmarāgasaṃyojanaṃ, kāmacchando, kāmacchandanīvaraṇaṃ	243	533
+D21 chanda	hi	8	Chanda, chandatā, chando, chandaṃ, kāmacchando, kāmacchandanīvaraṇaṃ, kāmacchanda, vuccati kāmacchandanīvaraṇaṃ	155	218
+D22 somanassa	hi	9	somanassasahagataṃ, somanassindriyaṃ, somanassa, somanassasahagatā, dhātusomanassasahagatā, manoviññāṇadhātusomanassasahagatā, dhātu somanassasahagatā, manoviññāṇadhātu somanassasahagatā, somanassasahagata	67	213
+D22 domanassa	hi	7	domanassānaṃ, domanassasahagataṃ, domanassa, domanassā, abhijjhādomanassā, domanassasahagata, domanassasahagatesu	39	126
+D23 bhavataṇhā	hi	0		0	12
+D23 vibhava	hi	2	vibhava, vuccati vibhavadiṭṭhi	6	12
+D26 paṭiccasamuppāda links	hi	2	upāyāsā, parideva	7	148
+D28 sato, satimā	hi	1	sato	1	66
+D28 sampajāno	hi	1	sampajāno	1	47
+D28 samāhita	hi	0		0	22
+D28 aṭṭhaṅgika	hi	1	aṭṭhaṅgiko	1	20
+D29 dhammavicaya	hi	0		11	35
+review #19 micchācāra	hi	0		2	23
+D15b kāya (sense uses)	hi	0		250	190
+D20 māna	hi	0		30	163
+D25 agati	hi	0		0	9
+review #28 an implicit citta	hi	2	akusalato, kusalato	0	
+review #29 cuti	hi	1	cuti		
+review #34 manosañcetanā	hi	1	manosañcetanā	4	
+review #42 apariyāpanna	hi	2	apariyāpannameva, apariyāpannā		
+review #2 ceto	hi	0			
+review #41 abbhutadhamma, asaddhamma	hi	0			
+review #36 asaññasatta	hi	0			
+new pi-2 terms in senses pi-1 left plain (D20, backport-hi.tsv)	hi	13	Iddhi, anusayo, arahatta, dukkhanirodhe, māna, māno, nirodhe, samudaye, samudayo, samāpannassa, samāpatti, vimutti		
+D15b sense names	mr	92	vipākamanoviññāṇadhātu, manoviññāṇa, manoviññāṇadhātu, Kiriyāmanoviññāṇa, Kiriyāmanoviññāṇadhātu, manoviññāṇadhātusomanassasahagatā, manoviññāṇadhātuupekkhāsahagatā, cakkhuviññāṇaṃ, cakkhuviññāṇa, cakkhuviññāṇadhātu, kāyaviññāṇaṃ, sotaviññāṇaṃ	711	819
+D15b bare sense organs	mr	14	kāya, kāyena, sota, cakkhu, ghāna, jivhā, cakkhunā, cakkhuṃ, sotena, sotaṃ, ghānena, ghānaṃ		
+D5b sasaṅkhāra	mr	1	sasaṅkhārikesu	23	67
+D15a paṭipadā	mr	7	paṭipadā, dukkhapaṭipadaṃ, paṭipadaṃ, paṭipadaṃ khippa, sukhapaṭipadaṃ, paṭipadaṃ dandha, Suddhikapaṭipadā	271	106
+D15a abhiññā	mr	6	abhiññaṃ, dandhābhiññaṃ, khippābhiññaṃ, abhiññanti, dandhābhiññanti, abhiññā	254	124
+D16 title	mr	0		0	1
+D17 vāyāma	mr	2	vāyāmo, micchāvāyāmo	51	86
+D20 cetovimutti	mr	0		0	43
+D21 kāma	mr	18	kāma, kāmehi, vivicceva kāmehi, kāmarāga, kāmāsavo, vuccati kāmāsavo, kāmesu, kāmarāgo, kāmarāgasaṃyojanaṃ, vuccati kāmarāgasaṃyojanaṃ, kāmacchando, kāmacchandanīvaraṇaṃ	239	529
+D21 chanda	mr	8	Chanda, chandatā, chando, kāmacchandanīvaraṇaṃ, vuccati kāmacchandanīvaraṇaṃ, chandaṃ, kāmacchando, kāmacchanda	152	283
+D22 somanassa	mr	9	somanassasahagataṃ, somanassindriyaṃ, somanassa, somanassasahagatā, dhātusomanassasahagatā, manoviññāṇadhātusomanassasahagatā, dhātu somanassasahagatā, manoviññāṇadhātu somanassasahagatā, somanassasahagata	60	223
+D22 domanassa	mr	7	domanassānaṃ, domanassasahagataṃ, domanassa, domanassā, abhijjhādomanassā, domanassasahagata, domanassasahagatesu	39	130
+D23 bhavataṇhā	mr	0		0	27
+D23 vibhava	mr	2	vibhava, vuccati vibhavadiṭṭhi	6	12
+D26 paṭiccasamuppāda links	mr	2	upāyāsā, parideva	14	176
+D27 kodha	mr	2	kodho, kodha	10	11
+D28 sato, satimā	mr	1	sato	2	66
+D28 sampajāno	mr	1	sampajāno	1	47
+D28 samāhita	mr	0		0	20
+D28 aṭṭhaṅgika	mr	1	aṭṭhaṅgiko	1	20
+D29 dhammavicaya	mr	0		11	35
+review #19 micchācāra	mr	0		0	12
+D15b kāya (sense uses)	mr	0		263	163
+D20 māna	mr	0		30	163
+D25 agati	mr	0		0	11
+review #13 rūpī	mr	1	rūpī		
+review #29 cuti	mr	1	cuti		
+review #33 diṭṭhigata	mr	3	diṭṭhigatānaṃ pahānāya, diṭṭhigatānaṃ, diṭṭhigataṃ	98	
+review #34 manosañcetanā	mr	1	manosañcetanā	4	
+review #2 ceto	mr	0			
+review #41 abbhutadhamma, asaddhamma	mr	0			
+review #36 asaññasatta	mr	0			
+new pi-2 terms in senses pi-1 left plain (D20, backport-mr.tsv)	mr	12	Iddhi, anusayo, arahatta, māna, māno, padhānaṃ, samudaye, samudayo, samāpannassa, samāpatti, vimutti, vipariyāsa		
+review #31 the मात्सर्य footnote	both	1 footnote row per language	macchariya	hi 19, mr 19 (term occurrences)	
