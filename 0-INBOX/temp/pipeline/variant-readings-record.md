@@ -1,0 +1,130 @@
+# Variant readings: what the source has, what each language uses
+
+Running record (started 2026-12-01). Update it whenever a book or a language is done, or a decision changes.
+
+## 1. The rule
+
+- **The Pāli root (`1-SOURCES/Text/pi-N.md`)** keeps every variant reading, as durchens `[^dN]`. The definitions sit at the end of the book in the form `<lemma> ༼<edition>༽ <variant>`.
+  - A bracket inside a heading stays inline. Headings go to the table of contents, which carries no annotations.
+- **`AI_translation/` keeps every note**, exactly as the translation has it: inline brackets, every spelling and reading note. It is the full working record.
+- **`3-TRANSFORMATIONS/` (what we upload) keeps only the notes that make sense in that language:**
+  - A note is kept when the other edition's reading gives a different meaning in the translation (a reading variant). It becomes a durchen `[^dN]` that explains the variant's meaning in the target language and names the editions in that language. The definitions go at the end of the book.
+  - A note is dropped when the difference disappears in translation (a spelling-only variant).
+  - The filter has to be a build step from `AI_translation/` to `3-TRANSFORMATIONS/`, not a hand edit of the track copy, so that a rebuild keeps it.
+- Each edition carries its own durchens, because alignment on the website does not bring over the aligned segment's annotations.
+- **Thai (`th-N`)** is not touched. Its brackets are the printed edition's own words, not variants.
+- **English:** the brackets in `en-dhammasangani-ai.md` are supplied words, not variants.
+
+## 2. Editions named in the source
+
+The source is the Chaṭṭha Saṅgāyana (CSCD) edition from tipitaka.org. The meanings below are the site's own, from https://tipitaka.org/help (section "How to use the Tipitaka site", read 2026-12-01).
+
+**What the site says the brackets are:** "References to other Tipitaka versions are most often used where there are "variant readings", that is, where the text differs between versions." Its example is «‘Atthi me attā’ti vā assa [vāssa (sī. syā. pī.)]». The site explains that the Sri Lankan, Thai and PTS editions read «vāssa» there instead of «vā assa».
+
+| In the source | Meaning on tipitaka.org/help | Pāli root (uploaded) | English | Hindi | Marathi |
+|---|---|---|---|---|---|
+| sī. | "Sri Lankan" | sī. | Sri Lankan edition | *to decide* | *to decide* |
+| syā. | "Thai" | syā. | Thai edition | *to decide* | *to decide* |
+| kaṃ. / ka. | "Cambodian" | kaṃ. / ka. | Cambodian edition | *to decide* | *to decide* |
+| pī. | "Pali Text Society" | pī. (not in pi-1) | Pali Text Society edition | *to decide* | *to decide* |
+| bahūsu | **not described on the site.** It is a Pāli word, "in many". | bahūsu | many editions | *to decide* | *to decide* |
+| sabbattha | **not described on the site.** It is a Pāli word, "in all". | sabbattha (not in pi-1) | all editions | *to decide* | *to decide* |
+
+- **Pāli root: the source's own sigla, exactly as printed** (user, 2026-12-01: "for pali, keep the original"). Several editions are written together as in the source, e.g. «༼sī. syā.༽». kaṃ. and ka. stay as written; they are not merged.
+- Changing the form later is easy. Only the durchen definitions change: rewrite them in `pi-N.md`, then run `library.py text update --only durchens`. The content and the spans stay as they are.
+- **Other abbreviations the site lists "within variant readings"** refer to books or commentaries, not editions. Examples are aṭṭha. = aṭṭhakathā and ṭī. = ṭīkā; the site also lists a., dī., ma., saṃ., vi., visuddhi. and others. They belong to the editor's remarks and cross-references (section 3), which are not decided yet.
+- The site also says: "Text in [ Blue color fonts] indicates a foot note" and "Text in Bold indicates cross referencing".
+- Hindi and Marathi names need approval before use. Right now the translations write the sigla in Latin script (`Syā.`, `Sī., Ka.`). For bahūsu, Hindi writes `Bahūsu`, and Marathi writes `अनेक प्रतींमध्ये` or `बहुतेक प्रतींमध्ये`. Note that the second Marathi form means "in most copies", not "in many".
+
+## 3. Counts per book
+
+### Pāli root: variant readings with sigla
+
+| Book | Variants | Status |
+|---|---|---|
+| pi-1 | 69 (68 durchens + 1 inline in heading ^1-1-3-1-0) | done on testing and prod, 2026-12-01 (content PATCH + durchens) |
+| pi-2 | 112 durchens | testing only, 2026-12-01 (112 PATCH edits + durchens); prod waits for approval |
+| pi-3 | 10 durchens | testing only, as pi-2 |
+| pi-4 | 90 durchens | testing only, as pi-2 |
+| pi-5 | 132 durchens | testing only, as pi-2 |
+| pi-6 | 39 durchens | testing only, as pi-2 |
+| pi-7 | 20 durchens (27 brace notes; 7 without an edition siglum stay inline) | testing only, 2026-12-01. ⚑ pi-7 prints its variants in curly braces «{āruppe (sabbattha)}», not square brackets; the first count of «0» missed them |
+
+How pi-2..6 were done (`durchen-test/pali_durchens2.py`, hand-checked lemmas in `durchen-test/overrides-N.py`; per-book review lists `durchen-test/pi-N-durchens-review.md`):
+- A bracket becomes a durchen when it has at least one edition siglum (sī. syā. ka. kaṃ. pī. bahūsu sabbattha; «sī» without its dot once in pi-6, kept as printed).
+- Other witnesses inside the same bracket are kept as printed: «(?)» (the editor's own suggestion), «(aṭṭhakathā)», «(aṭṭha.)», «(saddanībhi)», a book reference «(ma. ni. 1.244)». Example: «lohitako ༼syā. ka.༽ lohitaṅgo ༼?༽ lohitako».
+- The editor's words after the readings stay in the note word for word: «evamuparipi» ("so also below"), «aṭṭhakathā oloketabbā» ("see the commentary"), or a book reference. Example: «codakaṃyeva ༼syā.༽ codakasseva a. ni. 8.14». 45 notes end with a book reference: pi-2 11, pi-4 30, pi-5 4. ⚑ Open question: keep the reference in the durchen (as now), or split it out as a footnote.
+- Left inline, untouched (not decided yet): brackets with no edition siglum. These are cross-references «[saṃ. ni. 3.15]», the editor's queries «[parittāramaṇā (?)]», readings from the commentary alone «[paṭipādā (aṭṭha.)]», and remarks «[ayaṃ pāṭho mātikāyaṃ natthi, …]». Counts: pi-2 7, pi-3 1, pi-4 5, pi-5 222, pi-6 0. No bracket in a heading in pi-2..6.
+- Checks: every durchen span equals its lemma; no edition siglum is left in the content; status said "every segment boundary kept"; the server read back content and spans equal; verify ok. The aligned translations on testing (English, Hindi and Marathi pi-2..5) verify ok.
+- ⚑ Server quirk, not ours: sibling headings with the same empty span (a heading directly followed by another) come back from the server in arbitrary order. After the patch, pi-6 shows 2 such pairs swapped, and re-posting the TOC shuffles them again. pi-7, which was not touched, already had 328 swaps. The spans and titles are all correct. Worth reporting to the backend: sort ties by insertion order.
+
+- The editor's remarks (53) and cross-references (178, of which 175 are in pi-5) are not variants. Whether they go to durchens or footnotes is not decided yet.
+- pi-1 root, readings by witness: «sī. syā.» 19, «syā.» 17, «sī.» 16, «ka.» 8, «sī. ka.» 6, «bahūsu» 3. That makes 69 readings in 68 notes, because one note carries two readings.
+
+### pi-1 translations
+
+| Language | In `AI_translation/` (all kept) | Spelling-only (dropped from upload) | Reading (uploaded as durchens) | Uploaded now |
+|---|---|---|---|---|
+| Hindi | 68 | 54 `वर्तनी-भेद` | 14 `पाठभेद` | old version, inline |
+| Marathi | 69 | 56 `लेखनभेद` | 13 `पाठभेद` | old version, inline |
+| English | 0 | n/a | none yet (open: add the reading ones?) | none |
+
+### pi-1 reading variants (labelled by the translation; to check against the Pāli before upload)
+
+| Block | Edition | Variant | Hindi | Marathi |
+|---|---|---|---|---|
+| ^1-M2-142 | syā. | suttantamātikā | पाठभेद | पाठभेद |
+| ^1-5 | syā. | sañcetayitattaṃ | पाठभेद | पाठभेद |
+| ^1-381 | sī. syā. | paṭiggāho | पाठभेद | पाठभेद |
+| ^1-584 | sī. | rūpiyaṃ | पाठभेद | पाठभेद |
+| ^1-628 | sī. | lapilakaṃ | पाठभेद | पाठभेद |
+| ^1-1007 | sī. | diṭṭhivisūkāyitaṃ | पाठभेद | **लेखनभेद** ⚑ the two translations disagree |
+| ^1-1024 | syā. | uparimaṃ | पाठभेद | पाठभेद |
+| ^1-1041 | bahūsu | rūpā | पाठभेद | पाठभेद |
+| ^1-1158 | syā. | nīvaraṇāni | पाठभेद | पाठभेद |
+| ^1-1221 | ka. | samaggatā | पाठभेद | पाठभेद |
+| ^1-1289 | ka. | diṭṭhadhammasukhavihārassa | पाठभेद | पाठभेद |
+| ^1-1344 | sī. ka. | upādāya | पाठभेद | पाठभेद |
+| ^1-1381 | sī. syā. | cittassa ca | पाठभेद | पाठभेद |
+| ^1-1464 | syā. | sabbeva | पाठभेद | पाठभेद |
+
+## 4. Log
+
+- 2026-12-01: pi-1 Pāli root: 68 variants moved from inline brackets to durchens on testing and prod. They were first uploaded with English edition names.
+- 2026-12-01: pi-1 Pāli root durchens put back to the source's own sigla, «upādiṇṇupādāniyā ༼syā.༽ upādinnupādāniyā», by `durchen-test/restore_sigla.py`. Synced on testing and prod with `update --only durchens`: 68 match, verify ok.
+- 2026-12-01: pi-2..6 Pāli roots: variants converted to durchens with the sigla as printed. On TESTING only: content PATCH, then durchens posted. Prod waits for the user's go-ahead.
+- 2026-12-01: pi-7: 20 brace variants converted to durchens, then patched and posted on testing.
+- 2026-12-01: cross-check of pi-1..7 (`durchen-test/crosscheck.py --env testing`), all pass:
+  - GIT: the committed text minus exactly the converted brackets equals the working text, and the committed text has no siglum outside a bracket or brace.
+  - TESTING: the live content equals the local content; the live durchens equal the local ones (471); every live span is its lemma; no siglum is left in the live content.
+- 2026-12-01: English on testing after the patches: en pi-1..5 verify ok. en pi-6 and pi-7 show only the server's TOC tie-order quirk on their own TOC (not touched), so the alignments are fine.
+- 2026-12-01: dependent copies with variant brackets: 163, all matching a root durchen word for word:
+  - Daily-Tipitaka en day files: 10 in 7 files;
+  - `2-RAILS/Verses/1-M1-10.md`: 1;
+  - `0-INBOX/daily-tipitaka/*-assets.md`: 152 in 73 files.
+  The English pi-7 zeroshot also has «[variant: āruppe (sabbattha)]». Samples were shown to the user.
+- 2026-12-01: the user approved removing them from the plan days and the rail only. 11 brackets removed:
+  - day-118, 130, 133, 136, 141, 153 and 164 (10);
+  - `2-RAILS/Verses/1-M1-10.md` (1).
+
+  Nothing else changed: the git word-diff shows only the brackets going. Kept as they are: the `0-INBOX/daily-tipitaka` assets (152), the `AI_translation/` copies, and the English pi-7 zeroshot note (which waits for the English decision).
+- 2026-12-01: English pi-1 (`en-dhammasangani-ai.md`) had dropped the item labels (Ka) (Kha) (Ga) after ^1-M1-5. 291 labels were put back as printed in the Pāli, by line position, in 137 blocks (`durchen-test/en_labels.py`; every block has the same lines as the Pāli). The English for pi-2, pi-6 and pi-7 already carries them, written as (a) (b) (c); pi-3, pi-4 and pi-5 have none in the Pāli.
+  - On testing, the labels sit at segment starts, so this was a re-segment: `translation replace --dev`, then `push --only alignment` (1782 pairs). Verify ok; the live content has 350 labels.
+  - Prod still has the old English pi-1.
+- 2026-12-01: decision for English item labels: use the English alphabet, (a) (b) (c), not the Pāli (Ka) (Kha) (Ga). This matches pi-2, pi-6 and pi-7, and the Hindi, which writes (क). Numbered labels follow pi-2: «(1. Ka)» → «(1a)».
+  - English pi-1: all 350 labels converted (164 (a), 164 (b), 22 (c)) by `durchen-test/en_labels_latin.py`.
+  - On testing this is a plain content patch (350 edits in place, every segment boundary kept), because the «(» at each segment's start stays.
+- 2026-12-01: English titles in the pattern «<English name> - Plain English»: pi-1 «The Enumeration of Phenomena - Plain English», pi-2 «The Book of Analysis - Plain English». Updated on testing and prod (title only). pi-5 «Points of Discussion» stays without «The», as a plural title.
+- 2026-12-01: PROD (user's go-ahead):
+  - English pi-1: 350 whole-line REPLACE patches (`durchen-test/en_prod_patch.py`; replayed first with the server's arithmetic). Live text and every line span equal the file; segment ids and the 1782 alignment pairs kept. The TOC was re-posted (19 sections started at a replaced line); its new id is written in the frontmatter. Verify ok.
+  - Pāli pi-2..7: content patched in place (403 edits) and durchens posted (403).
+  - `crosscheck.py --env prod`: all pass for pi-1..7 (git round-trip; live content, 471 durchens and lemma spans equal the local files).
+  - Translations on prod re-verified after the patch, with no alignment problem anywhere:
+    - ok: English pi-1..5, Hindi and Marathi pi-2..5, Thai th-1..7;
+    - pi-6 and pi-7 (en, hi, mr) show only the TOC tie-order quirk;
+    - Hindi and Marathi pi-1 differ because their corrected local version is not uploaded yet;
+    - the rest are lint blocks or notes not on prod.
+  - English pi-2..7 needed no change on prod.
+- Lesson (2026-12-01): an insert, or a replace that starts at a segment's start but ends inside it, puts the new text outside that segment. A whole-line replace keeps it in. Testing's English pi-1 was re-segmented without asking first (a mistake); prod was done by patch.
+- 2026-12-01: English, first pass: of 451 notes in pi-1..6, 145 are spelling-only by an automatic check (same letters once diacritics, doubled consonants, v and y are ignored); 306 need a reading against the English (`durchen-test/reading-candidates.txt`). Many of those are still spelling or compounding (paṭhamaṃ jhānaṃ / paṭhamajjhānaṃ).
+- 2026-12-01: rule agreed. `AI_translation/` keeps every note; `3-TRANSFORMATIONS/` keeps only the notes that make a difference in that language, with the edition names in that language.

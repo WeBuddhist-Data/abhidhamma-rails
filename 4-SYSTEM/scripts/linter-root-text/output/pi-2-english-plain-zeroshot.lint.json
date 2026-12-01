@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md",
-  "validated_at": "2026-11-10T12:05:19.075466+00:00",
+  "validated_at": "2026-12-01T13:23:45.089788+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -21,7 +21,7 @@
     "wiki": null,
     "date": null,
     "title": {
-      "en": "Vibhaṅgapāḷi (Book of Analysis) — Plain English Zeroshot Translation"
+      "en": "The Book of Analysis - Plain English"
     },
     "alt_titles": null,
     "language": "en",

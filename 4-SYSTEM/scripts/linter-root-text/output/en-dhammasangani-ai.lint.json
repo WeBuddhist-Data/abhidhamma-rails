@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md",
-  "validated_at": "2026-11-10T11:34:34.478859+00:00",
+  "validated_at": "2026-12-01T13:23:45.042428+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -22,7 +22,7 @@
     "wiki": null,
     "date": null,
     "title": {
-      "en": "Dhammasaṅgaṇī — AI-assisted translation"
+      "en": "The Enumeration of Phenomena - Plain English"
     },
     "alt_titles": null,
     "language": "en",

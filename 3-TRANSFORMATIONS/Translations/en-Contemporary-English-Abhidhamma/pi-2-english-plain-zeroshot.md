@@ -1,5 +1,5 @@
 ---
-title: Vibhaṅgapāḷi (Book of Analysis) — Plain English Zeroshot Translation
+title: The Book of Analysis - Plain English
 file_type: translation
 root_text: 1-SOURCES/Text/pi-2.md
 lang_tag: en

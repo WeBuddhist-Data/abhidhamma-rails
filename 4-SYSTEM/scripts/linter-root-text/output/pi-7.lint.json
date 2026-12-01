@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/pi-7.md",
-  "validated_at": "2026-11-30T09:07:15.547038+00:00",
+  "validated_at": "2026-12-01T13:30:19.190336+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -9,6 +9,7 @@
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "source: source = 'https://tipitaka.org/romn/cscd/abh03m7.mul.xml'",
+    "durchens: 20 from 20 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 8170 headers found"
   ],
   "warnings": [

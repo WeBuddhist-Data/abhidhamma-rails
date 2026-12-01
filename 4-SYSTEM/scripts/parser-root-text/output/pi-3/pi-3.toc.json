@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 46,
-        "end": 146102
+        "end": 145772
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 46,
-            "end": 146102
+            "end": 145772
           },
           "subsections": [
             {
@@ -80,7 +80,7 @@
               },
               "span": {
                 "start": 996,
-                "end": 36619
+                "end": 36524
               },
               "subsections": [
                 {
@@ -89,7 +89,7 @@
                   },
                   "span": {
                     "start": 996,
-                    "end": 36619
+                    "end": 36524
                   },
                   "subsections": [
                     {
@@ -143,7 +143,7 @@
                       },
                       "span": {
                         "start": 14248,
-                        "end": 17167
+                        "end": 17128
                       }
                     },
                     {
@@ -151,8 +151,8 @@
                         "pi": "Tikaṃ"
                       },
                       "span": {
-                        "start": 17167,
-                        "end": 23947
+                        "start": 17128,
+                        "end": 23908
                       }
                     },
                     {
@@ -160,8 +160,8 @@
                         "pi": "Dukaṃ"
                       },
                       "span": {
-                        "start": 23947,
-                        "end": 36619
+                        "start": 23908,
+                        "end": 36524
                       }
                     }
                   ]
@@ -173,8 +173,8 @@
                 "pi": "Dutiyanayo"
               },
               "span": {
-                "start": 36619,
-                "end": 38925
+                "start": 36524,
+                "end": 38813
               },
               "subsections": [
                 {
@@ -182,8 +182,8 @@
                     "pi": "Saṅgahitenaasaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 36619,
-                    "end": 38925
+                    "start": 36524,
+                    "end": 38813
                   }
                 }
               ]
@@ -193,8 +193,8 @@
                 "pi": "Tatiyanayo"
               },
               "span": {
-                "start": 38925,
-                "end": 43662
+                "start": 38813,
+                "end": 43490
               },
               "subsections": [
                 {
@@ -202,8 +202,8 @@
                     "pi": "Asaṅgahitenasaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 38925,
-                    "end": 43662
+                    "start": 38813,
+                    "end": 43490
                   }
                 }
               ]
@@ -213,8 +213,8 @@
                 "pi": "Catutthanayo"
               },
               "span": {
-                "start": 43662,
-                "end": 45886
+                "start": 43490,
+                "end": 45692
               },
               "subsections": [
                 {
@@ -222,8 +222,8 @@
                     "pi": "Saṅgahitenasaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 43662,
-                    "end": 45886
+                    "start": 43490,
+                    "end": 45692
                   }
                 }
               ]
@@ -233,8 +233,8 @@
                 "pi": "Pañcamanayo"
               },
               "span": {
-                "start": 45886,
-                "end": 59525
+                "start": 45692,
+                "end": 59252
               },
               "subsections": [
                 {
@@ -242,8 +242,8 @@
                     "pi": "Asaṅgahitenaasaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 45886,
-                    "end": 59525
+                    "start": 45692,
+                    "end": 59252
                   },
                   "subsections": [
                     {
@@ -251,8 +251,8 @@
                         "pi": "Tikaṃ"
                       },
                       "span": {
-                        "start": 51134,
-                        "end": 53134
+                        "start": 50940,
+                        "end": 52940
                       }
                     },
                     {
@@ -260,8 +260,8 @@
                         "pi": "Dukaṃ"
                       },
                       "span": {
-                        "start": 53134,
-                        "end": 59525
+                        "start": 52940,
+                        "end": 59252
                       }
                     }
                   ]
@@ -273,8 +273,8 @@
                 "pi": "Chaṭṭhanayo"
               },
               "span": {
-                "start": 59525,
-                "end": 77843
+                "start": 59252,
+                "end": 77570
               },
               "subsections": [
                 {
@@ -282,8 +282,8 @@
                     "pi": "Sampayogavippayogapadaniddeso"
                   },
                   "span": {
-                    "start": 59525,
-                    "end": 77843
+                    "start": 59252,
+                    "end": 77570
                   },
                   "subsections": [
                     {
@@ -291,8 +291,8 @@
                         "pi": "Khandho"
                       },
                       "span": {
-                        "start": 59525,
-                        "end": 60219
+                        "start": 59252,
+                        "end": 59946
                       }
                     },
                     {
@@ -300,8 +300,8 @@
                         "pi": "Āyatanaṃ"
                       },
                       "span": {
-                        "start": 60219,
-                        "end": 60623
+                        "start": 59946,
+                        "end": 60350
                       }
                     },
                     {
@@ -309,8 +309,8 @@
                         "pi": "Dhātu"
                       },
                       "span": {
-                        "start": 60623,
-                        "end": 61056
+                        "start": 60350,
+                        "end": 60783
                       }
                     },
                     {
@@ -318,8 +318,8 @@
                         "pi": "Saccādi"
                       },
                       "span": {
-                        "start": 61056,
-                        "end": 66600
+                        "start": 60783,
+                        "end": 66327
                       }
                     },
                     {
@@ -327,8 +327,8 @@
                         "pi": "Tikaṃ"
                       },
                       "span": {
-                        "start": 66600,
-                        "end": 70871
+                        "start": 66327,
+                        "end": 70598
                       }
                     },
                     {
@@ -336,8 +336,8 @@
                         "pi": "Dukaṃ"
                       },
                       "span": {
-                        "start": 70871,
-                        "end": 77843
+                        "start": 70598,
+                        "end": 77570
                       }
                     }
                   ]
@@ -349,8 +349,8 @@
                 "pi": "Sattamanayo"
               },
               "span": {
-                "start": 77843,
-                "end": 80792
+                "start": 77570,
+                "end": 80519
               },
               "subsections": [
                 {
@@ -358,8 +358,8 @@
                     "pi": "Sampayuttenavippayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 77843,
-                    "end": 80792
+                    "start": 77570,
+                    "end": 80519
                   }
                 }
               ]
@@ -369,8 +369,8 @@
                 "pi": "Aṭṭhamanayo"
               },
               "span": {
-                "start": 80792,
-                "end": 81459
+                "start": 80519,
+                "end": 81186
               },
               "subsections": [
                 {
@@ -378,8 +378,8 @@
                     "pi": "Vippayuttenasampayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 80792,
-                    "end": 81459
+                    "start": 80519,
+                    "end": 81186
                   }
                 }
               ]
@@ -389,8 +389,8 @@
                 "pi": "Navamanayo"
               },
               "span": {
-                "start": 81459,
-                "end": 90224
+                "start": 81186,
+                "end": 89919
               },
               "subsections": [
                 {
@@ -398,8 +398,8 @@
                     "pi": "Sampayuttenasampayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 81459,
-                    "end": 90224
+                    "start": 81186,
+                    "end": 89919
                   }
                 }
               ]
@@ -409,8 +409,8 @@
                 "pi": "Dasamanayo"
               },
               "span": {
-                "start": 90224,
-                "end": 105789
+                "start": 89919,
+                "end": 105459
               },
               "subsections": [
                 {
@@ -418,8 +418,8 @@
                     "pi": "Vippayuttenavippayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 90224,
-                    "end": 105789
+                    "start": 89919,
+                    "end": 105459
                   },
                   "subsections": [
                     {
@@ -427,8 +427,8 @@
                         "pi": "Tikaṃ"
                       },
                       "span": {
-                        "start": 94673,
-                        "end": 99537
+                        "start": 94368,
+                        "end": 99232
                       }
                     },
                     {
@@ -436,8 +436,8 @@
                         "pi": "Dukaṃ"
                       },
                       "span": {
-                        "start": 99537,
-                        "end": 105789
+                        "start": 99232,
+                        "end": 105459
                       }
                     }
                   ]
@@ -449,8 +449,8 @@
                 "pi": "Ekādasamanayo"
               },
               "span": {
-                "start": 105789,
-                "end": 110274
+                "start": 105459,
+                "end": 109944
               },
               "subsections": [
                 {
@@ -458,8 +458,8 @@
                     "pi": "Saṅgahitenasampayuttavippayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 105789,
-                    "end": 110274
+                    "start": 105459,
+                    "end": 109944
                   }
                 }
               ]
@@ -469,8 +469,8 @@
                 "pi": "Dvādasamanayo"
               },
               "span": {
-                "start": 110274,
-                "end": 118860
+                "start": 109944,
+                "end": 118530
               },
               "subsections": [
                 {
@@ -478,8 +478,8 @@
                     "pi": "Sampayuttenasaṅgahitāsaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 110274,
-                    "end": 118860
+                    "start": 109944,
+                    "end": 118530
                   }
                 }
               ]
@@ -489,8 +489,8 @@
                 "pi": "Terasamanayo"
               },
               "span": {
-                "start": 118860,
-                "end": 125761
+                "start": 118530,
+                "end": 125431
               },
               "subsections": [
                 {
@@ -498,8 +498,8 @@
                     "pi": "Asaṅgahitenasampayuttavippayuttapadaniddeso"
                   },
                   "span": {
-                    "start": 118860,
-                    "end": 125761
+                    "start": 118530,
+                    "end": 125431
                   }
                 }
               ]
@@ -509,8 +509,8 @@
                 "pi": "Cuddasamanayo"
               },
               "span": {
-                "start": 125761,
-                "end": 146102
+                "start": 125431,
+                "end": 145772
               },
               "subsections": [
                 {
@@ -518,8 +518,8 @@
                     "pi": "Vippayuttenasaṅgahitāsaṅgahitapadaniddeso"
                   },
                   "span": {
-                    "start": 125761,
-                    "end": 146102
+                    "start": 125431,
+                    "end": 145772
                   },
                   "subsections": [
                     {
@@ -527,8 +527,8 @@
                         "pi": "Khandhādi"
                       },
                       "span": {
-                        "start": 125761,
-                        "end": 127115
+                        "start": 125431,
+                        "end": 126785
                       }
                     },
                     {
@@ -536,8 +536,8 @@
                         "pi": "Saccādi"
                       },
                       "span": {
-                        "start": 127115,
-                        "end": 130747
+                        "start": 126785,
+                        "end": 130417
                       }
                     },
                     {
@@ -545,8 +545,8 @@
                         "pi": "Phassādisattakaṃ"
                       },
                       "span": {
-                        "start": 130747,
-                        "end": 131286
+                        "start": 130417,
+                        "end": 130956
                       }
                     },
                     {
@@ -554,8 +554,8 @@
                         "pi": "Tikaṃ"
                       },
                       "span": {
-                        "start": 131286,
-                        "end": 137353
+                        "start": 130956,
+                        "end": 137023
                       }
                     },
                     {
@@ -563,8 +563,8 @@
                         "pi": "Dukaṃ"
                       },
                       "span": {
-                        "start": 137353,
-                        "end": 146102
+                        "start": 137023,
+                        "end": 145772
                       }
                     }
                   ]

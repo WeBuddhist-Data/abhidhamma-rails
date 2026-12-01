@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 70,
-        "end": 584490
+        "end": 585568
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 70,
-            "end": 584490
+            "end": 585568
           },
           "subsections": [
             {
@@ -24,7 +24,7 @@
               },
               "span": {
                 "start": 70,
-                "end": 13019
+                "end": 14097
               },
               "subsections": [
                 {
@@ -33,7 +33,7 @@
                   },
                   "span": {
                     "start": 70,
-                    "end": 2382
+                    "end": 2566
                   }
                 },
                 {
@@ -41,8 +41,8 @@
                     "en": "2. Duplet Matrix"
                   },
                   "span": {
-                    "start": 2382,
-                    "end": 13019
+                    "start": 2566,
+                    "end": 14097
                   },
                   "subsections": [
                     {
@@ -50,8 +50,8 @@
                         "en": "Root Cluster"
                       },
                       "span": {
-                        "start": 2382,
-                        "end": 2918
+                        "start": 2566,
+                        "end": 3150
                       }
                     },
                     {
@@ -59,8 +59,8 @@
                         "en": "Minor Intermediate Dyad."
                       },
                       "span": {
-                        "start": 2918,
-                        "end": 3278
+                        "start": 3150,
+                        "end": 3566
                       }
                     },
                     {
@@ -68,8 +68,8 @@
                         "en": "Cluster of Taints."
                       },
                       "span": {
-                        "start": 3278,
-                        "end": 3817
+                        "start": 3566,
+                        "end": 4153
                       }
                     },
                     {
@@ -77,8 +77,8 @@
                         "en": "The Fetter Couplet."
                       },
                       "span": {
-                        "start": 3817,
-                        "end": 4342
+                        "start": 4153,
+                        "end": 4715
                       }
                     },
                     {
@@ -86,8 +86,8 @@
                         "en": "Group on Knots"
                       },
                       "span": {
-                        "start": 4342,
-                        "end": 4907
+                        "start": 4715,
+                        "end": 5262
                       }
                     },
                     {
@@ -95,8 +95,8 @@
                         "en": "Section on Floods"
                       },
                       "span": {
-                        "start": 4907,
-                        "end": 5492
+                        "start": 5262,
+                        "end": 5829
                       }
                     },
                     {
@@ -104,8 +104,8 @@
                         "en": "Section on Yokes"
                       },
                       "span": {
-                        "start": 5492,
-                        "end": 6042
+                        "start": 5829,
+                        "end": 6416
                       }
                     },
                     {
@@ -113,8 +113,8 @@
                         "en": "Group on Hindrances."
                       },
                       "span": {
-                        "start": 6042,
-                        "end": 6731
+                        "start": 6416,
+                        "end": 7120
                       }
                     },
                     {
@@ -122,8 +122,8 @@
                         "en": "The Misapprehension Group."
                       },
                       "span": {
-                        "start": 6731,
-                        "end": 7300
+                        "start": 7120,
+                        "end": 7674
                       }
                     },
                     {
@@ -131,8 +131,8 @@
                         "en": "The Great Pairs"
                       },
                       "span": {
-                        "start": 7300,
-                        "end": 8602
+                        "start": 7674,
+                        "end": 9088
                       }
                     },
                     {
@@ -140,8 +140,8 @@
                         "en": "The Group on Clinging/Grasping."
                       },
                       "span": {
-                        "start": 8602,
-                        "end": 9257
+                        "start": 9088,
+                        "end": 9791
                       }
                     },
                     {
@@ -149,8 +149,8 @@
                         "en": "The Defilement Group."
                       },
                       "span": {
-                        "start": 9257,
-                        "end": 9942
+                        "start": 9791,
+                        "end": 10540
                       }
                     },
                     {
@@ -158,8 +158,8 @@
                         "en": "Pairs of Backs/Foundations."
                       },
                       "span": {
-                        "start": 9942,
-                        "end": 11279
+                        "start": 10540,
+                        "end": 12021
                       }
                     },
                     {
@@ -167,8 +167,8 @@
                         "en": "Suttanta Pairs Matrix"
                       },
                       "span": {
-                        "start": 11279,
-                        "end": 13019
+                        "start": 12021,
+                        "end": 14097
                       }
                     }
                   ]
@@ -180,8 +180,8 @@
                 "en": "1. Chapter on the Arising of Consciousness"
               },
               "span": {
-                "start": 13019,
-                "end": 274140
+                "start": 14097,
+                "end": 275218
               },
               "subsections": [
                 {
@@ -189,8 +189,8 @@
                     "en": "Wholesome Consciousness of the Sense-Sphere"
                   },
                   "span": {
-                    "start": 13019,
-                    "end": 64185
+                    "start": 14097,
+                    "end": 65263
                   },
                   "subsections": [
                     {
@@ -198,8 +198,8 @@
                         "en": "Analysis by Terms"
                       },
                       "span": {
-                        "start": 13019,
-                        "end": 30455
+                        "start": 14097,
+                        "end": 31533
                       }
                     },
                     {
@@ -207,8 +207,8 @@
                         "en": "Section on Constituents"
                       },
                       "span": {
-                        "start": 30455,
-                        "end": 48627
+                        "start": 31533,
+                        "end": 49705
                       }
                     },
                     {
@@ -216,8 +216,8 @@
                         "en": "Section on Voidness."
                       },
                       "span": {
-                        "start": 48627,
-                        "end": 64185
+                        "start": 49705,
+                        "end": 65263
                       }
                     }
                   ]
@@ -227,8 +227,8 @@
                     "en": "Wholesome fine-material-sphere consciousness"
                   },
                   "span": {
-                    "start": 64185,
-                    "end": 117027
+                    "start": 65263,
+                    "end": 118105
                   },
                   "subsections": [
                     {
@@ -236,8 +236,8 @@
                         "en": "The fourfold method"
                       },
                       "span": {
-                        "start": 64185,
-                        "end": 70754
+                        "start": 65263,
+                        "end": 71832
                       }
                     },
                     {
@@ -245,8 +245,8 @@
                         "en": "The Fivefold System"
                       },
                       "span": {
-                        "start": 70754,
-                        "end": 77416
+                        "start": 71832,
+                        "end": 78494
                       }
                     },
                     {
@@ -254,8 +254,8 @@
                         "en": "The Four Modes of Progress."
                       },
                       "span": {
-                        "start": 77416,
-                        "end": 79293
+                        "start": 78494,
+                        "end": 80371
                       }
                     },
                     {
@@ -263,8 +263,8 @@
                         "en": "The Four Objects of Thought"
                       },
                       "span": {
-                        "start": 79293,
-                        "end": 81101
+                        "start": 80371,
+                        "end": 82179
                       }
                     },
                     {
@@ -272,8 +272,8 @@
                         "en": "Sixteenfold Combination"
                       },
                       "span": {
-                        "start": 81101,
-                        "end": 88905
+                        "start": 82179,
+                        "end": 89983
                       }
                     },
                     {
@@ -281,8 +281,8 @@
                         "en": "Eight Kasinas, Sixteenfold Combination"
                       },
                       "span": {
-                        "start": 88905,
-                        "end": 89360
+                        "start": 89983,
+                        "end": 90438
                       }
                     },
                     {
@@ -290,8 +290,8 @@
                         "en": "Limited Overcoming-Bases"
                       },
                       "span": {
-                        "start": 89360,
-                        "end": 90260
+                        "start": 90438,
+                        "end": 91338
                       }
                     },
                     {
@@ -299,8 +299,8 @@
                         "en": "Four Practices"
                       },
                       "span": {
-                        "start": 90260,
-                        "end": 92660
+                        "start": 91338,
+                        "end": 93738
                       }
                     },
                     {
@@ -308,8 +308,8 @@
                         "en": "Two objects"
                       },
                       "span": {
-                        "start": 92660,
-                        "end": 94105
+                        "start": 93738,
+                        "end": 95183
                       }
                     },
                     {
@@ -317,8 +317,8 @@
                         "en": "The Eightfold Classification"
                       },
                       "span": {
-                        "start": 94105,
-                        "end": 98415
+                        "start": 95183,
+                        "end": 99493
                       }
                     },
                     {
@@ -326,8 +326,8 @@
                         "en": "This also is the eightfold combination"
                       },
                       "span": {
-                        "start": 98415,
-                        "end": 99324
+                        "start": 99493,
+                        "end": 100402
                       }
                     },
                     {
@@ -335,8 +335,8 @@
                         "en": "Unlimited"
                       },
                       "span": {
-                        "start": 99324,
-                        "end": 100160
+                        "start": 100402,
+                        "end": 101238
                       }
                     },
                     {
@@ -344,8 +344,8 @@
                         "en": "Four Modes of Practice"
                       },
                       "span": {
-                        "start": 100160,
-                        "end": 102599
+                        "start": 101238,
+                        "end": 103677
                       }
                     },
                     {
@@ -353,8 +353,8 @@
                         "en": "Two objects."
                       },
                       "span": {
-                        "start": 102599,
-                        "end": 104045
+                        "start": 103677,
+                        "end": 105123
                       }
                     },
                     {
@@ -362,8 +362,8 @@
                         "en": "Again, Eightfold"
                       },
                       "span": {
-                        "start": 104045,
-                        "end": 108974
+                        "start": 105123,
+                        "end": 110052
                       }
                     },
                     {
@@ -371,8 +371,8 @@
                         "en": "This also is eightfold."
                       },
                       "span": {
-                        "start": 108974,
-                        "end": 111052
+                        "start": 110052,
+                        "end": 112130
                       }
                     },
                     {
@@ -380,8 +380,8 @@
                         "en": "Three Liberations, sixteenfold."
                       },
                       "span": {
-                        "start": 111052,
-                        "end": 112004
+                        "start": 112130,
+                        "end": 113082
                       }
                     },
                     {
@@ -389,8 +389,8 @@
                         "en": "Four Brahmavihāra Jhānas, sixteenfold"
                       },
                       "span": {
-                        "start": 112004,
-                        "end": 115924
+                        "start": 113082,
+                        "end": 117002
                       }
                     },
                     {
@@ -398,8 +398,8 @@
                         "en": "The foulness jhāna is sixteenfold."
                       },
                       "span": {
-                        "start": 115924,
-                        "end": 117027
+                        "start": 117002,
+                        "end": 118105
                       }
                     }
                   ]
@@ -409,8 +409,8 @@
                     "en": "Wholesome Formless-Sphere Consciousness"
                   },
                   "span": {
-                    "start": 117027,
-                    "end": 118780
+                    "start": 118105,
+                    "end": 119858
                   },
                   "subsections": [
                     {
@@ -418,8 +418,8 @@
                         "en": "The four formless jhanas, sixteenfold"
                       },
                       "span": {
-                        "start": 117027,
-                        "end": 118780
+                        "start": 118105,
+                        "end": 119858
                       }
                     }
                   ]
@@ -429,8 +429,8 @@
                     "en": "Wholesome States of the Three Planes of Existence"
                   },
                   "span": {
-                    "start": 118780,
-                    "end": 124435
+                    "start": 119858,
+                    "end": 125513
                   },
                   "subsections": [
                     {
@@ -438,8 +438,8 @@
                         "en": "Wholesome States of the Sense Sphere"
                       },
                       "span": {
-                        "start": 118780,
-                        "end": 119941
+                        "start": 119858,
+                        "end": 121019
                       }
                     },
                     {
@@ -447,8 +447,8 @@
                         "en": "Wholesome States of the Fine-Material Sphere"
                       },
                       "span": {
-                        "start": 119941,
-                        "end": 120965
+                        "start": 121019,
+                        "end": 122043
                       }
                     },
                     {
@@ -456,8 +456,8 @@
                         "en": "Wholesome States of the Immaterial Sphere"
                       },
                       "span": {
-                        "start": 120965,
-                        "end": 124435
+                        "start": 122043,
+                        "end": 125513
                       }
                     }
                   ]
@@ -467,8 +467,8 @@
                     "en": "Wholesome Supramundane Consciousness"
                   },
                   "span": {
-                    "start": 124435,
-                    "end": 161347
+                    "start": 125513,
+                    "end": 162425
                   },
                   "subsections": [
                     {
@@ -476,8 +476,8 @@
                         "en": "Pure Practice"
                       },
                       "span": {
-                        "start": 124435,
-                        "end": 149222
+                        "start": 125513,
+                        "end": 150300
                       }
                     },
                     {
@@ -485,8 +485,8 @@
                         "en": "Emptiness"
                       },
                       "span": {
-                        "start": 149222,
-                        "end": 150092
+                        "start": 150300,
+                        "end": 151170
                       }
                     },
                     {
@@ -494,8 +494,8 @@
                         "en": "Practice Rooted in Emptiness"
                       },
                       "span": {
-                        "start": 150092,
-                        "end": 152422
+                        "start": 151170,
+                        "end": 153500
                       }
                     },
                     {
@@ -503,8 +503,8 @@
                         "en": "Desireless"
                       },
                       "span": {
-                        "start": 152422,
-                        "end": 153253
+                        "start": 153500,
+                        "end": 154331
                       }
                     },
                     {
@@ -512,8 +512,8 @@
                         "en": "Practices based on the desireless door to liberation."
                       },
                       "span": {
-                        "start": 153253,
-                        "end": 156068
+                        "start": 154331,
+                        "end": 157146
                       }
                     },
                     {
@@ -521,8 +521,8 @@
                         "en": "Twenty Great Methods"
                       },
                       "span": {
-                        "start": 156068,
-                        "end": 157141
+                        "start": 157146,
+                        "end": 158219
                       }
                     },
                     {
@@ -530,8 +530,8 @@
                         "en": "Predominance"
                       },
                       "span": {
-                        "start": 157141,
-                        "end": 161347
+                        "start": 158219,
+                        "end": 162425
                       }
                     }
                   ]
@@ -541,8 +541,8 @@
                     "en": "Twelve unwholesome states."
                   },
                   "span": {
-                    "start": 161347,
-                    "end": 190468
+                    "start": 162425,
+                    "end": 191546
                   }
                 },
                 {
@@ -550,8 +550,8 @@
                     "en": "Indeterminate Result"
                   },
                   "span": {
-                    "start": 190468,
-                    "end": 216517
+                    "start": 191546,
+                    "end": 217595
                   },
                   "subsections": [
                     {
@@ -559,8 +559,8 @@
                         "en": "Five Resultant Wholesome Consciousnesses"
                       },
                       "span": {
-                        "start": 190468,
-                        "end": 198085
+                        "start": 191546,
+                        "end": 199163
                       }
                     },
                     {
@@ -568,8 +568,8 @@
                         "en": "Wholesome Resultant Mind-Element"
                       },
                       "span": {
-                        "start": 198085,
-                        "end": 202264
+                        "start": 199163,
+                        "end": 203342
                       }
                     },
                     {
@@ -577,8 +577,8 @@
                         "en": "Resultant wholesome mind-consciousness element accompanied by joy."
                       },
                       "span": {
-                        "start": 202264,
-                        "end": 206713
+                        "start": 203342,
+                        "end": 207791
                       }
                     },
                     {
@@ -586,8 +586,8 @@
                         "en": "Wholesome resultant mind-consciousness element accompanied by equanimity"
                       },
                       "span": {
-                        "start": 206713,
-                        "end": 210880
+                        "start": 207791,
+                        "end": 211958
                       }
                     },
                     {
@@ -595,8 +595,8 @@
                         "en": "The Eight Great Resultant Consciousnesses"
                       },
                       "span": {
-                        "start": 210880,
-                        "end": 211938
+                        "start": 211958,
+                        "end": 213016
                       }
                     },
                     {
@@ -604,8 +604,8 @@
                         "en": "Results of Fine-Material Sphere Kamma"
                       },
                       "span": {
-                        "start": 211938,
-                        "end": 213235
+                        "start": 213016,
+                        "end": 214313
                       }
                     },
                     {
@@ -613,8 +613,8 @@
                         "en": "Results of Immaterial Sphere Kamma"
                       },
                       "span": {
-                        "start": 213235,
-                        "end": 216517
+                        "start": 214313,
+                        "end": 217595
                       }
                     }
                   ]
@@ -624,8 +624,8 @@
                     "en": "Supramundane Resultant First Path-Result"
                   },
                   "span": {
-                    "start": 216517,
-                    "end": 259316
+                    "start": 217595,
+                    "end": 260394
                   },
                   "subsections": [
                     {
@@ -633,8 +633,8 @@
                         "en": "Pure Ways of Practice"
                       },
                       "span": {
-                        "start": 216517,
-                        "end": 220305
+                        "start": 217595,
+                        "end": 221383
                       }
                     },
                     {
@@ -642,8 +642,8 @@
                         "en": "Pure Emptiness"
                       },
                       "span": {
-                        "start": 220305,
-                        "end": 222800
+                        "start": 221383,
+                        "end": 223878
                       }
                     },
                     {
@@ -651,8 +651,8 @@
                         "en": "Way of Emptiness"
                       },
                       "span": {
-                        "start": 222800,
-                        "end": 227098
+                        "start": 223878,
+                        "end": 228176
                       }
                     },
                     {
@@ -660,8 +660,8 @@
                         "en": "Simple Aimless Liberation"
                       },
                       "span": {
-                        "start": 227098,
-                        "end": 229739
+                        "start": 228176,
+                        "end": 230817
                       }
                     },
                     {
@@ -669,8 +669,8 @@
                         "en": "The Way of Aimless Liberation"
                       },
                       "span": {
-                        "start": 229739,
-                        "end": 234076
+                        "start": 230817,
+                        "end": 235154
                       }
                     },
                     {
@@ -678,8 +678,8 @@
                         "en": "Twenty Great Methods."
                       },
                       "span": {
-                        "start": 234076,
-                        "end": 235346
+                        "start": 235154,
+                        "end": 236424
                       }
                     },
                     {
@@ -687,8 +687,8 @@
                         "en": "Practice with Dominance of Desire."
                       },
                       "span": {
-                        "start": 235346,
-                        "end": 240184
+                        "start": 236424,
+                        "end": 241262
                       }
                     },
                     {
@@ -696,8 +696,8 @@
                         "en": "Pure emptiness with desire as predominance"
                       },
                       "span": {
-                        "start": 240184,
-                        "end": 256957
+                        "start": 241262,
+                        "end": 258035
                       }
                     },
                     {
@@ -705,8 +705,8 @@
                         "en": "Resultant of the Second and Subsequent Paths."
                       },
                       "span": {
-                        "start": 256957,
-                        "end": 259316
+                        "start": 258035,
+                        "end": 260394
                       }
                     }
                   ]
@@ -716,8 +716,8 @@
                     "en": "Indeterminate Resultant of Unwholesome Kamma"
                   },
                   "span": {
-                    "start": 259316,
-                    "end": 264634
+                    "start": 260394,
+                    "end": 265712
                   },
                   "subsections": [
                     {
@@ -725,8 +725,8 @@
                         "en": "The Five Resultant Unwholesome Sense-Consciousnesses"
                       },
                       "span": {
-                        "start": 259316,
-                        "end": 261945
+                        "start": 260394,
+                        "end": 263023
                       }
                     },
                     {
@@ -734,8 +734,8 @@
                         "en": "Unwholesome Resultant Mind-Element"
                       },
                       "span": {
-                        "start": 261945,
-                        "end": 263234
+                        "start": 263023,
+                        "end": 264312
                       }
                     },
                     {
@@ -743,8 +743,8 @@
                         "en": "Unwholesome Resultant Mind-Consciousness Element"
                       },
                       "span": {
-                        "start": 263234,
-                        "end": 264634
+                        "start": 264312,
+                        "end": 265712
                       }
                     }
                   ]
@@ -754,8 +754,8 @@
                     "en": "Rootless Functional Undetermined States"
                   },
                   "span": {
-                    "start": 264634,
-                    "end": 274140
+                    "start": 265712,
+                    "end": 275218
                   },
                   "subsections": [
                     {
@@ -763,8 +763,8 @@
                         "en": "Functional Mind-element"
                       },
                       "span": {
-                        "start": 264634,
-                        "end": 265932
+                        "start": 265712,
+                        "end": 267010
                       }
                     },
                     {
@@ -772,8 +772,8 @@
                         "en": "Functional Mind-consciousness-element accompanied by joy"
                       },
                       "span": {
-                        "start": 265932,
-                        "end": 268536
+                        "start": 267010,
+                        "end": 269614
                       }
                     },
                     {
@@ -781,8 +781,8 @@
                         "en": "Functional Mind-Consciousness Element Accompanied by Equanimity"
                       },
                       "span": {
-                        "start": 268536,
-                        "end": 270057
+                        "start": 269614,
+                        "end": 271135
                       }
                     },
                     {
@@ -790,8 +790,8 @@
                         "en": "Rooted Sense-Sphere Functional"
                       },
                       "span": {
-                        "start": 270057,
-                        "end": 271026
+                        "start": 271135,
+                        "end": 272104
                       }
                     },
                     {
@@ -799,8 +799,8 @@
                         "en": "Fine-material Sphere Functional Consciousness"
                       },
                       "span": {
-                        "start": 271026,
-                        "end": 271878
+                        "start": 272104,
+                        "end": 272956
                       }
                     },
                     {
@@ -808,8 +808,8 @@
                         "en": "Immaterial Sphere Functional Consciousness"
                       },
                       "span": {
-                        "start": 271878,
-                        "end": 274140
+                        "start": 272956,
+                        "end": 275218
                       }
                     }
                   ]
@@ -821,8 +821,8 @@
                 "en": "2. Chapter on Form"
               },
               "span": {
-                "start": 274140,
-                "end": 399329
+                "start": 275218,
+                "end": 400407
               },
               "subsections": [
                 {
@@ -830,8 +830,8 @@
                     "en": "Summary"
                   },
                   "span": {
-                    "start": 274140,
-                    "end": 274550
+                    "start": 275218,
+                    "end": 275628
                   }
                 },
                 {
@@ -839,8 +839,8 @@
                     "en": "Matrix"
                   },
                   "span": {
-                    "start": 274550,
-                    "end": 295433
+                    "start": 275628,
+                    "end": 296511
                   },
                   "subsections": [
                     {
@@ -848,8 +848,8 @@
                         "en": "The One"
                       },
                       "span": {
-                        "start": 274550,
-                        "end": 275707
+                        "start": 275628,
+                        "end": 276785
                       }
                     },
                     {
@@ -857,8 +857,8 @@
                         "en": "The Dyads"
                       },
                       "span": {
-                        "start": 275707,
-                        "end": 280784
+                        "start": 276785,
+                        "end": 281862
                       }
                     },
                     {
@@ -866,8 +866,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 280784,
-                        "end": 290445
+                        "start": 281862,
+                        "end": 291523
                       }
                     },
                     {
@@ -875,8 +875,8 @@
                         "en": "Tetrads"
                       },
                       "span": {
-                        "start": 290445,
-                        "end": 293692
+                        "start": 291523,
+                        "end": 294770
                       }
                     },
                     {
@@ -884,8 +884,8 @@
                         "en": "The Fivefold"
                       },
                       "span": {
-                        "start": 293692,
-                        "end": 293859
+                        "start": 294770,
+                        "end": 294937
                       }
                     },
                     {
@@ -893,8 +893,8 @@
                         "en": "The Sixfold"
                       },
                       "span": {
-                        "start": 293859,
-                        "end": 294010
+                        "start": 294937,
+                        "end": 295088
                       }
                     },
                     {
@@ -902,8 +902,8 @@
                         "en": "The Sevenfold"
                       },
                       "span": {
-                        "start": 294010,
-                        "end": 294236
+                        "start": 295088,
+                        "end": 295314
                       }
                     },
                     {
@@ -911,8 +911,8 @@
                         "en": "The Eightfold"
                       },
                       "span": {
-                        "start": 294236,
-                        "end": 294502
+                        "start": 295314,
+                        "end": 295580
                       }
                     },
                     {
@@ -920,8 +920,8 @@
                         "en": "The Nonad"
                       },
                       "span": {
-                        "start": 294502,
-                        "end": 294790
+                        "start": 295580,
+                        "end": 295868
                       }
                     },
                     {
@@ -929,8 +929,8 @@
                         "en": "The Decad"
                       },
                       "span": {
-                        "start": 294790,
-                        "end": 295112
+                        "start": 295868,
+                        "end": 296190
                       }
                     },
                     {
@@ -938,8 +938,8 @@
                         "en": "Elevenfold"
                       },
                       "span": {
-                        "start": 295112,
-                        "end": 295433
+                        "start": 296190,
+                        "end": 296511
                       }
                     }
                   ]
@@ -949,8 +949,8 @@
                     "en": "Analysis of Materiality"
                   },
                   "span": {
-                    "start": 295433,
-                    "end": 399329
+                    "start": 296511,
+                    "end": 400407
                   },
                   "subsections": [
                     {
@@ -958,8 +958,8 @@
                         "en": "Section on Unities"
                       },
                       "span": {
-                        "start": 295433,
-                        "end": 296525
+                        "start": 296511,
+                        "end": 297603
                       }
                     },
                     {
@@ -967,8 +967,8 @@
                         "en": "Section on Dualities"
                       },
                       "span": {
-                        "start": 296525,
-                        "end": 348193
+                        "start": 297603,
+                        "end": 349271
                       },
                       "subsections": [
                         {
@@ -976,8 +976,8 @@
                             "en": "Analysis of Derived Materiality"
                           },
                           "span": {
-                            "start": 296525,
-                            "end": 348193
+                            "start": 297603,
+                            "end": 349271
                           }
                         }
                       ]
@@ -987,8 +987,8 @@
                         "en": "Explanation by Triads."
                       },
                       "span": {
-                        "start": 348193,
-                        "end": 373813
+                        "start": 349271,
+                        "end": 374891
                       }
                     },
                     {
@@ -996,8 +996,8 @@
                         "en": "Tetrads."
                       },
                       "span": {
-                        "start": 373813,
-                        "end": 394154
+                        "start": 374891,
+                        "end": 395232
                       }
                     },
                     {
@@ -1005,8 +1005,8 @@
                         "en": "The Pentad"
                       },
                       "span": {
-                        "start": 394154,
-                        "end": 395120
+                        "start": 395232,
+                        "end": 396198
                       }
                     },
                     {
@@ -1014,8 +1014,8 @@
                         "en": "The Hexad"
                       },
                       "span": {
-                        "start": 395120,
-                        "end": 395499
+                        "start": 396198,
+                        "end": 396577
                       }
                     },
                     {
@@ -1023,8 +1023,8 @@
                         "en": "The Sevenfold Way"
                       },
                       "span": {
-                        "start": 395499,
-                        "end": 396012
+                        "start": 396577,
+                        "end": 397090
                       }
                     },
                     {
@@ -1032,8 +1032,8 @@
                         "en": "The Eightfold Way"
                       },
                       "span": {
-                        "start": 396012,
-                        "end": 396644
+                        "start": 397090,
+                        "end": 397722
                       }
                     },
                     {
@@ -1041,8 +1041,8 @@
                         "en": "The Ninefold Group"
                       },
                       "span": {
-                        "start": 396644,
-                        "end": 397420
+                        "start": 397722,
+                        "end": 398498
                       }
                     },
                     {
@@ -1050,8 +1050,8 @@
                         "en": "The Tenfold Group"
                       },
                       "span": {
-                        "start": 397420,
-                        "end": 398476
+                        "start": 398498,
+                        "end": 399554
                       }
                     },
                     {
@@ -1059,8 +1059,8 @@
                         "en": "The Undecad"
                       },
                       "span": {
-                        "start": 398476,
-                        "end": 399329
+                        "start": 399554,
+                        "end": 400407
                       }
                     }
                   ]
@@ -1072,8 +1072,8 @@
                 "en": "3. Compendium of Categories"
               },
               "span": {
-                "start": 399329,
-                "end": 515272
+                "start": 400407,
+                "end": 516350
               },
               "subsections": [
                 {
@@ -1081,8 +1081,8 @@
                     "en": "Exposition of Triads"
                   },
                   "span": {
-                    "start": 399329,
-                    "end": 420108
+                    "start": 400407,
+                    "end": 421186
                   }
                 },
                 {
@@ -1090,8 +1090,8 @@
                     "en": "Exposition of Dyads"
                   },
                   "span": {
-                    "start": 420108,
-                    "end": 497755
+                    "start": 421186,
+                    "end": 498833
                   },
                   "subsections": [
                     {
@@ -1099,8 +1099,8 @@
                         "en": "Cluster of Roots"
                       },
                       "span": {
-                        "start": 420108,
-                        "end": 429890
+                        "start": 421186,
+                        "end": 430968
                       }
                     },
                     {
@@ -1108,8 +1108,8 @@
                         "en": "Minor Intermediate Pair"
                       },
                       "span": {
-                        "start": 429890,
-                        "end": 435576
+                        "start": 430968,
+                        "end": 436654
                       }
                     },
                     {
@@ -1117,8 +1117,8 @@
                         "en": "The Taint Group"
                       },
                       "span": {
-                        "start": 435576,
-                        "end": 440903
+                        "start": 436654,
+                        "end": 441981
                       }
                     },
                     {
@@ -1126,8 +1126,8 @@
                         "en": "Group of Fetters"
                       },
                       "span": {
-                        "start": 440903,
-                        "end": 447556
+                        "start": 441981,
+                        "end": 448634
                       }
                     },
                     {
@@ -1135,8 +1135,8 @@
                         "en": "The Bundle of Bodily Ties"
                       },
                       "span": {
-                        "start": 447556,
-                        "end": 453216
+                        "start": 448634,
+                        "end": 454294
                       }
                     },
                     {
@@ -1144,8 +1144,8 @@
                         "en": "Group of Floods"
                       },
                       "span": {
-                        "start": 453216,
-                        "end": 453337
+                        "start": 454294,
+                        "end": 454415
                       }
                     },
                     {
@@ -1153,8 +1153,8 @@
                         "en": "Group of Yokes"
                       },
                       "span": {
-                        "start": 453337,
-                        "end": 453454
+                        "start": 454415,
+                        "end": 454532
                       }
                     },
                     {
@@ -1162,8 +1162,8 @@
                         "en": "Group of Hindrances"
                       },
                       "span": {
-                        "start": 453454,
-                        "end": 462127
+                        "start": 454532,
+                        "end": 463205
                       }
                     },
                     {
@@ -1171,8 +1171,8 @@
                         "en": "Cluster on Misapprehension"
                       },
                       "span": {
-                        "start": 462127,
-                        "end": 465281
+                        "start": 463205,
+                        "end": 466359
                       }
                     },
                     {
@@ -1180,8 +1180,8 @@
                         "en": "Great Pair"
                       },
                       "span": {
-                        "start": 465281,
-                        "end": 470934
+                        "start": 466359,
+                        "end": 472012
                       }
                     },
                     {
@@ -1189,8 +1189,8 @@
                         "en": "Section on Clinging"
                       },
                       "span": {
-                        "start": 470934,
-                        "end": 477013
+                        "start": 472012,
+                        "end": 478091
                       }
                     },
                     {
@@ -1198,8 +1198,8 @@
                         "en": "Cluster of Defilements"
                       },
                       "span": {
-                        "start": 477013,
-                        "end": 484283
+                        "start": 478091,
+                        "end": 485361
                       }
                     },
                     {
@@ -1207,8 +1207,8 @@
                         "en": "The Section on Abandonment."
                       },
                       "span": {
-                        "start": 484283,
-                        "end": 497755
+                        "start": 485361,
+                        "end": 498833
                       }
                     }
                   ]
@@ -1218,8 +1218,8 @@
                     "en": "Exposition of Suttanta Dyads"
                   },
                   "span": {
-                    "start": 497755,
-                    "end": 515272
+                    "start": 498833,
+                    "end": 516350
                   }
                 }
               ]
@@ -1229,8 +1229,8 @@
                 "en": "4. Commentary Section"
               },
               "span": {
-                "start": 515272,
-                "end": 584490
+                "start": 516350,
+                "end": 585568
               },
               "subsections": [
                 {
@@ -1238,8 +1238,8 @@
                     "en": "Elucidation of the Tika Meanings"
                   },
                   "span": {
-                    "start": 515272,
-                    "end": 533731
+                    "start": 516350,
+                    "end": 534809
                   }
                 },
                 {
@@ -1247,8 +1247,8 @@
                     "en": "Elucidation of Dyads"
                   },
                   "span": {
-                    "start": 533731,
-                    "end": 584490
+                    "start": 534809,
+                    "end": 585568
                   },
                   "subsections": [
                     {
@@ -1256,8 +1256,8 @@
                         "en": "Chapter on Roots"
                       },
                       "span": {
-                        "start": 533731,
-                        "end": 538728
+                        "start": 534809,
+                        "end": 539806
                       }
                     },
                     {
@@ -1265,8 +1265,8 @@
                         "en": "Minor Intermediate Dyad"
                       },
                       "span": {
-                        "start": 538728,
-                        "end": 540797
+                        "start": 539806,
+                        "end": 541875
                       }
                     },
                     {
@@ -1274,8 +1274,8 @@
                         "en": "The Section on Taints"
                       },
                       "span": {
-                        "start": 540797,
-                        "end": 544317
+                        "start": 541875,
+                        "end": 545395
                       }
                     },
                     {
@@ -1283,8 +1283,8 @@
                         "en": "Saṃyojanagocchakaṃ"
                       },
                       "span": {
-                        "start": 544317,
-                        "end": 548179
+                        "start": 545395,
+                        "end": 549257
                       }
                     },
                     {
@@ -1292,8 +1292,8 @@
                         "en": "Group of Bodily Ties"
                       },
                       "span": {
-                        "start": 548179,
-                        "end": 551841
+                        "start": 549257,
+                        "end": 552919
                       }
                     },
                     {
@@ -1301,8 +1301,8 @@
                         "en": "The Floods Group"
                       },
                       "span": {
-                        "start": 551841,
-                        "end": 551888
+                        "start": 552919,
+                        "end": 552966
                       }
                     },
                     {
@@ -1310,8 +1310,8 @@
                         "en": "The Yokes Group"
                       },
                       "span": {
-                        "start": 551888,
-                        "end": 551934
+                        "start": 552966,
+                        "end": 553012
                       }
                     },
                     {
@@ -1319,8 +1319,8 @@
                         "en": "The Hindrances Group"
                       },
                       "span": {
-                        "start": 551934,
-                        "end": 555696
+                        "start": 553012,
+                        "end": 556774
                       }
                     },
                     {
@@ -1328,8 +1328,8 @@
                         "en": "Group concerning Misapprehension/Clinging"
                       },
                       "span": {
-                        "start": 555696,
-                        "end": 558573
+                        "start": 556774,
+                        "end": 559651
                       }
                     },
                     {
@@ -1337,8 +1337,8 @@
                         "en": "Mahantaradukaṃ"
                       },
                       "span": {
-                        "start": 558573,
-                        "end": 563989
+                        "start": 559651,
+                        "end": 565067
                       }
                     },
                     {
@@ -1346,8 +1346,8 @@
                         "en": "Upādānagocchakaṃ (The Section on Clinging)"
                       },
                       "span": {
-                        "start": 563989,
-                        "end": 567920
+                        "start": 565067,
+                        "end": 568998
                       }
                     },
                     {
@@ -1355,8 +1355,8 @@
                         "en": "The Section on Defilements"
                       },
                       "span": {
-                        "start": 567920,
-                        "end": 571772
+                        "start": 568998,
+                        "end": 572850
                       }
                     },
                     {
@@ -1364,8 +1364,8 @@
                         "en": "The Pair of Eradication"
                       },
                       "span": {
-                        "start": 571772,
-                        "end": 584490
+                        "start": 572850,
+                        "end": 585568
                       }
                     }
                   ]
