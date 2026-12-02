@@ -1,0 +1,3 @@
+run 1 interrupted; replaying
+lines 2288, to replace 1109; replayed content == note: True; replayed line spans == note: True (0 differ)
+dry run: add --send to send

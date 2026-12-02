@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-1-marathi-plain.md",
-  "validated_at": "2026-12-02T05:28:19.628479+00:00",
+  "validated_at": "2026-12-02T10:15:21.806196+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,10 +10,11 @@
     "root_text: '1-SOURCES/Text/pi-1.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
-    "durchens: 0 from 0 durchen definition(s); footnotes: 82 from 82 footnote definition(s), placed by position",
+    "durchens: 8 from 8 durchen definition(s); footnotes: 81 from 81 footnote definition(s), placed by position",
     "toc: 148 headers found"
   ],
   "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
     "alt_titles: missing — ignored for now"
   ],
   "text_input": {

@@ -808,7 +808,7 @@ Kiriyā manoviññāṇa: {the functional mind-consciousness (heading member): �
 Kiriyā manoviññāṇadhātu: {the functional mind-consciousness element (heading): क्रिया मनाद्वारे होणाऱ्या विज्ञानाचा धातू}
 manoviññāṇadhātu somanassasahagatā: {mind-consciousness element accompanied by joy (heading): आनंदासह असलेला मनाद्वारे होणाऱ्या विज्ञानाचा धातू}
 dhātu upekkhāsahagatā: {element accompanied by equanimity (heading fragment and nominative sg.): उपेक्षेसह असलेला धातू}
-kiriyā abyākatā: {functional minds, neither wholesome nor unwholesome (heading): क्रिया अव्याकृत मन}
+kiriyā abyākatā: {functional minds, neither wholesome nor unwholesome (heading): क्रिया अव्याकृत चित्त}
 manoviññāṇadhātu upekkhāsahagatā: {mind-consciousness element accompanied by equanimity (heading and nominative sg.): उपेक्षेसह असलेला मनाद्वारे होणाऱ्या विज्ञानाचा धातू}
 hetukā: {having roots, rooted (compound final, nominative pl.): हेतू असलेला}
 vihāraṃ: {abiding, in diṭṭhadhammasukhavihāra 'pleasant abiding here and now' (accusative sg.): राहणे}
@@ -837,7 +837,7 @@ upādāniyaṃ: {subject to clinging, a possible object of clinging (neuter sg.)
 saṅkhataṃ: {conditioned, made by conditions (neuter sg. participle): निर्मित}
 viññāṇehi: {by the kinds of consciousness, in 'knowable by six kinds' (instrumental): विज्ञान}
 saṃkilesikaṃ: {tending to defilement, a possible object of defilement (neuter sg.): क्लेशांचा विषय होणारा}
-upādāya: {derived from, depending on the great elements, as in upādāya rūpaṃ (absolutive): उपादाय}
+upādāya: {derived matter, the category name in upādāya rūpaṃ and upādā dhammā: उपादाय; derived from, depending on, in catunnaṃ mahābhūtānaṃ upādāya (absolutive): आधारलेला}
 cittavippayuttaṃ: {dissociated from mind (neuter sg. participle): चित्तापासून वेगळा}
 bhūtā: {the great elements, primary matter, in mahābhūtā (nominative pl.): महाभूत}
 saṃyojaniyaṃ: {subject to the fetters, a possible object of fettering (neuter sg.): संयोजनांचा विषय होणारा}
@@ -2250,7 +2250,7 @@ uppādā: {arising, origination (nominative pl.): उत्पत्ती}
 akusalacitta: {the unwholesome mind (compound member): अकुशल चित्त}
 rūpañca: {matter, material form (nominative sg.): रूप}
 rūpañca nibbānañca: {matter and Nibbāna, the remainder outside mind (nominative sg.): रूप आणि निर्वाण}
-kiriyābyākataṃ: {the merely functional mind, neither wholesome nor unwholesome (neuter sg.): क्रिया अव्याकृत मन}
+kiriyābyākataṃ: {the merely functional mind, neither wholesome nor unwholesome (neuter sg.): क्रिया अव्याकृत चित्त}
 jhānā: {meditative absorptions (nominative pl.): ध्यान}
 sahagata: {accompanied by, compound final (stem): सह असलेला}
 somanassasahagata: {accompanied by joy, compound final (stem): आनंदासह असलेला}
@@ -2344,7 +2344,7 @@ Vicikicchāsahagataṃ: {accompanied by doubt, said of delusion (neuter sg.): �
 uddhaccasahagataṃ: {accompanied by restlessness, said of delusion (neuter sg.): औद्धत्यासह असलेला}
 sahagataṃ uddhaccasahagataṃ mohaṃ: {delusion accompanied by doubt and by restlessness (accusative sg.): औद्धत्यासह असलेला मोह}
 avasesaṃ: {the remaining, the rest (neuter sg.): उरलेला}
-avasesaṃ akusalaṃ: {the rest of the unwholesome mind (neuter sg.): उरलेले अकुशल मन}
+avasesaṃ akusalaṃ: {the rest of the unwholesome mind (neuter sg.): उरलेले अकुशल चित्त}
 hetū ekato uppajjanti: {the roots arise together in one mind (verbal phrase): हेतू एकत्र उत्पन्न होणे}
 ekato: {together, jointly (adverb): एकत्र}
 uppanne hetū: {roots that have arisen (nominative pl.): उत्पन्न झालेले हेतू}
