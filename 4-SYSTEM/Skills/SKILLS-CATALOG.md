@@ -217,6 +217,14 @@ Ingests a structural outline (TOC) into a source or rails file.
 Keeps the WeBuddhist library in step with the vault, per environment (dev, testing, prod): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify. Covers root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment) and audio (audio, recordings, cues). Payloads come from the vault's own linter and parser in `4-SYSTEM/scripts/`. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids. Copied from rails-template.
 → [`library-upload/SKILL.md`](library-upload/SKILL.md)
 
+### `convert-audio` **[exists]**
+Converts WAV/AIFF recordings to AAC .m4a (about 24× smaller, exactly the same length) on Windows or macOS with nothing to install, so they fit the library's upload limit. Then `4-SYSTEM/scripts/audio_notes_to_m4a.py` points the audio notes at the .m4a. Copied from rails-template.
+→ [`convert-audio/SKILL.md`](convert-audio/SKILL.md)
+
+### `otr-to-mapping` **[exists]**
+Fills an audio note's Mapping table (Start/End per root block) from its oTranscribe .otr timestamps (`4-SYSTEM/scripts/otr_to_mapping.py`), ready for `library-upload` to send as cues. This vault's .otr files are in `1-SOURCES/Audio/`. Copied from rails-template.
+→ [`otr-to-mapping/SKILL.md`](otr-to-mapping/SKILL.md)
+
 ### `segment-mapping` **[exists]**
 Judges how a text's old segments (live on a library environment) map onto its new segments (the vault note) and builds the old -> new map of segment ids and references: `renumber` (only block ids changed, 1:1 by span) or `resegment` (mapped by content); each old segment maps to at most one new one. `library-upload` uses it before every re-segmentation. Copied from rails-template.
 → [`segment-mapping/SKILL.md`](segment-mapping/SKILL.md)
