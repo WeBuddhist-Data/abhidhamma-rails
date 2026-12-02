@@ -1,0 +1,10 @@
+prod BBvPRgCXOxB6psixzXTHs: live 552342 chars, 1782 segments; note 533521 chars, 1782 segments
+lines 2288, to replace 1277; replayed content == note: True; replayed line spans == note: True (0 differ)
+  sent 200/1277
+  sent 400/1277
+  sent 600/1277
+  sent 800/1277
+  sent 1000/1277
+  sent 1200/1277
+sent 1277 | live content == note: True | live line spans == note: True
+next: update --only toc, then the annotations, then status

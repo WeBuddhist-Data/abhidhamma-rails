@@ -1,0 +1,14 @@
+testing e0iRjotmCs4dS0M9NHHzM: content 584149 chars, 1782 segments; file 533521 chars, 1782 segments
+lines 2288, changed 2168, empty live lines 0
+replayed content == file: True; replayed line spans == file: True (0 differ)
+  sent 200/2168
+  sent 400/2168
+  sent 600/2168
+  sent 800/2168
+  sent 1000/2168
+  sent 1200/2168
+  sent 1400/2168
+  sent 1600/2168
+  sent 1800/2168
+  sent 2000/2168
+sent 2168 | live content == file: True | live line spans == file: True

@@ -1,0 +1,14 @@
+prod BBvPRgCXOxB6psixzXTHs: content 560514 chars, 1782 segments; file 533521 chars, 1782 segments
+lines 2288, changed 1518, empty live lines 0
+replayed content == file: True; replayed line spans == file: True (0 differ)
+  sent 200/1518
+Traceback (most recent call last):
+  File "D:\Work\OpenPecha\abhidhamma-rails\0-INBOX\temp\pipeline\pi-1-hi-review\line_patch.py", line 64, in <module>
+    c.patch(f"/v2/editions/{EID}/content", op)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 70, in patch
+    return self.call("PATCH", path, body, timeout=timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 49, in call
+    raise ApiError(f"network error for {method} {path} on {self.env.name}: {reason}") from None
+webuddhist.api.ApiError: network error for PATCH /v2/editions/BBvPRgCXOxB6psixzXTHs/content on prod: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond

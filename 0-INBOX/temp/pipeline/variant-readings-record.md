@@ -65,7 +65,7 @@ How pi-2..6 were done (`durchen-test/pali_durchens2.py`, hand-checked lemmas in 
 
 | Language | In `AI_translation/` (all kept) | Spelling-only (dropped from upload) | Reading (uploaded as durchens) | Uploaded now |
 |---|---|---|---|---|
-| Hindi | 68 | 54 `वर्तनी-भेद` | 14 `पाठभेद` | old version, inline |
+| Hindi | 68 (+1 in a heading, removed 2026-12-02) | 60 `वर्तनी-भेद` | 8 `पाठभेद` (user 2026-12-02) | old version, inline |
 | Marathi | 69 | 56 `लेखनभेद` | 13 `पाठभेद` | old version, inline |
 | English | 0 | n/a | none yet (open: add the reading ones?) | none |
 
@@ -74,19 +74,19 @@ How pi-2..6 were done (`durchen-test/pali_durchens2.py`, hand-checked lemmas in 
 | Block | Edition | Variant | Hindi | Marathi |
 |---|---|---|---|---|
 | ^1-M2-142 | syā. | suttantamātikā | पाठभेद | पाठभेद |
-| ^1-5 | syā. | sañcetayitattaṃ | पाठभेद | पाठभेद |
+| ^1-5 | syā. | sañcetayitattaṃ | वर्तनी-भेद (2026-12-02: no difference in Hindi) | पाठभेद |
 | ^1-381 | sī. syā. | paṭiggāho | पाठभेद | पाठभेद |
 | ^1-584 | sī. | rūpiyaṃ | पाठभेद | पाठभेद |
 | ^1-628 | sī. | lapilakaṃ | पाठभेद | पाठभेद |
-| ^1-1007 | sī. | diṭṭhivisūkāyitaṃ | पाठभेद | **लेखनभेद** ⚑ the two translations disagree |
-| ^1-1024 | syā. | uparimaṃ | पाठभेद | पाठभेद |
-| ^1-1041 | bahūsu | rūpā | पाठभेद | पाठभेद |
-| ^1-1158 | syā. | nīvaraṇāni | पाठभेद | पाठभेद |
+| ^1-1007 | sī. | diṭṭhivisūkāyitaṃ | वर्तनी-भेद (2026-12-02: no difference in Hindi) | **लेखनभेद** ⚑ the two translations disagree |
+| ^1-1024 | syā. | uparimaṃ | वर्तनी-भेद (2026-12-02: no difference in Hindi) | पाठभेद |
+| ^1-1041 | bahūsu | rūpā | वर्तनी-भेद (2026-12-02: no difference in Hindi) | पाठभेद |
+| ^1-1158 | syā. | nīvaraṇāni | वर्तनी-भेद (2026-12-02: no difference in Hindi) | पाठभेद |
 | ^1-1221 | ka. | samaggatā | पाठभेद | पाठभेद |
 | ^1-1289 | ka. | diṭṭhadhammasukhavihārassa | पाठभेद | पाठभेद |
 | ^1-1344 | sī. ka. | upādāya | पाठभेद | पाठभेद |
 | ^1-1381 | sī. syā. | cittassa ca | पाठभेद | पाठभेद |
-| ^1-1464 | syā. | sabbeva | पाठभेद | पाठभेद |
+| ^1-1464 | syā. | sabbeva | वर्तनी-भेद (2026-12-02: no difference in Hindi) | पाठभेद |
 
 ## 4. Log
 
@@ -126,5 +126,29 @@ How pi-2..6 were done (`durchen-test/pali_durchens2.py`, hand-checked lemmas in 
     - the rest are lint blocks or notes not on prod.
   - English pi-2..7 needed no change on prod.
 - Lesson (2026-12-01): an insert, or a replace that starts at a segment's start but ends inside it, puts the new text outside that segment. A whole-line replace keeps it in. Testing's English pi-1 was re-segmented without asking first (a mistake); prod was done by patch.
+- 2026-12-01: the website splits the witnesses inside ༼ ༽ on spaces, so «༼ma. ni. 1.244༽» shows as three chips (seen by the user).
+  - The user's decision: the witness divider is " | " (space, vertical line, space).
+  - Spec for the frontend: `0-INBOX/temp/pipeline/durchen-witness-divider-spec.md`.
+  - Waits on the frontend: the 4 pi-5 notes with references (^5-235 d14, ^5-692 d113, ^5-785 d116/d117) and the 53 variant-type brackets still inline (18 reading + parallel text, 30 editor's «(?)», 5 commentary readings).
+- 2026-12-01 (LOCAL ONLY, not uploaded; waits for the frontend's " | "):
+  - The witness divider " | " is in every Pāli durchen (202 notes rewritten, `durchen-test/witness_divider.py`). Spans and content are unchanged.
+  - Second pass, `durchen-test/pali_durchens3.py` with hand-checked lemmas: 49 more brackets became durchens. Their witnesses are a parallel text («ma. ni. 1.244», «ma. ni. 3.250 | a. ni. 3.36», «udāne»), the editor's «?», or the commentary («aṭṭha.», «aṭṭhakathā», «saddanībhi»). The editor's words after the reading stay in the note.
+  - Totals: pi-1 68, pi-2 117, pi-3 11, pi-4 91, pi-5 172, pi-6 39, pi-7 22 = 520.
+  - `durchen-test/completeness.py` against the original text (git b1e81ab6~1): every durchen is exactly one original bracket, and the round trip equals the working text in all 7 books. No witness-like parenthesis is left outside a bracket.
+  - Still inline, pending the user's decision:
+    - ~~^4-176 and ^5-277 omissions~~: done 2026-12-02, see below;
+    - ^4-136 «[pisuṇāvāco]» and ^4-159 «[pakkavaṇṇī]» (a reading with no witness named);
+    - ^7-66-73 etc. «{hetuyā aṭṭha?}» ×3.
+  - Stays inline: ^5-656 «[vehāsaṃ gacchatīti (?) ayaṃ hi …]» ×2 (an editor's remark), 157 reference-only brackets, the other remarks, and the pi-1 heading bracket.
 - 2026-12-01: English, first pass: of 451 notes in pi-1..6, 145 are spelling-only by an automatic check (same letters once diacritics, doubled consonants, v and y are ignored); 306 need a reading against the English (`durchen-test/reading-candidates.txt`). Many of those are still spelling or compounding (paṭhamaṃ jhānaṃ / paṭhamajjhānaṃ).
 - 2026-12-01: rule agreed. `AI_translation/` keeps every note; `3-TRANSFORMATIONS/` keeps only the notes that make a difference in that language, with the edition names in that language.
+- 2026-12-02 (LOCAL ONLY, not uploaded): omissions become durchens. The rule: a durchen records only a difference, either that a witness leaves something out or that it has something else. What a parallel text "also has" is not a difference and is not written in the note.
+  - The format: the lemma is the parenthesised clause with its parentheses; the variant is «( )», the source's own sign for "absent here"; the marker goes right after «)». It is the mirror of the editor's insertions already written, «( ) ༼?༽ (āmantā)».
+  - pi-4 ^4-176: «(ettakā assā haññantu yaññatthāya)[^d71]» with «[^d71]: (ettakā assā haññantu yaññatthāya) ༼sī.༽ ( )». The source says «natthi sīhaḷapotthake» (not in the Sinhala copy). Its added remark «majjhimanikāye kandarakasuttepi evameva» (the Kandaraka Sutta, MN 51, has the same) is dropped from the note, because it is not a difference.
+  - pi-5 (the bracket before ^5-277): «(ekadesaṃ sacchikātabbaṃ sacchikataṃ,)[^d41]» with «[^d41]: (ekadesaṃ sacchikātabbaṃ sacchikataṃ,) ༼?༽ ( )», the editor's query.
+  - `durchen-test/omission_durchens.py` wrote them and renumbered the markers: pi-4 91 -> 92, pi-5 172 -> 173. The total is 522.
+  - `completeness.py` now knows the omission shape. All 7 books round-trip against the original. The pi-4 and pi-5 lint and parse outputs were rebuilt; the spans are the clause with its parentheses (34 and 38 characters).
+  - The same principle would move the editor's tail references (e.g. «codakasseva a. ni. 8.14») out of the durchens into footnotes; not done, by the user's decision for now.
+- 2026-12-02, Hindi pi-1 (local, all three copies: track, AI_translation full file, split chapters):
+  - Reading variants: the user keeps 8 as पाठभेद (^1-M2-142, ^1-381 paṭiggāho, ^1-584, ^1-628, ^1-1221, ^1-1289, ^1-1344, ^1-1381). Six become वर्तनी-भेद because the other reading makes no difference in Hindi: ^1-5 (sañ- prefix only), ^1-1007 (-ika/-ita), ^1-1024 (both "upper"), ^1-1041 (sg./pl., Hindi रूप the same), ^1-1158 (masc./neut. pl.), ^1-1464 (emphatic eva only).
+  - No bracket in a heading (user): the spelling note in the heading ^1-1-3-1-0 is gone, «अभौतिक लोक के चार ध्यान, सोलह गुना». The same note is still in the Marathi, Burmese, Russian and Vietnamese pi-1 headings, and the Pāli root keeps the source's bracket in that heading (TOC titles carry no durchens).

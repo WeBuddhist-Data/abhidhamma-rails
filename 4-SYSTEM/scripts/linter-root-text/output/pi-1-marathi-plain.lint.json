@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-1-marathi-plain.md",
-  "validated_at": "2026-11-30T09:05:40.365772+00:00",
+  "validated_at": "2026-12-02T05:28:19.628479+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,6 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-1.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 82 from 82 footnote definition(s), placed by position",
     "toc: 148 headers found"
   ],
   "warnings": [
@@ -20,7 +21,7 @@
     "wiki": null,
     "date": null,
     "title": {
-      "mr": "घटनांची गणना - सोपी मराठी"
+      "mr": "धम्मांची गणना - सोपी मराठी"
     },
     "alt_titles": null,
     "language": "mr",

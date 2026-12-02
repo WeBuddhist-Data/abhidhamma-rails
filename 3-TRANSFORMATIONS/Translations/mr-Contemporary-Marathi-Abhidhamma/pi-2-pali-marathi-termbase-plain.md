@@ -1,7 +1,7 @@
 Abhidhamma: {the higher teaching, first member of the Piṭaka name: अभिधम्म}
 Abhidhammapiṭake: {the Abhidhamma basket of the canon (locative, in the title line): अभिधम्म पिटक}
-Vibhaṅga: {the Analysis, name of the second Abhidhamma book (heading member): विभङ्ग (विश्लेषण)}
-Vibhaṅgapāḷi: {the Vibhaṅga text, title of the second Abhidhamma book (heading): विभङ्ग (विश्लेषण)}
+Vibhaṅga: {the Analysis, name of the second Abhidhamma book (heading member): विश्लेषण}
+Vibhaṅgapāḷi: {the Vibhaṅga text, title of the second Abhidhamma book (heading): विश्लेषण}
 khandho: {aggregate, group of phenomena (nominative sg.): स्कन्ध}
 viññāṇakkhandho: {the aggregate of consciousness (nominative sg.): विज्ञानाचा स्कन्ध}
 vedanākkhandho: {the aggregate of feeling (nominative sg.): वेदनेचा स्कन्ध}
@@ -4858,7 +4858,7 @@ Terasa: {the number thirteen (numeral): तेरा}
 Bāvīsatindriyā: {the twenty-two controlling faculties (nominative pl.): बावीस इन्द्रिय}
 nevavipākanavipākadhammadhammo: {neither resultant nor productive of results (nominative sg.): न विपाक न विपाक देणाऱ्या स्वभावाचा}
 pakaraṇaṃ: {the book, treatise (nominative sg.): ग्रंथ}
-Vibhaṅgapakaraṇaṃ: {the book of the Vibhaṅga, closing title (heading): विभङ्ग (विश्लेषण) ग्रंथ}
+Vibhaṅgapakaraṇaṃ: {the book of the Vibhaṅga, closing title (heading): विश्लेषण ग्रंथ}
 Manoviññāṇadhātusamphassajā: {born of contact of the mind-consciousness element (feminine sg.): मनोविज्ञानाच्या धातूच्या स्पर्शातून उत्पन्न झालेला}
 Aṭṭhārasannaṃ: {of eighteen (numeral, genitive): अठरा}
 Aṭṭhārasannaṃ dhātūnaṃ: {of the eighteen elements (phrase): अठरा धातूंपैकी}
