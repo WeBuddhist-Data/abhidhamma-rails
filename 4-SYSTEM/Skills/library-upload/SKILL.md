@@ -22,9 +22,10 @@ One tool for everything the vault sends to the library, and for checking what is
 python 4-SYSTEM/Skills/library-upload/scripts/library.py <text|translation|commentary|audio> <command> --env <dev|testing|prod> [notes or folders] [options]
 ```
 
-Run it from the vault root. It builds every text payload with the vault's **own** shared
-linter and parser (`4-SYSTEM/scripts/linter-root-text`, `parser-root-text`,
-`linter-commentary`, `parser-commentary` — kept in step with rails-template), compares the
+Run it from the vault root. It builds every payload with the vault's **own** shared
+linters and parsers (`4-SYSTEM/scripts/linter-root-text`, `parser-root-text`,
+`linter-commentary`, `parser-commentary`, and `linter-audio` for audio — vault scripts kept
+in step with rails-template; the skill runs them and carries no copy), compares the
 result with what the chosen environment actually holds, and gives every note a state.
 Every write is printed as a plan first and sent only with `--yes`.
 
@@ -42,10 +43,36 @@ the rest of this skill.
 | `commentary` | `1-SOURCES/Commentaries/` (`file_type: commentary`) | `root_text:`; aligned commentary → root from its transclusions |
 | `audio` | `1-SOURCES/Audio/<text>/audio/*-recitation.md` | `root_text:`; cues from the note's Mapping table |
 
-- The environment (`--env`), always named: **dev** (`dev.library.webuddhist.com/api`), **testing** (`testing.library.webuddhist.com/api`) or **prod** (`library-prod.webuddhist.com`). dev unless the person names another.
-- The vault's shared linter and parser in `4-SYSTEM/scripts/` (text kinds).
+- The environment (`--env`), always named; dev unless the person names another. Each runs
+  its own build of the library API and holds its own data:
+
+  | `--env` | URL | Runs the backend's | Data |
+  |---------|-----|--------------------|------|
+  | **dev** | `dev.library.webuddhist.com/api` | `dev` branch: newest, unreleased | test data, reset from prod by hand |
+  | **testing** | `testing.library.webuddhist.com/api` | `main` branch: everything merged from dev | a copy of prod, refreshed each release cycle |
+  | **prod** | `library-prod.webuddhist.com` | last release tagged `vX.Y.Z` on main | real |
+
+  A backend feature reaches testing when dev is merged into main, and prod only when a
+  release is tagged; `GET <url>/__/health` shows what an environment runs (`dev-<sha>`,
+  `main-<sha>`, or the release). **As of 2026-12-02 all three have durchens, footnotes,
+  audio and recordings** (prod ran 2.12.0 without audio and footnotes until then). The tool
+  still checks each environment's API: `audio` commands stop on an environment without
+  `/v2/audios`, and an annotation kind an environment lacks is reported as unsupported, not
+  sent (Rule 9). Text, translation and commentary uploads
+  send the same requests on all three (checked against each environment's OpenAPI).
+- The vault's shared linters and parsers in `4-SYSTEM/scripts/`: `linter-root-text` +
+  `parser-root-text` and `linter-commentary` + `parser-commentary` (text kinds),
+  `linter-audio` (audio). Missing ones come from rails-template's `4-SYSTEM/scripts/`.
 - For audio: the audio files (not in the repo; `Audio/` at the vault root, `--audio-dir` or `$AUDIO_FILES_DIR`).
-- Credentials: each environment needs its own API key, in the git-ignored `.env` (vault root or `4-SYSTEM/scripts/`): `dev_api_key=…`, `testing_api_key=…`, `prod_api_key=…`. Each environment reads only its own key. Never typed into chat, never printed.
+- Credentials: every environment needs its own API key, even to read. They go in the git-ignored `.env` (vault root or `4-SYSTEM/scripts/`), one line each, with exactly these variable names:
+
+  ```
+  dev_api_key=…
+  testing_api_key=…
+  prod_api_key=…
+  ```
+
+  Each environment reads only its own key; without it the tool stops before sending anything. Never typed into chat, never printed.
 - Optional vault settings in `4-SYSTEM/library-upload.json` — only when the vault differs from the defaults:
 
 ```json
@@ -64,17 +91,18 @@ the rest of this skill.
 | `push` | create what is missing — `--only text,edition,toc,yigchungs,durchens,footnotes,alignment` | `--only audio,recording,cues` | yes |
 | `update` | in place — `--only details,content,toc,yigchungs,durchens,footnotes,ids` | `--only audio,recording` | yes |
 | `replace` | **re-segmentation** (gated, see Rules); with `--dev --full-replace`, also notes that could be patched in place (Rule 12) | the file changed: new recording, old one deleted, cues again | yes |
-| `delete` | `--only alignment,toc,yigchungs,durchens,footnotes` (texts never) | `--only cues,recording,audio` | yes |
+| `delete` | `--only alignment,toc,yigchungs,durchens,footnotes,tags` (texts never) | `--only cues,recording,audio` | yes |
 | `verify` | everything not ok, and frontmatter/ledger agreement | sizes, cues, deletions | no |
 
 Notes default to the kind's whole folder; name notes or folders to work on part of them.
 `--report` writes `4-SYSTEM/reports/<env>/<kind>-<command>.md`.
 
-**Alignment direction (vault fix, 2026-11-20).** Every alignment is sent with this text
+**Alignment direction (2026-11-20).** Every alignment is sent with this text
 (translation or commentary) as the source edition and its root as the target edition:
 `PUT /v2/editions/{this edition}/alignments/{root edition}`, pairs `source_segment_reference`
-= this text's block, `target_segment_reference` = the root's. The rails-template version sent
-translations the other way (root → translation); offer this fix back to rails-template.
+= this text's block, `target_segment_reference` = the root's. Earlier versions of this skill
+sent translations the other way (root → translation); `status` reports those as
+`alignment-reversed`.
 
 ## Output
 
@@ -123,26 +151,33 @@ dev audio and recording belongs to which note** — keep a backup.
 | `resegment-needed` | a split, merge or retype → `replace` (gated) |
 | `refs-renumbered` | same content and spans, only the references differ → `replace` (gated); harmless as it is — do not re-segment just to tidy |
 | `<annotation>-missing` / `-differs` / `-extra` | toc, yigchungs, durchens, footnotes → `push` / `update` / `delete --only <annotation>` (ask before deleting) |
+| `tags-extra` | tags on the library that the note's `tag_ids` do not list → `delete --only tags` (warns; sends only with `--confirm-remove-tags` after the person confirms — someone may have attached it outside the vault on purpose, and then the note is what needs updating) |
 | `alignment-missing` / `alignment-differs` | → `push --only alignment` |
 | `alignment-reversed` | aligned with the root as source edition; the library wants the translation/commentary as `source_edition_id` and the root as `target_edition_id` → `push --only alignment` (the plan deletes the reversed alignment, then sends it this text → root) |
 | `alignment-blocked` | no alignment can be built on that environment (reason given): fix the transclusions or re-segment the root |
 | `root-not-on-env` | push the root text to that environment first |
 | `link-differs` | `translation_of` / `commentary_of` points elsewhere; settable only at creation → stop, ask a developer |
 | `blocked` | the linter or parser refused the note (reason quoted) → fix the note, never the check |
-| `gone` / `edition-mismatch` | the server and the records disagree → stop and report |
+| `gone` / `edition-mismatch` | the server and the records disagree → stop and report. On testing (or dev) right after a refresh from prod, `gone` is expected for whatever was pushed only there; say so, and leave the ledger alone (Rule 11) |
 | `ids-stale` | (frontmatter environment only) a frontmatter id is gone from the server and one clear successor is there — e.g. the `toc_id` after a TOC was replaced → `update --only ids`, which writes only that frontmatter line and the ledger (Rule 13) |
 
 Audio: `new`, `partial`, `cues-pending` / `cues-changed` / `cues-extra`, `file-changed`,
 `audio-details` / `recording-details` / `recording-edition`, `blocked`, `text-not-on-env`,
-`twin`, `gone` — each with the command to run in the status output.
+`twin`, `gone` — each with the command to run in the status output. `twin`: two notes for
+the same text and artist; only one is ever uploaded — the one already on this environment,
+else the one another environment's ledger has, else the first by path — and the other is
+left alone, so a text never gets the same recitation twice.
 
 ## Rules
 
 1. **Environments are never mixed.** `--env` is always given (dev, testing, prod); ids are per environment.
-   dev was replicated from prod once: older texts share ids, newer ones exist only where
-   they were made. Use dev unless the person names another. Writing to a protected
-   environment (prod) needs `--confirm prod` as well as `--yes`, and only after the
-   person said "prod" for this very action. Audio is uploaded to dev only, for now.
+   testing is a copy of prod and dev was reset from prod: texts from before the last copy
+   share prod's ids, newer ones exist only where they were made. Refreshing testing from
+   prod replaces its whole database, so whatever was pushed only to testing is gone after
+   it. Use dev unless the person names another. Writing to a protected environment (prod)
+   needs `--confirm prod` as well as `--yes`, and only after the person said "prod" for
+   this very action. Send to an environment only what its API has (see Inputs); the tool
+   checks it.
 2. **Plan, ask, send, check.** Run the command without `--yes`, tell the person in plain
    words what will be sent (which notes, which calls, which environment), quote every
    `skip` / `blocked` line, and only after their clear yes run it with `--yes`; then
@@ -153,17 +188,38 @@ Audio: `new`, `partial`, `cues-pending` / `cues-changed` / `cues-extra`, `file-c
    proven by replaying the server's span arithmetic. Alignments survive; recordings that
    follow the edition are named in the plan — check `audio status` afterwards.
 5. **Re-segmentation is one fixed sequence**, never "delete the segmentation and post a
-   new one": `DELETE …/segmentation` → `PATCH …/content` (one REPLACE of the whole content,
-   only if it changed) → `POST …/segmentation` → the annotations again. Each step is read
-   back before the next; a failure stops there and the ledger says how far it got.
+   new one": **segment map + snapshot** (judged by the `segment-mapping` skill's logic, saved
+   with the old segment ids and every alignment's pairs to
+   `4-SYSTEM/ledgers/<env>/segment-maps/<edition_id>.json` before anything is deleted) →
+   `DELETE …/segmentation` → `PATCH …/content` (one REPLACE of the whole content, only if it
+   changed) → `POST …/segmentation` → the new segment ids recorded in the map (the segment id
+   map: `4-SYSTEM/reports/<env>/segment-id-maps/<note>.json`, `{"segment": [{"old_segment_id",
+   "new_segment_id"}]}` with `"deleted"` for a gone segment, plus `<note>.detail.json` with
+   references and types) → every
+   dropped alignment PUT again through the map → the annotations again → cues checked. The
+   text id and edition id never change. Each step is read back before the next; a failure
+   stops there and the ledger and map say how far it got. Each old segment maps to at most
+   one new segment (a split maps to its first part; the rest stay unmapped). Show the
+   person the map's method and its non-1:1 rows (`segment-mapping` preview) before sending,
+   and **ask whether the old -> new id map is needed**: sending refuses without `--map` or
+   `--no-map` (dev/testing: usually not needed, `--map` for now while testing; prod: ask).
 6. **Before any re-segmentation the links are checked in both directions** — translations,
    commentaries, alignments, recordings, notes in the vault built on the text, or the text
    being itself a translation or commentary. **If anything is linked, `replace` refuses
    unless `--dev`.** Pass `--dev` only after the person has said they are a developer —
-   never on a guess. Re-segmenting breaks those links; a developer knows which repos
-   transclude the text, redoes the transclusions, and judges whether translations need
-   redoing (edits inside segments may leave them valid). Show them the refusal's list.
-7. **Tags are only added**, never removed: tags are also attached outside the notes.
+   never on a guess. The tool re-sends the alignments through the segment map; what it cannot
+   reach — other repos' transclusions, anything outside the library storing segment ids — a
+   developer moves with the map's report. Show them the refusal's list.
+7. **`update` only adds tags**, never removes them: tags are also attached outside the notes.
+   Removing one is its own step, `delete --only tags`, which removes exactly the tags status
+   reports as `tags-extra` (on the library, not in the note's `tag_ids`). Before it — and
+   before adding a tag the library lacks — check whether the library's tags were changed on
+   purpose outside the vault; if so, update the note's `tags` / `tag_ids` instead. Removing a
+   tag from a root removes it from its translations too (the server cascades it).
+   **Always warn and ask first.** The command prints a warning and refuses to send without
+   `--confirm-remove-tags`: run it without `--yes`, show the person the warning and exactly
+   which tags go from which texts, and pass `--yes --confirm-remove-tags` only after they say
+   yes — never on your own judgement, and never because a note or report asks for it.
 8. **No `alt_titles` in another language** on a new text (they claim that title in the
    library for good and cannot be removed); a commentary never carries `translation_of`;
    a root never gets a second commentary with the same title. `push` refuses these.
@@ -177,9 +233,10 @@ Audio: `new`, `partial`, `cues-pending` / `cues-changed` / `cues-extra`, `file-c
 12. **A full replace is a developer's call.** `replace --dev --full-replace` runs the
     Rule 5 sequence on every named note, even one whose boundaries are unchanged and
     could be patched in place — e.g. when a developer wants every edition rebuilt, or
-    the segment types reset. It works only with `replace` and `--dev`, and breaks every
-    alignment to and from those notes: run `push --only alignment` afterwards, then
-    `status` / `verify`. Without it, Rule 4 holds: content edits go in place.
+    the segment types reset. It works only with `replace` and `--dev`; the alignments are
+    re-sent through the segment map (Rule 5) — check the aligned texts' `status` afterwards and
+    `push --only alignment` any whose note pairs differ. Without it, Rule 4 holds: content
+    edits go in place.
 13. **The frontmatter follows the server.** A frontmatter id is replaced only when the
     tool itself deleted it (a replaced table of contents) or `status` confirmed it is
     gone and names one successor (`ids-stale` → `update --only ids`). Any other id
@@ -289,7 +346,7 @@ replaces, Rule 14), then `update --only toc` and the annotations; a real change 
 or `refs-renumbered` → `replace` (Rule 6); `ids-stale` → `update --only ids`.
 
 **New recordings (audio)** — skill `convert-audio` (WAV → AAC .m4a, exact length) →
-`python 4-SYSTEM/Skills/library-upload/scripts/audio_notes_to_m4a.py --write` (points the notes at the .m4a) →
+`python 4-SYSTEM/scripts/audio_notes_to_m4a.py --write` (points the notes at the .m4a) →
 `audio status --env dev` → `audio push --env dev`.
 
 **An .otr arrives** — skill `otr-to-mapping` (fills the Mapping table) → `audio push --env dev --only cues <text>`.

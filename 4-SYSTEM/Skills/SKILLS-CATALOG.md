@@ -217,6 +217,14 @@ Ingests a structural outline (TOC) into a source or rails file.
 Keeps the WeBuddhist library in step with the vault, per environment (dev, testing, prod): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify. Covers root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment) and audio (audio, recordings, cues). Payloads come from the vault's own linter and parser in `4-SYSTEM/scripts/`. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids. Copied from rails-template.
 → [`library-upload/SKILL.md`](library-upload/SKILL.md)
 
+### `segment-mapping` **[exists]**
+Judges how a text's old segments (live on a library environment) map onto its new segments (the vault note) and builds the old -> new map of segment ids and references: `renumber` (only block ids changed, 1:1 by span) or `resegment` (mapped by content); each old segment maps to at most one new one. `library-upload` uses it before every re-segmentation. Copied from rails-template.
+→ [`segment-mapping/SKILL.md`](segment-mapping/SKILL.md)
+
+### `segment-id-remap` **[exists]**
+Sends segment id maps (old_segment_id -> new_segment_id) to the WeBuddhist studio's id-remap endpoint, so the studio's records that point at segments (sub-tasks, tag segments, bookmarks, recitation play times) move to the new ids after a re-segmentation. The person gives the map path(s). Copied from rails-template.
+→ [`segment-id-remap/SKILL.md`](segment-id-remap/SKILL.md)
+
 ---
 
 ## System skills
