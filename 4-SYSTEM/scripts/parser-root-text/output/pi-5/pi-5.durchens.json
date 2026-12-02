@@ -5,14 +5,14 @@
         "start": 108,
         "end": 133
       },
-      "text": "saccikaṭṭhaparamatthenāti ༼syā. pī. ka. sī.༽ saccikaṭṭhaparamaṭṭhenāti"
+      "text": "saccikaṭṭhaparamatthenāti ༼syā. | pī. | ka. | sī.༽ saccikaṭṭhaparamaṭṭhenāti"
     },
     {
       "span": {
         "start": 723,
         "end": 730
       },
-      "text": "vata re ༼syā. pī.༽ no vata re"
+      "text": "vata re ༼syā. | pī.༽ no vata re"
     },
     {
       "span": {
@@ -61,868 +61,1155 @@
         "start": 49933,
         "end": 49940
       },
-      "text": "mahiṃso ༼sī. syā. kaṃ. pī.༽ mahiso"
+      "text": "mahiṃso ༼sī. | syā. | kaṃ. | pī.༽ mahiso"
     },
     {
       "span": {
-        "start": 82879,
-        "end": 82889
+        "start": 60747,
+        "end": 60758
+      },
+      "text": "Bāvīsatīnaṃ ༼?༽ bāvīsatiyā"
+    },
+    {
+      "span": {
+        "start": 61175,
+        "end": 61184
+      },
+      "text": "cattārova ༼?༽ cattāro"
+    },
+    {
+      "span": {
+        "start": 61402,
+        "end": 61405
+      },
+      "text": "( ) ༼?༽ (āmantā) evaṃ anantaravārattayepi"
+    },
+    {
+      "span": {
+        "start": 82808,
+        "end": 82818
       },
       "text": "kāyasakkhi ༼syā.༽ kāyasakkhī"
     },
     {
       "span": {
-        "start": 90403,
-        "end": 90409
+        "start": 86092,
+        "end": 86101
+      },
+      "text": "dhammānaṃ ༼a. ni. 3.47༽ katamāni tīṇi"
+    },
+    {
+      "span": {
+        "start": 90302,
+        "end": 90308
       },
       "text": "ūhacca ༼syā.༽ ohacca ༼ka.༽ uhacca"
     },
     {
       "span": {
-        "start": 92851,
-        "end": 92859
+        "start": 92259,
+        "end": 92269
+      },
+      "text": "dukkhameva ༼saṃ. ni. 2.15༽ dukkhaṃ"
+    },
+    {
+      "span": {
+        "start": 92724,
+        "end": 92732
       },
       "text": "Yathā hi ༼bahūsu༽ yathāpi"
     },
     {
       "span": {
-        "start": 92932,
-        "end": 92939
+        "start": 92805,
+        "end": 92812
       },
-      "text": "sammuti ༼syā. kaṃ.༽ sammati"
+      "text": "sammuti ༼syā. | kaṃ.༽ sammati"
     },
     {
       "span": {
-        "start": 94641,
-        "end": 94649
+        "start": 94462,
+        "end": 94479
+      },
+      "text": "anupalabbhiyamāne ༼ma. ni. 1.244༽ anupalabbhamāne"
+    },
+    {
+      "span": {
+        "start": 94480,
+        "end": 94488
       },
       "text": "yampidaṃ ༼syā.༽ yamidaṃ ༼ma. ni. 1.244༽ yampitaṃ"
     },
     {
       "span": {
-        "start": 109411,
-        "end": 109417
+        "start": 109250,
+        "end": 109256
       },
-      "text": "thinaṃ ༼sī. syā. kaṃ. pī.༽ thīnaṃ"
+      "text": "thinaṃ ༼sī. | syā. | kaṃ. | pī.༽ thīnaṃ"
     },
     {
       "span": {
-        "start": 115644,
-        "end": 115657
+        "start": 115483,
+        "end": 115496
       },
       "text": "anabhāvaṅkato ༼sī.༽ anabhāvakato"
     },
     {
       "span": {
-        "start": 115788,
-        "end": 115795
+        "start": 115627,
+        "end": 115634
       },
-      "text": "vata re ༼syā. pī.༽ no vata re evamuparipi"
+      "text": "vata re ༼syā. | pī.༽ no vata re evamuparipi"
     },
     {
       "span": {
-        "start": 117623,
-        "end": 117624
+        "start": 117462,
+        "end": 117463
       },
       "text": ") ༼ka.༽ (āmantā)"
     },
     {
       "span": {
-        "start": 117794,
-        "end": 117806
+        "start": 117633,
+        "end": 117645
       },
       "text": "parihāyatīti ༼ka.༽ na parihāyatīti"
     },
     {
       "span": {
-        "start": 121228,
-        "end": 121242
+        "start": 121067,
+        "end": 121081
       },
       "text": "Mahāmoggallāno ༼ka.༽ mahāmoggalāno"
     },
     {
       "span": {
-        "start": 121326,
-        "end": 121338
+        "start": 121108,
+        "end": 121121
       },
-      "text": "mahākoṭṭhiko ༼sī. syā. kaṃ. pī.༽ mahākoṭṭhito"
+      "text": "mahākaccāyano ༼ma. ni. 1.202 ādayo༽ mahākaccāno"
     },
     {
       "span": {
-        "start": 126100,
-        "end": 126107
+        "start": 121129,
+        "end": 121141
+      },
+      "text": "mahākoṭṭhiko ༼sī. | syā. | kaṃ. | pī.༽ mahākoṭṭhito"
+    },
+    {
+      "span": {
+        "start": 121706,
+        "end": 121714
+      },
+      "text": "paṭipadā ༼aṭṭha.༽ paṭipādā"
+    },
+    {
+      "span": {
+        "start": 125883,
+        "end": 125890
       },
       "text": "elamūgā ༼syā.༽ eḷamūgā"
     },
     {
       "span": {
-        "start": 131641,
-        "end": 131651
+        "start": 131424,
+        "end": 131434
       },
-      "text": "milakkhesu ༼syā. ka.༽ milakkhūsu"
+      "text": "milakkhesu ༼syā. | ka.༽ milakkhūsu"
     },
     {
       "span": {
-        "start": 131906,
-        "end": 131918
-      },
-      "text": "saññasattesu ༼ka.༽ asaññasattesu"
-    },
-    {
-      "span": {
-        "start": 132156,
-        "end": 132168
+        "start": 131689,
+        "end": 131701
       },
       "text": "saññasattesu ༼ka.༽ asaññasattesu"
     },
     {
       "span": {
-        "start": 132258,
-        "end": 132270
+        "start": 131939,
+        "end": 131951
+      },
+      "text": "saññasattesu ༼ka.༽ asaññasattesu"
+    },
+    {
+      "span": {
+        "start": 132041,
+        "end": 132053
       },
       "text": "Saññasattesu ༼ka.༽ asaññasattesu"
     },
     {
       "span": {
-        "start": 135248,
-        "end": 135262
+        "start": 135031,
+        "end": 135045
       },
       "text": "sacchikarotīti ༼bahūsu༽ sacchikaroti"
     },
     {
       "span": {
-        "start": 145615,
-        "end": 145622
+        "start": 135308,
+        "end": 135331
       },
-      "text": "abhabba ༼sī. syā.༽ abhabbo"
+      "text": "idha parinibbāyipuggalo ༼?༽ idhaparinibbāyī"
     },
     {
       "span": {
-        "start": 151427,
-        "end": 151441
+        "start": 138460,
+        "end": 138480
       },
-      "text": "karuṇedhimuttā ༼sī. ka.༽ karuṇādhimuttā"
+      "text": "sotāpattiphalappatto ༼?༽ sotāpattiphalaṃ patto"
     },
     {
       "span": {
-        "start": 158608,
-        "end": 158619
+        "start": 140040,
+        "end": 140061
       },
-      "text": "na jahatīti ༼sī. ka.༽ na jahati"
+      "text": "sakadāgāmiphalappatto ༼?༽ sakadāgāmiphalaṃ patto"
     },
     {
       "span": {
-        "start": 159191,
-        "end": 159199
+        "start": 141367,
+        "end": 141385
+      },
+      "text": "anāgāmiphalappatto ༼?༽ anāgāmiphalaṃ patto"
+    },
+    {
+      "span": {
+        "start": 142812,
+        "end": 142826
+      },
+      "text": "arahattappatto ༼?༽ arahattaṃ patto"
+    },
+    {
+      "span": {
+        "start": 143371,
+        "end": 143409
+      },
+      "text": "(ekadesaṃ sacchikātabbaṃ sacchikataṃ,) ༼?༽ ( )"
+    },
+    {
+      "span": {
+        "start": 145261,
+        "end": 145268
+      },
+      "text": "abhabba ༼sī. | syā.༽ abhabbo"
+    },
+    {
+      "span": {
+        "start": 150999,
+        "end": 151001
+      },
+      "text": "te ༼a. ni. 6.54༽ ahiṃsakā"
+    },
+    {
+      "span": {
+        "start": 151048,
+        "end": 151062
+      },
+      "text": "karuṇedhimuttā ༼sī. | ka.༽ karuṇādhimuttā"
+    },
+    {
+      "span": {
+        "start": 158229,
+        "end": 158240
+      },
+      "text": "na jahatīti ༼sī. | ka.༽ na jahati"
+    },
+    {
+      "span": {
+        "start": 158812,
+        "end": 158820
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā"
     },
     {
       "span": {
-        "start": 159241,
-        "end": 159249
+        "start": 158862,
+        "end": 158870
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā"
     },
     {
       "span": {
-        "start": 159323,
-        "end": 159331
+        "start": 158944,
+        "end": 158952
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā"
     },
     {
       "span": {
-        "start": 159373,
-        "end": 159381
+        "start": 158994,
+        "end": 159002
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā"
     },
     {
       "span": {
-        "start": 160546,
-        "end": 160554
+        "start": 160167,
+        "end": 160175
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 160608,
-        "end": 160616
+        "start": 160229,
+        "end": 160237
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 160702,
-        "end": 160710
+        "start": 160323,
+        "end": 160331
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 160764,
-        "end": 160772
+        "start": 160385,
+        "end": 160393
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 162352,
-        "end": 162360
+        "start": 160806,
+        "end": 160815
+      },
+      "text": "na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "span": {
+        "start": 160922,
+        "end": 160931
+      },
+      "text": "na jahati ༼?༽ na jahatīti purimañhehi saṃsandetabbaṃ"
+    },
+    {
+      "span": {
+        "start": 161881,
+        "end": 161889
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 162420,
-        "end": 162428
+        "start": 161949,
+        "end": 161957
       },
       "text": "jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva"
     },
     {
       "span": {
-        "start": 186761,
-        "end": 186785
+        "start": 162405,
+        "end": 162414
+      },
+      "text": "na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "span": {
+        "start": 162527,
+        "end": 162536
+      },
+      "text": "na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "span": {
+        "start": 184866,
+        "end": 184873
+      },
+      "text": "sarajaṃ ༼saṃ. ni. 2.64༽ sadaraṃ tadeva yuttataraṃ"
+    },
+    {
+      "span": {
+        "start": 186152,
+        "end": 186176
       },
       "text": "khandhā dhātu āyatananti ༼syā.༽ khandhadhātuāyatananti"
     },
     {
       "span": {
-        "start": 194473,
-        "end": 194506
+        "start": 193864,
+        "end": 193897
       },
       "text": "Atītā avipākā dhammā – te atthīti ༼ka.༽ atītā avipakkavipākā dhammā te natthīti"
     },
     {
       "span": {
-        "start": 194652,
-        "end": 194659
+        "start": 194043,
+        "end": 194050
       },
       "text": "avipākā ༼syā.༽ vipakkavipākā ༼ka.༽ avipakkavipākā"
     },
     {
       "span": {
-        "start": 194696,
-        "end": 194710
+        "start": 194087,
+        "end": 194101
       },
       "text": "avipakkavipākā ༼syā.༽ avipākā"
     },
     {
       "span": {
-        "start": 194949,
-        "end": 194960
+        "start": 194340,
+        "end": 194351
       },
-      "text": "dhammā – te ༼syā. ka.༽ dhammā niruddhā te"
+      "text": "dhammā – te ༼syā. | ka.༽ dhammā niruddhā te"
     },
     {
       "span": {
-        "start": 195166,
-        "end": 195173
+        "start": 194557,
+        "end": 194564
       },
-      "text": "avipākā ༼sī. ka.༽ avipakkavipākā"
+      "text": "avipākā ༼sī. | ka.༽ avipakkavipākā"
     },
     {
       "span": {
-        "start": 195365,
-        "end": 195372
+        "start": 194756,
+        "end": 194763
       },
       "text": "avipākā ༼syā.༽ vipakkavipākā ༼ka.༽ avipakkavipākā"
     },
     {
       "span": {
-        "start": 195418,
-        "end": 195432
+        "start": 194809,
+        "end": 194823
       },
       "text": "avipakkavipākā ༼syā.༽ avipākā"
     },
     {
       "span": {
-        "start": 207048,
-        "end": 207068
+        "start": 206439,
+        "end": 206459
       },
       "text": "Atītānāgato subhaṅgo ༼syā.༽ atītānāgatesu bhāgo"
     },
     {
       "span": {
-        "start": 211870,
-        "end": 211888
+        "start": 211261,
+        "end": 211279
       },
-      "text": "methunaṃ uppādeyya ༼sī. syā.༽ methunaṃ dhammaṃ uppādeyya"
+      "text": "methunaṃ uppādeyya ༼sī. | syā.༽ methunaṃ dhammaṃ uppādeyya"
     },
     {
       "span": {
-        "start": 217723,
-        "end": 217728
+        "start": 217114,
+        "end": 217119
       },
       "text": "ye te ༼sī.༽ ye keci"
     },
     {
       "span": {
-        "start": 225561,
-        "end": 225570
+        "start": 224952,
+        "end": 224961
       },
-      "text": "jānatohaṃ ༼sī.༽ jānatāhaṃ ༼syā. pī. ka.༽ jānatvāhaṃ"
+      "text": "jānatohaṃ ༼sī.༽ jānatāhaṃ ༼syā. | pī. | ka.༽ jānatvāhaṃ"
     },
     {
       "span": {
-        "start": 234727,
-        "end": 234735
+        "start": 234118,
+        "end": 234126
       },
-      "text": "Sūriyova ༼sī. syā. kaṃ. pī.༽ suriyova"
+      "text": "Sūriyova ༼sī. | syā. | kaṃ. | pī.༽ suriyova"
     },
     {
       "span": {
-        "start": 235093,
-        "end": 235107
+        "start": 234231,
+        "end": 234238
       },
-      "text": "Nitthiṇṇaoghaṃ ༼sī. ka.༽ nitiṇṇaoghaṃ ༼syā. kaṃ.༽ nittiṇṇaoghaṃ"
+      "text": "Jhāyino ༼udāne༽ ye jhāyino"
     },
     {
       "span": {
-        "start": 242530,
-        "end": 242539
+        "start": 234463,
+        "end": 234477
       },
-      "text": "sahissāmi ༼sī. syā. ka.༽ gamissāmi ༼pī.༽ samīhāmi"
+      "text": "Nitthiṇṇaoghaṃ ༼sī. | ka.༽ nitiṇṇaoghaṃ ༼syā. | kaṃ.༽ nittiṇṇaoghaṃ"
     },
     {
       "span": {
-        "start": 242572,
-        "end": 242577
+        "start": 241900,
+        "end": 241909
+      },
+      "text": "sahissāmi ༼sī. | syā. | ka.༽ gamissāmi ༼pī.༽ samīhāmi"
+    },
+    {
+      "span": {
+        "start": 241942,
+        "end": 241947
       },
       "text": "kañci ༼ka.༽ kiñci"
     },
     {
       "span": {
-        "start": 249282,
-        "end": 249304
+        "start": 248652,
+        "end": 248674
       },
       "text": "atthi vitakkavicārā\"ti ༼syā.༽ atthi vitakkavicārā evamuparipi"
     },
     {
       "span": {
-        "start": 252046,
-        "end": 252053
+        "start": 251416,
+        "end": 251423
       },
       "text": "kaṇḍako ༼syā.༽ kaṇṭako a. ni. 10.72"
     },
     {
       "span": {
-        "start": 253310,
-        "end": 253319
+        "start": 252680,
+        "end": 252689
       },
-      "text": "vihassati ༼sī. syā. kaṃ.༽ vihessati ༼ka.༽ viharissati"
+      "text": "vihassati ༼sī. | syā. | kaṃ.༽ vihessati ༼ka.༽ viharissati"
     },
     {
       "span": {
-        "start": 253835,
-        "end": 253848
+        "start": 253205,
+        "end": 253218
       },
-      "text": "ruhiruppādako ༼sī. ka.༽ lohituppādako aññaṭṭhānesu pana ruhiruppādakotveva dissati"
+      "text": "ruhiruppādako ༼sī. | ka.༽ lohituppādako aññaṭṭhānesu pana ruhiruppādakotveva dissati"
     },
     {
       "span": {
-        "start": 256156,
-        "end": 256163
+        "start": 255526,
+        "end": 255533
       },
       "text": "yamidaṃ ༼bahūsu༽ yadidaṃ"
     },
     {
       "span": {
-        "start": 261743,
-        "end": 261760
+        "start": 260322,
+        "end": 260329
       },
-      "text": "Tena hi vattabbaṃ ༼sī. syā.༽ tena hi ༼ka.༽ tena hi na vattabbaṃ"
+      "text": "yamidaṃ ༼saṃ. ni. 4.28༽ yampidaṃ"
     },
     {
       "span": {
-        "start": 262442,
-        "end": 262452
+        "start": 261086,
+        "end": 261103
+      },
+      "text": "Tena hi vattabbaṃ ༼sī. | syā.༽ tena hi ༼ka.༽ tena hi na vattabbaṃ"
+    },
+    {
+      "span": {
+        "start": 261785,
+        "end": 261795
       },
       "text": "paṭiladdho ༼bahūsu༽ paṭividdho"
     },
     {
       "span": {
-        "start": 262996,
-        "end": 263013
+        "start": 262339,
+        "end": 262356
       },
-      "text": "Tena hi vattabbaṃ ༼syā. ka.༽ tena hi na vattabbaṃ"
+      "text": "Tena hi vattabbaṃ ༼syā. | ka.༽ tena hi na vattabbaṃ"
     },
     {
       "span": {
-        "start": 294790,
-        "end": 294798
+        "start": 282072,
+        "end": 282092
       },
-      "text": "sapaññaṃ ༼sī. ka.༽ sasaññaṃ"
+      "text": "Paṭisaṅkhāniruddhāpi ༼?༽ paṭisaṅkhāniruddhā"
     },
     {
       "span": {
-        "start": 299267,
-        "end": 299284
+        "start": 294108,
+        "end": 294116
       },
-      "text": "Tena hi vattabbaṃ ༼sī. syā. kaṃ.༽ tena hi ༼ka.༽ tena hi na vattabbaṃ"
+      "text": "sapaññaṃ ༼sī. | ka.༽ sasaññaṃ"
     },
     {
       "span": {
-        "start": 309996,
-        "end": 310005
+        "start": 298585,
+        "end": 298602
       },
-      "text": "Upādiṇṇaṃ ༼syā. kaṃ.༽ upādinnaṃ"
+      "text": "Tena hi vattabbaṃ ༼sī. | syā. | kaṃ.༽ tena hi ༼ka.༽ tena hi na vattabbaṃ"
     },
     {
       "span": {
-        "start": 313143,
-        "end": 313166
+        "start": 309314,
+        "end": 309323
       },
-      "text": "Yathākammūpagataṃ ñāṇaṃ ༼syā. kaṃ.༽ yathākammūpagatañāṇaṃ"
+      "text": "Upādiṇṇaṃ ༼syā. | kaṃ.༽ upādinnaṃ"
     },
     {
       "span": {
-        "start": 320596,
-        "end": 320601
+        "start": 312461,
+        "end": 312484
+      },
+      "text": "Yathākammūpagataṃ ñāṇaṃ ༼syā. | kaṃ.༽ yathākammūpagatañāṇaṃ"
+    },
+    {
+      "span": {
+        "start": 319914,
+        "end": 319919
       },
       "text": "Kiñci ༼syā.༽ kañci"
     },
     {
       "span": {
-        "start": 325299,
-        "end": 325324
+        "start": 324182,
+        "end": 324217
       },
-      "text": "adukkhamasukhāya vedanāya ༼sī. ka.༽ adukkhamasukhā vedanā"
+      "text": "Nevasaññānāsaññāyatane na vattabbaṃ ༼?༽ nevasaññānāsaññāyatane vattabbaṃ"
     },
     {
       "span": {
-        "start": 327133,
-        "end": 327161
+        "start": 324578,
+        "end": 324603
       },
-      "text": "tittiravaṭṭakamorakapiñjaraṃ ༼syā. kaṃ. pī.༽ … kapiñjalaṃ"
+      "text": "adukkhamasukhāya vedanāya ༼sī. | ka.༽ adukkhamasukhā vedanā"
     },
     {
       "span": {
-        "start": 327177,
-        "end": 327196
+        "start": 326412,
+        "end": 326440
       },
-      "text": "cittavaṇḍavālamoḷiṃ ༼syā. kaṃ. pī.༽ pītavaṇṭavālamoḷikaṃ"
+      "text": "tittiravaṭṭakamorakapiñjaraṃ ༼syā. | kaṃ. | pī.༽ … kapiñjalaṃ"
     },
     {
       "span": {
-        "start": 340250,
-        "end": 340258
+        "start": 326456,
+        "end": 326475
+      },
+      "text": "cittavaṇḍavālamoḷiṃ ༼syā. | kaṃ. | pī.༽ pītavaṇṭavālamoḷikaṃ"
+    },
+    {
+      "span": {
+        "start": 339529,
+        "end": 339537
       },
       "text": "samohito ༼syā.༽ samāhito"
     },
     {
       "span": {
-        "start": 346270,
-        "end": 346276
+        "start": 345549,
+        "end": 345555
       },
       "text": "anaññā ༼ka.༽ na aññā"
     },
     {
       "span": {
-        "start": 350206,
-        "end": 350220
+        "start": 347344,
+        "end": 347355
       },
-      "text": "Andhībhūtasmiṃ ༼sī. syā. kaṃ. pī.༽ andhabhūtasmiṃ"
+      "text": "aparantapaṃ ༼saṃ. ni. 1.137༽ amaraṃ tapaṃ"
     },
     {
       "span": {
-        "start": 350231,
-        "end": 350239
+        "start": 349453,
+        "end": 349467
+      },
+      "text": "Andhībhūtasmiṃ ༼sī. | syā. | kaṃ. | pī.༽ andhabhūtasmiṃ"
+    },
+    {
+      "span": {
+        "start": 349478,
+        "end": 349486
       },
       "text": "āhañchaṃ ༼ka.༽ āhaññiṃ"
     },
     {
       "span": {
-        "start": 350240,
-        "end": 350257
+        "start": 349487,
+        "end": 349504
       },
       "text": "amatadundubhi\"nti ༼ka.༽ dudrabhinti"
     },
     {
       "span": {
-        "start": 351063,
-        "end": 351078
+        "start": 350310,
+        "end": 350325
       },
-      "text": "dukkhasamudayaṃ ༼syā. kaṃ.༽ dukkhasamudayo"
+      "text": "dukkhasamudayaṃ ༼syā. | kaṃ.༽ dukkhasamudayo"
     },
     {
       "span": {
-        "start": 351157,
-        "end": 351171
+        "start": 350404,
+        "end": 350418
       },
-      "text": "dukkhanirodhaṃ ༼syā. kaṃ.༽ dukkhanirodho"
+      "text": "dukkhanirodhaṃ ༼syā. | kaṃ.༽ dukkhanirodho"
     },
     {
       "span": {
-        "start": 368120,
-        "end": 368145
+        "start": 367367,
+        "end": 367392
       },
-      "text": "Pathavīkasiṇaṃ samāpattiṃ ༼sī. ka.༽ pathavīkasiṇasamāpattiṃ"
+      "text": "Pathavīkasiṇaṃ samāpattiṃ ༼sī. | ka.༽ pathavīkasiṇasamāpattiṃ"
     },
     {
       "span": {
-        "start": 377979,
-        "end": 377989
+        "start": 377226,
+        "end": 377236
       },
-      "text": "Paṭuppanne ༼sī. syā.༽ paccuppanne"
+      "text": "Paṭuppanne ༼sī. | syā.༽ paccuppanne"
     },
     {
       "span": {
-        "start": 379417,
-        "end": 379436
+        "start": 378664,
+        "end": 378683
       },
       "text": "Paṭuppannañāṇakathā ༼sī.༽ paccuppannakathā"
     },
     {
       "span": {
-        "start": 395217,
-        "end": 395224
+        "start": 391757,
+        "end": 391763
       },
-      "text": "passati ༼sī. syā. ka.༽ passasi evamuparipi"
+      "text": "iddhiṃ ༼?༽ sattiṃ"
     },
     {
       "span": {
-        "start": 398124,
-        "end": 398135
+        "start": 392960,
+        "end": 392967
+      },
+      "text": "attheva ༼?༽ atthi"
+    },
+    {
+      "span": {
+        "start": 394439,
+        "end": 394446
+      },
+      "text": "passati ༼sī. | syā. | ka.༽ passasi evamuparipi"
+    },
+    {
+      "span": {
+        "start": 397346,
+        "end": 397357
       },
       "text": "saṅgahitāti ༼pī.༽ saṅgahītāti"
     },
     {
       "span": {
-        "start": 398420,
-        "end": 398441
+        "start": 397642,
+        "end": 397663
       },
-      "text": "katamakkhandhagaṇanaṃ ༼sī. pī. ka.༽ katamaṃ khandhagaṇanaṃ"
+      "text": "katamakkhandhagaṇanaṃ ༼sī. | pī. | ka.༽ katamaṃ khandhagaṇanaṃ"
     },
     {
       "span": {
-        "start": 402848,
-        "end": 402860
+        "start": 402070,
+        "end": 402082
       },
-      "text": "phassasikāti ༼pī. aṭṭha.༽ phassikāti"
+      "text": "phassasikāti ༼pī. | aṭṭha.༽ phassikāti"
     },
     {
       "span": {
-        "start": 405581,
-        "end": 405592
+        "start": 402270,
+        "end": 402285
       },
-      "text": "abyābajjhaṃ ༼syā. ka.༽ abyāpajjhaṃ"
+      "text": "anottappāsikāti ༼?༽ anottappikāti"
     },
     {
       "span": {
-        "start": 408266,
-        "end": 408280
+        "start": 404783,
+        "end": 404794
       },
-      "text": "Anāvaṭṭentassa ༼sī. pī. ka.༽ anāvaṭṭantassa ༼syā.༽ anāvajjhantassa"
+      "text": "abyābajjhaṃ ༼syā. | ka.༽ abyāpajjhaṃ"
     },
     {
       "span": {
-        "start": 410038,
-        "end": 410052
+        "start": 407468,
+        "end": 407482
+      },
+      "text": "Anāvaṭṭentassa ༼sī. | pī. | ka.༽ anāvaṭṭantassa ༼syā.༽ anāvajjhantassa"
+    },
+    {
+      "span": {
+        "start": 409240,
+        "end": 409254
       },
       "text": "Khippañhi veti ༼bahūsu༽ khippaṃhaveti"
     },
     {
       "span": {
-        "start": 413578,
-        "end": 413587
+        "start": 412780,
+        "end": 412789
       },
-      "text": "kayākayaṃ ༼sī. pī.༽ kayakkayaṃ"
+      "text": "kayākayaṃ ༼sī. | pī.༽ kayakkayaṃ"
     },
     {
       "span": {
-        "start": 415025,
-        "end": 415033
+        "start": 414227,
+        "end": 414235
       },
-      "text": "āvaṭṭanā ༼syā. kaṃ.༽ āvajjanā"
+      "text": "āvaṭṭanā ༼syā. | kaṃ.༽ āvajjanā"
     },
     {
       "span": {
-        "start": 424997,
-        "end": 425008
+        "start": 424199,
+        "end": 424210
       },
-      "text": "kālakañcikā ༼sī. syā. kaṃ.༽ kālakañjikā ༼pī.༽ kāḷakañjakā"
+      "text": "kālakañcikā ༼sī. | syā. | kaṃ.༽ kālakañjikā ༼pī.༽ kāḷakañjakā"
     },
     {
       "span": {
-        "start": 431053,
-        "end": 431060
+        "start": 430255,
+        "end": 430262
       },
-      "text": "vata re ༼sī. ka.༽ no ca vata re ༼syā.༽ no vata re"
+      "text": "vata re ༼sī. | ka.༽ no ca vata re ༼syā.༽ no vata re"
     },
     {
       "span": {
-        "start": 444946,
-        "end": 444957
-      },
-      "text": "rūpadhātuyā ༼sabbattha༽ arūpadhātuyā"
-    },
-    {
-      "span": {
-        "start": 445132,
-        "end": 445143
+        "start": 444148,
+        "end": 444159
       },
       "text": "rūpadhātuyā ༼sabbattha༽ arūpadhātuyā"
     },
     {
       "span": {
-        "start": 466624,
-        "end": 466630
+        "start": 444334,
+        "end": 444345
       },
-      "text": "Āmantā ༼syā. kaṃ. pī.༽ na hevaṃ vattabbe"
+      "text": "rūpadhātuyā ༼sabbattha༽ arūpadhātuyā"
     },
     {
       "span": {
-        "start": 467422,
-        "end": 467439
+        "start": 460423,
+        "end": 460429
+      },
+      "text": "ānanda ༼saṃ. ni. 2.25༽ hānanda"
+    },
+    {
+      "span": {
+        "start": 460499,
+        "end": 460505
+      },
+      "text": "ānanda ༼saṃ. ni. 2.25༽ hānanda"
+    },
+    {
+      "span": {
+        "start": 460573,
+        "end": 460579
+      },
+      "text": "ānanda ༼saṃ. ni. 2.25༽ hānanda"
+    },
+    {
+      "span": {
+        "start": 461473,
+        "end": 461487
+      },
+      "text": "pāṭaliputtassa ༼ma. ni. 3.300༽ potaliputtassa"
+    },
+    {
+      "span": {
+        "start": 465715,
+        "end": 465721
+      },
+      "text": "Āmantā ༼syā. | kaṃ. | pī.༽ na hevaṃ vattabbe"
+    },
+    {
+      "span": {
+        "start": 466513,
+        "end": 466530
       },
       "text": "mātughātakammassa ༼syā.༽ mātughātakakammassa ༼ka.༽ mātughātikammassa tathā pitughātaarahantaghātakammassātipadesu"
     },
     {
       "span": {
-        "start": 483559,
-        "end": 483573
+        "start": 482650,
+        "end": 482664
       },
-      "text": "Anāvaṭṭentassa ༼pī.༽ anāvaṭṭantassa ༼sī. syā. ka.༽ anāvajjantassa kathā. 484 passitabbaṃ"
+      "text": "Anāvaṭṭentassa ༼pī.༽ anāvaṭṭantassa ༼sī. | syā. | ka.༽ anāvajjantassa kathā. 484 passitabbaṃ"
     },
     {
       "span": {
-        "start": 512157,
-        "end": 512196
+        "start": 511248,
+        "end": 511287
       },
-      "text": "Niyāmasaṅgahagatānisaṃsatā ca nirodhoti ༼sī. syā. ka.༽ niyāma saṅgahagatānisaṃsatā atthi pañcavokārabhavo nirodho maggasamaṅgissa pañcavokārabhavoti ༼pī.༽ niyāma saṅgaha gatānisaṃsatā atthi pañcavokārabhavo maggasamaṅgissa no pañcavokārabhavo"
+      "text": "Niyāmasaṅgahagatānisaṃsatā ca nirodhoti ༼sī. | syā. | ka.༽ niyāma saṅgahagatānisaṃsatā atthi pañcavokārabhavo nirodho maggasamaṅgissa pañcavokārabhavoti ༼pī.༽ niyāma saṅgaha gatānisaṃsatā atthi pañcavokārabhavo maggasamaṅgissa no pañcavokārabhavo"
     },
     {
       "span": {
-        "start": 523594,
-        "end": 523598
+        "start": 522685,
+        "end": 522689
       },
-      "text": "I\"ti ༼syā. pī.༽ īti"
+      "text": "I\"ti ༼syā. | pī.༽ īti"
     },
     {
       "span": {
-        "start": 523614,
-        "end": 523619
+        "start": 522705,
+        "end": 522710
       },
-      "text": "du\"ti ༼syā. pī.༽ dūti"
+      "text": "du\"ti ༼syā. | pī.༽ dūti"
     },
     {
       "span": {
-        "start": 526211,
-        "end": 526225
+        "start": 525302,
+        "end": 525316
       },
-      "text": "ponobbhavikāni ༼sī. pī.༽ ponobhavikāni"
+      "text": "ponobbhavikāni ༼sī. | pī.༽ ponobhavikāni"
     },
     {
       "span": {
-        "start": 526226,
-        "end": 526234
+        "start": 525317,
+        "end": 525325
       },
-      "text": "sadarāni ༼sī. pī. ka.༽ nissārāni ༼syā.༽ dukkhudrayāni"
+      "text": "sadarāni ༼sī. | pī. | ka.༽ nissārāni ༼syā.༽ dukkhudrayāni"
     },
     {
       "span": {
-        "start": 527710,
-        "end": 527722
+        "start": 526801,
+        "end": 526813
       },
       "text": "rattindivāni ༼ka.༽ rattidivāni"
     },
     {
       "span": {
-        "start": 530455,
-        "end": 530467
+        "start": 529546,
+        "end": 529558
       },
       "text": "yattha sadde ༼sī.༽ yattha saddo ༼?༽ yathāsaddaṃ"
     },
     {
       "span": {
-        "start": 540789,
-        "end": 540799
+        "start": 533069,
+        "end": 533077
       },
-      "text": "apabyāmato ༼sī. ka.༽ asabyākato"
+      "text": "upapajje ༼a. ni. 10.17༽ upapajjaṃ"
     },
     {
       "span": {
-        "start": 541806,
-        "end": 541834
+        "start": 539853,
+        "end": 539863
       },
-      "text": "tittiravaṭṭakamorakapiñjaraṃ ༼syā. kaṃ. pī.༽ … kapiñjalaṃ"
+      "text": "apabyāmato ༼sī. | ka.༽ asabyākato"
     },
     {
       "span": {
-        "start": 545672,
-        "end": 545680
+        "start": 540870,
+        "end": 540898
       },
-      "text": "bhetvāna ༼sī. ka.༽ bhinditvā"
+      "text": "tittiravaṭṭakamorakapiñjaraṃ ༼syā. | kaṃ. | pī.༽ … kapiñjalaṃ"
     },
     {
       "span": {
-        "start": 546343,
-        "end": 546356
+        "start": 544736,
+        "end": 544744
+      },
+      "text": "bhetvāna ༼sī. | ka.༽ bhinditvā"
+    },
+    {
+      "span": {
+        "start": 545407,
+        "end": 545420
       },
       "text": "abhidakkhiṇaṃ ༼pī.༽ padakkhiṇaṃ"
     },
     {
       "span": {
-        "start": 547467,
-        "end": 547478
+        "start": 546531,
+        "end": 546542
       },
-      "text": "paṭivinetvā ༼sī. pī. ka.༽ paṭivinodetvā"
+      "text": "paṭivinetvā ༼sī. | pī. | ka.༽ paṭivinodetvā"
     },
     {
       "span": {
-        "start": 559276,
-        "end": 559290
+        "start": 558340,
+        "end": 558354
       },
-      "text": "anāvaṭṭentassa ༼sī. pī. ka.༽ anāvaṭṭantassa ༼syā. kaṃ.༽ anāvajjantassa"
+      "text": "anāvaṭṭentassa ༼sī. | pī. | ka.༽ anāvaṭṭantassa ༼syā. | kaṃ.༽ anāvajjantassa"
     },
     {
       "span": {
-        "start": 563355,
-        "end": 563359
+        "start": 562419,
+        "end": 562423
       },
-      "text": "pesi ༼syā. kaṃ. pī.༽ pesī"
+      "text": "pesi ༼syā. | kaṃ. | pī.༽ pesī"
     },
     {
       "span": {
-        "start": 563366,
-        "end": 563376
+        "start": 562430,
+        "end": 562440
       },
-      "text": "nibbattate ༼sī. syā., saṃ. ni. 1.235༽ nibbattatī ༼pī. ka.༽ nibbattati"
+      "text": "nibbattate ༼sī. | syā. | saṃ. ni. 1.235༽ nibbattatī ༼pī. | ka.༽ nibbattati"
     },
     {
       "span": {
-        "start": 593675,
-        "end": 593703
+        "start": 574348,
+        "end": 574355
+      },
+      "text": "akusalā ༼ma. ni. 2.194༽ akusalaṃ"
+    },
+    {
+      "span": {
+        "start": 574369,
+        "end": 574375
+      },
+      "text": "kusalā ༼ma. ni. 2.104༽ kusalaṃ"
+    },
+    {
+      "span": {
+        "start": 592686,
+        "end": 592714
       },
       "text": "sabyābajjhampi abyābajjhampi ༼ka.༽ sabyāpajjhampi abyāpajjhampi ma. ni. 2.81 passitabbaṃ"
     },
     {
       "span": {
-        "start": 604192,
-        "end": 604206
+        "start": 603203,
+        "end": 603217
       },
-      "text": "upādāyarūpānaṃ ༼sī. pī. ka.༽ upādārūpānaṃ"
+      "text": "upādāyarūpānaṃ ༼sī. | pī. | ka.༽ upādārūpānaṃ"
     },
     {
       "span": {
-        "start": 618349,
-        "end": 618356
+        "start": 613347,
+        "end": 613369
       },
-      "text": "vattatī ༼pī. ka., ma. ni. 2.460༽ vattati ༼?༽ vattate"
+      "text": "adhipaccasaṃvattaniyaṃ ༼?༽ ādhipaccasaṃvattanikaṃ"
     },
     {
       "span": {
-        "start": 618371,
-        "end": 618378
+        "start": 614686,
+        "end": 614699
       },
-      "text": "vattatī ༼pī. ka., ma. ni. 2.460༽ vattati ༼?༽ vattate"
+      "text": "abhidakkhiṇaṃ ༼?༽ padakkhiṇaṃ"
     },
     {
       "span": {
-        "start": 625081,
-        "end": 625093
+        "start": 617313,
+        "end": 617320
       },
-      "text": "madhukapānaṃ ༼sī. syā. kaṃ. pī.༽ madhupānaṃ mahāva. 300 pana passitabbaṃ"
+      "text": "vattatī ༼pī. | ka. | ma. ni. 2.460༽ vattati ༼?༽ vattate"
     },
     {
       "span": {
-        "start": 626839,
-        "end": 626853
+        "start": 617335,
+        "end": 617342
+      },
+      "text": "vattatī ༼pī. | ka. | ma. ni. 2.460༽ vattati ༼?༽ vattate"
+    },
+    {
+      "span": {
+        "start": 624045,
+        "end": 624057
+      },
+      "text": "madhukapānaṃ ༼sī. | syā. | kaṃ. | pī.༽ madhupānaṃ mahāva. 300 pana passitabbaṃ"
+    },
+    {
+      "span": {
+        "start": 625803,
+        "end": 625817
       },
       "text": "naravīrasāvakā ༼ka.༽ narasīhasāvakā"
     },
     {
       "span": {
-        "start": 627053,
-        "end": 627062
+        "start": 626017,
+        "end": 626026
       },
-      "text": "vicaranti ༼sī. ka.༽ viharanti"
+      "text": "vicaranti ༼sī. | ka.༽ viharanti"
     },
     {
       "span": {
-        "start": 630513,
-        "end": 630525
+        "start": 629477,
+        "end": 629489
       },
       "text": "visuddhiyāti ༼syā.༽ visujjhatīti"
     },
     {
       "span": {
-        "start": 633258,
-        "end": 633263
+        "start": 632222,
+        "end": 632227
       },
-      "text": "tassa ༼sī. pī. ka.༽ yañcassa"
+      "text": "tassa ༼sī. | pī. | ka.༽ yañcassa"
     },
     {
       "span": {
-        "start": 635313,
-        "end": 635323
+        "start": 634277,
+        "end": 634287
       },
-      "text": "ucchādenti ༼sī. pī. ka.༽ uccārenti"
+      "text": "ucchādenti ༼sī. | pī. | ka.༽ uccārenti"
     },
     {
       "span": {
-        "start": 668454,
-        "end": 668462
+        "start": 659084,
+        "end": 659086
       },
-      "text": "paṇunnaṃ ༼syā. ka.༽ paṇuṇṇaṃ ༼sī.༽ panunnaṃ"
+      "text": "so ༼a. ni. 7.15༽ evaṃ kho bhikkhave puggalo"
     },
     {
       "span": {
-        "start": 669209,
-        "end": 669218
+        "start": 667375,
+        "end": 667383
+      },
+      "text": "paṇunnaṃ ༼syā. | ka.༽ paṇuṇṇaṃ ༼sī.༽ panunnaṃ"
+    },
+    {
+      "span": {
+        "start": 667594,
+        "end": 667601
+      },
+      "text": "kārenti ༼ma. ni. 3.250 | a. ni. 3.36༽ karonti"
+    },
+    {
+      "span": {
+        "start": 668091,
+        "end": 668100
       },
       "text": "kuṭhārīhi ༼sabbattha༽ kudhārīhi"
     },
     {
       "span": {
-        "start": 669395,
-        "end": 669408
+        "start": 668277,
+        "end": 668290
       },
       "text": "sajotibhūtāya ༼syā.༽ sañjotibhūtāya"
     },
     {
       "span": {
-        "start": 670612,
-        "end": 670624
+        "start": 669494,
+        "end": 669506
       },
-      "text": "gaṇḍuppādāti ༼syā. kaṃ. pī.༽ gaṇḍupādāti"
+      "text": "gaṇḍuppādāti ༼syā. | kaṃ. | pī.༽ gaṇḍupādāti"
     },
     {
       "span": {
-        "start": 674195,
-        "end": 674210
+        "start": 669829,
+        "end": 669852
       },
-      "text": "dukkhasamudayaṃ ༼syā. kaṃ. pī.༽ dukkhasamudayo"
+      "text": "hatthibandhā assabandhā ༼?༽ hatthibhaṇḍā assabhaṇḍā"
     },
     {
       "span": {
-        "start": 674355,
-        "end": 674369
+        "start": 673047,
+        "end": 673062
       },
-      "text": "dukkhanirodhaṃ ༼syā. kaṃ. pī.༽ dukkhanirodhā"
+      "text": "dukkhasamudayaṃ ༼syā. | kaṃ. | pī.༽ dukkhasamudayo"
     },
     {
       "span": {
-        "start": 678533,
-        "end": 678541
+        "start": 673207,
+        "end": 673221
+      },
+      "text": "dukkhanirodhaṃ ༼syā. | kaṃ. | pī.༽ dukkhanirodhā"
+    },
+    {
+      "span": {
+        "start": 677385,
+        "end": 677393
       },
       "text": "suvatthi ༼syā.༽ suvuṭṭhikaṃ"
     },
     {
       "span": {
-        "start": 692836,
-        "end": 692851
+        "start": 691688,
+        "end": 691703
       },
       "text": "viññāṇabhāgassa ༼bahūsu༽ viññāṇabhāvassa"
     },
     {
       "span": {
-        "start": 695714,
-        "end": 695725
+        "start": 694566,
+        "end": 694577
       },
-      "text": "mahātāpanaṃ ༼sī. syā. kaṃ. pī.༽ patāpanaṃ"
+      "text": "mahātāpanaṃ ༼sī. | syā. | kaṃ. | pī.༽ patāpanaṃ"
+    },
+    {
+      "span": {
+        "start": 696573,
+        "end": 696584
+      },
+      "text": "aparantapaṃ ༼saṃ. ni. 1.137༽ amaraṃ tapaṃ"
     }
   ]
 }

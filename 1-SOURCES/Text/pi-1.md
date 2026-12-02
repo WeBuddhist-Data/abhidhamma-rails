@@ -4391,25 +4391,25 @@ Dhammasaṅgaṇīpakaraṇaṃ niṭṭhitaṃ. ^1-1616
 [^d3]: asaṃkiliṭṭhaasaṃkilesikā ༼syā.༽ asaṃkiliṭṭhāsaṃkilesikā
 [^d4]: avitakkaavicārā ༼syā.༽ avitakkāvicārā
 [^d5]: nevācayagāmināpacayagāmino ༼syā.༽ nevācayagāmino nāpacayagāmino
-[^d6]: nevasekkhanāsekkhā ༼sī. syā.༽ nevasekkhānāsekkhā
+[^d6]: nevasekkhanāsekkhā ༼sī. | syā.༽ nevasekkhānāsekkhā
 [^d7]: anidassanaappaṭighā ༼syā.༽ anidassanāppaṭighā
-[^d8]: upādiṇṇā ༼sī. syā.༽ upādinnā
+[^d8]: upādiṇṇā ༼sī. | syā.༽ upādinnā
 [^d9]: paṭisanthāro ca ༼ka.༽ paṭisandhāro ca
 [^d10]: Suttantikadukamātikā ༼syā.༽ suttantamātikā
-[^d11]: vīriyindriyaṃ ༼sī. syā.༽ viriyindriyaṃ
-[^d12]: vīriyabalaṃ ༼sī. syā.༽ viriyabalaṃ
+[^d11]: vīriyindriyaṃ ༼sī. | syā.༽ viriyindriyaṃ
+[^d12]: vīriyabalaṃ ༼sī. | syā.༽ viriyabalaṃ
 [^d13]: kāyapassaddhi ༼syā.༽ kāyappassaddhi
 [^d14]: cittapassaddhi ༼syā.༽ cittappassaddhi
-[^d15]: kāyujukatā ༼sī. ka.༽ kāyujjukatā
-[^d16]: cittujukatā ༼sī. ka.༽ cittujjukatā
+[^d15]: kāyujukatā ༼sī. | ka.༽ kāyujjukatā
+[^d16]: cittujukatā ༼sī. | ka.༽ cittujjukatā
 [^d17]: cetayitattaṃ ༼syā.༽ sañcetayitattaṃ
-[^d18]: vīriyārambho ༼sī. syā.༽ viriyārambho
+[^d18]: vīriyārambho ༼sī. | syā.༽ viriyārambho
 [^d19]: ussoḷhī ༼sī.༽ ussoḷhi
 [^d20]: iriyanā ༼sī.༽ irīyanā
 [^d21]: adussanā adussitattaṃ ༼syā.༽ adūsanā adūsitattaṃ
-[^d22]: paṭipassaddhi ༼sī. syā.༽ paṭippassaddhi
-[^d23]: paṭipassambhanā ༼sī. syā.༽ paṭippassambhanā
-[^d24]: paṭipassambhitattaṃ ༼sī. syā.༽ paṭippassambhitattaṃ
+[^d22]: paṭipassaddhi ༼sī. | syā.༽ paṭippassaddhi
+[^d23]: paṭipassambhanā ༼sī. | syā.༽ paṭippassambhanā
+[^d24]: paṭipassambhitattaṃ ༼sī. | syā.༽ paṭippassambhitattaṃ
 [^d25]: ṭhapetvā ༼ka.༽ thapetvā
 [^d26]: paṭhamaṃ jhānaṃ ༼sī.༽ paṭhamajjhānaṃ
 [^d27]: dutiyaṃ jhānaṃ ༼sī.༽ dutiyajjhānaṃ
@@ -4418,17 +4418,17 @@ Dhammasaṅgaṇīpakaraṇaṃ niṭṭhitaṃ. ^1-1616
 [^d30]: pañcamaṃ jhānaṃ ༼sī.༽ pañcamajjhānaṃ
 [^d31]: dukkhapaṭipadaṃ ༼bahūsu༽ dukkhāpaṭipadaṃ
 [^d32]: sukhapaṭipadaṃ ༼bahūsu༽ sukhāpaṭipadaṃ
-[^d33]: brahmavihārajhānāni ༼sī. syā.༽ brahmavihārajjhānāni
+[^d33]: brahmavihārajhānāni ༼sī. | syā.༽ brahmavihārajjhānāni
 [^d34]: puḷavakasaññāsahagataṃ ༼ka.༽ puḷuvakasaññāsahagataṃ
-[^d35]: Asubhajhānaṃ ༼sī. syā.༽ asubhajjhānaṃ
-[^d36]: patiṭṭhāho ༼sī. syā.༽ paṭiggāho
+[^d35]: Asubhajhānaṃ ༼sī. | syā.༽ asubhajjhānaṃ
+[^d36]: patiṭṭhāho ༼sī. | syā.༽ paṭiggāho
 [^d37]: vipariyāsaggāho ༼ka.༽ vipariyesagāho
 [^d38]: rūpaṃ ༼sī.༽ rūpiyaṃ
-[^d39]: anidassanaappaṭighaṃ ༼sī. syā.༽ anidassanaṃ appaṭighaṃ
-[^d40]: cakkhu ༼sī. syā.༽ cakkhuṃ
-[^d41]: mañjiṭṭhakaṃ ༼sī. syā.༽ mañjeṭṭhakaṃ
-[^d42]: caturaṃsaṃ ༼sī. ka.༽ caturassaṃ
-[^d43]: sūriyamaṇḍalassa ༼sī. syā.༽ suriyamaṇḍalassa
+[^d39]: anidassanaappaṭighaṃ ༼sī. | syā.༽ anidassanaṃ appaṭighaṃ
+[^d40]: cakkhu ༼sī. | syā.༽ cakkhuṃ
+[^d41]: mañjiṭṭhakaṃ ༼sī. | syā.༽ mañjeṭṭhakaṃ
+[^d42]: caturaṃsaṃ ༼sī. | ka.༽ caturassaṃ
+[^d43]: sūriyamaṇḍalassa ༼sī. | syā.༽ suriyamaṇḍalassa
 [^d44]: lambilaṃ ༼sī.༽ lapilakaṃ
 [^d45]: itthattaṃ itthibhāvo ༼syā.༽ itthittaṃ itthībhāvo
 [^d46]: kharagataṃ ༼ka.༽ kharigataṃ
@@ -4437,20 +4437,20 @@ Dhammasaṅgaṇīpakaraṇaṃ niṭṭhitaṃ. ^1-1616
 [^d49]: rūpaṃ ༼bahūsu༽ rūpā
 [^d50]: nandīrāgo ༼sī.༽ nandirāgo
 [^d51]: sibbinī ༼sī.༽ sibbanī
-[^d52]: āyūhinī ༼sī. syā.༽ āyūhanī
-[^d53]: āsisanā āsisitattaṃ ༼sī. syā.༽ āsiṃsanā āsiṃsitattaṃ
+[^d52]: āyūhinī ༼sī. | syā.༽ āyūhanī
+[^d53]: āsisanā āsisitattaṃ ༼sī. | syā.༽ āsiṃsanā āsiṃsitattaṃ
 [^d54]: pucchañjikatā ༼syā.༽ puñcikatā ༼sī.༽ pucchikatā
-[^d55]: bhavachando ༼sī. syā.༽ bhavacchando
+[^d55]: bhavachando ༼sī. | syā.༽ bhavacchando
 [^d56]: unnati unnamo ༼syā.༽ uṇṇati uṇṇāmo
 [^d57]: usūyā usūyanā usūyitattaṃ ༼ka.༽ ussuyā ussuyanā ussuyitattaṃ
 [^d58]: nīvaraṇā ༼syā.༽ nīvaraṇāni
 [^d59]: kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ ༼sī.༽ kāmūpādānaṃ diṭṭhūpādānaṃ sīlabbatūpādānaṃ attavādūpādānaṃ
 [^d60]: sammaggatā ༼ka.༽ samaggatā
-[^d61]: paranimmitavasavattī deve ༼sī. ka.༽ paranimmitavasavattideve
-[^d62]: akaniṭṭhe deve ༼sī. ka.༽ akaniṭṭhadeve
+[^d61]: paranimmitavasavattī deve ༼sī. | ka.༽ paranimmitavasavattideve
+[^d62]: akaniṭṭhe deve ༼sī. | ka.༽ akaniṭṭhadeve
 [^d63]: diṭṭhadhammasukhavihārissa ༼ka.༽ diṭṭhadhammasukhavihārassa
-[^d64]: uppādāya ༼sī. ka.༽ upādāya
+[^d64]: uppādāya ༼sī. | ka.༽ upādāya
 [^d65]: Saṃvejaniyaṃ ༼sī.༽ saṃvejanīyaṃ
-[^d66]: cittassa ༼sī. syā.༽ cittassa ca
+[^d66]: cittassa ༼sī. | syā.༽ cittassa ca
 [^d67]: dutiye jhāne ༼sī.༽ dutiyajjhāne
 [^d68]: Sabbe ༼syā.༽ sabbeva

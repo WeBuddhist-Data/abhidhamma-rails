@@ -17366,39 +17366,39 @@ Yamakapakaraṇaṃ niṭṭhitaṃ. ^6-10-482
 [^d1]: Samuṭṭhānāhārārammaṇā ༼ka.༽ samuṭṭhānāhārārammaṇaṃ
 [^d2]: avasesā saṅkhārā ༼syā.༽ avasesā saṅkhārā saṅkhārā
 [^d3]: Avasesā khandhā ༼syā.༽ avasesā khandhā khandhā evamuparipi
-[^d4]: Pacchimabhavikānaṃ upapajjantānaṃ ༼sī. syā.༽ pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ
-[^d5]: avasesaṃ ༼syā. pī.༽ avasesā
+[^d4]: Pacchimabhavikānaṃ upapajjantānaṃ ༼sī. | syā.༽ pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ
+[^d5]: avasesaṃ ༼syā. | pī.༽ avasesā
 [^d6]: avasesaṃ ༼syā.༽ avaseso
 [^d7]: avasesaṃ ༼syā.༽ avasesā
-[^d8]: upari pana vārasaṅkhepo ༼syā.༽ uparivāre saṅkhepo ༼sī. ka.༽ uparivāre saṅkhepaṃ
+[^d8]: upari pana vārasaṅkhepo ༼syā.༽ uparivāre saṅkhepo ༼sī. | ka.༽ uparivāre saṅkhepaṃ
 [^d9]: yassakasadisaṃ ༼sī.༽ yassakampi sadisaṃ ༼syā.༽ yassekasadisaṃ
-[^d10]: paccanīkampi ༼sī. syā. ka.༽ paccaniyampi
-[^d11]: vibhajitabbā ༼sī syā. ka.༽ vibhajitabbaṃ
+[^d10]: paccanīkampi ༼sī. | syā. | ka.༽ paccaniyampi
+[^d11]: vibhajitabbā ༼sī | syā. | ka.༽ vibhajitabbaṃ
 [^d12]: atītānāgatā ༼syā.༽ atītenānāgatā
-[^d13]: dhātū ༼sī. ka.༽ dhātu aññehi yamakehi saṃsanditabbaṃ
+[^d13]: dhātū ༼sī. | ka.༽ dhātu aññehi yamakehi saṃsanditabbaṃ
 [^d14]: avaseso kāyo ༼syā.༽ avaseso kāyo kāyo
 [^d15]: saṃkhittaṃ ༼syā.༽ yaṃ saṃkhittaṃ
 [^d16]: avaseso ༼syā.༽ avaseso kāyo
 [^d17]: Avasesā dhātū ༼syā.༽ avasesā dhātū dhātū
 [^d18]: avasesaṃ dukkhasaccaṃ ༼syā.༽ avasesaṃ dukkhasaccaṃ dukkhasaccaṃ evamuparipi
-[^d19]: avasesaṃ na dukkhaṃ ༼sī. syā. ka.༽ avasesaṃ dukkhasaccaṃ na dukkhaṃ evaṃ avasesesu tīsu saccesu
+[^d19]: avasesaṃ na dukkhaṃ ༼sī. | syā. | ka.༽ avasesaṃ dukkhasaccaṃ na dukkhaṃ evaṃ avasesesu tīsu saccesu
 [^d20]: Avasesā saccā ༼syā.༽ avasesā saccā saccā
 [^d21]: maggavippayuttataṇhāvippayuttacittassa ༼sī.༽ taṇhāvippayuttamaggavippayuttacittassa evaṃ puggalokāsepi nirodhavārepi
 [^d22]: upapatticittassa ༼syā.༽ uppatticittassa
-[^d23]: paṭilabhissanti ye ༼sī. syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe ye puggalokāsavārepi
-[^d24]: Yassakampi ༼sī. syā.༽ yassakampi yatthakampi
-[^d25]: paṭilabhissanti ༼sī. syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe uppādavāre pana pāṭhantaraṃ natthi
-[^d26]: vattamāne ༼sī. syā.༽ vattamāne, nirodhasamāpannānaṃ asaññasattānaṃ
+[^d23]: paṭilabhissanti ye ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe ye puggalokāsavārepi
+[^d24]: Yassakampi ༼sī. | syā.༽ yassakampi yatthakampi
+[^d25]: paṭilabhissanti ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe uppādavāre pana pāṭhantaraṃ natthi
+[^d26]: vattamāne ༼sī. | syā.༽ vattamāne, nirodhasamāpannānaṃ asaññasattānaṃ
 [^d27]: Paccuppannaatītā ༼syā.༽ paccuppannenātītā
 [^d28]: asaññasattā ༼syā.༽ apāyā asaññasattā
 [^d29]: asaññasattaṃ ༼syā.༽ apāyaṃ asaññasattaṃ
 [^d30]: atītānāgatā ༼syā.༽ atītenānāgatā
-[^d31]: Avasesā saṅkhārā ༼sī. syā. kaṃ.༽ avasesā saṅkhārā saṅkhārā
-[^d32]: pahīnā ༼sī. ka.༽ pahīno anusayavārena pana na sameti
-[^d33]: vīriyindriyaṃ ༼sī. syā.༽ viriyindiyaṃ
-[^d34]: avaseso kāyo ༼sī. syā. ka.༽ avasesā kāyo
+[^d31]: Avasesā saṅkhārā ༼sī. | syā. | kaṃ.༽ avasesā saṅkhārā saṅkhārā
+[^d32]: pahīnā ༼sī. | ka.༽ pahīno anusayavārena pana na sameti
+[^d33]: vīriyindriyaṃ ༼sī. | syā.༽ viriyindiyaṃ
+[^d34]: avaseso kāyo ༼sī. | syā. | ka.༽ avasesā kāyo
 [^d35]: Tayo maggasamaṅgino ༼pī.༽ tayo puggalā
 [^d36]: Cattāro maggasamaṅgino ༼pī.༽ aṭṭhamakañca tayo maggasamaṅgino ca
-[^d37]: Aṭṭha ༼sī. syā. ka.༽ satta
-[^d38]: Cha ༼sī. syā. ka.༽ pañca
-[^d39]: Cha ༼sī. syā. ka.༽ pañca
+[^d37]: Aṭṭha ༼sī. | syā. | ka.༽ satta
+[^d38]: Cha ༼sī. | syā. | ka.༽ pañca
+[^d39]: Cha ༼sī. | syā. | ka.༽ pañca

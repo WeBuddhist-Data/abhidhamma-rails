@@ -19,7 +19,7 @@
         "start": 10655,
         "end": 10665
       },
-      "text": "kabaḷīkāro ༼ka. sī. syā.༽ kabaḷiṅkāro"
+      "text": "kabaḷīkāro ༼ka. | sī. | syā.༽ kabaḷiṅkāro"
     },
     {
       "span": {
@@ -61,7 +61,7 @@
         "start": 449923,
         "end": 449939
       },
-      "text": "samphaṃ palapati ༼sī. syā.༽ pharusaṃ bhaṇati, samphaṃ palapati"
+      "text": "samphaṃ palapati ༼sī. | syā.༽ pharusaṃ bhaṇati, samphaṃ palapati"
     },
     {
       "span": {
@@ -103,42 +103,56 @@
         "start": 898298,
         "end": 898310
       },
-      "text": "nānākkhaṇikā ༼syā. ka.༽ nānākhaṇikā"
+      "text": "nānākkhaṇikā ༼syā. | ka.༽ nānākhaṇikā"
     },
     {
       "span": {
         "start": 1094790,
         "end": 1094799
       },
-      "text": "Ācayagāmī ༼sī. syā.༽ ācayagāmi evamuparipi"
+      "text": "Ācayagāmī ༼sī. | syā.༽ ācayagāmi evamuparipi"
     },
     {
       "span": {
         "start": 1120924,
         "end": 1120942
       },
-      "text": "nevasekkhanāsekkho ༼sī.༽ nevasekhānāsekho ༼syā. ka.༽ nevasekkhānāsekkho"
+      "text": "nevasekkhanāsekkho ༼sī.༽ nevasekhānāsekho ༼syā. | ka.༽ nevasekkhānāsekkho"
     },
     {
       "span": {
-        "start": 1456762,
-        "end": 1456779
+        "start": 1209915,
+        "end": 1209922
+      },
+      "text": "tasseva ༼?༽ paṭhamassa jhānassa"
+    },
+    {
+      "span": {
+        "start": 1209989,
+        "end": 1209996
+      },
+      "text": "tasseva ༼?༽ nevasaññānāsaññāyatanassa aññesu tikesu oloketabbaṃ"
+    },
+    {
+      "span": {
+        "start": 1456678,
+        "end": 1456695
       },
       "text": "Ākāsānañcāyatanaṃ ༼syā.༽ ākāsānañcāyatanakiriyaṃ evamuparipi tīsu ṭhānesu"
     },
     {
       "span": {
-        "start": 1863848,
-        "end": 1863868
+        "start": 1863764,
+        "end": 1863784
       },
       "text": "thinamiddhanīvaraṇaṃ ༼syā.༽ thīnamiddhanīvaraṇaṃ"
     },
     {
       "span": {
-        "start": 2320860,
-        "end": 2320866
+        "start": 2320776,
+        "end": 2320782
       },
-      "text": "thinaṃ ༼sī. syā.༽ thīnaṃ"
+      "text": "thinaṃ ༼sī. | syā.༽ thīnaṃ"
     }
   ]
 }
