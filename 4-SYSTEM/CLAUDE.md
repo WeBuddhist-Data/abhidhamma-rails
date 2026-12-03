@@ -308,3 +308,4 @@ Skills are reusable, step-by-step procedures stored in `4-SYSTEM/Skills/`. Each 
 | Compose Daily Tipitaka per-language day files | `daily-tipitaka-day` |
 | Audit vault integrity (weekly maintenance) | `vault-audit` |
 | Extract biterm frequencies (no Pāli stemming, Zipf IDF) | `pali-biterm-extraction` |
+| Add subtitle break markers (↩️) to a root text and its translations | `subtitle-markers` |

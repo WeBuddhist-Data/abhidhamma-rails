@@ -233,6 +233,12 @@ Judges how a text's old segments (live on a library environment) map onto its ne
 Sends segment id maps (old_segment_id -> new_segment_id) to the WeBuddhist studio's id-remap endpoint, so the studio's records that point at segments (sub-tasks, tag segments, bookmarks, recitation play times) move to the new ids after a re-segmentation. The person gives the map path(s). Copied from rails-template.
 → [`segment-id-remap/SKILL.md`](segment-id-remap/SKILL.md)
 
+### `subtitle-markers` **[exists]**
+**Purpose:** Mark subtitle cut points (` ↩️`) inside long segments of a root text and give every translation of it exactly the same number of pieces per segment, so Pāḷi and translation can be shown together, piece by piece, under a chanting video.
+**Inputs:** A root text `1-SOURCES/Text/pi-<N>.md` and its translations (AI tracks in `3-TRANSFORMATIONS/Translations/`, human block-aligned translations in `1-SOURCES/Translations/`), on a human contributor's explicit request; piece window 90–120 non-space characters by default.
+**Outputs:** The same files with ` ↩️` inserted and nothing else changed, verified to round-trip and to match the Pāḷi piece counts unit by unit; a report of unsplittable units and source defects. Scripts in `subtitle-markers/scripts/` (root splitter, generic aligner, Bengali/Khmer/Thai/Vietnamese profiles, verifier, side-by-side viewer).
+→ [`subtitle-markers/SKILL.md`](subtitle-markers/SKILL.md)
+
 ---
 
 ## System skills
