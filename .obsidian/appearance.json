@@ -1,4 +1,6 @@
 {
   "theme": "obsidian",
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "Monlam Uni OuChan2",
+  "baseFontSizeAction": true
 }
