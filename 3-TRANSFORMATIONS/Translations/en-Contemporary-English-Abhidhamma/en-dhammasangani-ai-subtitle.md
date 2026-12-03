@@ -15,7 +15,7 @@ source: https://webuddhist.com
 translation_of: aESli4ftWbfCasKi38G6L
 text_id: gy3gEvX5nxlvr10Ey3QH2
 edition_id: jmEnobZUU91yucW0YSoW1
-toc_id: Y7G1NOA2FRTaeYuUuVNUC
+toc_id: 5PrNEVByujFQU9mPLRRrb
 ---
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^T-1]]
@@ -2465,12 +2465,12 @@ born of mental contact, neither-painful-nor-pleasant feeling, born of mental con
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-154c]]
 
-or whatever other dependently arisen immaterial states there are at that time – ^1-154c
+or whatever other dependently arisen immaterial states there are at that time – these states are wholesome... ^1-154c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-154d]]
 
-these states are wholesome...
-At that time there are four aggregates, two bases, two elements, three nutriments, ^1-154d
+At that time there are four aggregates,
+two bases, two elements, three nutriments, ^1-154d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-154e]]
 
@@ -2639,32 +2639,32 @@ When, at what time, one cultivates the path to rebirth in the fine-material worl
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161b]]
 
-with internal serenity and unification of mind, without initial application and sustained application, born of concentration, with rapture and happiness, ^1-161b
+with internal serenity and unification of mind, without initial application and sustained application, born of concentration, with rapture and happiness, one enters and dwells in the second jhāna, ^1-161b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161c]]
 
-one enters and dwells in the second jhāna, focusing on the earth kasióa, at that time, contact is present, feeling is present, perception is present, volition is present, ^1-161c
+focusing on the earth kasióa, at that time, contact is present, feeling is present, perception is present, volition is present, consciousness is present, rapture is present, happiness is present, ^1-161c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161d]]
 
-consciousness is present, rapture is present, happiness is present, one-pointedness of mind is present, faculty of faith is present, faculty of energy is present, ^1-161d
+one-pointedness of mind is present, faculty of faith is present, faculty of energy is present, faculty of mindfulness is present, faculty of concentration is present, faculty of wisdom is present, ^1-161d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161e]]
 
-faculty of mindfulness is present, faculty of concentration is present, faculty of wisdom is present, faculty of mind is present, faculty of joy is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-161e
+faculty of mind is present, faculty of joy is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-161e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161f]]
 
-or whatever other incorporeal, ^1-161f
+or whatever other incorporeal, conditionally arisen states are present at that time – these states are wholesome...pe.... ^1-161f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161g]]
 
-conditionally arisen states are present at that time – these states are wholesome...pe....
-At that time, there are four aggregates, two sense bases, ^1-161g
+At that time, there are four aggregates, two sense bases,
+two elements, three nutriments, eight faculties, ^1-161g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161h]]
 
-two elements, three nutriments, eight faculties, a three-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-161h
+a three-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-161h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-161i]]
 
@@ -2698,32 +2698,32 @@ he dwells in equanimity, mindful and clearly comprehending, and experiences happ
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163c]]
 
-'He dwells in equanimity, mindful, and happy', one enters and dwells in the third jhāna, focusing on the earth kasióa, ^1-163c
+'He dwells in equanimity, mindful, and happy', one enters and dwells in the third jhāna, focusing on the earth kasióa, at that time, contact is present, feeling is present, ^1-163c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163d]]
 
-at that time, contact is present, feeling is present, perception is present, volition is present, consciousness is present, happiness is present, ^1-163d
+perception is present, volition is present, consciousness is present, happiness is present, one-pointedness of mind is present, faculty of faith is present, ^1-163d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163e]]
 
-one-pointedness of mind is present, faculty of faith is present, faculty of energy is present, faculty of mindfulness is present, ^1-163e
+faculty of energy is present, faculty of mindfulness is present, faculty of concentration is present, faculty of wisdom is present, ^1-163e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163f]]
 
-faculty of concentration is present, faculty of wisdom is present, faculty of mind is present, faculty of joy is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-163f
+faculty of mind is present, faculty of joy is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-163f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163g]]
 
-or whatever other incorporeal, conditionally arisen states are present at that time – ^1-163g
+or whatever other incorporeal, conditionally arisen states are present at that time – these states are wholesome...pe.... ^1-163g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163h]]
 
-these states are wholesome...pe....
-At that time, there are four aggregates, two sense bases, two elements, ^1-163h
+At that time, there are four aggregates, two sense bases,
+two elements, three nutriments, eight faculties, ^1-163h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163i]]
 
-three nutriments, eight faculties, a two-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-163i
+a two-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-163i
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-163j]]
 
@@ -2753,32 +2753,32 @@ When, at what time, one cultivates the path to rebirth in the fine-material worl
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165b]]
 
-he enters and dwells in the fourth jhāna, which is neither painful nor pleasant, and is purified by equanimity and mindfulness, ^1-165b
+he enters and dwells in the fourth jhāna, which is neither painful nor pleasant, and is purified by equanimity and mindfulness, focusing on the earth kasióa, at that time, ^1-165b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165c]]
 
-focusing on the earth kasióa, at that time, contact is present, feeling is present, perception is present, volition is present, consciousness is present, ^1-165c
+contact is present, feeling is present, perception is present, volition is present, consciousness is present, equanimity is present, one-pointedness of mind is present, ^1-165c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165d]]
 
-equanimity is present, one-pointedness of mind is present, faculty of faith is present, faculty of energy is present, faculty of mindfulness is present, ^1-165d
+faculty of faith is present, faculty of energy is present, faculty of mindfulness is present, faculty of concentration is present, faculty of wisdom is present, ^1-165d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165e]]
 
-faculty of concentration is present, faculty of wisdom is present, faculty of mind is present, faculty of equanimity is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-165e
+faculty of mind is present, faculty of equanimity is present, life faculty is present, right view is present, right effort is present...pe... exertion is present, non-distraction is present; ^1-165e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165f]]
 
-or whatever other incorporeal, conditionally arisen states are present at that time – ^1-165f
+or whatever other incorporeal, conditionally arisen states are present at that time – these states are wholesome...pe.... ^1-165f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165g]]
 
-these states are wholesome...pe....
-At that time, there are four aggregates, two sense bases, two elements, ^1-165g
+At that time, there are four aggregates, two sense bases,
+two elements, three nutriments, eight faculties, ^1-165g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165h]]
 
-three nutriments, eight faculties, a two-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-165h
+a two-factored jhāna, a four-factored path, seven powers, three roots, one contact is present...pe... one phenomena-base is present, ^1-165h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-165i]]
 
@@ -2815,32 +2815,32 @@ one enters and dwells in the first jhāna, focusing on the earth kasióa – at 
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168a]]
 
-Which states are wholesome? When one cultivates the path for rebirth in the fine-material sphere, entering and abiding in the second jhána, ^1-168a
+Which states are wholesome? When one cultivates the path for rebirth in the fine-material sphere, entering and abiding in the second jhána, which is without initial application, ^1-168a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168b]]
 
-which is without initial application, with only sustained application, born of concentration, and accompanied by zest and happiness, with earth kasiṇa as object, ^1-168b
+with only sustained application, born of concentration, and accompanied by zest and happiness, with earth kasiṇa as object, at that time there is contact, ^1-168b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168c]]
 
-at that time there is contact, feeling, perception, volition, consciousness, sustained application, zest, happiness, one-pointedness of mind, ^1-168c
+feeling, perception, volition, consciousness, sustained application, zest, happiness, one-pointedness of mind, faculty of faith, faculty of energy, faculty of mindfulness, ^1-168c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168d]]
 
-faculty of faith, faculty of energy, faculty of mindfulness, faculty of concentration, faculty of wisdom, mind faculty, faculty of joy, life faculty, right view, right effort...pe...exertion, non-distraction; ^1-168d
+faculty of concentration, faculty of wisdom, mind faculty, faculty of joy, life faculty, right view, right effort...pe...exertion, non-distraction; ^1-168d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168e]]
 
-and whatever other immaterial phenomena are dependently arisen at that time – ^1-168e
+and whatever other immaterial phenomena are dependently arisen at that time – these states are wholesome...pe.... ^1-168e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168f]]
 
-these states are wholesome...pe....
-At that time there are four aggregates, two bases, two elements, ^1-168f
+At that time there are four aggregates, two bases,
+two elements, three nutriments, eight faculties, ^1-168f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168g]]
 
-three nutriments, eight faculties, four jhāna factors, four path factors, seven powers, three roots, one contact...pe...one dhamma base, ^1-168g
+four jhāna factors, four path factors, seven powers, three roots, one contact...pe...one dhamma base, ^1-168g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-168h]]
 
@@ -2960,28 +2960,28 @@ excluding the aggregate of consciousness – this is the aggregate of formations
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174a]]
 
-Which states are wholesome? When one cultivates the path for rebirth in the fine-material sphere, ^1-174a
+Which states are wholesome? When one cultivates the path for rebirth in the fine-material sphere, by the abandonment of happiness...pe...entering and abiding in the fifth jhána, ^1-174a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174b]]
 
-by the abandonment of happiness...pe...entering and abiding in the fifth jhána, with earth kasiṇa as object, at that time there is contact, ^1-174b
+with earth kasiṇa as object, at that time there is contact, feeling, perception, volition, consciousness, ^1-174b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174c]]
 
-feeling, perception, volition, consciousness, equanimity, one-pointedness of mind, faculty of faith, faculty of energy, faculty of mindfulness, ^1-174c
+equanimity, one-pointedness of mind, faculty of faith, faculty of energy, faculty of mindfulness, faculty of concentration, faculty of wisdom, ^1-174c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174d]]
 
-faculty of concentration, faculty of wisdom, mind faculty, faculty of equanimity, life faculty, right view, right effort...pe...exertion, non-distraction; ^1-174d
+mind faculty, faculty of equanimity, life faculty, right view, right effort...pe...exertion, non-distraction; ^1-174d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174e]]
 
-and whatever other immaterial phenomena are dependently arisen at that time – ^1-174e
+and whatever other immaterial phenomena are dependently arisen at that time – these states are wholesome...pe.... ^1-174e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174f]]
 
-these states are wholesome...pe....
-At that time there are four aggregates, two bases, two elements, three nutriments, ^1-174f
+At that time there are four aggregates,
+two bases, two elements, three nutriments, ^1-174f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-174g]]
 
@@ -3310,51 +3310,51 @@ What are wholesome states? When one cultivates the path for rebirth in the fine-
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202b]]
 
-and enters and abides in the second jhāna...pe... third jhāna...pe... fourth jhāna...pe... ^1-202b
+and enters and abides in the second jhāna...pe... third jhāna...pe... fourth jhāna...pe... first jhāna...pe... ^1-202b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202c]]
 
-first jhāna...pe... fifth jhāna, with painful practice, slow comprehension, limited (mind), limited object, using the earth kasina...pe... ^1-202c
+fifth jhāna, with painful practice, slow comprehension, limited (mind), limited object, using the earth kasina...pe... ^1-202c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202d]]
 
-painful practice, slow comprehension, limited (mind), immeasurable object, using the earth kasina...pe... painful practice, slow comprehension, immeasurable (mind), limited object, using the earth kasina...pe... ^1-202d
+painful practice, slow comprehension, limited (mind), immeasurable object, using the earth kasina...pe... painful practice, slow comprehension, immeasurable (mind), ^1-202d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202e]]
 
-painful practice, slow comprehension, immeasurable (mind), immeasurable object, using the earth kasina...pe... ^1-202e
+limited object, using the earth kasina...pe... painful practice, slow comprehension, immeasurable (mind), immeasurable object, using the earth kasina...pe... ^1-202e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202f]]
 
-painful practice, quick comprehension, limited (mind), limited object, using the earth kasina...pe... painful practice, quick comprehension, limited (mind), immeasurable object, using the earth kasina...pe... ^1-202f
+painful practice, quick comprehension, limited (mind), limited object, using the earth kasina...pe... painful practice, quick comprehension, limited (mind), ^1-202f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202g]]
 
-painful practice, quick comprehension, immeasurable (mind), limited object, using the earth kasina...pe... ^1-202g
+immeasurable object, using the earth kasina...pe... painful practice, quick comprehension, immeasurable (mind), limited object, using the earth kasina...pe... ^1-202g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202h]]
 
-painful practice, quick comprehension, immeasurable (mind), immeasurable object, using the earth kasina...pe... pleasant practice, slow comprehension, limited (mind), limited object, using the earth kasina...pe... ^1-202h
+painful practice, quick comprehension, immeasurable (mind), immeasurable object, using the earth kasina...pe... pleasant practice, slow comprehension, limited (mind), ^1-202h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202i]]
 
-pleasant practice, slow comprehension, limited (mind), immeasurable object, using the earth kasina...pe... ^1-202i
+limited object, using the earth kasina...pe... pleasant practice, slow comprehension, limited (mind), immeasurable object, using the earth kasina...pe... ^1-202i
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202j]]
 
-pleasant practice, slow comprehension, immeasurable (mind), limited object, using the earth kasina...pe... pleasant practice, slow comprehension, immeasurable (mind), immeasurable object, using the earth kasina...pe... ^1-202j
+pleasant practice, slow comprehension, immeasurable (mind), limited object, using the earth kasina...pe... pleasant practice, slow comprehension, immeasurable (mind), ^1-202j
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202k]]
 
-pleasant practice, quick comprehension, limited (mind), limited object, using the earth kasina...pe... ^1-202k
+immeasurable object, using the earth kasina...pe... pleasant practice, quick comprehension, limited (mind), limited object, using the earth kasina...pe... ^1-202k
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202l]]
 
-pleasant practice, quick comprehension, limited (mind), immeasurable object, using the earth kasina...pe... pleasant practice, quick comprehension, immeasurable (mind), limited object, using the earth kasina...pe... ^1-202l
+pleasant practice, quick comprehension, limited (mind), immeasurable object, using the earth kasina...pe... pleasant practice, quick comprehension, immeasurable (mind), ^1-202l
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202m]]
 
-pleasant practice, quick comprehension, immeasurable (mind), immeasurable object, using the earth kasina – ^1-202m
+limited object, using the earth kasina...pe... pleasant practice, quick comprehension, immeasurable (mind), immeasurable object, using the earth kasina – ^1-202m
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-202n]]
 
@@ -3396,11 +3396,11 @@ What are wholesome states? When one cultivates the path for rebirth in the fine-
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-205b]]
 
-and having overcome them, one knows and sees, by the cessation of initial and sustained application...pe... and enters and abides in the second jhāna...pe... ^1-205b
+and having overcome them, one knows and sees, by the cessation of initial and sustained application...pe... and enters and abides in the second jhāna...pe... third jhāna...pe... fourth jhāna...pe... ^1-205b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-205c]]
 
-third jhāna...pe... fourth jhāna...pe... first jhāna...pe... fifth jhāna – at that time, contact arises...pe... non-distraction arises...pe... these are wholesome states. ^1-205c
+first jhāna...pe... fifth jhāna – at that time, contact arises...pe... non-distraction arises...pe... these are wholesome states. ^1-205c
 
 ##### Four Practices ^1-1-2-8-0
 
@@ -3458,11 +3458,11 @@ What are wholesome states? At the time when one develops the path to rebirth in 
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-210b]]
 
-having overcome them, thinking "I know, I see", with the stilling of initial and sustained application…pe… ^1-210b
+having overcome them, thinking "I know, I see", with the stilling of initial and sustained application…pe… having entered and abides in the second jhāna…pe… third jhāna…pe… ^1-210b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-210c]]
 
-having entered and abides in the second jhāna…pe… third jhāna…pe… fourth jhāna…pe… first jhāna…pe… fifth jhāna with painful practice, slow comprehension…pe… ^1-210c
+fourth jhāna…pe… first jhāna…pe… fifth jhāna with painful practice, slow comprehension…pe… ^1-210c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-210d]]
 
@@ -3505,11 +3505,11 @@ What are wholesome states? At the time when one develops the path to rebirth in 
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-213b]]
 
-having overcome them, thinking "I know, I see", with the stilling of initial and sustained application…pe… ^1-213b
+having overcome them, thinking "I know, I see", with the stilling of initial and sustained application…pe… having entered and abides in the second jhāna…pe… third jhāna…pe… ^1-213b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-213c]]
 
-having entered and abides in the second jhāna…pe… third jhāna…pe… fourth jhāna…pe… first jhāna…pe… fifth jhāna with a limited object and a limited object…pe… ^1-213c
+fourth jhāna…pe… first jhāna…pe… fifth jhāna with a limited object and a limited object…pe… ^1-213c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-213d]]
 
@@ -3698,11 +3698,11 @@ Which are the wholesome states? When, cultivating the path to rebirth in the fin
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-226b]]
 
-overcoming them with the thought 'I know, I see!', with the cessation of initial and sustained application... enters and abides in the second jhána... ^1-226b
+overcoming them with the thought 'I know, I see!', with the cessation of initial and sustained application... enters and abides in the second jhána... third jhána... fourth jhána... ^1-226b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-226c]]
 
-third jhána... fourth jhána... first jhána... fifth jhána; at that time, contact arises... non-distraction arises... these states are wholesome. ^1-226c
+first jhána... fifth jhána; at that time, contact arises... non-distraction arises... these states are wholesome. ^1-226c
 
 ##### Four Modes of Practice ^1-1-2-13-0
 
@@ -4443,69 +4443,69 @@ or dominated by investigation, inferior...pe... medium...pe... or superior. At t
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-274a]]
 
 Which states are wholesome?
-When one develops the path to immaterial existence, completely transcending the base of infinite space, ^1-274a
+When one develops the path to immaterial existence, completely transcending the base of infinite space, one enters and abides in the fourth jhāna, ^1-274a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-274b]]
 
-one enters and abides in the fourth jhāna, accompanied by the perception of the base of infinite consciousness, having abandoned pleasure...pe... which is inferior...pe... medium...pe... ^1-274b
+accompanied by the perception of the base of infinite consciousness, having abandoned pleasure...pe... which is inferior...pe... medium...pe... or superior...pe... ^1-274b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-274c]]
 
-or superior...pe... or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... or dominated by zeal, inferior...pe... medium...pe... ^1-274c
+or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... or dominated by zeal, inferior...pe... ^1-274c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-274d]]
 
-or superior...pe... or dominated by energy, inferior...pe... medium...pe... or superior...pe... or dominated by consciousness, inferior...pe... medium...pe... or superior...pe... ^1-274d
+medium...pe... or superior...pe... or dominated by energy, inferior...pe... medium...pe... or superior...pe... or dominated by consciousness, inferior...pe... medium...pe... ^1-274d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-274e]]
 
-or dominated by investigation, inferior...pe... medium...pe... or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-274e
+or superior...pe... or dominated by investigation, inferior...pe... medium...pe... or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-274e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-275a]]
 
 Which states are wholesome?
-When one develops the path to immaterial existence, completely transcending the base of infinite consciousness, ^1-275a
+When one develops the path to immaterial existence, completely transcending the base of infinite consciousness, one enters and abides in the fourth jhāna, ^1-275a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-275b]]
 
-one enters and abides in the fourth jhāna, accompanied by the perception of the base of nothingness, having abandoned pleasure...pe... which is inferior...pe... medium...pe... ^1-275b
+accompanied by the perception of the base of nothingness, having abandoned pleasure...pe... which is inferior...pe... medium...pe... or superior...pe... ^1-275b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-275c]]
 
-or superior...pe... or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... or dominated by zeal, inferior...pe... medium...pe... ^1-275c
+or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... or dominated by zeal, inferior...pe... ^1-275c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-275d]]
 
-or superior...pe... or dominated by energy, inferior...pe... medium...pe... or superior...pe... or dominated by consciousness, inferior...pe... medium...pe... or superior...pe... ^1-275d
+medium...pe... or superior...pe... or dominated by energy, inferior...pe... medium...pe... or superior...pe... or dominated by consciousness, inferior...pe... medium...pe... ^1-275d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-275e]]
 
-or dominated by investigation, inferior...pe... medium...pe... or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-275e
+or superior...pe... or dominated by investigation, inferior...pe... medium...pe... or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-275e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276a]]
 
 Which states are wholesome?
-When one develops the path to immaterial existence, completely transcending the base of nothingness, ^1-276a
+When one develops the path to immaterial existence, completely transcending the base of nothingness, one enters and abides in the fourth jhāna, ^1-276a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276b]]
 
-one enters and abides in the fourth jhāna, accompanied by the perception of the base of neither perception nor non-perception, having abandoned pleasure...pe... which is inferior...pe... medium...pe... ^1-276b
+accompanied by the perception of the base of neither perception nor non-perception, having abandoned pleasure...pe... which is inferior...pe... medium...pe... ^1-276b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276c]]
 
-or superior...pe... or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... or dominated by zeal, inferior...pe... ^1-276c
+or superior...pe... or dominated by zeal...pe... energy...pe... consciousness...pe... or investigation...pe... ^1-276c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276d]]
 
-medium...pe... or superior...pe... or dominated by energy, inferior...pe... medium...pe... or superior...pe... ^1-276d
+or dominated by zeal, inferior...pe... medium...pe... or superior...pe... or dominated by energy, inferior...pe... medium...pe... ^1-276d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276e]]
 
-or dominated by consciousness, inferior...pe... medium...pe... or superior...pe... or dominated by investigation, inferior...pe... medium...pe... ^1-276e
+or superior...pe... or dominated by consciousness, inferior...pe... medium...pe... or superior...pe... or dominated by investigation, inferior...pe... ^1-276e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-276f]]
 
-or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome.
+medium...pe... or superior. At that time, contact arises...pe... non-distraction arises...pe... these states are wholesome.
 Wholesome Immaterial Sphere Consciousness. ^1-276f
 
 #### Wholesome Supramundane Consciousness ^1-1-5-0
@@ -4515,43 +4515,43 @@ Wholesome Immaterial Sphere Consciousness. ^1-276f
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277a]]
 
 Which states are wholesome?
-When one develops the supramundane jhāna, leading out (of saṃsāra), leading to the cessation of accumulation (of kamma), ^1-277a
+When one develops the supramundane jhāna, leading out (of saṃsāra), leading to the cessation of accumulation (of kamma), for the abandonment of wrong views, for the attainment of the first stage (of enlightenment), ^1-277a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277b]]
 
-for the abandonment of wrong views, for the attainment of the first stage (of enlightenment), ^1-277b
+quite secluded from sensual desires...pe... one enters and abides in the first jhāna, with painful practice and slow direct knowledge. At that time, ^1-277b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277c]]
 
-quite secluded from sensual desires...pe... one enters and abides in the first jhāna, with painful practice and slow direct knowledge. ^1-277c
+contact, feeling, perception, volition, consciousness, initial application, sustained application, zest, pleasure, ^1-277c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277d]]
 
-At that time, contact, feeling, perception, volition, consciousness, initial application, sustained application, zest, pleasure, one-pointedness of mind, the faculties of faith, ^1-277d
+one-pointedness of mind, the faculties of faith, energy, mindfulness, concentration, wisdom, mind, joy, life, ^1-277d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277e]]
 
-energy, mindfulness, concentration, wisdom, mind, joy, life, and the faculty "I shall know the unknown", right view, right intention, ^1-277e
+and the faculty "I shall know the unknown", right view, right intention, right speech, right action, right livelihood, right effort, ^1-277e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277f]]
 
-right speech, right action, right livelihood, right effort, right mindfulness, right concentration, the powers of faith, ^1-277f
+right mindfulness, right concentration, the powers of faith, energy, mindfulness, concentration, wisdom, shame, ^1-277f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277g]]
 
-energy, mindfulness, concentration, wisdom, shame, and fear of wrongdoing, non-greed, non-hatred, non-delusion, non-covetousness, ^1-277g
+and fear of wrongdoing, non-greed, non-hatred, non-delusion, non-covetousness, non-ill will, right view, shame, ^1-277g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277h]]
 
-non-ill will, right view, shame, fear of wrongdoing, bodily tranquillity, mental tranquillity, bodily lightness, mental lightness, ^1-277h
+fear of wrongdoing, bodily tranquillity, mental tranquillity, bodily lightness, mental lightness, bodily malleability, mental malleability, ^1-277h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277i]]
 
-bodily malleability, mental malleability, bodily wieldiness, mental wieldiness, bodily proficiency, mental proficiency, ^1-277i
+bodily wieldiness, mental wieldiness, bodily proficiency, mental proficiency, bodily rectitude, ^1-277i
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277j]]
 
-bodily rectitude, mental rectitude, mindfulness, clear comprehension, calm, insight, exertion, non-distraction arise; ^1-277j
+mental rectitude, mindfulness, clear comprehension, calm, insight, exertion, non-distraction arise; ^1-277j
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-277k]]
 
@@ -5405,11 +5405,11 @@ When one cultivates a supramundane jhana leading to liberation, ceasing kamma ac
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-351b]]
 
-and, with the cessation of initial and sustained application... attains and dwells in the second jhana... third jhana... ^1-351b
+and, with the cessation of initial and sustained application... attains and dwells in the second jhana... third jhana... fourth jhana... first jhana... ^1-351b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-351c]]
 
-fourth jhana... first jhana... fifth jhana, based on desirelessness; at that time, contact arises... non-distraction arises... these states are wholesome.
+fifth jhana, based on desirelessness; at that time, contact arises... non-distraction arises... these states are wholesome.
 Desireless. ^1-351c
 
 ##### Practices based on the desireless door to liberation. ^1-1-5-5-0
@@ -5491,27 +5491,27 @@ What are wholesome states? When one develops supramundane path...pe... supramund
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357b]]
 
-supramundane right exertions...pe... supramundane bases of psychic power...pe... supramundane faculty...pe... supramundane power...pe... ^1-357b
+supramundane right exertions...pe... supramundane bases of psychic power...pe... supramundane faculty...pe... ^1-357b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357c]]
 
-supramundane factor of enlightenment...pe... supramundane truth...pe... supramundane calm...pe... supramundane phenomenon...pe... ^1-357c
+supramundane power...pe... supramundane factor of enlightenment...pe... supramundane truth...pe... supramundane calm...pe... ^1-357c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357d]]
 
-supramundane aggregate...pe... supramundane sense base...pe... supramundane element...pe... supramundane nutriment...pe... supramundane contact...pe... ^1-357d
+supramundane phenomenon...pe... supramundane aggregate...pe... supramundane sense base...pe... supramundane element...pe... ^1-357d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357e]]
 
-supramundane feeling...pe... supramundane perception...pe... supramundane volition...pe... ^1-357e
+supramundane nutriment...pe... supramundane contact...pe... supramundane feeling...pe... supramundane perception...pe... ^1-357e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357f]]
 
-supramundane consciousness, leading to liberation, tending to the destruction (of defilements), for the abandoning of wrong views, for the attainment of the first stage (of enlightenment), having secluded oneself from sense pleasures...pe... ^1-357f
+supramundane volition...pe... supramundane consciousness, leading to liberation, tending to the destruction (of defilements), for the abandoning of wrong views, for the attainment of the first stage (of enlightenment), ^1-357f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357g]]
 
-he enters and abides in the first jhána, with painful practice and slow comprehension—at that time, ^1-357g
+having secluded oneself from sense pleasures...pe... he enters and abides in the first jhána, with painful practice and slow comprehension—at that time, ^1-357g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-357h]]
 
@@ -5540,15 +5540,15 @@ When one develops supramundane jhāna, leading out, tending towards reduction, f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-359b]]
 
-and, by the subsiding of initial and sustained application...pe... enters and abides in the first jhāna...pe... second jhāna...pe... ^1-359b
+and, by the subsiding of initial and sustained application...pe... enters and abides in the first jhāna...pe... second jhāna...pe... third jhāna...pe... fourth jhāna...pe... ^1-359b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-359c]]
 
-third jhāna...pe... fourth jhāna...pe... fifth jhāna, with difficult practice and slow direct knowledge, with predominance of desire...pe... ^1-359c
+fifth jhāna, with difficult practice and slow direct knowledge, with predominance of desire...pe... energy...pe... ^1-359c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-359d]]
 
-energy...pe... mind...pe... investigation; at that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-359d
+mind...pe... investigation; at that time, contact arises...pe... non-distraction arises...pe... these states are wholesome. ^1-359d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-360a]]
 
@@ -5565,15 +5565,15 @@ supramundane power...pe... supramundane factor of enlightenment...pe... supramun
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-360d]]
 
-supramundane calm...pe... supramundane phenomenon...pe... supramundane aggregate...pe... supramundane base...pe... ^1-360d
+supramundane calm...pe... supramundane phenomenon...pe... supramundane aggregate...pe... ^1-360d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-360e]]
 
-supramundane element...pe... supramundane nutriment...pe... supramundane contact...pe... supramundane feeling...pe... ^1-360e
+supramundane base...pe... supramundane element...pe... supramundane nutriment...pe... supramundane contact...pe... ^1-360e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-360f]]
 
-supramundane perception...pe... supramundane volition...pe... ^1-360f
+supramundane feeling...pe... supramundane perception...pe... supramundane volition...pe... ^1-360f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-360g]]
 
@@ -7212,23 +7212,23 @@ Which phenomena are indeterminate? When, as a result of wholesome kamma wrought 
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-498b]]
 
-accompanied by joy and associated with knowledge...etc... accompanied by joy, associated with knowledge, and prompted...etc... accompanied by joy and dissociated from knowledge...etc... ^1-498b
+accompanied by joy and associated with knowledge...etc... accompanied by joy, associated with knowledge, and prompted...etc... ^1-498b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-498c]]
 
-accompanied by joy, dissociated from knowledge, and prompted...etc... accompanied by equanimity and associated with knowledge...etc... ^1-498c
+accompanied by joy and dissociated from knowledge...etc... accompanied by joy, dissociated from knowledge, and prompted...etc... ^1-498c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-498d]]
 
-accompanied by equanimity, associated with knowledge, and prompted...etc... accompanied by equanimity and dissociated from knowledge...etc... ^1-498d
+accompanied by equanimity and associated with knowledge...etc... accompanied by equanimity, associated with knowledge, and prompted...etc... accompanied by equanimity and dissociated from knowledge...etc... ^1-498d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-498e]]
 
-accompanied by equanimity, dissociated from knowledge, and prompted, having a visual object...etc... or a mind object, or whatever it takes as its object, at that time there is contact...etc... non-distraction...etc... ^1-498e
+accompanied by equanimity, dissociated from knowledge, and prompted, having a visual object...etc... or a mind object, or whatever it takes as its object, at that time there is contact...etc... ^1-498e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-498f]]
 
-these phenomena are indeterminate...etc... non-greed is an indeterminate root...etc... non-hatred is an indeterminate root...etc... these phenomena are indeterminate.
+non-distraction...etc... these phenomena are indeterminate...etc... non-greed is an indeterminate root...etc... non-hatred is an indeterminate root...etc... these phenomena are indeterminate.
 The Eight Great Resultant Consciousnesses. ^1-498f
 
 ##### Results of Fine-Material Sphere Kamma ^1-1-7-6-0
@@ -7255,11 +7255,11 @@ Which states are indeterminate? When one cultivates the path for rebirth in the 
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-500b]]
 
-attains and abides in the second jhāna...pe... third jhāna...pe... ^1-500b
+attains and abides in the second jhāna...pe... third jhāna...pe... fourth jhāna...pe... first jhāna...pe... ^1-500b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-500c]]
 
-fourth jhāna...pe... first jhāna...pe... fifth jhāna with earth kasiṇa, at that time, contact...pe... non-distraction...pe... these states are wholesome. ^1-500c
+fifth jhāna with earth kasiṇa, at that time, contact...pe... non-distraction...pe... these states are wholesome. ^1-500c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-500d]]
 
@@ -7738,11 +7738,11 @@ When one cultivates a supramundane jhāna, leading to liberation, tending to the
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-522b]]
 
-for the abandoning of wrong views, for the attainment of the first stage, with the cessation of initial and sustained application…pe… ^1-522b
+for the abandoning of wrong views, for the attainment of the first stage, with the cessation of initial and sustained application…pe… the second jhāna…pe… the third jhāna…pe… ^1-522b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-522c]]
 
-the second jhāna…pe… the third jhāna…pe… the fourth jhāna…pe… the first jhāna…pe… the fifth jhāna, and abides in it as aimless wholesome…pe… ^1-522c
+the fourth jhāna…pe… the first jhāna…pe… the fifth jhāna, and abides in it as aimless wholesome…pe… ^1-522c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-522d]]
 
@@ -8028,11 +8028,11 @@ At that time, there is contact...pe... non-distraction...pe... these phenomena a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533a]]
 
-Which phenomena are indeterminate? When one develops supramundane jhana, leading to release, reducing accumulation, for abandoning wrong views, for attaining the first stage, secluded from sense desires...pe... ^1-533a
+Which phenomena are indeterminate? When one develops supramundane jhana, leading to release, reducing accumulation, for abandoning wrong views, for attaining the first stage, ^1-533a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533b]]
 
-one enters and abides in the first jhana with difficult practice, quick direct knowledge, and desire as predominance...pe... ^1-533b
+secluded from sense desires...pe... one enters and abides in the first jhana with difficult practice, quick direct knowledge, and desire as predominance...pe... ^1-533b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533c]]
 
@@ -8044,18 +8044,18 @@ second jhana...pe... third jhana...pe... fourth jhana...pe... first jhana...pe..
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533e]]
 
-fifth jhana with pleasant practice, quick direct knowledge, and desire as predominance—these are wholesome.
-...pe... with pleasant practice, quick direct knowledge, emptiness, and desire as predominance—this is resultant.
+fifth jhana with pleasant practice, quick direct knowledge,
+and desire as predominance—these are wholesome.
 ...pe... ^1-533e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533f]]
 
-with pleasant practice, quick direct knowledge, and desire as predominance—these are wholesome. ^1-533f
+with pleasant practice, quick direct knowledge, emptiness, and desire as predominance—this is resultant. ...pe... with pleasant practice, quick direct knowledge, ^1-533f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533g]]
 
-...pe... with pleasant practice, quick direct knowledge, signless, and desire as predominance—this is resultant.
-...pe... ^1-533g
+and desire as predominance—these are wholesome.
+...pe... with pleasant practice, quick direct knowledge, signless, and desire as predominance—this is resultant. ...pe... ^1-533g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-533h]]
 
@@ -9140,120 +9140,120 @@ The Monads. ^1-584h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1a]]
 
-The compilation of material phenomena is twofold –
-There is matter that is grasped; there is matter that is not grasped. ^1-U1a
+The compilation of material phenomena is twofold – There is matter that is grasped; there is matter that is not grasped.
+There is matter that is kammically acquired; there is matter that is not kammically acquired. ^1-U1a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1b]]
 
-There is matter that is kammically acquired; there is matter that is not kammically acquired.
-There is matter that is kammically acquired and an object of clinging; there is matter that is not kammically acquired and not an object of clinging. ^1-U1b
+There is matter that is kammically acquired and an object of clinging; there is matter that is not kammically acquired and not an object of clinging.
+There is matter that is visible; there is matter that is invisible. ^1-U1b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1c]]
 
-There is matter that is visible; there is matter that is invisible.
-There is matter with impact; there is matter without impact. ^1-U1c
+There is matter with impact; there is matter without impact.
+There is matter that is a faculty; there is matter that is not a faculty. There is matter that is a great element; ^1-U1c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1d]]
 
-There is matter that is a faculty; there is matter that is not a faculty.
-There is matter that is a great element; there is matter that is not a great element.
-There is communicative matter, there is non-communicative matter. ^1-U1d
+there is matter that is not a great element.
+There is communicative matter, there is non-communicative matter.
+There is mind-originated matter, there is not mind-originated matter. ^1-U1d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1e]]
 
-There is mind-originated matter, there is not mind-originated matter.
-There is matter conascent with mind, there is matter not conascent with mind. ^1-U1e
+There is matter conascent with mind, there is matter not conascent with mind.
+There is matter following the mind, there is matter not following the mind. ^1-U1e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1f]]
 
-There is matter following the mind, there is matter not following the mind.
-There is internal matter, there is external matter.
+There is internal matter,
+there is external matter.
 There is gross matter, there is subtle matter.
 There is far matter, there is near matter. ^1-U1f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1g]]
 
-There is matter that is a base for eye-contact, there is matter that is not a base for eye-contact. ^1-U1g
+There is matter that is a base for eye-contact, there is matter that is not a base for eye-contact. There is matter that is a base for feeling born of eye-contact, ^1-U1g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1h]]
 
-There is matter that is a base for feeling born of eye-contact, for perception, for volition, for eye-consciousness; there is matter that is not a base for eye-consciousness.
-There is matter that is a base for ear-contact, for nose-contact, for tongue-contact, for body-contact; there is matter that is not a base for body-contact. ^1-U1h
+for perception, for volition, for eye-consciousness; there is matter that is not a base for eye-consciousness.
+There is matter that is a base for ear-contact, ^1-U1h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1i]]
 
-There is matter that is a base for feeling born of body-contact, for perception, for volition, for body-consciousness; there is matter that is not a base for body-consciousness. ^1-U1i
+for nose-contact, for tongue-contact, for body-contact; there is matter that is not a base for body-contact. ^1-U1i
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1j]]
 
-There is matter that is an object for eye-contact, there is matter that is not an object for eye-contact. ^1-U1j
+There is matter that is a base for feeling born of body-contact, for perception, for volition, for body-consciousness; there is matter that is not a base for body-consciousness. ^1-U1j
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1k]]
 
-There is matter that is an object for feeling born of eye-contact, for perception, for volition, for eye-consciousness; there is matter that is not an object for eye-consciousness. ^1-U1k
+There is matter that is an object for eye-contact, there is matter that is not an object for eye-contact. There is matter that is an object for feeling born of eye-contact, ^1-U1k
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1l]]
 
-There is material form which is an object of ear-contact, and so on, up to body-contact; there is material form which is not an object of body-contact. ^1-U1l
+for perception, for volition, for eye-consciousness; there is matter that is not an object for eye-consciousness. ^1-U1l
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1m]]
 
-There is material form which is an object of feeling arisen from body-contact, and so on, up to body-consciousness; there is material form which is not an object of body-consciousness. ^1-U1m
+There is material form which is an object of ear-contact, and so on, up to body-contact; there is material form which is not an object of body-contact. ^1-U1m
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1n]]
 
-There is material form which is the eye-base, and there is material form which is not the eye-base. There is material form which is the ear-base, and so on, up to the body-base; there is material form which is not the body-base. ^1-U1n
+There is material form which is an object of feeling arisen from body-contact, and so on, up to body-consciousness; ^1-U1n
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1o]]
 
-There is material form which is the visible-form-base, and there is material form which is not the visible-form-base. ^1-U1o
+there is material form which is not an object of body-consciousness. There is material form which is the eye-base, and there is material form which is not the eye-base. ^1-U1o
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1p]]
 
-There is material form which is the sound-base, and so on, up to the tangible-base; there is material form which is not the tangible-base. ^1-U1p
+There is material form which is the ear-base, and so on, up to the body-base; there is material form which is not the body-base. ^1-U1p
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1q]]
 
-There is material form which is the eye-element, and there is material form which is not the eye-element. There is material form which is the ear-element, and so on, up to the body-element; there is material form which is not the body-element. ^1-U1q
+There is material form which is the visible-form-base, and there is material form which is not the visible-form-base. There is material form which is the sound-base, and so on, ^1-U1q
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1r]]
 
-There is material form which is the visible-form-element, and there is material form which is not the visible-form-element. ^1-U1r
+up to the tangible-base; there is material form which is not the tangible-base. There is material form which is the eye-element, and there is material form which is not the eye-element. ^1-U1r
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1s]]
 
-There is material form which is the sound-element, and so on, up to the tangible-element; there is material form which is not the tangible-element. ^1-U1s
+There is material form which is the ear-element, and so on, up to the body-element; there is material form which is not the body-element. ^1-U1s
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1t]]
 
-There is material form which is the eye-faculty, and there is material form which is not the eye-faculty. ^1-U1t
+There is material form which is the visible-form-element, and there is material form which is not the visible-form-element. There is material form which is the sound-element, and so on, ^1-U1t
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1u]]
 
-There is material form which is the ear-faculty, and so on, up to the body-faculty; there is material form which is not the body-faculty. ^1-U1u
+up to the tangible-element; there is material form which is not the tangible-element. There is material form which is the eye-faculty, and there is material form which is not the eye-faculty. ^1-U1u
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1v]]
 
-There is material form which is the femininity faculty, and there is material form which is not the femininity faculty.
-There is material form which is the masculinity faculty, and there is material form which is not the masculinity faculty. ^1-U1v
+There is material form which is the ear-faculty, and so on,
+up to the body-faculty; there is material form which is not the body-faculty. ^1-U1v
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1w]]
 
-There is material form which is the life faculty, and there is material form which is not the life faculty. ^1-U1w
+There is material form which is the femininity faculty, and there is material form which is not the femininity faculty. There is material form which is the masculinity faculty, and there is material form which is not the masculinity faculty. ^1-U1w
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1x]]
 
-There is material form which is bodily intimation, and there is material form which is not bodily intimation.
-There is form that is vocal intimation, there is form that is not vocal intimation. ^1-U1x
+There is material form which is the life faculty, and there is material form which is not the life faculty.
+There is material form which is bodily intimation, and there is material form which is not bodily intimation. ^1-U1x
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1y]]
 
-There is form that is the space element, there is form that is not the space element.
-There is form that is the water element, there is form that is not the water element. ^1-U1y
+There is form that is vocal intimation, there is form that is not vocal intimation.
+There is form that is the space element, there is form that is not the space element. ^1-U1y
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1z]]
 
-There is form that is the lightness of form, there is form that is not the lightness of form. ^1-U1z
+There is form that is the water element, there is form that is not the water element. There is form that is the lightness of form, there is form that is not the lightness of form. ^1-U1z
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-U1aa]]
 
@@ -9285,71 +9285,71 @@ That material phenomenon which is internal, that is clung to. That material phen
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585b]]
 
-That material phenomenon which is internal, that is kammically produced. ^1-585b
+That material phenomenon which is internal, that is kammically produced. That material phenomenon which is external, that is sometimes kammically produced, sometimes not kammically produced. ^1-585b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585c]]
 
-That material phenomenon which is external, that is sometimes kammically produced, sometimes not kammically produced.
-That material phenomenon which is internal, that is kammically produced and clung to. ^1-585c
+That material phenomenon which is internal, that is kammically produced and clung to. That material phenomenon which is external,
+that is sometimes kammically produced and clung to, sometimes not kammically produced and not clung to. ^1-585c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585d]]
 
-That material phenomenon which is external, that is sometimes kammically produced and clung to, sometimes not kammically produced and not clung to.
-That material phenomenon which is internal, that is non-visible. ^1-585d
+That material phenomenon which is internal, that is non-visible.
+That material phenomenon which is external, that is sometimes visible, sometimes non-visible. ^1-585d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585e]]
 
-That material phenomenon which is external, that is sometimes visible, sometimes non-visible.
-That material phenomenon which is internal, that is impinging. ^1-585e
+That material phenomenon which is internal, that is impinging.
+That material phenomenon which is external, that is sometimes impinging, sometimes non-impinging. ^1-585e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585f]]
 
-That material phenomenon which is external, that is sometimes impinging, sometimes non-impinging.
-That material phenomenon which is internal, that is a faculty. ^1-585f
+That material phenomenon which is internal, that is a faculty.
+That material phenomenon which is external, that is sometimes a faculty, sometimes not a faculty. ^1-585f
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585g]]
 
-That material phenomenon which is external, that is sometimes a faculty, sometimes not a faculty.
-That material phenomenon which is internal, that is not a great element. ^1-585g
+That material phenomenon which is internal, that is not a great element.
+That material phenomenon which is external, that is sometimes a great element, sometimes not a great element. ^1-585g
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585h]]
 
-That material phenomenon which is external, that is sometimes a great element, sometimes not a great element.
-That material phenomenon which is internal, that is not an intimation. ^1-585h
+That material phenomenon which is internal, that is not an intimation.
+That material phenomenon which is external, that is sometimes an intimation, sometimes not an intimation. ^1-585h
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585i]]
 
-That material phenomenon which is external, that is sometimes an intimation, sometimes not an intimation.
-That material phenomenon which is internal, that is not mind-originated. ^1-585i
+That material phenomenon which is internal, that is not mind-originated.
+That material phenomenon which is external, that is sometimes mind-originated, sometimes not mind-originated. ^1-585i
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585j]]
 
-That material phenomenon which is external, that is sometimes mind-originated, sometimes not mind-originated.
-That material phenomenon which is internal, that does not co-arise with mind. ^1-585j
+That material phenomenon which is internal, that does not co-arise with mind.
+That material phenomenon which is external, that sometimes co-arises with mind, sometimes does not co-arise with mind. ^1-585j
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585k]]
 
-That material phenomenon which is external, that sometimes co-arises with mind, sometimes does not co-arise with mind.
-That material phenomenon which is internal, that does not follow the mind. ^1-585k
+That material phenomenon which is internal, that does not follow the mind.
+That material phenomenon which is external, that sometimes follows the mind, sometimes does not follow the mind. ^1-585k
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585l]]
 
-That material phenomenon which is external, that sometimes follows the mind, sometimes does not follow the mind.
-That material phenomenon which is internal, that is gross. ^1-585l
+That material phenomenon which is internal, that is gross. That material phenomenon which is external, that is sometimes gross, sometimes subtle.
+That material phenomenon which is internal, that is near. ^1-585l
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585m]]
 
-That material phenomenon which is external, that is sometimes gross, sometimes subtle.
-That material phenomenon which is internal, that is near. That material phenomenon which is external, that is sometimes far, sometimes near. ^1-585m
+That material phenomenon which is external, that is sometimes far, sometimes near.
+That material phenomenon which is external, that is not a base for eye-contact. ^1-585m
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585n]]
 
-That material phenomenon which is external, that is not a base for eye-contact. ^1-585n
+That material phenomenon which is internal, that is sometimes a base for eye-contact, sometimes not a base for eye-contact. ^1-585n
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585o]]
 
-That material phenomenon which is internal, that is sometimes a base for eye-contact, sometimes not a base for eye-contact.
-That material phenomenon which is external, that is not a base for feeling born of eye-contact…pe… perception…pe… volition…pe… eye-consciousness. ^1-585o
+That material phenomenon which is external, that is not a base for feeling born of eye-contact…pe…
+perception…pe… volition…pe… eye-consciousness. ^1-585o
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585p]]
 
@@ -9365,137 +9365,137 @@ That material phenomenon which is internal, that is sometimes a base for body-co
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585s]]
 
-That material phenomenon which is external, that is not a base for feeling born of body-contact…pe… perception…pe… volition…pe… body-consciousness. That material phenomenon which is internal, that is sometimes a base for body-consciousness, sometimes not a base for body-consciousness. ^1-585s
+That material phenomenon which is external, that is not a base for feeling born of body-contact…pe… perception…pe… volition…pe… body-consciousness. That material phenomenon which is internal, ^1-585s
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585t]]
 
-That material phenomenon which is internal, that is not an object for eye-contact. That material phenomenon which is external, that is sometimes an object for eye-contact, sometimes not an object for eye-contact. ^1-585t
+that is sometimes a base for body-consciousness, sometimes not a base for body-consciousness. That material phenomenon which is internal, that is not an object for eye-contact. ^1-585t
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585u]]
 
-That material phenomenon which is internal, that is not an object for feeling born of eye-contact…pe… perception…pe… volition…pe… eye-consciousness. ^1-585u
+That material phenomenon which is external, that is sometimes an object for eye-contact, sometimes not an object for eye-contact. ^1-585u
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585v]]
 
-That material phenomenon which is external, that is sometimes an object for eye-consciousness, sometimes not an object for eye-consciousness. ^1-585v
+That material phenomenon which is internal, that is not an object for feeling born of eye-contact…pe… perception…pe… volition…pe… eye-consciousness. ^1-585v
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585w]]
 
-That material phenomenon which is internal, that is not an object for ear-contact…pe… nose-contact…pe… tongue-contact…pe… body-contact. ^1-585w
+That material phenomenon which is external, that is sometimes an object for eye-consciousness, sometimes not an object for eye-consciousness. ^1-585w
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585x]]
 
-That material phenomenon which is external, that is sometimes an object for body-contact, sometimes not an object for body-contact. ^1-585x
+That material phenomenon which is internal, that is not an object for ear-contact…pe… nose-contact…pe… tongue-contact…pe… body-contact. ^1-585x
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585y]]
 
-That material phenomenon which is internal, that is not an object for feeling born of body-contact…pe… perception…pe… volition…pe… body-consciousness. ^1-585y
+That material phenomenon which is external, that is sometimes an object for body-contact, sometimes not an object for body-contact. ^1-585y
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585z]]
 
-That material phenomenon which is external, that is sometimes an object for body-consciousness, sometimes not an object for body-consciousness.
-That material phenomenon which is external, that is not the eye-base. ^1-585z
+That material phenomenon which is internal, that is not an object for feeling born of body-contact…pe…
+perception…pe… volition…pe… body-consciousness. ^1-585z
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585aa]]
 
-That material phenomenon which is internal, that is sometimes the eye-base, sometimes not the eye-base. That material phenomenon which is external, that is not the ear-base…pe… not the nose-base…pe… not the tongue-base…pe… not the body-base. ^1-585aa
+That material phenomenon which is external, that is sometimes an object for body-consciousness, sometimes not an object for body-consciousness. That material phenomenon which is external, that is not the eye-base. ^1-585aa
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ab]]
 
-That material phenomenon which is internal, that is sometimes the body-base, sometimes not the body-base.
-That material phenomenon which is internal, that is not the visible-form-base. That material phenomenon which is external, that is sometimes the visible-form-base, sometimes not the visible-form-base. That material phenomenon which is internal, that is not the sound-base…pe… ^1-585ab
+That material phenomenon which is internal, that is sometimes the eye-base,
+sometimes not the eye-base. That material phenomenon which is external, that is not the ear-base…pe… ^1-585ab
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ac]]
 
-not the smell-base…pe… not the taste-base…pe… not the tangible-base. ^1-585ac
+not the nose-base…pe… not the tongue-base…pe… not the body-base. That material phenomenon which is internal, that is sometimes the body-base, sometimes not the body-base. ^1-585ac
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ad]]
 
-That material phenomenon which is external, that is sometimes the tangible-base, sometimes not the tangible-base. ^1-585ad
+That material phenomenon which is internal, that is not the visible-form-base. That material phenomenon which is external, that is sometimes the visible-form-base, sometimes not the visible-form-base. ^1-585ad
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ae]]
 
-That material phenomenon which is external, that is not the eye-element. That material phenomenon which is internal, that is sometimes the eye-element, sometimes not the eye-element. ^1-585ae
+That material phenomenon which is internal, that is not the sound-base…pe… not the smell-base…pe… not the taste-base…pe… not the tangible-base. ^1-585ae
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585af]]
 
-That material phenomenon which is external, that is not the ear-element…pe… not the nose-element…pe… not the tongue-element…pe… not the body-element. ^1-585af
+That material phenomenon which is external, that is sometimes the tangible-base, sometimes not the tangible-base. That material phenomenon which is external, that is not the eye-element. ^1-585af
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ag]]
 
-That material phenomenon which is internal, that is sometimes the body-element, sometimes not the body-element.
-That material phenomenon which is internal, that is not the visible-form-element. That material phenomenon which is external, that is sometimes the visible-form-element, sometimes not the visible-form-element. That material phenomenon which is internal, that is not the sound-element…pe… ^1-585ag
+That material phenomenon which is internal, that is sometimes the eye-element,
+sometimes not the eye-element. That material phenomenon which is external, that is not the ear-element…pe… ^1-585ag
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ah]]
 
-not the smell-element…pe… not the taste-element…pe… not the tangible-element. ^1-585ah
+not the nose-element…pe… not the tongue-element…pe… not the body-element. That material phenomenon which is internal, that is sometimes the body-element, sometimes not the body-element. ^1-585ah
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ai]]
 
-That material phenomenon which is external, that is sometimes the tangible-element, sometimes not the tangible-element. ^1-585ai
+That material phenomenon which is internal, that is not the visible-form-element. That material phenomenon which is external, that is sometimes the visible-form-element, sometimes not the visible-form-element. ^1-585ai
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585aj]]
 
-That material phenomenon which is external, that is not the eye-faculty. ^1-585aj
+That material phenomenon which is internal, that is not the sound-element…pe… not the smell-element…pe… not the taste-element…pe… not the tangible-element. ^1-585aj
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ak]]
 
-That material phenomenon which is internal, that is sometimes the eye-faculty, sometimes not the eye-faculty. ^1-585ak
+That material phenomenon which is external, that is sometimes the tangible-element, sometimes not the tangible-element. That material phenomenon which is external, that is not the eye-faculty. ^1-585ak
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585al]]
 
-That material phenomenon which is external, that is not the ear-faculty…pe… not the nose-faculty…pe… not the tongue-faculty…pe… not the body-faculty. ^1-585al
+That material phenomenon which is internal, that is sometimes the eye-faculty, sometimes not the eye-faculty. ^1-585al
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585am]]
 
-That material phenomenon which is internal, that is sometimes the body-faculty, sometimes not the body-faculty.
-That material phenomenon which is internal, that is not the female faculty. ^1-585am
+That material phenomenon which is external, that is not the ear-faculty…pe…
+not the nose-faculty…pe… not the tongue-faculty…pe… not the body-faculty. ^1-585am
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585an]]
 
-That material phenomenon which is external, that is sometimes the female faculty, sometimes not the female faculty.
-That material phenomenon which is internal, that is not the male faculty. ^1-585an
+That material phenomenon which is internal, that is sometimes the body-faculty, sometimes not the body-faculty.
+That material phenomenon which is internal, that is not the female faculty. ^1-585an
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ao]]
 
-That material phenomenon which is external, that is sometimes the male faculty, sometimes not the male faculty.
-That material phenomenon which is internal, that is not the life faculty. ^1-585ao
+That material phenomenon which is external, that is sometimes the female faculty, sometimes not the female faculty.
+That material phenomenon which is internal, that is not the male faculty. ^1-585ao
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ap]]
 
-That material phenomenon which is external, that is sometimes the life faculty, sometimes not the life faculty.
-That material phenomenon which is internal, that is not bodily intimation. ^1-585ap
+That material phenomenon which is external, that is sometimes the male faculty, sometimes not the male faculty.
+That material phenomenon which is internal, that is not the life faculty. ^1-585ap
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585aq]]
 
-That material phenomenon which is external, that is sometimes bodily intimation, sometimes not bodily intimation.
-That material phenomenon which is internal, that is not verbal intimation. ^1-585aq
+That material phenomenon which is external, that is sometimes the life faculty, sometimes not the life faculty.
+That material phenomenon which is internal, that is not bodily intimation. ^1-585aq
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ar]]
 
-That material phenomenon which is external, that is sometimes verbal intimation, sometimes not verbal intimation.
-That material phenomenon which is internal, that is not the space element. ^1-585ar
+That material phenomenon which is external, that is sometimes bodily intimation, sometimes not bodily intimation.
+That material phenomenon which is internal, that is not verbal intimation. ^1-585ar
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585as]]
 
-That material phenomenon which is external, that is sometimes the space element, sometimes not the space element.
-That material phenomenon which is internal, that is not the water element. ^1-585as
+That material phenomenon which is external, that is sometimes verbal intimation, sometimes not verbal intimation.
+That material phenomenon which is internal, that is not the space element. ^1-585as
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585at]]
 
-That material phenomenon which is external, that is sometimes the water element, sometimes not the water element. ^1-585at
+That material phenomenon which is external, that is sometimes the space element, sometimes not the space element. That material phenomenon which is internal, that is not the water element. ^1-585at
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585au]]
 
-That material phenomenon which is internal, that is not the lightness of matter. That material phenomenon which is external, that is sometimes the lightness of matter, sometimes not the lightness of matter. ^1-585au
+That material phenomenon which is external, that is sometimes the water element, sometimes not the water element. That material phenomenon which is internal, that is not the lightness of matter. ^1-585au
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585av]]
 
-That material phenomenon which is internal, that is not the malleability of matter. That material phenomenon which is external, that is sometimes the malleability of matter, sometimes not the malleability of matter. ^1-585av
+That material phenomenon which is external, that is sometimes the lightness of matter, sometimes not the lightness of matter. That material phenomenon which is internal, that is not the malleability of matter. ^1-585av
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585aw]]
 
-That material phenomenon which is internal, that is not the wieldiness of matter. ^1-585aw
+That material phenomenon which is external, that is sometimes the malleability of matter, sometimes not the malleability of matter. That material phenomenon which is internal, that is not the wieldiness of matter. ^1-585aw
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-585ax]]
 
@@ -9993,15 +9993,15 @@ and with impingement, and based on that ear, apprehending sound, ear-contact aro
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-603c]]
 
-based on that ear, apprehending sound, feeling born of ear-contact...pe... perception...pe... ^1-603c
+based on that ear, apprehending sound, feeling born of ear-contact...pe... perception...pe... volition...pe... ^1-603c
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-603d]]
 
-volition...pe... ear-consciousness arose, or arises, or will arise, or might arise...pe... based on that ear, with sound as object, ear-contact arose, or arises, or will arise, or might arise...pe... ^1-603d
+ear-consciousness arose, or arises, or will arise, or might arise...pe... based on that ear, with sound as object, ear-contact arose, or arises, ^1-603d
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-603e]]
 
-based on that ear, with sound as object, feeling born of ear-contact...pe... perception...pe... volition...pe... ^1-603e
+or will arise, or might arise...pe... based on that ear, with sound as object, feeling born of ear-contact...pe... perception...pe... volition...pe... ^1-603e
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-603f]]
 
@@ -11935,15 +11935,15 @@ body-base. This is that internal matter which is not the eye-base. ^1-809
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-810a]]
 
-What is that external matter which is not the ear-base
+What is that external matter
+which is not the ear-base
 not the nose-base
-not the tongue-base
-not the body-base? The visible-base ^1-810a
+not the tongue-base ^1-810a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-810b]]
 
-sound-base
-smell-base
+not the body-base? The visible-base
+sound-base smell-base
 taste-base
 tangible-base
 edible food. This is that external matter which is not the body-base. ^1-810b
@@ -13159,11 +13159,11 @@ What is that material phenomenon which is the eye-base? That eye which is a sens
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-983a]]
 
-What is that material phenomenon which is the ear-base... up to... the tangible object-base? Earth element... ^1-983a
+What is that material phenomenon which is the ear-base... up to... ^1-983a
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-983b]]
 
-up to... tangible element – this is that material phenomenon which is the tangible object-base. ^1-983b
+the tangible object-base? Earth element... up to... tangible element – this is that material phenomenon which is the tangible object-base. ^1-983b
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^1-984a]]
 

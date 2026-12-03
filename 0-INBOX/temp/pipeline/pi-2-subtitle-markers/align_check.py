@@ -10,7 +10,7 @@ usage: align_check.py <translation.md> [--list N]"""
 import sys, re
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[4]
-PALI = REPO / "0-INBOX/temp/pipeline/pi-2-subtitle-markers/pali-marked.md"
+PALI = REPO / (sys.argv[sys.argv.index("--pali") + 1] if "--pali" in sys.argv else "1-SOURCES/Text/pi-2.md")
 M = " ↩️"
 ID = re.compile(r" (\^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)$")
 EMB = re.compile(r"!\[\[[^\]#]*#(\^[A-Za-z0-9-]+)\]\]")
@@ -18,20 +18,28 @@ PALI_LABEL = r"\((?:Ka|Kha|Ga|Gha|Ṅa|Ca|Cha|Ja|Jha|Ña|Ṭa|Ṭha|Ḍa|Ḍha|�
 DEVA_LABEL = r"\([क-ह]\)"
 THAI_ITEM = r"(?:^|\n)\[?[๐-๙]+\.\s"
 NUM = r"\(\d+\)"
-PE = {"pi": r"…pe…", "hi": r"…पे०…", "mr": r"…पे०…", "th": r"ฯลฯ"}
+PE = {"pi": r"…pe…", "hi": r"…पे०…", "mr": r"…पे०…", "th": r"ฯลฯ",
+      "en": r"(?:…|\.\.\.)(?:\s?(?:pe|etc)\.?(?:…|\.\.\.)?)?"}
+EN_LABEL = r"\([a-z]\)"
+
+
+def patterns(lang):
+    """The anchors both texts carry: item labels and numbers, «…pe…», line breaks, question marks."""
+    pats = {"num": NUM, "pe": PE[lang], "nl": r"\n", "q": r"\?",
+            "label": {"pi": PALI_LABEL, "th": THAI_ITEM, "en": EN_LABEL}.get(lang, DEVA_LABEL)}
+    if lang == "th":
+        pats["num"] = r"(?!x)x"          # Thai numbers its list items, not «(1)»: covered by "label"
+        pats["nl"] = r"(?!x)x"           # and breaks its lines on its own
+    return pats
 
 
 def anchors(text, lang):
-    pats = {"num": NUM, "pe": PE[lang]}
-    pats["label"] = {"pi": PALI_LABEL, "th": THAI_ITEM}.get(lang, DEVA_LABEL)
-    if lang == "th":
-        pats["num"] = r"(?!x)x"          # Thai numbers its list items, not «(1)»: covered by "label"
     out = {}
-    for kind, p in pats.items():
+    for kind, p in patterns(lang).items():
         pos = []
         for m in re.finditer(p, text):
             k = text[:m.start()].count(M)              # piece index = markers before it
-            near = text[max(0, m.start() - 4):m.start()].endswith((M, M + " ", M + "\n", M + "/")) or \
+            near = text[max(0, m.start() - 4):m.start()].endswith((M, M + " ", M + "\n")) or \
                 text[m.end():m.end() + 4].startswith((M, " " + M))
             pos.append((k, near))                      # near: the anchor touches a cut (either side is right)
         out[kind] = pos
@@ -40,10 +48,7 @@ def anchors(text, lang):
 
 def anchors_at(text, lang):
     """Anchor start positions per kind in a text without markers."""
-    pats = {"num": NUM, "pe": PE[lang], "label": {"pi": PALI_LABEL, "th": THAI_ITEM}.get(lang, DEVA_LABEL)}
-    if lang == "th":
-        pats["num"] = r"(?!x)x"
-    return {k: [m.start() for m in re.finditer(p, text)] for k, p in pats.items()}
+    return {k: [m.start() for m in re.finditer(p, text)] for k, p in patterns(lang).items()}
 
 
 def units(path):
@@ -62,12 +67,12 @@ def units(path):
 
 def check(tr):
     tr = Path(tr).resolve()
-    lang = re.search(r"/(hi|mr|th)-|Thai", tr.as_posix())
+    lang = re.search(r"/(hi|mr|th|en)-|Thai", tr.as_posix())
     lang = {"Thai": "th"}.get(lang.group(0), lang.group(1)) if lang else "hi"
     pali = {}
     for ids, p in units(PALI):
         pali[ids[-1]] = p
-    flagged, checked, n_units = [], 0, 0
+    flagged, checked, n_units = [], 0, 0              # checked = segments with at least one comparable anchor kind
     for ids, p in units(tr):
         if M not in p:
             continue
@@ -77,9 +82,9 @@ def check(tr):
         n_units += 1
         a, b = anchors(ptext, "pi"), anchors(p, lang)
         off = 0; kinds = []
+        checked += any(a[k] and len(a[k]) == len(b[k]) for k in a)
         for kind in a:
             if a[kind] and len(a[kind]) == len(b[kind]):
-                checked += 1
                 d = max((abs(x - y) if not (abs(x - y) == 1 and (nx or ny)) else 0)
                         for (x, nx), (y, ny) in zip(a[kind], b[kind]))
                 if d:
@@ -92,7 +97,7 @@ def check(tr):
 
 def main():
     flagged, tr, n_units, checked = check(sys.argv[1])
-    print(f"{tr.name}: units with the Pāli's piece count {n_units}; with comparable anchors {checked} (anchor kinds); "
+    print(f"{tr.name}: units with the Pāli's piece count {n_units}; of them with comparable anchors {checked}; "
           f"flagged {len(flagged)}; off by 1: {sum(f[0] == 1 for f in flagged)}, by 2+: {sum(f[0] >= 2 for f in flagged)}")
     n = int(sys.argv[sys.argv.index("--list") + 1]) if "--list" in sys.argv else 15
     for off, i, kinds, pieces in flagged[:n]:

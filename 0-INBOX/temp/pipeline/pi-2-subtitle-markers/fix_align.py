@@ -11,7 +11,7 @@ they split both texts into matching stretches. A Pāli cut falls in one stretch:
     clause end there (or the nearest word end if the stretch has none).
 Cuts stay in order, distinct, after a word and before a space or line break, never after the last word.
 Checks: the marker count per segment is unchanged (= the Pāli's); removing " ↩️" gives the same text.
-usage: fix_align.py <hi|mr> [--write]"""
+usage: fix_align.py <hi|mr|en> [--file <note> --pali <root note>] [--write]"""
 import sys, re
 from pathlib import Path
 W = Path(__file__).resolve().parent
@@ -168,7 +168,7 @@ def manual(q, anchors):
 
 def main():
     lang = sys.argv[1]
-    f = FILES[lang]
+    f = (REPO / sys.argv[sys.argv.index("--file") + 1]) if "--file" in sys.argv else FILES[lang]
     flagged = {uid for _, uid, _, _ in A.check(f)[0]}
     pali = {ids[-1]: p for ids, p in A.units(A.PALI)}
     t = f.read_text(encoding="utf-8")
@@ -187,7 +187,7 @@ def main():
     res = head + sep + "\n\n".join(paras)
     assert res.replace(M, "") == t.replace(M, "") and res.count(M) == t.count(M)
     print(f"{lang}: flagged {len(flagged)}, re-placed {changed}")
-    out = f if "--write" in sys.argv else W / f"fixed-{lang}.md"
+    out = f if "--write" in sys.argv else W / f"fixed-{f.stem if '--file' in sys.argv else lang}.md"
     out.write_text(res, encoding="utf-8", newline="")
     print("written" if out == f else "staged", out)
 
