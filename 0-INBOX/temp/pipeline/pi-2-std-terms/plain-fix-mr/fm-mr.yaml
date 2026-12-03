@@ -1,0 +1,30 @@
+---
+title: विश्लेषण - सोपी मराठी
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Vibhaṅgapāḷi
+root_text: 1-SOURCES/Text/pi-2.md
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
+source_split: AI_translation/pali/pi-2_split_chapters
+source_text_id: Bkcft6D0nQCPZNb4Kkuf4
+source_edition_id: KAoqSlcxrqMtx3VRwmnPX
+translation_of: Bkcft6D0nQCPZNb4Kkuf4
+language: Marathi
+lang_tag: mr
+file_type: translation
+audience_profile: AI_translation/audience_profile/plain.md
+termbase: AI_translation/marathi/pi-2-pali-marathi-termbase-plain.md
+termbase_approved: 2026-12-02
+pipeline: "zeroshot-translator -> keyword-equivalence-mapper (Pāli keywords from AI_translation/pali/pi-2-keywords-by-reference-pali-plain.md; keyword extraction skipped) -> word-sense-grouper -> termbase-builder -> rails-verse-translator"
+approach: "zero-shot built by generator scripts from shared formula frames and a synonym table shared with pi-1 (identical Pāli = pi-1's final Marathi) (sample first, remaining files in parallel), then a book-wide consistency pass in the generators; rails = the harmonised text with the locked termbase applied by an audited rule script (0 genuine termbase misses); independent bilingual review with fixes applied; the Pāli is translated as written, source slips flagged; dashes only where the Pāli has them (user rule)"
+zeroshot_split: AI_translation/marathi/pi-2-marathi-plain-zeroshot_split_chapters
+keyword_map: AI_translation/marathi/pi-2-keywords-by-reference-pali-marathi-plain.md
+senses: AI_translation/marathi/pi-2-pali-word-marathi-senses-plain.md
+segment_ids: "^T-1 … ^2-1044 (1543 blocks, matching the source)"
+chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅga)
+split_chapters: AI_translation/marathi/pi-2-marathi-plain-rails_split_chapters
+generated: 2026-11-15
+revised: "2026-12-01: standard Buddhist terms (approved termbase 0-INBOX/temp/pipeline/pi-2-std-terms/pi-2-pali-marathi-termbase-std.md, 2026-11-30, re-approved 2026-12-01), the agreement rework (the question-and-answer and list passages), first-use Pāli brackets per chapter, 20 footnotes, the meaning fixes of the approved summary, …pe… marked …पे०…, Urdu-Persian loans replaced; 2026-12-01 step 6: the corrections of the fresh review (review6-mr.md: agreement with the new term genders, ^2-768 «क्षेत्र» for kammāyatana, हीनमान / अस्मिमान / «सुप्त राहतो», singular नामरूप / षडायतन / जरामरण, कार्य for the everyday work, footnote and bracket placement); rules, counts and report in 0-INBOX/temp/pipeline/pi-2-std-terms/mr/; 2026-12-02: back to the plain profile and Marathi pi-1's renderings (the practitioner profile had been applied without a decision): first-use Pāli brackets, per-chapter footnotes and the word-stock (loan) replacements undone; the standard-term swap re-run from the plain text (87079621^) with Marathi pi-1's renderings wherever pi-1 has the term (प्रधान kept); termbase in line with the text (301 entries); 86 footnotes for first-time readers, once in the book at the first use, labelled [^fN], definitions at the end; 7 reading variants stay पाठभेद, the others लेखनभेद; references in Marathi; scripts and logs in 0-INBOX/temp/pipeline/pi-2-std-terms/plain-fix-mr/"
+status: draft
+---

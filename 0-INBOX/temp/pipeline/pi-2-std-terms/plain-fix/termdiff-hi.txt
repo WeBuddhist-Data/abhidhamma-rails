@@ -1,0 +1,758 @@
+### khandhā  [commit]
+  pi-1: स्कन्ध ⟨aggregates, groups of phenomena (nominative pl.)⟩ ; श्रेणी ⟨classes of offences, in āpattikkhandhā (compound final)⟩
+  pi-2: स्कन्ध ⟨aggregates, groups of phenomena (nominative pl.)⟩ ×1345
+  pi-2 before: समूह
+### rūpaṃ  [commit]
+  pi-1: रूप ⟨matter, material form (nominative/accusative sg.)⟩ ; दृश्य रूप ⟨visible form, the object of the eye, in the restraint passage (accusat⟩
+  pi-2: रूप ⟨matter, material form (nominative/accusative sg.)⟩ ×2435 ; दृश्य रूप ⟨visible form, the object of the eye (nominative/accusative sg.)⟩ ×143 ; लगने वाला ⟨of such a nature, in piyarūpaṃ sātarūpaṃ 'what is dear and pleasing' (⟩ ×56
+  pi-2 before: भौतिक रूप ; दृश्य रूप ; लगने वाला
+### upādāya  [commit]
+  pi-1: उपादाय ⟨derived matter, the category name in upādāya rūpaṃ and upādā dhammā⟩ ; व्युत्पन्न ⟨derived from, depending on, in catunnaṃ mahābhūtānaṃ upādāya (absoluti⟩
+  pi-2: उपादाय ⟨derived from the great elements, as in upādāya rūpaṃ (absolutive)⟩ ×73 ; आधार बनाकर ⟨with reference to, relative to, as in the heading ajjhattikassa upādāy⟩ ×12
+  pi-2 before: व्युत्पन्न ; आधार बनाकर
+### ajjhattaṃ  [before]
+  pi-1: स्वयं में ⟨internally, within oneself, as in 'ajjhattaṃ arūpasaññī' and 'ajjhatta⟩
+  pi-2: स्वयं में ⟨within oneself, inwardly (adverb, as in ajjhattaṃ paccattaṃ and ajjhat⟩ ×56 ; स्वयं से संबंधित ⟨internal, one's own as opposed to others', in the internal and externa⟩ ×124
+### Hetu  [commit]
+  pi-1: हेतु ⟨roots, the wholesome and unwholesome root conditions (stem and heading⟩
+  pi-2: हेतु ⟨roots, the wholesome and unwholesome root conditions (stem and heading⟩ ×1038 ; कारण ⟨cause, in Hetuvāra of the analytical knowledges (heading member)⟩ ×348
+  pi-2 before: मूल ; कारण
+### mūlaka  [before]
+  pi-1: पर आधारित ⟨rooted in, based on (compound final)⟩
+  pi-2: से शुरू होने वाला ⟨rooted in, beginning with, in avijjāmūlaka (compound final)⟩ ×0
+### abhinibbattā  [commit]
+  pi-1: पूरी तरह पैदा हुआ ⟨fully produced, completely generated (nominative pl. participle)⟩
+  pi-2: पूरी तरह निष्पन्न हुआ ⟨fully produced, completely generated (nominative pl. participle)⟩ ×0
+  pi-2 before: पूरी तरह पैदा हुआ
+### vipariṇatā  [commit]
+  pi-1: बदल चुका ⟨changed, transformed (nominative pl. participle)⟩
+  pi-2: परिवर्तित हो चुका ⟨changed, transformed (nominative pl. participle)⟩ ×0
+  pi-2 before: बदल चुका
+### nibbattā  [commit]
+  pi-1: पैदा हुआ ⟨produced, brought forth (nominative pl. participle)⟩
+  pi-2: निष्पन्न हुआ ⟨produced, brought forth (nominative pl. participle)⟩ ×0
+  pi-2 before: पैदा हुआ
+### pāṭipuggalikā  [commit]
+  pi-1: हर व्यक्ति का निजी ⟨belonging to each individual, private (nominative pl.)⟩
+  pi-2: प्रत्येक व्यक्ति का निजी ⟨belonging to each individual, private (nominative pl.)⟩ ×0
+  pi-2 before: हर व्यक्ति का निजी
+### samāpannassa  [commit]
+  pi-1: ध्यान-अवस्था में लीन व्यक्ति ⟨of one who has entered a meditative attainment (genitive sg.)⟩
+  pi-2: समापत्ति में लीन व्यक्ति ⟨of one who has entered a meditative attainment (genitive sg.)⟩ ×33
+  pi-2 before: ध्यान-अवस्था में लीन व्यक्ति
+### kāyasamphassa  [commit]
+  pi-1: शरीर का स्पर्श ⟨contact through the body (compound member)⟩
+  pi-2: काय का स्पर्श ⟨contact through the body (compound member)⟩ ×5
+  pi-2 before: शरीर का संपर्क
+### cakkhusamphassajā  [commit]
+  pi-1: आँख के स्पर्श से उत्पन्न ⟨born of eye-contact, said of feeling (feminine sg.)⟩
+  pi-2: चक्षु के स्पर्श से उत्पन्न ⟨born of eye-contact, said of feeling or perception (feminine sg.)⟩ ×52
+  pi-2 before: आँख के संपर्क से उत्पन्न
+### kāyasamphassajā  [commit]
+  pi-1: शरीर के स्पर्श से उत्पन्न ⟨born of body-contact (feminine sg., of feeling)⟩
+  pi-2: काय के स्पर्श से उत्पन्न ⟨born of body-contact (feminine sg., of feeling or perception)⟩ ×62
+  pi-2 before: शरीर के संपर्क से उत्पन्न
+### sotasamphassajā  [commit]
+  pi-1: कान के स्पर्श से उत्पन्न ⟨born of ear-contact, said of feeling (feminine sg.)⟩
+  pi-2: श्रोत्र के स्पर्श से उत्पन्न ⟨born of ear-contact, said of feeling or perception (feminine sg.)⟩ ×37
+  pi-2 before: कान के संपर्क से उत्पन्न
+### ghānasamphassajā  [commit]
+  pi-1: नाक के स्पर्श से उत्पन्न ⟨born of nose-contact, said of feeling (feminine sg.)⟩
+  pi-2: घ्राण के स्पर्श से उत्पन्न ⟨born of nose-contact, said of feeling or perception (feminine sg.)⟩ ×37
+  pi-2 before: नाक के संपर्क से उत्पन्न
+### jivhāsamphassajā  [commit]
+  pi-1: जीभ के स्पर्श से उत्पन्न ⟨born of tongue-contact, said of feeling (feminine sg.)⟩
+  pi-2: जिह्वा के स्पर्श से उत्पन्न ⟨born of tongue-contact, said of feeling or perception (feminine sg.)⟩ ×37
+  pi-2 before: जीभ के संपर्क से उत्पन्न
+### Catukka  [before]
+  pi-1: चार-चार ⟨the fourfold, heading member⟩
+  pi-2: चार-चार के वर्गीकरण ⟨the classification by fours (heading member)⟩ ×7
+### Pañcaka  [before]
+  pi-1: पाँच-पाँच ⟨the fivefold, heading member⟩
+  pi-2: पाँच-पाँच के वर्गीकरण ⟨the classification by fives (heading member)⟩ ×7
+### māno  [commit]
+  pi-1: अहंकार ⟨conceit, measuring oneself against others (nominative sg.)⟩
+  pi-2: मान ⟨conceit, measuring oneself against others (nominative sg.)⟩ ×989
+  pi-2 before: अहंकार
+### vitakko  [commit]
+  pi-1: वितर्क ⟨initial application of mind to the object (nominative sg.)⟩
+  pi-2: वितर्क ⟨initial application of mind to the object (nominative sg.)⟩ ×373 ; विचार ⟨thought, thinking about something, as in ñātivitakko (compound final)⟩ ×424
+  pi-2 before: आरंभिक विचार ; विचार
+### vibhava  [commit]
+  pi-1: अनस्तित्व ⟨non-existence, annihilation, in vibhavataṇhā (compound member)⟩
+  pi-2: विभव ⟨non-existence, annihilation, in vibhavataṇhā (compound member)⟩ ×12
+  pi-2 before: अनस्तित्व
+### vitakkā  [commit]
+  pi-1: वितर्क ⟨initial applications of mind to the object (nominative pl.)⟩
+  pi-2: वितर्क ⟨initial applications of mind to the object (nominative pl.)⟩ ×373 ; विचार ⟨thoughts, as in akusalavitakkā 'unwholesome thoughts' (compound final)⟩ ×424
+  pi-2 before: आरंभिक विचार ; विचार
+### asaṃvaro  [before]
+  pi-1: संयम न रखना ⟨absence of restraint (nominative sg.)⟩
+  pi-2: असंयम ⟨absence of restraint (nominative sg.)⟩ ×12
+### kāmāsavo  [commit]
+  pi-1: इन्द्रिय-सुखों का आस्रव ⟨the taint of sensual desire (nominative sg.)⟩
+  pi-2: कामास्रव ⟨the taint of sensual desire (nominative sg.)⟩ ×7
+  pi-2 before: इंद्रिय-सुखों का मैल
+### kāmupādānaṃ  [commit]
+  pi-1: इन्द्रिय-सुखों के प्रति उपादान ⟨clinging to sensual pleasures (nominative sg.)⟩
+  pi-2: कामोपादान ⟨clinging to sensual pleasures (nominative sg.)⟩ ×5
+  pi-2 before: इंद्रिय-सुखों के प्रति आसक्ति
+### uppādā  [before]
+  pi-1: उत्पत्ति ⟨arising, origination (nominative pl.)⟩
+  pi-2: उत्पन्न होने का कारण ⟨causes for the arising of something, as in taṇhuppādā (nominative pl.)⟩ ×0
+### purisa  [before]
+  pi-1: पुरुषत्व ⟨masculinity, in purisindriya (compound member)⟩ ; पुरुष ⟨man, in purisaliṅga 'feature of a man' and similar (compound member)⟩
+  pi-2: व्यक्ति ⟨person, individual, as in purisadosā (compound member)⟩ ×351 ; पुरुष ⟨man, male, in the masculinity faculty gloss (compound member)⟩ ×30
+### pathā  [commit]
+  pi-1: मार्ग ⟨pathways, channels, as in adhivacanapatha (compound final)⟩
+  pi-2: कम्म-पथ ⟨courses, as in kammapathā 'courses of action' (nominative pl.)⟩ ×4
+  pi-2 before: कर्म-पथ
+### hadaya  [before]
+  pi-1: हृदय ⟨heart, in hadayaṅgamā (compound member)⟩
+  pi-2: सार ⟨heart, essence, in Dhammahadaya (heading member)⟩ ×170
+### Arūpa  [before]
+  pi-1: अभौतिक लोक ⟨the immaterial sphere (compound member, as in arūpāvacara and arūpūpap⟩ ; अरूपावचर ⟨the immaterial sphere, in arūpāvacara⟩
+  pi-2: अभौतिक लोक ⟨the immaterial sphere (compound member, as in arūpāvacara and arūpadhā⟩ ×98
+### antara  [before]
+  pi-1: बीच का ⟨intermediate, in-between (heading member)⟩
+  pi-2: भेद ⟨difference, distinction, in bhūmantara (compound final)⟩ ×128
+### kāyaviññāṇaṃ  [commit]
+  pi-1: शरीर से होने वाला विज्ञान ⟨consciousness through the body, body-consciousness (nominative sg.)⟩
+  pi-2: कायविज्ञान ⟨consciousness through the body, body-consciousness (nominative sg.)⟩ ×72
+  pi-2 before: शरीर की चेतना
+### sotaviññāṇaṃ  [commit]
+  pi-1: कान से होने वाला विज्ञान ⟨consciousness through the ear, ear-consciousness (nominative sg.)⟩
+  pi-2: श्रोत्रविज्ञान ⟨consciousness through the ear, ear-consciousness (nominative sg.)⟩ ×52
+  pi-2 before: कान की चेतना
+### cakkhuviññāṇaṃ  [commit]
+  pi-1: आँख से होने वाला विज्ञान ⟨consciousness through the eye, eye-consciousness (nominative sg.)⟩
+  pi-2: चक्षुविज्ञान ⟨consciousness through the eye, eye-consciousness (nominative sg.)⟩ ×73
+  pi-2 before: आँख की चेतना
+### ghānaviññāṇaṃ  [commit]
+  pi-1: नाक से होने वाला विज्ञान ⟨consciousness through the nose, nose-consciousness (nominative sg.)⟩
+  pi-2: घ्राणविज्ञान ⟨consciousness through the nose, nose-consciousness (nominative sg.)⟩ ×50
+  pi-2 before: नाक की चेतना
+### jivhāviññāṇaṃ  [commit]
+  pi-1: जीभ से होने वाला विज्ञान ⟨consciousness through the tongue, tongue-consciousness (nominative sg.⟩
+  pi-2: जिह्वाविज्ञान ⟨consciousness through the tongue, tongue-consciousness (nominative sg.⟩ ×50
+  pi-2 before: जीभ की चेतना
+### kāyāyatanaṃ  [commit]
+  pi-1: शरीर का आयतन ⟨the body sense base (nominative sg.)⟩
+  pi-2: काय का आयतन ⟨the body sense base (nominative sg.)⟩ ×19
+  pi-2 before: शरीर का इंद्रिय-क्षेत्र
+### hetukaṃ  [commit]
+  pi-1: के कारण होने वाला ⟨caused by, in cittahetukaṃ 'caused by mind' (compound final)⟩ ; हेतुओं वाला ⟨having roots, rooted, in pahātabbahetukaṃ (compound final)⟩
+  pi-2: के कारण होने वाला ⟨caused by, having X as cause, as in cittahetukaṃ and saṅkhārahetukaṃ (⟩ ×10 ; हेतु वाला ⟨having roots, rooted, as in sahetukaṃ (compound final)⟩ ×75
+  pi-2 before: के कारण होने वाला ; मूल वाला
+### sotāyatanaṃ  [commit]
+  pi-1: कान का आयतन ⟨the ear sense base (nominative sg.)⟩
+  pi-2: श्रोत्र का आयतन ⟨the ear sense base (nominative sg.)⟩ ×18
+  pi-2 before: कान का इंद्रिय-क्षेत्र
+### sukha  [before]
+  pi-1: सुखद ⟨pleasure, happiness, or pleasant (compound member, as in sukhapaṭipadā⟩
+  pi-2: सुख ⟨pleasure, happiness, or pleasant (compound member, as in sukhasahagata⟩ ×705
+### sutaṃ  [before]
+  pi-1: सुना हुआ ⟨heard, what is heard (neuter sg. participle)⟩
+  pi-2: सुना हुआ ⟨heard, what is heard, in diṭṭhaṃ sutaṃ (neuter sg. participle)⟩ ×12 ; सुना-सीखा ज्ञान ⟨learning, in the intoxication with one's learning (noun)⟩ ×8
+### manoviññāṇa  [commit]
+  pi-1: मन से होने वाला विज्ञान ⟨consciousness at the mind door (compound member)⟩
+  pi-2: मनोविज्ञान ⟨consciousness at the mind door (compound member)⟩ ×224
+  pi-2 before: मन की चेतना
+### manoviññāṇadhātu  [commit]
+  pi-1: मन से होने वाले विज्ञान की धातु ⟨the element of mind-consciousness (nominative and heading)⟩
+  pi-2: मनोविज्ञान की धातु ⟨the element of mind-consciousness (nominative sg.)⟩ ×205
+  pi-2 before: मन की चेतना का तत्व
+### ghānāyatanaṃ  [commit]
+  pi-1: नाक का आयतन ⟨the nose sense base (nominative sg.)⟩
+  pi-2: घ्राण का आयतन ⟨the nose sense base (nominative sg.)⟩ ×18
+  pi-2 before: नाक का इंद्रिय-क्षेत्र
+### jivhāyatanaṃ  [commit]
+  pi-1: जीभ का आयतन ⟨the tongue sense base (nominative sg.)⟩
+  pi-2: जिह्वा का आयतन ⟨the tongue sense base (nominative sg.)⟩ ×18
+  pi-2 before: जीभ का इंद्रिय-क्षेत्र
+### somanassindriyaṃ  [commit]
+  pi-1: प्रसन्नता-इन्द्रिय ⟨the controlling faculty of joy (nominative sg.)⟩
+  pi-2: सौमनस्य-इन्द्रिय ⟨the controlling faculty of joy (nominative sg.)⟩ ×23
+  pi-2 before: प्रसन्नता की क्षमता
+### cakkhusamphassajā vedanā  [commit]
+  pi-1: आँख के स्पर्श से उत्पन्न वेदना ⟨feeling born of eye-contact (nominative sg.)⟩
+  pi-2: चक्षु के स्पर्श से उत्पन्न वेदना ⟨feeling born of eye-contact (nominative sg.)⟩ ×16
+  pi-2 before: आँख के संपर्क से उत्पन्न अनुभूति
+### uppanno  [before]
+  pi-1: उत्पन्न ⟨come into being (masculine sg. participle)⟩
+  pi-2: उत्पन्न हो चुका ⟨come into being, arisen (masculine sg. participle)⟩ ×16
+### paccayā  [commit]
+  pi-1: प्रत्यय ⟨with X as condition, in the dependent origination formula⟩
+  pi-2: के प्रत्यय से ⟨with X as condition, because of, in the dependent origination formula ⟩ ×1529
+  pi-2 before: के कारण
+### niyatā  [before]
+  pi-1: निश्चित ⟨fixed in destiny, with a certain outcome (nominative pl. participle)⟩ ; बँधा ⟨bound up with each being, in the definition of internal and external p⟩
+  pi-2: निश्चित ⟨fixed in destiny, with a certain outcome (nominative pl. participle)⟩ ×136
+### hetū  [commit]
+  pi-1: हेतु ⟨roots, root conditions (nominative pl.)⟩
+  pi-2: हेतु ⟨roots, root conditions (nominative pl.)⟩ ×1038 ; कारण ⟨cause, in pubbekatahetu 'caused by past deeds' (compound final)⟩ ×348
+  pi-2 before: मूल ; कारण
+### apariyāpannā  [before]
+  pi-1: अस्तित्व के लोकों में न समाई हुई ⟨not included in the round of existence, unincluded (nominative pl.)⟩
+  pi-2: अस्तित्व के लोकों में न समाया हुआ ⟨not included in the round of existence, unincluded (nominative pl.)⟩ ×47
+### cakkhu  [commit]
+  pi-1: आँख ⟨the eye, the seeing organ (stem and nominative)⟩
+  pi-2: चक्षु ⟨the eye, the seeing organ (stem and nominative)⟩ ×241
+  pi-2 before: आँख
+### cakkhudhātu  [commit]
+  pi-1: आँख की धातु ⟨the eye element (nominative sg.)⟩
+  pi-2: चक्षु की धातु ⟨the eye element (nominative sg.)⟩ ×11
+  pi-2 before: आँख का तत्व
+### pasādo  [before]
+  pi-1: संवेदनशीलता ⟨sensitivity, the sensitive matter of a sense organ (nominative sg.)⟩
+  pi-2: आस्था ⟨confidence, serene trust, in the faith-based chain of conditions (nomi⟩ ×75 ; संवेदनशीलता ⟨sensitivity, the sensitive matter of a sense organ (nominative sg.)⟩ ×12
+### sotadhātu  [commit]
+  pi-1: कान की धातु ⟨the ear element (nominative sg.)⟩
+  pi-2: श्रोत्र की धातु ⟨the ear element (nominative sg.)⟩ ×12
+  pi-2 before: कान का तत्व
+### ghānadhātu  [commit]
+  pi-1: नाक की धातु ⟨the nose element (nominative sg.)⟩
+  pi-2: घ्राण की धातु ⟨the nose element (nominative sg.)⟩ ×11
+  pi-2 before: नाक का तत्व
+### jivhādhātu  [commit]
+  pi-1: जीभ की धातु ⟨the tongue element (nominative sg.)⟩
+  pi-2: जिह्वा की धातु ⟨the tongue element (nominative sg.)⟩ ×11
+  pi-2 before: जीभ का तत्व
+### kāyadhātu  [commit]
+  pi-1: शरीर की धातु ⟨the body element (nominative sg.)⟩
+  pi-2: काय की धातु ⟨the body element (nominative sg.)⟩ ×12
+  pi-2 before: शरीर का तत्व
+### vaṇṇa  [before]
+  pi-1: रंग ⟨colour, hue, as in vaṇṇanibhā (compound member)⟩ ; प्रशंसा ⟨praise, reputation, in vaṇṇamacchariya (compound member)⟩
+  pi-2: सुंदरता ⟨beauty of complexion, good looks, in vaṇṇamada (compound member)⟩ ×10 ; प्रशंसा ⟨praise, reputation, in vaṇṇamacchariya (compound member)⟩ ×4 ; रंग ⟨colour, hue, as in vaṇṇanibhā (compound member)⟩ ×21
+### cakkhunā  [commit]
+  pi-1: आँख ⟨by the eye, with the seeing organ (instrumental)⟩
+  pi-2: चक्षु ⟨by the eye, with the seeing organ (instrumental)⟩ ×241 ; दृष्टि ⟨by the divine eye as power of vision, in dibbena cakkhunā (instrumenta⟩ ×423
+  pi-2 before: आँख ; दृष्टि
+### canda  [before]
+  pi-1: चंद्रमा ⟨the moon, in candamaṇḍala (compound member)⟩
+  pi-2: चंद्र ⟨the moon, in candamaṇḍala (compound member)⟩ ×1
+### odātaṃ  [commit]
+  pi-1: सफ़ेद ⟨white, clean white (neuter sg.)⟩
+  pi-2: श्वेत ⟨white, clean white (neuter sg.)⟩ ×0
+  pi-2 before: सफ़ेद
+### bheri  [commit]
+  pi-1: नगाड़ा ⟨drum, kettle-drum (compound member)⟩
+  pi-2: भेरी ⟨drum, kettle-drum (compound member)⟩ ×0
+  pi-2 before: नगाड़ा
+### sotena  [commit]
+  pi-1: कान ⟨by the ear, with the hearing organ (instrumental)⟩
+  pi-2: श्रोत्र ⟨by the ear, with the hearing organ (instrumental)⟩ ×190
+  pi-2 before: कान
+### taca  [before]
+  pi-1: छाल ⟨bark of a tree (compound member)⟩
+  pi-2: छाल ⟨bark of a tree, in tacagandha and tacarasa (compound member)⟩ ×5 ; त्वचा ⟨skin, in valittacatā 'wrinkled skin' (compound member)⟩ ×9
+### sāra  [before]
+  pi-1: लकड़ी का सार ⟨heartwood, core of a tree (compound member)⟩
+  pi-2: सार ⟨heartwood, core of a tree (compound member)⟩ ×170
+### patta  [before]
+  pi-1: पत्ता ⟨leaf, foliage (compound member)⟩
+  pi-2: पत्ता ⟨leaf, foliage, in pattagandha and pattarasa (compound member)⟩ ×0 ; भिक्षापात्र ⟨the alms bowl, in pattacīvara and pattamaṇḍanā (compound member)⟩ ×5
+### ghānena  [commit]
+  pi-1: नाक ⟨by the nose, with the smelling organ (instrumental)⟩
+  pi-2: घ्राण ⟨by the nose, with the smelling organ (instrumental)⟩ ×185
+  pi-2 before: नाक
+### mūla  [before]
+  pi-1: जड़ ⟨root of a plant (compound member)⟩
+  pi-2: मूल ⟨root condition, as in kusalamūla and akusalamūla (compound member)⟩ ×145 ; जड़ ⟨root of a plant, or the foot of a tree in rukkhamūla (compound member)⟩ ×15
+### khārikaṃ  [before]
+  pi-1: क्षारीय ⟨alkaline, caustic in taste (neuter sg.)⟩
+  pi-2: खारा ⟨alkaline, caustic in taste (neuter sg.)⟩ ×1
+### kasāvo  [before]
+  pi-1: कसैला ⟨astringent in taste (nominative sg.)⟩
+  pi-2: कड़वाहट ⟨stain, corruption, in rāgakasāvo and the three stains (nominative sg.)⟩ ×14 ; कसैला ⟨astringent in taste (nominative sg.)⟩ ×1
+### loṇikaṃ  [commit]
+  pi-1: नमकीन ⟨salty in taste (neuter sg.)⟩
+  pi-2: लवणीय ⟨salty in taste (neuter sg.)⟩ ×0
+  pi-2 before: नमकीन
+### raso  [before]
+  pi-1: स्वाद ⟨taste, flavour as object (nominative sg.)⟩
+  pi-2: स्वाद ⟨taste, flavour as object (nominative sg.)⟩ ×103 ; रस ⟨juice, sap, in mūlaraso and similar (compound final)⟩ ×101
+### jivhāya  [commit]
+  pi-1: जीभ ⟨by the tongue, with the tasting organ (instrumental)⟩
+  pi-2: जिह्वा ⟨by the tongue, with the tasting organ (instrumental)⟩ ×170
+  pi-2 before: जीभ
+### kāyena  [commit]
+  pi-1: शरीर ⟨with the body, through the body (instrumental)⟩
+  pi-2: काय ⟨with the physical body, through the body (instrumental)⟩ ×264 ; काया ⟨with the mental body, in sukhañca kāyena paṭisaṃvedeti (instrumental)⟩ ×14
+  pi-2 before: शरीर ; काया
+### mudukaṃ  [commit]
+  pi-1: मुलायम ⟨soft, yielding to the touch (neuter sg. adjective)⟩
+  pi-2: मृदु ⟨soft, yielding to the touch (neuter sg. adjective)⟩ ×3
+  pi-2 before: मुलायम
+### parittā  [before]
+  pi-1: सीमित ⟨limited, small in scope (nominative pl.)⟩
+  pi-2: सीमित ⟨limited, small in scope (nominative pl.)⟩ ×106 ; मंद ⟨gentle, mild, of winds (nominative pl.)⟩ ×5
+### madhu  [commit]
+  pi-1: शहद ⟨honey, as food (nominative sg.)⟩
+  pi-2: मधु ⟨honey, as food (nominative sg.)⟩ ×5
+  pi-2 before: शहद
+### sineho  [commit]
+  pi-1: स्नेह ⟨affection, fond attachment, in the greed list and in kāmasineha⟩ ; नमी ⟨moisture, fluidity, in the water-element definition⟩
+  pi-2: स्नेह ⟨affection, fond attachment, in bhavasineho and the craving lists (nomi⟩ ×4 ; आर्द्रता ⟨moisture, fluidity, in the water-element definition (nominative sg.)⟩ ×0
+  pi-2 before: स्नेह ; नमी
+### phāṇitaṃ  [before]
+  pi-1: गुड़ ⟨molasses, raw sugar as a kind of edible food (nominative sg.)⟩
+  pi-2: राब ⟨molasses, raw sugar (nominative sg.)⟩ ×84
+### pīta  [before]
+  pi-1: पीला ⟨yellow, the yellow meditation device (compound member)⟩
+  pi-2: पिया ⟨drunk, swallowed as liquid, in asitapīta (participle)⟩ ×4
+### usumaṃ  [commit]
+  pi-1: गरमी ⟨heat, the warmth of the fire element (neuter sg.)⟩
+  pi-2: उष्णता ⟨heat, the warmth of the fire element (neuter sg.)⟩ ×0
+  pi-2 before: गरमी
+### gamā  [before]
+  pi-1: छूने वाला ⟨going to, reaching, in hadayaṅgamā 'touching the heart' (compound fina⟩
+  pi-2: जाने वाला ⟨going, in uddhaṅgamā and adhogamā (compound final)⟩ ×272
+### mukha  [before]
+  pi-1: मुँह ⟨the mouth, through which food is eaten (compound member)⟩
+  pi-2: मुँह ⟨mouth, in mukhadvāra (compound member)⟩ ×1 ; ऊपरी होंठ ⟨the face area, in parimukhaṃ 'in front', read as the upper lip (compou⟩ ×1
+### kāyaviññāṇa  [commit]
+  pi-1: शरीर से होने वाला विज्ञान ⟨consciousness through the body, body-consciousness (compound member)⟩
+  pi-2: कायविज्ञान ⟨consciousness through the body, body-consciousness (compound member)⟩ ×72
+  pi-2 before: शरीर की चेतना
+### kāyaviññāṇadhātu  [commit]
+  pi-1: शरीर से होने वाले विज्ञान की धातु ⟨the body-consciousness element (nominative sg.)⟩
+  pi-2: कायविज्ञान की धातु ⟨the body-consciousness element (nominative sg.)⟩ ×16
+  pi-2 before: शरीर की चेतना का तत्व
+### sotaviññāṇa  [commit]
+  pi-1: कान से होने वाला विज्ञान ⟨ear-consciousness, hearing consciousness (compound member)⟩
+  pi-2: श्रोत्रविज्ञान ⟨ear-consciousness, hearing consciousness (compound member)⟩ ×52
+  pi-2 before: कान की चेतना
+### ghānaviññāṇa  [commit]
+  pi-1: नाक से होने वाला विज्ञान ⟨nose-consciousness, smelling consciousness (compound member)⟩
+  pi-2: घ्राणविज्ञान ⟨nose-consciousness, smelling consciousness (compound member)⟩ ×50
+  pi-2 before: नाक की चेतना
+### jivhāviññāṇa  [commit]
+  pi-1: जीभ से होने वाला विज्ञान ⟨tongue-consciousness, tasting consciousness (compound member)⟩
+  pi-2: जिह्वाविज्ञान ⟨tongue-consciousness, tasting consciousness (compound member)⟩ ×50
+  pi-2 before: जीभ की चेतना
+### somanassa  [commit]
+  pi-1: प्रसन्नता ⟨joy, mental pleasure (compound member)⟩
+  pi-2: सौमनस्य ⟨joy, mental pleasure (compound member)⟩ ×117
+  pi-2 before: प्रसन्नता
+### domanassa  [commit]
+  pi-1: उदासी ⟨sadness, mental displeasure (compound member)⟩
+  pi-2: दौर्मनस्य ⟨sadness, mental displeasure (compound member)⟩ ×126
+  pi-2 before: उदासी
+### kāyasamphassajaṃ  [commit]
+  pi-1: शरीर के स्पर्श से उत्पन्न ⟨born of body-contact (neuter sg.)⟩
+  pi-2: काय के स्पर्श से उत्पन्न ⟨born of body-contact (neuter sg.)⟩ ×62
+  pi-2 before: शरीर के संपर्क से उत्पन्न
+### mūlaṃ  [before]
+  pi-1: मूल ⟨root, as in kusalamūla (nominative sg.)⟩
+  pi-2: मूल ⟨root condition, as in akusalamūlaṃ (nominative sg.)⟩ ×145 ; जड़ ⟨root of a tree, foot of a tree, in rukkhamūlaṃ (nominative sg.)⟩ ×15
+### vihiṃsā  [commit]
+  pi-1: कष्ट ⟨harm, discomfort, in vihiṃsūparati (compound member)⟩
+  pi-2: विहिंसा ⟨cruelty, harming others (nominative sg.)⟩ ×27
+  pi-2 before: हिंसा
+### doso  [before]
+  pi-1: द्वेष ⟨hatred, hostility (nominative sg.)⟩
+  pi-2: द्वेष ⟨hatred, hostility (nominative sg.)⟩ ×111 ; दोष ⟨fault, danger, in natthi kāmesu doso 'there is no fault in sense pleas⟩ ×49
+### vimutti  [commit]
+  pi-1: मुक्ति ⟨liberation, freedom (nominative sg.)⟩
+  pi-2: विमुक्ति ⟨liberation, freedom (nominative sg.)⟩ ×45
+  pi-2 before: मुक्ति
+### pariyantaṃ  [before]
+  pi-1: सीमा ⟨boundary, the lower limit (accusative sg.)⟩
+  pi-2: सीमा ⟨limit, the lower boundary, in avīcinirayaṃ pariyantaṃ karitvā (accusat⟩ ×9 ; घिरा ⟨bounded by, enclosed within, in tacapariyantaṃ 'enclosed by the skin' ⟩ ×0
+### ekacco  [before]
+  pi-1: कोई ⟨a certain person, someone (masculine nominative sg.)⟩
+  pi-2: कोई व्यक्ति ⟨a certain person, someone (masculine nominative sg.)⟩ ×36
+### kāya  [commit]
+  pi-1: शरीर ⟨the physical body, or bodily (compound member, as in kāyaviññāṇa and k⟩ ; मानसिक काया ⟨the mental body, the group of mental factors (in kāyapassaddhi and sim⟩ ; काया ⟨body, in kāyagantha 'bodily tie' (compound member)⟩
+  pi-2: काय ⟨the physical body, or bodily (compound member, as in kāyakamma and kāy⟩ ×264 ; मानसिक काया ⟨the mental body, the group of mental factors, in kāyapassaddhi (compou⟩ ×3
+  pi-2 before: शरीर ; मानसिक काया
+### sota  [commit]
+  pi-1: कान ⟨the ear, the hearing organ (stem and compound member)⟩
+  pi-2: श्रोत्र ⟨the ear, the hearing organ (stem and compound member)⟩ ×190
+  pi-2 before: कान
+### ghāna  [commit]
+  pi-1: नाक ⟨the nose, the smelling organ (stem and compound member)⟩
+  pi-2: घ्राण ⟨the nose, the smelling organ (stem and compound member)⟩ ×185
+  pi-2 before: नाक
+### uppajjati  [before]
+  pi-1: उत्पन्न होना ⟨arises, comes into being (3rd sg. present)⟩
+  pi-2: उत्पन्न होना ⟨arises, comes into being, of states and views (3rd sg. present)⟩ ×0 ; जन्म लेना ⟨is born, is reborn, said of beings (3rd sg. present)⟩ ×0
+### manindriyaṃ  [commit]
+  pi-1: मन-इन्द्रिय ⟨the controlling faculty of mind, one of the twenty-two (nominative sg.⟩ ; मन की इन्द्रिय ⟨the mind as a sense faculty to be guarded, in the restraint passage⟩
+  pi-2: मन-इन्द्रिय ⟨the controlling faculty of mind, one of the twenty-two (nominative sg.⟩ ×74 ; मन-इन्द्रिय ⟨the mind as a sense faculty to be guarded, in the restraint passage (a⟩ ×74
+  pi-2 before: मन की क्षमता ; मन की इंद्रिय
+### parideva  [commit]
+  pi-1: विलाप ⟨lamentation, wailing (compound member)⟩
+  pi-2: परिदेव ⟨lamentation, wailing (compound member)⟩ ×10
+  pi-2 before: विलाप
+### bhedo  [before]
+  pi-1: फूटना ⟨breaking forth, in vacībhedo 'utterance of speech' (nominative sg.)⟩ ; टूटना ⟨breaking up, dissolution, in the impermanence list (nominative sg.)⟩
+  pi-2: टूटना ⟨breaking up, dissolution of the aggregates (nominative sg.)⟩ ×9
+### cuti  [commit]
+  pi-1: मरना ⟨passing away, death, in cutūpapātañāṇa (compound member)⟩
+  pi-2: च्युति ⟨passing away, decease (nominative sg.)⟩ ×4
+  pi-2 before: गुज़र जाना
+### vācā  [before]
+  pi-1: वाणी ⟨speech, as in sammāvācā (nominative sg.)⟩
+  pi-2: वाणी ⟨speech, voice, as in sammāvācā (nominative sg.)⟩ ×90 ; शब्दों की झड़ी ⟨outpouring of words, in the definition of lamentation (nominative sg.)⟩ ×2
+### upāyāsā  [commit]
+  pi-1: निराशा ⟨despair, deep distress (nominative pl.)⟩
+  pi-2: उपायास ⟨despair, deep distress (nominative pl.)⟩ ×14
+  pi-2 before: निराशा
+### kāyasamphasso  [commit]
+  pi-1: शरीर का स्पर्श ⟨body-contact, contact through the body (nominative sg.)⟩
+  pi-2: काय का स्पर्श ⟨body-contact, contact through the body (nominative sg.)⟩ ×5
+  pi-2 before: शरीर का संपर्क
+### ghānasamphasso  [commit]
+  pi-1: नाक का स्पर्श ⟨nose-contact, contact through smelling (nominative sg.)⟩
+  pi-2: घ्राण का स्पर्श ⟨nose-contact, contact through smelling (nominative sg.)⟩ ×5
+  pi-2 before: नाक का संपर्क
+### jivhāsamphasso  [commit]
+  pi-1: जीभ का स्पर्श ⟨tongue-contact, contact through tasting (nominative sg.)⟩
+  pi-2: जिह्वा का स्पर्श ⟨tongue-contact, contact through tasting (nominative sg.)⟩ ×5
+  pi-2 before: जीभ का संपर्क
+### sampajāno  [commit]
+  pi-1: स्पष्ट समझ रखते हुए ⟨clearly comprehending, fully aware (masculine sg.)⟩
+  pi-2: सम्प्रजान ⟨clearly comprehending, fully aware (masculine sg.)⟩ ×47
+  pi-2 before: स्पष्ट समझ रखते हुए
+### chandaṃ  [commit]
+  pi-1: चाह ⟨desire, the wish to act (accusative sg.)⟩
+  pi-2: छन्द ⟨desire, the wish to act (accusative sg.)⟩ ×175
+  pi-2 before: चाह
+### vāyāmo  [commit]
+  pi-1: प्रयास ⟨effort, as a path factor (nominative sg.)⟩
+  pi-2: व्यायाम ⟨effort, as a path factor (nominative sg.)⟩ ×81
+  pi-2 before: प्रयास
+### aṭṭhaṅgiko  [commit]
+  pi-1: आठ अंगों वाला ⟨having eight factors, of the path (masculine sg.)⟩
+  pi-2: अष्टांगिक ⟨having eight factors, of the path (masculine sg.)⟩ ×20
+  pi-2 before: आठ अंगों वाला
+### padahati  [commit]
+  pi-1: पूरा ज़ोर लगाना ⟨strives hard, exerts to the utmost (3rd sg. present)⟩
+  pi-2: पूरा बल लगाना ⟨strives hard, exerts to the utmost (3rd sg. present)⟩ ×0
+  pi-2 before: पूरा ज़ोर लगाना
+### sati  [commit]
+  pi-1: स्मृति ⟨mindfulness, alert presence of mind (nominative sg.)⟩
+  pi-2: स्मृति ⟨mindfulness, alert presence of mind (nominative sg.)⟩ ×331 ; होने पर ⟨'when that exists', locative of atthi in tasmiṃ sati (participle)⟩ ×70
+  pi-2 before: सजगता ; होने पर
+### samudaye  [commit]
+  pi-1: उत्पत्ति ⟨about the origin, the arising of suffering (locative)⟩
+  pi-2: समुदय ⟨about the origin, the arising of suffering (locative)⟩ ×238
+  pi-2 before: उत्पत्ति
+### maggo  [before]
+  pi-1: मार्ग ⟨the path, as a set of factors (nominative sg.)⟩ ; कुमार्ग ⟨road, in kummaggo 'wrong road', a synonym of wrong view⟩
+  pi-2: मार्ग ⟨the path, as a set of factors (nominative sg.)⟩ ×498 ; कुमार्ग ⟨road, in kummaggo 'wrong road', a synonym of wrong view⟩ ×8 ; रास्ता ⟨a road to travel, a journey, in the bases of laziness (nominative sg.)⟩ ×2
+### kāmehi  [commit]
+  pi-1: इन्द्रिय-सुख ⟨from sensual pleasures, in the first-jhāna formula (instrumental)⟩
+  pi-2: काम ⟨from sensual pleasures, in the first-jhāna formula (instrumental)⟩ ×564
+  pi-2 before: इंद्रिय-सुख
+### pārisuddhiṃ  [before]
+  pi-1: पूरी तरह शुद्ध होना ⟨purity, complete purification (accusative sg.)⟩
+  pi-2: पूरी तरह शुद्ध ⟨purity, complete purification (accusative sg.)⟩ ×29
+### vivicceva kāmehi  [commit]
+  pi-1: इन्द्रिय-सुखों से अलग होकर ⟨'quite secluded from sensual pleasures', the first-jhāna formula⟩
+  pi-2: कामों से अलग होकर ⟨'quite secluded from sensual pleasures', the first-jhāna formula (phra⟩ ×112
+  pi-2 before: इंद्रिय-सुखों से अलग होकर
+### kāmesu  [commit]
+  pi-1: इन्द्रिय-सुख ⟨in sensual pleasures, the objects of sense desire (locative pl.)⟩
+  pi-2: काम ⟨in sensual pleasures, the objects of sense desire (locative pl.)⟩ ×564
+  pi-2 before: इंद्रिय-सुख
+### bhāveti  [before]
+  pi-1: अभ्यास करना ⟨develops, cultivates by practice (3rd sg. present)⟩
+  pi-2: अभ्यास करना ⟨develops, cultivates by practice (3rd sg. present)⟩ ×0 ; हटाना ⟨makes vanish, in bhāveti vibhāveti of the base of nothingness (3rd sg.⟩ ×0
+### dukkhapaṭipadaṃ  [commit]
+  pi-1: कष्टदायक प्रगति ⟨with a painful mode of progress (accusative sg.)⟩
+  pi-2: कष्टदायक प्रतिपदा ⟨with a painful mode of progress (accusative sg.)⟩ ×87
+  pi-2 before: दुःखद प्रगति
+### dandhābhiññaṃ  [commit]
+  pi-1: धीमे उच्च ज्ञान वाला ⟨with slow direct knowledge (neuter sg.)⟩
+  pi-2: धीमी अभिज्ञा वाला ⟨with slow direct knowledge (neuter sg.)⟩ ×81
+  pi-2 before: धीमे उच्च ज्ञान वाला
+### samudayo  [commit]
+  pi-1: उत्पत्ति ⟨arising, origin (nominative sg.)⟩
+  pi-2: समुदय ⟨arising, origin (nominative sg.)⟩ ×238
+  pi-2 before: उत्पत्ति
+### ṭhiti  [before]
+  pi-1: स्थिरता ⟨stability, steadiness of mind (in the concentration list)⟩ ; टिके रहना ⟨persistence, lasting of life (in the life-faculty list)⟩
+  pi-2: स्थिरता ⟨stability, steadiness of mind (in the concentration list)⟩ ×47
+### parakkamo  [before]
+  pi-1: प्रयत्न ⟨pressing forward, exertion (nominative sg.)⟩
+  pi-2: पराक्रम ⟨pressing forward, exertion (nominative sg.)⟩ ×4
+### nimittaṃ  [before]
+  pi-1: चिह्न ⟨sign, characteristic mark (nominative sg.)⟩
+  pi-2: चिह्न ⟨sign, characteristic mark (nominative sg.)⟩ ×20 ; संकेत ⟨a hint, suggestive gesture, in the definition of hinting (nemittikatā)⟩ ×2
+### ussāho  [commit]
+  pi-1: जोश ⟨zeal, enthusiasm (nominative sg.)⟩
+  pi-2: उत्साह ⟨zeal, enthusiasm (nominative sg.)⟩ ×1
+  pi-2 before: जोश
+### khandhassa  [commit]
+  pi-1: स्कन्ध ⟨of an aggregate (genitive sg.)⟩ ; पुंज ⟨of a mass, in dukkhakkhandhassa 'of the whole mass of suffering'⟩
+  pi-2: पुंज ⟨of a mass, an aggregate, mostly in dukkhakkhandhassa 'of the whole mas⟩ ×129
+  pi-2 before: समूह
+### nirodhe  [commit]
+  pi-1: अंत ⟨about the cessation, the ending of suffering (locative)⟩
+  pi-2: निरोध ⟨about the cessation, the ending of suffering (locative)⟩ ×165
+  pi-2 before: अंत
+### dukkhanirodhe  [commit]
+  pi-1: दुःख का अंत ⟨about the cessation of suffering, the third truth (locative)⟩
+  pi-2: दुःख का निरोध ⟨about the cessation of suffering, the third truth (locative)⟩ ×25
+  pi-2 before: दुःख का अंत
+### asaññā  [commit]
+  pi-1: संज्ञा का अभाव ⟨non-perception, in nevasaññānāsaññāyatana (compound member)⟩
+  pi-2: संज्ञा से रहित ⟨without perception, in asaññābhava 'non-percipient existence' (compoun⟩ ×85
+  pi-2 before: पहचान से रहित
+### somanassasahagataṃ  [commit]
+  pi-1: प्रसन्नता के साथ होने वाला ⟨accompanied by joy, said of the mind (neuter sg.)⟩
+  pi-2: सौमनस्य के साथ होने वाला ⟨accompanied by joy, said of the mind (neuter sg.)⟩ ×61
+  pi-2 before: प्रसन्नता के साथ होने वाला
+### vipariyāsa  [commit]
+  pi-1: उलटा ⟨distortion, perversion (compound member)⟩
+  pi-2: विपर्यास ⟨distortion, perversion (compound member)⟩ ×16
+  pi-2 before: उलटा
+### patho  [commit]
+  pi-1: मार्ग ⟨path, way, in micchāpatho 'wrong path' (compound final)⟩ ; दोराहा ⟨path, in dvedhāpatho 'forked path', a synonym of doubt (compound final⟩
+  pi-2: मार्ग ⟨path, way, in micchāpatho 'wrong path' (compound final)⟩ ×498
+  pi-2 before: रास्ता
+### abyāpajjo  [before]
+  pi-1: दुर्भावना न रखना ⟨absence of malice, not bearing ill will (nominative sg.)⟩
+  pi-2: दुर्भावना से रहित ⟨absence of malice, not bearing ill will (nominative sg.)⟩ ×16
+### paṭipadaṃ  [commit]
+  pi-1: प्रगति ⟨mode of progress, way of practice (accusative sg.)⟩
+  pi-2: प्रतिपदा ⟨mode of progress, way of practice (accusative sg.)⟩ ×162
+  pi-2 before: प्रगति
+### somanassasahagatā  [commit]
+  pi-1: प्रसन्नता के साथ होने वाला ⟨accompanied by joy (feminine or pl.)⟩
+  pi-2: सौमनस्य के साथ होने वाला ⟨accompanied by joy (feminine or pl. participle)⟩ ×61
+  pi-2 before: प्रसन्नता के साथ होने वाला
+### uppādo  [before]
+  pi-1: उत्पत्ति ⟨arising, origination (nominative sg.)⟩
+  pi-2: उत्पन्न होना ⟨arising, coming into being (nominative sg.)⟩ ×0
+### chando  [commit]
+  pi-1: चाह ⟨desire, wanting, as in kāmacchanda (nominative sg.)⟩
+  pi-2: छन्द ⟨desire, the wish to act (nominative sg.)⟩ ×175
+  pi-2 before: चाह
+### padhānaṃ  [commit]
+  pi-1: प्रयास ⟨striving, right effort, as in sammappadhāna and yoniso padhānaṃ (nomin⟩
+  pi-2: प्रधान ⟨striving, right effort, as in sammappadhāna (nominative/accusative sg.⟩ ×199
+  pi-2 before: प्रयत्न
+### āpajjati  [before]
+  pi-1: रखना ⟨takes up, comes to practise (restraint) (3rd sg. present)⟩
+  pi-2: रखना ⟨takes up, comes to practise restraint (3rd sg. present)⟩ ×47 ; लग जाना ⟨sets about, applies oneself, as in parivīmaṃsaṃ āpajjati and yogaṃ āpa⟩ ×0
+### saritā  [before]
+  pi-1: धारा ⟨stream, flowing current, of craving (feminine sg.)⟩
+  pi-2: याद करने वाला ⟨one who remembers (agent noun, masculine sg.)⟩ ×2 ; धारा ⟨stream, flowing current of craving (feminine sg.)⟩ ×1
+### nirodha  [commit]
+  pi-1: समाप्ति ⟨cessation, in nirodhataṇhā 'craving for cessation' (compound member)⟩
+  pi-2: निरोध ⟨cessation, ending, as in dukkhanirodha and nirodhagāminī (compound mem⟩ ×165
+  pi-2 before: अंत
+### domanassānaṃ  [commit]
+  pi-1: उदासी ⟨of sadness, mental displeasure (genitive pl.)⟩
+  pi-2: दौर्मनस्य ⟨of sadness, mental displeasure (genitive pl.)⟩ ×126
+  pi-2 before: उदासी
+### sato  [commit]
+  pi-1: सजग ⟨mindful, attentive (masculine sg.)⟩
+  pi-2: स्मृतिमान ⟨mindful, attentive (nominative sg.)⟩ ×66 ; विद्यमान ⟨existing, actually present, in sato sattassa 'of an existing being' (g⟩ ×13
+  pi-2 before: सजग ; विद्यमान
+### paṭigha  [commit]
+  pi-1: प्रतिघ ⟨aversion, resentment (compound member)⟩
+  pi-2: टकराव ⟨sensory impingement, in paṭighasaññā (compound member)⟩ ×106 ; प्रतिघ ⟨aversion, irritation, as in paṭighānusaya (compound member)⟩ ×28
+  pi-2 before: टकराव ; चिढ़
+### samāpattiyā  [before]
+  pi-1: अपनाना ⟨by engaging in, entering upon (instrumental/genitive sg.)⟩
+  pi-2: अपनाना ⟨entering upon, taking up states, good or bad (genitive/dative sg.)⟩ ×14 ; अवस्था ⟨meditative attainment, in jhānasamāpattiyā (compound final)⟩ ×31
+### uppāda  [before]
+  pi-1: उत्पत्ति ⟨arising, origination (compound member)⟩
+  pi-2: भाव जगाना ⟨arousing, producing, in cittuppāda (compound member)⟩ ×0
+### vajja  [before]
+  pi-1: निंदनीय ⟨blameworthy, faulty, in vajjasaññitā (compound member)⟩
+  pi-2: दोष ⟨fault, blameworthy act (compound member)⟩ ×49
+### abhijjhādomanassā  [commit]
+  pi-1: अभिध्या और उदासी ⟨covetousness and sadness, the evil states that invade (nominative pl.)⟩
+  pi-2: अभिध्या और दौर्मनस्य ⟨covetousness and sadness, the evil states that invade (nominative pl.)⟩ ×34
+  pi-2 before: लालच और उदासी
+### domanassā  [commit]
+  pi-1: उदासी ⟨sadness, mental displeasure, in abhijjhādomanassā (compound final)⟩
+  pi-2: दौर्मनस्य ⟨sadness, mental displeasure, in abhijjhādomanassā (compound final)⟩ ×126
+  pi-2 before: उदासी
+### davāya  [commit]
+  pi-1: मौज ⟨for amusement, for sport, in the food passage⟩
+  pi-2: क्रीड़ा ⟨for amusement, for sport, in the food passage (dative)⟩ ×0
+  pi-2 before: मौज
+### saraṇatā  [commit]
+  pi-1: याद रखना ⟨remembering, bearing in mind (nominative sg.)⟩
+  pi-2: स्मरण रखना ⟨remembering, bearing in mind (nominative sg.)⟩ ×0
+  pi-2 before: याद रखना
+### paccupalakkhaṇā  [commit]
+  pi-1: हर पहलू को पहचानना ⟨differentiating each aspect (nominative sg.)⟩
+  pi-2: प्रत्येक पक्ष को पहचानना ⟨differentiating each aspect (nominative sg.)⟩ ×0
+  pi-2 before: हर पहलू को पहचानना
+### obhāso  [before]
+  pi-1: आभा ⟨radiance, wisdom as brightness (nominative sg.)⟩
+  pi-2: आभा ⟨radiance, wisdom as brightness (nominative sg.)⟩ ×13 ; इशारा ⟨hint, a suggestive remark, in the definition of hinting for gain (nomi⟩ ×2
+### pāsādo  [commit]
+  pi-1: महल ⟨tower, palace, wisdom as a high vantage (nominative sg.)⟩
+  pi-2: प्रासाद ⟨tower, palace, wisdom as a high vantage (nominative sg.)⟩ ×0
+  pi-2 before: महल
+### samaṅgissa  [before]
+  pi-1: से युक्त व्यक्ति ⟨of one endowed with, possessing (genitive sg.)⟩
+  pi-2: युक्त व्यक्ति ⟨of one endowed with, possessing (genitive sg.)⟩ ×19
+### gataṃ  [before]
+  pi-1: की प्रकृति वाला ⟨having the nature of, reckoned as, in ākāsagataṃ (compound final)⟩
+  pi-2: फँसना ⟨resort to, entanglement in, in diṭṭhigataṃ (compound final)⟩ ×23 ; की प्रकृति वाला ⟨having the nature of, reckoned as, in ākāsagataṃ (compound final)⟩ ×36
+### nirutti  [commit]
+  pi-1: अभिव्यक्ति ⟨expression, verbal explanation (nominative sg. and compound member)⟩
+  pi-2: निरुक्ति ⟨language, verbal expression (stem and compound member)⟩ ×63
+  pi-2 before: भाषा
+### suttaṃ  [before]
+  pi-1: धागा ⟨thread, string, craving as what binds (nominative sg.)⟩
+  pi-2: उपदेश ⟨the discourses, a division of the teaching (accusative sg.)⟩ ×33
+### samuppannā  [before]
+  pi-1: उत्पन्न ⟨come into being (nominative pl. participle)⟩ ; समुत्पन्न ⟨in paṭiccasamuppanna, where the text writes it as one word⟩
+  pi-2: उत्पन्न ⟨come into being, arisen (nominative pl. participle)⟩ ×1515
+### paṭipadā  [commit]
+  pi-1: प्रगति का ढंग ⟨mode of progress, way of practice (heading)⟩
+  pi-2: प्रतिपदा ⟨mode of progress, way of practice (nominative pl.)⟩ ×162
+  pi-2 before: प्रगति का ढंग
+### vihāra  [before]
+  pi-1: विहार ⟨abiding, dwelling, in brahmavihāra (compound member)⟩
+  pi-2: ध्यान-अवस्था ⟨abiding, meditative state, in anupubbavihāra (compound member)⟩ ×0
+### ārammaṇameva  [commit]
+  pi-1: आलम्बन ⟨object of the mind, in anārammaṇameva, with emphatic -eva (noun)⟩
+  pi-2: आलम्बन वाला ⟨having such-and-such an object, with emphatic -eva (compound final)⟩ ×223
+  pi-2 before: विषय वाला
+### apariyāpannameva  [before]
+  pi-1: अस्तित्व के लोकों में न समाई हुई ⟨not included in the spheres of existence, with emphatic -eva (neuter s⟩
+  pi-2: अस्तित्व के लोकों में न समाया हुआ ⟨not included in the spheres of existence, with emphatic -eva (neuter s⟩ ×47
+### kāyaviññāṇassa  [commit]
+  pi-1: शरीर से होने वाला विज्ञान ⟨of body-consciousness, consciousness at the body door (genitive sg.)⟩
+  pi-2: कायविज्ञान ⟨of body-consciousness, consciousness at the body door (genitive sg.)⟩ ×72
+  pi-2 before: शरीर की चेतना
+### cakkhuviññāṇassa  [commit]
+  pi-1: आँख से होने वाला विज्ञान ⟨of eye-consciousness, seeing consciousness (genitive sg.)⟩
+  pi-2: चक्षुविज्ञान ⟨of eye-consciousness, seeing consciousness (genitive sg.)⟩ ×73
+  pi-2 before: आँख की चेतना
+### abhiññaṃ  [commit]
+  pi-1: उच्च ज्ञान ⟨direct knowledge, higher understanding, in the mode-of-progress formul⟩
+  pi-2: अभिज्ञा ⟨direct knowledge, higher knowing (accusative sg.)⟩ ×124
+  pi-2 before: उच्च ज्ञान
+### ārabbha  [commit]
+  pi-1: आलम्बन बनाना ⟨taking as object, with regard to (absolutive)⟩
+  pi-2: आलम्बन बनाकर ⟨taking as object, with regard to (absolutive)⟩ ×29
+  pi-2 before: लेकर
+### arahatta  [commit]
+  pi-1: अर्हत्-पद ⟨arahantship, the state of an arahant (compound member)⟩
+  pi-2: अर्हत्त्व ⟨arahantship, the state of an arahant (compound member)⟩ ×3
+  pi-2 before: अर्हत्-पद
+### khanti  [before]
+  pi-1: सहनशीलता ⟨patience, tolerance (stem and nominative)⟩
+  pi-2: स्वीकृति ⟨acceptance, approval of a view (stem and nominative)⟩ ×8
+### abhiññā  [commit]
+  pi-1: उच्च ज्ञान ⟨by direct knowledge, higher knowing (instrumental)⟩
+  pi-2: अभिज्ञा ⟨by direct knowledge, higher knowing (instrumental and nominative)⟩ ×124 ; प्रत्यक्ष जानना ⟨direct knowing, a topic word in the summary verse (heading member)⟩ ×1
+  pi-2 before: उच्च ज्ञान ; प्रत्यक्ष जानना
+### hoti  [before]
+  pi-1: रहना ⟨exists, continues to be, in the speculative views (3rd sg. present)⟩
+  pi-2: रहना ⟨exists, continues to be, in the speculative views (3rd sg. present)⟩ ×97 ; होना ⟨becomes, is, as copula in vītarāgo hoti (3rd sg. present)⟩ ×333
+### manasikārā  [commit]
+  pi-1: मनस्कार करना ⟨attending, giving attention, in amanasikārā 'through not attending' (a⟩
+  pi-2: मनस्कार ⟨acts of attention (nominative pl.)⟩ ×47
+  pi-2 before: मनोयोग
+### paccavekkhaṇā  [commit]
+  pi-1: प्रत्यवेक्षण करना ⟨reflecting back, reviewing (nominative sg.)⟩
+  pi-2: प्रत्यवेक्षण ⟨reflecting back, reviewing (nominative sg.)⟩ ×0
+  pi-2 before: पुनः विचार
+### caritaṃ  [before]
+  pi-1: सदाचरण ⟨good conduct, in kāyasucaritaṃ and similar (compound final)⟩
+  pi-2: आचरण ⟨conduct, temperament of beings (accusative sg.)⟩ ×70
+### samuppannesu  [before]
+  pi-1: उत्पन्न ⟨come into being (locative pl. participle)⟩ ; समुत्पन्न ⟨in paṭiccasamuppanna, where the text writes it as one word⟩
+  pi-2: उत्पन्न ⟨come into being (locative pl. participle)⟩ ×1515
+### anusayo  [commit]
+  pi-1: सुप्त प्रवृत्ति ⟨underlying tendency, latent disposition (nominative sg.)⟩
+  pi-2: अनुशय ⟨underlying tendency, latent disposition (nominative sg.)⟩ ×29
+  pi-2 before: सुप्त प्रवृत्ति
+### adhimutti  [before]
+  pi-1: छुटकारा ⟨release, the freeing of the mind (nominative sg.)⟩
+  pi-2: झुकाव ⟨inclination, disposition of beings (nominative sg.)⟩ ×44
+### samāpatti  [commit]
+  pi-1: ध्यान-अवस्था ⟨meditative attainments, absorptions entered (compound member)⟩
+  pi-2: समापत्ति ⟨meditative attainments, absorptions entered (compound member)⟩ ×87
+  pi-2 before: ध्यान-अवस्था
+### vata  [before]
+  pi-1: व्रत ⟨vows, religious observances (compound member)⟩
+  pi-2: सचमुच ⟨indeed, truly, an emphatic particle (particle)⟩ ×5
+### chandatā  [commit]
+  pi-1: चाह ⟨keen wish, in anikkhittachandatā (nominative sg.)⟩
+  pi-2: छन्द ⟨keen wish, zeal, in nikkhittachandatā (compound final)⟩ ×175
+  pi-2 before: लगन
+### olīna  [before]
+  pi-1: ढीला पड़ना ⟨sluggish, slack, in anolīnavuttitā (compound member)⟩
+  pi-2: ढीला ⟨sluggish, slack, in olīnavuttitā (compound member)⟩ ×11
+### thambhanā  [before]
+  pi-1: तनना ⟨stiffening, tensing of the body (nominative sg.)⟩
+  pi-2: हठ करना ⟨stiffening into obstinacy, being stubborn (nominative sg.)⟩ ×1
+### pucchañjikatā  [commit]
+  pi-1: चापलूसी ⟨fawning, flattery, in the greed list (nominative sg.)⟩
+  pi-2: चाटुकारिता ⟨fawning, flattery, in the greed list (nominative sg.)⟩ ×1
+  pi-2 before: चापलूसी
+### sādhu  [commit]
+  pi-1: बढ़िया चीज़ ⟨fine things, in sādhukamyatā 'wish for fine things' (compound member)⟩
+  pi-2: बढ़िया वस्तु ⟨fine things, in sādhukamyatā 'wish for fine things' (compound member)⟩ ×0
+  pi-2 before: बढ़िया चीज़
+### pariḷāho  [before]
+  pi-1: ताप ⟨fever, burning passion (nominative sg.)⟩
+  pi-2: ताप ⟨fever, burning passion (nominative sg.)⟩ ×14 ; तपन ⟨heat, a feverish feeling after a meal, in bhattapariḷāho (compound fin⟩ ×4
+### mucchā  [commit]
+  pi-1: मदहोशी ⟨infatuation, swooning over (nominative sg. and compound final)⟩
+  pi-2: मुग्धता ⟨infatuation, swooning over objects (nominative sg. and compound final)⟩ ×4 ; बेसुधी ⟨drowsy faintness after a meal, in bhattamucchā (compound final)⟩ ×1
+  pi-2 before: मूर्छा ; बेसुधी
+### jappā  [before]
+  pi-1: तड़प ⟨hankering, yearning, in the greed list (nominative sg.)⟩
+  pi-2: बात करना ⟨talk, speaking to get something, in sāmantajappā (compound final)⟩ ×1 ; तड़प ⟨hankering, yearning, in the greed list (nominative sg.)⟩ ×4
+### sadiso  [commit]
+  pi-1: बराबर ⟨equal, the same as others, in 'I am equal' (masculine nominative sg.)⟩
+  pi-2: समान ⟨equal, the same as others, in 'I am equal' (masculine nominative sg.)⟩ ×18
+  pi-2 before: बराबर
+### maccharāyanā  [commit]
+  pi-1: कंजूसी करना ⟨being stingy, act of avarice (nominative sg.)⟩
+  pi-2: मात्सर्य करना ⟨being stingy, act of avarice (nominative sg.)⟩ ×2
+  pi-2 before: कंजूसी करना
+### Bhavissati  [before]
+  pi-1: रहना ⟨will exist, will continue (3rd sg. future)⟩
+  pi-2: बने रहना ⟨will exist, will continue (3rd sg. future)⟩ ×2
+### dovacassiyaṃ  [commit]
+  pi-1: सलाह न मानने का भाव ⟨unruliness, the condition of being hard to admonish (neuter sg.)⟩
+  pi-2: उपदेश न मानने का भाव ⟨unruliness, the condition of being hard to admonish (neuter sg.)⟩ ×0
+  pi-2 before: सलाह न मानने का भाव
+### dovacassāyaṃ  [commit]
+  pi-1: सलाह न मानना ⟨intractability, being hard to correct (nominative sg.)⟩
+  pi-2: उपदेश न मानना ⟨intractability, being hard to correct (nominative sg.)⟩ ×0
+  pi-2 before: सलाह न मानना
+### maccharino  [commit]
+  pi-1: कंजूस ⟨stingy, miserly persons (nominative pl.)⟩
+  pi-2: मात्सर्ययुक्त ⟨stingy, miserly persons (nominative pl.)⟩ ×3
+  pi-2 before: कंजूस
+### kakkhaḷatā  [before]
+  pi-1: कठोरता ⟨hardness, harshness (nominative sg.)⟩
+  pi-2: कठोर होना ⟨hardness, harshness (nominative sg.)⟩ ×1
+### āhāraṃ  [before]
+  pi-1: आहार ⟨nutriment, a sustaining condition of mind (contact, volition, consciou⟩ ; भोजन ⟨edible food, as in kabaḷīkāro āhāro, in the moderation-in-eating passa⟩
+  pi-2: भोजन ⟨edible food, in the moderation-in-eating passage (accusative sg.)⟩ ×76
+### Natthi  [before]
+  pi-1: नहीं ⟨there is not, the denial in the nihilist view 'there is no gift' (3rd ⟩
+  pi-2: व्यर्थ ⟨there is not, the denial in the nihilist view 'there is no gift' (3rd ⟩ ×18
+### māna  [commit]
+  pi-1: अहंकार ⟨conceit, pride (compound member)⟩
+  pi-2: मान ⟨conceit, pride (compound member)⟩ ×989
+  pi-2 before: अहंकार
+### appamāṇa  [before]
+  pi-1: अपरिमित ⟨boundless, without measure (compound member)⟩
+  pi-2: असीम ⟨measureless, in appamāṇābhā (compound member)⟩ ×17
+### gatā  [before]
+  pi-1: पहुँचा हुआ ⟨gone, arrived (rightly), in sammaggatā (nominative pl. participle)⟩
+  pi-2: प्राप्त होना ⟨gone to, reached (nominative pl. participle)⟩ ×0
+### sutā  [before]
+  pi-1: सुना-सीखा ⟨learning, what has been heard and studied, in appassutā (compound fina⟩
+  pi-2: सुना हुआ ⟨heard (feminine or pl. participle)⟩ ×12
