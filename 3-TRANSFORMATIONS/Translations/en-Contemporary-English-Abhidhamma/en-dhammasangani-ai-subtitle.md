@@ -7,6 +7,7 @@ lang_tag: en
 verse_id_format: book-verse
 pitaka: abhidhamma
 root_text: 1-SOURCES/Text/pi-1-subtitle.md
+source_description: "Earlier AI translation, replaced in December 2026: we moved to pi-1-english-plain-subtitle.md in this folder. Reason: 46 segments of this text are missing content (11 are summarised or replaced, 23 have definitions cut short, 12 have repeated passages merged), another 30 leave out the closing line, some word lists are shortened, and the wording is inconsistent. The new translation has every segment in full. The segments are listed in its source_description."
 translator: AI (CSCD-aligned, tipitaka.org Mūla edition)
 translation_basis: Segment-aligned AI translation of the Pāli Dhammasaṅgaṇī (tipitaka.org Mūla / CSCD)
 category_id: MZUUxphQ0yFwLBon3Vng8
