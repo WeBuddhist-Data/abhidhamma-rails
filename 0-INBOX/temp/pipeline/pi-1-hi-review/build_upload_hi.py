@@ -39,7 +39,7 @@ def num(m):
     order.append(m.group(1)); return f"[^d{len(order)}]"
 t = re.sub(r"\[\^N(\d+)\]", num, t)
 defs = "\n".join(f"[^d{k + 1}]: {D[int(i)][2]}" for k, i in enumerate(order))
-t = t.rstrip("\n") + "\n" + defs + "\n"
+t = t.rstrip("\n") + "\n\n" + defs + "\n"   # a blank line between the footnote and durchen definitions (user, 2026-12-02)
 print(f"durchens {len(order)}, spelling notes dropped {n_sp}")
 for line in defs.split("\n"):
     print("  ", line)
