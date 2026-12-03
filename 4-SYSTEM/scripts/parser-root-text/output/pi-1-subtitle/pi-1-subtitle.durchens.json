@@ -1,0 +1,480 @@
+{
+  "durchens": [
+    {
+      "span": {
+        "start": 323,
+        "end": 339
+      },
+      "text": "upādiṇṇupādāniyā ༼syā.༽ upādinnupādāniyā"
+    },
+    {
+      "span": {
+        "start": 384,
+        "end": 405
+      },
+      "text": "anupādiṇṇaanupādāniyā ༼syā.༽ anupādinnānupādāniyā"
+    },
+    {
+      "span": {
+        "start": 490,
+        "end": 514
+      },
+      "text": "asaṃkiliṭṭhaasaṃkilesikā ༼syā.༽ asaṃkiliṭṭhāsaṃkilesikā"
+    },
+    {
+      "span": {
+        "start": 590,
+        "end": 605
+      },
+      "text": "avitakkaavicārā ༼syā.༽ avitakkāvicārā"
+    },
+    {
+      "span": {
+        "start": 997,
+        "end": 1023
+      },
+      "text": "nevācayagāmināpacayagāmino ༼syā.༽ nevācayagāmino nāpacayagāmino"
+    },
+    {
+      "span": {
+        "start": 1076,
+        "end": 1094
+      },
+      "text": "nevasekkhanāsekkhā ༼sī. | syā.༽ nevasekkhānāsekkhā"
+    },
+    {
+      "span": {
+        "start": 1911,
+        "end": 1930
+      },
+      "text": "anidassanaappaṭighā ༼syā.༽ anidassanāppaṭighā"
+    },
+    {
+      "span": {
+        "start": 6185,
+        "end": 6193
+      },
+      "text": "upādiṇṇā ༼sī. | syā.༽ upādinnā"
+    },
+    {
+      "span": {
+        "start": 9319,
+        "end": 9334
+      },
+      "text": "paṭisanthāro ca ༼ka.༽ paṭisandhāro ca"
+    },
+    {
+      "span": {
+        "start": 10104,
+        "end": 10124
+      },
+      "text": "Suttantikadukamātikā ༼syā.༽ suttantamātikā"
+    },
+    {
+      "span": {
+        "start": 10551,
+        "end": 10564
+      },
+      "text": "vīriyindriyaṃ ༼sī. | syā.༽ viriyindriyaṃ"
+    },
+    {
+      "span": {
+        "start": 10797,
+        "end": 10808
+      },
+      "text": "vīriyabalaṃ ༼sī. | syā.༽ viriyabalaṃ"
+    },
+    {
+      "span": {
+        "start": 11013,
+        "end": 11026
+      },
+      "text": "kāyapassaddhi ༼syā.༽ kāyappassaddhi"
+    },
+    {
+      "span": {
+        "start": 11033,
+        "end": 11047
+      },
+      "text": "cittapassaddhi ༼syā.༽ cittappassaddhi"
+    },
+    {
+      "span": {
+        "start": 11207,
+        "end": 11217
+      },
+      "text": "kāyujukatā ༼sī. | ka.༽ kāyujjukatā"
+    },
+    {
+      "span": {
+        "start": 11223,
+        "end": 11234
+      },
+      "text": "cittujukatā ༼sī. | ka.༽ cittujjukatā"
+    },
+    {
+      "span": {
+        "start": 12014,
+        "end": 12026
+      },
+      "text": "cetayitattaṃ ༼syā.༽ sañcetayitattaṃ"
+    },
+    {
+      "span": {
+        "start": 13375,
+        "end": 13387
+      },
+      "text": "vīriyārambho ༼sī. | syā.༽ viriyārambho"
+    },
+    {
+      "span": {
+        "start": 13426,
+        "end": 13433
+      },
+      "text": "ussoḷhī ༼sī.༽ ussoḷhi"
+    },
+    {
+      "span": {
+        "start": 14963,
+        "end": 14970
+      },
+      "text": "iriyanā ༼sī.༽ irīyanā"
+    },
+    {
+      "span": {
+        "start": 18210,
+        "end": 18231
+      },
+      "text": "adussanā adussitattaṃ ༼syā.༽ adūsanā adūsitattaṃ"
+    },
+    {
+      "span": {
+        "start": 19922,
+        "end": 19935
+      },
+      "text": "paṭipassaddhi ༼sī. | syā.༽ paṭippassaddhi"
+    },
+    {
+      "span": {
+        "start": 19948,
+        "end": 19963
+      },
+      "text": "paṭipassambhanā ༼sī. | syā.༽ paṭippassambhanā"
+    },
+    {
+      "span": {
+        "start": 19964,
+        "end": 19983
+      },
+      "text": "paṭipassambhitattaṃ ༼sī. | syā.༽ paṭippassambhitattaṃ"
+    },
+    {
+      "span": {
+        "start": 25479,
+        "end": 25487
+      },
+      "text": "ṭhapetvā ༼ka.༽ thapetvā"
+    },
+    {
+      "span": {
+        "start": 49600,
+        "end": 49615
+      },
+      "text": "paṭhamaṃ jhānaṃ ༼sī.༽ paṭhamajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 49892,
+        "end": 49906
+      },
+      "text": "dutiyaṃ jhānaṃ ༼sī.༽ dutiyajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 51382,
+        "end": 51396
+      },
+      "text": "tatiyaṃ jhānaṃ ༼sī.༽ tatiyajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 52828,
+        "end": 52844
+      },
+      "text": "catutthaṃ jhānaṃ ༼sī.༽ catutthajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 58532,
+        "end": 58547
+      },
+      "text": "pañcamaṃ jhānaṃ ༼sī.༽ pañcamajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 59930,
+        "end": 59945
+      },
+      "text": "dukkhapaṭipadaṃ ༼bahūsu༽ dukkhāpaṭipadaṃ"
+    },
+    {
+      "span": {
+        "start": 60400,
+        "end": 60414
+      },
+      "text": "sukhapaṭipadaṃ ༼bahūsu༽ sukhāpaṭipadaṃ"
+    },
+    {
+      "span": {
+        "start": 88046,
+        "end": 88065
+      },
+      "text": "brahmavihārajhānāni ༼sī. | syā.༽ brahmavihārajjhānāni"
+    },
+    {
+      "span": {
+        "start": 88627,
+        "end": 88649
+      },
+      "text": "puḷavakasaññāsahagataṃ ༼ka.༽ puḷuvakasaññāsahagataṃ"
+    },
+    {
+      "span": {
+        "start": 88744,
+        "end": 88756
+      },
+      "text": "Asubhajhānaṃ ༼sī. | syā.༽ asubhajjhānaṃ"
+    },
+    {
+      "span": {
+        "start": 126791,
+        "end": 126801
+      },
+      "text": "patiṭṭhāho ༼sī. | syā.༽ paṭiggāho"
+    },
+    {
+      "span": {
+        "start": 126867,
+        "end": 126882
+      },
+      "text": "vipariyāsaggāho ༼ka.༽ vipariyesagāho"
+    },
+    {
+      "span": {
+        "start": 209749,
+        "end": 209754
+      },
+      "text": "rūpaṃ ༼sī.༽ rūpiyaṃ"
+    },
+    {
+      "span": {
+        "start": 224368,
+        "end": 224388
+      },
+      "text": "anidassanaappaṭighaṃ ༼sī. | syā.༽ anidassanaṃ appaṭighaṃ"
+    },
+    {
+      "span": {
+        "start": 225778,
+        "end": 225784
+      },
+      "text": "cakkhu ༼sī. | syā.༽ cakkhuṃ"
+    },
+    {
+      "span": {
+        "start": 236921,
+        "end": 236933
+      },
+      "text": "mañjiṭṭhakaṃ ༼sī. | syā.༽ mañjeṭṭhakaṃ"
+    },
+    {
+      "span": {
+        "start": 237012,
+        "end": 237022
+      },
+      "text": "caturaṃsaṃ ༼sī. | ka.༽ caturassaṃ"
+    },
+    {
+      "span": {
+        "start": 237146,
+        "end": 237162
+      },
+      "text": "sūriyamaṇḍalassa ༼sī. | syā.༽ suriyamaṇḍalassa"
+    },
+    {
+      "span": {
+        "start": 245556,
+        "end": 245564
+      },
+      "text": "lambilaṃ ༼sī.༽ lapilakaṃ"
+    },
+    {
+      "span": {
+        "start": 247824,
+        "end": 247844
+      },
+      "text": "itthattaṃ itthibhāvo ༼syā.༽ itthittaṃ itthībhāvo"
+    },
+    {
+      "span": {
+        "start": 299856,
+        "end": 299866
+      },
+      "text": "kharagataṃ ༼ka.༽ kharigataṃ"
+    },
+    {
+      "span": {
+        "start": 308516,
+        "end": 308533
+      },
+      "text": "diṭṭhivisūkāyikaṃ ༼sī.༽ diṭṭhivisūkāyitaṃ"
+    },
+    {
+      "span": {
+        "start": 312247,
+        "end": 312259
+      },
+      "text": "Upariṭṭhimaṃ ༼syā.༽ uparimaṃ"
+    },
+    {
+      "span": {
+        "start": 315074,
+        "end": 315079
+      },
+      "text": "rūpaṃ ༼bahūsu༽ rūpā"
+    },
+    {
+      "span": {
+        "start": 319157,
+        "end": 319166
+      },
+      "text": "nandīrāgo ༼sī.༽ nandirāgo"
+    },
+    {
+      "span": {
+        "start": 319260,
+        "end": 319267
+      },
+      "text": "sibbinī ༼sī.༽ sibbanī"
+    },
+    {
+      "span": {
+        "start": 319306,
+        "end": 319313
+      },
+      "text": "āyūhinī ༼sī. | syā.༽ āyūhanī"
+    },
+    {
+      "span": {
+        "start": 319392,
+        "end": 319411
+      },
+      "text": "āsisanā āsisitattaṃ ༼sī. | syā.༽ āsiṃsanā āsiṃsitattaṃ"
+    },
+    {
+      "span": {
+        "start": 319575,
+        "end": 319588
+      },
+      "text": "pucchañjikatā ༼syā.༽ puñcikatā ༼sī.༽ pucchikatā"
+    },
+    {
+      "span": {
+        "start": 328995,
+        "end": 329006
+      },
+      "text": "bhavachando ༼sī. | syā.༽ bhavacchando"
+    },
+    {
+      "span": {
+        "start": 333525,
+        "end": 333538
+      },
+      "text": "unnati unnamo ༼syā.༽ uṇṇati uṇṇāmo"
+    },
+    {
+      "span": {
+        "start": 335456,
+        "end": 335481
+      },
+      "text": "usūyā usūyanā usūyitattaṃ ༼ka.༽ ussuyā ussuyanā ussuyitattaṃ"
+    },
+    {
+      "span": {
+        "start": 345065,
+        "end": 345073
+      },
+      "text": "nīvaraṇā ༼syā.༽ nīvaraṇāni"
+    },
+    {
+      "span": {
+        "start": 357829,
+        "end": 357890
+      },
+      "text": "kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ ༼sī.༽ kāmūpādānaṃ diṭṭhūpādānaṃ sīlabbatūpādānaṃ attavādūpādānaṃ"
+    },
+    {
+      "span": {
+        "start": 358279,
+        "end": 358289
+      },
+      "text": "sammaggatā ༼ka.༽ samaggatā"
+    },
+    {
+      "span": {
+        "start": 378473,
+        "end": 378498
+      },
+      "text": "paranimmitavasavattī deve ༼sī. | ka.༽ paranimmitavasavattideve"
+    },
+    {
+      "span": {
+        "start": 378813,
+        "end": 378827
+      },
+      "text": "akaniṭṭhe deve ༼sī. | ka.༽ akaniṭṭhadeve"
+    },
+    {
+      "span": {
+        "start": 378921,
+        "end": 378947
+      },
+      "text": "diṭṭhadhammasukhavihārissa ༼ka.༽ diṭṭhadhammasukhavihārassa"
+    },
+    {
+      "span": {
+        "start": 387648,
+        "end": 387656
+      },
+      "text": "uppādāya ༼sī. | ka.༽ upādāya"
+    },
+    {
+      "span": {
+        "start": 394092,
+        "end": 394104
+      },
+      "text": "Saṃvejaniyaṃ ༼sī.༽ saṃvejanīyaṃ"
+    },
+    {
+      "span": {
+        "start": 395139,
+        "end": 395147
+      },
+      "text": "cittassa ༼sī. | syā.༽ cittassa ca"
+    },
+    {
+      "span": {
+        "start": 398606,
+        "end": 398618
+      },
+      "text": "dutiye jhāne ༼sī.༽ dutiyajjhāne"
+    },
+    {
+      "span": {
+        "start": 413292,
+        "end": 413297
+      },
+      "text": "Sabbe ༼syā.༽ sabbeva"
+    }
+  ]
+}
