@@ -148,3 +148,52 @@ The tool wrote these same three ids into each note's frontmatter.
 `translation verify --env prod` on the four: Thai and English `ok`. Hindi and Marathi: only
 `durchens-missing` (8 in the note) and `footnotes-missing` (81 in the note), left out on purpose
 (the same as on testing). pi-1-subtitle on prod lists exactly these four translations.
+
+---
+
+## Fourth round: pi-2 translation subtitle copies (2026-12-03, 09:35–11:15)
+
+Approval: the person in chat ("testing went fine, upload the pi-2 translations to prod"; "Yes,
+record and send" for Thai's edition; "Yes, record if matching" for the others). English, Hindi and
+Marathi were held until the other session confirmed testing complete and verified (09:40).
+
+Each translation is a translation of pi-2-subtitle (`translation_of: T44X59xi9Yb2Yyw4IPmLJ`) and
+is aligned with 6,746 pairs (this text → root) to pi-2-subtitle's prod edition
+`7r4F04nq476FNYalLJO9e`. The Thai copy keeps 39 paragraphs whole, because their piece counts differ
+from the Pāḷi. Each of those is aligned to all its Pāḷi pieces, so Thai has 6,215 segments against
+6,746 pairs.
+
+| Note | Language | Content | Segments | text_id | edition_id | toc_id |
+|------|----------|---------|----------|---------|------------|--------|
+| `1-SOURCES/Translations/Thai/th-2-thai_tipitaka-subtitle.md` | Thai | 785,582 chars | 6,215 | `XGZ2i29IN5IgvBeKRxKn4` | `EFwkPWvN0f58z46Mhcx3d` | `MqaYxHCCI411lV7f0dIT2` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot-subtitle.md` | English | 1,076,824 chars | 6,746 | `3FvazdST0AeiL1AvE8wXD` | `I41E17b1lMVteGaZwDWty` | `nBWvjCMpoJzbaGjnA5kg7` |
+| `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-subtitle.md` | Hindi | 960,291 chars | 6,746 | `qanP6aPPFfxp9NSqGnE9G` | `yCDR8sKxGtWXJ1orPbiC2` | `mNc4v2qjyg2unFXRQ9zMv` |
+| `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain-subtitle.md` | Marathi | 959,093 chars | 6,746 | `46JjKZrUKoH4ciJPjog0E` | `A1yVxC3c54ylyuXm5rvVc` | `HStR1XeK4ci1Yxf96Mi4r` |
+
+The tool wrote `text_id` and `toc_id` into each note's frontmatter. `edition_id` was written by the
+tool's own ledger and frontmatter writers after the match check below.
+
+### What happened
+
+- **Every edition POST returned `504 Gateway Time-out`.** None was resent. Each edition appeared on
+  prod within about 2 minutes. Each was compared read-only with the parser output (content, all
+  segment references in order, line spans, segment types): all four identical. Only then was the
+  edition_id recorded in the prod ledger and the note's frontmatter, and the table of contents and
+  alignment sent.
+- **Every alignment PUT returned 504.** None was resent. All 6,746 pairs were seen on prod:
+
+  | Translation | edition appeared | alignment 504 at about | 6,746 pairs seen at |
+  |-------------|------------------|------------------------|---------------------|
+  | Thai | 09:37:45 | 09:45 | by 10:23 (network drop on this machine 09:46–10:20) |
+  | English | 10:27:21 | 10:29 | 10:51:38 |
+  | Hindi | 10:55:04 | 10:57 | 11:02:45 |
+  | Marathi | 11:06:11 | 11:08 | 11:13:51 |
+
+- `aligned_to_edition_id` is not recorded, because the tool records it only when the PUT returns
+  normally. `verify` compares the live pairs with the note.
+
+### Verify afterwards
+
+`translation verify --env prod` on the four: Thai and English `ok`. Hindi and Marathi: only
+`durchens-missing` (Hindi 162, Marathi 189 in the note), left out on purpose. pi-2-subtitle on prod
+lists exactly these four translations.
