@@ -97,3 +97,54 @@ same three ids into each note's frontmatter.
 
 `verify --env prod` (pi-1 to pi-4): the only flag is `durchens-missing` (pi-3: 11 in the note;
 pi-4: 92), left out on purpose.
+
+---
+
+## Third round: pi-1 translation subtitle copies (2026-12-03, 08:25–08:46)
+
+Approval: the person in chat ("Yes, go ahead" to uploading the four pi-1 translation subtitle
+copies, recording an edition_id after a 504 if it matched the note). On testing, every edition
+and alignment request for these four had returned 504, but all of them landed and verified.
+
+Each translation is segmented like pi-1-subtitle (4,333 segments) and was sent as a translation of
+pi-1-subtitle (`translation_of: aESli4ftWbfCasKi38G6L`), with an alignment of 4,333 pairs (this
+text → root) to pi-1-subtitle's prod edition `3HVgyHTqmKI7lKjECtbsh`.
+
+| Note | Language | Content | text_id | edition_id | toc_id |
+|------|----------|---------|---------|------------|--------|
+| `1-SOURCES/Translations/Thai/th-1-thai_tipitaka-subtitle.md` | Thai | 460,903 chars | `3jLbwO9yQrYovbWvi84hn` | `R2WnBcDLtnXxoGR8xhG39` | `o8iaHsn7F3ci7JTvEtnWE` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai-subtitle.md` | English | 583,199 chars | `gy3gEvX5nxlvr10Ey3QH2` | `jmEnobZUU91yucW0YSoW1` | `Y7G1NOA2FRTaeYuUuVNUC` |
+| `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-1-hindi-plain-subtitle.md` | Hindi | 531,061 chars | `mPKjcSomaU7QQas16Le2b` | `jMfBXf76IMTMETbHKQHb7` | `yEoQB68TWGAYIDGQbTNae` |
+| `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-1-marathi-plain-subtitle.md` | Marathi | 524,813 chars | `lDgMQdK8MkYYjTH4PyRDN` | `Gk0RU5pnYtpzvW40neXVK` | `S32wHF7lDo4q6phuoVWoA` |
+
+The tool wrote these same three ids into each note's frontmatter.
+
+### What happened
+
+- **Two sessions started the same upload.** Both sessions had the person's go-ahead. The other
+  session started Thai, Marathi, Hindi, English at 08:23:56 and stopped at about 08:25 while still on
+  Thai. Its run created the Thai text, edition and table of contents. This session's Thai run
+  (08:25:20) found those and sent only the alignment. A read-only check found exactly one Thai
+  subtitle text on prod, so there is **no duplicate**. The Thai edition was compared with the note
+  read-only: content (460,903 chars), all 4,333 references in order, line spans and types identical.
+- **Editions:** English, Hindi and Marathi edition POSTs succeeded on prod with no 504; every
+  segment was read back. No edition_id had to be recorded by hand.
+- **Alignments:** every alignment PUT returned `504 Gateway Time-out (nginx/1.24.0)`. None was
+  resent. A read-only poll of the alignment pairs saw all 4,333 pairs arrive each time:
+
+  | Translation | 504 at about | 4,333 pairs seen at |
+  |-------------|--------------|---------------------|
+  | Thai | 08:26 | 08:29:27 |
+  | English | 08:33 | 08:34:36 |
+  | Hindi | 08:37 | 08:40:23 |
+  | Marathi | 08:43 | 08:45:58 |
+
+- `aligned_to_edition_id` is **not recorded** in the ledger or the frontmatter, because the tool
+  records it only when the PUT returns normally. `status` and `verify` still compare the live pairs
+  with the note and find them equal.
+
+### Verify afterwards
+
+`translation verify --env prod` on the four: Thai and English `ok`. Hindi and Marathi: only
+`durchens-missing` (8 in the note) and `footnotes-missing` (81 in the note), left out on purpose
+(the same as on testing). pi-1-subtitle on prod lists exactly these four translations.
