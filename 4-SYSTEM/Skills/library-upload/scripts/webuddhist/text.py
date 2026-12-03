@@ -413,23 +413,30 @@ def _compare_edition(it: Item):
     ops = _segmentwise_ops(it.live_content, new["content"], l_spans, b_spans)
     if ops is None:
         ops = spans.make_ops(it.live_content, new["content"])
-    text, flat = it.live_content, [sp for s in l_spans for sp in s]
-    owner = [i for i, s in enumerate(l_spans) for _ in s]
+    text, replayed = it.live_content, l_spans
     for op in ops:
-        flat = spans.apply_op_to_spans(flat, op)
+        replayed = spans.apply_op_to_segments(replayed, op)
         text = spans.apply_op_to_text(text, op)
-    grouped = {}
-    for sp, i in zip(flat, owner):
-        if sp is not None:
-            grouped.setdefault(i, []).append(sp)
-    replayed = [grouped[i] for i in sorted(grouped)]
+    replayed = [s for s in replayed if s]
     if text == new["content"] and replayed == b_spans:
         it.ops = ops
         extra = f"; segment references also differ ({_refs_detail(l_refs, b_refs)})" if renum else ""
         return "content-patchable", f"{len(ops)} edit(s) in place, every segment boundary kept{extra}"
     why = ("content edits move segment boundaries" if text == new["content"]
            else "content cannot be patched in place")
+    if not renum and _line_patch_works(it.live_content, new["content"], l_spans, b_spans):
+        why += "; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14)"
     return "resegment-needed", f"{why} ({len(l_spans)} -> {len(b_spans)} segments)"
+
+
+def _line_patch_works(old, new, l_spans, b_spans):
+    ops = spans.line_ops(old, new, l_spans, b_spans) if len(l_spans) == len(b_spans) else None
+    if ops is None:
+        return False
+    segs = l_spans
+    for op in ops:
+        old, segs = spans.apply_op_to_text(old, op), spans.apply_op_to_segments(segs, op)
+    return old == new and segs == b_spans
 
 
 def b_spans_equal_types_differ(b_spans, l_spans, b_types, l_types):

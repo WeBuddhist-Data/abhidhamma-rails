@@ -1,18 +1,18 @@
 """Content update in place by whole-line REPLACE operations (no re-segmentation).
 
 Why: under the backend's span arithmetic (webuddhist/spans.py) an insert at a line's start
-goes to the line before, and a replace that starts at a line's start but ends inside it
-pushes its new text out of the line. Only a replace of exactly a line's span keeps the new
-text in that line. So when the segments themselves are unchanged (same references, same
-number of lines, same text between lines) but the minimal diff touches line starts and
-`status` says `resegment-needed`, every changed line is replaced over its own span instead:
-segment ids, references and alignments stay. See SKILL.md, "Content patches", and Rule 14.
+goes to the line before. A replace of exactly a line's span keeps the new text in that line.
+So when the segments themselves are unchanged (same references, no segment with more lines
+than before, same text between lines) but `status` says `resegment-needed`, every changed
+line is replaced over its own span instead: segment ids, references and alignments stay.
+Where a segment has fewer lines than before, its last line replaces all the live lines left
+in it. See SKILL.md, "Content patches", and Rule 14.
 
 What it does: reads the edition's live content and segment lines and the note's payload;
-refuses unless references, line count and the text between lines are unchanged; builds one
+refuses unless the references are unchanged and no segment needs more lines; builds one
 replace per changed line (highest position first); replays them with the server's
 arithmetic; sends only with --send and only if the replayed content and every line span
-equal the note's; reads both back. Lines already equal are skipped, so a run stopped by a
+equal the note's (so changed text between lines is refused too); reads both back. Lines already equal are skipped, so a run stopped by a
 network error is finished by running it again. Afterwards: `update --only toc`, then the
 annotations, then `status`.
 
@@ -52,6 +52,10 @@ def lines_of(segs):
     return [(l["start"], l["end"]) for s in segs for l in s["lines"]]
 
 
+def shape(segs):
+    return [[(l["start"], l["end"]) for l in s["lines"]] for s in segs]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("note")
@@ -81,23 +85,19 @@ def main(argv=None):
     if [str(s.get("reference")) for s in seg_old] != [str(s.get("reference")) for s in seg_new]:
         sys.exit("segment references differ: this is a real re-segmentation (replace, Rule 6), not a line patch")
     L_old, L_new = lines_of(seg_old), lines_of(seg_new)
-    if len(L_old) != len(L_new):
-        sys.exit(f"number of lines differs ({len(L_old)} -> {len(L_new)}): not a line patch")
+    S_old, S_new = shape(seg_old), shape(seg_new)
+    more = [str(s.get("reference")) for s, a, b in zip(seg_old, S_old, S_new) if len(b) > len(a)]
+    if more:
+        sys.exit(f"{len(more)} segment(s) need more lines than they have (e.g. {', '.join(more[:5])}): not a line patch")
 
-    def gaps(text, L):
-        return [text[:L[0][0]], text[L[-1][1]:]] + [text[b:a2] for (_, b), (a2, _) in zip(L, L[1:])]
-    if gaps(old, L_old) != gaps(new, L_new):
-        sys.exit("text between lines differs: not a line patch")
-    ops = [{"type": "replace", "start": s, "end": e, "text": new[x:y]}
-           for (s, e), (x, y) in zip(L_old, L_new) if old[s:e] != new[x:y]]
-    ops.sort(key=lambda op: op["start"], reverse=True)
-    spans, text = list(L_old), old
+    ops = SP.line_ops(old, new, S_old, S_new)
+    spans, text = S_old, old
     for op in ops:
-        spans = SP.apply_op_to_spans(spans, op)
+        spans = SP.apply_op_to_segments(spans, op)
         text = SP.apply_op_to_text(text, op)
-    ok_text, ok_spans = text == new, spans == L_new
-    print(f"lines {len(L_old)}, to replace {len(ops)}; replayed content == note: {ok_text}; "
-          f"replayed line spans == note: {ok_spans} ({sum(1 for u, v in zip(spans, L_new) if u != v)} differ)")
+    ok_text, ok_spans = text == new, spans == S_new
+    print(f"lines {len(L_old)} -> {len(L_new)}, to replace {len(ops)}; replayed content == note: {ok_text}; "
+          f"replayed segments == note: {ok_spans} ({sum(1 for u, v in zip(spans, S_new) if u != v)} differ)")
     if not a.send:
         print("dry run: add --send to send")
         return
@@ -108,8 +108,8 @@ def main(argv=None):
         if (i + 1) % 200 == 0:
             print(f"  sent {i + 1}/{len(ops)}", flush=True)
     live = content_of(c, eid)
-    after = lines_of(pages(c, f"/v2/editions/{eid}/segmentation/segments"))
-    print(f"sent {len(ops)} | live content == note: {live == new} | live line spans == note: {after == L_new}")
+    after = shape(pages(c, f"/v2/editions/{eid}/segmentation/segments"))
+    print(f"sent {len(ops)} | live content == note: {live == new} | live segments == note: {after == S_new}")
     print("next: update --only toc, then the annotations, then status")
 
 
