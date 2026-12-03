@@ -1,0 +1,16 @@
+1-uddeso.md: 1 trailing lines after last ID
+10-navamanayo.md: 5 trailing lines after last ID
+11-dasamanayo.md: 6 trailing lines after last ID
+12-ekadasamanayo.md: 6 trailing lines after last ID
+13-dvadasamanayo.md: 6 trailing lines after last ID
+14-terasamanayo.md: 7 trailing lines after last ID
+15-cuddasamanayo.md: 9 trailing lines after last ID
+2-pathamanayo.md: 9 trailing lines after last ID
+3-dutiyanayo.md: 1 trailing lines after last ID
+4-tatiyanayo.md: 6 trailing lines after last ID
+5-catutthanayo.md: 6 trailing lines after last ID
+6-pancamanayo.md: 7 trailing lines after last ID
+7-chatthanayo.md: 6 trailing lines after last ID
+8-sattamanayo.md: 1 trailing lines after last ID
+9-atthamanayo.md: OK (4 segments)
+preamble.md: OK (3 segments)

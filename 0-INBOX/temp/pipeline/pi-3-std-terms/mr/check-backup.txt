@@ -1,0 +1,17 @@
+pi-3-marathi-plain.md: OK
+pi-3-marathi-plain-rails_split_chapters/1-uddeso.md: OK
+pi-3-marathi-plain-rails_split_chapters/10-navamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/11-dasamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/12-ekadasamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/13-dvadasamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/14-terasamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/15-cuddasamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/2-pathamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/3-dutiyanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/4-tatiyanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/5-catutthanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/6-pancamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/7-chatthanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/8-sattamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/9-atthamanayo.md: OK
+pi-3-marathi-plain-rails_split_chapters/preamble.md: OK

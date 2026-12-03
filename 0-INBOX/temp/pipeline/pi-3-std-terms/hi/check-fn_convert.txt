@@ -1,0 +1,2 @@
+pi-3-hindi-plain.md: 62 footnotes, content 169826 code points, 519 segments, positions 57…162530
+VALID

@@ -1,0 +1,259 @@
+Hindi: entries 675, changed 449
+  CARRY (approved pi-2 rendering): 100
+  dhamma: 91
+  CARRY (pi-2 kept the plain rendering): 68
+  āyatana: 27
+  D30 saṅgahita / asaṅgahita: 26
+  dhātu: 25
+  khandha: 14
+  D30 vippayutta: 13
+  vitakka: 13
+  CARRY (pi-1 kept the plain rendering): 12
+  CARRY (approved pi-1 rendering): 12
+  viññāṇa: 12
+  D15b sense names: 12
+  vicāra: 12
+  citta: 10
+  āsava: 8
+  D30 saṅgaha / asaṅgaha (method): 6
+  indriya: 6
+  D30 sampayutta: 5
+  saṅkhāra: 5
+  akusala: 5
+  kusala: 5
+  pīti: 5
+  pi-3 sekkha: 5
+  hetu: 5
+  pi-3 citta (class of the dyads): 4
+  review #9 duka / tika (pi-1, pi-2): 4
+  D26 paṭiccasamuppāda links: 4
+  pi-3 saṃkilesika: 4
+  review #9 uppanna (pi-1): 4
+  saṃyojana: 4
+  parāmāsa: 4
+  upādāna: 4
+  D34 naya: 3
+  pi-3 jhāna: 3
+  pi-3 padhāna: 3
+  pi-3 upaṭṭhāna: 3
+  D21 kāma: 3
+  pi-3 bhava (noun): 3
+  D30 saṅgahena: 3
+  rūpa: 3
+  D31 title: 2
+  D30 vippayoga: 2
+  pi-3 mātikā: 2
+  manasikāra: 2
+  phassa: 2
+  pi-3 samuppāda: 2
+  pi-3 paccayā: 2
+  saññā: 2
+  vedanā: 2
+  review #9 ārammaṇā (pi-1): 2
+  GLOBAL कम्म: 2
+  kāmāvacara: 2
+  phoṭṭhabba: 2
+  ogha: 2
+  nīvaraṇa: 2
+  gantha: 2
+  yoga: 2
+  SYNC bodhi: 1
+  SYNC aṅgā: 1
+  sati: 1
+  SYNC dhammasaṅgaṇī: 1
+  SYNC āyatanehi ekādasahi: 1
+  SYNC āyatanehi sattarasahi: 1
+  SYNC āyatanehi aṭṭhārasahi: 1
+  D15b bare sense organs: 1
+  SYNC āyatanehi soḷasahi: 1
+  SYNC āyatanehi dasahi: 1
+  nirodha: 1
+  samādhi: 1
+  SYNC āyatanehi terasahi: 1
+  SYNC āyatanehi dvādasahi: 1
+  bhava: 1
+  review #7 vokāra: 1
+  FIX nāsaññā: 1
+  SYNC nāsaññā: 1
+  SYNC āyatanehi pannarasahi: 1
+  FIX adhipatino: 1
+  KEYRX sammatt: 1
+  KEYRX micchatt: 1
+  SYNC uppannā: 1
+  SYNC Uppannā dhammā: 1
+  SYNC Cittā: 1
+  upādā rūpa: 1
+  avijjā: 1
+  SYNC aṅgehi: 1
+  appamaññā: 1
+  D22 domanassa: 1
+  cetasika: 1
+  review #11 paccayākāra: 1
+  kilesa: 1
+  nāma: 1
+  FIX paccayā āyatanena: 1
+  FIX adhipatīhi: 1
+  SYNC cittehi: 1
+  FIX kehici: 1
+  FIX pītikā: 1
+  review #6 manasi: 1
+  FIX yuttā: 1
+  FIX pītikehi: 1
+  D30 saṅgahaṃ gatā: 1
+  SYNC uppannehi: 1
+  abyākata: 1
+  SYNC Uppannehi dhammehi: 1
+  FIX sambuddha: 1
+  pi-3 iddhipāda member: 1
+  SYNC āyatanāni / pādā: 1
+  FIX aññā / aññātāvī: 1
+  SYNC aññā / aññātāvī: 1
+  SYNC kāma / āyatanehi: 1
+  SYNC vitakka / vicārā: 1
+  SYNC vitakka / vicāra: 1
+  SYNC vitakkā / vicārā: 1
+  SYNC vitakka / vicārehi: 1
+  SYNC kāma / āyatana: 1
+  SYNC vitakkehi / vicārehi: 1
+  SYNC vitakka / vicāraṇā: 1
+  SYNC ADD no cittā: 1
+  SYNC ADD sappaccayā: 1
+  SYNC ADD neva dassanena na bhāvanāya pahātabbahetukā: 1
+  SYNC ADD anidassanasappaṭighā: 1
+  SYNC ADD kammabhava: 1
+  SYNC ADD upapattibhava: 1
+  SYNC ADD kāmabhava: 1
+  SYNC ADD saññābhava: 1
+  SYNC ADD asaññābhava: 1
+  SYNC ADD mahābhavā: 1
+  SYNC ADD vipākā dhammā: 1
+  SYNC ADD maggahetuka: 1
+  SYNC ADD rūpāvacarā: 1
+  SYNC ADD arūpāvacarā: 1
+Marathi: entries 669, changed 455
+  CARRY (approved pi-2 rendering): 99
+  dhamma: 93
+  CARRY (pi-2 kept the plain rendering): 59
+  āyatana: 27
+  D30 saṅgahita / asaṅgahita: 26
+  dhātu: 25
+  khandha: 14
+  D30 vippayutta: 13
+  citta: 13
+  vitakka: 13
+  viññāṇa: 12
+  D15b sense names: 12
+  vicāra: 12
+  CARRY (approved pi-1 rendering): 11
+  hetu: 9
+  āsava: 9
+  CARRY (pi-1 kept the plain rendering): 7
+  D30 saṅgaha / asaṅgaha (method): 6
+  indriya: 6
+  pi-3 upādāna: 6
+  D30 sampayutta: 5
+  saṅkhāra: 5
+  review #9 duka / tika / catukka (pi-1, pi-2): 5
+  akusala: 5
+  kusala: 5
+  review #9 sahagata (pi-1): 5
+  parāmāsa: 5
+  review #9 samuṭṭhāna (pi-1): 5
+  D26 paṭiccasamuppāda links: 4
+  pīti: 4
+  saṃyojana: 4
+  GLOBAL इन्द्रिय: 4
+  D34 naya: 3
+  pi-3 jhāna: 3
+  phassa: 3
+  padhāna: 3
+  pi-3 upaṭṭhāna: 3
+  pi-3 appamaññā: 3
+  D21 kāma: 3
+  sekkha: 3
+  pi-3 saṃkilesika: 3
+  pi-3 bhava (noun): 3
+  D30 saṅgahena: 3
+  rūpa: 3
+  D31 title: 2
+  D30 vippayoga: 2
+  pi-3 mātikā: 2
+  manasikāra: 2
+  pi-3 samuppāda: 2
+  pi-3 jīvita: 2
+  pi-3 paccayā: 2
+  saññā: 2
+  pi-3 jarā: 2
+  vedanā: 2
+  pi-3 sammatta / micchatta: 2
+  pi-3 cetasika: 2
+  GLOBAL कम्म: 2
+  kāmāvacara: 2
+  phoṭṭhabba: 2
+  ogha: 2
+  nīvaraṇa: 2
+  gantha: 2
+  yoga: 2
+  lokiya: 2
+  SYNC bodhi: 1
+  pi-3 paṭicca: 1
+  SYNC aṅgā: 1
+  sati: 1
+  SYNC dhammasaṅgaṇī: 1
+  SYNC āyatanehi ekādasahi: 1
+  SYNC āyatanehi sattarasahi: 1
+  SYNC āyatanehi aṭṭhārasahi: 1
+  D15b bare sense organs: 1
+  SYNC āyatanehi soḷasahi: 1
+  SYNC āyatanehi dasahi: 1
+  nirodha: 1
+  samādhi: 1
+  SYNC āyatanehi terasahi: 1
+  SYNC āyatanehi dvādasahi: 1
+  bhava: 1
+  review #7 vokāra: 1
+  FIX nāsaññā: 1
+  SYNC āyatanehi pannarasahi: 1
+  FIX saṃsaṭṭha dhammā: 1
+  FIX no saṃsaṭṭha dhammā: 1
+  upādā rūpa: 1
+  avijjā: 1
+  SYNC aṅgehi: 1
+  D22 domanassa: 1
+  SYNC cittasaṃsaṭṭhasamuṭṭhānānuparivattīhi: 1
+  review #11 paccayākāra: 1
+  kilesa: 1
+  nāma: 1
+  FIX paccayā āyatanena: 1
+  ārammaṇa: 1
+  lokuttara: 1
+  FIX kehici: 1
+  SYNC kehici: 1
+  SYNC cittasaṃsaṭṭhasamuṭṭhānānuparivattino: 1
+  review #6 manasi: 1
+  FIX yuttā: 1
+  FIX pītikehi: 1
+  D30 saṅgahaṃ gatā: 1
+  abyākata: 1
+  FIX sambuddha: 1
+  pi-3 iddhipāda member: 1
+  SYNC āyatanāni / pādā: 1
+  SYNC aññā / aññātāvī: 1
+  SYNC kāma / āyatanehi: 1
+  SYNC vitakka / vicārā: 1
+  SYNC vitakka / vicāra: 1
+  SYNC vitakkā / vicārā: 1
+  SYNC vitakka / vicārehi: 1
+  SYNC kāma / āyatana: 1
+  SYNC vitakkehi / vicārehi: 1
+  SYNC vitakka / vicāraṇā: 1
+  SYNC ADD rūpāvacarā: 1
+  SYNC ADD arūpāvacarā: 1
+  SYNC ADD na hetū ahetukā: 1
+  SYNC ADD no cittasahabhuno: 1
+  SYNC ADD na pītisahagatā: 1
+  SYNC ADD na upekkhāsahagatā: 1
+  SYNC ADD neva dassanena na bhāvanāya pahātabbahetukā: 1
+  SYNC ADD na dassanena pahātabbahetukā: 1
+  SYNC ADD na bhāvanāya pahātabbahetukā: 1
+leftovers (entries whose key has the term and whose rendering still has a plain word): hi 0, mr 0

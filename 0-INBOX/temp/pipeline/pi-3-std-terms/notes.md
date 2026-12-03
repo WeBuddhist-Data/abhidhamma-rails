@@ -1,0 +1,47 @@
+# pi-3 std-terms step 1: progress notes
+
+- 2026-12-01: resumed after stall. Read step1-brief.md.
+- Read: standard-terms brief, pi-2 decisions/APPROVED/summary/step1-brief, pi-2 build_std.py (carry from pi-1 -> HR/MR rules -> DEC rules -> profile_rules.apply).
+- pi-3 plain termbases are small: hi 661 lines, mr 660 lines. Plan: copy pi-2 scripts, carry chain pi-2 std (latest) then pi-1 std, then rules, then new pi-3 method-term rules.
+- Copied pi-2 scripts. build_std.py now: sources = pi-3 plain (AI_translation, read only); carry chain pi-2 (backup plain -> re-approved std) then pi-1; NEW_RULES_BY per origin.
+- Exploratory run (FIX/SYNC off): hi 661 entries, 189 with carried senses, 254 changed by rules, 218 untouched; mr 660 / 174 / 260 / 226. Scratch: scratchpad/explore.py, explore-{hi,mr}.txt
+- Read profile. Evidence (counts): सम्प्रयुक्त ND 99, check 674; विप्रयुक्त ND 64, check 175; संगृहीत ND 74, check 8; संग्रह many; सम्प्रयोग ND 47 check 107; विप्रयोग check 10; मातिका check 17 / मातृका ND 14 check 9; उद्देश / निर्देश common.
+- Aṭṭhakathā ^3-8: saṅgaha here = gaṇanasaṅgaha (inclusion in the count); sampayoga = ekuppāda-ekanirodha-ekavatthuka-ekārammaṇa.
+- Draft D30 (new): संग्रह / असंग्रह, संगृहीत / असंगृहीत (footnote on संग्रह), सम्प्रयोग / विप्रयोग, सम्प्रयुक्त / विप्रयुक्त (pi-1/pi-2 plain जुड़ा / अलग: back-port option). Natthi here = answer formula (not pi-2's «व्यर्थ» sense).
+- Bug found: D26 Pāli pattern 'parideva' misses 'Paridevena' -> use 'paridev'. bhava rule excludes 'bhavena' (noun here) -> pi-3 fix.
+- Reviewed hi '=' and '*' lists and mr '=' list; samekey tables (scratch samekey-{hi,mr}.txt): pi-1/pi-2 forms to adopt where same key/sense: jhāna ध्यान, padhāna प्रधान, samuppāda समुत्पाद, mātikā मूल सूची / मूळ यादी, sekkha शैक्ष, saṃkilesika «क्लेशों का विषय बनने वाला», maccu मरण, MR jarā वार्धक्य, jīvita जीवन, upādāna उपादान, Cetasika चेतसिक, sammatta सम्यक्त्व, micchatta मिथ्यात्व, paccayā «के प्रत्यय से» / «च्या प्रत्ययाने», MR paṭicca प्रतीत्य, appamaññā अप्रमाण (no भाव), Cittā चित्त.
+- The pi-3 plain termbases got evicted by iCloud mid-work (dataless); brctl download requested. Plan: copy them into pi-3-std-terms/backup-{hi,mr}-plain/ and build from there (reproducible).
+- Built from backup-{hi,mr}-plain/ copies (sha256 equal to AI_translation plain, backup-plain-SHA256SUMS).
+- 2026-12-02 resumed: next = pi-3 rules in build_std.py (HR3/MR3 + DEC D30/D31), terms.py, then outputs.
+- Applied pi-3 rules: HR3/MR3 (pi-1/pi-2 forms for pi-3 plain wording), DEC D30 (method terms) + D31 (title), D26 pattern paridev.
+- saṃkilesika rule takes the feminine plain too; profile_rules: pi-2 FIX/SYNC dropped (they live in the carried pi-2 std), LESSONS (pi-2 post-approval loans etc.) on every sense, PI3_FIX at the end.
+- terms.py: pi-2 rows src 'pi-2', OCC on pi-3.md, new rows D30 saṅgaha (footnote), D30 sampayutta, D31 title; EXTRA_BRACKETS for the other method words.
+- First full pi-3 build (no write): hi 415/661 changed, mr 424/660. No LESSON fired in Hindi.
+- make_term_list.py adapted (P2 footnotes, from pi-1/pi-2/new).
+- PI3_FIX added (pi-1 forms nāsaññā/adhipati/pītikā, sambuddha सम्बुद्ध, yuttā सम्प्रयुक्त, kehici meaning fix, MR saṃsaṭṭha agreement).
+- check_std.py adapted: PAIRS pi-3, genders for संग्रह/विप्रयोग…, check 4 over pi-2 and pi-1 carry sources ({src}-differences-*.tsv), check 5 with D30/D31/pi-3 items, LEFT + pi-2 lesson loans.
+- 2026-12-02: running build --write, make_term_list, check_std in background (first try failed: $PY quoting). Chapter texts being copied to scratchpad/text/{hi,mr} for counts.
+- build --write, make_term_list, check_std all exit 0. Text counts (plain): hi आंशिक 212 (kehici), शामिल 400 / बाहर 786 / जुड़ 459 / अलग 675; mr समाविष्ट 563 / बाहेर 622 / जोडलेल 459 / वेगळ 675; 1235 lines each.
+- check_std: pi-1 check now accepts pi-2's later approved forms (D15b/D20/D22 seen as NOT pi-1 before); plural endings ehi/īhi/ūhi (MR sahabhūmi false flag). Rerunning.
+- check rerun: all clean (parse 0, agreement 0, leftovers 0, NOT-approved 0; pi-1 17/26 senses carry pi-2's later forms as intended).
+- Counts for decisions gathered (Pāli pi-3: saṅgahit 1140, asaṅgahit 753, saṅgah-noun 240, sampayutt 452, vippayutt 638, sampayog 6, vippayog 4, nāmarūp 11, saḷāyatan 17, jarāmaraṇ 0, appamaññ 11, ārabbh 0, paṭisambhid 0, manoviññāṇ 10, kehici/kāhici 492; pi-1/pi-2 sampayutt+vippayutt keys 50/102). saḷāyatana has no termbase entry; text «छह इंद्रिय-क्षेत्र» 25 / «सहा इंद्रिय-क्षेत्र» 25. Next: decisions.md, summary.md.
+- decisions.md written (D30 method terms, D31 title, D32 forms not fitting; open pi-2 items with pi-3 counts).
+- summary.md write refused by the harness (report-file rule); its text goes in the reply. Removed run logs and __pycache__. Step 1 done.
+- 2026-12-02: fix1 started (fix1-brief.md, review-terms.md).
+- fix1 plan: #1/#4 kehici (MR काहींशी / काहींपासून), #2 locative formula (docs), #3 BT sampayutta, #5 FIX षडायतन, #6 manasi, #7 vokāra वोकार, #8 MR nāsaññā pi-1, #9 mātikā titles = pi-1, #10 drop maccu rule + D33, #11 प्रत्ययाकार, #12 naya one word (counts), #13 MR footnote + fr, #14 backport tsv by key + proposal, #15 MR saṅgahaṃ gatā संगृहीत, #16 anusvāra exception, Hindi singular नामरूप/षडायतन.
+- #12 counts (whole word): नय ND 66, check 185; विधि ND 29, check 24 (general word); पद्धत MR Ketkar 169 (general), Kosambi 2. Choice: नय both languages (D34), नयमुख; pi-1 nayo विधि = back-port.
+- fix1: build_std rules #6 #7 #9 #11 added; maccu rule dropped (#10, D33); MR saṅgahaṃ gatā संगृहीत (#15); D34 naya नय / नयमुख (#12). Backup of the step-1 build_std in scratchpad.
+- fix1: PI3_FIX kehici MR «काहींशी / काहींपासून» (#1), षडायतन in paccayā āyatanena (#5), MR nāsaññā pi-1 (#8).
+- fix1 #14: backport_by_key() in build_std writes the D30/D33/D34 same-key differences into decided-backport-*.tsv.
+- fix1: terms.py (#13 MR note, fr, #2 locative note, #15, #16, rows D33 maccu + D34 naya), make_term_list (#3 BT sampayutta, #16 header).
+- fix1 run 1: build reproducible (hashes identical); #9 rules widened (ārammaṇā plain विषय, feminine/plural forms); check_std REVIEW_LEFT gets the fix1 items. Rerunning.
+- fix1: decisions.md updated (D30 locative + kehici formula, D32 Uddeso, D33 maccu, D34 naya, #9 titles, D19 exception, singular, open items with the review's view).
+- fix1: backport_by_key marks other-sense keys (pi-2 vippayogo, saṅgaha; pi-1 saṅgaho) and skips duplicates. Final rebuild x2 + checks.
+- fix1: pi1-pi2-backport-proposal.md written. Waiting for final build/check, then summary.md edits.
+- fix1 done: build x2 identical (hi c6740e82…, mr b3007da9…), checks clean, summary.md corrections section + decisions.md + pi1-pi2-backport-proposal.md.
+- 2026-12-03 termbase sync started (termbase-sync-brief.md). Approved files + scripts copied to backup-before-termbase-sync/ (SHA256SUMS).
+- Step 1 of sync brief: build_std --write + make_term_list reproduce the 6 approved files byte for byte (sha256 = APPROVED.md).
+- sync: PI3_SYNC + SYNC_ADD written at the end of profile_rules.py (H1-H10, M1-M8; not needed: upādā, mātikā, kāmāvacarā, MR dhātukathā = Dhātukathā, MR uppannā already the text's form).
+- sync run 1: build --write + make_term_list done (hi 675 entries / 449 changed, mr 669 / 455; SYNC hi 29 + 14 added, mr 25 + 9 added).
+- sync: check_std review #9 no longer lists uppanna (H3 approved); build_std comment at the #9 uppanna rule. Adherence after run 1: hi 262 -> 42, mr 358 -> 45. check_std otherwise clean.
+- sync done: runs 1-3 identical (hi 9dd425ec…, mr 093520dd…), check_std clean, adherence hi 262->42, mr 358->45 (adherence-after-sync-*.txt); summary.md section added.

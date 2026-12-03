@@ -1,0 +1,16 @@
+chk-fn markers 62 definitions 62 brackets 0 …पे०… folded 110
+chk-fn-nobr markers 62 definitions 62 brackets 420 …पे०… folded 110
+merge:  pi-3-hindi-plain.md: FAIL; 578 segments; dashes 0; double-blank False
+merge-fn: book.md: OK; 578 segments; dashes 0; double-blank False
+verify chapters OK: 16/16; book: pi3-hi-body.md segments 578 OK 
+chapter ids: 0 other than OK/trailing; fn copies OK 16/16
+align: repeated Pāli sentences: 27; with differing Marathi: 5; lines compared whole: 356
+align nobr: repeated Pāli sentences: 27; with differing Marathi: 0; lines compared whole: 356
+align hidden: uneven lines 356 | unmatched repeated sentences: 0
+adherence: checked 8442; misses 262
+agrscan: total 7 unique 6
+dhscan2: total 267 unique 155
+approved: 6/6 OK
+backup-hi-text: 17/17 OK
+backup-hi-plain: backup-hi-plain/pi-3-pali-hindi-termbase-plain.md: OK
+fn_convert: VALID

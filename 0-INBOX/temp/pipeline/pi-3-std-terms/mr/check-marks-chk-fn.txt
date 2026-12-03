@@ -1,0 +1,32 @@
+== 1-uddeso.md
+OK
+== 10-navamanayo.md
+OK
+== 11-dasamanayo.md
+OK
+== 12-ekadasamanayo.md
+OK
+== 13-dvadasamanayo.md
+OK
+== 14-terasamanayo.md
+OK
+== 15-cuddasamanayo.md
+OK
+== 2-pathamanayo.md
+OK
+== 3-dutiyanayo.md
+OK
+== 4-tatiyanayo.md
+OK
+== 5-catutthanayo.md
+OK
+== 6-pancamanayo.md
+OK
+== 7-chatthanayo.md
+OK
+== 8-sattamanayo.md
+OK
+== 9-atthamanayo.md
+OK
+== preamble.md
+OK

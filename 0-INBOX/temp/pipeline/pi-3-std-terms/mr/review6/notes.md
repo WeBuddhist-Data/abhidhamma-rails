@@ -1,0 +1,58 @@
+# review6 notes (started)
+
+## Read so far
+- profile, decisions D30-34, footnotes-mr (10: अव्याकृत लौकिक हेतू ग्रन्थ योग परामर्श प्रत्यय शैक्ष/अशैक्ष काम संग्रह), brackets.tsv (62), summary.md
+
+- read pi-2 mr review6 (patterns: agreement at distance, half-done pairs, pronouns/relatives, swap overreach, fn placement, double bracket, everyday काम)
+- read hi pi-3 review6 (major ^3-94/^3-486 neva dassanena title; minor: चित्त रूपी dropped, sappaccayā, ^3-352 fn on summary verse, missing योग fn ^3-453, missing संग्रह brackets, ^3-5 धम्मसंगणी, comma anidassanasappaṭighā, विभङ्ग). CHECK SAME IN MR.
+- tools: review6/blk.py (show/bk/grep/diff), review6/py wrapper; scratch copies in session scratchpad now/ bk/ pi/ p1/
+- ch1 ^3-1..^3-5 fine (^3-5 has धम्मसंगणी (धम्मांची गणना), so the Hindi ^3-5 error absent). Headings never carry brackets/fns (consistent policy).
+- ^3-6..9 counting formula OK; "किती गोष्टींत असंगृहीत" (गोष्टींत added; from plain).
+- inv.py -> inv.tsv (985 change types, 5826 changes). Spot: upādāna «स्वतः उपादानाचा प्रकार असलेले» = pi-1 approved (ok).
+- titles.py + tcmp.py: bāhiramātikā ^3-77..^3-170 vs pi-1 MR: 172 same, 19 differ only by D30 (जोडलेले/वेगळे -> सम्प्रयुक्त/विप्रयुक्त, expected), 0 other. Hindi's ^3-94, चित्त रूपी, sappaccayā, comma issues ABSENT in MR.
+- note: apparatus label पाठभेद (^3-112) vs लेखनभेद elsewhere? check. ग्रंथ (book, anusvāra) in ^3-5, ^3-112 vs ग्रन्थ term — human note.
+- scan.py: kehici+ 212/212 (84 samp/128 vipp) OK; na kehici 280/280 OK (conj formula uses nominative list + यांच्यापासून, fine); Natthi 44/44; *saṅgahena 77 each OK; pe 110/110; sampayoga 6/6 incl. summary-verse paraphrase "कशाशीही सम्प्रयुक्त आढळत नाहीत" (^3-305, 3-408) ok.
+- MINOR: summary verses jīvitaṃ «जीवनशक्ती» (^3-227, 3-305, 3-318, 3-408, 3-455, 3-518; 6) vs termbase jīvitaṃ: जीवन. check Hindi?
+- gscan.py (prev-word gender vs term) 6 hits, all false (आलम्बन करणारे). Pronoun/relative scans 0. copula-participle scan 0 wrong. Agreement looks clean so far.
+- dist.py: distinctions per block ok (diffs = false positives: somanassa, मनस्कार, उद्भव, षडायतन, oblique चेतने). phassa/phoṭṭhabba 34/14 exact; vedanā/saññā/saṅkhāra/ārammaṇa exact; hetu 155/157 (3-94, 3-486 title repeats हेतू - ok as pi-1).
+- summary verses ^3-352/^3-447 Paccaye «प्रतीत्यसमुत्पादाच्या भागात» vs ^3-190 Padāni paccayākāre «प्रत्ययाकारातील पदे» (human note?). ch10 ^3-352 संगृहीत: check fn (Hindi minor).
+- fn.py/fnfirst.py: 76 markers, each file own defs, order ok, all defs = footnotes-mr.tsv text. First-occurrence per chapter correct for all 10 notes; ch10 summary-verse संगृहीत (saṅgahaṃ gatā) has no note (good; Hindi's issue absent). योग note at ^3-453 present (Hindi missed). kāma only in कामलोकातील भव (no note, correct). हेतू notes on root sense.
+- brk.py/brk2.py: brackets — new D30 terms bracketed at first Pāli occurrence per chapter (asaṅgaha at ^3-170 present, Hindi missed). चक्षुविज्ञान etc. compounds never bracketed (consistent policy); X-इन्द्रिय compound members not bracketed (Pāli lacks bare form). No bracket on सम्प्रयुक्त paraphrase of sampayoge (^3-305/408). OK.
+- brk3: all 419 brackets on lines whose Pāli has the form; none repeated in a chapter; no double brackets.
+- brk4: no missing standalone brackets (hits were false: satta, iddhipāda).
+- NEXT: consistency (ident.py: identical Pāli segment -> Marathi variants), then sample reading.
+- ident.py: 1196 aligned Pāli segments, all variants = case postposition by verb or आहे/आहेत by number (checked 3-31, 3-233, 3-243: sg subjects). 11 blocks unaligned (verses).
+- no-retranslation: inv filtered to non-plain-word changes = 40 types, all brackets/grammar/term (ok).
+- headings: all 64 headings checked vs Pāli+backup: fine (नय m, D30, D31 title, मूळ यादी for mātikā).
+- READ OK: 3-1..3-5, 3-6..3-9, 3-11, 3-14, 3-17, 3-19, 3-22, 3-25, 3-38, 3-45, 3-49, 3-51..3-54, all headings
+- MINOR ^3-71: «जन्म दोन स्कन्ध… वार्धक्य दोन स्कन्ध…» nominative left (should be स्कन्धांत) — only place (scan of count+noun outside lists).
+- READ OK: 3-57, 3-61..3-70, 3-72
+- READ OK: 3-73..3-78, 3-93, 3-94 (neva dassanena = pi-1 form, Hindi major absent), 3-124, 3-130, 3-146, 3-168, 3-170
+- READ OK ch3 all: 3-171..3-178
+- READ OK ch4: 3-179..3-181, 3-183, 3-186, 3-188..3-190
+- MINOR confirmed: jīvitaṃ «जीवनशक्ती» in 6 summary verses; Hindi has जीवन (termbase both जीवन).
+- READ OK: summary verses 3-178, 3-190, 3-192, 3-227, 3-305, 3-316, 3-318, 3-352, 3-408, 3-416, 3-447, 3-455, 3-518 (consistent between repeats).
+- READ OK ch6: 3-193..3-195, 3-199, 3-202, 3-205, 3-210 (diff), 3-212, 3-218, 3-226, 3-227
+- READ OK ch7: 3-228..3-231, 3-236, 3-238, 3-239, 3-242, 3-245
+- READ OK ch7: 3-249..3-251, 3-262, 3-263, 3-269, 3-286, 3-293, 3-300, 3-305
+- READ OK ch8 all 3-306..3-316; ch9 3-317, 3-318
+- READ OK ch10: 3-319..3-321, 3-330, 3-333, 3-342, 3-349, 3-350, 3-352
+- nums.py: count numerals (khandha/āyatana/dhātu) match Pāli in order in all 578 blocks (2 diffs = pañcakkhandhā subject in 3-2, 3-21; fine).
+- READ OK ch11: 3-353, 3-355, 3-357, 3-360, 3-362, 3-366, 3-367, 3-370
+- READ OK ch11: 3-374, 3-377, 3-381, 3-384, 3-390
+- READ OK ch11: 3-394, 3-396, 3-399, 3-401, 3-404, 3-406, 3-408
+- brackets: missing-bracket candidates all X-इन्द्रिय compounds or paññāsa (fifty): ok
+- READ OK ch12 all: 3-409..3-416
+- READ OK ch13: 3-417..3-419, 3-421, 3-423, 3-427, 3-433, 3-447
+- READ OK ch13: 3-437..3-439, 3-442, 3-444
+- READ OK ch14 all: 3-448..3-455
+- READ OK ch15: 3-456..3-463
+- READ OK ch15: 3-465, 3-469, 3-472, 3-474, 3-475, 3-477, 3-482
+- READ OK ch15: 3-485, 3-486, 3-489, 3-491, 3-497, 3-501
+- READ OK ch15: 3-504, 3-507, 3-510, 3-512, 3-514, 3-516, 3-517
+- READ OK ch4: 3-182, 3-184, 3-187; ch11: 3-358, 3-369, 3-379, 3-387, 3-392, 3-402
+- READ OK ch13: 3-420, 3-425, 3-429, 3-431, 3-435, 3-441, 3-445; ch15: 3-466, 3-479, 3-494, 3-499
+- READ OK ch6: 3-208, 3-215, 3-221; ch7: 3-275, 3-281; ch10: 3-325, 3-337, 3-345; ch15: 3-509, 3-513 (sample now ~252 blocks)
+- jīvitindriya = जीवितेन्द्रिय 5 + Pāli brackets 4, चक्षुरिन्द्रिय 28: consistent. Sample count by list = 237; reading 16 more
+- READ OK: 3-372, 3-383, 3-397, 3-405, 3-422, 3-430, 3-440, 3-468, 3-481, 3-488, 3-496, 3-503, 3-511, 3-515, 3-80, 3-100. Sample = 253 blocks + 64 headings. Writing review6-mr.md
+- DONE: review6-mr.md written (0 major, 2 minor)

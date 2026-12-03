@@ -1,0 +1,11 @@
+OK  1 leftover plain wording: 0
+OK  2 धर्म / कर्म (not कर्मान्त): 0
+OK  4 method terms (अंशतः, समाविष्ट, जोडलेल्या, वेगळ्या, बाहेर): 0
+OK  5 इंद्रिय-क्षेत्र / तत्त्व / समूह: 0
+OK  6a f / oblique adjective before a direct धम्म: 0
+OK  6b «ज्या / त्या / अशा धम्म» (direct): 0
+OK  6c genitive gender: 0
+OK  6d feminine participle predicate: 0
+OK  3 चेतना for viññāṇa: 0
+OK  7 footnotes paired, in order: 0
+footnotes 76 markers, 76 definitions 

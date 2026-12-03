@@ -1,0 +1,1 @@
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/merge-fn/book.md: OK; 578 segments; dashes 0; double-blank False

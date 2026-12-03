@@ -1,0 +1,18 @@
+…पे०… 110 in 391 blocks
+OK  rework all   608/608 D30: the counting formula in the locative («… एका स्कन्धात, अकरा आयतनांत, अकरा धातूंत संगृ  ['3-6', '3-7', '3-8', '3-9']
+OK  rework all    32/32 D30: a single count in the partial forms («तीन स्कन्धांच्या बाहेर आहेत, पण …», «कोणत्याही   ['3-14', '3-17', '3-19', '3-67']
+OK  rework all   259/259 D30: «किती गोष्टींच्या बाहेर» → «किती गोष्टींत असंगृहीत» (*katihi asaṅgahitā*)  ['3-6', '3-7', '3-8', '3-9']
+OK  rework ^3-64 3-65   6/6 नामरूप and षडायतन are singular (Pāli *nāmarūpaṃ*, *saḷāyatanaṃ*, *saṅgahitaṃ*): ^3-64, ^3-  ['3-64', '3-65']
+OK  rework ^3-318 3-518   2/2 summary verses ^3-318, ^3-518 *iccete sattacattālīsa dhammā*: «अशा या सत्तेचाळीस घटना» (f)  ['3-318', '3-518']
+OK  rework ^3-190   1/1 summary verse ^3-190 *padāni paccayākāre* (summary.md #11, ākāre प्रत्ययाकार): «परस्परावलं  ['3-190']
+OK  rework ^3-352 3-447   2/2 summary verses ^3-352, ^3-447 *navamassa padassete niddese saṅgahaṃ gatā*: the ninth *pada  ['3-352', '3-447']
+OK  rework ^3-455   1/1 ^3-455 *upādānavippayuttehi anupādāniyehi*: pi-1's wording (nikkhepa ^1-1564 «उपादानापासून  ['3-455']
+OK  rework ^3-227 3-455   2/2 summary verses ^3-227, ^3-455 *samuṭṭhāna* (abbreviating *cittasamuṭṭhānā*): pi-1's title   ['3-227', '3-455']
+OK  rework ^3-316   1/1 summary verse ^3-316 *upekkhakāya* (the *upekkhāsahagatā* title): pi-1's «उपेक्षेसह असलेले  ['3-316']
+OK  rework all    34/34 *tika* / *duka* as pi-1's Marathi labels (term-list duka «दुहेरी गट», tika «तिहेरी गट»; su  ['3-2-1-7-0', '3-2-1-8-0', '3-190', '3-6-1-1-0']
+OK  rework raw     1/1 fix6 (Hindi minor 8): ^3-112 variant note *vibha. dukapañhāpucchake*: the book is the Vibh  ['3-112']
+OK  rework pāli    2/2 fix6 (review6 minor 1): ^3-71 the elided counting items *jāti dvīhi khandhehi… jarā dvīhi   ['3-71']
+OK  rework pāli    6/6 fix6 (review6 minor 2): *jīvitaṃ* in the six summary verses (^3-227, 305, 318, 408, 455, 5  ['3-227', '3-305', '3-318', '3-408']
+brackets 419 footnotes 76 FN_ALT 0
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/AI_translation/marathi/pi-3-marathi-plain-rails_split_chapters
+EXIT 0

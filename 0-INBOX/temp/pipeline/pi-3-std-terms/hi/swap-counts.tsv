@@ -1,0 +1,115 @@
+kind	rule	changes	expected	pali_count_in_changed_blocks
+family	Dhātukathā (D31)	3	3	3
+family	naya (D34)	15	15	15
+family	naya: esa nayo (D34)	2	2	2
+family	nayamukha (D34)	1	1	1
+family	mātikā	4	4	5
+family	dhammasaṅgaṇī	1	1	1
+family	sammāsambuddha	1	1	1
+family	cakkhuviññāṇa	10	10	10
+family	sotaviññāṇa	4	4	4
+family	ghānaviññāṇa	4	4	4
+family	jivhāviññāṇa	4	4	4
+family	kāyaviññāṇa	4	4	4
+family	cakkhuindriya	28	28	28
+family	sotaindriya	3	3	3
+family	ghānaindriya	3	3	3
+family	jivhāindriya	3	3	3
+family	kāyaindriya	7	7	7
+family	manoviññāṇa	10	10	10
+family	manindriya	9	9	9
+family	cakkhu (organ)	42	42	45
+family	sota (organ)	4	4	4
+family	ghāna (organ)	4	4	4
+family	jivhā (organ)	4	4	4
+family	kāya (organ)	4	4	4
+family	jīvitindriya	5	5	5
+family	indriya (named)	133	133	136
+family	aññindriya …	33	33	44
+family	indriya	22	22	246
+family	dhamma: mind-object	20	20	20
+family	kammabhava	10	10	10
+family	upapattibhava	2	2	2
+family	kāmabhava	2	2	2
+family	rūpabhava / arūpabhava	10	10	10
+family	nevasaññānāsaññābhava	6	6	6
+family	asaññābhava	8	8	8
+family	saññābhava	2	2	2
+family	vokāra (review #7)	16	16	16
+family	saḷāyatana	17	17	17
+family	āyatana	1194	1194	1211
+family	rūpakkhandha	22	22	24
+family	khandha	1155	1155	1177
+family	kusala	7	7	7
+family	akusala	7	7	7
+family	abyākata	2	2	2
+family	vipāka	20	20	20
+family	upādinna	18	18	18
+family	kāmāvacara	8	8	8
+family	rūpāvacara	8	8	8
+family	arūpāvacara	8	8	8
+family	cetasika	10	10	10
+family	āsava	91	91	109
+family	kilesa	59	59	175
+family	saṃkilesika (meaning fix 4)	42	42	42
+family	paṭiccasamuppāda	7	7	5
+family	paccaya	63	63	73
+family	sappaccaya	7	7	7
+family	paccayākāra (review #11)	1	1	1
+family	nāmarūpa	11	11	11
+family	rūpa (matter)	5	5	35
+family	viññāṇa	30	30	64
+family	cetanā	12	12	12
+family	vedanā	76	76	76
+family	saññā	29	29	51
+family	saṅkhāra	35	35	35
+family	phoṭṭhabba	14	14	14
+family	phassa	34	34	34
+family	manasikāra	13	13	13
+family	vitakka	34	34	34
+family	vicāra	34	34	34
+family	pīti	26	26	26
+family	upekkhā	20	20	32
+family	somanassa	0	0	11
+family	domanassa	10	10	21
+family	avijjā	20	20	20
+family	upādāna	37	37	38
+family	paridevo	9	9	9
+family	upāyāsa	10	10	10
+family	citta	156	156	98
+family	hetu	155	155	155
+family	saṃyojana	11	11	11
+family	gantha	11	11	11
+family	ogha	11	11	13
+family	yoga	11	11	11
+family	nīvaraṇa	11	11	11
+family	parāmāsa	57	57	65
+family	saṅgaha / asaṅgaha (noun)	5	5	10
+family	sampayoga / vippayoga (noun)	7	7	10
+family	saṅgahaṃ gatā (review #15)	2	2	2
+family	saṅgahena (khandha-, āyatana-, dhātu-)	231	231	230
+family	kehici (meaning fix 1)	212	212	212
+family	sampayutta	369	369	452
+family	vippayutta	543	543	638
+family	asaṅgahita	781	781	753
+family	saṅgahita	394	394	387
+family	ārammaṇa	74	74	74
+family	micchatta / sammatta	12	12	12
+family	sammappadhāna	11	11	11
+family	satipaṭṭhāna	11	11	11
+family	iddhipāda	9	9	9
+family	appamaññā	11	11	11
+family	jhāna	9	9	9
+family	bojjhaṅga	11	11	11
+family	sati	0	0	25
+family	vīriya	0	0	11
+family	samādhi	0	0	11
+family	samudaya	14	14	14
+family	maggasacca	13	13	13
+family	nirodha	9	9	9
+family	bhava	4	4	60
+family	sekkha / asekkha	16	16	16
+family	upādā	11	11	11
+family	dhātu	1236	1236	1241
+family	dhamma	2740	2740	2771
+family	kamma	0	0	10

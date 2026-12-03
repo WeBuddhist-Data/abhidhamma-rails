@@ -1,0 +1,69 @@
+342
+DIFF 3-79 Sukhāya vedanāya sampayuttā dhammā 
+   pi1 1-M1-2 सुखद वेदनेशी जोडलेले 
+   pi3 सुखद वेदनेशी सम्प्रयुक्त
+DIFF 3-79 dukkhāya vedanāya sampayuttā dhammā 
+   pi1 1-M1-2 दुःखद वेदनेशी जोडलेले 
+   pi3 दुःखद वेदनेशी सम्प्रयुक्त
+DIFF 3-80 Adukkhamasukhāya vedanāya sampayuttā dhammā 
+   pi1 1-M1-2 न दुःखद न सुखद वेदनेशी जोडलेले 
+   pi3 न दुःखद न सुखद वेदनेशी सम्प्रयुक्त
+NOKEY 3-97 Parittārammaṇā [parittāramaṇā ( | मर्यादित आलम्बन असलेले
+NOKEY 3-2-1-8-0 ##### Dukaṃ | ##### दुहेरी गट
+DIFF 3-111 hetū ceva hetusampayuttā ca dhammā 
+   pi1 1-M2-5 स्वतः हेतू असलेले व हेतूंशीही जोडलेले 
+   pi3 स्वतः हेतू असलेले व हेतूंशीही सम्प्रयुक्त
+DIFF 3-112 hetuvippayuttā dhammā 
+   pi1 1-M2-3 हेतूंपासून वेगळे 
+   pi3 हेतूंपासून विप्रयुक्त
+NOKEY 3-112  na hetū ahetukā [na hetū ahetukā (syā | स्वतः हेतू नसलेले, हेतू नसलेले
+DIFF 3-113 hetusampayuttā dhammā 
+   pi1 1-M2-3 हेतूंशी जोडलेले 
+   pi3 हेतूंशी सम्प्रयुक्त
+DIFF 3-113 hetusampayuttā ceva na ca hetū dhammā 
+   pi1 1-M2-5 हेतूंशी जोडलेले, पण स्वतः हेतू नसलेले 
+   pi3 हेतूंशी सम्प्रयुक्त, पण स्वतः हेतू नसलेले
+NOKEY 3-113  na hetū sahetukā dhammā | स्वतः हेतू नसलेले, हेतूंसह असलेले
+DIFF 3-125 āsavā ceva āsavasampayuttā ca dhammā 
+   pi1 1-M2-18 स्वतः आस्रव असलेले व आस्रवांशीही जोडलेले 
+   pi3 स्वतः आस्रव असलेले व आस्रवांशीही सम्प्रयुक्त
+DIFF 3-126 āsavavippayuttā dhammā 
+   pi1 1-M2-16 आस्रवांपासून वेगळे 
+   pi3 आस्रवांपासून विप्रयुक्त
+NOKEY 3-127  āsavavippayuttā sāsavā dhammā | आस्रवांपासून विप्रयुक्त, आस्रवांचा विषय होणारे
+NOKEY 3-128  āsavavippayuttā anāsavā dhammā | आस्रवांपासून विप्रयुक्त, आस्रवांचा विषय न होणारे
+DIFF 3-129 Āsavasampayuttā dhammā 
+   pi1 1-M2-16 आस्रवांशी जोडलेले 
+   pi3 आस्रवांशी सम्प्रयुक्त
+DIFF 3-129 āsavasampayuttā ceva no ca āsavā dhammā 
+   pi1 1-M2-18 आस्रवांशी जोडलेले, पण स्वतः आस्रव नसलेले 
+   pi3 आस्रवांशी सम्प्रयुक्त, पण स्वतः आस्रव नसलेले
+DIFF 3-131 parāmāsavippayuttā dhammā 
+   pi1 1-M2-52 परामर्शापासून वेगळे 
+   pi3 परामर्शापासून विप्रयुक्त
+NOKEY 3-132  parāmāsavippayuttā parāmaṭṭhā dhammā | परामर्शापासून विप्रयुक्त, परामर्शाचा विषय होणारे
+NOKEY 3-133  parāmāsavippayuttā aparāmaṭṭhā dhammā | परामर्शापासून विप्रयुक्त, परामर्शाचा विषय न होणारे
+DIFF 3-134 Parāmāsasampayuttā dhammā 
+   pi1 1-M2-52 परामर्शाशी जोडलेले 
+   pi3 परामर्शाशी सम्प्रयुक्त
+DIFF 3-139 cittasampayuttā dhammā 
+   pi1 1-M2-58 चित्ताशी जोडलेले 
+   pi3 चित्ताशी सम्प्रयुक्त
+DIFF 3-141 Cittavippayuttā dhammā 
+   pi1 1-M2-58 चित्तापासून वेगळे 
+   pi3 चित्तापासून विप्रयुक्त
+DIFF 3-153 kilesā ceva kilesasampayuttā ca dhammā 
+   pi1 1-M2-81 स्वतः क्लेश असलेले व क्लेशांशीही जोडलेले 
+   pi3 स्वतः क्लेश असलेले व क्लेशांशीही सम्प्रयुक्त
+DIFF 3-154 kilesavippayuttā dhammā 
+   pi1 1-M2-78 क्लेशांपासून वेगळे 
+   pi3 क्लेशांपासून विप्रयुक्त
+NOKEY 3-155  kilesavippayuttā saṃkilesikā dhammā | क्लेशांपासून विप्रयुक्त, क्लेशांचा विषय होणारे
+NOKEY 3-156  kilesavippayuttā asaṃkilesikā dhammā | क्लेशांपासून विप्रयुक्त, क्लेशांचा विषय न होणारे
+DIFF 3-157 kilesasampayuttā dhammā 
+   pi1 1-M2-78 क्लेशांशी जोडलेले 
+   pi3 क्लेशांशी सम्प्रयुक्त
+DIFF 3-157 kilesasampayuttā ceva no ca kilesā dhammā 
+   pi1 1-M2-81 क्लेशांशी जोडलेले, पण स्वतः क्लेश नसलेले 
+   pi3 क्लेशांशी सम्प्रयुक्त, पण स्वतः क्लेश नसलेले
+{'same': 172, 'diff': 19, 'nokey': 10, 'mismatch': 0}

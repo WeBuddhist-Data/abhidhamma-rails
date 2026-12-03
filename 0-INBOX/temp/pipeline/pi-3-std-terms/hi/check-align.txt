@@ -1,0 +1,21 @@
+repeated Pāli sentences: 27; with differing Marathi: 5; lines compared whole: 356
+
+PĀLI: Upekkhāsahagatehi dhammehi ye dhammā vippayuttā, tehi dhammehi ye dhammā vippayuttā… te dhammā ekena khandhena dasahāyatanehi ekādasahi dhātūhi vippay
+   ['11:31'] जो धम्म उपेक्षा (उपेक्खा) के साथ होने वाले धम्मों से विप्रयुक्त हैं, उन धम्मों से जो धम्म विप्रयुक्त हैं… वे धम्म एक स्कन्ध, दस आयतनों और ग्यारह धातुओ
+   ['11:58'] जो धम्म उपेक्षा के साथ होने वाले धम्मों से विप्रयुक्त हैं, उन धम्मों से जो धम्म विप्रयुक्त हैं… वे धम्म एक स्कन्ध, दस आयतनों और ग्यारह धातुओं से विप्र
+
+PĀLI: Upekkhāsahagatehi dhammehi ye dhammā vippayuttā… te dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi terasahi dhātūhi saṅgahit
+   ['15:35'] जो धम्म उपेक्षा (उपेक्खा) के साथ होने वाले धम्मों से विप्रयुक्त हैं… वे धम्म, स्कन्धों की गिनती में अनिर्मित को छोड़कर, पाँच स्कन्धों में, बारह आयतनों
+   ['15:66'] जो धम्म उपेक्षा के साथ होने वाले धम्मों से विप्रयुक्त हैं… वे धम्म, स्कन्धों की गिनती में अनिर्मित को छोड़कर, पाँच स्कन्धों में, बारह आयतनों में, तेरह
+
+PĀLI: Saḷāyatanaṃ jātijarāmataṃ, dve ca tike na labbhare.
+   ['15:72'] षडायतन, जन्म, बुढ़ापा और मृत्यु; और तीन-तीन के वर्गीकरणों में दो लागू नहीं होते।
+   ['9:6'] षडायतन (सळायतन), जन्म, बुढ़ापा और मृत्यु; और तीन-तीन के वर्गीकरणों में दो लागू नहीं होते।
+
+PĀLI: Upekkhāsahagatā dhammā tīhi khandhehi dvīhāyatanehi sattahi dhātūhi saṅgahitā. Katihi asaṅgahitā? Dvīhi khandhehi dasahāyatanehi ekādasahi dhātūhi asa
+   ['2:113'] उपेक्षा (उपेक्खा) के साथ होने वाले धम्म तीन स्कन्धों में, दो आयतनों में, सात धातुओं में संगृहीत हैं। कितनों में असंगृहीत हैं? दो स्कन्धों में, दस आयतन
+   ['2:187'] उपेक्षा के साथ होने वाले धम्म तीन स्कन्धों में, दो आयतनों में, सात धातुओं में संगृहीत हैं। कितनों में असंगृहीत हैं? दो स्कन्धों में, दस आयतनों में, ग्
+
+PĀLI: Upekkhāsahagatā dhammā ekena khandhena sampayuttā; ekenāyatanena ekāya dhātuyā kehici sampayuttā. Katihi vippayuttā? Ekena khandhena dasahāyatanehi ek
+   ['7:48'] उपेक्षा (उपेक्खा) के साथ होने वाले धम्म एक स्कन्ध से सम्प्रयुक्त हैं; एक आयतन और एक धातु में से किन्हीं से सम्प्रयुक्त हैं। कितनों से विप्रयुक्त हैं? 
+   ['7:84'] उपेक्षा के साथ होने वाले धम्म एक स्कन्ध से सम्प्रयुक्त हैं; एक आयतन और एक धातु में से किन्हीं से सम्प्रयुक्त हैं। कितनों से विप्रयुक्त हैं? एक स्कन्ध,

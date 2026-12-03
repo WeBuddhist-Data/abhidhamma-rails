@@ -1,0 +1,22 @@
+OK  loan   2/2 बिल्कुल (Arabic bilkul) → सबसे: the summary verses «… और बिल्कुल अंत में छह» (*cha ca matt
+…पे०… 110 in 391 blocks
+OK  rework all    54/54 D30: «कितने धातुओं» → «कितनी धातुओं» (धातु f) in every question  ['3-6', '3-7', '3-8', '3-9']
+OK  rework all   643/643 D30: the counting formula in the locative («… एक स्कन्ध में, ग्यारह आयतनों में, ग्यारह धात  ['3-6', '3-7', '3-8', '3-9']
+OK  rework all   259/259 D30: «कितनों से असंगृहीत» → «कितनों में असंगृहीत» (katihi asaṅgahito)  ['3-6', '3-7', '3-8', '3-9']
+OK  rework all     2/2 D30: the elided count «जन्म दो स्कन्धों… बुढ़ापा दो स्कन्धों…» takes its «में» too (saṅgah  ['3-71']
+OK  rework all     8/8 D30: «… आयतनों के संग्रह से उनसे / उससे असंगृहीत» → «उनके / उसके साथ असंगृहीत» (the Pāli i  ['3-171', '3-172', '3-173', '3-174']
+OK  rework all    20/20 an adjective coordinated with a following धम्म («X वाली, पर / और Y वाले धम्म»; «चित्त से घ  ['3-86', '3-87', '3-108', '3-110']
+OK  rework all     2/2 «ऐसे धम्म जो … होने / करने वाली नहीं हैं» → «वाले» (the subject ऐसे धम्म)  ['3-146']
+OK  rework all     2/2 summary verse ^3-170 group: «ये सैंतालीस धम्म … लागू नहीं होतीं» → «होते»  ['3-318', '3-518']
+OK  rework all     1/1 summary verse ^3-316 (*upekkhakāya*, the dyads: padā / dhammā m): «उपेक्षा के साथ होने वाल  ['3-316']
+OK  rework all     6/6 the nominative plural of धातु: «अठारह / सत्रह / सात धातु» → «… धातुएँ» (mātikā ^3-2, ^3-40  ['3-2', '3-39', '3-178', '3-352']
+OK  rework all     2/2 summary verses: «विज्ञान के सात धातुएँ» → «विज्ञान की सात धातुएँ» (*viññāṇadhātuyo*)  ['3-352', '3-447']
+OK  rework ^3-64 3-65   6/6 D (step 3): नामरूप and षडायतन are singular (Pāli *nāmarūpaṃ*, *saḷāyatanaṃ*): ^3-64, ^3-65  ['3-64', '3-65']
+OK  rework all     2/2 major ^3-94, ^3-486: *neva dassanena na bhāvanāya pahātabbahetukā* as pi-1's approved titl  ['3-94', '3-486']
+OK  rework all    11/11 minor 1: *cittā / no cittā dhammā* as pi-1 «चित्त रूपी (न होने वाले) धम्म» (the summary ve  ['3-137', '3-138', '3-222', '3-223']
+OK  rework all     1/1 minor 2: *sappaccayā* as pi-1 «प्रत्ययों पर निर्भर रहने वाले धम्म» (^3-114)  ['3-114']
+OK  rework ^3-5    1/1 minor 6: ^3-5 *Sabbāpi dhammasaṅgaṇī* names the book, as pi-1's title: «धम्मसंगणी (धम्मों   ['3-5']
+OK  rework all     6/6 minor 7: *anidassanasappaṭighā* as pi-1 «दिखाई न देने वाले, पर टकराव वाले» (the comma)  ['3-109', '3-176', '3-211', '3-276']
+OK  rework raw     1/1 fix6 minor 8: ^3-112 variant note «विभंग» → «विभङ्ग» (D16 spelling)  ['3-112']
+brackets 420 footnotes 62 FN_ALT 0
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/AI_translation/hindi/pi-3-hindi-plain-rails_split_chapters

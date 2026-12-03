@@ -1,0 +1,18 @@
+chk-fn markers 76 definitions 76 brackets 0 …पे०… folded 110
+chk-fn-nobr markers 76 definitions 76 brackets 419 …पे०… folded 110
+merge:  pi-3-marathi-plain.md: FAIL; 578 segments; dashes 0; double-blank False
+merge-fn: book.md: OK; 578 segments; dashes 0; double-blank False
+verify chapters OK: 16/16; book: pi3-mr-body.md segments 578 OK 
+chapter ids: 0 other than OK/trailing; fn copies OK 16/16
+text_pe: 16 OK of 16 (0 other lines); marks: 16/16 OK
+align: repeated Pāli sentences: 75; with differing Marathi: 11; lines compared whole: 4
+align nobr: repeated Pāli sentences: 75; with differing Marathi: 6; lines compared whole: 4
+align hidden: uneven lines 4 | unmatched repeated sentences: 0
+adherence: checked 8441; misses 358
+titles: same 174 D30 only 19 pi-1 nikkhepa text 8 diff 0 notfound 0
+scans: 10 OK, 0 BAD; footnotes 76 markers, 76 definitions 
+approved: 6/6 OK
+termbase in place: identical to the approved std termbase
+backup-mr-text: 17/17 OK
+backup-mr-plain: backup-mr-plain/pi-3-pali-marathi-termbase-plain.md: OK
+fn_convert: VALID

@@ -1,0 +1,707 @@
+rule	block	pali_count	hindi_count	resolution	reason
+mātikā	3-1-3-0	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+cakkhu (organ)	3-2	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+cakkhu (organ)	3-21	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya (named)	3-2	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya (named)	3-60	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+aññindriya …	3-54	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-59	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-182	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-192	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-200	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-240	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-325	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-361	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-413	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-423	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+aññindriya …	3-465	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+indriya	3-50	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-51	6	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-52	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-53	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-54	13	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-55	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-56	10	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-57	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-58	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-59	26	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-173	7	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-181	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-182	15	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-192	17	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+indriya	3-195	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-197	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-199	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-200	13	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-236	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-237	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-238	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-239	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-240	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-308	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-309	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-322	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-323	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-324	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-325	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-357	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-358	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-359	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-360	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-361	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-410	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-411	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-412	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-413	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-420	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-421	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-422	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-423	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-449	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-457	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-462	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-463	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-464	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+indriya	3-465	8	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āyatana	3-65	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-66	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-182	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-192	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-203	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-204	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-242	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-305	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-310	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-318	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-327	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-362	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-408	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-413	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-425	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-466	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āyatana	3-518	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+rūpakkhandha	3-352	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpakkhandha	3-447	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+khandha	3-6	5	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-11	7	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-12	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-13	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-14	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-15	9	7	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-16	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-17	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-18	11	9	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-19	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-20	13	11	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-193	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-228	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-317	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-353	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-448	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+khandha	3-456	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-127	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-128	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-131	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-132	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-133	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-219	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-221	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-283	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-287	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-393	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-395	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-453	7	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-499	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-500	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+āsava	3-502	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+āsava	3-503	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-82	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-86	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-87	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-153	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-154	3	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-155	5	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-156	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-157	6	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-190	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-192	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-210	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-226	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-227	9	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-261	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-263	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-294	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-295	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-296	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-297	4	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-350	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-351	4	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-373	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-375	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-399	13	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-400	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-416	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-446	7	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-447	4	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-451	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-455	9	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-477	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-478	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-480	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kilesa	3-507	13	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-508	7	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kilesa	3-509	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paṭiccasamuppāda	3-352	0	1	apply	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+paṭiccasamuppāda	3-447	0	1	apply	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+paccaya	3-114	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-115	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-185	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-190	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-214	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-280	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-352	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-390	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-447	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+paccaya	3-496	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-6	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-11	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-12	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-13	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-14	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-15	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-16	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-17	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-18	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-19	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-20	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-64	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-193	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-227	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+rūpa (matter)	3-228	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-305	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-317	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-318	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-352	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-353	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-408	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-448	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-455	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+rūpa (matter)	3-456	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+rūpa (matter)	3-518	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-32	6	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-36	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-37	5	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-124	0	2	apply	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+viññāṇa	3-172	6	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-195	3	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+viññāṇa	3-234	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-307	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-320	3	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+viññāṇa	3-356	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+viññāṇa	3-418	3	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+viññāṇa	3-459	6	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-67	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-69	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-70	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-174	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-178	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-205	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-206	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-246	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-247	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-365	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-366	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-449	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-450	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-468	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-470	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saññā	3-471	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-239	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-309	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-324	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-360	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-412	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-422	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upekkhā	3-464	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-238	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-323	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-359	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-411	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-421	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+somanassa	3-463	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-192	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+domanassa	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-238	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-323	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-359	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-411	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-421	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+domanassa	3-463	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+upādāna	3-455	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+citta	3-24	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-28	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-32	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-37	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-145	3	8	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-146	3	8	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-172	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-188	5	10	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-195	0	2	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-224	5	10	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-227	2	6	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-232	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-234	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-292	5	10	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-306	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-307	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-314	6	11	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-316	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-320	0	2	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-349	5	10	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-352	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-354	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-396	6	11	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-418	0	2	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-445	5	10	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-447	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-455	2	6	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+citta	3-457	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-459	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+citta	3-504	6	11	ok	the citta compounds (cittasaṃsaṭṭhasamuṭṭhāna, -sahabhū, -ānuparivattī): one Pāli word, the Hindi names चित्त once per member («चित्त से घुला-मिला, चित्त से उत्पन्न और चित्त का अनुसरण करने वाला»); every मन there is citta
+ogha	3-318	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+ogha	3-518	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+parāmāsa	3-132	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-133	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-221	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-287	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-395	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-453	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-502	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+parāmāsa	3-503	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+saṅgaha / asaṅgaha (noun)	3-1	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+saṅgaha / asaṅgaha (noun)	3-2-1-0	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+saṅgaha / asaṅgaha (noun)	3-170	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+saṅgaha / asaṅgaha (noun)	3-352	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+saṅgaha / asaṅgaha (noun)	3-447	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sampayoga / vippayoga (noun)	3-1	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayoga / vippayoga (noun)	3-7-1-0	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayoga / vippayoga (noun)	3-305	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+saṅgahena (khandha-, āyatana-, dhātu-)	3-454	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+sampayutta	3-229	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-230	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-232	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-234	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-235	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-237	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-238	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-239	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-240	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-241	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-242	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-243	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-244	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-248	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-249	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-250	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-251	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-252	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-253	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-254	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-255	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-256	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-258	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-259	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-264	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sampayutta	3-265	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sampayutta	3-267	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-268	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-277	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-279	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-282	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-285	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-286	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-288	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-291	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-294	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-297	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-299	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sampayutta	3-301	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sampayutta	3-302	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-303	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-316	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+sampayutta	3-319	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-320	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-321	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-322	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-323	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-324	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-325	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-326	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-327	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-328	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-329	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-330	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-331	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-332	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-333	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-334	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-335	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-336	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-337	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-338	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-339	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-340	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-341	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-342	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-343	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-344	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-345	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-346	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-347	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-348	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-350	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-351	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-352	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-409	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-411	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-412	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-413	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-415	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-416	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-448	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-449	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-452	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+sampayutta	3-454	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-228	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-229	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-230	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-231	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-232	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-233	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-234	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-235	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-236	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-237	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-238	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-239	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-240	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-241	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-242	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-243	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-244	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-245	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-246	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-247	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-248	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-249	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-250	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-251	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-252	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-253	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-254	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-255	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-256	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-257	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-258	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-259	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-260	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-261	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-262	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-263	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-264	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-265	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-266	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-267	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-268	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-269	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-270	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-271	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-272	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-273	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-274	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-275	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-276	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-277	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-278	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-279	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-280	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-281	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-282	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-283	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-284	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-285	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-286	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-287	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-288	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-289	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-290	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-291	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-292	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-293	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-294	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-295	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-296	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-297	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-298	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-299	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-300	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-301	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-302	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-303	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-304	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-305	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-306	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-307	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-308	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-309	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-310	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-311	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-312	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-313	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-314	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-315	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-316	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-353	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-354	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-355	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-356	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-357	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-358	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-359	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-360	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-361	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-362	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-363	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-364	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-365	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-366	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-367	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-368	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-369	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-370	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-371	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-372	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-373	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-374	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-375	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-376	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-377	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-378	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-379	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-380	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-381	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-382	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-383	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-384	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-385	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-386	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-387	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-388	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-389	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-390	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-391	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-392	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-393	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-394	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-395	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-396	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-397	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-398	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-399	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-400	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-401	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-402	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-403	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-404	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-405	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-406	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-407	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+vippayutta	3-408	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-409	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-410	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-411	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-412	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-413	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-414	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-415	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-416	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-448	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-449	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-450	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-451	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-452	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-453	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-454	4	3	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+vippayutta	3-455	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+asaṅgahita	3-14	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-17	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-19	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-67	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-68	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-83	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-84	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-85	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-90	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-102	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-103	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-110	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-117	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-119	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-140	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-143	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-146	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-150	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-151	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-152	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-161	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-166	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-4-1-0	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+asaṅgahita	3-190	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+asaṅgahita	3-5-1-0	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+asaṅgahita	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+asaṅgahita	3-459	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-464	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-473	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-476	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-481	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-484	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-488	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-493	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-512	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+asaṅgahita	3-514	2	3	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-42	1	2	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-115	1	2	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-4-1-0	0	1	apply	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-189	3	4	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-190	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-5-1-0	1	2	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+saṅgahita	3-192	9	10	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+sati	3-2	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-60	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-72	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-184	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-192	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-208	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-240	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-249	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-325	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-331	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-361	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-366	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-413	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-416	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-423	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-429	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-465	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+sati	3-471	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-240	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-325	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-361	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-413	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-423	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+vīriya	3-465	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-54	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-59	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-200	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-240	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-325	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-361	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-413	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-423	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+samādhi	3-465	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+nirodha	3-318	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+nirodha	3-518	0	1	skip	HONLY: the Pāli block lacks the term: the Hindi wording renders another word or sense here; left unchanged (leftover.py lists every such block)
+bhava	3-66	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-67	4	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-68	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-69	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-70	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-174	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-178	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-204	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-205	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-206	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-244	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-245	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-246	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-247	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-329	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-363	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-364	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-365	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-366	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-413	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-427	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-449	2	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-450	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-467	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-468	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-469	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-470	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+bhava	3-471	3	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhātu	3-0	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhātu	3-5	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhātu	3-192	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhātu	3-416	7	6	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhātu	3-518	5	4	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	0	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-5	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-25	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-29	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-33	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-38	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+dhamma	3-82	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-83	2	1	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-197	10	8	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-210	86	85	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-227	54	52	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-261	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-262	3	2	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-305	7	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-318	12	10	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-373	8	7	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-374	8	7	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-408	16	14	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-449	14	12	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-451	94	93	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-455	59	57	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-477	6	5	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-478	10	9	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+dhamma	3-487	4	5	ok	MORE: in the pi-3 plain this wording renders only this term; the Hindi spells out what the Pāli abbreviates (…pe…, …) or leaves implied, or repeats the noun
+dhamma	3-518	15	13	ok	FEWER: the Hindi has fewer matches than the Pāli (a compound or list member rendered once, a pronoun, another wording); every Hindi match is in a block with the term and is the term
+kamma	3-66	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-182	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-192	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-204	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-244	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-329	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-363	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-413	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-427	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)
+kamma	3-467	1	0	ok	ZERO: the plain has another wording here (checked by leftover.py)

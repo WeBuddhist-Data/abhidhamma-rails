@@ -1,0 +1,32 @@
+== 1-uddeso.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/1-uddeso.md: OK (11 lines, dashes match)
+== 10-navamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/10-navamanayo.md: OK (43 lines, dashes match)
+== 11-dasamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/11-dasamanayo.md: OK (67 lines, dashes match)
+== 12-ekadasamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/12-ekadasamanayo.md: OK (13 lines, dashes match)
+== 13-dvadasamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/13-dvadasamanayo.md: OK (40 lines, dashes match)
+== 14-terasamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/14-terasamanayo.md: OK (15 lines, dashes match)
+== 15-cuddasamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/15-cuddasamanayo.md: OK (77 lines, dashes match)
+== 2-pathamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/2-pathamanayo.md: OK (193 lines, dashes match)
+== 3-dutiyanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/3-dutiyanayo.md: OK (15 lines, dashes match)
+== 4-tatiyanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/4-tatiyanayo.md: OK (19 lines, dashes match)
+== 5-catutthanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/5-catutthanayo.md: OK (10 lines, dashes match)
+== 6-pancamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/6-pancamanayo.md: OK (44 lines, dashes match)
+== 7-chatthanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/7-chatthanayo.md: OK (93 lines, dashes match)
+== 8-sattamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/8-sattamanayo.md: OK (20 lines, dashes match)
+== 9-atthamanayo.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/9-atthamanayo.md: OK (10 lines, dashes match)
+== preamble.md
+0-INBOX/temp/pipeline/pi-3-std-terms/mr/chk-fn/preamble.md: OK (3 lines, dashes match)

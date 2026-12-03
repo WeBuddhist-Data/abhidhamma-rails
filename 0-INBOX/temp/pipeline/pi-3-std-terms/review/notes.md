@@ -1,0 +1,12 @@
+# review notes (pi-3 std-terms review)
+- Read: brief, profile, std-terms brief, pi-3 step1-brief, summary, decisions, notes, check-results, term-list rows 1-67.
+- Copying inputs to scratchpad/c (disk slow; pi-1 term-list dataless, brctl requested).
+- Finding: term-list row 66 bracket «सम्प्रयोग (सम्पयुत्त)» mismatched (should be सम्प्रयोग (सम्पयोग) or सम्प्रयुक्त (सम्पयुत्त)). Check brackets.tsv.
+- Finding: row 65 col "footnote for these readers" says "kept: kept:" (dup).
+- To check: kehici = 'partly' (ekadesa) per aṭṭhakathā? If so the "meaning fix" किन्हीं से is wrong.
+- Local copies in session scratchpad (c/). Scripts there: diff.py, look.py, keydiff.py, ctx.py.
+- kehici: positive uses all "...dhātuyā kehici sampayutt-/vippayutt-" (plain आंशिक 212); "na kehici/kāhici" rendered किसी भी/कोणत्याही already. MR काहींनी wrong case (needs -शी / -पासून). MAJOR.
+- Formula: ND "में संगृहीत" 44, "से संगृहीत" 0; plain में शामिल 307 / यांत समाविष्ट 302. Draft «से / -ने संगृहीत» unattested. MAJOR.
+- brackets row 41 sampayutta -> «सम्प्रयोग (सम्पयुत्त)» wrong; सम्प्रयुक्त lacks bracket. MAJOR (data).
+- Minors: paccayā āyatanena (saḷāyatana) = आयतन; manasi मनोयोग; vokāra घटक/समूह; MR nāsaññā; mātikā titles vs pi-1; ākāre; nayamukha; maccu/maraṇa crossed; footnote wording; decided-backport empty; MR saṅgahaṃ gatā agreement; anusvāra exception.
+- Agreement scan of std renderings: clean. Leftover scan: only manasi, vokāra(MR). No धर्म/कर्म.

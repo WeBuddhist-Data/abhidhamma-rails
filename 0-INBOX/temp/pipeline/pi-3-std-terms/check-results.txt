@@ -1,0 +1,21 @@
+[hi] parse check (build_std, hindi_termbase_adherence.py and adherence_loose.py readings): 675 lines, 0 errors
+[hi] agreement scan: 415 term occurrences in changed senses, 0 flagged
+[hi] leftover forms (any key): none
+[hi] plain words of the term list left in entries whose Pāli has the term: 0
+[hi] pi-2 forms (keys matched case-insensitively): senses with the approved pi-2 rendering 175 (of them 49 under a key that differs only in case); changed from the approved pi-2 form by a decision or a pi-3 fix (decided-backport-hi.tsv) 2; new terms in senses pi-2 left plain (backport-hi.tsv) 0; NOT the approved form otherwise 0; another plain wording and another rendering 4 (pi-2-differences-hi.tsv)
+[hi] pi-1 forms (keys matched case-insensitively): senses with the approved pi-1 rendering 135 (of them 33 under a key that differs only in case); changed from the approved pi-1 form by a decision or a pi-3 fix (decided-backport-hi.tsv) 2; new terms in senses pi-1 left plain (backport-hi.tsv) 0; NOT the approved form otherwise 0 (and 17 with pi-2's later approved form of the same key, as intended); another plain wording and another rendering 17 (pi-1-differences-hi.tsv)
+[hi] review leftovers (Pāli-anchored, all senses): 0
+[hi] feminine gāminī agreement: 0 masculine
+[hi] collisions the review found (two Pāli terms, one word): 0
+[hi] standard words in entries whose Pāli lacks the term (collisions-hi.tsv, to read; most are implicit terms or another word's sense): 
+[mr] parse check (build_std, hindi_termbase_adherence.py and adherence_loose.py readings): 669 lines, 0 errors
+[mr] agreement scan: 350 term occurrences in changed senses, 0 flagged
+[mr] leftover forms (any key): none
+[mr] plain words of the term list left in entries whose Pāli has the term: 0
+[mr] pi-2 forms (keys matched case-insensitively): senses with the approved pi-2 rendering 170 (of them 48 under a key that differs only in case); changed from the approved pi-2 form by a decision or a pi-3 fix (decided-backport-mr.tsv) 2; new terms in senses pi-2 left plain (backport-mr.tsv) 0; NOT the approved form otherwise 0; another plain wording and another rendering 9 (pi-2-differences-mr.tsv)
+[mr] pi-1 forms (keys matched case-insensitively): senses with the approved pi-1 rendering 132 (of them 33 under a key that differs only in case); changed from the approved pi-1 form by a decision or a pi-3 fix (decided-backport-mr.tsv) 2; new terms in senses pi-1 left plain (backport-mr.tsv) 0; NOT the approved form otherwise 0 (and 26 with pi-2's later approved form of the same key, as intended); another plain wording and another rendering 10 (pi-1-differences-mr.tsv)
+[mr] review leftovers (Pāli-anchored, all senses): 0
+[mr] feminine gāminī agreement: 0 masculine
+[mr] collisions the review found (two Pāli terms, one word): 0
+[mr] standard words in entries whose Pāli lacks the term (collisions-mr.tsv, to read; most are implicit terms or another word's sense): 
+[both] term list: a standard word that is the standard of two rows: 0

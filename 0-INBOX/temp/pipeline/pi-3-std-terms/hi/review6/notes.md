@@ -1,0 +1,54 @@
+# review6 notes (Hindi pi-3 step-6 review)
+
+- started 2026-12-02; brief read
+- read: profile, decisions (D30-34), summary, footnotes-hi (8), brackets.tsv, pi-2 review6 (error kinds: half-swapped agreement chains, regressions vs backup, brackets on forms not in line, footnote not at first occurrence, citta/mano, leftovers plain words/loans)
+- tools: load.py -> blocks.json (578 blocks aligned hi/bk/pi; fn defs per file); show.py ids|a:b|file.md [-n]
+- preamble+ch1 read (all 14 blocks): ok; notes: ^3-2 (16) adhimokkha = निश्चय (check term list); ^3-5 «धम्मों की गणना» for Dhammasaṅgaṇī title (check pi-1); fn files: ch8, ch9 have NO footnote defs -> check संग्रह note there
+- scans OK (count per block = Pāli): …पे०… 106/106; positive kehici «में से किन्हीं से» 206/206; na kehici «किसी भी» 250/250; Natthi «किसी से नहीं» 41/41; asaṅgahita/vippayutta extras = answer repeats (fine)
+- khandhasaṅgahena 69 vs 63: misses = bracket/footnote split (^3-171) — check ^3-179 ^3-191 ^3-193 ^3-409 ^3-448
+- ch3 read all 10: fine. «आयतनों के संग्रह से उसके साथ असंगृहीत» = plain's «उससे» kept (ok). ch3 संग्रह has fn [^9] but no (सङ्गह) bracket though Pāli has khandhasaṅgahena -> check bracket policy across chapters. Headings never get fn (ch2, ch3 consistent).
+- no leftover plain words / nukta loans / कर्म धर्म in whole hi (scan kw.py)
+- FIXED load.py: multi-line blocks (95 continuation lines) now included; line counts per block equal hi/bk/pi (structure OK, 578 blocks)
+- brackets (brk3.py): policy = first non-heading occurrence per chapter, compound members included (संज्ञा (सञ्ञा) का स्कन्ध), X-indriya sandhi compounds not bracketed (as pi-2). Misses: संग्रह (सङ्गह) absent in ch3,4,5,6,12,14 (first = «स्कन्धों के संग्रह[^n] से», fn there, bracket not) [minor]; ch2 ^3-170 असंग्रह no bracket [minor]
+- ^3-352 (ch10 summary verse) «संगृहीत[^35]»: saṅgahaṃ gatā = 'included in the 9th niddesa'; the संग्रह note (skandha/āyatana/dhātu count) is wrong-sense there -> check all sampayoga chapters' first संग्रह note
+- footnotes (fn.py, fnfirst.py): 62 markers, all defined in same file, none unused; numbering global continuous. First-occurrence OK except: ch14 ^3-453 योग (योगों, ayoganiya) no note while ग्रन्थ/परामर्श in same block have [minor]. काम: only in कामावचर -> no note (correct). ch10 ^3-352 संग्रह note on summary-verse saṅgahaṃ gatā [wrong-sense? decide severity]
+- agreement: no fem. markers (वाली/होती/हुई…) left anywhere; masc. वाला only with भव / summary verse items: fine. उपादाय = pi-1 approved (pi-1 has a note [^57]; not in pi-3 list).
+- ^3-227 नय समझा गया (D34 m) good; ^3-178 ok
+- wdiff.py -> wdiff.tsv (684 distinct changes, 9158 total); top ones all term swaps; reviewing rare ones
+- citta/mano per-block scan ok (extras = Hindi repeats चित्त in compounds; मन-इन्द्रिय for manindriya)
+- titles.py vs pi-1 mātikā (ch2 ^3-77..^3-170): 143 same; diffs: D30 sampayutta (expected), ^3-94 neva…pahātabbahetukā wording ≠ pi-1, ^3-101 uppannā उत्पन्न (pi-1 TEXT has «उत्पन्न हो चुके»; decisions say pi-1 approved उत्पन्न -> human), ^3-109 comma, ^3-114 sappaccayā «निर्भर» vs pi-1 «निर्भर रहने वाले», ^3-137/138 cittā «चित्त धम्म» vs pi-1 «चित्त रूपी धम्म»
+- ^3-112 variant note «विभंग» (D16 विभङ्ग) trivial
+- MAJOR cand: ^3-94, ^3-486 «न सत्य-दर्शन से, न मानसिक अभ्यास से छोड़े जाने वाले हेतुओं वाले धम्म» (says they HAVE roots; class includes rūpa, asaṅkhata) vs pi-1 «…हेतुओं से भी रहित और … हेतुओं से भी रहित धम्म» (decision: pi-1 titles)
+- minor: «चित्त धम्म»/«चित्त न होने वाले धम्म» (cittā / no cittā) 11 places vs pi-1 «चित्त रूपी (न होने वाले) धम्म»: ^3-137,138,222,223,291,314,348,396,444,454,504 (verses ^3-227/455 fine)
+- read ch4 ^3-179..181, ch7 ^3-228..232: fine (sampayoga formula «चार स्कन्धों, एक आयतन और सात धातुओं से»)
+- read ch11 ^3-353..356, ch12 ^3-409..412: fine
+- read ch14 ^3-448..452 fine; instrumental: «X के साथ … संगृहीत» vs «X से … असंगृहीत» per formula (plain pattern, consistent)
+- ident.py: identical Pāli sentences -> identical Hindi (798 pairs; 7 variant groups all है/हैं per subject number, correct)
+- read ch9 all (4): fine; ch5 ^3-192 read
+- read ch5 ^3-191, ch8 ^3-306..308: fine
+- read ch6 ^3-193..196: fine
+- read ch15 ^3-456..459 fine
+- read ch15 ^3-460..466 fine
+- read ch15 ^3-515..518 fine; human note: ^3-518 «ग्रंथ समाप्त» (pakaraṇa) spelled ग्रंथ while gantha = ग्रन्थ with note "not book"
+- summary verses ^3-190, ^3-305, ^3-408 fine (प्रत्ययाकार, मृत्यु)
+- D15b sense names tabulated: consistent (चक्षु का आयतन / की धातु, चक्षुविज्ञान की धातु, दृश्य रूप, ध्वनि, गंध, स्वाद, स्प्रष्टव्य, धम्मों का आयतन/की धातु)
+- āyatana/dhātusaṅgahena 77/77 (^3-454 Pāli typo dhātusaṅgena handled); sampayoga/vippayoga nouns 6/6, 4/4
+- ^3-451 maggahetukehi: plain had विषय (wrong), std हेतु = meaning fix, correct. Singletons in wdiff reviewed: all term swaps/structural; no retranslation found
+- read ch10 ^3-319..321 fine
+- minor: ^3-5 «पूरी “धम्मों की गणना”» lacks the title form: pi-1 title «धम्मसंगणी (धम्मों की गणना)»
+- num.py: 1449 sentence verbs है/हैं vs Pāli -o/-aṃ/-āni: 0 bad; no "धम्म … है" mismatches
+- PS scans: षडायतन 17/17, नामरूप 11/11, मृत्यु 10/10 (maraṇa/mataṃ/maccu), प्रत्ययाकार 1/1, नय 18/18; jarā बुढ़ापा/बुढ़ापे ok
+- read so far (~170 blocks): pre 3, ch1 11, ch2 ~40, ch3 10, ch4 7, ch5 4, ch6 7, ch7 ~17, ch8 5, ch9 4, ch10 6, ch11 7, ch12 6, ch13 5, ch14 9, ch15 ~15. Next: compact read of rest (tail.py)
+- read ch4 ^3-182..189 (compact) fine
+- minor: ^3-114 sappaccayā «प्रत्ययों पर निर्भर धम्म» vs pi-1 «प्रत्ययों पर निर्भर रहने वाले धम्म» (and pi-3's own appaccaya «… न रहने वाले», 6x) — 1 place
+- human: uppannā उत्पन्न (decisions: pi-1 approved) vs pi-1 TEXT «उत्पन्न हो चुके धम्म»
+- read ch6 ^3-197..209 fine
+- read ch8 ^3-309..316, ch12 ^3-413..416: fine. ^3-316 verse «मन से सम्प्रयुक्त» (Pāli manena yuttā) ok
+- human: ^3-447 Pāli «Rūpakkhandhā cattāro» (source; ch10 ^3-352 has Arūpa-) -> Hindi «रूप के चार स्कन्ध» literal; plain had same; flag to humans
+- read ch10 ^3-322..334 fine
+- read ch11 ^3-357..368, ch13 ^3-420..431, ch15 ^3-467..484 (answers) fine
+- nums2.py: Pāli vs Hindi numerals per line, ordered: all match (11 residual = regex misses in verse/list lines, checked)
+- case scans: no «स्कन्धों से संगृहीत» / «में सम्प्रयुक्त» / wrong कितनों case: 0
+- extra read: ch2 ^3-12..19, ^3-79, ^3-101, ^3-143, ^3-21, ^3-25
+- FINAL: major 1 (^3-94/^3-486 neva…hetukā); minor 8 (चित्त रूपी 11x; sappaccayā ^3-114; ch10 संग्रह note ^3-352; ch14 योग note ^3-453; संग्रह/असंग्रह bracket 7x; ^3-5 धम्मसंगणी title; comma 6x anidassanasappaṭigha; ^3-112 विभंग). Writing report now.
+- DONE: report written to hi/review6-hi.md
