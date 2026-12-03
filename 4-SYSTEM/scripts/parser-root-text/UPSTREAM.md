@@ -17,6 +17,7 @@ template's previous commit as the base (`b5e0c2e`), never copy the template file
 - **Segment types**: a lowercase-letter part (`^1-a`, `^4-M-a`, `^a-1`) is back matter; a Roman part does not make front matter.
 - **Headings below level 6** written `####### *Title* ^id`: the asterisks are display only (parser, with the template's `**Title**` rule).
 - **Alignment**: back-to-back transclusion blocks form one group; transclusions of root headings are skipped with one warning (root-text parser: pending targets for the next block; commentary parser: a scope that stays open until the next transclusion or heading).
+- **Subtitle markers** (" ↩️", the cut points for the chanting videos) are dropped from the parsed copy; they stay in the notes.
 - **`<small>`** is dropped from the parsed copy (no yigchung for Pāli), and NBSP becomes a space.
 - **Source field aliases**: `source_url`, `gretil_url`, `dsbc_url`, `suttacentral_id` are read as `source`; the linter renames `source_url` to `source`.
 - **Parser input** `.lint.errors.json` accepted; output files named after the source file.

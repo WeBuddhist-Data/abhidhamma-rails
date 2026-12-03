@@ -40,15 +40,19 @@ _WYLIE_RE = re.compile(r"'[a-zA-Z]")
 NBSP = "\u00a0"
 ZERO_WIDTH = "\u200b\u200c\u200d\u2060\ufeff"
 _SMALL_TAG_RE = re.compile(r"</?small>", re.IGNORECASE)
+# Subtitle cut points for the chanting videos (" ↩️" inside a segment). They stay in the notes
+# (0-INBOX/temp/pipeline/pi-1-subtitle/build_subtitle.py reads them there) and are never part of a text.
+_SUBTITLE_MARK_RE = re.compile(" ?\u21a9\ufe0f?")
 _BLANK_CHARS = " \t\r" + NBSP + ZERO_WIDTH
 
 
 def _clean_text(text):
     """Clean the parsed copy of a source file. Source files are never modified.
 
-    Drops <small> tags (the gloss text stays) and turns non-breaking spaces
-    into ordinary spaces.
+    Drops <small> tags (the gloss text stays) and the subtitle markers
+    (" ↩️"), and turns non-breaking spaces into ordinary spaces.
     """
+    text = _SUBTITLE_MARK_RE.sub("", text)
     return _SMALL_TAG_RE.sub("", text).replace(NBSP, " ")
 
 
