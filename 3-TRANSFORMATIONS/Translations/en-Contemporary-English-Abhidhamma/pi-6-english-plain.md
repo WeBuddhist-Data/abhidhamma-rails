@@ -319,7 +319,7 @@ The outline of the section on roots. ^6-1-48
 
 ![[1-SOURCES/Text/pi-6.md#^6-1-49]]
 
-Whatever phenomena are wholesome – are they all wholesome causes… wholesome sources… wholesome generators… wholesome beginnings… ↩️ wholesome producers… wholesome nourishment… wholesome objects… wholesome conditions… wholesome origins…
+Whatever phenomena are wholesome – are they all wholesome causes…pe… wholesome sources…pe… wholesome generators…pe… wholesome beginnings…pe… ↩️ wholesome producers…pe… wholesome nourishment…pe… wholesome objects…pe… wholesome conditions…pe… wholesome origins…pe…
 Root, cause and source, generator and beginning; ↩️
 Producer, nourishment and object [variant: samuṭṭhānāhārārammaṇaṃ (Ka.)], condition and origin.
 The section of outlines is complete. ^6-1-49
@@ -665,7 +665,7 @@ The explanation of the section on roots. ^6-1-97
 ![[1-SOURCES/Text/pi-6.md#^6-1-98]]
 
 Whatever phenomena are wholesome – are they all wholesome causes…?
-There are only three wholesome causes, and the remaining wholesome phenomena are not wholesome causes… ↩️ wholesome sources… wholesome generators… wholesome beginnings… wholesome producers… wholesome nourishment… wholesome objects… wholesome conditions… wholesome origins… ^6-1-98
+There are only three wholesome causes, and the remaining wholesome phenomena are not wholesome causes…pe… ↩️ wholesome sources… wholesome generators… wholesome beginnings… wholesome producers… wholesome nourishment… wholesome objects… wholesome conditions… wholesome origins… ^6-1-98
 
 ![[1-SOURCES/Text/pi-6.md#^6-1-99]]
 
@@ -2050,7 +2050,7 @@ For all those being reborn and those passing away from among non-percipient bein
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-135]]
 
-Wherever the aggregate of form ceases… ^6-2-135
+Wherever the aggregate of form ceases…pe… ^6-2-135
 
 ##### (c) Positive: Person and Place ^6-2-23-3-0
 
@@ -2086,7 +2086,7 @@ For those attaining final nibbāna in five-aggregate existence, the aggregate of
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-140]]
 
-Wherever the aggregate of form does not cease… ^6-2-140
+Wherever the aggregate of form does not cease…pe… ^6-2-140
 
 ##### (f) Negative: Person and Place ^6-2-23-6-0
 
@@ -2124,7 +2124,7 @@ For those attaining final nibbāna, the aggregate of feeling has ceased, ↩️ 
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-145]]
 
-Wherever the aggregate of form has ceased… ^6-2-145
+Wherever the aggregate of form has ceased…pe… ^6-2-145
 
 ##### (c) Positive: Person and Place ^6-2-24-3-0
 
@@ -2158,7 +2158,7 @@ For those being reborn in the Pure Abodes, the aggregate of perception will ceas
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-150]]
 
-Wherever the aggregate of form has not ceased… ^6-2-150
+Wherever the aggregate of form has not ceased…pe… ^6-2-150
 
 ##### (f) Negative: Person and Place ^6-2-24-6-0
 
@@ -2281,7 +2281,7 @@ For those being reborn in four- or five-aggregate existence, the aggregate of pe
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-167]]
 
-Wherever the aggregate of form has arisen… ^6-2-167
+Wherever the aggregate of form has arisen…pe… ^6-2-167
 
 ##### (c) Positive: Person and Place ^6-2-27-3-0
 
@@ -2313,7 +2313,7 @@ For those in the formless sphere, the aggregate of feeling has ceased there, but
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-172]]
 
-Wherever the aggregate of form has not arisen… ^6-2-172
+Wherever the aggregate of form has not arisen…pe… ^6-2-172
 
 ##### (f) Negative: Person and Place ^6-2-27-6-0
 
@@ -2349,7 +2349,7 @@ For those in their final existence being reborn, the aggregate of perception wil
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-177]]
 
-Wherever the aggregate of form will arise… ^6-2-177
+Wherever the aggregate of form will arise…pe… ^6-2-177
 
 ##### (c) Positive: Person and Place ^6-2-28-3-0
 
@@ -2384,7 +2384,7 @@ For those in their final existence being reborn, the aggregate of feeling will n
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-182]]
 
-Wherever the aggregate of form will not arise… ^6-2-182
+Wherever the aggregate of form will not arise…pe… ^6-2-182
 
 ##### (f) Negative: Person and Place ^6-2-28-6-0
 
@@ -2409,7 +2409,7 @@ For those in their final existence being reborn, the aggregate of feeling will n
 
 (a) For whomever the aggregate of form arises, has the aggregate of feeling ceased for them? Yes. ↩️
 (b) And for whomever the aggregate of feeling has ceased, does the aggregate of form arise for them? ↩️
-For all those passing away and those being reborn in the formless sphere, the aggregate of feeling has ceased, but the aggregate of form does not arise. ↩️ For those being reborn in five-aggregate existence and those being reborn as non-percipient beings, the aggregate of feeling has ceased, and the aggregate of form arises too… ↩️
+For all those passing away and those being reborn in the formless sphere, the aggregate of feeling has ceased, but the aggregate of form does not arise. ↩️ For those being reborn in five-aggregate existence and those being reborn as non-percipient beings, the aggregate of feeling has ceased, and the aggregate of form arises too…pe… ↩️
 (This should be analysed here in the same way as the present-and-past section was analysed in the section on arising.) ^6-2-185
 
 #### (5) Present and Future ^6-2-30-0
@@ -2432,7 +2432,7 @@ For all those passing away and those being reborn as non-percipient beings, the 
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-188]]
 
-Wherever the aggregate of form arises… ^6-2-188
+Wherever the aggregate of form arises…pe… ^6-2-188
 
 ##### (c) Positive: Person and Place ^6-2-30-3-0
 
@@ -2467,7 +2467,7 @@ For all those passing away and those being reborn as non-percipient beings, the 
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-193]]
 
-Wherever the aggregate of form does not arise… ^6-2-193
+Wherever the aggregate of form does not arise…pe… ^6-2-193
 
 ##### (f) Negative: Person and Place ^6-2-30-6-0
 
@@ -2504,7 +2504,7 @@ For those attaining final nibbāna, the aggregate of feeling has arisen, ↩️ 
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-198]]
 
-Wherever the aggregate of form has arisen… ^6-2-198
+Wherever the aggregate of form has arisen…pe… ^6-2-198
 
 ##### (c) Positive: Person and Place ^6-2-31-3-0
 
@@ -2538,7 +2538,7 @@ For those being reborn in the Pure Abodes, the aggregate of perception will ceas
 
 ![[1-SOURCES/Text/pi-6.md#^6-2-203]]
 
-Wherever the aggregate of form has not arisen… ^6-2-203
+Wherever the aggregate of form has not arisen…pe… ^6-2-203
 
 ##### (f) Negative: Person and Place ^6-2-31-6-0
 
@@ -2704,23 +2704,23 @@ There are twelve bases – the eye base, the ear base, the nose base, the tongue
 (a) Is the eye the eye base?
 (b) Are the bases the nose base? ↩️
 (a) Is the eye the eye base?
-(b) Are the bases the tongue base?…
+(b) Are the bases the tongue base?…pe…
 (a) Is the eye the eye base?
 (b) Are the bases the mind-object base?
 (a) Is the ear the ear base? ↩️
 (b) Are the bases the eye base?
 (a) Is the ear the ear base?
-(b) Are the bases the nose base?…
+(b) Are the bases the nose base?…pe…
 (a) Is the ear the ear base?
 (b) Are the bases the mind-object base? ↩️
 (a) Is the nose the nose base?
-(b) Are the bases the eye base?…
+(b) Are the bases the eye base?…pe…
 (a) Is the nose the nose base? ↩️
-(b) Are the bases the mind-object base?…
+(b) Are the bases the mind-object base?…pe…
 (a) Is a phenomenon the mind-object base?
 (b) Are the bases the eye base?
 (a) Is a phenomenon the mind-object base? ↩️
-(b) Are the bases the ear base?…
+(b) Are the bases the ear base?…pe…
 (a) Is a phenomenon the mind-object base?
 (b) Are the bases the mind base?
 (The cycle should be linked up.) ^6-3-4
@@ -2732,21 +2732,21 @@ There are twelve bases – the eye base, the ear base, the nose base, the tongue
 (a) Is what is not the eye not the eye base?
 (b) Is what is not a base not the ear base?
 (a) Is what is not the eye not the eye base? ↩️
-(b) Is what is not a base not the nose base?…
+(b) Is what is not a base not the nose base?…pe…
 (a) Is what is not the eye not the eye base?
 (b) Is what is not a base not the mind-object base? ↩️
 (a) Is what is not the ear not the ear base?
-(b) Is what is not a base not the eye base?…
+(b) Is what is not a base not the eye base?…pe…
 (a) Is what is not the ear not the ear base?
 (b) Is what is not a base not the mind-object base? ↩️
 (a) Is what is not the nose not the nose base?
-(b) Is what is not a base not the eye base?…
+(b) Is what is not a base not the eye base?…pe…
 (a) Is what is not the nose not the nose base? ↩️
-(b) Is what is not a base not the mind-object base?…
+(b) Is what is not a base not the mind-object base?…pe…
 (a) Is what is not a phenomenon not the mind-object base?
 (b) Is what is not a base not the eye base?
 (a) Is what is not a phenomenon not the mind-object base? ↩️
-(b) Is what is not a base not the ear base?…
+(b) Is what is not a base not the ear base?…pe…
 (a) Is what is not a phenomenon not the mind-object base?
 (b) Is what is not a base not the mind base?
 (The cycle should be linked up.) ^6-3-5
@@ -2818,21 +2818,21 @@ There are twelve bases – the eye base, the ear base, the nose base, the tongue
 ![[1-SOURCES/Text/pi-6.md#^6-3-8]]
 
 (a) Is the eye a base?
-(b) Are the bases the ear?…
+(b) Are the bases the ear?…pe…
 (a) Is the eye a base?
 (b) Are the bases a phenomenon?
 (a) Is the ear a base? ↩️
-(b) Are the bases the eye?…
+(b) Are the bases the eye?…pe…
 (a) Is the ear a base?
 (b) Are the bases a phenomenon?
 (a) Is the nose a base?
-(b) Are the bases the eye?… ↩️
+(b) Are the bases the eye?…pe… ↩️
 (a) Is the nose a base?
-(b) Are the bases a phenomenon?…
+(b) Are the bases a phenomenon?…pe…
 (a) Is a phenomenon a base?
 (b) Are the bases the eye? ↩️
 (a) Is a phenomenon a base?
-(b) Are the bases the ear?…
+(b) Are the bases the ear?…pe…
 (a) Is a phenomenon a base?
 (b) Are the bases the mind?
 (The cycle should be linked up.) ^6-3-8
@@ -2844,21 +2844,21 @@ There are twelve bases – the eye base, the ear base, the nose base, the tongue
 (a) Is what is not the eye not a base?
 (b) Is what is not a base not the ear?
 (a) Is what is not the eye not a base?
-(b) Is what is not a base not the nose?…
+(b) Is what is not a base not the nose?…pe…
 (a) Is what is not the eye not a base? ↩️
 (b) Is what is not a base not a phenomenon?
 (a) Is what is not the ear not a base?
-(b) Is what is not a base not the eye?…
+(b) Is what is not a base not the eye?…pe…
 (a) Is what is not the ear not a base? ↩️
 (b) Is what is not a base not a phenomenon?
 (a) Is what is not the nose not a base?
-(b) Is what is not a base not the eye?…
+(b) Is what is not a base not the eye?…pe…
 (a) Is what is not the nose not a base? ↩️
-(b) Is what is not a base not a phenomenon?…
+(b) Is what is not a base not a phenomenon?…pe…
 (a) Is what is not a phenomenon not a base?
 (b) Is what is not a base not the eye?
 (a) Is what is not a phenomenon not a base? ↩️
-(b) Is what is not a base not the ear?…
+(b) Is what is not a base not the ear?…pe…
 (a) Is what is not a phenomenon not a base?
 (b) Is what is not a base not the mind?
 (The cycle should be linked up.)
@@ -2949,21 +2949,21 @@ Apart from the mind-object base, any other phenomenon is not the mind-object bas
 ![[1-SOURCES/Text/pi-6.md#^6-3-12]]
 
 (a) Is the eye the eye base?
-The divine eye and the eye of wisdom are eyes, but not the eye base. The eye base is both the eye and the eye base…
+The divine eye and the eye of wisdom are eyes, but not the eye base. The eye base is both the eye and the eye base…pe…
 (b) Are the bases the ear base? ↩️
 The ear base is both a base and the ear base. The remaining bases are not the ear base.
 Is the eye the eye base? ↩️
-The divine eye and the eye of wisdom are eyes, but not the eye base. The eye base is both the eye and the eye base…
-Are the bases the nose base?… are the bases the mind-object base? ↩️
+The divine eye and the eye of wisdom are eyes, but not the eye base. The eye base is both the eye and the eye base…pe…
+Are the bases the nose base?…pe… are the bases the mind-object base? ↩️
 The mind-object base is both a base and the mind-object base. The remaining bases are not the mind-object base. ↩️
-Is the ear the ear base?… the remaining bases are not the mind-object base…
+Is the ear the ear base?…pe… the remaining bases are not the mind-object base…pe…
 Is a phenomenon the mind-object base?
-Apart from the mind-object base, any other phenomenon is a phenomenon, but not the mind-object base. ↩️ The mind-object base is both a phenomenon and the mind-object base…
+Apart from the mind-object base, any other phenomenon is a phenomenon, but not the mind-object base. ↩️ The mind-object base is both a phenomenon and the mind-object base…pe…
 Are the bases the eye base?
 The eye base is both a base and the eye base. ↩️ The remaining bases are not the eye base.
 Is a phenomenon the mind-object base? ↩️
 Apart from the mind-object base, any other phenomenon is a phenomenon, but not the mind-object base. The mind-object base is both a phenomenon and the mind-object base. ↩️
-Are the bases the ear base?… are the bases the mind base?
+Are the bases the ear base?…pe… are the bases the mind base?
 The mind base is both a base and the mind base. ↩️ The remaining bases are not the mind base.
 (The cycle based on each single term should be linked up without confusion.) ^6-3-12
 
@@ -2974,16 +2974,16 @@ The mind base is both a base and the mind base. ↩️ The remaining bases are n
 (a) Is what is not the eye not the eye base? Yes.
 (b) Is what is not a base not the ear base? Yes.
 (a) Is what is not the eye not the eye base? Yes. ↩️
-(b) Is what is not a base not the nose base? Yes.…
+(b) Is what is not a base not the nose base? Yes.…pe…
 Is what is not a base not the mind-object base? Yes.
 Is what is not the ear not the ear base? Yes. ↩️
-Is what is not a base not the eye base?… is what is not a base not the mind-object base? Yes.
-Is what is not the nose not the nose base?… is what is not a base not the mind-object base? ↩️
-Yes.…
+Is what is not a base not the eye base?…pe… is what is not a base not the mind-object base? Yes.
+Is what is not the nose not the nose base?…pe… is what is not a base not the mind-object base? ↩️
+Yes.…pe…
 (a) Is what is not a phenomenon not the mind-object base? Yes.
 (b) Is what is not a base not the eye base? Yes.
 Is what is not a phenomenon not the mind-object base? Yes. ↩️
-Is what is not a base not the ear base?… is what is not a base not the mind base? Yes.
+Is what is not a base not the ear base?…pe… is what is not a base not the mind base? Yes.
 (When linking up the cycle, the answer "Yes" is to be given throughout.) ^6-3-13
 
 #### The Section on the Bases Alone ^6-3-9-0
@@ -2996,7 +2996,7 @@ Is what is not a base not the ear base?… is what is not a base not the mind ba
 (b) Are the bases the eye base?
 The eye base is both a base and the eye base. The remaining bases are not the eye base. ↩️
 Is the ear a base?
-Yes.… the nose… the tongue… the body… material form… sound… scent… taste… the tangible… the mind… ↩️ is a phenomenon a base?
+Yes.…pe… the nose… the tongue… the body… material form… sound… scent… taste… the tangible… the mind… ↩️ is a phenomenon a base?
 Yes.
 Are the bases the mind-object base?
 The mind-object base is both a base and the mind-object base. The remaining bases are not the mind-object base. ^6-3-14
@@ -3009,12 +3009,12 @@ The mind-object base is both a base and the mind-object base. The remaining base
 Apart from the eye, the remaining bases are not the eye, but they are bases. ↩️ Apart from the eye and the bases, the rest are neither the eye nor bases.
 (b) Is what is not a base not the eye base? Yes.
 Is what is not the ear not a base? ↩️
-Apart from the ear… apart from the nose… apart from the tongue… nor bases.
+Apart from the ear…pe… apart from the nose…pe… apart from the tongue…pe… nor bases.
 Is what is not a base not the tongue base? Yes.
 (a) Is what is not the body not a base? Yes. ↩️
 (b) Is what is not a base not the body base? Yes.
 Is what is not material form not a base?
-Apart from material form… apart from sound… apart from scent… apart from taste… ↩️ apart from the tangible… nor bases. Is what is not a base not the tangible base? Yes.
+Apart from material form…pe… apart from sound…pe… apart from scent…pe… apart from taste…pe… ↩️ apart from the tangible…pe… nor bases. Is what is not a base not the tangible base? Yes.
 (a) Is what is not the mind not a base? ↩️
 Apart from the mind, the remaining bases are not the mind, but they are bases. Apart from the mind and the bases, the rest are neither the mind nor bases. ↩️
 (b) Is what is not a base not the mind base? Yes.
@@ -3031,14 +3031,14 @@ Apart from the mind, the remaining bases are not the mind, but they are bases. A
 (b) Are the bases the ear base?
 The ear base is both a base and the ear base. The remaining bases are not the ear base.
 Is the eye a base? ↩️ Yes.
-Are the bases the nose base?… are the bases the mind-object base?
+Are the bases the nose base?…pe… are the bases the mind-object base?
 The mind-object base is both a base and the mind-object base. ↩️ The remaining bases are not the mind-object base.
 Is the ear a base? Yes.
-Are the bases the eye base?… are not the eye base… Are the bases the mind-object base?… are not the mind-object base. ↩️
+Are the bases the eye base?…pe… are not the eye base…pe… Are the bases the mind-object base?…pe… are not the mind-object base. ↩️
 Is the nose a base? Yes.
-Are the bases the eye base?… ↩️ are the bases the mind-object base? … are not the mind-object base…
+Are the bases the eye base?…pe… ↩️ are the bases the mind-object base? …pe… are not the mind-object base…pe…
 Is a phenomenon a base? Yes.
-Are the bases the eye base?… are the bases the mind base? ↩️
+Are the bases the eye base?…pe… are the bases the mind base? ↩️
 The mind base is both a base and the mind base. The remaining bases are not the mind base.
 (The cycle should be linked up.) ^6-3-16
 
@@ -3051,16 +3051,16 @@ Apart from the eye, the remaining bases are not the eye, but they are bases. Apa
 (b) Is what is not a base not the ear base? Yes.
 Is what is not the eye not a base?
 Apart from the eye, the remaining bases are not the eye, but they are bases. ↩️ Apart from the eye and the bases, the rest are neither the eye nor bases…
-Is what is not a base not the nose base?… is what is not a base not the mind-object base? ↩️
+Is what is not a base not the nose base?…pe… is what is not a base not the mind-object base? ↩️
 Yes.
 Is what is not the ear not a base?
-Apart from the ear… apart from the nose… apart from the tongue… nor bases. Is what is not a base not the mind-object base? ↩️ Yes.
+Apart from the ear…pe… apart from the nose…pe… apart from the tongue…pe… nor bases. Is what is not a base not the mind-object base? ↩️ Yes.
 Is what is not the body not a base? Yes.
-Is what is not a base not the eye base? Yes.… Is what is not a base not the mind-object base? ↩️ Yes.…
+Is what is not a base not the eye base? Yes.…pe… Is what is not a base not the mind-object base? ↩️ Yes.…pe…
 (a) Is what is not a phenomenon not a base? Yes.
 (b) Is what is not a base not the eye base? Yes.
 (a) Is what is not a phenomenon not a base? Yes. ↩️
-(b) Is what is not a base not the ear base? Yes.…
+(b) Is what is not a base not the ear base? Yes.…pe…
 Is what is not a base not the mind base? Yes.
 (The cycle should be linked up.)
 The explanation of the section on terms. ^6-3-17
@@ -3277,7 +3277,7 @@ In the fine-material sphere and in the formless sphere, ↩️ the nose base doe
 (a) For whomever and wherever the eye base does not arise, does the ear base not arise for them there? ↩️
 For those being reborn without eyes but with ears, the eye base does not arise there, but the ear base does arise there. ↩️ For all those passing away and those being reborn without eyes or ears, the eye base does not arise there, and the ear base does not arise there either. ↩️
 (b) And for whomever and wherever the ear base does not arise, does the eye base not arise for them there? ↩️
-For those being reborn without ears but with eyes, the ear base does not arise there, but the eye base does arise there. ↩️ For all those passing away and those being reborn without ears or eyes, the ear base does not arise there, and the eye base does not arise there either… ^6-3-36
+For those being reborn without ears but with eyes, the ear base does not arise there, but the eye base does arise there. ↩️ For all those passing away and those being reborn without ears or eyes, the ear base does not arise there, and the eye base does not arise there either…pe… ^6-3-36
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-37]]
 
@@ -3293,19 +3293,19 @@ For those being reborn without mind, the mind base does not arise there, but the
 
 (a) For whomever the eye base has arisen, has the ear base arisen for them? Yes. ↩️
 (b) And for whomever the ear base has arisen, has the eye base arisen for them? Yes. ↩️
-For whomever the eye base has arisen, has the nose base… the visible-form base… the mind base… the mind-object base arisen for them? ↩️ Yes.
+For whomever the eye base has arisen, has the nose base…pe… the visible-form base… the mind base… the mind-object base arisen for them? ↩️ Yes.
 And for whomever the mind-object base has arisen, has the eye base arisen for them? Yes. ^6-3-38
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-39]]
 
-For whomever the nose base… the visible-form base… the mind base has arisen, has the mind-object base arisen for them? ↩️ Yes.
+For whomever the nose base…pe… the visible-form base… the mind base has arisen, has the mind-object base arisen for them? ↩️ Yes.
 And for whomever the mind-object base has arisen, has the mind base arisen for them? Yes. ^6-3-39
 
 ##### (b) Positive: Place ^6-3-13-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-40]]
 
-(a) Wherever the eye base has arisen… (The section on place is the same throughout – in the present, the past, the future, the present and past, ↩️ the present and future, and the past and future. Only the extra wording, such as "arises" or "has arisen", is to be added.) ^6-3-40
+(a) Wherever the eye base has arisen…pe… (The section on place is the same throughout – in the present, the past, the future, the present and past, ↩️ the present and future, and the past and future. Only the extra wording, such as "arises" or "has arisen", is to be added.) ^6-3-40
 
 ##### (c) Positive: Person and Place ^6-3-13-3-0
 
@@ -3364,13 +3364,13 @@ For non-percipient beings, the mind-object base has arisen there, but the mind b
 ![[1-SOURCES/Text/pi-6.md#^6-3-46]]
 
 (a) For whomever the mind base has not arisen, has the mind-object base not arisen for them? There is no such case. ↩️
-(b) And for whomever the mind-object base has not arisen, has the mind base not arisen for them? There is no such case.… ^6-3-46
+(b) And for whomever the mind-object base has not arisen, has the mind base not arisen for them? There is no such case.…pe… ^6-3-46
 
 ##### (e) Negative: Place ^6-3-13-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-47]]
 
-Wherever the eye base has not arisen… ^6-3-47
+Wherever the eye base has not arisen…pe… ^6-3-47
 
 ##### (f) Negative: Person and Place ^6-3-13-6-0
 
@@ -3442,13 +3442,13 @@ For those who will be reborn in the formless sphere and attain final nibbāna, t
 (a) For whomever the nose base will arise, will the visible-form base arise for them? Yes. ↩️
 (b) And for whomever the visible-form base will arise, will the nose base arise for them? ↩️
 For those who will be reborn in the fine-material sphere and attain final nibbāna, the visible-form base will arise, but the nose base will not arise. ↩️ For the others, the visible-form base will arise, and the nose base will arise too.
-For whomever the nose base will arise, will the mind base… ↩️ the mind-object base arise for them? Yes.
+For whomever the nose base will arise, will the mind base…pe… ↩️ the mind-object base arise for them? Yes.
 And for whomever the mind-object base will arise, will the nose base arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the mind-object base will arise, but the nose base will not arise. ↩️ For the others, the mind-object base will arise, and the nose base will arise too. (Based on the nose base.) ^6-3-53
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-54]]
 
-For whomever the visible-form base will arise, will the mind base… the mind-object base arise for them? Yes. ↩️
+For whomever the visible-form base will arise, will the mind base…pe… the mind-object base arise for them? Yes. ↩️
 And for whomever the mind-object base will arise, will the visible-form base arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the mind-object base will arise, but the visible-form base will not arise. ↩️ For the others, the mind-object base will arise, and the visible-form base will arise too. (Based on the visible-form base.) ^6-3-54
 
@@ -3461,7 +3461,7 @@ For those who will be reborn in the formless sphere and attain final nibbāna, t
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-56]]
 
-Wherever the eye base will arise… ^6-3-56
+Wherever the eye base will arise…pe… ^6-3-56
 
 ##### (c) Positive: Person and Place ^6-3-14-3-0
 
@@ -3487,7 +3487,7 @@ For non-percipient beings and those in the formless sphere, the mind-object base
 (a) For whomever and wherever the nose base will arise, will the visible-form base arise for them there? Yes. ↩️
 (b) And for whomever and wherever the visible-form base will arise, will the nose base arise for them there? ↩️
 For those in the fine-material sphere, the visible-form base will arise there, but the nose base will not arise there. ↩️ For those in the sense sphere, the visible-form base will arise there, and the nose base will arise there too. ↩️
-For whomever and wherever the nose base will arise, will the mind base… the mind-object base arise for them there? Yes. ↩️
+For whomever and wherever the nose base will arise, will the mind base…pe… the mind-object base arise for them there? Yes. ↩️
 And for whomever and wherever the mind-object base will arise, will the nose base arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind-object base will arise there, but the nose base will not arise there. ↩️ For those in the sense sphere, the mind-object base will arise there, and the nose base will arise there too. (Based on the nose base.) ^6-3-58
 
@@ -3518,7 +3518,7 @@ For non-percipient beings, the mind-object base will arise there, but the mind b
 For those who will be reborn in the fine-material sphere and attain final nibbāna, the nose base will not arise, but the eye base will arise. ↩️ For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the nose base will not arise, and the eye base will not arise either. ↩️
 (a) For whomever the eye base will not arise, will the visible-form base not arise for them? Yes. ↩️
 (b) And for whomever the visible-form base will not arise, will the eye base not arise for them? Yes. ↩️
-For whomever the eye base will not arise, will the mind base… the mind-object base not arise for them? ↩️
+For whomever the eye base will not arise, will the mind base…pe… the mind-object base not arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the eye base will not arise, but the mind-object base will arise. ↩️ For those in their final existence, the eye base will not arise, and the mind-object base will not arise either. ↩️
 And for whomever the mind-object base will not arise, will the eye base not arise for them? Yes. (Based on the eye base.) ^6-3-61
 
@@ -3527,13 +3527,13 @@ And for whomever the mind-object base will not arise, will the eye base not aris
 (a) For whomever the nose base will not arise, will the visible-form base not arise for them? ↩️
 For those who will be reborn in the fine-material sphere and attain final nibbāna, the nose base will not arise, but the visible-form base will arise. ↩️ For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the nose base will not arise, and the visible-form base will not arise either. ↩️
 (b) And for whomever the visible-form base will not arise, will the nose base not arise for them? ↩️ Yes.
-For whomever the nose base will not arise, will the mind base… the mind-object base not arise for them? ↩️
+For whomever the nose base will not arise, will the mind base…pe… the mind-object base not arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the nose base will not arise, but the mind-object base will arise. ↩️ For those in their final existence, the nose base will not arise, and the mind-object base will not arise either. ↩️
 And for whomever the mind-object base will not arise, will the nose base not arise for them? Yes. (Based on the nose base.) ^6-3-62
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-63]]
 
-For whomever the visible-form base will not arise, will the mind base… the mind-object base not arise for them? ↩️
+For whomever the visible-form base will not arise, will the mind base…pe… the mind-object base not arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not arise, but the mind-object base will arise. ↩️ For those in their final existence, the visible-form base will not arise, and the mind-object base will not arise either. ↩️
 And for whomever the mind-object base will not arise, will the visible-form base not arise for them? Yes. (Based on the visible-form base.) ^6-3-63
 
@@ -3546,7 +3546,7 @@ And for whomever the mind-object base will not arise, will the visible-form base
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-65]]
 
-Wherever the eye base will not arise… ^6-3-65
+Wherever the eye base will not arise…pe… ^6-3-65
 
 ##### (f) Negative: Person and Place ^6-3-14-6-0
 
@@ -3604,19 +3604,19 @@ For non-percipient beings, the mind base will not arise there, but the mind-obje
 (a) For whomever the eye base arises, has the ear base arisen for them? Yes. ↩️
 (b) And for whomever the ear base has arisen, does the eye base arise for them? ↩️
 For all those passing away and those being reborn without eyes, the ear base has arisen, but the eye base does not arise. ↩️ For those being reborn with eyes, the ear base has arisen, and the eye base arises too. ↩️
-For whomever the eye base arises, has the nose base… the visible-form base… the mind base… the mind-object base arisen for them? Yes. ↩️
+For whomever the eye base arises, has the nose base…pe… the visible-form base… the mind base… the mind-object base arisen for them? Yes. ↩️
 And for whomever the mind-object base has arisen, does the eye base arise for them? ↩️
 For all those passing away and those being reborn without eyes, the mind-object base has arisen, but the eye base does not arise. ↩️ For those being reborn with eyes, the mind-object base has arisen, and the eye base arises too. (Based on the eye base.) ^6-3-70
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-71]]
 
-For whomever the nose base arises, has the visible-form base… the mind base… the mind-object base arisen for them? ↩️ Yes.
+For whomever the nose base arises, has the visible-form base…pe… the mind base… the mind-object base arisen for them? ↩️ Yes.
 And for whomever the mind-object base has arisen, does the nose base arise for them? ↩️
 For all those passing away and those being reborn without a nose, the mind-object base has arisen, but the nose base does not arise. ↩️ For those being reborn with a nose, the mind-object base has arisen, and the nose base arises too. (Based on the nose base.) ^6-3-71
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-72]]
 
-For whomever the visible-form base arises, has the mind base… the mind-object base arisen for them? Yes. ↩️
+For whomever the visible-form base arises, has the mind base…pe… the mind-object base arisen for them? Yes. ↩️
 And for whomever the mind-object base has arisen, does the visible-form base arise for them? ↩️
 For all those passing away and those being reborn without material form, the mind-object base has arisen, but the visible-form base does not arise. ↩️ For those being reborn with material form, the mind-object base has arisen, and the visible-form base arises too. (Based on the visible-form base.) ^6-3-72
 
@@ -3630,7 +3630,7 @@ For all those passing away and those being reborn without mind, the mind-object 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-74]]
 
-Wherever the eye base arises, has the ear base arisen there? Yes.… ^6-3-74
+Wherever the eye base arises, has the ear base arisen there? Yes.…pe… ^6-3-74
 
 ##### (c) Positive: Person and Place ^6-3-15-3-0
 
@@ -3693,19 +3693,19 @@ For all those passing away and those being reborn without mind, the mind-object 
 
 (a) For whomever the eye base does not arise, has the ear base not arisen for them? It has arisen. ↩️
 (b) And for whomever the ear base has not arisen, does the eye base not arise for them? There is no such case. ↩️
-For whomever the eye base does not arise, has the nose base… the visible-form base… the mind base… the mind-object base not arisen for them? It has arisen. ↩️
+For whomever the eye base does not arise, has the nose base…pe… the visible-form base… the mind base… the mind-object base not arisen for them? It has arisen. ↩️
 And for whomever the mind-object base has not arisen, does the eye base not arise for them? There is no such case. ^6-3-79
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-80]]
 
-For whomever the nose base… the visible-form base… the mind base does not arise, has the mind-object base not arisen for them? ↩️ It has arisen.
+For whomever the nose base…pe… the visible-form base… the mind base does not arise, has the mind-object base not arisen for them? ↩️ It has arisen.
 And for whomever the mind-object base has not arisen, does the mind base not arise for them? There is no such case. ^6-3-80
 
 ##### (e) Negative: Place ^6-3-15-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-81]]
 
-Wherever the eye base does not arise… ^6-3-81
+Wherever the eye base does not arise…pe… ^6-3-81
 
 ##### (f) Negative: Person and Place ^6-3-15-6-0
 
@@ -3826,7 +3826,7 @@ For all those passing away and those being reborn without mind, the mind-object 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-90]]
 
-Wherever the eye base arises… ^6-3-90
+Wherever the eye base arises…pe… ^6-3-90
 
 ##### (c) Positive: Person and Place ^6-3-16-3-0
 
@@ -3917,14 +3917,14 @@ For those in their final existence being reborn in five-aggregate existence, the
 For all those passing away and those being reborn without a nose, the nose base does not arise, but the visible-form base will arise. ↩️ For those attaining final nibbāna in the sense sphere, ↩️ those in their final existence in the fine-material and formless spheres and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base does not arise, and the visible-form base will not arise either. ↩️
 (b) And for whomever the visible-form base will not arise, does the nose base not arise for them? ↩️
 For those in their final existence being reborn in the sense sphere and those being reborn now who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not arise, ↩️ but the nose base does arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and those passing away who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not arise, and the nose base does not arise either. ↩️
-For whomever the nose base does not arise, will the mind base… the mind-object base not arise for them? ↩️
+For whomever the nose base does not arise, will the mind base…pe… the mind-object base not arise for them? ↩️
 For all those passing away and those being reborn without a nose, the nose base does not arise, but the mind-object base will arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose base does not arise, and the mind-object base will not arise either. ↩️
 And for whomever the mind-object base will not arise, does the nose base not arise for them? ↩️
 For those in their final existence being reborn in the sense sphere, the mind-object base will not arise, but the nose base does arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the mind-object base will not arise, and the nose base does not arise either. ↩️ (Based on the nose base.) ^6-3-96
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-97]]
 
-For whomever the visible-form base does not arise, will the mind base… the mind-object base not arise for them? ↩️
+For whomever the visible-form base does not arise, will the mind base…pe… the mind-object base not arise for them? ↩️
 For all those passing away and those being reborn without material form, the visible-form base does not arise, but the mind-object base will arise. ↩️ For those attaining final nibbāna in five-aggregate existence and those in their final existence in the formless sphere, the visible-form base does not arise, and the mind-object base will not arise either. ↩️
 And for whomever the mind-object base will not arise, does the visible-form base not arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence, the mind-object base will not arise, but the visible-form base does arise. ↩️ For those attaining final nibbāna in five-aggregate existence and those in their final existence in the formless sphere, the mind-object base will not arise, and the visible-form base does not arise either. (Based on the visible-form base.) ^6-3-97
@@ -3940,7 +3940,7 @@ For those in their final existence being reborn, the mind-object base will not a
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-99]]
 
-Wherever the eye base does not arise… ^6-3-99
+Wherever the eye base does not arise…pe… ^6-3-99
 
 ##### (f) Negative: Person and Place ^6-3-16-6-0
 
@@ -4011,27 +4011,27 @@ For those in their final existence and those who will be reborn in the formless 
 (b) And for whomever the ear base will arise, has the eye base arisen for them? Yes. ↩️
 (a) For whomever the eye base has arisen, will the nose base arise for them? ↩️
 For those in their final existence and those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the eye base has arisen, but the nose base will not arise. ↩️ For the others, the eye base has arisen, and the nose base will arise too. ↩️
-(b) And for whomever… has it arisen? Yes.
+(b) And for whomever…pe… has it arisen? Yes.
 (a) For whomever the eye base has arisen, will the visible-form base arise for them? ↩️
 For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the eye base has arisen, but the visible-form base will not arise. ↩️ For the others, the eye base has arisen, and the visible-form base will arise too.
-(b) And for whomever… has it arisen? ↩️ Yes.
-For whomever the eye base has arisen, will the mind base… the mind-object base arise for them? ↩️
-For those in their final existence, the eye base has arisen, but the mind-object base will not arise. ↩️ For the others, the eye base has arisen, and the mind-object base will arise too. And for whomever… has it arisen? Yes. (Based on the eye base.) ^6-3-104
+(b) And for whomever…pe… has it arisen? ↩️ Yes.
+For whomever the eye base has arisen, will the mind base…pe… the mind-object base arise for them? ↩️
+For those in their final existence, the eye base has arisen, but the mind-object base will not arise. ↩️ For the others, the eye base has arisen, and the mind-object base will arise too. And for whomever…pe… has it arisen? Yes. (Based on the eye base.) ^6-3-104
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-105]]
 
 (a) For whomever the nose base has arisen, will the visible-form base arise for them? ↩️
 For those in their final existence and those who will be reborn in the formless sphere and attain final nibbāna, the nose base has arisen, but the visible-form base will not arise. ↩️ For the others, the nose base has arisen, and the visible-form base will arise too. ↩️
-(b) And for whomever… has it arisen? Yes.
-For whomever the nose base has arisen, will the mind base… the mind-object base arise for them? ↩️
+(b) And for whomever…pe… has it arisen? Yes.
+For whomever the nose base has arisen, will the mind base…pe… the mind-object base arise for them? ↩️
 For those in their final existence, the nose base has arisen, but the mind-object base will not arise. ↩️ For the others, the nose base has arisen, and the mind-object base will arise too.
-And for whomever the mind-object base… has it arisen? Yes. ^6-3-105
+And for whomever the mind-object base…pe… has it arisen? Yes. ^6-3-105
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-106]]
 
-For whomever the visible-form base has arisen, will the mind base… the mind-object base arise for them? ↩️
+For whomever the visible-form base has arisen, will the mind base…pe… the mind-object base arise for them? ↩️
 For those in their final existence, the visible-form base has arisen, but the mind-object base will not arise. ↩️ For the others, the visible-form base has arisen, and the mind-object base will arise too.
-And for whomever… has it arisen? Yes. ^6-3-106
+And for whomever…pe… has it arisen? Yes. ^6-3-106
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-107]]
 
@@ -4043,7 +4043,7 @@ For those in their final existence, the mind base has arisen, ↩️ but the min
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-108]]
 
-Wherever the eye base has arisen… ^6-3-108
+Wherever the eye base has arisen…pe… ^6-3-108
 
 ##### (c) Positive: Person and Place ^6-3-17-3-0
 
@@ -4054,7 +4054,7 @@ For those in their final existence in five-aggregate existence, the eye base has
 (b) And for whomever and wherever the ear base will arise, has the eye base arisen for them there? Yes. ↩️
 (a) For whomever and wherever the eye base has arisen, will the nose base arise for them there? ↩️
 For those in their final existence in the sense sphere and those in the fine-material sphere, the eye base has arisen there, but the nose base will not arise there. ↩️ For the others in the sense sphere, the eye base has arisen there, and the nose base will arise there too.
-(b) And for whomever and wherever… ↩️ has it arisen? Yes.
+(b) And for whomever and wherever…pe… ↩️ has it arisen? Yes.
 (a) For whomever and wherever the eye base has arisen, will the visible-form base arise for them there? ↩️
 For those in their final existence in five-aggregate existence, the eye base has arisen there, but the visible-form base will not arise there. ↩️ For the others in five-aggregate existence, the eye base has arisen there, and the visible-form base will arise there too. ↩️
 (b) And for whomever and wherever the visible-form base will arise, has the eye base arisen for them there? ↩️
@@ -4074,7 +4074,7 @@ For non-percipient beings and those in the formless sphere, the mind-object base
 For those in their final existence in the sense sphere, the nose base has arisen there, but the visible-form base will not arise there. ↩️ For the others in the sense sphere, the nose base has arisen there, and the visible-form base will arise there too. ↩️
 (b) And for whomever and wherever the visible-form base will arise, has the nose base arisen for them there? ↩️
 For those in the fine-material sphere, the visible-form base will arise there, but the nose base has not arisen there. ↩️ For those in the sense sphere, the visible-form base will arise there, and the nose base has arisen there too. ↩️
-For whomever and wherever the nose base has arisen, will the mind base… the mind-object base arise for them there? ↩️
+For whomever and wherever the nose base has arisen, will the mind base…pe… the mind-object base arise for them there? ↩️
 For those in their final existence in the sense sphere, the nose base has arisen there, but the mind-object base will not arise there. ↩️ For the others in the sense sphere, the nose base has arisen there, and the mind-object base will arise there too. ↩️
 And for whomever and wherever the mind-object base will arise, has the nose base arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind-object base will arise there, but the nose base has not arisen there. ↩️ For those in the sense sphere, the mind-object base will arise there, and the nose base has arisen there too. (Based on the nose base.) ^6-3-110
@@ -4103,18 +4103,18 @@ For non-percipient beings, the mind-object base will arise there, but the mind b
 
 (a) For whomever the eye base has not arisen, will the ear base not arise for them? There is no such case. ↩️
 (b) And for whomever the ear base will not arise, has the eye base not arisen for them? It has arisen. ↩️
-For whomever the eye base has not arisen, will the nose base… the visible-form base… the mind base… the mind-object base not arise for them? ↩️ There is no such case.
+For whomever the eye base has not arisen, will the nose base…pe… the visible-form base… the mind base… the mind-object base not arise for them? ↩️ There is no such case.
 And for whomever the mind-object base will not arise, has the eye base not arisen for them? It has arisen. ^6-3-113
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-114]]
 
-For whomever the nose base… the visible-form base… the mind base has not arisen, will the mind-object base not arise for them? ↩️ There is no such case. And for whomever the mind-object base will not arise, has the mind base not arisen for them? It has arisen. ^6-3-114
+For whomever the nose base…pe… the visible-form base… the mind base has not arisen, will the mind-object base not arise for them? ↩️ There is no such case. And for whomever the mind-object base will not arise, has the mind base not arisen for them? It has arisen. ^6-3-114
 
 ##### (e) Negative: Place ^6-3-17-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-115]]
 
-Wherever the eye base has not arisen… ^6-3-115
+Wherever the eye base has not arisen…pe… ^6-3-115
 
 ##### (f) Negative: Person and Place ^6-3-17-6-0
 
@@ -4231,13 +4231,13 @@ For those passing away without mind, the mind-object base ceases, ↩️ but the
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-124]]
 
-Wherever the eye base ceases… (The section on place is the same throughout – in arising, in ending, and in arising and ending.) ^6-3-124
+Wherever the eye base ceases…pe… (The section on place is the same throughout – in arising, in ending, and in arising and ending.) ^6-3-124
 
 ##### (c) Positive: Person and Place ^6-3-19-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-125]]
 
-For whomever and wherever the eye base ceases, does the ear base… the nose base… the visible-form base… the mind base… ↩️ the mind-object base cease for them there? (The section on person and place should be expanded in the same way.) ^6-3-125
+For whomever and wherever the eye base ceases, does the ear base…pe… the nose base… the visible-form base… the mind base… ↩️ the mind-object base cease for them there? (The section on person and place should be expanded in the same way.) ^6-3-125
 
 ##### (d) Negative: Person ^6-3-19-4-0
 
@@ -4293,13 +4293,13 @@ For those passing away without mind, the mind base does not cease, ↩️ but th
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-130]]
 
-Wherever the eye base does not cease… ^6-3-130
+Wherever the eye base does not cease…pe… ^6-3-130
 
 ##### (f) Negative: Person and Place ^6-3-19-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-131]]
 
-For whomever and wherever the eye base does not cease, does the ear base not cease for them there?… (The section on person and place is the same as the section on persons.) ^6-3-131
+For whomever and wherever the eye base does not cease, does the ear base not cease for them there?…pe… (The section on person and place is the same as the section on persons.) ^6-3-131
 
 #### (2) Past ^6-3-20-0
 
@@ -4323,7 +4323,7 @@ For those in their final existence being reborn in the fine-material sphere and 
 (b) And for whomever the nose base will cease, will the eye base cease for them? Yes. ↩️
 (a) For whomever the eye base will cease, will the visible-form base cease for them? Yes. ↩️
 (b) And for whomever the visible-form base will cease, will the eye base cease for them? Yes. ↩️
-For whomever the eye base will cease, will the mind base… the mind-object base cease for them? Yes. ↩️
+For whomever the eye base will cease, will the mind base…pe… the mind-object base cease for them? Yes. ↩️
 And for whomever the mind-object base will cease, will the eye base cease for them? ↩️
 For those in their final existence being reborn in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the mind-object base will cease, but the eye base will not cease. ↩️ For the others, the mind-object base will cease, and the eye base will cease too. (Based on the eye base.) ^6-3-133
 
@@ -4332,13 +4332,13 @@ For those in their final existence being reborn in the formless sphere and those
 (a) For whomever the nose base will cease, will the visible-form base cease for them? Yes. ↩️
 (b) And for whomever the visible-form base will cease, will the nose base cease for them? ↩️
 For those in their final existence being reborn in the fine-material sphere and those passing away who will be reborn in the fine-material sphere and attain final nibbāna, the visible-form base will cease, but the nose base will not cease. ↩️ For the others, the visible-form base will cease, and the nose base will cease too.
-For whomever the nose base will cease, will the mind base… ↩️ the mind-object base cease for them? Yes.
+For whomever the nose base will cease, will the mind base…pe… ↩️ the mind-object base cease for them? Yes.
 And for whomever the mind-object base will cease, will the nose base cease for them? ↩️
 For those in their final existence being reborn in the fine-material or formless sphere and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the mind-object base will cease, but the nose base will not cease. ↩️ For the others, the mind-object base will cease, and the nose base will cease too. (Based on the nose base.) ^6-3-134
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-135]]
 
-For whomever the visible-form base will cease, will the mind base… the mind-object base cease for them? Yes. ↩️
+For whomever the visible-form base will cease, will the mind base…pe… the mind-object base cease for them? Yes. ↩️
 And for whomever the mind-object base will cease, will the visible-form base cease for them?
 For those in their final existence being reborn in the formless sphere ↩️ and those passing away who will be reborn in the formless sphere and attain final nibbāna, the mind-object base will cease, ↩️ but the visible-form base will not cease. For the others, the mind-object base will cease, and the visible-form base will cease too. ^6-3-135
 
@@ -4351,54 +4351,54 @@ For those in their final existence being reborn in the formless sphere ↩️ an
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-137]]
 
-Wherever the eye base will cease… ^6-3-137
+Wherever the eye base will cease…pe… ^6-3-137
 
 ##### (c) Positive: Person and Place ^6-3-21-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-138]]
 
 (a) For whomever and wherever the eye base will cease, will the ear base cease for them there? Yes.
-(b) And for whomever and wherever…? Yes. ↩️
+(b) And for whomever and wherever…pe…? Yes. ↩️
 (a) For whomever and wherever the eye base will cease, will the nose base cease for them there?
-For those in the fine-material sphere… for those in the sense sphere…
-(b) And for whomever and wherever…? ↩️ Yes.
+For those in the fine-material sphere…pe… for those in the sense sphere…pe…
+(b) And for whomever and wherever…pe…? ↩️ Yes.
 (a) For whomever and wherever the eye base will cease, will the visible-form base cease for them there? Yes. ↩️
 (b) And for whomever and wherever the visible-form base will cease, will the eye base cease for them there? ↩️
-For non-percipient beings… for those in five-aggregate existence…
+For non-percipient beings…pe… for those in five-aggregate existence…pe…
 (a) For whomever and wherever the eye base will cease, will the mind base cease for them there? Yes.
-(b) And for whomever and wherever…? ↩️
-For those in the formless sphere… for those in five-aggregate existence…
+(b) And for whomever and wherever…pe…? ↩️
+For those in the formless sphere…pe… for those in five-aggregate existence…pe…
 (a) For whomever and wherever the eye base will cease, will the mind-object base cease for them there? ↩️ Yes.
-(b) And for whomever and wherever…? ↩️
-For non-percipient beings and those in the formless sphere… for those in five-aggregate existence… (Based on the eye base.) ^6-3-138
+(b) And for whomever and wherever…pe…? ↩️
+For non-percipient beings and those in the formless sphere…pe… for those in five-aggregate existence…pe… (Based on the eye base.) ^6-3-138
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-139]]
 
 (a) For whomever and wherever the nose base will cease, will the visible-form base cease for them there? Yes.
-(b) And for whomever and wherever…? ↩️
-For those in the fine-material sphere… for those in the sense sphere…
+(b) And for whomever and wherever…pe…? ↩️
+For those in the fine-material sphere…pe… for those in the sense sphere…pe…
 (a) For whomever and wherever the nose base will cease, will the mind base cease for them there? Yes. ↩️
-(b) And for whomever and wherever…?
-For those in the fine-material sphere and those in the formless sphere… for those in the sense sphere… ↩️
+(b) And for whomever and wherever…pe…?
+For those in the fine-material sphere and those in the formless sphere…pe… for those in the sense sphere…pe… ↩️
 (a) For whomever and wherever the nose base will cease, will the mind-object base cease for them there? Yes.
-(b) And for whomever and wherever…? ↩️
-For those in the fine-material sphere and those in the formless sphere… for those in the sense sphere… (Based on the nose base.) ^6-3-139
+(b) And for whomever and wherever…pe…? ↩️
+For those in the fine-material sphere and those in the formless sphere…pe… for those in the sense sphere…pe… (Based on the nose base.) ^6-3-139
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-140]]
 
 (a) For whomever and wherever the visible-form base will cease, will the mind base cease for them there? ↩️
-For non-percipient beings… for those in five-aggregate existence…
-(b) And for whomever and wherever…?
-For those in the formless sphere… for those in five-aggregate existence… ↩️
+For non-percipient beings…pe… for those in five-aggregate existence…pe…
+(b) And for whomever and wherever…pe…?
+For those in the formless sphere…pe… for those in five-aggregate existence…pe… ↩️
 (a) For whomever and wherever the visible-form base will cease, will the mind-object base cease for them there? Yes.
-(b) And for whomever and wherever…? ↩️
-For those in the formless sphere… for those in five-aggregate existence and non-percipient beings… (Based on the visible-form base.) ^6-3-140
+(b) And for whomever and wherever…pe…? ↩️
+For those in the formless sphere…pe… for those in five-aggregate existence and non-percipient beings…pe… (Based on the visible-form base.) ^6-3-140
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-141]]
 
-(a) For whomever and wherever the mind base…? Yes.
-(b) And for whomever and wherever…?
-For non-percipient beings… ↩️ for those in four- or five-aggregate existence, the mind-object base will cease there, and the mind base will cease there too. ↩️ (Just as the question on the future was expanded for person and place in the section on arising, so too it should be expanded in ending.) ^6-3-141
+(a) For whomever and wherever the mind base…pe…? Yes.
+(b) And for whomever and wherever…pe…?
+For non-percipient beings…pe… ↩️ for those in four- or five-aggregate existence, the mind-object base will cease there, and the mind base will cease there too. ↩️ (Just as the question on the future was expanded for person and place in the section on arising, so too it should be expanded in ending.) ^6-3-141
 
 ##### (d) Negative: Person ^6-3-21-4-0
 
@@ -4411,7 +4411,7 @@ For non-percipient beings… ↩️ for those in four- or five-aggregate existen
 For those in their final existence being reborn in the fine-material sphere and those passing away who will be reborn in the fine-material sphere and attain final nibbāna, the nose base will not cease, but the eye base will cease. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base will not cease, and the eye base will not cease either. ↩️
 (a) For whomever the eye base will not cease, will the visible-form base not cease for them? ↩️ Yes.
 (b) And for whomever the visible-form base will not cease, will the eye base not cease for them? Yes. ↩️
-For whomever the eye base will not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the eye base will not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For those in their final existence being reborn in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base will not cease, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the eye base will not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, will the eye base not cease for them? Yes. (Based on the eye base.) ^6-3-142
 
@@ -4420,13 +4420,13 @@ And for whomever the mind-object base will not cease, will the eye base not ceas
 (a) For whomever the nose base will not cease, will the visible-form base not cease for them? ↩️
 For those in their final existence being reborn in the fine-material sphere and those passing away who will be reborn in the fine-material sphere and attain final nibbāna, the nose base will not cease, ↩️ but the visible-form base will cease. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base will not cease, and the visible-form base will not cease either. ↩️
 (b) And for whomever the visible-form base will not cease, will the nose base not cease for them? ↩️ Yes.
-For whomever the nose base will not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the nose base will not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For those in their final existence being reborn in the fine-material or formless sphere and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the nose base will not cease, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the nose base will not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, will the nose base not cease for them? Yes. ^6-3-143
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-144]]
 
-For whomever the visible-form base will not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the visible-form base will not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For those in their final existence being reborn in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not cease, ↩️ but the mind-object base will cease. For those attaining final nibbāna, the visible-form base will not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, will the visible-form base not cease for them? Yes. ^6-3-144
 
@@ -4439,7 +4439,7 @@ And for whomever the mind-object base will not cease, will the visible-form base
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-146]]
 
-Wherever the eye base will not cease… ^6-3-146
+Wherever the eye base will not cease…pe… ^6-3-146
 
 ##### (f) Negative: Person and Place ^6-3-21-6-0
 
@@ -4498,19 +4498,19 @@ For non-percipient beings, the mind base will not cease there, but the mind-obje
 (a) For whomever the eye base ceases, has the ear base ceased for them? Yes. ↩️
 (b) And for whomever the ear base has ceased, does the eye base cease for them? ↩️
 For all those being reborn and those passing away without eyes, the ear base has ceased, but the eye base does not cease. ↩️ For those passing away with eyes, the ear base has ceased, and the eye base ceases too. ↩️
-For whomever the eye base ceases, has the nose base… the visible-form base… the mind base… the mind-object base ceased for them? Yes. ↩️
+For whomever the eye base ceases, has the nose base…pe… the visible-form base…pe… the mind base…pe… the mind-object base ceased for them? Yes. ↩️
 And for whomever the mind-object base has ceased, does the eye base cease for them? ↩️
 For all those being reborn and those passing away without eyes, the mind-object base has ceased, but the eye base does not cease. ↩️ For those passing away with eyes, the mind-object base has ceased, and the eye base ceases too. ^6-3-151
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-152]]
 
-For whomever the nose base ceases, has the visible-form base… the mind base… the mind-object base ceased for them? ↩️ Yes.
+For whomever the nose base ceases, has the visible-form base…pe… the mind base…pe… the mind-object base ceased for them? ↩️ Yes.
 And for whomever the mind-object base has ceased, does the nose base cease for them? ↩️
 For all those being reborn and those passing away without a nose, the mind-object base has ceased, but the nose base does not cease. ↩️ For those passing away with a nose, the mind-object base has ceased, and the nose base ceases too. ^6-3-152
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-153]]
 
-For whomever the visible-form base ceases, has the mind base… the mind-object base ceased for them? Yes. ↩️
+For whomever the visible-form base ceases, has the mind base…pe… the mind-object base ceased for them? Yes. ↩️
 And for whomever the mind-object base has ceased, does the visible-form base cease for them? ↩️
 For all those being reborn and those passing away without material form, the mind-object base has ceased, but the visible-form base does not cease. ↩️ For those passing away with material form, the mind-object base has ceased, and the visible-form base ceases too. ^6-3-153
 
@@ -4524,7 +4524,7 @@ For all those being reborn and those passing away without mind, the mind-object 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-155]]
 
-Wherever the eye base ceases… ^6-3-155
+Wherever the eye base ceases…pe… ^6-3-155
 
 ##### (c) Positive: Person and Place ^6-3-22-3-0
 
@@ -4587,14 +4587,14 @@ For all those being reborn and those passing away without mind, the mind-object 
 
 (a) For whomever the eye base does not cease, has the ear base not ceased for them? It has ceased. ↩️
 (b) And for whomever the ear base has not ceased, does the eye base not cease for them? There is no such case. ↩️
-For whomever the eye base… the nose base… the visible-form base… the mind base does not cease, has the mind-object base not ceased for them? It has ceased. ↩️
+For whomever the eye base…pe… the nose base…pe… the visible-form base…pe… the mind base does not cease, has the mind-object base not ceased for them? It has ceased. ↩️
 And for whomever the mind-object base has not ceased, does the mind base not cease for them? There is no such case. ^6-3-160
 
 ##### (e) Negative: Place ^6-3-22-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-161]]
 
-Wherever the eye base does not cease… ^6-3-161
+Wherever the eye base does not cease…pe… ^6-3-161
 
 ##### (f) Negative: Person and Place ^6-3-22-6-0
 
@@ -4663,14 +4663,14 @@ For those attaining final nibbāna in five-aggregate existence and those passing
 For all those being reborn and those passing away without eyes, the ear base will cease, but the eye base does not cease. ↩️ For those passing away with eyes, the ear base will cease, and the eye base ceases too. ↩️
 (a) For whomever the eye base ceases, will the nose base cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, the eye base ceases, but the nose base will not cease. ↩️ For the others passing away with eyes, the eye base ceases, and the nose base will cease too. ↩️
-(b) And for whomever the nose base…
+(b) And for whomever the nose base…pe…
 (a) For whomever the eye base ceases, will the visible-form base cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base ceases, but the visible-form base will not cease. ↩️ For the others passing away with eyes, the eye base ceases, and the visible-form base will cease too. ↩️
-(b) And for whomever the visible-form base…
-For whomever the eye base ceases, will the mind base… the mind-object base cease for them? ↩️
+(b) And for whomever the visible-form base…pe…
+For whomever the eye base ceases, will the mind base…pe… the mind-object base cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence, the eye base ceases, but the mind-object base will not cease. ↩️ For the others passing away with eyes, the eye base ceases, and the mind-object base will cease too. ↩️
 And for whomever the mind-object base will cease, does the eye base cease for them? ↩️
-For all those being reborn and those passing away without eyes… for those passing away with eyes… ^6-3-166
+For all those being reborn and those passing away without eyes…pe… for those passing away with eyes…pe… ^6-3-166
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-167]]
 
@@ -4678,13 +4678,13 @@ For all those being reborn and those passing away without eyes… for those pass
 For those attaining final nibbāna in the sense sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base ceases, but the visible-form base will not cease. ↩️ For the others passing away with a nose, the nose base ceases, and the visible-form base will cease too. ↩️
 (b) And for whomever the visible-form base will cease, does the nose base cease for them? ↩️
 For all those being reborn and those passing away without a nose, the visible-form base will cease, but the nose base does not cease. ↩️ For those passing away with a nose, the visible-form base will cease, and the nose base ceases too. ↩️
-For whomever the nose base ceases, will the mind base… the mind-object base cease for them? ↩️
+For whomever the nose base ceases, will the mind base…pe… the mind-object base cease for them? ↩️
 For those attaining final nibbāna in the sense sphere, the nose base ceases, but the mind-object base will not cease. ↩️ For the others passing away with a nose, the nose base ceases, and the mind-object base will cease too.
-And for whomever the mind-object base… ^6-3-167
+And for whomever the mind-object base…pe… ^6-3-167
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-168]]
 
-For whomever the visible-form base ceases, will the mind base… the mind-object base cease for them? ↩️
+For whomever the visible-form base ceases, will the mind base…pe… the mind-object base cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence, the visible-form base ceases, but the mind-object base will not cease. ↩️ For the others passing away with material form, the visible-form base ceases, and the mind-object base will cease too. ↩️
 And for whomever the mind-object base will cease, does the visible-form base cease for them? ↩️
 For all those being reborn and those passing away without material form, the mind-object base will cease, but the visible-form base does not cease. ↩️ For those passing away with material form, the mind-object base will cease, and the visible-form base ceases too. ^6-3-168
@@ -4700,7 +4700,7 @@ For all those being reborn and those passing away without mind, the mind-object 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-170]]
 
-Wherever the eye base ceases… ^6-3-170
+Wherever the eye base ceases…pe… ^6-3-170
 
 ##### (c) Positive: Person and Place ^6-3-23-3-0
 
@@ -4712,13 +4712,13 @@ For those attaining final nibbāna in five-aggregate existence, the eye base cea
 For those being reborn in five-aggregate existence and those passing away from the sense sphere without eyes, the ear base will cease there, but the eye base does not cease there. ↩️ For those passing away with eyes, the ear base will cease there, and the eye base ceases there too. ↩️
 (a) For whomever and wherever the eye base ceases, will the nose base cease for them there? ↩️
 For those attaining final nibbāna in the sense sphere and those passing away from the fine-material sphere, the eye base ceases there, but the nose base will not cease there. ↩️ For the others passing away from the sense sphere with eyes, the eye base ceases there, and the nose base will cease there too. ↩️
-(b) And for whomever and wherever the nose base… (Just as the present-and-past section was expanded in three ways, this too should be expanded.) ↩️
+(b) And for whomever and wherever the nose base…pe… (Just as the present-and-past section was expanded in three ways, this too should be expanded.) ↩️
 (a) For whomever and wherever the eye base ceases, will the visible-form base cease for them there? ↩️
 For those attaining final nibbāna in five-aggregate existence, the eye base ceases there, but the visible-form base will not cease there. ↩️ For the others passing away with eyes, the eye base ceases there, and the visible-form base will cease there too. ↩️
-(b) And for whomever and wherever the visible-form base…
+(b) And for whomever and wherever the visible-form base…pe…
 (a) For whomever and wherever the eye base ceases, will the mind base cease for them there? ↩️
 For those attaining final nibbāna in five-aggregate existence, the eye base ceases there, but the mind base will not cease there. ↩️ For the others passing away with eyes, the eye base ceases there, and the mind base will cease there too. ↩️
-(b) And for whomever and wherever the mind base…
+(b) And for whomever and wherever the mind base…pe…
 (a) For whomever and wherever the eye base ceases, will the mind-object base cease for them there? ↩️
 For those attaining final nibbāna in five-aggregate existence, the eye base ceases there, but the mind-object base will not cease there. ↩️ For the others passing away with eyes, the eye base ceases there, and the mind-object base will cease there too. ↩️
 (b) And for whomever and wherever the mind-object base will cease, does the eye base cease for them there? ↩️
@@ -4728,17 +4728,17 @@ For all those being reborn and those passing away without eyes, the mind-object 
 
 (a) For whomever and wherever the nose base ceases, will the visible-form base cease for them there? ↩️
 For those attaining final nibbāna in the sense sphere, the nose base ceases there, but the visible-form base will not cease there. ↩️ For the others passing away with a nose, the nose base ceases there, and the visible-form base will cease there too. ↩️
-(b) And for whomever and wherever the visible-form base will cease, does the nose base cease for them there? ↩️ For those attaining final nibbāna in the sense sphere…
-For those being reborn in the sense sphere, those passing away from the sense sphere without a nose and those in the fine-material sphere… ↩️
-For whomever and wherever the nose base ceases, will the mind base… the mind-object base cease for them there? ↩️
+(b) And for whomever and wherever the visible-form base will cease, does the nose base cease for them there? ↩️ For those attaining final nibbāna in the sense sphere…pe…
+For those being reborn in the sense sphere, those passing away from the sense sphere without a nose and those in the fine-material sphere…pe… ↩️
+For whomever and wherever the nose base ceases, will the mind base…pe… the mind-object base cease for them there? ↩️
 For those attaining final nibbāna in the sense sphere, the nose base ceases there, but the mind-object base will not cease there. ↩️ For the others passing away with a nose, the nose base ceases there, and the mind-object base will cease there too.
-And for whomever and wherever the mind-object base… ^6-3-172
+And for whomever and wherever the mind-object base…pe… ^6-3-172
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-173]]
 
 (a) For whomever and wherever the visible-form base ceases, will the mind base cease for them there? ↩️
 For those attaining final nibbāna in five-aggregate existence and those passing away from among non-percipient beings, the visible-form base ceases there, but the mind base will not cease there. ↩️ For the others passing away from five-aggregate existence, the visible-form base ceases there, and the mind base will cease there too. ↩️
-(b) And for whomever and wherever the mind base…
+(b) And for whomever and wherever the mind base…pe…
 (a) For whomever and wherever the visible-form base ceases, will the mind-object base cease for them there? ↩️
 For those attaining final nibbāna in five-aggregate existence, the visible-form base ceases there, but the mind-object base will not cease there. ↩️ For the others passing away with material form, the visible-form base ceases there, and the mind-object base will cease there too. ↩️
 (b) And for whomever and wherever the mind-object base will cease, does the visible-form base cease for them there? ↩️
@@ -4767,7 +4767,7 @@ For those attaining final nibbāna in five-aggregate existence and those passing
 For all those being reborn and those passing away without eyes, the eye base does not cease, but the visible-form base will cease. ↩️ For those in their final existence in the formless sphere, the eye base does not cease, and the visible-form base will not cease either. ↩️
 (b) And for whomever the visible-form base will not cease, does the eye base not cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence and those passing away who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not cease, but the eye base does cease. ↩️ For those in their final existence in the formless sphere, the visible-form base will not cease, and the eye base does not cease either. ↩️
-For whomever the eye base does not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the eye base does not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those being reborn and those passing away without eyes, the eye base does not cease, but the mind-object base will cease. ↩️ For those attaining final nibbāna in the formless sphere, the eye base does not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, does the eye base not cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence, the mind-object base will not cease, but the eye base does cease. ↩️ For those attaining final nibbāna in the formless sphere, the mind-object base will not cease, and the eye base does not cease either. ^6-3-175
@@ -4778,14 +4778,14 @@ For those attaining final nibbāna in five-aggregate existence, the mind-object 
 For all those being reborn and those passing away without a nose, the nose base does not cease, but the visible-form base will cease. ↩️ For those attaining final nibbāna in the fine-material sphere and those in their final existence in the formless sphere, the nose base does not cease, and the visible-form base will not cease either. ↩️
 (b) And for whomever the visible-form base will not cease, does the nose base not cease for them? ↩️
 For those attaining final nibbāna in the sense sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not cease, but the nose base does cease. ↩️ For those attaining final nibbāna in the fine-material sphere and those in their final existence in the formless sphere, the visible-form base will not cease, and the nose base does not cease either. ↩️
-For whomever the nose base does not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the nose base does not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those being reborn and those passing away without a nose, the nose base does not cease, but the mind-object base will cease. ↩️ For those attaining final nibbāna in the fine-material and formless spheres, the nose base does not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, does the nose base not cease for them? ↩️
 For those attaining final nibbāna in the sense sphere, the mind-object base will not cease, but the nose base does cease. ↩️ For those attaining final nibbāna in the fine-material and formless spheres, the mind-object base will not cease, and the nose base does not cease either. ^6-3-176
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-177]]
 
-For whomever the visible-form base does not cease, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the visible-form base does not cease, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those being reborn and those passing away without material form, the visible-form base does not cease, but the mind-object base will cease. ↩️ For those attaining final nibbāna in the formless sphere, the visible-form base does not cease, and the mind-object base will not cease either. ↩️
 And for whomever the mind-object base will not cease, does the visible-form base not cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence, the mind-object base will not cease, but the visible-form base does cease. ↩️ For those attaining final nibbāna in the formless sphere, the mind-object base will not cease, and the visible-form base does not cease either. ^6-3-177
@@ -4799,7 +4799,7 @@ For those attaining final nibbāna in five-aggregate existence, the mind-object 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-179]]
 
-Wherever the eye base does not cease… ^6-3-179
+Wherever the eye base does not cease…pe… ^6-3-179
 
 ##### (f) Negative: Person and Place ^6-3-23-6-0
 
@@ -4868,39 +4868,39 @@ For those attaining final nibbāna in five-aggregate existence, those in their f
 (b) And for whomever the ear base will cease, has the eye base ceased for them? ↩️ Yes.
 (a) For whomever the eye base has ceased, will the nose base cease for them? ↩️
 For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the eye base has ceased, but the nose base will not cease. ↩️ For the others, the eye base has ceased, and the nose base will cease too.
-(b) And for whomever…? Yes. ↩️
+(b) And for whomever…pe…? Yes. ↩️
 (a) For whomever the eye base has ceased, will the visible-form base cease for them? ↩️
 For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base has ceased, but the visible-form base will not cease. ↩️ For the others, the eye base has ceased, and the visible-form base will cease too. ↩️
-(b) And for whomever…? Yes.
-For whomever the eye base has ceased, will the mind base… the mind-object base cease for them? ↩️
-For those attaining final nibbāna, the eye base has ceased, but the mind-object base will not cease. ↩️ For the others, the eye base has ceased, and the mind-object base will cease too. And for whomever…? Yes. (Based on the eye base.) ^6-3-184
+(b) And for whomever…pe…? Yes.
+For whomever the eye base has ceased, will the mind base…pe… the mind-object base cease for them? ↩️
+For those attaining final nibbāna, the eye base has ceased, but the mind-object base will not cease. ↩️ For the others, the eye base has ceased, and the mind-object base will cease too. And for whomever…pe…? Yes. (Based on the eye base.) ^6-3-184
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-185]]
 
 (a) For whomever the nose base has ceased, will the visible-form base cease for them?
 For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base has ceased, but the visible-form base will not cease. ↩️ For the others, the nose base has ceased, and the visible-form base will cease too. ↩️
-(b) And for whomever…? Yes.
-For whomever the nose base has ceased, will the mind base… the mind-object base cease for them? ↩️
+(b) And for whomever…pe…? Yes.
+For whomever the nose base has ceased, will the mind base…pe… the mind-object base cease for them? ↩️
 For those attaining final nibbāna, the nose base has ceased, but the mind-object base will not cease. ↩️ For the others, the nose base has ceased, and the mind-object base will cease too.
-And for whomever…? Yes. ^6-3-185
+And for whomever…pe…? Yes. ^6-3-185
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-186]]
 
-For whomever the visible-form base has ceased, will the mind base… the mind-object base cease for them? ↩️
+For whomever the visible-form base has ceased, will the mind base…pe… the mind-object base cease for them? ↩️
 For those attaining final nibbāna, the visible-form base has ceased, but the mind-object base will not cease. ↩️ For the others, the visible-form base has ceased, and the mind-object base will cease too.
-(b) And for whomever…? Yes. ^6-3-186
+(b) And for whomever…pe…? Yes. ^6-3-186
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-187]]
 
 (a) For whomever the mind base has ceased, will the mind-object base cease for them? ↩️
 For those attaining final nibbāna, the mind base has ceased, but the mind-object base will not cease. ↩️ For the others, the mind base has ceased, and the mind-object base will cease too.
-(b) And for whomever…? Yes. ^6-3-187
+(b) And for whomever…pe…? Yes. ^6-3-187
 
 ##### (b) Positive: Place ^6-3-24-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-188]]
 
-Wherever the eye base has ceased… ^6-3-188
+Wherever the eye base has ceased…pe… ^6-3-188
 
 ##### (c) Positive: Person and Place ^6-3-24-3-0
 
@@ -4932,7 +4932,7 @@ For those being reborn in the Pure Abodes, non-percipient beings and those in th
 For those attaining final nibbāna in the sense sphere, the nose base has ceased there, but the visible-form base will not cease there. ↩️ For the others in the sense sphere, the nose base has ceased there, and the visible-form base will cease there too. ↩️
 (b) And for whomever and wherever the visible-form base will cease, has the nose base ceased for them there? ↩️
 For those in the fine-material sphere, the visible-form base will cease there, but the nose base has not ceased there. ↩️ For those in the sense sphere, the visible-form base will cease there, and the nose base has ceased there too. ↩️
-For whomever and wherever the nose base has ceased, will the mind base… the mind-object base cease for them there? ↩️
+For whomever and wherever the nose base has ceased, will the mind base…pe… the mind-object base cease for them there? ↩️
 For those attaining final nibbāna in the sense sphere, the nose base has ceased there, but the mind-object base will not cease there. ↩️ For the others in the sense sphere, the nose base has ceased there, and the mind-object base will cease there too. ↩️
 And for whomever and wherever the mind-object base will cease, has the nose base ceased for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind-object base will cease there, but the nose base has not ceased there. ↩️ For those in the sense sphere, the mind-object base will cease there, and the nose base has ceased there too. (Based on the nose base.) ^6-3-190
@@ -4961,14 +4961,14 @@ For those being reborn in the Pure Abodes and non-percipient beings, the mind-ob
 
 (a) For whomever the eye base has not ceased, will the ear base not cease for them? There is no such case. ↩️
 (b) And for whomever the ear base will not cease, has the eye base not ceased for them? It has ceased. ↩️
-For whomever the eye base… the nose base… the visible-form base… the mind base has not ceased, will the mind-object base not cease for them? ↩️ There is no such case.
+For whomever the eye base…pe… the nose base… the visible-form base… the mind base has not ceased, will the mind-object base not cease for them? ↩️ There is no such case.
 And for whomever the mind-object base will not cease, has the mind base not ceased for them? It has ceased. ^6-3-193
 
 ##### (e) Negative: Place ^6-3-24-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-194]]
 
-For whomever the eye base has not ceased… ^6-3-194
+For whomever the eye base has not ceased…pe… ^6-3-194
 
 ##### (f) Negative: Person and Place ^6-3-24-6-0
 
@@ -5038,8 +5038,8 @@ The section on ending. ^6-3-198
 
 (a) For whomever the eye base arises, does the ear base cease for them? No. ↩️
 (b) And for whomever the ear base ceases, does the eye base arise for them? No.
-For whomever the eye base arises, does the nose base… the visible-form base… ↩️ the mind base… the mind-object base cease for them? No.
-And for whomever the mind-object base ceases, does the eye base arise for them? No… ^6-3-199
+For whomever the eye base arises, does the nose base…pe… the visible-form base… ↩️ the mind base… the mind-object base cease for them? No.
+And for whomever the mind-object base ceases, does the eye base arise for them? No…pe… ^6-3-199
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-200]]
 
@@ -5050,14 +5050,14 @@ And for whomever the mind-object base ceases, does the eye base arise for them? 
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-201]]
 
-Wherever the eye base arises… (In the section on place, "No" is not to be used. ↩️ The section on place is to be made the same as the other sections on place, and it is the same in all three sections.) ^6-3-201
+Wherever the eye base arises…pe… (In the section on place, "No" is not to be used. ↩️ The section on place is to be made the same as the other sections on place, and it is the same in all three sections.) ^6-3-201
 
 ##### (c) Positive: Person and Place ^6-3-26-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-202]]
 
 For whomever and wherever the eye base arises, does the ear base cease for them there? ↩️ No.
-And for whomever and wherever the ear base ceases, does the eye base arise for them there? No… ^6-3-202
+And for whomever and wherever the ear base ceases, does the eye base arise for them there? No…pe… ^6-3-202
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-203]]
 
@@ -5126,13 +5126,13 @@ For those being reborn with mind, the mind-object base does not cease, but the m
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-208]]
 
-Wherever the eye base does not arise… ^6-3-208
+Wherever the eye base does not arise…pe… ^6-3-208
 
 ##### (f) Negative: Person and Place ^6-3-26-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-209]]
 
-For whomever and wherever the eye base does not arise…
+For whomever and wherever the eye base does not arise…pe…
 (The section on persons and the section on person and place are also the same.) ^6-3-209
 
 #### (2) Past ^6-3-27-0
@@ -5142,7 +5142,7 @@ For whomever and wherever the eye base does not arise…
 ![[1-SOURCES/Text/pi-6.md#^6-3-210]]
 
 (a) For whomever the eye base has arisen, has the ear base ceased for them? Yes. ↩️
-(b) And for whomever the ear base has ceased, has the eye base arisen for them? ↩️ Yes…
+(b) And for whomever the ear base has ceased, has the eye base arisen for them? ↩️ Yes…pe…
 (The question on the past is the same in arising, in ending, and in arising and ending, both positive and negative.) ^6-3-210
 
 #### (3) Future ^6-3-28-0
@@ -5161,7 +5161,7 @@ For those in their final existence being reborn in the sense sphere and those be
 (a) For whomever the eye base will arise, will the visible-form base cease for them? Yes. ↩️
 (b) And for whomever the visible-form base will cease, will the eye base arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence and those being reborn now who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will cease, but the eye base will not arise. ↩️ For the others, the visible-form base will cease, and the eye base will arise too. ↩️
-For whomever the eye base will arise, will the mind base… the mind-object base cease for them? Yes. ↩️
+For whomever the eye base will arise, will the mind base…pe… the mind-object base cease for them? Yes. ↩️
 And for whomever the mind-object base will cease, will the eye base arise for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the formless sphere and attain final nibbāna, the mind-object base will cease, but the eye base will not arise. ↩️ For the others, the mind-object base will cease, and the eye base will arise too. (Based on the eye base.) ^6-3-211
 
@@ -5170,13 +5170,13 @@ For those in their final existence being reborn and those who will be reborn in 
 (a) For whomever the nose base will arise, will the visible-form base cease for them? Yes. ↩️
 (b) And for whomever the visible-form base will cease, will the nose base arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence and those being reborn now who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the visible-form base will cease, but the nose base will not arise. For the others, the visible-form base will cease, and the nose base will arise too. ↩️
-For whomever the nose base will arise, will the mind base… the mind-object base cease for them? ↩️ Yes.
+For whomever the nose base will arise, will the mind base…pe… the mind-object base cease for them? ↩️ Yes.
 And for whomever the mind-object base will cease, will the nose base arise for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the mind-object base will cease, but the nose base will not arise. For the others, the mind-object base will cease, and the nose base will arise too. ^6-3-212
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-213]]
 
-For whomever the visible-form base will arise, will the mind base… the mind-object base cease for them? Yes. ↩️
+For whomever the visible-form base will arise, will the mind base…pe… the mind-object base cease for them? Yes. ↩️
 And for whomever the mind-object base will cease, will the visible-form base arise for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the formless sphere and attain final nibbāna, the mind-object base will cease, ↩️ but the visible-form base will not arise. For the others, the mind-object base will cease, and the visible-form base will arise too. ^6-3-213
 
@@ -5190,7 +5190,7 @@ For those in their final existence being reborn, the mind-object base will cease
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-215]]
 
-Wherever the eye base will arise… ^6-3-215
+Wherever the eye base will arise…pe… ^6-3-215
 
 ##### (c) Positive: Person and Place ^6-3-28-3-0
 
@@ -5218,7 +5218,7 @@ For those in their final existence being reborn in five-aggregate existence, non
 (a) For whomever and wherever the nose base will arise, will the visible-form base cease for them there? Yes. ↩️
 (b) And for whomever and wherever the visible-form base will cease, will the nose base arise for them there? ↩️
 For those in their final existence being reborn in the sense sphere and those in the fine-material sphere, the visible-form base will cease there, but the nose base will not arise there. ↩️ For the others in the sense sphere, the visible-form base will cease there, and the nose base will arise there too. ↩️
-For whomever and wherever the nose base will arise, will the mind base… the mind-object base cease for them there? Yes. ↩️
+For whomever and wherever the nose base will arise, will the mind base…pe… the mind-object base cease for them there? Yes. ↩️
 And for whomever and wherever the mind-object base will cease, will the nose base arise for them there? ↩️
 For those in their final existence being reborn in the sense sphere, those in the fine-material sphere and those in the formless sphere, the mind-object base will cease there, but the nose base will not arise there. ↩️ For the others in the sense sphere, the mind-object base will cease there, and the nose base will arise there too. (Based on the nose base.) ^6-3-217
 
@@ -5252,24 +5252,24 @@ For those passing away who will be reborn in the fine-material sphere and attain
 (a) For whomever the eye base will not arise, will the visible-form base not cease for them? ↩️
 For those in their final existence being reborn in five-aggregate existence and those being reborn now who will be reborn in the formless sphere and attain final nibbāna, the eye base will not arise, ↩️ but the visible-form base will cease. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base will not arise, and the visible-form base will not cease either. ↩️
 (b) And for whomever the visible-form base will not cease, will the eye base not arise for them? ↩️ Yes.
-For whomever the eye base will not arise, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the eye base will not arise, will the mind base…pe… the mind-object base not cease for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the formless sphere and attain final nibbāna, the eye base will not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the eye base will not arise, and the mind-object base will not cease either. ↩️
-And for whomever the mind-object base…? Yes. (Based on the eye base.) ^6-3-220
+And for whomever the mind-object base…pe…? Yes. (Based on the eye base.) ^6-3-220
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-221]]
 
 (a) For whomever the nose base will not arise, will the visible-form base not cease for them? ↩️
 For those in their final existence being reborn in five-aggregate existence and those being reborn now who will be reborn in the fine-material or formless sphere and attain final nibbāna, the nose base will not arise, but the visible-form base will cease. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base will not arise, and the visible-form base will not cease either. ↩️
-(b) And for whomever the visible-form base…? Yes.
-For whomever the nose base will not arise, will the mind base… ↩️ the mind-object base not cease for them? ↩️
+(b) And for whomever the visible-form base…pe…? Yes.
+For whomever the nose base will not arise, will the mind base…pe… ↩️ the mind-object base not cease for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the nose base will not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the nose base will not arise, and the mind-object base will not cease either.
-And for whomever the mind-object base…? Yes. ^6-3-221
+And for whomever the mind-object base…pe…? Yes. ^6-3-221
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-222]]
 
-For whomever the visible-form base will not arise, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the visible-form base will not arise, will the mind base…pe… the mind-object base not cease for them? ↩️
 For those in their final existence being reborn and those who will be reborn in the formless sphere and attain final nibbāna, the visible-form base will not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the visible-form base will not arise, and the mind-object base will not cease either.
-And for whomever the mind-object base…? Yes. ^6-3-222
+And for whomever the mind-object base…pe…? Yes. ^6-3-222
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-223]]
 
@@ -5281,7 +5281,7 @@ For those in their final existence being reborn, the mind base will not arise, b
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-224]]
 
-Wherever the eye base will not arise… ^6-3-224
+Wherever the eye base will not arise…pe… ^6-3-224
 
 ##### (f) Negative: Person and Place ^6-3-28-6-0
 
@@ -5289,32 +5289,32 @@ Wherever the eye base will not arise… ^6-3-224
 
 (a) For whomever and wherever the eye base will not arise, will the ear base not cease for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence, the eye base will not arise there, but the ear base will cease there. ↩️ For those attaining final nibbāna in five-aggregate existence, non-percipient beings and those in the formless sphere, the eye base will not arise there, and the ear base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes.
+(b) And for whomever and wherever…pe…? Yes.
 (a) For whomever and wherever the eye base will not arise, will the nose base not cease for them there? ↩️
 For those in their final existence being reborn in the sense sphere, the eye base will not arise there, ↩️ but the nose base will cease there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material sphere, non-percipient beings and those in the formless sphere, the eye base will not arise there, and the nose base will not cease there either. ↩️
 (b) And for whomever and wherever the nose base will not cease, will the eye base not arise for them there? ↩️
 For those in the fine-material sphere, the nose base will not cease there, but the eye base will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material sphere, non-percipient beings and those in the formless sphere, the nose base will not cease there, and the eye base will not arise there either. ↩️
 (a) For whomever and wherever the eye base will not arise, will the visible-form base not cease for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence and non-percipient beings, the eye base will not arise there, but the visible-form base will cease there. ↩️ For those attaining final nibbāna in five-aggregate existence and those in the formless sphere, the eye base will not arise there, and the visible-form base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes.
+(b) And for whomever and wherever…pe…? Yes.
 (a) For whomever and wherever the eye base will not arise, will the mind base not cease for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence and those in the formless sphere, the eye base will not arise there, but the mind base will cease there. ↩️ For those attaining final nibbāna and non-percipient beings, the eye base will not arise there, and the mind base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes.
+(b) And for whomever and wherever…pe…? Yes.
 (a) For whomever and wherever the eye base will not arise, will the mind-object base not cease for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence, non-percipient beings and those in the formless sphere, the eye base will not arise there, but the mind-object base will cease there. ↩️ For those attaining final nibbāna, the eye base will not arise there, and the mind-object base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes. (Based on the eye base.) ^6-3-225
+(b) And for whomever and wherever…pe…? Yes. (Based on the eye base.) ^6-3-225
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-226]]
 
 (a) For whomever and wherever the nose base will not arise, will the visible-form base not cease for them there? ↩️
 For those in their final existence being reborn in the sense sphere and those in the fine-material sphere, the nose base will not arise there, ↩️ but the visible-form base will cease there. ↩️ For those attaining final nibbāna in five-aggregate existence and those in the formless sphere, the nose base will not arise there, and the visible-form base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes.
+(b) And for whomever and wherever…pe…? Yes.
 (a) For whomever and wherever the nose base will not arise, will the mind base not cease for them there? ↩️
 For those in their final existence being reborn in the sense sphere, those in the fine-material sphere and those in the formless sphere, the nose base will not arise there, but the mind base will cease there. ↩️ For those attaining final nibbāna and non-percipient beings, the nose base will not arise there, and the mind base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes.
+(b) And for whomever and wherever…pe…? Yes.
 (a) For whomever and wherever the nose base will not arise, will the mind-object base not cease for them there? ↩️
 For those in their final existence being reborn in the sense sphere, those in the fine-material sphere and those in the formless sphere, ↩️ the nose base will not arise there, but the mind-object base will cease there. For those attaining final nibbāna, the nose base will not arise there, and the mind-object base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes. (Based on the nose base.) ^6-3-226
+(b) And for whomever and wherever…pe…? Yes. (Based on the nose base.) ^6-3-226
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-227]]
 
@@ -5324,7 +5324,7 @@ For those in their final existence being reborn in five-aggregate existence and 
 For non-percipient beings, the mind base will not cease there, but the visible-form base will arise there. ↩️ For those attaining final nibbāna, the mind base will not cease there, and the visible-form base will not arise there either. ↩️
 (a) For whomever and wherever the visible-form base will not arise, will the mind-object base not cease for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence and those in the formless sphere, the visible-form base will not arise there, ↩️ but the mind-object base will cease there. For those attaining final nibbāna, the visible-form base will not arise there, and the mind-object base will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes. (Based on the visible-form base.) ^6-3-227
+(b) And for whomever and wherever…pe…? Yes. (Based on the visible-form base.) ^6-3-227
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-228]]
 
@@ -5358,37 +5358,37 @@ For those in their final existence being reborn in the fine-material sphere, the
 For all those passing away and those being reborn without eyes, the nose base will cease, but the eye base does not arise. ↩️ For those being reborn with eyes, the nose base will cease, and the eye base arises too. ↩️
 (a) For whomever the eye base arises, will the visible-form base cease for them? Yes. ↩️
 (b) And for whomever the visible-form base will cease, does the eye base arise for them?
-For all those passing away and those being reborn without eyes… ↩️ for those being reborn with eyes, the visible-form base will cease, and the eye base arises too. ↩️
+For all those passing away and those being reborn without eyes…pe… ↩️ for those being reborn with eyes, the visible-form base will cease, and the eye base arises too. ↩️
 (a) For whomever the eye base arises, will the mind base cease for them? Yes. ↩️
 (b) And for whomever the mind base will cease, does the eye base arise for them?
-For all those passing away and those being reborn without eyes… ↩️ for those being reborn with eyes, the mind base will cease, and the eye base arises too. ↩️
+For all those passing away and those being reborn without eyes…pe… ↩️ for those being reborn with eyes, the mind base will cease, and the eye base arises too. ↩️
 (a) For whomever the eye base arises, will the mind-object base cease for them? Yes. ↩️
 (b) And for whomever the mind-object base will cease, does the eye base arise for them?
-For all those passing away and those being reborn without eyes… ↩️ for those being reborn with eyes, the mind-object base will cease, and the eye base arises too. ^6-3-230
+For all those passing away and those being reborn without eyes…pe… ↩️ for those being reborn with eyes, the mind-object base will cease, and the eye base arises too. ^6-3-230
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-231]]
 
-For whomever the nose base arises, will the visible-form base… the mind base… the mind-object base cease for them? ↩️ Yes.
+For whomever the nose base arises, will the visible-form base…pe… the mind base… the mind-object base cease for them? ↩️ Yes.
 And for whomever the mind-object base will cease, does the nose base arise for them? ↩️
 For all those passing away and those being reborn without a nose, the mind-object base will cease, but the nose base does not arise. ↩️ For those being reborn with a nose, the mind-object base will cease, and the nose base arises too. ^6-3-231
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-232]]
 
-For whomever the visible-form base arises, will the mind base… the mind-object base cease for them? Yes. ↩️
+For whomever the visible-form base arises, will the mind base…pe… the mind-object base cease for them? Yes. ↩️
 And for whomever the mind-object base will cease, does the visible-form base arise for them? ↩️
 For all those passing away and those being reborn without material form, the mind-object base will cease, but the visible-form base does not arise. ↩️ For those being reborn with material form, the mind-object base will cease, and the visible-form base arises too. ^6-3-232
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-233]]
 
 (a) For whomever the mind base arises, will the mind-object base cease for them? Yes.
-(b) And for whomever the mind-object base…? ↩️
+(b) And for whomever the mind-object base…pe…? ↩️
 For all those passing away and those being reborn without mind, the mind-object base will cease, but the mind base does not arise. ↩️ For those being reborn with mind, the mind-object base will cease, and the mind base arises too. ^6-3-233
 
 ##### (b) Positive: Place ^6-3-30-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-234]]
 
-Wherever the eye base arises… ^6-3-234
+Wherever the eye base arises…pe… ^6-3-234
 
 ##### (c) Positive: Person and Place ^6-3-30-3-0
 
@@ -5417,20 +5417,20 @@ For all those passing away and those being reborn without eyes, the mind-object 
 (b) And for whomever and wherever the visible-form base will cease, does the nose base arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose and those in the fine-material sphere, the visible-form base will cease there, but the nose base does not arise there. ↩️ For those being reborn with a nose, the visible-form base will cease there, and the nose base arises there too. ↩️
 (a) For whomever and wherever the nose base arises, will the mind base cease for them there? Yes.
-(b) And for whomever and wherever the mind base…? ↩️
-For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the mind base… ↩️ for those being reborn with a nose, the mind base will cease there, and the nose base arises there too. ↩️
+(b) And for whomever and wherever the mind base…pe…? ↩️
+For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the mind base…pe… ↩️ for those being reborn with a nose, the mind base will cease there, and the nose base arises there too. ↩️
 (a) For whomever and wherever the nose base arises, will the mind-object base cease for them there? ↩️ Yes.
-(b) And for whomever and wherever the mind-object base…?
-For all those passing away and those being reborn without a nose, the mind-object base… ↩️ for those being reborn with a nose, the mind-object base will cease there, and the nose base arises there too. (Based on the nose base.) ^6-3-236
+(b) And for whomever and wherever the mind-object base…pe…?
+For all those passing away and those being reborn without a nose, the mind-object base…pe… ↩️ for those being reborn with a nose, the mind-object base will cease there, and the nose base arises there too. (Based on the nose base.) ^6-3-236
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-237]]
 
 (a) For whomever and wherever the visible-form base arises, will the mind base cease for them there? ↩️
-For those being reborn as non-percipient beings, the visible-form base arises there, but not… for those being reborn in five-aggregate existence…
-(b) And for whomever and wherever the mind base…? ↩️
-For those passing away from five-aggregate existence and those in the formless sphere… ↩️ for those being reborn in five-aggregate existence, the mind base will cease there, and the visible-form base arises there too. ↩️
+For those being reborn as non-percipient beings, the visible-form base arises there, but not…pe… for those being reborn in five-aggregate existence…pe…
+(b) And for whomever and wherever the mind base…pe…? ↩️
+For those passing away from five-aggregate existence and those in the formless sphere…pe… ↩️ for those being reborn in five-aggregate existence, the mind base will cease there, and the visible-form base arises there too. ↩️
 (a) For whomever and wherever the visible-form base arises, will the mind-object base cease for them there? Yes.
-(b) And for whomever and wherever the mind-object base…? ↩️
+(b) And for whomever and wherever the mind-object base…pe…? ↩️
 For all those passing away and those being reborn without material form, the mind-object base will cease there, but the visible-form base does not arise there. ↩️ For those being reborn with material form, the mind-object base will cease there, and the visible-form base arises there too. ^6-3-237
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-238]]
@@ -5452,25 +5452,25 @@ For all those passing away and those being reborn without eyes, the eye base doe
 For those in their final existence being reborn in the fine-material sphere, the nose base will not cease, but the eye base does arise. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the nose base will not cease, and the eye base does not arise either. ↩️
 (a) For whomever the eye base does not arise, will the visible-form base not cease for them? ↩️
 For all those passing away and those being reborn without eyes, the eye base does not arise, ↩️ but the visible-form base will cease. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base does not arise, and the visible-form base will not cease either. ↩️
-(b) And for whomever the visible-form base…? Yes.
-For whomever the eye base does not arise, will the mind base… the mind-object base not cease for them? ↩️
+(b) And for whomever the visible-form base…pe…? Yes.
+For whomever the eye base does not arise, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those passing away and those being reborn without eyes, the eye base does not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the eye base does not arise, and the mind-object base will not cease either. ↩️
-And for whomever the mind-object base…? Yes. (Based on the eye base.) ^6-3-239
+And for whomever the mind-object base…pe…? Yes. (Based on the eye base.) ^6-3-239
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-240]]
 
 (a) For whomever the nose base does not arise, will the visible-form base not cease for them?
 For all those passing away and those being reborn without a nose, ↩️ the nose base does not arise, but the visible-form base will cease. For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the nose base does not arise, and the visible-form base will not cease either. ↩️
-(b) And for whomever the visible-form base…? Yes.
-For whomever the nose base does not arise, will the mind base… the mind-object base not cease for them? ↩️
+(b) And for whomever the visible-form base…pe…? Yes.
+For whomever the nose base does not arise, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those passing away and those being reborn without a nose, the nose base does not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the nose base does not arise, and the mind-object base will not cease either. ↩️
-And for whomever the mind-object base…? Yes. (Based on the nose base.) ^6-3-240
+And for whomever the mind-object base…pe…? Yes. (Based on the nose base.) ^6-3-240
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-241]]
 
-For whomever the visible-form base does not arise, will the mind base… the mind-object base not cease for them? ↩️
+For whomever the visible-form base does not arise, will the mind base…pe… the mind-object base not cease for them? ↩️
 For all those passing away and those being reborn without material form, the visible-form base does not arise, but the mind-object base will cease. ↩️ For those attaining final nibbāna, the visible-form base does not arise, and the mind-object base will not cease either.
-And for whomever the mind-object base…? Yes. ^6-3-241
+And for whomever the mind-object base…pe…? Yes. ^6-3-241
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-242]]
 
@@ -5482,7 +5482,7 @@ For all those passing away and those being reborn without mind, the mind base do
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-243]]
 
-Wherever the eye base does not arise… ^6-3-243
+Wherever the eye base does not arise…pe… ^6-3-243
 
 ##### (f) Negative: Person and Place ^6-3-30-6-0
 
@@ -5630,9 +5630,9 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 (a) Is the eye the eye element?
 (b) Is the eye element the eye?
 (a) Is the ear the ear element?
-(b) Is the ear element the ear?… ↩️
+(b) Is the ear element the ear?…pe… ↩️
 (a) Is eye-consciousness the eye-consciousness element?
-(b) Is the eye-consciousness element eye-consciousness?…
+(b) Is the eye-consciousness element eye-consciousness?…pe…
 (a) Is the mind the mind-element?
 (b) Is the mind-element the mind? ↩️
 (a) Is mind-consciousness the mind-consciousness element?
@@ -5647,9 +5647,9 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 (a) Is what is not the eye not the eye element?
 (b) Is what is not the eye element not the eye?
 (a) Is what is not the ear not the ear element?
-(b) Is what is not the ear element not the ear?… ↩️
+(b) Is what is not the ear element not the ear?…pe… ↩️
 (a) Is what is not eye-consciousness not the eye-consciousness element?
-(b) Is what is not the eye-consciousness element not eye-consciousness?… ↩️
+(b) Is what is not the eye-consciousness element not eye-consciousness?…pe… ↩️
 (a) Is what is not the mind not the mind-element?
 (b) Is what is not the mind-element not the mind?
 (a) Is what is not mind-consciousness not the mind-consciousness element? ↩️
@@ -5664,7 +5664,7 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 ![[1-SOURCES/Text/pi-6.md#^6-4-4]]
 
 (a) Is the eye the eye element?
-(b) Are the elements [variant: dhātu (Sī., Ka.) aññehi yamakehi saṃsanditabbaṃ] the ear element?… ↩️
+(b) Are the elements [variant: dhātu (Sī., Ka.) aññehi yamakehi saṃsanditabbaṃ] the ear element?…pe… ↩️
 (a) Is the eye the eye element?
 (b) Are the elements the mind-object element?
 (Just as the cycle was linked up in the Pairs on Bases, so the cycle should be linked up here.) ^6-4-4
@@ -5676,11 +5676,11 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 (a) Is what is not the eye not the eye element?
 (b) Is what is not an element not the ear element?
 (a) Is what is not the eye not the eye element?
-(b) Is what is not an element not the nose element?… ↩️
+(b) Is what is not an element not the nose element?…pe… ↩️
 (a) Is what is not the eye not the eye element?
-(b) Is what is not an element not the mind-object element?…
+(b) Is what is not an element not the mind-object element?…pe…
 (a) Is what is not a phenomenon not the mind-object element? ↩️
-(b) Is what is not an element not the eye element?…
+(b) Is what is not an element not the eye element?…pe…
 (a) Is what is not a phenomenon not the mind-object element?
 (b) Is what is not an element not the mind-consciousness element? (The cycle should be linked up.) ^6-4-5
 
@@ -5694,12 +5694,12 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 (b) Are the elements the eye?
 (a) Is the ear an element?
 (b) Are the elements the ear?
-Is the nose an element?… is the tongue an element?… Is the body an element?… Is material form an element?… ↩️ Is sound an element?… Is scent an element?… Is taste an element?… Is the tangible an element?…
+Is the nose an element?…pe… is the tongue an element?… Is the body an element?… Is material form an element?… ↩️ Is sound an element?… Is scent an element?… Is taste an element?… Is the tangible an element?…
 (a) Is eye-consciousness an element?
 (b) Are the elements eye-consciousness? ↩️
 (a) Is ear-consciousness an element?
 (b) Are the elements ear-consciousness?
-… Nose-consciousness?… tongue-consciousness?… Body-consciousness?
+… Nose-consciousness?…pe… tongue-consciousness?… Body-consciousness?
 (a) Is the mind an element? ↩️
 (b) Are the elements the mind?
 (a) Is mind-consciousness an element?
@@ -5718,7 +5718,7 @@ Is the nose an element?… is the tongue an element?… Is the body an element?�
 … Not the nose?… Not the tongue?… Not the body?… Not material form? … Not sound?… Not scent?… Not taste?… Not the tangible?
 (a) Is what is not eye-consciousness not an element? ↩️
 (b) Is what is not an element not eye-consciousness?
-… Not ear-consciousness?… not nose-consciousness?… Not tongue-consciousness?
+… Not ear-consciousness?…pe… not nose-consciousness?… Not tongue-consciousness?
 (a) Is what is not body-consciousness not an element? ↩️
 (b) Is what is not an element not body-consciousness?
 (a) Is what is not the mind not an element?
@@ -5735,11 +5735,11 @@ Is the nose an element?… is the tongue an element?… Is the body an element?�
 ![[1-SOURCES/Text/pi-6.md#^6-4-8]]
 
 (a) Is the eye an element?
-(b) Are the elements the ear?…
+(b) Are the elements the ear?…pe…
 (a) Is the eye an element?
-(b) Are the elements a phenomenon?…
+(b) Are the elements a phenomenon?…pe…
 (a) Is a phenomenon an element? ↩️
-(b) Are the elements the eye?…
+(b) Are the elements the eye?…pe…
 (a) Is a phenomenon an element?
 (b) Are the elements mind-consciousness? (The cycle should be linked up.) ^6-4-8
 
@@ -5750,11 +5750,11 @@ Is the nose an element?… is the tongue an element?… Is the body an element?�
 (a) Is what is not the eye not an element?
 (b) Is what is not an element not the ear?
 (a) Is what is not the eye not an element?
-(b) Is what is not an element not the nose?…
+(b) Is what is not an element not the nose?…pe…
 (a) Is what is not the eye not an element? ↩️
-(b) Is what is not an element not a phenomenon?…
+(b) Is what is not an element not a phenomenon?…pe…
 (a) Is what is not a phenomenon not an element?
-(b) Is what is not an element not the eye?… ↩️
+(b) Is what is not an element not the eye?…pe… ↩️
 (a) Is what is not a phenomenon not an element?
 (b) Is what is not an element not mind-consciousness? (The cycle should be linked up.)
 The outline of the section on terms. ^6-4-9
@@ -5789,7 +5789,7 @@ The taste of meaning, the taste of the Dhamma and the taste of liberation are ta
 (b) Is the taste element taste? Yes. (The tangible is like the nose.)
 (a) Is eye-consciousness the eye-consciousness element? Yes. ↩️
 (b) Is the eye-consciousness element eye-consciousness? Yes.
-Ear-consciousness… nose-consciousness… tongue-consciousness… body-consciousness…
+Ear-consciousness…pe… nose-consciousness… tongue-consciousness… body-consciousness…
 (a) Is the mind the mind-element? ↩️
 Apart from the mind-element, any other mind is a mind, but not the mind-element. The mind-element is both the mind and the mind-element.
 (b) Is the mind-element the mind? Yes. ↩️
@@ -5818,15 +5818,15 @@ Apart from the body element, any other body is not the body element, but it is a
 (a) Is what is not material form not the visible-form element? Yes.
 (b) Is what is not the visible-form element not material form? ↩️
 Apart from the visible-form element, any other material form is not the visible-form element, but it is material form. Apart from material form and the visible-form element, the rest are neither material form nor the visible-form element.
-Not sound… ↩️ is what is not scent not the scent element? Yes.
+Not sound…pe… ↩️ is what is not scent not the scent element? Yes.
 Is what is not the scent element not scent?
 The scent of virtue, the scent of concentration and the scent of wisdom are not the scent element, but they are scents. ↩️ Apart from scent and the scent element, the rest are neither scent nor the scent element.
 (a) Is what is not taste not the taste element? ↩️ Yes.
 (b) Is what is not the taste element not taste?
 The taste of meaning, the taste of the Dhamma and the taste of liberation are not the taste element, but they are tastes. ↩️ Apart from taste and the taste element, the rest are neither taste nor the taste element.
-Not the tangible… is what is not eye-consciousness not the eye-consciousness element? Yes. ↩️
+Not the tangible…pe… is what is not eye-consciousness not the eye-consciousness element? Yes. ↩️
 Is what is not the eye-consciousness element not eye-consciousness? Yes.
-Not ear-consciousness… not nose-consciousness… not tongue-consciousness… not body-consciousness…
+Not ear-consciousness…pe… not nose-consciousness… not tongue-consciousness… not body-consciousness…
 (a) Is what is not the mind not the mind-element? ↩️ Yes.
 (b) Is what is not the mind-element not the mind?
 Apart from the mind-element, any other mind is not the mind-element, but it is a mind. ↩️ Apart from the mind and the mind-element, the rest are neither the mind nor the mind-element.
@@ -5847,7 +5847,7 @@ The divine eye and the eye of wisdom are eyes, but not the eye element. The eye 
 (b) Are the elements the ear element? ↩️
 The ear element is both an element and the ear element. The remaining elements [variant: avasesā dhātū dhātū (Syā.)] are not the ear element.
 (a) Is the eye the eye element? ↩️
-The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element. ↩️ Are the elements the nose element?… are the elements the mind-object element?
+The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element. ↩️ Are the elements the nose element?…pe… are the elements the mind-object element?
 The mind-object element is both an element and the mind-object element. The remaining elements are not the mind-object element. ↩️
 (As the section on terms was in the Pairs on Bases, so it is in the Pairs on Elements too. The cycle should be linked up.) ^6-4-12
 
@@ -5858,7 +5858,7 @@ The mind-object element is both an element and the mind-object element. The rema
 (a) Is what is not the eye not the eye element? Yes.
 (b) Is what is not an element not the ear element? Yes.
 Is what is not the eye not the eye element? Yes. ↩️
-Is what is not an element not the nose element?… is what is not an element not the mind-object element? Yes.
+Is what is not an element not the nose element?…pe… is what is not an element not the mind-object element? Yes.
 (The cycle should be linked up. All the answers are "Yes", in both directions and in the rest as well.) ^6-4-13
 
 #### The Section on the Elements Alone ^6-4-8-0
@@ -5871,10 +5871,10 @@ Is what is not an element not the nose element?… is what is not an element not
 (b) Are the elements the eye element?
 The eye element is both an element and the eye element. The remaining elements are not the eye element.
 Is the ear an element? ↩️ Yes.
-The nose… the tongue… the body… material form… sound… scent… taste… the tangible…
+The nose…pe… the tongue… the body… material form… sound… scent… taste… the tangible…
 (a) Is eye-consciousness an element? Yes.
 (b) Are the elements the eye-consciousness element? ↩️
-The eye-consciousness element is both an element and the eye-consciousness element. The remaining elements are not the eye-consciousness element. ↩️ Ear-consciousness… nose-consciousness… tongue-consciousness… body-consciousness…
+The eye-consciousness element is both an element and the eye-consciousness element. The remaining elements are not the eye-consciousness element. ↩️ Ear-consciousness…pe… nose-consciousness… tongue-consciousness… body-consciousness…
 (a) Is the mind an element? Yes.
 (b) Are the elements the mind-element?
 The mind-element is both an element and the mind-element. ↩️ The remaining elements are not the mind-element.
@@ -5893,11 +5893,11 @@ The mind-object element is both an element and the mind-object element. The rema
 Apart from the eye, the remaining elements are not the eye, but they are elements. Apart from the eye and the elements, the rest are neither the eye nor elements. ↩️
 (b) Is what is not an element not the eye? Yes.
 Is what is not the ear not an element?
-Apart from the ear… apart from the nose… apart from the tongue…
+Apart from the ear…pe… apart from the nose…pe… apart from the tongue…pe…
 (a) Is what is not the body not an element? ↩️ Yes.
 (b) Is what is not an element not the body element? Yes.
 Is what is not material form not an element?
-Apart from material form… sound… scent… taste… the tangible… ↩️ eye-consciousness… apart from mind-consciousness…
+Apart from material form…pe… sound… scent… taste… the tangible… ↩️ eye-consciousness…pe… apart from mind-consciousness…pe…
 (a) Is what is not a phenomenon not an element? Yes.
 (b) Is what is not an element not the mind-object element? Yes. ^6-4-15
 
@@ -5911,7 +5911,7 @@ Apart from material form… sound… scent… taste… the tangible… ↩️ ey
 (b) Are the elements the ear element?
 The ear element is both an element and the ear element. ↩️ The remaining elements are not the ear element.
 Is the eye an element? Yes.
-Are the elements the nose element?… are the elements the mind-object element? ↩️
+Are the elements the nose element?…pe… are the elements the mind-object element? ↩️
 The mind-object element is both an element and the mind-object element. The remaining elements are not the mind-object element. (The cycle should be linked up.) ^6-4-16
 
 ##### (b) Negative ^6-4-9-2-0
@@ -5922,11 +5922,11 @@ The mind-object element is both an element and the mind-object element. The rema
 Apart from the eye, the remaining elements are not the eye element. Apart from the eye and the elements, the rest are neither the eye nor elements. ↩️
 (b) Is what is not an element not the ear element? Yes.
 Is what is not the eye not an element?
-Apart from the eye, the remaining elements are not the eye, but they are elements. ↩️ Apart from the eye and the elements, the rest are neither the eye nor elements. Is what is not an element not the nose element?… is what is not an element not the mind-object element? ↩️ Yes.
+Apart from the eye, the remaining elements are not the eye, but they are elements. ↩️ Apart from the eye and the elements, the rest are neither the eye nor elements. Is what is not an element not the nose element?…pe… is what is not an element not the mind-object element? ↩️ Yes.
 (a) Is what is not a phenomenon not an element? Yes.
 (b) Is what is not an element not the eye element? Yes.
 Is what is not a phenomenon not an element? ↩️ Yes.
-Is what is not an element not the ear element?… is what is not an element not the mind-consciousness element? Yes. (The cycle should be linked up.) ↩️
+Is what is not an element not the ear element?…pe… is what is not an element not the mind-consciousness element? Yes. (The cycle should be linked up.) ↩️
 (The section on terms of the Pairs on Elements should be expanded in the same way as that of the Pairs on Bases.)
 The explanation of the section on terms. ^6-4-17
 
@@ -5961,7 +5961,7 @@ For those being reborn without eyes, the mind-object element arises, but the eye
 
 ![[1-SOURCES/Text/pi-6.md#^6-4-19]]
 
-Whoever fully understands the eye element – does that person fully understand the ear element? Yes.… (The Pairs on Elements are complete, with abbreviation.) ↩️
+Whoever fully understands the eye element – does that person fully understand the ear element? Yes.…pe… (The Pairs on Elements are complete, with abbreviation.) ↩️
 The Pairs on Elements are complete.
 Homage to the Blessed One, the arahant, the Fully Awakened Buddha ^6-4-19
 
@@ -6104,9 +6104,9 @@ There are four truths – the truth of suffering, the truth of the origin, the t
 (a) Is suffering a truth? ↩️
 (b) Are the truths the path?
 Is origin a truth?
-Are the truths suffering?… are the truths the path?
+Are the truths suffering?…pe… are the truths the path?
 Is ending a truth?
-Are the truths suffering?… are the truths the path? ↩️
+Are the truths suffering?…pe… are the truths the path? ↩️
 (a) Is the path a truth?
 (b) Are the truths suffering?
 (a) Is the path a truth?
@@ -6125,9 +6125,9 @@ Are the truths suffering?… are the truths the path? ↩️
 (a) Is what is not suffering not a truth?
 (b) Is what is not a truth not the path?
 Is what is not origin not a truth?
-Is what is not a truth not suffering?… is what is not a truth not the path? ↩️
+Is what is not a truth not suffering?…pe… is what is not a truth not the path? ↩️
 Is what is not ending not a truth?
-Is what is not a truth not suffering?… is what is not a truth not the path?
+Is what is not a truth not suffering?…pe… is what is not a truth not the path?
 (a) Is what is not the path not a truth?
 (b) Is what is not a truth not suffering? ↩️
 (a) Is what is not the path not a truth?
@@ -6186,27 +6186,27 @@ Apart from the truth of the path, any other path is not the truth of the path, b
 (b) Are the truths the truth of the origin?
 The truth of the origin is both a truth and the truth of the origin. ↩️ The remaining truths [variant: avasesā saccā saccā (Syā.)] are not the truth of the origin.
 Is suffering the truth of suffering? Yes.
-Are the truths the truth of the ending?… ↩️ are the truths the truth of the path?
+Are the truths the truth of the ending?…pe… ↩️ are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-12
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-13]]
 
 Is origin the truth of the origin?
-Apart from the truth of the origin, any other origin is an origin, but not the truth of the origin. ↩️ The truth of the origin is both origin and the truth of the origin. Are the truths the truth of suffering?… are the truths the truth of the ending?… ↩️ are the truths the truth of the path?
+Apart from the truth of the origin, any other origin is an origin, but not the truth of the origin. ↩️ The truth of the origin is both origin and the truth of the origin. Are the truths the truth of suffering?…pe… are the truths the truth of the ending?…pe… ↩️ are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-13
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-14]]
 
 Is ending the truth of the ending?
 Apart from the truth of the ending, any other ending is an ending, but not the truth of the ending. ↩️ The truth of the ending is both ending and the truth of the ending.
-Are the truths the truth of suffering?… are the truths the truth of the origin?… ↩️ are the truths the truth of the path?
+Are the truths the truth of suffering?…pe… are the truths the truth of the origin?…pe… ↩️ are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-14
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-15]]
 
 Is the path the truth of the path?
 Apart from the truth of the path, any other path is a path, but not the truth of the path. The truth of the path is both the path and the truth of the path. ↩️
-Are the truths the truth of suffering?… are the truths the truth of the origin?… are the truths the truth of the ending? ↩️
+Are the truths the truth of suffering?…pe… are the truths the truth of the origin?…pe… are the truths the truth of the ending? ↩️
 The truth of the ending is both a truth and the truth of the ending. The remaining truths are not the truth of the ending. ^6-5-15
 
 ##### (b) Negative ^6-5-8-2-0
@@ -6218,26 +6218,26 @@ Apart from bodily suffering and mental suffering, the rest is not suffering, but
 (b) Is what is not a truth not the truth of the origin? Yes. ↩️
 Is what is not suffering not the truth of suffering?
 Apart from bodily suffering and mental suffering, the rest is not suffering, but it is the truth of suffering. ↩️ Apart from suffering and the truth of suffering, the rest are neither suffering nor the truth of suffering.
-Is what is not a truth not the truth of the ending?… is what is not a truth not the truth of the path? Yes. ^6-5-16
+Is what is not a truth not the truth of the ending?…pe… is what is not a truth not the truth of the path? Yes. ^6-5-16
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-17]]
 
 (a) Is what is not origin not the truth of the origin? Yes.
 (b) Is what is not a truth not the truth of suffering? Yes. ↩️
 Is what is not origin not the truth of the origin? Yes.
-Is what is not a truth not the truth of the ending?… is what is not a truth not the truth of the path? Yes. ^6-5-17
+Is what is not a truth not the truth of the ending?…pe… is what is not a truth not the truth of the path? Yes. ^6-5-17
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-18]]
 
 Is what is not ending not the truth of the ending? Yes.
-Is what is not a truth not the truth of suffering?… ↩️ is what is not a truth not the truth of the origin?… is what is not a truth not the truth of the path? Yes. ^6-5-18
+Is what is not a truth not the truth of suffering?…pe… ↩️ is what is not a truth not the truth of the origin?…pe… is what is not a truth not the truth of the path? Yes. ^6-5-18
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-19]]
 
 (a) Is what is not the path not the truth of the path? Yes.
 (b) Is what is not a truth not the truth of suffering? Yes. ↩️
 Is what is not the path not the truth of the path? Yes.
-Is what is not a truth not the truth of the origin?… is what is not a truth not the truth of the ending? Yes. ^6-5-19
+Is what is not a truth not the truth of the origin?…pe… is what is not a truth not the truth of the ending? Yes. ^6-5-19
 
 #### The Section on the Truths Alone ^6-5-9-0
 
@@ -6248,8 +6248,8 @@ Is what is not a truth not the truth of the origin?… is what is not a truth no
 (a) Is suffering a truth? Yes.
 (b) Are the truths the truth of suffering?
 The truth of suffering is both a truth and the truth of suffering. ↩️ The remaining truths are not the truth of suffering.
-Is origin a truth? Yes…
-Is ending a truth? Yes…
+Is origin a truth? Yes…pe…
+Is ending a truth? Yes…pe…
 (a) Is the path a truth? Yes. ↩️
 (b) Are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-20
@@ -6262,7 +6262,7 @@ The truth of the path is both a truth and the truth of the path. The remaining t
 Apart from suffering, the remaining truths are not suffering, but they are truths. ↩️ Apart from suffering and the truths, the rest are neither suffering nor truths.
 (b) Is what is not a truth not the truth of suffering? Yes.
 Is what is not origin not a truth? ↩️
-Apart from the origin… apart from ending…
+Apart from the origin…pe… apart from ending…pe…
 (a) Is what is not the path not a truth?
 Apart from the path, the remaining truths are not the path, but they are truths. ↩️ Apart from the path and the truths, the rest are neither the path nor truths.
 (b) Is what is not a truth not the truth of the path? Yes. ^6-5-21
@@ -6277,12 +6277,12 @@ Apart from the path, the remaining truths are not the path, but they are truths.
 (b) Are the truths the truth of the origin?
 The truth of the origin is both a truth and the truth of the origin. ↩️ The remaining truths are not the truth of the origin.
 Is suffering a truth? Yes.
-Are the truths the truth of the ending?… Are the truths the truth of the path? ↩️
+Are the truths the truth of the ending?…pe… Are the truths the truth of the path? ↩️
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path.
-Is origin a truth? ↩️ Yes.…
-Is ending a truth? Yes.…
+Is origin a truth? ↩️ Yes.…pe…
+Is ending a truth? Yes.…pe…
 Is the path a truth? Yes.
-Are the truths the truth of suffering?… are the truths the truth of the origin?… ↩️ are the truths the truth of the ending?
+Are the truths the truth of suffering?…pe… are the truths the truth of the origin?…pe… ↩️ are the truths the truth of the ending?
 The truth of the ending is both a truth and the truth of the ending. The remaining truths are not the truth of the ending. ^6-5-22
 
 ##### (b) Negative ^6-5-10-2-0
@@ -6294,18 +6294,18 @@ Apart from suffering, the remaining truths are not suffering, but they are truth
 (b) Is what is not a truth not the truth of the origin? Yes.
 Is what is not suffering not a truth?
 Apart from suffering, the remaining truths are not suffering, but they are truths. ↩️ Apart from suffering and the truths, the rest are neither suffering nor truths.
-Is what is not a truth not the truth of the ending?… is what is not a truth not the truth of the path? Yes. ^6-5-23
+Is what is not a truth not the truth of the ending?…pe… is what is not a truth not the truth of the path? Yes. ^6-5-23
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-24]]
 
 Is what is not origin not a truth?
 Apart from origin, the remaining truths are not origin, but they are truths. ↩️ Apart from origin and the truths, the rest are neither origin nor truths.
-Is what is not a truth not the truth of suffering?… ^6-5-24
+Is what is not a truth not the truth of suffering?…pe… ^6-5-24
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-25]]
 
 Is what is not ending not a truth?
-Apart from ending… ^6-5-25
+Apart from ending…pe… ^6-5-25
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-26]]
 
@@ -6314,7 +6314,7 @@ Apart from the path, the remaining truths are not the path, but they are truths.
 (b) Is what is not a truth not the truth of suffering? Yes.
 Is what is not the path not a truth? ↩️
 Apart from the path, the remaining truths are not the path, but they are truths. Apart from the path and the truths, the rest are neither the path nor truths. ↩️
-Is what is not a truth not the truth of the origin? Yes.…
+Is what is not a truth not the truth of the origin? Yes.…pe…
 Is what is not a truth not the truth of the ending? Yes.
 The explanation of the section on terms. ^6-5-26
 
@@ -6345,7 +6345,7 @@ In the formless sphere, at the moment of arising of the path, the truth of the p
 
 (a) Wherever the truth of suffering arises, does the truth of the origin arise there?
 Among non-percipient beings, the truth of suffering arises there, ↩️ but the truth of the origin does not arise there. In four-aggregate existence and in five-aggregate existence, the truth of suffering arises there, and the truth of the origin arises there too. ↩️
-(b) And wherever…? Yes.
+(b) And wherever…pe…? Yes.
 (a) Wherever the truth of suffering arises, does the truth of the path arise there? ↩️
 In the states of misery and among non-percipient beings, the truth of suffering arises there, but the truth of the path does not arise there. ↩️ In the remaining four- and five-aggregate existence, the truth of suffering arises there, and the truth of the path arises there too. ↩️
 (b) And wherever the truth of the path arises, does the truth of suffering arise there? Yes. ^6-5-29
@@ -6354,13 +6354,13 @@ In the states of misery and among non-percipient beings, the truth of suffering 
 
 (a) Wherever the truth of the origin arises, does the truth of the path arise there? ↩️
 In the states of misery, the truth of the origin arises there, but the truth of the path does not arise there. ↩️ In the remaining four- and five-aggregate existence, the truth of the origin arises there, and the truth of the path arises there too.
-(b) And wherever…? Yes. ^6-5-30
+(b) And wherever…pe…? Yes. ^6-5-30
 
 ##### (c) Positive: Person and Place ^6-5-12-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-31]]
 
-For whomever and wherever the truth of suffering arises, does the truth of the origin arise for them there? … ↩️
+For whomever and wherever the truth of suffering arises, does the truth of the origin arise for them there? …pe… ↩️
 (The section on persons and the section on person and place should be expanded in the same way.) ^6-5-31
 
 ##### (d) Negative: Person ^6-5-12-4-0
@@ -6426,19 +6426,19 @@ At the moment of arising of craving, the truth of the path does not arise there,
 (b) And for whomever the truth of the origin has arisen, has the truth of suffering arisen for them? Yes. ↩️
 (a) For whomever the truth of suffering has arisen, has the truth of the path arisen for them? ↩️
 For those who have not realized the truths, the truth of suffering has arisen, but the truth of the path has not arisen. ↩️ For those who have realized the truths, the truth of suffering has arisen, and the truth of the path has arisen too.
-(b) And for whomever… has it arisen? Yes. ^6-5-38
+(b) And for whomever…pe… has it arisen? Yes. ^6-5-38
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-39]]
 
 (a) For whomever the truth of the origin has arisen, has the truth of the path arisen for them? ↩️
 For those who have not realized the truths, the truth of the origin has arisen, but the truth of the path has not arisen. ↩️ For those who have realized the truths, the truth of the origin has arisen, and the truth of the path has arisen too.
-(b) And for whomever… has it arisen? Yes. ^6-5-39
+(b) And for whomever…pe… has it arisen? Yes. ^6-5-39
 
 ##### (b) Positive: Place ^6-5-13-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-40]]
 
-Wherever the truth of suffering has arisen…
+Wherever the truth of suffering has arisen…pe…
 (The section on place is also the same throughout. The differences in wording are like those in the section on place above.) ^6-5-40
 
 ##### (c) Positive: Person and Place ^6-5-13-3-0
@@ -6447,36 +6447,36 @@ Wherever the truth of suffering has arisen…
 
 (a) For whomever and wherever the truth of suffering has arisen, has the truth of the origin arisen for them there? ↩️
 For those in the Pure Abodes while the second consciousness is occurring, and for non-percipient beings, the truth of suffering has arisen there, but the truth of the origin has not arisen there. ↩️ For the others in four- or five-aggregate existence, the truth of suffering has arisen there, and the truth of the origin has arisen there too. ↩️
-(b) And for whomever and wherever… has it arisen? Yes.
+(b) And for whomever and wherever…pe… has it arisen? Yes.
 (a) For whomever and wherever the truth of suffering has arisen, has the truth of the path arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, for those who have not realized the truths, for non-percipient beings, the truth of suffering has arisen there, ↩️ but the truth of the path has not arisen there. ↩️ For those who have realized the truths, the truth of suffering has arisen there, and the truth of the path has arisen there too.
-(b) And for whomever and wherever… has it arisen? Yes. ^6-5-41
+(b) And for whomever and wherever…pe… has it arisen? Yes. ^6-5-41
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-42]]
 
 (a) For whomever and wherever the truth of the origin has arisen, has the truth of the path arisen for them there? ↩️
 For those in the Pure Abodes, while the second unwholesome consciousness is occurring, for those who have not realized the truths, ↩️ the truth of the origin has arisen there, but the truth of the path has not arisen there. For those who have realized the truths, ↩️ the truth of the origin has arisen there, and the truth of the path has arisen there too.
-(b) And for whomever and wherever… has it arisen? Yes. ^6-5-42
+(b) And for whomever and wherever…pe… has it arisen? Yes. ^6-5-42
 
 ##### (d) Negative: Person ^6-5-13-4-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-43]]
 
 (a) For whomever the truth of suffering has not arisen, has the truth of the origin not arisen for them? There is no such case.
-(b) And for whomever… has it not arisen? ↩️ There is no such case.
+(b) And for whomever…pe… has it not arisen? ↩️ There is no such case.
 (a) For whomever the truth of suffering has not arisen, has the truth of the path not arisen for them? ↩️ There is no such case.
 (b) And for whomever the truth of the path has not arisen, has the truth of suffering not arisen for them? It has arisen. ^6-5-43
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-44]]
 
 (a) For whomever the truth of the origin has not arisen, has the truth of the path not arisen for them? There is no such case.
-(b) And for whomever… has it not arisen? It has arisen. ^6-5-44
+(b) And for whomever…pe… has it not arisen? It has arisen. ^6-5-44
 
 ##### (e) Negative: Place ^6-5-13-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-45]]
 
-Wherever the truth of suffering has not arisen… ^6-5-45
+Wherever the truth of suffering has not arisen…pe… ^6-5-45
 
 ##### (f) Negative: Person and Place ^6-5-13-6-0
 
@@ -6503,10 +6503,10 @@ For those in the Pure Abodes, while the second unwholesome consciousness is occu
 
 (a) For whomever the truth of suffering will arise, will the truth of the origin arise for them? ↩️
 For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness, ↩️ the truth of suffering will arise, but the truth of the origin will not arise. For the others, the truth of suffering will arise, and the truth of the origin will arise too. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the truth of suffering will arise, will the truth of the path arise for them? ↩️
 For those possessing the highest path, arahants and ordinary persons who will not attain the path, the truth of suffering will arise, ↩️ but the truth of the path will not arise. For those who will attain the highest path immediately after a given consciousness and others who will attain the path, ↩️ the truth of suffering will arise, and the truth of the path will arise too.
-(b) And for whomever… will it arise? Yes. ^6-5-48
+(b) And for whomever…pe… will it arise? Yes. ^6-5-48
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-49]]
 
@@ -6519,7 +6519,7 @@ For those who will attain the highest path immediately after a given consciousne
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-50]]
 
-Wherever the truth of suffering will arise… ^6-5-50
+Wherever the truth of suffering will arise…pe… ^6-5-50
 
 ##### (c) Positive: Person and Place ^6-5-14-3-0
 
@@ -6527,7 +6527,7 @@ Wherever the truth of suffering will arise… ^6-5-50
 
 (a) For whomever and wherever the truth of suffering will arise, will the truth of the origin arise for them there? ↩️
 For those possessing the highest path, arahants, those who will attain the highest path immediately after a given consciousness and non-percipient beings, ↩️ the truth of suffering will arise there, but the truth of the origin will not arise there. ↩️ For the others in four- or five-aggregate existence, the truth of suffering will arise there, and the truth of the origin will arise there too. ↩️
-(b) And for whomever and wherever the truth of the origin will arise… will it arise? Yes. ↩️
+(b) And for whomever and wherever the truth of the origin will arise…pe… will it arise? Yes. ↩️
 (a) For whomever and wherever the truth of suffering will arise, will the truth of the path arise for them there? ↩️
 For those possessing the highest path, arahants, ordinary persons who will not attain the path, those in the states of misery and non-percipient beings, the truth of suffering will arise there, ↩️ but the truth of the path will not arise there. ↩️ For those who will attain the highest path immediately after a given consciousness and others who will attain the path, the truth of suffering will arise there, and the truth of the path will arise there too. ↩️
 (b) And for whomever and wherever the truth of the path will arise, will the truth of suffering arise for them there? Yes. ^6-5-51
@@ -6561,7 +6561,7 @@ For ordinary persons who will not attain the path, the truth of the path will no
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-55]]
 
-Wherever the truth of suffering will not arise… ^6-5-55
+Wherever the truth of suffering will not arise…pe… ^6-5-55
 
 ##### (f) Negative: Person and Place ^6-5-14-6-0
 
@@ -6605,7 +6605,7 @@ For those who have realized the truths, at the moment of dissolution of craving,
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-60]]
 
-Wherever the truth of suffering arises… (The sections on place are all the same.) ^6-5-60
+Wherever the truth of suffering arises…pe… (The sections on place are all the same.) ^6-5-60
 
 ##### (c) Positive: Person and Place ^6-5-15-3-0
 
@@ -6650,7 +6650,7 @@ For those who have not realized the truths, at the moment of arising of craving,
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-65]]
 
-Wherever the truth of suffering does not arise… ^6-5-65
+Wherever the truth of suffering does not arise…pe… ^6-5-65
 
 ##### (f) Negative: Person and Place ^6-5-15-6-0
 
@@ -6698,7 +6698,7 @@ For those who will attain the highest path immediately after a given consciousne
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-70]]
 
-Wherever the truth of suffering arises… (The section on place too is to be made like the section on person and place.) ^6-5-70
+Wherever the truth of suffering arises…pe… (The section on place too is to be made like the section on person and place.) ^6-5-70
 
 ##### (c) Positive: Person and Place ^6-5-16-3-0
 
@@ -6744,7 +6744,7 @@ For ordinary persons who will not attain the path, at the moment of arising of c
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-75]]
 
-Wherever the truth of suffering does not arise… ^6-5-75
+Wherever the truth of suffering does not arise…pe… ^6-5-75
 
 ##### (f) Negative: Person and Place ^6-5-16-6-0
 
@@ -6777,18 +6777,18 @@ For those possessing the highest path, arahants and those who will attain the hi
 (b) And for whomever the truth of the origin will arise, has the truth of suffering arisen for them? ↩️ Yes.
 (a) For whomever the truth of suffering has arisen, will the truth of the path arise for them? ↩️
 For those possessing the highest path, arahants and ordinary persons who will not attain the path, the truth of suffering has arisen, ↩️ but the truth of the path will not arise. For those who will attain the highest path immediately after a given consciousness and others who will attain the path, ↩️ the truth of suffering has arisen, and the truth of the path will arise too.
-(b) And for whomever…? Yes. ^6-5-78
+(b) And for whomever…pe…? Yes. ^6-5-78
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-79]]
 
 (a) For whomever the truth of the origin has arisen, will the truth of the path arise for them? ↩️ For those possessing the highest path, arahants and ordinary persons who will not attain the path, the truth of the origin has arisen, ↩️ but the truth of the path will not arise. For those who will attain the highest path immediately after a given consciousness and others who will attain the path, ↩️ the truth of the origin has arisen, and the truth of the path will arise too.
-(b) And for whomever…? Yes. ^6-5-79
+(b) And for whomever…pe…? Yes. ^6-5-79
 
 ##### (b) Positive: Place ^6-5-17-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-80]]
 
-Wherever the truth of suffering has arisen… ^6-5-80
+Wherever the truth of suffering has arisen…pe… ^6-5-80
 
 ##### (c) Positive: Person and Place ^6-5-17-3-0
 
@@ -6828,7 +6828,7 @@ For those in the Pure Abodes, while the second consciousness is occurring, the t
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-85]]
 
-Wherever the truth of suffering has not arisen… ^6-5-85
+Wherever the truth of suffering has not arisen…pe… ^6-5-85
 
 ##### (f) Negative: Person and Place ^6-5-17-6-0
 
@@ -6873,14 +6873,14 @@ In the formless sphere, at the moment of dissolution of the path, the truth of t
 ![[1-SOURCES/Text/pi-6.md#^6-5-90]]
 
 Wherever the truth of suffering ceases, does the truth of the origin cease there?
-Among non-percipient beings, the truth of suffering ceases there… ↩️
+Among non-percipient beings, the truth of suffering ceases there…pe… ↩️
 (The section on place is the same in arising, in ending, and in arising and ending; there is no difference.) ^6-5-90
 
 ##### (c) Positive: Person and Place ^6-5-19-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-91]]
 
-For whomever and wherever the truth of suffering ceases…
+For whomever and wherever the truth of suffering ceases…pe…
 (The section on person and place should be expanded in the same way.) ^6-5-91
 
 ##### (d) Negative: Person ^6-5-19-4-0
@@ -6906,13 +6906,13 @@ At the moment of dissolution of craving, the truth of the path does not cease, b
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-94]]
 
-Wherever the truth of suffering does not cease… ^6-5-94
+Wherever the truth of suffering does not cease…pe… ^6-5-94
 
 ##### (f) Negative: Person and Place ^6-5-19-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-95]]
 
-For whomever and wherever the truth of suffering does not cease…
+For whomever and wherever the truth of suffering does not cease…pe…
 (The section on persons [variant: yassakampi yatthakampi (Sī., Syā.)] and the section on person and place are the same, ↩️ but in the section on person and place, "those in the attainment of cessation" is not to be included.) ^6-5-95
 
 #### (2) Past ^6-5-20-0
@@ -6932,10 +6932,10 @@ For whomever the truth of suffering has ceased, has the truth of the origin ceas
 
 (a) For whomever the truth of suffering will cease, will the truth of the origin cease for them? ↩️
 For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness [variant: paṭilabhissanti tassa cittassa uppādakkhaṇe (Sī., Syā.) ↩️ uppādavāre pana pāṭhantaraṃ natthi], the truth of suffering will cease, but the truth of the origin will not cease. ↩️ For the others, the truth of suffering will cease, and the truth of the origin will cease too.
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the truth of suffering will cease, will the truth of the path cease for them? ↩️
 At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, ↩️ the truth of suffering will cease, but the truth of the path will not cease. At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, ↩️ for others who will attain the path, the truth of suffering will cease, and the truth of the path will cease too.
-(b) And for whomever…? Yes. ^6-5-97
+(b) And for whomever…pe…? Yes. ^6-5-97
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-98]]
 
@@ -6948,14 +6948,14 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-99]]
 
-Wherever the truth of suffering will cease… ^6-5-99
+Wherever the truth of suffering will cease…pe… ^6-5-99
 
 ##### (c) Positive: Person and Place ^6-5-21-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-100]]
 
 For whomever and wherever the truth of suffering will cease, will the truth of the origin cease for them there? ↩️
-For those possessing the highest path, arahants, those who will attain the highest path immediately after a given consciousness and non-percipient beings, ↩️ the truth of suffering will cease there, but the truth of the origin will not cease there. For the others in four- or five-aggregate existence, the truth of suffering will cease there, ↩️ and the truth of the origin will cease there too…
+For those possessing the highest path, arahants, those who will attain the highest path immediately after a given consciousness and non-percipient beings, ↩️ the truth of suffering will cease there, but the truth of the origin will not cease there. For the others in four- or five-aggregate existence, the truth of suffering will cease there, ↩️ and the truth of the origin will cease there too…pe…
 (The section on persons and the section on person and place are also the same.) ^6-5-100
 
 ##### (d) Negative: Person ^6-5-21-4-0
@@ -6980,7 +6980,7 @@ For ordinary persons who will not attain the path, the truth of the path will no
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-103]]
 
-Wherever the truth of suffering will not cease… ^6-5-103
+Wherever the truth of suffering will not cease…pe… ^6-5-103
 
 ##### (f) Negative: Person and Place ^6-5-21-6-0
 
@@ -7025,7 +7025,7 @@ For those who have realized the truths, at the moment of arising of craving, ↩
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-108]]
 
-Wherever the truth of suffering ceases… ^6-5-108
+Wherever the truth of suffering ceases…pe… ^6-5-108
 
 ##### (c) Positive: Person and Place ^6-5-22-3-0
 
@@ -7069,7 +7069,7 @@ For those who have not realized the truths, at the moment of dissolution of crav
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-113]]
 
-Wherever the truth of suffering does not cease… ^6-5-113
+Wherever the truth of suffering does not cease…pe… ^6-5-113
 
 ##### (f) Negative: Person and Place ^6-5-22-6-0
 
@@ -7117,7 +7117,7 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-118]]
 
-Wherever the truth of suffering ceases… ^6-5-118
+Wherever the truth of suffering ceases…pe… ^6-5-118
 
 ##### (c) Positive: Person and Place ^6-5-23-3-0
 
@@ -7163,7 +7163,7 @@ For ordinary persons who will not attain the path, at the moment of dissolution 
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-123]]
 
-Wherever the truth of suffering does not cease… ^6-5-123
+Wherever the truth of suffering does not cease…pe… ^6-5-123
 
 ##### (f) Negative: Person and Place ^6-5-23-6-0
 
@@ -7193,22 +7193,22 @@ For those in the states of misery, for ordinary persons who will not attain the 
 
 (a) For whomever the truth of suffering has ceased, will the truth of the origin cease for them? ↩️
 For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness, ↩️ the truth of suffering has ceased, but the truth of the origin will not cease. For the others, the truth of suffering has ceased, and the truth of the origin will cease too. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the truth of suffering has ceased, will the truth of the path cease for them? ↩️
 At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, the truth of suffering has ceased, ↩️ but the truth of the path will not cease. At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, ↩️ for others who will attain the path, the truth of suffering has ceased, and the truth of the path will cease too.
-(b) And for whomever…? Yes. ^6-5-126
+(b) And for whomever…pe…? Yes. ^6-5-126
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-127]]
 
 (a) For whomever the truth of the origin has ceased, will the truth of the path cease for them?
 At the moment of dissolution of the highest path, ↩️ for arahants, for ordinary persons who will not attain the path, the truth of the origin has ceased, but the truth of the path will not cease. ↩️ At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, ↩️ for others who will attain the path, the truth of the origin has ceased, and the truth of the path will cease too.
-(b) And for whomever…? Yes. ^6-5-127
+(b) And for whomever…pe…? Yes. ^6-5-127
 
 ##### (b) Positive: Place ^6-5-24-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-128]]
 
-Wherever the truth of suffering has ceased… ^6-5-128
+Wherever the truth of suffering has ceased…pe… ^6-5-128
 
 ##### (c) Positive: Person and Place ^6-5-24-3-0
 
@@ -7248,7 +7248,7 @@ For those in the Pure Abodes, while the second consciousness is occurring, the t
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-133]]
 
-Wherever the truth of suffering has not ceased… ^6-5-133
+Wherever the truth of suffering has not ceased…pe… ^6-5-133
 
 ##### (f) Negative: Person and Place ^6-5-24-6-0
 
@@ -7290,7 +7290,7 @@ The section on ending. ^6-5-135
 ![[1-SOURCES/Text/pi-6.md#^6-5-138]]
 
 Wherever the truth of suffering arises, does the truth of the origin cease there?
-Among non-percipient beings, the truth of suffering arises there, ↩️ but the truth of the origin does not cease there…
+Among non-percipient beings, the truth of suffering arises there, ↩️ but the truth of the origin does not cease there…pe…
 (The section on place is the same in the sections on arising, on ending, and on arising and ending; there is no difference.) ^6-5-138
 
 ##### (c) Positive: Person and Place ^6-5-26-3-0
@@ -7324,13 +7324,13 @@ At the moment of arising of craving, the truth of the path does not cease, but t
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-142]]
 
-Wherever the truth of suffering does not arise… ^6-5-142
+Wherever the truth of suffering does not arise…pe… ^6-5-142
 
 ##### (f) Negative: Person and Place ^6-5-26-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-143]]
 
-For whomever and wherever the truth of suffering does not arise…
+For whomever and wherever the truth of suffering does not arise…pe…
 (The section on persons and the section on person and place are the same, ↩️ but in the section on person and place, "those in the attainment of cessation" is not to be included.) ^6-5-143
 
 #### (2) Past ^6-5-27-0
@@ -7340,7 +7340,7 @@ For whomever and wherever the truth of suffering does not arise…
 ![[1-SOURCES/Text/pi-6.md#^6-5-144]]
 
 (a) For whomever the truth of suffering has arisen, has the truth of the origin ceased for them? Yes.
-(b) And for whomever…? Yes. ↩️
+(b) And for whomever…pe…? Yes. ↩️
 (Just as the question on the past was analysed in the section on arising, so too it should be analysed in the section on arising and ending, both positive and negative.) ^6-5-144
 
 #### (3) Future ^6-5-28-0
@@ -7351,10 +7351,10 @@ For whomever and wherever the truth of suffering does not arise…
 
 (a) For whomever the truth of suffering will arise, will the truth of the origin cease for them? ↩️
 For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness, ↩️ the truth of suffering will arise, but the truth of the origin will not cease. For the others, the truth of suffering will arise, and the truth of the origin will cease too. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the truth of suffering will arise, will the truth of the path cease for them? ↩️
 At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, the truth of suffering will arise, ↩️ but the truth of the path will not cease. At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, ↩️ for others who will attain the path, the truth of suffering will arise, and the truth of the path will cease too.
-(b) And for whomever…? Yes. ^6-5-145
+(b) And for whomever…pe…? Yes. ^6-5-145
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-146]]
 
@@ -7367,14 +7367,14 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-147]]
 
-Wherever the truth of suffering will arise… ^6-5-147
+Wherever the truth of suffering will arise…pe… ^6-5-147
 
 ##### (c) Positive: Person and Place ^6-5-28-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-148]]
 
 For whomever and wherever the truth of suffering will arise, will the truth of the origin cease for them there? ↩️
-For those possessing the highest path, arahants, those who will attain the highest path immediately after a given consciousness and non-percipient beings… ↩️ for the others in four- or five-aggregate existence… (The section on persons and the section on person and place are also the same.) ^6-5-148
+For those possessing the highest path, arahants, those who will attain the highest path immediately after a given consciousness and non-percipient beings…pe… ↩️ for the others in four- or five-aggregate existence…pe… (The section on persons and the section on person and place are also the same.) ^6-5-148
 
 ##### (d) Negative: Person ^6-5-28-4-0
 
@@ -7398,13 +7398,13 @@ For ordinary persons who will not attain the path, the truth of the path will no
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-151]]
 
-Wherever the truth of suffering will not arise… ^6-5-151
+Wherever the truth of suffering will not arise…pe… ^6-5-151
 
 ##### (f) Negative: Person and Place ^6-5-28-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-152]]
 
-For whomever and wherever the truth of suffering will not arise…
+For whomever and wherever the truth of suffering will not arise…pe…
 (The section on persons and the section on person and place are the same. The difference concerns the truth of the origin and the truth of the path: ↩️ at the moment of dissolution of the highest path, for arahants and non-percipient beings, the truth of the path will not cease there, and the truth of the origin will not arise there either.) ^6-5-152
 
 #### (4) Present and Past ^6-5-29-0
@@ -7414,7 +7414,7 @@ For whomever and wherever the truth of suffering will not arise…
 ![[1-SOURCES/Text/pi-6.md#^6-5-153]]
 
 For whomever the truth of suffering arises, has the truth of the origin ceased for them? Yes.
-And for whomever…
+And for whomever…pe…
 (The present-and-past question [variant: ↩️ paccuppannenātītā (Syā.)] is the same in the section on arising and in the section on arising and ending – for persons, for places, and for person and place, both positive and negative. It should be analysed without confusion.) ^6-5-153
 
 #### (5) Present and Future ^6-5-30-0
@@ -7443,14 +7443,14 @@ At the moment of arising of the highest path, for those who will attain the high
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-156]]
 
-Wherever the truth of suffering arises… ^6-5-156
+Wherever the truth of suffering arises…pe… ^6-5-156
 
 ##### (c) Positive: Person and Place ^6-5-30-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-157]]
 
 (a) For whomever and wherever the truth of suffering arises, will the truth of the origin cease for them there? ↩️
-At the moment of arising of the highest path, for arahants, at the moment of arising of consciousness, for those who will attain the highest path immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, for those being reborn as non-percipient beings, the truth of suffering… ↩️ for the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of suffering… ↩️
+At the moment of arising of the highest path, for arahants, at the moment of arising of consciousness, for those who will attain the highest path immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, for those being reborn as non-percipient beings, the truth of suffering…pe… ↩️ for the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of suffering…pe… ↩️
 (b) And for whomever and wherever the truth of the origin will cease, does the truth of suffering arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, in the formless sphere, ↩️ at the moment of arising of the path and its fruit, the truth of the origin will cease there, but the truth of suffering does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin will cease there, and the truth of suffering arises there too. ↩️
 (a) For whomever and wherever the truth of suffering arises, will the truth of the path cease for them there? ↩️
@@ -7489,7 +7489,7 @@ For ordinary persons who will not attain the path, at the moment of arising of c
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-161]]
 
-Wherever the truth of suffering does not arise… ^6-5-161
+Wherever the truth of suffering does not arise…pe… ^6-5-161
 
 ##### (f) Negative: Person and Place ^6-5-30-6-0
 
@@ -7531,25 +7531,25 @@ The section on occurrence is complete. ^6-5-164
 (a) Whoever fully understands the truth of suffering – does that person abandon the truth of the origin? Yes.
 (b) And whoever abandons the truth of the origin – ↩️ does that person fully understand the truth of suffering? Yes.
 (a) Whoever does not fully understand the truth of suffering – does that person not abandon the truth of the origin? Yes.
-(b) And whoever…? Yes. ^6-5-165
+(b) And whoever…pe…? Yes. ^6-5-165
 
 #### Past ^6-5-34-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-166]]
 
 (a) Whoever has fully understood the truth of suffering – has that person abandoned the truth of the origin? Yes.
-(b) And whoever…? Yes. ↩️
+(b) And whoever…pe…? Yes. ↩️
 (a) Whoever has not fully understood the truth of suffering – has that person not abandoned the truth of the origin? Yes.
-(b) And whoever…? Yes. ^6-5-166
+(b) And whoever…pe…? Yes. ^6-5-166
 
 #### Future ^6-5-35-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-167]]
 
 (a) Whoever will fully understand the truth of suffering – will that person abandon the truth of the origin? Yes.
-(b) And whoever…? Yes. ↩️
+(b) And whoever…pe…? Yes. ↩️
 (a) Whoever will not fully understand the truth of suffering – will that person not abandon the truth of the origin? Yes.
-(b) And whoever…? Yes. ^6-5-167
+(b) And whoever…pe…? Yes. ^6-5-167
 
 #### Present and Past ^6-5-36-0
 
@@ -7850,7 +7850,7 @@ In the second jhāna and in the third jhāna and in the fourth jhāna, the menta
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-23]]
 
-For whomever and wherever the bodily formation arises…
+For whomever and wherever the bodily formation arises…pe…
 (The section on persons and the section on person and place are also the same.) ^6-6-23
 
 ##### (d) Negative: Person ^6-6-9-4-0
@@ -7881,13 +7881,13 @@ In the fine-material sphere and in the formless sphere, the bodily formation doe
 In the second jhāna and in the third jhāna, the verbal formation does not arise there, but the bodily formation does arise there. ↩️ In the fourth jhāna and among non-percipient beings, the verbal formation does not arise there, and the bodily formation does not arise there either. ↩️
 (a) Wherever the bodily formation does not arise, does the mental formation not arise there? ↩️
 In the fourth jhāna and in the fine-material sphere and in the formless sphere, the bodily formation does not arise there, but the mental formation does arise there. ↩️ Among non-percipient beings, the bodily formation does not arise there, and the mental formation does not arise there either.
-(b) And wherever…? Yes. ^6-6-26
+(b) And wherever…pe…? Yes. ^6-6-26
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-27]]
 
 (a) Wherever the verbal formation does not arise, does the mental formation not arise there? ↩️
 In the second jhāna and in the third jhāna and in the fourth jhāna, the verbal formation does not arise there, but the mental formation does arise there. ↩️ Among non-percipient beings, the verbal formation does not arise there, and the mental formation does not arise there either.
-(b) And wherever…? Yes. ^6-6-27
+(b) And wherever…pe…? Yes. ^6-6-27
 
 ##### (f) Negative: Person and Place ^6-6-9-6-0
 
@@ -7895,7 +7895,7 @@ In the second jhāna and in the third jhāna and in the fourth jhāna, the verba
 
 (a) For whomever and wherever the bodily formation does not arise, does the verbal formation not arise for them there? ↩️
 At the moment of arising of thought and holding the thought without in-and-out breathing, the bodily formation does not arise there, but the verbal formation does arise there. ↩️ For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness without in-and-out breathing and without thought and holding the thought, for non-percipient beings, ↩️ the bodily formation does not arise there, and the verbal formation does not arise there either.
-(b) And for whomever and wherever…? Yes. ↩️
+(b) And for whomever and wherever…pe…? Yes. ↩️
 (The section on persons and the section on person and place should be expanded in the same way; in the section on person and place, "those in the attainment of cessation" does not apply.) ^6-6-28
 
 #### (2) Past ^6-6-10-0
@@ -7905,20 +7905,20 @@ At the moment of arising of thought and holding the thought without in-and-out b
 ![[1-SOURCES/Text/pi-6.md#^6-6-29]]
 
 (a) For whomever the bodily formation has arisen, has the verbal formation arisen for them? Yes.
-(b) And for whomever…? Yes. ↩️
+(b) And for whomever…pe…? Yes. ↩️
 (a) For whomever the bodily formation has arisen, has the mental formation arisen for them? Yes.
-(b) And for whomever…? Yes. ^6-6-29
+(b) And for whomever…pe…? Yes. ^6-6-29
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-30]]
 
 (a) For whomever the verbal formation has arisen, has the mental formation arisen for them? Yes.
-(b) And for whomever…? Yes. ^6-6-30
+(b) And for whomever…pe…? Yes. ^6-6-30
 
 ##### (b) Positive: Place ^6-6-10-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-31]]
 
-Wherever the bodily formation has arisen…
+Wherever the bodily formation has arisen…pe…
 (The section on place too is alike throughout.) ^6-6-31
 
 ##### (c) Positive: Person and Place ^6-6-10-3-0
@@ -7946,18 +7946,18 @@ For those attaining the second, third or fourth jhāna, for those in the Pure Ab
 (a) For whomever the bodily formation has not arisen, has the verbal formation not arisen for them? There is no such case. ↩️
 (b) And for whomever the verbal formation has not arisen, has the bodily formation not arisen for them? There is no such case. ↩️
 (a) For whomever the bodily formation has not arisen, has the mental formation not arisen for them? There is no such case.
-(b) And for whomever…? There is no such case. ^6-6-34
+(b) And for whomever…pe…? There is no such case. ^6-6-34
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-35]]
 
 (a) For whomever the verbal formation has not arisen, has the mental formation not arisen for them? There is no such case.
-(b) And for whomever…? There is no such case. ^6-6-35
+(b) And for whomever…pe…? There is no such case. ^6-6-35
 
 ##### (e) Negative: Place ^6-6-10-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-36]]
 
-Wherever the bodily formation has not arisen… ^6-6-36
+Wherever the bodily formation has not arisen…pe… ^6-6-36
 
 ##### (f) Negative: Person and Place ^6-6-10-6-0
 
@@ -7969,13 +7969,13 @@ For those in the fine-material sphere and those in the formless sphere, the bodi
 For those attaining the second or third jhāna, the verbal formation has not arisen there, but the bodily formation has arisen there. ↩️ For those attaining the fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, for non-percipient beings, the verbal formation has not arisen there, and the bodily formation has not arisen there either. ↩️
 (a) For whomever and wherever the bodily formation has not arisen, has the mental formation not arisen for them there? ↩️
 For those attaining the fourth jhāna, those in the fine-material sphere and those in the formless sphere, ↩️ the bodily formation has not arisen there, but the mental formation has arisen there. For those being reborn in the Pure Abodes and non-percipient beings, the bodily formation has not arisen there, and the mental formation has not arisen there either. ↩️
-(b) And for whomever and wherever…? Yes. ^6-6-37
+(b) And for whomever and wherever…pe…? Yes. ^6-6-37
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-38]]
 
 (a) For whomever and wherever the verbal formation has not arisen, has the mental formation not arisen for them there? ↩️
 For those attaining the second, third or fourth jhāna, for those in the Pure Abodes, while the second consciousness is occurring, ↩️ the verbal formation has not arisen there, but the mental formation has arisen there. For those being reborn in the Pure Abodes and non-percipient beings, the verbal formation has not arisen there, ↩️ and the mental formation has not arisen there either.
-(b) And for whomever and wherever…? Yes. ^6-6-38
+(b) And for whomever and wherever…pe…? Yes. ^6-6-38
 
 #### (3) Future ^6-6-11-0
 
@@ -8000,7 +8000,7 @@ For those whose final consciousness without thought and holding the thought will
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-41]]
 
-Wherever the bodily formation will arise… ^6-6-41
+Wherever the bodily formation will arise…pe… ^6-6-41
 
 ##### (c) Positive: Person and Place ^6-6-11-3-0
 
@@ -8026,22 +8026,22 @@ For those whose final consciousness without thought and holding the thought will
 
 (a) For whomever the bodily formation will not arise, will the verbal formation not arise for them? ↩️
 For those in the sense sphere whose final consciousness will arise immediately after a given consciousness, ↩️ those in their final existence in the fine-material and formless spheres and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, the bodily formation will not arise, ↩️ but the verbal formation will arise. ↩️ For those possessing the final consciousness and those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation will not arise, and the verbal formation will not arise either. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation will not arise, will the mental formation not arise for them? ↩️
 For those in the sense sphere whose final consciousness will arise immediately after a given consciousness, ↩️ those in their final existence in the fine-material and formless spheres and those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the bodily formation will not arise, but the mental formation will arise. ↩️ For those possessing the final consciousness, the bodily formation will not arise, and the mental formation will not arise either.
-(b) And for whomever the mental formation…? Yes. ^6-6-44
+(b) And for whomever the mental formation…pe…? Yes. ^6-6-44
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-45]]
 
 (a) For whomever the verbal formation will not arise, will the mental formation not arise for them?
 For those whose final consciousness without thought ↩️ and holding the thought will arise immediately after a given consciousness, the verbal formation will not arise, but the mental formation will arise. ↩️ For those possessing the final consciousness, the verbal formation will not arise, and the mental formation will not arise either.
-(b) And for whomever…? Yes. ^6-6-45
+(b) And for whomever…pe…? Yes. ^6-6-45
 
 ##### (e) Negative: Place ^6-6-11-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-46]]
 
-Wherever the bodily formation will not arise… ^6-6-46
+Wherever the bodily formation will not arise…pe… ^6-6-46
 
 ##### (f) Negative: Person and Place ^6-6-11-6-0
 
@@ -8053,13 +8053,13 @@ For those in the sense sphere whose final consciousness will arise immediately a
 For those attaining the second or third jhāna, the verbal formation will not arise there, but the bodily formation will arise there. ↩️ For those possessing the final consciousness, those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, ↩️ those attaining the fourth jhāna and non-percipient beings, the verbal formation will not arise there, and the bodily formation will not arise there either. ↩️
 (a) For whomever and wherever the bodily formation will not arise, will the mental formation not arise for them there? ↩️
 For those in the sense sphere whose final consciousness will arise immediately after a given consciousness, those attaining the fourth jhāna, those in the fine-material sphere and those in the formless sphere, the bodily formation will not arise there, but the mental formation will arise there. ↩️ For those possessing the final consciousness and non-percipient beings, the bodily formation will not arise there, and the mental formation will not arise there either. ↩️
-(b) And for whomever and wherever…? Yes. ^6-6-47
+(b) And for whomever and wherever…pe…? Yes. ^6-6-47
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-48]]
 
 (a) For whomever and wherever the verbal formation will not arise, will the mental formation not arise for them there? ↩️
 For those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness and those attaining the second, third or fourth jhāna, the verbal formation will not arise there, ↩️ but the mental formation will arise there. For those possessing the final consciousness and non-percipient beings, the verbal formation will not arise there, ↩️ and the mental formation will not arise there either.
-(b) And for whomever and wherever…? Yes. ^6-6-48
+(b) And for whomever and wherever…pe…? Yes. ^6-6-48
 
 #### (4) Present and Past ^6-6-12-0
 
@@ -8084,7 +8084,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-51]]
 
-Wherever the bodily formation arises… ^6-6-51
+Wherever the bodily formation arises…pe… ^6-6-51
 
 ##### (c) Positive: Person and Place ^6-6-12-3-0
 
@@ -8116,13 +8116,13 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 ![[1-SOURCES/Text/pi-6.md#^6-6-55]]
 
 (a) For whomever the verbal formation does not arise, has the mental formation not arisen for them? It has arisen.
-(b) And for whomever…? There is no such case. ^6-6-55
+(b) And for whomever…pe…? There is no such case. ^6-6-55
 
 ##### (e) Negative: Place ^6-6-12-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-56]]
 
-Wherever the bodily formation does not arise… ^6-6-56
+Wherever the bodily formation does not arise…pe… ^6-6-56
 
 ##### (f) Negative: Person and Place ^6-6-12-6-0
 
@@ -8140,7 +8140,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 (a) For whomever and wherever the verbal formation does not arise, has the mental formation not arisen for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness without thought and holding the thought, ↩️ the verbal formation does not arise there, but the mental formation has arisen there. For those being reborn in the Pure Abodes and non-percipient beings, the verbal formation does not arise there, ↩️ and the mental formation has not arisen there either.
-(b) And for whomever and wherever…? Yes. ^6-6-58
+(b) And for whomever and wherever…pe…? Yes. ^6-6-58
 
 #### (5) Present and Future ^6-6-13-0
 
@@ -8166,7 +8166,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-61]]
 
-Wherever the bodily formation arises… ^6-6-61
+Wherever the bodily formation arises…pe… ^6-6-61
 
 ##### (c) Positive: Person and Place ^6-6-13-3-0
 
@@ -8196,7 +8196,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 (b) And for whomever the verbal formation will not arise, does the bodily formation not arise for them? ↩️ Yes.
 (a) For whomever the bodily formation does not arise, will the mental formation not arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness without in-and-out breathing, for those in the attainment of cessation, for non-percipient beings, the bodily formation does not arise, but the mental formation will arise. ↩️ For those possessing the final consciousness, the bodily formation does not arise, and the mental formation will not arise either.
-(b) And for whomever…? Yes. ^6-6-64
+(b) And for whomever…pe…? Yes. ^6-6-64
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-65]]
 
@@ -8208,7 +8208,7 @@ At the moment of arising of the final consciousness with thought and holding the
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-66]]
 
-Wherever the bodily formation does not arise… ^6-6-66
+Wherever the bodily formation does not arise…pe… ^6-6-66
 
 ##### (f) Negative: Person and Place ^6-6-13-5-0
 
@@ -8237,22 +8237,22 @@ At the moment of arising of the final consciousness with thought and holding the
 
 (a) For whomever the bodily formation has arisen, will the verbal formation arise for them? ↩️
 For those possessing the final consciousness and those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, ↩️ the bodily formation has arisen, but the verbal formation will not arise. For the others, the bodily formation has arisen, and the verbal formation will arise too. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation has arisen, will the mental formation arise for them? ↩️
 For those possessing the final consciousness, the bodily formation has arisen, but the mental formation will not arise. ↩️ For the others, the bodily formation has arisen, and the mental formation will arise too.
-(b) And for whomever…? Yes. ^6-6-69
+(b) And for whomever…pe…? Yes. ^6-6-69
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-70]]
 
 (a) For whomever the verbal formation has arisen, will the mental formation arise for them? ↩️
 For those possessing the final consciousness, the verbal formation has arisen, but the mental formation will not arise. ↩️ For the others, the verbal formation has arisen, and the mental formation will arise too.
-(b) And for whomever…? Yes. ^6-6-70
+(b) And for whomever…pe…? Yes. ^6-6-70
 
 ##### (b) Positive: Place ^6-6-14-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-71]]
 
-Wherever the bodily formation has arisen… ^6-6-71
+Wherever the bodily formation has arisen…pe… ^6-6-71
 
 ##### (c) Positive: Person and Place ^6-6-14-3-0
 
@@ -8292,7 +8292,7 @@ In a plane without thought and holding the thought, the mental formation will ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-76]]
 
-Wherever the bodily formation has not arisen… ^6-6-76
+Wherever the bodily formation has not arisen…pe… ^6-6-76
 
 ##### (f) Negative: Person and Place ^6-6-14-6-0
 
@@ -8341,13 +8341,13 @@ At the moment of dissolution of consciousness without thought and holding the th
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-81]]
 
-Wherever the bodily formation ceases, does the verbal formation cease there?… ^6-6-81
+Wherever the bodily formation ceases, does the verbal formation cease there?…pe… ^6-6-81
 
 ##### (c) Positive: Person and Place ^6-6-16-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-82]]
 
-For whomever and wherever the bodily formation ceases, does the verbal formation cease for them there?… (The section on persons and the section on person and place are also the same.) ^6-6-82
+For whomever and wherever the bodily formation ceases, does the verbal formation cease for them there?…pe… (The section on persons and the section on person and place are also the same.) ^6-6-82
 
 ##### (d) Negative: Person ^6-6-16-4-0
 
@@ -8359,19 +8359,19 @@ At the moment of dissolution of thought and holding the thought without in-and-o
 At the moment of dissolution of in-and-out breathing without thought and holding the thought, the verbal formation does not cease, but the bodily formation does cease. ↩️ For everyone, at the moment of arising of consciousness, at the moment of dissolution of consciousness without in-and-out breathing and without thought and holding the thought, for those in the attainment of cessation, ↩️ for non-percipient beings, the verbal formation does not cease, and the bodily formation does not cease either.
 (a) For whomever the bodily formation does not cease, does the mental formation not cease for them? ↩️
 At the moment of dissolution of consciousness without in-and-out breathing, the bodily formation does not cease, but the mental formation does cease. ↩️ For everyone, at the moment of arising of consciousness, for those in the attainment of cessation, for non-percipient beings, the bodily formation does not cease, and the mental formation does not cease either. ↩️
-(b) And for whomever…? Yes. ^6-6-83
+(b) And for whomever…pe…? Yes. ^6-6-83
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-84]]
 
 (a) For whomever the verbal formation does not cease, does the mental formation not cease for them? ↩️
 At the moment of dissolution of consciousness without thought and holding the thought, the verbal formation does not cease, but the mental formation does cease. ↩️ For everyone, at the moment of arising of consciousness, for those in the attainment of cessation, for non-percipient beings, ↩️ the verbal formation does not cease, and the mental formation does not cease either.
-(b) And for whomever…? Yes. ^6-6-84
+(b) And for whomever…pe…? Yes. ^6-6-84
 
 ##### (e) Negative: Place ^6-6-16-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-85]]
 
-Wherever the bodily formation does not cease… ^6-6-85
+Wherever the bodily formation does not cease…pe… ^6-6-85
 
 ##### (f) Negative: Person and Place ^6-6-16-6-0
 
@@ -8379,7 +8379,7 @@ Wherever the bodily formation does not cease… ^6-6-85
 
 For whomever and wherever the bodily formation does not cease, does the verbal formation not cease for them there? ↩️
 At the moment of dissolution of thought and holding the thought without in-and-out breathing, the bodily formation does not cease there, but the verbal formation does cease there. ↩️ For everyone, at the moment of arising of consciousness, at the moment of dissolution of consciousness without in-and-out breathing and without thought and holding the thought, for non-percipient beings, ↩️ the bodily formation does not cease there, and the verbal formation does not cease there either.
-And for whomever and wherever the verbal formation does not cease… ↩️
+And for whomever and wherever the verbal formation does not cease…pe… ↩️
 (The section on persons and the section on person and place should be expanded in the same way; in the section on person and place, "those in the attainment of cessation" is not to be included.) ^6-6-86
 
 #### (2) Past ^6-6-17-0
@@ -8389,7 +8389,7 @@ And for whomever and wherever the verbal formation does not cease… ↩️
 ![[1-SOURCES/Text/pi-6.md#^6-6-87]]
 
 (a) For whomever the bodily formation has ceased, has the verbal formation ceased for them? Yes.
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (Just as the question on the past was analysed in the section on arising – ↩️ for persons and for person and place, both positive and negative – so too it should be analysed in the section on ending; there is no difference.) ^6-6-87
 
 #### (3) Future ^6-6-18-0
@@ -8415,7 +8415,7 @@ At the moment of arising of the final consciousness without thought and holding 
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-90]]
 
-Wherever the bodily formation will cease… ^6-6-90
+Wherever the bodily formation will cease…pe… ^6-6-90
 
 ##### (c) Positive: Person and Place ^6-6-18-3-0
 
@@ -8441,22 +8441,22 @@ At the moment of arising of the final consciousness without thought and holding 
 
 (a) For whomever the bodily formation will not cease, will the verbal formation not cease for them? ↩️
 At the moment of arising of the final consciousness of those in the sense sphere, for those in the sense sphere whose final consciousness will arise immediately after a given consciousness, ↩️ for those in their final existence in the fine-material and formless spheres, ↩️ for those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, the bodily formation will not cease, but the verbal formation will cease. ↩️ At the moment of dissolution of the final consciousness with thought and holding the thought, for those possessing the final consciousness without thought and holding the thought, ↩️ for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation will not cease, and the verbal formation will not cease either. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation will not cease, will the mental formation not cease for them? ↩️
 At the moment of arising of the final consciousness of those in the sense sphere, for those in the sense sphere whose final consciousness will arise immediately after a given consciousness, ↩️ for those in their final existence in the fine-material and formless spheres, for those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, ↩️ the bodily formation will not cease, but the mental formation will cease. ↩️ At the moment of dissolution of the final consciousness, the bodily formation will not cease, and the mental formation will not cease either.
-(b) And for whomever…? Yes. ^6-6-93
+(b) And for whomever…pe…? Yes. ^6-6-93
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-94]]
 
 (a) For whomever the verbal formation will not cease, will the mental formation not cease for them? ↩️
 At the moment of arising of the final consciousness without thought and holding the thought, for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, ↩️ the verbal formation will not cease, but the mental formation will cease. At the moment of dissolution of the final consciousness, ↩️ the verbal formation will not cease, and the mental formation will not cease either.
-(b) And for whomever…? Yes. ^6-6-94
+(b) And for whomever…pe…? Yes. ^6-6-94
 
 ##### (e) Negative: Place ^6-6-18-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-95]]
 
-Wherever the bodily formation will not cease… ^6-6-95
+Wherever the bodily formation will not cease…pe… ^6-6-95
 
 ##### (f) Negative: Person and Place ^6-6-18-6-0
 
@@ -8499,7 +8499,7 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-100]]
 
-Wherever the bodily formation ceases… ^6-6-100
+Wherever the bodily formation ceases…pe… ^6-6-100
 
 ##### (c) Positive: Person and Place ^6-6-19-3-0
 
@@ -8537,7 +8537,7 @@ For everyone, at the moment of arising of consciousness, ↩️ at the moment of
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-105]]
 
-Wherever the bodily formation does not cease… ^6-6-105
+Wherever the bodily formation does not cease…pe… ^6-6-105
 
 ##### (f) Negative: Person and Place ^6-6-19-6-0
 
@@ -8581,7 +8581,7 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-110]]
 
-Wherever the bodily formation ceases… ^6-6-110
+Wherever the bodily formation ceases…pe… ^6-6-110
 
 ##### (c) Positive: Person and Place ^6-6-20-3-0
 
@@ -8611,7 +8611,7 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 (b) And for whomever the verbal formation will not cease, does the bodily formation not cease for them? ↩️ Yes.
 (a) For whomever the bodily formation does not cease, will the mental formation not cease for them? ↩️
 For everyone, at the moment of arising of consciousness, at the moment of dissolution of consciousness without in-and-out breathing, ↩️ for those in the attainment of cessation, for non-percipient beings, the bodily formation does not cease, but the mental formation will cease. ↩️ At the moment of dissolution of the final consciousness, the bodily formation does not cease, and the mental formation will not cease either.
-(b) And for whomever…? Yes. ^6-6-113
+(b) And for whomever…pe…? Yes. ^6-6-113
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-114]]
 
@@ -8624,7 +8624,7 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-115]]
 
-Wherever the bodily formation does not cease… ^6-6-115
+Wherever the bodily formation does not cease…pe… ^6-6-115
 
 ##### (f) Negative: Person and Place ^6-6-20-6-0
 
@@ -8636,7 +8636,7 @@ For those attaining the first jhāna, for those in the sense sphere, at the mome
 For those attaining the second or third jhāna, at the moment of dissolution of in-and-out breathing, the verbal formation will not cease there, ↩️ but the bodily formation does cease there. ↩️ At the moment of dissolution of the final consciousness with thought and holding the thought, for those possessing the final consciousness without thought and holding the thought, for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, ↩️ for those attaining the second or third jhāna, at the moment of arising of in-and-out breathing, for those same beings, ↩️ at the moment of dissolution of consciousness without in-and-out breathing, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, and the bodily formation does not cease there either. ↩️
 (a) For whomever and wherever the bodily formation does not cease, will the mental formation not cease for them there? ↩️
 For everyone, at the moment of arising of consciousness, at the moment of dissolution of consciousness without in-and-out breathing, the bodily formation does not cease there, but the mental formation will cease there. ↩️ At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation does not cease there, and the mental formation will not cease there either. ↩️
-(b) And for whomever…? Yes. ^6-6-116
+(b) And for whomever…pe…? Yes. ^6-6-116
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-117]]
 
@@ -8653,22 +8653,22 @@ At the moment of dissolution of the final consciousness with thought and holding
 
 (a) For whomever the bodily formation has ceased, will the verbal formation cease for them? ↩️
 At the moment of dissolution of the final consciousness with thought and holding the thought, for those possessing the final consciousness without thought and holding the thought, ↩️ for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation has ceased, but the verbal formation will not cease. ↩️ For the others, the bodily formation has ceased, and the verbal formation will cease too. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation has ceased, will the mental formation cease for them? ↩️
 At the moment of dissolution of the final consciousness, the bodily formation has ceased, but the mental formation will not cease. ↩️ For the others, the bodily formation has ceased, and the mental formation will cease too.
-(b) And for whomever…? Yes. ^6-6-118
+(b) And for whomever…pe…? Yes. ^6-6-118
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-119]]
 
 (a) For whomever the verbal formation has ceased, will the mental formation cease for them? ↩️
 At the moment of dissolution of the final consciousness, the verbal formation has ceased, but the mental formation will not cease. ↩️ For the others, the verbal formation has ceased, and the mental formation will cease too.
-(b) And for whomever…? Yes. ^6-6-119
+(b) And for whomever…pe…? Yes. ^6-6-119
 
 ##### (b) Positive: Place ^6-6-21-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-120]]
 
-Wherever the bodily formation has ceased… ^6-6-120
+Wherever the bodily formation has ceased…pe… ^6-6-120
 
 ##### (c) Positive: Person and Place ^6-6-21-3-0
 
@@ -8708,7 +8708,7 @@ In a plane without thought and holding the thought, the mental formation will ce
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-125]]
 
-Wherever the bodily formation has not ceased… ^6-6-125
+Wherever the bodily formation has not ceased…pe… ^6-6-125
 
 ##### (f) Negative: Person and Place ^6-6-21-6-0
 
@@ -8747,20 +8747,20 @@ The section on ending. ^6-6-127
 ![[1-SOURCES/Text/pi-6.md#^6-6-129]]
 
 (a) For whomever the verbal formation arises, does the mental formation cease for them? No.
-(b) And for whomever…? No. ^6-6-129
+(b) And for whomever…pe…? No. ^6-6-129
 
 ##### (b) Positive: Place ^6-6-23-2-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-130]]
 
 Wherever the bodily formation arises, does the verbal formation cease there? ↩️
-In the second and third jhāna… (It is the same as the other sections on place.) ^6-6-130
+In the second and third jhāna…pe… (It is the same as the other sections on place.) ^6-6-130
 
 ##### (c) Positive: Person and Place ^6-6-23-3-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-131]]
 
-For whomever and wherever the bodily formation arises… (The section on persons and the section on person and place are also the same.) ^6-6-131
+For whomever and wherever the bodily formation arises…pe… (The section on persons and the section on person and place are also the same.) ^6-6-131
 
 ##### (d) Negative: Person ^6-6-23-4-0
 
@@ -8786,13 +8786,13 @@ At the moment of arising of thought and holding the thought, the mental formatio
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-134]]
 
-Wherever the bodily formation does not arise… ^6-6-134
+Wherever the bodily formation does not arise…pe… ^6-6-134
 
 ##### (f) Negative: Person and Place ^6-6-23-6-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-135]]
 
-For whomever and wherever the bodily formation does not arise…
+For whomever and wherever the bodily formation does not arise…pe…
 (The section on persons and the section on person and place are the same; in the section on person and place, "those in the attainment of cessation" does not apply.) ^6-6-135
 
 #### (2) Past ^6-6-24-0
@@ -8827,7 +8827,7 @@ At the moment of arising of the final consciousness, for those whose final consc
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-139]]
 
-Wherever the bodily formation will arise… ^6-6-139
+Wherever the bodily formation will arise…pe… ^6-6-139
 
 ##### (c) Positive: Person and Place ^6-6-25-3-0
 
@@ -8853,22 +8853,22 @@ At the moment of arising of the final consciousness, for those whose final consc
 
 (a) For whomever the bodily formation will not arise, will the verbal formation not cease for them? ↩️
 At the moment of arising of the final consciousness of those in the sense sphere, for those in the sense sphere whose final consciousness will arise immediately after a given consciousness, for those in their final existence in the fine-material and formless spheres, ↩️ for those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, the bodily formation will not arise, but the verbal formation will cease. ↩️ At the moment of dissolution of the final consciousness with thought and holding the thought, for those possessing the final consciousness without thought and holding the thought, ↩️ for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the bodily formation will not arise, and the verbal formation will not cease either. ↩️
-(b) And for whomever…? Yes.
+(b) And for whomever…pe…? Yes.
 (a) For whomever the bodily formation will not arise, will the mental formation not cease for them? ↩️
 At the moment of arising of the final consciousness of those in the sense sphere, ↩️ for those in the sense sphere whose final consciousness will arise immediately after a given consciousness, for those in their final existence in the fine-material and formless spheres, ↩️ for those passing away who will be reborn in the fine-material or formless sphere and attain final nibbāna, the bodily formation will not arise, but the mental formation will cease. ↩️ At the moment of dissolution of the final consciousness, the bodily formation will not arise, and the mental formation will not cease either.
-(b) And for whomever…? Yes. ^6-6-142
+(b) And for whomever…pe…? Yes. ^6-6-142
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-143]]
 
 (a) For whomever the verbal formation will not arise, will the mental formation not cease for them?
 At the moment of arising of the final consciousness, ↩️ for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, the verbal formation will not arise, but the mental formation will cease. ↩️ At the moment of dissolution of the final consciousness, the verbal formation will not arise, and the mental formation will not cease either.
-(b) And for whomever…? Yes. ^6-6-143
+(b) And for whomever…pe…? Yes. ^6-6-143
 
 ##### (e) Negative: Place ^6-6-25-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-144]]
 
-Wherever the bodily formation will not arise… ^6-6-144
+Wherever the bodily formation will not arise…pe… ^6-6-144
 
 ##### (f) Negative: Person and Place ^6-6-25-6-0
 
@@ -8880,13 +8880,13 @@ At the moment of arising of the final consciousness of those in the sense sphere
 For those attaining the second or third jhāna, the verbal formation will not cease there, but the bodily formation will arise there. ↩️ At the moment of dissolution of the final consciousness with thought and holding the thought, for those possessing the final consciousness without thought and holding the thought, ↩️ for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, for those attaining the fourth jhāna, for non-percipient beings, the verbal formation will not cease there, and the bodily formation will not arise there either. ↩️
 (a) For whomever and wherever the bodily formation will not arise, will the mental formation not cease for them there? ↩️
 At the moment of arising of the final consciousness of those in the sense sphere, for those in the sense sphere whose final consciousness will arise immediately after a given consciousness, ↩️ for those attaining the fourth jhāna, for those in the fine-material sphere, for those in the formless sphere, the bodily formation will not arise there, but the mental formation will cease there. ↩️ At the moment of dissolution of the final consciousness, for non-percipient beings, the bodily formation will not arise there, and the mental formation will not cease there either. ↩️
-(b) And for whomever and wherever…? Yes. ^6-6-145
+(b) And for whomever and wherever…pe…? Yes. ^6-6-145
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-146]]
 
 (a) For whomever and wherever the verbal formation will not arise, will the mental formation not cease for them there? ↩️
 At the moment of arising of the final consciousness, for those whose final consciousness without thought and holding the thought will arise immediately after a given consciousness, ↩️ for those attaining the second, third or fourth jhāna, the verbal formation will not arise there, ↩️ but the mental formation will cease there. At the moment of dissolution of the final consciousness, for non-percipient beings, the verbal formation will not arise there, ↩️ and the mental formation will not cease there either.
-(b) And for whomever and wherever…? Yes. ^6-6-146
+(b) And for whomever and wherever…pe…? Yes. ^6-6-146
 
 #### (4) Present and Past ^6-6-26-0
 
@@ -8922,7 +8922,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-150]]
 
-Wherever the bodily formation arises… ^6-6-150
+Wherever the bodily formation arises…pe… ^6-6-150
 
 ##### (c) Positive: Person and Place ^6-6-27-3-0
 
@@ -8963,7 +8963,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-6-155]]
 
-Wherever the bodily formation does not arise… ^6-6-155
+Wherever the bodily formation does not arise…pe… ^6-6-155
 
 ##### (f) Negative: Person and Place ^6-6-27-6-0
 
@@ -9059,31 +9059,31 @@ For a non-returner, the underlying tendency to ignorance lies latent, but the un
 (a) For whomever the underlying tendency to aversion lies latent, does the underlying tendency to conceit lie latent for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to conceit lies latent, does the underlying tendency to aversion lie latent for them? ↩️
 For a non-returner, the underlying tendency to conceit lies latent, but the underlying tendency to aversion does not lie latent. For three kinds of person, the underlying tendency to conceit lies latent, and the underlying tendency to aversion lies latent too. ↩️
-For whomever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view… to doubt lie latent for them? For two kinds of person, the underlying tendency to aversion lies latent, ↩️ but the underlying tendency to doubt does not lie latent. For an ordinary person, the underlying tendency to aversion lies latent, and the underlying tendency to doubt lies latent too. ↩️
+For whomever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them? For two kinds of person, the underlying tendency to aversion lies latent, ↩️ but the underlying tendency to doubt does not lie latent. For an ordinary person, the underlying tendency to aversion lies latent, and the underlying tendency to doubt lies latent too. ↩️
 And for whomever the underlying tendency to doubt lies latent, does the underlying tendency to aversion lie latent for them? Yes.
-For whomever the underlying tendency to aversion lies latent, does the underlying tendency to desire for existence… ↩️ to ignorance lie latent for them? Yes.
+For whomever the underlying tendency to aversion lies latent, does the underlying tendency to desire for existence…pe… ↩️ to ignorance lie latent for them? Yes.
 And for whomever the underlying tendency to ignorance lies latent, does the underlying tendency to aversion lie latent for them? ↩️
 For a non-returner, the underlying tendency to ignorance lies latent, but the underlying tendency to aversion does not lie latent. For three kinds of person, the underlying tendency to ignorance lies latent, and the underlying tendency to aversion lies latent too. ^6-7-4
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-5]]
 
-For whomever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view… to doubt lie latent for them?
+For whomever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them?
 For three kinds of person, the underlying tendency to conceit lies latent, ↩️ but the underlying tendency to doubt does not lie latent. For an ordinary person, the underlying tendency to conceit lies latent, and the underlying tendency to doubt lies latent too. ↩️
 And for whomever the underlying tendency to doubt lies latent, does the underlying tendency to conceit lie latent for them? Yes.
-For whomever the underlying tendency to conceit lies latent, does the underlying tendency to desire for existence… ↩️ to ignorance lie latent for them? Yes.
+For whomever the underlying tendency to conceit lies latent, does the underlying tendency to desire for existence…pe… ↩️ to ignorance lie latent for them? Yes.
 And for whomever the underlying tendency to ignorance lies latent, does the underlying tendency to conceit lie latent for them? Yes. ^6-7-5
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-6]]
 
 (a) For whomever the underlying tendency to wrong view lies latent, does the underlying tendency to doubt lie latent for them? Yes. ↩️
 (b) And for whomever the underlying tendency to doubt lies latent, does the underlying tendency to wrong view lie latent for them? Yes. ↩️
-For whomever the underlying tendency to wrong view lies latent, does the underlying tendency to desire for existence… to ignorance lie latent for them? Yes. ↩️
+For whomever the underlying tendency to wrong view lies latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance lies latent, does the underlying tendency to wrong view lie latent for them?
 For three kinds of person, the underlying tendency to ignorance lies latent, ↩️ but the underlying tendency to wrong view does not lie latent. For an ordinary person, the underlying tendency to ignorance lies latent, and the underlying tendency to wrong view lies latent too. ^6-7-6
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-7]]
 
-For whomever the underlying tendency to doubt lies latent, does the underlying tendency to desire for existence… to ignorance lie latent for them? Yes. ↩️
+For whomever the underlying tendency to doubt lies latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance lies latent, does the underlying tendency to doubt lie latent for them?
 For three kinds of person, the underlying tendency to ignorance lies latent, ↩️ but the underlying tendency to doubt does not lie latent. For an ordinary person, the underlying tendency to ignorance lies latent, and the underlying tendency to doubt lies latent too. ^6-7-7
 
@@ -9097,19 +9097,19 @@ For three kinds of person, the underlying tendency to ignorance lies latent, ↩
 (a) For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to conceit lie latent for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to conceit lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them? ↩️
 For a non-returner, the underlying tendency to conceit lies latent, but the underlying tendencies to sensual desire and aversion do not lie latent. ↩️ For three kinds of person, the underlying tendency to conceit lies latent, and the underlying tendencies to sensual desire and aversion lie latent too. ↩️
-For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view… to doubt lie latent for them? ↩️
+For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them? ↩️
 For two kinds of person, the underlying tendencies to sensual desire and aversion lie latent, but the underlying tendency to doubt does not lie latent. ↩️ For an ordinary person, the underlying tendencies to sensual desire and aversion lie latent, and the underlying tendency to doubt lies latent too. ↩️
 And for whomever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them? Yes. ↩️
-For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence… to ignorance lie latent for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them? ↩️
 For a non-returner, the underlying tendency to ignorance lies latent, but the underlying tendencies to sensual desire and aversion do not lie latent. ↩️ For three kinds of person, the underlying tendency to ignorance lies latent, and the underlying tendencies to sensual desire and aversion lie latent too. (Based on two.) ^6-7-9
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-10]]
 
-For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view… to doubt lie latent for them? ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them? ↩️
 For two kinds of person, the underlying tendencies to sensual desire, aversion and conceit lie latent, but the underlying tendency to doubt does not lie latent. ↩️ For an ordinary person, the underlying tendencies to sensual desire, aversion and conceit lie latent, and the underlying tendency to doubt lies latent too. ↩️
 And for whomever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire, aversion and conceit lie latent for them? Yes. ↩️
-For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence… to ignorance lie latent for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion and conceit lie latent for them? ↩️
 For a non-returner, the underlying tendencies to ignorance and conceit lie latent, but the underlying tendencies to sensual desire and aversion do not lie latent. ↩️ For three kinds of person, the underlying tendency to ignorance lies latent, and the underlying tendencies to sensual desire, aversion and conceit lie latent too. (Based on three.) ^6-7-10
 
@@ -9117,13 +9117,13 @@ For a non-returner, the underlying tendencies to ignorance and conceit lie laten
 
 (a) For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to doubt lie latent for them? Yes. ↩️
 (b) And for whomever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent for them? Yes. ↩️
-For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence… to ignorance lie latent for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent, does the underlying tendency to desire for existence…pe… to ignorance lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent for them? ↩️
 For a non-returner, the underlying tendencies to ignorance and conceit lie latent, but the underlying tendencies to sensual desire, aversion and wrong view do not lie latent. ↩️ For two kinds of person, the underlying tendencies to ignorance, sensual desire, aversion and conceit lie latent, but the underlying tendency to wrong view does not lie latent. ↩️ For an ordinary person, the underlying tendency to ignorance lies latent, and the underlying tendencies to sensual desire, aversion, conceit and wrong view lie latent too. (Based on four.) ^6-7-11
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-12]]
 
-For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt lie latent, does the underlying tendency to desire for existence… ↩️ to ignorance lie latent for them? Yes.
+For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt lie latent, does the underlying tendency to desire for existence…pe… ↩️ to ignorance lie latent for them? Yes.
 And for whomever the underlying tendency to ignorance lies latent, do the underlying tendencies to sensual desire, ↩️ aversion, conceit, wrong view and doubt lie latent for them?
 For a non-returner, the underlying tendencies to ignorance and conceit lie latent, ↩️ but the underlying tendencies to sensual desire, aversion, wrong view and doubt do not lie latent. ↩️ For two kinds of person, the underlying tendencies to ignorance, sensual desire, aversion and conceit lie latent, ↩️ but the underlying tendencies to wrong view and doubt do not lie latent. For an ordinary person, the underlying tendency to ignorance lies latent, ↩️ and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt lie latent too. (Based on five.) ^6-7-12
 
@@ -9142,7 +9142,7 @@ For a non-returner, the underlying tendencies to ignorance, conceit and desire f
 (a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent there? Yes. ↩️
 (b) And wherever the underlying tendency to conceit lies latent, does the underlying tendency to sensual desire lie latent there?
 In the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit lies latent there, and the underlying tendency to sensual desire lies latent there too. ↩️
-Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to wrong view… to doubt lie latent there? ↩️ Yes.
+Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent there? ↩️ Yes.
 And wherever the underlying tendency to doubt lies latent, does the underlying tendency to sensual desire lie latent there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to sensual desire lies latent there too. ↩️
 (a) Wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to desire for existence lie latent there? No. ↩️
@@ -9155,7 +9155,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 
 (a) Wherever the underlying tendency to aversion lies latent, does the underlying tendency to conceit lie latent there? ↩️ No.
 (b) And wherever the underlying tendency to conceit lies latent, does the underlying tendency to aversion lie latent there? No.
-Wherever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view… ↩️ to doubt lie latent there? Yes.
+Wherever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view…pe… ↩️ to doubt lie latent there? Yes.
 And wherever the underlying tendency to doubt lies latent, does the underlying tendency to aversion lie latent there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendency to aversion does not lie latent there. ↩️ In painful feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to aversion lies latent there too. ↩️
 (a) Wherever the underlying tendency to aversion lies latent, does the underlying tendency to desire for existence lie latent there? No. ↩️
@@ -9166,7 +9166,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-16]]
 
-Wherever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view… to doubt lie latent there? Yes. ↩️
+Wherever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent there? Yes. ↩️
 And wherever the underlying tendency to doubt lies latent, does the underlying tendency to conceit lie latent there?
 In painful feeling, the underlying tendency to doubt lies latent there, but the underlying tendency to conceit does not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, and the underlying tendency to conceit lies latent there too. ↩️
 (a) Wherever the underlying tendency to conceit lies latent, does the underlying tendency to desire for existence lie latent there? ↩️
@@ -9205,7 +9205,7 @@ In the sense-pleasure element, in three kinds of feeling, the underlying tendenc
 (a) Wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to conceit lie latent there? There is no such case. ↩️
 (b) And wherever the underlying tendency to conceit lies latent, do the underlying tendencies to sensual desire and aversion lie latent there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire lie latent there, but the underlying tendency to aversion does not lie latent there. ↩️
-Wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view… to doubt lie latent there? ↩️ There is no such case.
+Wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent there? ↩️ There is no such case.
 And wherever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire and aversion lie latent there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire lie latent there, but the underlying tendency to aversion does not lie latent there. ↩️ In painful feeling, the underlying tendencies to doubt and aversion lie latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️
 (a) Wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence lie latent there? There is no such case. ↩️
@@ -9216,7 +9216,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-21]]
 
-Wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view… to doubt lie latent there? There is no such case. ↩️
+Wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent there? There is no such case. ↩️
 And wherever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire, aversion and conceit lie latent there? ↩️
 In the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit lie latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit lie latent there, but the underlying tendency to aversion does not lie latent there. ↩️ In painful feeling, the underlying tendencies to doubt and aversion lie latent there, but the underlying tendencies to sensual desire and conceit do not lie latent there. ↩️
 (a) Wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence lie latent there? There is no such case. ↩️
@@ -9251,7 +9251,7 @@ In the material-form element and in the immaterial element, the underlying tende
 ![[1-SOURCES/Text/pi-6.md#^6-7-24]]
 
 (a) Wherever the underlying tendencies to sensual desire, aversion, conceit, wrong view, doubt and desire for existence lie latent, does the underlying tendency to ignorance lie latent there? ↩️ There is no such case.
-(b) And wherever the underlying tendency to ignorance lies latent, does the underlying tendency to sensual desire… ↩️ to desire for existence lie latent there?
+(b) And wherever the underlying tendency to ignorance lies latent, does the underlying tendency to sensual desire…pe… ↩️ to desire for existence lie latent there?
 In the material-form element and in the immaterial element, the underlying tendencies to ignorance, ↩️ conceit, wrong view, doubt and desire for existence lie latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to ignorance, sensual desire, conceit, wrong view and doubt lie latent there, ↩️ but the underlying tendencies to aversion and desire for existence do not lie latent there. ↩️ In painful feeling, the underlying tendencies to ignorance, aversion, wrong view and doubt lie latent there, but the underlying tendencies to sensual desire, conceit and desire for existence do not lie latent there. (Based on six.) ^6-7-24
 
 ##### (c) Positive: Person and Place ^6-7-2-3-0
@@ -9263,7 +9263,7 @@ In the material-form element and in the immaterial element, the underlying tende
 (a) For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to conceit lie latent for them there? ↩️ Yes.
 (b) And for whomever and wherever the underlying tendency to conceit lies latent, does the underlying tendency to sensual desire lie latent for them there? ↩️
 For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️ For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit lies latent there, and the underlying tendency to sensual desire lies latent there too. ↩️
-For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to wrong view… to doubt lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to sensual desire lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them there? ↩️
 For two kinds of person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to sensual desire lies latent there, but the underlying tendency to doubt does not lie latent there. ↩️ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to sensual desire lies latent there, and the underlying tendency to doubt lies latent there too. ↩️
 And for whomever and wherever the underlying tendency to doubt lies latent, does the underlying tendency to sensual desire lie latent for them there? ↩️
 For an ordinary person, in painful feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to sensual desire lies latent there too. ↩️
@@ -9277,7 +9277,7 @@ For a non-returner, in the sense-pleasure element, in three kinds of feeling, in
 
 (a) For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to conceit lie latent for them there? ↩️ No.
 (b) And for whomever and wherever the underlying tendency to conceit lies latent, does the underlying tendency to aversion lie latent for them there? ↩️ No.
-For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view… to doubt lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to aversion lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them there? ↩️
 For two kinds of person, in painful feeling, the underlying tendency to aversion lies latent there, but the underlying tendency to doubt does not lie latent there. ↩️ For an ordinary person, in painful feeling, the underlying tendency to aversion lies latent there, and the underlying tendency to doubt lies latent there too. ↩️
 And for whomever and wherever the underlying tendency to doubt lies latent, does the underlying tendency to aversion lie latent for them there? ↩️
 For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendency to aversion does not lie latent there. ↩️ For that same person, in painful feeling, the underlying tendency to doubt lies latent there, and the underlying tendency to aversion lies latent there too. ↩️
@@ -9289,7 +9289,7 @@ For a non-returner, in the sense-pleasure element, in three kinds of feeling, in
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-27]]
 
-For whomever and wherever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view… to doubt lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to conceit lies latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them there? ↩️
 For three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendency to doubt does not lie latent there. ↩️ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, and the underlying tendency to doubt lies latent there too. ↩️
 And for whomever and wherever the underlying tendency to doubt lies latent, does the underlying tendency to conceit lie latent for them there? ↩️
 For an ordinary person, in painful feeling, the underlying tendency to doubt lies latent there, but the underlying tendency to conceit does not lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, and the underlying tendency to conceit lies latent there too. ↩️
@@ -9304,7 +9304,7 @@ For four kinds of person, in painful feeling, the underlying tendency to ignoran
 
 (a) For whomever and wherever the underlying tendency to wrong view lies latent, does the underlying tendency to doubt lie latent for them there? Yes. ↩️
 (b) And for whomever and wherever the underlying tendency to doubt lies latent, does the underlying tendency to wrong view lie latent for them there? Yes. ↩️
-For whomever and wherever the underlying tendency to wrong view… to doubt lies latent, does the underlying tendency to desire for existence lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to wrong view…pe… to doubt lies latent, does the underlying tendency to desire for existence lie latent for them there? ↩️
 For an ordinary person, in the sense-pleasure element, in three kinds of feeling, the underlying tendency to doubt lies latent there, but the underlying tendency to desire for existence does not lie latent there. ↩️ For that same person, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, and the underlying tendency to desire for existence lies latent there too. ↩️
 And for whomever and wherever the underlying tendency to desire for existence lies latent, does the underlying tendency to doubt lie latent for them there? ↩️
 For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to desire for existence lies latent there, but the underlying tendency to doubt does not lie latent there. ↩️ For an ordinary person, in the material-form element and in the immaterial element, the underlying tendency to desire for existence lies latent there, and the underlying tendency to doubt lies latent there too. ^6-7-28
@@ -9326,7 +9326,7 @@ For four kinds of person, in the sense-pleasure element, in three kinds of feeli
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to conceit lie latent for them there? ↩️ There is no such case.
 (b) And for whomever and wherever the underlying tendency to conceit lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them there? ↩️
 For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit lies latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ For three kinds of person, in the material-form element and in the immaterial element, ↩️ the underlying tendency to conceit lies latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire lie latent there, but the underlying tendency to aversion does not lie latent there. ↩️
-For whomever and wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view… to doubt lie latent for them there? ↩️ There is no such case.
+For whomever and wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them there? ↩️ There is no such case.
 And for whomever and wherever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire and aversion lie latent for them there? ↩️
 For an ordinary person, in the material-form element and in the immaterial element, the underlying tendency to doubt lies latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire lie latent there, ↩️ but the underlying tendency to aversion does not lie latent there. ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion lie latent there, but the underlying tendency to sensual desire does not lie latent there. ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion lie latent, does the underlying tendency to desire for existence lie latent for them there? There is no such case. ↩️
@@ -9337,7 +9337,7 @@ For a non-returner, in the sense-pleasure element, in three kinds of feeling, in
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-32]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view… to doubt lie latent for them there? ↩️ There is no such case.
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to wrong view…pe… to doubt lie latent for them there? ↩️ There is no such case.
 And for whomever and wherever the underlying tendency to doubt lies latent, do the underlying tendencies to sensual desire, aversion and conceit lie latent for them there? ↩️
 For an ordinary person, in the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit lie latent there, but the underlying tendencies to sensual desire and aversion do not lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit lie latent there, but the underlying tendency to aversion does not lie latent there. ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion lie latent there, but the underlying tendencies to sensual desire and conceit do not lie latent there. ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit lie latent, does the underlying tendency to desire for existence lie latent for them there? ↩️ There is no such case. ↩️
@@ -9386,10 +9386,10 @@ The positive part of the section on underlying tendencies. ^6-7-35
 (a) For whomever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to conceit not lie latent for them?
 For a non-returner, the underlying tendency to sensual desire does not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to sensual desire does not lie latent, and the underlying tendency to conceit does not lie latent either.
 (b) And for whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to sensual desire not lie latent for them? ↩️ Yes.
-For whomever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them? Yes. ↩️
+For whomever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to doubt does not lie latent, does the underlying tendency to sensual desire not lie latent for them?
 For two kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendency to sensual desire does lie latent. ↩️ For two kinds of person, the underlying tendency to doubt does not lie latent, and the underlying tendency to sensual desire does not lie latent either. ↩️
-For whomever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to desire for existence… to ignorance not lie latent for them? ↩️
+For whomever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to desire for existence…pe… to ignorance not lie latent for them? ↩️
 For a non-returner, the underlying tendency to sensual desire does not lie latent, but the underlying tendency to ignorance does lie latent. For an arahant, the underlying tendency to sensual desire does not lie latent, and the underlying tendency to ignorance does not lie latent either. ↩️
 And for whomever the underlying tendency to ignorance does not lie latent, does the underlying tendency to sensual desire not lie latent for them? Yes. ^6-7-36
 
@@ -9398,26 +9398,26 @@ And for whomever the underlying tendency to ignorance does not lie latent, does 
 (a) For whomever the underlying tendency to aversion does not lie latent, does the underlying tendency to conceit not lie latent for them?
 For a non-returner, the underlying tendency to aversion does not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to aversion does not lie latent, and the underlying tendency to conceit does not lie latent either.
 (b) And for whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to aversion not lie latent for them? ↩️ Yes.
-For whomever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them? ↩️ Yes.
+For whomever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them? ↩️ Yes.
 And for whomever the underlying tendency to doubt does not lie latent, does the underlying tendency to aversion not lie latent for them? ↩️
 For two kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendency to aversion does lie latent. ↩️ For two kinds of person, the underlying tendency to doubt does not lie latent, and the underlying tendency to aversion does not lie latent either.
-For whomever the underlying tendency to aversion does not lie latent, does the underlying tendency to desire for existence… ↩️ to ignorance not lie latent for them?
+For whomever the underlying tendency to aversion does not lie latent, does the underlying tendency to desire for existence…pe… ↩️ to ignorance not lie latent for them?
 For a non-returner, the underlying tendency to aversion does not lie latent, but the underlying tendency to ignorance does lie latent. ↩️ For an arahant, the underlying tendency to aversion does not lie latent, and the underlying tendency to ignorance does not lie latent either.
 And for whomever the underlying tendency to ignorance does not lie latent, does the underlying tendency to aversion not lie latent for them? Yes. ^6-7-37
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-38]]
 
-For whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them? Yes. ↩️
+For whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent for them?
 For three kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to doubt does not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
-For whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to desire for existence… to ignorance not lie latent for them? ↩️ Yes.
+For whomever the underlying tendency to conceit does not lie latent, does the underlying tendency to desire for existence…pe… to ignorance not lie latent for them? ↩️ Yes.
 And for whomever the underlying tendency to ignorance does not lie latent, does the underlying tendency to conceit not lie latent for them? Yes. ^6-7-38
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-39]]
 
 (a) For whomever the underlying tendency to wrong view does not lie latent, does the underlying tendency to doubt not lie latent for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to doubt does not lie latent, does the underlying tendency to wrong view not lie latent for them? Yes. ↩️
-For whomever the underlying tendency to wrong view… to doubt does not lie latent, does the underlying tendency to desire for existence… to ignorance not lie latent for them? ↩️
+For whomever the underlying tendency to wrong view…pe… to doubt does not lie latent, does the underlying tendency to desire for existence…pe… to ignorance not lie latent for them? ↩️
 For three kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendency to ignorance does lie latent. For an arahant, the underlying tendency to doubt does not lie latent, ↩️ and the underlying tendency to ignorance does not lie latent either.
 And for whomever the underlying tendency to ignorance does not lie latent, does the underlying tendency to doubt not lie latent for them? Yes. ^6-7-39
 
@@ -9431,30 +9431,30 @@ And for whomever the underlying tendency to ignorance does not lie latent, does 
 (a) For whomever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to conceit not lie latent for them? ↩️
 For a non-returner, the underlying tendencies to sensual desire and aversion do not lie latent, but the underlying tendency to conceit does lie latent. For an arahant, the underlying tendencies to sensual desire and aversion do not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
 (b) And for whomever the underlying tendency to conceit does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them? ↩️ Yes.
-For whomever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them? ↩️ Yes.
+For whomever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them? ↩️ Yes.
 And for whomever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them? ↩️
 For two kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendencies to sensual desire and aversion do lie latent. ↩️ For two kinds of person, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire and aversion do not lie latent either. ↩️
-For whomever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to desire for existence… to ignorance not lie latent for them? ↩️
+For whomever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to desire for existence…pe… to ignorance not lie latent for them? ↩️
 For a non-returner, the underlying tendencies to sensual desire and aversion do not lie latent, but the underlying tendency to ignorance does lie latent. ↩️ For an arahant, the underlying tendencies to sensual desire and aversion do not lie latent, and the underlying tendency to ignorance does not lie latent either. ↩️
 And for whomever the underlying tendency to ignorance does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them? Yes. (Based on two.) ^6-7-41
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-42]]
 
-For whomever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them? ↩️
 For two kinds of person, the underlying tendency to doubt does not lie latent, but the underlying tendencies to sensual desire, aversion and conceit do lie latent. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire and aversion do not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent either. ↩️
-For whomever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to desire for existence… to ignorance not lie latent for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to desire for existence…pe… to ignorance not lie latent for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them? Yes. (Based on three.) ^6-7-42
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-43]]
 
 (a) For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent, does the underlying tendency to doubt not lie latent for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, ↩️ aversion, conceit and wrong view not lie latent for them? ↩️
-For two kinds of person, the underlying tendencies to doubt and wrong view do not lie latent, but the underlying tendencies to sensual desire, aversion and conceit do lie latent. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire, aversion and wrong view do not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent either… (Based on four.) ^6-7-43
+For two kinds of person, the underlying tendencies to doubt and wrong view do not lie latent, but the underlying tendencies to sensual desire, aversion and conceit do lie latent. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire, aversion and wrong view do not lie latent, but the underlying tendency to conceit does lie latent. ↩️ For an arahant, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent either…pe… (Based on four.) ^6-7-43
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-44]]
 
-For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent, does the underlying tendency to desire for existence… ↩️ to ignorance not lie latent for them? Yes.
+For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent, does the underlying tendency to desire for existence…pe… ↩️ to ignorance not lie latent for them? Yes.
 And for whomever the underlying tendency to ignorance does not lie latent, ↩️ do the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt not lie latent for them? Yes. (Based on five.) ^6-7-44
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-45]]
@@ -9473,7 +9473,7 @@ In the sense-pleasure element, in two kinds of feeling, the underlying tendency 
 (a) Wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to conceit not lie latent there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to sensual desire does not lie latent there, but the underlying tendency to conceit does lie latent there. In painful feeling and in what is not included in the realms, the underlying tendency to sensual desire does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️
 (b) And wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to sensual desire not lie latent there? ↩️ Yes.
-Wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent there? ↩️
+Wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, the underlying tendency to sensual desire does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ In what is not included in the realms, the underlying tendency to sensual desire does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️
 And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to sensual desire not lie latent there? Yes. ↩️
 (a) Wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to desire for existence not lie latent there?
@@ -9490,7 +9490,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to aversion does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ In what is not included in the realms, the underlying tendency to aversion does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️
 (b) And wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to aversion not lie latent there?
 In painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ In what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to aversion does not lie latent there either. ↩️
-Wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent there? ↩️
+Wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to aversion does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ In what is not included in the realms, the underlying tendency to aversion does not lie latent there, and the underlying tendency to doubt does not lie latent there either.
 And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to aversion not lie latent there? ↩️ Yes.
 (a) Wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to desire for existence not lie latent there? ↩️
@@ -9503,7 +9503,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-48]]
 
-Wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent there? ↩️
+Wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent there? ↩️
 In painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to doubt does lie latent there. In what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️
 And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent there? Yes. ↩️
 (a) Wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to desire for existence not lie latent there? Yes. ↩️
@@ -9517,7 +9517,7 @@ In painful feeling, the underlying tendency to conceit does not lie latent there
 
 (a) Wherever the underlying tendency to wrong view does not lie latent, does the underlying tendency to doubt not lie latent there? Yes. ↩️
 (b) And wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to wrong view not lie latent there? Yes. ↩️
-Wherever the underlying tendency to wrong view… to doubt does not lie latent, does the underlying tendency to desire for existence not lie latent there? Yes. ↩️
+Wherever the underlying tendency to wrong view…pe… to doubt does not lie latent, does the underlying tendency to desire for existence not lie latent there? Yes. ↩️
 And wherever the underlying tendency to desire for existence does not lie latent, does the underlying tendency to doubt not lie latent there?
 In the sense-pleasure element, in three kinds of feeling, the underlying tendency to desire for existence does not lie latent there, ↩️ but the underlying tendency to doubt does lie latent there. In what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️
 (a) Wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to ignorance not lie latent there? ↩️ Yes.
@@ -9535,7 +9535,7 @@ In the sense-pleasure element, in three kinds of feeling, the underlying tendenc
 In the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ In what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️
 (b) And wherever the underlying tendency to conceit does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent there? ↩️
 In painful feeling, the underlying tendencies to conceit and sensual desire do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ In what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️
-Wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent there? ↩️
+Wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent there? ↩️
 In the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ In what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️
 And wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent there? Yes. ↩️
 (a) Wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to desire for existence not lie latent there? ↩️
@@ -9548,7 +9548,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-52]]
 
-Wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent there? Yes. ↩️
+Wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent there? Yes. ↩️
 And wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent there? Yes. ↩️
 (a) Wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to desire for existence not lie latent there? Yes. ↩️
 (b) And wherever the underlying tendency to desire for existence does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent there? ↩️
@@ -9559,7 +9559,7 @@ In painful feeling, the underlying tendencies to desire for existence, sensual d
 ![[1-SOURCES/Text/pi-6.md#^6-7-53]]
 
 (a) Wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent, does the underlying tendency to doubt not lie latent there? ↩️ Yes.
-(b) And wherever the underlying tendency to doubt does not lie latent, ↩️ do the underlying tendencies to sensual desire, aversion, conceit and wrong view not lie latent there? Yes… (Based on four.) ^6-7-53
+(b) And wherever the underlying tendency to doubt does not lie latent, ↩️ do the underlying tendencies to sensual desire, aversion, conceit and wrong view not lie latent there? Yes…pe… (Based on four.) ^6-7-53
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-54]]
 
@@ -9567,7 +9567,7 @@ In painful feeling, the underlying tendencies to desire for existence, sensual d
 (b) And wherever the underlying tendency to desire for existence does not lie latent, ↩️ do the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt not lie latent there? ↩️
 In painful feeling, the underlying tendencies to desire for existence, sensual desire and conceit do not lie latent there, but the underlying tendencies to aversion, wrong view and doubt do lie latent there. ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, ↩️ but the underlying tendencies to sensual desire, conceit, wrong view and doubt do lie latent there. ↩️ In what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️
 (a) Wherever the underlying tendencies to sensual desire, aversion, conceit, ↩️ wrong view and doubt do not lie latent, does the underlying tendency to ignorance not lie latent there? Yes.
-(b) And wherever…? Yes. (Based on five.) ^6-7-54
+(b) And wherever…pe…? Yes. (Based on five.) ^6-7-54
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-55]]
 
@@ -9585,7 +9585,7 @@ For three kinds of person, in the sense-pleasure element, in two kinds of feelin
 (a) For whomever and wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to conceit not lie latent for them there? ↩️
 For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to sensual desire does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in painful feeling and in what is not included in the realms, the underlying tendency to sensual desire does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to sensual desire does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to sensual desire does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to sensual desire does not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
 (b) And for whomever and wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to sensual desire not lie latent for them there? ↩️ Yes.
-For whomever and wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to sensual desire does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? ↩️
 For an ordinary person, in painful feeling, in the material-form element and in the immaterial element, the underlying tendency to sensual desire does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to sensual desire does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️ For two kinds of person, everywhere, the underlying tendency to sensual desire does not lie latent, and the underlying tendency to doubt does not lie latent either. ↩️
 And for whomever and wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to sensual desire not lie latent for them there? ↩️
 For two kinds of person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt does not lie latent there, but the underlying tendency to sensual desire does lie latent there. ↩️ For those same persons, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendency to sensual desire does not lie latent there either. ↩️ For two kinds of person, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendency to sensual desire does not lie latent either. ↩️
@@ -9603,7 +9603,7 @@ For three kinds of person, in painful feeling, in the material-form element and 
 For three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to aversion does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to aversion does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to aversion does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to aversion does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to aversion does not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
 (b) And for whomever and wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to aversion not lie latent for them there? ↩️
 For three kinds of person, in painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to aversion does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to conceit does not lie latent, and the underlying tendency to aversion does not lie latent either.
-For whomever and wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view… ↩️ to doubt not lie latent for them there?
+For whomever and wherever the underlying tendency to aversion does not lie latent, does the underlying tendency to wrong view…pe… ↩️ to doubt not lie latent for them there?
 For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to aversion does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to aversion does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️ For two kinds of person, everywhere, the underlying tendency to aversion does not lie latent, and the underlying tendency to doubt does not lie latent either. ↩️
 And for whomever and wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to aversion not lie latent for them there? ↩️
 For two kinds of person, in painful feeling, the underlying tendency to doubt does not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendency to aversion does not lie latent there either. ↩️ For two kinds of person, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendency to aversion does not lie latent either. ↩️
@@ -9617,7 +9617,7 @@ For three kinds of person, in the sense-pleasure element, in two kinds of feelin
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-58]]
 
-For whomever and wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to conceit does not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? ↩️
 For an ordinary person, in painful feeling, the underlying tendency to conceit does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendency to doubt does not lie latent there either. For an arahant, everywhere, the underlying tendency to conceit does not lie latent, and the underlying tendency to doubt does not lie latent either. ↩️
 And for whomever and wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to conceit not lie latent for them there? ↩️
 For three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt does not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in painful feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
@@ -9632,7 +9632,7 @@ For four kinds of person, in painful feeling, the underlying tendency to conceit
 
 (a) For whomever and wherever the underlying tendency to wrong view does not lie latent, does the underlying tendency to doubt not lie latent for them there? Yes. ↩️
 (b) And for whomever and wherever the underlying tendency to doubt does not lie latent, does the underlying tendency to wrong view not lie latent for them there? Yes. ↩️
-For whomever and wherever the underlying tendency to wrong view… to doubt does not lie latent, does the underlying tendency to desire for existence not lie latent for them there? ↩️
+For whomever and wherever the underlying tendency to wrong view…pe… to doubt does not lie latent, does the underlying tendency to desire for existence not lie latent for them there? ↩️
 For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to doubt does not lie latent there, but the underlying tendency to desire for existence does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in three kinds of feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendency to desire for existence does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendency to desire for existence does not lie latent either. ↩️
 And for whomever and wherever the underlying tendency to desire for existence does not lie latent, does the underlying tendency to doubt not lie latent for them there? ↩️
 For an ordinary person, in the sense-pleasure element, in three kinds of feeling, the underlying tendency to desire for existence does not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to desire for existence does not lie latent, and the underlying tendency to doubt does not lie latent either. ↩️
@@ -9652,41 +9652,41 @@ For four kinds of person, in the sense-pleasure element, in three kinds of feeli
 For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, ↩️ but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to conceit does not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendencies to sensual desire and aversion do not lie latent, and the underlying tendency to conceit does not lie latent either. ↩️
 (b) And for whomever and wherever the underlying tendency to conceit does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them there? ↩️
 For three kinds of person, in painful feeling, the underlying tendencies to conceit and sensual desire do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to conceit does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to conceit does not lie latent, and the underlying tendencies to sensual desire and aversion do not lie latent either. ↩️
-For whomever and wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them there? ↩️
-For an ordinary person, in the material-form element and in the immaterial element, ↩️ the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️ For two kinds of person, everywhere…
+For whomever and wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? ↩️
+For an ordinary person, in the material-form element and in the immaterial element, ↩️ the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to doubt does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to doubt does not lie latent there either. ↩️ For two kinds of person, everywhere…pe…
 And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them there? ↩️
-For two kinds of person, in painful feeling, the underlying tendencies to doubt and sensual desire do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendency to sensual desire does lie latent there. ↩️ For those same persons, in the material-form element, in the immaterial element and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️ For two kinds of person, everywhere…
+For two kinds of person, in painful feeling, the underlying tendencies to doubt and sensual desire do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendency to sensual desire does lie latent there. ↩️ For those same persons, in the material-form element, in the immaterial element and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️ For two kinds of person, everywhere…pe…
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to desire for existence not lie latent for them there? ↩️
-For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to desire for existence does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to desire for existence does not lie latent there either. ↩️ For a non-returner, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, ↩️ but the underlying tendency to desire for existence does lie latent there. ↩️ For that same person, in the sense-pleasure element, in three kinds of feeling and in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to desire for existence does not lie latent there either. ↩️ For an arahant, everywhere…
+For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to desire for existence does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to desire for existence does not lie latent there either. ↩️ For a non-returner, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, ↩️ but the underlying tendency to desire for existence does lie latent there. ↩️ For that same person, in the sense-pleasure element, in three kinds of feeling and in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to desire for existence does not lie latent there either. ↩️ For an arahant, everywhere…pe…
 (b) And for whomever and wherever the underlying tendency to desire for existence does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them there? ↩️
-For three kinds of person, in painful feeling, the underlying tendencies to desire for existence and sensual desire do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, but the underlying tendency to sensual desire does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️ For an arahant, everywhere…
+For three kinds of person, in painful feeling, the underlying tendencies to desire for existence and sensual desire do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, but the underlying tendency to sensual desire does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire and aversion do not lie latent there either. ↩️ For an arahant, everywhere…pe…
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion do not lie latent, does the underlying tendency to ignorance not lie latent for them there? ↩️
-For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For an arahant, everywhere…
+For three kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to sensual desire and aversion do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire and aversion do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For an arahant, everywhere…pe…
 (b) And for whomever and wherever the underlying tendency to ignorance does not lie latent, do the underlying tendencies to sensual desire and aversion not lie latent for them there? ↩️ Yes. (Based on two.) ^6-7-61
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-62]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view… to doubt not lie latent for them there? Yes. ↩️
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to wrong view…pe… to doubt not lie latent for them there? Yes. ↩️
 And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them there? ↩️
-For two kinds of person, in painful feeling, the underlying tendencies to doubt, sensual desire and conceit do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, ↩️ in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, ↩️ aversion and conceit do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For an arahant, everywhere…
+For two kinds of person, in painful feeling, the underlying tendencies to doubt, sensual desire and conceit do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, ↩️ in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, ↩️ aversion and conceit do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire and aversion do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For an arahant, everywhere…pe…
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to desire for existence not lie latent for them there? ↩️ Yes. ↩️
 (b) And for whomever and wherever the underlying tendency to desire for existence does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them there? ↩️
-For three kinds of person, in painful feeling, the underlying tendencies to desire for existence, sensual desire and conceit do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, sensual desire and aversion do not lie latent there, ↩️ but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For an arahant, everywhere…
+For three kinds of person, in painful feeling, the underlying tendencies to desire for existence, sensual desire and conceit do not lie latent there, ↩️ but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, sensual desire and aversion do not lie latent there, ↩️ but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion and conceit do not lie latent there either. ↩️ For an arahant, everywhere…pe…
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit do not lie latent, does the underlying tendency to ignorance not lie latent for them there? ↩️
-For a non-returner, in painful feeling, the underlying tendencies to sensual desire, aversion and conceit do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire, aversion and conceit do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For an arahant, everywhere… ↩️
+For a non-returner, in painful feeling, the underlying tendencies to sensual desire, aversion and conceit do not lie latent there, but the underlying tendency to ignorance does lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendencies to sensual desire, aversion and conceit do not lie latent there, and the underlying tendency to ignorance does not lie latent there either. ↩️ For an arahant, everywhere…pe… ↩️
 (b) And for whomever and wherever the underlying tendency to ignorance does not lie latent, do the underlying tendencies to sensual desire, aversion and conceit not lie latent for them there? Yes. (Based on three.) ^6-7-62
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-63]]
 
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent, does the underlying tendency to doubt not lie latent for them there? ↩️ Yes.
 (b) And for whomever and wherever the underlying tendency to doubt does not lie latent, do the underlying tendencies to sensual desire, aversion, conceit and wrong view not lie latent for them there? ↩️
-For two kinds of person, in painful feeling, the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire, ↩️ aversion and wrong view do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, ↩️ aversion, conceit and wrong view do not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent either… (Based on four.) ^6-7-63
+For two kinds of person, in painful feeling, the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and aversion do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in the material-form element and in the immaterial element, the underlying tendencies to doubt, sensual desire, ↩️ aversion and wrong view do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to doubt does not lie latent there, and the underlying tendencies to sensual desire, ↩️ aversion, conceit and wrong view do not lie latent there either. ↩️ For an arahant, everywhere, the underlying tendency to doubt does not lie latent, and the underlying tendencies to sensual desire, aversion, conceit and wrong view do not lie latent either…pe… (Based on four.) ^6-7-63
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-64]]
 
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent, does the underlying tendency to desire for existence not lie latent for them there? ↩️ Yes. ↩️
 (b) And for whomever and wherever the underlying tendency to desire for existence does not lie latent, do the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt not lie latent for them there? ↩️
-For an ordinary person, in painful feeling, the underlying tendencies to desire for existence, sensual desire and conceit do not lie latent there, but the underlying tendencies to aversion, wrong view and doubt do lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, ↩️ but the underlying tendencies to sensual desire, conceit, wrong view and doubt do lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For two kinds of person, in painful feeling, the underlying tendencies to desire for existence, sensual desire, conceit, ↩️ wrong view and doubt do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, aversion, ↩️ wrong view and doubt do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, ↩️ sensual desire, aversion, wrong view and doubt do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For an arahant, everywhere… (Based on five.) ^6-7-64
+For an ordinary person, in painful feeling, the underlying tendencies to desire for existence, sensual desire and conceit do not lie latent there, but the underlying tendencies to aversion, wrong view and doubt do lie latent there. ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence and aversion do not lie latent there, ↩️ but the underlying tendencies to sensual desire, conceit, wrong view and doubt do lie latent there. ↩️ For that same person, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For two kinds of person, in painful feeling, the underlying tendencies to desire for existence, sensual desire, conceit, ↩️ wrong view and doubt do not lie latent there, but the underlying tendency to aversion does lie latent there. ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, aversion, ↩️ wrong view and doubt do not lie latent there, but the underlying tendencies to sensual desire and conceit do lie latent there. ↩️ For those same persons, in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For a non-returner, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to desire for existence, ↩️ sensual desire, aversion, wrong view and doubt do not lie latent there, but the underlying tendency to conceit does lie latent there. ↩️ For that same person, in painful feeling and in what is not included in the realms, the underlying tendency to desire for existence does not lie latent there, and the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt do not lie latent there either. ↩️ For an arahant, everywhere…pe… (Based on five.) ^6-7-64
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-65]]
 
@@ -9707,10 +9707,10 @@ The section on underlying tendencies. ^6-7-65
 (a) Whoever has the underlying tendency to sensual desire – does that person have the underlying tendency to conceit? ↩️ Yes.
 (b) And whoever has the underlying tendency to conceit – does that person have the underlying tendency to sensual desire? ↩️
 A non-returner has the underlying tendency to conceit, but does not have the underlying tendency to sensual desire. Three kinds of person have the underlying tendency to conceit, and have the underlying tendency to sensual desire too. ↩️
-Whoever has the underlying tendency to sensual desire – does that person have the underlying tendency to wrong view… to doubt? ↩️
+Whoever has the underlying tendency to sensual desire – does that person have the underlying tendency to wrong view…pe… to doubt? ↩️
 Two kinds of person have the underlying tendency to sensual desire, but do not have the underlying tendency to doubt. An ordinary person has the underlying tendency to sensual desire, and has the underlying tendency to doubt too. ↩️
 And whoever has the underlying tendency to doubt – does that person have the underlying tendency to sensual desire? Yes. ↩️
-Whoever has the underlying tendency to sensual desire – does that person have the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever has the underlying tendency to sensual desire – does that person have the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendency to sensual desire?
 A non-returner has the underlying tendency to ignorance, but does not have the underlying tendency to sensual desire. ↩️ Three kinds of person have the underlying tendency to ignorance, and have the underlying tendency to sensual desire too. ^6-7-66
 
@@ -9719,29 +9719,29 @@ A non-returner has the underlying tendency to ignorance, but does not have the u
 (a) Whoever has the underlying tendency to aversion – does that person have the underlying tendency to conceit? ↩️ Yes.
 (b) And whoever has the underlying tendency to conceit – does that person have the underlying tendency to aversion? ↩️
 A non-returner has the underlying tendency to conceit, but does not have the underlying tendency to aversion. Three kinds of person have the underlying tendency to conceit, and have the underlying tendency to aversion too. ↩️
-Whoever has the underlying tendency to aversion – does that person have the underlying tendency to wrong view… to doubt? ↩️
+Whoever has the underlying tendency to aversion – does that person have the underlying tendency to wrong view…pe… to doubt? ↩️
 Two kinds of person have the underlying tendency to aversion, but do not have the underlying tendency to doubt. An ordinary person has the underlying tendency to aversion, and has the underlying tendency to doubt too. ↩️
 And whoever has the underlying tendency to doubt – does that person have the underlying tendency to aversion? Yes.
-Whoever has the underlying tendency to aversion – does that person have the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever has the underlying tendency to aversion – does that person have the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendency to aversion? ↩️
 A non-returner has the underlying tendency to ignorance, but does not have the underlying tendency to aversion. Three kinds of person have the underlying tendency to ignorance, and have the underlying tendency to aversion too. ^6-7-67
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-68]]
 
-Whoever has the underlying tendency to conceit – does that person have the underlying tendency to wrong view… to doubt?
+Whoever has the underlying tendency to conceit – does that person have the underlying tendency to wrong view…pe… to doubt?
 Three kinds of person have the underlying tendency to conceit, ↩️ but do not have the underlying tendency to doubt. An ordinary person has the underlying tendency to conceit, and has the underlying tendency to doubt too. ↩️
 And whoever has the underlying tendency to doubt – does that person have the underlying tendency to conceit? Yes.
-Whoever has the underlying tendency to conceit – does that person have the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever has the underlying tendency to conceit – does that person have the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendency to conceit? Yes. ^6-7-68
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-69]]
 
 (a) Whoever has the underlying tendency to wrong view – does that person have the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever has the underlying tendency to doubt – does that person have the underlying tendency to wrong view? Yes… ^6-7-69
+(b) And whoever has the underlying tendency to doubt – does that person have the underlying tendency to wrong view? Yes…pe… ^6-7-69
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-70]]
 
-Whoever has the underlying tendency to doubt – does that person have the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever has the underlying tendency to doubt – does that person have the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendency to doubt?
 Three kinds of person have the underlying tendency to ignorance, ↩️ but do not have the underlying tendency to doubt. An ordinary person has the underlying tendency to ignorance, and has the underlying tendency to doubt too. ^6-7-70
 
@@ -9755,30 +9755,30 @@ Three kinds of person have the underlying tendency to ignorance, ↩️ but do n
 (a) Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to conceit? ↩️ Yes.
 (b) And whoever has the underlying tendency to conceit – does that person have the underlying tendencies to sensual desire and aversion? ↩️
 A non-returner has the underlying tendency to conceit, but does not have the underlying tendencies to sensual desire and aversion. ↩️ Three kinds of person have the underlying tendency to conceit, and have the underlying tendencies to sensual desire and aversion too. ↩️
-Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to wrong view… to doubt? ↩️
+Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to wrong view…pe… to doubt? ↩️
 Two kinds of person have the underlying tendencies to sensual desire and aversion, but do not have the underlying tendency to doubt. ↩️ An ordinary person has the underlying tendencies to sensual desire and aversion, and has the underlying tendency to doubt too. ↩️
 And whoever has the underlying tendency to doubt – does that person have the underlying tendencies to sensual desire and aversion? Yes. ↩️
-Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever has the underlying tendencies to sensual desire and aversion – does that person have the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendencies to sensual desire and aversion? ↩️
 A non-returner has the underlying tendency to ignorance, but does not have the underlying tendencies to sensual desire and aversion. ↩️ Three kinds of person have the underlying tendency to ignorance, and have the underlying tendencies to sensual desire and aversion too. (Based on two.) ^6-7-72
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-73]]
 
-Whoever has the underlying tendencies to sensual desire, aversion and conceit – does that person have the underlying tendency to wrong view… to doubt? ↩️
+Whoever has the underlying tendencies to sensual desire, aversion and conceit – does that person have the underlying tendency to wrong view…pe… to doubt? ↩️
 Two kinds of person have the underlying tendencies to sensual desire, aversion and conceit, but do not have the underlying tendency to doubt. ↩️ An ordinary person has the underlying tendencies to sensual desire, aversion and conceit, and has the underlying tendency to doubt too. ↩️
 And whoever has the underlying tendency to doubt – does that person have the underlying tendencies to sensual desire, aversion and conceit? Yes. ↩️
-Whoever has the underlying tendencies to sensual desire, aversion and conceit – does that person have the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever has the underlying tendencies to sensual desire, aversion and conceit – does that person have the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendencies to sensual desire, aversion and conceit? ↩️
 A non-returner has the underlying tendencies to ignorance and conceit, but does not have the underlying tendencies to sensual desire and aversion. ↩️ Three kinds of person have the underlying tendency to ignorance, and have the underlying tendencies to sensual desire, aversion and conceit too. (Based on three.) ^6-7-73
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-74]]
 
 (a) Whoever has the underlying tendencies to sensual desire, aversion, conceit and wrong view – does that person have the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever has the underlying tendency to doubt – does that person have the underlying tendencies to sensual desire, ↩️ aversion, conceit and wrong view? Yes… (Based on four.) ^6-7-74
+(b) And whoever has the underlying tendency to doubt – does that person have the underlying tendencies to sensual desire, ↩️ aversion, conceit and wrong view? Yes…pe… (Based on four.) ^6-7-74
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-75]]
 
-Whoever has the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person have the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever has the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person have the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever has the underlying tendency to ignorance – does that person have the underlying tendencies to sensual desire, ↩️ aversion, conceit, wrong view and doubt?
 A non-returner has the underlying tendencies to ignorance and conceit, ↩️ but does not have the underlying tendencies to sensual desire, aversion, wrong view and doubt. ↩️ Two kinds of person have the underlying tendencies to ignorance, sensual desire, aversion and conceit, ↩️ but do not have the underlying tendencies to wrong view and doubt. An ordinary person has the underlying tendency to ignorance, ↩️ and has the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt too. (Based on five.) ^6-7-75
 
@@ -9797,7 +9797,7 @@ A non-returner has the underlying tendencies to ignorance, conceit and desire fo
 (a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to conceit there? Yes. ↩️
 (b) And wherever one has the underlying tendency to conceit, does one have the underlying tendency to sensual desire there? ↩️
 In the material-form element and in the immaterial element, one has the underlying tendency to conceit there, but one does not have the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one has the underlying tendency to conceit there, and one has the underlying tendency to sensual desire there too. ↩️
-Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one has the underlying tendency to doubt, does one have the underlying tendency to sensual desire there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one has the underlying tendency to doubt there, but one does not have the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one has the underlying tendency to doubt there, and one has the underlying tendency to sensual desire there too. ↩️
 (a) Wherever one has the underlying tendency to sensual desire, does one have the underlying tendency to desire for existence there? No.
@@ -9810,7 +9810,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 
 (a) Wherever one has the underlying tendency to aversion, does one have the underlying tendency to conceit there? ↩️ No.
 (b) And wherever one has the underlying tendency to conceit, does one have the underlying tendency to aversion there? No.
-Wherever one has the underlying tendency to aversion, does one have the underlying tendency to wrong view… ↩️ to doubt there? Yes.
+Wherever one has the underlying tendency to aversion, does one have the underlying tendency to wrong view…pe… ↩️ to doubt there? Yes.
 And wherever one has the underlying tendency to doubt, does one have the underlying tendency to aversion there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one has the underlying tendency to doubt there, but one does not have the underlying tendency to aversion there. ↩️ In painful feeling, one has the underlying tendency to doubt there, and one has the underlying tendency to aversion there too. ↩️
 (a) Wherever one has the underlying tendency to aversion, does one have the underlying tendency to desire for existence there? No.
@@ -9821,7 +9821,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-79]]
 
-Wherever one has the underlying tendency to conceit, does one have the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one has the underlying tendency to conceit, does one have the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one has the underlying tendency to doubt, does one have the underlying tendency to conceit there?
 In painful feeling, one has the underlying tendency to doubt there, but one does not have the underlying tendency to conceit there. ↩️ In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one has the underlying tendency to doubt there, and one has the underlying tendency to conceit there too. ↩️
 (a) Wherever one has the underlying tendency to conceit, does one have the underlying tendency to desire for existence there? ↩️
@@ -9834,7 +9834,7 @@ In painful feeling, one has the underlying tendency to ignorance there, but one 
 ![[1-SOURCES/Text/pi-6.md#^6-7-80]]
 
 (a) Wherever one has the underlying tendency to wrong view, does one have the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one has the underlying tendency to doubt, does one have the underlying tendency to wrong view there? Yes… ^6-7-80
+(b) And wherever one has the underlying tendency to doubt, does one have the underlying tendency to wrong view there? Yes…pe… ^6-7-80
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-81]]
 
@@ -9853,7 +9853,7 @@ In the sense-pleasure element, in three kinds of feeling, one has the underlying
 (a) Wherever one has the underlying tendencies to sensual desire and aversion, does one have the underlying tendency to conceit there? There is no such case. ↩️
 (b) And wherever one has the underlying tendency to conceit, does one have the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one has the underlying tendency to conceit there, but one does not have the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one has the underlying tendencies to conceit and sensual desire there, but one does not have the underlying tendency to aversion there. ↩️
-Wherever one has the underlying tendencies to sensual desire and aversion, does one have the underlying tendency to wrong view… to doubt there? ↩️ There is no such case.
+Wherever one has the underlying tendencies to sensual desire and aversion, does one have the underlying tendency to wrong view…pe… to doubt there? ↩️ There is no such case.
 And wherever one has the underlying tendency to doubt, does one have the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one has the underlying tendency to doubt there, but one does not have the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one has the underlying tendencies to doubt and sensual desire there, but one does not have the underlying tendency to aversion there. ↩️ In painful feeling, one has the underlying tendencies to doubt and aversion there, but one does not have the underlying tendency to sensual desire there. ↩️
 (a) Wherever one has the underlying tendencies to sensual desire and aversion, does one have the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -9864,7 +9864,7 @@ In the material-form element and in the immaterial element, one has the underlyi
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-84]]
 
-Wherever one has the underlying tendencies to sensual desire, aversion and conceit, does one have the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Wherever one has the underlying tendencies to sensual desire, aversion and conceit, does one have the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And wherever one has the underlying tendency to doubt, does one have the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 In the material-form element and in the immaterial element, one has the underlying tendencies to doubt and conceit there, ↩️ but one does not have the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one has the underlying tendencies to doubt, sensual desire and conceit there, but one does not have the underlying tendency to aversion there. ↩️ In painful feeling, one has the underlying tendencies to doubt and aversion there, but one does not have the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Wherever one has the underlying tendencies to sensual desire, aversion and conceit, does one have the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -9909,7 +9909,7 @@ In the material-form element and in the immaterial element, one has the underlyi
 (a) Whoever has the underlying tendency to sensual desire in a given place – does that person have the underlying tendency to conceit there? ↩️ Yes.
 (b) And whoever has the underlying tendency to conceit in a given place – does that person have the underlying tendency to sensual desire there? ↩️
 A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to conceit there, but does not have the underlying tendency to sensual desire there. ↩️ Three kinds of person, in the material-form element and in the immaterial element, have the underlying tendency to conceit there, but do not have the underlying tendency to sensual desire there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, have the underlying tendency to conceit there, and have the underlying tendency to sensual desire there too. ↩️
-Whoever has the underlying tendency to sensual desire in a given place – does that person have the underlying tendency to wrong view… to doubt there? ↩️
+Whoever has the underlying tendency to sensual desire in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? ↩️
 Two kinds of person, in the sense-pleasure element, in two kinds of feeling, have the underlying tendency to sensual desire there, but do not have the underlying tendency to doubt there. ↩️ An ordinary person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendency to sensual desire there, and has the underlying tendency to doubt there too. ↩️
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to sensual desire there? ↩️
 An ordinary person, in painful feeling, in the material-form element and in the immaterial element, has the underlying tendency to doubt there, but does not have the underlying tendency to sensual desire there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendency to doubt there, and has the underlying tendency to sensual desire there too. ↩️
@@ -9923,7 +9923,7 @@ A non-returner, in the sense-pleasure element, in three kinds of feeling, in the
 
 (a) Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to conceit there? ↩️ No.
 (b) And whoever has the underlying tendency to conceit in a given place – does that person have the underlying tendency to aversion there? ↩️ No.
-Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to wrong view… to doubt there? ↩️
+Whoever has the underlying tendency to aversion in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? ↩️
 Two kinds of person, in painful feeling, have the underlying tendency to aversion there, but do not have the underlying tendency to doubt there. ↩️ An ordinary person, in painful feeling, has the underlying tendency to aversion there, and has the underlying tendency to doubt there too. ↩️
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to aversion there? ↩️
 An ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to doubt there, but does not have the underlying tendency to aversion there. ↩️ That same person, in painful feeling, has the underlying tendency to doubt there, and has the underlying tendency to aversion there too. ↩️
@@ -9935,7 +9935,7 @@ A non-returner, in the sense-pleasure element, in three kinds of feeling, in the
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-90]]
 
-Whoever has the underlying tendency to conceit in a given place – does that person have the underlying tendency to wrong view… to doubt there? ↩️
+Whoever has the underlying tendency to conceit in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? ↩️
 Three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, have the underlying tendency to conceit there, but do not have the underlying tendency to doubt there. ↩️ An ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to conceit there, and has the underlying tendency to doubt there too. ↩️
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to conceit there? ↩️
 An ordinary person, in painful feeling, has the underlying tendency to doubt there, but does not have the underlying tendency to conceit there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to doubt there, and has the underlying tendency to conceit there too. ↩️
@@ -9949,7 +9949,7 @@ Four kinds of person, in painful feeling, have the underlying tendency to ignora
 ![[1-SOURCES/Text/pi-6.md#^6-7-91]]
 
 (a) Whoever has the underlying tendency to wrong view in a given place – does that person have the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to wrong view there? Yes… ^6-7-91
+(b) And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendency to wrong view there? Yes…pe… ^6-7-91
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-92]]
 
@@ -9972,7 +9972,7 @@ Four kinds of person, in the sense-pleasure element, in three kinds of feeling, 
 (a) Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to conceit there? ↩️ There is no such case.
 (b) And whoever has the underlying tendency to conceit in a given place – does that person have the underlying tendencies to sensual desire and aversion there? ↩️
 A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, has the underlying tendency to conceit there, but does not have the underlying tendencies to sensual desire and aversion there. ↩️ Three kinds of person, in the material-form element and in the immaterial element, have the underlying tendency to conceit there, but do not have the underlying tendencies to sensual desire and aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, have the underlying tendencies to conceit and sensual desire there, but do not have the underlying tendency to aversion there. ↩️
-Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to wrong view… to doubt there? ↩️ There is no such case.
+Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? ↩️ There is no such case.
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendencies to sensual desire and aversion there? ↩️
 An ordinary person, in the material-form element and in the immaterial element, has the underlying tendency to doubt there, but does not have the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendencies to doubt and sensual desire there, but does not have the underlying tendency to aversion there. ↩️ That same person, in painful feeling, has the underlying tendencies to doubt and aversion there, but does not have the underlying tendency to sensual desire there. ↩️
 (a) Whoever has the underlying tendencies to sensual desire and aversion in a given place – does that person have the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -9983,7 +9983,7 @@ A non-returner, in the sense-pleasure element, in three kinds of feeling, in the
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-95]]
 
-Whoever has the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person have the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Whoever has the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person have the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And whoever has the underlying tendency to doubt in a given place – does that person have the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 An ordinary person, in the material-form element and in the immaterial element, has the underlying tendencies to doubt and conceit there, but does not have the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendencies to doubt, sensual desire and conceit there, but does not have the underlying tendency to aversion there. ↩️ That same person, in painful feeling, has the underlying tendencies to doubt and aversion there, but does not have the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Whoever has the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person have the underlying tendency to desire for existence there? ↩️ There is no such case. ↩️
@@ -9997,7 +9997,7 @@ A non-returner, in painful feeling, has the underlying tendency to ignorance the
 
 (a) Whoever has the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person have the underlying tendency to doubt there? ↩️ There is no such case.
 (b) And whoever has the underlying tendency to doubt in a given place – ↩️ does that person have the underlying tendencies to sensual desire, aversion, conceit and wrong view there?
-An ordinary person, in the material-form element and in the immaterial element, ↩️ has the underlying tendencies to doubt, conceit and wrong view there, but does not have the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view there, but does not have the underlying tendency to aversion there. That same person, in painful feeling, has the underlying tendencies to doubt, ↩️ aversion and wrong view there, but does not have the underlying tendencies to sensual desire and conceit there… (Based on four.) ^6-7-96
+An ordinary person, in the material-form element and in the immaterial element, ↩️ has the underlying tendencies to doubt, conceit and wrong view there, but does not have the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, has the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view there, but does not have the underlying tendency to aversion there. That same person, in painful feeling, has the underlying tendencies to doubt, ↩️ aversion and wrong view there, but does not have the underlying tendencies to sensual desire and conceit there…pe… (Based on four.) ^6-7-96
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-97]]
 
@@ -10026,10 +10026,10 @@ The positive part of the section on having underlying tendencies. ^6-7-98
 (a) Whoever is free of the underlying tendency to sensual desire – is that person free of the underlying tendency to conceit? ↩️
 A non-returner is free of the underlying tendency to sensual desire, but is not free of the underlying tendency to conceit. An arahant is free of the underlying tendency to sensual desire, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to sensual desire? ↩️ Yes.
-Whoever is free of the underlying tendency to sensual desire – is that person free of the underlying tendency to wrong view… to doubt? Yes. ↩️
+Whoever is free of the underlying tendency to sensual desire – is that person free of the underlying tendency to wrong view…pe… to doubt? Yes. ↩️
 And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to sensual desire?
 Two kinds of person are free of the underlying tendency to doubt, but are not free of the underlying tendency to sensual desire. ↩️ Two kinds of person are free of the underlying tendency to doubt, and are free of the underlying tendency to sensual desire too. ↩️
-Whoever is free of the underlying tendency to sensual desire – is that person free of the underlying tendency to desire for existence… to ignorance?
+Whoever is free of the underlying tendency to sensual desire – is that person free of the underlying tendency to desire for existence…pe… to ignorance?
 A non-returner is free of the underlying tendency to sensual desire, but is not free of the underlying tendency to ignorance. ↩️ An arahant is free of the underlying tendency to sensual desire, and is free of the underlying tendency to ignorance too. ↩️
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendency to sensual desire? Yes. ^6-7-99
 
@@ -10038,29 +10038,29 @@ And whoever is free of the underlying tendency to ignorance – is that person f
 (a) Whoever is free of the underlying tendency to aversion – is that person free of the underlying tendency to conceit? ↩️
 A non-returner is free of the underlying tendency to aversion, but is not free of the underlying tendency to conceit. An arahant is free of the underlying tendency to aversion, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to aversion? ↩️ Yes.
-Whoever is free of the underlying tendency to aversion – is that person free of the underlying tendency to wrong view… to doubt? Yes. ↩️
+Whoever is free of the underlying tendency to aversion – is that person free of the underlying tendency to wrong view…pe… to doubt? Yes. ↩️
 And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to aversion?
 Two kinds of person are free of the underlying tendency to doubt, but are not free of the underlying tendency to aversion. ↩️ Two kinds of person are free of the underlying tendency to doubt, and are free of the underlying tendency to aversion too. ↩️
-Whoever is free of the underlying tendency to aversion – is that person free of the underlying tendency to desire for existence… to ignorance?
+Whoever is free of the underlying tendency to aversion – is that person free of the underlying tendency to desire for existence…pe… to ignorance?
 A non-returner is free of the underlying tendency to aversion, but is not free of the underlying tendency to ignorance. ↩️ An arahant is free of the underlying tendency to aversion, and is free of the underlying tendency to ignorance too. ↩️
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendency to aversion? Yes. ^6-7-100
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-101]]
 
-Whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to wrong view… to doubt? Yes. ↩️
+Whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to wrong view…pe… to doubt? Yes. ↩️
 And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to conceit?
 Three kinds of person are free of the underlying tendency to doubt, ↩️ but are not free of the underlying tendency to conceit. An arahant is free of the underlying tendency to doubt, and is free of the underlying tendency to conceit too. ↩️
-Whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to desire for existence… to ignorance? ↩️ Yes.
+Whoever is free of the underlying tendency to conceit – is that person free of the underlying tendency to desire for existence…pe… to ignorance? ↩️ Yes.
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendency to conceit? Yes. ^6-7-101
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-102]]
 
 (a) Whoever is free of the underlying tendency to wrong view – is that person free of the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to wrong view? Yes… ^6-7-102
+(b) And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to wrong view? Yes…pe… ^6-7-102
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-103]]
 
-Whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to desire for existence… to ignorance?
+Whoever is free of the underlying tendency to doubt – is that person free of the underlying tendency to desire for existence…pe… to ignorance?
 Three kinds of person are free of the underlying tendency to doubt, ↩️ but are not free of the underlying tendency to ignorance. An arahant is free of the underlying tendency to doubt, and is free of the underlying tendency to ignorance too. ↩️
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendency to doubt? Yes. ^6-7-103
 
@@ -10074,30 +10074,30 @@ And whoever is free of the underlying tendency to ignorance – is that person f
 (a) Whoever is free of the underlying tendencies to sensual desire and aversion – is that person free of the underlying tendency to conceit? ↩️
 A non-returner is free of the underlying tendencies to sensual desire and aversion, but is not free of the underlying tendency to conceit. ↩️ An arahant is free of the underlying tendencies to sensual desire and aversion, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit – is that person free of the underlying tendencies to sensual desire and aversion? ↩️ Yes.
-Whoever is free of the underlying tendencies to sensual desire and aversion – is that person free of the underlying tendency to wrong view… to doubt? ↩️ Yes.
+Whoever is free of the underlying tendencies to sensual desire and aversion – is that person free of the underlying tendency to wrong view…pe… to doubt? ↩️ Yes.
 And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendencies to sensual desire and aversion? ↩️
 Two kinds of person are free of the underlying tendency to doubt, but are not free of the underlying tendencies to sensual desire and aversion. ↩️ Two kinds of person are free of the underlying tendency to doubt, and are free of the underlying tendencies to sensual desire and aversion too. ↩️
-Whoever is free of the underlying tendencies to sensual desire and aversion – is that person free of the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever is free of the underlying tendencies to sensual desire and aversion – is that person free of the underlying tendency to desire for existence…pe… to ignorance? ↩️
 A non-returner is free of the underlying tendencies to sensual desire and aversion, but is not free of the underlying tendency to ignorance. ↩️ An arahant is free of the underlying tendencies to sensual desire and aversion, and is free of the underlying tendency to ignorance too. ↩️
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendencies to sensual desire and aversion? Yes. (Based on two.) ^6-7-105
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-106]]
 
-Whoever is free of the underlying tendencies to sensual desire, aversion and conceit – is that person free of the underlying tendency to wrong view… to doubt? Yes. ↩️
+Whoever is free of the underlying tendencies to sensual desire, aversion and conceit – is that person free of the underlying tendency to wrong view…pe… to doubt? Yes. ↩️
 And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendencies to sensual desire, aversion and conceit? ↩️
 Two kinds of person are free of the underlying tendency to doubt, but are not free of the underlying tendencies to sensual desire, aversion and conceit. ↩️ A non-returner is free of the underlying tendencies to doubt, sensual desire and aversion, but is not free of the underlying tendency to conceit. ↩️ An arahant is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion and conceit too. ↩️
-Whoever is free of the underlying tendencies to sensual desire, aversion and conceit – is that person free of the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever is free of the underlying tendencies to sensual desire, aversion and conceit – is that person free of the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever is free of the underlying tendency to ignorance – is that person free of the underlying tendencies to sensual desire, aversion and conceit? Yes. (Based on three.) ^6-7-106
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-107]]
 
 (a) Whoever is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view – is that person free of the underlying tendency to doubt? ↩️ Yes.
 (b) And whoever is free of the underlying tendency to doubt – is that person free of the underlying tendencies to sensual desire, aversion, conceit and wrong view? ↩️
-Two kinds of person are free of the underlying tendencies to doubt and wrong view, ↩️ but are not free of the underlying tendencies to sensual desire, aversion and conceit. A non-returner is free of the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view, but is not free of the underlying tendency to conceit. ↩️ An arahant is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view too… (Based on four.) ^6-7-107
+Two kinds of person are free of the underlying tendencies to doubt and wrong view, ↩️ but are not free of the underlying tendencies to sensual desire, aversion and conceit. A non-returner is free of the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view, but is not free of the underlying tendency to conceit. ↩️ An arahant is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view too…pe… (Based on four.) ^6-7-107
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-108]]
 
-Whoever is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – is that person free of the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – is that person free of the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever is free of the underlying tendency to ignorance – ↩️ is that person free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt? Yes. (Based on five.) ^6-7-108
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-109]]
@@ -10116,7 +10116,7 @@ In the sense-pleasure element, in two kinds of feeling, one is free of the under
 (a) Wherever one is free of the underlying tendency to sensual desire, is one free of the underlying tendency to conceit there? ↩️
 In the material-form element and in the immaterial element, one is free of the underlying tendency to sensual desire there, but one is not free of the underlying tendency to conceit there. In painful feeling and in what is not included in the realms, one is free of the underlying tendency to sensual desire there, and one is free of the underlying tendency to conceit there too. ↩️
 (b) And wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to sensual desire there? ↩️ Yes.
-Wherever one is free of the underlying tendency to sensual desire, is one free of the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one is free of the underlying tendency to sensual desire, is one free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one is free of the underlying tendency to sensual desire there, but one is not free of the underlying tendency to doubt there. ↩️ In what is not included in the realms, one is free of the underlying tendency to sensual desire there, and one is free of the underlying tendency to doubt there too. ↩️
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to sensual desire there? Yes. ↩️
 (a) Wherever one is free of the underlying tendency to sensual desire, is one free of the underlying tendency to desire for existence there? ↩️
@@ -10133,7 +10133,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one is free of the underlying tendency to aversion there, but one is not free of the underlying tendency to conceit there. ↩️ In what is not included in the realms, one is free of the underlying tendency to aversion there, and one is free of the underlying tendency to conceit there too. ↩️
 (b) And wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to aversion there?
 In painful feeling, one is free of the underlying tendency to conceit there, but one is not free of the underlying tendency to aversion there. ↩️ In what is not included in the realms, one is free of the underlying tendency to conceit there, and one is free of the underlying tendency to aversion there too. ↩️
-Wherever one is free of the underlying tendency to aversion, is one free of the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one is free of the underlying tendency to aversion, is one free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one is free of the underlying tendency to aversion there, but one is not free of the underlying tendency to doubt there. ↩️ In what is not included in the realms, one is free of the underlying tendency to aversion there, and one is free of the underlying tendency to doubt there too. ↩️
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to aversion there? Yes. ↩️
 (a) Wherever one is free of the underlying tendency to aversion, is one free of the underlying tendency to desire for existence there? ↩️
@@ -10146,7 +10146,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-112]]
 
-Wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, one is free of the underlying tendency to conceit there, but one is not free of the underlying tendency to doubt there. In what is not included in the realms, one is free of the underlying tendency to conceit there, and one is free of the underlying tendency to doubt there too. ↩️
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to conceit there? Yes. ↩️
 (a) Wherever one is free of the underlying tendency to conceit, is one free of the underlying tendency to desire for existence there? Yes. ↩️
@@ -10159,7 +10159,7 @@ In painful feeling, one is free of the underlying tendency to conceit there, but
 ![[1-SOURCES/Text/pi-6.md#^6-7-113]]
 
 (a) Wherever one is free of the underlying tendency to wrong view, is one free of the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to wrong view there? Yes… ^6-7-113
+(b) And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendency to wrong view there? Yes…pe… ^6-7-113
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-114]]
 
@@ -10181,7 +10181,7 @@ In the sense-pleasure element, in three kinds of feeling, one is free of the und
 In the material-form element and in the immaterial element, one is free of the underlying tendencies to sensual desire and aversion there, but one is not free of the underlying tendency to conceit there. ↩️ In what is not included in the realms, one is free of the underlying tendencies to sensual desire and aversion there, and one is free of the underlying tendency to conceit there too. ↩️
 (b) And wherever one is free of the underlying tendency to conceit, is one free of the underlying tendencies to sensual desire and aversion there? ↩️
 In painful feeling, one is free of the underlying tendencies to conceit and sensual desire there, but one is not free of the underlying tendency to aversion there. ↩️ In what is not included in the realms, one is free of the underlying tendency to conceit there, and one is free of the underlying tendencies to sensual desire and aversion there too. ↩️
-Wherever one is free of the underlying tendencies to sensual desire and aversion, is one free of the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one is free of the underlying tendencies to sensual desire and aversion, is one free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the material-form element and in the immaterial element, one is free of the underlying tendencies to sensual desire and aversion there, but one is not free of the underlying tendency to doubt there. ↩️ In what is not included in the realms, one is free of the underlying tendencies to sensual desire and aversion there, and one is free of the underlying tendency to doubt there too. ↩️
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendencies to sensual desire and aversion there? Yes. ↩️
 (a) Wherever one is free of the underlying tendencies to sensual desire and aversion, is one free of the underlying tendency to desire for existence there? ↩️
@@ -10194,7 +10194,7 @@ In the material-form element and in the immaterial element, one is free of the u
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-117]]
 
-Wherever one is free of the underlying tendencies to sensual desire, aversion and conceit, is one free of the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one is free of the underlying tendencies to sensual desire, aversion and conceit, is one free of the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one is free of the underlying tendency to doubt, is one free of the underlying tendencies to sensual desire, aversion and conceit there? Yes. ↩️
 (a) Wherever one is free of the underlying tendencies to sensual desire, aversion and conceit, is one free of the underlying tendency to desire for existence there? Yes. ↩️
 (b) And wherever one is free of the underlying tendency to desire for existence, is one free of the underlying tendencies to sensual desire, aversion and conceit there? ↩️
@@ -10205,13 +10205,13 @@ In painful feeling, one is free of the underlying tendencies to desire for exist
 ![[1-SOURCES/Text/pi-6.md#^6-7-118]]
 
 (a) Wherever one is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view, is one free of the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one is free of the underlying tendency to doubt, ↩️ is one free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes… (Based on four.) ^6-7-118
+(b) And wherever one is free of the underlying tendency to doubt, ↩️ is one free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes…pe… (Based on four.) ^6-7-118
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-119]]
 
 (a) Wherever one is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt, is one free of the underlying tendency to desire for existence there? ↩️ Yes.
 (b) And wherever one is free of the underlying tendency to desire for existence, ↩️ is one free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there?
-In painful feeling, one is free of the underlying tendencies to desire for existence, ↩️ sensual desire and conceit there, but one is not free of the underlying tendencies to aversion, wrong view and doubt there. ↩️ In the sense-pleasure element, in two kinds of feeling, one is free of the underlying tendencies to desire for existence and aversion there, but one is not free of the underlying tendencies to sensual desire, conceit, wrong view and doubt there. ↩️ In what is not included in the realms, one is free of the underlying tendency to desire for existence there, ↩️ and one is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there too… (Based on five.) ^6-7-119
+In painful feeling, one is free of the underlying tendencies to desire for existence, ↩️ sensual desire and conceit there, but one is not free of the underlying tendencies to aversion, wrong view and doubt there. ↩️ In the sense-pleasure element, in two kinds of feeling, one is free of the underlying tendencies to desire for existence and aversion there, but one is not free of the underlying tendencies to sensual desire, conceit, wrong view and doubt there. ↩️ In what is not included in the realms, one is free of the underlying tendency to desire for existence there, ↩️ and one is free of the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt there too…pe… (Based on five.) ^6-7-119
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-120]]
 
@@ -10230,7 +10230,7 @@ Three kinds of person, in the sense-pleasure element, in two kinds of feeling, a
 (a) Whoever is free of the underlying tendency to sensual desire wherever – is that person free of the underlying tendency to conceit there? ↩️
 Three kinds of person, in the material-form element and in the immaterial element, are free of the underlying tendency to sensual desire there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in painful feeling and in what is not included in the realms, are free of the underlying tendency to sensual desire there, and are free of the underlying tendency to conceit there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, is free of the underlying tendency to sensual desire there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendency to sensual desire there, and is free of the underlying tendency to conceit there too. ↩️ An arahant, everywhere, is free of the underlying tendency to sensual desire, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit wherever – is that person free of the underlying tendency to sensual desire there? ↩️ Yes.
-Whoever is free of the underlying tendency to sensual desire wherever – is that person free of the underlying tendency to wrong view… to doubt there? ↩️
+Whoever is free of the underlying tendency to sensual desire wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 An ordinary person, in painful feeling, in the material-form element and in the immaterial element, is free of the underlying tendency to sensual desire there, but is not free of the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, is free of the underlying tendency to sensual desire there, and is free of the underlying tendency to doubt there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendency to sensual desire, and are free of the underlying tendency to doubt too. ↩️
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to sensual desire there? ↩️
 Two kinds of person, in the sense-pleasure element, in two kinds of feeling, are free of the underlying tendency to doubt there, but are not free of the underlying tendency to sensual desire there. ↩️ Those same persons, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendency to sensual desire there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendency to doubt, and are free of the underlying tendency to sensual desire too. ↩️
@@ -10248,7 +10248,7 @@ Three kinds of person, in painful feeling, in the material-form element and in t
 Three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, are free of the underlying tendency to aversion there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to aversion there, and are free of the underlying tendency to conceit there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, is free of the underlying tendency to aversion there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendency to aversion there, and is free of the underlying tendency to conceit there too. ↩️ An arahant, everywhere, is free of the underlying tendency to aversion, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit wherever – is that person free of the underlying tendency to aversion there? ↩️
 Three kinds of person, in painful feeling, are free of the underlying tendency to conceit there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to conceit there, and are free of the underlying tendency to aversion there too. ↩️ An arahant, everywhere, is free of the underlying tendency to conceit, and is free of the underlying tendency to aversion too. ↩️
-Whoever is free of the underlying tendency to aversion wherever – is that person free of the underlying tendency to wrong view… to doubt there? ↩️
+Whoever is free of the underlying tendency to aversion wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 An ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, is free of the underlying tendency to aversion there, but is not free of the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, is free of the underlying tendency to aversion there, and is free of the underlying tendency to doubt there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendency to aversion, and are free of the underlying tendency to doubt too. ↩️
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to aversion there? ↩️
 Two kinds of person, in painful feeling, are free of the underlying tendency to doubt there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendency to aversion there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendency to doubt, and are free of the underlying tendency to aversion too. ↩️
@@ -10262,7 +10262,7 @@ Three kinds of person, in the sense-pleasure element, in two kinds of feeling, i
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-123]]
 
-Whoever is free of the underlying tendency to conceit wherever – is that person free of the underlying tendency to wrong view… to doubt there? ↩️
+Whoever is free of the underlying tendency to conceit wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 An ordinary person, in painful feeling, is free of the underlying tendency to conceit there, but is not free of the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, is free of the underlying tendency to conceit there, and is free of the underlying tendency to doubt there too. An arahant, everywhere, is free of the underlying tendency to conceit, and is free of the underlying tendency to doubt too. ↩️
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to conceit there? ↩️
 Three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, are free of the underlying tendency to doubt there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in painful feeling and in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendency to conceit there too. ↩️ An arahant, everywhere, is free of the underlying tendency to doubt, and is free of the underlying tendency to conceit too. ↩️
@@ -10276,7 +10276,7 @@ Four kinds of person, in painful feeling, are free of the underlying tendency to
 ![[1-SOURCES/Text/pi-6.md#^6-7-124]]
 
 (a) Whoever is free of the underlying tendency to wrong view wherever – is that person free of the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to wrong view there? Yes… ^6-7-124
+(b) And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendency to wrong view there? Yes…pe… ^6-7-124
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-125]]
 
@@ -10300,7 +10300,7 @@ Four kinds of person, in the sense-pleasure element, in three kinds of feeling, 
 Three kinds of person, in the material-form element and in the immaterial element, are free of the underlying tendencies to sensual desire and aversion there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendencies to sensual desire and aversion there, and are free of the underlying tendency to conceit there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, is free of the underlying tendencies to sensual desire and aversion there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendencies to sensual desire and aversion there, and is free of the underlying tendency to conceit there too. ↩️ An arahant, everywhere, is free of the underlying tendencies to sensual desire and aversion, and is free of the underlying tendency to conceit too. ↩️
 (b) And whoever is free of the underlying tendency to conceit wherever – is that person free of the underlying tendencies to sensual desire and aversion there? ↩️
 Three kinds of person, in painful feeling, are free of the underlying tendencies to conceit and sensual desire there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to conceit there, and are free of the underlying tendencies to sensual desire and aversion there too. ↩️ An arahant, everywhere, is free of the underlying tendency to conceit, and is free of the underlying tendencies to sensual desire and aversion too. ↩️
-Whoever is free of the underlying tendencies to sensual desire and aversion wherever – is that person free of the underlying tendency to wrong view… to doubt there? ↩️
+Whoever is free of the underlying tendencies to sensual desire and aversion wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? ↩️
 An ordinary person, in the material-form element and in the immaterial element, is free of the underlying tendencies to sensual desire and aversion there, but is not free of the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, is free of the underlying tendencies to sensual desire and aversion there, and is free of the underlying tendency to doubt there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendencies to sensual desire and aversion, and are free of the underlying tendency to doubt too. ↩️
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire and aversion there? ↩️
 Two kinds of person, in painful feeling, are free of the underlying tendencies to doubt and sensual desire there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, are free of the underlying tendencies to doubt and aversion there, ↩️ but are not free of the underlying tendency to sensual desire there. ↩️ Those same persons, in the material-form element, in the immaterial element and in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendencies to sensual desire and aversion there too. ↩️ Two kinds of person, everywhere, are free of the underlying tendency to doubt, and are free of the underlying tendencies to sensual desire and aversion too. ↩️
@@ -10314,7 +10314,7 @@ Three kinds of person, in the material-form element and in the immaterial elemen
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-128]]
 
-Whoever is free of the underlying tendencies to sensual desire, aversion and conceit wherever – is that person free of the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Whoever is free of the underlying tendencies to sensual desire, aversion and conceit wherever – is that person free of the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 Two kinds of person, in painful feeling, are free of the underlying tendencies to doubt, sensual desire and conceit there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, are free of the underlying tendencies to doubt and aversion there, but are not free of the underlying tendencies to sensual desire and conceit there. ↩️ Those same persons, in the material-form element and in the immaterial element, are free of the underlying tendencies to doubt, ↩️ sensual desire and aversion there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendencies to sensual desire, aversion and conceit there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, is free of the underlying tendencies to doubt, sensual desire and aversion there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendency to doubt there, and is free of the underlying tendencies to sensual desire, aversion and conceit there too. ↩️ An arahant, everywhere, is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion and conceit too. ↩️
 (a) Whoever is free of the underlying tendencies to sensual desire, aversion and conceit wherever – is that person free of the underlying tendency to desire for existence there? ↩️ Yes. ↩️
@@ -10328,7 +10328,7 @@ A non-returner, in painful feeling, is free of the underlying tendencies to sens
 
 (a) Whoever is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view wherever – is that person free of the underlying tendency to doubt there? ↩️ Yes.
 (b) And whoever is free of the underlying tendency to doubt wherever – is that person free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-Two kinds of person, in painful feeling, are free of the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, are free of the underlying tendencies to doubt, aversion and wrong view there, but are not free of the underlying tendencies to sensual desire and conceit there. ↩️ Those same persons, in the material-form element and in the immaterial element, are free of the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ is free of the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendency to doubt there, ↩️ and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there too. ↩️ An arahant, everywhere, is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view too… ^6-7-129
+Two kinds of person, in painful feeling, are free of the underlying tendencies to doubt, sensual desire, ↩️ conceit and wrong view there, but are not free of the underlying tendency to aversion there. ↩️ Those same persons, in the sense-pleasure element, in two kinds of feeling, are free of the underlying tendencies to doubt, aversion and wrong view there, but are not free of the underlying tendencies to sensual desire and conceit there. ↩️ Those same persons, in the material-form element and in the immaterial element, are free of the underlying tendencies to doubt, ↩️ sensual desire, aversion and wrong view there, but are not free of the underlying tendency to conceit there. ↩️ Those same persons, in what is not included in the realms, are free of the underlying tendency to doubt there, and are free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there too. ↩️ A non-returner, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ is free of the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but is not free of the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, is free of the underlying tendency to doubt there, ↩️ and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view there too. ↩️ An arahant, everywhere, is free of the underlying tendency to doubt, and is free of the underlying tendencies to sensual desire, aversion, conceit and wrong view too…pe… ^6-7-129
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-130]]
 
@@ -10358,10 +10358,10 @@ The section on having underlying tendencies. ^6-7-131
 (a) Whoever abandons the underlying tendency to sensual desire – does that person abandon the underlying tendency to conceit?
 One abandons what is conjoined with it. ↩️
 (b) And whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to sensual desire? No.
-Whoever abandons the underlying tendency to sensual desire – does that person abandon the underlying tendency to wrong view… ↩️ to doubt? No.
+Whoever abandons the underlying tendency to sensual desire – does that person abandon the underlying tendency to wrong view…pe… ↩️ to doubt? No.
 And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to sensual desire? ↩️
 One abandons what is conjoined with it.
-Whoever abandons the underlying tendency to sensual desire – does that person abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever abandons the underlying tendency to sensual desire – does that person abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One abandons what is conjoined with it.
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendency to sensual desire? No. ^6-7-132
 
@@ -10370,29 +10370,29 @@ And whoever abandons the underlying tendency to ignorance – does that person a
 (a) Whoever abandons the underlying tendency to aversion – does that person abandon the underlying tendency to conceit?
 One abandons what is conjoined with it. ↩️
 (b) And whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to aversion? No.
-Whoever abandons the underlying tendency to aversion – does that person abandon the underlying tendency to wrong view… ↩️ to doubt? No.
+Whoever abandons the underlying tendency to aversion – does that person abandon the underlying tendency to wrong view…pe… ↩️ to doubt? No.
 And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to aversion? ↩️
 One abandons what is conjoined with it.
-Whoever abandons the underlying tendency to aversion – does that person abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever abandons the underlying tendency to aversion – does that person abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One abandons what is conjoined with it.
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendency to aversion? No. ^6-7-133
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-134]]
 
-Whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to wrong view… to doubt? No. ↩️
+Whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to wrong view…pe… to doubt? No. ↩️
 And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to conceit?
 One abandons what is conjoined with it.
-Whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendency to conceit? Yes. ^6-7-134
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-135]]
 
 (a) Whoever abandons the underlying tendency to wrong view – does that person abandon the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to wrong view? Yes… ^6-7-135
+(b) And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to wrong view? Yes…pe… ^6-7-135
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-136]]
 
-Whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One abandons what is conjoined with it.
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendency to doubt? No. ^6-7-136
 
@@ -10406,19 +10406,19 @@ And whoever abandons the underlying tendency to ignorance – does that person a
 (a) Whoever abandons the underlying tendencies to sensual desire and aversion – does that person abandon the underlying tendency to conceit?
 One abandons what is conjoined with it. ↩️
 (b) And whoever abandons the underlying tendency to conceit – does that person abandon the underlying tendencies to sensual desire and aversion? ↩️ No.
-Whoever abandons the underlying tendencies to sensual desire and aversion – does that person abandon the underlying tendency to wrong view… to doubt? No. ↩️
+Whoever abandons the underlying tendencies to sensual desire and aversion – does that person abandon the underlying tendency to wrong view…pe… to doubt? No. ↩️
 And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendencies to sensual desire and aversion?
 One abandons what is conjoined with it. ↩️
-Whoever abandons the underlying tendencies to sensual desire and aversion – does that person abandon the underlying tendency to desire for existence… to ignorance?
+Whoever abandons the underlying tendencies to sensual desire and aversion – does that person abandon the underlying tendency to desire for existence…pe… to ignorance?
 One abandons what is conjoined with it. ↩️
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendencies to sensual desire and aversion? No. (Based on two.) ^6-7-138
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-139]]
 
-Whoever abandons the underlying tendencies to sensual desire, aversion and conceit – does that person abandon the underlying tendency to wrong view… to doubt? There is no such case. ↩️
+Whoever abandons the underlying tendencies to sensual desire, aversion and conceit – does that person abandon the underlying tendency to wrong view…pe… to doubt? There is no such case. ↩️
 And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendencies to sensual desire, aversion and conceit?
 One abandons what is conjoined with it. ↩️
-Whoever abandons the underlying tendencies to sensual desire, aversion and conceit – does that person abandon the underlying tendency to desire for existence… to ignorance? There is no such case. ↩️
+Whoever abandons the underlying tendencies to sensual desire, aversion and conceit – does that person abandon the underlying tendency to desire for existence…pe… to ignorance? There is no such case. ↩️
 And whoever abandons the underlying tendency to ignorance – does that person abandon the underlying tendencies to sensual desire, aversion and conceit?
 One abandons the underlying tendency to conceit. (Based on three.) ^6-7-139
 
@@ -10426,11 +10426,11 @@ One abandons the underlying tendency to conceit. (Based on three.) ^6-7-139
 
 (a) Whoever abandons the underlying tendencies to sensual desire, aversion, conceit and wrong view – does that person abandon the underlying tendency to doubt? There is no such case. ↩️
 (b) And whoever abandons the underlying tendency to doubt – does that person abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view? ↩️
-One abandons the underlying tendency to wrong view, and one abandons the underlying tendencies to sensual desire, aversion and conceit, which are conjoined with it… (Based on four.) ^6-7-140
+One abandons the underlying tendency to wrong view, and one abandons the underlying tendencies to sensual desire, aversion and conceit, which are conjoined with it…pe… (Based on four.) ^6-7-140
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-141]]
 
-Whoever abandons the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person abandon the underlying tendency to desire for existence… ↩️ to ignorance? There is no such case.
+Whoever abandons the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person abandon the underlying tendency to desire for existence…pe… ↩️ to ignorance? There is no such case.
 And whoever abandons the underlying tendency to ignorance – ↩️ does that person abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt?
 One abandons the underlying tendency to conceit. (Based on five.) ^6-7-141
 
@@ -10449,7 +10449,7 @@ One abandons the underlying tendencies to conceit and desire for existence. (Bas
 (a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to conceit there? Yes. ↩️
 (b) And wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to sensual desire there?
 In the material-form element and in the immaterial element, one abandons the underlying tendency to conceit there, but one does not abandon the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendency to conceit there, and one abandons the underlying tendency to sensual desire there too. ↩️
-Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to wrong view… to doubt there? ↩️ Yes.
+Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to wrong view…pe… to doubt there? ↩️ Yes.
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to sensual desire there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one abandons the underlying tendency to doubt there, but one does not abandon the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendency to doubt there, and one abandons the underlying tendency to sensual desire there too. ↩️
 (a) Wherever one abandons the underlying tendency to sensual desire, does one abandon the underlying tendency to desire for existence there? No. ↩️
@@ -10462,7 +10462,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 
 (a) Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to conceit there? ↩️ No.
 (b) And wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to aversion there? No.
-Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to wrong view… ↩️ to doubt there? Yes.
+Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to wrong view…pe… ↩️ to doubt there? Yes.
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to aversion there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one abandons the underlying tendency to doubt there, but one does not abandon the underlying tendency to aversion there. ↩️ In painful feeling, one abandons the underlying tendency to doubt there, and one abandons the underlying tendency to aversion there too. ↩️
 (a) Wherever one abandons the underlying tendency to aversion, does one abandon the underlying tendency to desire for existence there? No. ↩️
@@ -10473,7 +10473,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-145]]
 
-Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to conceit there? ↩️
 In painful feeling, one abandons the underlying tendency to doubt there, but one does not abandon the underlying tendency to conceit there. ↩️ In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one abandons the underlying tendency to doubt there, and one abandons the underlying tendency to conceit there too. ↩️
 (a) Wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendency to desire for existence there?
@@ -10486,7 +10486,7 @@ In painful feeling, one abandons the underlying tendency to ignorance there, but
 ![[1-SOURCES/Text/pi-6.md#^6-7-146]]
 
 (a) Wherever one abandons the underlying tendency to wrong view, does one abandon the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to wrong view there? Yes… ^6-7-146
+(b) And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendency to wrong view there? Yes…pe… ^6-7-146
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-147]]
 
@@ -10507,7 +10507,7 @@ In the sense-pleasure element, in three kinds of feeling, one abandons the under
 (a) Wherever one abandons the underlying tendencies to sensual desire and aversion, does one abandon the underlying tendency to conceit there? There is no such case. ↩️
 (b) And wherever one abandons the underlying tendency to conceit, does one abandon the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one abandons the underlying tendency to conceit there, but one does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendencies to conceit and sensual desire there, but one does not abandon the underlying tendency to aversion there. ↩️
-Wherever one abandons the underlying tendencies to sensual desire and aversion, does one abandon the underlying tendency to wrong view… to doubt there? ↩️ There is no such case.
+Wherever one abandons the underlying tendencies to sensual desire and aversion, does one abandon the underlying tendency to wrong view…pe… to doubt there? ↩️ There is no such case.
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one abandons the underlying tendency to doubt there, but one does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendencies to doubt and sensual desire there, but one does not abandon the underlying tendency to aversion there. ↩️ In painful feeling, one abandons the underlying tendencies to doubt and aversion there, but one does not abandon the underlying tendency to sensual desire there. ↩️
 (a) Wherever one abandons the underlying tendencies to sensual desire and aversion, does one abandon the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -10518,7 +10518,7 @@ In the material-form element and in the immaterial element, one abandons the und
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-150]]
 
-Wherever one abandons the underlying tendencies to sensual desire, aversion and conceit, does one abandon the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Wherever one abandons the underlying tendencies to sensual desire, aversion and conceit, does one abandon the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 In the material-form element and in the immaterial element, one abandons the underlying tendencies to doubt and conceit there, but one does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendencies to doubt, sensual desire and conceit there, but one does not abandon the underlying tendency to aversion there. ↩️ In painful feeling, one abandons the underlying tendencies to doubt and aversion there, but one does not abandon the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Wherever one abandons the underlying tendencies to sensual desire, aversion and conceit, does one abandon the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -10532,7 +10532,7 @@ In the material-form element and in the immaterial element, one abandons the und
 
 (a) Wherever one abandons the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one abandon the underlying tendency to doubt there? There is no such case. ↩️
 (b) And wherever one abandons the underlying tendency to doubt, does one abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-In the material-form element and in the immaterial element, one abandons the underlying tendencies to doubt, conceit and wrong view there, ↩️ but one does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendencies to doubt, sensual desire, conceit and wrong view there, but one does not abandon the underlying tendency to aversion there. ↩️ In painful feeling, one abandons the underlying tendencies to doubt, aversion and wrong view there, ↩️ but one does not abandon the underlying tendencies to sensual desire and conceit there… (Based on four.) ^6-7-151
+In the material-form element and in the immaterial element, one abandons the underlying tendencies to doubt, conceit and wrong view there, ↩️ but one does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one abandons the underlying tendencies to doubt, sensual desire, conceit and wrong view there, but one does not abandon the underlying tendency to aversion there. ↩️ In painful feeling, one abandons the underlying tendencies to doubt, aversion and wrong view there, ↩️ but one does not abandon the underlying tendencies to sensual desire and conceit there…pe… (Based on four.) ^6-7-151
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-152]]
 
@@ -10558,7 +10558,7 @@ In the material-form element and in the immaterial element, one abandons the und
 (a) Whoever abandons the underlying tendency to sensual desire in a given place – does that person abandon the underlying tendency to conceit there?
 One abandons what is conjoined with it. ↩️
 (b) And whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to sensual desire there? No.
-Whoever abandons the underlying tendency to sensual desire in a given place – does that person abandon the underlying tendency to wrong view… ↩️ to doubt there? No.
+Whoever abandons the underlying tendency to sensual desire in a given place – does that person abandon the underlying tendency to wrong view…pe… ↩️ to doubt there? No.
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to sensual desire there? ↩️
 One at the eighth stage, in painful feeling, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, but does not abandon the underlying tendency to sensual desire there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to sensual desire there, which is conjoined with it. ↩️
 (a) Whoever abandons the underlying tendency to sensual desire in a given place – does that person abandon the underlying tendency to desire for existence there? No. ↩️
@@ -10571,7 +10571,7 @@ One abandons what is conjoined with it. ↩️
 
 (a) Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to conceit there? No. ↩️
 (b) And whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to aversion there? No.
-Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to wrong view… ↩️ to doubt there? No.
+Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to wrong view…pe… ↩️ to doubt there? No.
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to aversion there? ↩️
 One at the eighth stage, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, ↩️ but does not abandon the underlying tendency to aversion there. That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it. ↩️
 (a) Whoever abandons the underlying tendency to aversion in a given place – does that person abandon the underlying tendency to desire for existence there? No. ↩️
@@ -10582,7 +10582,7 @@ One abandons what is conjoined with it. ↩️
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-156]]
 
-Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to wrong view… to doubt there? No. ↩️
+Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to wrong view…pe… to doubt there? No. ↩️
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to conceit there? ↩️
 One at the eighth stage, in painful feeling, abandons the underlying tendency to doubt there, but does not abandon the underlying tendency to conceit there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, and abandons the underlying tendency to conceit there, which is conjoined with it. ↩️
 (a) Whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendency to desire for existence there? ↩️
@@ -10595,7 +10595,7 @@ One who possesses the highest path, in painful feeling, abandons the underlying 
 ![[1-SOURCES/Text/pi-6.md#^6-7-157]]
 
 (a) Whoever abandons the underlying tendency to wrong view in a given place – does that person abandon the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to wrong view there? Yes… ^6-7-157
+(b) And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendency to wrong view there? Yes…pe… ^6-7-157
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-158]]
 
@@ -10616,7 +10616,7 @@ One who possesses the highest path, in the sense-pleasure element, in three kind
 
 (a) Whoever abandons the underlying tendencies to sensual desire and aversion in a given place – does that person abandon the underlying tendency to conceit there? ↩️ There is no such case.
 (b) And whoever abandons the underlying tendency to conceit in a given place – does that person abandon the underlying tendencies to sensual desire and aversion there? ↩️ No.
-Whoever abandons the underlying tendencies to sensual desire and aversion in a given place – does that person abandon the underlying tendency to wrong view… to doubt there? ↩️ There is no such case.
+Whoever abandons the underlying tendencies to sensual desire and aversion in a given place – does that person abandon the underlying tendency to wrong view…pe… to doubt there? ↩️ There is no such case.
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendencies to sensual desire and aversion there? ↩️
 One at the eighth stage, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, but does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to sensual desire there, which is conjoined with it, but does not abandon the underlying tendency to aversion there. ↩️ That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it, but does not abandon the underlying tendency to sensual desire there. ↩️
 (a) Whoever abandons the underlying tendencies to sensual desire and aversion in a given place – does that person abandon the underlying tendency to desire for existence there? ↩️ There is no such case.
@@ -10626,7 +10626,7 @@ One at the eighth stage, in the material-form element and in the immaterial elem
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-161]]
 
-Whoever abandons the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person abandon the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Whoever abandons the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person abandon the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 One at the eighth stage, in the material-form element and in the immaterial element, abandons the underlying tendency to doubt there, and abandons the underlying tendency to conceit there, which is conjoined with it, ↩️ but does not abandon the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendencies to sensual desire and conceit there, which are conjoined with it, but does not abandon the underlying tendency to aversion there. ↩️ That same person, in painful feeling, abandons the underlying tendency to doubt there, and abandons the underlying tendency to aversion there, which is conjoined with it, but does not abandon the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Whoever abandons the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person abandon the underlying tendency to desire for existence there? ↩️ There is no such case.
@@ -10640,7 +10640,7 @@ One who possesses the highest path, in painful feeling, abandons the underlying 
 
 (a) Whoever abandons the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person abandon the underlying tendency to doubt there? There is no such case. ↩️
 (b) And whoever abandons the underlying tendency to doubt in a given place – does that person abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-One at the eighth stage, in the material-form element and in the immaterial element, abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendency to conceit there, which is conjoined with it, ↩️ but does not abandon the underlying tendencies to sensual desire and aversion there. That same person, in the sense-pleasure element, in two kinds of feeling, ↩️ abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendencies to sensual desire and conceit there, which are conjoined with it, but does not abandon the underlying tendency to aversion there. ↩️ That same person, in painful feeling, abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendency to aversion there, ↩️ which is conjoined with it, but does not abandon the underlying tendencies to sensual desire and conceit there… (Based on four.) ^6-7-162
+One at the eighth stage, in the material-form element and in the immaterial element, abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendency to conceit there, which is conjoined with it, ↩️ but does not abandon the underlying tendencies to sensual desire and aversion there. That same person, in the sense-pleasure element, in two kinds of feeling, ↩️ abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendencies to sensual desire and conceit there, which are conjoined with it, but does not abandon the underlying tendency to aversion there. ↩️ That same person, in painful feeling, abandons the underlying tendencies to doubt and wrong view there, and abandons the underlying tendency to aversion there, ↩️ which is conjoined with it, but does not abandon the underlying tendencies to sensual desire and conceit there…pe… (Based on four.) ^6-7-162
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-163]]
 
@@ -10670,11 +10670,11 @@ The positive part of the section on abandoning. ^6-7-164
 One who possesses the highest path does not abandon the underlying tendency to sensual desire, but does abandon the underlying tendency to conceit. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to conceit, but does abandon the underlying tendency to sensual desire. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to sensual desire either. ↩️
-Whoever does not abandon the underlying tendency to sensual desire – does that person not abandon the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not abandon the underlying tendency to sensual desire – does that person not abandon the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendency to sensual desire, but does abandon the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to doubt, but does abandon the underlying tendency to sensual desire. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to sensual desire either. ↩️
-Whoever does not abandon the underlying tendency to sensual desire – does that person not abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not abandon the underlying tendency to sensual desire – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not abandon the underlying tendency to sensual desire, but does abandon the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to ignorance either. ↩️
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to ignorance, but does abandon the underlying tendency to sensual desire. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to ignorance, and do not abandon the underlying tendency to sensual desire either. ^6-7-165
@@ -10685,32 +10685,32 @@ One who possesses the path of non-returning does not abandon the underlying tend
 One who possesses the highest path does not abandon the underlying tendency to aversion, but does abandon the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to conceit, but does abandon the underlying tendency to aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to aversion either. ↩️
-Whoever does not abandon the underlying tendency to aversion – does that person not abandon the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not abandon the underlying tendency to aversion – does that person not abandon the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendency to aversion, but does abandon the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to doubt, but does abandon the underlying tendency to aversion. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to aversion either. ↩️
-Whoever does not abandon the underlying tendency to aversion – does that person not abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not abandon the underlying tendency to aversion – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not abandon the underlying tendency to aversion, but does abandon the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to ignorance either. ↩️
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to ignorance, but does abandon the underlying tendency to aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to ignorance, and do not abandon the underlying tendency to aversion either. ^6-7-166
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-167]]
 
-Whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendency to conceit, but does abandon the underlying tendency to doubt. Apart from one who possesses the highest path and one at the eighth stage, ↩️ the remaining persons do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to doubt either.
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to conceit? ↩️
 One who possesses the highest path does not abandon the underlying tendency to doubt, but does abandon the underlying tendency to conceit. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to conceit either. ↩️
-Whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to desire for existence… to ignorance? ↩️ Yes.
+Whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️ Yes.
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendency to conceit? Yes. ^6-7-167
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-168]]
 
 (a) Whoever does not abandon the underlying tendency to wrong view – does that person not abandon the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to wrong view? Yes… ^6-7-168
+(b) And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to wrong view? Yes…pe… ^6-7-168
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-169]]
 
-Whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not abandon the underlying tendency to doubt, but does abandon the underlying tendency to ignorance. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to ignorance either. ↩️
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendency to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendency to ignorance, but does abandon the underlying tendency to doubt. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not abandon the underlying tendency to ignorance, and do not abandon the underlying tendency to doubt either. ^6-7-169
@@ -10726,22 +10726,22 @@ One at the eighth stage does not abandon the underlying tendency to ignorance, b
 One who possesses the highest path does not abandon the underlying tendencies to sensual desire and aversion, but does abandon the underlying tendency to conceit. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit – does that person not abandon the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to conceit, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to conceit, and do not abandon the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not abandon the underlying tendencies to sensual desire and aversion – does that person not abandon the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not abandon the underlying tendencies to sensual desire and aversion – does that person not abandon the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendencies to sensual desire and aversion, but does abandon the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to doubt, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not abandon the underlying tendencies to sensual desire and aversion – does that person not abandon the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not abandon the underlying tendencies to sensual desire and aversion – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not abandon the underlying tendencies to sensual desire and aversion, but does abandon the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to ignorance either. ↩️
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendency to ignorance, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to ignorance, and do not abandon the underlying tendencies to sensual desire and aversion either. (Based on two.) ^6-7-171
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-172]]
 
-Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit – does that person not abandon the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit – does that person not abandon the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not abandon the underlying tendencies to sensual desire, aversion and conceit, but does abandon the underlying tendency to doubt. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not abandon the underlying tendencies to sensual desire, ↩️ aversion and conceit, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendencies to sensual desire, aversion and conceit? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendencies to doubt and conceit, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not abandon the underlying tendencies to doubt, sensual desire and aversion, but does abandon the underlying tendency to conceit. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, ↩️ and do not abandon the underlying tendencies to sensual desire, aversion and conceit either. ↩️
-Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit – does that person not abandon the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit – does that person not abandon the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever does not abandon the underlying tendency to ignorance – does that person not abandon the underlying tendencies to sensual desire, aversion and conceit? ↩️
 One who possesses the path of non-returning does not abandon the underlying tendencies to ignorance and conceit, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not abandon the underlying tendency to ignorance, and do not abandon the underlying tendencies to sensual desire, aversion and conceit either. ↩️ (Based on three.) ^6-7-172
 
@@ -10749,11 +10749,11 @@ One who possesses the path of non-returning does not abandon the underlying tend
 
 (a) Whoever does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view – does that person not abandon the underlying tendency to doubt? Yes. ↩️
 (b) And whoever does not abandon the underlying tendency to doubt – does that person not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view? ↩️
-One who possesses the path of non-returning does not abandon the underlying tendencies to doubt, conceit and wrong view, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not abandon the underlying tendencies to doubt, sensual desire, aversion and wrong view, ↩️ but does abandon the underlying tendency to conceit. Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, ↩️ and do not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view either… (Based on four.) ^6-7-173
+One who possesses the path of non-returning does not abandon the underlying tendencies to doubt, conceit and wrong view, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not abandon the underlying tendencies to doubt, sensual desire, aversion and wrong view, ↩️ but does abandon the underlying tendency to conceit. Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not abandon the underlying tendency to doubt, ↩️ and do not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view either…pe… (Based on four.) ^6-7-173
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-174]]
 
-Whoever does not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person not abandon the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever does not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person not abandon the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever does not abandon the underlying tendency to ignorance – ↩️ does that person not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt? ↩️
 One at the eighth stage does not abandon the underlying tendencies to ignorance, sensual desire, aversion and conceit, ↩️ but does abandon the underlying tendencies to wrong view and doubt. ↩️ One who possesses the path of non-returning does not abandon the underlying tendencies to ignorance, conceit, wrong view and doubt, but does abandon the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not abandon the underlying tendency to ignorance, ↩️ and do not abandon the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either. (Based on five.) ^6-7-174
 
@@ -10774,7 +10774,7 @@ In the sense-pleasure element, in two kinds of feeling, one does not abandon the
 (a) Wherever one does not abandon the underlying tendency to sensual desire, does one not abandon the underlying tendency to conceit there? ↩️
 In the material-form element and in the immaterial element, one does not abandon the underlying tendency to sensual desire there, but one does abandon the underlying tendency to conceit there. In painful feeling and in what is not included in the realms, one does not abandon the underlying tendency to sensual desire there, and one does not abandon the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendency to sensual desire there? ↩️ Yes.
-Wherever one does not abandon the underlying tendency to sensual desire, does one not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not abandon the underlying tendency to sensual desire, does one not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one does not abandon the underlying tendency to sensual desire there, but one does abandon the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to sensual desire there, and one does not abandon the underlying tendency to doubt there either. ↩️
 And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to sensual desire there? Yes. ↩️
 (a) Wherever one does not abandon the underlying tendency to sensual desire, does one not abandon the underlying tendency to desire for existence there? ↩️
@@ -10791,7 +10791,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one does not abandon the underlying tendency to aversion there, but one does abandon the underlying tendency to conceit there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to aversion there, and one does not abandon the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendency to aversion there?
 In painful feeling, one does not abandon the underlying tendency to conceit there, but one does abandon the underlying tendency to aversion there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to conceit there, and one does not abandon the underlying tendency to aversion there either. ↩️
-Wherever one does not abandon the underlying tendency to aversion, does one not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not abandon the underlying tendency to aversion, does one not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one does not abandon the underlying tendency to aversion there, but one does abandon the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to aversion there, and one does not abandon the underlying tendency to doubt there either. ↩️
 And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to aversion there? Yes. ↩️
 (a) Wherever one does not abandon the underlying tendency to aversion, does one not abandon the underlying tendency to desire for existence there? ↩️
@@ -10804,7 +10804,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-178]]
 
-Wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, one does not abandon the underlying tendency to conceit there, but one does abandon the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to conceit there, and one does not abandon the underlying tendency to doubt there either. ↩️ And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendency to conceit there? Yes. ↩️
 (a) Wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendency to desire for existence there? Yes. ↩️
 (b) And wherever one does not abandon the underlying tendency to desire for existence, does one not abandon the underlying tendency to conceit there? ↩️
@@ -10838,7 +10838,7 @@ In the sense-pleasure element, in three kinds of feeling, one does not abandon t
 In the material-form element and in the immaterial element, one does not abandon the underlying tendencies to sensual desire and aversion there, but one does abandon the underlying tendency to conceit there. ↩️ In what is not included in the realms, one does not abandon the underlying tendencies to sensual desire and aversion there, and one does not abandon the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not abandon the underlying tendency to conceit, does one not abandon the underlying tendencies to sensual desire and aversion there? ↩️
 In painful feeling, one does not abandon the underlying tendencies to conceit and sensual desire there, but one does abandon the underlying tendency to aversion there. ↩️ In what is not included in the realms, one does not abandon the underlying tendency to conceit there, and one does not abandon the underlying tendencies to sensual desire and aversion there either. ↩️
-Wherever one does not abandon the underlying tendencies to sensual desire and aversion, does one not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not abandon the underlying tendencies to sensual desire and aversion, does one not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the material-form element and in the immaterial element, one does not abandon the underlying tendencies to sensual desire and aversion there, but one does abandon the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not abandon the underlying tendencies to sensual desire and aversion there, and one does not abandon the underlying tendency to doubt there either. ↩️ And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendencies to sensual desire and aversion there? Yes. ↩️
 (a) Wherever one does not abandon the underlying tendencies to sensual desire and aversion, does one not abandon the underlying tendency to desire for existence there? ↩️
 In the material-form element and in the immaterial element, one does not abandon the underlying tendencies to sensual desire and aversion there, but one does abandon the underlying tendency to desire for existence there. ↩️ In what is not included in the realms, one does not abandon the underlying tendencies to sensual desire and aversion there, and one does not abandon the underlying tendency to desire for existence there either. ↩️
@@ -10850,7 +10850,7 @@ In the material-form element and in the immaterial element, one does not abandon
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-183]]
 
-Wherever one does not abandon the underlying tendencies to sensual desire, aversion and conceit, does one not abandon the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one does not abandon the underlying tendencies to sensual desire, aversion and conceit, does one not abandon the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one does not abandon the underlying tendency to doubt, does one not abandon the underlying tendencies to sensual desire, aversion and conceit there? Yes. ↩️
 (a) Wherever one does not abandon the underlying tendencies to sensual desire, aversion and conceit, does one not abandon the underlying tendency to desire for existence there? Yes. ↩️
 (b) And wherever one does not abandon the underlying tendency to desire for existence, does one not abandon the underlying tendencies to sensual desire, aversion and conceit there? ↩️
@@ -10861,7 +10861,7 @@ In painful feeling, one does not abandon the underlying tendencies to desire for
 ![[1-SOURCES/Text/pi-6.md#^6-7-184]]
 
 (a) Wherever one does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one not abandon the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one does not abandon the underlying tendency to doubt, ↩️ does one not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes… (Based on four.) ^6-7-184
+(b) And wherever one does not abandon the underlying tendency to doubt, ↩️ does one not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes…pe… (Based on four.) ^6-7-184
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-185]]
 
@@ -10888,7 +10888,7 @@ One who possesses the path of non-returning, in the sense-pleasure element, in t
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to sensual desire there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to sensual desire there, and does not abandon the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendency to sensual desire there? ↩️
 One who possesses the path of non-returning, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendency to conceit there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to conceit there, and does not abandon the underlying tendency to sensual desire there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to sensual desire either. ↩️
-Whoever does not abandon the underlying tendency to sensual desire in a given place – does that person not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not abandon the underlying tendency to sensual desire in a given place – does that person not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to sensual desire there, but does abandon the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not abandon the underlying tendency to sensual desire there, and does not abandon the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to sensual desire, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to sensual desire there? ↩️
 One who possesses the path of non-returning, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendency to doubt there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendency to sensual desire there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to sensual desire either. ↩️
@@ -10907,7 +10907,7 @@ One who possesses the path of non-returning, in the sense-pleasure element, in t
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to aversion there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to aversion there, and does not abandon the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendency to aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendency to conceit there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to conceit there, and does not abandon the underlying tendency to aversion there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to aversion either. ↩️
-Whoever does not abandon the underlying tendency to aversion in a given place – does that person not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not abandon the underlying tendency to aversion in a given place – does that person not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to aversion there, but does abandon the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not abandon the underlying tendency to aversion there, and does not abandon the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to aversion, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendency to doubt there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendency to aversion there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to aversion either. ↩️
@@ -10922,7 +10922,7 @@ One who possesses the path of non-returning, in painful feeling, does not abando
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-189]]
 
-Whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to conceit there, but does abandon the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not abandon the underlying tendency to conceit there, and does not abandon the underlying tendency to doubt there either. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to conceit, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to conceit there? ↩️
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendency to doubt there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendency to conceit there either. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendency to conceit either. ↩️
@@ -10936,7 +10936,7 @@ One who possesses the highest path, in painful feeling, does not abandon the und
 ![[1-SOURCES/Text/pi-6.md#^6-7-190]]
 
 (a) Whoever does not abandon the underlying tendency to wrong view in a given place – does that person not abandon the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to wrong view there? Yes… ^6-7-190
+(b) And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendency to wrong view there? Yes…pe… ^6-7-190
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-191]]
 
@@ -10961,7 +10961,7 @@ One who possesses the highest path, in the sense-pleasure element, in three kind
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendencies to sensual desire and aversion there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendencies to sensual desire and aversion there, and does not abandon the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to conceit either. ↩️
 (b) And whoever does not abandon the underlying tendency to conceit in a given place – does that person not abandon the underlying tendencies to sensual desire and aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to conceit and sensual desire there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendencies to conceit and aversion there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to conceit there, and does not abandon the underlying tendencies to sensual desire and aversion there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not abandon the underlying tendency to conceit, and do not abandon the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not abandon the underlying tendencies to sensual desire and aversion in a given place – does that person not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not abandon the underlying tendencies to sensual desire and aversion in a given place – does that person not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendencies to sensual desire and aversion there, but does abandon the underlying tendency to doubt there. ↩️ That same person, ↩️ in what is not included in the realms, does not abandon the underlying tendencies to sensual desire and aversion there, ↩️ and does not abandon the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire and aversion, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendencies to sensual desire and aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to doubt and sensual desire there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendencies to doubt and aversion there, ↩️ but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire and aversion there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire and aversion either. ↩️
@@ -10976,7 +10976,7 @@ One who possesses the path of non-returning, in painful feeling, does not abando
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-194]]
 
-Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person not abandon the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not abandon the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person not abandon the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not abandon the underlying tendencies to sensual desire, aversion and conceit there, ↩️ but does abandon the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not abandon the underlying tendencies to sensual desire, aversion and conceit there, and does not abandon the underlying tendency to doubt there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendencies to sensual desire, aversion and conceit, and do not abandon the underlying tendency to doubt either. ↩️
 And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to doubt, sensual desire and conceit there, ↩️ but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendencies to doubt, aversion and conceit there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion and conceit there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not abandon the underlying tendencies to doubt, sensual desire and aversion there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion and conceit there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire, aversion and conceit either. ↩️
@@ -10992,7 +10992,7 @@ One who possesses the path of non-returning, in painful feeling, does not abando
 
 (a) Whoever does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person not abandon the underlying tendency to doubt there? ↩️ Yes.
 (b) And whoever does not abandon the underlying tendency to doubt in a given place – does that person not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendencies to doubt, aversion, conceit and wrong view there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, ↩️ does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not abandon the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, ↩️ do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view either… (Based on four.) ^6-7-195
+One who possesses the path of non-returning, in painful feeling, does not abandon the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view there, but does abandon the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not abandon the underlying tendencies to doubt, aversion, conceit and wrong view there, but does abandon the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, ↩️ does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not abandon the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but does abandon the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not abandon the underlying tendency to doubt there, and does not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, ↩️ do not abandon the underlying tendency to doubt, and do not abandon the underlying tendencies to sensual desire, aversion, conceit and wrong view either…pe… (Based on four.) ^6-7-195
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-196]]
 
@@ -11024,10 +11024,10 @@ The section on abandoning. ^6-7-197
 (a) Whoever fully understands the underlying tendency to sensual desire – does that person fully understand the underlying tendency to conceit?
 One fully understands what is conjoined with it. ↩️
 (b) And whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to sensual desire? No.
-Whoever fully understands the underlying tendency to sensual desire – does that person fully understand the underlying tendency to wrong view… ↩️ to doubt? No.
+Whoever fully understands the underlying tendency to sensual desire – does that person fully understand the underlying tendency to wrong view…pe… ↩️ to doubt? No.
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to sensual desire? ↩️
 One fully understands what is conjoined with it.
-Whoever fully understands the underlying tendency to sensual desire – does that person fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever fully understands the underlying tendency to sensual desire – does that person fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One fully understands what is conjoined with it.
 And whoever fully understands the underlying tendency to ignorance – does that person fully understand the underlying tendency to sensual desire? No. ^6-7-198
 
@@ -11036,29 +11036,29 @@ And whoever fully understands the underlying tendency to ignorance – does that
 (a) Whoever fully understands the underlying tendency to aversion – does that person fully understand the underlying tendency to conceit?
 One fully understands what is conjoined with it. ↩️
 (b) And whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to aversion? No.
-Whoever fully understands the underlying tendency to aversion – does that person fully understand the underlying tendency to wrong view… ↩️ to doubt? No.
+Whoever fully understands the underlying tendency to aversion – does that person fully understand the underlying tendency to wrong view…pe… ↩️ to doubt? No.
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to aversion? ↩️
 One fully understands what is conjoined with it.
-Whoever fully understands the underlying tendency to aversion – does that person fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever fully understands the underlying tendency to aversion – does that person fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One fully understands what is conjoined with it.
 And whoever fully understands the underlying tendency to ignorance – does that person fully understand the underlying tendency to aversion? No. ^6-7-199
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-200]]
 
-Whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to wrong view… to doubt? No. ↩️
+Whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to wrong view…pe… to doubt? No. ↩️
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to conceit?
 One fully understands what is conjoined with it. ↩️
-Whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to desire for existence… to ignorance? ↩️ Yes.
+Whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️ Yes.
 And whoever fully understands the underlying tendency to ignorance – does that person fully understand the underlying tendency to conceit? Yes. ^6-7-200
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-201]]
 
 (a) Whoever fully understands the underlying tendency to wrong view – does that person fully understand the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to wrong view? Yes… ^6-7-201
+(b) And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to wrong view? Yes…pe… ^6-7-201
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-202]]
 
-Whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One fully understands what is conjoined with it.
 And whoever fully understands the underlying tendency to ignorance – does that person fully understand the underlying tendency to doubt? No. ^6-7-202
 
@@ -11072,19 +11072,19 @@ And whoever fully understands the underlying tendency to ignorance – does that
 (a) Whoever fully understands the underlying tendencies to sensual desire and aversion – does that person fully understand the underlying tendency to conceit?
 One fully understands what is conjoined with it. ↩️
 (b) And whoever fully understands the underlying tendency to conceit – does that person fully understand the underlying tendencies to sensual desire and aversion? ↩️ No.
-Whoever fully understands the underlying tendencies to sensual desire and aversion – does that person fully understand the underlying tendency to wrong view… to doubt? No. ↩️
+Whoever fully understands the underlying tendencies to sensual desire and aversion – does that person fully understand the underlying tendency to wrong view…pe… to doubt? No. ↩️
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendencies to sensual desire and aversion?
 One fully understands what is conjoined with it. ↩️
-Whoever fully understands the underlying tendencies to sensual desire and aversion – does that person fully understand the underlying tendency to desire for existence… to ignorance?
+Whoever fully understands the underlying tendencies to sensual desire and aversion – does that person fully understand the underlying tendency to desire for existence…pe… to ignorance?
 One fully understands what is conjoined with it. ↩️
 And whoever fully understands the underlying tendency to ignorance – does that person fully understand the underlying tendencies to sensual desire and aversion? No. (Based on two.) ^6-7-204
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-205]]
 
-Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit – does that person fully understand the underlying tendency to wrong view… to doubt? There is no such case. ↩️
+Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit – does that person fully understand the underlying tendency to wrong view…pe… to doubt? There is no such case. ↩️
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendencies to sensual desire, aversion and conceit? ↩️
 One fully understands what is conjoined with it.
-Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit – does that person fully understand the underlying tendency to desire for existence… ↩️ to ignorance? There is no such case.
+Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit – does that person fully understand the underlying tendency to desire for existence…pe… ↩️ to ignorance? There is no such case.
 And whoever fully understands the underlying tendency to ignorance – ↩️ does that person fully understand the underlying tendencies to sensual desire, aversion and conceit?
 One fully understands the underlying tendency to conceit. (Based on three.) ^6-7-205
 
@@ -11092,11 +11092,11 @@ One fully understands the underlying tendency to conceit. (Based on three.) ^6-7
 
 Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit and wrong view – does that person fully understand the underlying tendency to doubt? There is no such case. ↩️
 And whoever fully understands the underlying tendency to doubt – does that person fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view? ↩️
-One fully understands the underlying tendency to wrong view, and one fully understands the underlying tendencies to sensual desire, aversion and conceit, which are conjoined with it… (Based on four.) ^6-7-206
+One fully understands the underlying tendency to wrong view, and one fully understands the underlying tendencies to sensual desire, aversion and conceit, which are conjoined with it…pe… (Based on four.) ^6-7-206
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-207]]
 
-Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person fully understand the underlying tendency to desire for existence… ↩️ to ignorance? There is no such case.
+Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person fully understand the underlying tendency to desire for existence…pe… ↩️ to ignorance? There is no such case.
 And whoever fully understands the underlying tendency to ignorance – ↩️ does that person fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt?
 One fully understands the underlying tendency to conceit. (Based on five.) ^6-7-207
 
@@ -11115,7 +11115,7 @@ One fully understands the underlying tendencies to conceit and desire for existe
 (a) Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to conceit there? Yes. ↩️
 (b) And wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to sensual desire there?
 In the material-form element and in the immaterial element, one fully understands the underlying tendency to conceit there, but one does not fully understand the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendency to conceit there, and one fully understands the underlying tendency to sensual desire there too. ↩️
-Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to wrong view… to doubt there? ↩️ Yes.
+Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️ Yes.
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to sensual desire there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one fully understands the underlying tendency to doubt there, but one does not fully understand the underlying tendency to sensual desire there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendency to doubt there, and one fully understands the underlying tendency to sensual desire there too. ↩️
 (a) Wherever one fully understands the underlying tendency to sensual desire, does one fully understand the underlying tendency to desire for existence there? No.
@@ -11128,7 +11128,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 
 (a) Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to conceit there? ↩️ No.
 (b) And wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to aversion there? No.
-Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to wrong view… ↩️ to doubt there? Yes.
+Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to wrong view…pe… ↩️ to doubt there? Yes.
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to aversion there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one fully understands the underlying tendency to doubt there, but one does not fully understand the underlying tendency to aversion there. ↩️ In painful feeling, one fully understands the underlying tendency to doubt there, and one fully understands the underlying tendency to aversion there too. ↩️
 (a) Wherever one fully understands the underlying tendency to aversion, does one fully understand the underlying tendency to desire for existence there? No.
@@ -11139,7 +11139,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-211]]
 
-Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to conceit there? ↩️
 In painful feeling, one fully understands the underlying tendency to doubt there, but one does not fully understand the underlying tendency to conceit there. ↩️ In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one fully understands the underlying tendency to doubt there, and one fully understands the underlying tendency to conceit there too. ↩️
 (a) Wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendency to desire for existence there?
@@ -11152,7 +11152,7 @@ In painful feeling, one fully understands the underlying tendency to ignorance t
 ![[1-SOURCES/Text/pi-6.md#^6-7-212]]
 
 (a) Wherever one fully understands the underlying tendency to wrong view, does one fully understand the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to wrong view there? Yes… ^6-7-212
+(b) And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendency to wrong view there? Yes…pe… ^6-7-212
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-213]]
 
@@ -11173,7 +11173,7 @@ In the sense-pleasure element, in three kinds of feeling, one fully understands 
 (a) Wherever one fully understands the underlying tendencies to sensual desire and aversion, does one fully understand the underlying tendency to conceit there? ↩️ There is no such case.
 (b) And wherever one fully understands the underlying tendency to conceit, does one fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one fully understands the underlying tendency to conceit there, but one does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendencies to conceit and sensual desire there, but one does not fully understand the underlying tendency to aversion there. ↩️
-Wherever one fully understands the underlying tendencies to sensual desire and aversion, does one fully understand the underlying tendency to wrong view… to doubt there? ↩️ There is no such case.
+Wherever one fully understands the underlying tendencies to sensual desire and aversion, does one fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️ There is no such case.
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 In the material-form element and in the immaterial element, one fully understands the underlying tendency to doubt there, but one does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendencies to doubt and sensual desire there, but one does not fully understand the underlying tendency to aversion there. ↩️ In painful feeling, one fully understands the underlying tendencies to doubt and aversion there, but one does not fully understand the underlying tendency to sensual desire there. ↩️
 (a) Wherever one fully understands the underlying tendencies to sensual desire and aversion, does one fully understand the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -11184,7 +11184,7 @@ In the material-form element and in the immaterial element, one fully understand
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-216]]
 
-Wherever one fully understands the underlying tendencies to sensual desire, aversion and conceit, does one fully understand the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Wherever one fully understands the underlying tendencies to sensual desire, aversion and conceit, does one fully understand the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 In the material-form element and in the immaterial element, one fully understands the underlying tendencies to doubt and conceit there, ↩️ but one does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendencies to doubt, sensual desire and conceit there, but one does not fully understand the underlying tendency to aversion there. ↩️ In painful feeling, one fully understands the underlying tendencies to doubt and aversion there, but one does not fully understand the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Wherever one fully understands the underlying tendencies to sensual desire, aversion and conceit, does one fully understand the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -11198,7 +11198,7 @@ In the material-form element and in the immaterial element, one fully understand
 
 (a) Wherever one fully understands the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one fully understand the underlying tendency to doubt there? There is no such case. ↩️
 (b) And wherever one fully understands the underlying tendency to doubt, does one fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-In the material-form element and in the immaterial element, one fully understands the underlying tendencies to doubt, conceit and wrong view there, ↩️ but one does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendencies to doubt, sensual desire, conceit and wrong view there, but one does not fully understand the underlying tendency to aversion there. ↩️ In painful feeling, one fully understands the underlying tendencies to doubt, aversion and wrong view there, ↩️ but one does not fully understand the underlying tendencies to sensual desire and conceit there… (Based on four.) ^6-7-217
+In the material-form element and in the immaterial element, one fully understands the underlying tendencies to doubt, conceit and wrong view there, ↩️ but one does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ In the sense-pleasure element, in two kinds of feeling, one fully understands the underlying tendencies to doubt, sensual desire, conceit and wrong view there, but one does not fully understand the underlying tendency to aversion there. ↩️ In painful feeling, one fully understands the underlying tendencies to doubt, aversion and wrong view there, ↩️ but one does not fully understand the underlying tendencies to sensual desire and conceit there…pe… (Based on four.) ^6-7-217
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-218]]
 
@@ -11224,7 +11224,7 @@ In the material-form element and in the immaterial element, one fully understand
 (a) Whoever fully understands the underlying tendency to sensual desire in a given place – does that person fully understand the underlying tendency to conceit there?
 One fully understands what is conjoined with it. ↩️
 (b) And whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to sensual desire there? ↩️ No.
-Whoever fully understands the underlying tendency to sensual desire in a given place – does that person fully understand the underlying tendency to wrong view… to doubt there? ↩️ No.
+Whoever fully understands the underlying tendency to sensual desire in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️ No.
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to sensual desire there? ↩️
 One at the eighth stage, in painful feeling, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, but does not fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to sensual desire there, which is conjoined with it. ↩️
 (a) Whoever fully understands the underlying tendency to sensual desire in a given place – does that person fully understand the underlying tendency to desire for existence there? No. ↩️
@@ -11237,7 +11237,7 @@ One fully understands what is conjoined with it. ↩️
 
 (a) Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to conceit there? No. ↩️
 (b) And whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to aversion there? No.
-Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to wrong view… ↩️ to doubt there? No.
+Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to wrong view…pe… ↩️ to doubt there? No.
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to aversion there? ↩️
 One at the eighth stage, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, but does not fully understand the underlying tendency to aversion there. ↩️ That same person, in painful feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to aversion there, which is conjoined with it. ↩️
 (a) Whoever fully understands the underlying tendency to aversion in a given place – does that person fully understand the underlying tendency to desire for existence there? No. ↩️
@@ -11248,7 +11248,7 @@ One fully understands what is conjoined with it. ↩️
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-222]]
 
-Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to wrong view… to doubt there? No. ↩️
+Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? No. ↩️
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to conceit there? ↩️
 One at the eighth stage, in painful feeling, fully understands the underlying tendency to doubt there, but does not fully understand the underlying tendency to conceit there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to conceit there, which is conjoined with it. ↩️
 (a) Whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendency to desire for existence there? ↩️
@@ -11261,7 +11261,7 @@ One who possesses the highest path, in painful feeling, fully understands the un
 ![[1-SOURCES/Text/pi-6.md#^6-7-223]]
 
 (a) Whoever fully understands the underlying tendency to wrong view in a given place – does that person fully understand the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to wrong view there? Yes… ^6-7-223
+(b) And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendency to wrong view there? Yes…pe… ^6-7-223
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-224]]
 
@@ -11282,7 +11282,7 @@ One who possesses the highest path, in the sense-pleasure element, in three kind
 
 (a) Whoever fully understands the underlying tendencies to sensual desire and aversion in a given place – does that person fully understand the underlying tendency to conceit there? ↩️ There is no such case.
 (b) And whoever fully understands the underlying tendency to conceit in a given place – does that person fully understand the underlying tendencies to sensual desire and aversion there? ↩️ No.
-Whoever fully understands the underlying tendencies to sensual desire and aversion in a given place – does that person fully understand the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Whoever fully understands the underlying tendencies to sensual desire and aversion in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 One at the eighth stage, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, but does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to sensual desire there, which is conjoined with it, ↩️ but does not fully understand the underlying tendency to aversion there. ↩️ That same person, in painful feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to aversion there, which is conjoined with it, but does not fully understand the underlying tendency to sensual desire there. ↩️
 (a) Whoever fully understands the underlying tendencies to sensual desire and aversion in a given place – does that person fully understand the underlying tendency to desire for existence there? There is no such case. ↩️
@@ -11292,7 +11292,7 @@ One at the eighth stage, in the material-form element and in the immaterial elem
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-227]]
 
-Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person fully understand the underlying tendency to wrong view… to doubt there? There is no such case. ↩️
+Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person fully understand the underlying tendency to wrong view…pe… to doubt there? There is no such case. ↩️
 And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 One at the eighth stage, in the material-form element and in the immaterial element, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to conceit there, which is conjoined with it, ↩️ but does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendencies to sensual desire and conceit there, which are conjoined with it, ↩️ but does not fully understand the underlying tendency to aversion there. ↩️ That same person, in painful feeling, fully understands the underlying tendency to doubt there, and fully understands the underlying tendency to aversion there, which is conjoined with it, but does not fully understand the underlying tendencies to sensual desire and conceit there. ↩️
 (a) Whoever fully understands the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person fully understand the underlying tendency to desire for existence there? ↩️ There is no such case.
@@ -11306,7 +11306,7 @@ One who possesses the highest path, in painful feeling, fully understands the un
 
 (a) Whoever fully understands the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person fully understand the underlying tendency to doubt there? There is no such case. ↩️
 (b) And whoever fully understands the underlying tendency to doubt in a given place – does that person fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-One at the eighth stage, in the material-form element and in the immaterial element, fully understands the underlying tendencies to doubt and wrong view there, ↩️ and fully understands the underlying tendency to conceit there, which is conjoined with it, but does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, fully understands the underlying tendencies to doubt and wrong view there, ↩️ and fully understands the underlying tendencies to sensual desire and conceit there, which are conjoined with it, but does not fully understand the underlying tendency to aversion there. ↩️ That same person, in painful feeling, fully understands the underlying tendencies to doubt and wrong view there, and fully understands the underlying tendency to aversion there, ↩️ which is conjoined with it, but does not fully understand the underlying tendencies to sensual desire and conceit there… (Based on four.) ^6-7-228
+One at the eighth stage, in the material-form element and in the immaterial element, fully understands the underlying tendencies to doubt and wrong view there, ↩️ and fully understands the underlying tendency to conceit there, which is conjoined with it, but does not fully understand the underlying tendencies to sensual desire and aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, fully understands the underlying tendencies to doubt and wrong view there, ↩️ and fully understands the underlying tendencies to sensual desire and conceit there, which are conjoined with it, but does not fully understand the underlying tendency to aversion there. ↩️ That same person, in painful feeling, fully understands the underlying tendencies to doubt and wrong view there, and fully understands the underlying tendency to aversion there, ↩️ which is conjoined with it, but does not fully understand the underlying tendencies to sensual desire and conceit there…pe… (Based on four.) ^6-7-228
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-229]]
 
@@ -11336,11 +11336,11 @@ The positive part of the section on full understanding. ^6-7-230
 One who possesses the highest path does not fully understand the underlying tendency to sensual desire, but does fully understand the underlying tendency to conceit. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to conceit, but does fully understand the underlying tendency to sensual desire. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to sensual desire either. ↩️
-Whoever does not fully understand the underlying tendency to sensual desire – does that person not fully understand the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not fully understand the underlying tendency to sensual desire – does that person not fully understand the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendency to sensual desire, but does fully understand the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to doubt, but does fully understand the underlying tendency to sensual desire. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to sensual desire either. ↩️
-Whoever does not fully understand the underlying tendency to sensual desire – does that person not fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not fully understand the underlying tendency to sensual desire – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not fully understand the underlying tendency to sensual desire, but does fully understand the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to ignorance either. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendency to sensual desire? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to ignorance, but does fully understand the underlying tendency to sensual desire. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to ignorance, and do not fully understand the underlying tendency to sensual desire either. ^6-7-231
@@ -11351,32 +11351,32 @@ One who possesses the path of non-returning does not fully understand the underl
 One who possesses the highest path does not fully understand the underlying tendency to aversion, but does fully understand the underlying tendency to conceit. Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to conceit, but does fully understand the underlying tendency to aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to aversion either. ↩️
-Whoever does not fully understand the underlying tendency to aversion – does that person not fully understand the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not fully understand the underlying tendency to aversion – does that person not fully understand the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendency to aversion, but does fully understand the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to doubt, but does fully understand the underlying tendency to aversion. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to aversion either. ↩️
-Whoever does not fully understand the underlying tendency to aversion – does that person not fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not fully understand the underlying tendency to aversion – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not fully understand the underlying tendency to aversion, but does fully understand the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to ignorance either. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendency to aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to ignorance, but does fully understand the underlying tendency to aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to ignorance, and do not fully understand the underlying tendency to aversion either. ^6-7-232
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-233]]
 
-Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendency to conceit, but does fully understand the underlying tendency to doubt. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to conceit? ↩️
 One who possesses the highest path does not fully understand the underlying tendency to doubt, but does fully understand the underlying tendency to conceit. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to conceit either. ↩️
-Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendency to conceit? Yes. ^6-7-233
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-234]]
 
 (a) Whoever does not fully understand the underlying tendency to wrong view – does that person not fully understand the underlying tendency to doubt? ↩️ Yes.
-(b) And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to wrong view? Yes… ^6-7-234
+(b) And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to wrong view? Yes…pe… ^6-7-234
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-235]]
 
-Whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not fully understand the underlying tendency to doubt, but does fully understand the underlying tendency to ignorance. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to ignorance either. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendency to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendency to ignorance, but does fully understand the underlying tendency to doubt. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to ignorance, and do not fully understand the underlying tendency to doubt either. ^6-7-235
@@ -11392,22 +11392,22 @@ One at the eighth stage does not fully understand the underlying tendency to ign
 One who possesses the highest path does not fully understand the underlying tendencies to sensual desire and aversion, but does fully understand the underlying tendency to conceit. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit – does that person not fully understand the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to conceit, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not fully understand the underlying tendencies to sensual desire and aversion – does that person not fully understand the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire and aversion – does that person not fully understand the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendencies to sensual desire and aversion, but does fully understand the underlying tendency to doubt. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to doubt, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, ↩️ and do not fully understand the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not fully understand the underlying tendencies to sensual desire and aversion – does that person not fully understand the underlying tendency to desire for existence… to ignorance? ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire and aversion – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? ↩️
 One who possesses the highest path does not fully understand the underlying tendencies to sensual desire and aversion, but does fully understand the underlying tendency to ignorance. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to ignorance either. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendencies to sensual desire and aversion? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendency to ignorance, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to ignorance, and do not fully understand the underlying tendencies to sensual desire and aversion either. (Based on two.) ^6-7-237
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-238]]
 
-Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit – does that person not fully understand the underlying tendency to wrong view… to doubt? ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit – does that person not fully understand the underlying tendency to wrong view…pe… to doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendencies to sensual desire, aversion and conceit, but does fully understand the underlying tendency to doubt. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not fully understand the underlying tendencies to sensual desire, ↩️ aversion and conceit, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendencies to sensual desire, aversion and conceit? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendencies to doubt and conceit, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not fully understand the underlying tendencies to doubt, sensual desire and aversion, ↩️ but does fully understand the underlying tendency to conceit. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendencies to sensual desire, aversion and conceit either. ↩️
-Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit – does that person not fully understand the underlying tendency to desire for existence… to ignorance? Yes. ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit – does that person not fully understand the underlying tendency to desire for existence…pe… to ignorance? Yes. ↩️
 And whoever does not fully understand the underlying tendency to ignorance – does that person not fully understand the underlying tendencies to sensual desire, aversion and conceit? ↩️
 One who possesses the path of non-returning does not fully understand the underlying tendencies to ignorance and conceit, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths, the remaining persons do not fully understand the underlying tendency to ignorance, and do not fully understand the underlying tendencies to sensual desire, aversion and conceit either. ↩️ (Based on three.) ^6-7-238
 
@@ -11415,11 +11415,11 @@ One who possesses the path of non-returning does not fully understand the underl
 
 (a) Whoever does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view – does that person not fully understand the underlying tendency to doubt? ↩️ Yes.
 (b) And whoever does not fully understand the underlying tendency to doubt – does that person not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view? ↩️
-One who possesses the path of non-returning does not fully understand the underlying tendencies to doubt, conceit and wrong view, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not fully understand the underlying tendencies to doubt, sensual desire, aversion and wrong view, ↩️ but does fully understand the underlying tendency to conceit. Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, ↩️ and do not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view either… (Based on four.) ^6-7-239
+One who possesses the path of non-returning does not fully understand the underlying tendencies to doubt, conceit and wrong view, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ One who possesses the highest path does not fully understand the underlying tendencies to doubt, sensual desire, aversion and wrong view, ↩️ but does fully understand the underlying tendency to conceit. Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to doubt, ↩️ and do not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view either…pe… (Based on four.) ^6-7-239
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-240]]
 
-Whoever does not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person not fully understand the underlying tendency to desire for existence… ↩️ to ignorance? Yes.
+Whoever does not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt – does that person not fully understand the underlying tendency to desire for existence…pe… ↩️ to ignorance? Yes.
 And whoever does not fully understand the underlying tendency to ignorance – ↩️ does that person not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt? ↩️
 One at the eighth stage does not fully understand the underlying tendencies to ignorance, sensual desire, aversion and conceit, ↩️ but does fully understand the underlying tendencies to wrong view and doubt. ↩️ One who possesses the path of non-returning does not fully understand the underlying tendencies to ignorance, conceit, wrong view and doubt, but does fully understand the underlying tendencies to sensual desire and aversion. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons do not fully understand the underlying tendency to ignorance, ↩️ and do not fully understand the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt either. (Based on five.) ^6-7-240
 
@@ -11440,7 +11440,7 @@ In the sense-pleasure element, in two kinds of feeling, one does not fully under
 (a) Wherever one does not fully understand the underlying tendency to sensual desire, does one not fully understand the underlying tendency to conceit there? ↩️
 In the material-form element and in the immaterial element, one does not fully understand the underlying tendency to sensual desire there, but one does fully understand the underlying tendency to conceit there. In painful feeling and in what is not included in the realms, one does not fully understand the underlying tendency to sensual desire there, and one does not fully understand the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendency to sensual desire there? ↩️ Yes.
-Wherever one does not fully understand the underlying tendency to sensual desire, does one not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not fully understand the underlying tendency to sensual desire, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, one does not fully understand the underlying tendency to sensual desire there, but one does fully understand the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendency to sensual desire there, and one does not fully understand the underlying tendency to doubt there either. ↩️
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to sensual desire there? Yes. ↩️
 (a) Wherever one does not fully understand the underlying tendency to sensual desire, does one not fully understand the underlying tendency to desire for existence there? ↩️
@@ -11457,7 +11457,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one does not fully understand the underlying tendency to aversion there, but one does fully understand the underlying tendency to conceit there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendency to aversion there, and one does not fully understand the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendency to aversion there? ↩️
 In painful feeling, one does not fully understand the underlying tendency to conceit there, but one does fully understand the underlying tendency to aversion there. In what is not included in the realms, one does not fully understand the underlying tendency to conceit there, and one does not fully understand the underlying tendency to aversion there either. ↩️
-Wherever one does not fully understand the underlying tendency to aversion, does one not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not fully understand the underlying tendency to aversion, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, one does not fully understand the underlying tendency to aversion there, but one does fully understand the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendency to aversion there, and one does not fully understand the underlying tendency to doubt there either. ↩️
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to aversion there? Yes. ↩️
 (a) Wherever one does not fully understand the underlying tendency to aversion, does one not fully understand the underlying tendency to desire for existence there? ↩️
@@ -11470,7 +11470,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-244]]
 
-Wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 In painful feeling, one does not fully understand the underlying tendency to conceit there, but one does fully understand the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendency to conceit there, and one does not fully understand the underlying tendency to doubt there either. ↩️
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to conceit there? Yes. ↩️
 (a) Wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendency to desire for existence there? Yes. ↩️
@@ -11483,7 +11483,7 @@ In painful feeling, one does not fully understand the underlying tendency to con
 ![[1-SOURCES/Text/pi-6.md#^6-7-245]]
 
 (a) Wherever one does not fully understand the underlying tendency to wrong view, does one not fully understand the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to wrong view there? Yes… ^6-7-245
+(b) And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendency to wrong view there? Yes…pe… ^6-7-245
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-246]]
 
@@ -11505,7 +11505,7 @@ In the sense-pleasure element, in three kinds of feeling, one does not fully und
 In the material-form element and in the immaterial element, one does not fully understand the underlying tendencies to sensual desire and aversion there, but one does fully understand the underlying tendency to conceit there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendencies to sensual desire and aversion there, and one does not fully understand the underlying tendency to conceit there either. ↩️
 (b) And wherever one does not fully understand the underlying tendency to conceit, does one not fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 In painful feeling, one does not fully understand the underlying tendencies to conceit and sensual desire there, but one does fully understand the underlying tendency to aversion there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendency to conceit there, and one does not fully understand the underlying tendencies to sensual desire and aversion there either. ↩️
-Wherever one does not fully understand the underlying tendencies to sensual desire and aversion, does one not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Wherever one does not fully understand the underlying tendencies to sensual desire and aversion, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 In the material-form element and in the immaterial element, one does not fully understand the underlying tendencies to sensual desire and aversion there, but one does fully understand the underlying tendency to doubt there. ↩️ In what is not included in the realms, one does not fully understand the underlying tendencies to sensual desire and aversion there, and one does not fully understand the underlying tendency to doubt there either. ↩️
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendencies to sensual desire and aversion there? Yes. ↩️
 (a) Wherever one does not fully understand the underlying tendencies to sensual desire and aversion, does one not fully understand the underlying tendency to desire for existence there? ↩️
@@ -11518,7 +11518,7 @@ In the material-form element and in the immaterial element, one does not fully u
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-249]]
 
-Wherever one does not fully understand the underlying tendencies to sensual desire, aversion and conceit, does one not fully understand the underlying tendency to wrong view… to doubt there? Yes. ↩️
+Wherever one does not fully understand the underlying tendencies to sensual desire, aversion and conceit, does one not fully understand the underlying tendency to wrong view…pe… to doubt there? Yes. ↩️
 And wherever one does not fully understand the underlying tendency to doubt, does one not fully understand the underlying tendencies to sensual desire, aversion and conceit there? Yes. ↩️
 (a) Wherever one does not fully understand the underlying tendencies to sensual desire, aversion and conceit, does one not fully understand the underlying tendency to desire for existence there? Yes. ↩️
 (b) And wherever one does not fully understand the underlying tendency to desire for existence, does one not fully understand the underlying tendencies to sensual desire, aversion and conceit there? ↩️
@@ -11529,7 +11529,7 @@ In painful feeling, one does not fully understand the underlying tendencies to d
 ![[1-SOURCES/Text/pi-6.md#^6-7-250]]
 
 (a) Wherever one does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view, does one not fully understand the underlying tendency to doubt there? ↩️ Yes.
-(b) And wherever one does not fully understand the underlying tendency to doubt, ↩️ does one not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes… (Based on four.) ^6-7-250
+(b) And wherever one does not fully understand the underlying tendency to doubt, ↩️ does one not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? Yes…pe… (Based on four.) ^6-7-250
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-251]]
 
@@ -11556,7 +11556,7 @@ One who possesses the path of non-returning, in the sense-pleasure element, in t
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to sensual desire there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to sensual desire there, and does not fully understand the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to sensual desire there? ↩️
 One who possesses the path of non-returning, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendency to conceit there, but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to conceit there, and does not fully understand the underlying tendency to sensual desire there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to sensual desire either. ↩️
-Whoever does not fully understand the underlying tendency to sensual desire in a given place – does that person not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not fully understand the underlying tendency to sensual desire in a given place – does that person not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to sensual desire there, but does fully understand the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not fully understand the underlying tendency to sensual desire there, and does not fully understand the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to sensual desire, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to sensual desire there? ↩️
 One who possesses the path of non-returning, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendency to doubt there, but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in painful feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendency to sensual desire there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to sensual desire either. ↩️
@@ -11575,7 +11575,7 @@ One who possesses the path of non-returning, in the sense-pleasure element, in t
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to aversion there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to aversion there, and does not fully understand the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendency to conceit there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to conceit there, and does not fully understand the underlying tendency to aversion there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to aversion either. ↩️
-Whoever does not fully understand the underlying tendency to aversion in a given place – does that person not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not fully understand the underlying tendency to aversion in a given place – does that person not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to aversion there, but does fully understand the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not fully understand the underlying tendency to aversion there, and does not fully understand the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to aversion, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendency to doubt there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendency to aversion there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to aversion either. ↩️
@@ -11590,7 +11590,7 @@ One who possesses the path of non-returning, in painful feeling, does not fully 
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-255]]
 
-Whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to conceit there, but does fully understand the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not fully understand the underlying tendency to conceit there, and does not fully understand the underlying tendency to doubt there either. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to conceit there? ↩️
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendency to doubt there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendency to conceit there either. ↩️ Apart from one who possesses the highest path and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendency to conceit either. ↩️
@@ -11604,7 +11604,7 @@ One who possesses the highest path, in painful feeling, does not fully understan
 ![[1-SOURCES/Text/pi-6.md#^6-7-256]]
 
 (a) Whoever does not fully understand the underlying tendency to wrong view in a given place – does that person not fully understand the underlying tendency to doubt there? ↩️ Yes.
-(b) And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to wrong view there? Yes… ^6-7-256
+(b) And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendency to wrong view there? Yes…pe… ^6-7-256
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-257]]
 
@@ -11629,7 +11629,7 @@ One who possesses the highest path, in the sense-pleasure element, in three kind
 One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendencies to sensual desire and aversion there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendencies to sensual desire and aversion there, and does not fully understand the underlying tendency to conceit there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to conceit either. ↩️
 (b) And whoever does not fully understand the underlying tendency to conceit in a given place – does that person not fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to conceit and sensual desire there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendencies to conceit and aversion there, ↩️ but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to conceit there, and does not fully understand the underlying tendencies to sensual desire and aversion there either. ↩️ Apart from those possessing the two paths, the remaining persons, everywhere, do not fully understand the underlying tendency to conceit, and do not fully understand the underlying tendencies to sensual desire and aversion either. ↩️
-Whoever does not fully understand the underlying tendencies to sensual desire and aversion in a given place – does that person not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire and aversion in a given place – does that person not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendencies to sensual desire and aversion there, ↩️ but does fully understand the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not fully understand the underlying tendencies to sensual desire and aversion there, and does not fully understand the underlying tendency to doubt there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire and aversion, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendencies to sensual desire and aversion there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to doubt and sensual desire there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendencies to doubt and aversion there, ↩️ but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire and aversion there either. ↩️ Apart from one who possesses the path of non-returning and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendencies to sensual desire and aversion either. ↩️
@@ -11644,7 +11644,7 @@ One who possesses the path of non-returning, in painful feeling, does not fully 
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-260]]
 
-Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person not fully understand the underlying tendency to wrong view… to doubt there? ↩️
+Whoever does not fully understand the underlying tendencies to sensual desire, aversion and conceit in a given place – does that person not fully understand the underlying tendency to wrong view…pe… to doubt there? ↩️
 One at the eighth stage, in the sense-pleasure element, in three kinds of feeling, in the material-form element and in the immaterial element, does not fully understand the underlying tendencies to sensual desire, aversion and conceit there, ↩️ but does fully understand the underlying tendency to doubt there. ↩️ That same person, in what is not included in the realms, does not fully understand the underlying tendencies to sensual desire, aversion and conceit there, and does not fully understand the underlying tendency to doubt there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendencies to sensual desire, aversion and conceit, and do not fully understand the underlying tendency to doubt either. ↩️
 And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendencies to sensual desire, aversion and conceit there? ↩️
 One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to doubt, sensual desire and conceit there, ↩️ but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendencies to doubt, aversion and conceit there, but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion and conceit there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not fully understand the underlying tendencies to doubt, sensual desire and aversion there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion and conceit there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendencies to sensual desire, aversion and conceit either. ↩️
@@ -11660,7 +11660,7 @@ One who possesses the path of non-returning, in painful feeling, does not fully 
 
 (a) Whoever does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view in a given place – does that person not fully understand the underlying tendency to doubt there? ↩️ Yes.
 (b) And whoever does not fully understand the underlying tendency to doubt in a given place – does that person not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there? ↩️
-One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendencies to doubt, aversion, conceit and wrong view there, but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, ↩️ does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not fully understand the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, ↩️ do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view either… (Based on four.) ^6-7-261
+One who possesses the path of non-returning, in painful feeling, does not fully understand the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view there, but does fully understand the underlying tendency to aversion there. ↩️ That same person, in the sense-pleasure element, in two kinds of feeling, does not fully understand the underlying tendencies to doubt, aversion, conceit and wrong view there, but does fully understand the underlying tendency to sensual desire there. ↩️ That same person, in the material-form element, in the immaterial element and in what is not included in the realms, ↩️ does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ One who possesses the highest path, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, ↩️ does not fully understand the underlying tendencies to doubt, sensual desire, aversion and wrong view there, but does fully understand the underlying tendency to conceit there. ↩️ That same person, in painful feeling and in what is not included in the realms, does not fully understand the underlying tendency to doubt there, and does not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view there either. ↩️ Apart from those possessing the two paths and one at the eighth stage, the remaining persons, everywhere, ↩️ do not fully understand the underlying tendency to doubt, and do not fully understand the underlying tendencies to sensual desire, aversion, conceit and wrong view either…pe… (Based on four.) ^6-7-261
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-262]]
 
@@ -11692,10 +11692,10 @@ The section on full understanding. ^6-7-263
 (a) For whomever the underlying tendency to sensual desire is abandoned, is the underlying tendency to conceit abandoned for them? ↩️
 For a non-returner, the underlying tendency to sensual desire is abandoned, but the underlying tendency to conceit is not abandoned. For an arahant, the underlying tendency to sensual desire is abandoned, and the underlying tendency to conceit is abandoned too. ↩️
 (b) And for whomever the underlying tendency to conceit is abandoned, is the underlying tendency to sensual desire abandoned for them? Yes.
-For whomever the underlying tendency to sensual desire is abandoned, is the underlying tendency to wrong view… ↩️ to doubt abandoned for them? Yes.
+For whomever the underlying tendency to sensual desire is abandoned, is the underlying tendency to wrong view…pe… ↩️ to doubt abandoned for them? Yes.
 And for whomever the underlying tendency to doubt is abandoned, is the underlying tendency to sensual desire abandoned for them? ↩️
 For two kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendency to sensual desire is not abandoned. ↩️ For two kinds of person, the underlying tendency to doubt is abandoned, and the underlying tendency to sensual desire is abandoned too.
-For whomever the underlying tendency to sensual desire is abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance abandoned for them?
+For whomever the underlying tendency to sensual desire is abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance abandoned for them?
 For a non-returner, the underlying tendency to sensual desire is abandoned, but the underlying tendency to ignorance is not abandoned. ↩️ For an arahant, the underlying tendency to sensual desire is abandoned, and the underlying tendency to ignorance is abandoned too.
 And for whomever the underlying tendency to ignorance is abandoned, is the underlying tendency to sensual desire abandoned for them? Yes. ^6-7-264
 
@@ -11704,29 +11704,29 @@ And for whomever the underlying tendency to ignorance is abandoned, is the under
 (a) For whomever the underlying tendency to aversion is abandoned, is the underlying tendency to conceit abandoned for them?
 For a non-returner, the underlying tendency to aversion is abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendency to aversion is abandoned, and the underlying tendency to conceit is abandoned too.
 (b) And for whomever the underlying tendency to conceit is abandoned, is the underlying tendency to aversion abandoned for them? ↩️ Yes.
-For whomever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view… to doubt abandoned for them? ↩️ Yes.
+For whomever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them? ↩️ Yes.
 And for whomever the underlying tendency to doubt is abandoned, is the underlying tendency to aversion abandoned for them? ↩️
 For two kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendency to aversion is not abandoned. ↩️ For two kinds of person, the underlying tendency to doubt is abandoned, and the underlying tendency to aversion is abandoned too.
-For whomever the underlying tendency to aversion is abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance abandoned for them?
+For whomever the underlying tendency to aversion is abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance abandoned for them?
 For a non-returner, the underlying tendency to aversion is abandoned, but the underlying tendency to ignorance is not abandoned. ↩️ For an arahant, the underlying tendency to aversion is abandoned, and the underlying tendency to ignorance is abandoned too.
 And for whomever the underlying tendency to ignorance is abandoned, is the underlying tendency to aversion abandoned for them? Yes. ^6-7-265
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-266]]
 
-For whomever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view… to doubt abandoned for them? Yes. ↩️
+For whomever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to doubt is abandoned, is the underlying tendency to conceit abandoned for them?
 For three kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendency to doubt is abandoned, and the underlying tendency to conceit is abandoned too.
-For whomever the underlying tendency to conceit is abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance abandoned for them? Yes.
+For whomever the underlying tendency to conceit is abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance abandoned for them? Yes.
 And for whomever the underlying tendency to ignorance is abandoned, is the underlying tendency to conceit abandoned for them? Yes. ^6-7-266
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-267]]
 
 (a) For whomever the underlying tendency to wrong view is abandoned, is the underlying tendency to doubt abandoned for them? ↩️ Yes.
-(b) And for whomever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned for them? Yes… ^6-7-267
+(b) And for whomever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned for them? Yes…pe… ^6-7-267
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-268]]
 
-For whomever the underlying tendency to doubt is abandoned, is the underlying tendency to desire for existence… to ignorance abandoned for them? ↩️
+For whomever the underlying tendency to doubt is abandoned, is the underlying tendency to desire for existence…pe… to ignorance abandoned for them? ↩️
 For three kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendency to ignorance is not abandoned. ↩️ For an arahant, the underlying tendency to doubt is abandoned, and the underlying tendency to ignorance is abandoned too.
 And for whomever the underlying tendency to ignorance is abandoned, is the underlying tendency to doubt abandoned for them? Yes. ^6-7-268
 
@@ -11740,30 +11740,30 @@ And for whomever the underlying tendency to ignorance is abandoned, is the under
 (a) For whomever the underlying tendencies to sensual desire and aversion are abandoned [variant: pahīno (Sī., Ka.) anusayavārena pana na sameti], is the underlying tendency to conceit abandoned for them? ↩️
 For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to conceit is abandoned too.
 (b) And for whomever the underlying tendency to conceit is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? ↩️ Yes.
-For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view… to doubt abandoned for them? ↩️ Yes.
+For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them? ↩️ Yes.
 And for whomever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? ↩️
 For two kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendencies to sensual desire and aversion are not abandoned. ↩️ For two kinds of person, the underlying tendency to doubt is abandoned, and the underlying tendencies to sensual desire and aversion are abandoned too. ↩️
-For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence… to ignorance abandoned for them? ↩️
+For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence…pe… to ignorance abandoned for them? ↩️
 For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, but the underlying tendency to ignorance is not abandoned. For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to ignorance is abandoned too. ↩️
 And for whomever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? Yes. (Based on two.) ^6-7-270
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-271]]
 
-For whomever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view… to doubt abandoned for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion and conceit abandoned for them? ↩️
 For two kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendencies to sensual desire, aversion and conceit are not abandoned. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire and aversion are abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendency to doubt is abandoned, and the underlying tendencies to sensual desire, aversion and conceit are abandoned too. ↩️
-For whomever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to desire for existence… to ignorance abandoned for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to desire for existence…pe… to ignorance abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire, aversion and conceit abandoned for them? Yes. (Based on three.) ^6-7-271
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-272]]
 
 (a) For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view are abandoned, is the underlying tendency to doubt abandoned for them? Yes. ↩️
 (b) And for whomever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view abandoned for them? ↩️
-For two kinds of person, the underlying tendencies to doubt and wrong view are abandoned, but the underlying tendencies to sensual desire, aversion and conceit are not abandoned. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire, aversion and wrong view are abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendency to doubt is abandoned, and the underlying tendencies to sensual desire, aversion, conceit and wrong view are abandoned too… (Based on four.) ^6-7-272
+For two kinds of person, the underlying tendencies to doubt and wrong view are abandoned, but the underlying tendencies to sensual desire, aversion and conceit are not abandoned. ↩️ For a non-returner, the underlying tendencies to doubt, sensual desire, aversion and wrong view are abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendency to doubt is abandoned, and the underlying tendencies to sensual desire, aversion, conceit and wrong view are abandoned too…pe… (Based on four.) ^6-7-272
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-273]]
 
-For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt are abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance abandoned for them? Yes.
+For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt are abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance abandoned for them? Yes.
 And for whomever the underlying tendency to ignorance is abandoned, ↩️ are the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt abandoned for them? Yes. (Based on five.) ^6-7-273
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-274]]
@@ -11782,7 +11782,7 @@ It is not to be called either "abandoned" or "not abandoned".
 (a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to conceit abandoned there? Yes. ↩️
 (b) And wherever the underlying tendency to conceit is abandoned, is the underlying tendency to sensual desire abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to conceit is abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is abandoned there, and the underlying tendency to sensual desire is abandoned there too.
-Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to wrong view… ↩️ to doubt abandoned there? Yes.
+Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to wrong view…pe… ↩️ to doubt abandoned there? Yes.
 And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to sensual desire abandoned there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is abandoned there, and the underlying tendency to sensual desire is abandoned there too. ↩️
 (a) Wherever the underlying tendency to sensual desire is abandoned, is the underlying tendency to desire for existence abandoned there?
@@ -11799,7 +11799,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 It is not to be called either "abandoned" or "not abandoned". ↩️
 (b) And wherever the underlying tendency to conceit is abandoned, is the underlying tendency to aversion abandoned there?
 It is not to be called either "abandoned" or "not abandoned". ↩️
-Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view… to doubt abandoned there? Yes. ↩️
+Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? Yes. ↩️
 And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to aversion abandoned there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". In painful feeling, the underlying tendency to doubt is abandoned there, and the underlying tendency to aversion is abandoned there too. ↩️
 (a) Wherever the underlying tendency to aversion is abandoned, is the underlying tendency to desire for existence abandoned there?
@@ -11812,7 +11812,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-277]]
 
-Wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view… to doubt abandoned there? Yes. ↩️
+Wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? Yes. ↩️
 And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to conceit abandoned there? ↩️
 In painful feeling, the underlying tendency to doubt is abandoned there; the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, and the underlying tendency to conceit is abandoned there too. ↩️
 (a) Wherever the underlying tendency to conceit is abandoned, is the underlying tendency to desire for existence abandoned there?
@@ -11825,7 +11825,7 @@ In painful feeling, the underlying tendency to ignorance is abandoned there; the
 ![[1-SOURCES/Text/pi-6.md#^6-7-278]]
 
 (a) Wherever the underlying tendency to wrong view is abandoned, is the underlying tendency to doubt abandoned there? ↩️ Yes.
-(b) And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned there? Yes… ^6-7-278
+(b) And wherever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned there? Yes…pe… ^6-7-278
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-279]]
 
@@ -11846,7 +11846,7 @@ In the sense-pleasure element, in three kinds of feeling, the underlying tendenc
 (a) Wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to conceit abandoned there? ↩️ There is no such case.
 (b) And wherever the underlying tendency to conceit is abandoned, are the underlying tendencies to sensual desire and aversion abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to conceit is abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire are abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️
-Wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view… to doubt abandoned there? ↩️ There is no such case.
+Wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? ↩️ There is no such case.
 And wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire and aversion abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire are abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt and aversion are abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️
 (a) Wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence abandoned there? There is no such case. ↩️
@@ -11858,7 +11858,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-282]]
 
-Wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view… to doubt abandoned there? There is no such case. ↩️
+Wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned there? There is no such case. ↩️
 And wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion and conceit abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit are abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit are abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt and aversion are abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️
 (a) Wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to desire for existence abandoned there? There is no such case. ↩️
@@ -11872,7 +11872,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 (a) Wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view are abandoned, is the underlying tendency to doubt abandoned there? There is no such case. ↩️
 (b) And wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view abandoned there? ↩️
-In the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"… (Based on four.) ^6-7-283
+In the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"…pe… (Based on four.) ^6-7-283
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-284]]
 
@@ -11922,7 +11922,7 @@ For an arahant, in painful feeling, in the material-form element and in the imma
 It is not to be called either "abandoned" or "not abandoned". ↩️
 (b) And for whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to aversion abandoned for them there?
 It is not to be called either "abandoned" or "not abandoned". ↩️
-For whomever and wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view… to doubt abandoned for them there? Yes. ↩️
+For whomever and wherever the underlying tendency to aversion is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? Yes. ↩️
 And for whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to aversion abandoned for them there? ↩️
 For two kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, but the underlying tendency to aversion is not abandoned there. ↩️ For two kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, and the underlying tendency to aversion is abandoned there too. ↩️
 (a) For whomever and wherever the underlying tendency to aversion is abandoned, is the underlying tendency to desire for existence abandoned for them there?
@@ -11936,7 +11936,7 @@ For an arahant, in the sense-pleasure element, in two kinds of feeling, in the m
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-288]]
 
-For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view… to doubt abandoned for them there? Yes. ↩️
+For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? Yes. ↩️
 And for whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to conceit abandoned for them there? ↩️
 For three kinds of person, in painful feeling, the underlying tendency to doubt is abandoned there; the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, but the underlying tendency to conceit is not abandoned there. ↩️ For an arahant, in painful feeling, the underlying tendency to doubt is abandoned there; ↩️ the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, and the underlying tendency to conceit is abandoned there too. ↩️
 (a) For whomever and wherever the underlying tendency to conceit is abandoned, is the underlying tendency to desire for existence abandoned for them there? ↩️
@@ -11949,7 +11949,7 @@ For an arahant, in painful feeling, the underlying tendency to ignorance is aban
 ![[1-SOURCES/Text/pi-6.md#^6-7-289]]
 
 (a) For whomever and wherever the underlying tendency to wrong view is abandoned, is the underlying tendency to doubt abandoned for them there? ↩️ Yes.
-(b) And for whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned for them there? Yes… ^6-7-289
+(b) And for whomever and wherever the underlying tendency to doubt is abandoned, is the underlying tendency to wrong view abandoned for them there? Yes…pe… ^6-7-289
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-290]]
 
@@ -11971,7 +11971,7 @@ For an arahant, in the sense-pleasure element, in three kinds of feeling, the un
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to conceit abandoned for them there? ↩️ There is no such case.
 (b) And for whomever and wherever the underlying tendency to conceit is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them there? ↩️
 For an arahant, in the material-form element and in the immaterial element, the underlying tendency to conceit is abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire are abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️
-For whomever and wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view… to doubt abandoned for them there? ↩️ There is no such case.
+For whomever and wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? ↩️ There is no such case.
 And for whomever and wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them there? ↩️
 For two kinds of person, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is abandoned there, but the underlying tendency to sensual desire is not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, but the underlying tendency to aversion is not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ For two kinds of person, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire are abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendencies to doubt and aversion are abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence abandoned for them there? There is no such case. ↩️
@@ -11983,7 +11983,7 @@ For an arahant, in the material-form element and in the immaterial element, the 
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-293]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view… to doubt abandoned for them there? There is no such case. ↩️
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them there? There is no such case. ↩️
 And for whomever and wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion and conceit abandoned for them there? ↩️
 For two kinds of person, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, but the underlying tendency to conceit is not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is abandoned there, ↩️ but the underlying tendencies to sensual desire and conceit are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendency to doubt is abandoned there, but the underlying tendency to aversion is not abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For a non-returner, in the material-form element and in the immaterial element, the underlying tendency to doubt is abandoned there, ↩️ but the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire are abandoned there, ↩️ but the underlying tendency to conceit is not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion are abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For an arahant, in the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit are abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit are abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion are abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are abandoned, is the underlying tendency to desire for existence abandoned for them there? There is no such case. ↩️
@@ -11997,7 +11997,7 @@ For an arahant, in the material-form element and in the immaterial element, the 
 
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view are abandoned, is the underlying tendency to doubt abandoned for them there? ↩️ There is no such case.
 (b) And for whomever and wherever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view abandoned for them there? ↩️
-For two kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendencies to sensual desire and conceit are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendency to aversion is not abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For a non-returner, in the material-form element and in the immaterial element, ↩️ the underlying tendencies to doubt and wrong view are abandoned there, but the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, ↩️ sensual desire and wrong view are abandoned there, but the underlying tendency to conceit is not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For an arahant, in the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"… (Based on four.) ^6-7-294
+For two kinds of person, in the material-form element and in the immaterial element, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendencies to sensual desire and conceit are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in painful feeling, the underlying tendencies to doubt and wrong view are abandoned there, ↩️ but the underlying tendency to aversion is not abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For a non-returner, in the material-form element and in the immaterial element, ↩️ the underlying tendencies to doubt and wrong view are abandoned there, but the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, ↩️ sensual desire and wrong view are abandoned there, but the underlying tendency to conceit is not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️ For an arahant, in the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"…pe… (Based on four.) ^6-7-294
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-295]]
 
@@ -12026,10 +12026,10 @@ The positive part of the section on what is abandoned. ^6-7-296
 (a) For whomever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to conceit not abandoned for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to sensual desire not abandoned for them? ↩️
 For a non-returner, the underlying tendency to conceit is not abandoned, but the underlying tendency to sensual desire is abandoned. For three kinds of person, the underlying tendency to conceit is not abandoned, and the underlying tendency to sensual desire is not abandoned either. ↩️
-For whomever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them?
+For whomever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them?
 For two kinds of person, the underlying tendency to sensual desire is not abandoned, but the underlying tendency to doubt is abandoned. ↩️ For an ordinary person, the underlying tendency to sensual desire is not abandoned, and the underlying tendency to doubt is not abandoned either. ↩️
 And for whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to sensual desire not abandoned for them? Yes. ↩️
-For whomever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to desire for existence… to ignorance not abandoned for them? Yes. ↩️
+For whomever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is not abandoned, is the underlying tendency to sensual desire not abandoned for them?
 For a non-returner, the underlying tendency to ignorance is not abandoned, but the underlying tendency to sensual desire is abandoned. ↩️ For three kinds of person, the underlying tendency to ignorance is not abandoned, and the underlying tendency to sensual desire is not abandoned either. ^6-7-297
 
@@ -12038,29 +12038,29 @@ For a non-returner, the underlying tendency to ignorance is not abandoned, but t
 (a) For whomever the underlying tendency to aversion is not abandoned, is the underlying tendency to conceit not abandoned for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to aversion not abandoned for them? ↩️
 For a non-returner, the underlying tendency to conceit is not abandoned, but the underlying tendency to aversion is abandoned. For three kinds of person, the underlying tendency to conceit is not abandoned, and the underlying tendency to aversion is not abandoned either. ↩️
-For whomever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them?
+For whomever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them?
 For two kinds of person, the underlying tendency to aversion is not abandoned, but the underlying tendency to doubt is abandoned. ↩️ For an ordinary person, the underlying tendency to aversion is not abandoned, and the underlying tendency to doubt is not abandoned either. ↩️
 And for whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to aversion not abandoned for them? Yes. ↩️
-For whomever the underlying tendency to aversion is not abandoned, is the underlying tendency to desire for existence… to ignorance not abandoned for them? Yes. ↩️
+For whomever the underlying tendency to aversion is not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is not abandoned, is the underlying tendency to aversion not abandoned for them?
 For a non-returner, the underlying tendency to ignorance is not abandoned, but the underlying tendency to aversion is abandoned. ↩️ For three kinds of person, the underlying tendency to ignorance is not abandoned, and the underlying tendency to aversion is not abandoned either. ^6-7-298
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-299]]
 
-For whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them?
+For whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them?
 For three kinds of person, the underlying tendency to conceit is not abandoned, ↩️ but the underlying tendency to doubt is abandoned. For an ordinary person, the underlying tendency to conceit is not abandoned, and the underlying tendency to doubt is not abandoned either. ↩️
 And for whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to conceit not abandoned for them? Yes.
-For whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance not abandoned for them? Yes.
+For whomever the underlying tendency to conceit is not abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance not abandoned for them? Yes.
 And for whomever the underlying tendency to ignorance is not abandoned, is the underlying tendency to conceit not abandoned for them? Yes. ^6-7-299
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-300]]
 
 (a) For whomever the underlying tendency to wrong view is not abandoned, is the underlying tendency to doubt not abandoned for them? ↩️ Yes.
-(b) And for whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned for them? Yes… ^6-7-300
+(b) And for whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned for them? Yes…pe… ^6-7-300
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-301]]
 
-For whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to desire for existence… to ignorance not abandoned for them? Yes. ↩️
+For whomever the underlying tendency to doubt is not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is not abandoned, is the underlying tendency to doubt not abandoned for them?
 For three kinds of person, the underlying tendency to ignorance is not abandoned, ↩️ but the underlying tendency to doubt is abandoned. For an ordinary person, the underlying tendency to ignorance is not abandoned, and the underlying tendency to doubt is not abandoned either. ^6-7-301
 
@@ -12074,30 +12074,30 @@ For three kinds of person, the underlying tendency to ignorance is not abandoned
 (a) For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to conceit not abandoned for them? ↩️ Yes.
 (b) And for whomever the underlying tendency to conceit is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them? ↩️
 For a non-returner, the underlying tendency to conceit is not abandoned, but the underlying tendencies to sensual desire and aversion are abandoned. ↩️ For three kinds of person, the underlying tendency to conceit is not abandoned, and the underlying tendencies to sensual desire and aversion are not abandoned either. ↩️
-For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them? ↩️
+For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them? ↩️
 For two kinds of person, the underlying tendencies to sensual desire and aversion are not abandoned, but the underlying tendency to doubt is abandoned. ↩️ For an ordinary person, the underlying tendencies to sensual desire and aversion are not abandoned, and the underlying tendency to doubt is not abandoned either. ↩️
 And for whomever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them? Yes. ↩️
-For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence… to ignorance not abandoned for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them? ↩️
 For a non-returner, the underlying tendency to ignorance is not abandoned, but the underlying tendencies to sensual desire and aversion are abandoned. ↩️ For three kinds of person, the underlying tendency to ignorance is not abandoned, and the underlying tendencies to sensual desire and aversion are not abandoned either. (Based on two.) ^6-7-303
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-304]]
 
-For whomever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them? ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them? ↩️
 For two kinds of person, the underlying tendencies to sensual desire, aversion and conceit are not abandoned, but the underlying tendency to doubt is abandoned. ↩️ For an ordinary person, the underlying tendencies to sensual desire, aversion and conceit are not abandoned, and the underlying tendency to doubt is not abandoned either. ↩️
 And for whomever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion and conceit not abandoned for them? Yes. ↩️
-For whomever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to desire for existence… to ignorance not abandoned for them? Yes. ↩️
+For whomever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to desire for existence…pe… to ignorance not abandoned for them? Yes. ↩️
 And for whomever the underlying tendency to ignorance is not abandoned, are the underlying tendencies to sensual desire, aversion and conceit not abandoned for them? ↩️
 For a non-returner, the underlying tendencies to ignorance and conceit are not abandoned, but the underlying tendencies to sensual desire and aversion are abandoned. ↩️ For three kinds of person, the underlying tendency to ignorance is not abandoned, and the underlying tendencies to sensual desire, aversion and conceit are not abandoned either. (Based on three.) ^6-7-304
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-305]]
 
 (a) For whomever the underlying tendencies to sensual desire, aversion, conceit and wrong view are not abandoned, is the underlying tendency to doubt not abandoned for them? ↩️ Yes.
-(b) And for whomever the underlying tendency to doubt is not abandoned, ↩️ are the underlying tendencies to sensual desire, aversion, conceit and wrong view not abandoned for them? Yes… (Based on four.) ^6-7-305
+(b) And for whomever the underlying tendency to doubt is not abandoned, ↩️ are the underlying tendencies to sensual desire, aversion, conceit and wrong view not abandoned for them? Yes…pe… (Based on four.) ^6-7-305
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-306]]
 
-For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt are not abandoned, is the underlying tendency to desire for existence… ↩️ to ignorance not abandoned for them? Yes.
+For whomever the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt are not abandoned, is the underlying tendency to desire for existence…pe… ↩️ to ignorance not abandoned for them? Yes.
 And for whomever the underlying tendency to ignorance is not abandoned, are the underlying tendencies to sensual desire, ↩️ aversion, conceit, wrong view and doubt not abandoned for them?
 For a non-returner, the underlying tendencies to ignorance and conceit are not abandoned, ↩️ but the underlying tendencies to sensual desire, aversion, wrong view and doubt are abandoned. ↩️ For two kinds of person, the underlying tendencies to ignorance, sensual desire, aversion and conceit are not abandoned, ↩️ but the underlying tendencies to wrong view and doubt are abandoned. For an ordinary person, the underlying tendency to ignorance is not abandoned; ↩️ the underlying tendencies to sensual desire, aversion, conceit, wrong view and doubt are not abandoned. (Based on five.) ^6-7-306
 
@@ -12118,7 +12118,7 @@ It is not to be called either "abandoned" or "not abandoned".
 (a) Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to conceit not abandoned there? Yes. ↩️
 (b) And wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to sensual desire not abandoned there?
 In the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; ↩️ the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, and the underlying tendency to sensual desire is not abandoned there either. ↩️
-Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned there? Yes. ↩️
+Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? Yes. ↩️
 And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to sensual desire not abandoned there? ↩️
 In painful feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to sensual desire is not abandoned there either. ↩️
 (a) Wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to desire for existence not abandoned there?
@@ -12135,7 +12135,7 @@ In painful feeling, in the material-form element and in the immaterial element, 
 It is not to be called either "abandoned" or "not abandoned". ↩️
 (b) And wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to aversion not abandoned there?
 It is not to be called either "abandoned" or "not abandoned". ↩️
-Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned there? Yes. ↩️
+Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? Yes. ↩️
 And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to aversion not abandoned there? ↩️
 In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". In painful feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to aversion is not abandoned there either. ↩️
 (a) Wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to desire for existence not abandoned there? ↩️
@@ -12148,7 +12148,7 @@ In the sense-pleasure element, in two kinds of feeling, in the material-form ele
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-310]]
 
-Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned there? Yes. ↩️
+Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? Yes. ↩️
 And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to conceit not abandoned there?
 In painful feeling, the underlying tendency to doubt is not abandoned there; ↩️ the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". In the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, and the underlying tendency to conceit is not abandoned there either. ↩️
 (a) Wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to desire for existence not abandoned there? ↩️
@@ -12161,7 +12161,7 @@ In painful feeling, the underlying tendency to ignorance is not abandoned there;
 ![[1-SOURCES/Text/pi-6.md#^6-7-311]]
 
 (a) Wherever the underlying tendency to wrong view is not abandoned, is the underlying tendency to doubt not abandoned there? ↩️ Yes.
-(b) And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned there? Yes…
+(b) And wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned there? Yes…pe…
 9 ^6-7-311
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-312]]
@@ -12183,7 +12183,7 @@ In the sense-pleasure element, in three kinds of feeling, the underlying tendenc
 (a) Wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to conceit not abandoned there? ↩️ There is no such case.
 (b) And wherever the underlying tendency to conceit is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️
-Wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned there? ↩️ There is no such case.
+Wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? ↩️ There is no such case.
 And wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt and aversion are not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️
 Wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence not abandoned there? There is no such case. ↩️
@@ -12194,7 +12194,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-315]]
 
-Wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned there? There is no such case. ↩️
+Wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned there? There is no such case. ↩️
 And wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion and conceit not abandoned there? ↩️
 In the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit are not abandoned there; the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit are not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt and aversion are not abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️
 (a) Wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to desire for existence not abandoned there? There is no such case. ↩️
@@ -12208,7 +12208,7 @@ In the material-form element and in the immaterial element, the underlying tende
 
 (a) Wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view are not abandoned, is the underlying tendency to doubt not abandoned there? There is no such case. ↩️
 (b) And wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view not abandoned there? ↩️
-In the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt, aversion and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"… (Based on four.) ^6-7-316
+In the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ In the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire, conceit and wrong view are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ In painful feeling, the underlying tendencies to doubt, aversion and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"…pe… (Based on four.) ^6-7-316
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-317]]
 
@@ -12236,7 +12236,7 @@ It is not to be called either "abandoned" or "not abandoned".
 (a) For whomever and wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to conceit not abandoned for them there? ↩️ Yes.
 (b) And for whomever and wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to sensual desire not abandoned for them there? ↩️
 For a non-returner, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, but the underlying tendency to sensual desire is abandoned there. ↩️ For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, and the underlying tendency to sensual desire is not abandoned there either. ↩️
-For whomever and wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them there? ↩️
+For whomever and wherever the underlying tendency to sensual desire is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? ↩️
 For two kinds of person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to sensual desire is not abandoned there, but the underlying tendency to doubt is abandoned there. ↩️ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to sensual desire is not abandoned there, and the underlying tendency to doubt is not abandoned there either. ↩️
 And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to sensual desire not abandoned for them there? ↩️
 For an ordinary person, in painful feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to sensual desire is not abandoned there either. ↩️
@@ -12254,7 +12254,7 @@ For a non-returner, in painful feeling, in the material-form element and in the 
 It is not to be called either "abandoned" or "not abandoned". ↩️
 (b) And for whomever and wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to aversion not abandoned for them there?
 It is not to be called either "abandoned" or "not abandoned". ↩️
-(a) For whomever and wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them there? ↩️
+(a) For whomever and wherever the underlying tendency to aversion is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? ↩️
 For two kinds of person, in painful feeling, the underlying tendency to aversion is not abandoned there, but the underlying tendency to doubt is abandoned there. ↩️ For an ordinary person, in painful feeling, the underlying tendency to aversion is not abandoned there, and the underlying tendency to doubt is not abandoned there either. ↩️
 (b) And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to aversion not abandoned for them there? ↩️
 For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". For that same person, in painful feeling, the underlying tendency to doubt is not abandoned there, and the underlying tendency to aversion is not abandoned there either. ↩️
@@ -12268,7 +12268,7 @@ For a non-returner, in the sense-pleasure element, in two kinds of feeling, in t
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-321]]
 
-For whomever and wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them there? ↩️
+For whomever and wherever the underlying tendency to conceit is not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? ↩️
 For three kinds of person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there, but the underlying tendency to doubt is abandoned there. ↩️ For an ordinary person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there, and the underlying tendency to doubt is not abandoned there either. ↩️
 And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to conceit not abandoned for them there? ↩️
 For an ordinary person, in painful feeling, the underlying tendency to doubt is not abandoned there; the underlying tendency to conceit is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there, and the underlying tendency to conceit is not abandoned there either. ↩️
@@ -12282,7 +12282,7 @@ For four kinds of person, in painful feeling, the underlying tendency to ignoran
 ![[1-SOURCES/Text/pi-6.md#^6-7-322]]
 
 (a) For whomever and wherever the underlying tendency to wrong view is not abandoned, is the underlying tendency to doubt not abandoned for them there? ↩️ Yes.
-(b) And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned for them there? Yes… ^6-7-322
+(b) And for whomever and wherever the underlying tendency to doubt is not abandoned, is the underlying tendency to wrong view not abandoned for them there? Yes…pe… ^6-7-322
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-323]]
 
@@ -12305,7 +12305,7 @@ For four kinds of person, in the sense-pleasure element, ↩️ in three kinds o
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to conceit not abandoned for them there? ↩️ There is no such case.
 (b) And for whomever and wherever the underlying tendency to conceit is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them there? ↩️
 For a non-returner, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendency to conceit is not abandoned there, but the underlying tendency to sensual desire is abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For three kinds of person, in the material-form element and in the immaterial element, the underlying tendency to conceit is not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For those same persons, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to conceit and sensual desire are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️
-For whomever and wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them there? ↩️ There is no such case.
+For whomever and wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? ↩️ There is no such case.
 And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire and aversion not abandoned for them there? ↩️
 For an ordinary person, in the material-form element and in the immaterial element, the underlying tendency to doubt is not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt and sensual desire are not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion are not abandoned there; the underlying tendency to sensual desire is not to be called either "abandoned" or "not abandoned". ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire and aversion are not abandoned, is the underlying tendency to desire for existence not abandoned for them there? ↩️ There is no such case.
@@ -12317,7 +12317,7 @@ For a non-returner, in the material-form element and in the immaterial element, 
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-326]]
 
-For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view… to doubt not abandoned for them there? There is no such case. ↩️
+For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to wrong view…pe… to doubt not abandoned for them there? There is no such case. ↩️
 And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion and conceit not abandoned for them there? ↩️
 For an ordinary person, in the material-form element and in the immaterial element, the underlying tendencies to doubt and conceit are not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, sensual desire and conceit are not abandoned there; ↩️ the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt and aversion are not abandoned there; the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned". ↩️
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion and conceit are not abandoned, is the underlying tendency to desire for existence not abandoned for them there? There is no such case. ↩️
@@ -12331,7 +12331,7 @@ For a non-returner, in the material-form element and in the immaterial element, 
 
 (a) For whomever and wherever the underlying tendencies to sensual desire, aversion, conceit and wrong view are not abandoned, is the underlying tendency to doubt not abandoned for them there? ↩️ There is no such case.
 (b) And for whomever and wherever the underlying tendency to doubt is not abandoned, are the underlying tendencies to sensual desire, aversion, conceit and wrong view not abandoned for them there? ↩️
-For an ordinary person, in the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"… (Based on four.) ^6-7-327
+For an ordinary person, in the material-form element and in the immaterial element, the underlying tendencies to doubt, conceit and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and aversion are not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in the sense-pleasure element, in two kinds of feeling, the underlying tendencies to doubt, ↩️ sensual desire, conceit and wrong view are not abandoned there; the underlying tendency to aversion is not to be called either "abandoned" or "not abandoned". ↩️ For that same person, in painful feeling, the underlying tendencies to doubt, aversion and wrong view are not abandoned there; ↩️ the underlying tendencies to sensual desire and conceit are not to be called either "abandoned" or "not abandoned"…pe… (Based on four.) ^6-7-327
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-328]]
 
@@ -13021,13 +13021,13 @@ Homage to the Blessed One, the arahant, the Fully Awakened Buddha ^6-7-349
 
 ![[1-SOURCES/Text/pi-6.md#^6-8-61]]
 
-For whomever consciousness with lust arises… consciousness without lust… consciousness with hatred… consciousness without hatred… ↩️ consciousness with delusion… consciousness without delusion… ↩️ contracted consciousness… scattered consciousness… exalted consciousness… unexalted consciousness… ↩️ surpassable consciousness… unsurpassable consciousness… concentrated consciousness… ↩️ unconcentrated consciousness… liberated consciousness… unliberated consciousness arises…? ^6-8-61
+For whomever consciousness with lust arises…pe… consciousness without lust… consciousness with hatred… consciousness without hatred… ↩️ consciousness with delusion… consciousness without delusion… ↩️ contracted consciousness… scattered consciousness… exalted consciousness… unexalted consciousness… ↩️ surpassable consciousness… unsurpassable consciousness… concentrated consciousness… ↩️ unconcentrated consciousness… liberated consciousness… unliberated consciousness arises…? ^6-8-61
 
 ##### Special Case: Mixed with Consciousness in the Abhidhamma ^6-8-7-16-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-8-62]]
 
-For whomever wholesome consciousness arises… unwholesome consciousness… indeterminate consciousness… ↩️ consciousness associated with pleasant feeling arises…?
+For whomever wholesome consciousness arises…pe… unwholesome consciousness… indeterminate consciousness… ↩️ consciousness associated with pleasant feeling arises…?
 (In this way the method should be drawn out up to "with conflict" and "without conflict".) ↩️
 (a) For whomever consciousness without conflict arises but does not cease, will consciousness without conflict cease and not arise for them? ↩️
 (b) And for whomever consciousness without conflict will cease but will not arise, does consciousness without conflict arise and not cease for them? ^6-8-62
@@ -13566,19 +13566,19 @@ Past consciousness will not cease, but has ceased. ↩️ Consciousness at the m
 ![[1-SOURCES/Text/pi-6.md#^6-8-114]]
 
 For whomever consciousness with lust arises but does not cease, will consciousness with lust cease and not arise for them? ↩️
-At the moment of arising of the final consciousness with lust, consciousness with lust arises but does not cease, ↩️ will cease but will not arise. For the others, at the moment of arising of consciousness with lust… ^6-8-114
+At the moment of arising of the final consciousness with lust, consciousness with lust arises but does not cease, ↩️ will cease but will not arise. For the others, at the moment of arising of consciousness with lust…pe… ^6-8-114
 
 ##### Special Case: Mixed with Consciousness in the Abhidhamma ^6-8-14-7-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-8-115]]
 
 For whomever wholesome consciousness arises but does not cease, will wholesome consciousness cease and not arise for them? ↩️
-At the moment of arising of the final wholesome consciousness, wholesome consciousness arises but does not cease, will cease but will not arise. ↩️ For the others, at the moment of arising of wholesome consciousness…
-And for whomever…? Yes… ^6-8-115
+At the moment of arising of the final wholesome consciousness, wholesome consciousness arises but does not cease, will cease but will not arise. ↩️ For the others, at the moment of arising of wholesome consciousness…pe…
+And for whomever…pe…? Yes…pe… ^6-8-115
 
 ![[1-SOURCES/Text/pi-6.md#^6-8-116]]
 
-For whomever unwholesome consciousness arises but does not cease… For whomever indeterminate consciousness arises but does not cease…
+For whomever unwholesome consciousness arises but does not cease…pe… For whomever indeterminate consciousness arises but does not cease…pe…
 (The three sets of pairs – ↩️ the Pairs on Roots, the Pairs on Consciousness and the Pairs on Phenomena – go as far as "with conflict" and "without conflict".)
 The Pairs on Consciousness are complete. ^6-8-116
 
@@ -14231,7 +14231,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-71]]
 
-Wherever wholesome phenomena arise, have unwholesome phenomena arisen there?… ^6-9-71
+Wherever wholesome phenomena arise, have unwholesome phenomena arisen there?…pe… ^6-9-71
 
 ##### (c) Positive: Person and Place ^6-9-15-3-0
 
@@ -14268,7 +14268,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-76]]
 
-Wherever wholesome phenomena do not arise, have unwholesome phenomena not arisen there?… ^6-9-76
+Wherever wholesome phenomena do not arise, have unwholesome phenomena not arisen there?…pe… ^6-9-76
 
 ##### (f) Negative: Person and Place ^6-9-15-6-0
 
@@ -14311,7 +14311,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-81]]
 
-Wherever wholesome phenomena arise, will unwholesome phenomena arise there?… ^6-9-81
+Wherever wholesome phenomena arise, will unwholesome phenomena arise there?…pe… ^6-9-81
 
 ##### (c) Positive: Person and Place ^6-9-16-3-0
 
@@ -14353,7 +14353,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-86]]
 
-Wherever wholesome phenomena do not arise, will unwholesome phenomena not arise there?… ^6-9-86
+Wherever wholesome phenomena do not arise, will unwholesome phenomena not arise there?…pe… ^6-9-86
 
 ##### (f) Negative: Person and Place ^6-9-16-6-0
 
@@ -14396,7 +14396,7 @@ For those possessing the final consciousness, unwholesome phenomena have arisen,
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-91]]
 
-Wherever wholesome phenomena have arisen, will unwholesome phenomena arise there?… ^6-9-91
+Wherever wholesome phenomena have arisen, will unwholesome phenomena arise there?…pe… ^6-9-91
 
 ##### (c) Positive: Person and Place ^6-9-17-3-0
 
@@ -14436,7 +14436,7 @@ For those in the Pure Abodes while the second consciousness is occurring, ↩️
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-96]]
 
-Wherever wholesome phenomena have not arisen, will unwholesome phenomena not arise there?… ^6-9-96
+Wherever wholesome phenomena have not arisen, will unwholesome phenomena not arise there?…pe… ^6-9-96
 
 ##### (f) Negative: Person and Place ^6-9-17-6-0
 
@@ -14681,7 +14681,7 @@ For those possessing the highest path, arahants and those who will attain the hi
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-125]]
 
-Wherever wholesome phenomena will cease, will unwholesome phenomena cease there?… ^6-9-125
+Wherever wholesome phenomena will cease, will unwholesome phenomena cease there?…pe… ^6-9-125
 
 ##### (c) Positive: Person and Place ^6-9-21-3-0
 
@@ -14721,7 +14721,7 @@ For those possessing the highest path, arahants and those who will attain the hi
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-130]]
 
-Wherever wholesome phenomena will not cease, will unwholesome phenomena not cease there?… ^6-9-130
+Wherever wholesome phenomena will not cease, will unwholesome phenomena not cease there?…pe… ^6-9-130
 
 ##### (f) Negative: Person and Place ^6-9-21-6-0
 
@@ -14763,7 +14763,7 @@ For everyone, at the moment of arising of consciousness, ↩️ at the moment of
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-135]]
 
-Wherever wholesome phenomena cease, have unwholesome phenomena ceased there?…
+Wherever wholesome phenomena cease, have unwholesome phenomena ceased there?…pe…
 (c) Positive: Person and Place ^6-9-135
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-136]]
@@ -14799,7 +14799,7 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-140]]
 
-Wherever wholesome phenomena do not cease, have unwholesome phenomena not ceased there?… ^6-9-140
+Wherever wholesome phenomena do not cease, have unwholesome phenomena not ceased there?…pe… ^6-9-140
 
 ##### (f) Negative: Person and Place ^6-9-22-5-0
 
@@ -14842,7 +14842,7 @@ For everyone, at the moment of arising of consciousness, ↩️ at the moment of
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-145]]
 
-Wherever wholesome phenomena cease, will unwholesome phenomena cease there?… ^6-9-145
+Wherever wholesome phenomena cease, will unwholesome phenomena cease there?…pe… ^6-9-145
 
 ##### (c) Positive: Person and Place ^6-9-23-3-0
 
@@ -14884,7 +14884,7 @@ For everyone, at the moment of arising of consciousness, at the moment of dissol
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-150]]
 
-Wherever wholesome phenomena do not cease, will unwholesome phenomena not cease there?… ^6-9-150
+Wherever wholesome phenomena do not cease, will unwholesome phenomena not cease there?…pe… ^6-9-150
 
 ##### (f) Negative: Person and Place ^6-9-23-6-0
 
@@ -14927,7 +14927,7 @@ At the moment of dissolution of the final consciousness, unwholesome phenomena h
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-155]]
 
-Wherever wholesome phenomena have ceased, will unwholesome phenomena cease there?… ^6-9-155
+Wherever wholesome phenomena have ceased, will unwholesome phenomena cease there?…pe… ^6-9-155
 
 ##### (c) Positive: Person and Place ^6-9-24-3-0
 
@@ -14967,7 +14967,7 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-160]]
 
-Wherever wholesome phenomena have not ceased, will unwholesome phenomena not cease there?… ^6-9-160
+Wherever wholesome phenomena have not ceased, will unwholesome phenomena not cease there?…pe… ^6-9-160
 
 ##### (f) Negative: Person and Place ^6-9-24-6-0
 
@@ -15305,7 +15305,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-201]]
 
-Wherever wholesome phenomena arise, have unwholesome phenomena ceased there?… ^6-9-201
+Wherever wholesome phenomena arise, have unwholesome phenomena ceased there?…pe… ^6-9-201
 
 ##### (c) Positive: Person and Place ^6-9-29-3-0
 
@@ -15342,7 +15342,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-206]]
 
-Wherever wholesome phenomena do not arise, have unwholesome phenomena not ceased there?… ^6-9-206
+Wherever wholesome phenomena do not arise, have unwholesome phenomena not ceased there?…pe… ^6-9-206
 
 ##### (f) Negative: Person and Place ^6-9-29-6-0
 
@@ -15385,7 +15385,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-211]]
 
-Wherever wholesome phenomena arise, will unwholesome phenomena cease there?… ^6-9-211
+Wherever wholesome phenomena arise, will unwholesome phenomena cease there?…pe… ^6-9-211
 
 ##### (c) Positive: Person and Place ^6-9-30-3-0
 
@@ -15427,7 +15427,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-216]]
 
-Wherever wholesome phenomena do not arise, will unwholesome phenomena not cease there?… ^6-9-216
+Wherever wholesome phenomena do not arise, will unwholesome phenomena not cease there?…pe… ^6-9-216
 
 ##### (f) Negative: Person and Place ^6-9-30-6-0
 
@@ -15470,7 +15470,7 @@ At the moment of dissolution of the final consciousness, unwholesome phenomena h
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-221]]
 
-Wherever wholesome phenomena have arisen, will unwholesome phenomena cease there?… ^6-9-221
+Wherever wholesome phenomena have arisen, will unwholesome phenomena cease there?…pe… ^6-9-221
 
 ##### (c) Positive: Person and Place ^6-9-31-3-0
 
@@ -15510,7 +15510,7 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 
 ![[1-SOURCES/Text/pi-6.md#^6-9-226]]
 
-Wherever wholesome phenomena have not arisen, will unwholesome phenomena not cease there?… ^6-9-226
+Wherever wholesome phenomena have not arisen, will unwholesome phenomena not cease there?…pe… ^6-9-226
 
 ##### (f) Negative: Person and Place ^6-9-31-6-0
 
@@ -15537,7 +15537,7 @@ The section on occurrence is complete. ^6-9-228
 (a) Whoever cultivates wholesome phenomena – does that person abandon unwholesome phenomena? Yes. ↩️
 (b) And whoever abandons unwholesome phenomena – does that person cultivate wholesome phenomena? Yes.
 (a) Whoever does not cultivate wholesome phenomena – does that person not abandon unwholesome phenomena? ↩️ Yes.
-(b) And whoever does not abandon unwholesome phenomena – does that person not cultivate wholesome phenomena? ↩️ Yes…
+(b) And whoever does not abandon unwholesome phenomena – does that person not cultivate wholesome phenomena? ↩️ Yes…pe…
 The section on cultivation.
 The Pairs on Phenomena are complete.
 Homage to the Blessed One, the arahant, the Fully Awakened Buddha
@@ -15704,128 +15704,128 @@ There are twenty-two faculties – the eye faculty, the ear faculty, the nose fa
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-5]]
 
-Is the ear the ear faculty? Are the faculties the eye faculty?…
+Is the ear the ear faculty? Are the faculties the eye faculty?…pe…
 (a) Is the ear the ear faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-5
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-6]]
 
-Is the nose the nose faculty? Are the faculties the eye faculty?…
+Is the nose the nose faculty? Are the faculties the eye faculty?…pe…
 (a) Is the nose the nose faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-6
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-7]]
 
-Is the tongue the tongue faculty? Are the faculties the eye faculty?…
+Is the tongue the tongue faculty? Are the faculties the eye faculty?…pe…
 (a) Is the tongue the tongue faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-7
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-8]]
 
-Is the body the body faculty? Are the faculties the eye faculty?…
+Is the body the body faculty? Are the faculties the eye faculty?…pe…
 (a) Is the body the body faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-8
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-9]]
 
-Is the mind the mind faculty? Are the faculties the eye faculty?…
+Is the mind the mind faculty? Are the faculties the eye faculty?…pe…
 (a) Is the mind the mind faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-9
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-10]]
 
-Is a woman the feminine faculty? Are the faculties the eye faculty?…
+Is a woman the feminine faculty? Are the faculties the eye faculty?…pe…
 (a) Is a woman the feminine faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-10
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-11]]
 
-Is a man the masculine faculty? Are the faculties the eye faculty? …
+Is a man the masculine faculty? Are the faculties the eye faculty? …pe…
 (a) Is a man the masculine faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-11
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-12]]
 
-Is life the life faculty? Are the faculties the eye faculty? …
+Is life the life faculty? Are the faculties the eye faculty? …pe…
 (a) Is life the life faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-12
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-13]]
 
-Is pleasure the pleasure faculty? Are the faculties the eye faculty?…
+Is pleasure the pleasure faculty? Are the faculties the eye faculty?…pe…
 (a) Is pleasure the pleasure faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-13
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-14]]
 
-Is pain the pain faculty? Are the faculties the eye faculty? …
+Is pain the pain faculty? Are the faculties the eye faculty? …pe…
 (a) Is pain the pain faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-14
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-15]]
 
-Is joy the joy faculty? Are the faculties the eye faculty? …
+Is joy the joy faculty? Are the faculties the eye faculty? …pe…
 (a) Is joy the joy faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-15
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-16]]
 
-Is displeasure the faculty of displeasure? Are the faculties the eye faculty? …
+Is displeasure the faculty of displeasure? Are the faculties the eye faculty? …pe…
 (a) Is displeasure the faculty of displeasure?
 (b) Are the faculties the faculty of final knowledge? ^6-10-16
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-17]]
 
-Is equanimity the equanimity faculty? Are the faculties the eye faculty? …
+Is equanimity the equanimity faculty? Are the faculties the eye faculty? …pe…
 (a) Is equanimity the equanimity faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-17
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-18]]
 
-Is faith the faith faculty? Are the faculties the eye faculty?…
+Is faith the faith faculty? Are the faculties the eye faculty?…pe…
 (a) Is faith the faith faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-18
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-19]]
 
-Is energy the energy faculty? Are the faculties the eye faculty? …
+Is energy the energy faculty? Are the faculties the eye faculty? …pe…
 (a) Is energy the energy faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-19
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-20]]
 
-Is mindfulness the mindfulness faculty? Are the faculties the eye faculty?…
+Is mindfulness the mindfulness faculty? Are the faculties the eye faculty?…pe…
 (a) Is mindfulness the mindfulness faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-20
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-21]]
 
-Is concentration the concentration faculty? Are the faculties the eye faculty? …
+Is concentration the concentration faculty? Are the faculties the eye faculty? …pe…
 (a) Is concentration the concentration faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-21
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-22]]
 
-Is wisdom the wisdom faculty? Are the faculties the eye faculty?…
+Is wisdom the wisdom faculty? Are the faculties the eye faculty?…pe…
 (a) Is wisdom the wisdom faculty?
 (b) Are the faculties the faculty of final knowledge? ^6-10-22
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-23]]
 
 Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"?
-Are the faculties the eye faculty?… ↩️
+Are the faculties the eye faculty?…pe… ↩️
 (a) Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"?
 (b) Are the faculties the faculty of final knowledge? ^6-10-23
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-24]]
 
-Is final knowledge the faculty of knowledge? Are the faculties the eye faculty?…
+Is final knowledge the faculty of knowledge? Are the faculties the eye faculty?…pe…
 (a) Is final knowledge the faculty of knowledge?
 (b) Are the faculties the faculty of final knowledge? ^6-10-24
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-25]]
 
-Is one who has final knowledge the faculty of final knowledge? Are the faculties the eye faculty? …
+Is one who has final knowledge the faculty of final knowledge? Are the faculties the eye faculty? …pe…
 (a) Is one who has final knowledge the faculty of final knowledge?
 (b) Are the faculties the faculty of knowledge? ^6-10-25
 
@@ -15879,107 +15879,107 @@ Is one who has final knowledge the faculty of final knowledge? Are the faculties
 ![[1-SOURCES/Text/pi-6.md#^6-10-27]]
 
 (a) Is what is not the ear not the ear faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-27
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-27
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-28]]
 
 (a) Is what is not the nose not the nose faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-28
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-28
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-29]]
 
 (a) Is what is not the tongue not the tongue faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-29
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-29
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-30]]
 
 (a) Is what is not the body not the body faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-30
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-30
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-31]]
 
 (a) Is what is not the mind not the mind faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-31
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-31
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-32]]
 
 (a) Is what is not a woman not the feminine faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-32
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-32
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-33]]
 
 (a) Is what is not a man not the masculine faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-33
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-33
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-34]]
 
 (a) Is what is not life not the life faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-34
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-34
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-35]]
 
 (a) Is what is not pleasure not the pleasure faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-35
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-35
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-36]]
 
 (a) Is what is not pain not the pain faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-36
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-36
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-37]]
 
 (a) Is what is not joy not the joy faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-37
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-37
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-38]]
 
 (a) Is what is not displeasure not the faculty of displeasure?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-38
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-38
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-39]]
 
 (a) Is what is not equanimity not the equanimity faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-39
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-39
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-40]]
 
 (a) Is what is not faith not the faith faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-40
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-40
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-41]]
 
 (a) Is what is not energy not the energy faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-41
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-41
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-42]]
 
 (a) Is what is not mindfulness not the mindfulness faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-42
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-42
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-43]]
 
 (a) Is what is not concentration not the concentration faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-43
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-43
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-44]]
 
 (a) Is what is not wisdom not the wisdom faculty?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-44
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-44
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-45]]
 
 (a) Is what is not "I shall know what is yet unknown" not the faculty "I shall know what is yet unknown"?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-45
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-45
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-46]]
 
 (a) Is what is not final knowledge not the faculty of knowledge?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of final knowledge? ^6-10-46
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of final knowledge? ^6-10-46
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-47]]
 
 (a) Is what is not one who has final knowledge not the faculty of final knowledge?
-(b) Is what is not a faculty not the eye faculty?… is what is not a faculty not the faculty of knowledge? ^6-10-47
+(b) Is what is not a faculty not the eye faculty?…pe… is what is not a faculty not the faculty of knowledge? ^6-10-47
 
 #### The Section on the Faculties Alone ^6-10-4-0
 
@@ -16133,107 +16133,107 @@ Is one who has final knowledge the faculty of final knowledge? Are the faculties
 ![[1-SOURCES/Text/pi-6.md#^6-10-51]]
 
 (a) Is the ear a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-51
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-51
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-52]]
 
 (a) Is the nose a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-52
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-52
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-53]]
 
 (a) Is the tongue a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-53
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-53
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-54]]
 
 (a) Is the body a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-54
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-54
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-55]]
 
 (a) Is the mind a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-55
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-55
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-56]]
 
 (a) Is a woman a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-56
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-56
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-57]]
 
 (a) Is a man a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-57
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-57
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-58]]
 
 (a) Is life a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-58
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-58
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-59]]
 
 (a) Is pleasure a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-59
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-59
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-60]]
 
 (a) Is pain a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-60
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-60
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-61]]
 
 (a) Is joy a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-61
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-61
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-62]]
 
 (a) Is displeasure a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-62
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-62
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-63]]
 
 (a) Is equanimity a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-63
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-63
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-64]]
 
 (a) Is faith a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-64
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-64
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-65]]
 
 (a) Is energy a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-65
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-65
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-66]]
 
 (a) Is mindfulness a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-66
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-66
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-67]]
 
 (a) Is concentration a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-67
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-67
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-68]]
 
 (a) Is wisdom a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-68
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-68
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-69]]
 
 (a) Is "I shall know what is yet unknown" a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-69
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-69
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-70]]
 
 (a) Is final knowledge a faculty?
-(b) Are the faculties the eye?… are the faculties one who has final knowledge? ^6-10-70
+(b) Are the faculties the eye?…pe… are the faculties one who has final knowledge? ^6-10-70
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-71]]
 
 (a) Is one who has final knowledge a faculty?
-(b) Are the faculties the eye?… are the faculties final knowledge? ^6-10-71
+(b) Are the faculties the eye?…pe… are the faculties final knowledge? ^6-10-71
 
 ##### (b) Negative ^6-10-5-2-0
 
@@ -16285,107 +16285,107 @@ Is one who has final knowledge the faculty of final knowledge? Are the faculties
 ![[1-SOURCES/Text/pi-6.md#^6-10-73]]
 
 (a) Is what is not the ear not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-73
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-73
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-74]]
 
 (a) Is what is not the nose not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-74
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-74
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-75]]
 
 (a) Is what is not the tongue not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-75
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-75
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-76]]
 
 (a) Is what is not the body not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-76
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-76
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-77]]
 
 (a) Is what is not the mind not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-77
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-77
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-78]]
 
 (a) Is what is not a woman not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-78
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-78
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-79]]
 
 (a) Is what is not a man not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-79
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-79
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-80]]
 
 (a) Is what is not life not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-80
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-80
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-81]]
 
 (a) Is what is not pleasure not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-81
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-81
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-82]]
 
 (a) Is what is not pain not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-82
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-82
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-83]]
 
 (a) Is what is not joy not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-83
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-83
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-84]]
 
 (a) Is what is not displeasure not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-84
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-84
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-85]]
 
 (a) Is what is not equanimity not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-85
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-85
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-86]]
 
 (a) Is what is not faith not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-86
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-86
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-87]]
 
 (a) Is what is not energy not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-87
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-87
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-88]]
 
 (a) Is what is not mindfulness not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-88
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-88
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-89]]
 
 (a) Is what is not concentration not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-89
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-89
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-90]]
 
 (a) Is what is not wisdom not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-90
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-90
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-91]]
 
 (a) Is what is not "I shall know what is yet unknown" not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-91
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-91
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-92]]
 
 (a) Is what is not final knowledge not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not one who has final knowledge? ^6-10-92
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not one who has final knowledge? ^6-10-92
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-93]]
 
 (a) Is what is not one who has final knowledge not a faculty?
-(b) Is what is not a faculty not the eye?… is what is not a faculty not final knowledge?
+(b) Is what is not a faculty not the eye?…pe… is what is not a faculty not final knowledge?
 The outline of the section on terms. ^6-10-93
 
 ##### (b) Explanation ^6-10-5-3-0
@@ -16598,7 +16598,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 (a) Is the ear the ear faculty?
 The divine ear and the stream of craving are "ear" (sota), but not the ear faculty. The ear faculty is both the ear and the ear faculty. ↩️
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is the ear the ear faculty? ↩️
 The divine ear and the stream of craving are "ear" (sota), but not the ear faculty. The ear faculty is both the ear and the ear faculty. ↩️
 (b) Are the faculties the faculty of final knowledge?
@@ -16608,7 +16608,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is the nose the nose faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the nose the nose faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️ The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-98
 
@@ -16616,7 +16616,7 @@ The eye faculty is both a faculty and the eye faculty. ↩️ The remaining facu
 
 (a) Is the tongue the tongue faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the tongue the tongue faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-99
@@ -16626,7 +16626,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 (a) Is the body the body faculty?
 Apart from the body faculty, any other body is a body, but not the body faculty. The body faculty is both the body and the body faculty. ↩️
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is the body the body faculty? ↩️
 Apart from the body faculty, any other body is a body, but not the body faculty. The body faculty is both the body and the body faculty. ↩️
 (b) Are the faculties the faculty of final knowledge?
@@ -16636,7 +16636,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is the mind the mind faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the mind the mind faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-101
@@ -16645,7 +16645,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is a woman the feminine faculty? No.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is a woman the feminine faculty? No.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-102
@@ -16654,7 +16654,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is a man the masculine faculty? No.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is a man the masculine faculty? No.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-103
@@ -16663,33 +16663,33 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is life the life faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is life the life faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-104
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-105]]
 
-Is pleasure the pleasure faculty? Yes… ^6-10-105
+Is pleasure the pleasure faculty? Yes…pe… ^6-10-105
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-106]]
 
-Is pain the pain faculty? Yes… ^6-10-106
+Is pain the pain faculty? Yes…pe… ^6-10-106
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-107]]
 
-Is joy the joy faculty? Yes… ^6-10-107
+Is joy the joy faculty? Yes…pe… ^6-10-107
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-108]]
 
-Is displeasure the faculty of displeasure? Yes… ^6-10-108
+Is displeasure the faculty of displeasure? Yes…pe… ^6-10-108
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-109]]
 
 (a) Is equanimity the equanimity faculty?
 Apart from the equanimity faculty, any other equanimity is equanimity, but not the equanimity faculty. ↩️ The equanimity faculty is both equanimity and the equanimity faculty.
 (b) Are the faculties the eye faculty? ↩️
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is equanimity the equanimity faculty? ↩️
 Apart from the equanimity faculty, any other equanimity is equanimity, but not the equanimity faculty. The equanimity faculty is both equanimity and the equanimity faculty. ↩️
 (b) Are the faculties the faculty of final knowledge?
@@ -16697,37 +16697,37 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-110]]
 
-Is faith the faith faculty? Yes… ^6-10-110
+Is faith the faith faculty? Yes…pe… ^6-10-110
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-111]]
 
-Is energy the energy faculty? Yes… ^6-10-111
+Is energy the energy faculty? Yes…pe… ^6-10-111
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-112]]
 
-Is mindfulness the mindfulness faculty? Yes… ^6-10-112
+Is mindfulness the mindfulness faculty? Yes…pe… ^6-10-112
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-113]]
 
-Is concentration the concentration faculty? Yes… ^6-10-113
+Is concentration the concentration faculty? Yes…pe… ^6-10-113
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-114]]
 
-Is wisdom the wisdom faculty? Yes… ^6-10-114
+Is wisdom the wisdom faculty? Yes…pe… ^6-10-114
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-115]]
 
-Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"? Yes… ^6-10-115
+Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"? Yes…pe… ^6-10-115
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-116]]
 
-Is final knowledge the faculty of knowledge? Yes… ^6-10-116
+Is final knowledge the faculty of knowledge? Yes…pe… ^6-10-116
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-117]]
 
 (a) Is one who has final knowledge the faculty of final knowledge? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is one who has final knowledge the faculty of final knowledge? Yes. ↩️
 (b) Are the faculties the faculty of knowledge? The faculty of knowledge is both a faculty and the faculty of knowledge. The remaining faculties are not the faculty of knowledge. ^6-10-117
 
@@ -16781,35 +16781,35 @@ The eye faculty is both a faculty and the eye faculty. ↩️ The remaining facu
 ![[1-SOURCES/Text/pi-6.md#^6-10-119]]
 
 (a) Is what is not the ear not the ear faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the ear not the ear faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-119
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-120]]
 
 (a) Is what is not the nose not the nose faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the nose not the nose faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-120
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-121]]
 
 (a) Is what is not the tongue not the tongue faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the tongue not the tongue faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-121
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-122]]
 
 (a) Is what is not the body not the body faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the body not the body faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-122
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-123]]
 
 (a) Is what is not the mind not the mind faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the mind not the mind faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-123
 
@@ -16817,7 +16817,7 @@ The eye faculty is both a faculty and the eye faculty. ↩️ The remaining facu
 
 (a) Is what is not a woman not the feminine faculty?
 The feminine faculty is not a woman, but it is the feminine faculty. Apart from a woman and the feminine faculty, the rest are neither a woman nor the feminine faculty. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not a woman not the feminine faculty?
 The feminine faculty is not a woman, but it is the feminine faculty. ↩️ Apart from a woman and the feminine faculty, the rest are neither a woman nor the feminine faculty.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-124
@@ -16826,7 +16826,7 @@ The feminine faculty is not a woman, but it is the feminine faculty. ↩️ Apar
 
 (a) Is what is not a man not the masculine faculty?
 The masculine faculty is not a man, but it is the masculine faculty. ↩️ Apart from a man and the masculine faculty, the rest are neither a man nor the masculine faculty.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not a man not the masculine faculty?
 The masculine faculty is not a man, but it is the masculine faculty. ↩️ Apart from a man and the masculine faculty, the rest are neither a man nor the masculine faculty.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-125
@@ -16834,98 +16834,98 @@ The masculine faculty is not a man, but it is the masculine faculty. ↩️ Apar
 ![[1-SOURCES/Text/pi-6.md#^6-10-126]]
 
 (a) Is what is not life not the life faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not life not the life faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-126
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-127]]
 
 (a) Is what is not pleasure not the pleasure faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not pleasure not the pleasure faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-127
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-128]]
 
 (a) Is what is not pain not the pain faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not pain not the pain faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-128
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-129]]
 
 (a) Is what is not joy not the joy faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not joy not the joy faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-129
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-130]]
 
 (a) Is what is not displeasure not the faculty of displeasure? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not displeasure not the faculty of displeasure? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-130
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-131]]
 
 (a) Is what is not equanimity not the equanimity faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not equanimity not the equanimity faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-131
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-132]]
 
 (a) Is what is not faith not the faith faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not faith not the faith faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-132
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-133]]
 
 (a) Is what is not energy not the energy faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not energy not the energy faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-133
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-134]]
 
 (a) Is what is not mindfulness not the mindfulness faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not mindfulness not the mindfulness faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-134
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-135]]
 
 (a) Is what is not concentration not the concentration faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not concentration not the concentration faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-135
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-136]]
 
 (a) Is what is not wisdom not the wisdom faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not wisdom not the wisdom faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-136
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-137]]
 
 (a) Is what is not "I shall know what is yet unknown" not the faculty "I shall know what is yet unknown"? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not "I shall know what is yet unknown" not the faculty "I shall know what is yet unknown"? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-137
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-138]]
 
 (a) Is what is not final knowledge not the faculty of knowledge? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not final knowledge not the faculty of knowledge? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-138
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-139]]
 
 (a) Is what is not one who has final knowledge not the faculty of final knowledge? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not one who has final knowledge not the faculty of final knowledge? Yes.
 (b) Is what is not a faculty not the faculty of knowledge? Yes. ^6-10-139
 
@@ -17149,7 +17149,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 (a) Is the ear a faculty?
 That part of the ear which is a faculty is both the ear and a faculty. The rest of the ear is not a faculty. ↩️
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is the ear a faculty? ↩️
 That part of the ear which is a faculty is both the ear and a faculty. The rest of the ear is not a faculty.
 (b) Are the faculties the faculty of final knowledge? ↩️
@@ -17159,7 +17159,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is the nose a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the nose a faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-144
@@ -17168,7 +17168,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is the tongue a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the tongue a faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-145
@@ -17178,7 +17178,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 (a) Is the body a faculty?
 That part of the body which is a faculty is both the body and a faculty. The rest of the body is not a faculty.
 (b) Are the faculties the eye faculty? ↩️
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is the body a faculty?
 That part of the body which is a faculty is both the body and a faculty. ↩️ The rest of the body is not a faculty.
 (b) Are the faculties the faculty of final knowledge? ↩️
@@ -17189,7 +17189,7 @@ The remaining faculties are not the faculty of final knowledge. ^6-10-146
 
 (a) Is the mind a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is the mind a faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-147
@@ -17198,7 +17198,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is a woman a faculty? No.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is a woman a faculty? No.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-148
@@ -17207,7 +17207,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is a man a faculty? No.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is a man a faculty? No.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-149
@@ -17216,7 +17216,7 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is life a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is life a faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-150
@@ -17225,29 +17225,29 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 (a) Is pleasure a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is pleasure a faculty? Yes.
 (b) Are the faculties the faculty of final knowledge? ↩️
 The faculty of final knowledge is both a faculty and the faculty of final knowledge. The remaining faculties are not the faculty of final knowledge. ^6-10-151
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-152]]
 
-Is pain a faculty? Yes… ^6-10-152
+Is pain a faculty? Yes…pe… ^6-10-152
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-153]]
 
-Is joy a faculty? Yes… ^6-10-153
+Is joy a faculty? Yes…pe… ^6-10-153
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-154]]
 
-Is displeasure a faculty? Yes… ^6-10-154
+Is displeasure a faculty? Yes…pe… ^6-10-154
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-155]]
 
 (a) Is equanimity a faculty?
 That part of equanimity which is a faculty is both equanimity and a faculty. The rest of equanimity is not a faculty. ↩️
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. The remaining faculties are not the eye faculty…pe…
 (a) Is equanimity a faculty? ↩️
 That part of equanimity which is a faculty is both equanimity and a faculty. The rest of equanimity is not a faculty.
 (b) Are the faculties the faculty of final knowledge? ↩️
@@ -17255,37 +17255,37 @@ The faculty of final knowledge is both a faculty and the faculty of final knowle
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-156]]
 
-Is faith a faculty? Yes… ^6-10-156
+Is faith a faculty? Yes…pe… ^6-10-156
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-157]]
 
-Is energy a faculty? Yes… ^6-10-157
+Is energy a faculty? Yes…pe… ^6-10-157
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-158]]
 
-Is mindfulness a faculty? Yes… ^6-10-158
+Is mindfulness a faculty? Yes…pe… ^6-10-158
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-159]]
 
-Is concentration a faculty? Yes… ^6-10-159
+Is concentration a faculty? Yes…pe… ^6-10-159
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-160]]
 
-Is wisdom a faculty? Yes… ^6-10-160
+Is wisdom a faculty? Yes…pe… ^6-10-160
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-161]]
 
-Is "I shall know what is yet unknown" a faculty? Yes… ^6-10-161
+Is "I shall know what is yet unknown" a faculty? Yes…pe… ^6-10-161
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-162]]
 
-Is final knowledge a faculty? Yes… ^6-10-162
+Is final knowledge a faculty? Yes…pe… ^6-10-162
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-163]]
 
 (a) Is one who has final knowledge a faculty? Yes.
 (b) Are the faculties the eye faculty?
-The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…
+The eye faculty is both a faculty and the eye faculty. ↩️ The remaining faculties are not the eye faculty…pe…
 (a) Is one who has final knowledge a faculty? Yes.
 (b) Are the faculties the faculty of knowledge? ↩️
 The faculty of knowledge is both a faculty and the faculty of knowledge. The remaining faculties are not the faculty of knowledge. ^6-10-163
@@ -17296,7 +17296,7 @@ The faculty of knowledge is both a faculty and the faculty of knowledge. The rem
 
 (a) Is what is not the eye not a faculty?
 Apart from the eye, the remaining faculties are not the eye, but they are faculties. ↩️ Apart from the eye and the faculties, the rest are neither the eye nor faculties.
-(b) Is what is not a faculty not the ear faculty? ↩️ Yes…
+(b) Is what is not a faculty not the ear faculty? ↩️ Yes…pe…
 (a) Is what is not the eye not a faculty?
 Apart from the eye, the remaining faculties are not the eye, but they are faculties. ↩️ Apart from the eye and the faculties, the rest are neither the eye nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-164
@@ -17305,7 +17305,7 @@ Apart from the eye, the remaining faculties are not the eye, but they are facult
 
 (a) Is what is not the ear not a faculty?
 Apart from the ear, the remaining faculties are not the ear, but they are faculties. Apart from the ear and the faculties, the rest are neither the ear nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not the ear not a faculty?
 Apart from the ear, the remaining faculties are not the ear, but they are faculties. ↩️ Apart from the ear and the faculties, the rest are neither the ear nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-165
@@ -17314,7 +17314,7 @@ Apart from the ear, the remaining faculties are not the ear, but they are facult
 
 (a) Is what is not the nose not a faculty?
 Apart from the nose, the remaining faculties are not the nose, but they are faculties. ↩️ Apart from the nose and the faculties, the rest are neither the nose nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the nose not a faculty?
 Apart from the nose, the remaining faculties are not the nose, but they are faculties. ↩️ Apart from the nose and the faculties, the rest are neither the nose nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-166
@@ -17323,7 +17323,7 @@ Apart from the nose, the remaining faculties are not the nose, but they are facu
 
 (a) Is what is not the tongue not a faculty?
 Apart from the tongue, the remaining faculties are not the tongue, but they are faculties. Apart from the tongue and the faculties, the rest are neither the tongue nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not the tongue not a faculty?
 Apart from the tongue, the remaining faculties are not the tongue, but they are faculties. ↩️ Apart from the tongue and the faculties, the rest are neither the tongue nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-167
@@ -17331,7 +17331,7 @@ Apart from the tongue, the remaining faculties are not the tongue, but they are 
 ![[1-SOURCES/Text/pi-6.md#^6-10-168]]
 
 (a) Is what is not the body not a faculty? Yes.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not the body not a faculty? Yes.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-168
 
@@ -17339,7 +17339,7 @@ Apart from the tongue, the remaining faculties are not the tongue, but they are 
 
 (a) Is what is not the mind not a faculty?
 Apart from the mind, the remaining faculties are not the mind, but they are faculties. Apart from the mind and the faculties, the rest are neither the mind nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not the mind not a faculty? Apart from the mind, the remaining faculties are not the mind, but they are faculties. ↩️ Apart from the mind and the faculties, the rest are neither the mind nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-169
 
@@ -17347,7 +17347,7 @@ Apart from the mind, the remaining faculties are not the mind, but they are facu
 
 (a) Is what is not a woman not a faculty?
 Apart from a woman, the remaining faculties are not a woman, but they are faculties. Apart from a woman and the faculties, the rest are neither a woman nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not a woman not a faculty?
 Apart from a woman, the remaining faculties are not a woman, but they are faculties. ↩️ Apart from a woman and the faculties, the rest are neither a woman nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-170
@@ -17356,7 +17356,7 @@ Apart from a woman, the remaining faculties are not a woman, but they are facult
 
 (a) Is what is not a man not a faculty?
 Apart from a man, the remaining faculties are not a man, but they are faculties. ↩️ Apart from a man and the faculties, the rest are neither a man nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not a man not a faculty?
 Apart from a man, the remaining faculties are not a man, but they are faculties. ↩️ Apart from a man and the faculties, the rest are neither a man nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-171
@@ -17365,7 +17365,7 @@ Apart from a man, the remaining faculties are not a man, but they are faculties.
 
 (a) Is what is not life not a faculty?
 Apart from life, the remaining faculties are not life, but they are faculties. ↩️ Apart from life and the faculties, the rest are neither life nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not life not a faculty?
 Apart from life, the remaining faculties are not life, but they are faculties. ↩️ Apart from life and the faculties, the rest are neither life nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-172
@@ -17374,7 +17374,7 @@ Apart from life, the remaining faculties are not life, but they are faculties. �
 
 (a) Is what is not pleasure not a faculty?
 Apart from pleasure, the remaining faculties are not pleasure, but they are faculties. ↩️ Apart from pleasure and the faculties, the rest are neither pleasure nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not pleasure not a faculty?
 Apart from pleasure, the remaining faculties are not pleasure, but they are faculties. ↩️ Apart from pleasure and the faculties, the rest are neither pleasure nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-173
@@ -17383,7 +17383,7 @@ Apart from pleasure, the remaining faculties are not pleasure, but they are facu
 
 (a) Is what is not pain not a faculty?
 Apart from pain, the remaining faculties are not pain, but they are faculties. ↩️ Apart from pain and the faculties, the rest are neither pain nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not pain not a faculty?
 Apart from pain, the remaining faculties are not pain, but they are faculties. ↩️ Apart from pain and the faculties, the rest are neither pain nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-174
@@ -17392,7 +17392,7 @@ Apart from pain, the remaining faculties are not pain, but they are faculties. �
 
 (a) Is what is not joy not a faculty?
 Apart from joy, the remaining faculties are not joy, but they are faculties. ↩️ Apart from joy and the faculties, the rest are neither joy nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not joy not a faculty?
 Apart from joy, the remaining faculties are not joy, but they are faculties. ↩️ Apart from joy and the faculties, the rest are neither joy nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-175
@@ -17401,7 +17401,7 @@ Apart from joy, the remaining faculties are not joy, but they are faculties. ↩
 
 (a) Is what is not displeasure not a faculty?
 Apart from displeasure, the remaining faculties are not displeasure, but they are faculties. ↩️ Apart from displeasure and the faculties, the rest are neither displeasure nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not displeasure not a faculty?
 Apart from displeasure, the remaining faculties are not displeasure, but they are faculties. ↩️ Apart from displeasure and the faculties, the rest are neither displeasure nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-176
@@ -17410,7 +17410,7 @@ Apart from displeasure, the remaining faculties are not displeasure, but they ar
 
 (a) Is what is not equanimity not a faculty?
 Apart from equanimity, the remaining faculties are not equanimity, but they are faculties. ↩️ Apart from equanimity and the faculties, the rest are neither equanimity nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not equanimity not a faculty?
 Apart from equanimity, the remaining faculties are not equanimity, but they are faculties. ↩️ Apart from equanimity and the faculties, the rest are neither equanimity nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-177
@@ -17419,7 +17419,7 @@ Apart from equanimity, the remaining faculties are not equanimity, but they are 
 
 (a) Is what is not faith not a faculty?
 Apart from faith, the remaining faculties are not faith, but they are faculties. ↩️ Apart from faith and the faculties, the rest are neither faith nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not faith not a faculty?
 Apart from faith, the remaining faculties are not faith, but they are faculties. ↩️ Apart from faith and the faculties, the rest are neither faith nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-178
@@ -17428,7 +17428,7 @@ Apart from faith, the remaining faculties are not faith, but they are faculties.
 
 (a) Is what is not energy not a faculty?
 Apart from energy, the remaining faculties are not energy, but they are faculties. ↩️ Apart from energy and the faculties, the rest are neither energy nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not energy not a faculty?
 Apart from energy, the remaining faculties are not energy, but they are faculties. ↩️ Apart from energy and the faculties, the rest are neither energy nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-179
@@ -17436,7 +17436,7 @@ Apart from energy, the remaining faculties are not energy, but they are facultie
 ![[1-SOURCES/Text/pi-6.md#^6-10-180]]
 
 (a) Is what is not mindfulness not a faculty? Apart from mindfulness, the remaining faculties are not mindfulness, but they are faculties. Apart from mindfulness and the faculties, the rest are neither mindfulness nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not mindfulness not a faculty?
 Apart from mindfulness, the remaining faculties are not mindfulness, but they are faculties. ↩️ Apart from mindfulness and the faculties, the rest are neither mindfulness nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-180
@@ -17445,7 +17445,7 @@ Apart from mindfulness, the remaining faculties are not mindfulness, but they ar
 
 (a) Is what is not concentration not a faculty?
 Apart from concentration, the remaining faculties are not concentration, but they are faculties. ↩️ Apart from concentration and the faculties, the rest are neither concentration nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not concentration not a faculty?
 Apart from concentration, the remaining faculties are not concentration, but they are faculties. ↩️ Apart from concentration and the faculties, the rest are neither concentration nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-181
@@ -17454,7 +17454,7 @@ Apart from concentration, the remaining faculties are not concentration, but the
 
 (a) Is what is not wisdom not a faculty?
 Apart from wisdom, the remaining faculties are not wisdom, but they are faculties. Apart from wisdom and the faculties, the rest are neither wisdom nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not wisdom not a faculty?
 Apart from wisdom, the remaining faculties are not wisdom, but they are faculties. ↩️ Apart from wisdom and the faculties, the rest are neither wisdom nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-182
@@ -17463,7 +17463,7 @@ Apart from wisdom, the remaining faculties are not wisdom, but they are facultie
 
 (a) Is what is not "I shall know what is yet unknown" not a faculty?
 Apart from "I shall know what is yet unknown", the remaining faculties are not "I shall know what is yet unknown", but they are faculties. ↩️ Apart from "I shall know what is yet unknown" and the faculties, the rest are neither "I shall know what is yet unknown" nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not "I shall know what is yet unknown" not a faculty? ↩️
 Apart from "I shall know what is yet unknown", the remaining faculties are not "I shall know what is yet unknown", but they are faculties. ↩️ Apart from "I shall know what is yet unknown" and the faculties, the rest are neither "I shall know what is yet unknown" nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-183
@@ -17472,7 +17472,7 @@ Apart from "I shall know what is yet unknown", the remaining faculties are not "
 
 (a) Is what is not final knowledge not a faculty?
 Apart from final knowledge, the remaining faculties are not final knowledge, but they are faculties. Apart from final knowledge and the faculties, the rest are neither final knowledge nor faculties. ↩️
-(b) Is what is not a faculty not the eye faculty? Yes…
+(b) Is what is not a faculty not the eye faculty? Yes…pe…
 (a) Is what is not final knowledge not a faculty?
 Apart from final knowledge, the remaining faculties are not final knowledge, but they are faculties. ↩️ Apart from final knowledge and the faculties, the rest are neither final knowledge nor faculties.
 (b) Is what is not a faculty not the faculty of final knowledge? Yes. ^6-10-184
@@ -17481,7 +17481,7 @@ Apart from final knowledge, the remaining faculties are not final knowledge, but
 
 (a) Is what is not one who has final knowledge not a faculty?
 Apart from one who has final knowledge, the remaining faculties are not one who has final knowledge, but they are faculties. ↩️ Apart from one who has final knowledge and the faculties, the rest are neither one who has final knowledge nor faculties.
-(b) Is what is not a faculty not the eye faculty? ↩️ Yes…
+(b) Is what is not a faculty not the eye faculty? ↩️ Yes…pe…
 (a) Is what is not one who has final knowledge not a faculty?
 Apart from one who has final knowledge, the remaining faculties are not one who has final knowledge, but they are faculties. ↩️ Apart from one who has final knowledge and the faculties, the rest are neither one who has final knowledge nor faculties.
 (b) Is what is not a faculty not the faculty of knowledge? Yes.
@@ -17692,7 +17692,7 @@ For those being reborn with mind, without knowledge, during life, at the moment 
 (a) Wherever the eye faculty arises, does the nose faculty arise there?
 In the fine-material sphere, the eye faculty arises there, but the nose faculty does not arise there. ↩️ In the sense sphere, the eye faculty arises there, and the nose faculty arises there too. ↩️
 (b) And wherever the nose faculty arises, does the eye faculty arise there? Yes. ↩️
-(a) Wherever the eye faculty arises, does the feminine faculty… the masculine faculty arise there?
+(a) Wherever the eye faculty arises, does the feminine faculty…pe… the masculine faculty arise there?
 In the fine-material sphere, the eye faculty arises there, but the masculine faculty does not arise there. ↩️ In the sense sphere, the eye faculty arises there, and the masculine faculty arises there too. ↩️
 (b) And wherever the masculine faculty arises, does the eye faculty arise there? Yes. ↩️
 (a) Wherever the eye faculty arises, does the life faculty arise there? Yes. ↩️
@@ -17703,13 +17703,13 @@ Among non-percipient beings and in the formless sphere, the life faculty arises 
 (a) Wherever the eye faculty arises, does the equanimity faculty arise there? Yes.
 (b) And wherever the equanimity faculty arises, does the eye faculty arise there? ↩️
 In the formless sphere, the equanimity faculty arises there, but the eye faculty does not arise there. ↩️ In five-aggregate existence, the equanimity faculty arises there, and the eye faculty arises there too. ↩️
-Wherever the eye faculty arises, does the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the eye faculty arises, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty arises, does the eye faculty arise there?
 In the formless sphere, the mind faculty arises there, but the eye faculty does not arise there. ↩️ In five-aggregate existence, the mind faculty arises there, and the eye faculty arises there too. (Based on the eye faculty.) ^6-10-195
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-196]]
 
-Wherever the nose faculty arises, does the feminine faculty… the masculine faculty arise there? ↩️ Yes.
+Wherever the nose faculty arises, does the feminine faculty…pe… the masculine faculty arise there? ↩️ Yes.
 And wherever the masculine faculty arises, does the nose faculty arise there? Yes. ↩️
 (a) Wherever the nose faculty arises, does the life faculty arise there? Yes. ↩️
 (b) And wherever the life faculty arises, does the nose faculty arise there?
@@ -17720,14 +17720,14 @@ In the fine-material sphere, the joy faculty arises there, but the nose faculty 
 (a) Wherever the nose faculty arises, does the equanimity faculty arise there? ↩️ Yes.
 (b) And wherever the equanimity faculty arises, does the nose faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the equanimity faculty arises there, but the nose faculty does not arise there. ↩️ In the sense sphere, the equanimity faculty arises there, and the nose faculty arises there too. ↩️
-Wherever the nose faculty arises, does the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the nose faculty arises, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty arises, does the nose faculty arise there?
 In the fine-material sphere and in the formless sphere, the mind faculty arises there, but the nose faculty does not arise there. ↩️ In the sense sphere, the mind faculty arises there, and the nose faculty arises there too. (Based on the nose faculty.) ^6-10-196
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-197]]
 
 (a) Wherever the feminine faculty arises, does the masculine faculty arise there? ↩️ Yes.
-(b) And wherever the masculine faculty arises, does the feminine faculty arise there? Yes… ^6-10-197
+(b) And wherever the masculine faculty arises, does the feminine faculty arise there? Yes…pe… ^6-10-197
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-198]]
 
@@ -17739,7 +17739,7 @@ In the fine-material sphere and in the formless sphere, the life faculty arises 
 In the fine-material sphere, the joy faculty arises there, but the masculine faculty does not arise there. ↩️ In the sense sphere, the joy faculty arises there, and the masculine faculty arises there too. ↩️
 (a) Wherever the masculine faculty arises, does the equanimity faculty arise there? Yes. ↩️
 (b) And wherever the equanimity faculty arises, does the masculine faculty arise there? ↩️
-In the fine-material sphere and in the formless sphere, the equanimity faculty arises there, but the masculine faculty does not arise there. ↩️ In the sense sphere, the equanimity faculty arises there, and the masculine faculty arises there too. Wherever the masculine faculty arises, does the faith faculty… the wisdom faculty… ↩️ the mind faculty arise there? Yes.
+In the fine-material sphere and in the formless sphere, the equanimity faculty arises there, but the masculine faculty does not arise there. ↩️ In the sense sphere, the equanimity faculty arises there, and the masculine faculty arises there too. Wherever the masculine faculty arises, does the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arise there? Yes.
 And wherever the mind faculty arises, does the masculine faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the mind faculty arises there, but the masculine faculty does not arise there. ↩️ In the sense sphere, the mind faculty arises there, and the masculine faculty arises there too. (Based on the masculine faculty.) ^6-10-198
 
@@ -17748,17 +17748,17 @@ In the fine-material sphere and in the formless sphere, the mind faculty arises 
 (a) Wherever the life faculty arises, does the joy faculty arise there?
 Among non-percipient beings, the life faculty arises there, but the joy faculty does not arise there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty arises there, and the joy faculty arises there too. ↩️
 (b) And wherever the joy faculty arises, does the life faculty arise there? Yes. ↩️
-Wherever the life faculty arises, does the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arise there?
+Wherever the life faculty arises, does the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arise there?
 Among non-percipient beings, the life faculty arises there, but the mind faculty does not arise there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty arises there, and the mind faculty arises there too. ↩️ And wherever the mind faculty arises, does the life faculty arise there? Yes. (Based on the life faculty.) ^6-10-199
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-200]]
 
-Wherever the joy faculty arises, does the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty arise there? ↩️ Yes.
+Wherever the joy faculty arises, does the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ↩️ Yes.
 And wherever the mind faculty arises, does the joy faculty arise there? Yes. (Based on the joy faculty.) ^6-10-200
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-201]]
 
-Wherever the equanimity faculty arises, does the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the equanimity faculty arises, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty arises, does the equanimity faculty arise there? Yes. (Based on the equanimity faculty.) ^6-10-201
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-202]]
@@ -18165,7 +18165,7 @@ For those being reborn without knowledge, with mind, during life, ↩️ at the 
 (b) And wherever the ear faculty does not arise, does the eye faculty not arise there? Yes. ↩️
 (a) Wherever the eye faculty does not arise, does the nose faculty not arise there? Yes. ↩️
 (b) And wherever the nose faculty does not arise, does the eye faculty not arise there?
-In the fine-material sphere, the nose faculty does not arise there, but the eye faculty does arise there. ↩️ Among non-percipient beings and in the formless sphere, the nose faculty does not arise there, and the eye faculty does not arise there either. ↩️ Wherever the eye faculty does not arise, does the feminine faculty… the masculine faculty not arise there? Yes. ↩️
+In the fine-material sphere, the nose faculty does not arise there, but the eye faculty does arise there. ↩️ Among non-percipient beings and in the formless sphere, the nose faculty does not arise there, and the eye faculty does not arise there either. ↩️ Wherever the eye faculty does not arise, does the feminine faculty…pe… the masculine faculty not arise there? Yes. ↩️
 And wherever the masculine faculty does not arise, does the eye faculty not arise there?
 In the fine-material sphere, the masculine faculty does not arise there, but the eye faculty does arise there. ↩️ Among non-percipient beings and in the formless sphere, the masculine faculty does not arise there, and the eye faculty does not arise there either. ↩️
 (a) Wherever the eye faculty does not arise, does the life faculty not arise there? ↩️ It does arise.
@@ -18175,13 +18175,13 @@ In the fine-material sphere, the masculine faculty does not arise there, but the
 (a) Wherever the eye faculty does not arise, does the equanimity faculty not arise there?
 In the formless sphere, the eye faculty does not arise there, but the equanimity faculty does arise there. ↩️ Among non-percipient beings, the eye faculty does not arise there, and the equanimity faculty does not arise there either. ↩️
 (b) And wherever the equanimity faculty does not arise, does the eye faculty not arise there? Yes. ↩️
-Wherever the eye faculty does not arise, does the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the eye faculty does not arise, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the formless sphere, the eye faculty does not arise there, but the mind faculty does arise there. ↩️ Among non-percipient beings, the eye faculty does not arise there, and the mind faculty does not arise there either. ↩️
 And wherever the mind faculty does not arise, does the eye faculty not arise there? Yes. (Based on the eye faculty.) ^6-10-222
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-223]]
 
-Wherever the nose faculty does not arise, does the feminine faculty… the masculine faculty not arise there? ↩️ Yes.
+Wherever the nose faculty does not arise, does the feminine faculty…pe… the masculine faculty not arise there? ↩️ Yes.
 And wherever the masculine faculty does not arise, does the nose faculty not arise there? Yes. ↩️
 (a) Wherever the nose faculty does not arise, does the life faculty not arise there? It does arise. ↩️
 (b) And wherever the life faculty does not arise, does the nose faculty not arise there? There is no such case. ↩️
@@ -18191,13 +18191,13 @@ In the fine-material sphere, the nose faculty does not arise there, but the joy 
 (a) Wherever the nose faculty does not arise, does the equanimity faculty not arise there?
 In the fine-material sphere and in the formless sphere, the nose faculty does not arise there, but the equanimity faculty does arise there. ↩️ Among non-percipient beings, the nose faculty does not arise there, and the equanimity faculty does not arise there either. ↩️
 (b) And wherever the equanimity faculty does not arise, does the nose faculty not arise there? Yes. ↩️
-Wherever the nose faculty does not arise, does the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the nose faculty does not arise, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the nose faculty does not arise there, but the mind faculty does arise there. ↩️ Among non-percipient beings, the nose faculty does not arise there, and the mind faculty does not arise there either. ↩️ And wherever the mind faculty does not arise, does the nose faculty not arise there? Yes. (Based on the nose faculty.) ^6-10-223
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-224]]
 
 (a) Wherever the feminine faculty does not arise, does the masculine faculty not arise there? ↩️ Yes.
-(b) And wherever the masculine faculty does not arise, does the feminine faculty not arise there? Yes… ^6-10-224
+(b) And wherever the masculine faculty does not arise, does the feminine faculty not arise there? Yes…pe… ^6-10-224
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-225]]
 
@@ -18209,31 +18209,31 @@ In the fine-material sphere, the masculine faculty does not arise there, but the
 (a) Wherever the masculine faculty does not arise, does the equanimity faculty not arise there?
 In the fine-material sphere and in the formless sphere, the masculine faculty does not arise there, but the equanimity faculty does arise there. ↩️ Among non-percipient beings, the masculine faculty does not arise there, and the equanimity faculty does not arise there either. ↩️
 (b) And wherever the equanimity faculty does not arise, does the masculine faculty not arise there? Yes. ↩️
-Wherever the masculine faculty does not arise, does the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the masculine faculty does not arise, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the masculine faculty does not arise there, but the mind faculty does arise there. ↩️ Among non-percipient beings, the masculine faculty does not arise there, and the mind faculty does not arise there either. ↩️ And wherever the mind faculty does not arise, does the masculine faculty not arise there? Yes. (Based on the masculine faculty.) ^6-10-225
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-226]]
 
 (a) Wherever the life faculty does not arise, does the joy faculty not arise there? There is no such case. ↩️
 (b) And wherever the joy faculty does not arise, does the life faculty not arise there? It does arise. ↩️
-Wherever the life faculty does not arise, does the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty not arise there? There is no such case. ↩️
+Wherever the life faculty does not arise, does the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? There is no such case. ↩️
 And wherever the mind faculty does not arise, does the life faculty not arise there? It does arise. (Based on the life faculty.) ^6-10-226
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-227]]
 
 (a) Wherever the joy faculty does not arise, does the equanimity faculty not arise there? ↩️ Yes.
 (b) And wherever the equanimity faculty does not arise, does the joy faculty not arise there? Yes. ↩️
-Wherever the joy faculty does not arise, does the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️ Yes.
+Wherever the joy faculty does not arise, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️ Yes.
 And wherever the mind faculty does not arise, does the joy faculty not arise there? Yes. (Based on the joy faculty.) ^6-10-227
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-228]]
 
-Wherever the equanimity faculty does not arise, does the faith faculty… the wisdom faculty… the mind faculty not arise there? Yes. ↩️
+Wherever the equanimity faculty does not arise, does the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? Yes. ↩️
 And wherever the mind faculty does not arise, does the equanimity faculty not arise there? Yes. (Based on the equanimity faculty.) ^6-10-228
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-229]]
 
-Wherever the faith faculty does not arise, does the wisdom faculty… the mind faculty not arise there? Yes. ↩️
+Wherever the faith faculty does not arise, does the wisdom faculty…pe… the mind faculty not arise there? Yes. ↩️
 And wherever the mind faculty does not arise, does the faith faculty not arise there? Yes. (Based on the faith faculty.) ^6-10-229
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-230]]
@@ -18445,7 +18445,7 @@ For those being reborn without knowledge, with mind, during life, ↩️ at the 
 (b) And for whomever the ear faculty has arisen, has the eye faculty arisen for them? Yes. ↩️
 (a) For whomever the eye faculty has arisen, has the nose faculty arisen for them? Yes. ↩️
 (b) And for whomever the nose faculty has arisen, has the eye faculty arisen for them? Yes.
-For whomever the eye faculty has arisen, has the feminine faculty… ↩️ the masculine faculty arisen for them? Yes.
+For whomever the eye faculty has arisen, has the feminine faculty…pe… ↩️ the masculine faculty arisen for them? Yes.
 And for whomever the masculine faculty has arisen, has the eye faculty arisen there? ↩️ Yes.
 (a) For whomever the eye faculty has arisen, has the life faculty arisen for them? ↩️ Yes.
 (b) And for whomever the life faculty has arisen, has the eye faculty arisen for them? Yes. ↩️
@@ -18453,12 +18453,12 @@ And for whomever the masculine faculty has arisen, has the eye faculty arisen th
 (b) And for whomever the joy faculty has arisen, has the eye faculty arisen for them? Yes. ↩️
 (a) For whomever the eye faculty has arisen, has the equanimity faculty arisen for them? Yes. ↩️
 (b) And for whomever the equanimity faculty has arisen, has the eye faculty arisen for them? Yes. ↩️
-For whomever the eye faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen for them? Yes. ↩️
+For whomever the eye faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them? Yes. ↩️
 And for whomever the mind faculty has arisen, has the eye faculty arisen for them? Yes. (Based on the eye faculty.) ^6-10-240
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-241]]
 
-For whomever the nose faculty… the feminine faculty… the masculine faculty… the life faculty… the joy faculty… ↩️ the equanimity faculty… the faith faculty… the wisdom faculty has arisen, has the mind faculty arisen for them? ↩️ Yes.
+For whomever the nose faculty…pe… the feminine faculty… the masculine faculty… the life faculty… the joy faculty… ↩️ the equanimity faculty… the faith faculty… the wisdom faculty has arisen, has the mind faculty arisen for them? ↩️ Yes.
 And for whomever the mind faculty has arisen, has the wisdom faculty arisen for them? Yes. ^6-10-241
 
 ##### (b) Positive: Place ^6-10-13-2-0
@@ -18470,7 +18470,7 @@ And for whomever the mind faculty has arisen, has the wisdom faculty arisen for 
 (a) Wherever the eye faculty has arisen, has the nose faculty arisen there?
 In the fine-material sphere, the eye faculty has arisen there, but the nose faculty has not arisen there. ↩️ In the sense sphere, the eye faculty has arisen there, and the nose faculty has arisen there too. ↩️
 (b) And wherever the nose faculty has arisen, has the eye faculty arisen there? Yes. ↩️
-Wherever the eye faculty has arisen, has the feminine faculty… the masculine faculty arisen there?
+Wherever the eye faculty has arisen, has the feminine faculty…pe… the masculine faculty arisen there?
 In the fine-material sphere, the eye faculty has arisen there, but the masculine faculty has not arisen there. ↩️ In the sense sphere, the eye faculty has arisen there, and the masculine faculty has arisen there too. ↩️
 (b) And wherever the masculine faculty has arisen, has the eye faculty arisen there? Yes. ↩️
 (a) Wherever the eye faculty has arisen, has the life faculty arisen there? Yes.
@@ -18481,13 +18481,13 @@ Among non-percipient beings and in the formless sphere, the life faculty has ari
 (a) Wherever the eye faculty has arisen, has the equanimity faculty arisen there? Yes.
 (b) And wherever the equanimity faculty has arisen, has the eye faculty arisen there? ↩️
 In the formless sphere, the equanimity faculty has arisen there, but the eye faculty has not arisen there. ↩️ In five-aggregate existence, the equanimity faculty has arisen there, and the eye faculty has arisen there too. ↩️
-Wherever the eye faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen there? Yes. ↩️
+Wherever the eye faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen there? Yes. ↩️
 And wherever the mind faculty has arisen, has the eye faculty arisen there?
 In the formless sphere, the mind faculty has arisen there, but the eye faculty has not arisen there. ↩️ In five-aggregate existence, the mind faculty has arisen there, and the eye faculty has arisen there too. (Based on the eye faculty.) ^6-10-242
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-243]]
 
-Wherever the nose faculty has arisen, has the feminine faculty… the masculine faculty arisen there? ↩️ Yes.
+Wherever the nose faculty has arisen, has the feminine faculty…pe… the masculine faculty arisen there? ↩️ Yes.
 And wherever the masculine faculty has arisen, has the nose faculty arisen there? Yes. ↩️
 (a) Wherever the nose faculty has arisen, has the life faculty arisen there? Yes.
 (b) And wherever the life faculty has arisen, has the nose faculty arisen there? ↩️
@@ -18500,14 +18500,14 @@ In the fine-material sphere, the joy faculty has arisen there, but the nose facu
 In the fine-material sphere and in the formless sphere, the equanimity faculty has arisen there, but the nose faculty has not arisen there. ↩️ In the sense sphere, the equanimity faculty has arisen there, and the nose faculty has arisen there too. ↩️
 (a) Wherever the nose faculty has arisen, has the faith faculty arisen there? Yes. ↩️
 (b) And wherever the faith faculty has arisen, has the nose faculty arisen there? ↩️
-In the fine-material sphere and in the formless sphere, the faith faculty has arisen there, but the nose faculty has not arisen there. ↩️ In the sense sphere, the faith faculty has arisen there, and the nose faculty has arisen there too. Wherever the nose faculty has arisen, has the wisdom faculty… ↩️ the mind faculty arisen there? Yes.
+In the fine-material sphere and in the formless sphere, the faith faculty has arisen there, but the nose faculty has not arisen there. ↩️ In the sense sphere, the faith faculty has arisen there, and the nose faculty has arisen there too. Wherever the nose faculty has arisen, has the wisdom faculty…pe… ↩️ the mind faculty arisen there? Yes.
 And wherever the mind faculty has arisen, has the nose faculty arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the mind faculty has arisen there, but the nose faculty has not arisen there. ↩️ In the sense sphere, the mind faculty has arisen there, and the nose faculty has arisen there too. (Based on the nose faculty.) ^6-10-243
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-244]]
 
 (a) Wherever the feminine faculty has arisen, has the masculine faculty arisen there? ↩️ Yes.
-(b) And wherever the masculine faculty has arisen, has the feminine faculty arisen there? Yes… ^6-10-244
+(b) And wherever the masculine faculty has arisen, has the feminine faculty arisen there? Yes…pe… ^6-10-244
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-245]]
 
@@ -18517,7 +18517,7 @@ In the fine-material sphere and in the formless sphere, the life faculty has ari
 (a) Wherever the masculine faculty has arisen, has the joy faculty arisen there? Yes. ↩️
 (b) And wherever the joy faculty has arisen, has the masculine faculty arisen there? ↩️
 In the fine-material sphere, the joy faculty has arisen there, but the masculine faculty has not arisen there. ↩️ In the sense sphere, the joy faculty has arisen there, and the masculine faculty has arisen there too. ↩️
-Wherever the masculine faculty has arisen, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen there? Yes.
+Wherever the masculine faculty has arisen, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen there? Yes.
 And wherever the mind faculty has arisen, has the masculine faculty arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the mind faculty has arisen there, but the masculine faculty has not arisen there. ↩️ In the sense sphere, the mind faculty has arisen there, and the masculine faculty has arisen there too. (Based on the masculine faculty.) ^6-10-245
 
@@ -18526,7 +18526,7 @@ In the fine-material sphere and in the formless sphere, the mind faculty has ari
 (a) Wherever the life faculty has arisen, has the joy faculty arisen there?
 Among non-percipient beings, the life faculty has arisen there, but the joy faculty has not arisen there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty has arisen there, and the joy faculty has arisen there too. ↩️
 (b) And wherever the joy faculty has arisen, has the life faculty arisen there? Yes. ↩️
-Wherever the life faculty has arisen, has the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty arisen there? ↩️
+Wherever the life faculty has arisen, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen there? ↩️
 Among non-percipient beings, the life faculty has arisen there, but the mind faculty has not arisen there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty has arisen there, and the mind faculty has arisen there too. ↩️
 And wherever the mind faculty has arisen, has the life faculty arisen there? Yes. (Based on the life faculty.) ^6-10-246
 
@@ -18534,17 +18534,17 @@ And wherever the mind faculty has arisen, has the life faculty arisen there? Yes
 
 (a) Wherever the joy faculty has arisen, has the equanimity faculty arisen there? Yes. ↩️
 (b) And wherever the equanimity faculty has arisen, has the joy faculty arisen there? Yes. ↩️
-Wherever the joy faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen there? ↩️ Yes.
+Wherever the joy faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen there? ↩️ Yes.
 And wherever the mind faculty has arisen, has the joy faculty arisen there? Yes. (Based on the joy faculty.) ^6-10-247
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-248]]
 
-Wherever the equanimity faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen there? Yes. ↩️
+Wherever the equanimity faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen there? Yes. ↩️
 And wherever the mind faculty has arisen, has the equanimity faculty arisen there? Yes. (Based on the equanimity faculty.) ^6-10-248
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-249]]
 
-Wherever the faith faculty has arisen, has the wisdom faculty… the mind faculty arisen there? Yes. ↩️
+Wherever the faith faculty has arisen, has the wisdom faculty…pe… the mind faculty arisen there? Yes. ↩️
 And wherever the mind faculty has arisen, has the faith faculty arisen there? Yes. (Based on the faith faculty.) ^6-10-249
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-250]]
@@ -18561,7 +18561,7 @@ And wherever the mind faculty has arisen, has the faith faculty arisen there? Ye
 (a) For whomever and wherever the eye faculty has arisen, has the nose faculty arisen for them there? ↩️
 For those in the fine-material sphere, the eye faculty has arisen there, but the nose faculty has not arisen there. ↩️ For those in the sense sphere, the eye faculty has arisen there, and the nose faculty has arisen there too. ↩️
 (b) And for whomever and wherever the nose faculty has arisen, has the eye faculty arisen for them there? Yes. ↩️
-For whomever and wherever the eye faculty has arisen, has the feminine faculty… the masculine faculty arisen for them there? ↩️
+For whomever and wherever the eye faculty has arisen, has the feminine faculty…pe… the masculine faculty arisen for them there? ↩️
 For those in the fine-material sphere, the eye faculty has arisen there, but the masculine faculty has not arisen there. ↩️ For those in the sense sphere, the eye faculty has arisen there, and the masculine faculty has arisen there too. ↩️
 And for whomever and wherever the masculine faculty has arisen, has the eye faculty arisen for them there? Yes. ↩️
 (a) For whomever and wherever the eye faculty has arisen, has the life faculty arisen for them there? Yes. ↩️
@@ -18572,13 +18572,13 @@ For non-percipient beings and those in the formless sphere, the life faculty has
 (a) For whomever and wherever the eye faculty has arisen, has the equanimity faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, has the eye faculty arisen for them there? ↩️
 For those in the formless sphere, the equanimity faculty has arisen there, but the eye faculty has not arisen there. ↩️ For those in five-aggregate existence, the equanimity faculty has arisen there, and the eye faculty has arisen there too. ↩️
-For whomever and wherever the eye faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For whomever and wherever the eye faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, has the eye faculty arisen for them there? ↩️
 For those in the formless sphere, the mind faculty has arisen there, but the eye faculty has not arisen there. ↩️ For those in five-aggregate existence, the mind faculty has arisen there, and the eye faculty has arisen there too. (Based on the eye faculty.) ^6-10-251
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-252]]
 
-For whomever and wherever the nose faculty has arisen, has the feminine faculty… the masculine faculty arisen for them there? ↩️ Yes.
+For whomever and wherever the nose faculty has arisen, has the feminine faculty…pe… the masculine faculty arisen for them there? ↩️ Yes.
 And for whomever and wherever the masculine faculty has arisen, has the nose faculty arisen for them there? ↩️ Yes.
 (a) For whomever and wherever the nose faculty has arisen, has the life faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the life faculty has arisen, has the nose faculty arisen for them there? ↩️
@@ -18592,14 +18592,14 @@ For those in the fine-material sphere and those in the formless sphere, the equa
 (a) For whomever and wherever the nose faculty has arisen, has the faith faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the faith faculty has arisen, has the nose faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the faith faculty has arisen there, but the nose faculty has not arisen there. ↩️ For those in the sense sphere, the faith faculty has arisen there, and the nose faculty has arisen there too. ↩️
-For whomever and wherever the nose faculty has arisen, has the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For whomever and wherever the nose faculty has arisen, has the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, has the nose faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty has arisen there, but the nose faculty has not arisen there. ↩️ For those in the sense sphere, the mind faculty has arisen there, and the nose faculty has arisen there too. (Based on the nose faculty.) ^6-10-252
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-253]]
 
 (a) For whomever and wherever the feminine faculty has arisen, has the masculine faculty arisen for them there? ↩️ Yes.
-(b) And for whomever and wherever the masculine faculty has arisen, has the feminine faculty arisen for them there? Yes… ^6-10-253
+(b) And for whomever and wherever the masculine faculty has arisen, has the feminine faculty arisen for them there? Yes…pe… ^6-10-253
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-254]]
 
@@ -18609,7 +18609,7 @@ For those in the fine-material sphere and those in the formless sphere, the life
 (a) For whomever and wherever the masculine faculty has arisen, has the joy faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the joy faculty has arisen, has the masculine faculty arisen for them there? ↩️
 For those in the fine-material sphere, the joy faculty has arisen there, but the masculine faculty has not arisen there. ↩️ For those in the sense sphere, the joy faculty has arisen there, and the masculine faculty has arisen there too. ↩️
-For whomever and wherever the masculine faculty has arisen, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen for them there? Yes.
+For whomever and wherever the masculine faculty has arisen, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen for them there? Yes.
 And for whomever and wherever the mind faculty has arisen, has the masculine faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty has arisen there, but the masculine faculty has not arisen there. ↩️ For those in the sense sphere, the mind faculty has arisen there, and the masculine faculty has arisen there too. (Based on the masculine faculty.) ^6-10-254
 
@@ -18621,7 +18621,7 @@ For those in the Pure Abodes while the second consciousness is occurring, and fo
 (a) For whomever and wherever the life faculty has arisen, has the equanimity faculty arisen for them there? ↩️
 For non-percipient beings, the life faculty has arisen there, but the equanimity faculty has not arisen there. ↩️ For those in four- or five-aggregate existence, the life faculty has arisen there, and the equanimity faculty has arisen there too. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, has the life faculty arisen for them there? ↩️ Yes.
-For whomever and wherever the life faculty has arisen, has the faith faculty… the wisdom faculty arisen for them there? ↩️
+For whomever and wherever the life faculty has arisen, has the faith faculty…pe… the wisdom faculty arisen for them there? ↩️
 For non-percipient beings, the life faculty has arisen there, but the wisdom faculty has not arisen there. ↩️ For those in four- or five-aggregate existence, the life faculty has arisen there, and the wisdom faculty has arisen there too. ↩️
 (b) And for whomever and wherever the wisdom faculty has arisen, has the life faculty arisen for them there? ↩️ Yes.
 (a) For whomever and wherever the life faculty has arisen, has the mind faculty arisen for them there? ↩️
@@ -18633,18 +18633,18 @@ For non-percipient beings, the life faculty has arisen there, but the mind facul
 (a) For whomever and wherever the joy faculty has arisen, has the equanimity faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, has the joy faculty arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the equanimity faculty has arisen there, but the joy faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the equanimity faculty has arisen there, and the joy faculty has arisen there too. ↩️
-For whomever and wherever the joy faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? ↩️ Yes.
+For whomever and wherever the joy faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? ↩️ Yes.
 And for whomever and wherever the mind faculty has arisen, has the joy faculty arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the mind faculty has arisen there, but the joy faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the mind faculty has arisen there, and the joy faculty has arisen there too. (Based on the joy faculty.) ^6-10-256
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-257]]
 
-(a) For whomever and wherever the equanimity faculty has arisen, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+(a) For whomever and wherever the equanimity faculty has arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, has the equanimity faculty arisen for them there? Yes. (Based on the equanimity faculty.) ^6-10-257
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-258]]
 
-For whomever and wherever the faith faculty has arisen, has the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For whomever and wherever the faith faculty has arisen, has the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, has the faith faculty arisen for them there? Yes. (Based on the faith faculty.) ^6-10-258
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-259]]
@@ -18660,7 +18660,7 @@ And for whomever and wherever the mind faculty has arisen, has the faith faculty
 (b) And for whomever the ear faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ↩️
 (a) For whomever the eye faculty has not arisen, has the nose faculty not arisen for them? There is no such case. ↩️
 (b) And for whomever the nose faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ↩️
-For whomever the eye faculty has not arisen, has the feminine faculty… the masculine faculty not arisen for them? ↩️ There is no such case.
+For whomever the eye faculty has not arisen, has the feminine faculty…pe… the masculine faculty not arisen for them? ↩️ There is no such case.
 And for whomever the masculine faculty has not arisen, has the eye faculty not arisen for them? ↩️ There is no such case.
 (a) For whomever the eye faculty has not arisen, has the life faculty not arisen for them? ↩️ There is no such case.
 (b) And for whomever the life faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ↩️
@@ -18668,13 +18668,13 @@ And for whomever the masculine faculty has not arisen, has the eye faculty not a
 (b) And for whomever the joy faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ↩️
 (a) For whomever the eye faculty has not arisen, has the equanimity faculty not arisen for them? There is no such case. ↩️
 (b) And for whomever the equanimity faculty has not arisen, has the eye faculty not arisen for them? There is no such case. ↩️
-For whomever the eye faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them? There is no such case. ↩️
+For whomever the eye faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them? There is no such case. ↩️
 And for whomever the mind faculty has not arisen, has the eye faculty not arisen for them? There is no such case. (Based on the eye faculty.) ^6-10-260
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-261]]
 
-For whomever the nose faculty has not arisen, has the feminine faculty… the masculine faculty… the life faculty… ↩️ the joy faculty… the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty not arisen for them? ↩️ There is no such case.
-And for whomever the mind faculty has not arisen, has the nose faculty not arisen for them? There is no such case… ^6-10-261
+For whomever the nose faculty has not arisen, has the feminine faculty…pe… the masculine faculty… the life faculty… ↩️ the joy faculty… the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty not arisen for them? ↩️ There is no such case.
+And for whomever the mind faculty has not arisen, has the nose faculty not arisen for them? There is no such case…pe… ^6-10-261
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-262]]
 
@@ -18689,7 +18689,7 @@ And for whomever the mind faculty has not arisen, has the nose faculty not arise
 (b) And wherever the ear faculty has not arisen, has the eye faculty not arisen there? Yes. ↩️
 (a) Wherever the eye faculty has not arisen, has the nose faculty not arisen there? Yes. ↩️
 (b) And wherever the nose faculty has not arisen, has the eye faculty not arisen there?
-In the fine-material sphere, the nose faculty has not arisen there, but the eye faculty has arisen there. ↩️ Among non-percipient beings and in the formless sphere, the nose faculty has not arisen there, and the eye faculty has not arisen there either. ↩️ Wherever the eye faculty has not arisen, has the feminine faculty… the masculine faculty not arisen there? Yes. ↩️
+In the fine-material sphere, the nose faculty has not arisen there, but the eye faculty has arisen there. ↩️ Among non-percipient beings and in the formless sphere, the nose faculty has not arisen there, and the eye faculty has not arisen there either. ↩️ Wherever the eye faculty has not arisen, has the feminine faculty…pe… the masculine faculty not arisen there? Yes. ↩️
 And wherever the masculine faculty has not arisen, has the eye faculty not arisen there?
 In the fine-material sphere, the masculine faculty has not arisen there, but the eye faculty has arisen there. ↩️ Among non-percipient beings and in the formless sphere, the masculine faculty has not arisen there, and the eye faculty has not arisen there either. ↩️
 (a) Wherever the eye faculty has not arisen, has the life faculty not arisen there? ↩️ It has arisen.
@@ -18699,13 +18699,13 @@ In the fine-material sphere, the masculine faculty has not arisen there, but the
 (a) Wherever the eye faculty has not arisen, has the equanimity faculty not arisen there?
 In the formless sphere, the eye faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ Among non-percipient beings, the eye faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And wherever the equanimity faculty has not arisen, has the eye faculty not arisen there? Yes. ↩️
-Wherever the eye faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen there? ↩️
+Wherever the eye faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? ↩️
 In the formless sphere, the eye faculty has not arisen there, but the mind faculty has arisen there. ↩️ Among non-percipient beings, the eye faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And wherever the mind faculty has not arisen, has the eye faculty not arisen there? Yes. (Based on the eye faculty.) ^6-10-263
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-264]]
 
-Wherever the nose faculty has not arisen, has the feminine faculty… the masculine faculty not arisen there? ↩️ Yes.
+Wherever the nose faculty has not arisen, has the feminine faculty…pe… the masculine faculty not arisen there? ↩️ Yes.
 And wherever the masculine faculty has not arisen, has the nose faculty not arisen there? Yes. ↩️
 (a) Wherever the nose faculty has not arisen, has the life faculty not arisen there? It has arisen. ↩️
 (b) And wherever the life faculty has not arisen, has the nose faculty not arisen there? There is no such case. ↩️
@@ -18715,14 +18715,14 @@ In the fine-material sphere, the nose faculty has not arisen there, but the joy 
 (a) Wherever the nose faculty has not arisen, has the equanimity faculty not arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the nose faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ Among non-percipient beings, the nose faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And wherever the equanimity faculty has not arisen, has the nose faculty not arisen there? Yes. ↩️
-Wherever the nose faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen there? ↩️
+Wherever the nose faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the nose faculty has not arisen there, but the mind faculty has arisen there. ↩️ Among non-percipient beings, the nose faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And wherever the mind faculty has not arisen, has the nose faculty not arisen there? Yes. (Based on the nose faculty.) ^6-10-264
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-265]]
 
 (a) Wherever the feminine faculty has not arisen, has the masculine faculty not arisen there? ↩️ Yes.
-(b) And wherever the masculine faculty has not arisen, has the feminine faculty not arisen there? Yes… ^6-10-265
+(b) And wherever the masculine faculty has not arisen, has the feminine faculty not arisen there? Yes…pe… ^6-10-265
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-266]]
 
@@ -18734,7 +18734,7 @@ In the fine-material sphere, the masculine faculty has not arisen there, but the
 (a) Wherever the masculine faculty has not arisen, has the equanimity faculty not arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the masculine faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ Among non-percipient beings, the masculine faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And wherever the equanimity faculty has not arisen, has the masculine faculty not arisen there? Yes. ↩️
-Wherever the masculine faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen there? ↩️
+Wherever the masculine faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? ↩️
 In the fine-material sphere and in the formless sphere, the masculine faculty has not arisen there, but the mind faculty has arisen there. ↩️ Among non-percipient beings, the masculine faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And wherever the mind faculty has not arisen, has the masculine faculty not arisen there? Yes. (Based on the masculine faculty.) ^6-10-266
 
@@ -18742,24 +18742,24 @@ And wherever the mind faculty has not arisen, has the masculine faculty not aris
 
 (a) Wherever the life faculty has not arisen, has the joy faculty not arisen there? There is no such case. ↩️
 (b) And wherever the joy faculty has not arisen, has the life faculty not arisen there? It has arisen. ↩️
-Wherever the life faculty has not arisen, has the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty not arisen there? ↩️ There is no such case.
+Wherever the life faculty has not arisen, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? ↩️ There is no such case.
 And wherever the mind faculty has not arisen, has the life faculty not arisen there? It has arisen. (Based on the life faculty.) ^6-10-267
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-268]]
 
 (a) Wherever the joy faculty has not arisen, has the equanimity faculty not arisen there? ↩️ Yes.
 (b) And wherever the equanimity faculty has not arisen, has the joy faculty not arisen there? Yes. ↩️
-Wherever the joy faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen there? ↩️ Yes.
+Wherever the joy faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? ↩️ Yes.
 And wherever the mind faculty has not arisen, has the joy faculty not arisen there? Yes. (Based on the joy faculty.) ^6-10-268
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-269]]
 
-Wherever the equanimity faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen there? Yes. ↩️
+Wherever the equanimity faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen there? Yes. ↩️
 And wherever the mind faculty has not arisen, has the equanimity faculty not arisen there? Yes. (Based on the equanimity faculty.) ^6-10-269
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-270]]
 
-Wherever the faith faculty has not arisen, has the wisdom faculty… the mind faculty not arisen there? Yes. ↩️
+Wherever the faith faculty has not arisen, has the wisdom faculty…pe… the mind faculty not arisen there? Yes. ↩️
 And wherever the mind faculty has not arisen, has the faith faculty not arisen there? Yes. (Based on the faith faculty.) ^6-10-270
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-271]]
@@ -18776,7 +18776,7 @@ And wherever the mind faculty has not arisen, has the faith faculty not arisen t
 (a) For whomever and wherever the eye faculty has not arisen, has the nose faculty not arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the nose faculty has not arisen, has the eye faculty not arisen for them there? ↩️
 For those in the fine-material sphere, the nose faculty has not arisen there, but the eye faculty has arisen there. ↩️ For those in the Pure Abodes, non-percipient beings and those in the formless sphere, the nose faculty has not arisen there, and the eye faculty has not arisen there either. ↩️
-For whomever and wherever the eye faculty has not arisen, has the feminine faculty… the masculine faculty not arisen for them there? ↩️ Yes.
+For whomever and wherever the eye faculty has not arisen, has the feminine faculty…pe… the masculine faculty not arisen for them there? ↩️ Yes.
 And for whomever and wherever the masculine faculty has not arisen, has the eye faculty not arisen for them there? ↩️
 For those in the fine-material sphere, the masculine faculty has not arisen there, but the eye faculty has arisen there. ↩️ For those in the Pure Abodes, non-percipient beings and those in the formless sphere, the masculine faculty has not arisen there, and the eye faculty has not arisen there either. ↩️
 (a) For whomever and wherever the eye faculty has not arisen, has the life faculty not arisen for them there? ↩️
@@ -18787,13 +18787,13 @@ For non-percipient beings and those in the formless sphere, the eye faculty has 
 (a) For whomever and wherever the eye faculty has not arisen, has the equanimity faculty not arisen for them there? ↩️
 For those in the formless sphere, the eye faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the eye faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the equanimity faculty has not arisen, has the eye faculty not arisen for them there? Yes. ↩️
-For whomever and wherever the eye faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the eye faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For those in the formless sphere, the eye faculty has not arisen there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the eye faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, has the eye faculty not arisen for them there? Yes. (Based on the eye faculty.) ^6-10-272
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-273]]
 
-For whomever and wherever the nose faculty has not arisen, has the feminine faculty… the masculine faculty not arisen for them there? ↩️ Yes.
+For whomever and wherever the nose faculty has not arisen, has the feminine faculty…pe… the masculine faculty not arisen for them there? ↩️ Yes.
 And for whomever and wherever the masculine faculty has not arisen, has the nose faculty not arisen for them there? ↩️ Yes.
 (a) For whomever and wherever the nose faculty has not arisen, has the life faculty not arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the nose faculty has not arisen there, but the life faculty has arisen there. ↩️ For those in the Pure Abodes, the nose faculty has not arisen there, and the life faculty has not arisen there either. ↩️
@@ -18804,14 +18804,14 @@ For those in the fine-material sphere, the nose faculty has not arisen there, bu
 (a) For whomever and wherever the nose faculty has not arisen, has the equanimity faculty not arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the nose faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the nose faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the equanimity faculty has not arisen, has the nose faculty not arisen for them there? Yes. ↩️
-For whomever and wherever the nose faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the nose faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the nose faculty has not arisen there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the nose faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the mind faculty has not arisen, has the nose faculty not arisen for them there? Yes. (Based on the nose faculty.) ^6-10-273
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-274]]
 
 (a) For whomever and wherever the feminine faculty has not arisen, has the masculine faculty not arisen for them there? ↩️ Yes.
-(b) And for whomever and wherever the masculine faculty has not arisen, has the feminine faculty not arisen for them there? Yes… ^6-10-274
+(b) And for whomever and wherever the masculine faculty has not arisen, has the feminine faculty not arisen for them there? Yes…pe… ^6-10-274
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-275]]
 
@@ -18824,7 +18824,7 @@ For those in the fine-material sphere, the masculine faculty has not arisen ther
 (a) For whomever and wherever the masculine faculty has not arisen, has the equanimity faculty not arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the masculine faculty has not arisen there, but the equanimity faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the masculine faculty has not arisen there, and the equanimity faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the equanimity faculty has not arisen, has the masculine faculty not arisen for them there? Yes. ↩️
-For whomever and wherever the masculine faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the masculine faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the masculine faculty has not arisen there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the masculine faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, has the masculine faculty not arisen for them there? Yes. (Based on the masculine faculty.) ^6-10-275
 
@@ -18833,24 +18833,24 @@ And for whomever and wherever the mind faculty has not arisen, has the masculine
 (a) For whomever and wherever the life faculty has not arisen, has the joy faculty not arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the joy faculty has not arisen, has the life faculty not arisen for them there? ↩️
 For those in the Pure Abodes while the second consciousness is occurring, and for non-percipient beings, the joy faculty has not arisen there, but the life faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, the joy faculty has not arisen there, and the life faculty has not arisen there either. ↩️
-For whomever and wherever the life faculty has not arisen, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty not arisen for them there? Yes.
+For whomever and wherever the life faculty has not arisen, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arisen for them there? Yes.
 And for whomever and wherever the mind faculty has not arisen, has the life faculty not arisen for them there? ↩️
 For non-percipient beings, the mind faculty has not arisen there, but the life faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, the mind faculty has not arisen there, and the life faculty has not arisen there either. (Based on the life faculty.) ^6-10-276
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-277]]
 
-For whomever and wherever the joy faculty has not arisen, has the equanimity faculty… ↩️ the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the joy faculty has not arisen, has the equanimity faculty…pe… ↩️ the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the joy faculty has not arisen there, but the mind faculty has arisen there. ↩️ For those being reborn in the Pure Abodes and for non-percipient beings, the joy faculty has not arisen there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, has the joy faculty not arisen for them there? Yes. (Based on the joy faculty.) ^6-10-277
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-278]]
 
-For whomever and wherever the equanimity faculty has not arisen, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? Yes. ↩️
+For whomever and wherever the equanimity faculty has not arisen, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has not arisen, has the equanimity faculty not arisen for them there? Yes. (Based on the equanimity faculty.) ^6-10-278
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-279]]
 
-For whomever and wherever the faith faculty has not arisen, has the wisdom faculty… the mind faculty not arisen for them there? Yes. ↩️
+For whomever and wherever the faith faculty has not arisen, has the wisdom faculty…pe… the mind faculty not arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has not arisen, has the faith faculty not arisen for them there? Yes. (Based on the faith faculty.) ^6-10-279
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-280]]
@@ -18885,7 +18885,7 @@ For those with eyes who will be reborn with equanimity and attain final nibbāna
 For those with eyes who will be reborn with joy and attain final nibbāna, the eye faculty will arise, but the equanimity faculty will not arise. ↩️ For the others, the eye faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the eye faculty arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the equanimity faculty will arise, but the eye faculty will not arise. ↩️ For the others, the equanimity faculty will arise, and the eye faculty will arise too. ↩️
-For whomever the eye faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the eye faculty arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the mind faculty will arise, but the eye faculty will not arise. ↩️ For the others, the mind faculty will arise, and the eye faculty will arise too. (Based on the eye faculty.) ^6-10-281
 
@@ -18908,7 +18908,7 @@ For those who will be reborn in the fine-material sphere and attain final nibbā
 For those with a nose who will be reborn with joy and attain final nibbāna, the nose faculty will arise, but the equanimity faculty will not arise. ↩️ For the others, the nose faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the nose faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the equanimity faculty will arise, but the nose faculty will not arise. ↩️ For the others, the equanimity faculty will arise, and the nose faculty will arise too.
-For whomever the nose faculty will arise, will the faith faculty… ↩️ the wisdom faculty… the mind faculty arise for them? Yes.
+For whomever the nose faculty will arise, will the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty arise for them? Yes.
 And for whomever the mind faculty will arise, will the nose faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the mind faculty will arise, but the nose faculty will not arise. ↩️ For the others, the mind faculty will arise, and the nose faculty will arise too. (Based on the nose faculty.) ^6-10-282
 
@@ -18929,7 +18929,7 @@ For those who will be reborn in the fine-material sphere and attain final nibbā
 For women who, remaining women, will pass through several more existences, be reborn with joy and attain final nibbāna, the feminine faculty will arise, but the equanimity faculty will not arise. ↩️ For the others, the feminine faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the feminine faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the equanimity faculty will arise, but the feminine faculty will not arise. ↩️ For the others, the equanimity faculty will arise, and the feminine faculty will arise too. ↩️
-For whomever the feminine faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the feminine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the feminine faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences and attain final nibbāna, the mind faculty will arise, but the feminine faculty will not arise. ↩️ For the others, the mind faculty will arise, and the feminine faculty will arise too. (Based on the feminine faculty.) ^6-10-283
 
@@ -18946,7 +18946,7 @@ For those who will be reborn in the fine-material sphere and attain final nibbā
 For men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the masculine faculty will arise, but the equanimity faculty will not arise. ↩️ For the others, the masculine faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the masculine faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the equanimity faculty will arise, but the masculine faculty will not arise. ↩️ For the others, the equanimity faculty will arise, and the masculine faculty will arise too. ↩️
-For whomever the masculine faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the masculine faculty arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences and attain final nibbāna, the mind faculty will arise, but the masculine faculty will not arise. ↩️ For the others, the mind faculty will arise, and the masculine faculty will arise too. ↩️ (Based on the masculine faculty.) ^6-10-284
 
@@ -18958,7 +18958,7 @@ For those whose final consciousness associated with equanimity will arise immedi
 (a) For whomever the life faculty will arise, will the equanimity faculty arise for them? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the life faculty will arise, ↩️ but the equanimity faculty will not arise. For the others, the life faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the life faculty arise for them? ↩️ Yes.
-For whomever the life faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️ Yes.
+For whomever the life faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️ Yes.
 And for whomever the mind faculty will arise, will the life faculty arise for them? Yes. (Based on the life faculty.) ^6-10-285
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-286]]
@@ -18967,19 +18967,19 @@ And for whomever the mind faculty will arise, will the life faculty arise for th
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the joy faculty will arise, ↩️ but the equanimity faculty will not arise. For the others, the joy faculty will arise, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, will the joy faculty arise for them? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, ↩️ the equanimity faculty will arise, but the joy faculty will not arise. For the others, the equanimity faculty will arise, and the joy faculty will arise too. ↩️
-For whomever the joy faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the joy faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the joy faculty arise for them? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, the mind faculty will arise, but the joy faculty will not arise. ↩️ For the others, the mind faculty will arise, and the joy faculty will arise too. (Based on the joy faculty.) ^6-10-286
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-287]]
 
-For whomever the equanimity faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the equanimity faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the equanimity faculty arise for them? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the mind faculty will arise, but the equanimity faculty will not arise. ↩️ For the others, the mind faculty will arise, and the equanimity faculty will arise too. (Based on the equanimity faculty.) ^6-10-287
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-288]]
 
-For whomever the faith faculty will arise, will the wisdom faculty… the mind faculty arise for them? Yes. ↩️
+For whomever the faith faculty will arise, will the wisdom faculty…pe… the mind faculty arise for them? Yes. ↩️
 And for whomever the mind faculty will arise, will the faith faculty arise for them? Yes. (Based on the faith faculty.) ^6-10-288
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-289]]
@@ -18996,7 +18996,7 @@ And for whomever the mind faculty will arise, will the faith faculty arise for t
 (a) Wherever the eye faculty will arise, will the nose faculty arise there?
 In the fine-material sphere, the eye faculty will arise there, but the nose faculty will not arise there. ↩️ In the sense sphere, the eye faculty will arise there, and the nose faculty will arise there too. ↩️
 (b) And wherever the nose faculty will arise, will the eye faculty arise there? Yes. ↩️
-Wherever the eye faculty will arise, will the feminine faculty… the masculine faculty arise there? ↩️
+Wherever the eye faculty will arise, will the feminine faculty…pe… the masculine faculty arise there? ↩️
 In the fine-material sphere, the eye faculty will arise there, but the masculine faculty will not arise there. ↩️ In the sense sphere, the eye faculty will arise there, and the masculine faculty will arise there too. ↩️
 And wherever the masculine faculty will arise, will the eye faculty arise there? Yes. ↩️
 (a) Wherever the eye faculty will arise, will the life faculty arise there? Yes. ↩️
@@ -19007,13 +19007,13 @@ Among non-percipient beings and in the formless sphere, the life faculty will ar
 (a) Wherever the eye faculty will arise, will the equanimity faculty arise there? Yes.
 (b) And wherever the equanimity faculty will arise, will the eye faculty arise there? ↩️
 In the formless sphere, the equanimity faculty will arise there, but the eye faculty will not arise there. ↩️ In five-aggregate existence, the equanimity faculty will arise there, and the eye faculty will arise there too. ↩️
-Wherever the eye faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty will arise, will the eye faculty arise there? ↩️
 In the formless sphere, the mind faculty will arise there, but the eye faculty will not arise there. ↩️ In five-aggregate existence, the mind faculty will arise there, and the eye faculty will arise there too. (Based on the eye faculty.) ^6-10-290
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-291]]
 
-Wherever the nose faculty will arise, will the feminine faculty… the masculine faculty arise there? ↩️ Yes.
+Wherever the nose faculty will arise, will the feminine faculty…pe… the masculine faculty arise there? ↩️ Yes.
 And wherever the masculine faculty will arise, will the nose faculty arise there? Yes. ↩️
 (a) Wherever the nose faculty will arise, will the life faculty arise there? Yes. ↩️
 (b) And wherever the life faculty will arise, will the nose faculty arise there? ↩️
@@ -19024,14 +19024,14 @@ In the fine-material sphere, the joy faculty will arise there, but the nose facu
 (a) Wherever the nose faculty will arise, will the equanimity faculty arise there? ↩️ Yes. ↩️
 (b) And wherever the equanimity faculty will arise, will the nose faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the equanimity faculty will arise there, but the nose faculty will not arise there. ↩️ In the sense sphere, the equanimity faculty will arise there, and the nose faculty will arise there too. ↩️
-Wherever the nose faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty will arise, will the nose faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the mind faculty will arise there, but the nose faculty will not arise there. ↩️ In the sense sphere, the mind faculty will arise there, and the nose faculty will arise there too. (Based on the nose faculty.) ^6-10-291
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-292]]
 
 (a) Wherever the feminine faculty will arise, will the masculine faculty arise there? ↩️ Yes.
-(b) And wherever the masculine faculty will arise, will the feminine faculty arise there? Yes… ^6-10-292
+(b) And wherever the masculine faculty will arise, will the feminine faculty arise there? Yes…pe… ^6-10-292
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-293]]
 
@@ -19044,7 +19044,7 @@ In the fine-material sphere, the joy faculty will arise there, but the masculine
 (b) Wherever the masculine faculty will arise, will the equanimity faculty arise there? Yes. ↩️
 (b) And wherever the equanimity faculty will arise, will the masculine faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the equanimity faculty will arise there, but the masculine faculty will not arise there. ↩️ In the sense sphere, the equanimity faculty will arise there, and the masculine faculty will arise there too. ↩️
-Wherever the masculine faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty will arise, will the masculine faculty arise there? ↩️
 In the fine-material sphere and in the formless sphere, the mind faculty will arise there, but the masculine faculty will not arise there. ↩️ In the sense sphere, the mind faculty will arise there, and the masculine faculty will arise there too. (Based on the masculine faculty.) ^6-10-293
 
@@ -19053,23 +19053,23 @@ In the fine-material sphere and in the formless sphere, the mind faculty will ar
 (a) Wherever the life faculty will arise, will the joy faculty arise there? ↩️
 Among non-percipient beings, the life faculty will arise there, but the joy faculty will not arise there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty will arise there, and the joy faculty will arise there too. ↩️
 (b) And wherever the joy faculty will arise, will the life faculty arise there? Yes. ↩️
-Wherever the life faculty will arise, will the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty arise there? ↩️
+Wherever the life faculty will arise, will the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ↩️
 Among non-percipient beings, the life faculty will arise there, but the mind faculty will not arise there. ↩️ In four-aggregate existence and in five-aggregate existence, the life faculty will arise there, and the mind faculty will arise there too. ↩️
 And wherever the mind faculty will arise, will the life faculty arise there? Yes. (Based on the life faculty.) ^6-10-294
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-295]]
 
-Wherever the joy faculty will arise, will the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty arise there? ↩️ Yes.
+Wherever the joy faculty will arise, will the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? ↩️ Yes.
 And wherever the mind faculty will arise, will the joy faculty arise there? Yes. (Based on the joy faculty.) ^6-10-295
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-296]]
 
-Wherever the equanimity faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the equanimity faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty will arise, will the equanimity faculty arise there? Yes. (Based on the equanimity faculty.) ^6-10-296
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-297]]
 
-Wherever the faith faculty will arise, will the wisdom faculty… the mind faculty arise there? Yes. ↩️
+Wherever the faith faculty will arise, will the wisdom faculty…pe… the mind faculty arise there? Yes. ↩️
 And wherever the mind faculty will arise, will the faith faculty arise there? Yes. (Based on the faith faculty.) ^6-10-297
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-298]]
@@ -19102,7 +19102,7 @@ For those with eyes who will be reborn with equanimity and attain final nibbāna
 For those with eyes who will be reborn with joy and attain final nibbāna, the eye faculty will arise there, but the equanimity faculty will not arise there. ↩️ For the others in five-aggregate existence, the eye faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the eye faculty arise for them there? ↩️
 For those in the formless sphere, the equanimity faculty will arise there, but the eye faculty will not arise there. ↩️ For those in five-aggregate existence, the equanimity faculty will arise there, and the eye faculty will arise there too. ↩️
-For whomever and wherever the eye faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? Yes. ↩️
+For whomever and wherever the eye faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? Yes. ↩️
 And for whomever and wherever the mind faculty will arise, will the eye faculty arise for them there? ↩️
 For those in the formless sphere, the mind faculty will arise there, but the eye faculty will not arise there. ↩️ For those in five-aggregate existence, the mind faculty will arise there, and the eye faculty will arise there too. (Based on the eye faculty.) ^6-10-299
 
@@ -19125,7 +19125,7 @@ For those in the fine-material sphere, the joy faculty will arise there, but the
 For those with a nose who will be reborn with joy and attain final nibbāna, the nose faculty will arise there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the nose faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the nose faculty arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the nose faculty will not arise there. ↩️ For those in the sense sphere, the equanimity faculty will arise there, and the nose faculty will arise there too. ↩️
-For whomever and wherever the nose faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? Yes. ↩️
+For whomever and wherever the nose faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? Yes. ↩️
 And for whomever and wherever the mind faculty will arise, will the nose faculty arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the nose faculty will not arise there. ↩️ For those in the sense sphere, the mind faculty will arise there, and the nose faculty will arise there too. (Based on the nose faculty.) ^6-10-300
 
@@ -19146,7 +19146,7 @@ For those in the fine-material sphere and men who, remaining men, will pass thro
 For women who, remaining women, will pass through several more existences, be reborn with joy and attain final nibbāna, the feminine faculty will arise there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the feminine faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the feminine faculty arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the equanimity faculty will arise there, but the feminine faculty will not arise there. ↩️ For the others in the sense sphere, the equanimity faculty will arise there, and the feminine faculty will arise there too. ↩️
-For whomever and wherever the feminine faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️ Yes. ↩️
+For whomever and wherever the feminine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️ Yes. ↩️
 And for whomever and wherever the mind faculty will arise, will the feminine faculty arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and men who, remaining men, will pass through several more existences and attain final nibbāna, the mind faculty will arise there, but the feminine faculty will not arise there. ↩️ For the others in the sense sphere, the mind faculty will arise there, and the feminine faculty will arise there too. ↩️ (Based on the feminine faculty.) ^6-10-301
 
@@ -19163,7 +19163,7 @@ For those in the fine-material sphere and women who, remaining women, will pass 
 For men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the masculine faculty will arise there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the masculine faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the masculine faculty arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and women who, remaining women, will pass through several more existences, be reborn with equanimity and attain final nibbāna, the equanimity faculty will arise there, but the masculine faculty will not arise there. ↩️ For the others in the sense sphere, the equanimity faculty will arise there, and the masculine faculty will arise there too. ↩️
-For whomever and wherever the masculine faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️ Yes. ↩️
+For whomever and wherever the masculine faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️ Yes. ↩️
 And for whomever and wherever the mind faculty will arise, will the masculine faculty arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and women who, remaining women, will pass through several more existences and attain final nibbāna, the mind faculty will arise there, but the masculine faculty will not arise there. ↩️ For the others in the sense sphere, the mind faculty will arise there, and the masculine faculty will arise there too. ↩️ (Based on the masculine faculty.) ^6-10-302
 
@@ -19175,7 +19175,7 @@ For those whose final consciousness associated with equanimity will arise immedi
 (a) For whomever and wherever the life faculty will arise, will the equanimity faculty arise for them there? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness and non-percipient beings, the life faculty will arise there, ↩️ but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the life faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the life faculty arise for them there? ↩️ Yes.
-For whomever and wherever the life faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the life faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For non-percipient beings, the life faculty will arise there, but the mind faculty will not arise there. ↩️ For those in four- or five-aggregate existence, the life faculty will arise there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, will the life faculty arise for them there? Yes. (Based on the life faculty.) ^6-10-303
 
@@ -19185,19 +19185,19 @@ And for whomever and wherever the mind faculty will arise, will the life faculty
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the joy faculty will arise there, ↩️ but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, the joy faculty will arise there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, will the joy faculty arise for them there? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, ↩️ the equanimity faculty will arise there, but the joy faculty will not arise there. For the others in four- or five-aggregate existence, the equanimity faculty will arise there, and the joy faculty will arise there too. ↩️
-For whomever and wherever the joy faculty will arise, will the faith faculty… the wisdom faculty… ↩️ the mind faculty arise for them there? Yes.
+For whomever and wherever the joy faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arise for them there? Yes.
 And for whomever and wherever the mind faculty will arise, will the joy faculty arise for them there? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, ↩️ the mind faculty will arise there, but the joy faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the mind faculty will arise there, and the joy faculty will arise there too. (Based on the joy faculty.) ^6-10-304
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-305]]
 
-For whomever and wherever the equanimity faculty will arise, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️ Yes.
+For whomever and wherever the equanimity faculty will arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️ Yes.
 And for whomever and wherever the mind faculty will arise, will the equanimity faculty arise for them there? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the mind faculty will arise there, ↩️ but the equanimity faculty will not arise there. For the others in four- or five-aggregate existence, ↩️ the mind faculty will arise there, and the equanimity faculty will arise there too. (Based on the equanimity faculty.) ^6-10-305
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-306]]
 
-For whomever and wherever the faith faculty will arise, will the wisdom faculty… the mind faculty arise for them there? Yes. ↩️
+For whomever and wherever the faith faculty will arise, will the wisdom faculty…pe… the mind faculty arise for them there? Yes. ↩️
 And for whomever and wherever the mind faculty will arise, will the faith faculty arise for them there? Yes. (Based on the faith faculty.) ^6-10-306
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-307]]
@@ -19230,7 +19230,7 @@ For those with eyes who will be reborn with equanimity and attain final nibbāna
 For those who will be reborn in the formless sphere and attain final nibbāna, the eye faculty will not arise, but the equanimity faculty will arise. ↩️ For those in their final existence, the eye faculty will not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the eye faculty not arise for them? ↩️
 For those with eyes who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, but the eye faculty will arise. ↩️ For those in their final existence, the equanimity faculty will not arise, and the eye faculty will not arise either. ↩️
-For whomever the eye faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the eye faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For those who will be reborn in the formless sphere and attain final nibbāna, the eye faculty will not arise, but the mind faculty will arise. ↩️ For those in their final existence, the eye faculty will not arise, and the mind faculty will not arise either. ↩️
 (b) And for whomever the mind faculty will not arise, will the eye faculty not arise for them? Yes. (Based on the eye faculty.) ^6-10-308
 
@@ -19253,7 +19253,7 @@ For those with a nose who will be reborn with equanimity and attain final nibbā
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the nose faculty will not arise, ↩️ but the equanimity faculty will arise. ↩️ For those in their final existence and those who will be reborn with joy in the fine-material sphere and attain final nibbāna, the nose faculty will not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the nose faculty not arise for them? ↩️
 For those with a nose who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, but the nose faculty will arise. ↩️ For those in their final existence and those who will be reborn with joy in the fine-material sphere and attain final nibbāna, the equanimity faculty will not arise, and the nose faculty will not arise either. ↩️
-For whomever the nose faculty will not arise, will the faith faculty… ↩️ the wisdom faculty… the mind faculty not arise for them?
+For whomever the nose faculty will not arise, will the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty not arise for them?
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna, the nose faculty will not arise, but the mind faculty will arise. ↩️ For those in their final existence, the nose faculty will not arise, and the mind faculty will not arise either. ↩️
 (b) And for whomever the mind faculty will not arise, will the nose faculty not arise for them? Yes. (Based on the nose faculty.) ^6-10-309
 
@@ -19274,7 +19274,7 @@ For women who, remaining women, will pass through several more existences, be re
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and men who, remaining men, ↩️ will pass through several more existences, be reborn with equanimity and attain final nibbāna, the feminine faculty will not arise, but the equanimity faculty will arise. ↩️ For those in their final existence and men who, remaining men, will pass through several more existences, ↩️ be reborn with joy and attain final nibbāna, the feminine faculty will not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the feminine faculty not arise for them? ↩️
 For women who, remaining women, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, ↩️ but the feminine faculty will arise. ↩️ For those in their final existence and men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, and the feminine faculty will not arise either. ↩️
-For whomever the feminine faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the feminine faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and men who, remaining men, will pass through several more existences and attain final nibbāna, the feminine faculty will not arise, but the mind faculty will arise. ↩️ For those in their final existence, the feminine faculty will not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, will the feminine faculty not arise for them? ↩️ Yes. (Based on the feminine faculty.) ^6-10-310
 
@@ -19291,7 +19291,7 @@ For men who, remaining men, will pass through several more existences, be reborn
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences, ↩️ be reborn with equanimity and attain final nibbāna, the masculine faculty will not arise, but the equanimity faculty will arise. ↩️ For those in their final existence and women who, remaining women, will pass through several more existences, ↩️ be reborn with joy and attain final nibbāna, the masculine faculty will not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the masculine faculty not arise for them? ↩️
 For men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, ↩️ but the masculine faculty will arise. ↩️ For those in their final existence and women who, remaining women, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise, and the masculine faculty will not arise either. ↩️
-For whomever the masculine faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the masculine faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For those who will be reborn in the fine-material or formless sphere and attain final nibbāna and women who, remaining women, will pass through several more existences and attain final nibbāna, the masculine faculty will not arise, but the mind faculty will arise. ↩️ For those in their final existence, the masculine faculty will not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, will the masculine faculty not arise for them? ↩️ Yes. (Based on the masculine faculty.) ^6-10-311
 
@@ -19303,7 +19303,7 @@ For those whose final consciousness associated with equanimity will arise immedi
 (a) For whomever the life faculty will not arise, will the equanimity faculty not arise for them? Yes. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the life faculty not arise for them? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the equanimity faculty will not arise, but the life faculty will arise. ↩️ For those possessing the final consciousness, the equanimity faculty will not arise, and the life faculty will not arise either. ↩️
-For whomever the life faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️ Yes.
+For whomever the life faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️ Yes.
 And for whomever the mind faculty will not arise, will the life faculty not arise for them? Yes. (Based on the life faculty.) ^6-10-312
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-313]]
@@ -19312,19 +19312,19 @@ And for whomever the mind faculty will not arise, will the life faculty not aris
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, the joy faculty will not arise, but the equanimity faculty will arise. ↩️ For those possessing the final consciousness, the joy faculty will not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, will the joy faculty not arise for them? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the equanimity faculty will not arise, but the joy faculty will arise. ↩️ For those possessing the final consciousness, the equanimity faculty will not arise, and the joy faculty will not arise either. ↩️
-For whomever the joy faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the joy faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, the joy faculty will not arise, but the mind faculty will arise. ↩️ For those possessing the final consciousness, the joy faculty will not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, will the joy faculty not arise for them? Yes. (Based on the joy faculty.) ^6-10-313
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-314]]
 
-For whomever the equanimity faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the equanimity faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the equanimity faculty will not arise, ↩️ but the mind faculty will arise. For those possessing the final consciousness, the equanimity faculty will not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, will the equanimity faculty not arise for them? Yes. (Based on the equanimity faculty.) ^6-10-314
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-315]]
 
-For whomever the faith faculty will not arise, will the wisdom faculty… the mind faculty not arise for them? Yes. ↩️
+For whomever the faith faculty will not arise, will the wisdom faculty…pe… the mind faculty not arise for them? Yes. ↩️
 And for whomever the mind faculty will not arise, will the faith faculty not arise for them? Yes. (Based on the faith faculty.) ^6-10-315
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-316]]
@@ -19341,7 +19341,7 @@ And for whomever the mind faculty will not arise, will the faith faculty not ari
 (a) Wherever the eye faculty will not arise, will the nose faculty not arise there? Yes. ↩️
 (b) And wherever the nose faculty will not arise, will the eye faculty not arise there? ↩️
 In the fine-material sphere, the nose faculty will not arise there, but the eye faculty will arise there. ↩️ Among non-percipient beings and in the formless sphere, the nose faculty will not arise there, and the eye faculty will not arise there either. ↩️
-Wherever the eye faculty will not arise, will the feminine faculty… the masculine faculty not arise there? Yes. ↩️
+Wherever the eye faculty will not arise, will the feminine faculty…pe… the masculine faculty not arise there? Yes. ↩️
 And wherever the masculine faculty will not arise, will the eye faculty not arise there?
 In the fine-material sphere, the masculine faculty will not arise there, but the eye faculty will arise there. ↩️ Among non-percipient beings and in the formless sphere, the masculine faculty will not arise there, and the eye faculty will not arise there either. ↩️
 (a) Wherever the eye faculty will not arise, will the life faculty not arise there? ↩️ It will arise.
@@ -19351,13 +19351,13 @@ In the fine-material sphere, the masculine faculty will not arise there, but the
 (a) Wherever the eye faculty will not arise, will the equanimity faculty not arise there?
 In the formless sphere, the eye faculty will not arise there, but the equanimity faculty will arise there. ↩️ Among non-percipient beings, the eye faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And wherever the equanimity faculty will not arise, will the eye faculty not arise there? Yes. ↩️
-Wherever the eye faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the eye faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the formless sphere, the eye faculty will not arise there, but the mind faculty will arise there. ↩️ Among non-percipient beings, the eye faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And wherever the mind faculty will not arise, will the eye faculty not arise there? Yes. (Based on the eye faculty.) ^6-10-317
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-318]]
 
-Wherever the nose faculty will not arise, will the feminine faculty… the masculine faculty not arise there? ↩️ Yes.
+Wherever the nose faculty will not arise, will the feminine faculty…pe… the masculine faculty not arise there? ↩️ Yes.
 And wherever the masculine faculty will not arise, will the nose faculty not arise there? Yes. ↩️
 (a) Wherever the nose faculty will not arise, will the life faculty not arise there? It will arise. ↩️
 (b) And wherever the life faculty will not arise, will the nose faculty not arise there? There is no such case. ↩️
@@ -19367,14 +19367,14 @@ In the fine-material sphere, the nose faculty will not arise there, but the joy 
 (a) Wherever the nose faculty will not arise, will the equanimity faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the nose faculty will not arise there, but the equanimity faculty will arise there. ↩️ Among non-percipient beings, the nose faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And wherever the equanimity faculty will not arise, will the nose faculty not arise there? Yes. ↩️
-Wherever the nose faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the nose faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the nose faculty will not arise there, but the mind faculty will arise there. ↩️ Among non-percipient beings, the nose faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And wherever the mind faculty will not arise, will the nose faculty not arise there? Yes. (Based on the nose faculty.) ^6-10-318
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-319]]
 
 (a) Wherever the feminine faculty will not arise, will the masculine faculty not arise there? ↩️ Yes.
-(b) And wherever the masculine faculty will not arise, will the feminine faculty not arise there? Yes… ^6-10-319
+(b) And wherever the masculine faculty will not arise, will the feminine faculty not arise there? Yes…pe… ^6-10-319
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-320]]
 
@@ -19386,7 +19386,7 @@ In the fine-material sphere, the masculine faculty will not arise there, but the
 (a) Wherever the masculine faculty will not arise, will the equanimity faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the masculine faculty will not arise there, but the equanimity faculty will arise there. ↩️ Among non-percipient beings, the masculine faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And wherever the equanimity faculty will not arise, will the masculine faculty not arise there? Yes. ↩️
-Wherever the masculine faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️
+Wherever the masculine faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️
 In the fine-material sphere and in the formless sphere, the masculine faculty will not arise there, but the mind faculty will arise there. ↩️ Among non-percipient beings, the masculine faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And wherever the mind faculty will not arise, will the masculine faculty not arise there? Yes. (Based on the masculine faculty.) ^6-10-320
 
@@ -19394,22 +19394,22 @@ And wherever the mind faculty will not arise, will the masculine faculty not ari
 
 (a) Wherever the life faculty will not arise, will the joy faculty not arise there? There is no such case. ↩️
 (b) And wherever the joy faculty will not arise, will the life faculty not arise there? It will arise. ↩️
-Wherever the life faculty will not arise, will the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️ There is no such case.
+Wherever the life faculty will not arise, will the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️ There is no such case.
 And wherever the mind faculty will not arise, will the life faculty not arise there? It will arise. (Based on the life faculty.) ^6-10-321
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-322]]
 
-Wherever the joy faculty will not arise, will the equanimity faculty… ↩️ the faith faculty… the wisdom faculty… the mind faculty not arise there? ↩️ Yes.
+Wherever the joy faculty will not arise, will the equanimity faculty…pe… ↩️ the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? ↩️ Yes.
 And wherever the mind faculty will not arise, will the joy faculty not arise there? Yes. (Based on the joy faculty.) ^6-10-322
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-323]]
 
-Wherever the equanimity faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise there? Yes. ↩️
+Wherever the equanimity faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise there? Yes. ↩️
 And wherever the mind faculty will not arise, will the equanimity faculty not arise there? Yes. (Based on the equanimity faculty.) ^6-10-323
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-324]]
 
-Wherever the faith faculty will not arise, will the wisdom faculty… the mind faculty not arise there? Yes. ↩️
+Wherever the faith faculty will not arise, will the wisdom faculty…pe… the mind faculty not arise there? Yes. ↩️
 And wherever the mind faculty will not arise, will the faith faculty not arise there? Yes. (Based on the faith faculty.) ^6-10-324
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-325]]
@@ -19442,7 +19442,7 @@ For those with eyes who will be reborn with equanimity and attain final nibbāna
 For those in the formless sphere, the eye faculty will not arise there, but the equanimity faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the eye faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the eye faculty not arise for them there? ↩️
 For those with eyes who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, but the eye faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the equanimity faculty will not arise there, and the eye faculty will not arise there either. ↩️
-For whomever and wherever the eye faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the eye faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the formless sphere, the eye faculty will not arise there, but the mind faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the eye faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, will the eye faculty not arise for them there? Yes. (Based on the eye faculty.) ^6-10-326
 
@@ -19465,7 +19465,7 @@ For those with a nose who will be reborn with equanimity and attain final nibbā
 For those in the fine-material sphere and those in the formless sphere, the nose faculty will not arise there, but the equanimity faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the nose faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the nose faculty not arise for them there? ↩️
 For those with a nose who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, but the nose faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the equanimity faculty will not arise there, and the nose faculty will not arise there either. ↩️
-For whomever and wherever the nose faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the nose faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the nose faculty will not arise there, but the mind faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the nose faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, will the nose faculty not arise for them there? Yes. (Based on the nose faculty.) ^6-10-327
 
@@ -19486,7 +19486,7 @@ For women who, remaining women, will pass through several more existences, be re
 For those in the fine-material sphere, those in the formless sphere and men who, remaining men, will pass through several more existences, be reborn with equanimity and attain final nibbāna, ↩️ the feminine faculty will not arise there, but the equanimity faculty will arise there. ↩️ For those in their final existence, non-percipient beings and men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the feminine faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the feminine faculty not arise for them there? ↩️
 For women who, remaining women, will pass through several more existences, ↩️ be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, but the feminine faculty will arise there. ↩️ For those in their final existence, non-percipient beings and men who, remaining men, will pass through several more existences, ↩️ be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, and the feminine faculty will not arise there either. ↩️
-For whomever and wherever the feminine faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the feminine faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and men who, remaining men, will pass through several more existences and attain final nibbāna, the feminine faculty will not arise there, but the mind faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the feminine faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, will the feminine faculty not arise for them there? ↩️ Yes. (Based on the feminine faculty.) ^6-10-328
 
@@ -19503,7 +19503,7 @@ For men who, remaining men, will pass through several more existences, be reborn
 For those in the fine-material sphere, those in the formless sphere and women who, remaining women, will pass through several more existences, ↩️ be reborn with equanimity and attain final nibbāna, the masculine faculty will not arise there, but the equanimity faculty will arise there. ↩️ For those in their final existence, non-percipient beings and women who, remaining women, will pass through several more existences, ↩️ be reborn with joy and attain final nibbāna, the masculine faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the masculine faculty not arise for them there? ↩️
 For men who, remaining men, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, ↩️ but the masculine faculty will arise there. ↩️ For those in their final existence, non-percipient beings and women who, remaining women, will pass through several more existences, be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, and the masculine faculty will not arise there either. ↩️
-For whomever and wherever the masculine faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the masculine faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere, those in the formless sphere and women who, remaining women, will pass through several more existences and attain final nibbāna, the masculine faculty will not arise there, but the mind faculty will arise there. ↩️ For those in their final existence and non-percipient beings, the masculine faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, will the masculine faculty not arise for them there? ↩️ Yes. (Based on the masculine faculty.) ^6-10-329
 
@@ -19515,7 +19515,7 @@ For those whose final consciousness associated with equanimity will arise immedi
 (a) For whomever and wherever the life faculty will not arise, will the equanimity faculty not arise for them there? Yes. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the life faculty not arise for them there? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness and non-percipient beings, ↩️ the equanimity faculty will not arise there, but the life faculty will arise there. ↩️ For those possessing the final consciousness, the equanimity faculty will not arise there, and the life faculty will not arise there either. ↩️
-For whomever and wherever the life faculty will not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️ Yes.
+For whomever and wherever the life faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️ Yes.
 And for whomever and wherever the mind faculty will not arise, will the life faculty not arise for them there? ↩️
 For non-percipient beings, the mind faculty will not arise there, but the life faculty will arise there. ↩️ For those possessing the final consciousness, the mind faculty will not arise there, and the life faculty will not arise there either. (Based on the life faculty.) ^6-10-330
 
@@ -19525,18 +19525,18 @@ For non-percipient beings, the mind faculty will not arise there, but the life f
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, ↩️ the joy faculty will not arise there, but the equanimity faculty will arise there. ↩️ For those possessing the final consciousness and non-percipient beings, the joy faculty will not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, will the joy faculty not arise for them there? ↩️
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, the equanimity faculty will not arise there, but the joy faculty will arise there. ↩️ For those possessing the final consciousness and non-percipient beings, the equanimity faculty will not arise there, and the joy faculty will not arise there either. ↩️
-For whomever and wherever the joy faculty will not arise, will the faith faculty… ↩️ the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the joy faculty will not arise, will the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those whose final consciousness associated with equanimity will arise immediately after a given consciousness, the joy faculty will not arise there, but the mind faculty will arise there. ↩️ For those possessing the final consciousness and non-percipient beings, the joy faculty will not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, will the joy faculty not arise for them there? Yes. (Based on the joy faculty.) ^6-10-331
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-332]]
 
-For whomever and wherever the equanimity faculty will not arise, will the faith faculty… the wisdom faculty… ↩️ the mind faculty not arise for them there?
+For whomever and wherever the equanimity faculty will not arise, will the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arise for them there?
 For those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ the equanimity faculty will not arise there, but the mind faculty will arise there. ↩️ For those possessing the final consciousness and non-percipient beings, the equanimity faculty will not arise there, and the mind faculty will not arise there either. ↩️ And for whomever and wherever the mind faculty will not arise, will the equanimity faculty not arise for them there? Yes. (Based on the equanimity faculty.) ^6-10-332
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-333]]
 
-For whomever and wherever the faith faculty will not arise, will the wisdom faculty… the mind faculty not arise for them there? Yes. ↩️
+For whomever and wherever the faith faculty will not arise, will the wisdom faculty…pe… the mind faculty not arise for them there? Yes. ↩️
 And for whomever and wherever the mind faculty will not arise, will the faith faculty not arise for them there? Yes. (Based on the faith faculty.) ^6-10-333
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-334]]
@@ -19556,31 +19556,31 @@ For all those passing away and those being reborn without eyes, the ear faculty 
 (a) For whomever the eye faculty arises, has the nose faculty arisen for them? Yes. ↩️
 (b) And for whomever the nose faculty has arisen, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the nose faculty has arisen, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the nose faculty has arisen, and the eye faculty arises too. ↩️
-For whomever the eye faculty arises, has the feminine faculty… the masculine faculty arisen for them? Yes. ↩️
+For whomever the eye faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them? Yes. ↩️
 And for whomever the masculine faculty has arisen, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the masculine faculty has arisen, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the masculine faculty has arisen, and the eye faculty arises too. ↩️
 (a) For whomever the eye faculty arises, has the life faculty arisen for them? Yes. ↩️
 (b) And for whomever the life faculty has arisen, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the life faculty has arisen, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the life faculty has arisen, and the eye faculty arises too. ↩️
-For whomever the eye faculty arises, has the joy faculty… the equanimity faculty arisen for them? Yes. ↩️
+For whomever the eye faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? Yes. ↩️
 And for whomever the equanimity faculty has arisen, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the equanimity faculty has arisen, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the equanimity faculty has arisen, and the eye faculty arises too. ↩️
-For whomever the eye faculty arises, has the faith faculty… the wisdom faculty… the mind faculty arisen for them? ↩️ Yes.
+For whomever the eye faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them? ↩️ Yes.
 And for whomever the mind faculty has arisen, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the mind faculty has arisen, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the mind faculty has arisen, and the eye faculty arises too. (Based on the eye faculty.) ^6-10-335
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-336]]
 
-For whomever the nose faculty arises, has the feminine faculty… the masculine faculty arisen for them? ↩️ Yes.
+For whomever the nose faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them? ↩️ Yes.
 And for whomever the masculine faculty has arisen, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the masculine faculty has arisen, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the masculine faculty has arisen, and the nose faculty arises too. ↩️
 (a) For whomever the nose faculty arises, has the life faculty arisen for them? ↩️ Yes.
 (b) And for whomever the life faculty has arisen, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the life faculty has arisen, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the life faculty has arisen, and the nose faculty arises too. ↩️
-For whomever the nose faculty arises, has the joy faculty… the equanimity faculty arisen for them? Yes. ↩️
+For whomever the nose faculty arises, has the joy faculty…pe… the equanimity faculty arisen for them? Yes. ↩️
 And for whomever the equanimity faculty has arisen, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the equanimity faculty has arisen, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the equanimity faculty has arisen, and the nose faculty arises too. ↩️
-For whomever the nose faculty arises, has the faith faculty… the wisdom faculty… the mind faculty arisen for them? ↩️ Yes.
+For whomever the nose faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them? ↩️ Yes.
 And for whomever the mind faculty has arisen, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the mind faculty has arisen, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the mind faculty has arisen, and the nose faculty arises too. (Based on the nose faculty.) ^6-10-336
 
@@ -19592,7 +19592,7 @@ For all those passing away and those being reborn not as women, the masculine fa
 (a) For whomever the feminine faculty arises, has the life faculty arisen for them? ↩️ Yes.
 (b) And for whomever the life faculty has arisen, does the feminine faculty arise for them? ↩️
 For all those passing away and those being reborn not as women, the life faculty has arisen, but the feminine faculty does not arise. ↩️ For those being reborn as women, the life faculty has arisen, and the feminine faculty arises too. ↩️
-For whomever the feminine faculty arises, has the joy faculty… the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen for them? Yes.
+For whomever the feminine faculty arises, has the joy faculty…pe… the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen for them? Yes.
 And for whomever the mind faculty has arisen, does the feminine faculty arise for them? ↩️
 For all those passing away and those being reborn not as women, the mind faculty has arisen, but the feminine faculty does not arise. ↩️ For those being reborn as women, the mind faculty has arisen, and the feminine faculty arises too. (Based on the feminine faculty.) ^6-10-337
 
@@ -19601,7 +19601,7 @@ For all those passing away and those being reborn not as women, the mind faculty
 (a) For whomever the masculine faculty arises, has the life faculty arisen for them? Yes. ↩️
 (b) And for whomever the life faculty has arisen, does the masculine faculty arise for them? ↩️
 For all those passing away and those being reborn not as men, the life faculty has arisen, but the masculine faculty does not arise. ↩️ For those being reborn as men, the life faculty has arisen, and the masculine faculty arises too. ↩️
-For whomever the masculine faculty arises, has the joy faculty… the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen for them? Yes.
+For whomever the masculine faculty arises, has the joy faculty…pe… the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen for them? Yes.
 And for whomever the mind faculty has arisen, does the masculine faculty arise for them? ↩️
 For all those passing away and those being reborn not as men, the mind faculty has arisen, but the masculine faculty does not arise. ↩️ For those being reborn as men, the mind faculty has arisen, and the masculine faculty arises too. (Based on the masculine faculty.) ^6-10-338
 
@@ -19610,7 +19610,7 @@ For all those passing away and those being reborn not as men, the mind faculty h
 (a) For whomever the life faculty arises, has the joy faculty arisen for them? Yes. ↩️
 (b) And for whomever the joy faculty has arisen, does the life faculty arise for them? ↩️
 For all those passing away, during life, at the moment of dissolution of consciousness, the joy faculty has arisen, but the life faculty does not arise. ↩️ For all those being reborn, during life, at the moment of arising of consciousness, the joy faculty has arisen, and the life faculty arises too. ↩️
-For whomever the life faculty arises, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen for them? Yes.
+For whomever the life faculty arises, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen for them? Yes.
 And for whomever the mind faculty has arisen, does the life faculty arise for them? ↩️
 For all those passing away, during life, at the moment of dissolution of consciousness, the mind faculty has arisen, but the life faculty does not arise. ↩️ For all those being reborn, during life, at the moment of arising of consciousness, the mind faculty has arisen, and the life faculty arises too. (Based on the life faculty.) ^6-10-339
 
@@ -19619,7 +19619,7 @@ For all those passing away, during life, at the moment of dissolution of conscio
 (a) For whomever the joy faculty arises, has the equanimity faculty arisen for them? Yes. ↩️
 (b) And for whomever the equanimity faculty has arisen, does the joy faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, for those in the attainment of cessation, for non-percipient beings, ↩️ the equanimity faculty has arisen, but the joy faculty does not arise. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the equanimity faculty has arisen, and the joy faculty arises too.
-For whomever the joy faculty arises, has the faith faculty… ↩️ the wisdom faculty… the mind faculty arisen for them? Yes.
+For whomever the joy faculty arises, has the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty arisen for them? Yes.
 And for whomever the mind faculty has arisen, does the joy faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, for those in the attainment of cessation, ↩️ for non-percipient beings, the mind faculty has arisen, but the joy faculty does not arise. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the mind faculty has arisen, and the joy faculty arises too. (Based on the joy faculty.) ^6-10-340
 
@@ -19628,7 +19628,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 (a) For whomever the equanimity faculty arises, has the faith faculty arisen for them? Yes. ↩️
 (b) And for whomever the faith faculty has arisen, does the equanimity faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, for those in the attainment of cessation, for non-percipient beings, the faith faculty has arisen, but the equanimity faculty does not arise. ↩️ For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the faith faculty has arisen, and the equanimity faculty arises too. ↩️
-For whomever the equanimity faculty arises, has the wisdom faculty… ↩️ the mind faculty arisen for them? Yes.
+For whomever the equanimity faculty arises, has the wisdom faculty…pe… ↩️ the mind faculty arisen for them? Yes.
 And for whomever the mind faculty has arisen, does the equanimity faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, for those in the attainment of cessation, ↩️ for non-percipient beings, the mind faculty has arisen, but the equanimity faculty does not arise. ↩️ For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the mind faculty has arisen, and the equanimity faculty arises too. (Based on the equanimity faculty.) ^6-10-341
 
@@ -19651,7 +19651,7 @@ For everyone, at the moment of dissolution of consciousness, ↩️ at the momen
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-344]]
 
-Wherever the eye faculty arises, has the ear faculty arisen there?… ^6-10-344
+Wherever the eye faculty arises, has the ear faculty arisen there?…pe… ^6-10-344
 
 ##### (c) Positive: Person and Place ^6-10-15-3-0
 
@@ -19665,7 +19665,7 @@ For those passing away from five-aggregate existence and those being reborn in t
 For those being reborn in the fine-material sphere, the eye faculty arises there, but the nose faculty has not arisen there. ↩️ For those being reborn in the sense sphere with eyes, the eye faculty arises there, and the nose faculty has arisen there too. ↩️
 (b) And for whomever and wherever the nose faculty has arisen, does the eye faculty arise for them there? ↩️
 For those passing away from the sense sphere and those being reborn in the sense sphere without eyes, the nose faculty has arisen there, but the eye faculty does not arise there. ↩️ For those being reborn in the sense sphere with eyes, the nose faculty has arisen there, and the eye faculty arises there too. ↩️
-For whomever and wherever the eye faculty arises, has the feminine faculty… the masculine faculty arisen for them there? ↩️
+For whomever and wherever the eye faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them there? ↩️
 For those being reborn in the fine-material sphere, the eye faculty arises there, but the masculine faculty has not arisen there. ↩️ For those being reborn in the sense sphere with eyes, the eye faculty arises there, and the masculine faculty has arisen there too. ↩️
 And for whomever and wherever the masculine faculty has arisen, does the eye faculty arise for them there? ↩️
 For those passing away from the sense sphere and those being reborn in the sense sphere without eyes, the masculine faculty has arisen there, but the eye faculty does not arise there. ↩️ For those being reborn in the sense sphere with eyes, the masculine faculty has arisen there, and the eye faculty arises there too. ↩️
@@ -19685,14 +19685,14 @@ For those passing away from five-aggregate existence, those being reborn in the 
 For those being reborn in the Pure Abodes, the eye faculty arises there, but the faith faculty has not arisen there. ↩️ For the others being reborn with eyes, the eye faculty arises there, and the faith faculty has arisen there too. ↩️
 (b) And for whomever and wherever the faith faculty has arisen, does the eye faculty arise for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the faith faculty has arisen there, but the eye faculty does not arise there. ↩️ For those being reborn with eyes, the faith faculty has arisen there, and the eye faculty arises there too. ↩️
-For whomever and wherever the eye faculty arises, has the wisdom faculty… the mind faculty arisen for them there? ↩️
+For whomever and wherever the eye faculty arises, has the wisdom faculty…pe… the mind faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the eye faculty arises there, but the mind faculty has not arisen there. ↩️ For the others being reborn with eyes, the eye faculty arises there, and the mind faculty has arisen there too. ↩️
 And for whomever and wherever the mind faculty has arisen, does the eye faculty arise for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the mind faculty has arisen there, but the eye faculty does not arise there. ↩️ For those being reborn with eyes, the mind faculty has arisen there, and the eye faculty arises there too. (Based on the eye faculty.) ^6-10-345
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-346]]
 
-For whomever and wherever the nose faculty arises, has the feminine faculty… the masculine faculty arisen for them there? ↩️ Yes.
+For whomever and wherever the nose faculty arises, has the feminine faculty…pe… the masculine faculty arisen for them there? ↩️ Yes.
 And for whomever and wherever the masculine faculty has arisen, does the nose faculty arise for them there? ↩️
 For those passing away from the sense sphere and those being reborn in the sense sphere without a nose, the masculine faculty has arisen there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the masculine faculty has arisen there, and the nose faculty arises there too. ↩️
 (a) For whomever and wherever the nose faculty arises, has the life faculty arisen for them there? ↩️ Yes.
@@ -19703,7 +19703,7 @@ For all those passing away and those being reborn without a nose, the life facul
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose and those in the fine-material sphere, the joy faculty has arisen there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the joy faculty has arisen there, and the nose faculty arises there too.
 (a) For whomever and wherever the nose faculty arises, has the equanimity faculty arisen for them there? ↩️ Yes. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, does the nose faculty arise for them there? ↩️
-For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the equanimity faculty has arisen there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the equanimity faculty has arisen there, and the nose faculty arises there too. ↩️ For whomever and wherever the nose faculty arises, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the equanimity faculty has arisen there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the equanimity faculty has arisen there, and the nose faculty arises there too. ↩️ For whomever and wherever the nose faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, does the nose faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the mind faculty has arisen there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the mind faculty has arisen there, and the nose faculty arises there too. (Based on the nose faculty.) ^6-10-346
 
@@ -19718,7 +19718,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 (a) For whomever and wherever the feminine faculty arises, has the joy faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the joy faculty has arisen, does the feminine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women and those in the fine-material sphere, the joy faculty has arisen there, but the feminine faculty does not arise there. ↩️ For those being reborn as women, the joy faculty has arisen there, and the feminine faculty arises there too. ↩️
-For whomever and wherever the feminine faculty arises, has the equanimity faculty… the faith faculty… the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For whomever and wherever the feminine faculty arises, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, does the feminine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, ↩️ the mind faculty has arisen there, but the feminine faculty does not arise there. ↩️ For those being reborn as women, the mind faculty has arisen there, and the feminine faculty arises there too. (Based on the feminine faculty.) ^6-10-347
 
@@ -19733,7 +19733,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 (a) For whomever and wherever the masculine faculty arises, has the equanimity faculty arisen for them there? Yes. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, does the masculine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, the equanimity faculty has arisen there, but the masculine faculty does not arise there. ↩️ For those being reborn as men, the equanimity faculty has arisen there, and the masculine faculty arises there too. ↩️
-For whomever and wherever the masculine faculty arises, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? Yes. ↩️
+For whomever and wherever the masculine faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? Yes. ↩️
 And for whomever and wherever the mind faculty has arisen, does the masculine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, the mind faculty has arisen there, but the masculine faculty does not arise there. ↩️ For those being reborn as men, the mind faculty has arisen there, and the masculine faculty arises there too. (Based on the masculine faculty.) ^6-10-348
 
@@ -19747,14 +19747,14 @@ For those passing away from four- or five-aggregate existence, during life, at t
 For those being reborn in the Pure Abodes and those being reborn as non-percipient beings, the life faculty arises there, ↩️ but the equanimity faculty has not arisen there. ↩️ For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the equanimity faculty has arisen there too. ↩️
 (b) And for whomever and wherever the equanimity faculty has arisen, does the life faculty arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the equanimity faculty has arisen there, ↩️ but the life faculty does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the equanimity faculty has arisen there, and the life faculty arises there too. ↩️
-For whomever and wherever the life faculty arises, has the faith faculty… the wisdom faculty… the mind faculty arisen for them there? ↩️
+For whomever and wherever the life faculty arises, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes and those being reborn as non-percipient beings, the life faculty arises there, ↩️ but the mind faculty has not arisen there. ↩️ For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the mind faculty has arisen there too. ↩️
 And for whomever and wherever the mind faculty has arisen, does the life faculty arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the mind faculty has arisen there, but the life faculty does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the mind faculty has arisen there, and the life faculty arises there too. ↩️ (Based on the life faculty.) ^6-10-349
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-350]]
 
-For whomever and wherever the joy faculty arises, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty arisen for them there? Yes.
+For whomever and wherever the joy faculty arises, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty arisen for them there? Yes.
 And for whomever and wherever the mind faculty has arisen, does the joy faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, the mind faculty has arisen there, ↩️ but the joy faculty does not arise there. For those being reborn with joy, during life, ↩️ at the moment of arising of consciousness associated with joy, the mind faculty has arisen there, and the joy faculty arises there too. (Based on the joy faculty.) ^6-10-350
 
@@ -19764,7 +19764,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 For those being reborn in the Pure Abodes, the equanimity faculty arises there, but the faith faculty has not arisen there. ↩️ For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the faith faculty has arisen there too. ↩️
 (b) And for whomever and wherever the faith faculty has arisen, does the equanimity faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the faith faculty has arisen there, ↩️ but the equanimity faculty does not arise there. ↩️ For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the faith faculty has arisen there, and the equanimity faculty arises there too. ↩️
-For whomever and wherever the equanimity faculty arises, has the wisdom faculty… the mind faculty arisen for them there? ↩️
+For whomever and wherever the equanimity faculty arises, has the wisdom faculty…pe… the mind faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the equanimity faculty arises there, but the mind faculty has not arisen there. ↩️ For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the mind faculty has arisen there too. ↩️
 And for whomever and wherever the mind faculty has arisen, does the equanimity faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the mind faculty has arisen there, but the equanimity faculty does not arise there. ↩️ For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the mind faculty has arisen there, and the equanimity faculty arises there too. ↩️ (Based on the equanimity faculty.) ^6-10-351
@@ -19795,14 +19795,14 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 (b) And for whomever the ear faculty has not arisen, does the eye faculty not arise for them? There is no such case. ↩️
 (a) For whomever the eye faculty does not arise, has the nose faculty not arisen for them? It has arisen. ↩️
 (b) And for whomever the nose faculty has not arisen, does the eye faculty not arise for them? There is no such case. ↩️
-For whomever the eye faculty does not arise, has the feminine faculty… the masculine faculty not arisen for them? ↩️ It has arisen.
+For whomever the eye faculty does not arise, has the feminine faculty…pe… the masculine faculty not arisen for them? ↩️ It has arisen.
 And for whomever the masculine faculty has not arisen, does the eye faculty not arise for them? ↩️ There is no such case.
 (a) For whomever the eye faculty does not arise, has the life faculty not arisen for them? It has arisen. ↩️
 (b) And for whomever the life faculty has not arisen, does the eye faculty not arise for them? There is no such case. ↩️
-For whomever the eye faculty does not arise, has the joy faculty… the equanimity faculty not arisen for them? ↩️ It has arisen.
+For whomever the eye faculty does not arise, has the joy faculty…pe… the equanimity faculty not arisen for them? ↩️ It has arisen.
 And for whomever the equanimity faculty has not arisen, does the eye faculty not arise for them? There is no such case. ↩️
-For whomever the eye faculty does not arise, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them? ↩️ It has arisen.
-And for whomever the mind faculty has not arisen, does the eye faculty not arise for them? There is no such case… ^6-10-354
+For whomever the eye faculty does not arise, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them? ↩️ It has arisen.
+And for whomever the mind faculty has not arisen, does the eye faculty not arise for them? There is no such case…pe… ^6-10-354
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-355]]
 
@@ -19813,7 +19813,7 @@ And for whomever the mind faculty has not arisen, does the eye faculty not arise
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-356]]
 
-Wherever the eye faculty does not arise, has the ear faculty not arisen there?… ^6-10-356
+Wherever the eye faculty does not arise, has the ear faculty not arisen there?…pe… ^6-10-356
 
 ##### (f) Negative: Person and Place ^6-10-15-6-0
 
@@ -19827,7 +19827,7 @@ For those being reborn in the Pure Abodes, the ear faculty has not arisen there,
 For those passing away from the sense sphere and those being reborn in the sense sphere without eyes, the eye faculty does not arise there, but the nose faculty has arisen there. ↩️ For those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the eye faculty does not arise there, and the nose faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the nose faculty has not arisen, does the eye faculty not arise for them there? ↩️
 For those being reborn in the fine-material sphere, the nose faculty has not arisen there, but the eye faculty does arise there. ↩️ For those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the nose faculty has not arisen there, and the eye faculty does not arise there either. ↩️
-For whomever and wherever the eye faculty does not arise, has the feminine faculty… the masculine faculty not arisen for them there? ↩️
+For whomever and wherever the eye faculty does not arise, has the feminine faculty…pe… the masculine faculty not arisen for them there? ↩️
 For those passing away from the sense sphere and those being reborn in the sense sphere without eyes, the eye faculty does not arise there, but the masculine faculty has arisen there. ↩️ For those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the eye faculty does not arise there, and the masculine faculty has not arisen there either. ↩️
 And for whomever and wherever the masculine faculty has not arisen, does the eye faculty not arise for them there? ↩️
 For those being reborn in the fine-material sphere, the masculine faculty has not arisen there, but the eye faculty does arise there. ↩️ For those passing away from the fine-material sphere, non-percipient beings and those in the formless sphere, the masculine faculty has not arisen there, and the eye faculty does not arise there either. ↩️
@@ -19843,14 +19843,14 @@ For those being reborn in the Pure Abodes, the joy faculty has not arisen there,
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the eye faculty does not arise there, but the equanimity faculty has arisen there. ↩️ For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the eye faculty does not arise there, and the equanimity faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the equanimity faculty has not arisen, does the eye faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the equanimity faculty has not arisen there, but the eye faculty does arise there. ↩️ For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the equanimity faculty has not arisen there, and the eye faculty does not arise there either. ↩️
-For whomever and wherever the eye faculty does not arise, has the faith faculty… the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the eye faculty does not arise, has the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the eye faculty does not arise there, but the mind faculty has arisen there. ↩️ For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the eye faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the eye faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty has not arisen there, but the eye faculty does arise there. ↩️ For those attaining final nibbāna in the Pure Abodes and non-percipient beings, the mind faculty has not arisen there, and the eye faculty does not arise there either. (Based on the eye faculty.) ^6-10-357
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-358]]
 
-For whomever and wherever the nose faculty does not arise, has the feminine faculty… the masculine faculty not arisen for them there? ↩️
+For whomever and wherever the nose faculty does not arise, has the feminine faculty…pe… the masculine faculty not arisen for them there? ↩️
 For those passing away from the sense sphere and those being reborn in the sense sphere without a nose, the nose faculty does not arise there, but the masculine faculty has arisen there. ↩️ For those in the fine-material sphere and those in the formless sphere, the nose faculty does not arise there, and the masculine faculty has not arisen there either. ↩️
 And for whomever and wherever the masculine faculty has not arisen, does the nose faculty not arise for them there? ↩️ Yes.
 (a) For whomever and wherever the nose faculty does not arise, has the life faculty not arisen for them there? ↩️
@@ -19859,7 +19859,7 @@ For all those passing away and those being reborn without a nose, the nose facul
 (a) For whomever and wherever the nose faculty does not arise, has the joy faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose and those in the fine-material sphere, the nose faculty does not arise there, but the joy faculty has arisen there. ↩️ For those in the Pure Abodes, non-percipient beings and those in the formless sphere, the nose faculty does not arise there, and the joy faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the joy faculty has not arisen, does the nose faculty not arise for them there? Yes. ↩️
-For whomever and wherever the nose faculty does not arise, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty not arisen for them there? ↩️
+For whomever and wherever the nose faculty does not arise, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the nose faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the nose faculty does not arise there, and the mind faculty has not arisen there either. ↩️ And for whomever and wherever the mind faculty has not arisen, does the nose faculty not arise for them there? Yes. (Based on the nose faculty.) ^6-10-358
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-359]]
@@ -19873,7 +19873,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 (a) For whomever and wherever the feminine faculty does not arise, has the joy faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women and those in the fine-material sphere, the feminine faculty does not arise there, but the joy faculty has arisen there. ↩️ For those in the Pure Abodes, non-percipient beings and those in the formless sphere, the feminine faculty does not arise there, and the joy faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the joy faculty has not arisen, does the feminine faculty not arise for them there? Yes. ↩️
-For whomever and wherever the feminine faculty does not arise, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty not arisen for them there? ↩️
+For whomever and wherever the feminine faculty does not arise, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, the feminine faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the feminine faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the feminine faculty not arise for them there? Yes. (Based on the feminine faculty.) ^6-10-359
 
@@ -19885,7 +19885,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 (a) For whomever and wherever the masculine faculty does not arise, has the joy faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men and those in the fine-material sphere, the masculine faculty does not arise there, but the joy faculty has arisen there. ↩️ For those in the Pure Abodes, non-percipient beings and those in the formless sphere, the masculine faculty does not arise there, and the joy faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the joy faculty has not arisen, does the masculine faculty not arise for them there? Yes. ↩️
-For whomever and wherever the masculine faculty does not arise, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty not arisen for them there? ↩️
+For whomever and wherever the masculine faculty does not arise, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arisen for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, the masculine faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes and non-percipient beings, the masculine faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the masculine faculty not arise for them there? Yes. (Based on the masculine faculty.) ^6-10-360
 
@@ -19895,14 +19895,14 @@ And for whomever and wherever the mind faculty has not arisen, does the masculin
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the life faculty does not arise there, ↩️ but the joy faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the joy faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the joy faculty has not arisen, does the life faculty not arise for them there? ↩️
 For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, for those being reborn as non-percipient beings, the joy faculty does not arise there, ↩️ but the life faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the joy faculty has not arisen there, and the life faculty does not arise there either. ↩️
-For whomever and wherever the life faculty does not arise, has the equanimity faculty… the faith faculty… the wisdom faculty… ↩️ the mind faculty not arisen for them there? ↩️
+For whomever and wherever the life faculty does not arise, has the equanimity faculty…pe… the faith faculty…pe… the wisdom faculty…pe… ↩️ the mind faculty not arisen for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the life faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the life faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes and those being reborn as non-percipient beings, the mind faculty has not arisen there, but the life faculty does arise there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for those passing away from among non-percipient beings, the mind faculty has not arisen there, and the life faculty does not arise there either. ↩️ (Based on the life faculty.) ^6-10-361
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-362]]
 
-For whomever and wherever the joy faculty does not arise, has the equanimity faculty… the faith faculty… ↩️ the wisdom faculty… the mind faculty not arisen for them there?
+For whomever and wherever the joy faculty does not arise, has the equanimity faculty…pe… the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty not arisen for them there?
 For everyone, at the moment of dissolution of consciousness, ↩️ at the moment of arising of consciousness not associated with joy, the joy faculty does not arise there, but the mind faculty has arisen there. ↩️ For those being reborn in the Pure Abodes and non-percipient beings, the joy faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the joy faculty not arise for them there? Yes. (Based on the joy faculty.) ^6-10-362
 
@@ -19912,14 +19912,14 @@ And for whomever and wherever the mind faculty has not arisen, does the joy facu
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the equanimity faculty does not arise there, ↩️ but the faith faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, the equanimity faculty does not arise there, and the faith faculty has not arisen there either. ↩️
 (b) And for whomever and wherever the faith faculty has not arisen, does the equanimity faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the faith faculty has not arisen there, but the equanimity faculty does arise there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, the faith faculty has not arisen there, and the equanimity faculty does not arise there either. ↩️
-For whomever and wherever the equanimity faculty does not arise, has the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the equanimity faculty does not arise, has the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the equanimity faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, the equanimity faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the equanimity faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty has not arisen there, but the equanimity faculty does arise there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, the mind faculty has not arisen there, and the equanimity faculty does not arise there either. ↩️ (Based on the equanimity faculty.) ^6-10-363
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-364]]
 
-For whomever and wherever the faith faculty does not arise, has the wisdom faculty… the mind faculty not arisen for them there? ↩️
+For whomever and wherever the faith faculty does not arise, has the wisdom faculty…pe… the mind faculty not arisen for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with faith, the faith faculty does not arise there, but the mind faculty has arisen there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, the faith faculty does not arise there, and the mind faculty has not arisen there either. ↩️
 And for whomever and wherever the mind faculty has not arisen, does the faith faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty has not arisen there, but the faith faculty does arise there. ↩️ For those in the Pure Abodes, at the moment of dissolution of the rebirth consciousness, for non-percipient beings, ↩️ the mind faculty has not arisen there, and the faith faculty does not arise there either. (Based on the faith faculty.) ^6-10-364
@@ -19962,7 +19962,7 @@ For all those passing away and those being reborn without eyes, the joy faculty 
 For those in their final existence being reborn in five-aggregate existence, those with eyes who will be reborn with joy and attain final nibbāna, when they are being reborn, the eye faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn with eyes, the eye faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the equanimity faculty will arise, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the equanimity faculty will arise, and the eye faculty arises too. ↩️
-For whomever the eye faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the eye faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence, the eye faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn with eyes, the eye faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the eye faculty arise for them? ↩️
 For all those passing away and those being reborn without eyes, the mind faculty will arise, but the eye faculty does not arise. ↩️ For those being reborn with eyes, the mind faculty will arise, and the eye faculty arises too. (Based on the eye faculty.) ^6-10-366
@@ -19989,7 +19989,7 @@ For all those passing away and those being reborn without a nose, the joy facult
 For those in their final existence being reborn in the sense sphere, those with a nose who will be reborn with joy and attain final nibbāna, when they are being reborn, the nose faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn with a nose, the nose faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the equanimity faculty will arise, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the equanimity faculty will arise, and the nose faculty arises too. ↩️
-For whomever the nose faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the nose faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence being reborn in the sense sphere, the nose faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn with a nose, the nose faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the nose faculty arise for them? ↩️
 For all those passing away and those being reborn without a nose, the mind faculty will arise, but the nose faculty does not arise. ↩️ For those being reborn with a nose, the mind faculty will arise, and the nose faculty arises too. (Based on the nose faculty.) ^6-10-367
@@ -20012,7 +20012,7 @@ For all those passing away and those being reborn not as women, the joy faculty 
 For women in their final existence being reborn, women who will be reborn with joy and attain final nibbāna, when they are being reborn, the feminine faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn as women, the feminine faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the feminine faculty arise for them? ↩️
 For all those passing away and those being reborn not as women, the equanimity faculty will arise, but the feminine faculty does not arise. ↩️ For those being reborn as women, the equanimity faculty will arise, and the feminine faculty arises too. ↩️
-For whomever the feminine faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the feminine faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For women in their final existence being reborn, the feminine faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn as women, the feminine faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the feminine faculty arise for them? ↩️
 For all those passing away and those being reborn not as women, the mind faculty will arise, but the feminine faculty does not arise. ↩️ For those being reborn as women, the mind faculty will arise, and the feminine faculty arises too. (Based on the feminine faculty.) ^6-10-368
@@ -20031,7 +20031,7 @@ For all those passing away and those being reborn not as men, the joy faculty wi
 For men in their final existence being reborn, men who will be reborn with joy and attain final nibbāna, when they are being reborn, the masculine faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn as men, the masculine faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the masculine faculty arise for them? ↩️
 For all those passing away and those being reborn not as men, the equanimity faculty will arise, but the masculine faculty does not arise. ↩️ For those being reborn as men, the equanimity faculty will arise, and the masculine faculty arises too. ↩️
-For whomever the masculine faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the masculine faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For men in their final existence being reborn, the masculine faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn as men, the masculine faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the masculine faculty arise for them? ↩️
 For all those passing away and those being reborn not as men, the mind faculty will arise, but the masculine faculty does not arise. ↩️ For those being reborn as men, the mind faculty will arise, and the masculine faculty arises too. (Based on the masculine faculty.) ^6-10-369
@@ -20046,7 +20046,7 @@ For all those passing away, during life, at the moment of dissolution of conscio
 At the moment of arising of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, the life faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn, during life, at the moment of arising of consciousness, the life faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the life faculty arise for them? ↩️
 For all those passing away, during life, at the moment of dissolution of consciousness, the equanimity faculty will arise, but the life faculty does not arise. ↩️ For all those being reborn, during life, at the moment of arising of consciousness, the equanimity faculty will arise, and the life faculty arises too. ↩️
-For whomever the life faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the life faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 At the moment of arising of the final consciousness, the life faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn, during life, at the moment of arising of consciousness, the life faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the life faculty arise for them? ↩️
 For all those passing away, during life, at the moment of dissolution of consciousness, the mind faculty will arise, but the life faculty does not arise. ↩️ For all those being reborn, during life, at the moment of arising of consciousness, the mind faculty will arise, and the life faculty arises too. (Based on the life faculty.) ^6-10-370
@@ -20057,21 +20057,21 @@ For all those passing away, during life, at the moment of dissolution of conscio
 At the moment of arising of the final consciousness associated with joy, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, the joy faculty arises, but the equanimity faculty will not arise. ↩️ For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, does the joy faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, for those in the attainment of cessation, ↩️ for non-percipient beings, the equanimity faculty will arise, but the joy faculty does not arise. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the equanimity faculty will arise, and the joy faculty arises too. ↩️
-For whomever the joy faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the joy faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 At the moment of arising of the final consciousness associated with joy, the joy faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the joy faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, for those in the attainment of cessation, for non-percipient beings, the mind faculty will arise, but the joy faculty does not arise. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the mind faculty will arise, and the joy faculty arises too. ↩️ (Based on the joy faculty.) ^6-10-371
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-372]]
 
-For whomever the equanimity faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the equanimity faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 At the moment of arising of the final consciousness associated with equanimity, the equanimity faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the equanimity faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, for those in the attainment of cessation, for non-percipient beings, the mind faculty will arise, but the equanimity faculty does not arise. ↩️ For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, ↩️ the mind faculty will arise, and the equanimity faculty arises too. (Based on the equanimity faculty.) ^6-10-372
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-373]]
 
-For whomever the faith faculty arises, will the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the faith faculty arises, will the wisdom faculty…pe… the mind faculty arise for them? ↩️
 At the moment of arising of the final consciousness, the faith faculty arises, but the mind faculty will not arise. ↩️ For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, does the faith faculty arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with faith, for those in the attainment of cessation, ↩️ for non-percipient beings, the mind faculty will arise, but the faith faculty does not arise. ↩️ For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the mind faculty will arise, and the faith faculty arises too. (Based on the faith faculty.) ^6-10-373
@@ -20087,7 +20087,7 @@ For everyone, at the moment of dissolution of consciousness, at the moment of ar
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-375]]
 
-Wherever the eye faculty arises, will the ear faculty arise there?… ^6-10-375
+Wherever the eye faculty arises, will the ear faculty arise there?…pe… ^6-10-375
 
 ##### (c) Positive: Person and Place ^6-10-16-3-0
 
@@ -20121,7 +20121,7 @@ For those passing away from five-aggregate existence and those being reborn in t
 For those in their final existence being reborn in five-aggregate existence, those with eyes who will be reborn with joy and attain final nibbāna, when they are being reborn, the eye faculty arises there, but the equanimity faculty will not arise there. ↩️ For the others being reborn with eyes, the eye faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the eye faculty arise for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the equanimity faculty will arise there, but the eye faculty does not arise there. ↩️ For those being reborn with eyes, the equanimity faculty will arise there, and the eye faculty arises there too. ↩️
-For whomever and wherever the eye faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the eye faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence, the eye faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn with eyes, the eye faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the eye faculty arise for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the mind faculty will arise there, but the eye faculty does not arise there. ↩️ For those being reborn with eyes, the mind faculty will arise there, and the eye faculty arises there too. ↩️ (Based on the eye faculty.) ^6-10-376
@@ -20148,7 +20148,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 For those in their final existence being reborn in the sense sphere, those with a nose who will be reborn with joy and attain final nibbāna, when they are being reborn, ↩️ the nose faculty arises there, but the equanimity faculty will not arise there. ↩️ For the others being reborn with a nose, the nose faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the nose faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the equanimity faculty will arise there, and the nose faculty arises there too. ↩️
-For whomever and wherever the nose faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the nose faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence being reborn in the sense sphere, the nose faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn with a nose, the nose faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the nose faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the nose faculty does not arise there. ↩️ For those being reborn with a nose, the mind faculty will arise there, and the nose faculty arises there too. ↩️ (Based on the nose faculty.) ^6-10-377
@@ -20171,7 +20171,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 For women in their final existence being reborn, women who will be reborn with joy and attain final nibbāna, when they are being reborn, the feminine faculty arises there, but the equanimity faculty will not arise there. ↩️ For the others being reborn as women, the feminine faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the feminine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the feminine faculty does not arise there. ↩️ For those being reborn as women, ↩️ the equanimity faculty will arise there, and the feminine faculty arises there too. ↩️
-For whomever and wherever the feminine faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the feminine faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For women in their final existence being reborn, the feminine faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn as women, the feminine faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the feminine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the feminine faculty does not arise there. ↩️ For those being reborn as women, the mind faculty will arise there, and the feminine faculty arises there too. (Based on the feminine faculty.) ^6-10-378
@@ -20190,7 +20190,7 @@ For those passing away from the sense sphere, those being reborn in the sense sp
 For men in their final existence being reborn, men who will be reborn with joy and attain final nibbāna, when they are being reborn, the masculine faculty arises there, ↩️ but the equanimity faculty will not arise there. ↩️ For the others being reborn as men, the masculine faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the masculine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, ↩️ the equanimity faculty will arise there, but the masculine faculty does not arise there. ↩️ For those being reborn as men, the equanimity faculty will arise there, and the masculine faculty arises there too. ↩️
-For whomever and wherever the masculine faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the masculine faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For men in their final existence being reborn, the masculine faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn as men, the masculine faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the masculine faculty arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the masculine faculty does not arise there. ↩️ For those being reborn as men, the mind faculty will arise there, and the masculine faculty arises there too. (Based on the masculine faculty.) ^6-10-379
@@ -20205,7 +20205,7 @@ For those passing away from four- or five-aggregate existence, during life, at t
 At the moment of arising of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of arising of that consciousness, ↩️ for those being reborn as non-percipient beings, the life faculty arises there, but the equanimity faculty will not arise there. ↩️ For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the life faculty arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the equanimity faculty will arise there, ↩️ but the life faculty does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the equanimity faculty will arise there, and the life faculty arises there too. ↩️
-For whomever and wherever the life faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the life faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 At the moment of arising of the final consciousness, for those being reborn as non-percipient beings, the life faculty arises there, ↩️ but the mind faculty will not arise there. ↩️ For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the life faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the life faculty arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the mind faculty will arise there, but the life faculty does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the mind faculty will arise there, and the life faculty arises there too. ↩️ (Based on the life faculty.) ^6-10-380
@@ -20216,21 +20216,21 @@ For those passing away from four- or five-aggregate existence, during life, at t
 At the moment of arising of the final consciousness associated with joy, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, the joy faculty arises there, but the equanimity faculty will not arise there. ↩️ For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, does the joy faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, ↩️ the equanimity faculty will arise there, but the joy faculty does not arise there. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the equanimity faculty will arise there, and the joy faculty arises there too. ↩️
-For whomever and wherever the joy faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the joy faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 At the moment of arising of the final consciousness associated with joy, the joy faculty arises there, ↩️ but the mind faculty will not arise there. ↩️ For the others being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the joy faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the joy faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, ↩️ the mind faculty will arise there, but the joy faculty does not arise there. ↩️ For those being reborn with joy, during life, at the moment of arising of consciousness associated with joy, the mind faculty will arise there, and the joy faculty arises there too. (Based on the joy faculty.) ^6-10-381
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-382]]
 
-For whomever and wherever the equanimity faculty arises, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the equanimity faculty arises, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 At the moment of arising of the final consciousness associated with equanimity, the equanimity faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, the equanimity faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the equanimity faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the mind faculty will arise there, ↩️ but the equanimity faculty does not arise there. For those being reborn with equanimity, during life, at the moment of arising of consciousness associated with equanimity, ↩️ the mind faculty will arise there, and the equanimity faculty arises there too. (Based on the equanimity faculty.) ^6-10-382
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-383]]
 
-For whomever and wherever the faith faculty arises, will the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the faith faculty arises, will the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 At the moment of arising of the final consciousness, the faith faculty arises there, but the mind faculty will not arise there. ↩️ For the others being reborn with roots, during life, at the moment of arising of consciousness associated with faith, the faith faculty arises there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, does the faith faculty arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with faith, the mind faculty will arise there, ↩️ but the faith faculty does not arise there. For those being reborn with roots, during life, at the moment of arising of consciousness associated with faith, ↩️ the mind faculty will arise there, and the faith faculty arises there too. (Based on the faith faculty.) ^6-10-383
@@ -20274,7 +20274,7 @@ For those in their final existence being reborn in five-aggregate existence, tho
 For all those passing away and those being reborn without eyes, the eye faculty does not arise, but the equanimity faculty will arise. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere, those who will be reborn with joy and attain final nibbāna, when they are passing away, the eye faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the eye faculty not arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence, those with eyes who will be reborn with joy and attain final nibbāna, when they are being reborn, the equanimity faculty will not arise, but the eye faculty does arise. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere, those who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise, and the eye faculty does not arise either. ↩️
-For whomever the eye faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the eye faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For all those passing away and those being reborn without eyes, the eye faculty does not arise, but the mind faculty will arise. ↩️ For those attaining final nibbāna in five-aggregate existence and those in their final existence in the formless sphere, the eye faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the eye faculty not arise for them? ↩️
 For those in their final existence being reborn in five-aggregate existence, the mind faculty will not arise, but the eye faculty does arise. ↩️ For those attaining final nibbāna in five-aggregate existence and those in their final existence in the formless sphere, the mind faculty will not arise, and the eye faculty does not arise either. ↩️ (Based on the eye faculty.) ^6-10-385
@@ -20301,7 +20301,7 @@ For those in their final existence being reborn in the sense sphere, those with 
 For all those passing away and those being reborn without a nose, the nose faculty does not arise, but the equanimity faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, ↩️ those who will be reborn with joy and attain final nibbāna, when they are passing away, the nose faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the nose faculty not arise for them? ↩️
 For those in their final existence being reborn in the sense sphere, those with a nose who will be reborn with joy and attain final nibbāna, when they are being reborn, the equanimity faculty will not arise, ↩️ but the nose faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, those who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise, and the nose faculty does not arise either. ↩️
-For whomever the nose faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the nose faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For all those passing away and those being reborn without a nose, the nose faculty does not arise, but the mind faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the nose faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the nose faculty not arise for them? ↩️
 For those in their final existence being reborn in the sense sphere, the mind faculty will not arise, but the nose faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the mind faculty will not arise, and the nose faculty does not arise either. ↩️ (Based on the nose faculty.) ^6-10-386
@@ -20324,7 +20324,7 @@ For women in their final existence being reborn, women who will be reborn with e
 For all those passing away and those being reborn not as women, the feminine faculty does not arise, but the equanimity faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, ↩️ those who will be reborn with joy and attain final nibbāna, when they are passing away, the feminine faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the feminine faculty not arise for them? ↩️
 For women in their final existence being reborn, women who will be reborn with joy and attain final nibbāna, when they are being reborn, the equanimity faculty will not arise, ↩️ but the feminine faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, those who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise, and the feminine faculty does not arise either. ↩️
-For whomever the feminine faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the feminine faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For all those passing away and those being reborn not as women, the feminine faculty does not arise, but the mind faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the feminine faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the feminine faculty not arise for them? ↩️
 For women in their final existence being reborn, the mind faculty will not arise, but the feminine faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the mind faculty will not arise, and the feminine faculty does not arise either. ↩️ (Based on the feminine faculty.) ^6-10-387
@@ -20344,7 +20344,7 @@ For those attaining final nibbāna in the sense sphere, those in their final exi
 For all those passing away and those being reborn not as men, the masculine faculty does not arise, but the equanimity faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, ↩️ those who will be reborn with joy and attain final nibbāna, when they are passing away, the masculine faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the masculine faculty not arise for them? ↩️
 For men in their final existence being reborn, men who will be reborn with joy and attain final nibbāna, when they are being reborn, the equanimity faculty will not arise, ↩️ but the masculine faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, those who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise, and the masculine faculty does not arise either. ↩️
-For whomever the masculine faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the masculine faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For all those passing away and those being reborn not as men, the masculine faculty does not arise, but the mind faculty will arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the masculine faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the masculine faculty not arise for them? ↩️
 For men in their final existence being reborn, the mind faculty will not arise, but the masculine faculty does arise. ↩️ For those attaining final nibbāna in the sense sphere and those in their final existence in the fine-material and formless spheres, the mind faculty will not arise, and the masculine faculty does not arise either. ↩️ (Based on the masculine faculty.) ^6-10-388
@@ -20359,7 +20359,7 @@ At the moment of arising of the final consciousness, for those whose final consc
 For all those passing away, during life, at the moment of dissolution of consciousness, the life faculty does not arise, but the equanimity faculty will arise. ↩️ At the moment of dissolution of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, the life faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the life faculty not arise for them? ↩️
 At the moment of arising of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of arising of that consciousness, ↩️ the equanimity faculty will not arise, but the life faculty does arise. ↩️ At the moment of dissolution of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the equanimity faculty will not arise, and the life faculty does not arise either. ↩️
-For whomever the life faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the life faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For all those passing away, during life, at the moment of dissolution of consciousness, the life faculty does not arise, but the mind faculty will arise. ↩️ At the moment of dissolution of the final consciousness, the life faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the life faculty not arise for them? ↩️
 At the moment of arising of the final consciousness, the mind faculty will not arise, but the life faculty does arise. ↩️ At the moment of dissolution of the final consciousness, the mind faculty will not arise, and the life faculty does not arise either. (Based on the life faculty.) ^6-10-389
@@ -20370,21 +20370,21 @@ At the moment of arising of the final consciousness, the mind faculty will not a
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, ↩️ for those in the attainment of cessation, for non-percipient beings, the joy faculty does not arise, but the equanimity faculty will arise. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, ↩️ for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the joy faculty does not arise, and the equanimity faculty will not arise either. ↩️
 (b) And for whomever the equanimity faculty will not arise, does the joy faculty not arise for them? ↩️
 At the moment of arising of the final consciousness associated with joy, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, the equanimity faculty will not arise, but the joy faculty does arise. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, ↩️ for those whose final consciousness associated with joy will arise immediately after a given consciousness, at the moment of dissolution of that consciousness, the equanimity faculty will not arise, and the joy faculty does not arise either. ↩️
-For whomever the joy faculty does not arise, will the faith faculty… ↩️ the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the joy faculty does not arise, will the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, for those in the attainment of cessation, for non-percipient beings, the joy faculty does not arise, but the mind faculty will arise. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, the joy faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the joy faculty not arise for them? ↩️
 At the moment of arising of the final consciousness associated with joy, the mind faculty will not arise, but the joy faculty does arise. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, the mind faculty will not arise, and the joy faculty does not arise either. ↩️ (Based on the joy faculty.) ^6-10-390
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-391]]
 
-For whomever the equanimity faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the equanimity faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, ↩️ for those in the attainment of cessation, for non-percipient beings, the equanimity faculty does not arise, but the mind faculty will arise. ↩️ At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, the equanimity faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the equanimity faculty not arise for them? ↩️
 At the moment of arising of the final consciousness associated with equanimity, the mind faculty will not arise, but the equanimity faculty does arise. ↩️ At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, ↩️ the mind faculty will not arise, and the equanimity faculty does not arise either. (Based on the equanimity faculty.) ^6-10-391
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-392]]
 
-For whomever the faith faculty does not arise, will the wisdom faculty… the mind faculty not arise for them? ↩️
+For whomever the faith faculty does not arise, will the wisdom faculty…pe… the mind faculty not arise for them? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with faith, ↩️ for those in the attainment of cessation, for non-percipient beings, the faith faculty does not arise, but the mind faculty will arise. ↩️ At the moment of dissolution of the final consciousness, the faith faculty does not arise, and the mind faculty will not arise either. ↩️
 And for whomever the mind faculty will not arise, does the faith faculty not arise for them? ↩️
 At the moment of arising of the final consciousness, the mind faculty will not arise, but the faith faculty does arise. ↩️ At the moment of dissolution of the final consciousness, the mind faculty will not arise, and the faith faculty does not arise either. (Based on the faith faculty.) ^6-10-392
@@ -20400,7 +20400,7 @@ At the moment of arising of the final consciousness, the mind faculty will not a
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-394]]
 
-Wherever the eye faculty does not arise, will the ear faculty not arise there?… ^6-10-394
+Wherever the eye faculty does not arise, will the ear faculty not arise there?…pe… ^6-10-394
 
 ##### (f) Negative: Person and Place ^6-10-16-6-0
 
@@ -20434,7 +20434,7 @@ For those in their final existence being reborn in five-aggregate existence, tho
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the eye faculty does not arise there, ↩️ but the equanimity faculty will arise there. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere, non-percipient beings, those with eyes who will be reborn with joy and attain final nibbāna, when they are passing away, the eye faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the eye faculty not arise for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence, those with eyes who will be reborn with joy and attain final nibbāna, when they are being reborn, the equanimity faculty will not arise there, but the eye faculty does arise there. ↩️ For those attaining final nibbāna in five-aggregate existence, those in their final existence in the formless sphere, non-percipient beings, those with eyes who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise there, and the eye faculty does not arise there either. ↩️
-For whomever and wherever the eye faculty does not arise, will the faith faculty… ↩️ the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the eye faculty does not arise, will the faith faculty…pe… ↩️ the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those passing away from five-aggregate existence, those being reborn in the sense sphere without eyes and those in the formless sphere, the eye faculty does not arise there, but the mind faculty will arise there. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and non-percipient beings, the eye faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the eye faculty not arise for them there? ↩️
 For those in their final existence being reborn in five-aggregate existence, the mind faculty will not arise there, but the eye faculty does arise there. ↩️ For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and non-percipient beings, the mind faculty will not arise there, and the eye faculty does not arise there either. ↩️ (Based on the eye faculty.) ^6-10-395
@@ -20461,7 +20461,7 @@ For those in their final existence being reborn in the sense sphere, those with 
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, ↩️ the nose faculty does not arise there, but the equanimity faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, those who will be reborn with joy and attain final nibbāna, when they are passing away, the nose faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the nose faculty not arise for them there? ↩️
 For those in their final existence being reborn in the sense sphere, those with a nose who will be reborn with joy and attain final nibbāna, ↩️ when they are being reborn, the equanimity faculty will not arise there, but the nose faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, ↩️ those who will be reborn with joy and attain final nibbāna, when they are passing away, the equanimity faculty will not arise there, and the nose faculty does not arise there either. ↩️
-For whomever and wherever the nose faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the nose faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere without a nose, those in the fine-material sphere and those in the formless sphere, the nose faculty does not arise there, ↩️ but the mind faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the nose faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the nose faculty not arise for them there? ↩️
 For those in their final existence being reborn with a nose, the mind faculty will not arise there, but the nose faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the nose faculty does not arise there either. ↩️ (Based on the nose faculty.) ^6-10-396
@@ -20484,7 +20484,7 @@ For women in their final existence being reborn, women who will be reborn with e
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, ↩️ the feminine faculty does not arise there, but the equanimity faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, women who will be reborn with joy and attain final nibbāna, when they are passing away, the feminine faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the feminine faculty not arise for them there? ↩️
 For women in their final existence being reborn, women who will be reborn with joy and attain final nibbāna, ↩️ when they are being reborn, the equanimity faculty will not arise there, but the feminine faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, women who will be reborn with joy and attain final nibbāna, ↩️ when they are passing away, the equanimity faculty will not arise there, and the feminine faculty does not arise there either. ↩️
-For whomever and wherever the feminine faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the feminine faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as women, those in the fine-material sphere and those in the formless sphere, the feminine faculty does not arise there, ↩️ but the mind faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the feminine faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the feminine faculty not arise for them there? ↩️
 For women in their final existence being reborn, the mind faculty will not arise there, but the feminine faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the feminine faculty does not arise there either. ↩️ (Based on the feminine faculty.) ^6-10-397
@@ -20503,7 +20503,7 @@ For men in their final existence being reborn, men who will be reborn with equan
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, ↩️ the masculine faculty does not arise there, but the equanimity faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, ↩️ men who will be reborn with joy and attain final nibbāna, when they are passing away, the masculine faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the masculine faculty not arise for them there? ↩️
 For men in their final existence being reborn, men who will be reborn with joy and attain final nibbāna, when they are being reborn, ↩️ the equanimity faculty will not arise there, but the masculine faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres, non-percipient beings, men who will be reborn with joy and attain final nibbāna, ↩️ when they are passing away, the equanimity faculty will not arise there, and the masculine faculty does not arise there either. ↩️
-For whomever and wherever the masculine faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the masculine faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those passing away from the sense sphere, those being reborn in the sense sphere not as men, those in the fine-material sphere and those in the formless sphere, the masculine faculty does not arise there, ↩️ but the mind faculty will arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the masculine faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the masculine faculty not arise for them there? ↩️
 For men in their final existence being reborn, the mind faculty will not arise there, but the masculine faculty does arise there. ↩️ For those attaining final nibbāna in the sense sphere, those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the masculine faculty does not arise there either. ↩️ (Based on the masculine faculty.) ^6-10-398
@@ -20518,7 +20518,7 @@ At the moment of arising of the final consciousness, for those whose final consc
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the life faculty does not arise there, but the equanimity faculty will arise there. ↩️ At the moment of dissolution of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the life faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, for those being reborn as non-percipient beings, the equanimity faculty will not arise there, but the life faculty does arise there. ↩️ At the moment of dissolution of the final consciousness, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, for those passing away from among non-percipient beings, the equanimity faculty will not arise there, and the life faculty does not arise there either. ↩️
-For whomever and wherever the life faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the life faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, the life faculty does not arise there, but the mind faculty will arise there. ↩️ At the moment of dissolution of the final consciousness, for those passing away from among non-percipient beings, the life faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the life faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness, for those being reborn as non-percipient beings, the mind faculty will not arise there, but the life faculty does arise there. ↩️ At the moment of dissolution of the final consciousness, for those passing away from among non-percipient beings, the mind faculty will not arise there, and the life faculty does not arise there either. ↩️ (Based on the life faculty.) ^6-10-399
@@ -20529,21 +20529,21 @@ At the moment of arising of the final consciousness, for those being reborn as n
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, the joy faculty does not arise there, ↩️ but the equanimity faculty will arise there. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, for non-percipient beings, the joy faculty does not arise there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, does the joy faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness associated with joy, for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, the equanimity faculty will not arise there, but the joy faculty does arise there. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, ↩️ for those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, for non-percipient beings, the equanimity faculty will not arise there, and the joy faculty does not arise there either. ↩️
-For whomever and wherever the joy faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the joy faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with joy, the joy faculty does not arise there, but the mind faculty will arise there. ↩️ At the moment of dissolution of the final consciousness associated with joy, ↩️ for those possessing the final consciousness associated with equanimity, for non-percipient beings, the joy faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the joy faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness associated with joy, the mind faculty will not arise there, but the joy faculty does arise there. ↩️ At the moment of dissolution of the final consciousness associated with joy, for those possessing the final consciousness associated with equanimity, for non-percipient beings, the mind faculty will not arise there, and the joy faculty does not arise there either. ↩️ (Based on the joy faculty.) ^6-10-400
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-401]]
 
-For whomever and wherever the equanimity faculty does not arise, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the equanimity faculty does not arise, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with equanimity, the equanimity faculty does not arise there, but the mind faculty will arise there. ↩️ At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, ↩️ for non-percipient beings, the equanimity faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the equanimity faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness associated with equanimity, the mind faculty will not arise there, but the equanimity faculty does arise there. ↩️ At the moment of dissolution of the final consciousness associated with equanimity, for those possessing the final consciousness associated with joy, for non-percipient beings, ↩️ the mind faculty will not arise there, and the equanimity faculty does not arise there either. (Based on the equanimity faculty.) ^6-10-401
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-402]]
 
-For whomever and wherever the faith faculty does not arise, will the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the faith faculty does not arise, will the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with faith, the faith faculty does not arise there, but the mind faculty will arise there. ↩️ At the moment of dissolution of the final consciousness, for non-percipient beings, the faith faculty does not arise there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, does the faith faculty not arise for them there? ↩️
 At the moment of arising of the final consciousness, the mind faculty will not arise there, ↩️ but the faith faculty does arise there. At the moment of dissolution of the final consciousness, for non-percipient beings, ↩️ the mind faculty will not arise there, and the faith faculty does not arise there either. (Based on the faith faculty.) ^6-10-402
@@ -20582,7 +20582,7 @@ For those in their final existence and those who will be reborn with equanimity 
 (a) For whomever the eye faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those in their final existence and those who will be reborn with joy and attain final nibbāna, the eye faculty has arisen, but the equanimity faculty will not arise. ↩️ For the others, the eye faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the eye faculty arisen for them? ↩️ Yes.
-For whomever the eye faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the eye faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence, the eye faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the eye faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the eye faculty arisen for them? Yes. (Based on the eye faculty.) ^6-10-404
 
@@ -20603,7 +20603,7 @@ For those in their final existence and those who will be reborn with equanimity 
 (a) For whomever the nose faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those in their final existence and those who will be reborn with joy and attain final nibbāna, the nose faculty has arisen, but the equanimity faculty will not arise. ↩️ For the others, the nose faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the nose faculty arisen for them? ↩️ Yes.
-For whomever the nose faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the nose faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence, the nose faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the nose faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the nose faculty arisen for them? Yes. (Based on the nose faculty.) ^6-10-405
 
@@ -20621,7 +20621,7 @@ For those in their final existence and those who will be reborn with equanimity 
 (a) For whomever the feminine faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those in their final existence and those who will be reborn with joy and attain final nibbāna, the feminine faculty has arisen, but the equanimity faculty will not arise. ↩️ For the others, the feminine faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the feminine faculty arisen for them? Yes. ↩️
-For whomever the feminine faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the feminine faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence, the feminine faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the feminine faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the feminine faculty arisen for them? Yes. (Based on the feminine faculty.) ^6-10-406
 
@@ -20636,7 +20636,7 @@ For those in their final existence and those who will be reborn with equanimity 
 (a) For whomever the masculine faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those in their final existence and those who will be reborn with joy and attain final nibbāna, the masculine faculty has arisen, but the equanimity faculty will not arise. ↩️ For the others, the masculine faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the masculine faculty arisen for them? Yes. ↩️
-For whomever the masculine faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the masculine faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those in their final existence, the masculine faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the masculine faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the masculine faculty arisen for them? Yes. (Based on the masculine faculty.) ^6-10-407
 
@@ -20648,7 +20648,7 @@ For those possessing the final consciousness and those whose final consciousness
 (a) For whomever the life faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those possessing the final consciousness and those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ the life faculty has arisen, but the equanimity faculty will not arise. For the others, the life faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the life faculty arisen for them? ↩️ Yes.
-For whomever the life faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the life faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those possessing the final consciousness, the life faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the life faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the life faculty arisen for them? Yes. (Based on the life faculty.) ^6-10-408
 
@@ -20657,19 +20657,19 @@ And for whomever the mind faculty will arise, has the life faculty arisen for th
 (a) For whomever the joy faculty has arisen, will the equanimity faculty arise for them? ↩️
 For those possessing the final consciousness and those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ the joy faculty has arisen, but the equanimity faculty will not arise. For the others, the joy faculty has arisen, and the equanimity faculty will arise too. ↩️
 (b) And for whomever the equanimity faculty will arise, has the joy faculty arisen for them? ↩️ Yes.
-For whomever the joy faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the joy faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those possessing the final consciousness, the joy faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the joy faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the joy faculty arisen for them? Yes. (Based on the joy faculty.) ^6-10-409
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-410]]
 
-For whomever the equanimity faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the equanimity faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those possessing the final consciousness, the equanimity faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the equanimity faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the equanimity faculty arisen for them? Yes. (Based on the equanimity faculty.) ^6-10-410
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-411]]
 
-For whomever the faith faculty has arisen, will the wisdom faculty… the mind faculty arise for them? ↩️
+For whomever the faith faculty has arisen, will the wisdom faculty…pe… the mind faculty arise for them? ↩️
 For those possessing the final consciousness, the faith faculty has arisen, but the mind faculty will not arise. ↩️ For the others, the faith faculty has arisen, and the mind faculty will arise too. ↩️
 And for whomever the mind faculty will arise, has the faith faculty arisen for them? Yes. (Based on the faith faculty.) ^6-10-411
 
@@ -20683,7 +20683,7 @@ For those possessing the final consciousness, the wisdom faculty has arisen, ↩
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-413]]
 
-Wherever the eye faculty has arisen, will the ear faculty arise there?… ^6-10-413
+Wherever the eye faculty has arisen, will the ear faculty arise there?…pe… ^6-10-413
 
 ##### (c) Positive: Person and Place ^6-10-17-3-0
 
@@ -20712,7 +20712,7 @@ For those in their final existence in five-aggregate existence and those with ey
 For those in their final existence in five-aggregate existence and those with eyes who will be reborn with joy and attain final nibbāna, the eye faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in five-aggregate existence, the eye faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the eye faculty arisen for them there? ↩️
 For those in the formless sphere, the equanimity faculty will arise there, but the eye faculty has not arisen there. ↩️ For those in five-aggregate existence, the equanimity faculty will arise there, and the eye faculty has arisen there too. ↩️
-For whomever and wherever the eye faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the eye faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence in five-aggregate existence, the eye faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in five-aggregate existence, the eye faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the eye faculty arisen for them there? ↩️
 For those in the formless sphere, the mind faculty will arise there, but the eye faculty has not arisen there. ↩️ For those in five-aggregate existence, the mind faculty will arise there, and the eye faculty has arisen there too. (Based on the eye faculty.) ^6-10-414
@@ -20737,7 +20737,7 @@ For those in the fine-material sphere, the joy faculty will arise there, but the
 For those in their final existence in the sense sphere and those with a nose who will be reborn with joy and attain final nibbāna, the nose faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the nose faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the nose faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the nose faculty has not arisen there. ↩️ For those in the sense sphere, the equanimity faculty will arise there, and the nose faculty has arisen there too. ↩️
-For whomever and wherever the nose faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the nose faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence in the sense sphere, the nose faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in the sense sphere, the nose faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the nose faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the nose faculty has not arisen there. ↩️ For those in the sense sphere, the mind faculty will arise there, and the nose faculty has arisen there too. (Based on the nose faculty.) ^6-10-415
@@ -20759,7 +20759,7 @@ For those in the fine-material sphere, the joy faculty will arise there, but the
 For those in their final existence in the sense sphere and women who will be reborn with joy and attain final nibbāna, the feminine faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the feminine faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the feminine faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the feminine faculty has not arisen there. ↩️ For those in the sense sphere, the equanimity faculty will arise there, and the feminine faculty has arisen there too. ↩️
-For whomever and wherever the feminine faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the feminine faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence in the sense sphere, the feminine faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in the sense sphere, the feminine faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the feminine faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the feminine faculty has not arisen there. ↩️ For those in the sense sphere, the mind faculty will arise there, and the feminine faculty has arisen there too. (Based on the feminine faculty.) ^6-10-416
@@ -20778,7 +20778,7 @@ For those in the fine-material sphere, the joy faculty will arise there, but the
 For those in their final existence in the sense sphere and men who will be reborn with joy and attain final nibbāna, the masculine faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in the sense sphere, the masculine faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the masculine faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the equanimity faculty will arise there, but the masculine faculty has not arisen there. ↩️ For those in the sense sphere, the equanimity faculty will arise there, and the masculine faculty has arisen there too. ↩️
-For whomever and wherever the masculine faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the masculine faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those in their final existence in the sense sphere, the masculine faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in the sense sphere, the masculine faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the masculine faculty arisen for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the mind faculty will arise there, but the masculine faculty has not arisen there. ↩️ For those in the sense sphere, the mind faculty will arise there, and the masculine faculty has arisen there too. (Based on the masculine faculty.) ^6-10-417
@@ -20793,7 +20793,7 @@ For those being reborn in the Pure Abodes, the joy faculty will arise there, but
 For those possessing the final consciousness, those whose final consciousness associated with joy will arise immediately after a given consciousness and non-percipient beings, ↩️ the life faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the life faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the life faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the equanimity faculty will arise there, but the life faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the equanimity faculty will arise there, and the life faculty has arisen there too. ↩️
-For whomever and wherever the life faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the life faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those possessing the final consciousness and non-percipient beings, the life faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the life faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the life faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty will arise there, but the life faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the mind faculty will arise there, and the life faculty has arisen there too. (Based on the life faculty.) ^6-10-418
@@ -20804,21 +20804,21 @@ For those being reborn in the Pure Abodes, the mind faculty will arise there, bu
 For those possessing the final consciousness and those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ the joy faculty has arisen there, but the equanimity faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the joy faculty has arisen there, and the equanimity faculty will arise there too. ↩️
 (b) And for whomever and wherever the equanimity faculty will arise, has the joy faculty arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the equanimity faculty will arise there, but the joy faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the equanimity faculty will arise there, and the joy faculty has arisen there too. ↩️
-For whomever and wherever the joy faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the joy faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those possessing the final consciousness, the joy faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the joy faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the joy faculty arisen for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the mind faculty will arise there, but the joy faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the mind faculty will arise there, and the joy faculty has arisen there too. (Based on the joy faculty.) ^6-10-419
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-420]]
 
-For whomever and wherever the equanimity faculty has arisen, will the faith faculty… the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the equanimity faculty has arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those possessing the final consciousness, the equanimity faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the equanimity faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the equanimity faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty will arise there, but the equanimity faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the mind faculty will arise there, and the equanimity faculty has arisen there too. (Based on the equanimity faculty.) ^6-10-420
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-421]]
 
-For whomever and wherever the faith faculty has arisen, will the wisdom faculty… the mind faculty arise for them there? ↩️
+For whomever and wherever the faith faculty has arisen, will the wisdom faculty…pe… the mind faculty arise for them there? ↩️
 For those possessing the final consciousness, the faith faculty has arisen there, but the mind faculty will not arise there. ↩️ For the others in four- or five-aggregate existence, the faith faculty has arisen there, and the mind faculty will arise there too. ↩️
 And for whomever and wherever the mind faculty will arise, has the faith faculty arisen for them there? ↩️
 For those being reborn in the Pure Abodes, the mind faculty will arise there, but the faith faculty has not arisen there. ↩️ For the others in four- or five-aggregate existence, the mind faculty will arise there, and the faith faculty has arisen there too. (Based on the faith faculty.) ^6-10-421
@@ -20836,25 +20836,25 @@ For those being reborn in the Pure Abodes, the mind faculty will arise there, bu
 
 (a) For whomever the eye faculty has not arisen, will the ear faculty not arise for them? There is no such case. ↩️
 (b) And for whomever the ear faculty will not arise, has the eye faculty not arisen for them? It has arisen. ↩️
-For whomever the eye faculty has not arisen, will the nose faculty… the feminine faculty… the masculine faculty not arise for them? ↩️ There is no such case.
+For whomever the eye faculty has not arisen, will the nose faculty…pe… the feminine faculty…pe… the masculine faculty not arise for them? ↩️ There is no such case.
 And for whomever the masculine faculty will not arise, has the eye faculty not arisen for them? ↩️ It has arisen.
 (a) For whomever the eye faculty has not arisen, will the life faculty not arise for them? ↩️ There is no such case.
 (b) And for whomever the life faculty will not arise, has the eye faculty not arisen for them? It has arisen. ↩️
-For whomever the eye faculty has not arisen, will the joy faculty… the equanimity faculty not arise for them? ↩️ There is no such case.
+For whomever the eye faculty has not arisen, will the joy faculty…pe… the equanimity faculty not arise for them? ↩️ There is no such case.
 And for whomever the equanimity faculty will not arise, has the eye faculty not arisen for them? It has arisen. ↩️
-For whomever the eye faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them? There is no such case. ↩️
+For whomever the eye faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them? There is no such case. ↩️
 And for whomever the mind faculty will not arise, has the eye faculty not arisen for them? It has arisen. (Based on the eye faculty.) ^6-10-423
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-424]]
 
-For whomever the nose faculty… the feminine faculty… the masculine faculty… the life faculty… the joy faculty… ↩️ the equanimity faculty… the faith faculty… the wisdom faculty has not arisen, will the mind faculty not arise for them? ↩️ There is no such case.
+For whomever the nose faculty…pe… the feminine faculty… the masculine faculty… the life faculty… the joy faculty… ↩️ the equanimity faculty… the faith faculty… the wisdom faculty has not arisen, will the mind faculty not arise for them? ↩️ There is no such case.
 And for whomever the mind faculty will not arise, has the wisdom faculty not arisen for them? It has arisen. ^6-10-424
 
 ##### (e) Negative: Place ^6-10-17-5-0
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-425]]
 
-Wherever the eye faculty has not arisen, will the ear faculty not arise there?… ^6-10-425
+Wherever the eye faculty has not arisen, will the ear faculty not arise there?…pe… ^6-10-425
 
 ##### (f) Negative: Person and Place ^6-10-17-6-0
 
@@ -20883,7 +20883,7 @@ For those in their final existence in five-aggregate existence and those with ey
 For those in the formless sphere, the eye faculty has not arisen there, but the equanimity faculty will arise there. ↩️ For those in the Pure Abodes, those in their final existence in the formless sphere and non-percipient beings, the eye faculty has not arisen there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, has the eye faculty not arisen for them there? ↩️
 For those in their final existence in five-aggregate existence and those with eyes who will be reborn with joy and attain final nibbāna, ↩️ the equanimity faculty will not arise there, but the eye faculty has arisen there. ↩️ For those in the Pure Abodes, those in their final existence in the formless sphere and non-percipient beings, the equanimity faculty will not arise there, and the eye faculty has not arisen there either. ↩️
-For whomever and wherever the eye faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the eye faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the formless sphere, the eye faculty has not arisen there, but the mind faculty will arise there. ↩️ For those in the Pure Abodes, those in their final existence in the formless sphere and non-percipient beings, the eye faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the eye faculty not arisen for them there? ↩️
 For those in their final existence in five-aggregate existence, the mind faculty will not arise there, but the eye faculty has arisen there. ↩️ For those in the Pure Abodes, those in their final existence in the formless sphere and non-percipient beings, the mind faculty will not arise there, and the eye faculty has not arisen there either. ↩️ (Based on the eye faculty.) ^6-10-426
@@ -20908,7 +20908,7 @@ For those in their final existence in the sense sphere and those with a nose who
 For those in the fine-material sphere and those in the formless sphere, the nose faculty has not arisen there, but the equanimity faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the nose faculty has not arisen there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, has the nose faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere and those with a nose who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, ↩️ but the nose faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the equanimity faculty will not arise there, and the nose faculty has not arisen there either. ↩️
-For whomever and wherever the nose faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the nose faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the nose faculty has not arisen there, but the mind faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the nose faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the nose faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere, the mind faculty will not arise there, but the nose faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the nose faculty has not arisen there either. ↩️ (Based on the nose faculty.) ^6-10-427
@@ -20930,7 +20930,7 @@ For those in their final existence in the sense sphere and women who will be reb
 For those in the fine-material sphere and those in the formless sphere, the feminine faculty has not arisen there, but the equanimity faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the feminine faculty has not arisen there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, has the feminine faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere and women who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, ↩️ but the feminine faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the equanimity faculty will not arise there, and the feminine faculty has not arisen there either. ↩️
-For whomever and wherever the feminine faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the feminine faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the feminine faculty has not arisen there, but the mind faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the feminine faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the feminine faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere, the mind faculty will not arise there, but the feminine faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the feminine faculty has not arisen there either. ↩️ (Based on the feminine faculty.) ^6-10-428
@@ -20949,7 +20949,7 @@ For those in their final existence in the sense sphere and men who will be rebor
 For those in the fine-material sphere and those in the formless sphere, the masculine faculty has not arisen there, but the equanimity faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the masculine faculty has not arisen there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, has the masculine faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere and men who will be reborn with joy and attain final nibbāna, the equanimity faculty will not arise there, ↩️ but the masculine faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the equanimity faculty will not arise there, and the masculine faculty has not arisen there either. ↩️
-For whomever and wherever the masculine faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the masculine faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the fine-material sphere and those in the formless sphere, the masculine faculty has not arisen there, but the mind faculty will arise there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the masculine faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the masculine faculty not arisen for them there? ↩️
 For those in their final existence in the sense sphere, the mind faculty will not arise there, but the masculine faculty has arisen there. ↩️ For those in their final existence in the fine-material and formless spheres and non-percipient beings, the mind faculty will not arise there, and the masculine faculty has not arisen there either. ↩️ (Based on the masculine faculty.) ^6-10-429
@@ -20958,7 +20958,7 @@ For those in their final existence in the sense sphere, the mind faculty will no
 
 (a) For whomever and wherever the life faculty has not arisen, will the joy faculty not arise for them there? It will arise. ↩️
 (b) And for whomever and wherever the joy faculty will not arise, has the life faculty not arisen for them there? It has arisen. ↩️
-For whomever and wherever the life faculty has not arisen, will the equanimity faculty… ↩️ the faith faculty… the wisdom faculty… the mind faculty not arise for them there? It will arise. ↩️
+For whomever and wherever the life faculty has not arisen, will the equanimity faculty…pe… ↩️ the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? It will arise. ↩️
 And for whomever and wherever the mind faculty will not arise, has the life faculty not arisen for them there? It has arisen. (Based on the life faculty.) ^6-10-430
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-431]]
@@ -20967,21 +20967,21 @@ And for whomever and wherever the mind faculty will not arise, has the life facu
 For those in the Pure Abodes, while the second consciousness is occurring, the joy faculty has not arisen there, but the equanimity faculty will arise there. ↩️ For non-percipient beings, the joy faculty has not arisen there, and the equanimity faculty will not arise there either. ↩️
 (b) And for whomever and wherever the equanimity faculty will not arise, has the joy faculty not arisen for them there? ↩️
 For those possessing the final consciousness and those whose final consciousness associated with joy will arise immediately after a given consciousness, ↩️ the equanimity faculty will not arise there, but the joy faculty has arisen there. ↩️ For non-percipient beings, the equanimity faculty will not arise there, and the joy faculty has not arisen there either. ↩️
-For whomever and wherever the joy faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the joy faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those in the Pure Abodes, while the second consciousness is occurring, the joy faculty has not arisen there, but the mind faculty will arise there. ↩️ For non-percipient beings, the joy faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the joy faculty not arisen for them there? ↩️
 For those possessing the final consciousness, the mind faculty will not arise there, but the joy faculty has arisen there. ↩️ For non-percipient beings, the mind faculty will not arise there, and the joy faculty has not arisen there either. (Based on the joy faculty.) ^6-10-431
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-432]]
 
-For whomever and wherever the equanimity faculty has not arisen, will the faith faculty… the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the equanimity faculty has not arisen, will the faith faculty…pe… the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the equanimity faculty has not arisen there, but the mind faculty will arise there. ↩️ For non-percipient beings, the equanimity faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the equanimity faculty not arisen for them there? ↩️
 For those possessing the final consciousness, the mind faculty will not arise there, but the equanimity faculty has arisen there. ↩️ For non-percipient beings, the mind faculty will not arise there, and the equanimity faculty has not arisen there either. (Based on the equanimity faculty.) ^6-10-432
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-433]]
 
-For whomever and wherever the faith faculty has not arisen, will the wisdom faculty… the mind faculty not arise for them there? ↩️
+For whomever and wherever the faith faculty has not arisen, will the wisdom faculty…pe… the mind faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the faith faculty has not arisen there, but the mind faculty will arise there. ↩️ For non-percipient beings, the faith faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 And for whomever and wherever the mind faculty will not arise, has the faith faculty not arisen for them there? ↩️
 For those possessing the final consciousness, the mind faculty will not arise there, but the faith faculty has arisen there. ↩️ For non-percipient beings, the mind faculty will not arise there, and the faith faculty has not arisen there either. (Based on the faith faculty.) ^6-10-433
@@ -20991,7 +20991,7 @@ For those possessing the final consciousness, the mind faculty will not arise th
 (a) For whomever and wherever the wisdom faculty has not arisen, will the mind faculty not arise for them there? ↩️
 For those being reborn in the Pure Abodes, the wisdom faculty has not arisen there, but the mind faculty will arise there. ↩️ For non-percipient beings, the wisdom faculty has not arisen there, and the mind faculty will not arise there either. ↩️
 (b) And for whomever and wherever the mind faculty will not arise, has the wisdom faculty not arisen for them there? ↩️
-For those possessing the final consciousness, the mind faculty will not arise there, but the wisdom faculty has arisen there. ↩️ For non-percipient beings, the mind faculty will not arise there, and the wisdom faculty has not arisen there either. (Based on the wisdom faculty.)…
+For those possessing the final consciousness, the mind faculty will not arise there, but the wisdom faculty has arisen there. ↩️ For non-percipient beings, the mind faculty will not arise there, and the wisdom faculty has not arisen there either. (Based on the wisdom faculty.)…pe…
 The section on occurrence is complete. ^6-10-434
 
 #### The Section on Full Understanding ^6-10-18-0

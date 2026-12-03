@@ -99,15 +99,15 @@ In how many aggregates, bases and elements are the aggregate of form and the agg
 
 ![[1-SOURCES/Text/pi-3.md#^3-12]]
 
-The aggregate of form and the aggregate of perception… are included in two aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from three aggregates, one base and seven elements. ^3-12
+The aggregate of form and the aggregate of perception…pe… are included in two aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from three aggregates, one base and seven elements. ^3-12
 
 ![[1-SOURCES/Text/pi-3.md#^3-13]]
 
-The aggregate of form and the aggregate of formations… are included in two aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from three aggregates, one base and seven elements. ^3-13
+The aggregate of form and the aggregate of formations…pe… are included in two aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from three aggregates, one base and seven elements. ^3-13
 
 ![[1-SOURCES/Text/pi-3.md#^3-14]]
 
-The aggregate of form and the aggregate of consciousness… are included in two aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from three aggregates, but not from any base or any element.
+The aggregate of form and the aggregate of consciousness…pe… are included in two aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from three aggregates, but not from any base or any element.
 (Pairs.) ^3-14
 
 ![[1-SOURCES/Text/pi-3.md#^3-15]]
@@ -116,11 +116,11 @@ In how many aggregates, bases and elements are the aggregate of form, the aggreg
 
 ![[1-SOURCES/Text/pi-3.md#^3-16]]
 
-The aggregate of form, the aggregate of feeling and the aggregate of formations… are included in three aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from two aggregates, one base and seven elements. ^3-16
+The aggregate of form, the aggregate of feeling and the aggregate of formations…pe… are included in three aggregates, eleven sense bases and eleven elements. ↩️ In how many are they excluded? They are excluded from two aggregates, one base and seven elements. ^3-16
 
 ![[1-SOURCES/Text/pi-3.md#^3-17]]
 
-The aggregate of form, the aggregate of feeling and the aggregate of consciousness… are included in three aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from two aggregates, but not from any base or any element.
+The aggregate of form, the aggregate of feeling and the aggregate of consciousness…pe… are included in three aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from two aggregates, but not from any base or any element.
 (Groups of three.) ^3-17
 
 ![[1-SOURCES/Text/pi-3.md#^3-18]]
@@ -129,7 +129,7 @@ In how many aggregates, bases and elements are the aggregate of form, the aggreg
 
 ![[1-SOURCES/Text/pi-3.md#^3-19]]
 
-The aggregate of form, the aggregate of feeling, the aggregate of perception and the aggregate of consciousness… are included in four aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from one aggregate, but not from any base or any element.
+The aggregate of form, the aggregate of feeling, the aggregate of perception and the aggregate of consciousness…pe… are included in four aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are excluded from one aggregate, but not from any base or any element.
 (Groups of four.) ^3-19
 
 ![[1-SOURCES/Text/pi-3.md#^3-20]]
@@ -149,7 +149,7 @@ In how many aggregates, bases and elements is the eye base included? The eye bas
 
 ![[1-SOURCES/Text/pi-3.md#^3-23]]
 
-The ear base… the nose base… the tongue base… the body base… the visible-form base… the sound base… the smell base… ↩️ the taste base… the touch base… is included in one aggregate, one base and one element. ↩️ In how many is it excluded? It is excluded from four aggregates, eleven sense bases and seventeen elements. ^3-23
+The ear base… the nose base… the tongue base… the body base… the visible-form base… the sound base… the smell base… ↩️ the taste base… the touch base…pe… is included in one aggregate, one base and one element. ↩️ In how many is it excluded? It is excluded from four aggregates, eleven sense bases and seventeen elements. ^3-23
 
 ![[1-SOURCES/Text/pi-3.md#^3-24]]
 
@@ -774,27 +774,27 @@ The states that are included with the eye base… the states that are included w
 
 ![[1-SOURCES/Text/pi-3.md#^3-172]]
 
-The states that are included with the eye-consciousness element… with the ear-consciousness element… with the nose-consciousness element… ↩️ with the tongue-consciousness element… with the body-consciousness element… with the mind-element… with the mind-consciousness element in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements… those states are excluded from four aggregates, eleven sense bases and twelve elements. ^3-172
+The states that are included with the eye-consciousness element… with the ear-consciousness element… with the nose-consciousness element… ↩️ with the tongue-consciousness element… with the body-consciousness element… with the mind-element… with the mind-consciousness element in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements…pe… those states are excluded from four aggregates, eleven sense bases and twelve elements. ^3-172
 
 ![[1-SOURCES/Text/pi-3.md#^3-173]]
 
-The states that are included with the eye faculty… with the ear faculty… with the nose faculty… with the tongue faculty… with the body faculty… ↩️ with the femininity faculty… with the masculinity faculty in terms of aggregates, but excluded in terms of bases and excluded in terms of elements… ↩️ those states are excluded from four aggregates, two bases and eight elements. ^3-173
+The states that are included with the eye faculty… with the ear faculty… with the nose faculty… with the tongue faculty… with the body faculty… ↩️ with the femininity faculty… with the masculinity faculty in terms of aggregates, but excluded in terms of bases and excluded in terms of elements…pe… ↩️ those states are excluded from four aggregates, two bases and eight elements. ^3-173
 
 ![[1-SOURCES/Text/pi-3.md#^3-174]]
 
-The states that are included with becoming without perception… with one-constituent becoming in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements… those states are excluded from four aggregates, three bases and nine elements. ^3-174
+The states that are included with becoming without perception… with one-constituent becoming in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements…pe… those states are excluded from four aggregates, three bases and nine elements. ^3-174
 
 ![[1-SOURCES/Text/pi-3.md#^3-175]]
 
-The states that are included with lamentation… with states that are visible and have impact in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements… those states are excluded from four aggregates, two bases and eight elements. ^3-175
+The states that are included with lamentation… with states that are visible and have impact in terms of aggregates, ↩️ but excluded in terms of bases and excluded in terms of elements…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-175
 
 ![[1-SOURCES/Text/pi-3.md#^3-176]]
 
-The states that are included with states that are invisible but have impact in terms of aggregates, but excluded in terms of bases and excluded in terms of elements… ↩️ those states are excluded from four aggregates, ten sense bases and sixteen elements. ^3-176
+The states that are included with states that are invisible but have impact in terms of aggregates, but excluded in terms of bases and excluded in terms of elements…pe… ↩️ those states are excluded from four aggregates, ten sense bases and sixteen elements. ^3-176
 
 ![[1-SOURCES/Text/pi-3.md#^3-177]]
 
-The states that are included with visible states in terms of aggregates, but excluded in terms of bases and excluded in terms of elements… ↩️ those states are excluded from four aggregates, two bases and eight elements. ^3-177
+The states that are included with visible states in terms of aggregates, but excluded in terms of bases and excluded in terms of elements…pe… ↩️ those states are excluded from four aggregates, two bases and eight elements. ^3-177
 
 ![[1-SOURCES/Text/pi-3.md#^3-178]]
 
@@ -815,27 +815,27 @@ The states that are excluded from the aggregate of feeling… from the aggregate
 
 ![[1-SOURCES/Text/pi-3.md#^3-180]]
 
-The states that are excluded from the truth of the ending in terms of aggregates, but included in terms of bases and included in terms of elements… ↩️ those states are included in four aggregates, one base and one element. ^3-180
+The states that are excluded from the truth of the ending in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ those states are included in four aggregates, one base and one element. ^3-180
 
 ![[1-SOURCES/Text/pi-3.md#^3-181]]
 
-The states that are excluded from the life faculty in terms of aggregates, but included in terms of bases and included in terms of elements… ↩️ leaving the unconditioned out of the aggregate count, those states are included in two aggregates, one base and one element. ^3-181
+The states that are excluded from the life faculty in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in two aggregates, one base and one element. ^3-181
 
 ![[1-SOURCES/Text/pi-3.md#^3-182]]
 
-The states that are excluded from the femininity faculty… from the masculinity faculty… from the pleasure faculty… from the pain faculty… from the joy faculty… ↩️ from the displeasure faculty… from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… from the concentration faculty… ↩️ from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… from the final-knowledge faculty… from ignorance… ↩️ from formations with ignorance as condition… from contact with the six sense bases as condition… from feeling with contact as condition… ↩️ from craving with feeling as condition… from clinging with craving as condition… ↩️ from becoming through action [with clinging as condition, from becoming through action (Thai edition)] in terms of aggregates, but included in terms of bases and included in terms of elements… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-182
+The states that are excluded from the femininity faculty… from the masculinity faculty… from the pleasure faculty… from the pain faculty… from the joy faculty… ↩️ from the displeasure faculty… from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… from the concentration faculty… ↩️ from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… from the final-knowledge faculty… from ignorance… ↩️ from formations with ignorance as condition… from contact with the six sense bases as condition… from feeling with contact as condition… ↩️ from craving with feeling as condition… from clinging with craving as condition… ↩️ from becoming through action [with clinging as condition, from becoming through action (Thai edition)] in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-182
 
 ![[1-SOURCES/Text/pi-3.md#^3-183]]
 
-The states that are excluded from birth… from aging… from death… from jhāna in terms of aggregates, but included in terms of bases and included in terms of elements… ↩️ leaving the unconditioned out of the aggregate count, those states are included in two aggregates, one base and one element. ^3-183
+The states that are excluded from birth… from aging… from death… from jhāna in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in two aggregates, one base and one element. ^3-183
 
 ![[1-SOURCES/Text/pi-3.md#^3-184]]
 
-The states that are excluded from sorrow… from suffering… from displeasure… from despair… from a foundation of mindfulness… ↩️ from a right effort… from a measureless state… from the five faculties… from the five powers… ↩️ from the seven factors of awakening… from the noble eightfold path… from contact… from feeling… ↩️ from perception… from volition… from decision… from attention… from states that are roots… ↩️ from states that are roots and also have roots (sahetukehi)… from states that are roots and also associated with roots in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-184
+The states that are excluded from sorrow… from suffering… from displeasure… from despair… from a foundation of mindfulness… ↩️ from a right effort… from a measureless state… from the five faculties… from the five powers… ↩️ from the seven factors of awakening… from the noble eightfold path… from contact… from feeling… ↩️ from perception… from volition… from decision… from attention… from states that are roots… ↩️ from states that are roots and also have roots (sahetukehi)… from states that are roots and also associated with roots in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-184
 
 ![[1-SOURCES/Text/pi-3.md#^3-185]]
 
-The states that are excluded from states without conditions… from unconditioned states in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements… those states are included in four aggregates, one base and one element. ^3-185
+The states that are excluded from states without conditions… from unconditioned states in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements…pe… those states are included in four aggregates, one base and one element. ^3-185
 
 ![[1-SOURCES/Text/pi-3.md#^3-186]]
 
@@ -847,11 +847,11 @@ The states that are excluded from fetters… from knots… from floods… from y
 
 ![[1-SOURCES/Text/pi-3.md#^3-188]]
 
-The states that are excluded from states that are mental factors… from states associated with mind… from states joined with mind… ↩️ from states joined with and arising from mind… from states joined with, arising from and existing together with mind… ↩️ from states joined with, arising from and accompanying mind in terms of aggregates, but included in terms of bases and included in terms of elements… ↩️ leaving the unconditioned out of the aggregate count, those states are included in one aggregate, one base and one element. ^3-188
+The states that are excluded from states that are mental factors… from states associated with mind… from states joined with mind… ↩️ from states joined with and arising from mind… from states joined with, arising from and existing together with mind… ↩️ from states joined with, arising from and accompanying mind in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in one aggregate, one base and one element. ^3-188
 
 ![[1-SOURCES/Text/pi-3.md#^3-189]]
 
-The states that are excluded from states existing together with mind… from states accompanying mind in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements… those states are not included in any aggregate, but are included in one base and one element. ^3-189
+The states that are excluded from states existing together with mind… from states accompanying mind in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements…pe… those states are not included in any aggregate, but are included in one base and one element. ^3-189
 
 ![[1-SOURCES/Text/pi-3.md#^3-190]]
 
@@ -890,139 +890,139 @@ Take the states that are excluded from the aggregate of form in terms of aggrega
 
 ![[1-SOURCES/Text/pi-3.md#^3-194]]
 
-Take the states that are excluded from the aggregate of feeling… from the aggregate of perception… ↩️ from the aggregate of formations in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-194
+Take the states that are excluded from the aggregate of feeling… from the aggregate of perception… ↩️ from the aggregate of formations in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-194
 
 ![[1-SOURCES/Text/pi-3.md#^3-195]]
 
-Take the states that are excluded from the aggregate of consciousness… from the mind base… from the eye-consciousness element… ↩️ from the mind-element… from the mind-consciousness element… from the mind faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-195
+Take the states that are excluded from the aggregate of consciousness… from the mind base… from the eye-consciousness element…pe… ↩️ from the mind-element… from the mind-consciousness element… from the mind faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-195
 
 ![[1-SOURCES/Text/pi-3.md#^3-196]]
 
-Take the states that are excluded from the eye base… from the touch base… from the eye element… ↩️ from the touch element in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, two bases and eight elements. ^3-196
+Take the states that are excluded from the eye base…pe… from the touch base… from the eye element…pe… ↩️ from the touch element in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-196
 
 ![[1-SOURCES/Text/pi-3.md#^3-197]]
 
-Take the states that are excluded from the mind-object base… from the mind-object element… from the femininity faculty… ↩️ from the masculinity faculty… from the life faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, one base and seven elements. ^3-197
+Take the states that are excluded from the mind-object base… from the mind-object element… from the femininity faculty… ↩️ from the masculinity faculty… from the life faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, one base and seven elements. ^3-197
 
 ![[1-SOURCES/Text/pi-3.md#^3-198]]
 
-Take the states that are excluded from the truth of the origin… from the truth of the path… from the truth of the ending in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-198
+Take the states that are excluded from the truth of the origin… from the truth of the path… from the truth of the ending in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-198
 
 ![[1-SOURCES/Text/pi-3.md#^3-199]]
 
-Take the states that are excluded from the eye faculty… from the body faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, two bases and eight elements. ^3-199
+Take the states that are excluded from the eye faculty…pe… from the body faculty in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-199
 
 ![[1-SOURCES/Text/pi-3.md#^3-200]]
 
-Take the states that are excluded from the pleasure faculty… from the pain faculty… from the joy faculty… from the displeasure faculty… ↩️ from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… from the concentration faculty… ↩️ from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… from the final-knowledge faculty… from ignorance… ↩️ from formations with ignorance as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-200
+Take the states that are excluded from the pleasure faculty… from the pain faculty… from the joy faculty… from the displeasure faculty… ↩️ from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… from the concentration faculty… ↩️ from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… from the final-knowledge faculty… from ignorance… ↩️ from formations with ignorance as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-200
 
 ![[1-SOURCES/Text/pi-3.md#^3-201]]
 
-Take the states that are excluded from consciousness with formations as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-201
+Take the states that are excluded from consciousness with formations as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-201
 
 ![[1-SOURCES/Text/pi-3.md#^3-202]]
 
-Take the states that are excluded from mentality and material form with consciousness as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, one base and seven elements. ^3-202
+Take the states that are excluded from mentality and material form with consciousness as condition in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, one base and seven elements. ^3-202
 
 ![[1-SOURCES/Text/pi-3.md#^3-203]]
 
-Take the states that are excluded from the six sense bases conditioned by mentality and material form in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from three aggregates, one base and one element. ^3-203
+Take the states that are excluded from the six sense bases conditioned by mentality and material form in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from three aggregates, one base and one element. ^3-203
 
 ![[1-SOURCES/Text/pi-3.md#^3-204]]
 
-Take the states that are excluded from contact with the six sense bases as condition… from feeling with contact as condition… ↩️ from craving with feeling as condition… from clinging with craving as condition… from becoming through action in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-204
+Take the states that are excluded from contact with the six sense bases as condition… from feeling with contact as condition… ↩️ from craving with feeling as condition… from clinging with craving as condition… from becoming through action in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-204
 
 ![[1-SOURCES/Text/pi-3.md#^3-205]]
 
-Take the states that are excluded from formless becoming… from the becoming of neither perception nor non-perception… ↩️ from four-constituent becoming… from a means to accomplishment in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-205
+Take the states that are excluded from formless becoming… from the becoming of neither perception nor non-perception… ↩️ from four-constituent becoming… from a means to accomplishment in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-205
 
 ![[1-SOURCES/Text/pi-3.md#^3-206]]
 
-Take the states that are excluded from becoming without perception… from one-constituent becoming… ↩️ from birth… from aging… from death in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, one base and seven elements. ^3-206
+Take the states that are excluded from becoming without perception… from one-constituent becoming… ↩️ from birth… from aging… from death in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, one base and seven elements. ^3-206
 
 ![[1-SOURCES/Text/pi-3.md#^3-207]]
 
-Take the states that are excluded from lamentation in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, two bases and eight elements. ^3-207
+Take the states that are excluded from lamentation in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-207
 
 ![[1-SOURCES/Text/pi-3.md#^3-208]]
 
-Take the states that are excluded from sorrow… from suffering… from displeasure… from despair… from a foundation of mindfulness… ↩️ from a right effort… from jhāna… from a measureless state… from the five faculties… from the five powers… from the seven factors of awakening… ↩️ from the noble eightfold path… from contact… from feeling… from perception… from volition… from decision… ↩️ from attention in terms of aggregates, excluded in terms of bases and excluded in terms of elements; then the states excluded from those states… ↩️ those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-208
+Take the states that are excluded from sorrow… from suffering… from displeasure… from despair… from a foundation of mindfulness… ↩️ from a right effort… from jhāna… from a measureless state… from the five faculties… from the five powers… from the seven factors of awakening… ↩️ from the noble eightfold path… from contact… from feeling… from perception… from volition… from decision… ↩️ from attention in terms of aggregates, excluded in terms of bases and excluded in terms of elements; then the states excluded from those states…pe… ↩️ those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-208
 
 ![[1-SOURCES/Text/pi-3.md#^3-209]]
 
-Take the states that are excluded from consciousness in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-209
+Take the states that are excluded from consciousness in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-209
 
 ##### Groups of Three ^3-6-1-1-0
 
 ![[1-SOURCES/Text/pi-3.md#^3-210]]
 
-Take the states that are excluded from wholesome states… from unwholesome states… from states associated with a feeling of happiness… ↩️ from states associated with a feeling of suffering… from states associated with a feeling of neither suffering nor happiness… ↩️ from states that are results… from states that produce results… ↩️ from states that are neither grasped-at nor subject to clinging… from states that are defiled and subject to defilement… from states that are undefiled and not subject to defilement… ↩️ from states with thinking and with holding the thought… from states without thinking, with only holding the thought… ↩️ from states accompanied by rapture… from states accompanied by happiness… from states accompanied by equanimity… ↩️ from states to be abandoned by seeing… from states to be abandoned by development… from states whose roots are to be abandoned by seeing… ↩️ from states whose roots are to be abandoned by development… from states leading to accumulation… from states leading to dispersal… ↩️ from learner states… from adept states… from exalted states… from immeasurable states… from states with a limited object… ↩️ from states with a sublime object… from states with a measureless object… from inferior states… from superior states… ↩️ from states fixed in wrongness… from states fixed in rightness… from states with the path as object… from states with the path as root… ↩️ from states in which the path has predominance… from states with a past object… from states with a future object… ↩️ from states with a present object… from states with an internal object… from states with an external object… ↩️ from states with an internal and external object in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-210
+Take the states that are excluded from wholesome states… from unwholesome states… from states associated with a feeling of happiness… ↩️ from states associated with a feeling of suffering… from states associated with a feeling of neither suffering nor happiness… ↩️ from states that are results… from states that produce results… ↩️ from states that are neither grasped-at nor subject to clinging… from states that are defiled and subject to defilement… from states that are undefiled and not subject to defilement… ↩️ from states with thinking and with holding the thought… from states without thinking, with only holding the thought… ↩️ from states accompanied by rapture… from states accompanied by happiness… from states accompanied by equanimity… ↩️ from states to be abandoned by seeing… from states to be abandoned by development… from states whose roots are to be abandoned by seeing… ↩️ from states whose roots are to be abandoned by development… from states leading to accumulation… from states leading to dispersal… ↩️ from learner states… from adept states… from exalted states… from immeasurable states… from states with a limited object… ↩️ from states with a sublime object… from states with a measureless object… from inferior states… from superior states… ↩️ from states fixed in wrongness… from states fixed in rightness… from states with the path as object… from states with the path as root… ↩️ from states in which the path has predominance… from states with a past object… from states with a future object… ↩️ from states with a present object… from states with an internal object… from states with an external object… ↩️ from states with an internal and external object in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-210
 
 ![[1-SOURCES/Text/pi-3.md#^3-211]]
 
-Take the states that are excluded from states that are visible and have impact… from states that are invisible but have impact in terms of aggregates, ↩️ excluded in terms of bases and excluded in terms of elements; then the states excluded from those states… those states are excluded from four aggregates, two bases and eight elements. ^3-211
+Take the states that are excluded from states that are visible and have impact… from states that are invisible but have impact in terms of aggregates, ↩️ excluded in terms of bases and excluded in terms of elements; then the states excluded from those states…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-211
 
 ##### Pairs ^3-6-1-2-0
 
 ![[1-SOURCES/Text/pi-3.md#^3-212]]
 
-Take the states that are excluded from states that are roots… from states that are roots and also have roots (sahetukehi)… ↩️ from states that are roots and also associated with roots in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-212
+Take the states that are excluded from states that are roots… from states that are roots and also have roots (sahetukehi)… ↩️ from states that are roots and also associated with roots in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-212
 
 ![[1-SOURCES/Text/pi-3.md#^3-213]]
 
-Take the states that are excluded from states with roots (sahetukehi)… from states associated with roots… ↩️ from states that have roots (sahetukehi) but are not roots… from states that are associated with roots but are not roots… ↩️ from states that are not roots but have roots [variant readings: na hetū sahetukehi (Sinhalese edition), na hetūhi sahetukehi (Thai edition, ka.)] in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-213
+Take the states that are excluded from states with roots (sahetukehi)… from states associated with roots… ↩️ from states that have roots (sahetukehi) but are not roots… from states that are associated with roots but are not roots… ↩️ from states that are not roots but have roots [variant readings: na hetū sahetukehi (Sinhalese edition), na hetūhi sahetukehi (Thai edition, ka.)] in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-213
 
 ![[1-SOURCES/Text/pi-3.md#^3-214]]
 
-Take the states that are excluded from states without conditions… from unconditioned states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-214
+Take the states that are excluded from states without conditions… from unconditioned states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-214
 
 ![[1-SOURCES/Text/pi-3.md#^3-215]]
 
-Take the states that are excluded from visible states… from states with impact in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, two bases and eight elements. ^3-215
+Take the states that are excluded from visible states… from states with impact in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, two bases and eight elements. ^3-215
 
 ![[1-SOURCES/Text/pi-3.md#^3-216]]
 
-Take the states that are excluded from material states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, one base and seven elements. ^3-216
+Take the states that are excluded from material states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, one base and seven elements. ^3-216
 
 ![[1-SOURCES/Text/pi-3.md#^3-217]]
 
-Take the states that are excluded from immaterial states… from supramundane states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-217
+Take the states that are excluded from immaterial states… from supramundane states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-217
 
 ![[1-SOURCES/Text/pi-3.md#^3-218]]
 
-Take the states that are excluded from states that are taints… from states that are taints and also subject to taints… ↩️ from states that are taints and also associated with taints in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-218
+Take the states that are excluded from states that are taints… from states that are taints and also subject to taints… ↩️ from states that are taints and also associated with taints in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-218
 
 ![[1-SOURCES/Text/pi-3.md#^3-219]]
 
-Take the states that are excluded from states free of taints… from states associated with taints… from states associated with taints but not taints… ↩️ from states dissociated from taints and free of taints in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-219
+Take the states that are excluded from states free of taints… from states associated with taints… from states associated with taints but not taints… ↩️ from states dissociated from taints and free of taints in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-219
 
 ![[1-SOURCES/Text/pi-3.md#^3-220]]
 
-Take the states that are excluded from states that are fetters… from states that are knots… from states that are floods… from states that are yokes… ↩️ from states that are hindrances… from states that are misapprehensions… ↩️ from states that are misapprehensions and also misapprehended in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-220
+Take the states that are excluded from states that are fetters… from states that are knots… from states that are floods… from states that are yokes… ↩️ from states that are hindrances… from states that are misapprehensions… ↩️ from states that are misapprehensions and also misapprehended in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-220
 
 ![[1-SOURCES/Text/pi-3.md#^3-221]]
 
-Take the states that are excluded from states not misapprehended… from states associated with misapprehension… from states dissociated from misapprehension and not misapprehended… ↩️ from states with an object in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-221
+Take the states that are excluded from states not misapprehended… from states associated with misapprehension… from states dissociated from misapprehension and not misapprehended… ↩️ from states with an object in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-221
 
 ![[1-SOURCES/Text/pi-3.md#^3-222]]
 
-Take the states that are excluded from states without an object… from states that are not consciousness… ↩️ from states dissociated from mind… from states not joined with mind… from states arising from mind… ↩️ from states existing together with mind… from states accompanying mind… from external states… ↩️ from derived states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from one aggregate, one base and seven elements. ^3-222
+Take the states that are excluded from states without an object… from states that are not consciousness… ↩️ from states dissociated from mind… from states not joined with mind… from states arising from mind… ↩️ from states existing together with mind… from states accompanying mind… from external states… ↩️ from derived states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, one base and seven elements. ^3-222
 
 ![[1-SOURCES/Text/pi-3.md#^3-223]]
 
-Take the states that are excluded from states that are consciousness in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-223
+Take the states that are excluded from states that are consciousness in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from four aggregates, eleven sense bases and eleven elements. ^3-223
 
 ![[1-SOURCES/Text/pi-3.md#^3-224]]
 
-Take the states that are excluded from states that are mental factors… from states associated with mind… from states joined with mind… ↩️ from states joined with and arising from mind… from states joined with, arising from and existing together with mind… ↩️ from states joined with, arising from and accompanying mind in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-224
+Take the states that are excluded from states that are mental factors… from states associated with mind… from states joined with mind… ↩️ from states joined with and arising from mind… from states joined with, arising from and existing together with mind… ↩️ from states joined with, arising from and accompanying mind in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-224
 
 ![[1-SOURCES/Text/pi-3.md#^3-225]]
 
-Take the states that are excluded from internal states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from three aggregates, one base and one element. ^3-225
+Take the states that are excluded from internal states in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from three aggregates, one base and one element. ^3-225
 
 ![[1-SOURCES/Text/pi-3.md#^3-226]]
 
-Take the states that are excluded from states that are clingings… from states that are defilements… from states that are defilements and also subject to defilement… ↩️ from states that are defilements and also defiled… ↩️ from states that are defilements and also associated with defilements in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-226
+Take the states that are excluded from states that are clingings… from states that are defilements… from states that are defilements and also subject to defilement… ↩️ from states that are defilements and also defiled… ↩️ from states that are defilements and also associated with defilements in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-226
 
 ![[1-SOURCES/Text/pi-3.md#^3-227]]
 
@@ -1055,7 +1055,7 @@ The aggregate of consciousness is associated with three aggregates, and partly a
 
 ![[1-SOURCES/Text/pi-3.md#^3-231]]
 
-The eye base… the touch base… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-231
+The eye base…pe… the touch base…pe… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-231
 
 ![[1-SOURCES/Text/pi-3.md#^3-232]]
 
@@ -1065,11 +1065,11 @@ The mind base is associated with three aggregates, and partly associated with on
 
 ![[1-SOURCES/Text/pi-3.md#^3-233]]
 
-The eye element… the touch element… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-233
+The eye element…pe… the touch element…pe… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-233
 
 ![[1-SOURCES/Text/pi-3.md#^3-234]]
 
-The eye-consciousness element… the mind-element… the mind-consciousness element is associated with three aggregates, and partly associated with one base and one element. ↩️ From how many is it dissociated? It is dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-234
+The eye-consciousness element…pe… the mind-element… the mind-consciousness element is associated with three aggregates, and partly associated with one base and one element. ↩️ From how many is it dissociated? It is dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-234
 
 ##### Beginning with the Truths ^3-7-1-4-0
 
@@ -1079,7 +1079,7 @@ The truth of the origin… the truth of the path is associated with three aggreg
 
 ![[1-SOURCES/Text/pi-3.md#^3-236]]
 
-The truth of the ending… the eye faculty… the body faculty… the femininity faculty… the masculinity faculty… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-236
+The truth of the ending… the eye faculty…pe… the body faculty… the femininity faculty… the masculinity faculty…pe… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-236
 
 ![[1-SOURCES/Text/pi-3.md#^3-237]]
 
@@ -1115,15 +1115,15 @@ Craving with feeling as condition… clinging with craving as condition… becom
 
 ![[1-SOURCES/Text/pi-3.md#^3-245]]
 
-Fine-material becoming… associated? None. From how many is it dissociated? It is not dissociated from any aggregate or any base, but is dissociated from three elements. ^3-245
+Fine-material becoming…pe… associated? None. From how many is it dissociated? It is not dissociated from any aggregate or any base, but is dissociated from three elements. ^3-245
 
 ![[1-SOURCES/Text/pi-3.md#^3-246]]
 
-Formless becoming… the becoming of neither perception nor non-perception… four-constituent becoming… associated? None. ↩️ From how many is it dissociated? It is dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-246
+Formless becoming… the becoming of neither perception nor non-perception… four-constituent becoming…pe… associated? None. ↩️ From how many is it dissociated? It is dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-246
 
 ![[1-SOURCES/Text/pi-3.md#^3-247]]
 
-Becoming without perception… one-constituent becoming… lamentation… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-247
+Becoming without perception… one-constituent becoming… lamentation…pe… associated? None. From how many is it dissociated? ↩️ It is dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-247
 
 ![[1-SOURCES/Text/pi-3.md#^3-248]]
 
@@ -1177,19 +1177,19 @@ States associated with a feeling of neither suffering nor happiness are associat
 
 ![[1-SOURCES/Text/pi-3.md#^3-260]]
 
-States that are results… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-260
+States that are results…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-260
 
 ![[1-SOURCES/Text/pi-3.md#^3-261]]
 
-States that produce results… states that are defiled and subject to defilement… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-261
+States that produce results… states that are defiled and subject to defilement…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-261
 
 ![[1-SOURCES/Text/pi-3.md#^3-262]]
 
-States that neither are results nor produce results… states that are not grasped-at but are subject to clinging… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-262
+States that neither are results nor produce results… states that are not grasped-at but are subject to clinging…pe… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-262
 
 ![[1-SOURCES/Text/pi-3.md#^3-263]]
 
-States that are neither grasped-at nor subject to clinging… states that are undefiled and not subject to defilement… associated? ↩️ None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-263
+States that are neither grasped-at nor subject to clinging… states that are undefiled and not subject to defilement…pe… associated? ↩️ None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-263
 
 ![[1-SOURCES/Text/pi-3.md#^3-264]]
 
@@ -1201,7 +1201,7 @@ States without thinking, with only holding the thought… states accompanied by 
 
 ![[1-SOURCES/Text/pi-3.md#^3-266]]
 
-States without thinking and without holding the thought… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-266
+States without thinking and without holding the thought…pe… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-266
 
 ![[1-SOURCES/Text/pi-3.md#^3-267]]
 
@@ -1213,35 +1213,35 @@ States accompanied by equanimity are associated with one aggregate, and partly a
 
 ![[1-SOURCES/Text/pi-3.md#^3-269]]
 
-States to be abandoned by seeing, states to be abandoned by development… states whose roots are to be abandoned by seeing… states whose roots are to be abandoned by development… ↩️ states leading to accumulation… states leading to dispersal… learner states… adept states… exalted states… associated? None. ↩️ From how many are they dissociated? They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-269
+States to be abandoned by seeing, states to be abandoned by development… states whose roots are to be abandoned by seeing… states whose roots are to be abandoned by development… ↩️ states leading to accumulation… states leading to dispersal… learner states… adept states… exalted states…pe… associated? None. ↩️ From how many are they dissociated? They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-269
 
 ![[1-SOURCES/Text/pi-3.md#^3-270]]
 
-Immeasurable states… superior states… associated? None. From how many are they dissociated? ↩️ They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-270
+Immeasurable states… superior states…pe… associated? None. From how many are they dissociated? ↩️ They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-270
 
 ![[1-SOURCES/Text/pi-3.md#^3-271]]
 
-States with a limited object… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-271
+States with a limited object…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-271
 
 ![[1-SOURCES/Text/pi-3.md#^3-272]]
 
-States with a sublime object… states with a measureless object… inferior states… states fixed in wrongness… states fixed in rightness… ↩️ states with the path as object… states with the path as root… states in which the path has predominance… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-272
+States with a sublime object… states with a measureless object… inferior states… states fixed in wrongness… states fixed in rightness… ↩️ states with the path as object… states with the path as root… states in which the path has predominance…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-272
 
 ![[1-SOURCES/Text/pi-3.md#^3-273]]
 
-States that have not arisen… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-273
+States that have not arisen…pe… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-273
 
 ![[1-SOURCES/Text/pi-3.md#^3-274]]
 
-States with a past object… states with a future object… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-274
+States with a past object…pe… states with a future object…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-274
 
 ![[1-SOURCES/Text/pi-3.md#^3-275]]
 
-States with a present object… states with an internal object… states with an external object… states with an internal and external object… associated? None. ↩️ From how many are they dissociated? They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-275
+States with a present object… states with an internal object… states with an external object… states with an internal and external object…pe… associated? None. ↩️ From how many are they dissociated? They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-275
 
 ![[1-SOURCES/Text/pi-3.md#^3-276]]
 
-States that are visible and have impact… states that are invisible but have impact… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-276
+States that are visible and have impact… states that are invisible but have impact…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-276
 
 ##### Pairs ^3-7-1-6-0
 
@@ -1251,7 +1251,7 @@ States that are roots… states that are roots and also have roots… states tha
 
 ![[1-SOURCES/Text/pi-3.md#^3-278]]
 
-States with roots… states associated with roots… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-278
+States with roots… states associated with roots…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-278
 
 ![[1-SOURCES/Text/pi-3.md#^3-279]]
 
@@ -1259,11 +1259,11 @@ States that have roots but are not roots… states that are associated with root
 
 ![[1-SOURCES/Text/pi-3.md#^3-280]]
 
-States without conditions… unconditioned states… visible states… states with impact… material states… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-280
+States without conditions… unconditioned states… visible states… states with impact… material states…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-280
 
 ![[1-SOURCES/Text/pi-3.md#^3-281]]
 
-Supramundane states… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-281
+Supramundane states…pe… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-281
 
 ![[1-SOURCES/Text/pi-3.md#^3-282]]
 
@@ -1271,11 +1271,11 @@ States that are taints… states that are taints and also subject to taints… s
 
 ![[1-SOURCES/Text/pi-3.md#^3-283]]
 
-States free of taints… states dissociated from taints and free of taints… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-283
+States free of taints… states dissociated from taints and free of taints…pe… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-283
 
 ![[1-SOURCES/Text/pi-3.md#^3-284]]
 
-States associated with taints… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-284
+States associated with taints…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-284
 
 ![[1-SOURCES/Text/pi-3.md#^3-285]]
 
@@ -1295,11 +1295,11 @@ States associated with misapprehension are partly associated with one aggregate,
 
 ![[1-SOURCES/Text/pi-3.md#^3-289]]
 
-States with an object… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-289
+States with an object…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-289
 
 ![[1-SOURCES/Text/pi-3.md#^3-290]]
 
-States without an object… states dissociated from mind… states not joined with mind… derived states… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-290
+States without an object… states dissociated from mind… states not joined with mind… derived states…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-290
 
 ![[1-SOURCES/Text/pi-3.md#^3-291]]
 
@@ -1311,7 +1311,7 @@ States that are mental factors… states associated with mind… states joined w
 
 ![[1-SOURCES/Text/pi-3.md#^3-293]]
 
-States not grasped-at… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-293
+States not grasped-at…pe… associated? None. From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from five elements. ^3-293
 
 ![[1-SOURCES/Text/pi-3.md#^3-294]]
 
@@ -1319,11 +1319,11 @@ States that are clingings… states that are defilements… states that are defi
 
 ![[1-SOURCES/Text/pi-3.md#^3-295]]
 
-States not subject to defilement… states dissociated from defilements and not subject to defilement… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-295
+States not subject to defilement… states dissociated from defilements and not subject to defilement…pe… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-295
 
 ![[1-SOURCES/Text/pi-3.md#^3-296]]
 
-Defiled states… states associated with defilements… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-296
+Defiled states… states associated with defilements…pe… associated? None. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-296
 
 ![[1-SOURCES/Text/pi-3.md#^3-297]]
 
@@ -1339,7 +1339,7 @@ States with applied thinking… states with sustained thought are partly associa
 
 ![[1-SOURCES/Text/pi-3.md#^3-300]]
 
-States without applied thinking… states without sustained thought… associated? None. From how many are they dissociated? ↩️ They are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-300
+States without applied thinking… states without sustained thought…pe… associated? None. From how many are they dissociated? ↩️ They are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-300
 
 ![[1-SOURCES/Text/pi-3.md#^3-301]]
 
@@ -1355,7 +1355,7 @@ States accompanied by equanimity are associated with one aggregate, and partly a
 
 ![[1-SOURCES/Text/pi-3.md#^3-304]]
 
-States not of the sense sphere… states not included within the planes… unsurpassable states… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-304
+States not of the sense sphere… states not included within the planes… unsurpassable states…pe… associated? None. ↩️ From how many are they dissociated? They are not dissociated from any aggregate or any base, but are dissociated from six elements. ^3-304
 
 ![[1-SOURCES/Text/pi-3.md#^3-305]]
 
@@ -1378,7 +1378,7 @@ Take the states that are associated with the aggregate of feeling… with the ag
 
 ![[1-SOURCES/Text/pi-3.md#^3-307]]
 
-Take the states that are associated with the eye-consciousness element… with the mind-element… with the mind-consciousness element; ↩️ then the states that are dissociated from those states… those states are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-307
+Take the states that are associated with the eye-consciousness element…pe… with the mind-element… with the mind-consciousness element; ↩️ then the states that are dissociated from those states… those states are not dissociated from any aggregate or any base, but are dissociated from one element. ^3-307
 
 ![[1-SOURCES/Text/pi-3.md#^3-308]]
 
@@ -1433,7 +1433,7 @@ With how many aggregates, bases and elements are the states that are dissociated
 
 ![[1-SOURCES/Text/pi-3.md#^3-318]]
 
-With how many aggregates, bases and elements are the states that are dissociated from the aggregate of feeling… ↩️ from the aggregate of perception… from the aggregate of formations… from the aggregate of consciousness… from states with conflict… from states without conflict associated? ↩️ None.
+With how many aggregates, bases and elements are the states that are dissociated from the aggregate of feeling… ↩️ from the aggregate of perception… from the aggregate of formations… from the aggregate of consciousness…pe… from states with conflict… from states without conflict associated? ↩️ None.
 The mind-object base, the mind-object element, then life, mentality and material form;
 the six sense bases, birth, aging and death; ↩️ and two in the groups of three are not found.
 Seven in the first intermediate section, ten in the clusters, in the later intermediate section
@@ -1451,7 +1451,7 @@ Take the states that are associated with the aggregate of feeling… with the ag
 
 ![[1-SOURCES/Text/pi-3.md#^3-320]]
 
-Take the states that are associated with the aggregate of consciousness… with the mind base… with the eye-consciousness element… ↩️ with the mind-element… with the mind-consciousness element; then the states that are associated with those states… ↩️ those states are associated with three aggregates, and partly associated with one base and one element. ^3-320
+Take the states that are associated with the aggregate of consciousness… with the mind base… with the eye-consciousness element…pe… ↩️ with the mind-element… with the mind-consciousness element; then the states that are associated with those states…pe… ↩️ those states are associated with three aggregates, and partly associated with one base and one element. ^3-320
 
 ![[1-SOURCES/Text/pi-3.md#^3-321]]
 
@@ -1598,19 +1598,19 @@ Take the states that are dissociated from the aggregate of form; then the states
 
 ![[1-SOURCES/Text/pi-3.md#^3-354]]
 
-Take the states that are dissociated from the aggregate of feeling… from the aggregate of perception… ↩️ from the aggregate of formations… from the aggregate of consciousness… from the mind base; then the states that are dissociated from those states… ↩️ those states are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-354
+Take the states that are dissociated from the aggregate of feeling… from the aggregate of perception… ↩️ from the aggregate of formations… from the aggregate of consciousness… from the mind base; then the states that are dissociated from those states…pe… ↩️ those states are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-354
 
 ![[1-SOURCES/Text/pi-3.md#^3-355]]
 
-Take the states that are dissociated from the eye base… from the touch base… from the eye element… ↩️ from the touch element; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-355
+Take the states that are dissociated from the eye base…pe… from the touch base… from the eye element…pe… ↩️ from the touch element; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-355
 
 ![[1-SOURCES/Text/pi-3.md#^3-356]]
 
-Take the states that are dissociated from the eye-consciousness element… from the mind-consciousness element… ↩️ from the truth of the origin… from the truth of the path; then the states that are dissociated from those states… ↩️ those states are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-356
+Take the states that are dissociated from the eye-consciousness element…pe… from the mind-consciousness element… ↩️ from the truth of the origin… from the truth of the path; then the states that are dissociated from those states… ↩️ those states are dissociated from one aggregate, ten sense bases and sixteen elements, and partly dissociated from one base and one element. ^3-356
 
 ![[1-SOURCES/Text/pi-3.md#^3-357]]
 
-Take the states that are dissociated from the truth of the ending… from the eye faculty… from the body faculty… ↩️ from the femininity faculty… from the masculinity faculty; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-357
+Take the states that are dissociated from the truth of the ending… from the eye faculty…pe… from the body faculty… ↩️ from the femininity faculty… from the masculinity faculty; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-357
 
 ![[1-SOURCES/Text/pi-3.md#^3-358]]
 
@@ -1841,7 +1841,7 @@ Take the states that are included with the femininity faculty… with the mascul
 
 ![[1-SOURCES/Text/pi-3.md#^3-411]]
 
-Take the states that are included with the pleasure faculty… with the pain faculty… with the joy faculty… ↩️ with the displeasure faculty in terms of aggregates, included in terms of bases and included in terms of elements… ↩️ those states are associated with three aggregates, one base and seven elements, and partly associated with one base and one element. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-411
+Take the states that are included with the pleasure faculty… with the pain faculty… with the joy faculty… ↩️ with the displeasure faculty in terms of aggregates, included in terms of bases and included in terms of elements…pe… ↩️ those states are associated with three aggregates, one base and seven elements, and partly associated with one base and one element. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-411
 
 ![[1-SOURCES/Text/pi-3.md#^3-412]]
 
@@ -1876,7 +1876,7 @@ The states that are associated with the aggregate of feeling… with the aggrega
 
 ![[1-SOURCES/Text/pi-3.md#^3-418]]
 
-The states that are associated with the aggregate of consciousness… with the mind base… with the eye-consciousness element… ↩️ with the mind-element… with the mind-consciousness element… those states are included in three aggregates, one base and one element. ↩️ In how many are they excluded? They are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-418
+The states that are associated with the aggregate of consciousness… with the mind base… with the eye-consciousness element…pe… ↩️ with the mind-element… with the mind-consciousness element…pe… those states are included in three aggregates, one base and one element. ↩️ In how many are they excluded? They are excluded from two aggregates, eleven sense bases and seventeen elements. ^3-418
 
 ![[1-SOURCES/Text/pi-3.md#^3-419]]
 
@@ -2011,7 +2011,7 @@ Take the states that are excluded from the aggregate of form in terms of aggrega
 
 ![[1-SOURCES/Text/pi-3.md#^3-449]]
 
-Take the states that are excluded from the mind-object base… from the mind-object element… from the femininity faculty… from the masculinity faculty… ↩️ from the life faculty… from mentality and material form with consciousness as condition… from becoming without perception… from one-constituent becoming… ↩️ from birth… from aging… from death in terms of aggregates, excluded in terms of bases and excluded in terms of elements… ↩️ those states are associated with three aggregates, and partly associated with one base and one element. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-449
+Take the states that are excluded from the mind-object base… from the mind-object element… from the femininity faculty… from the masculinity faculty… ↩️ from the life faculty… from mentality and material form with consciousness as condition… from becoming without perception… from one-constituent becoming… ↩️ from birth… from aging… from death in terms of aggregates, excluded in terms of bases and excluded in terms of elements…pe… ↩️ those states are associated with three aggregates, and partly associated with one base and one element. From how many are they dissociated? ↩️ They are dissociated from one aggregate, ten sense bases and ten elements, and partly dissociated from one base and one element. ^3-449
 
 ![[1-SOURCES/Text/pi-3.md#^3-450]]
 
@@ -2058,7 +2058,7 @@ The states that are dissociated from the aggregate of feeling… from the aggreg
 
 ![[1-SOURCES/Text/pi-3.md#^3-458]]
 
-The states that are dissociated from the eye base… from the touch base… from the eye element… ↩️ from the touch element… those states are included in four aggregates, two bases and eight elements. In how many are they excluded? ↩️ They are excluded from one aggregate, ten sense bases and ten elements. ^3-458
+The states that are dissociated from the eye base…pe… from the touch base… from the eye element…pe… ↩️ from the touch element…pe… those states are included in four aggregates, two bases and eight elements. In how many are they excluded? ↩️ They are excluded from one aggregate, ten sense bases and ten elements. ^3-458
 
 ![[1-SOURCES/Text/pi-3.md#^3-459]]
 
