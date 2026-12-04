@@ -856,7 +856,7 @@ sāsavaṃ: {liable to the taints, with taints (neuter sg.): subject to taints}
 ganthaniyaṃ: {liable to the ties (neuter sg.): subject to knots}
 yoganiyaṃ: {liable to the yokes (neuter sg.): subject to yokes}
 āsavaṃ: {a taint, an influx (neuter sg.): taints}
-Tattha: {there, in that, opening an explanation (adverb): therein}
+Tattha: {of these, picking out one item of the list just given (adverb): of these; there, in that, opening an explanation with no list before it (adverb): therein}
 sekkha: {in training, of the learner (compound member): learner}
 asaṃkiliṭṭha: {undefiled, not stained (compound member): undefiled}
 lokiyaṃ: {mundane, belonging to the world (neuter sg.): mundane}

@@ -1,5 +1,5 @@
-Homage to the Blessed One, the Worthy One, the Fully Awakened One ^T-1
+Homage to the Blessed One, the arahant, the Fully Awakened Buddha ^T-1
 
-# Abhidhamma Piṭaka ^0
+# In the Abhidhamma Piṭaka ^0
 
-## Book of Analysis ^2-0
+## The Book of Analysis ^2-0

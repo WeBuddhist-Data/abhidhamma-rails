@@ -1,0 +1,1380 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "In the Abhidhamma Piṭaka"
+      },
+      "span": {
+        "start": 65,
+        "end": 664965
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "The Enumeration of Phenomena"
+          },
+          "span": {
+            "start": 65,
+            "end": 664965
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "Matrix"
+              },
+              "span": {
+                "start": 65,
+                "end": 13268
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Matrix of Triads"
+                  },
+                  "span": {
+                    "start": 65,
+                    "end": 2565
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Pairs"
+                  },
+                  "span": {
+                    "start": 2565,
+                    "end": 13268
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Cluster of Roots"
+                      },
+                      "span": {
+                        "start": 2565,
+                        "end": 3026
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Lesser Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 3026,
+                        "end": 3418
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Taints"
+                      },
+                      "span": {
+                        "start": 3418,
+                        "end": 3929
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Fetters"
+                      },
+                      "span": {
+                        "start": 3929,
+                        "end": 4472
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Knots"
+                      },
+                      "span": {
+                        "start": 4472,
+                        "end": 4979
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Floods"
+                      },
+                      "span": {
+                        "start": 4979,
+                        "end": 5504
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Yokes"
+                      },
+                      "span": {
+                        "start": 5504,
+                        "end": 6011
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Hindrances"
+                      },
+                      "span": {
+                        "start": 6011,
+                        "end": 6608
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Misapprehensions"
+                      },
+                      "span": {
+                        "start": 6608,
+                        "end": 7080
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Greater Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 7080,
+                        "end": 8175
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Clinging"
+                      },
+                      "span": {
+                        "start": 8175,
+                        "end": 8790
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Defilements"
+                      },
+                      "span": {
+                        "start": 8790,
+                        "end": 9540
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Closing Pairs"
+                      },
+                      "span": {
+                        "start": 9540,
+                        "end": 10895
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Discourse Pairs"
+                      },
+                      "span": {
+                        "start": 10895,
+                        "end": 13268
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Chapter on the Arising of Mind"
+              },
+              "span": {
+                "start": 13268,
+                "end": 300568
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Wholesome Mind of the Sense Sphere"
+                  },
+                  "span": {
+                    "start": 13268,
+                    "end": 68362
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Analysis of Terms"
+                      },
+                      "span": {
+                        "start": 13268,
+                        "end": 32144
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Categories"
+                      },
+                      "span": {
+                        "start": 32144,
+                        "end": 51133
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Emptiness"
+                      },
+                      "span": {
+                        "start": 51133,
+                        "end": 68362
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Wholesome Mind of the Fine-Material Sphere"
+                  },
+                  "span": {
+                    "start": 68362,
+                    "end": 128039
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Fourfold Method"
+                      },
+                      "span": {
+                        "start": 68362,
+                        "end": 74977
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fivefold Method"
+                      },
+                      "span": {
+                        "start": 74977,
+                        "end": 83007
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Four Modes of Progress"
+                      },
+                      "span": {
+                        "start": 83007,
+                        "end": 85238
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Four Kinds of Object"
+                      },
+                      "span": {
+                        "start": 85238,
+                        "end": 87438
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 87438,
+                        "end": 96612
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Eight Meditation Devices in Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 96612,
+                        "end": 97206
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Bases of Mastery: Limited Visible Forms"
+                      },
+                      "span": {
+                        "start": 97206,
+                        "end": 98146
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Four Modes of Progress"
+                      },
+                      "span": {
+                        "start": 98146,
+                        "end": 100776
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Two Kinds of Object"
+                      },
+                      "span": {
+                        "start": 100776,
+                        "end": 102338
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Eightfold Analysis"
+                      },
+                      "span": {
+                        "start": 102338,
+                        "end": 107773
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "This Is Also an Eightfold Analysis"
+                      },
+                      "span": {
+                        "start": 107773,
+                        "end": 108801
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Measureless Visible Forms"
+                      },
+                      "span": {
+                        "start": 108801,
+                        "end": 109749
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Four Modes of Progress"
+                      },
+                      "span": {
+                        "start": 109749,
+                        "end": 112399
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Two Kinds of Object"
+                      },
+                      "span": {
+                        "start": 112399,
+                        "end": 113989
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "A Further Eightfold Analysis"
+                      },
+                      "span": {
+                        "start": 113989,
+                        "end": 119534
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "This Is Also an Eightfold Analysis"
+                      },
+                      "span": {
+                        "start": 119534,
+                        "end": 121702
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Three Liberations in Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 121702,
+                        "end": 122758
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Four Jhānas of the Divine Abidings in Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 122758,
+                        "end": 126820
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Jhāna on the Unattractive in Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 126820,
+                        "end": 128039
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Wholesome Mind of the Formless Sphere"
+                  },
+                  "span": {
+                    "start": 128039,
+                    "end": 129883
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Four Formless Jhānas in Sixteenfold Analysis"
+                      },
+                      "span": {
+                        "start": 128039,
+                        "end": 129883
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Wholesome Mind of the Three Planes"
+                  },
+                  "span": {
+                    "start": 129883,
+                    "end": 138033
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Wholesome Mind of the Sense Sphere"
+                      },
+                      "span": {
+                        "start": 129883,
+                        "end": 131674
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Wholesome Mind of the Fine-Material Sphere"
+                      },
+                      "span": {
+                        "start": 131674,
+                        "end": 133736
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Wholesome Mind of the Formless Sphere"
+                      },
+                      "span": {
+                        "start": 133736,
+                        "end": 138033
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Supramundane Wholesome Mind"
+                  },
+                  "span": {
+                    "start": 138033,
+                    "end": 177767
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Plain Progress"
+                      },
+                      "span": {
+                        "start": 138033,
+                        "end": 164831
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Emptiness"
+                      },
+                      "span": {
+                        "start": 164831,
+                        "end": 165694
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Progress Rooted in Emptiness"
+                      },
+                      "span": {
+                        "start": 165694,
+                        "end": 168158
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Desirelessness"
+                      },
+                      "span": {
+                        "start": 168158,
+                        "end": 169035
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Progress Rooted in Desirelessness"
+                      },
+                      "span": {
+                        "start": 169035,
+                        "end": 171544
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Twenty Great Methods"
+                      },
+                      "span": {
+                        "start": 171544,
+                        "end": 172709
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Predominance"
+                      },
+                      "span": {
+                        "start": 172709,
+                        "end": 177767
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Twelve Unwholesome Types of Mind"
+                  },
+                  "span": {
+                    "start": 177767,
+                    "end": 208541
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Indeterminate Results"
+                  },
+                  "span": {
+                    "start": 208541,
+                    "end": 236056
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Five Kinds of Consciousness Resulting from Wholesome Action"
+                      },
+                      "span": {
+                        "start": 208541,
+                        "end": 216576
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Mind Element Resulting from Wholesome Action"
+                      },
+                      "span": {
+                        "start": 216576,
+                        "end": 220986
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Mind-Consciousness Element Resulting from Wholesome Action, Accompanied by Joy"
+                      },
+                      "span": {
+                        "start": 220986,
+                        "end": 225603
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Mind-Consciousness Element Resulting from Wholesome Action, Accompanied by Equanimity"
+                      },
+                      "span": {
+                        "start": 225603,
+                        "end": 230155
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Eight Great Results"
+                      },
+                      "span": {
+                        "start": 230155,
+                        "end": 231143
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Results of the Fine-Material Sphere"
+                      },
+                      "span": {
+                        "start": 231143,
+                        "end": 232576
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Results of the Formless Sphere"
+                      },
+                      "span": {
+                        "start": 232576,
+                        "end": 236056
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Supramundane Results: Results of the First Path"
+                  },
+                  "span": {
+                    "start": 236056,
+                    "end": 284076
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Plain Progress"
+                      },
+                      "span": {
+                        "start": 236056,
+                        "end": 240593
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Plain Emptiness"
+                      },
+                      "span": {
+                        "start": 240593,
+                        "end": 243354
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Progress with Emptiness"
+                      },
+                      "span": {
+                        "start": 243354,
+                        "end": 247957
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Plain Desirelessness"
+                      },
+                      "span": {
+                        "start": 247957,
+                        "end": 250752
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Progress with Desirelessness"
+                      },
+                      "span": {
+                        "start": 250752,
+                        "end": 255419
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Twenty Great Methods"
+                      },
+                      "span": {
+                        "start": 255419,
+                        "end": 256978
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Plain Progress under the Predominance of the Wish to Act"
+                      },
+                      "span": {
+                        "start": 256978,
+                        "end": 262322
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Plain Emptiness under the Predominance of the Wish to Act"
+                      },
+                      "span": {
+                        "start": 262322,
+                        "end": 281709
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Results of the Second and Later Paths"
+                      },
+                      "span": {
+                        "start": 281709,
+                        "end": 284076
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Indeterminate Results of Unwholesome Action"
+                  },
+                  "span": {
+                    "start": 284076,
+                    "end": 290039
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Five Kinds of Consciousness Resulting from Unwholesome Action"
+                      },
+                      "span": {
+                        "start": 284076,
+                        "end": 286924
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Mind Element Resulting from Unwholesome Action"
+                      },
+                      "span": {
+                        "start": 286924,
+                        "end": 288448
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Mind-Consciousness Element Resulting from Unwholesome Action"
+                      },
+                      "span": {
+                        "start": 288448,
+                        "end": 290039
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Functional Indeterminate States without Roots"
+                  },
+                  "span": {
+                    "start": 290039,
+                    "end": 300568
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Functional Mind Element"
+                      },
+                      "span": {
+                        "start": 290039,
+                        "end": 291541
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind-Consciousness Element, Accompanied by Joy"
+                      },
+                      "span": {
+                        "start": 291541,
+                        "end": 294471
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind-Consciousness Element, Accompanied by Equanimity"
+                      },
+                      "span": {
+                        "start": 294471,
+                        "end": 296213
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind of the Sense Sphere, with Roots"
+                      },
+                      "span": {
+                        "start": 296213,
+                        "end": 297212
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind of the Fine-Material Sphere"
+                      },
+                      "span": {
+                        "start": 297212,
+                        "end": 298195
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind of the Formless Sphere"
+                      },
+                      "span": {
+                        "start": 298195,
+                        "end": 300568
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Chapter on Material Form"
+              },
+              "span": {
+                "start": 300568,
+                "end": 441166
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Opening"
+                  },
+                  "span": {
+                    "start": 300568,
+                    "end": 301076
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix"
+                  },
+                  "span": {
+                    "start": 301076,
+                    "end": 323106
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Set of One"
+                      },
+                      "span": {
+                        "start": 301076,
+                        "end": 302515
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 302515,
+                        "end": 308282
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 308282,
+                        "end": 316766
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Sets of Four"
+                      },
+                      "span": {
+                        "start": 316766,
+                        "end": 320693
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Five"
+                      },
+                      "span": {
+                        "start": 320693,
+                        "end": 320904
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Six"
+                      },
+                      "span": {
+                        "start": 320904,
+                        "end": 321219
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Seven"
+                      },
+                      "span": {
+                        "start": 321219,
+                        "end": 321606
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Eight"
+                      },
+                      "span": {
+                        "start": 321606,
+                        "end": 322058
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Nine"
+                      },
+                      "span": {
+                        "start": 322058,
+                        "end": 322367
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Ten"
+                      },
+                      "span": {
+                        "start": 322367,
+                        "end": 322731
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Eleven"
+                      },
+                      "span": {
+                        "start": 322731,
+                        "end": 323106
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification of Material Form"
+                  },
+                  "span": {
+                    "start": 323106,
+                    "end": 441166
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Exposition of the Set of One"
+                      },
+                      "span": {
+                        "start": 323106,
+                        "end": 324711
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Pairs"
+                      },
+                      "span": {
+                        "start": 324711,
+                        "end": 381127
+                      },
+                      "subsections": [
+                        {
+                          "title": {
+                            "en": "Analysis of What Is Derived"
+                          },
+                          "span": {
+                            "start": 324711,
+                            "end": 381127
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Triads"
+                      },
+                      "span": {
+                        "start": 381127,
+                        "end": 411456
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Sets of Four"
+                      },
+                      "span": {
+                        "start": 411456,
+                        "end": 435632
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Five"
+                      },
+                      "span": {
+                        "start": 435632,
+                        "end": 436811
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Six"
+                      },
+                      "span": {
+                        "start": 436811,
+                        "end": 437201
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Seven"
+                      },
+                      "span": {
+                        "start": 437201,
+                        "end": 437758
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Eight"
+                      },
+                      "span": {
+                        "start": 437758,
+                        "end": 438419
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Nine"
+                      },
+                      "span": {
+                        "start": 438419,
+                        "end": 439220
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Ten"
+                      },
+                      "span": {
+                        "start": 439220,
+                        "end": 440240
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Set of Eleven"
+                      },
+                      "span": {
+                        "start": 440240,
+                        "end": 441166
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Chapter of Summaries"
+              },
+              "span": {
+                "start": 441166,
+                "end": 587223
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Summary of the Triads"
+                  },
+                  "span": {
+                    "start": 441166,
+                    "end": 464234
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Summary of the Pairs"
+                  },
+                  "span": {
+                    "start": 464234,
+                    "end": 566076
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Cluster of Roots"
+                      },
+                      "span": {
+                        "start": 464234,
+                        "end": 475775
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Lesser Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 475775,
+                        "end": 480324
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Taints"
+                      },
+                      "span": {
+                        "start": 480324,
+                        "end": 486489
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Fetters"
+                      },
+                      "span": {
+                        "start": 486489,
+                        "end": 497635
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Knots"
+                      },
+                      "span": {
+                        "start": 497635,
+                        "end": 506319
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Floods"
+                      },
+                      "span": {
+                        "start": 506319,
+                        "end": 506436
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Yokes"
+                      },
+                      "span": {
+                        "start": 506436,
+                        "end": 506549
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Hindrances"
+                      },
+                      "span": {
+                        "start": 506549,
+                        "end": 517252
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Misapprehensions"
+                      },
+                      "span": {
+                        "start": 517252,
+                        "end": 520873
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Greater Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 520873,
+                        "end": 526818
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Clinging"
+                      },
+                      "span": {
+                        "start": 526818,
+                        "end": 533733
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Defilements"
+                      },
+                      "span": {
+                        "start": 533733,
+                        "end": 551020
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Closing Pairs"
+                      },
+                      "span": {
+                        "start": 551020,
+                        "end": 566076
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Summary of the Discourse Pairs"
+                  },
+                  "span": {
+                    "start": 566076,
+                    "end": 587223
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Chapter of Explanations"
+              },
+              "span": {
+                "start": 587223,
+                "end": 664965
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Explanation of the Triads"
+                  },
+                  "span": {
+                    "start": 587223,
+                    "end": 608454
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Explanation of the Pairs"
+                  },
+                  "span": {
+                    "start": 608454,
+                    "end": 664965
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Cluster of Roots"
+                      },
+                      "span": {
+                        "start": 608454,
+                        "end": 614171
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Lesser Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 614171,
+                        "end": 616392
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Taints"
+                      },
+                      "span": {
+                        "start": 616392,
+                        "end": 620293
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Fetters"
+                      },
+                      "span": {
+                        "start": 620293,
+                        "end": 624609
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Knots"
+                      },
+                      "span": {
+                        "start": 624609,
+                        "end": 629051
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Floods"
+                      },
+                      "span": {
+                        "start": 629051,
+                        "end": 629088
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Yokes"
+                      },
+                      "span": {
+                        "start": 629088,
+                        "end": 629124
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Hindrances"
+                      },
+                      "span": {
+                        "start": 629124,
+                        "end": 633125
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Misapprehensions"
+                      },
+                      "span": {
+                        "start": 633125,
+                        "end": 636539
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Greater Intermediate Pairs"
+                      },
+                      "span": {
+                        "start": 636539,
+                        "end": 641895
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Clinging"
+                      },
+                      "span": {
+                        "start": 641895,
+                        "end": 646268
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Cluster of Defilements"
+                      },
+                      "span": {
+                        "start": 646268,
+                        "end": 650962
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Closing Pairs"
+                      },
+                      "span": {
+                        "start": 650962,
+                        "end": 664965
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
