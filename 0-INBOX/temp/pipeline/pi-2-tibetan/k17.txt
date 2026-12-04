@@ -1,0 +1,430 @@
+jātimado|རིགས་ཀྱི་རྒྱགས་པ
+gottamado|རུས་ཀྱི་རྒྱགས་པ
+ārogyamado|ནད་མེད་ཀྱི་རྒྱགས་པ
+yobbanamado|ལང་ཚོའི་རྒྱགས་པ
+jīvitamado|འཚོ་བའི་རྒྱགས་པ
+lābhamado|རྙེད་པའི་རྒྱགས་པ
+sakkāramado|བཀུར་སྟིའི་རྒྱགས་པ
+garukāramado|རི་མོར་བྱས་པའི་རྒྱགས་པ
+purekkhāramado|མདུན་དུ་བདར་བའི་རྒྱགས་པ
+parivāramado|འཁོར་གྱི་རྒྱགས་པ
+bhogamado|ལོངས་སྤྱོད་ཀྱི་རྒྱགས་པ
+vaṇṇamado|ཁ་དོག་གི་རྒྱགས་པ
+sutamado|ཐོས་པའི་རྒྱགས་པ
+paṭibhānamado|སྤོབས་པའི་རྒྱགས་པ
+rattaññumado|དུས་རིང་ཤེས་པའི་རྒྱགས་པ
+piṇḍapātikamado|བསོད་སྙོམས་པའི་རྒྱགས་པ
+anavaññātamado|མི་བརྙས་པའི་རྒྱགས་པ
+iriyāpathamado|སྤྱོད་ལམ་གྱི་རྒྱགས་པ
+iddhimado|རྫུ་འཕྲུལ་གྱི་རྒྱགས་པ
+yasamado|གྲགས་པའི་རྒྱགས་པ
+sīlamado|ཚུལ་ཁྲིམས་ཀྱི་རྒྱགས་པ
+jhānamado|བསམ་གཏན་གྱི་རྒྱགས་པ
+sippamado|བཟོའི་རྒྱགས་པ
+ārohamado|གཟུགས་མཐོ་བའི་རྒྱགས་པ
+pariṇāhamado|གཟུགས་སྦོམ་པའི་རྒྱགས་པ
+saṇṭhānamado|དབྱིབས་ཀྱི་རྒྱགས་པ
+pāripūrimado|ཡོངས་སུ་རྫོགས་པའི་རྒྱགས་པ
+mado|རྒྱགས་པ
+majjanā|རྒྱགས་པར་བྱེད་པ
+majjitattaṃ|རྒྱགས་པར་གྱུར་པ་ཉིད
+māno|ང་རྒྱལ
+maññanā|རློམ་པ
+maññitattaṃ|རློམ་པ་ཉིད
+unnati|ཁེངས་པ
+unnāmo|མཐོ་བ
+dhajo|རྒྱལ་མཚན
+sampaggāho|ཡང་དག་པར་འཛིན་པ
+ketukamyatā cittassa|སེམས་ཀྱི་རྒྱལ་མཚན་ལྟར་འདོད་པ་ཉིད
+ketukamyatā|རྒྱལ་མཚན་ལྟར་འདོད་པ་ཉིད
+pamādo|བག་མེད་པ
+pamajjanā|བག་མེད་པར་བྱེད་པ
+pamajjitattaṃ|བག་མེད་པར་གྱུར་པ་ཉིད
+thambho|རེངས་པ
+thambhanā|རེངས་པར་བྱེད་པ
+thambhitattaṃ|རེངས་པར་གྱུར་པ་ཉིད
+kakkhaḷiyaṃ|རྩུབ་པ
+phārusiyaṃ|གྱོང་བ
+ujucittatā|སེམས་འགྱིང་བ
+amudutā|མི་མཉེན་པ
+sārambho|འགྲན་སེམས
+paṭisārambho|ཕྱིར་འགྲན་པ
+sārambhanā|འགྲན་པར་བྱེད་པ
+paṭisārambhanā|ཕྱིར་འགྲན་པར་བྱེད་པ
+paṭisārambhitattaṃ|ཕྱིར་འགྲན་པར་གྱུར་པ་ཉིད
+atricchatā|ཧ་ཅང་འདོད་པ
+mahicchatā|འདོད་པ་ཆེ་བ
+pāpicchatā|སྡིག་པའི་འདོད་པ
+siṅgaṃ|སྒེག་པ
+tintiṇaṃ|རྔམ་པ
+cāpalyaṃ|གཡོ་བ
+asabhāgavutti|མི་མཐུན་པར་འཇུག་པ
+arati|མི་དགའ་བ
+tandī|སྙོམ་ལས
+vijambhitā|བྱིང་རྨུགས་ཀྱིས་ལུས་སྒྱིང་བ
+bhattasammado|ཟས་ཀྱིས་མྱོས་པ
+cetaso ca līnattaṃ|སེམས་ཞུམ་པ
+kuhanā|ཚུལ་འཆོས
+lapanā|ཁ་གསག
+nemittikatā|གཞོགས་སློང
+nippesikatā|ཐོབ་ཀྱིས་འཇལ་བ
+lābhena lābhaṃ nijigīsanatā|རྙེད་པས་རྙེད་པ་འཚོལ་བ
+seyyohamasmīti māno|ང་མཆོག་ཡིན་སྙམ་པའི་ང་རྒྱལ
+sadisohamasmīti māno|ང་མཉམ་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+hīnohamasmīti māno|ང་དམན་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+hīno hamasmīti māno|ང་དམན་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+seyyassa seyyohamasmīti māno|མཆོག་གི་ང་མཆོག་ཡིན་སྙམ་པའི་ང་རྒྱལ
+seyyassa sadisohamasmīti māno|མཆོག་གི་ང་མཉམ་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+seyyassa hīnohamasmīti māno|མཆོག་གི་ང་དམན་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+sadisassa seyyohamasmīti māno|མཉམ་པའི་ང་མཆོག་ཡིན་སྙམ་པའི་ང་རྒྱལ
+sadisassa sadisohamasmīti māno|མཉམ་པའི་ང་མཉམ་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+sadisassa hīnohamasmīti māno|མཉམ་པའི་ང་དམན་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+hīnassa seyyohamasmīti māno|དམན་པའི་ང་མཆོག་ཡིན་སྙམ་པའི་ང་རྒྱལ
+hīnassa sadisohamasmīti māno|དམན་པའི་ང་མཉམ་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+hīnassa hīnohamasmīti māno|དམན་པའི་ང་དམན་པ་ཡིན་སྙམ་པའི་ང་རྒྱལ
+atimāno|ང་རྒྱལ་ལས་ཀྱང་ང་རྒྱལ
+mānātimāno|ང་རྒྱལ་ལྷག་པའི་ང་རྒྱལ
+omāno|དམན་པའི་ང་རྒྱལ
+adhimāno|མངོན་པའི་ང་རྒྱལ
+asmimāno|ངའོ་སྙམ་པའི་ང་རྒྱལ
+micchāmāno|ལོག་པའི་ང་རྒྱལ
+ñātivitakko|ཉེ་དུའི་རྣམ་པར་རྟོག་པ
+janapadavitakko|ཡུལ་འཁོར་གྱི་རྣམ་པར་རྟོག་པ
+amaravitakko|མི་འཆི་བའི་རྣམ་པར་རྟོག་པ
+parānuddayatāpaṭisaṃyutto vitakko|གཞན་ལ་བརྩེ་བ་དང་ལྡན་པའི་རྣམ་པར་རྟོག་པ
+lābhasakkārasilokapaṭisaṃyutto vitakko|རྙེད་པ་དང་བཀུར་སྟི་དང་ཚིགས་བཅད་དང་ལྡན་པའི་རྣམ་པར་རྟོག་པ
+lābhādipaṭisaṃyutto vitakko|རྙེད་པ་ལ་སོགས་པ་དང་ལྡན་པའི་རྣམ་པར་རྟོག་པ
+anavaññattipaṭisaṃyutto vitakko|མི་བརྙས་པ་དང་ལྡན་པའི་རྣམ་པར་རྟོག་པ
+gottamadādī|རུས་ཀྱི་རྒྱགས་པ་ལ་སོགས་པ
+kodho|ཁྲོ་བ
+upanāho|འཁོན་འཛིན
+makkho|འཆབ་པ
+paḷāso|འཚིག་པ
+issā|ཕྲག་དོག
+macchariyaṃ|སེར་སྣ
+māyā|སྒྱུ
+sāṭheyyaṃ|གཡོ
+avijjā|མ་རིག་པ
+bhavataṇhā|སྲིད་པའི་སྲེད་པ
+bhavadiṭṭhi|སྲིད་པའི་ལྟ་བ
+vibhavadiṭṭhi|འཇིག་པའི་ལྟ་བ
+sassatadiṭṭhi|རྟག་པའི་ལྟ་བ
+ucchedadiṭṭhi|ཆད་པའི་ལྟ་བ
+antavādiṭṭhi|མཐའ་ཡོད་པའི་ལྟ་བ
+anantavādiṭṭhi|མཐའ་མེད་པའི་ལྟ་བ
+pubbantānudiṭṭhi|སྔོན་གྱི་མཐའི་རྗེས་སུ་ལྟ་བ
+aparantānudiṭṭhi|ཕྱི་མའི་མཐའི་རྗེས་སུ་ལྟ་བ
+ahirikaṃ|ངོ་ཚ་མེད་པ
+anottappaṃ|ཁྲེལ་མེད་པ
+dovacassatā|བཀའ་བློ་མི་བདེ་བ
+pāpamittatā|སྡིག་པའི་གྲོགས་པོ་ཉིད
+anajjavo|དྲང་པོ་མ་ཡིན་པ
+amaddavo|འཇམ་པ་མ་ཡིན་པ
+akkhanti|མི་བཟོད་པ
+asoraccaṃ|མི་དེས་པ
+asākhalyaṃ|ཚིག་མི་འཇམ་པ
+appaṭisanthāro|ཕེབས་པར་སྨྲ་བ་མེད་པ
+indriyesu aguttadvāratā|དབང་པོའི་སྒོ་མི་སྲུང་བ
+bhojane amattaññutā|ཟས་ཀྱི་ཚོད་མི་རིག་པ
+muṭṭhassaccaṃ|བརྗེད་ངས་པ
+asampajaññaṃ|ཤེས་བཞིན་མིན་པ
+sīlavipatti|ཚུལ་ཁྲིམས་ཉམས་པ
+diṭṭhivipatti|ལྟ་བ་ཉམས་པ
+ajjhattasaṃyojanaṃ|ནང་གི་ཀུན་སྦྱོར
+bahiddhāsaṃyojanaṃ|ཕྱི་རོལ་གྱི་ཀུན་སྦྱོར
+tīṇi akusalamūlāni|མི་དགེ་བའི་རྩ་བ་གསུམ
+tayo akusalavitakkā|མི་དགེ་བའི་རྣམ་པར་རྟོག་པ་གསུམ
+tisso akusalasaññā|མི་དགེ་བའི་འདུ་ཤེས་གསུམ
+tisso akusaladhātuyo|མི་དགེ་བའི་ཁམས་གསུམ
+tīṇi duccaritāni|ཉེས་སྤྱོད་གསུམ
+tayo āsavā|ཟག་པ་གསུམ
+tīṇi saṃyojanāni|ཀུན་སྦྱོར་གསུམ
+tisso taṇhā|སྲེད་པ་གསུམ
+aparāpi tisso taṇhā|སྲེད་པ་གཞན་གསུམ
+tisso esanā|ཚོལ་བ་གསུམ
+tisso vidhā|རྣམ་པ་གསུམ
+tīṇi bhayāni|འཇིགས་པ་གསུམ
+tīṇi tamāni|མུན་པ་གསུམ
+tīṇi titthāyatanāni|མུ་སྟེགས་ཀྱི་གནས་གསུམ
+tayo kiñcanā|ཆགས་པ་གསུམ
+tīṇi aṅgaṇāni|སྐྱོན་གསུམ
+tīṇi malāni|དྲི་མ་གསུམ
+tīṇi visamāni|མི་མཉམ་པ་གསུམ
+aparānipi tīṇi visamāni|མི་མཉམ་པ་གཞན་གསུམ
+tayo aggī|མེ་གསུམ
+tayo kasāvā|སྙིགས་མ་གསུམ
+aparepi tayo kasāvā|སྙིགས་མ་གཞན་གསུམ
+assādadiṭṭhi|རོ་མྱང་བའི་ལྟ་བ
+attānudiṭṭhi|བདག་གི་རྗེས་སུ་ལྟ་བ
+micchādiṭṭhi|ལོག་པའི་ལྟ་བ
+vihesā|རྣམ་པར་འཚེ་བ
+adhammacariyā|ཆོས་མིན་སྤྱོད་པ
+nānattasaññā|ཐ་དད་པའི་འདུ་ཤེས
+uddhaccaṃ|རྒོད་པ
+kosajjaṃ|ལེ་ལོ
+asantuṭṭhitā|ཆོག་མི་ཤེས་པ
+asampajaññatā|ཤེས་བཞིན་མིན་པ་ཉིད
+anādariyaṃ|གུས་པ་མེད་པ
+assaddhiyaṃ|དད་པ་མེད་པ
+avadaññutā|སྦྱིན་སེམས་མེད་པ
+asaṃvaro|མི་སྡོམ་པ
+dussīlyaṃ|ཚུལ་ཁྲིམས་འཆལ་བ
+ariyānaṃ adassanakamyatā|འཕགས་པ་རྣམས་མཐོང་མི་འདོད་པ
+saddhammaṃ asotukamyatā|དམ་པའི་ཆོས་ཉན་མི་འདོད་པ
+upārambhacittatā|ཀླན་ཀ་འཚོལ་བའི་སེམས་ཉིད
+cetaso vikkhepo|སེམས་རྣམ་པར་གཡེང་བ
+ayoniso manasikāro|ཚུལ་བཞིན་མིན་པའི་ཡིད་ལ་བྱེད་པ
+kummaggasevanā|ལམ་ངན་པ་བསྟེན་པ
+cattāro āsavā|ཟག་པ་བཞི
+kāmāsavo|འདོད་པའི་ཟག་པ
+bhavāsavo|སྲིད་པའི་ཟག་པ
+diṭṭhāsavo|ལྟ་བའི་ཟག་པ
+avijjāsavo|མ་རིག་པའི་ཟག་པ
+cattāro ganthā|མདུད་པ་བཞི
+cattāro oghā|ཆུ་བོ་བཞི
+cattāro yogā|སྦྱོར་བ་བཞི
+cattāri upādānāni|ཉེ་བར་ལེན་པ་བཞི
+cattāro ganthādī|མདུད་པ་བཞི་ལ་སོགས་པ
+kāmupādānaṃ|འདོད་པ་ཉེ་བར་ལེན་པ
+diṭṭhupādānaṃ|ལྟ་བ་ཉེ་བར་ལེན་པ
+sīlabbatupādānaṃ|ཚུལ་ཁྲིམས་དང་བརྟུལ་ཞུགས་ཉེ་བར་ལེན་པ
+attavādupādānaṃ|བདག་ཏུ་སྨྲ་བ་ཉེ་བར་ལེན་པ
+cattāro taṇhuppādā|སྲེད་པ་སྐྱེ་བ་བཞི
+cattāri agatigamanāni|འགྲོ་བར་བྱ་བ་མིན་པར་འགྲོ་བ་བཞི
+cattāro vipariyāsā|ཕྱིན་ཅི་ལོག་བཞི
+cattāro anariyavohārā|འཕགས་པ་མིན་པའི་ཐ་སྙད་བཞི
+aparepi cattāro anariyavohārā|འཕགས་པ་མིན་པའི་ཐ་སྙད་གཞན་བཞི
+cattāri duccaritāni|ཉེས་སྤྱོད་བཞི
+aparānipi cattāri duccaritāni|ཉེས་སྤྱོད་གཞན་བཞི
+cattāri bhayāni|འཇིགས་པ་བཞི
+aparānipi cattāri bhayāni|འཇིགས་པ་གཞན་བཞི
+catasso diṭṭhiyo|ལྟ་བ་བཞི
+pañcorambhāgiyāni saṃyojanāni|ཐ་མའི་ཆ་དང་མཐུན་པའི་ཀུན་སྦྱོར་ལྔ
+pañcuddhambhāgiyāni saṃyojanāni|གོང་མའི་ཆ་དང་མཐུན་པའི་ཀུན་སྦྱོར་ལྔ
+pañca macchariyāni|སེར་སྣ་ལྔ
+pañca saṅgā|ཆགས་པ་ལྔ
+pañca sallā|ཟུག་རྔུ་ལྔ
+pañca cetokhilā|སེམས་ཀྱི་རེངས་པ་ལྔ
+pañca cetasovinibandhā|སེམས་ཀྱི་འཆིང་བ་ལྔ
+pañca nīvaraṇāni|སྒྲིབ་པ་ལྔ
+pañca kammāni ānantarikāni|མཚམས་མེད་པའི་ལས་ལྔ
+pañca diṭṭhiyo|ལྟ་བ་ལྔ
+pañca verā|འཁོན་ལྔ
+pañca byasanā|རྒུད་པ་ལྔ
+pañca akkhantiyā ādīnavā|མི་བཟོད་པའི་ཉེས་དམིགས་ལྔ
+pañca bhayāni|འཇིགས་པ་ལྔ
+pañca diṭṭhadhammanibbānavādā|མཐོང་བའི་ཆོས་ལ་མྱ་ངན་འདས་པར་སྨྲ་བ་ལྔ
+cha vivādamūlāni|རྩོད་པའི་རྩ་བ་དྲུག
+cha chandarāgā|འདུན་པའི་འདོད་ཆགས་དྲུག
+cha virodhavatthūni|འགལ་བའི་གཞི་དྲུག
+cha taṇhākāyā|སྲེད་པའི་ཚོགས་དྲུག
+cha agāravā|མི་གུས་པ་དྲུག
+cha parihāniyā dhammā|ཡོངས་སུ་ཉམས་པའི་ཆོས་དྲུག
+aparepi cha parihāniyā dhammā|ཡོངས་སུ་ཉམས་པའི་ཆོས་གཞན་དྲུག
+cha somanassupavicārā|ཡིད་བདེའི་ཉེ་བར་དཔྱོད་པ་དྲུག
+cha domanassupavicārā|ཡིད་མི་བདེའི་ཉེ་བར་དཔྱོད་པ་དྲུག
+cha upekkhupavicārā|བཏང་སྙོམས་ཀྱི་ཉེ་བར་དཔྱོད་པ་དྲུག
+cha gehasitāni somanassāni|ཁྱིམ་ལ་བརྟེན་པའི་ཡིད་བདེ་དྲུག
+cha gehasitāni domanassāni|ཁྱིམ་ལ་བརྟེན་པའི་ཡིད་མི་བདེ་དྲུག
+cha gehasitā upekkhā|ཁྱིམ་ལ་བརྟེན་པའི་བཏང་སྙོམས་དྲུག
+cha diṭṭhiyo|ལྟ་བ་དྲུག
+satta anusayā|བག་ལ་ཉལ་བདུན
+satta saṃyojanāni|ཀུན་སྦྱོར་བདུན
+satta pariyuṭṭhānāni|ཀུན་ནས་ལྡང་བ་བདུན
+satta asaddhammā|དམ་པ་མིན་པའི་ཆོས་བདུན
+satta duccaritāni|ཉེས་སྤྱོད་བདུན
+satta mānā|ང་རྒྱལ་བདུན
+satta diṭṭhiyo|ལྟ་བ་བདུན
+aṭṭha kilesavatthūni|ཉོན་མོངས་པའི་གཞི་བརྒྱད
+aṭṭha kusītavatthūni|ལེ་ལོའི་གཞི་བརྒྱད
+aṭṭhasu lokadhammesu cittassa paṭighāto|འཇིག་རྟེན་གྱི་ཆོས་བརྒྱད་ལ་སེམས་ཐོགས་པ
+aṭṭha anariyavohārā|འཕགས་པ་མིན་པའི་ཐ་སྙད་བརྒྱད
+aṭṭha micchattā|ལོག་པ་ཉིད་བརྒྱད
+aṭṭha purisadosā|སྐྱེས་བུའི་སྐྱོན་བརྒྱད
+aṭṭha asaññivādā|འདུ་ཤེས་མེད་པར་སྨྲ་བ་བརྒྱད
+aṭṭha nevasaññināsaññivādā|འདུ་ཤེས་ཅན་མིན་འདུ་ཤེས་མེད་མིན་དུ་སྨྲ་བ་བརྒྱད
+nava āghātavatthūni|ཀུན་ནས་མནར་སེམས་ཀྱི་གཞི་དགུ
+nava purisamalāni|སྐྱེས་བུའི་དྲི་མ་དགུ
+navavidhā mānā|ང་རྒྱལ་རྣམ་པ་དགུ
+nava taṇhāmūlakā dhammā|སྲེད་པའི་རྩ་བ་ཅན་གྱི་ཆོས་དགུ
+nava iñjitāni|གཡོ་བ་དགུ
+nava maññitāni|རློམ་པ་དགུ
+nava phanditāni|འགུལ་བ་དགུ
+nava papañcitāni|སྤྲོས་པ་དགུ
+nava saṅkhatāni|འདུས་བྱས་དགུ
+dasa kilesavatthūni|ཉོན་མོངས་པའི་གཞི་བཅུ
+dasa āghātavatthūni|ཀུན་ནས་མནར་སེམས་ཀྱི་གཞི་བཅུ
+dasa akusalakammapathā|མི་དགེ་བའི་ལས་ལམ་བཅུ
+dasa saṃyojanāni|ཀུན་སྦྱོར་བཅུ
+dasa micchattā|ལོག་པ་ཉིད་བཅུ
+dasavatthukā micchādiṭṭhi|གཞི་བཅུ་པའི་ལོག་པའི་ལྟ་བ
+dasavatthukā antaggāhikā diṭṭhi|གཞི་བཅུ་པའི་མཐའ་འཛིན་པའི་ལྟ་བ
+majjhimaṃ|འབྲིང་
+kāmavitakko|འདོད་པའི་རྣམ་པར་རྟོག་པ
+byāpādavitakko|གནོད་སེམས་ཀྱི་རྣམ་པར་རྟོག་པ
+vihiṃsāvitakko|རྣམ་པར་འཚེ་བའི་རྣམ་པར་རྟོག་པ
+kāmasaññā|འདོད་པའི་འདུ་ཤེས
+byāpādasaññā|གནོད་སེམས་ཀྱི་འདུ་ཤེས
+vihiṃsāsaññā|རྣམ་པར་འཚེ་བའི་འདུ་ཤེས
+kāmadhātu|འདོད་པའི་ཁམས
+byāpādadhātu|གནོད་སེམས་ཀྱི་ཁམས
+vihiṃsādhātu|རྣམ་པར་འཚེ་བའི་ཁམས
+kāyaduccaritaṃ|ལུས་ཀྱི་ཉེས་སྤྱོད
+vacīduccaritaṃ|ངག་གི་ཉེས་སྤྱོད
+manoduccaritaṃ|ཡིད་ཀྱི་ཉེས་སྤྱོད
+pāṇātipāto|སྲོག་གཅོད་པ
+adinnādānaṃ|མ་བྱིན་པར་ལེན་པ
+kāmesumicchācāro|འདོད་པས་ལོག་པར་གཡེམ་པ
+musāvādo|རྫུན་དུ་སྨྲ་བ
+pisuṇā vācā|ཕྲ་མའི་ཚིག
+pharusā vācā|ཚིག་རྩུབ་མོ
+samphappalāpo|ངག་འཁྱལ་པ
+rāgo|འདོད་ཆགས
+sārāgo|རབ་ཏུ་ཆགས་པ
+cittassa sārāgo|སེམས་རབ་ཏུ་ཆགས་པ
+cittassa|སེམས་ཀྱི
+anunayo|རྗེས་སུ་ཆགས་པ
+anurodho|རྗེས་སུ་འཐུན་པ
+nandī|དགའ་བ
+nandirāgo|དགའ་བའི་འདོད་ཆགས
+icchā|འདོད་པ
+icchāgatā|འདོད་པར་གྱུར་པ
+mucchā|རྨོངས་པ
+ajjhosānaṃ|ལྷག་པར་ཞེན་པ
+gedho|བརྐམ་པ
+parigedho|ཡོངས་སུ་བརྐམ་པ
+saṅgo|ཆགས་པ
+paṅko|འདམ
+ejā|གཡོ་བྱེད
+janikā|སྐྱེད་བྱེད
+sañjananī|ཡང་དག་སྐྱེད་བྱེད
+sibbinī|འཚེམ་བྱེད
+jālinī|དྲ་བ་ཅན
+saritā|རྒྱུག་མ
+visattikā|རྣམ་པར་ཆགས་མ
+sotaṃ|རྒྱུན
+visaṭā|ཁྱབ་མ
+āyūhanī|རྩོལ་བྱེད
+dutiyā|གྲོགས
+paṇidhi|སྨོན་པ
+bhavanetti|སྲིད་པར་འདྲེན་པ
+vanaṃ|ནགས
+vanatho|ནགས་ཚང་ཚིང
+santhavo|འདྲིས་པ
+sineho|བརླན་པ
+apekkhā|ལྟོས་པ
+paṭibandhu|འབྲེལ་བ
+āsā|རེ་བ
+āsīsanā|རེ་བར་བྱེད་པ
+āsīsitattaṃ|རེ་བར་གྱུར་པ་ཉིད
+rūpāsā|གཟུགས་ལ་རེ་བ
+saddāsā|སྒྲ་ལ་རེ་བ
+gandhāsā|དྲི་ལ་རེ་བ
+rasāsā|རོ་ལ་རེ་བ
+nīvaraṇaṃ|སྒྲིབ་པ
+chadanaṃ|གཡོགས་པ
+bandhanaṃ|འཆིང་བ
+upakkileso|ཉེ་བའི་ཉོན་མོངས
+anusayo|བག་ལ་ཉལ
+pariyuṭṭhānaṃ|ཀུན་ནས་ལྡང་བ
+latā|འཁྲི་ཤིང
+vevicchaṃ|སྣ་ཚོགས་འདོད་པ
+dukkhamūlaṃ|སྡུག་བསྔལ་གྱི་རྩ་བ
+dukkhanidānaṃ|སྡུག་བསྔལ་གྱི་གླེང་གཞི
+dukkhappabhavo|སྡུག་བསྔལ་གྱི་རབ་འབྱུང
+mārapāso|བདུད་ཀྱི་ཞགས་པ
+mārabaḷisaṃ|བདུད་ཀྱི་མཆིལ་ལྕགས
+māravisayo|བདུད་ཀྱི་ཡུལ
+taṇhānadī|སྲེད་པའི་ཆུ་ཀླུང
+taṇhājālaṃ|སྲེད་པའི་དྲ་བ
+taṇhāgaddulaṃ|སྲེད་པའི་ཐག་པ
+taṇhāsamuddo|སྲེད་པའི་རྒྱ་མཚོ
+abhijjhā|བརྣབ་སེམས
+lobho|ཆགས་པ
+akusalamūlaṃ|མི་དགེ་བའི་རྩ་བ
+akkhamanatā|མི་བཟོད་པ་ཉིད
+anadhivāsanatā|དང་དུ་མི་ལེན་པ་ཉིད
+caṇḍikkaṃ|གཏུམ་པ
+asuropo|ཚིག་རྩུབ་པ
+anattamanatā cittassa|སེམས་མི་དགའ་བ་ཉིད
+anajjavatā|དྲང་པོ་མིན་པ་ཉིད
+jimhatā|ཡོན་པོ་ཉིད
+vaṅkatā|འཁྱོག་པོ་ཉིད
+kuṭilatā|གྱ་གྱུ་ཉིད
+amaddavatā|འཇམ་པ་མིན་པ་ཉིད
+kakkhaḷatā|རྩུབ་པ་ཉིད
+kaṭhinatā|སྲ་བ་ཉིད
+vippaṭikūlaggāhitā|མི་མཐུན་པར་འཛིན་པ
+vipaccanīkasātatā|མི་མཐུན་པ་ལ་དགའ་བ
+anādariyatā|གུས་པ་མེད་པ་ཉིད
+anādaratā|གུས་པ་མེད་པ་ཉིད
+agāravatā|རི་མོར་མི་བྱེད་པ
+appatissavatā|བཀའ་མི་ཉན་པ
+dovacassāyaṃ|བཀའ་བློ་མི་བདེ་བའི་སྤྱོད་པ
+dovacassiyaṃ|བཀའ་བློ་མི་བདེ་བའི་ལས
+assati|མི་དྲན་པ
+ananussati|རྗེས་སུ་མི་དྲན་པ
+appaṭissati|སོ་སོར་མི་དྲན་པ
+assaraṇatā|དྲན་པ་མེད་པ་ཉིད
+adhāraṇatā|མི་འཛིན་པ་ཉིད
+pilāpanatā|འཕྱོ་བ་ཉིད
+sammusanatā|བརྗེད་པ་ཉིད
+jambhanā|སྒྱིང་བ
+vijambhanā|རྣམ་པར་སྒྱིང་བ
+ānamanā|སྒུར་བ
+vinamanā|རྣམ་པར་སྒུར་བ
+sannamanā|ཀུན་དུ་སྒུར་བ
+paṇamanā|རབ་ཏུ་སྒུར་བ
+byādhiyakaṃ|ན་བའི་རྣམ་པ
+līyanā|ཞུམ་པ
+līyitattaṃ|ཞུམ་པ་ཉིད
+thinaṃ|རྨུགས་པ
+thīyanā|རྨུགས་པར་བྱེད་པ
+thīyitattaṃ|རྨུགས་པར་གྱུར་པ་ཉིད
+cittakkhepo|སེམས་འཕྲོས་པ
+ussadā|ཁེངས་དྲེགས
+attuññā|བདག་བརྙས་པ
+attavaññā|བདག་ཁྱད་དུ་གསོད་པ
+attaparibhavo|བདག་སྨོད་པ
+omaññanā|དམན་པར་རློམ་པ
+omaññitattaṃ|དམན་པར་རློམ་པ་ཉིད
+hīḷanā|སྨོད་པ
+ohīḷanā|རབ་ཏུ་སྨོད་པ
+ohīḷitattaṃ|སྨད་པར་གྱུར་པ་ཉིད
+aṭṭhapanā|འཇོག་པ
+ṭhapanā|བཞག་པ
+saṇṭhapanā|ཡང་དག་འཇོག་པ
+anusaṃsandanā|རྗེས་སུ་མཐུད་པ
+anuppabandhanā|རྒྱུན་དུ་འབྲེལ་བ
+daḷhīkammaṃ kodhassa|ཁྲོ་བ་བརྟན་པར་བྱེད་པ
+upanayhanā|འཁོན་དུ་འཛིན་པར་བྱེད་པ
+upanayhitattaṃ|འཁོན་དུ་འཛིན་པར་གྱུར་པ་ཉིད
+makkhāyanā|འཆབ་པར་བྱེད་པ
+makkhāyitattaṃ|འཆབ་པར་གྱུར་པ་ཉིད
+niṭṭhuriyaṃ|བརླང་བ
+niṭṭhuriyakammaṃ|བརླང་བའི་ལས
+paḷāsāyanā|འཚིག་པར་བྱེད་པ
+paḷāsāhāro|འཚིག་པའི་ཟས
+vivādaṭṭhānaṃ|རྩོད་པའི་གནས
+yugaggāho|འགྲན་ཟླར་འཛིན་པ
+appaṭinissaggo|མི་གཏོང་བ
+māyāvitā|སྒྱུ་ཅན་ཉིད
+accāsarā|ཧ་ཅང་འགྲོ་བ
+vañcanā|མགོ་སྐོར་བ
+nikati|གཡོ་བྱེད
+vikiraṇā|གཏོར་བ
+pariharaṇā|སྤོང་བྱེད
+gūhanā|སྦས་པ
+parigūhanā|ཀུན་དུ་སྦས་པ
+chādanā|བཀབ་པ
+paṭicchādanā|རབ་ཏུ་བཀབ་པ
+anuttānīkammaṃ|གསལ་བར་མི་བྱེད་པ
+anāvikammaṃ|མངོན་པར་མི་བྱེད་པ
+vocchādanā|གཡོག་པ
+pāpakiriyā|སྡིག་པ་བྱེད་པ
+saṭhaṃ|གཡོ་ཅན
+saṭhatā|གཡོ་ཅན་ཉིད
+kakkaratā|ཚུལ་འཆོས་ཉིད
+kakkariyaṃ|ཚུལ་འཆོས་པའི་ལས
+parikkhattatā|ཁ་དྲགས་པ་ཉིད
+pārikkhattiyaṃ|ཁ་དྲགས་པའི་ལས

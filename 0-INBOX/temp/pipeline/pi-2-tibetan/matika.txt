@@ -1,0 +1,252 @@
+kusalā|དགེ་བ
+akusalā|མི་དགེ་བ
+abyākatā|ལུང་དུ་མ་བསྟན་པ
+sukhāya vedanāya sampayuttā|བདེ་བའི་ཚོར་བ་དང་མཚུངས་པར་ལྡན་པ
+dukkhāya vedanāya sampayuttā|སྡུག་བསྔལ་བའི་ཚོར་བ་དང་མཚུངས་པར་ལྡན་པ
+adukkhamasukhāya vedanāya sampayuttā|སྡུག་བསྔལ་ཡང་མ་ཡིན་བདེ་བ་ཡང་མ་ཡིན་པའི་ཚོར་བ་དང་མཚུངས་པར་ལྡན་པ
+vipākā|རྣམ་པར་སྨིན་པ
+upādiṇṇupādāniyā|ཉེ་བར་བླངས་ཤིང་ཉེ་བར་ལེན་པར་འགྱུར་བ
+anupādiṇṇupādāniyā|ཉེ་བར་མ་བླངས་ལ་ཉེ་བར་ལེན་པར་འགྱུར་བ
+anupādiṇṇaanupādāniyā|ཉེ་བར་མ་བླངས་ཤིང་ཉེ་བར་ལེན་པར་མི་འགྱུར་བ
+saṃkiliṭṭhasaṃkilesikā|ཀུན་ནས་མནར་མ་ཡིན་ལ་ཀུན་ནས་མནར་བར་འགྱུར་བ
+asaṃkiliṭṭhasaṃkilesikā|ཀུན་ནས་མནར་མ་མ་ཡིན་ལ་ཀུན་ནས་མནར་བར་འགྱུར་བ
+asaṃkiliṭṭhaasaṃkilesikā|ཀུན་ནས་མནར་མ་མ་ཡིན་ཞིང་ཀུན་ནས་མནར་བར་མི་འགྱུར་བ
+savitakkasavicārā|རྟོག་པ་དང་བཅས་ཤིང་དཔྱོད་པ་དང་བཅས་པ
+avitakkavicāramattā|རྟོག་པ་མེད་ལ་དཔྱོད་པ་ཙམ་དུ་ཟད་པ
+avitakkaavicārā|རྟོག་པ་མེད་ཅིང་དཔྱོད་པ་མེད་པ
+pītisahagatā|དགའ་བ་དང་ལྷན་ཅིག་འབྱུང་བ
+sukhasahagatā|བདེ་བ་དང་ལྷན་ཅིག་འབྱུང་བ
+upekkhāsahagatā|བཏང་སྙོམས་དང་ལྷན་ཅིག་འབྱུང་བ
+dassanena pahātabbā|མཐོང་བས་སྤང་བར་བྱ་བ
+bhāvanāya pahātabbā|བསྒོམ་པས་སྤང་བར་བྱ་བ
+neva dassanena na bhāvanāya pahātabbā|མཐོང་བས་ཀྱང་མ་ཡིན་བསྒོམ་པས་ཀྱང་སྤང་བར་མི་བྱ་བ
+dassanena pahātabbahetukā|མཐོང་བས་སྤང་བར་བྱ་བའི་རྒྱུ་ཅན
+bhāvanāya pahātabbahetukā|བསྒོམ་པས་སྤང་བར་བྱ་བའི་རྒྱུ་ཅན
+neva dassanena na bhāvanāya pahātabbahetukā|མཐོང་བས་ཀྱང་མ་ཡིན་བསྒོམ་པས་ཀྱང་སྤང་བར་མི་བྱ་བའི་རྒྱུ་ཅན
+ācayagāmino|འཕེལ་བར་འགྲོ་བ
+apacayagāmino|འགྲིབ་པར་འགྲོ་བ
+nevācayagāmināpacayagāmino|འཕེལ་བར་ཡང་མི་འགྲོ་འགྲིབ་པར་ཡང་མི་འགྲོ་བ
+sekkhā|སློབ་པ
+asekkhā|མི་སློབ་པ
+nevasekkhanāsekkhā|སློབ་པ་ཡང་མ་ཡིན་མི་སློབ་པ་ཡང་མ་ཡིན་པ
+parittā|ཆུང་ངུ
+mahaggatā|རྒྱ་ཆེན་པོར་གྱུར་པ
+appamāṇā|ཚད་མེད་པ
+parittārammaṇā|ཆུང་ངུ་ལ་དམིགས་པ
+mahaggatārammaṇā|རྒྱ་ཆེན་པོར་གྱུར་པ་ལ་དམིགས་པ
+appamāṇārammaṇā|ཚད་མེད་པ་ལ་དམིགས་པ
+hīnā|དམན་པ
+majjhimā|འབྲིང
+paṇītā|གྱ་ནོམ་པ
+micchattaniyatā|ལོག་པ་ཉིད་དུ་ངེས་པ
+sammattaniyatā|ཡང་དག་པ་ཉིད་དུ་ངེས་པ
+aniyatā|མ་ངེས་པ
+maggārammaṇā|ལམ་ལ་དམིགས་པ
+maggahetukā|ལམ་གྱི་རྒྱུ་ཅན
+maggādhipatino|ལམ་གྱི་བདག་པོ་ཅན
+uppannā|སྐྱེས་པ
+anuppannā|མ་སྐྱེས་པ
+uppādino|སྐྱེ་བར་འགྱུར་བ
+atītā|འདས་པ
+anāgatā|མ་འོངས་པ
+paccuppannā|ད་ལྟར་བྱུང་བ
+atītārammaṇā|འདས་པ་ལ་དམིགས་པ
+anāgatārammaṇā|མ་འོངས་པ་ལ་དམིགས་པ
+paccuppannārammaṇā|ད་ལྟར་བྱུང་བ་ལ་དམིགས་པ
+ajjhattā|ནང
+bahiddhā|ཕྱི
+ajjhattabahiddhā|ཕྱི་ནང
+ajjhattārammaṇā|ནང་ལ་དམིགས་པ
+bahiddhārammaṇā|ཕྱི་རོལ་ལ་དམིགས་པ
+ajjhattabahiddhārammaṇā|ཕྱི་ནང་ལ་དམིགས་པ
+sanidassanasappaṭighā|བསྟན་དུ་ཡོད་ཅིང་ཐོགས་པ་དང་བཅས་པ
+anidassanasappaṭighā|བསྟན་དུ་མེད་ལ་ཐོགས་པ་དང་བཅས་པ
+anidassanaappaṭighā|བསྟན་དུ་མེད་ཅིང་ཐོགས་པ་མེད་པ
+hetū|རྒྱུ
+na hetū|རྒྱུ་མ་ཡིན་པ
+sahetukā|རྒྱུ་དང་བཅས་པ
+ahetukā|རྒྱུ་མེད་པ
+hetusampayuttā|རྒྱུ་དང་མཚུངས་པར་ལྡན་པ
+hetuvippayuttā|རྒྱུ་དང་མི་ལྡན་པ
+hetū ceva sahetukā ca|རྒྱུ་ཡང་ཡིན་ལ་རྒྱུ་དང་བཅས་པ་ཡང
+sahetukā ceva na ca hetū|རྒྱུ་དང་བཅས་པ་ཡང་ཡིན་ལ་རྒྱུ་མ་ཡིན་པ་ཡང
+hetū ceva hetusampayuttā ca|རྒྱུ་ཡང་ཡིན་ལ་རྒྱུ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+hetusampayuttā ceva na ca hetū|རྒྱུ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་རྒྱུ་མ་ཡིན་པ་ཡང
+sappaccayā|རྐྱེན་དང་བཅས་པ
+appaccayā|རྐྱེན་མེད་པ
+saṅkhatā|འདུས་བྱས
+asaṅkhatā|འདུས་མ་བྱས
+sanidassanā|བསྟན་དུ་ཡོད་པ
+anidassanā|བསྟན་དུ་མེད་པ
+sappaṭighā|ཐོགས་པ་དང་བཅས་པ
+appaṭighā|ཐོགས་པ་མེད་པ
+rūpino|གཟུགས་ཅན
+arūpino|གཟུགས་ཅན་མ་ཡིན་པ
+lokiyā|འཇིག་རྟེན་པ
+lokuttarā|འཇིག་རྟེན་ལས་འདས་པ
+kenaci viññeyyā|འགའ་ཞིག་གིས་རྣམ་པར་ཤེས་པར་བྱ་བ
+kenaci na viññeyyā|འགའ་ཞིག་གིས་རྣམ་པར་ཤེས་པར་མི་བྱ་བ
+āsavā|ཟག་པ
+no āsavā|ཟག་པ་མ་ཡིན་པ
+sāsavā|ཟག་པ་དང་བཅས་པ
+anāsavā|ཟག་པ་མེད་པ
+āsavasampayuttā|ཟག་པ་དང་མཚུངས་པར་ལྡན་པ
+āsavavippayuttā|ཟག་པ་དང་མི་ལྡན་པ
+āsavā ceva sāsavā ca|ཟག་པ་ཡང་ཡིན་ལ་ཟག་པ་དང་བཅས་པ་ཡང
+sāsavā ceva no ca āsavā|ཟག་པ་དང་བཅས་པ་ཡང་ཡིན་ལ་ཟག་པ་མ་ཡིན་པ་ཡང
+āsavā ceva āsavasampayuttā ca|ཟག་པ་ཡང་ཡིན་ལ་ཟག་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+āsavasampayuttā ceva no ca āsavā|ཟག་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་ཟག་པ་མ་ཡིན་པ་ཡང
+saṃyojanā|ཀུན་ཏུ་སྦྱོར་བ
+no saṃyojanā|ཀུན་ཏུ་སྦྱོར་བ་མ་ཡིན་པ
+saṃyojaniyā|ཀུན་ཏུ་སྦྱོར་བར་འགྱུར་བ
+asaṃyojaniyā|ཀུན་ཏུ་སྦྱོར་བར་མི་འགྱུར་བ
+saṃyojanasampayuttā|ཀུན་ཏུ་སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ
+saṃyojanavippayuttā|ཀུན་ཏུ་སྦྱོར་བ་དང་མི་ལྡན་པ
+saṃyojanā ceva saṃyojaniyā ca|ཀུན་ཏུ་སྦྱོར་བ་ཡང་ཡིན་ལ་ཀུན་ཏུ་སྦྱོར་བར་འགྱུར་བ་ཡང
+saṃyojaniyā ceva no ca saṃyojanā|ཀུན་ཏུ་སྦྱོར་བར་འགྱུར་བ་ཡང་ཡིན་ལ་ཀུན་ཏུ་སྦྱོར་བ་མ་ཡིན་པ་ཡང
+saṃyojanā ceva saṃyojanasampayuttā ca|ཀུན་ཏུ་སྦྱོར་བ་ཡང་ཡིན་ལ་ཀུན་ཏུ་སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+saṃyojanasampayuttā ceva no ca saṃyojanā|ཀུན་ཏུ་སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་ཀུན་ཏུ་སྦྱོར་བ་མ་ཡིན་པ་ཡང
+ganthā|མདུད་པ
+no ganthā|མདུད་པ་མ་ཡིན་པ
+ganthaniyā|མདུད་པར་འགྱུར་བ
+aganthaniyā|མདུད་པར་མི་འགྱུར་བ
+ganthasampayuttā|མདུད་པ་དང་མཚུངས་པར་ལྡན་པ
+ganthavippayuttā|མདུད་པ་དང་མི་ལྡན་པ
+ganthā ceva ganthaniyā ca|མདུད་པ་ཡང་ཡིན་ལ་མདུད་པར་འགྱུར་བ་ཡང
+ganthaniyā ceva no ca ganthā|མདུད་པར་འགྱུར་བ་ཡང་ཡིན་ལ་མདུད་པ་མ་ཡིན་པ་ཡང
+ganthā ceva ganthasampayuttā ca|མདུད་པ་ཡང་ཡིན་ལ་མདུད་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+ganthasampayuttā ceva no ca ganthā|མདུད་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་མདུད་པ་མ་ཡིན་པ་ཡང
+oghā|ཆུ་བོ
+no oghā|ཆུ་བོ་མ་ཡིན་པ
+oghaniyā|ཆུ་བོར་འགྱུར་བ
+anoghaniyā|ཆུ་བོར་མི་འགྱུར་བ
+oghasampayuttā|ཆུ་བོ་དང་མཚུངས་པར་ལྡན་པ
+oghavippayuttā|ཆུ་བོ་དང་མི་ལྡན་པ
+oghā ceva oghaniyā ca|ཆུ་བོ་ཡང་ཡིན་ལ་ཆུ་བོར་འགྱུར་བ་ཡང
+oghaniyā ceva no ca oghā|ཆུ་བོར་འགྱུར་བ་ཡང་ཡིན་ལ་ཆུ་བོ་མ་ཡིན་པ་ཡང
+oghā ceva oghasampayuttā ca|ཆུ་བོ་ཡང་ཡིན་ལ་ཆུ་བོ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+oghasampayuttā ceva no ca oghā|ཆུ་བོ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་ཆུ་བོ་མ་ཡིན་པ་ཡང
+yogā|སྦྱོར་བ
+no yogā|སྦྱོར་བ་མ་ཡིན་པ
+yoganiyā|སྦྱོར་བར་འགྱུར་བ
+ayoganiyā|སྦྱོར་བར་མི་འགྱུར་བ
+yogasampayuttā|སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ
+yogavippayuttā|སྦྱོར་བ་དང་མི་ལྡན་པ
+yogā ceva yoganiyā ca|སྦྱོར་བ་ཡང་ཡིན་ལ་སྦྱོར་བར་འགྱུར་བ་ཡང
+yoganiyā ceva no ca yogā|སྦྱོར་བར་འགྱུར་བ་ཡང་ཡིན་ལ་སྦྱོར་བ་མ་ཡིན་པ་ཡང
+yogā ceva yogasampayuttā ca|སྦྱོར་བ་ཡང་ཡིན་ལ་སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+yogasampayuttā ceva no ca yogā|སྦྱོར་བ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་སྦྱོར་བ་མ་ཡིན་པ་ཡང
+nīvaraṇā|སྒྲིབ་པ
+no nīvaraṇā|སྒྲིབ་པ་མ་ཡིན་པ
+nīvaraṇiyā|སྒྲིབ་པར་འགྱུར་བ
+anīvaraṇiyā|སྒྲིབ་པར་མི་འགྱུར་བ
+nīvaraṇasampayuttā|སྒྲིབ་པ་དང་མཚུངས་པར་ལྡན་པ
+nīvaraṇavippayuttā|སྒྲིབ་པ་དང་མི་ལྡན་པ
+nīvaraṇā ceva nīvaraṇiyā ca|སྒྲིབ་པ་ཡང་ཡིན་ལ་སྒྲིབ་པར་འགྱུར་བ་ཡང
+nīvaraṇiyā ceva no ca nīvaraṇā|སྒྲིབ་པར་འགྱུར་བ་ཡང་ཡིན་ལ་སྒྲིབ་པ་མ་ཡིན་པ་ཡང
+nīvaraṇā ceva nīvaraṇasampayuttā ca|སྒྲིབ་པ་ཡང་ཡིན་ལ་སྒྲིབ་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+nīvaraṇasampayuttā ceva no ca nīvaraṇā|སྒྲིབ་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་སྒྲིབ་པ་མ་ཡིན་པ་ཡང
+parāmāsā|ཡོངས་སུ་འཛིན་པ
+no parāmāsā|ཡོངས་སུ་འཛིན་པ་མ་ཡིན་པ
+parāmaṭṭhā|ཡོངས་སུ་བཟུང་བ
+aparāmaṭṭhā|ཡོངས་སུ་མ་བཟུང་བ
+parāmāsasampayuttā|ཡོངས་སུ་འཛིན་པ་དང་མཚུངས་པར་ལྡན་པ
+parāmāsavippayuttā|ཡོངས་སུ་འཛིན་པ་དང་མི་ལྡན་པ
+parāmāsā ceva parāmaṭṭhā ca|ཡོངས་སུ་འཛིན་པ་ཡང་ཡིན་ལ་ཡོངས་སུ་བཟུང་བ་ཡང
+parāmaṭṭhā ceva no ca parāmāsā|ཡོངས་སུ་བཟུང་བ་ཡང་ཡིན་ལ་ཡོངས་སུ་འཛིན་པ་མ་ཡིན་པ་ཡང
+sārammaṇā|དམིགས་པ་དང་བཅས་པ
+anārammaṇā|དམིགས་པ་མེད་པ
+cittā|སེམས
+no cittā|སེམས་མ་ཡིན་པ
+cetasikā|སེམས་ལས་བྱུང་བ
+acetasikā|སེམས་ལས་བྱུང་བ་མ་ཡིན་པ
+cittasampayuttā|སེམས་དང་མཚུངས་པར་ལྡན་པ
+cittavippayuttā|སེམས་དང་མི་ལྡན་པ
+cittasaṃsaṭṭhā|སེམས་དང་འགྲོགས་པ
+cittavisaṃsaṭṭhā|སེམས་དང་མི་འགྲོགས་པ
+cittasamuṭṭhānā|སེམས་ལས་ཀུན་ཏུ་བྱུང་བ
+no cittasamuṭṭhānā|སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་མ་ཡིན་པ
+cittasahabhuno|སེམས་དང་ལྷན་ཅིག་སྐྱེ་བ
+no cittasahabhuno|སེམས་དང་ལྷན་ཅིག་སྐྱེ་བ་མ་ཡིན་པ
+cittānuparivattino|སེམས་ཀྱི་རྗེས་སུ་འཇུག་པ
+no cittānuparivattino|སེམས་ཀྱི་རྗེས་སུ་འཇུག་པ་མ་ཡིན་པ
+cittasaṃsaṭṭhasamuṭṭhānā|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ
+no cittasaṃsaṭṭhasamuṭṭhānā|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་མ་ཡིན་པ
+cittasaṃsaṭṭhasamuṭṭhānasahabhuno|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་དང་སེམས་དང་ལྷན་ཅིག་སྐྱེ་བ
+no cittasaṃsaṭṭhasamuṭṭhānasahabhuno|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་དང་སེམས་དང་ལྷན་ཅིག་སྐྱེ་བ་མ་ཡིན་པ
+cittasaṃsaṭṭhasamuṭṭhānānuparivattino|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་དང་སེམས་ཀྱི་རྗེས་སུ་འཇུག་པ
+no cittasaṃsaṭṭhasamuṭṭhānānuparivattino|སེམས་དང་འགྲོགས་པ་དང་སེམས་ལས་ཀུན་ཏུ་བྱུང་བ་དང་སེམས་ཀྱི་རྗེས་སུ་འཇུག་པ་མ་ཡིན་པ
+ajjhattikā|ནང
+bāhirā|ཕྱི
+upādā|རྒྱུར་བྱས་པ
+no upādā|རྒྱུར་བྱས་པ་མ་ཡིན་པ
+upādiṇṇā|ཉེ་བར་བླངས་པ
+anupādiṇṇā|ཉེ་བར་མ་བླངས་པ
+upādānā|ཉེ་བར་ལེན་པ
+no upādānā|ཉེ་བར་ལེན་པ་མ་ཡིན་པ
+upādāniyā|ཉེ་བར་ལེན་པར་འགྱུར་བ
+anupādāniyā|ཉེ་བར་ལེན་པར་མི་འགྱུར་བ
+upādānasampayuttā|ཉེ་བར་ལེན་པ་དང་མཚུངས་པར་ལྡན་པ
+upādānavippayuttā|ཉེ་བར་ལེན་པ་དང་མི་ལྡན་པ
+upādānā ceva upādāniyā ca|ཉེ་བར་ལེན་པ་ཡང་ཡིན་ལ་ཉེ་བར་ལེན་པར་འགྱུར་བ་ཡང
+upādāniyā ceva no ca upādānā|ཉེ་བར་ལེན་པར་འགྱུར་བ་ཡང་ཡིན་ལ་ཉེ་བར་ལེན་པ་མ་ཡིན་པ་ཡང
+upādānā ceva upādānasampayuttā ca|ཉེ་བར་ལེན་པ་ཡང་ཡིན་ལ་ཉེ་བར་ལེན་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+upādānasampayuttā ceva no ca upādānā|ཉེ་བར་ལེན་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་ཉེ་བར་ལེན་པ་མ་ཡིན་པ་ཡང
+kilesā|ཉོན་མོངས་པ
+no kilesā|ཉོན་མོངས་པ་མ་ཡིན་པ
+saṃkilesikā|ཀུན་ནས་མནར་བར་འགྱུར་བ
+asaṃkilesikā|ཀུན་ནས་མནར་བར་མི་འགྱུར་བ
+saṃkiliṭṭhā|ཀུན་ནས་མནར་མ
+asaṃkiliṭṭhā|ཀུན་ནས་མནར་མ་མ་ཡིན་པ
+kilesasampayuttā|ཉོན་མོངས་པ་དང་མཚུངས་པར་ལྡན་པ
+kilesavippayuttā|ཉོན་མོངས་པ་དང་མི་ལྡན་པ
+kilesā ceva saṃkilesikā ca|ཉོན་མོངས་པ་ཡང་ཡིན་ལ་ཀུན་ནས་མནར་བར་འགྱུར་བ་ཡང
+saṃkilesikā ceva no ca kilesā|ཀུན་ནས་མནར་བར་འགྱུར་བ་ཡང་ཡིན་ལ་ཉོན་མོངས་པ་མ་ཡིན་པ་ཡང
+kilesā ceva saṃkiliṭṭhā ca|ཉོན་མོངས་པ་ཡང་ཡིན་ལ་ཀུན་ནས་མནར་མ་ཡང
+saṃkiliṭṭhā ceva no ca kilesā|ཀུན་ནས་མནར་མ་ཡང་ཡིན་ལ་ཉོན་མོངས་པ་མ་ཡིན་པ་ཡང
+kilesā ceva kilesasampayuttā ca|ཉོན་མོངས་པ་ཡང་ཡིན་ལ་ཉོན་མོངས་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང
+kilesasampayuttā ceva no ca kilesā|ཉོན་མོངས་པ་དང་མཚུངས་པར་ལྡན་པ་ཡང་ཡིན་ལ་ཉོན་མོངས་པ་མ་ཡིན་པ་ཡང
+na dassanena pahātabbā|མཐོང་བས་སྤང་བར་མི་བྱ་བ
+na bhāvanāya pahātabbā|བསྒོམ་པས་སྤང་བར་མི་བྱ་བ
+na dassanena pahātabbahetukā|མཐོང་བས་སྤང་བར་བྱ་བའི་རྒྱུ་ཅན་མ་ཡིན་པ
+na bhāvanāya pahātabbahetukā|བསྒོམ་པས་སྤང་བར་བྱ་བའི་རྒྱུ་ཅན་མ་ཡིན་པ
+savitakkā|རྟོག་པ་དང་བཅས་པ
+avitakkā|རྟོག་པ་མེད་པ
+savicārā|དཔྱོད་པ་དང་བཅས་པ
+avicārā|དཔྱོད་པ་མེད་པ
+sappītikā|དགའ་བ་དང་བཅས་པ
+appītikā|དགའ་བ་མེད་པ
+na pītisahagatā|དགའ་བ་དང་ལྷན་ཅིག་མི་འབྱུང་བ
+na sukhasahagatā|བདེ་བ་དང་ལྷན་ཅིག་མི་འབྱུང་བ
+na upekkhāsahagatā|བཏང་སྙོམས་དང་ལྷན་ཅིག་མི་འབྱུང་བ
+kāmāvacarā|འདོད་པ་ན་སྤྱོད་པ
+na kāmāvacarā|འདོད་པ་ན་སྤྱོད་པ་མ་ཡིན་པ
+rūpāvacarā|གཟུགས་ན་སྤྱོད་པ
+na rūpāvacarā|གཟུགས་ན་སྤྱོད་པ་མ་ཡིན་པ
+arūpāvacarā|གཟུགས་མེད་ན་སྤྱོད་པ
+na arūpāvacarā|གཟུགས་མེད་ན་སྤྱོད་པ་མ་ཡིན་པ
+pariyāpannā|ཁོངས་སུ་གཏོགས་པ
+apariyāpannā|ཁོངས་སུ་མ་གཏོགས་པ
+niyyānikā|ངེས་པར་འབྱུང་བར་བྱེད་པ
+aniyyānikā|ངེས་པར་འབྱུང་བར་མི་བྱེད་པ
+niyatā|ངེས་པ
+sauttarā|གོང་ན་ཡོད་པ
+anuttarā|བླ་ན་མེད་པ
+saraṇā|འཐབ་རྩོད་དང་བཅས་པ
+araṇā|འཐབ་རྩོད་མེད་པ
+vijjābhāgino|རིག་པའི་ཆ་དང་ལྡན་པ
+avijjābhāgino|མ་རིག་པའི་ཆ་དང་ལྡན་པ
+vijjūpamā|གློག་དང་འདྲ་བ
+vajirūpamā|རྡོ་རྗེ་དང་འདྲ་བ
+bālā|བྱིས་པ
+paṇḍitā|མཁས་པ
+kaṇhā|ནག་པོ
+sukkā|དཀར་པོ
+tapanīyā|གདུང་བར་བྱེད་པ
+atapanīyā|གདུང་བར་མི་བྱེད་པ
+adhivacanā|ཚིག་བླ་དྭགས
+adhivacanapathā|ཚིག་བླ་དྭགས་ཀྱི་ལམ
+nirutti|ངེས་པའི་ཚིག
+niruttipathā|ངེས་པའི་ཚིག་གི་ལམ
+paññatti|བཏགས་པ
+paññattipathā|བཏགས་པའི་ལམ

@@ -1,0 +1,310 @@
+( ) [(tattha katamā bhavataṇhā)] rūpadhātuarūpadhātupaṭisaṃyutto rāgo sārāgo cittassa sārāgo|( ) [(དེ་ལ་སྲིད་པའི་སྲེད་པ་གང་ཞེ་ན)] གཟུགས་ཀྱི་ཁམས་དང་གཟུགས་མེད་པའི་ཁམས་དང་ལྡན་པའི་འདོད་ཆགས། རབ་ཏུ་ཆགས་པ། སེམས་རབ་ཏུ་ཆགས་པ
+( ) ucchedadiṭṭhisahagato rāgo sārāgo cittassa sārāgo|( ) ཆད་པའི་ལྟ་བ་དང་ལྷན་ཅིག་པའི་འདོད་ཆགས། རབ་ཏུ་ཆགས་པ། སེམས་རབ་ཏུ་ཆགས་པ
+(1) cha vivādamūlāni (2) cha chandarāgā (3) cha virodhavatthūni (4) cha taṇhākāyā (5) cha agāravā (6) cha parihāniyā dhammā (7) aparepi cha|(༡) རྩོད་པའི་རྩ་བ་དྲུག (༢) འདུན་པའི་འདོད་ཆགས་དྲུག (༣) འགལ་བའི་གཞི་དྲུག (༤) སྲེད་པའི་ཚོགས་དྲུག (༥) མི་གུས་པ་དྲུག (༦) ཡོངས་སུ་ཉམས་པའི་ཆོས་དྲུག (༧) གཞན་ཡང་དྲུག
+asoraccañca (14) asākhalyañca appaṭisanthāro ca (15)indriyesu aguttadvāratā ca bhojane amattaññutā ca|མི་དེས་པ་དང (༡༤) ཚིག་མི་འཇམ་པ་དང་ཕེབས་པར་སྨྲ་བ་མེད་པ་དང (༡༥) དབང་པོའི་སྒོ་མི་སྲུང་བ་དང་ཟས་ཀྱི་ཚོད་མི་རིག་པ་དང
+ti vā yā evarūpā diṭṭhi diṭṭhigataṃ|ཞེས་སམ་ཞེས་འདི་ལྟ་བུའི་ལྟ་བ། ལྟ་བར་གྱུར་པ
+tadekaṭṭhaṃ akusalaṃ kāyakammaṃ vacīkammaṃ manokammaṃ|དེ་དང་གནས་གཅིག་པའི་མི་དགེ་བའི་ལུས་ཀྱི་ལས། ངག་གི་ལས། ཡིད་ཀྱི་ལས
+bhavarāgo tadekaṭṭhaṃ akusalaṃ kāyakammaṃ vacīkammaṃ manokammaṃ|སྲིད་པའི་འདོད་ཆགས་དང་དེ་དང་གནས་གཅིག་པའི་མི་དགེ་བའི་ལུས་ཀྱི་ལས། ངག་གི་ལས། ཡིད་ཀྱི་ལས
+antaggāhikā diṭṭhi tadekaṭṭhaṃ akusalaṃ kāyakammaṃ vacīkammaṃ manokammaṃ|མཐའ་འཛིན་པའི་ལྟ་བ་དང་དེ་དང་གནས་གཅིག་པའི་མི་དགེ་བའི་ལུས་ཀྱི་ལས། ངག་གི་ལས། ཡིད་ཀྱི་ལས
+seyyohamasmī|ང་མཆོག་ཡིན་ནོ
+sadisohamasmī|ང་མཉམ་པ་ཡིན་ནོ
+hīnohamasmī|ང་དམན་པ་ཡིན་ནོ
+ti vidhā|ཞེས་པའི་རྣམ་པ
+jātibhayaṃ|སྐྱེ་བའི་འཇིགས་པ
+jarābhayaṃ|རྒ་བའི་འཇིགས་པ
+maraṇabhayaṃ|འཆི་བའི་འཇིགས་པ
+byādhibhayaṃ|ན་བའི་འཇིགས་པ
+rājabhayaṃ|རྒྱལ་པོའི་འཇིགས་པ
+corabhayaṃ|ཆོམ་རྐུན་གྱི་འཇིགས་པ
+aggibhayaṃ|མེའི་འཇིགས་པ
+udakabhayaṃ|ཆུའི་འཇིགས་པ
+ūmibhayaṃ|རླབས་ཀྱི་འཇིགས་པ
+kumbhīlabhayaṃ|ཆུ་སྲིན་གྱི་འཇིགས་པ
+āvaṭṭabhayaṃ|ཆུ་འཁྱིལ་གྱི་འཇིགས་པ
+susukābhayaṃ|ཉ་སྲིན་གྱི་འཇིགས་པ
+attānuvādabhayaṃ|རང་གིས་རང་ལ་སྨོད་པའི་འཇིགས་པ
+parānuvādabhayaṃ|གཞན་གྱིས་སྨོད་པའི་འཇིགས་པ
+daṇḍabhayaṃ|ཆད་པའི་འཇིགས་པ
+duggatibhayaṃ|ངན་འགྲོའི་འཇིགས་པ
+ājīvakabhayaṃ|འཚོ་བའི་འཇིགས་པ
+asilokabhayaṃ|གྲགས་པ་མེད་པའི་འཇིགས་པ
+parisasārajjabhayaṃ|འཁོར་དུ་བག་ཚ་བའི་འཇིགས་པ
+tattha katamaṃ jātibhayaṃ|དེ་ལ་སྐྱེ་བའི་འཇིགས་པ་གང་ཞེ་ན
+jātiṃ paṭicca bhayaṃ bhayānakaṃ chambhitattaṃ lomahaṃso cetaso utrāso|སྐྱེ་བ་ལ་བརྟེན་ནས་འཇིགས་པ། འཇིགས་སུ་རུང་བ། བག་ཚ་བ། སྤུ་ལྡང་བ། སེམས་སྔངས་པ
+tattha katamaṃ jarābhayaṃ|དེ་ལ་རྒ་བའི་འཇིགས་པ་གང་ཞེ་ན
+jaraṃ paṭicca bhayaṃ bhayānakaṃ chambhitattaṃ lomahaṃso cetaso utrāso|རྒ་བ་ལ་བརྟེན་ནས་འཇིགས་པ། འཇིགས་སུ་རུང་བ། བག་ཚ་བ། སྤུ་ལྡང་བ། སེམས་སྔངས་པ
+tattha katamaṃ maraṇabhayaṃ|དེ་ལ་འཆི་བའི་འཇིགས་པ་གང་ཞེ་ན
+maraṇaṃ paṭicca bhayaṃ bhayānakaṃ chambhitattaṃ lomahaṃso cetaso utrāso|འཆི་བ་ལ་བརྟེན་ནས་འཇིགས་པ། འཇིགས་སུ་རུང་བ། བག་ཚ་བ། སྤུ་ལྡང་བ། སེམས་སྔངས་པ
+atītaṃ vā addhānaṃ ārabbha kaṅkhati vicikicchati nādhimuccati na sampasīdati|འདས་པའི་དུས་ལས་བརྩམས་ཏེ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+anāgataṃ vā addhānaṃ ārabbha kaṅkhati vicikicchati nādhimuccati na sampasīdati|མ་འོངས་པའི་དུས་ལས་བརྩམས་ཏེ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+etarahi vā paccuppannaṃ addhānaṃ ārabbha kaṅkhati vicikicchati nādhimuccati na sampasīdati|ད་ལྟར་བྱུང་བའི་དུས་ལས་བརྩམས་ཏེ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+satthari kaṅkhati vicikicchati nādhimuccati na sampasīdati|སྟོན་པ་ལ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+dhamme kaṅkhati vicikicchati nādhimuccati na sampasīdati|ཆོས་ལ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+saṅghe kaṅkhati vicikicchati nādhimuccati na sampasīdati|དགེ་འདུན་ལ་སོམ་ཉི་དང་ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+sikkhāya kaṅkhati|བསླབ་པ་ལ་སོམ་ཉི
+vicikicchati nādhimuccati na sampasīdati|ཐེ་ཚོམ་ཟ། མོས་པར་མི་བྱེད། དང་བར་མི་འགྱུར
+sabrahmacārīsu kupito hoti anattamano āhatacitto khilajāto|ཚངས་པ་མཚུངས་པར་སྤྱོད་པ་རྣམས་ལ་ཁྲོས་པ། མི་དགའ་བ། སེམས་མནར་བ། རེངས་པར་གྱུར་པ་ཡིན་ནོ
+idhekacco samaṇo vā brāhmaṇo vā evaṃvādī hoti evaṃdiṭṭhī|འདི་ན་དགེ་སྦྱོང་ངམ་བྲམ་ཟེ་ལ་ལ་འདི་སྐད་སྨྲ་ཞིང་འདི་ལྟར་ལྟ་བ་ཡིན་ཏེ
+idha panekacco samaṇo vā brāhmaṇo vā evaṃvādī hoti evaṃdiṭṭhī|ཡང་འདི་ན་དགེ་སྦྱོང་ངམ་བྲམ་ཟེ་ལ་ལ་འདི་སྐད་སྨྲ་ཞིང་འདི་ལྟར་ལྟ་བ་ཡིན་ཏེ
+yaṃ kiñcāyaṃ purisapuggalo paṭisaṃvedeti sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā|སྐྱེས་བུ་གང་ཟག་འདིས་བདེ་བའམ་སྡུག་བསྔལ་ལམ་སྡུག་བསྔལ་ཡང་མིན་བདེ་བའང་མིན་པ་གང་ཅི་མྱོང་བ
+yaṃ kiñcāyaṃ purisapuggalo paṭisaṃvedeti sukhaṃ vā|སྐྱེས་བུ་གང་ཟག་འདིས་བདེ་བའམ་གང་ཅི་མྱོང་བ
+dukkhaṃ vā adukkhamasukhaṃ vā|སྡུག་བསྔལ་ལམ་སྡུག་བསྔལ་ཡང་མིན་བདེ་བའང་མིན་པའོ
+sabbaṃ taṃ pubbe katahetū|དེ་ཐམས་ཅད་སྔོན་བྱས་པའི་རྒྱུ་ལས་སོ
+sabbaṃ taṃ issaranimmānahetū|དེ་ཐམས་ཅད་དབང་ཕྱུག་གིས་སྤྲུལ་པའི་རྒྱུ་ལས་སོ
+sabbaṃ taṃ ahetu appaccayā|དེ་ཐམས་ཅད་རྒྱུ་མེད་རྐྱེན་མེད་དོ
+rāgo kiñcanaṃ|འདོད་ཆགས་ནི་ཆགས་པའོ
+doso kiñcanaṃ|ཞེ་སྡང་ནི་ཆགས་པའོ
+moho kiñcanaṃ|གཏི་མུག་ནི་ཆགས་པའོ
+rāgo aṅgaṇaṃ|འདོད་ཆགས་ནི་སྐྱོན་ནོ
+doso aṅgaṇaṃ|ཞེ་སྡང་ནི་སྐྱོན་ནོ
+moho aṅgaṇaṃ|གཏི་མུག་ནི་སྐྱོན་ནོ
+rāgo malaṃ|འདོད་ཆགས་ནི་དྲི་མའོ
+doso malaṃ|ཞེ་སྡང་ནི་དྲི་མའོ
+moho malaṃ|གཏི་མུག་ནི་དྲི་མའོ
+rāgo visamaṃ|འདོད་ཆགས་ནི་མི་མཉམ་པའོ
+doso visamaṃ|ཞེ་སྡང་ནི་མི་མཉམ་པའོ
+moho visamaṃ|གཏི་མུག་ནི་མི་མཉམ་པའོ
+kāyavisamaṃ|ལུས་ཀྱི་མི་མཉམ་པ
+vacīvisamaṃ|ངག་གི་མི་མཉམ་པ
+manovisamaṃ|ཡིད་ཀྱི་མི་མཉམ་པ
+rāgaggi|འདོད་ཆགས་ཀྱི་མེ
+dosaggi|ཞེ་སྡང་གི་མེ
+mohaggi|གཏི་མུག་གི་མེ
+rāgakasāvo|འདོད་ཆགས་ཀྱི་སྙིགས་མ
+dosakasāvo|ཞེ་སྡང་གི་སྙིགས་མ
+mohakasāvo|གཏི་མུག་གི་སྙིགས་མ
+kāyakasāvo|ལུས་ཀྱི་སྙིགས་མ
+vacīkasāvo|ངག་གི་སྙིགས་མ
+manokasāvo|ཡིད་ཀྱི་སྙིགས་མ
+natthi kāmesu doso|འདོད་པ་རྣམས་ལ་ཉེས་པ་མེད་དོ་ཞེས
+so kāmesu pātabyataṃ āpajjati|དེ་འདོད་པ་རྣམས་ལ་ལོངས་སྤྱོད་པར་འཇུག་གོ
+sakkāyadiṭṭhi attānudiṭṭhi|འཇིག་ཚོགས་ལ་ལྟ་བ་ནི་བདག་གི་རྗེས་སུ་ལྟ་བའོ
+kāyena adhammacariyāvisamacariyā|ལུས་ཀྱིས་ཆོས་མིན་སྤྱོད་པ་མི་མཉམ་པར་སྤྱོད་པ
+vācāya adhammacariyāvisamacariyā|ངག་གིས་ཆོས་མིན་སྤྱོད་པ་མི་མཉམ་པར་སྤྱོད་པ
+manasā adhammacariyāvisamacariyā|ཡིད་ཀྱིས་ཆོས་མིན་སྤྱོད་པ་མི་མཉམ་པར་སྤྱོད་པ
+sabbāpi akusalā saññā nānattasaññā|མི་དགེ་བའི་འདུ་ཤེས་ཐམས་ཅད་ཀྱང་ཐ་དད་པའི་འདུ་ཤེས་སོ
+kāyaduccarite vā vacīduccarite vā manoduccarite vā pañcasu vā kāmaguṇesu cittassa vossaggo vossaggānuppadānaṃ|ལུས་ཀྱི་ཉེས་སྤྱོད་དམ་ངག་གི་ཉེས་སྤྱོད་དམ་ཡིད་ཀྱི་ཉེས་སྤྱོད་དམ་འདོད་པའི་ཡོན་ཏན་ལྔ་ལ་སེམས་བཏང་བ། རྗེས་སུ་གཏོང་བ
+kāyaduccarite vā vacīduccarite vā manoduccarite vā pañcasu vā kāmaguṇesu cittassa vossaggo|ལུས་ཀྱི་ཉེས་སྤྱོད་དམ་ངག་གི་ཉེས་སྤྱོད་དམ་ཡིད་ཀྱི་ཉེས་སྤྱོད་དམ་འདོད་པའི་ཡོན་ཏན་ལྔ་ལ་སེམས་བཏང་བ
+vossaggānuppadānaṃ kusalānaṃ dhammānaṃ|རྗེས་སུ་གཏོང་བ། དགེ་བའི་ཆོས་རྣམས
+kusalānaṃ dhammānaṃ bhāvanāya asakkaccakiriyatā asātaccakiriyatā anaṭṭhitakiriyatā olīnavuttitā nikkhittachandatā|དགེ་བའི་ཆོས་རྣམས་སྒོམ་པ་ལ་གུས་པར་མི་བྱེད་པ། རྒྱུན་དུ་མི་བྱེད་པ། བརྟན་པར་མི་བྱེད་པ། ཞུམ་པར་འཇུག་པ། འདུན་པ་བཏང་བ
+nikkhittadhuratā anāsevanā abhāvanā abahulīkammaṃ anadhiṭṭhānaṃ ananuyogo pamādo|བརྩོན་པ་བཏང་བ། མི་བསྟེན་པ། མི་སྒོམ་པ། ལན་མང་དུ་མི་བྱེད་པ། བྱིན་གྱིས་མི་རློབ་པ། རྗེས་སུ་མི་བརྩོན་པ། བག་མེད་པ
+kāmaguṇesu cittassa vossaggo vossaggānuppadānaṃ kusalānaṃ dhammānaṃ bhāvanāya asakkaccakiriyatā|འདོད་པའི་ཡོན་ཏན་རྣམས་ལ་སེམས་བཏང་བ། རྗེས་སུ་གཏོང་བ། དགེ་བའི་ཆོས་རྣམས་སྒོམ་པ་ལ་གུས་པར་མི་བྱེད་པ
+bhāvanāya asakkaccakiriyatā asātaccakiriyatā anaṭṭhitakiriyatā olīnavuttitā|སྒོམ་པ་ལ་གུས་པར་མི་བྱེད་པ། རྒྱུན་དུ་མི་བྱེད་པ། བརྟན་པར་མི་བྱེད་པ། ཞུམ་པར་འཇུག་པ
+nikkhittachandatā nikkhittadhuratā anāsevanā abhāvanā abahulīkammaṃ anadhiṭṭhānaṃ ananuyogo pamādo|འདུན་པ་བཏང་བ། བརྩོན་པ་བཏང་བ། མི་བསྟེན་པ། མི་སྒོམ་པ། ལན་མང་དུ་མི་བྱེད་པ། བྱིན་གྱིས་མི་རློབ་པ། རྗེས་སུ་མི་བརྩོན་པ། བག་མེད་པ
+itarītaracīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhārehi pañcahi vā kāmaguṇehi|གོས་དང་བསོད་སྙོམས་དང་གནས་མལ་དང་ནད་པའི་རྐྱེན་སྨན་དང་ཡོ་བྱད་གང་རུང་བའམ་འདོད་པའི་ཡོན་ཏན་ལྔས
+itarītaracīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhārehi pañcahi vā|གོས་དང་བསོད་སྙོམས་དང་གནས་མལ་དང་ནད་པའི་རྐྱེན་སྨན་དང་ཡོ་བྱད་གང་རུང་བའམ་ལྔ་པོ
+asantuṭṭhassa bhiyyokamyatā|ཆོག་མི་ཤེས་པའི་ལྷག་པར་འདོད་པ་ཉིད
+yaṃ na hirīyati hirīyitabbena|ངོ་ཚ་བར་བྱ་བས་ངོ་མི་ཚ་བ་གང་ཡིན་པ
+anaddā anaddāyanā anaddāyitattaṃ asīlyaṃ acittīkāro|བརྩེ་བ་མེད་པ། བརྩེ་བར་མི་བྱེད་པ། བརྩེ་བ་མེད་པར་གྱུར་པ་ཉིད། ཚུལ་མེད་པ། རི་མོར་མི་བྱེད་པ
+yā tesaṃ sevanā nisevanā saṃsevanā paṭisevanā bhajanā sambhajanā bhatti sambhatti taṃsampavaṅkatā|དེ་དག་ལ་བསྟེན་པ། ངེས་པར་བསྟེན་པ། ཀུན་དུ་བསྟེན་པ། སོ་སོར་བསྟེན་པ། བསྙེན་པ། ཀུན་དུ་བསྙེན་པ། མོས་པ། ཀུན་དུ་མོས་པ། དེ་དག་ལ་གཞོལ་བ་ཉིད་གང་ཡིན་པ
+yā imassa kummaggassa sevanā nisevanā saṃsevanā bhajanā sambhajanā bhatti sambhatti taṃsampavaṅkatā|ལམ་ངན་པ་འདི་ལ་བསྟེན་པ། ངེས་པར་བསྟེན་པ། ཀུན་དུ་བསྟེན་པ། བསྙེན་པ། ཀུན་དུ་བསྙེན་པ། མོས་པ། ཀུན་དུ་མོས་པ། དེ་ལ་གཞོལ་བ་ཉིད་གང་ཡིན་པ
+idhekacco assaddho hoti|འདི་ན་ལ་ལ་དད་པ་མེད་པ་ཡིན་ཏེ
+na saddahati buddhaṃ vā dhammaṃ vā saṅghaṃ vā|སངས་རྒྱས་སམ་ཆོས་སམ་དགེ་འདུན་ལ་ཡིད་མི་ཆེས་སོ
+yaṃ evarūpaṃ assaddhiyaṃ assaddahanā anokappanā anabhippasādo|འདི་ལྟ་བུའི་དད་པ་མེད་པ། ཡིད་མི་ཆེས་པ། མི་མོས་པ། མངོན་པར་མི་དང་བ་གང་ཡིན་པ
+yaṃ cittassa uddhaccaṃ avūpasamo cetaso vikkhepo bhavantattaṃ cittassa|སེམས་རྒོད་པ། ཉེ་བར་མ་ཞི་བ། སེམས་རྣམ་པར་གཡེང་བ། སེམས་འཁྲུལ་བ་ཉིད་གང་ཡིན་པ
+tattha katame ariyā|དེ་ལ་འཕགས་པ་རྣམས་གང་ཞེ་ན
+yā imesaṃ ariyānaṃ adassanakamyatā adaṭṭhukamyatā asametukamyatā asamāgantukamyatā|འཕགས་པ་འདི་དག་མཐོང་མི་འདོད་པ། བལྟ་མི་འདོད་པ། འགྲོགས་མི་འདོད་པ། འཕྲད་མི་འདོད་པ་གང་ཡིན་པ
+tattha katamo saddhammo|དེ་ལ་དམ་པའི་ཆོས་གང་ཞེ་ན
+pañca balāni|སྟོབས་ལྔ
+saddhammo|དམ་པའི་ཆོས
+yā imassa saddhammassa asotukamyatā asavanakamyatā anuggahetukamyatā adhāretukamyatā|དམ་པའི་ཆོས་འདི་ཉན་མི་འདོད་པ། ཐོས་མི་འདོད་པ། ལེན་མི་འདོད་པ། འཛིན་མི་འདོད་པ་གང་ཡིན་པ
+tattha katamo upārambho|དེ་ལ་ཀླན་ཀ་གང་ཞེ་ན
+yo upārambho anupārambho upārambhanā|ཀླན་ཀ རྗེས་སུ་ཀླན་ཀ ཀླན་ཀ་འཚོལ་བ
+anupārambhanā anupārambhitattaṃ uññā avaññā paribhavo randhagavesitā|རྗེས་སུ་ཀླན་ཀ་འཚོལ་བ། རྗེས་སུ་ཀླན་ཀར་གྱུར་པ་ཉིད། བརྙས་པ། ཁྱད་དུ་གསོད་པ། སྨོད་པ། སྐྱོན་འཚོལ་བ་ཉིད
+nicca|རྟག་པའོ
+nti ayoniso manasikāro|ཞེས་པའི་ཚུལ་བཞིན་མིན་པའི་ཡིད་ལ་བྱེད་པ
+anattani|བདག་མེད་པ་ལ
+attā|བདག
+ti ayoniso manasikāro|ཅེས་པའི་ཚུལ་བཞིན་མིན་པའི་ཡིད་ལ་བྱེད་པ
+asubhe|མི་གཙང་བ་ལ
+subha|གཙང་བའོ
+saccavippaṭikulena vā|བདེན་པ་དང་མི་མཐུན་པས
+cittassa āvaṭṭanā anāvaṭṭanā ābhogo samannāhāro manasikāro|སེམས་ཀྱི་འཇུག་པ། རྗེས་སུ་འཇུག་པ། འཇུག་པ། ཀུན་དུ་གཏོད་པ། ཡིད་ལ་བྱེད་པ
+micchāvācā|ལོག་པའི་ངག
+micchākammanto|ལོག་པའི་ལས་ཀྱི་མཐའ
+micchāājīvo|ལོག་པའི་འཚོ་བ
+micchāsati|ལོག་པའི་དྲན་པ
+taṃ jīvaṃ taṃ sarīra|སྲོག་དེ་ཉིད་ལུས་དེ་ཉིད་དོ
+nti vā|ཞེས་སམ
+aññaṃ jīvaṃ aññaṃ sarīra|སྲོག་གཞན་ལུས་གཞན་ནོ
+cīvarahetu vā bhikkhuno taṇhā uppajjamānā uppajjati|གོས་ཀྱི་རྒྱུས་དགེ་སློང་ལ་སྲེད་པ་སྐྱེ་བར་འགྱུར་བ་སྐྱེའོ
+piṇḍapātahetu vā bhikkhuno taṇhā uppajjamānā uppajjati|བསོད་སྙོམས་ཀྱི་རྒྱུས་དགེ་སློང་ལ་སྲེད་པ་སྐྱེ་བར་འགྱུར་བ་སྐྱེའོ
+senāsanahetu vā bhikkhuno taṇhā uppajjamānā uppajjati|གནས་མལ་གྱི་རྒྱུས་དགེ་སློང་ལ་སྲེད་པ་སྐྱེ་བར་འགྱུར་བ་སྐྱེའོ
+itibhavābhavahetu vā bhikkhuno taṇhā uppajjamānā uppajjati|དེ་ལྟར་སྲིད་པ་དང་སྲིད་པ་མིན་པའི་རྒྱུས་དགེ་སློང་ལ་སྲེད་པ་སྐྱེ་བར་འགྱུར་བ་སྐྱེའོ
+chandāgatiṃ gacchati|འདུན་པས་འགྲོ་བར་བྱ་བ་མིན་པར་འགྲོའོ
+dosāgatiṃ gacchati|ཞེ་སྡང་གིས་འགྲོ་བར་བྱ་བ་མིན་པར་འགྲོའོ
+mohāgatiṃ gacchati|གཏི་མུག་གིས་འགྲོ་བར་བྱ་བ་མིན་པར་འགྲོའོ
+bhayāgatiṃ gacchati|འཇིགས་པས་འགྲོ་བར་བྱ་བ་མིན་པར་འགྲོའོ
+yā evarūpā agati agatigamanaṃ chandagamanaṃ vaggagamanaṃ vārigamanaṃ|འདི་ལྟ་བུའི་འགྲོ་བར་བྱ་བ་མིན་པ། དེར་འགྲོ་བ། འདུན་པས་འགྲོ་བ། ཕྱོགས་རིས་སུ་འགྲོ་བ། ཆུ་ལྟར་འགྲོ་བ་གང་ཡིན་པ
+nti saññāvipariyāso cittavipariyāso diṭṭhivipariyāso|ཞེས་པའི་འདུ་ཤེས་ཕྱིན་ཅི་ལོག སེམས་ཕྱིན་ཅི་ལོག ལྟ་བ་ཕྱིན་ཅི་ལོག
+ti saññāvipariyāso cittavipariyāso|ཞེས་པའི་འདུ་ཤེས་ཕྱིན་ཅི་ལོག སེམས་ཕྱིན་ཅི་ལོག
+diṭṭhivipariyāso|ལྟ་བ་ཕྱིན་ཅི་ལོག
+adiṭṭhe diṭṭhavāditā|མ་མཐོང་བ་ལ་མཐོང་ངོ་ཞེས་སྨྲ་བ
+assute sutavāditā|མ་ཐོས་པ་ལ་ཐོས་སོ་ཞེས་སྨྲ་བ
+amute mutavāditā|མ་བྱེ་བྲག་ཕྱེད་པ་ལ་བྱེ་བྲག་ཕྱེད་དོ་ཞེས་སྨྲ་བ
+aviññāte viññātavāditā|རྣམ་པར་མ་ཤེས་པ་ལ་རྣམ་པར་ཤེས་སོ་ཞེས་སྨྲ་བ
+diṭṭhe adiṭṭhavāditā|མཐོང་བ་ལ་མ་མཐོང་ངོ་ཞེས་སྨྲ་བ
+sute assutavāditā|ཐོས་པ་ལ་མ་ཐོས་སོ་ཞེས་སྨྲ་བ
+mute amutavāditā|བྱེ་བྲག་ཕྱེད་པ་ལ་མ་ཕྱེད་དོ་ཞེས་སྨྲ་བ
+viññāte aviññātavāditā|རྣམ་པར་ཤེས་པ་ལ་མ་ཤེས་སོ་ཞེས་སྨྲ་བ
+sayaṅkataṃ sukhadukkha|བདེ་སྡུག་རང་གིས་བྱས་སོ
+nti saccato thetato diṭṭhi uppajjati|ཞེས་བདེན་པ་དང་བརྟན་པར་ལྟ་བ་སྐྱེའོ
+paraṅkataṃ sukhadukkha|བདེ་སྡུག་གཞན་གྱིས་བྱས་སོ
+nti saccato|ཞེས་བདེན་པ་དང
+thetato diṭṭhi uppajjati|བརྟན་པར་ལྟ་བ་སྐྱེའོ
+sayaṅkatañca paraṅkatañca sukhadukkha|བདེ་སྡུག་རང་གིས་ཀྱང་བྱས། གཞན་གྱིས་ཀྱང་བྱས་སོ
+asayaṅkāraṃ aparaṅkāraṃ adhiccasamuppannaṃ sukhadukkha|བདེ་སྡུག་རང་གིས་མ་བྱས། གཞན་གྱིས་མ་བྱས། རྒྱུ་མེད་པར་བྱུང་བའོ
+rūparāgo|གཟུགས་ཀྱི་འདོད་ཆགས
+arūparāgo|གཟུགས་མེད་ཀྱི་འདོད་ཆགས
+rāgasaṅgo|འདོད་ཆགས་ཀྱི་ཆགས་པ
+dosasaṅgo|ཞེ་སྡང་གི་ཆགས་པ
+mohasaṅgo|གཏི་མུག་གི་ཆགས་པ
+mānasaṅgo|ང་རྒྱལ་གྱི་ཆགས་པ
+diṭṭhisaṅgo|ལྟ་བའི་ཆགས་པ
+rāgasallaṃ|འདོད་ཆགས་ཀྱི་ཟུག་རྔུ
+dosasallaṃ|ཞེ་སྡང་གི་ཟུག་རྔུ
+mohasallaṃ|གཏི་མུག་གི་ཟུག་རྔུ
+mānasallaṃ|ང་རྒྱལ་གྱི་ཟུག་རྔུ
+diṭṭhisallaṃ|ལྟ་བའི་ཟུག་རྔུ
+tattha katame pañca cetaso vinibandhā|དེ་ལ་སེམས་ཀྱི་འཆིང་བ་ལྔ་གང་ཞེ་ན
+kāme avītarāgo hoti avigatacchando avigatapemo avigatapipāso avigatapariḷāho avigatataṇho|འདོད་པ་ལ་འདོད་ཆགས་མ་བྲལ། འདུན་པ་མ་བྲལ། དགའ་བ་མ་བྲལ། སྐོམ་པ་མ་བྲལ། ཡོངས་གདུང་མ་བྲལ། སྲེད་པ་མ་བྲལ་བ་ཡིན་ནོ
+kāye avītarāgo hoti|ལུས་ལ་འདོད་ཆགས་མ་བྲལ་བ་ཡིན་ནོ
+rūpe avītarāgo hoti|གཟུགས་ལ་འདོད་ཆགས་མ་བྲལ་བ་ཡིན་ནོ
+yāvadatthaṃ udarāvadehakaṃ bhuñjitvā seyyasukhaṃ|ཇི་ཙམ་འདོད་པར་གྲོད་པ་འགེངས་པའི་བར་དུ་ཟོས་ནས་ཉལ་བའི་བདེ་བ
+passasukhaṃ middhasukhaṃ anuyutto viharati|གློ་ཕབ་པའི་བདེ་བ། གཉིད་ཀྱི་བདེ་བ་ལ་རྗེས་སུ་བརྩོན་ཏེ་གནས་སོ
+aññataraṃ devanikāyaṃ paṇidhāya brahmacariyaṃ carati|ལྷའི་རིས་གང་རུང་བ་ལ་སྨོན་ནས་ཚངས་པར་སྤྱོད་པ་སྤྱོད་དོ
+imināhaṃ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā|ཚུལ་ཁྲིམས་སམ་བརྟུལ་ཞུགས་སམ་དཀའ་ཐུབ་བམ་ཚངས་པར་སྤྱོད་པ་འདིས་བདག་ལྷའམ་ལྷ་གང་རུང་ཞིག་ཏུ་གྱུར་ཅིག
+mātā jīvitā voropitā hoti|མ་སྲོག་དང་ཕྲལ་བ་ཡིན་ནོ
+pitā jīvitā voropito hoti|ཕ་སྲོག་དང་ཕྲལ་བ་ཡིན་ནོ
+arahanto jīvitā voropito hoti|དགྲ་བཅོམ་པ་སྲོག་དང་ཕྲལ་བ་ཡིན་ནོ
+duṭṭhena cittena tathāgatassa lohitaṃ uppāditaṃ hoti|སྡང་བའི་སེམས་ཀྱིས་དེ་བཞིན་གཤེགས་པའི་སྐུ་ལས་ཁྲག་ཕྱུང་བ་ཡིན་ནོ
+saṅgho bhinno hoti|དགེ་འདུན་དབྱེན་བྱས་པ་ཡིན་ནོ
+saññī attā hoti arogo paraṃ maraṇā|ཤི་བའི་འོག་ཏུ་བདག་འདུ་ཤེས་དང་ལྡན་ཞིང་ནད་མེད་པར་འགྱུར་རོ
+ti ittheke abhivadanti|ཞེས་འདི་ལྟར་ཁ་ཅིག་སྨྲའོ
+asaññī attā hoti arogo paraṃ maraṇā|ཤི་བའི་འོག་ཏུ་བདག་འདུ་ཤེས་མེད་ཅིང་ནད་མེད་པར་འགྱུར་རོ
+nevasaññīnāsaññī attā hoti arogo paraṃ maraṇā|ཤི་བའི་འོག་ཏུ་བདག་འདུ་ཤེས་ཅན་མིན་འདུ་ཤེས་མེད་མིན་ཞིང་ནད་མེད་པར་འགྱུར་རོ
+sato vā pana sattassa ucchedaṃ vināsaṃ vibhavaṃ paññāpenti|ཡང་ན་ཡོད་པའི་སེམས་ཅན་ཆད་པ་དང་འཇིག་པ་དང་མེད་པར་འགྱུར་བར་འདོགས་སོ
+diṭṭhadhammanibbānaṃ vā paneke abhivadanti|ཡང་ན་ཁ་ཅིག་མཐོང་བའི་ཆོས་ལ་མྱ་ངན་ལས་འདས་པར་སྨྲའོ
+surāmerayamajjapamādaṭṭhānā|ཆང་དང་བཅོས་པའི་ཆང་གིས་མྱོས་པའི་བག་མེད་པའི་གནས
+ñātibyasanaṃ|ཉེ་དུ་རྒུད་པ
+bhogabyasanaṃ|ལོངས་སྤྱོད་རྒུད་པ
+rogabyasanaṃ|ནད་ཀྱི་རྒུད་པ
+sīlabyasanaṃ|ཚུལ་ཁྲིམས་རྒུད་པ
+diṭṭhibyasanaṃ|ལྟ་བ་རྒུད་པ
+bahuno janassa appiyo hoti amanāpo|སྐྱེ་བོ་མང་པོ་ལ་མི་དགའ་ཞིང་ཡིད་དུ་མི་འོང་བ་ཡིན་ནོ
+verabahulo ca hoti|འཁོན་མང་བ་ཡང་ཡིན་ནོ
+vajjabahulo ca|ཁ་ན་མ་ཐོ་བ་མང་བའོ
+sammūḷho kālaṅkaroti|རྨོངས་བཞིན་དུ་འཆི་བའི་དུས་བྱེད་དོ
+kāyassa bhedā paraṃ maraṇā apāyaṃ duggatiṃ vinipātaṃ nirayaṃ upapajjati|ལུས་ཞིག་ནས་ཤི་བའི་འོག་ཏུ་ངན་སོང་ངན་འགྲོ་ལོག་པར་ལྟུང་བ་དམྱལ་བར་སྐྱེའོ
+yato kho|གང་གི་ཚེ
+bho|ཀྱེ
+ayaṃ attā pañcahi kāmaguṇehi samappito samaṅgībhūto paricāreti|བདག་འདི་འདོད་པའི་ཡོན་ཏན་ལྔ་དང་ལྡན་ཞིང་འབྱོར་ནས་དབང་པོ་རྣམས་སྤྱོད་པ
+ettāvatā kho|དེ་ཙམ་གྱིས་ན
+ayaṃ attā paramadiṭṭhadhammanibbānappatto hotī|བདག་འདི་མཐོང་བའི་ཆོས་ལ་མྱ་ངན་འདས་པ་མཆོག་ཐོབ་པ་ཡིན་ནོ
+ittheke sato sattassa paramadiṭṭhadhammanibbānaṃ paññapenti|ཞེས་ཁ་ཅིག་ཡོད་པའི་སེམས་ཅན་གྱི་མཐོང་བའི་ཆོས་ལ་མྱ་ངན་འདས་པ་མཆོག་འདོགས་སོ
+tamañño evamāha|དེ་ལ་གཞན་གྱིས་འདི་སྐད་སྨྲའོ
+(ṅa) tamañño evamāha|(ཅ) དེ་ལ་གཞན་གྱིས་འདི་སྐད་སྨྲའོ
+atthi kho|ཡོད་དོ
+eso attā yaṃ tvaṃ vadesi neso natthīti vadāmi|ཁྱོད་སྨྲ་བའི་བདག་དེ་མེད་ཅེས་མི་སྨྲའོ
+no ca kho|འོན་ཀྱང་མིན་ཏེ
+ayaṃ attā ettāvatā paramadiṭṭhadhammanibbānappatto hoti|བདག་འདི་དེ་ཙམ་གྱིས་མཐོང་བའི་ཆོས་ལ་མྱ་ངན་འདས་པ་མཆོག་ཐོབ་པ་ཡིན་པ
+taṃ kissa hetu|དེ་ཅིའི་ཕྱིར་ཞེ་ན
+kāmā hi|འདོད་པ་རྣམས་ནི
+aniccā dukkhā vipariṇāmadhammā|མི་རྟག་པ། སྡུག་བསྔལ་བ། འགྱུར་བའི་ཆོས་ཅན་ཡིན་ཏེ
+tesaṃ vipariṇāmaññathābhāvā uppajjanti sokaparidevadukkhadomanassupāyāsā|དེ་དག་འགྱུར་ཞིང་གཞན་དུ་གྱུར་པས་མྱ་ངན་དང་སྨྲེ་སྔགས་དང་སྡུག་བསྔལ་དང་ཡིད་མི་བདེ་དང་འཁྲུག་པ་རྣམས་སྐྱེའོ
+ayaṃ attā vivicceva kāmehi|བདག་འདི་འདོད་པ་རྣམས་ལས་དབེན་པར་གྱུར་ཏེ
+eso attā yaṃ tvaṃ vadesi|ཁྱོད་སྨྲ་བའི་བདག་དེ
+neso natthīti vadāmi|དེ་མེད་ཅེས་མི་སྨྲའོ
+yadeva tattha vitakkitaṃ vicāritaṃ etena etaṃ oḷārikaṃ akkhāyati|དེ་ལ་རྟོགས་པ་དང་དཔྱད་པ་གང་ཡིན་པ་དེས་འདི་རགས་པར་བརྗོད་དོ
+ayaṃ attā vitakkavicārānaṃ vūpasamā|བདག་འདི་རྟོག་པ་དང་དཔྱོད་པ་ཉེ་བར་ཞི་བས
+yadeva tattha pītigataṃ cetaso uppilāvitaṃ|དེ་ལ་དགའ་བར་གྱུར་པ་སེམས་ཀྱི་ཚིམ་པ་གང་ཡིན་པ
+etena etaṃ oḷārikaṃ akkhāyati|དེས་འདི་རགས་པར་བརྗོད་དོ
+ayaṃ attā pītiyā ca virāgā|བདག་འདི་དགའ་བའི་འདོད་ཆགས་དང་བྲལ་བས་ཀྱང
+yadeva tattha sukhapīti cetaso ābhogo|དེ་ལ་བདེ་བ་ཞེས་སེམས་ཀྱི་འཇུག་པ་གང་ཡིན་པ
+ayaṃ attā sukhassa ca pahānā|བདག་འདི་བདེ་བའང་སྤངས་པས
+sandiṭṭhiparāmāsitā|རང་གི་ལྟ་བ་མཆོག་ཏུ་འཛིན་པ
+chandarāgā gehasitā dhammā|འདུན་པའི་འདོད་ཆགས་ཁྱིམ་ལ་བརྟེན་པའི་ཆོས་རྣམས
+manāpiyesu rūpesu gehasito rāgo sārāgo cittassa sārāgo|ཡིད་དུ་འོང་བའི་གཟུགས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་འདོད་ཆགས། རབ་ཏུ་ཆགས་པ། སེམས་རབ་ཏུ་ཆགས་པ
+manāpiyesu dhammesu gehasito rāgo sārāgo cittassa sārāgo|ཡིད་དུ་འོང་བའི་ཆོས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་འདོད་ཆགས། རབ་ཏུ་ཆགས་པ། སེམས་རབ་ཏུ་ཆགས་པ
+manāpiyesu saddesu|ཡིད་དུ་འོང་བའི་སྒྲ་རྣམས་ལ
+manāpiyesu gandhesu|ཡིད་དུ་འོང་བའི་དྲི་རྣམས་ལ
+manāpiyesu rasesu|ཡིད་དུ་འོང་བའི་རོ་རྣམས་ལ
+manāpiyesu phoṭṭhabbesu|ཡིད་དུ་འོང་བའི་རེག་བྱ་རྣམས་ལ
+amanāpiyesu rūpesu cittassa āghāto paṭighāto caṇḍikkaṃ asuropo anattamanatā cittassa|ཡིད་དུ་མི་འོང་བའི་གཟུགས་རྣམས་ལ་སེམས་མནར་བ། ཁོང་ཁྲོ་བ། གཏུམ་པ། ཚིག་རྩུབ་པ། སེམས་མི་དགའ་བ་ཉིད
+amanāpiyesu dhammesu cittassa āghāto paṭighāto caṇḍikkaṃ asuropo anattamanatā cittassa|ཡིད་དུ་མི་འོང་བའི་ཆོས་རྣམས་ལ་སེམས་མནར་བ། ཁོང་ཁྲོ་བ། གཏུམ་པ། ཚིག་རྩུབ་པ། སེམས་མི་དགའ་བ་ཉིད
+amanāpiyesu saddesu|ཡིད་དུ་མི་འོང་བའི་སྒྲ་རྣམས་ལ
+amanāpiyesu gandhesu|ཡིད་དུ་མི་འོང་བའི་དྲི་རྣམས་ལ
+amanāpiyesu rasesu|ཡིད་དུ་མི་འོང་བའི་རོ་རྣམས་ལ
+amanāpiyesu phoṭṭhabbesu|ཡིད་དུ་མི་འོང་བའི་རེག་བྱ་རྣམས་ལ
+satthari agāravo viharati appatisso|སྟོན་པ་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+dhamme agāravo viharati appatisso|ཆོས་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+saṅghe agāravo viharati appatisso|དགེ་འདུན་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+sikkhāya agāravo viharati appatisso|བསླབ་པ་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+appamāde agāravo viharati appatisso|བག་ཡོད་པ་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+paṭisanthāre agāravo viharati appatisso|ཕེབས་པར་སྨྲ་བ་ལ་མི་གུས་ཤིང་བཀའ་མི་ཉན་པར་གནས་སོ
+kammārāmatā|ལས་ལ་དགའ་བ
+bhassārāmatā|གླེང་བ་ལ་དགའ་བ
+niddārāmatā|གཉིད་ལ་དགའ་བ
+saṅgaṇikārāmatā|འདུ་འཛི་ལ་དགའ་བ
+saṃsaggārāmatā|འདྲེས་པ་ལ་དགའ་བ
+papañcārāmatā|སྤྲོས་པ་ལ་དགའ་བ
+cakkhunā rūpaṃ disvā somanassaṭṭhāniyaṃ rūpaṃ upavicarati|མིག་གིས་གཟུགས་མཐོང་ནས་ཡིད་བདེའི་གནས་སུ་གྱུར་པའི་གཟུགས་ལ་ཉེ་བར་དཔྱོད་དོ
+manasā dhammaṃ viññāya somanassaṭṭhāniyaṃ dhammaṃ upavicarati|ཡིད་ཀྱིས་ཆོས་རྣམ་པར་ཤེས་ནས་ཡིད་བདེའི་གནས་སུ་གྱུར་པའི་ཆོས་ལ་ཉེ་བར་དཔྱོད་དོ
+cakkhunā rūpaṃ disvā domanassaṭṭhāniyaṃ rūpaṃ upavicarati|མིག་གིས་གཟུགས་མཐོང་ནས་ཡིད་མི་བདེའི་གནས་སུ་གྱུར་པའི་གཟུགས་ལ་ཉེ་བར་དཔྱོད་དོ
+manasā dhammaṃ viññāya domanassaṭṭhāniyaṃ dhammaṃ upavicarati|ཡིད་ཀྱིས་ཆོས་རྣམ་པར་ཤེས་ནས་ཡིད་མི་བདེའི་གནས་སུ་གྱུར་པའི་ཆོས་ལ་ཉེ་བར་དཔྱོད་དོ
+cakkhunā rūpaṃ disvā upekkhāṭṭhāniyaṃ rūpaṃ upavicarati|མིག་གིས་གཟུགས་མཐོང་ནས་བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་གཟུགས་ལ་ཉེ་བར་དཔྱོད་དོ
+manasā dhammaṃ viññāya upekkhāṭṭhāniyaṃ dhammaṃ upavicarati|ཡིད་ཀྱིས་ཆོས་རྣམ་པར་ཤེས་ནས་བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་ཆོས་ལ་ཉེ་བར་དཔྱོད་དོ
+manāpiyesu rūpesu gehasitaṃ cetasikaṃ sātaṃ cetasikaṃ sukhaṃ cetosamphassajaṃ|ཡིད་དུ་འོང་བའི་གཟུགས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་བདེ་བ། སེམས་ཀྱི་འདུས་ཏེ་རེག་པ་ལས་སྐྱེས་པ
+manāpiyesu dhammesu gehasitaṃ cetasikaṃ sātaṃ cetasikaṃ sukhaṃ|ཡིད་དུ་འོང་བའི་ཆོས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་བདེ་བ
+amanāpiyesu rūpesu gehasitaṃ cetasikaṃ asātaṃ cetasikaṃ dukkhaṃ cetosamphassajaṃ asātaṃ|ཡིད་དུ་མི་འོང་བའི་གཟུགས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་མི་བདེ་བ། སེམས་ཀྱི་སྡུག་བསྔལ། སེམས་ཀྱི་འདུས་ཏེ་རེག་པ་ལས་སྐྱེས་པའི་མི་བདེ་བ
+amanāpiyesu dhammesu gehasitaṃ cetasikaṃ asātaṃ cetasikaṃ dukkhaṃ|ཡིད་དུ་མི་འོང་བའི་ཆོས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་མི་བདེ་བ། སེམས་ཀྱི་སྡུག་བསྔལ
+upekkhāṭṭhāniyesu rūpesu gehasitaṃ cetasikaṃ neva sātaṃ nāsātaṃ cetosamphassajaṃ adukkhamasukhaṃ|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་གཟུགས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་བདེ་བའང་མིན་མི་བདེ་བའང་མིན་པ། སེམས་ཀྱི་འདུས་ཏེ་རེག་པ་ལས་སྐྱེས་པའི་སྡུག་བསྔལ་ཡང་མིན་བདེ་བའང་མིན་པ
+upekkhāṭṭhāniyesu dhammesu gehasitaṃ cetasikaṃ neva sātaṃ nāsātaṃ|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་ཆོས་རྣམས་ལ་ཁྱིམ་ལ་བརྟེན་པའི་སེམས་ཀྱི་བདེ་བའང་མིན་མི་བདེ་བའང་མིན་པ
+upekkhāṭṭhāniyesu saddesu|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་སྒྲ་རྣམས་ལ
+upekkhāṭṭhāniyesu gandhesu|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་དྲི་རྣམས་ལ
+upekkhāṭṭhāniyesu rasesu|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་རོ་རྣམས་ལ
+upekkhāṭṭhāniyesu phoṭṭhabbesu|བཏང་སྙོམས་ཀྱི་གནས་སུ་གྱུར་པའི་རེག་བྱ་རྣམས་ལ
+atthi me attā|བདག་གི་བདག་ཡོད་དོ
+natthi me attā|བདག་གི་བདག་མེད་དོ
+ti vā assa saccato thetato diṭṭhi uppajjati|ཞེས་སམ་དེ་ལ་བདེན་པ་དང་བརྟན་པར་ལྟ་བ་སྐྱེའོ
+ti vā panassa saccato thetato diṭṭhi uppajjati|ཞེས་སམ་ཡང་དེ་ལ་བདེན་པ་དང་བརྟན་པར་ལྟ་བ་སྐྱེའོ
+assa saccato thetato diṭṭhi uppajjati|དེ་ལ་བདེན་པ་དང་བརྟན་པར་ལྟ་བ་སྐྱེའོ
+attanā vā attānaṃ sañjānāmī|བདག་གིས་བདག་ཤེས་སོ
+attanā vā anattānaṃ sañjānāmī|བདག་གིས་བདག་མེད་པ་ཤེས་སོ
+anattanā vā attānaṃ sañjānāmī|བདག་མེད་པས་བདག་ཤེས་སོ
+atha vā panassa evaṃdiṭṭhi hoti|ཡང་ན་དེ་ལ་འདི་ལྟ་བུའི་ལྟ་བ་སྐྱེ་སྟེ
+so me ayaṃ attā vado vedeyyo tatra tatra dīgharattaṃ kalyāṇapāpakānaṃ kammānaṃ vipākaṃ paccanubhoti|བདག་གི་བདག་འདི་སྨྲ་བ་པོ་དང་མྱོང་བ་པོ་ཡིན་ཏེ་དེ་དང་དེར་ཡུན་རིང་དུ་དགེ་སྡིག་གི་ལས་ཀྱི་རྣམ་སྨིན་མྱོང་ངོ
+na so jāto nāhosi|དེ་སྐྱེས་པ་མ་ཡིན་ཞིང་སྔོན་མ་བྱུང
+na so jāto na bhavissati|དེ་སྐྱེས་པ་མ་ཡིན་ཞིང་འབྱུང་བར་མི་འགྱུར
+nicco dhuvo sassato avipariṇāmadhammo|རྟག་པ། བརྟན་པ། ཐེར་ཟུག་པ། འགྱུར་བའི་ཆོས་མེད་པའོ
+tattha katame sattānusayā|དེ་ལ་བག་ལ་ཉལ་བདུན་གང་ཞེ་ན
+kāmarāgānusayo|འདོད་པའི་འདོད་ཆགས་ཀྱི་བག་ལ་ཉལ
+paṭighānusayo|ཁོང་ཁྲོའི་བག་ལ་ཉལ
+mānānusayo|ང་རྒྱལ་གྱི་བག་ལ་ཉལ
+diṭṭhānusayo|ལྟ་བའི་བག་ལ་ཉལ
+vicikicchānusayo|ཐེ་ཚོམ་གྱི་བག་ལ་ཉལ
+bhavarāgānusayo|སྲིད་པའི་འདོད་ཆགས་ཀྱི་བག་ལ་ཉལ
+kāmarāgapariyuṭṭhānaṃ|འདོད་པའི་འདོད་ཆགས་ཀྱི་ཀུན་ནས་ལྡང་བ
+paṭighapariyuṭṭhānaṃ|ཁོང་ཁྲོའི་ཀུན་ནས་ལྡང་བ
+mānapariyuṭṭhānaṃ|ང་རྒྱལ་གྱི་ཀུན་ནས་ལྡང་བ
+diṭṭhipariyuṭṭhānaṃ|ལྟ་བའི་ཀུན་ནས་ལྡང་བ
+vicikicchāpariyuṭṭhānaṃ|ཐེ་ཚོམ་གྱི་ཀུན་ནས་ལྡང་བ
+bhavarāgapariyuṭṭhānaṃ|སྲིད་པའི་འདོད་ཆགས་ཀྱི་ཀུན་ནས་ལྡང་བ
+assaddho hoti|དད་པ་མེད་པ་ཡིན་ནོ
+ahiriko hoti|ངོ་ཚ་མེད་པ་ཡིན་ནོ
+anottappī hoti|ཁྲེལ་མེད་པ་ཡིན་ནོ
+appassuto hoti|ཐོས་པ་ཉུང་བ་ཡིན་ནོ
+kusīto hoti|ལེ་ལོ་ཅན་ཡིན་ནོ
+muṭṭhassatī hoti|དྲན་པ་བརྗེད་ངས་པ་ཡིན་ནོ
+duppañño hoti|ཤེས་རབ་འཆལ་བ་ཡིན་ནོ
+ayaṃ attā rūpī cātumahābhūtiko mātāpettikasambhavo kāyassa bhedā ucchijjati vinassati na hoti paraṃ maraṇā|བདག་འདི་གཟུགས་ཅན། འབྱུང་བ་ཆེན་པོ་བཞི་ལས་བྱུང་བ། ཕ་མ་ལས་སྐྱེས་པ་ཡིན་ཏེ་ལུས་ཞིག་ནས་ཆད་ཅིང་འཇིག་པས་ཤི་བའི་འོག་ཏུ་མེད་དོ
+ettāvatā kho bho|ཀྱེ་དེ་ཙམ་གྱིས་ན
+ayaṃ attā sammā samucchinno hotī|བདག་འདི་ཡང་དག་པར་ཆད་པ་ཡིན་ནོ
+ittheke sato sattassa ucchedaṃ vināsaṃ vibhavaṃ paññapenti|ཞེས་ཁ་ཅིག་ཡོད་པའི་སེམས་ཅན་ཆད་པ་དང་འཇིག་པ་དང་མེད་པར་འགྱུར་བར་འདོགས་སོ
+neso natthī|དེ་མེད་དོ
+ti vadāmi|ཞེས་མི་སྨྲའོ
+ayaṃ attā ettāvatā sammā samucchinno hoti|བདག་འདི་དེ་ཙམ་གྱིས་ཡང་དག་པར་ཆད་པ་ཡིན་པ
+atthi kho bho añño attā dibbo rūpī kāmāvacaro kabaḷīkārabhakkho|ཀྱེ་བདག་གཞན་ལྷའི་གཟུགས་ཅན་འདོད་པ་ན་སྤྱོད་པ་ཁམ་གྱི་ཟས་ཟ་བ་ཡོད་དོ
+taṃ tvaṃ na jānāsi na passasi|དེ་ཁྱོད་ཀྱིས་མི་ཤེས་མི་མཐོང་ངོ
+tamahaṃ jānāmi passāmi|དེ་བདག་གིས་ཤེས་ཤིང་མཐོང་ངོ
+so kho|དེ་ནི
