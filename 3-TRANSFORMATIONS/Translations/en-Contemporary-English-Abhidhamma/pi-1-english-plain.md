@@ -24,7 +24,7 @@ status: draft
 translation_of: BzOXhiRUQM4MOT6affzmO
 text_id: w5I1qppFhuq3ajPKycfZq
 edition_id: iHKzVEoVdYD9V81IKRBn3
-toc_id: P6DIwrO8bwea9waJvJtaN
+toc_id: 8zdTz5p1hrvY0ygeD5EEY
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]
@@ -3533,7 +3533,7 @@ What are indeterminate states? The results of wholesome and unwholesome states, 
 
 ![[1-SOURCES/Text/pi-1.md#^1-584]]
 
-In this context, what is all material form? The four great elements, and the material form derived from the four great elements – this is called all material form. ↩️ All material form is not a root, without roots, dissociated from roots, with conditions, conditioned, material form[^d3], mundane, subject to taints, subject to fetters, subject to knots, ↩️ subject to floods, subject to yokes, subject to hindrances, misapprehended, subject to clinging, subject to defilement, indeterminate, without an object, not a mental factor, ↩️ dissociated from mind, neither a result nor producing results, undefiled but subject to defilement, not among the states with thinking and holding the thought, ↩️ not among the states without thinking and with only holding the thought, without thinking and without holding the thought, not accompanied by rapture, not accompanied by happiness, not accompanied by equanimity, ↩️ to be abandoned neither by seeing nor by development, with no roots to be abandoned by seeing or by development, leading neither to accumulation nor to dispersal, ↩️ of neither a learner nor an adept, limited, of the sense sphere, not of the fine-material sphere, not of the formless sphere, included in the spheres of existence, not among the states not included in the spheres of existence, not fixed, ↩️ not leading out, arisen, knowable by the six kinds of consciousness, impermanent, and overcome by aging.
+Therein, what is all material form? The four great elements, and the material form derived from the four great elements – this is called all material form. ↩️ All material form is not a root, without roots, dissociated from roots, with conditions, conditioned, material form[^d3], mundane, subject to taints, subject to fetters, subject to knots, ↩️ subject to floods, subject to yokes, subject to hindrances, misapprehended, subject to clinging, subject to defilement, indeterminate, without an object, not a mental factor, ↩️ dissociated from mind, neither a result nor producing results, undefiled but subject to defilement, not among the states with thinking and holding the thought, ↩️ not among the states without thinking and with only holding the thought, without thinking and without holding the thought, not accompanied by rapture, not accompanied by happiness, not accompanied by equanimity, ↩️ to be abandoned neither by seeing nor by development, with no roots to be abandoned by seeing or by development, leading neither to accumulation nor to dispersal, ↩️ of neither a learner nor an adept, limited, of the sense sphere, not of the fine-material sphere, not of the formless sphere, included in the spheres of existence, not among the states not included in the spheres of existence, not fixed, ↩️ not leading out, arisen, knowable by the six kinds of consciousness, impermanent, and overcome by aging.
 Thus material form is classified in one way.
 Set of One. ^1-584
 
@@ -5436,15 +5436,15 @@ What are states to be abandoned by seeing? The three fetters – identity view, 
 
 ![[1-SOURCES/Text/pi-1.md#^1-1007]]
 
-In this context, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. They regard feeling as self, or self as possessing feeling, or feeling as in self, or self as in feeling. ↩️ They regard perception as self, or self as possessing perception, or perception as in self, or self as in perception. ↩️ They regard formations as self, or self as possessing formations, or formations as in self, or self as in formations. ↩️ They regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. ↩️ Whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called identity view. ^1-1007
+Of these, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. They regard feeling as self, or self as possessing feeling, or feeling as in self, or self as in feeling. ↩️ They regard perception as self, or self as possessing perception, or perception as in self, or self as in perception. ↩️ They regard formations as self, or self as possessing formations, or formations as in self, or self as in formations. ↩️ They regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. ↩️ Whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called identity view. ^1-1007
 
 ![[1-SOURCES/Text/pi-1.md#^1-1008]]
 
-In this context, what is doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, uncertain and in doubt about the monastic community, ↩️ uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states. ↩️ Whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called doubt. ^1-1008
+Of these, what is doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, uncertain and in doubt about the monastic community, ↩️ uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states. ↩️ Whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called doubt. ^1-1008
 
 ![[1-SOURCES/Text/pi-1.md#^1-1009]]
 
-In this context, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals"; whatever view of this kind there is, ↩️ holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, adherence, ↩️ misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called misapprehension of rules and rituals. ^1-1009
+Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals"; whatever view of this kind there is, ↩️ holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, adherence, ↩️ misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called misapprehension of rules and rituals. ^1-1009
 
 ![[1-SOURCES/Text/pi-1.md#^1-1010]]
 
@@ -5464,15 +5464,15 @@ What are states whose roots are to be abandoned by seeing? The three fetters –
 
 ![[1-SOURCES/Text/pi-1.md#^1-1014]]
 
-In this context, what is identity view …pe… this is called identity view. ^1-1014
+Of these, what is identity view …pe… this is called identity view. ^1-1014
 
 ![[1-SOURCES/Text/pi-1.md#^1-1015]]
 
-In this context, what is doubt …pe… this is called doubt. ^1-1015
+Of these, what is doubt …pe… this is called doubt. ^1-1015
 
 ![[1-SOURCES/Text/pi-1.md#^1-1016]]
 
-In this context, what is misapprehension of rules and rituals …pe… this is called misapprehension of rules and rituals. ^1-1016
+Of these, what is misapprehension of rules and rituals …pe… this is called misapprehension of rules and rituals. ^1-1016
 
 ![[1-SOURCES/Text/pi-1.md#^1-1017]]
 
@@ -5653,78 +5653,78 @@ What are states that are roots? The three wholesome roots, the three unwholesome
 
 ![[1-SOURCES/Text/pi-1.md#^1-1060]]
 
-In this context, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1060
+Of these, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1060
 
 ![[1-SOURCES/Text/pi-1.md#^1-1061]]
 
-In this context, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, ↩️ the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1061
+Of these, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, ↩️ the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1061
 
 ![[1-SOURCES/Text/pi-1.md#^1-1062]]
 
-In this context, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, loving-kindness, being loving, the state of being loving, kindness, being kind, ↩️ the state of being kind, seeking others' welfare, sympathy, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1062
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, loving-kindness, being loving, the state of being loving, kindness, being kind, ↩️ the state of being kind, seeking others' welfare, sympathy, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1062
 
 ![[1-SOURCES/Text/pi-1.md#^1-1063]]
 
-In this context, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, ↩️ knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; ↩️ whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, subtlety, clarity, ↩️ reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, ↩️ the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, right view – this is called non-delusion.
+Of these, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, ↩️ knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; ↩️ whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, subtlety, clarity, ↩️ reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, ↩️ the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, right view – this is called non-delusion.
 These are the three wholesome roots. ^1-1063
 
 ![[1-SOURCES/Text/pi-1.md#^1-1064]]
 
-In this context, what are the three unwholesome roots? Greed, hatred, and delusion. ^1-1064
+Of these, what are the three unwholesome roots? Greed, hatred, and delusion. ^1-1064
 
 ![[1-SOURCES/Text/pi-1.md#^1-1065]]
 
-In this context, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, ↩️ agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, ↩️ concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, intense hankering, ↩️ extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, ↩️ desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for visible forms, craving for sounds, ↩️ craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, ↩️ the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called greed. ^1-1065
+Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, ↩️ agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, ↩️ concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, intense hankering, ↩️ extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, ↩️ desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for visible forms, craving for sounds, ↩️ craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, ↩️ the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called greed. ^1-1065
 
 ![[1-SOURCES/Text/pi-1.md#^1-1066]]
 
-In this context, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; ↩️ annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called hatred. ^1-1066
+Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; ↩️ annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called hatred. ^1-1066
 
 ![[1-SOURCES/Text/pi-1.md#^1-1067]]
 
-In this context, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states; ↩️  lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, ↩️ not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, ↩️ the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called delusion.
+Of these, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states; ↩️ whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, ↩️ not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, ↩️ the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called delusion.
 These are the three unwholesome roots. ^1-1067
 
 ![[1-SOURCES/Text/pi-1.md#^1-1068]]
 
-In this context, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – these are the three indeterminate roots. ^1-1068
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – these are the three indeterminate roots. ^1-1068
 
 ![[1-SOURCES/Text/pi-1.md#^1-1069]]
 
-In this context, what are the nine roots of the sense sphere? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots – these are the nine roots of the sense sphere. ^1-1069
+Of these, what are the nine roots of the sense sphere? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots – these are the nine roots of the sense sphere. ^1-1069
 
 ![[1-SOURCES/Text/pi-1.md#^1-1070]]
 
-In this context, what are the six roots of the fine-material sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the fine-material sphere. ^1-1070
+Of these, what are the six roots of the fine-material sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the fine-material sphere. ^1-1070
 
 ![[1-SOURCES/Text/pi-1.md#^1-1071]]
 
-In this context, what are the six roots of the formless sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the formless sphere. ^1-1071
+Of these, what are the six roots of the formless sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the formless sphere. ^1-1071
 
 ![[1-SOURCES/Text/pi-1.md#^1-1072]]
 
-In this context, what are the six roots not included in the spheres of existence? The three wholesome roots and the three indeterminate roots – these are the six roots not included in the spheres of existence. ^1-1072
+Of these, what are the six roots not included in the spheres of existence? The three wholesome roots and the three indeterminate roots – these are the six roots not included in the spheres of existence. ^1-1072
 
 ![[1-SOURCES/Text/pi-1.md#^1-1073]]
 
-In this context, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1073
+Of these, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1073
 
 ![[1-SOURCES/Text/pi-1.md#^1-1074]]
 
-In this context, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, ↩️ the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1074
+Of these, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, ↩️ the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1074
 
 ![[1-SOURCES/Text/pi-1.md#^1-1075]]
 
-In this context, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating …pe… non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1075
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating …pe… non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1075
 
 ![[1-SOURCES/Text/pi-1.md#^1-1076]]
 
-In this context, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, ↩️ knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; ↩️ whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, ↩️ subtlety, clarity, reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, ↩️ the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, ↩️ right view, the awakening factor of investigation of states, a path factor, included in the path – this is called non-delusion.
+Of these, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, ↩️ knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; ↩️ whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, ↩️ subtlety, clarity, reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, ↩️ the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, ↩️ right view, the awakening factor of investigation of states, a path factor, included in the path – this is called non-delusion.
 These are the three wholesome roots. ^1-1076
 
 ![[1-SOURCES/Text/pi-1.md#^1-1077]]
 
-In this context, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion as the result of wholesome states – ↩️ these are the three indeterminate roots. These are the six roots not included in the spheres of existence – these are states that are roots. ^1-1077
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion as the result of wholesome states – ↩️ these are the three indeterminate roots. These are the six roots not included in the spheres of existence – these are states that are roots. ^1-1077
 
 ![[1-SOURCES/Text/pi-1.md#^1-1078]]
 
@@ -5832,19 +5832,19 @@ What are states that are taints? The four taints – the taint of sensual desire
 
 ![[1-SOURCES/Text/pi-1.md#^1-1103]]
 
-In this context, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the taint of sensual desire. ^1-1103
+Of these, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the taint of sensual desire. ^1-1103
 
 ![[1-SOURCES/Text/pi-1.md#^1-1104]]
 
-In this context, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, ↩️ affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called the taint of becoming. ^1-1104
+Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, ↩️ affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called the taint of becoming. ^1-1104
 
 ![[1-SOURCES/Text/pi-1.md#^1-1105]]
 
-In this context, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death"; whatever view of this kind there is, holding views, the thicket of views, ↩️ the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, adherence, misapprehension, a wrong path, a wrong road, ↩️ wrongness, sectarian ground, upside-down grasping – this is called the taint of views. All wrong view is the taint of views. ^1-1105
+Of these, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death"; whatever view of this kind there is, holding views, the thicket of views, ↩️ the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, adherence, misapprehension, a wrong path, a wrong road, ↩️ wrongness, sectarian ground, upside-down grasping – this is called the taint of views. All wrong view is the taint of views. ^1-1105
 
 ![[1-SOURCES/Text/pi-1.md#^1-1106]]
 
-In this context, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️  lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, ↩️ not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, ↩️ the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the taint of ignorance.
+Of these, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️ whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, ↩️ not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, ↩️ the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the taint of ignorance.
 These are states that are taints. ^1-1106
 
 ![[1-SOURCES/Text/pi-1.md#^1-1107]]
@@ -5900,43 +5900,43 @@ What are states that are fetters? The ten fetters – the fetter of sensual lust
 
 ![[1-SOURCES/Text/pi-1.md#^1-1119]]
 
-In this context, what is the fetter of sensual lust? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the fetter of sensual lust. ^1-1119
+Of these, what is the fetter of sensual lust? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the fetter of sensual lust. ^1-1119
 
 ![[1-SOURCES/Text/pi-1.md#^1-1120]]
 
-In this context, what is the fetter of aversion? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the fetter of aversion. ^1-1120
+Of these, what is the fetter of aversion? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the fetter of aversion. ^1-1120
 
 ![[1-SOURCES/Text/pi-1.md#^1-1121]]
 
-In this context, what is the fetter of conceit? "I am better" is conceit, "I am equal" is conceit, "I am inferior" is conceit. ↩️ Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called the fetter of conceit. ^1-1121
+Of these, what is the fetter of conceit? "I am better" is conceit, "I am equal" is conceit, "I am inferior" is conceit. ↩️ Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called the fetter of conceit. ^1-1121
 
 ![[1-SOURCES/Text/pi-1.md#^1-1122]]
 
-In this context, what is the fetter of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death"; ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, seizing, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called the fetter of views. Except for the fetter of misapprehension of rules and rituals, all wrong view is the fetter of views. ^1-1122
+Of these, what is the fetter of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death"; ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, seizing, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called the fetter of views. Except for the fetter of misapprehension of rules and rituals, all wrong view is the fetter of views. ^1-1122
 
 ![[1-SOURCES/Text/pi-1.md#^1-1123]]
 
-In this context, what is the fetter of doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states: ↩️ whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called the fetter of doubt. ^1-1123
+Of these, what is the fetter of doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states: ↩️ whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called the fetter of doubt. ^1-1123
 
 ![[1-SOURCES/Text/pi-1.md#^1-1124]]
 
-In this context, what is the fetter of misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals"; ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the fetter of misapprehension of rules and rituals. ^1-1124
+Of these, what is the fetter of misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals"; ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the fetter of misapprehension of rules and rituals. ^1-1124
 
 ![[1-SOURCES/Text/pi-1.md#^1-1125]]
 
-In this context, what is the fetter of lust for becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, ↩️ affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called the fetter of lust for becoming. ^1-1125
+Of these, what is the fetter of lust for becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, ↩️ affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called the fetter of lust for becoming. ^1-1125
 
 ![[1-SOURCES/Text/pi-1.md#^1-1126]]
 
-In this context, what is the fetter of envy? Whatever, regarding the gain, honour, respect, reverence, salutation, ↩️ and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – this is called the fetter of envy. ^1-1126
+Of these, what is the fetter of envy? Whatever, regarding the gain, honour, respect, reverence, salutation, ↩️ and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – this is called the fetter of envy. ^1-1126
 
 ![[1-SOURCES/Text/pi-1.md#^1-1127]]
 
-In this context, what is the fetter of stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of being stingy, ↩️ meanness, miserliness, tight-fistedness, tightness of mind – this is called the fetter of stinginess. ^1-1127
+Of these, what is the fetter of stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of being stingy, ↩️ meanness, miserliness, tight-fistedness, tightness of mind – this is called the fetter of stinginess. ^1-1127
 
 ![[1-SOURCES/Text/pi-1.md#^1-1128]]
 
-In this context, what is the fetter of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️  lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, ↩️ not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, ↩️ the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the fetter of ignorance.
+Of these, what is the fetter of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️ whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, ↩️ not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, ↩️ the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the fetter of ignorance.
 These are states that are fetters. ^1-1128
 
 ![[1-SOURCES/Text/pi-1.md#^1-1129]]
@@ -5991,19 +5991,19 @@ What are states that are knots? The four knots – the mental-body knot of covet
 
 ![[1-SOURCES/Text/pi-1.md#^1-1141]]
 
-In this context, what is the mental-body knot of covetousness? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, ↩️ intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, ↩️ the undergrowth, intimacy, affection, concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, ↩️ hope for life, hankering, intense hankering, extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, ↩️ unrighteous lust, lawless greed, liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, ↩️ craving for cessation, craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, ↩️ covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called the mental-body knot of covetousness. ^1-1141
+Of these, what is the mental-body knot of covetousness? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, ↩️ intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, ↩️ the undergrowth, intimacy, affection, concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, ↩️ hope for life, hankering, intense hankering, extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, ↩️ unrighteous lust, lawless greed, liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, ↩️ craving for cessation, craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, ↩️ covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called the mental-body knot of covetousness. ^1-1141
 
 ![[1-SOURCES/Text/pi-1.md#^1-1142]]
 
-In this context, what is the mental-body knot of ill will? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the mental-body knot of ill will. ^1-1142
+Of these, what is the mental-body knot of ill will? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the mental-body knot of ill will. ^1-1142
 
 ![[1-SOURCES/Text/pi-1.md#^1-1143]]
 
-In this context, what is the mental-body knot of misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the mental-body knot of misapprehension of rules and rituals. ^1-1143
+Of these, what is the mental-body knot of misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the mental-body knot of misapprehension of rules and rituals. ^1-1143
 
 ![[1-SOURCES/Text/pi-1.md#^1-1144]]
 
-In this context, what is the mental-body knot of dogmatic belief that this alone is true? "The world is eternal; only this is true, anything else is false"; ↩️ or "the world is not eternal; only this is true, anything else is false"; or "the world has an end; only this is true, anything else is false"; ↩️ or "the world has no end; only this is true, anything else is false"; or "the soul and the body are the same thing; only this is true, anything else is false"; ↩️ or "the soul is one thing and the body another; only this is true, anything else is false"; or "the Tathāgata exists after death; only this is true, anything else is false"; ↩️ or "the Tathāgata does not exist after death; only this is true, anything else is false"; or "the Tathāgata both exists and does not exist after death; ↩️ only this is true, anything else is false"; or "the Tathāgata neither exists nor does not exist after death; only this is true, anything else is false": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the mental-body knot of dogmatic belief that this alone is true. ↩️ Except for the mental-body knot of misapprehension of rules and rituals, all wrong view is the mental-body knot of dogmatic belief that this alone is true.
+Of these, what is the mental-body knot of dogmatic belief that this alone is true? "The world is eternal; only this is true, anything else is false"; ↩️ or "the world is not eternal; only this is true, anything else is false"; or "the world has an end; only this is true, anything else is false"; ↩️ or "the world has no end; only this is true, anything else is false"; or "the soul and the body are the same thing; only this is true, anything else is false"; ↩️ or "the soul is one thing and the body another; only this is true, anything else is false"; or "the Tathāgata exists after death; only this is true, anything else is false"; ↩️ or "the Tathāgata does not exist after death; only this is true, anything else is false"; or "the Tathāgata both exists and does not exist after death; ↩️ only this is true, anything else is false"; or "the Tathāgata neither exists nor does not exist after death; only this is true, anything else is false": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the mental-body knot of dogmatic belief that this alone is true. ↩️ Except for the mental-body knot of misapprehension of rules and rituals, all wrong view is the mental-body knot of dogmatic belief that this alone is true.
 These are states that are knots. ^1-1144
 
 ![[1-SOURCES/Text/pi-1.md#^1-1145]]
@@ -6070,43 +6070,43 @@ What are states that are hindrances? The six hindrances – the hindrance of sen
 
 ![[1-SOURCES/Text/pi-1.md#^1-1159]]
 
-In this context, what is the hindrance of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the hindrance of sensual desire. ^1-1159
+Of these, what is the hindrance of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the hindrance of sensual desire. ^1-1159
 
 ![[1-SOURCES/Text/pi-1.md#^1-1160]]
 
-In this context, what is the hindrance of ill will? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the hindrance of ill will. ^1-1160
+Of these, what is the hindrance of ill will? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called the hindrance of ill will. ^1-1160
 
 ![[1-SOURCES/Text/pi-1.md#^1-1161]]
 
-In this context, what is the hindrance of sloth and torpor? There is sloth, there is torpor. ^1-1161
+Of these, what is the hindrance of sloth and torpor? There is sloth, there is torpor. ^1-1161
 
 ![[1-SOURCES/Text/pi-1.md#^1-1162]]
 
-In this context, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ↩️ being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called sloth. ^1-1162
+Of these, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ↩️ being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called sloth. ^1-1162
 
 ![[1-SOURCES/Text/pi-1.md#^1-1163]]
 
-In this context, what is torpor? Whatever in the mental body is indisposition, unworkability, enveloping, complete enveloping, inner confinement, torpor, sleep, drowsiness, sleep, sleeping, ↩️ the state of being asleep – this is called torpor. Thus this is sloth, and this is torpor – this is called the hindrance of sloth and torpor. ^1-1163
+Of these, what is torpor? Whatever in the mental body is indisposition, unworkability, enveloping, complete enveloping, inner confinement, torpor, sleep, drowsiness, sleep, sleeping, ↩️ the state of being asleep – this is called torpor. Thus this is sloth, and this is torpor – this is called the hindrance of sloth and torpor. ^1-1163
 
 ![[1-SOURCES/Text/pi-1.md#^1-1164]]
 
-In this context, what is the hindrance of restlessness and remorse? There is restlessness, there is remorse. ^1-1164
+Of these, what is the hindrance of restlessness and remorse? There is restlessness, there is remorse. ^1-1164
 
 ![[1-SOURCES/Text/pi-1.md#^1-1165]]
 
-In this context, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called restlessness. ^1-1165
+Of these, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called restlessness. ^1-1165
 
 ![[1-SOURCES/Text/pi-1.md#^1-1166]]
 
-In this context, what is remorse? Perceiving what is not allowable as allowable, perceiving what is allowable as not allowable, perceiving what is blameless as blameworthy, perceiving what is blameworthy as blameless. ↩️ Whatever remorse of this kind there is, being remorseful, the state of being remorseful, regret of mind, mental scratching – ↩️ this is called remorse. Thus this is restlessness, and this is remorse – this is called the hindrance of restlessness and remorse. ^1-1166
+Of these, what is remorse? Perceiving what is not allowable as allowable, perceiving what is allowable as not allowable, perceiving what is blameless as blameworthy, perceiving what is blameworthy as blameless. ↩️ Whatever remorse of this kind there is, being remorseful, the state of being remorseful, regret of mind, mental scratching – ↩️ this is called remorse. Thus this is restlessness, and this is remorse – this is called the hindrance of restlessness and remorse. ^1-1166
 
 ![[1-SOURCES/Text/pi-1.md#^1-1167]]
 
-In this context, what is the hindrance of doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states. ↩️ Whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called the hindrance of doubt. ^1-1167
+Of these, what is the hindrance of doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states. ↩️ Whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, ↩️ hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called the hindrance of doubt. ^1-1167
 
 ![[1-SOURCES/Text/pi-1.md#^1-1168]]
 
-In this context, what is the hindrance of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️  lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, ↩️ not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, ↩️ the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the hindrance of ignorance.
+Of these, what is the hindrance of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: ↩️ whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, ↩️ not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, ↩️ the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the hindrance of ignorance.
 These are states that are hindrances. ^1-1168
 
 ![[1-SOURCES/Text/pi-1.md#^1-1169]]
@@ -6161,7 +6161,7 @@ What are states that are misapprehensions? Misapprehension by view. ^1-1180
 
 ![[1-SOURCES/Text/pi-1.md#^1-1181]]
 
-In this context, what is misapprehension by view? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, fixation, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called misapprehension by view. All wrong view is misapprehension by view.
+Therein, what is misapprehension by view? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ↩️ or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", ↩️ or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, fixation, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called misapprehension by view. All wrong view is misapprehension by view.
 These are states that are misapprehensions. ^1-1181
 
 ![[1-SOURCES/Text/pi-1.md#^1-1182]]
@@ -6322,19 +6322,19 @@ What are states that are kinds of clinging? The four kinds of clinging – cling
 
 ![[1-SOURCES/Text/pi-1.md#^1-1220]]
 
-In this context, what is clinging to sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called clinging to sensual pleasures. ^1-1220
+Of these, what is clinging to sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ↩️ sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called clinging to sensual pleasures. ^1-1220
 
 ![[1-SOURCES/Text/pi-1.md#^1-1221]]
 
-In this context, what is clinging to views? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ↩️ this world does not exist, the other world does not exist; there is no mother, there is no father; there are no spontaneously reborn beings; ↩️ there are no ascetics and brahmins in the world who have gone rightly[^d5] and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known" – ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, fixation, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called clinging to views. Except for clinging to rules and rituals and clinging to a doctrine of self, all wrong view is clinging to views. ^1-1221
+Of these, what is clinging to views? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ↩️ this world does not exist, the other world does not exist; there is no mother, there is no father; there are no spontaneously reborn beings; ↩️ there are no ascetics and brahmins in the world who have gone rightly[^d5] and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known" – ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, ↩️ grasping, fixation, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – ↩️ this is called clinging to views. Except for clinging to rules and rituals and clinging to a doctrine of self, all wrong view is clinging to views. ^1-1221
 
 ![[1-SOURCES/Text/pi-1.md#^1-1222]]
 
-In this context, what is clinging to rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called clinging to rules and rituals. ^1-1222
+Of these, what is clinging to rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called clinging to rules and rituals. ^1-1222
 
 ![[1-SOURCES/Text/pi-1.md#^1-1223]]
 
-In this context, what is clinging to a doctrine of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, ↩️ regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… ↩️ they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. ↩️ Whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called clinging to a doctrine of self.
+Of these, what is clinging to a doctrine of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, ↩️ regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… ↩️ they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. ↩️ Whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called clinging to a doctrine of self.
 These are states that are kinds of clinging. ^1-1223
 
 ![[1-SOURCES/Text/pi-1.md#^1-1224]]
@@ -6390,43 +6390,43 @@ What are states that are defilements? The ten bases of defilement – greed, hat
 
 ![[1-SOURCES/Text/pi-1.md#^1-1236]]
 
-In this context, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, ↩️ agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, ↩️ concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, intense hankering, ↩️ extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, ↩️ desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for visible forms, craving for sounds, ↩️ craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, ↩️ the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called greed. ^1-1236
+Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, ↩️ agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, ↩️ concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, intense hankering, ↩️ extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, ↩️ desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for visible forms, craving for sounds, ↩️ craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, ↩️ the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, ↩️ Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called greed. ^1-1236
 
 ![[1-SOURCES/Text/pi-1.md#^1-1237]]
 
-In this context, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; ↩️ annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called hatred. ^1-1237
+Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; ↩️ annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; ↩️ annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. ↩️ Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, ↩️ malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, ↩️ hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called hatred. ^1-1237
 
 ![[1-SOURCES/Text/pi-1.md#^1-1238]]
 
-In this context, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states. ↩️  lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, ↩️ not considering impartially, not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, ↩️ the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called delusion. ^1-1238
+Of these, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states. ↩️ Whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, ↩️ not considering impartially, not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, ↩️ the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called delusion. ^1-1238
 
 ![[1-SOURCES/Text/pi-1.md#^1-1239]]
 
-In this context, what is conceit? "I am better" is conceit, "I am equal" is conceit, "I am inferior" is conceit; ↩️ whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called conceit. ^1-1239
+Of these, what is conceit? "I am better" is conceit, "I am equal" is conceit, "I am inferior" is conceit; ↩️ whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called conceit. ^1-1239
 
 ![[1-SOURCES/Text/pi-1.md#^1-1240]]
 
-In this context, what is view? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", or "the soul and the body are the same thing", ↩️ or "the soul is one thing and the body another", or "the Tathāgata exists after death", ↩️ or "the Tathāgata does not exist after death", or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called view. All wrong view is view. ^1-1240
+Of these, what is view? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", or "the soul and the body are the same thing", ↩️ or "the soul is one thing and the body another", or "the Tathāgata exists after death", ↩️ or "the Tathāgata does not exist after death", or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death": ↩️ whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, fixation, ↩️ adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called view. All wrong view is view. ^1-1240
 
 ![[1-SOURCES/Text/pi-1.md#^1-1241]]
 
-In this context, what is doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states: ↩️ whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, ↩️ failure to take a definite stand, hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called doubt. ^1-1241
+Of these, what is doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, ↩️ uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, ↩️ uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states: ↩️ whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, ↩️ failure to take a definite stand, hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called doubt. ^1-1241
 
 ![[1-SOURCES/Text/pi-1.md#^1-1242]]
 
-In this context, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ↩️ being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called sloth. ^1-1242
+Of these, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ↩️ being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called sloth. ^1-1242
 
 ![[1-SOURCES/Text/pi-1.md#^1-1243]]
 
-In this context, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called restlessness. ^1-1243
+Of these, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called restlessness. ^1-1243
 
 ![[1-SOURCES/Text/pi-1.md#^1-1244]]
 
-In this context, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called shamelessness. ^1-1244
+Of these, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called shamelessness. ^1-1244
 
 ![[1-SOURCES/Text/pi-1.md#^1-1245]]
 
-In this context, what is fearlessness of wrongdoing? Not fearing what one should fear, ↩️ not fearing to engage in bad, unwholesome states – this is called fearlessness of wrongdoing.
+Of these, what is fearlessness of wrongdoing? Not fearing what one should fear, ↩️ not fearing to engage in bad, unwholesome states – this is called fearlessness of wrongdoing.
 These are states that are defilements. ^1-1245
 
 ![[1-SOURCES/Text/pi-1.md#^1-1246]]
@@ -6497,15 +6497,15 @@ What are states to be abandoned by seeing? The three fetters – identity view, 
 
 ![[1-SOURCES/Text/pi-1.md#^1-1262]]
 
-In this context, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, ↩️ or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called identity view. ^1-1262
+Of these, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, ↩️ or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called identity view. ^1-1262
 
 ![[1-SOURCES/Text/pi-1.md#^1-1263]]
 
-In this context, what is doubt? One is uncertain and in doubt about the Teacher …pe… stiffness of mind, mental scratching – this is called doubt. ^1-1263
+Of these, what is doubt? One is uncertain and in doubt about the Teacher …pe… stiffness of mind, mental scratching – this is called doubt. ^1-1263
 
 ![[1-SOURCES/Text/pi-1.md#^1-1264]]
 
-In this context, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called misapprehension of rules and rituals. These three fetters; the defilements that occur together with them; ↩️ the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states to be abandoned by seeing. ^1-1264
+Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called misapprehension of rules and rituals. These three fetters; the defilements that occur together with them; ↩️ the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states to be abandoned by seeing. ^1-1264
 
 ![[1-SOURCES/Text/pi-1.md#^1-1265]]
 
@@ -6525,15 +6525,15 @@ What are states whose roots are to be abandoned by seeing? The three fetters –
 
 ![[1-SOURCES/Text/pi-1.md#^1-1269]]
 
-In this context, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, ↩️ or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called identity view. ^1-1269
+Of these, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ↩️ who does not see good people and is unskilled and undisciplined in the teaching of good people, regards material form as self, or self as possessing material form, ↩️ or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, ↩️ or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called identity view. ^1-1269
 
 ![[1-SOURCES/Text/pi-1.md#^1-1270]]
 
-In this context, what is doubt? One is uncertain and in doubt about the Teacher …pe… stiffness of mind, mental scratching – this is called doubt. ^1-1270
+Of these, what is doubt? One is uncertain and in doubt about the Teacher …pe… stiffness of mind, mental scratching – this is called doubt. ^1-1270
 
 ![[1-SOURCES/Text/pi-1.md#^1-1271]]
 
-In this context, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called misapprehension of rules and rituals. ↩️ These three fetters; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; ↩️ and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ↩️ The three fetters – identity view, doubt, and misapprehension of rules and rituals – these are states to be abandoned by seeing. ↩️ Greed, hatred, and delusion that occur together with them – these are states that are roots to be abandoned by seeing. The defilements that occur together with them; the aggregate of feeling …pe… ↩️ the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ^1-1271
+Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called misapprehension of rules and rituals. ↩️ These three fetters; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; ↩️ and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ↩️ The three fetters – identity view, doubt, and misapprehension of rules and rituals – these are states to be abandoned by seeing. ↩️ Greed, hatred, and delusion that occur together with them – these are states that are roots to be abandoned by seeing. The defilements that occur together with them; the aggregate of feeling …pe… ↩️ the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ^1-1271
 
 ![[1-SOURCES/Text/pi-1.md#^1-1272]]
 
@@ -6716,235 +6716,235 @@ What are states that are designations? Whatever, for particular states, is a rec
 
 ![[1-SOURCES/Text/pi-1.md#^1-1316]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, the aggregate of formations, the aggregate of consciousness, and the unconditioned element – this is called mentality. ^1-1316
+Therein, what is mentality? The aggregate of feeling, the aggregate of perception, the aggregate of formations, the aggregate of consciousness, and the unconditioned element – this is called mentality. ^1-1316
 
 ![[1-SOURCES/Text/pi-1.md#^1-1317]]
 
-In this context, what is material form? The four great elements, and the material form derived from the four great elements – this is called material form. ^1-1317
+Therein, what is material form? The four great elements, and the material form derived from the four great elements – this is called material form. ^1-1317
 
 ![[1-SOURCES/Text/pi-1.md#^1-1318]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called ignorance. ^1-1318
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called ignorance. ^1-1318
 
 ![[1-SOURCES/Text/pi-1.md#^1-1319]]
 
-In this context, what is craving for becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called craving for becoming. ^1-1319
+Therein, what is craving for becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called craving for becoming. ^1-1319
 
 ![[1-SOURCES/Text/pi-1.md#^1-1320]]
 
-In this context, what is the view of becoming? "The self and the world will exist"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of becoming. ^1-1320
+Therein, what is the view of becoming? "The self and the world will exist"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of becoming. ^1-1320
 
 ![[1-SOURCES/Text/pi-1.md#^1-1321]]
 
-In this context, what is the view of non-becoming? "The self and the world will not exist"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of non-becoming. ^1-1321
+Therein, what is the view of non-becoming? "The self and the world will not exist"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of non-becoming. ^1-1321
 
 ![[1-SOURCES/Text/pi-1.md#^1-1322]]
 
-In this context, what is the eternalist view? "The self and the world are eternal"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the eternalist view. ^1-1322
+Therein, what is the eternalist view? "The self and the world are eternal"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the eternalist view. ^1-1322
 
 ![[1-SOURCES/Text/pi-1.md#^1-1323]]
 
-In this context, what is the annihilationist view? "The self and the world will be annihilated"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the annihilationist view. ^1-1323
+Therein, what is the annihilationist view? "The self and the world will be annihilated"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the annihilationist view. ^1-1323
 
 ![[1-SOURCES/Text/pi-1.md#^1-1324]]
 
-In this context, what is the view that there is an end? "The self and the world have an end"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is an end. ^1-1324
+Therein, what is the view that there is an end? "The self and the world have an end"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is an end. ^1-1324
 
 ![[1-SOURCES/Text/pi-1.md#^1-1325]]
 
-In this context, what is the view that there is no end? "The self and the world have no end"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is no end. ^1-1325
+Therein, what is the view that there is no end? "The self and the world have no end"; ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is no end. ^1-1325
 
 ![[1-SOURCES/Text/pi-1.md#^1-1326]]
 
-In this context, what is the view concerning the past? Whatever view arises concerning the past, holding views …pe… ↩️ upside-down grasping – this is called the view concerning the past. ^1-1326
+Therein, what is the view concerning the past? Whatever view arises concerning the past, holding views …pe… ↩️ upside-down grasping – this is called the view concerning the past. ^1-1326
 
 ![[1-SOURCES/Text/pi-1.md#^1-1327]]
 
-In this context, what is the view concerning the future? Whatever view arises concerning the future, holding views …pe… ↩️ upside-down grasping – this is called the view concerning the future. ^1-1327
+Therein, what is the view concerning the future? Whatever view arises concerning the future, holding views …pe… ↩️ upside-down grasping – this is called the view concerning the future. ^1-1327
 
 ![[1-SOURCES/Text/pi-1.md#^1-1328]]
 
-In this context, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called shamelessness. ^1-1328
+Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called shamelessness. ^1-1328
 
 ![[1-SOURCES/Text/pi-1.md#^1-1329]]
 
-In this context, what is fearlessness of wrongdoing? Not fearing what one should fear, ↩️ not fearing to engage in bad, unwholesome states – this is called fearlessness of wrongdoing. ^1-1329
+Therein, what is fearlessness of wrongdoing? Not fearing what one should fear, ↩️ not fearing to engage in bad, unwholesome states – this is called fearlessness of wrongdoing. ^1-1329
 
 ![[1-SOURCES/Text/pi-1.md#^1-1330]]
 
-In this context, what is moral shame? Being ashamed of what one should be ashamed of, being ashamed of engaging in bad, unwholesome states – this is called moral shame. ^1-1330
+Therein, what is moral shame? Being ashamed of what one should be ashamed of, being ashamed of engaging in bad, unwholesome states – this is called moral shame. ^1-1330
 
 ![[1-SOURCES/Text/pi-1.md#^1-1331]]
 
-In this context, what is fear of wrongdoing? Fearing what one should fear, fearing to engage in bad, unwholesome states – this is called fear of wrongdoing. ^1-1331
+Therein, what is fear of wrongdoing? Fearing what one should fear, fearing to engage in bad, unwholesome states – this is called fear of wrongdoing. ^1-1331
 
 ![[1-SOURCES/Text/pi-1.md#^1-1332]]
 
-In this context, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, ↩️ delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called being hard to correct. ^1-1332
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, ↩️ delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called being hard to correct. ^1-1332
 
 ![[1-SOURCES/Text/pi-1.md#^1-1333]]
 
-In this context, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ↩️ associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having bad friends. ^1-1333
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ↩️ associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having bad friends. ^1-1333
 
 ![[1-SOURCES/Text/pi-1.md#^1-1334]]
 
-In this context, what is being easy to correct? When one is spoken to in accordance with the teaching, tractability, compliance, being easy to correct, not taking the opposite side, ↩️ no delight in opposing, respect, regard, the state of regarding, deference – this is called being easy to correct. ^1-1334
+Therein, what is being easy to correct? When one is spoken to in accordance with the teaching, tractability, compliance, being easy to correct, not taking the opposite side, ↩️ no delight in opposing, respect, regard, the state of regarding, deference – this is called being easy to correct. ^1-1334
 
 ![[1-SOURCES/Text/pi-1.md#^1-1335]]
 
-In this context, what is having good friends? There are those persons who have faith, are virtuous, have much learning, are generous, and are wise; ↩️ associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having good friends. ^1-1335
+Therein, what is having good friends? There are those persons who have faith, are virtuous, have much learning, are generous, and are wise; ↩️ associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having good friends. ^1-1335
 
 ![[1-SOURCES/Text/pi-1.md#^1-1336]]
 
-In this context, what is skill regarding offences? The five classes of offences are offences, and the seven classes of offences are offences. ↩️ Whatever, regarding those offences, is skill regarding offences, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill regarding offences. ^1-1336
+Therein, what is skill regarding offences? The five classes of offences are offences, and the seven classes of offences are offences. ↩️ Whatever, regarding those offences, is skill regarding offences, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill regarding offences. ^1-1336
 
 ![[1-SOURCES/Text/pi-1.md#^1-1337]]
 
-In this context, what is skill in emerging from offences? Whatever is skill in emerging from those offences, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in emerging from offences. ^1-1337
+Therein, what is skill in emerging from offences? Whatever is skill in emerging from those offences, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in emerging from offences. ^1-1337
 
 ![[1-SOURCES/Text/pi-1.md#^1-1338]]
 
-In this context, what is skill in meditative attainments? There is a meditative attainment with thinking and holding the thought, there is a meditative attainment without thinking and with only holding the thought, ↩️ there is a meditative attainment without thinking and without holding the thought. Whatever, regarding those meditative attainments, is skill in meditative attainments, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in meditative attainments. ^1-1338
+Therein, what is skill in meditative attainments? There is a meditative attainment with thinking and holding the thought, there is a meditative attainment without thinking and with only holding the thought, ↩️ there is a meditative attainment without thinking and without holding the thought. Whatever, regarding those meditative attainments, is skill in meditative attainments, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in meditative attainments. ^1-1338
 
 ![[1-SOURCES/Text/pi-1.md#^1-1339]]
 
-In this context, what is skill in emerging from meditative attainments? Whatever is skill in emerging from those meditative attainments, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in emerging from meditative attainments. ^1-1339
+Therein, what is skill in emerging from meditative attainments? Whatever is skill in emerging from those meditative attainments, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in emerging from meditative attainments. ^1-1339
 
 ![[1-SOURCES/Text/pi-1.md#^1-1340]]
 
-In this context, what is skill in the elements? The eighteen elements: the eye element, the visible-form element, the eye-consciousness element, ↩️ the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, ↩️ the body element, the tangible element, the body-consciousness element, the mind element, the mind-object element, and the mind-consciousness element. ↩️ Whatever, regarding those elements, is skill in the elements, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the elements. ^1-1340
+Therein, what is skill in the elements? The eighteen elements: the eye element, the visible-form element, the eye-consciousness element, ↩️ the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, ↩️ the body element, the tangible element, the body-consciousness element, the mind element, the mind-object element, and the mind-consciousness element. ↩️ Whatever, regarding those elements, is skill in the elements, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the elements. ^1-1340
 
 ![[1-SOURCES/Text/pi-1.md#^1-1341]]
 
-In this context, what is skill in attention? Whatever, regarding those elements, is skill in attention, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in attention. ^1-1341
+Therein, what is skill in attention? Whatever, regarding those elements, is skill in attention, wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view – this is called skill in attention. ^1-1341
 
 ![[1-SOURCES/Text/pi-1.md#^1-1342]]
 
-In this context, what is skill in the sense bases? The twelve sense bases – the eye base, the visible-form base, the ear base, the sound base, the nose base, ↩️ the smell base, the tongue base, the taste base, the body base, the tangible base, the mind base, and the mind-object base. ↩️ Whatever, regarding those sense bases, is skill in the sense bases, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the sense bases. ^1-1342
+Therein, what is skill in the sense bases? The twelve sense bases – the eye base, the visible-form base, the ear base, the sound base, the nose base, ↩️ the smell base, the tongue base, the taste base, the body base, the tangible base, the mind base, and the mind-object base. ↩️ Whatever, regarding those sense bases, is skill in the sense bases, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the sense bases. ^1-1342
 
 ![[1-SOURCES/Text/pi-1.md#^1-1343]]
 
-In this context, what is skill in dependent origination? "With ignorance as condition there are formations; with formations as condition there is consciousness; ↩️ with consciousness as condition there are mentality and material form; with mentality and material form as condition there are the six sense bases; with the six sense bases as condition there is contact; with contact as condition there is feeling; ↩️ with feeling as condition there is craving; with craving as condition there is clinging; with clinging as condition there is becoming; with becoming as condition there is birth; ↩️ with birth as condition, aging and death, sorrow, lamentation, pain, displeasure, and despair come to be. Such is the origin of this whole mass of suffering." ↩️ Whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in dependent origination. ^1-1343
+Therein, what is skill in dependent origination? "With ignorance as condition there are formations; with formations as condition there is consciousness; ↩️ with consciousness as condition there are mentality and material form; with mentality and material form as condition there are the six sense bases; with the six sense bases as condition there is contact; with contact as condition there is feeling; ↩️ with feeling as condition there is craving; with craving as condition there is clinging; with clinging as condition there is becoming; with becoming as condition there is birth; ↩️ with birth as condition, aging and death, sorrow, lamentation, pain, displeasure, and despair come to be. Such is the origin of this whole mass of suffering." ↩️ Whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in dependent origination. ^1-1343
 
 ![[1-SOURCES/Text/pi-1.md#^1-1344]]
 
-In this context, what is skill in what is possible? "When certain states are causes and conditions for the arising[^d7] of certain other states, each such case is possible"; ↩️ whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is possible. ^1-1344
+Therein, what is skill in what is possible? "When certain states are causes and conditions for the arising[^d7] of certain other states, each such case is possible"; ↩️ whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is possible. ^1-1344
 
 ![[1-SOURCES/Text/pi-1.md#^1-1345]]
 
-In this context, what is skill in what is impossible? "When certain states are not causes and not conditions for the arising of certain other states, each such case is impossible"; ↩️ whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is impossible. ^1-1345
+Therein, what is skill in what is impossible? "When certain states are not causes and not conditions for the arising of certain other states, each such case is impossible"; ↩️ whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is impossible. ^1-1345
 
 ![[1-SOURCES/Text/pi-1.md#^1-1346]]
 
-In this context, what is straightforwardness? Whatever is being straightforward, freedom from deviousness, freedom from crookedness, freedom from twistedness – this is called straightforwardness. ^1-1346
+Therein, what is straightforwardness? Whatever is being straightforward, freedom from deviousness, freedom from crookedness, freedom from twistedness – this is called straightforwardness. ^1-1346
 
 ![[1-SOURCES/Text/pi-1.md#^1-1347]]
 
-In this context, what is mildness? Whatever is pliancy, softness, freedom from hardness, freedom from rigidity, humility of mind – this is called mildness. ^1-1347
+Therein, what is mildness? Whatever is pliancy, softness, freedom from hardness, freedom from rigidity, humility of mind – this is called mildness. ^1-1347
 
 ![[1-SOURCES/Text/pi-1.md#^1-1348]]
 
-In this context, what is patience? Whatever is patience, forbearance, endurance, non-ferocity, non-abusiveness, contentment of mind – this is called patience. ^1-1348
+Therein, what is patience? Whatever is patience, forbearance, endurance, non-ferocity, non-abusiveness, contentment of mind – this is called patience. ^1-1348
 
 ![[1-SOURCES/Text/pi-1.md#^1-1349]]
 
-In this context, what is gentleness? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called gentleness. All restraint through moral discipline is gentleness. ^1-1349
+Therein, what is gentleness? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called gentleness. All restraint through moral discipline is gentleness. ^1-1349
 
 ![[1-SOURCES/Text/pi-1.md#^1-1350]]
 
-In this context, what is courtesy? Giving up the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, ↩️ and not conducive to concentration, one speaks the kind of speech that is blameless, pleasant to the ear, lovable, going to the heart, polite, liked by many people, and pleasing to many people; ↩️ whatever in that is smooth speech, courteous speech, non-harsh speech – this is called courtesy. ^1-1350
+Therein, what is courtesy? Giving up the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, ↩️ and not conducive to concentration, one speaks the kind of speech that is blameless, pleasant to the ear, lovable, going to the heart, polite, liked by many people, and pleasing to many people; ↩️ whatever in that is smooth speech, courteous speech, non-harsh speech – this is called courtesy. ^1-1350
 
 ![[1-SOURCES/Text/pi-1.md#^1-1351]]
 
-In this context, what is hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. ↩️ Here, someone is hospitable either through hospitality with material things or through hospitality with the teaching – this is called hospitality. ^1-1351
+Therein, what is hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. ↩️ Here, someone is hospitable either through hospitality with material things or through hospitality with the teaching – this is called hospitality. ^1-1351
 
 ![[1-SOURCES/Text/pi-1.md#^1-1352]]
 
-In this context, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, ↩️ they do not practise to restrain it, they do not guard the eye faculty, they do not undertake restraint of the eye faculty. ↩️ On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… ↩️ on touching a tangible with the body …pe… on knowing a mind-object with the mind, they grasp at its appearance and grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, ↩️ they do not practise to restrain it, they do not guard the faculty of mind, they do not undertake restraint of the faculty of mind. ↩️ Whatever lack of guarding, lack of protecting, lack of watching, lack of restraint of these six faculties there is – this is called failure to guard the doors of the faculties. ^1-1352
+Therein, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, ↩️ they do not practise to restrain it, they do not guard the eye faculty, they do not undertake restraint of the eye faculty. ↩️ On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… ↩️ on touching a tangible with the body …pe… on knowing a mind-object with the mind, they grasp at its appearance and grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, ↩️ they do not practise to restrain it, they do not guard the faculty of mind, they do not undertake restraint of the faculty of mind. ↩️ Whatever lack of guarding, lack of protecting, lack of watching, lack of restraint of these six faculties there is – this is called failure to guard the doors of the faculties. ^1-1352
 
 ![[1-SOURCES/Text/pi-1.md#^1-1353]]
 
-In this context, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. ↩️ Whatever lack of contentment, not knowing moderation, lack of reflection in eating there is in that – this is called not knowing moderation in eating. ^1-1353
+Therein, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. ↩️ Whatever lack of contentment, not knowing moderation, lack of reflection in eating there is in that – this is called not knowing moderation in eating. ^1-1353
 
 ![[1-SOURCES/Text/pi-1.md#^1-1354]]
 
-In this context, what is guarding the doors of the faculties? Here, someone, on seeing a visible form with the eye, does not grasp at its appearance or grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, ↩️ they practise to restrain it, they guard the eye faculty, they undertake restraint of the eye faculty. ↩️ On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… ↩️ on touching a tangible with the body …pe… on knowing a mind-object with the mind, they do not grasp at its appearance or grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, ↩️ they practise to restrain it, they guard the faculty of mind, they undertake restraint of the faculty of mind. ↩️ Whatever guarding, protecting, watching, restraint of these six faculties there is – this is called guarding the doors of the faculties. ^1-1354
+Therein, what is guarding the doors of the faculties? Here, someone, on seeing a visible form with the eye, does not grasp at its appearance or grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, ↩️ they practise to restrain it, they guard the eye faculty, they undertake restraint of the eye faculty. ↩️ On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… ↩️ on touching a tangible with the body …pe… on knowing a mind-object with the mind, they do not grasp at its appearance or grasp at its details. ↩️ Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, ↩️ they practise to restrain it, they guard the faculty of mind, they undertake restraint of the faculty of mind. ↩️ Whatever guarding, protecting, watching, restraint of these six faculties there is – this is called guarding the doors of the faculties. ^1-1354
 
 ![[1-SOURCES/Text/pi-1.md#^1-1355]]
 
-In this context, what is knowing moderation in eating? Here, someone, reflecting wisely, takes food – ↩️ "Not for fun, not for indulgence, not for looks, not for beautification, but only for the continuance of this body, for sustaining it, for ending discomfort, and for supporting the holy life; ↩️ in this way I shall put an end to old feeling and not give rise to new feeling, and I shall keep going, and live blamelessly and at ease." ↩️ Whatever contentment, knowing moderation, reflecting in eating there is in that – this is called knowing moderation in eating. ^1-1355
+Therein, what is knowing moderation in eating? Here, someone, reflecting wisely, takes food – ↩️ "Not for fun, not for indulgence, not for looks, not for beautification, but only for the continuance of this body, for sustaining it, for ending discomfort, and for supporting the holy life; ↩️ in this way I shall put an end to old feeling and not give rise to new feeling, and I shall keep going, and live blamelessly and at ease." ↩️ Whatever contentment, knowing moderation, reflecting in eating there is in that – this is called knowing moderation in eating. ^1-1355
 
 ![[1-SOURCES/Text/pi-1.md#^1-1356]]
 
-In this context, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, ↩️ not remembering, not keeping in mind, floating away, forgetting – this is called forgetfulness. ^1-1356
+Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, ↩️ not remembering, not keeping in mind, floating away, forgetting – this is called forgetfulness. ^1-1356
 
 ![[1-SOURCES/Text/pi-1.md#^1-1357]]
 
-In this context, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called lack of clear awareness. ^1-1357
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called lack of clear awareness. ^1-1357
 
 ![[1-SOURCES/Text/pi-1.md#^1-1358]]
 
-In this context, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, ↩️ not forgetting, mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness – this is called mindfulness. ^1-1358
+Therein, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, ↩️ not forgetting, mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness – this is called mindfulness. ^1-1358
 
 ![[1-SOURCES/Text/pi-1.md#^1-1359]]
 
-In this context, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called clear awareness. ^1-1359
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called clear awareness. ^1-1359
 
 ![[1-SOURCES/Text/pi-1.md#^1-1360]]
 
-In this context, what is the power of reflection? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called the power of reflection. ^1-1360
+Therein, what is the power of reflection? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called the power of reflection. ^1-1360
 
 ![[1-SOURCES/Text/pi-1.md#^1-1361]]
 
-In this context, what is the power of development? Whatever is the practice, development, repeated practice of wholesome states – ↩️ this is called the power of development. The seven factors of awakening are also the power of development. ^1-1361
+Therein, what is the power of development? Whatever is the practice, development, repeated practice of wholesome states – ↩️ this is called the power of development. The seven factors of awakening are also the power of development. ^1-1361
 
 ![[1-SOURCES/Text/pi-1.md#^1-1362]]
 
-In this context, what is calm? Whatever is stability of mind …pe… right concentration – this is called calm. ^1-1362
+Therein, what is calm? Whatever is stability of mind …pe… right concentration – this is called calm. ^1-1362
 
 ![[1-SOURCES/Text/pi-1.md#^1-1363]]
 
-In this context, what is insight? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called insight. ^1-1363
+Therein, what is insight? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called insight. ^1-1363
 
 ![[1-SOURCES/Text/pi-1.md#^1-1364]]
 
-In this context, what is the sign of calm? Whatever is stability of mind …pe… right concentration – this is called the sign of calm. ^1-1364
+Therein, what is the sign of calm? Whatever is stability of mind …pe… right concentration – this is called the sign of calm. ^1-1364
 
 ![[1-SOURCES/Text/pi-1.md#^1-1365]]
 
-In this context, what is the sign of exertion? Whatever is mental arousing of energy …pe… right effort – this is called the sign of exertion. ^1-1365
+Therein, what is the sign of exertion? Whatever is mental arousing of energy …pe… right effort – this is called the sign of exertion. ^1-1365
 
 ![[1-SOURCES/Text/pi-1.md#^1-1366]]
 
-In this context, what is exertion? Whatever is mental arousing of energy …pe… right effort – this is called exertion. ^1-1366
+Therein, what is exertion? Whatever is mental arousing of energy …pe… right effort – this is called exertion. ^1-1366
 
 ![[1-SOURCES/Text/pi-1.md#^1-1367]]
 
-In this context, what is non-distraction? Whatever is stability of mind …pe… right concentration – this is called non-distraction. ^1-1367
+Therein, what is non-distraction? Whatever is stability of mind …pe… right concentration – this is called non-distraction. ^1-1367
 
 ![[1-SOURCES/Text/pi-1.md#^1-1368]]
 
-In this context, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, ↩️ transgression by body and speech – this is called failure in moral discipline. All immorality is failure in moral discipline. ^1-1368
+Therein, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, ↩️ transgression by body and speech – this is called failure in moral discipline. All immorality is failure in moral discipline. ^1-1368
 
 ![[1-SOURCES/Text/pi-1.md#^1-1369]]
 
-In this context, what is failure in view? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ↩️ this world does not exist, the other world does not exist; there is no mother, there is no father; there are no spontaneously reborn beings; ↩️ there are no ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called failure in view. All wrong view is failure in view. ^1-1369
+Therein, what is failure in view? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ↩️ this world does not exist, the other world does not exist; there is no mother, there is no father; there are no spontaneously reborn beings; ↩️ there are no ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": ↩️ whatever view of this kind there is, holding views …pe… upside-down grasping – this is called failure in view. All wrong view is failure in view. ^1-1369
 
 ![[1-SOURCES/Text/pi-1.md#^1-1370]]
 
-In this context, what is accomplishment in moral discipline? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called accomplishment in moral discipline. All restraint through moral discipline is accomplishment in moral discipline. ^1-1370
+Therein, what is accomplishment in moral discipline? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called accomplishment in moral discipline. All restraint through moral discipline is accomplishment in moral discipline. ^1-1370
 
 ![[1-SOURCES/Text/pi-1.md#^1-1371]]
 
-In this context, what is accomplishment in view? "There is what is given, what is offered, what is sacrificed; there is fruit and result of good and bad actions; ↩️ this world exists, the other world exists; there is a mother, there is a father; there are spontaneously reborn beings; ↩️ there are ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": ↩️ whatever wisdom of this kind there is, understanding …pe… non-delusion, investigation of states, right view – this is called accomplishment in view. All right view is accomplishment in view. ^1-1371
+Therein, what is accomplishment in view? "There is what is given, what is offered, what is sacrificed; there is fruit and result of good and bad actions; ↩️ this world exists, the other world exists; there is a mother, there is a father; there are spontaneously reborn beings; ↩️ there are ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": ↩️ whatever wisdom of this kind there is, understanding …pe… non-delusion, investigation of states, right view – this is called accomplishment in view. All right view is accomplishment in view. ^1-1371
 
 ![[1-SOURCES/Text/pi-1.md#^1-1372]]
 
-In this context, what is purification of moral discipline? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called purification of moral discipline. All restraint through moral discipline is purification of moral discipline. ^1-1372
+Therein, what is purification of moral discipline? Whatever is non-transgression by body, non-transgression by speech, ↩️ non-transgression by body and speech – this is called purification of moral discipline. All restraint through moral discipline is purification of moral discipline. ^1-1372
 
 ![[1-SOURCES/Text/pi-1.md#^1-1373]]
 
-In this context, what is purification of view? Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, and the knowledge of one who possesses the fruit. ^1-1373
+Therein, what is purification of view? Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, and the knowledge of one who possesses the fruit. ^1-1373
 
 ![[1-SOURCES/Text/pi-1.md#^1-1374]]
 
