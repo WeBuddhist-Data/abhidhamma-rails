@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 65,
-        "end": 183701
+        "end": 183098
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 65,
-            "end": 183701
+            "end": 183098
           },
           "subsections": [
             {
@@ -80,7 +80,7 @@
               },
               "span": {
                 "start": 1459,
-                "end": 47068
+                "end": 46850
               },
               "subsections": [
                 {
@@ -89,7 +89,7 @@
                   },
                   "span": {
                     "start": 1459,
-                    "end": 47068
+                    "end": 46850
                   },
                   "subsections": [
                     {
@@ -143,7 +143,7 @@
                       },
                       "span": {
                         "start": 17829,
-                        "end": 21597
+                        "end": 21513
                       }
                     },
                     {
@@ -151,8 +151,8 @@
                         "en": "Groups of Three"
                       },
                       "span": {
-                        "start": 21597,
-                        "end": 30398
+                        "start": 21513,
+                        "end": 30276
                       }
                     },
                     {
@@ -160,8 +160,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 30398,
-                        "end": 47068
+                        "start": 30276,
+                        "end": 46850
                       }
                     }
                   ]
@@ -173,8 +173,8 @@
                 "en": "Second Method"
               },
               "span": {
-                "start": 47068,
-                "end": 49894
+                "start": 46850,
+                "end": 49652
               },
               "subsections": [
                 {
@@ -182,8 +182,8 @@
                     "en": "Explanation of the Term \"What Is Excluded by What Is Included\""
                   },
                   "span": {
-                    "start": 47068,
-                    "end": 49894
+                    "start": 46850,
+                    "end": 49652
                   }
                 }
               ]
@@ -193,8 +193,8 @@
                 "en": "Third Method"
               },
               "span": {
-                "start": 49894,
-                "end": 55698
+                "start": 49652,
+                "end": 55345
               },
               "subsections": [
                 {
@@ -202,8 +202,8 @@
                     "en": "Explanation of the Term \"What Is Included by What Is Excluded\""
                   },
                   "span": {
-                    "start": 49894,
-                    "end": 55698
+                    "start": 49652,
+                    "end": 55345
                   }
                 }
               ]
@@ -213,8 +213,8 @@
                 "en": "Fourth Method"
               },
               "span": {
-                "start": 55698,
-                "end": 58270
+                "start": 55345,
+                "end": 57887
               },
               "subsections": [
                 {
@@ -222,8 +222,8 @@
                     "en": "Explanation of the Term \"What Is Included by What Is Included\""
                   },
                   "span": {
-                    "start": 55698,
-                    "end": 58270
+                    "start": 55345,
+                    "end": 57887
                   }
                 }
               ]
@@ -233,8 +233,8 @@
                 "en": "Fifth Method"
               },
               "span": {
-                "start": 58270,
-                "end": 74787
+                "start": 57887,
+                "end": 74275
               },
               "subsections": [
                 {
@@ -242,8 +242,8 @@
                     "en": "Explanation of the Term \"What Is Excluded by What Is Excluded\""
                   },
                   "span": {
-                    "start": 58270,
-                    "end": 74787
+                    "start": 57887,
+                    "end": 74275
                   },
                   "subsections": [
                     {
@@ -251,8 +251,8 @@
                         "en": "Groups of Three"
                       },
                       "span": {
-                        "start": 64759,
-                        "end": 66947
+                        "start": 64376,
+                        "end": 66564
                       }
                     },
                     {
@@ -260,8 +260,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 66947,
-                        "end": 74787
+                        "start": 66564,
+                        "end": 74275
                       }
                     }
                   ]
@@ -273,8 +273,8 @@
                 "en": "Sixth Method"
               },
               "span": {
-                "start": 74787,
-                "end": 98544
+                "start": 74275,
+                "end": 98032
               },
               "subsections": [
                 {
@@ -282,8 +282,8 @@
                     "en": "Explanation of the Terms Association and Dissociation"
                   },
                   "span": {
-                    "start": 74787,
-                    "end": 98544
+                    "start": 74275,
+                    "end": 98032
                   },
                   "subsections": [
                     {
@@ -291,8 +291,8 @@
                         "en": "Aggregate"
                       },
                       "span": {
-                        "start": 74787,
-                        "end": 75665
+                        "start": 74275,
+                        "end": 75153
                       }
                     },
                     {
@@ -300,8 +300,8 @@
                         "en": "Base"
                       },
                       "span": {
-                        "start": 75665,
-                        "end": 76134
+                        "start": 75153,
+                        "end": 75622
                       }
                     },
                     {
@@ -309,8 +309,8 @@
                         "en": "Element"
                       },
                       "span": {
-                        "start": 76134,
-                        "end": 76682
+                        "start": 75622,
+                        "end": 76170
                       }
                     },
                     {
@@ -318,8 +318,8 @@
                         "en": "Beginning with the Truths"
                       },
                       "span": {
-                        "start": 76682,
-                        "end": 83630
+                        "start": 76170,
+                        "end": 83118
                       }
                     },
                     {
@@ -327,8 +327,8 @@
                         "en": "Groups of Three"
                       },
                       "span": {
-                        "start": 83630,
-                        "end": 89287
+                        "start": 83118,
+                        "end": 88775
                       }
                     },
                     {
@@ -336,8 +336,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 89287,
-                        "end": 98544
+                        "start": 88775,
+                        "end": 98032
                       }
                     }
                   ]
@@ -349,8 +349,8 @@
                 "en": "Seventh Method"
               },
               "span": {
-                "start": 98544,
-                "end": 102512
+                "start": 98032,
+                "end": 102000
               },
               "subsections": [
                 {
@@ -358,8 +358,8 @@
                     "en": "Explanation of the Term \"What Is Dissociated from What Is Associated\""
                   },
                   "span": {
-                    "start": 98544,
-                    "end": 102512
+                    "start": 98032,
+                    "end": 102000
                   }
                 }
               ]
@@ -369,8 +369,8 @@
                 "en": "Eighth Method"
               },
               "span": {
-                "start": 102512,
-                "end": 103397
+                "start": 102000,
+                "end": 102885
               },
               "subsections": [
                 {
@@ -378,8 +378,8 @@
                     "en": "Explanation of the Term \"What Is Associated with What Is Dissociated\""
                   },
                   "span": {
-                    "start": 102512,
-                    "end": 103397
+                    "start": 102000,
+                    "end": 102885
                   }
                 }
               ]
@@ -389,8 +389,8 @@
                 "en": "Ninth Method"
               },
               "span": {
-                "start": 103397,
-                "end": 114618
+                "start": 102885,
+                "end": 114064
               },
               "subsections": [
                 {
@@ -398,8 +398,8 @@
                     "en": "Explanation of the Term \"What Is Associated with What Is Associated\""
                   },
                   "span": {
-                    "start": 103397,
-                    "end": 114618
+                    "start": 102885,
+                    "end": 114064
                   }
                 }
               ]
@@ -409,8 +409,8 @@
                 "en": "Tenth Method"
               },
               "span": {
-                "start": 114618,
-                "end": 134588
+                "start": 114064,
+                "end": 133985
               },
               "subsections": [
                 {
@@ -418,8 +418,8 @@
                     "en": "Explanation of the Term \"What Is Dissociated from What Is Dissociated\""
                   },
                   "span": {
-                    "start": 114618,
-                    "end": 134588
+                    "start": 114064,
+                    "end": 133985
                   },
                   "subsections": [
                     {
@@ -427,8 +427,8 @@
                         "en": "Groups of Three"
                       },
                       "span": {
-                        "start": 120222,
-                        "end": 126586
+                        "start": 119668,
+                        "end": 126032
                       }
                     },
                     {
@@ -436,8 +436,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 126586,
-                        "end": 134588
+                        "start": 126032,
+                        "end": 133985
                       }
                     }
                   ]
@@ -449,8 +449,8 @@
                 "en": "Eleventh Method"
               },
               "span": {
-                "start": 134588,
-                "end": 140008
+                "start": 133985,
+                "end": 139405
               },
               "subsections": [
                 {
@@ -458,8 +458,8 @@
                     "en": "Explanation of the Term \"What Is Associated with and Dissociated from What Is Included\""
                   },
                   "span": {
-                    "start": 134588,
-                    "end": 140008
+                    "start": 133985,
+                    "end": 139405
                   }
                 }
               ]
@@ -469,8 +469,8 @@
                 "en": "Twelfth Method"
               },
               "span": {
-                "start": 140008,
-                "end": 150712
+                "start": 139405,
+                "end": 150109
               },
               "subsections": [
                 {
@@ -478,8 +478,8 @@
                     "en": "Explanation of the Term \"What Is Included and Excluded by What Is Associated\""
                   },
                   "span": {
-                    "start": 140008,
-                    "end": 150712
+                    "start": 139405,
+                    "end": 150109
                   }
                 }
               ]
@@ -489,8 +489,8 @@
                 "en": "Thirteenth Method"
               },
               "span": {
-                "start": 150712,
-                "end": 158682
+                "start": 150109,
+                "end": 158079
               },
               "subsections": [
                 {
@@ -498,8 +498,8 @@
                     "en": "Explanation of the Term \"What Is Associated with and Dissociated from What Is Excluded\""
                   },
                   "span": {
-                    "start": 150712,
-                    "end": 158682
+                    "start": 150109,
+                    "end": 158079
                   }
                 }
               ]
@@ -509,8 +509,8 @@
                 "en": "Fourteenth Method"
               },
               "span": {
-                "start": 158682,
-                "end": 183701
+                "start": 158079,
+                "end": 183098
               },
               "subsections": [
                 {
@@ -518,8 +518,8 @@
                     "en": "Explanation of the Term \"What Is Included and Excluded by What Is Dissociated\""
                   },
                   "span": {
-                    "start": 158682,
-                    "end": 183701
+                    "start": 158079,
+                    "end": 183098
                   },
                   "subsections": [
                     {
@@ -527,8 +527,8 @@
                         "en": "Beginning with the Aggregates"
                       },
                       "span": {
-                        "start": 158682,
-                        "end": 160343
+                        "start": 158079,
+                        "end": 159740
                       }
                     },
                     {
@@ -536,8 +536,8 @@
                         "en": "Beginning with the Truths"
                       },
                       "span": {
-                        "start": 160343,
-                        "end": 164861
+                        "start": 159740,
+                        "end": 164258
                       }
                     },
                     {
@@ -545,8 +545,8 @@
                         "en": "The Seven Beginning with Contact"
                       },
                       "span": {
-                        "start": 164861,
-                        "end": 165532
+                        "start": 164258,
+                        "end": 164929
                       }
                     },
                     {
@@ -554,8 +554,8 @@
                         "en": "Groups of Three"
                       },
                       "span": {
-                        "start": 165532,
-                        "end": 173052
+                        "start": 164929,
+                        "end": 172449
                       }
                     },
                     {
@@ -563,8 +563,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 173052,
-                        "end": 183701
+                        "start": 172449,
+                        "end": 183098
                       }
                     }
                   ]

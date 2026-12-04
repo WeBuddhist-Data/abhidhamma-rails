@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 66,
-        "end": 990568
+        "end": 995141
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 66,
-            "end": 990568
+            "end": 995141
           },
           "subsections": [
             {
@@ -24,7 +24,7 @@
               },
               "span": {
                 "start": 66,
-                "end": 129266
+                "end": 129735
               },
               "subsections": [
                 {
@@ -33,7 +33,7 @@
                   },
                   "span": {
                     "start": 66,
-                    "end": 6556
+                    "end": 6308
                   },
                   "subsections": [
                     {
@@ -42,7 +42,7 @@
                       },
                       "span": {
                         "start": 66,
-                        "end": 6556
+                        "end": 6308
                       }
                     }
                   ]
@@ -52,8 +52,8 @@
                     "en": "Plain Real Fact"
                   },
                   "span": {
-                    "start": 6556,
-                    "end": 12651
+                    "start": 6308,
+                    "end": 12403
                   },
                   "subsections": [
                     {
@@ -61,8 +61,8 @@
                         "en": "Reverse and Forward"
                       },
                       "span": {
-                        "start": 6556,
-                        "end": 12651
+                        "start": 6308,
+                        "end": 12403
                       }
                     }
                   ]
@@ -72,8 +72,8 @@
                     "en": "(a) Real Fact with Regard to Place"
                   },
                   "span": {
-                    "start": 12651,
-                    "end": 13510
+                    "start": 12403,
+                    "end": 13265
                   },
                   "subsections": [
                     {
@@ -81,8 +81,8 @@
                         "en": "Forward and Reverse"
                       },
                       "span": {
-                        "start": 12651,
-                        "end": 13510
+                        "start": 12403,
+                        "end": 13265
                       }
                     }
                   ]
@@ -92,8 +92,8 @@
                     "en": "(a) Real Fact with Regard to Time"
                   },
                   "span": {
-                    "start": 13510,
-                    "end": 14380
+                    "start": 13265,
+                    "end": 14138
                   },
                   "subsections": [
                     {
@@ -101,8 +101,8 @@
                         "en": "Forward and Reverse"
                       },
                       "span": {
-                        "start": 13510,
-                        "end": 14380
+                        "start": 13265,
+                        "end": 14138
                       }
                     }
                   ]
@@ -112,8 +112,8 @@
                     "en": "(a) Real Fact with Regard to Parts"
                   },
                   "span": {
-                    "start": 14380,
-                    "end": 15254
+                    "start": 14138,
+                    "end": 15015
                   },
                   "subsections": [
                     {
@@ -121,8 +121,8 @@
                         "en": "Forward and Reverse"
                       },
                       "span": {
-                        "start": 14380,
-                        "end": 15254
+                        "start": 14138,
+                        "end": 15015
                       }
                     }
                   ]
@@ -132,8 +132,8 @@
                     "en": "(b) Real Fact with Regard to Place"
                   },
                   "span": {
-                    "start": 15254,
-                    "end": 16143
+                    "start": 15015,
+                    "end": 15907
                   },
                   "subsections": [
                     {
@@ -141,8 +141,8 @@
                         "en": "Reverse and Forward"
                       },
                       "span": {
-                        "start": 15254,
-                        "end": 16143
+                        "start": 15015,
+                        "end": 15907
                       }
                     }
                   ]
@@ -152,8 +152,8 @@
                     "en": "(b) Real Fact with Regard to Time"
                   },
                   "span": {
-                    "start": 16143,
-                    "end": 17049
+                    "start": 15907,
+                    "end": 16816
                   },
                   "subsections": [
                     {
@@ -161,8 +161,8 @@
                         "en": "Reverse and Forward"
                       },
                       "span": {
-                        "start": 16143,
-                        "end": 17049
+                        "start": 15907,
+                        "end": 16816
                       }
                     }
                   ]
@@ -172,8 +172,8 @@
                     "en": "(b) Real Fact with Regard to Parts"
                   },
                   "span": {
-                    "start": 17049,
-                    "end": 17957
+                    "start": 16816,
+                    "end": 17727
                   },
                   "subsections": [
                     {
@@ -181,8 +181,8 @@
                         "en": "Reverse and Forward"
                       },
                       "span": {
-                        "start": 17049,
-                        "end": 17957
+                        "start": 16816,
+                        "end": 17727
                       }
                     }
                   ]
@@ -192,8 +192,8 @@
                     "en": "Plain Comparison"
                   },
                   "span": {
-                    "start": 17957,
-                    "end": 28592
+                    "start": 17727,
+                    "end": 28404
                   }
                 },
                 {
@@ -201,8 +201,8 @@
                     "en": "Comparison by Analogy"
                   },
                   "span": {
-                    "start": 28592,
-                    "end": 44948
+                    "start": 28404,
+                    "end": 44931
                   }
                 },
                 {
@@ -210,8 +210,8 @@
                     "en": "Comparison by the Fourfold Method"
                   },
                   "span": {
-                    "start": 44948,
-                    "end": 54011
+                    "start": 44931,
+                    "end": 54258
                   }
                 },
                 {
@@ -219,8 +219,8 @@
                     "en": "Discussion of Reasoning by Characteristics"
                   },
                   "span": {
-                    "start": 54011,
-                    "end": 54804
+                    "start": 54258,
+                    "end": 55057
                   }
                 },
                 {
@@ -228,8 +228,8 @@
                     "en": "Clarifying the Terms"
                   },
                   "span": {
-                    "start": 54804,
-                    "end": 56330
+                    "start": 55057,
+                    "end": 56601
                   }
                 },
                 {
@@ -237,8 +237,8 @@
                     "en": "Inquiry into Designation"
                   },
                   "span": {
-                    "start": 56330,
-                    "end": 62113
+                    "start": 56601,
+                    "end": 62405
                   }
                 },
                 {
@@ -246,8 +246,8 @@
                     "en": "Inquiry into Passing On"
                   },
                   "span": {
-                    "start": 62113,
-                    "end": 72573
+                    "start": 62405,
+                    "end": 72931
                   }
                 },
                 {
@@ -255,8 +255,8 @@
                     "en": "Inquiry into Derived Designation"
                   },
                   "span": {
-                    "start": 72573,
-                    "end": 90708
+                    "start": 72931,
+                    "end": 91092
                   }
                 },
                 {
@@ -264,8 +264,8 @@
                     "en": "Inquiry into Human Agency"
                   },
                   "span": {
-                    "start": 90708,
-                    "end": 105554
+                    "start": 91092,
+                    "end": 106172
                   }
                 },
                 {
@@ -273,8 +273,8 @@
                     "en": "Inquiry into the Higher Knowledges"
                   },
                   "span": {
-                    "start": 105554,
-                    "end": 106920
+                    "start": 106172,
+                    "end": 107550
                   }
                 },
                 {
@@ -282,8 +282,8 @@
                     "en": "15-18. Inquiry into Relatives and So On"
                   },
                   "span": {
-                    "start": 106920,
-                    "end": 108964
+                    "start": 107550,
+                    "end": 109612
                   }
                 },
                 {
@@ -291,8 +291,8 @@
                     "en": "Inquiry into Realization"
                   },
                   "span": {
-                    "start": 108964,
-                    "end": 111070
+                    "start": 109612,
+                    "end": 111704
                   }
                 },
                 {
@@ -300,8 +300,8 @@
                     "en": "Inquiry into the Community"
                   },
                   "span": {
-                    "start": 111070,
-                    "end": 111934
+                    "start": 111704,
+                    "end": 112574
                   }
                 },
                 {
@@ -309,8 +309,8 @@
                     "en": "Inquiry into What Shares the Nature of a Real Fact"
                   },
                   "span": {
-                    "start": 111934,
-                    "end": 129266
+                    "start": 112574,
+                    "end": 129735
                   }
                 }
               ]
@@ -320,8 +320,8 @@
                 "en": "Discussion of Falling Away"
               },
               "span": {
-                "start": 129266,
-                "end": 169774
+                "start": 129735,
+                "end": 170394
               },
               "subsections": [
                 {
@@ -329,8 +329,8 @@
                     "en": "Falling Away: Argument by Reasoning"
                   },
                   "span": {
-                    "start": 129266,
-                    "end": 130651
+                    "start": 129735,
+                    "end": 131147
                   }
                 },
                 {
@@ -338,8 +338,8 @@
                     "en": "Falling Away: Comparison of the Noble Persons"
                   },
                   "span": {
-                    "start": 130651,
-                    "end": 163938
+                    "start": 131147,
+                    "end": 164575
                   }
                 },
                 {
@@ -347,8 +347,8 @@
                     "en": "Falling Away: Proof from the Discourses"
                   },
                   "span": {
-                    "start": 163938,
-                    "end": 169774
+                    "start": 164575,
+                    "end": 170394
                   }
                 }
               ]
@@ -358,8 +358,8 @@
                 "en": "Discussion of the Holy Life"
               },
               "span": {
-                "start": 169774,
-                "end": 197724
+                "start": 170394,
+                "end": 198088
               },
               "subsections": [
                 {
@@ -367,8 +367,8 @@
                     "en": "Plain Discussion of the Holy Life"
                   },
                   "span": {
-                    "start": 169774,
-                    "end": 181484
+                    "start": 170394,
+                    "end": 181974
                   }
                 },
                 {
@@ -376,8 +376,8 @@
                     "en": "Discussion of the Holy Life by Comparison"
                   },
                   "span": {
-                    "start": 181484,
-                    "end": 186060
+                    "start": 181974,
+                    "end": 186537
                   }
                 },
                 {
@@ -385,8 +385,8 @@
                     "en": "Discussion of Part by Part"
                   },
                   "span": {
-                    "start": 186060,
-                    "end": 197724
+                    "start": 186537,
+                    "end": 198088
                   }
                 }
               ]
@@ -396,8 +396,8 @@
                 "en": "Discussion of Abandoning"
               },
               "span": {
-                "start": 197724,
-                "end": 207608
+                "start": 198088,
+                "end": 207991
               },
               "subsections": [
                 {
@@ -405,8 +405,8 @@
                     "en": "Discussion without Citing the Discourses"
                   },
                   "span": {
-                    "start": 197724,
-                    "end": 204089
+                    "start": 198088,
+                    "end": 204537
                   }
                 },
                 {
@@ -414,8 +414,8 @@
                     "en": "Discussion Citing the Discourses"
                   },
                   "span": {
-                    "start": 204089,
-                    "end": 207608
+                    "start": 204537,
+                    "end": 207991
                   }
                 }
               ]
@@ -425,8 +425,8 @@
                 "en": "Discussion of \"Everything Exists\""
               },
               "span": {
-                "start": 207608,
-                "end": 252792
+                "start": 207991,
+                "end": 252456
               },
               "subsections": [
                 {
@@ -434,8 +434,8 @@
                     "en": "Argument by Reasoning"
                   },
                   "span": {
-                    "start": 207608,
-                    "end": 208397
+                    "start": 207991,
+                    "end": 208780
                   }
                 },
                 {
@@ -443,8 +443,8 @@
                     "en": "Comparison of Times"
                   },
                   "span": {
-                    "start": 208397,
-                    "end": 222861
+                    "start": 208780,
+                    "end": 222277
                   }
                 },
                 {
@@ -452,8 +452,8 @@
                     "en": "Clarification of Statements"
                   },
                   "span": {
-                    "start": 222861,
-                    "end": 224521
+                    "start": 222277,
+                    "end": 223961
                   }
                 },
                 {
@@ -461,8 +461,8 @@
                     "en": "Discussion of the Past Eye, Visible Form, and So On"
                   },
                   "span": {
-                    "start": 224521,
-                    "end": 229388
+                    "start": 223961,
+                    "end": 228876
                   }
                 },
                 {
@@ -470,8 +470,8 @@
                     "en": "Discussion of Past Knowledge and So On"
                   },
                   "span": {
-                    "start": 229388,
-                    "end": 232275
+                    "start": 228876,
+                    "end": 231799
                   }
                 },
                 {
@@ -479,8 +479,8 @@
                     "en": "Discussion of the Arahant and So On"
                   },
                   "span": {
-                    "start": 232275,
-                    "end": 239045
+                    "start": 231799,
+                    "end": 238686
                   }
                 },
                 {
@@ -488,8 +488,8 @@
                     "en": "Discussion of Past Hands and So On"
                   },
                   "span": {
-                    "start": 239045,
-                    "end": 240417
+                    "start": 238686,
+                    "end": 240088
                   }
                 },
                 {
@@ -497,8 +497,8 @@
                     "en": "Discussion of the Combination of Past Aggregates and So On"
                   },
                   "span": {
-                    "start": 240417,
-                    "end": 242132
+                    "start": 240088,
+                    "end": 241833
                   }
                 },
                 {
@@ -506,8 +506,8 @@
                     "en": "Discussion Clarifying the Terms"
                   },
                   "span": {
-                    "start": 242132,
-                    "end": 245776
+                    "start": 241833,
+                    "end": 245477
                   }
                 },
                 {
@@ -515,8 +515,8 @@
                     "en": "Proof from the Discourses"
                   },
                   "span": {
-                    "start": 245776,
-                    "end": 252792
+                    "start": 245477,
+                    "end": 252456
                   }
                 }
               ]
@@ -526,8 +526,8 @@
                 "en": "Discussion of Past Aggregates and So On"
               },
               "span": {
-                "start": 252792,
-                "end": 261698
+                "start": 252456,
+                "end": 261546
               },
               "subsections": [
                 {
@@ -535,8 +535,8 @@
                     "en": "Without Proof from the Discourses"
                   },
                   "span": {
-                    "start": 252792,
-                    "end": 260611
+                    "start": 252456,
+                    "end": 260450
                   }
                 },
                 {
@@ -544,8 +544,8 @@
                     "en": "Proof from the Discourses"
                   },
                   "span": {
-                    "start": 260611,
-                    "end": 261698
+                    "start": 260450,
+                    "end": 261546
                   }
                 }
               ]
@@ -555,8 +555,8 @@
                 "en": "Discussion of \"Some of It Exists\""
               },
               "span": {
-                "start": 261698,
-                "end": 268000
+                "start": 261546,
+                "end": 267624
               },
               "subsections": [
                 {
@@ -564,8 +564,8 @@
                     "en": "Discussion of Some of the Past and So On"
                   },
                   "span": {
-                    "start": 261698,
-                    "end": 265575
+                    "start": 261546,
+                    "end": 265172
                   }
                 },
                 {
@@ -573,8 +573,8 @@
                     "en": "Discussion of Some of the Future and So On"
                   },
                   "span": {
-                    "start": 265575,
-                    "end": 268000
+                    "start": 265172,
+                    "end": 267624
                   }
                 }
               ]
@@ -584,8 +584,8 @@
                 "en": "Discussion of the Foundations of Mindfulness"
               },
               "span": {
-                "start": 268000,
-                "end": 275103
+                "start": 267624,
+                "end": 274799
               }
             },
             {
@@ -593,8 +593,8 @@
                 "en": "Discussion of \"It Exists in a Certain Way\""
               },
               "span": {
-                "start": 275103,
-                "end": 283580
+                "start": 274799,
+                "end": 283349
               }
             },
             {
@@ -602,8 +602,8 @@
                 "en": "The Second Chapter"
               },
               "span": {
-                "start": 283580,
-                "end": 393246
+                "start": 283349,
+                "end": 393161
               },
               "subsections": [
                 {
@@ -611,8 +611,8 @@
                     "en": "(10) 1. Discussion of Bringing by Others"
                   },
                   "span": {
-                    "start": 283580,
-                    "end": 299509
+                    "start": 283349,
+                    "end": 299389
                   }
                 },
                 {
@@ -620,8 +620,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 299509,
-                    "end": 314367
+                    "start": 299389,
+                    "end": 314329
                   },
                   "subsections": [
                     {
@@ -629,8 +629,8 @@
                         "en": "(11) 2. Discussion of Lack of Knowledge"
                       },
                       "span": {
-                        "start": 299509,
-                        "end": 314367
+                        "start": 299389,
+                        "end": 314329
                       }
                     }
                   ]
@@ -640,8 +640,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 314367,
-                    "end": 314367
+                    "start": 314329,
+                    "end": 314329
                   }
                 },
                 {
@@ -649,8 +649,8 @@
                     "en": "(12) 3. Discussion of Uncertainty"
                   },
                   "span": {
-                    "start": 314367,
-                    "end": 325361
+                    "start": 314329,
+                    "end": 325330
                   }
                 },
                 {
@@ -658,8 +658,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 325361,
-                    "end": 336356
+                    "start": 325330,
+                    "end": 336395
                   },
                   "subsections": [
                     {
@@ -667,8 +667,8 @@
                         "en": "(13) 4. Discussion of Being Helped by Others"
                       },
                       "span": {
-                        "start": 325361,
-                        "end": 336356
+                        "start": 325330,
+                        "end": 336395
                       }
                     }
                   ]
@@ -678,8 +678,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 336356,
-                    "end": 351061
+                    "start": 336395,
+                    "end": 351055
                   },
                   "subsections": [
                     {
@@ -687,8 +687,8 @@
                         "en": "(14) 5. Discussion of Verbal Expression"
                       },
                       "span": {
-                        "start": 336356,
-                        "end": 351061
+                        "start": 336395,
+                        "end": 351055
                       }
                     }
                   ]
@@ -698,8 +698,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 351061,
-                    "end": 351807
+                    "start": 351055,
+                    "end": 351719
                   },
                   "subsections": [
                     {
@@ -707,8 +707,8 @@
                         "en": "(15) 6. Discussion of Uttering \"Suffering\""
                       },
                       "span": {
-                        "start": 351061,
-                        "end": 351807
+                        "start": 351055,
+                        "end": 351719
                       }
                     }
                   ]
@@ -718,8 +718,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 351807,
-                    "end": 359562
+                    "start": 351719,
+                    "end": 359466
                   },
                   "subsections": [
                     {
@@ -727,8 +727,8 @@
                         "en": "(16) 7. Discussion of the Duration of Mind"
                       },
                       "span": {
-                        "start": 351807,
-                        "end": 359562
+                        "start": 351719,
+                        "end": 359466
                       }
                     }
                   ]
@@ -738,8 +738,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 359562,
-                    "end": 367751
+                    "start": 359466,
+                    "end": 367508
                   },
                   "subsections": [
                     {
@@ -747,8 +747,8 @@
                         "en": "(17) 8. Discussion of Hot Embers"
                       },
                       "span": {
-                        "start": 359562,
-                        "end": 367751
+                        "start": 359466,
+                        "end": 367508
                       }
                     }
                   ]
@@ -758,8 +758,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 367751,
-                    "end": 383212
+                    "start": 367508,
+                    "end": 383095
                   },
                   "subsections": [
                     {
@@ -767,8 +767,8 @@
                         "en": "(18) 9. Discussion of Gradual Breakthrough"
                       },
                       "span": {
-                        "start": 367751,
-                        "end": 383212
+                        "start": 367508,
+                        "end": 383095
                       }
                     }
                   ]
@@ -778,8 +778,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 383212,
-                    "end": 390886
+                    "start": 383095,
+                    "end": 390805
                   },
                   "subsections": [
                     {
@@ -787,8 +787,8 @@
                         "en": "(19) 10. Discussion of Speech"
                       },
                       "span": {
-                        "start": 383212,
-                        "end": 390886
+                        "start": 383095,
+                        "end": 390805
                       }
                     }
                   ]
@@ -798,8 +798,8 @@
                     "en": "The Second Chapter"
                   },
                   "span": {
-                    "start": 390886,
-                    "end": 393246
+                    "start": 390805,
+                    "end": 393161
                   },
                   "subsections": [
                     {
@@ -807,8 +807,8 @@
                         "en": "(20) 11. Discussion of Cessation"
                       },
                       "span": {
-                        "start": 390886,
-                        "end": 393246
+                        "start": 390805,
+                        "end": 393161
                       }
                     }
                   ]
@@ -820,8 +820,8 @@
                 "en": "The Third Chapter"
               },
               "span": {
-                "start": 393246,
-                "end": 456732
+                "start": 393161,
+                "end": 457114
               },
               "subsections": [
                 {
@@ -829,8 +829,8 @@
                     "en": "(21) 1. Discussion of the Powers"
                   },
                   "span": {
-                    "start": 393246,
-                    "end": 401104
+                    "start": 393161,
+                    "end": 401067
                   }
                 },
                 {
@@ -838,8 +838,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 401104,
-                    "end": 411102
+                    "start": 401067,
+                    "end": 411236
                   },
                   "subsections": [
                     {
@@ -847,8 +847,8 @@
                         "en": "(22) 2. Discussion of \"It Is Noble\""
                       },
                       "span": {
-                        "start": 401104,
-                        "end": 411102
+                        "start": 401067,
+                        "end": 411236
                       }
                     }
                   ]
@@ -858,8 +858,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 411102,
-                    "end": 415342
+                    "start": 411236,
+                    "end": 415529
                   },
                   "subsections": [
                     {
@@ -867,8 +867,8 @@
                         "en": "(23) 3. Discussion of Liberation"
                       },
                       "span": {
-                        "start": 411102,
-                        "end": 415342
+                        "start": 411236,
+                        "end": 415529
                       }
                     }
                   ]
@@ -878,8 +878,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 415342,
-                    "end": 419517
+                    "start": 415529,
+                    "end": 419669
                   },
                   "subsections": [
                     {
@@ -887,8 +887,8 @@
                         "en": "(24) 4. Discussion of Becoming Liberated"
                       },
                       "span": {
-                        "start": 415342,
-                        "end": 419517
+                        "start": 415529,
+                        "end": 419669
                       }
                     }
                   ]
@@ -898,8 +898,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 419517,
-                    "end": 424279
+                    "start": 419669,
+                    "end": 424521
                   },
                   "subsections": [
                     {
@@ -907,8 +907,8 @@
                         "en": "(25) 5. Discussion of the Eighth Person"
                       },
                       "span": {
-                        "start": 419517,
-                        "end": 424279
+                        "start": 419669,
+                        "end": 424521
                       }
                     }
                   ]
@@ -918,8 +918,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 424279,
-                    "end": 430076
+                    "start": 424521,
+                    "end": 430408
                   },
                   "subsections": [
                     {
@@ -927,8 +927,8 @@
                         "en": "(26) 6. Discussion of the Faculties of the Eighth Person"
                       },
                       "span": {
-                        "start": 424279,
-                        "end": 430076
+                        "start": 424521,
+                        "end": 430408
                       }
                     }
                   ]
@@ -938,8 +938,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 430076,
-                    "end": 433288
+                    "start": 430408,
+                    "end": 433622
                   },
                   "subsections": [
                     {
@@ -947,8 +947,8 @@
                         "en": "(27) 7. Discussion of the Divine Eye"
                       },
                       "span": {
-                        "start": 430076,
-                        "end": 433288
+                        "start": 430408,
+                        "end": 433622
                       }
                     }
                   ]
@@ -958,8 +958,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 433288,
-                    "end": 435403
+                    "start": 433622,
+                    "end": 435767
                   },
                   "subsections": [
                     {
@@ -967,8 +967,8 @@
                         "en": "(28) 8. Discussion of the divine ear"
                       },
                       "span": {
-                        "start": 433288,
-                        "end": 435403
+                        "start": 433622,
+                        "end": 435767
                       }
                     }
                   ]
@@ -978,8 +978,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 435403,
-                    "end": 438852
+                    "start": 435767,
+                    "end": 439185
                   },
                   "subsections": [
                     {
@@ -987,8 +987,8 @@
                         "en": "(29) 9. Discussion of Knowledge of How Beings Fare According to Their Actions"
                       },
                       "span": {
-                        "start": 435403,
-                        "end": 438852
+                        "start": 435767,
+                        "end": 439185
                       }
                     }
                   ]
@@ -998,8 +998,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 438852,
-                    "end": 443029
+                    "start": 439185,
+                    "end": 443404
                   },
                   "subsections": [
                     {
@@ -1007,8 +1007,8 @@
                         "en": "(30) 10. Discussion of Restraint"
                       },
                       "span": {
-                        "start": 438852,
-                        "end": 443029
+                        "start": 439185,
+                        "end": 443404
                       }
                     }
                   ]
@@ -1018,8 +1018,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 443029,
-                    "end": 448613
+                    "start": 443404,
+                    "end": 449003
                   },
                   "subsections": [
                     {
@@ -1027,8 +1027,8 @@
                         "en": "(31) 11. Discussion of Beings Without Perception"
                       },
                       "span": {
-                        "start": 443029,
-                        "end": 448613
+                        "start": 443404,
+                        "end": 449003
                       }
                     }
                   ]
@@ -1038,8 +1038,8 @@
                     "en": "The Third Chapter"
                   },
                   "span": {
-                    "start": 448613,
-                    "end": 456732
+                    "start": 449003,
+                    "end": 457114
                   },
                   "subsections": [
                     {
@@ -1047,8 +1047,8 @@
                         "en": "(32) 12. Discussion of the Base of Neither Perception nor Non-Perception"
                       },
                       "span": {
-                        "start": 448613,
-                        "end": 456732
+                        "start": 449003,
+                        "end": 457114
                       }
                     }
                   ]
@@ -1060,8 +1060,8 @@
                 "en": "The Fourth Chapter"
               },
               "span": {
-                "start": 456732,
-                "end": 510133
+                "start": 457114,
+                "end": 510693
               },
               "subsections": [
                 {
@@ -1069,8 +1069,8 @@
                     "en": "(33) 1. Discussion of Whether a Householder Can Be an Arahant"
                   },
                   "span": {
-                    "start": 456732,
-                    "end": 459576
+                    "start": 457114,
+                    "end": 459872
                   }
                 },
                 {
@@ -1078,8 +1078,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 459576,
-                    "end": 463353
+                    "start": 459872,
+                    "end": 463718
                   },
                   "subsections": [
                     {
@@ -1087,8 +1087,8 @@
                         "en": "(34) 2. Discussion of Rebirth"
                       },
                       "span": {
-                        "start": 459576,
-                        "end": 463353
+                        "start": 459872,
+                        "end": 463718
                       }
                     }
                   ]
@@ -1098,8 +1098,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 463353,
-                    "end": 468449
+                    "start": 463718,
+                    "end": 468907
                   },
                   "subsections": [
                     {
@@ -1107,8 +1107,8 @@
                         "en": "(35) 3. Discussion of What Is Free of Taints"
                       },
                       "span": {
-                        "start": 463353,
-                        "end": 468449
+                        "start": 463718,
+                        "end": 468907
                       }
                     }
                   ]
@@ -1118,8 +1118,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 468449,
-                    "end": 476849
+                    "start": 468907,
+                    "end": 477391
                   },
                   "subsections": [
                     {
@@ -1127,8 +1127,8 @@
                         "en": "(36) 4. Discussion of Possessing"
                       },
                       "span": {
-                        "start": 468449,
-                        "end": 476849
+                        "start": 468907,
+                        "end": 477391
                       }
                     }
                   ]
@@ -1138,8 +1138,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 476849,
-                    "end": 478124
+                    "start": 477391,
+                    "end": 478657
                   },
                   "subsections": [
                     {
@@ -1147,8 +1147,8 @@
                         "en": "(37) 5. Discussion of Possessing Equanimity"
                       },
                       "span": {
-                        "start": 476849,
-                        "end": 478124
+                        "start": 477391,
+                        "end": 478657
                       }
                     }
                   ]
@@ -1158,8 +1158,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 478124,
-                    "end": 482096
+                    "start": 478657,
+                    "end": 482707
                   },
                   "subsections": [
                     {
@@ -1167,8 +1167,8 @@
                         "en": "(38) 6. Discussion of Being a Buddha by Awakening"
                       },
                       "span": {
-                        "start": 478124,
-                        "end": 482096
+                        "start": 478657,
+                        "end": 482707
                       }
                     }
                   ]
@@ -1178,8 +1178,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 482096,
-                    "end": 486757
+                    "start": 482707,
+                    "end": 487379
                   },
                   "subsections": [
                     {
@@ -1187,8 +1187,8 @@
                         "en": "(39) 7. Discussion of the Marks"
                       },
                       "span": {
-                        "start": 482096,
-                        "end": 486757
+                        "start": 482707,
+                        "end": 487379
                       }
                     }
                   ]
@@ -1198,8 +1198,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 486757,
-                    "end": 493781
+                    "start": 487379,
+                    "end": 494245
                   },
                   "subsections": [
                     {
@@ -1207,8 +1207,8 @@
                         "en": "(40) 8. Discussion of Entering the Fixed Course"
                       },
                       "span": {
-                        "start": 486757,
-                        "end": 493781
+                        "start": 487379,
+                        "end": 494245
                       }
                     }
                   ]
@@ -1218,8 +1218,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 493781,
-                    "end": 506973
+                    "start": 494245,
+                    "end": 507521
                   },
                   "subsections": [
                     {
@@ -1227,8 +1227,8 @@
                         "en": "(41) 9. Another Discussion of Possessing"
                       },
                       "span": {
-                        "start": 493781,
-                        "end": 506973
+                        "start": 494245,
+                        "end": 507521
                       }
                     }
                   ]
@@ -1238,8 +1238,8 @@
                     "en": "The Fourth Chapter"
                   },
                   "span": {
-                    "start": 506973,
-                    "end": 510133
+                    "start": 507521,
+                    "end": 510693
                   },
                   "subsections": [
                     {
@@ -1247,8 +1247,8 @@
                         "en": "(42) 10. Discussion of Abandoning All Fetters"
                       },
                       "span": {
-                        "start": 506973,
-                        "end": 510133
+                        "start": 507521,
+                        "end": 510693
                       }
                     }
                   ]
@@ -1260,8 +1260,8 @@
                 "en": "The Fifth Chapter"
               },
               "span": {
-                "start": 510133,
-                "end": 535101
+                "start": 510693,
+                "end": 535852
               },
               "subsections": [
                 {
@@ -1269,8 +1269,8 @@
                     "en": "(43) 1. Discussion of Liberation"
                   },
                   "span": {
-                    "start": 510133,
-                    "end": 514131
+                    "start": 510693,
+                    "end": 514736
                   }
                 },
                 {
@@ -1278,8 +1278,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 514131,
-                    "end": 516816
+                    "start": 514736,
+                    "end": 517439
                   },
                   "subsections": [
                     {
@@ -1287,8 +1287,8 @@
                         "en": "(44) 2. Discussion of the Knowledge of an Adept"
                       },
                       "span": {
-                        "start": 514131,
-                        "end": 516816
+                        "start": 514736,
+                        "end": 517439
                       }
                     }
                   ]
@@ -1298,8 +1298,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 516816,
-                    "end": 520783
+                    "start": 517439,
+                    "end": 521408
                   },
                   "subsections": [
                     {
@@ -1307,8 +1307,8 @@
                         "en": "(45) 3. Discussion of the Distorted"
                       },
                       "span": {
-                        "start": 516816,
-                        "end": 520783
+                        "start": 517439,
+                        "end": 521408
                       }
                     }
                   ]
@@ -1318,8 +1318,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 520783,
-                    "end": 523965
+                    "start": 521408,
+                    "end": 524626
                   },
                   "subsections": [
                     {
@@ -1327,8 +1327,8 @@
                         "en": "(46) 4. Discussion of the Fixed Course"
                       },
                       "span": {
-                        "start": 520783,
-                        "end": 523965
+                        "start": 521408,
+                        "end": 524626
                       }
                     }
                   ]
@@ -1338,8 +1338,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 523965,
-                    "end": 525566
+                    "start": 524626,
+                    "end": 526296
                   },
                   "subsections": [
                     {
@@ -1347,8 +1347,8 @@
                         "en": "(47) 5. Discussion of Analytical Knowledge"
                       },
                       "span": {
-                        "start": 523965,
-                        "end": 525566
+                        "start": 524626,
+                        "end": 526296
                       }
                     }
                   ]
@@ -1358,8 +1358,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 525566,
-                    "end": 526960
+                    "start": 526296,
+                    "end": 527702
                   },
                   "subsections": [
                     {
@@ -1367,8 +1367,8 @@
                         "en": "(48) 6. Discussion of Conventional Knowledge"
                       },
                       "span": {
-                        "start": 525566,
-                        "end": 526960
+                        "start": 526296,
+                        "end": 527702
                       }
                     }
                   ]
@@ -1378,8 +1378,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 526960,
-                    "end": 529910
+                    "start": 527702,
+                    "end": 530676
                   },
                   "subsections": [
                     {
@@ -1387,8 +1387,8 @@
                         "en": "(49) 7. Discussion of Mind as Object"
                       },
                       "span": {
-                        "start": 526960,
-                        "end": 529910
+                        "start": 527702,
+                        "end": 530676
                       }
                     }
                   ]
@@ -1398,8 +1398,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 529910,
-                    "end": 531297
+                    "start": 530676,
+                    "end": 532084
                   },
                   "subsections": [
                     {
@@ -1407,8 +1407,8 @@
                         "en": "(50) 8. Discussion of Knowledge of the Future"
                       },
                       "span": {
-                        "start": 529910,
-                        "end": 531297
+                        "start": 530676,
+                        "end": 532084
                       }
                     }
                   ]
@@ -1418,8 +1418,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 531297,
-                    "end": 533206
+                    "start": 532084,
+                    "end": 533936
                   },
                   "subsections": [
                     {
@@ -1427,8 +1427,8 @@
                         "en": "(51) 9. Discussion of the Present"
                       },
                       "span": {
-                        "start": 531297,
-                        "end": 533206
+                        "start": 532084,
+                        "end": 533936
                       }
                     }
                   ]
@@ -1438,8 +1438,8 @@
                     "en": "The Fifth Chapter"
                   },
                   "span": {
-                    "start": 533206,
-                    "end": 535101
+                    "start": 533936,
+                    "end": 535852
                   },
                   "subsections": [
                     {
@@ -1447,8 +1447,8 @@
                         "en": "(52) 10. Discussion of Knowledge of the Fruits"
                       },
                       "span": {
-                        "start": 533206,
-                        "end": 535101
+                        "start": 533936,
+                        "end": 535852
                       }
                     }
                   ]
@@ -1460,8 +1460,8 @@
                 "en": "The Sixth Chapter"
               },
               "span": {
-                "start": 535101,
-                "end": 558546
+                "start": 535852,
+                "end": 559547
               },
               "subsections": [
                 {
@@ -1469,8 +1469,8 @@
                     "en": "(53) 1. Discussion of the Fixed Course"
                   },
                   "span": {
-                    "start": 535101,
-                    "end": 537974
+                    "start": 535852,
+                    "end": 538788
                   }
                 },
                 {
@@ -1478,8 +1478,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 537974,
-                    "end": 542495
+                    "start": 538788,
+                    "end": 543387
                   },
                   "subsections": [
                     {
@@ -1487,8 +1487,8 @@
                         "en": "(54) 2. Discussion of Dependent Origination"
                       },
                       "span": {
-                        "start": 537974,
-                        "end": 542495
+                        "start": 538788,
+                        "end": 543387
                       }
                     }
                   ]
@@ -1498,8 +1498,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 542495,
-                    "end": 546213
+                    "start": 543387,
+                    "end": 547180
                   },
                   "subsections": [
                     {
@@ -1507,8 +1507,8 @@
                         "en": "(55) 3. Discussion of the Truths"
                       },
                       "span": {
-                        "start": 542495,
-                        "end": 546213
+                        "start": 543387,
+                        "end": 547180
                       }
                     }
                   ]
@@ -1518,8 +1518,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 546213,
-                    "end": 548280
+                    "start": 547180,
+                    "end": 549277
                   },
                   "subsections": [
                     {
@@ -1527,8 +1527,8 @@
                         "en": "(56) 4. Discussion of the Formless States"
                       },
                       "span": {
-                        "start": 546213,
-                        "end": 548280
+                        "start": 547180,
+                        "end": 549277
                       }
                     }
                   ]
@@ -1538,8 +1538,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 548280,
-                    "end": 550687
+                    "start": 549277,
+                    "end": 551717
                   },
                   "subsections": [
                     {
@@ -1547,8 +1547,8 @@
                         "en": "(57) 5. Discussion of the Attainment of Cessation"
                       },
                       "span": {
-                        "start": 548280,
-                        "end": 550687
+                        "start": 549277,
+                        "end": 551717
                       }
                     }
                   ]
@@ -1558,8 +1558,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 550687,
-                    "end": 552544
+                    "start": 551717,
+                    "end": 553585
                   },
                   "subsections": [
                     {
@@ -1567,8 +1567,8 @@
                         "en": "(58) 6. Discussion of Space"
                       },
                       "span": {
-                        "start": 550687,
-                        "end": 552544
+                        "start": 551717,
+                        "end": 553585
                       }
                     }
                   ]
@@ -1578,8 +1578,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 552544,
-                    "end": 553805
+                    "start": 553585,
+                    "end": 554831
                   },
                   "subsections": [
                     {
@@ -1587,8 +1587,8 @@
                         "en": "(59) 7. Discussion of Whether Space Is Visible"
                       },
                       "span": {
-                        "start": 552544,
-                        "end": 553805
+                        "start": 553585,
+                        "end": 554831
                       }
                     }
                   ]
@@ -1598,8 +1598,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 553805,
-                    "end": 555733
+                    "start": 554831,
+                    "end": 556716
                   },
                   "subsections": [
                     {
@@ -1607,8 +1607,8 @@
                         "en": "(60) 8. Discussion of Whether the Earth Element and the Others Are Visible"
                       },
                       "span": {
-                        "start": 553805,
-                        "end": 555733
+                        "start": 554831,
+                        "end": 556716
                       }
                     }
                   ]
@@ -1618,8 +1618,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 555733,
-                    "end": 556914
+                    "start": 556716,
+                    "end": 557909
                   },
                   "subsections": [
                     {
@@ -1627,8 +1627,8 @@
                         "en": "(61) 9. Discussion of Whether the Eye Faculty and the Others Are Visible"
                       },
                       "span": {
-                        "start": 555733,
-                        "end": 556914
+                        "start": 556716,
+                        "end": 557909
                       }
                     }
                   ]
@@ -1638,8 +1638,8 @@
                     "en": "The Sixth Chapter"
                   },
                   "span": {
-                    "start": 556914,
-                    "end": 558546
+                    "start": 557909,
+                    "end": 559547
                   },
                   "subsections": [
                     {
@@ -1647,8 +1647,8 @@
                         "en": "(62) 10. Discussion of Whether Bodily Action Is Visible"
                       },
                       "span": {
-                        "start": 556914,
-                        "end": 558546
+                        "start": 557909,
+                        "end": 559547
                       }
                     }
                   ]
@@ -1660,8 +1660,8 @@
                 "en": "The Seventh Chapter"
               },
               "span": {
-                "start": 558546,
-                "end": 596334
+                "start": 559547,
+                "end": 597334
               },
               "subsections": [
                 {
@@ -1669,8 +1669,8 @@
                     "en": "(63) 1. Discussion of Inclusion"
                   },
                   "span": {
-                    "start": 558546,
-                    "end": 562576
+                    "start": 559547,
+                    "end": 563531
                   }
                 },
                 {
@@ -1678,8 +1678,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 562576,
-                    "end": 564388
+                    "start": 563531,
+                    "end": 565346
                   },
                   "subsections": [
                     {
@@ -1687,8 +1687,8 @@
                         "en": "(64) 2. Discussion of Association"
                       },
                       "span": {
-                        "start": 562576,
-                        "end": 564388
+                        "start": 563531,
+                        "end": 565346
                       }
                     }
                   ]
@@ -1698,8 +1698,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 564388,
-                    "end": 566928
+                    "start": 565346,
+                    "end": 567830
                   },
                   "subsections": [
                     {
@@ -1707,8 +1707,8 @@
                         "en": "(65) 3. Discussion of Mental Factors"
                       },
                       "span": {
-                        "start": 564388,
-                        "end": 566928
+                        "start": 565346,
+                        "end": 567830
                       }
                     }
                   ]
@@ -1718,8 +1718,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 566928,
-                    "end": 572901
+                    "start": 567830,
+                    "end": 573807
                   },
                   "subsections": [
                     {
@@ -1727,8 +1727,8 @@
                         "en": "(66) 4. Discussion of Giving"
                       },
                       "span": {
-                        "start": 566928,
-                        "end": 572901
+                        "start": 567830,
+                        "end": 573807
                       }
                     }
                   ]
@@ -1738,8 +1738,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 572901,
-                    "end": 579267
+                    "start": 573807,
+                    "end": 580090
                   },
                   "subsections": [
                     {
@@ -1747,8 +1747,8 @@
                         "en": "(67) 5. Discussion of Merit Arising from Use"
                       },
                       "span": {
-                        "start": 572901,
-                        "end": 579267
+                        "start": 573807,
+                        "end": 580090
                       }
                     }
                   ]
@@ -1758,8 +1758,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 579267,
-                    "end": 582429
+                    "start": 580090,
+                    "end": 583228
                   },
                   "subsections": [
                     {
@@ -1767,8 +1767,8 @@
                         "en": "(68) 6. Discussion of What Is Given from Here"
                       },
                       "span": {
-                        "start": 579267,
-                        "end": 582429
+                        "start": 580090,
+                        "end": 583228
                       }
                     }
                   ]
@@ -1778,8 +1778,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 582429,
-                    "end": 587388
+                    "start": 583228,
+                    "end": 588214
                   },
                   "subsections": [
                     {
@@ -1787,8 +1787,8 @@
                         "en": "(69) 7. Discussion of Whether the Earth Is a Result of Action"
                       },
                       "span": {
-                        "start": 582429,
-                        "end": 587388
+                        "start": 583228,
+                        "end": 588214
                       }
                     }
                   ]
@@ -1798,8 +1798,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 587388,
-                    "end": 590711
+                    "start": 588214,
+                    "end": 591600
                   },
                   "subsections": [
                     {
@@ -1807,8 +1807,8 @@
                         "en": "(70) 8. Discussion of Whether Aging and Death Are a Result"
                       },
                       "span": {
-                        "start": 587388,
-                        "end": 590711
+                        "start": 588214,
+                        "end": 591600
                       }
                     }
                   ]
@@ -1818,8 +1818,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 590711,
-                    "end": 594190
+                    "start": 591600,
+                    "end": 595172
                   },
                   "subsections": [
                     {
@@ -1827,8 +1827,8 @@
                         "en": "(71) 9. Discussion of the Result of the Noble States"
                       },
                       "span": {
-                        "start": 590711,
-                        "end": 594190
+                        "start": 591600,
+                        "end": 595172
                       }
                     }
                   ]
@@ -1838,8 +1838,8 @@
                     "en": "The Seventh Chapter"
                   },
                   "span": {
-                    "start": 594190,
-                    "end": 596334
+                    "start": 595172,
+                    "end": 597334
                   },
                   "subsections": [
                     {
@@ -1847,8 +1847,8 @@
                         "en": "(72) 10. Discussion of Whether a Result Is a State That Produces Results"
                       },
                       "span": {
-                        "start": 594190,
-                        "end": 596334
+                        "start": 595172,
+                        "end": 597334
                       }
                     }
                   ]
@@ -1860,8 +1860,8 @@
                 "en": "The Eighth Chapter"
               },
               "span": {
-                "start": 596334,
-                "end": 658363
+                "start": 597334,
+                "end": 659925
               },
               "subsections": [
                 {
@@ -1869,8 +1869,8 @@
                     "en": "(73) 1. Discussion of the Six Destinations"
                   },
                   "span": {
-                    "start": 596334,
-                    "end": 598082
+                    "start": 597334,
+                    "end": 599022
                   }
                 },
                 {
@@ -1878,8 +1878,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 598082,
-                    "end": 607239
+                    "start": 599022,
+                    "end": 608250
                   },
                   "subsections": [
                     {
@@ -1887,8 +1887,8 @@
                         "en": "(74) 2. Discussion of Intermediate Existence"
                       },
                       "span": {
-                        "start": 598082,
-                        "end": 607239
+                        "start": 599022,
+                        "end": 608250
                       }
                     }
                   ]
@@ -1898,8 +1898,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 607239,
-                    "end": 612213
+                    "start": 608250,
+                    "end": 613293
                   },
                   "subsections": [
                     {
@@ -1907,8 +1907,8 @@
                         "en": "(75) 3. Discussion of the Strands of Sensual Pleasure"
                       },
                       "span": {
-                        "start": 607239,
-                        "end": 612213
+                        "start": 608250,
+                        "end": 613293
                       }
                     }
                   ]
@@ -1918,8 +1918,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 612213,
-                    "end": 614330
+                    "start": 613293,
+                    "end": 615416
                   },
                   "subsections": [
                     {
@@ -1927,8 +1927,8 @@
                         "en": "(76) 4. Discussion of Sensual Pleasures"
                       },
                       "span": {
-                        "start": 612213,
-                        "end": 614330
+                        "start": 613293,
+                        "end": 615416
                       }
                     }
                   ]
@@ -1938,8 +1938,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 614330,
-                    "end": 616601
+                    "start": 615416,
+                    "end": 617732
                   },
                   "subsections": [
                     {
@@ -1947,8 +1947,8 @@
                         "en": "(77) 5. Discussion of the Material-Form Element"
                       },
                       "span": {
-                        "start": 614330,
-                        "end": 616601
+                        "start": 615416,
+                        "end": 617732
                       }
                     }
                   ]
@@ -1958,8 +1958,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 616601,
-                    "end": 619353
+                    "start": 617732,
+                    "end": 620538
                   },
                   "subsections": [
                     {
@@ -1967,8 +1967,8 @@
                         "en": "(78) 6. Discussion of the Immaterial Element"
                       },
                       "span": {
-                        "start": 616601,
-                        "end": 619353
+                        "start": 617732,
+                        "end": 620538
                       }
                     }
                   ]
@@ -1978,8 +1978,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 619353,
-                    "end": 625254
+                    "start": 620538,
+                    "end": 626547
                   },
                   "subsections": [
                     {
@@ -1987,8 +1987,8 @@
                         "en": "(79) 7. Discussion of the Bases in the Material-Form Element"
                       },
                       "span": {
-                        "start": 619353,
-                        "end": 625254
+                        "start": 620538,
+                        "end": 626547
                       }
                     }
                   ]
@@ -1998,8 +1998,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 625254,
-                    "end": 628710
+                    "start": 626547,
+                    "end": 629973
                   },
                   "subsections": [
                     {
@@ -2007,8 +2007,8 @@
                         "en": "(80) 8. Discussion of Material Form in the Formless"
                       },
                       "span": {
-                        "start": 625254,
-                        "end": 628710
+                        "start": 626547,
+                        "end": 629973
                       }
                     }
                   ]
@@ -2018,8 +2018,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 628710,
-                    "end": 650923
+                    "start": 629973,
+                    "end": 652540
                   },
                   "subsections": [
                     {
@@ -2027,8 +2027,8 @@
                         "en": "(81) 9. Discussion of Material Form as Action"
                       },
                       "span": {
-                        "start": 628710,
-                        "end": 650923
+                        "start": 629973,
+                        "end": 652540
                       }
                     }
                   ]
@@ -2038,8 +2038,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 650923,
-                    "end": 656098
+                    "start": 652540,
+                    "end": 657749
                   },
                   "subsections": [
                     {
@@ -2047,8 +2047,8 @@
                         "en": "(82) 10. Discussion of the Life Faculty"
                       },
                       "span": {
-                        "start": 650923,
-                        "end": 656098
+                        "start": 652540,
+                        "end": 657749
                       }
                     }
                   ]
@@ -2058,8 +2058,8 @@
                     "en": "The Eighth Chapter"
                   },
                   "span": {
-                    "start": 656098,
-                    "end": 658363
+                    "start": 657749,
+                    "end": 659925
                   },
                   "subsections": [
                     {
@@ -2067,8 +2067,8 @@
                         "en": "(83) 11. Discussion of Action as a Cause"
                       },
                       "span": {
-                        "start": 656098,
-                        "end": 658363
+                        "start": 657749,
+                        "end": 659925
                       }
                     }
                   ]
@@ -2080,8 +2080,8 @@
                 "en": "The Ninth Chapter"
               },
               "span": {
-                "start": 658363,
-                "end": 688979
+                "start": 659925,
+                "end": 690859
               },
               "subsections": [
                 {
@@ -2089,8 +2089,8 @@
                     "en": "(84) 1. Discussion of Seeing the Benefit"
                   },
                   "span": {
-                    "start": 658363,
-                    "end": 660509
+                    "start": 659925,
+                    "end": 662098
                   }
                 },
                 {
@@ -2098,8 +2098,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 660509,
-                    "end": 665591
+                    "start": 662098,
+                    "end": 667252
                   },
                   "subsections": [
                     {
@@ -2107,8 +2107,8 @@
                         "en": "(85) 2. Discussion of the Deathless as Object"
                       },
                       "span": {
-                        "start": 660509,
-                        "end": 665591
+                        "start": 662098,
+                        "end": 667252
                       }
                     }
                   ]
@@ -2118,8 +2118,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 665591,
-                    "end": 667361
+                    "start": 667252,
+                    "end": 669076
                   },
                   "subsections": [
                     {
@@ -2127,8 +2127,8 @@
                         "en": "(86) 3. Discussion of Material Form as Having an Object"
                       },
                       "span": {
-                        "start": 665591,
-                        "end": 667361
+                        "start": 667252,
+                        "end": 669076
                       }
                     }
                   ]
@@ -2138,8 +2138,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 667361,
-                    "end": 672125
+                    "start": 669076,
+                    "end": 673903
                   },
                   "subsections": [
                     {
@@ -2147,8 +2147,8 @@
                         "en": "(87) 4. Discussion of Underlying Tendencies as Without an Object"
                       },
                       "span": {
-                        "start": 667361,
-                        "end": 672125
+                        "start": 669076,
+                        "end": 673903
                       }
                     }
                   ]
@@ -2158,8 +2158,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 672125,
-                    "end": 674397
+                    "start": 673903,
+                    "end": 676211
                   },
                   "subsections": [
                     {
@@ -2167,8 +2167,8 @@
                         "en": "(88) 5. Discussion of Knowledge as Without an Object"
                       },
                       "span": {
-                        "start": 672125,
-                        "end": 674397
+                        "start": 673903,
+                        "end": 676211
                       }
                     }
                   ]
@@ -2178,8 +2178,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 674397,
-                    "end": 677296
+                    "start": 676211,
+                    "end": 679161
                   },
                   "subsections": [
                     {
@@ -2187,8 +2187,8 @@
                         "en": "(89) 6. Discussion of Past and Future Objects"
                       },
                       "span": {
-                        "start": 674397,
-                        "end": 677296
+                        "start": 676211,
+                        "end": 679161
                       }
                     }
                   ]
@@ -2198,8 +2198,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 677296,
-                    "end": 678982
+                    "start": 679161,
+                    "end": 680853
                   },
                   "subsections": [
                     {
@@ -2207,8 +2207,8 @@
                         "en": "(90) 7. Discussion of Being Accompanied by Thinking"
                       },
                       "span": {
-                        "start": 677296,
-                        "end": 678982
+                        "start": 679161,
+                        "end": 680853
                       }
                     }
                   ]
@@ -2218,8 +2218,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 678982,
-                    "end": 680284
+                    "start": 680853,
+                    "end": 682161
                   },
                   "subsections": [
                     {
@@ -2227,8 +2227,8 @@
                         "en": "(91) 8. Discussion of the Outflow of Thinking as Sound"
                       },
                       "span": {
-                        "start": 678982,
-                        "end": 680284
+                        "start": 680853,
+                        "end": 682161
                       }
                     }
                   ]
@@ -2238,8 +2238,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 680284,
-                    "end": 683161
+                    "start": 682161,
+                    "end": 684981
                   },
                   "subsections": [
                     {
@@ -2247,8 +2247,8 @@
                         "en": "(92) 9. Discussion of Speech Not in Accordance with the Mind"
                       },
                       "span": {
-                        "start": 680284,
-                        "end": 683161
+                        "start": 682161,
+                        "end": 684981
                       }
                     }
                   ]
@@ -2258,8 +2258,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 683161,
-                    "end": 685916
+                    "start": 684981,
+                    "end": 687772
                   },
                   "subsections": [
                     {
@@ -2267,8 +2267,8 @@
                         "en": "(93) 10. Discussion of Bodily Action Not in Accordance with the Mind"
                       },
                       "span": {
-                        "start": 683161,
-                        "end": 685916
+                        "start": 684981,
+                        "end": 687772
                       }
                     }
                   ]
@@ -2278,8 +2278,8 @@
                     "en": "The Ninth Chapter"
                   },
                   "span": {
-                    "start": 685916,
-                    "end": 688979
+                    "start": 687772,
+                    "end": 690859
                   },
                   "subsections": [
                     {
@@ -2287,8 +2287,8 @@
                         "en": "(94) 11. Discussion of Possessing the Past and the Future"
                       },
                       "span": {
-                        "start": 685916,
-                        "end": 688979
+                        "start": 687772,
+                        "end": 690859
                       }
                     }
                   ]
@@ -2300,8 +2300,8 @@
                 "en": "The Tenth Chapter"
               },
               "span": {
-                "start": 688979,
-                "end": 721093
+                "start": 690859,
+                "end": 723461
               },
               "subsections": [
                 {
@@ -2309,8 +2309,8 @@
                     "en": "(95) 1. Discussion of Cessation"
                   },
                   "span": {
-                    "start": 688979,
-                    "end": 690374
+                    "start": 690859,
+                    "end": 692284
                   }
                 },
                 {
@@ -2318,8 +2318,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 690374,
-                    "end": 693817
+                    "start": 692284,
+                    "end": 695850
                   },
                   "subsections": [
                     {
@@ -2327,8 +2327,8 @@
                         "en": "(96) 2. Discussion of Material Form as the Path"
                       },
                       "span": {
-                        "start": 690374,
-                        "end": 693817
+                        "start": 692284,
+                        "end": 695850
                       }
                     }
                   ]
@@ -2338,8 +2338,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 693817,
-                    "end": 698102
+                    "start": 695850,
+                    "end": 700183
                   },
                   "subsections": [
                     {
@@ -2347,8 +2347,8 @@
                         "en": "(97) 3. Discussion of the Path for One Possessing the Five Kinds of Consciousness"
                       },
                       "span": {
-                        "start": 693817,
-                        "end": 698102
+                        "start": 695850,
+                        "end": 700183
                       }
                     }
                   ]
@@ -2358,8 +2358,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 698102,
-                    "end": 701948
+                    "start": 700183,
+                    "end": 704080
                   },
                   "subsections": [
                     {
@@ -2367,8 +2367,8 @@
                         "en": "(98) 4. Discussion of the Five Kinds of Consciousness as Both Wholesome and Unwholesome"
                       },
                       "span": {
-                        "start": 698102,
-                        "end": 701948
+                        "start": 700183,
+                        "end": 704080
                       }
                     }
                   ]
@@ -2378,8 +2378,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 701948,
-                    "end": 705426
+                    "start": 704080,
+                    "end": 707603
                   },
                   "subsections": [
                     {
@@ -2387,8 +2387,8 @@
                         "en": "(99) 5. Discussion of Having Mental Engagement"
                       },
                       "span": {
-                        "start": 701948,
-                        "end": 705426
+                        "start": 704080,
+                        "end": 707603
                       }
                     }
                   ]
@@ -2398,8 +2398,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 705426,
-                    "end": 708448
+                    "start": 707603,
+                    "end": 710694
                   },
                   "subsections": [
                     {
@@ -2407,8 +2407,8 @@
                         "en": "(100) 6. Discussion of Two Kinds of Moral Discipline"
                       },
                       "span": {
-                        "start": 705426,
-                        "end": 708448
+                        "start": 707603,
+                        "end": 710694
                       }
                     }
                   ]
@@ -2418,8 +2418,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 708448,
-                    "end": 712531
+                    "start": 710694,
+                    "end": 714963
                   },
                   "subsections": [
                     {
@@ -2427,8 +2427,8 @@
                         "en": "(101) 7. Discussion of Moral Discipline as Not a Mental Factor"
                       },
                       "span": {
-                        "start": 708448,
-                        "end": 712531
+                        "start": 710694,
+                        "end": 714963
                       }
                     }
                   ]
@@ -2438,8 +2438,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 712531,
-                    "end": 714978
+                    "start": 714963,
+                    "end": 717482
                   },
                   "subsections": [
                     {
@@ -2447,8 +2447,8 @@
                         "en": "(102) 8. Discussion of Moral Discipline as Not Moving Along with Consciousness"
                       },
                       "span": {
-                        "start": 712531,
-                        "end": 714978
+                        "start": 714963,
+                        "end": 717482
                       }
                     }
                   ]
@@ -2458,8 +2458,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 714978,
-                    "end": 717096
+                    "start": 717482,
+                    "end": 719624
                   },
                   "subsections": [
                     {
@@ -2467,8 +2467,8 @@
                         "en": "(103) 9. Discussion of Moral Discipline Due to Undertaking"
                       },
                       "span": {
-                        "start": 714978,
-                        "end": 717096
+                        "start": 717482,
+                        "end": 719624
                       }
                     }
                   ]
@@ -2478,8 +2478,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 717096,
-                    "end": 718289
+                    "start": 719624,
+                    "end": 720841
                   },
                   "subsections": [
                     {
@@ -2487,8 +2487,8 @@
                         "en": "(104) 10. Discussion of Expression as Moral Discipline"
                       },
                       "span": {
-                        "start": 717096,
-                        "end": 718289
+                        "start": 719624,
+                        "end": 720841
                       }
                     }
                   ]
@@ -2498,8 +2498,8 @@
                     "en": "The Tenth Chapter"
                   },
                   "span": {
-                    "start": 718289,
-                    "end": 721093
+                    "start": 720841,
+                    "end": 723461
                   },
                   "subsections": [
                     {
@@ -2507,8 +2507,8 @@
                         "en": "(105) 11. Discussion of Non-Expression as Lack of Moral Discipline"
                       },
                       "span": {
-                        "start": 718289,
-                        "end": 721093
+                        "start": 720841,
+                        "end": 723461
                       }
                     }
                   ]
@@ -2520,8 +2520,8 @@
                 "en": "The Eleventh Chapter"
               },
               "span": {
-                "start": 721093,
-                "end": 748910
+                "start": 723461,
+                "end": 751442
               },
               "subsections": [
                 {
@@ -2529,8 +2529,8 @@
                     "en": "(106-108) 1-3. The Three Discussions of the Underlying Tendencies"
                   },
                   "span": {
-                    "start": 721093,
-                    "end": 731414
+                    "start": 723461,
+                    "end": 733920
                   }
                 },
                 {
@@ -2538,8 +2538,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 731414,
-                    "end": 732832
+                    "start": 733920,
+                    "end": 735353
                   },
                   "subsections": [
                     {
@@ -2547,8 +2547,8 @@
                         "en": "(109) 4. Discussion of Knowledge"
                       },
                       "span": {
-                        "start": 731414,
-                        "end": 732832
+                        "start": 733920,
+                        "end": 735353
                       }
                     }
                   ]
@@ -2558,8 +2558,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 732832,
-                    "end": 735461
+                    "start": 735353,
+                    "end": 738012
                   },
                   "subsections": [
                     {
@@ -2567,8 +2567,8 @@
                         "en": "(110) 5. Discussion of Knowledge as Dissociated from Consciousness"
                       },
                       "span": {
-                        "start": 732832,
-                        "end": 735461
+                        "start": 735353,
+                        "end": 738012
                       }
                     }
                   ]
@@ -2578,8 +2578,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 735461,
-                    "end": 739055
+                    "start": 738012,
+                    "end": 741593
                   },
                   "subsections": [
                     {
@@ -2587,8 +2587,8 @@
                         "en": "(111) 6. Discussion of \"This Is Suffering\""
                       },
                       "span": {
-                        "start": 735461,
-                        "end": 739055
+                        "start": 738012,
+                        "end": 741593
                       }
                     }
                   ]
@@ -2598,8 +2598,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 739055,
-                    "end": 743246
+                    "start": 741593,
+                    "end": 745746
                   },
                   "subsections": [
                     {
@@ -2607,8 +2607,8 @@
                         "en": "(112) 7. Discussion of the Strength of Psychic Power"
                       },
                       "span": {
-                        "start": 739055,
-                        "end": 743246
+                        "start": 741593,
+                        "end": 745746
                       }
                     }
                   ]
@@ -2618,8 +2618,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 743246,
-                    "end": 745060
+                    "start": 745746,
+                    "end": 747576
                   },
                   "subsections": [
                     {
@@ -2627,8 +2627,8 @@
                         "en": "(113) 8. Discussion of Concentration"
                       },
                       "span": {
-                        "start": 743246,
-                        "end": 745060
+                        "start": 745746,
+                        "end": 747576
                       }
                     }
                   ]
@@ -2638,8 +2638,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 745060,
-                    "end": 746238
+                    "start": 747576,
+                    "end": 748781
                   },
                   "subsections": [
                     {
@@ -2647,8 +2647,8 @@
                         "en": "(114) 9. Discussion of the Stability of Things"
                       },
                       "span": {
-                        "start": 745060,
-                        "end": 746238
+                        "start": 747576,
+                        "end": 748781
                       }
                     }
                   ]
@@ -2658,8 +2658,8 @@
                     "en": "The Eleventh Chapter"
                   },
                   "span": {
-                    "start": 746238,
-                    "end": 748910
+                    "start": 748781,
+                    "end": 751442
                   },
                   "subsections": [
                     {
@@ -2667,8 +2667,8 @@
                         "en": "(115) 10. Discussion of Impermanence"
                       },
                       "span": {
-                        "start": 746238,
-                        "end": 748910
+                        "start": 748781,
+                        "end": 751442
                       }
                     }
                   ]
@@ -2680,8 +2680,8 @@
                 "en": "The Twelfth Chapter"
               },
               "span": {
-                "start": 748910,
-                "end": 767669
+                "start": 751442,
+                "end": 770468
               },
               "subsections": [
                 {
@@ -2689,8 +2689,8 @@
                     "en": "(116) 1. Discussion of Restraint as Action"
                   },
                   "span": {
-                    "start": 748910,
-                    "end": 751456
+                    "start": 751442,
+                    "end": 754081
                   }
                 },
                 {
@@ -2698,8 +2698,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 751456,
-                    "end": 753828
+                    "start": 754081,
+                    "end": 756438
                   },
                   "subsections": [
                     {
@@ -2707,8 +2707,8 @@
                         "en": "(117) 2. Discussion of Action"
                       },
                       "span": {
-                        "start": 751456,
-                        "end": 753828
+                        "start": 754081,
+                        "end": 756438
                       }
                     }
                   ]
@@ -2718,8 +2718,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 753828,
-                    "end": 755462
+                    "start": 756438,
+                    "end": 758117
                   },
                   "subsections": [
                     {
@@ -2727,8 +2727,8 @@
                         "en": "(118) 3. Discussion of Sound as Result"
                       },
                       "span": {
-                        "start": 753828,
-                        "end": 755462
+                        "start": 756438,
+                        "end": 758117
                       }
                     }
                   ]
@@ -2738,8 +2738,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 755462,
-                    "end": 757659
+                    "start": 758117,
+                    "end": 760428
                   },
                   "subsections": [
                     {
@@ -2747,8 +2747,8 @@
                         "en": "(119) 4. Discussion of the Six Sense-Fields"
                       },
                       "span": {
-                        "start": 755462,
-                        "end": 757659
+                        "start": 758117,
+                        "end": 760428
                       }
                     }
                   ]
@@ -2758,8 +2758,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 757659,
-                    "end": 760665
+                    "start": 760428,
+                    "end": 763464
                   },
                   "subsections": [
                     {
@@ -2767,8 +2767,8 @@
                         "en": "(120) 5. Discussion of One with at Most Seven More Lives"
                       },
                       "span": {
-                        "start": 757659,
-                        "end": 760665
+                        "start": 760428,
+                        "end": 763464
                       }
                     }
                   ]
@@ -2778,8 +2778,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 760665,
-                    "end": 761068
+                    "start": 763464,
+                    "end": 763867
                   },
                   "subsections": [
                     {
@@ -2787,8 +2787,8 @@
                         "en": "(121) 6. Discussion of One Going from family to family"
                       },
                       "span": {
-                        "start": 760665,
-                        "end": 761068
+                        "start": 763464,
+                        "end": 763867
                       }
                     }
                   ]
@@ -2798,8 +2798,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 761068,
-                    "end": 761394
+                    "start": 763867,
+                    "end": 764193
                   },
                   "subsections": [
                     {
@@ -2807,8 +2807,8 @@
                         "en": "(122) 7. Discussion of the Single-Seed Person"
                       },
                       "span": {
-                        "start": 761068,
-                        "end": 761394
+                        "start": 763867,
+                        "end": 764193
                       }
                     }
                   ]
@@ -2818,8 +2818,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 761394,
-                    "end": 763451
+                    "start": 764193,
+                    "end": 766253
                   },
                   "subsections": [
                     {
@@ -2827,8 +2827,8 @@
                         "en": "(123) 8. Discussion of Depriving of Life"
                       },
                       "span": {
-                        "start": 761394,
-                        "end": 763451
+                        "start": 764193,
+                        "end": 766253
                       }
                     }
                   ]
@@ -2838,8 +2838,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 763451,
-                    "end": 766712
+                    "start": 766253,
+                    "end": 769511
                   },
                   "subsections": [
                     {
@@ -2847,8 +2847,8 @@
                         "en": "(124) 9. Discussion of Bad Destinations"
                       },
                       "span": {
-                        "start": 763451,
-                        "end": 766712
+                        "start": 766253,
+                        "end": 769511
                       }
                     }
                   ]
@@ -2858,8 +2858,8 @@
                     "en": "The Twelfth Chapter"
                   },
                   "span": {
-                    "start": 766712,
-                    "end": 767669
+                    "start": 769511,
+                    "end": 770468
                   },
                   "subsections": [
                     {
@@ -2867,8 +2867,8 @@
                         "en": "(125) 10. Discussion of One in the Seventh Existence"
                       },
                       "span": {
-                        "start": 766712,
-                        "end": 767669
+                        "start": 769511,
+                        "end": 770468
                       }
                     }
                   ]
@@ -2880,8 +2880,8 @@
                 "en": "The Thirteenth Chapter"
               },
               "span": {
-                "start": 767669,
-                "end": 789615
+                "start": 770468,
+                "end": 792591
               },
               "subsections": [
                 {
@@ -2889,8 +2889,8 @@
                     "en": "(126) 1. Discussion of One Who Lasts for an Eon"
                   },
                   "span": {
-                    "start": 767669,
-                    "end": 770245
+                    "start": 770468,
+                    "end": 773039
                   }
                 },
                 {
@@ -2898,8 +2898,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 770245,
-                    "end": 771387
+                    "start": 773039,
+                    "end": 774176
                   },
                   "subsections": [
                     {
@@ -2907,8 +2907,8 @@
                         "en": "(127) 2. Discussion of Obtaining a Wholesome Mind"
                       },
                       "span": {
-                        "start": 770245,
-                        "end": 771387
+                        "start": 773039,
+                        "end": 774176
                       }
                     }
                   ]
@@ -2918,8 +2918,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 771387,
-                    "end": 773708
+                    "start": 774176,
+                    "end": 776468
                   },
                   "subsections": [
                     {
@@ -2927,8 +2927,8 @@
                         "en": "(128) 3. Discussion of One Engaged in a Deed with Immediate Result"
                       },
                       "span": {
-                        "start": 771387,
-                        "end": 773708
+                        "start": 774176,
+                        "end": 776468
                       }
                     }
                   ]
@@ -2938,8 +2938,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 773708,
-                    "end": 774909
+                    "start": 776468,
+                    "end": 777693
                   },
                   "subsections": [
                     {
@@ -2947,8 +2947,8 @@
                         "en": "(129) 4. Discussion of the Fixed Entering the Fixed Course"
                       },
                       "span": {
-                        "start": 773708,
-                        "end": 774909
+                        "start": 776468,
+                        "end": 777693
                       }
                     }
                   ]
@@ -2958,8 +2958,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 774909,
-                    "end": 777087
+                    "start": 777693,
+                    "end": 779898
                   },
                   "subsections": [
                     {
@@ -2967,8 +2967,8 @@
                         "en": "(130) 5. Discussion of the Hindered"
                       },
                       "span": {
-                        "start": 774909,
-                        "end": 777087
+                        "start": 777693,
+                        "end": 779898
                       }
                     }
                   ]
@@ -2978,8 +2978,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 777087,
-                    "end": 779168
+                    "start": 779898,
+                    "end": 782009
                   },
                   "subsections": [
                     {
@@ -2987,8 +2987,8 @@
                         "en": "(131) 6. Discussion of Being Face to Face"
                       },
                       "span": {
-                        "start": 777087,
-                        "end": 779168
+                        "start": 779898,
+                        "end": 782009
                       }
                     }
                   ]
@@ -2998,8 +2998,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 779168,
-                    "end": 781729
+                    "start": 782009,
+                    "end": 784597
                   },
                   "subsections": [
                     {
@@ -3007,8 +3007,8 @@
                         "en": "(132) 7. Discussion of One in Meditative Attainment Relishing It"
                       },
                       "span": {
-                        "start": 779168,
-                        "end": 781729
+                        "start": 782009,
+                        "end": 784597
                       }
                     }
                   ]
@@ -3018,8 +3018,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 781729,
-                    "end": 783332
+                    "start": 784597,
+                    "end": 786206
                   },
                   "subsections": [
                     {
@@ -3027,8 +3027,8 @@
                         "en": "(133) 8. Discussion of Lust for the Unpleasant"
                       },
                       "span": {
-                        "start": 781729,
-                        "end": 783332
+                        "start": 784597,
+                        "end": 786206
                       }
                     }
                   ]
@@ -3038,8 +3038,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 783332,
-                    "end": 786095
+                    "start": 786206,
+                    "end": 789017
                   },
                   "subsections": [
                     {
@@ -3047,8 +3047,8 @@
                         "en": "(134) 9. Discussion of Craving for Mental Objects as Indeterminate"
                       },
                       "span": {
-                        "start": 783332,
-                        "end": 786095
+                        "start": 786206,
+                        "end": 789017
                       }
                     }
                   ]
@@ -3058,8 +3058,8 @@
                     "en": "The Thirteenth Chapter"
                   },
                   "span": {
-                    "start": 786095,
-                    "end": 789615
+                    "start": 789017,
+                    "end": 792591
                   },
                   "subsections": [
                     {
@@ -3067,8 +3067,8 @@
                         "en": "(135) 10. Discussion of Craving for Mental Objects as Not the Origin of Suffering"
                       },
                       "span": {
-                        "start": 786095,
-                        "end": 789615
+                        "start": 789017,
+                        "end": 792591
                       }
                     }
                   ]
@@ -3080,8 +3080,8 @@
                 "en": "The Fourteenth Chapter"
               },
               "span": {
-                "start": 789615,
-                "end": 815902
+                "start": 792591,
+                "end": 819010
               },
               "subsections": [
                 {
@@ -3089,8 +3089,8 @@
                     "en": "(136) 1. Discussion of the Linking of Wholesome and Unwholesome"
                   },
                   "span": {
-                    "start": 789615,
-                    "end": 793894
+                    "start": 792591,
+                    "end": 796865
                   }
                 },
                 {
@@ -3098,8 +3098,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 793894,
-                    "end": 796313
+                    "start": 796865,
+                    "end": 799207
                   },
                   "subsections": [
                     {
@@ -3107,8 +3107,8 @@
                         "en": "(137) 2. Discussion of the Arising of the Six Sense-Fields"
                       },
                       "span": {
-                        "start": 793894,
-                        "end": 796313
+                        "start": 796865,
+                        "end": 799207
                       }
                     }
                   ]
@@ -3118,8 +3118,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 796313,
-                    "end": 801324
+                    "start": 799207,
+                    "end": 804302
                   },
                   "subsections": [
                     {
@@ -3127,8 +3127,8 @@
                         "en": "(138) 3. Discussion of the Proximity Condition"
                       },
                       "span": {
-                        "start": 796313,
-                        "end": 801324
+                        "start": 799207,
+                        "end": 804302
                       }
                     }
                   ]
@@ -3138,8 +3138,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 801324,
-                    "end": 802607
+                    "start": 804302,
+                    "end": 805606
                   },
                   "subsections": [
                     {
@@ -3147,8 +3147,8 @@
                         "en": "(139) 4. Discussion of Noble Material Form"
                       },
                       "span": {
-                        "start": 801324,
-                        "end": 802607
+                        "start": 804302,
+                        "end": 805606
                       }
                     }
                   ]
@@ -3158,8 +3158,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 802607,
-                    "end": 805383
+                    "start": 805606,
+                    "end": 808424
                   },
                   "subsections": [
                     {
@@ -3167,8 +3167,8 @@
                         "en": "(140) 5. Discussion of the Underlying Tendency as Different"
                       },
                       "span": {
-                        "start": 802607,
-                        "end": 805383
+                        "start": 805606,
+                        "end": 808424
                       }
                     }
                   ]
@@ -3178,8 +3178,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 805383,
-                    "end": 806065
+                    "start": 808424,
+                    "end": 809124
                   },
                   "subsections": [
                     {
@@ -3187,8 +3187,8 @@
                         "en": "(141) 6. Discussion of Obsession as Dissociated from Consciousness"
                       },
                       "span": {
-                        "start": 805383,
-                        "end": 806065
+                        "start": 808424,
+                        "end": 809124
                       }
                     }
                   ]
@@ -3198,8 +3198,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 806065,
-                    "end": 811203
+                    "start": 809124,
+                    "end": 814328
                   },
                   "subsections": [
                     {
@@ -3207,8 +3207,8 @@
                         "en": "(142) 7. Discussion of Being Included"
                       },
                       "span": {
-                        "start": 806065,
-                        "end": 811203
+                        "start": 809124,
+                        "end": 814328
                       }
                     }
                   ]
@@ -3218,8 +3218,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 811203,
-                    "end": 814633
+                    "start": 814328,
+                    "end": 817738
                   },
                   "subsections": [
                     {
@@ -3227,8 +3227,8 @@
                         "en": "(143) 8. Discussion of the Indeterminate"
                       },
                       "span": {
-                        "start": 811203,
-                        "end": 814633
+                        "start": 814328,
+                        "end": 817738
                       }
                     }
                   ]
@@ -3238,8 +3238,8 @@
                     "en": "The Fourteenth Chapter"
                   },
                   "span": {
-                    "start": 814633,
-                    "end": 815902
+                    "start": 817738,
+                    "end": 819010
                   },
                   "subsections": [
                     {
@@ -3247,8 +3247,8 @@
                         "en": "(144) 9. Discussion of Not Being Included"
                       },
                       "span": {
-                        "start": 814633,
-                        "end": 815902
+                        "start": 817738,
+                        "end": 819010
                       }
                     }
                   ]
@@ -3260,8 +3260,8 @@
                 "en": "The Fifteenth Chapter"
               },
               "span": {
-                "start": 815902,
-                "end": 841758
+                "start": 819010,
+                "end": 845060
               },
               "subsections": [
                 {
@@ -3269,8 +3269,8 @@
                     "en": "(145) 1. Discussion of Conditionality"
                   },
                   "span": {
-                    "start": 815902,
-                    "end": 822052
+                    "start": 819010,
+                    "end": 825160
                   }
                 },
                 {
@@ -3278,8 +3278,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 822052,
-                    "end": 823614
+                    "start": 825160,
+                    "end": 826722
                   },
                   "subsections": [
                     {
@@ -3287,8 +3287,8 @@
                         "en": "(146) 2. Discussion of Mutual Conditions"
                       },
                       "span": {
-                        "start": 822052,
-                        "end": 823614
+                        "start": 825160,
+                        "end": 826722
                       }
                     }
                   ]
@@ -3298,8 +3298,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 823614,
-                    "end": 826033
+                    "start": 826722,
+                    "end": 829222
                   },
                   "subsections": [
                     {
@@ -3307,8 +3307,8 @@
                         "en": "(147) 3. Discussion of Time"
                       },
                       "span": {
-                        "start": 823614,
-                        "end": 826033
+                        "start": 826722,
+                        "end": 829222
                       }
                     }
                   ]
@@ -3318,8 +3318,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 826033,
-                    "end": 826869
+                    "start": 829222,
+                    "end": 830064
                   },
                   "subsections": [
                     {
@@ -3327,8 +3327,8 @@
                         "en": "(148) 4. Discussion of the Moment, the Instant and the Short While"
                       },
                       "span": {
-                        "start": 826033,
-                        "end": 826869
+                        "start": 829222,
+                        "end": 830064
                       }
                     }
                   ]
@@ -3338,8 +3338,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 826869,
-                    "end": 827300
+                    "start": 830064,
+                    "end": 830501
                   },
                   "subsections": [
                     {
@@ -3347,8 +3347,8 @@
                         "en": "(149) 5. Discussion of the Taints"
                       },
                       "span": {
-                        "start": 826869,
-                        "end": 827300
+                        "start": 830064,
+                        "end": 830501
                       }
                     }
                   ]
@@ -3358,8 +3358,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 827300,
-                    "end": 828623
+                    "start": 830501,
+                    "end": 831857
                   },
                   "subsections": [
                     {
@@ -3367,8 +3367,8 @@
                         "en": "(150) 6. Discussion of Aging and Death"
                       },
                       "span": {
-                        "start": 827300,
-                        "end": 828623
+                        "start": 830501,
+                        "end": 831857
                       }
                     }
                   ]
@@ -3378,8 +3378,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 828623,
-                    "end": 829072
+                    "start": 831857,
+                    "end": 832312
                   },
                   "subsections": [
                     {
@@ -3387,8 +3387,8 @@
                         "en": "(151) 7. Discussion of Perception and Feeling"
                       },
                       "span": {
-                        "start": 828623,
-                        "end": 829072
+                        "start": 831857,
+                        "end": 832312
                       }
                     }
                   ]
@@ -3398,8 +3398,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 829072,
-                    "end": 829702
+                    "start": 832312,
+                    "end": 832957
                   },
                   "subsections": [
                     {
@@ -3407,8 +3407,8 @@
                         "en": "(152) 8. Second Discussion of Perception and Feeling"
                       },
                       "span": {
-                        "start": 829072,
-                        "end": 829702
+                        "start": 832312,
+                        "end": 832957
                       }
                     }
                   ]
@@ -3418,8 +3418,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 829702,
-                    "end": 833238
+                    "start": 832957,
+                    "end": 836517
                   },
                   "subsections": [
                     {
@@ -3427,8 +3427,8 @@
                         "en": "(153) 9. Third Discussion of Perception and Feeling"
                       },
                       "span": {
-                        "start": 829702,
-                        "end": 833238
+                        "start": 832957,
+                        "end": 836517
                       }
                     }
                   ]
@@ -3438,8 +3438,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 833238,
-                    "end": 835720
+                    "start": 836517,
+                    "end": 839023
                   },
                   "subsections": [
                     {
@@ -3447,8 +3447,8 @@
                         "en": "(154) 10. Discussion of Leading to the Non-Percipient Beings"
                       },
                       "span": {
-                        "start": 833238,
-                        "end": 835720
+                        "start": 836517,
+                        "end": 839023
                       }
                     }
                   ]
@@ -3458,8 +3458,8 @@
                     "en": "The Fifteenth Chapter"
                   },
                   "span": {
-                    "start": 835720,
-                    "end": 841758
+                    "start": 839023,
+                    "end": 845060
                   },
                   "subsections": [
                     {
@@ -3467,8 +3467,8 @@
                         "en": "(155) 11. Discussion of the Accumulation of Action"
                       },
                       "span": {
-                        "start": 835720,
-                        "end": 841758
+                        "start": 839023,
+                        "end": 845060
                       }
                     }
                   ]
@@ -3480,8 +3480,8 @@
                 "en": "The Sixteenth Chapter"
               },
               "span": {
-                "start": 841758,
-                "end": 867828
+                "start": 845060,
+                "end": 871648
               },
               "subsections": [
                 {
@@ -3489,8 +3489,8 @@
                     "en": "(156) 1. Discussion of Restraining the Mind"
                   },
                   "span": {
-                    "start": 841758,
-                    "end": 843991
+                    "start": 845060,
+                    "end": 847326
                   }
                 },
                 {
@@ -3498,8 +3498,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 843991,
-                    "end": 846202
+                    "start": 847326,
+                    "end": 849576
                   },
                   "subsections": [
                     {
@@ -3507,8 +3507,8 @@
                         "en": "(157) 2. Discussion of Upholding the Mind"
                       },
                       "span": {
-                        "start": 843991,
-                        "end": 846202
+                        "start": 847326,
+                        "end": 849576
                       }
                     }
                   ]
@@ -3518,8 +3518,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 846202,
-                    "end": 847661
+                    "start": 849576,
+                    "end": 851047
                   },
                   "subsections": [
                     {
@@ -3527,8 +3527,8 @@
                         "en": "(158) 3. Discussion of Giving Happiness"
                       },
                       "span": {
-                        "start": 846202,
-                        "end": 847661
+                        "start": 849576,
+                        "end": 851047
                       }
                     }
                   ]
@@ -3538,8 +3538,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 847661,
-                    "end": 852043
+                    "start": 851047,
+                    "end": 855525
                   },
                   "subsections": [
                     {
@@ -3547,8 +3547,8 @@
                         "en": "(159) 4. Discussion of Attending All at Once"
                       },
                       "span": {
-                        "start": 847661,
-                        "end": 852043
+                        "start": 851047,
+                        "end": 855525
                       }
                     }
                   ]
@@ -3558,8 +3558,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 852043,
-                    "end": 853855
+                    "start": 855525,
+                    "end": 857354
                   },
                   "subsections": [
                     {
@@ -3567,8 +3567,8 @@
                         "en": "(160) 5. Discussion of Material Form as a Root"
                       },
                       "span": {
-                        "start": 852043,
-                        "end": 853855
+                        "start": 855525,
+                        "end": 857354
                       }
                     }
                   ]
@@ -3578,8 +3578,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 853855,
-                    "end": 855720
+                    "start": 857354,
+                    "end": 859291
                   },
                   "subsections": [
                     {
@@ -3587,8 +3587,8 @@
                         "en": "(161) 6. Discussion of Material Form as Having Roots"
                       },
                       "span": {
-                        "start": 853855,
-                        "end": 855720
+                        "start": 857354,
+                        "end": 859291
                       }
                     }
                   ]
@@ -3598,8 +3598,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 855720,
-                    "end": 858560
+                    "start": 859291,
+                    "end": 862248
                   },
                   "subsections": [
                     {
@@ -3607,8 +3607,8 @@
                         "en": "(162) 7. Discussion of Material Form as Wholesome and Unwholesome"
                       },
                       "span": {
-                        "start": 855720,
-                        "end": 858560
+                        "start": 859291,
+                        "end": 862248
                       }
                     }
                   ]
@@ -3618,8 +3618,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 858560,
-                    "end": 860246
+                    "start": 862248,
+                    "end": 863985
                   },
                   "subsections": [
                     {
@@ -3627,8 +3627,8 @@
                         "en": "(163) 8. Discussion of Material Form as Result"
                       },
                       "span": {
-                        "start": 858560,
-                        "end": 860246
+                        "start": 862248,
+                        "end": 863985
                       }
                     }
                   ]
@@ -3638,8 +3638,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 860246,
-                    "end": 862841
+                    "start": 863985,
+                    "end": 866595
                   },
                   "subsections": [
                     {
@@ -3647,8 +3647,8 @@
                         "en": "(164) 9. Discussion of Material Form as Belonging to the Fine-Material and Formless Spheres"
                       },
                       "span": {
-                        "start": 860246,
-                        "end": 862841
+                        "start": 863985,
+                        "end": 866595
                       }
                     }
                   ]
@@ -3658,8 +3658,8 @@
                     "en": "The Sixteenth Chapter"
                   },
                   "span": {
-                    "start": 862841,
-                    "end": 867828
+                    "start": 866595,
+                    "end": 871648
                   },
                   "subsections": [
                     {
@@ -3667,8 +3667,8 @@
                         "en": "(165) 10. Discussion of Inclusion in the Material-Form and Immaterial Elements"
                       },
                       "span": {
-                        "start": 862841,
-                        "end": 867828
+                        "start": 866595,
+                        "end": 871648
                       }
                     }
                   ]
@@ -3680,8 +3680,8 @@
                 "en": "The Seventeenth Chapter"
               },
               "span": {
-                "start": 867828,
-                "end": 891050
+                "start": 871648,
+                "end": 894684
               },
               "subsections": [
                 {
@@ -3689,8 +3689,8 @@
                     "en": "(166) 1. Discussion of an Arahant's Accumulation of Merit"
                   },
                   "span": {
-                    "start": 867828,
-                    "end": 870355
+                    "start": 871648,
+                    "end": 874149
                   }
                 },
                 {
@@ -3698,8 +3698,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 870355,
-                    "end": 872323
+                    "start": 874149,
+                    "end": 876132
                   },
                   "subsections": [
                     {
@@ -3707,8 +3707,8 @@
                         "en": "(167) 2. Discussion of There Being No Untimely Death for an Arahant"
                       },
                       "span": {
-                        "start": 870355,
-                        "end": 872323
+                        "start": 874149,
+                        "end": 876132
                       }
                     }
                   ]
@@ -3718,8 +3718,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 872323,
-                    "end": 874265
+                    "start": 876132,
+                    "end": 877982
                   },
                   "subsections": [
                     {
@@ -3727,8 +3727,8 @@
                         "en": "(168) 3. Discussion of All This Being Due to Action"
                       },
                       "span": {
-                        "start": 872323,
-                        "end": 874265
+                        "start": 876132,
+                        "end": 877982
                       }
                     }
                   ]
@@ -3738,8 +3738,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 874265,
-                    "end": 876866
+                    "start": 877982,
+                    "end": 880607
                   },
                   "subsections": [
                     {
@@ -3747,8 +3747,8 @@
                         "en": "(169) 4. Discussion of What Is Bound Up with the Faculties"
                       },
                       "span": {
-                        "start": 874265,
-                        "end": 876866
+                        "start": 877982,
+                        "end": 880607
                       }
                     }
                   ]
@@ -3758,8 +3758,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 876866,
-                    "end": 878453
+                    "start": 880607,
+                    "end": 882209
                   },
                   "subsections": [
                     {
@@ -3767,8 +3767,8 @@
                         "en": "(170) 5. Discussion of Leaving Aside the Noble Path"
                       },
                       "span": {
-                        "start": 876866,
-                        "end": 878453
+                        "start": 880607,
+                        "end": 882209
                       }
                     }
                   ]
@@ -3778,8 +3778,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 878453,
-                    "end": 880354
+                    "start": 882209,
+                    "end": 884119
                   },
                   "subsections": [
                     {
@@ -3787,8 +3787,8 @@
                         "en": "(171) 6. Discussion of Not Saying That the Community Receives Offerings"
                       },
                       "span": {
-                        "start": 878453,
-                        "end": 880354
+                        "start": 882209,
+                        "end": 884119
                       }
                     }
                   ]
@@ -3798,8 +3798,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 880354,
-                    "end": 882054
+                    "start": 884119,
+                    "end": 885834
                   },
                   "subsections": [
                     {
@@ -3807,8 +3807,8 @@
                         "en": "(172) 7. Discussion of Not Saying That the Community Purifies Offerings"
                       },
                       "span": {
-                        "start": 880354,
-                        "end": 882054
+                        "start": 884119,
+                        "end": 885834
                       }
                     }
                   ]
@@ -3818,8 +3818,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 882054,
-                    "end": 883703
+                    "start": 885834,
+                    "end": 887420
                   },
                   "subsections": [
                     {
@@ -3827,8 +3827,8 @@
                         "en": "(173) 8. Discussion of Not Saying That the Community Eats"
                       },
                       "span": {
-                        "start": 882054,
-                        "end": 883703
+                        "start": 885834,
+                        "end": 887420
                       }
                     }
                   ]
@@ -3838,8 +3838,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 883703,
-                    "end": 886353
+                    "start": 887420,
+                    "end": 890009
                   },
                   "subsections": [
                     {
@@ -3847,8 +3847,8 @@
                         "en": "(174) 9. Discussion of Not Saying That What Is Given to the Community Bears Great Fruit"
                       },
                       "span": {
-                        "start": 883703,
-                        "end": 886353
+                        "start": 887420,
+                        "end": 890009
                       }
                     }
                   ]
@@ -3858,8 +3858,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 886353,
-                    "end": 887991
+                    "start": 890009,
+                    "end": 891647
                   },
                   "subsections": [
                     {
@@ -3867,8 +3867,8 @@
                         "en": "(175) 10. Discussion of Not Saying That What Is Given to the Buddha Bears Great Fruit"
                       },
                       "span": {
-                        "start": 886353,
-                        "end": 887991
+                        "start": 890009,
+                        "end": 891647
                       }
                     }
                   ]
@@ -3878,8 +3878,8 @@
                     "en": "The Seventeenth Chapter"
                   },
                   "span": {
-                    "start": 887991,
-                    "end": 891050
+                    "start": 891647,
+                    "end": 894684
                   },
                   "subsections": [
                     {
@@ -3887,8 +3887,8 @@
                         "en": "(176) 11. Discussion of the Purification of Offerings"
                       },
                       "span": {
-                        "start": 887991,
-                        "end": 891050
+                        "start": 891647,
+                        "end": 894684
                       }
                     }
                   ]
@@ -3900,8 +3900,8 @@
                 "en": "The Eighteenth Chapter"
               },
               "span": {
-                "start": 891050,
-                "end": 915472
+                "start": 894684,
+                "end": 919369
               },
               "subsections": [
                 {
@@ -3909,8 +3909,8 @@
                     "en": "(177) 1. Discussion of the Human World"
                   },
                   "span": {
-                    "start": 891050,
-                    "end": 893321
+                    "start": 894684,
+                    "end": 896958
                   }
                 },
                 {
@@ -3918,8 +3918,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 893321,
-                    "end": 895596
+                    "start": 896958,
+                    "end": 899203
                   },
                   "subsections": [
                     {
@@ -3927,8 +3927,8 @@
                         "en": "(178) 2. Discussion of the Teaching of the Dhamma"
                       },
                       "span": {
-                        "start": 893321,
-                        "end": 895596
+                        "start": 896958,
+                        "end": 899203
                       }
                     }
                   ]
@@ -3938,8 +3938,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 895596,
-                    "end": 897227
+                    "start": 899203,
+                    "end": 900858
                   },
                   "subsections": [
                     {
@@ -3947,8 +3947,8 @@
                         "en": "(179) 3. Discussion of Compassion"
                       },
                       "span": {
-                        "start": 895596,
-                        "end": 897227
+                        "start": 899203,
+                        "end": 900858
                       }
                     }
                   ]
@@ -3958,8 +3958,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 897227,
-                    "end": 898065
+                    "start": 900858,
+                    "end": 901665
                   },
                   "subsections": [
                     {
@@ -3967,8 +3967,8 @@
                         "en": "(180) 4. Discussion of Fragrant Substances"
                       },
                       "span": {
-                        "start": 897227,
-                        "end": 898065
+                        "start": 900858,
+                        "end": 901665
                       }
                     }
                   ]
@@ -3978,8 +3978,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 898065,
-                    "end": 900962
+                    "start": 901665,
+                    "end": 904598
                   },
                   "subsections": [
                     {
@@ -3987,8 +3987,8 @@
                         "en": "(181) 5. Discussion of the Single Path"
                       },
                       "span": {
-                        "start": 898065,
-                        "end": 900962
+                        "start": 901665,
+                        "end": 904598
                       }
                     }
                   ]
@@ -3998,8 +3998,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 900962,
-                    "end": 905917
+                    "start": 904598,
+                    "end": 909673
                   },
                   "subsections": [
                     {
@@ -4007,8 +4007,8 @@
                         "en": "(182) 6. Discussion of Passing from Jhāna to Jhāna"
                       },
                       "span": {
-                        "start": 900962,
-                        "end": 905917
+                        "start": 904598,
+                        "end": 909673
                       }
                     }
                   ]
@@ -4018,8 +4018,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 905917,
-                    "end": 910169
+                    "start": 909673,
+                    "end": 913973
                   },
                   "subsections": [
                     {
@@ -4027,8 +4027,8 @@
                         "en": "(183) 7. Discussion of the Interval between Jhānas"
                       },
                       "span": {
-                        "start": 905917,
-                        "end": 910169
+                        "start": 909673,
+                        "end": 913973
                       }
                     }
                   ]
@@ -4038,8 +4038,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 910169,
-                    "end": 912823
+                    "start": 913973,
+                    "end": 916657
                   },
                   "subsections": [
                     {
@@ -4047,8 +4047,8 @@
                         "en": "(184) 8. Discussion of Hearing Sound"
                       },
                       "span": {
-                        "start": 910169,
-                        "end": 912823
+                        "start": 913973,
+                        "end": 916657
                       }
                     }
                   ]
@@ -4058,8 +4058,8 @@
                     "en": "The Eighteenth Chapter"
                   },
                   "span": {
-                    "start": 912823,
-                    "end": 915472
+                    "start": 916657,
+                    "end": 919369
                   },
                   "subsections": [
                     {
@@ -4067,8 +4067,8 @@
                         "en": "(185) 9. Discussion of Seeing a Visible Form with the Eye"
                       },
                       "span": {
-                        "start": 912823,
-                        "end": 915472
+                        "start": 916657,
+                        "end": 919369
                       }
                     }
                   ]
@@ -4080,8 +4080,8 @@
                 "en": "The Nineteenth Chapter"
               },
               "span": {
-                "start": 915472,
-                "end": 938177
+                "start": 919369,
+                "end": 942508
               },
               "subsections": [
                 {
@@ -4089,8 +4089,8 @@
                     "en": "(186) 1. Discussion of Abandoning Defilements"
                   },
                   "span": {
-                    "start": 915472,
-                    "end": 918337
+                    "start": 919369,
+                    "end": 922261
                   }
                 },
                 {
@@ -4098,8 +4098,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 918337,
-                    "end": 921216
+                    "start": 922261,
+                    "end": 925176
                   },
                   "subsections": [
                     {
@@ -4107,8 +4107,8 @@
                         "en": "(187) 2. Discussion of Emptiness"
                       },
                       "span": {
-                        "start": 918337,
-                        "end": 921216
+                        "start": 922261,
+                        "end": 925176
                       }
                     }
                   ]
@@ -4118,8 +4118,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 921216,
-                    "end": 922816
+                    "start": 925176,
+                    "end": 926827
                   },
                   "subsections": [
                     {
@@ -4127,8 +4127,8 @@
                         "en": "(188) 3 Discussion of the Fruit of the Ascetic Life"
                       },
                       "span": {
-                        "start": 921216,
-                        "end": 922816
+                        "start": 925176,
+                        "end": 926827
                       }
                     }
                   ]
@@ -4138,8 +4138,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 922816,
-                    "end": 926112
+                    "start": 926827,
+                    "end": 930213
                   },
                   "subsections": [
                     {
@@ -4147,8 +4147,8 @@
                         "en": "(189) 4. Discussion of Acquisition"
                       },
                       "span": {
-                        "start": 922816,
-                        "end": 926112
+                        "start": 926827,
+                        "end": 930213
                       }
                     }
                   ]
@@ -4158,8 +4158,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 926112,
-                    "end": 928297
+                    "start": 930213,
+                    "end": 932455
                   },
                   "subsections": [
                     {
@@ -4167,8 +4167,8 @@
                         "en": "(190) 5. Discussion of Suchness"
                       },
                       "span": {
-                        "start": 926112,
-                        "end": 928297
+                        "start": 930213,
+                        "end": 932455
                       }
                     }
                   ]
@@ -4178,8 +4178,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 928297,
-                    "end": 930185
+                    "start": 932455,
+                    "end": 934409
                   },
                   "subsections": [
                     {
@@ -4187,8 +4187,8 @@
                         "en": "(191) 6. Discussion of the Wholesome"
                       },
                       "span": {
-                        "start": 928297,
-                        "end": 930185
+                        "start": 932455,
+                        "end": 934409
                       }
                     }
                   ]
@@ -4198,8 +4198,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 930185,
-                    "end": 934618
+                    "start": 934409,
+                    "end": 938871
                   },
                   "subsections": [
                     {
@@ -4207,8 +4207,8 @@
                         "en": "(192) 7. Discussion of the Absolutely Fixed Destiny"
                       },
                       "span": {
-                        "start": 930185,
-                        "end": 934618
+                        "start": 934409,
+                        "end": 938871
                       }
                     }
                   ]
@@ -4218,8 +4218,8 @@
                     "en": "The Nineteenth Chapter"
                   },
                   "span": {
-                    "start": 934618,
-                    "end": 938177
+                    "start": 938871,
+                    "end": 942508
                   },
                   "subsections": [
                     {
@@ -4227,8 +4227,8 @@
                         "en": "(193) 8. Discussion of the Faculties"
                       },
                       "span": {
-                        "start": 934618,
-                        "end": 938177
+                        "start": 938871,
+                        "end": 942508
                       }
                     }
                   ]
@@ -4240,8 +4240,8 @@
                 "en": "The Twentieth Chapter"
               },
               "span": {
-                "start": 938177,
-                "end": 953849
+                "start": 942508,
+                "end": 958046
               },
               "subsections": [
                 {
@@ -4249,8 +4249,8 @@
                     "en": "(194) 1. Discussion of the Unintentional"
                   },
                   "span": {
-                    "start": 938177,
-                    "end": 942679
+                    "start": 942508,
+                    "end": 947034
                   }
                 },
                 {
@@ -4258,8 +4258,8 @@
                     "en": "The Twentieth Chapter"
                   },
                   "span": {
-                    "start": 942679,
-                    "end": 944180
+                    "start": 947034,
+                    "end": 948559
                   },
                   "subsections": [
                     {
@@ -4267,8 +4267,8 @@
                         "en": "(195) 2. Discussion of Knowledge"
                       },
                       "span": {
-                        "start": 942679,
-                        "end": 944180
+                        "start": 947034,
+                        "end": 948559
                       }
                     }
                   ]
@@ -4278,8 +4278,8 @@
                     "en": "The Twentieth Chapter"
                   },
                   "span": {
-                    "start": 944180,
-                    "end": 947273
+                    "start": 948559,
+                    "end": 951511
                   },
                   "subsections": [
                     {
@@ -4287,8 +4287,8 @@
                         "en": "(196) 3. Discussion of Hell Wardens"
                       },
                       "span": {
-                        "start": 944180,
-                        "end": 947273
+                        "start": 948559,
+                        "end": 951511
                       }
                     }
                   ]
@@ -4298,8 +4298,8 @@
                     "en": "The Twentieth Chapter"
                   },
                   "span": {
-                    "start": 947273,
-                    "end": 948272
+                    "start": 951511,
+                    "end": 952439
                   },
                   "subsections": [
                     {
@@ -4307,8 +4307,8 @@
                         "en": "(197) 4. Discussion of Animals"
                       },
                       "span": {
-                        "start": 947273,
-                        "end": 948272
+                        "start": 951511,
+                        "end": 952439
                       }
                     }
                   ]
@@ -4318,8 +4318,8 @@
                     "en": "The Twentieth Chapter"
                   },
                   "span": {
-                    "start": 948272,
-                    "end": 951171
+                    "start": 952439,
+                    "end": 955401
                   },
                   "subsections": [
                     {
@@ -4327,8 +4327,8 @@
                         "en": "(198) 5. Discussion of the Path"
                       },
                       "span": {
-                        "start": 948272,
-                        "end": 951171
+                        "start": 952439,
+                        "end": 955401
                       }
                     }
                   ]
@@ -4338,8 +4338,8 @@
                     "en": "The Twentieth Chapter"
                   },
                   "span": {
-                    "start": 951171,
-                    "end": 953849
+                    "start": 955401,
+                    "end": 958046
                   },
                   "subsections": [
                     {
@@ -4347,8 +4347,8 @@
                         "en": "(199) 6. Discussion of Knowledge"
                       },
                       "span": {
-                        "start": 951171,
-                        "end": 953849
+                        "start": 955401,
+                        "end": 958046
                       }
                     }
                   ]
@@ -4360,8 +4360,8 @@
                 "en": "The Twenty-First Chapter"
               },
               "span": {
-                "start": 953849,
-                "end": 966383
+                "start": 958046,
+                "end": 970883
               },
               "subsections": [
                 {
@@ -4369,8 +4369,8 @@
                     "en": "(200) 1. Discussion of the Teaching"
                   },
                   "span": {
-                    "start": 953849,
-                    "end": 955660
+                    "start": 958046,
+                    "end": 959941
                   }
                 },
                 {
@@ -4378,8 +4378,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 955660,
-                    "end": 956936
+                    "start": 959941,
+                    "end": 961244
                   },
                   "subsections": [
                     {
@@ -4387,8 +4387,8 @@
                         "en": "(201) 2. Discussion of Not Being Separated"
                       },
                       "span": {
-                        "start": 955660,
-                        "end": 956936
+                        "start": 959941,
+                        "end": 961244
                       }
                     }
                   ]
@@ -4398,8 +4398,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 956936,
-                    "end": 958201
+                    "start": 961244,
+                    "end": 962524
                   },
                   "subsections": [
                     {
@@ -4407,8 +4407,8 @@
                         "en": "(202) 3. Discussion of the Fetters"
                       },
                       "span": {
-                        "start": 956936,
-                        "end": 958201
+                        "start": 961244,
+                        "end": 962524
                       }
                     }
                   ]
@@ -4418,8 +4418,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 958201,
-                    "end": 960275
+                    "start": 962524,
+                    "end": 964613
                   },
                   "subsections": [
                     {
@@ -4427,8 +4427,8 @@
                         "en": "(203) 4. Discussion of Psychic Power"
                       },
                       "span": {
-                        "start": 958201,
-                        "end": 960275
+                        "start": 962524,
+                        "end": 964613
                       }
                     }
                   ]
@@ -4438,8 +4438,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 960275,
-                    "end": 960636
+                    "start": 964613,
+                    "end": 964986
                   },
                   "subsections": [
                     {
@@ -4447,8 +4447,8 @@
                         "en": "(204) 5. Discussion of the Buddhas"
                       },
                       "span": {
-                        "start": 960275,
-                        "end": 960636
+                        "start": 964613,
+                        "end": 964986
                       }
                     }
                   ]
@@ -4458,8 +4458,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 960636,
-                    "end": 961892
+                    "start": 964986,
+                    "end": 966290
                   },
                   "subsections": [
                     {
@@ -4467,8 +4467,8 @@
                         "en": "(205) 6. Discussion of All Directions"
                       },
                       "span": {
-                        "start": 960636,
-                        "end": 961892
+                        "start": 964986,
+                        "end": 966290
                       }
                     }
                   ]
@@ -4478,8 +4478,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 961892,
-                    "end": 963608
+                    "start": 966290,
+                    "end": 968072
                   },
                   "subsections": [
                     {
@@ -4487,8 +4487,8 @@
                         "en": "(206) 7. Discussion of Phenomena"
                       },
                       "span": {
-                        "start": 961892,
-                        "end": 963608
+                        "start": 966290,
+                        "end": 968072
                       }
                     }
                   ]
@@ -4498,8 +4498,8 @@
                     "en": "The Twenty-First Chapter"
                   },
                   "span": {
-                    "start": 963608,
-                    "end": 966383
+                    "start": 968072,
+                    "end": 970883
                   },
                   "subsections": [
                     {
@@ -4507,8 +4507,8 @@
                         "en": "(207) 8. Discussion of Action"
                       },
                       "span": {
-                        "start": 963608,
-                        "end": 966383
+                        "start": 968072,
+                        "end": 970883
                       }
                     }
                   ]
@@ -4520,8 +4520,8 @@
                 "en": "The Twenty-Second Chapter"
               },
               "span": {
-                "start": 966383,
-                "end": 980887
+                "start": 970883,
+                "end": 985452
               },
               "subsections": [
                 {
@@ -4529,8 +4529,8 @@
                     "en": "(208) 1. Discussion of Final Nibbāna"
                   },
                   "span": {
-                    "start": 966383,
-                    "end": 967218
+                    "start": 970883,
+                    "end": 971736
                   }
                 },
                 {
@@ -4538,8 +4538,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 967218,
-                    "end": 969336
+                    "start": 971736,
+                    "end": 973860
                   },
                   "subsections": [
                     {
@@ -4547,8 +4547,8 @@
                         "en": "(209) 2. Discussion of Wholesome Consciousness"
                       },
                       "span": {
-                        "start": 967218,
-                        "end": 969336
+                        "start": 971736,
+                        "end": 973860
                       }
                     }
                   ]
@@ -4558,8 +4558,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 969336,
-                    "end": 971258
+                    "start": 973860,
+                    "end": 975788
                   },
                   "subsections": [
                     {
@@ -4567,8 +4567,8 @@
                         "en": "(210) 3. Discussion of the Imperturbable"
                       },
                       "span": {
-                        "start": 969336,
-                        "end": 971258
+                        "start": 973860,
+                        "end": 975788
                       }
                     }
                   ]
@@ -4578,8 +4578,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 971258,
-                    "end": 972717
+                    "start": 975788,
+                    "end": 977259
                   },
                   "subsections": [
                     {
@@ -4587,8 +4587,8 @@
                         "en": "(211) 4. Discussion of the Breakthrough to the Dhamma"
                       },
                       "span": {
-                        "start": 971258,
-                        "end": 972717
+                        "start": 975788,
+                        "end": 977259
                       }
                     }
                   ]
@@ -4598,8 +4598,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 972717,
-                    "end": 973359
+                    "start": 977259,
+                    "end": 977910
                   },
                   "subsections": [
                     {
@@ -4607,8 +4607,8 @@
                         "en": "(212-4) 5-7. Discussion of All Three"
                       },
                       "span": {
-                        "start": 972717,
-                        "end": 973359
+                        "start": 977259,
+                        "end": 977910
                       }
                     }
                   ]
@@ -4618,8 +4618,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 973359,
-                    "end": 974859
+                    "start": 977910,
+                    "end": 979416
                   },
                   "subsections": [
                     {
@@ -4627,8 +4627,8 @@
                         "en": "(215) 8. Discussion of the Indeterminate"
                       },
                       "span": {
-                        "start": 973359,
-                        "end": 974859
+                        "start": 977910,
+                        "end": 979416
                       }
                     }
                   ]
@@ -4638,8 +4638,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 974859,
-                    "end": 977716
+                    "start": 979416,
+                    "end": 982300
                   },
                   "subsections": [
                     {
@@ -4647,8 +4647,8 @@
                         "en": "(216) 9. Discussion of the Repetition Condition"
                       },
                       "span": {
-                        "start": 974859,
-                        "end": 977716
+                        "start": 979416,
+                        "end": 982300
                       }
                     }
                   ]
@@ -4658,8 +4658,8 @@
                     "en": "The Twenty-Second Chapter"
                   },
                   "span": {
-                    "start": 977716,
-                    "end": 980887
+                    "start": 982300,
+                    "end": 985452
                   },
                   "subsections": [
                     {
@@ -4667,8 +4667,8 @@
                         "en": "(217) 10. Discussion of the Momentary"
                       },
                       "span": {
-                        "start": 977716,
-                        "end": 980887
+                        "start": 982300,
+                        "end": 985452
                       }
                     }
                   ]
@@ -4680,8 +4680,8 @@
                 "en": "The Twenty-Third Chapter"
               },
               "span": {
-                "start": 980887,
-                "end": 990568
+                "start": 985452,
+                "end": 995141
               },
               "subsections": [
                 {
@@ -4689,8 +4689,8 @@
                     "en": "(218) 1. Discussion of Shared Intention"
                   },
                   "span": {
-                    "start": 980887,
-                    "end": 981638
+                    "start": 985452,
+                    "end": 986209
                   }
                 },
                 {
@@ -4698,8 +4698,8 @@
                     "en": "The Twenty-Third Chapter"
                   },
                   "span": {
-                    "start": 981638,
-                    "end": 982090
+                    "start": 986209,
+                    "end": 986670
                   },
                   "subsections": [
                     {
@@ -4707,8 +4707,8 @@
                         "en": "(219) 2. Discussion of the Appearance of Arahants"
                       },
                       "span": {
-                        "start": 981638,
-                        "end": 982090
+                        "start": 986209,
+                        "end": 986670
                       }
                     }
                   ]
@@ -4718,8 +4718,8 @@
                     "en": "The Twenty-Third Chapter"
                   },
                   "span": {
-                    "start": 982090,
-                    "end": 986171
+                    "start": 986670,
+                    "end": 990708
                   },
                   "subsections": [
                     {
@@ -4727,8 +4727,8 @@
                         "en": "(220-4) 3-7. Discussion of Acting at Will through Sovereignty and Other Topics"
                       },
                       "span": {
-                        "start": 982090,
-                        "end": 986171
+                        "start": 986670,
+                        "end": 990708
                       }
                     }
                   ]
@@ -4738,8 +4738,8 @@
                     "en": "The Twenty-Third Chapter"
                   },
                   "span": {
-                    "start": 986171,
-                    "end": 987191
+                    "start": 990708,
+                    "end": 991737
                   },
                   "subsections": [
                     {
@@ -4747,8 +4747,8 @@
                         "en": "(225) 8. Discussion of Counterfeits"
                       },
                       "span": {
-                        "start": 986171,
-                        "end": 987191
+                        "start": 990708,
+                        "end": 991737
                       }
                     }
                   ]
@@ -4758,8 +4758,8 @@
                     "en": "The Twenty-Third Chapter"
                   },
                   "span": {
-                    "start": 987191,
-                    "end": 990568
+                    "start": 991737,
+                    "end": 995141
                   },
                   "subsections": [
                     {
@@ -4767,8 +4767,8 @@
                         "en": "(226) 9. Discussion of the Not Concretely Produced"
                       },
                       "span": {
-                        "start": 987191,
-                        "end": 990568
+                        "start": 991737,
+                        "end": 995141
                       }
                     }
                   ]

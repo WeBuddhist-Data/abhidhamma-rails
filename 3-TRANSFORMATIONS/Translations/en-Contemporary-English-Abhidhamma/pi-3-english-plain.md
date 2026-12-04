@@ -341,7 +341,7 @@ The six sense bases with mentality and material form as condition are included i
 
 ![[1-SOURCES/Text/pi-3.md#^3-66]]
 
-Contact with the six sense bases as condition… feeling with contact as condition… craving with feeling as condition… clinging with craving as condition… becoming through action [with clinging as condition, ↩️ becoming through action (Sinhalese and Thai editions)] is included in one aggregate, one base and one element. In how many is it excluded? It is excluded from four aggregates, eleven sense bases and seventeen elements. ^3-66
+Contact with the six sense bases as condition… feeling with contact as condition… craving with feeling as condition… clinging with craving as condition… becoming through action[^d1] is included in one aggregate, ↩️ one base and one element. In how many is it excluded? It is excluded from four aggregates, eleven sense bases and seventeen elements. ^3-66
 
 ![[1-SOURCES/Text/pi-3.md#^3-67]]
 
@@ -467,7 +467,7 @@ Immeasurable states… superior states: leaving the unconditioned out of the agg
 
 ![[1-SOURCES/Text/pi-3.md#^3-97]]
 
-States with a limited object [spelling variant: parittāramaṇā (?)] are included in four aggregates, two bases and eight elements. ↩️ In how many are they excluded? They are excluded from one aggregate, ten sense bases and ten elements. ^3-97
+States with a limited object are included in four aggregates, two bases and eight elements. ↩️ In how many are they excluded? They are excluded from one aggregate, ten sense bases and ten elements. ^3-97
 
 ![[1-SOURCES/Text/pi-3.md#^3-98]]
 
@@ -529,7 +529,7 @@ States that are roots… states that are roots and also have roots… states tha
 
 ![[1-SOURCES/Text/pi-3.md#^3-112]]
 
-States that are not roots… states without roots… states dissociated from roots… states that are not roots and are without roots [not roots, without roots (Thai edition, ka.); ↩️ Vibhaṅga: also in the question section on pairs]: leaving the unconditioned out of the aggregate count, these are included in five aggregates, ↩️ twelve sense bases and eighteen elements. In how many are they excluded? They are not excluded from any aggregate, any base or any element. ^3-112
+States that are not roots… states without roots… states dissociated from roots… states that are not roots and are without roots: ↩️ leaving the unconditioned out of the aggregate count, these are included in five aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are not excluded from any aggregate, any base or any element. ^3-112
 
 ![[1-SOURCES/Text/pi-3.md#^3-113]]
 
@@ -801,8 +801,8 @@ The states that are included with visible states in terms of aggregates, but exc
 The states that are included with states that have impact… with derived states in terms of aggregates, but excluded in terms of bases and excluded in terms of elements: ↩️ in how many aggregates, bases and elements are those states excluded? ↩️ Those states are excluded from four aggregates, eleven sense bases and seventeen elements. ↩️
 Ten sense bases, seventeen elements,
 seven faculties, becoming without perception, one-constituent becoming;
-lamentation, the visible with impact,
-the invisible, and again [punareva (PTS edition)] what has impact, ↩️ and the derived.
+lamentation, the visible with impact, ↩️
+the invisible, and again what has impact, and the derived.
 The second: the Explanation of the Term "What Is Excluded by What Is Included". ^3-178
 
 ### Third Method ^3-4-0
@@ -823,7 +823,7 @@ The states that are excluded from the life faculty in terms of aggregates, but i
 
 ![[1-SOURCES/Text/pi-3.md#^3-182]]
 
-The states that are excluded from the femininity faculty… from the masculinity faculty… from the pleasure faculty… from the pain faculty… from the joy faculty… ↩️ from the displeasure faculty… from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… from the concentration faculty… ↩️ from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… from the final-knowledge faculty… from ignorance… ↩️ from formations with ignorance as condition… from contact with the six sense bases as condition… from feeling with contact as condition… ↩️ from craving with feeling as condition… from clinging with craving as condition… ↩️ from becoming through action [with clinging as condition, from becoming through action (Thai edition)] in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-182
+The states that are excluded from the femininity faculty… from the masculinity faculty… from the pleasure faculty… from the pain faculty… from the joy faculty… ↩️ from the displeasure faculty… from the equanimity faculty… from the faith faculty… from the energy faculty… from the mindfulness faculty… ↩️ from the concentration faculty… from the wisdom faculty… from the faculty of "I shall know the not-yet-known"… from the knowledge faculty… ↩️ from the final-knowledge faculty… from ignorance… from formations with ignorance as condition… from contact with the six sense bases as condition… ↩️ from feeling with contact as condition… from craving with feeling as condition… from clinging with craving as condition… ↩️ from becoming through action[^d2] in terms of aggregates, but included in terms of bases and included in terms of elements…pe… ↩️ leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ^3-182
 
 ![[1-SOURCES/Text/pi-3.md#^3-183]]
 
@@ -855,11 +855,11 @@ The states that are excluded from states existing together with mind… from sta
 
 ![[1-SOURCES/Text/pi-3.md#^3-190]]
 
-The states that are excluded from states that are clingings… from states that are defilements… from states that are defilements and also subject to defilement… ↩️ from states that are defilements and also defiled… from states that are defilements and also associated with defilements in terms of aggregates, but included in terms of bases and included in terms of elements: ↩️ in how many aggregates, bases and elements are those states included? ↩️ Leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ↩️
+The states that are excluded from states that are clingings… from states that are defilements… from states that are defilements and also subject to defilement… ↩️ from states that are defilements and also defiled… from states that are defilements and also associated with defilements in terms of aggregates, ↩️ but included in terms of bases and included in terms of elements: in how many aggregates, bases and elements are those states included? ↩️ Leaving the unconditioned out of the aggregate count, those states are included in three aggregates, one base and one element. ↩️
 Three aggregates, three truths likewise, and sixteen faculties;
 the terms in the chain of conditions; fourteen, and fourteen beyond. ↩️
 There are thirty terms in all; then in the ten clusters,
-two pairs from the shorter intermediate section [cullantaradukā (Sinhalese edition)], and eight from the longer.
+two pairs from the shorter intermediate section, and eight from the longer.
 The third: the Explanation of the Term "What Is Included by What Is Excluded". ^3-190
 
 ### Fourth Method ^3-5-0
@@ -872,12 +872,12 @@ Take the states that are included with the truth of the origin… with the truth
 
 ![[1-SOURCES/Text/pi-3.md#^3-192]]
 
-Take the states that are included with the femininity faculty… with the masculinity faculty… with the pleasure faculty… with the pain faculty… ↩️ with the joy faculty… with the displeasure faculty… with the equanimity faculty… with the faith faculty… with the energy faculty… with the mindfulness faculty… ↩️ with the concentration faculty… with the wisdom faculty… with the faculty of "I shall know the not-yet-known"… with the knowledge faculty… ↩️ with the final-knowledge faculty….
+Take the states that are included with the femininity faculty… with the masculinity faculty… with the pleasure faculty… with the pain faculty… with the joy faculty… ↩️ with the displeasure faculty… with the equanimity faculty… with the faith faculty… with the energy faculty… with the mindfulness faculty… ↩️ with the concentration faculty… with the wisdom faculty… with the faculty of "I shall know the not-yet-known"… with the knowledge faculty… ↩️ with the final-knowledge faculty….
 With ignorance… with formations with ignorance as condition… with contact with the six sense bases as condition… ↩️ with craving with feeling as condition… with clinging with craving as condition… with becoming through action… with sorrow… with lamentation… ↩️ with suffering… with displeasure… with despair….
-With a foundation of mindfulness… with a right effort… with a measureless state… ↩️ with the five faculties… with the five powers… with the seven factors of awakening… with the noble eightfold path… with contact… ↩️ with volition… with decision… with attention…. ↩️
-With states that are roots… with states that are roots and also have roots (sahetukehi)… with states that are roots and also associated with roots… with taints… with fetters… with knots… with floods… with yokes… with hindrances… with misapprehensions… ↩️ with clingings… with states that are defilements… with states that are defilements and also subject to defilement… ↩️ with states that are defilements and also defiled… with states that are defilements and also associated with defilements in terms of aggregates, included in terms of bases and included in terms of elements; ↩️ then the states that are included with those states in terms of aggregates, ↩️ included in terms of bases and included in terms of elements: in how many aggregates, bases and elements are those states included? ↩️ Those states are included in one aggregate, one base and one element. ↩️
-Two truths, fifteen faculties, eleven terms of dependent origination;
-beyond that, eleven more; ↩️ here the cluster terms are of thirty kinds [tiṃsavidhanti (PTS edition)].
+With a foundation of mindfulness… with a right effort… ↩️ with a measureless state… with the five faculties… with the five powers… with the seven factors of awakening… ↩️ with the noble eightfold path… with contact… with volition… with decision… with attention…. ↩️
+With states that are roots… with states that are roots and also have roots (sahetukehi)… with states that are roots and also associated with roots… with taints… ↩️ with fetters… with knots… with floods… with yokes… with hindrances… with misapprehensions… with clingings… with states that are defilements… ↩️ with states that are defilements and also subject to defilement… with states that are defilements and also defiled… with states that are defilements and also associated with defilements ↩️ in terms of aggregates, included in terms of bases and included in terms of elements; ↩️ then the states that are included with those states in terms of aggregates, included in terms of bases and included in terms of elements: ↩️ in how many aggregates, bases and elements are those states included? ↩️ Those states are included in one aggregate, one base and one element.
+Two truths, fifteen faculties, eleven terms of dependent origination; ↩️
+beyond that, eleven more; here the cluster terms are of thirty kinds.
 The fourth: the Explanation of the Term "What Is Included by What Is Included". ^3-192
 
 ### Fifth Method ^3-6-0
@@ -970,7 +970,7 @@ Take the states that are excluded from states that are roots… from states that
 
 ![[1-SOURCES/Text/pi-3.md#^3-213]]
 
-Take the states that are excluded from states with roots (sahetukehi)… from states associated with roots… ↩️ from states that have roots (sahetukehi) but are not roots… from states that are associated with roots but are not roots… ↩️ from states that are not roots but have roots [variant readings: na hetū sahetukehi (Sinhalese edition), na hetūhi sahetukehi (Thai edition, ka.)] in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-213
+Take the states that are excluded from states with roots (sahetukehi)… from states associated with roots… ↩️ from states that have roots (sahetukehi) but are not roots… from states that are associated with roots but are not roots… ↩️ from states that are not roots but have roots in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states excluded from those states…pe… those states are excluded from one aggregate, ten sense bases and ten elements. ^3-213
 
 ![[1-SOURCES/Text/pi-3.md#^3-214]]
 
@@ -1026,11 +1026,11 @@ Take the states that are excluded from states that are clingings… from states 
 
 ![[1-SOURCES/Text/pi-3.md#^3-227]]
 
-Take the states that are excluded from states not subject to defilement… from defiled states… from states associated with defilements… ↩️ from states that are defiled but not defilements… from states associated with defilements but not defilements… ↩️ from states dissociated from defilements and not subject to defilement… from states to be abandoned by seeing… from states to be abandoned by development… ↩️ from states whose roots are to be abandoned by seeing… from states whose roots are to be abandoned by development… ↩️ from states with applied thinking… from states with sustained thought… ↩️ from states with rapture… from states accompanied by rapture… from states accompanied by happiness… from states accompanied by equanimity… ↩️ from states not of the sense sphere… from fine-material sphere states… from formless sphere states… from states not included within the planes… ↩️ from states that lead out… from fixed states… ↩️ from unsurpassable states… ↩️ from states with conflict in terms of aggregates, excluded in terms of bases and excluded in terms of elements; then the states that are excluded from those states in terms of aggregates, excluded in terms of bases and excluded in terms of elements: in how many aggregates, bases and elements are those states excluded? ↩️ Those states are excluded from one aggregate, ↩️ ten sense bases and ten elements. ↩️
-Material form, the mind-object base, the mind-object element, femininity and male, life, mentality and material form;
-two kinds of becoming, birth, aging, death, material form; what has no object, what is not consciousness, what is dissociated from consciousness; ↩️
-what is not joined, what arises, what exists with and what accompanies;
-the external and the derived, two: this is their range [twenty-two (Thai edition)]; ↩️ this method is clearly understood.
+Take the states that are excluded from states not subject to defilement… from defiled states… from states associated with defilements… ↩️ from states that are defiled but not defilements… from states associated with defilements but not defilements… ↩️ from states dissociated from defilements and not subject to defilement… from states to be abandoned by seeing… ↩️ from states to be abandoned by development… from states whose roots are to be abandoned by seeing… ↩️ from states whose roots are to be abandoned by development… from states with applied thinking… ↩️ from states with sustained thought… from states with rapture… from states accompanied by rapture… ↩️ from states accompanied by happiness… from states accompanied by equanimity… from states not of the sense sphere… ↩️ from fine-material sphere states… from formless sphere states… from states not included within the planes… ↩️ from states that lead out… from fixed states… from unsurpassable states… ↩️ from states with conflict in terms of aggregates, excluded in terms of bases and excluded in terms of elements; ↩️ then the states that are excluded from those states in terms of aggregates, excluded in terms of bases and excluded in terms of elements: ↩️ in how many aggregates, bases and elements are those states excluded? ↩️ Those states are excluded from one aggregate, ten sense bases and ten elements.
+Material form, the mind-object base, the mind-object element, femininity and male, life, mentality and material form; ↩️
+two kinds of becoming, birth, aging, death, material form; what has no object, what is not consciousness, what is dissociated from consciousness;
+what is not joined, what arises, what exists with and what accompanies; ↩️
+the external and the derived, two: this is their range[^d3]; this method is clearly understood.
 The fifth: the Explanation of the Term "What Is Excluded by What Is Excluded". ^3-227
 
 ### Sixth Method ^3-7-0
@@ -1543,7 +1543,7 @@ Take the states that are associated with states that are roots… ↩️ with st
 
 ![[1-SOURCES/Text/pi-3.md#^3-343]]
 
-Take the states that are associated with states that have roots (sahetukehi) but are not roots… with states that are associated with roots but are not roots… with states that are not roots but have roots; ↩️ then the states that are associated with those states [na hetūhi sahetukehi (in many editions)]… those states are partly associated with one aggregate, one base and one element. ^3-343
+Take the states that are associated with states that have roots (sahetukehi) but are not roots… with states that are associated with roots but are not roots… with states that are not roots but have roots; ↩️ then the states that are associated with those states[^d4]… those states are partly associated with one aggregate, one base and one element. ^3-343
 
 ![[1-SOURCES/Text/pi-3.md#^3-344]]
 
@@ -1774,7 +1774,7 @@ Take the states that are dissociated from states with an object… from states t
 
 ![[1-SOURCES/Text/pi-3.md#^3-397]]
 
-Take the states that are dissociated from states without an object [states not grasped-at (Sinhalese edition, ka.)]… from states dissociated from mind… ↩️ from states not joined with mind… from derived states; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-397
+Take the states that are dissociated from states without an object[^d5]… from states dissociated from mind… ↩️ from states not joined with mind… from derived states; then the states that are dissociated from those states… ↩️ those states are dissociated from four aggregates, one base and seven elements, and partly dissociated from one base and one element. ^3-397
 
 ![[1-SOURCES/Text/pi-3.md#^3-398]]
 
@@ -2314,3 +2314,9 @@ fourteen, and six at the end: ↩️ these forty-seven states
 are not found in this analysis, since the question is empty. ↩️
 The fourteenth: the Explanation of the Term "What Is Included and Excluded by What Is Dissociated".
 The book Discussion of Elements is finished. ^3-518
+
+[^d1]: becoming through action ༼Sri Lankan edition | Thai edition༽ becoming through action with clinging as condition
+[^d2]: from becoming through action ༼Thai edition༽ from becoming through action with clinging as condition
+[^d3]: two: this is their range ༼Thai edition༽ twenty-two
+[^d4]: those states ༼many editions༽ states that are not roots but have roots
+[^d5]: states without an object ༼Sri Lankan edition | Cambodian edition༽ states not grasped-at
