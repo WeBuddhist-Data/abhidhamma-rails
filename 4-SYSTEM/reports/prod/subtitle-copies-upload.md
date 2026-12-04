@@ -197,3 +197,33 @@ tool's own ledger and frontmatter writers after the match check below.
 `translation verify --env prod` on the four: Thai and English `ok`. Hindi and Marathi: only
 `durchens-missing` (Hindi 162, Marathi 189 in the note), left out on purpose. pi-2-subtitle on prod
 lists exactly these four translations.
+
+## Fifth round: pi-1 Tibetan subtitle copy (2026-12-04, 07:24–07:30)
+
+Sent straight to prod on the person's instruction ("if everything looks good then you can directly
+upload to the production"); not uploaded to testing first. The note is an AI draft that nobody has
+reviewed (see its `source_description`). Before the upload, four frontmatter fields were added,
+matching the other AI translations: `translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]`,
+`category_id: MZUUxphQ0yFwLBon3Vng8`, `license: public`, `source: https://webuddhist.com`.
+Without `license` and `source` the linter blocked the note.
+
+Tool: `library.py translation push --env prod --only text,edition,toc,alignment --yes --confirm prod`.
+Aligned to pi-1-subtitle's edition `3HVgyHTqmKI7lKjECtbsh`.
+
+| Note | Language | Content | Segments | text_id | edition_id | toc_id |
+|------|----------|---------|----------|---------|------------|--------|
+| `3-TRANSFORMATIONS/Translations/bo-Tibetan-Abhidhamma/bo-1-dhammasangani-ai-subtitle.md` | Tibetan | 547,903 chars | 4,333 | `J97Xu0U1ntNA2qhZ3wsmS` | `ardqFsBP0GTbpEjwqkVfm` | `JsOu04C9LbNtafbzCE6Vq` |
+
+The tool wrote all three ids into the note's frontmatter and the prod ledger.
+
+### What happened
+
+- Text, edition (4,333 segments read back) and table of contents went through normally.
+- **The alignment PUT returned `504 Gateway Time-out`** at about 07:27. It was not resent. Polled
+  read-only once a minute: 0 pairs at 07:27:19 and 07:28:19, all 4,333 pairs at 07:29:35.
+- `aligned_to_edition_id` is not recorded (the PUT did not return normally); `verify` compares the
+  live pairs with the note.
+
+### Verify afterwards
+
+`translation verify --env prod`: `ok`, no flags.

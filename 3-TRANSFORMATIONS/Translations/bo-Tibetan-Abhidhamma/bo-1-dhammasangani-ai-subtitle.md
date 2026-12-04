@@ -6,10 +6,18 @@ file_type: translation
 lang_tag: bo
 verse_id_format: book-verse
 root_text: 1-SOURCES/Text/pi-1-subtitle.md
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
 source_description: "AI draft translation from the Pali by Claude, not human-reviewed. Matika written directly; later blocks assembled clause by clause with 0-INBOX/temp/pipeline/pi-1-tibetan/fill_manual.py."
 segment_id_coverage: 4481 of 4481
 status: draft
 alignment: "block-aligned to 1-SOURCES/Text/pi-1-subtitle.md: each text block carries the root block ID and is preceded by a transclusion of the root block; headings carry the root heading ID with no transclusion"
+translation_of: aESli4ftWbfCasKi38G6L
+text_id: J97Xu0U1ntNA2qhZ3wsmS
+edition_id: ardqFsBP0GTbpEjwqkVfm
+toc_id: JsOu04C9LbNtafbzCE6Vq
 ---
 
 ![[1-SOURCES/Text/pi-1-subtitle.md#^T-1]]
