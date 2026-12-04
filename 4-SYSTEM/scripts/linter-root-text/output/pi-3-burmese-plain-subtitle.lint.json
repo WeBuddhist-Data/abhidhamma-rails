@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md",
+  "validated_at": "2026-12-04T04:28:30.545533+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-3-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "toc: 59 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "my": "ဓာတ်များအကြောင်း ဆွေးနွေးခြင်း - ရိုးရှင်းသော မြန်မာ (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "my",
+    "commentary_of": null,
+    "translation_of": "xvpWrUNC3msJNrTagm2Co",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

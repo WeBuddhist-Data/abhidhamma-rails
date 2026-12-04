@@ -283,3 +283,68 @@ All four requests returned normally (no 504); 1,423 pairs read back, so the tool
 
 Note: a standard-terms rework of pi-3 Hindi is in progress in `0-INBOX/temp/pipeline/pi-3-std-terms/`
 (commit adb29475). When it replaces the track text, this copy needs rebuilding and patching.
+
+## Eighth round: pi-3 Marathi, English and Thai subtitle copies (2026-12-04, 09:45–09:49)
+
+Built and sent straight to prod on the person's instruction ("Yes, upload to prod"), for the chanting
+stream (Hindi, Marathi, English, Thai and Burmese under the Pāli for pi-1 to pi-3); not uploaded to
+testing first. Built with `0-INBOX/temp/pipeline/pi-1-subtitle/build_subtitle_translation.py` against
+pi-3-subtitle: each 519 units, all split piece for piece, none kept whole, every content piece aligned
+(only the book heading `^0` uncovered), whole-file check passed.
+
+Tool: `library.py translation push --env prod --only text,edition,toc,alignment --yes --confirm prod`.
+Aligned to pi-3-subtitle's edition `yZKSuJ9O2pAfJD6Ljv17C`.
+
+| Note | Language | Content | Segments | text_id | edition_id | toc_id |
+|------|----------|---------|----------|---------|------------|--------|
+| `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain-subtitle.md` | Marathi | 186,297 chars | 1,423 | `DtV1BpOtgJe2Db8u7e3Jw` | `AXAFXK4d3Hue7cuin8XM6` | `zzZM3cUWSl6CyyP94YZ2Y` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-3-english-plain-subtitle.md` | English | 183,701 chars | 1,423 | `5Dte5R3NozY0GV9XQKzAX` | `YVg2QiFXuUVMTdKmiMsie` | `nGRkpaPB13FJ6xxLfBg3l` |
+| `1-SOURCES/Translations/Thai/th-3-thai_tipitaka-subtitle.md` | Thai | 119,807 chars | 1,423 | `I2uAM9SsdiTxgjSkRx1jA` | `NN9wj2VJrLILFWaOa4kMT` | `JRTuaVXE6dRteiUgpW1QE` |
+
+All requests returned normally (no 504); 1,423 pairs read back for each, so `aligned_to_edition_id`
+is recorded. `translation verify --env prod`: all three `ok`, no flags.
+
+Note: pi-3 Marathi is also part of the standard-terms rework in `0-INBOX/temp/pipeline/pi-3-std-terms/`;
+when it replaces the track text, this copy needs rebuilding and patching.
+
+## Burmese language added to prod (2026-12-04, about 09:50)
+
+On the person's instruction ("lets add the burmese language code so that we can upload the
+translations"): `POST /v2/languages {"code": "my", "name": "burmese"}` on prod returned
+`{"code": "my", "name": "burmese"}`; the list now has 17 languages. The pi-1 to pi-3 Burmese
+subtitle copies are built (`3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/`)
+but not uploaded: the upload tool's linter still uses its cached list
+(`4-SYSTEM/scripts/linter-root-text/languages.py`, 2026-11-20), because it fetches `/v2/languages`
+without a key and the library answers 401.
+
+## Ninth round: pi-1 to pi-3 Burmese subtitle copies (2026-12-04, 09:57–10:15)
+
+On the person's instruction ("Yes, go ahead"), after Burmese was added to prod. First the upload
+tool's cached language list `4-SYSTEM/scripts/linter-root-text/languages.py` was rewritten with the
+linter's own writer (`constants._write_languages_file`) from the live prod list, read with the prod
+key: the only change is `my` / `burmese` added and the timestamp. Nothing on the server changed.
+
+Built from the Burmese track notes with `build_subtitle_translation.py` against each book's subtitle
+root: no unit kept whole, every content piece aligned (only `^0` uncovered). The copies' text equals
+the track notes' text, which equals `AI_translation/burmese/pi-N-burmese-plain.md`.
+
+| Note | Content | Segments | text_id | edition_id | toc_id |
+|------|---------|----------|---------|------------|--------|
+| `…/my-Contemporary-Burmese-Abhidhamma/pi-1-burmese-plain-subtitle.md` | 709,109 chars | 4,333 | `ULak7CYJictC1QqFSQfud` | `Kssny69IKRbZgzWptKO69` | `VPe7F5g8emjh1ODTdgEVU` |
+| `…/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md` | 1,281,218 chars | 6,746 | `BbgpSnaAjQyKwW98Hlk93` | `ShUQfz8gauS7xtTHiRXZY` | `5ydGdCHNewhJhmORnbhT2` |
+| `…/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md` | 202,748 chars | 1,423 | `egDpBmRXdtGdm44KS1l83` | `QcDox3knaNINz5qElBObW` | `LV7XDdXo467T7aaFIMOzl` |
+
+Aligned to pi-1-subtitle `3HVgyHTqmKI7lKjECtbsh`, pi-2-subtitle `7r4F04nq476FNYalLJO9e` and
+pi-3-subtitle `yZKSuJ9O2pAfJD6Ljv17C`.
+
+- **pi-3:** all requests returned normally; 1,423 pairs read back.
+- **pi-1:** alignment PUT returned 504 at about 10:00, not resent; all 4,333 pairs seen at 10:03:17.
+- **pi-2:** edition POST returned 504, not resent; the edition appeared at 10:06:43 and was identical
+  to the note (1,281,218 chars, 6,746 segments, content, references, spans and types), and only then
+  recorded. Alignment PUT returned 504, not resent; all 6,746 pairs seen at 10:14:14.
+- `translation verify --env prod`: all three `ok`, no flags. On prod each text has language `my`;
+  99.6–99.7% of its letters are Myanmar script.
+
+**Open:** the Burmese text carries inline spelling-variant notes in roman Pāli,
+`[စာလုံးပေါင်းကွဲ (Sī., Syā.): …]`: 44 in pi-1, 64 in pi-2, 2 in pi-3. In the Hindi and Marathi copies
+such variants are durchens, outside the text; here they are part of the text and show in subtitles.
