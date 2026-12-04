@@ -1,0 +1,111 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, sample (agg-sample.tsv = first 90 rows of part 1 + the next 14 multi-value rows, 104 rows).
+# Hand-written tag table, headword by headword. Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5,
+# pi-4, pi-3, pi-2, pi-1 Vietnamese tag where the Vietnamese values match in the same use (example or label adapted where it
+# does not occur in pi-7); otherwise the pi-7 family tags of senses-conventions.md §4 (the 24 conditions in all their forms,
+# vāra names, count groups, modes, headings). There is no pi-7 English senses file.
+# Condition-form rule (§3): the form / position variants of ONE condition are one sense with " / " candidates.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part sample
+Abhidhammapiṭake: {in the Abhidhamma basket of the canon (locative, title line)}
+Paṭṭhānapāḷi: {title of this whole book, the conditional relations (title line)}
+Hetupaccayoti: {the root condition, first of the twenty-four, as the term defined (nominative sg., with the quotation particle -ti)}
+dhammānaṃ: {of phenomena, states (genitive pl.)}
+rūpānaṃ: {of material things}
+hetupaccayena: {by way of the root condition (instrumental sg.)}
+paccayo: {support, conditioning factor}
+Dhammānulome: {in the forward method by phenomena, the first of the four great divisions (locative heading)}
+Tikapaṭṭhānaṃ: {title of the conditional relations among the triads, first of the six paṭṭhānas (heading)}
+Paccayaniddeso: {exposition, detailed explanation of the conditions (heading)}
+Paccayānulomaṃ: {forward by conditions, the positive counting of the conditions (heading)}
+Ekamūlakaṃ: {the one-condition series, counts rooted in a single condition (heading)}
+Kusalapadaṃ: {the wholesome term, the part that starts from the wholesome (heading)}
+Akusalapadaṃ: {the unwholesome term, the part that starts from the unwholesome (heading)}
+Abyākatapadaṃ: {the ethically indeterminate term, the part that starts from the ethically indeterminate (heading)}
+Kusalābyākatapadaṃ: {the wholesome and ethically indeterminate term, the part that starts from both together (heading)}
+Akusalābyākatapadaṃ: {the unwholesome and ethically indeterminate term, the part that starts from both together (heading)}
+Paccayapaccanīyaṃ: {reverse by conditions, the negative counting of the conditions (heading)}
+Paccayānulomapaccanīyaṃ: {forward then reverse by conditions, the positive-negative counting (heading)}
+Paccayapaccanīyānulomaṃ: {reverse then forward by conditions, the negative-positive counting (heading)}
+Kusalattikaṃ: {the wholesome triad, first triad of the matrix (heading)}
+Vibhaṅgavāro: {the analysis section, the round that sets out each case (heading)}
+Anulomaṃ: {direct order, the positive half of a section (heading): chiều thuận; conformity, the conformity moment before change-of-lineage, as in 'anulomaṃ gotrabhussa' (nominative sg.): sự thuận theo}
+hetupaccayo: {the root condition, first of the twenty-four (nominative sg.)}
+Ārammaṇapaccayo: {the object condition, second of the twenty-four (nominative sg.)}
+Adhipatipaccayo: {the predominance condition, third of the twenty-four (nominative sg.)}
+Anantara: {proximity condition}
+Sahajātapaccayo: {the co-arising condition, sixth of the twenty-four (nominative sg.)}
+Aññamaññapaccayo: {the mutuality condition, seventh of the twenty-four (nominative sg.)}
+Nissayapaccayo: {the support condition, eighth of the twenty-four (nominative sg.)}
+Upanissayapaccayo: {the strong-support condition, ninth of the twenty-four (nominative sg.)}
+Purejātapaccayo: {the pre-arising condition, tenth of the twenty-four (nominative sg.)}
+Āsevanapaccayo: {the repetition condition, twelfth of the twenty-four (nominative sg.)}
+Kammapaccayo: {the kamma condition, thirteenth of the twenty-four (nominative sg.)}
+Vipākapaccayo: {the kamma-result condition, fourteenth of the twenty-four (nominative sg.)}
+Āhārapaccayo: {the nutriment condition, fifteenth of the twenty-four (nominative sg.)}
+Indriyapaccayo: {the faculty condition, sixteenth of the twenty-four (nominative sg.)}
+Jhāna: {meditative absorption, the jhāna condition, seventeenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Sampayuttapaccayo: {the association condition, nineteenth of the twenty-four (nominative sg.)}
+Vippayuttapaccayo: {the dissociation condition, twentieth of the twenty-four (nominative sg.)}
+Atthipaccayo: {the presence condition, twenty-first of the twenty-four (nominative sg.)}
+Natthi: {there is not: không có; absence, the absence condition, twenty-second of the twenty-four (stem in a ghaṭanā run or heading fragment): *}
+vigatapaccayā: {because of the disappearance condition (ablative sg., the bare name in a heading)}
+Avigatapaccayo: {the non-disappearance condition, last of the twenty-four (nominative sg.)}
+Saṅkhyāvāro: {the counting section, the round that counts the cases (heading)}
+Suddhaṃ: {the plain counts, each condition taken singly (heading)}
+Gaṇanā: {counting, the reckoning of the cases (heading and note noun)}
+Tikaṃ: {a set of three conditions counted together, in the counting section (heading)}
+Dvādasakaṃ: {a set of twelve conditions counted together, in the counting section (heading)}
+Bāvīsakaṃ: {a set of twenty-two conditions counted together, in the counting section (heading)}
+Terasakaṃ: {a set of thirteen conditions counted together, in the counting section (heading)}
+Āsevanadukaṃ: {the pairs beginning with the repetition condition, a count group (heading)}
+Vipākadukaṃ: {the pairs beginning with the kamma-result condition, a count group (heading)}
+Paccanīyaṃ: {opposite order, the negated half of a section (heading)}
+nahetupaccayo: {not by the root condition, the negated root condition of the negative method (heading)}
+Naārammaṇapaccayo: {not by the object condition, the negated object condition of the negative method (heading)}
+Naadhipatipaccayo: {not by the predominance condition, the negated predominance condition of the negative method (heading)}
+Naanantara: {not by the proximity condition, the negated proximity condition (heading fragment)}
+Napurejātapaccayo: {not by the pre-arising condition, the negated pre-arising condition of the negative method (heading)}
+Napacchājāta: {not by the post-arising condition, the negated post-arising condition (heading fragment)}
+Nakammapaccayo: {not by the kamma condition, the negated kamma condition of the negative method (heading)}
+Navipākapaccayo: {not by the kamma-result condition, the negated kamma-result condition of the negative method (heading)}
+Najhānapaccayo: {not by the jhāna condition, the negated jhāna condition of the negative method (heading)}
+Namaggapaccayo: {not by the path condition, the negated path condition of the negative method (heading)}
+Nasampayuttapaccayo: {not by the association condition, the negated association condition of the negative method (heading)}
+Navippayuttapaccayo: {not by the dissociation condition, the negated dissociation condition of the negative method (heading)}
+Nonatthi: {not by the absence condition, the negated absence condition (heading fragment)}
+Nahetudukaṃ: {the pairs beginning with the negated root condition, a count group (heading)}
+Vīsakaṃ: {a set of twenty conditions counted together, in the counting section (heading)}
+Catukkaṃ: {a set of four conditions counted together, in the counting section (heading)}
+Naadhipatidukaṃ: {the pairs beginning with the negated predominance condition, a count group (heading)}
+Navippayuttadukaṃ: {the pairs beginning with the negated dissociation condition, a count group (heading)}
+Hetudukaṃ: {the root pair, roots and non-roots, first pair of the matrix (heading): bộ đôi về gốc rễ; the pairs beginning with the root condition, a count group (heading): bộ đôi khởi đầu bằng điều kiện gốc rễ}
+Ekādasakaṃ: {a set of eleven conditions counted together, in the counting section (heading)}
+Tevīsakaṃ: {a set of twenty-three conditions counted together, in the counting section (heading)}
+Sahajātadukaṃ: {the pairs beginning with the co-arising condition, a count group (heading)}
+Aññamaññadukaṃ: {the pairs beginning with the mutuality condition, a count group (heading)}
+Nissaya: {support, the support condition, eighth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Pañcakaṃ: {a set of five conditions counted together, in the counting section (heading)}
+Indriyadukaṃ: {the pairs beginning with the faculty condition, a count group (heading)}
+Jhānadukaṃ: {the pairs beginning with the jhāna condition, a count group (heading)}
+Maggadukaṃ: {the pairs beginning with the path condition, a count group (heading)}
+Vippayuttadukaṃ: {the pairs beginning with the dissociation condition, a count group (heading)}
+Cuddasakaṃ: {a set of fourteen conditions counted together, in the counting section (heading)}
+Sattakaṃ: {a set of seven conditions counted together, in the counting section (heading)}
+Ekavīsakaṃ: {a set of twenty-one conditions counted together, in the counting section (heading)}
+Najhānadukaṃ: {the pairs beginning with the negated jhāna condition, a count group (heading)}
+Aṭṭhakaṃ: {a set of eight conditions counted together, in the counting section (heading)}
+Pannarasakaṃ: {a set of fifteen conditions counted together, in the counting section (heading)}
+Paccayavāro: {the conditioned-by section, Paccayavāra, third of the seven rounds (heading)}
+Kamma: {deeds, the kamma condition, thirteenth of the twenty-four (stem in a ghaṭanā run, heading fragment or count line)}
+indriya: {faculty, the faculty condition, sixteenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Sahajāta: {co-arising, the co-arising condition, sixth of the twenty-four (stem in a ghaṭanā run or heading fragment): cùng sinh / điều kiện cùng sinh; the co-arising section, Sahajātavāra, cut out of a heading at a hyphen (heading fragment): mục về sự cùng sinh}
+adhipati: {the dominant factor, a state that predominates over its co-arisen states (nominative): yếu tố chủ đạo; predominance, the predominance condition, third of the twenty-four (stem in a ghaṭanā run, heading fragment or note): chủ đạo / điều kiện chủ đạo}
+Aññamañña: {mutuality, the mutuality condition, seventh of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Upanissaya: {strong support, the strong-support condition, ninth of the twenty-four (stem in a ghaṭanā run or heading fragment): nương tựa mạnh mẽ / điều kiện nương tựa mạnh mẽ; relying on, upanissāya written short, in 'paññaṃ upanissaya dānaṃ deti' (absolutive): nương tựa vào}
+purejātapaccayā: {because of the pre-arising condition (ablative sg., the bare name in a heading)}
+upanissayapaccayā: {because of the strong-support condition (ablative sg., the bare name in a heading)}
+katvā: {having done, performing, as in 'uposathakammaṃ katvā' (absolutive): thực hành; taking as, making into, as in 'garuṃ katvā' 'having made it weighty' (absolutive): lấy … làm}
+anantarā: {immediately after: ngay sau; the proximity condition, its cases, in 'itare dve anantarā' (nominative pl. in a note): điều kiện kế cận}
+rūpaṃ: {matter, material form, also 'the material' in nāmarūpa and 'material' as predicate (nominative/accusative sg.): vật chất; visible form, the object of the eye, in 'dibbena cakkhunā rūpaṃ passati' (accusative sg.): hình sắc}
+pacchājātā: {post-arisen, arising after what it supports (nominative pl. adjective, also the sub-kind label Pacchājātā)}
+kiriyābyākatā: {merely functional and undetermined}
+kammaṃ: {morally significant acts, kamma as a deed (nominative/accusative sg.): nghiệp; the kamma condition, named in a note, 'kammaṃ vibhajitvā' (accusative sg.): điều kiện nghiệp}

@@ -1,0 +1,238 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 2 (agg-part2.tsv, 232 headwords).
+# Hand-written tag table, headword by headword. Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5,
+# pi-4, pi-3, pi-2, pi-1 Vietnamese tag where the Vietnamese values match in the same use (example or label adapted where it
+# does not occur in pi-7); otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and part 1).
+# Condition-form rule (§3.1): the form / position variants of ONE condition are one sense with " / " candidates.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 2
+Kāyindriyaṃ: {the controlling faculty of the body (nominative sg.)}
+Rūpajīvitindriyaṃ: {the controlling faculty of material life, vitality of matter (nominative sg.)}
+kaṭattārūpānaṃ: {matter produced by kamma that has been done (genitive/dative pl.)}
+indriyā: {controlling faculties (nominative pl.)}
+jhānaṅgāni: {the jhāna factors, the components of meditative absorption (nominative pl.)}
+jhānapaccayena: {by way of the jhāna condition (instrumental sg.)}
+maggaṅgāni: {the path factors, the components of the path (nominative pl.)}
+maggapaccayena: {by way of the path condition (instrumental sg.)}
+sampayuttapaccayena: {by way of the association condition (instrumental sg.)}
+vippayuttapaccayena: {by way of the dissociation condition (instrumental sg.)}
+atthipaccayena: {by way of the presence condition (instrumental sg.)}
+natthipaccayena: {by way of the absence condition (instrumental sg.)}
+Vigatapaccayoti: {the disappearance condition, twenty-third of the twenty-four, as the term defined (nominative sg., with the quotation particle -ti)}
+vigatapaccayena: {by way of the disappearance condition (instrumental sg.)}
+avigatapaccayena: {by way of the non-disappearance condition (instrumental sg.)}
+kusalaṃ: {wholesome, often standing for the wholesome mind (neuter sg.)}
+dhammaṃ: {phenomenon, a state in general (accusative sg.)}
+paṭicca: {in dependence on conditions, the free absolutive 'depending on', as in 'kusalaṃ dhammaṃ paṭicca' (absolutive)}
+uppajjeyya: {would come to be}
+akusalo: {unwholesome, said of phenomena (masculine nominative sg.)}
+abyākato: {ethically indeterminate, neither wholesome nor unwholesome (masculine nominative sg.)}
+uppajjeyyuṃ: {would come to be, would arise (3rd pl. optative)}
+akusalaṃ: {unwholesome, often standing for the unwholesome mind (neuter sg.)}
+kusalo: {wholesome, said of phenomena (masculine nominative sg.)}
+abyākataṃ: {ethically indeterminate, neither wholesome nor unwholesome (neuter sg.)}
+ārammaṇapaccayā: {because of the object condition (ablative sg., the bare name in a heading)}
+vitthāretabbo: {to be filled out in full (masculine nominative sg. gerundive)}
+vācanāmaggena: {by the method of recitation, following the recited pattern (instrumental sg.)}
+adhipatipaccayā: {because of the predominance condition (ablative sg., the bare name in a heading)}
+anantarapaccayā: {because of the proximity condition (ablative sg., the bare name in a heading or note)}
+samanantarapaccayā: {because of the contiguity condition (ablative sg., the bare name in a note)}
+sahajātapaccayā: {because of the co-arising condition (ablative sg., the bare name in a note)}
+aññamaññapaccayā: {because of the mutuality condition (ablative sg.)}
+pacchājātapaccayā: {because of the post-arising condition (ablative sg.)}
+āsevanapaccayā: {because of the repetition condition (ablative sg., the bare name in a heading)}
+kammapaccayā: {because of the kamma condition (ablative sg., the bare name in a note)}
+vipākapaccayā: {because of the kamma-result condition (ablative sg.)}
+āhārapaccayā: {because of the nutriment condition (ablative sg.)}
+indriyapaccayā: {because of the faculty condition (ablative sg.)}
+jhānapaccayā: {because of the jhāna condition (ablative sg.)}
+maggapaccayā: {because of the path condition (ablative sg.)}
+sampayuttapaccayā: {because of the association condition (ablative sg.)}
+vippayuttapaccayā: {because of the dissociation condition (ablative sg.)}
+atthipaccayā: {because of the presence condition (ablative sg.)}
+natthipaccayā: {because of the absence condition (ablative sg., the bare name in a note)}
+avigatapaccayā: {because of the non-disappearance condition (ablative sg., the bare name in a note)}
+hetupaccayā: {because of the root condition (ablative sg., the bare name in a note)}
+kusalañca: {wholesome, often standing for the wholesome mind (neuter sg., with ca 'and')}
+Dumūlakaṃ: {the two-condition series, counts rooted in two conditions (heading)}
+Timūlakaṃ: {the three-condition series, counts rooted in three conditions (heading)}
+Catumūlakaṃ: {the four-condition series, counts rooted in four conditions (heading)}
+Pañcamūlakādikā: {the five-condition series and the rest, counts rooted in five and more conditions (heading)}
+saṃkhittā: {abbreviated, the text shortened here (past participle, plural)}
+pañcamūlakaṃ: {the five-condition series, counts rooted in five conditions (heading)}
+asammuyhantena: {without confusion, by one not confused (present participle, instrumental sg.)}
+vitthāretabbaṃ: {to be filled out in full}
+tikañca: {triad, the matrix triads of the tikapaṭṭhāna, in the verse 'tikañca paṭṭhānavaraṃ' (accusative sg., with ca 'and')}
+paṭṭhānavaraṃ: {the excellent conditional relations, the noble Paṭṭhāna, in the verse 'tikañca paṭṭhānavaraṃ' (accusative sg.)}
+dukuttamaṃ: {the supreme pairs, the excellent dukapaṭṭhāna, in the closing verse (accusative sg.)}
+tikañceva: {triad, the matrix triads of the tikapaṭṭhāna, in the closing verse (accusative sg., with ca eva 'and also')}
+anulome: {direct order, the positive half of a section (locative heading)}
+naadhipatipaccayā: {not by the predominance condition, the negated predominance condition of the negative method (ablative sg., also the heading)}
+napurejātapaccayā: {not by the pre-arising condition, the negated pre-arising condition of the negative method (ablative sg.)}
+naāsevanapaccayā: {not by the repetition condition, the negated repetition condition of the negative method (ablative sg.)}
+nakammapaccayā: {not by the kamma condition, the negated kamma condition of the negative method (ablative sg.)}
+navipākapaccayā: {not by the kamma-result condition, the negated kamma-result condition of the negative method (ablative sg.)}
+najhānapaccayā: {not by the jhāna condition, the negated jhāna condition of the negative method (ablative sg.)}
+namaggapaccayā: {not by the path condition, the negated path condition of the negative method (ablative sg.)}
+nasampayuttapaccayā: {not by the association condition, the negated association condition of the negative method (ablative sg.)}
+navippayuttapaccayā: {not by the dissociation condition, the negated dissociation condition of the negative method (ablative sg.)}
+nonatthipaccayā: {not by the absence condition, the negated absence condition of the negative method (ablative sg.)}
+tevīsatimūlakaṃ: {the twenty-three-condition series, counts rooted in twenty-three conditions (heading)}
+Vitakkattikaṃ: {the directed-thought triad, sixth triad of the matrix (heading)}
+Atthi: {presence, the presence condition, twenty-first of the twenty-four (stem in a ghaṭanā run or heading fragment): *; there is, is found, in 'atthi, pāḷiyaṃ natthi' (verb): có}
+Navipākapaccayādi: {not by the kamma-result condition and the rest, the negated kamma-result condition and those after it (heading)}
+Natthivigatāvigatapaccayā: {because of the absence, disappearance and non-disappearance conditions (ablative pl., the bare names in a heading)}
+Pītittikaṃ: {the rapture triad, seventh triad of the matrix (heading)}
+Naadhipati: {not by the predominance condition, the negated predominance condition (heading fragment)}
+Najhānapaccayādi: {not by the jhāna condition and the rest, the negated jhāna condition and those after it (heading)}
+Dassanenapahātabbattikaṃ: {the triad of what is to be abandoned by seeing, eighth triad of the matrix (heading)}
+Naadhipatipaccayādi: {not by the predominance condition and the rest, the negated predominance condition and those after it (heading)}
+Dassanenapahātabbahetukattikaṃ: {the triad of what has roots to be abandoned by seeing, ninth triad of the matrix (heading)}
+Navippayuttapaccayādi: {not by the dissociation condition and the rest, the negated dissociation condition and those after it (heading)}
+Ācayagāmittikaṃ: {the accumulation triad, what leads to accumulation, tenth triad of the matrix (heading)}
+Naāsevanapaccayo: {not by the repetition condition, the negated repetition condition of the negative method (heading)}
+Sekkhattikaṃ: {the trainee triad, what belongs to those in training, eleventh triad of the matrix (heading)}
+Naārammaṇapaccayādi: {not by the object condition and the rest, the negated object condition and those after it (heading)}
+Parittattikaṃ: {the limited triad, twelfth triad of the matrix (heading)}
+Parittārammaṇattikaṃ: {the limited-object triad, thirteenth triad of the matrix (heading)}
+Hīnattikaṃ: {the inferior triad, fourteenth triad of the matrix (heading)}
+Micchattaniyatattikaṃ: {the triad of what is fixed in wrongness, fifteenth triad of the matrix (heading)}
+Maggārammaṇattikaṃ: {the path-object triad, sixteenth triad of the matrix (heading)}
+Uppannattikaṃ: {the arisen triad, seventeenth triad of the matrix (heading)}
+Paccanīyānulomaṃ: {negated then positive order, the negative-positive half of a section (heading)}
+Atītattikaṃ: {the past triad, eighteenth triad of the matrix (heading)}
+Atītārammaṇattikaṃ: {the past-object triad, nineteenth triad of the matrix (heading)}
+Ajjhattattikaṃ: {the internal triad, twentieth triad of the matrix (heading)}
+Ajjhattārammaṇattikaṃ: {the internal-object triad, twenty-first triad of the matrix (heading)}
+uppajjati: {arises, comes into being (3rd sg. present)}
+khandhaṃ: {aggregate, a group of phenomena (accusative sg.)}
+cittasamuṭṭhānaṃ: {originating from the mind, mind-produced (neuter sg.)}
+cittasamuṭṭhānañca: {originating from the mind, mind-produced (neuter sg., with ca 'and')}
+vipākābyākataṃ: {ethically indeterminate as the result of kamma (neuter sg.)}
+kiriyābyākataṃ: {merely functional and undetermined (neuter sg.)}
+paṭisandhikkhaṇe: {at the moment of rebirth-linking (locative sg.)}
+vatthuṃ: {the physical support of cognition}
+mahābhūtaṃ: {great element, one of the four primaries (neuter sg.)}
+kaṭattārūpaṃ: {matter produced by kamma that has been done (nominative/accusative sg.)}
+upādārūpaṃ: {derived matter, dependent on the great elements (nominative/accusative sg.)}
+vatthu: {the physical support of cognition (nominative sg.)}
+bāhiraṃ: {external, outside oneself (neuter sg.)}
+āhārasamuṭṭhānaṃ: {originating from nutriment, nutriment-produced (neuter sg.)}
+utusamuṭṭhānaṃ: {originating from temperature, temperature-produced (neuter sg.)}
+asaññasattānaṃ: {non-percipient beings and their plane}
+nissayapaccayā: {because of the support condition (ablative sg.)}
+sajjhāyantena: {while reciting, by one reciting (present participle, instrumental sg.)}
+vitthāretabbā: {to be filled out in full (plural gerundive)}
+Hetuyā: {in the case of the root condition, in a count line or note (locative sg.)}
+ārammaṇe: {in the case of the object condition, in a count line or note (locative sg.)}
+adhipatiyā: {in the case of the predominance condition, in a count line or note (locative sg.)}
+anantare: {in the case of the proximity condition, in a count line or note (locative sg.)}
+samanantare: {in the case of the contiguity condition, in a count line or note (locative sg.)}
+sahajāte: {in the case of the co-arising condition, in a count line or note (locative sg.)}
+aññamaññe: {in the case of the mutuality condition, in a count line or note (locative sg.)}
+upanissaye: {in the case of the strong-support condition, in a count line or note (locative sg.)}
+purejāte: {in the case of the pre-arising condition, in a count line or note (locative sg.)}
+āsevane: {in the case of the repetition condition, in a count line or note (locative sg.)}
+kamme: {in the case of the kamma condition, in a count line or note (locative sg.)}
+āhāre: {in the case of the nutriment condition, in a count line or note (locative sg.)}
+indriye: {in the case of the faculty condition, in a count line or note (locative sg.)}
+magge: {in the case of the path condition, in a count line or note (locative sg.)}
+vippayutte: {in the case of the dissociation condition, in a count line or note (locative sg.)}
+atthiyā: {in the case of the presence condition, in a count line or note (locative sg.)}
+natthiyā: {in the case of the absence condition, in a count line or note (locative sg.)}
+vigate: {in the case of the disappearance condition, in a count line or note (locative sg.)}
+avigate: {in the case of the non-disappearance condition, in a count line or note (locative sg.)}
+jhāne: {in the case of the jhāna condition, in a count line or note (locative sg.)}
+sampayutte: {in the case of the association condition, in a count line or note (locative sg.)}
+vipākaṃ: {resultant, result of action, said of phenomena (neuter sg. adjective): quả của nghiệp; the kamma-result condition, named in a note, 'vipākaṃ ṭhapetvā' (nominative/accusative sg.): điều kiện quả của nghiệp}
+āsevanaṃ: {the repetition condition, named in a note (nominative/accusative sg.)}
+paccayaṃ: {a condition, each of the twenty-four taken in turn, in 'ekekaṃ paccayaṃ' (accusative sg.)}
+gaṇetabbāti: {to be counted (gerundive, with the quotation particle -ti)}
+vicikicchāsahagate: {accompanied by doubt (accusative pl. participle)}
+uddhaccasahagate: {accompanied by restlessness (accusative pl. participle)}
+khandhe: {aggregates, groups of phenomena (accusative pl.)}
+uddhaccasahagato: {accompanied by restlessness (masculine nominative sg. participle)}
+moho: {delusion, bewilderment (nominative sg.)}
+ahetukaṃ: {without roots, with no root condition, said of phenomena (neuter sg. adjective)}
+ahetukapaṭisandhikkhaṇe: {at the moment of rootless rebirth-linking (locative sg.)}
+vipākābyākate: {ethically indeterminate as the result of kamma, said of the aggregates in 'vipākābyākate kiriyābyākate khandhe' (accusative pl.)}
+kiriyābyākate: {merely functional and undetermined (locative sg.)}
+naārammaṇapaccayasadisaṃ: {like the negated object condition, counted the same way (note)}
+mahābhūte: {the great elements, the four primaries (accusative pl.)}
+bāhire: {external, outside oneself (accusative pl.)}
+āhārasamuṭṭhāne: {originating from nutriment, nutriment-produced (accusative pl.)}
+utusamuṭṭhāne: {originating from temperature, temperature-produced (accusative pl.)}
+arūpe: {in the immaterial: cõi không hình sắc; the immaterial part of a count, in 'suddhike arūpe ca missake ca' (locative sg. in a note): phần phi vật chất}
+pañcaviññāṇasahagataṃ: {accompanied by the five kinds of sense consciousness (neuter sg.)}
+Nahetuyā: {in the case of not the root condition, in a count line or note (locative sg.)}
+naārammaṇe: {in the case of not the object condition, in a count line or note (locative sg.)}
+naadhipatiyā: {in the case of not the predominance condition, in a count line or note (locative sg.)}
+naanantare: {in the case of not the proximity condition, in a count line or note (locative sg.)}
+nasamanantare: {in the case of not the contiguity condition, in a count line or note (locative sg.)}
+naaññamaññe: {in the case of not the mutuality condition, in a count line or note (locative sg.)}
+naupanissaye: {in the case of not the strong-support condition, in a count line or note (locative sg.)}
+napurejāte: {in the case of not the pre-arising condition, in a count line or note (locative sg.)}
+napacchājāte: {in the case of not the post-arising condition, in a count line or note (locative sg.)}
+naāsevane: {in the case of not the repetition condition, in a count line or note (locative sg.)}
+nakamme: {in the case of not the kamma condition, in a count line or note (locative sg.)}
+navipāke: {in the case of not the kamma-result condition, in a count line or note (locative sg.)}
+naāhāre: {in the case of not the nutriment condition, in a count line or note (locative sg.)}
+naindriye: {in the case of not the faculty condition, in a count line or note (locative sg.)}
+namagge: {in the case of not the path condition, in a count line or note (locative sg.)}
+nasampayutte: {in the case of not the association condition, in a count line or note (locative sg.)}
+navippayutte: {in the case of not the dissociation condition, in a count line or note (locative sg.)}
+nonatthiyā: {in the case of not the absence condition, in a count line or note (locative sg.)}
+novigate: {in the case of not the disappearance condition, in a count line or note (locative sg.)}
+Nahetupaccayā: {not by the root condition, the negated root condition of the negative method (ablative sg.)}
+naārammaṇapaccayā: {not by the object condition, the negated object condition of the negative method (ablative sg., also the heading)}
+sabbattha: {everywhere, in every case of the section (adverb)}
+pacchājāte: {in the case of the post-arising condition, in a count line or note (locative sg.)}
+naaññamaññapaccayā: {not by the mutuality condition, the negated mutuality condition of the negative method (ablative sg.)}
+gaṇite: {when counted, at the count of (locative of the past participle)}
+pañhā: {questions, the cases asked about in a count (nominative pl.)}
+novigatapaccayā: {not by the disappearance condition, the negated disappearance condition of the negative method (ablative sg.)}
+Saṃkhittaṃ: {abbreviated, the text shortened here (past participle, neuter sg.)}
+naaññamañña: {not by the mutuality condition, the negated mutuality condition (fragment cut at a hyphen)}
+paccayā: {conditioned by, taking as condition, the Paccayavāra frame 'dhammaṃ paccayā' (ablative): lấy … làm điều kiện; the conditions, the twenty-four as a noun, in 'sabbe paccayā' and cut off a hyphenated name (nominative pl. and fragment): điều kiện}
+sahajāto: {arising together with (participle)}
+abyākatañca: {ethically indeterminate, neither wholesome nor unwholesome (neuter sg., with ca 'and')}
+kusale: {wholesome, said of phenomena (accusative pl., also locative in 'kusale niruddhe')}
+akusale: {unwholesome, said of phenomena (accusative pl., also locative in 'akusale niruddhe')}
+Anulomapaccanīyaṃ: {positive then negated order, the positive-negative half of a section (heading)}
+vatthuñca: {the physical support of cognition (accusative sg., with ca 'and')}
+Akusalañca: {unwholesome, often standing for the unwholesome mind (neuter sg., with ca 'and')}
+cakkhuviññāṇaṃ: {eye-consciousness, seeing consciousness (nominative sg.)}
+sotaviññāṇaṃ: {ear-consciousness, hearing consciousness (nominative sg.)}
+ghānāyatanaṃ: {the nose base, the nose as a sense field (nominative sg.)}
+jivhāviññāṇaṃ: {tongue-consciousness, tasting consciousness (nominative sg.)}
+kāyaviññāṇaṃ: {body-consciousness, tactile consciousness (nominative sg.)}
+khandhañca: {aggregate, a group of phenomena (accusative sg., with ca 'and')}
+hetupaccayaṃ: {the root condition, first of the twenty-four (accusative sg.)}
+ārammaṇapaccayaṃ: {the object condition, second of the twenty-four (accusative sg.)}
+sahajātapaccayaṃ: {the co-arising condition, sixth of the twenty-four (accusative sg.)}
+vipākābyākatā: {ethically indeterminate as the result of kamma (nominative pl.)}
+Paripuṇṇaṃ: {fulfilled, entire, the text given in full (note)}
+sattarasa: {seventeen, the number of cases (count-line numeral)}
+Paccayavāre: {the conditioned-by section, Paccayavāra, third of the seven rounds (locative heading)}
+vicikicchāsahagato: {accompanied by doubt (masculine nominative sg. participle)}
+gaṇetabbaṃ: {to be counted (gerundive)}
+nissāya: {supported by, depending on (absolutive)}
+Nissayavāre: {the support section, Nissayavāra, fourth of the seven rounds (locative heading)}
+saṃsaṭṭho: {conjoined with (participle)}
+padāni: {terms, the items of a section named in a note (nominative pl.)}
+Saṃsaṭṭhavāre: {the conjoined section, Saṃsaṭṭhavāra, fifth of the seven rounds (locative heading)}
+avasesesu: {in the remaining ones, the rest (locative pl.)}
+najhāne: {in the case of not the jhāna condition, in a count line or note (locative sg.)}
+vitthāretabbāni: {to be filled out in full (neuter plural gerundive)}
+ṭhitena: {standing on, starting from (instrumental sg. participle)}
+dhammo: {phenomenon, a state in general (nominative sg.)}
+abyākatassa: {ethically indeterminate, neither wholesome nor unwholesome (genitive/dative sg.)}
+dānaṃ: {giving, generosity, a gift (nominative/accusative sg.)}
+datvā: {having given a gift, after giving (absolutive)}
+sīlaṃ: {virtue, ethical conduct (nominative/accusative sg.)}
+samādiyitvā: {having undertaken, taken upon oneself (absolutive)}
+uposathakammaṃ: {the uposatha observance, keeping the observance day (accusative sg.)}
+paccavekkhati: {reviews, looks back over (3rd sg. verb)}
+pubbe: {earlier, previously}
+suciṇṇāni: {deeds well done, good practices carried out (accusative pl.)}
+jhānā: {meditative absorptions, the jhānas (ablative sg., in 'jhānā vuṭṭhahitvā')}
+vuṭṭhahitvā: {having risen from}
+sekkhā: {those still in training (nominative pl.)}

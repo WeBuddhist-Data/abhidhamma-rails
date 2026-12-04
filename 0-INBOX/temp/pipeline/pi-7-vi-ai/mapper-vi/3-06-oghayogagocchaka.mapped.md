@@ -1,0 +1,3 @@
+[7-3-1-6-0] Oghayogagocchakaṃ=nhóm về dòng lũ và ách
+[7-29-1] Oghaṃ=dòng lũ, dhammaṃ=hiện tượng, paṭicca=tùy thuộc vào, uppajjati=sinh khởi, hetupaccayā=do điều kiện gốc rễ, hetupaccayā=do điều kiện gốc rễ, hetupaccayā=do điều kiện gốc rễ
+[7-29-2] Yogaṃ=ách, dhammaṃ=hiện tượng, paṭicca=tùy thuộc vào, uppajjati=sinh khởi, hetupaccayā=do điều kiện gốc rễ, hetupaccayā=do điều kiện gốc rễ, hetupaccayā=do điều kiện gốc rễ, ninnānākaraṇā=không có sự khác biệt, Oghayogagocchakaṃ=nhóm về dòng lũ và ách, Oghayogagocchakaṃ=nhóm về dòng lũ và ách, Oghayogagocchakaṃ=nhóm về dòng lũ và ách, niṭṭhitaṃ=đã hoàn tất

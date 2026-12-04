@@ -1,0 +1,241 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 6 (agg-part6.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 5).
+# Adapted examples: appamāṇe, mahaggate, paritte (pi-2 'X dhamme ārabbha' → 'X khandhe'), hīne, paṇīte (pi-4 / pi-2
+# 'beings' → 'khandhe'). Count-line numerals take the pi-7 family tag, not pi-5's (as parts 3 to 5 did; tiṃsa).
+# Triad ordinal: uppannattike = seventeenth, as part 2 took it (Uppannattikaṃ).
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 6
+pacchimassa: {later, of the subsequent one, in 'pacchimassa pacchimassa' (genitive/dative sg.)}
+bhavaṅgañca: {the life-continuum, the passive stream of being (nominative sg., with ca 'and')}
+cuticittañca: {death-consciousness, the last mind of a life (nominative sg., with ca 'and')}
+Anulomañca: {conformity, the conformity moment before change-of-lineage, as in 'anulomañca vitakko ca gotrabhussa' (nominative sg., with ca 'and')}
+vodānañca: {cleansing, purification of the attainments (nominative sg., with ca 'and')}
+dīpetabbā: {to be shown, to be illustrated, in 'pavattipi, paṭisandhipi dīpetabbā' (plural gerundive)}
+saddhā: {faith, trusting confidence (nominative sg.)}
+cāgo: {giving up, relinquishing (nominative sg.)}
+paññā: {wisdom, discernment (nominative sg.)}
+doso: {hatred, hostility (nominative sg.)}
+māno: {conceit, self-esteem (nominative sg.)}
+vicākānaṃ: {resultant, results of kamma, the text's vicākānaṃ mapped as vipāka (genitive/dative pl.)}
+paripuṇṇā: {complete, in full, as in 'sattarasa pañhā paripuṇṇā' (nominative pl.)}
+Avitakkavicāramattamūlakā: {beginning with what is without directed thought and with sustained thought only, in 'Avitakkavicāramattamūlakā pañca pañhā' (nominative pl.)}
+pañcavīsa: {twenty-five, the number of cases (count-line numeral)}
+tiṃsa: {thirty, the number of cases (count-line numeral)}
+asammohantena: {without confusion, not getting confused, in 'asammohantena gaṇetabbaṃ' (instrumental sg. present participle)}
+pañcatiṃsa: {thirty-five, the number of cases (count-line numeral)}
+ekūnatiṃsa: {twenty-nine, the number of cases (count-line numeral)}
+catuttiṃsa: {thirty-four, the number of cases (count-line numeral)}
+sattavīsa: {twenty-seven, the number of cases (count-line numeral)}
+anumajjantena: {going over, following closely, as in 'imāni padāni anumajjantena gaṇetabbāni' (instrumental sg. present participle)}
+vibhajitabbaṃ: {to be analysed, to be divided out case by case (gerundive)}
+Pītisahagataṃ: {accompanied by rapture (neuter sg. participle)}
+pītisahagato: {accompanied by rapture (masculine nominative sg. participle)}
+sukhasahagato: {accompanied by happiness (masculine nominative sg. participle)}
+sukhasahagatā: {accompanied by happiness (feminine sg. and nominative pl. participle)}
+pītisahagatā: {accompanied by rapture (feminine sg. and nominative pl. participle)}
+Upekkhāsahagataṃ: {accompanied by equanimity (neuter sg. participle)}
+upekkhāsahagato: {accompanied by equanimity (masculine nominative sg. participle)}
+Pītisahagatañca: {accompanied by rapture (neuter sg. participle, with ca 'and')}
+niyāmetabbaṃ: {to be determined, to be specified (gerundive)}
+pītisahagatassa: {accompanied by rapture (genitive/dative sg. participle)}
+pītisahagatānañca: {accompanied by rapture (genitive/dative pl. participle, with ca 'and')}
+upekkhāsahagatassa: {accompanied by equanimity (genitive/dative sg. participle)}
+pītisahagatacittasamaṅgissa: {of one possessed of a mind accompanied by rapture (genitive/dative sg.)}
+dīpetabbo: {to be shown, to be illustrated (masculine nominative sg. gerundive)}
+kiriyamanoviññāṇadhātuyā: {the functional mind-consciousness element (genitive/dative sg.)}
+vipākamanoviññāṇadhātuyā: {the resultant mind-consciousness element, a result of kamma (genitive/dative sg.)}
+gamanāni: {courses, the ways the questions go, in 'tāniyeva ca gamanāni niyāmetabbāni' (nominative pl.)}
+niyāmetabbāni: {to be determined, to be specified (neuter plural gerundive)}
+gacchati: {goes to, in 'paradāraṃ gacchati' going to another's wife (3rd sg. verb)}
+passitvā: {having looked at, after examining, as in 'pītinayaṃ passitvā kātabbaṃ' (absolutive)}
+gaṇanāni: {counts, the ways of counting, in 'cattāripi gaṇanāni' (nominative/accusative pl.)}
+kātabbāni: {to be done, to be made, as in 'gaṇanāni passitvā kātabbāni' (neuter plural gerundive)}
+hetupaccaye: {in the case of the root condition, in a count line or note (locative sg.)}
+Dassanena: {by seeing, the path of seeing the truth (instrumental sg.)}
+pahātabbaṃ: {to be abandoned (neuter sg. gerundive)}
+nabhāvanāya: {nor by development, the path of developing the mind, in 'nevadassanena nabhāvanāya pahātabba' and the negated 'nabhāvanāya pahātabba' of the negative chapters (instrumental sg. with na)}
+Bhāvanāya: {by meditative development, the path of developing the mind (instrumental sg.)}
+nevadassanena: {neither by seeing, the path of seeing the truth, in 'nevadassanena nabhāvanāya pahātabba' (instrumental sg. with neva)}
+pahātabbo: {to be abandoned (masculine nominative sg. gerundive)}
+Ajjhattikā: {internal, belonging to oneself (nominative pl.)}
+paṭiccavārasadiso: {like the dependence section, the questions set out the same way (masculine nominative sg., note)}
+pahātabbacittasamaṅgissa: {of one possessed of a mind to be abandoned (genitive/dative sg.)}
+Sakabhaṇḍe: {in one's own property, in 'sakabhaṇḍe chandarāgo' (locative sg.)}
+cakkhundriyañca: {the controlling faculty of the eye (nominative/accusative sg., with ca 'and')}
+pahātabbahetukaṃ: {having roots that are to be abandoned (neuter sg.)}
+sampayuttakā: {associated, the states associated with it (nominative pl.)}
+pahātabbahetukañca: {having roots that are to be abandoned (neuter sg., with ca 'and')}
+pahātabbahetuko: {having roots that are to be abandoned (masculine nominative sg.)}
+mohañca: {delusion, bewilderment (accusative sg., with ca 'and')}
+paṭiccavārasadisaṃ: {like the dependence section, the questions set out the same way (neuter sg., note)}
+vicikicchāsahagatā: {accompanied by doubt (nominative pl. participle)}
+uddhaccasahagatā: {accompanied by restlessness (nominative pl. participle)}
+vicikicchāsahagatassa: {accompanied by doubt (genitive/dative sg. participle)}
+uddhaccasahagatassa: {accompanied by restlessness (genitive/dative sg. participle)}
+nissayavārasadisaṃ: {like the support section, the questions set out the same way (neuter sg., note)}
+vicikicchāsahagatānaṃ: {accompanied by doubt (genitive/dative pl. participle)}
+uddhaccasahagatānaṃ: {accompanied by restlessness (genitive/dative pl. participle)}
+vuṭṭhānassapi: {of emergence, the moment of emerging into the path (genitive/dative sg., with pi 'also')}
+pavattipaṭisandhi: {during life and at rebirth-linking, the course of existence and the linking moment (compound, note)}
+kātabbo: {to be done, to be made, as in 'moho kātabbo' (masculine nominative sg. gerundive)}
+missagataṃ: {the mixed kind, a mixed case, in 'missagataṃ atthi' (nominative sg., note)}
+pāḷiyaṃ: {in the canonical text, in the Pāḷi (locative sg., note)}
+Gaṇanāya: {in counting, when counting, in 'gaṇanāya upadhāretvā gaṇetabbaṃ' (note)}
+missakapañhā: {mixed questions, the cases that combine conditions (nominative, note)}
+ārammaṇaupanissayā: {the object and strong-support conditions, named together in 'ārammaṇaupanissayā atthi' (nominative pl., note)}
+likhitā: {written out, set down in the text (nominative pl. past participle)}
+byañjanena: {in wording, by the letter, in 'byañjanena na samenti' (instrumental sg.)}
+samenti: {agree, tally, in 'byañjanena na samenti' (3rd pl. verb)}
+atthipaccaye: {in the case of the presence condition, in a count line or note (locative sg.)}
+Ācayagāmiṃ: {leading to accumulation of the round of rebirth (accusative sg.)}
+ācayagāmī: {leading to accumulation of the round of rebirth (masculine nominative sg.)}
+nevācayagāmināpacayagāmī: {leading neither to accumulation nor to the dismantling of the round of rebirth (masculine nominative sg.)}
+Apacayagāmiṃ: {leading to the dismantling of the round of rebirth (accusative sg.)}
+apacayagāmī: {leading to the dismantling of the round of rebirth (masculine nominative sg.)}
+Nevācayagāmināpacayagāmiṃ: {leading neither to accumulation nor to the dismantling of the round of rebirth (accusative sg.)}
+Ācayagāmiñca: {leading to accumulation of the round of rebirth (accusative sg., with ca 'and')}
+Apacayagāmiñca: {leading to the dismantling of the round of rebirth (accusative sg., with ca 'and')}
+ahetukā: {without roots, with no root condition, said of phenomena (nominative pl.)}
+nevācayagāmināpacayagāmissa: {leading neither to accumulation nor to the dismantling of the round of rebirth (genitive/dative sg.)}
+ācayagāmissa: {leading to accumulation of the round of rebirth (genitive/dative sg.)}
+Sahajātapaccaye: {in the case of the co-arising condition, in a count line or note (locative sg.)}
+Aññamaññapaccaye: {in the case of the mutuality condition, in a count line or note (locative sg.)}
+ghaṭanā: {combination, a ghaṭanā of conditions, as in 'visuṃ ghaṭanā natthi' (nominative, note)}
+Paṭhamassa: {first, as in 'paṭhamassa jhānassa' the first jhāna (ordinal, genitive/dative sg.)}
+kusalasamāpattiṃ: {the wholesome attainment, a wholesome meditative attainment (accusative sg.)}
+paṭibhānapaṭisambhidāya: {of analytical knowledge of ready wit (genitive/dative sg.)}
+ācayagāmiyā: {leading to accumulation of the round of rebirth (feminine genitive/dative sg.)}
+ācayagāmīnaṃ: {leading to accumulation of the round of rebirth (genitive/dative pl.)}
+apacayagāmīnaṃ: {leading to the dismantling of the round of rebirth (genitive/dative pl.)}
+dassitanayena: {in the way already shown, by the method set out above (instrumental sg.)}
+Sekkhaṃ: {in training, belonging to the learners (neuter sg.)}
+nevasekkhanāsekkho: {neither in training nor beyond training, belonging to neither kind of learner (masculine nominative sg.)}
+Asekkhaṃ: {beyond training, belonging to those who have completed it (neuter sg.)}
+Nevasekkhanāsekkhaṃ: {neither in training nor beyond training, belonging to neither kind of learner (neuter sg.)}
+nevasekkhanāsekkhañca: {neither in training nor beyond training, belonging to neither kind of learner (neuter sg., with ca 'and')}
+sekkhe: {in training, belonging to the learners, said of the aggregates in 'sekkhe khandhe' (accusative pl.)}
+asekkhe: {beyond training, belonging to those who have completed it, said of the aggregates in 'asekkhe khandhe' (accusative pl.)}
+maggapaccaya: {because of the path condition (ablative sg., written short before an ellipsis)}
+sekkhañca: {in training, belonging to the learners (neuter sg., with ca 'and')}
+sekkho: {in training, belonging to the learners (masculine nominative sg.)}
+asekkho: {beyond training, belonging to those who have completed it (masculine nominative sg.)}
+aññamaññapaccaya: {because of the mutuality condition (ablative sg., written short before an ellipsis)}
+nevasekkhanāsekkhassa: {neither in training nor beyond training, belonging to neither kind of learner (genitive/dative sg.)}
+sekkhassa: {in training, belonging to the learners (genitive/dative sg.)}
+asekkhassa: {beyond training, belonging to those who have completed it (genitive/dative sg.)}
+phalasamāpatti: {the attainment of fruition (nominative sg.)}
+Parittaṃ: {limited, of small scope (neuter sg.)}
+mahaggato: {exalted, grown great, of the fine-material and immaterial minds (masculine nominative sg.)}
+mahaggatā: {exalted, grown great, of the fine-material and immaterial minds (nominative pl.)}
+Mahaggataṃ: {exalted, grown great, of the fine-material and immaterial minds (neuter sg.)}
+paritto: {limited, of small scope (masculine nominative sg.)}
+Appamāṇaṃ: {immeasurable, unlimited (neuter sg.)}
+appamāṇe: {immeasurable, said of the aggregates in 'appamāṇe khandhe' (accusative pl.)}
+mahaggate: {exalted, said of the aggregates in 'mahaggate khandhe' (accusative pl.)}
+mahaggatādhipati: {exalted predominance, an exalted dominant factor (nominative sg.)}
+appamāṇādhipati: {immeasurable predominance, an immeasurable dominant factor (nominative sg.)}
+appamāṇo: {immeasurable, unlimited (masculine nominative sg.)}
+niddisitabbaṃ: {to be specified, to be pointed out (gerundive)}
+mahaggatassa: {exalted, grown great, of the fine-material and immaterial minds (genitive/dative sg.)}
+parittassa: {limited, of small scope (genitive/dative sg.)}
+dibbaṃ: {divine, heavenly, in 'dibbaṃ cakkhuṃ' and 'dibbaṃ sotadhātuṃ' (accusative sg.)}
+sotadhātuṃ: {the divine ear element, in 'dibbaṃ sotadhātuṃ paccavekkhati' (accusative sg.)}
+anāgataṃsañāṇaṃ: {the knowledge of the future (accusative sg.)}
+appamāṇassa: {immeasurable, unlimited (genitive/dative sg.)}
+Samanantarapaccayaṃ: {the contiguity condition, fifth of the twenty-four (accusative sg.)}
+uposathaṃ: {the uposatha, the observance day (accusative sg.)}
+phalasamāpattiṃ: {the attainment of fruition (accusative sg.)}
+sukhassa: {pleasant feeling, mental or bodily (genitive sg.)}
+tasseva: {of that very one, the same, in 'parikammaṃ tasseva' (genitive/dative sg., with eva)}
+Parittārammaṇaṃ: {having a limited object (neuter sg.)}
+Mahaggatārammaṇaṃ: {having an exalted object (neuter sg.)}
+Appamāṇārammaṇaṃ: {having an immeasurable object (neuter sg.)}
+Parittārammaṇo: {having a limited object (masculine nominative sg.)}
+Mahaggatārammaṇo: {having an exalted object (masculine nominative sg.)}
+Appamāṇārammaṇo: {having an immeasurable object (masculine nominative sg.)}
+paritte: {limited, said of the aggregates in 'paritte khandhe' (accusative pl.)}
+mahaggatārammaṇassa: {having an exalted object (genitive/dative sg.)}
+iddhividhañāṇaṃ: {the knowledge of the kinds of supernormal power (accusative sg.)}
+viññāṇañcāyatanaṃ: {the base of infinite consciousness (accusative sg.)}
+cetopariyañāṇaṃ: {the knowledge that encompasses others' minds (accusative sg.)}
+pubbenivāsānussatiñāṇaṃ: {the knowledge that recollects past lives (accusative sg.)}
+yathākammūpagañāṇaṃ: {the knowledge of beings faring according to their kamma (accusative sg.)}
+parittārammaṇassa: {having a limited object (genitive/dative sg.)}
+paṭhamajjhānapaccavekkhaṇaṃ: {the reviewing of the first jhāna (nominative/accusative sg.)}
+appamāṇārammaṇaappamāṇacittasamaṅgissa: {of one possessed of a mind both with an immeasurable object and immeasurable (genitive/dative sg.)}
+appamāṇā: {immeasurable, unlimited (nominative pl.)}
+maggapaccavekkhaṇaṃ: {the reviewing of the path (nominative/accusative sg.)}
+appamāṇārammaṇassa: {having an immeasurable object (genitive/dative sg.)}
+sukhaṃ: {pleasant feeling, mental or bodily (neuter sg.)}
+Hīnaṃ: {inferior, low (neuter sg.)}
+majjhimo: {middling, medium (masculine nominative sg.)}
+Majjhimaṃ: {middling, medium (neuter sg.)}
+Paṇītaṃ: {superior, excellent (neuter sg.)}
+Majjhimañca: {middling, medium (neuter sg., with ca 'and')}
+paṇīte: {superior, excellent, said of the aggregates in 'paṇīte khandhe' (accusative pl.)}
+hīne: {inferior, low, said of the aggregates in 'hīne khandhe' (accusative pl.)}
+Micchattaniyataṃ: {fixed in wrongness, certain to lead to a wrong destiny (neuter sg.)}
+micchattaniyato: {fixed in wrongness, certain to lead to a wrong destiny (masculine nominative sg.)}
+aniyato: {not fixed, uncertain in its result (masculine nominative sg.)}
+Sammattaniyataṃ: {fixed in rightness, certain to lead to a right destiny (neuter sg.)}
+sammattaniyato: {fixed in rightness, certain to lead to a right destiny (masculine nominative sg.)}
+Aniyataṃ: {not fixed, uncertain in its result (neuter sg.)}
+micchattaniyate: {fixed in wrongness, said of the aggregates in 'micchattaniyate khandhe' (accusative pl.)}
+sammattaniyate: {fixed in rightness, said of the aggregates in 'sammattaniyate khandhe' (accusative pl.)}
+micchattaniyatādhipati: {wrongly fixed predominance, a dominant factor fixed in wrongness (nominative sg.)}
+micchattaniyatā: {fixed in wrongness, certain to lead to a wrong destiny (nominative pl.)}
+sammattaniyatā: {fixed in rightness, certain to lead to a right destiny (nominative pl.)}
+aniyatañca: {not fixed, uncertain in its result (neuter sg., with ca 'and')}
+micchattaniyatassa: {fixed in wrongness, certain to lead to a wrong destiny (genitive/dative sg.)}
+aniyatassa: {not fixed, uncertain in its result (genitive/dative sg.)}
+sammattaniyatassa: {fixed in rightness, certain to lead to a right destiny (genitive/dative sg.)}
+mātughātikammassa: {of the deed of matricide, killing one's mother (genitive/dative sg.)}
+sammattaniyatādhipati: {rightly fixed predominance, a dominant factor fixed in rightness (nominative sg.)}
+aniyatādhipati: {unfixed predominance, a dominant factor not fixed in its result (nominative sg.)}
+pitughātikammaṃ: {the deed of parricide, killing one's father (nominative/accusative sg.)}
+arahantaghātikammaṃ: {the deed of killing an arahant (nominative/accusative sg.)}
+ruhiruppādakammaṃ: {the deed of drawing the Buddha's blood (nominative/accusative sg.)}
+saṅghabhedakammaṃ: {the deed of splitting the Order (nominative/accusative sg.)}
+voropeti: {takes away, of life}
+Maggārammaṇaṃ: {having the path as object (neuter sg.)}
+maggādhipati: {having the path as predominance, with the path as its dominant factor (masculine nominative sg.)}
+Maggahetukaṃ: {having the path as its root (neuter sg.)}
+maggārammaṇo: {having the path as object (masculine nominative sg.)}
+maggahetuko: {having the path as its root (masculine nominative sg.)}
+maggādhipatiñca: {having the path as predominance, with the path as its dominant factor (accusative sg., with ca 'and')}
+maggādhipatī: {having the path as predominance, with the path as its dominant factor (nominative/accusative pl.)}
+maggādhipatīnaṃ: {having the path as predominance, with the path as its dominant factor (genitive/dative pl.)}
+maggārammaṇassa: {having the path as object (genitive/dative sg.)}
+maggahetukassa: {having the path as its root (genitive/dative sg.)}
+paccavekkhaṇā: {reviewing, looking back over (nominative sg.)}
+gahite: {when taken, in 'naārammaṇe gahite' (locative absolute of the past participle)}
+Uppanno: {arisen (masculine nominative sg. participle)}
+Anuppanno: {not yet arisen (masculine nominative sg. participle)}
+uppannassa: {of what has arisen (genitive sg. participle)}
+Uppādī: {bound to arise, the not yet arisen (masculine nominative sg.)}
+uppādiṃ: {bound to arise, the not yet arisen (accusative sg.)}
+vaṇṇasampadaṃ: {excellence of complexion, beauty of appearance (accusative sg.)}
+saddasampadaṃ: {excellence of voice (accusative sg.)}
+gandhasampadaṃ: {excellence of scent (accusative sg.)}
+sotasampadaṃ: {excellence of the ear, good hearing (accusative sg.)}
+Paccuppanno: {present, existing now (masculine nominative sg.)}
+Atīto: {past, gone by (masculine nominative sg.)}
+paccuppannassa: {present, existing now (genitive/dative sg.)}
+Anāgato: {future, not yet come (masculine nominative sg.)}
+anāgataṃ: {future, not yet come (neuter sg.)}
+cakkhusampadaṃ: {excellence of the eye, good eyesight (accusative sg.)}
+ghānasampadaṃ: {excellence of the nose (accusative sg.)}
+uppannattike: {the arisen triad, seventeenth triad of the matrix (locative sg., note)}
+Atītārammaṇaṃ: {having a past object (neuter sg.)}
+Anāgatārammaṇaṃ: {having a future object (neuter sg.)}
+Paccuppannārammaṇaṃ: {having a present object (neuter sg.)}
+Atītārammaṇo: {having a past object (masculine nominative sg.)}
+Anāgatārammaṇo: {having a future object (masculine nominative sg.)}
+Paccuppannārammaṇo: {having a present object (masculine nominative sg.)}
+anāgatārammaṇassa: {having a future object (genitive/dative sg.)}
+paccuppannārammaṇassa: {having a present object (genitive/dative sg.)}
+atītārammaṇassa: {having a past object (genitive/dative sg.)}
+cuticittaṃ: {death-consciousness, the last mind of a life (nominative sg.)}
+paṭisandhicittaṃ: {rebirth-linking consciousness, the first mind of a new life (nominative sg.)}

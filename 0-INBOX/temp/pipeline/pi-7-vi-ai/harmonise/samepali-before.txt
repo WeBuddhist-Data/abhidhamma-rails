@@ -1,0 +1,31 @@
+identical-Pāli groups: 1000 with differing Vietnamese: 10
+PI: (Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)
+    79 ['4-02-:102', '4-02-:173', '4-02-:262', '4-02-:330', '4-02-:382', '4-02-:440'] VI: (Như trong bộ ba về thiện, cả chiều thuận, chiều nghịch, chiều thuận rồi nghịch lẫn chiều nghịch rồi thuận của mục hỏi đáp đã được đếm, nên đếm như vậy.)
+    4 ['5-12-:658', '5-16-:202', '5-17-:524', '5-18-:414'] VI: (Như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
+PI: (Evaṃ itare dve gaṇanāpi sampayuttavāropi kātabbo.)
+    15 ['3-07-:149', '3-07-:406', '3-10-:117', '3-10-:405', '4-01-:134', '4-01-:373'] VI: (Như vậy, cả hai cách đếm còn lại lẫn mục về sự gắn liền đều nên được làm.)
+    5 ['3-09-:769', '3-09-:1046', '3-09-:1341', '3-09-:1909', '3-09-:2172'] VI: (Hai cách đếm còn lại và mục về sự gắn liền cũng nên được làm như vậy.)
+PI: (Evaṃ itare dve gaṇanāpi nissayavāropi kātabbo.)
+    13 ['3-07-:389', '3-10-:99', '3-10-:387', '4-01-:119', '4-01-:353', '4-01-:1080'] VI: (Như vậy, cả hai cách đếm còn lại lẫn mục về sự nương tựa đều nên được làm.)
+    4 ['3-09-:1323', '3-09-:1871', '3-09-:2158', '3-09-:2520'] VI: (Hai cách đếm còn lại và mục về sự nương tựa cũng nên được làm như vậy.)
+PI: (Sahajātavāropi paccayavāropi nissayavāropi saṃsaṭṭhavāropi sampayuttavāropi paṭiccavārasadisā.)
+    3 ['2-02-:105', '2-14-:95', '2-16-:67'] VI: (Cả mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền đều giống như mục về sự tùy thuộc.)
+    1 ['3-01-:865'] VI: (Cả mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn lẫn mục về sự gắn liền đều giống như mục về sự tùy thuộc.)
+PI: Hetuyā dve, ārammaṇe dve…pe… avigate dve (saṃkhittaṃ. Lokiyadukakusalasadisaṃ. Sahajātavārampi…pe… pañhāvārampi vitthāretabbaṃ).
+    1 ['4-11-:130'] VI: Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Giống như thuật ngữ thiện của bộ đôi về những gì thuộc thế gian. C
+    2 ['4-12-:44', '4-13-:405'] VI: Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Giống như thuật ngữ thiện của bộ đôi về thế gian. Cả mục về sự cùn
+PI: (Evaṃ itare dve gaṇanāpi sampayuttavārāpi kātabbā.)
+    1 ['3-08-:385'] VI: (Như vậy, cả hai cách đếm còn lại lẫn mục về sự gắn liền đều nên được làm.)
+    1 ['3-09-:166'] VI: (Hai cách đếm còn lại và mục về sự gắn liền cũng nên được làm như vậy.)
+PI: (Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ evaṃ gaṇetabbaṃ.)
+    1 ['4-02-:1762'] VI: (Như trong bộ ba về thiện, cả chiều thuận, chiều nghịch, chiều thuận rồi nghịch lẫn chiều nghịch rồi thuận của mục hỏi đáp đã được đếm, nên đếm như vậy.)
+    1 ['5-03-:47'] VI: (Như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
+PI: Hetuyā pañca, ārammaṇe dve…pe… avigate pañca (saṃkhittaṃ. Lokiyadukaabyākatasadisaṃ. Sahajātavārampi…pe… pañhāvārampi sabbattha vitthāretabbaṃ).
+    1 ['4-11-:137'] VI: Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Giống như thuật ngữ không xác định về mặt đạo đức của bộ đôi về nh
+    1 ['4-13-:375'] VI: Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Giống như thuật ngữ không xác định về mặt đạo đức của bộ đôi về th
+PI: Nadassanena pahātabbaṃ dhammaṃ paṭicca nadassanena pahātabbo dhammo uppajjati hetupaccayā. (1)
+    1 ['5-04-:474'] VI: Tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. (1)
+    1 ['5-10-:238'] VI: Tùy thuộc vào hiện tượng không cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. (1)
+PI: Nabhāvanāya pahātabbaṃ dhammaṃ paṭicca nabhāvanāya pahātabbo dhammo uppajjati hetupaccayā. (1)
+    1 ['5-04-:481'] VI: Tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ. (1)
+    1 ['5-10-:245'] VI: Tùy thuộc vào hiện tượng không cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ. (1)

@@ -1,0 +1,7 @@
+identical-Pāli groups: 1000 with differing Vietnamese: 2
+PI: Nadassanena pahātabbaṃ dhammaṃ paṭicca nadassanena pahātabbo dhammo uppajjati hetupaccayā. (1)
+    1 ['5-04-:474'] VI: Tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. (1)
+    1 ['5-10-:238'] VI: Tùy thuộc vào hiện tượng không cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. (1)
+PI: Nabhāvanāya pahātabbaṃ dhammaṃ paṭicca nabhāvanāya pahātabbo dhammo uppajjati hetupaccayā. (1)
+    1 ['5-04-:481'] VI: Tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ. (1)
+    1 ['5-10-:245'] VI: Tùy thuộc vào hiện tượng không cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ. (1)
