@@ -258,3 +258,28 @@ Aligned to pi-2-subtitle's edition `7r4F04nq476FNYalLJO9e`.
 ### Verify afterwards
 
 `translation verify --env prod`: `ok`, no flags.
+
+## Seventh round: pi-3 Hindi subtitle copy (2026-12-04, 08:43–08:45)
+
+Built and sent straight to prod on the person's instruction ("lets upload hindi translation for the
+pi-1 to pi3 subtitles" … "to prod"); not uploaded to testing first. The pi-1 and pi-2 Hindi subtitle
+copies were already on prod and up to date, so only pi-3 was new.
+
+Built from `pi-3-hindi-plain.md` with `0-INBOX/temp/pipeline/pi-1-subtitle/build_subtitle_translation.py`
+(`--root-source 1-SOURCES/Text/pi-3.md --root-subtitle 1-SOURCES/Text/pi-3-subtitle.md`):
+519 units, all split piece for piece, none kept whole; every content piece of pi-3-subtitle aligned
+(the only uncovered id is the book heading `^0`); the script's whole-file check (text equals the
+track's text without markers) passed.
+
+Tool: `library.py translation push --env prod --only text,edition,toc,alignment --yes --confirm prod`.
+Aligned to pi-3-subtitle's edition `yZKSuJ9O2pAfJD6Ljv17C`.
+
+| Note | Language | Content | Segments | text_id | edition_id | toc_id |
+|------|----------|---------|----------|---------|------------|--------|
+| `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain-subtitle.md` | Hindi | 174,232 chars | 1,423 | `JgTBuHnSp5HfKAIEovGlL` | `xrjQGn7T8wsH6uDtK7MaM` | `7kfmS1SEDDpSVc7tWahsE` |
+
+All four requests returned normally (no 504); 1,423 pairs read back, so the tool also recorded
+`aligned_to_edition_id`. `translation verify --env prod`: `ok`, no flags.
+
+Note: a standard-terms rework of pi-3 Hindi is in progress in `0-INBOX/temp/pipeline/pi-3-std-terms/`
+(commit adb29475). When it replaces the track text, this copy needs rebuilding and patching.
