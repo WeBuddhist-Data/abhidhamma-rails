@@ -2,6 +2,7 @@
 title: The Book of Analysis - Plain English
 file_type: translation
 root_text: 1-SOURCES/Text/pi-2.md
+source_description: "Earlier AI translation, replaced in December 2026: we moved to pi-2-english-plain.md in this folder. Reason: this text was translated in one pass, without a termbase or a review. It has some wrong meanings, translates the same Pāli sentence in different ways, and uses other terms than the new pi-1. The new translation corrects this. Examples are in its source_description."
 lang_tag: en
 audience_profile: AI_translation/audience_profile/plain.md
 audience: Readers with little or no Buddhist background
