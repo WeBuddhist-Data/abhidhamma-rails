@@ -88,7 +88,7 @@ avijjāsava: avijjāsavo — "the canker of ignorance"
 
 ```bash
 grep -c '\^' 1-SOURCES/Text/pi-dhammasangani.md
-grep -c '\^' 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md
+grep -c '\^' 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md
 ```
 
 Both counts must match (or be very close).
@@ -108,7 +108,7 @@ Example for āsava:
 ```bash
 python3 4-SYSTEM/Skills/pali-biterm-extraction/scripts/pali_biterm_extraction.py \
     1-SOURCES/Text/pi-dhammasangani.md \
-    3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md \
+    3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md \
     bilingual-glossary/ \
     --focus āsava
 ```

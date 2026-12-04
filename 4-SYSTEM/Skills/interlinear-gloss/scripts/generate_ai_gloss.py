@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate an interlinear gloss file for the AI translation using the Rhys Davids gloss as reference.
 
-Reads the Rhys Davids gloss file (pi-en-rd-gloss.md) and the AI translation file (en-dhammasangani-ai.md).
+Reads the Rhys Davids gloss file (pi-en-rd-gloss.md) and the AI translation file (pi-1-english-plain.md).
 For each block, it aligns the Pāli tokens and matches the Rhys Davids gloss tokens against the AI translation's free translation.
 If a word (or its synonym) is found in the AI translation, it uses it verbatim.
 Otherwise, it falls back to the Rhys Davids gloss in parentheses.
@@ -24,7 +24,7 @@ else:
 
 # Paths resolved relative to the vault root
 RD_GLOSS_PATH = VAULT_ROOT / "2-RAILS/Bilingual-Glossaries/Raw/pi-en-rd-gloss.md"
-AI_TRANS_PATH = VAULT_ROOT / "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md"
+AI_TRANS_PATH = VAULT_ROOT / "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md"
 OUTPUT_PATH = VAULT_ROOT / "2-RAILS/Bilingual-Glossaries/Raw/pi-en-ai-gloss.md"
 
 # Synonym mapping for smart alignment
@@ -195,7 +195,7 @@ def main():
     out_lines.append("---")
     out_lines.append("source_file: 1-SOURCES/Text/pi-1.md")
     out_lines.append("source_language: pi")
-    out_lines.append("target_file: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md")
+    out_lines.append("target_file: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md")
     out_lines.append("target_language: English")
     out_lines.append("target_lang_tag: en-ai")
     out_lines.append("translator: AI (CSCD-aligned, tipitaka.org Mūla edition)")

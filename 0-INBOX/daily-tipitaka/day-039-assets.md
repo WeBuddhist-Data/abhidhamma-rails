@@ -74,6 +74,30 @@ Catubbidhasaṅgahe dvāvīsati catukkā; ante "diṭṭhaṃ sutaṃ mutaṃ vi
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The Fourfold. ^1-586
+Material form is classified in four ways –
+Of the material form that is derived, some is clung to, and some is not clung to. Of the material form that is not derived, some is clung to, and some is not clung to.
+Of the material form that is derived, some is clung to and subject to clinging, and some is not clung to but subject to clinging. Of the material form that is not derived, some is clung to and subject to clinging, and some is not clung to but subject to clinging.
+Of the material form that is derived, some is with impact, and some is without impact. Of the material form that is not derived, some is with impact, and some is without impact.
+Of the material form that is derived, some is gross, and some is subtle. Of the material form that is not derived, some is gross, and some is subtle.
+Of the material form that is derived, some is far, and some is near. Of the material form that is not derived, some is far, and some is near.
+Of the material form that is clung to, some is visible, and some is invisible. Of the material form that is not clung to, some is visible, and some is invisible.
+Of the material form that is clung to, some is with impact, and some is without impact. Of the material form that is not clung to, some is with impact, and some is without impact.
+Of the material form that is clung to, some is a great element, and some is not a great element. Of the material form that is not clung to, some is a great element, and some is not a great element.
+Of the material form that is clung to, some is gross, and some is subtle. Of the material form that is not clung to, some is gross, and some is subtle.
+Of the material form that is clung to, some is far, and some is near. Of the material form that is not clung to, some is far, and some is near.
+Of the material form that is clung to and subject to clinging, some is visible, and some is invisible. Of the material form that is not clung to but subject to clinging, some is visible, and some is invisible.
+Of the material form that is clung to and subject to clinging, some is with impact, and some is without impact. Of the material form that is not clung to but subject to clinging, some is with impact, and some is without impact.
+Of the material form that is clung to and subject to clinging, some is a great element, and some is not a great element. Of the material form that is not clung to but subject to clinging, some is a great element, and some is not a great element.
+Of the material form that is clung to and subject to clinging, some is gross, and some is subtle. Of the material form that is not clung to but subject to clinging, some is gross, and some is subtle.
+Of the material form that is clung to and subject to clinging, some is far, and some is near. Of the material form that is not clung to but subject to clinging, some is far, and some is near.
+Of the material form with impact, some is a faculty, and some is not a faculty. Of the material form without impact, some is a faculty, and some is not a faculty.
+Of the material form with impact, some is a great element, and some is not a great element. Of the material form without impact, some is a great element, and some is not a great element.
+Of the material form that is a faculty, some is gross, and some is subtle. Of the material form that is not a faculty, some is gross, and some is subtle.
+Of the material form that is a faculty, some is far, and some is near. Of the material form that is not a faculty, some is far, and some is near.
+Of the material form that is a great element, some is gross, and some is subtle. Of the material form that is not a great element, some is gross, and some is subtle.
+Of the material form that is a great element, some is far, and some is near. Of the material form that is not a great element, some is far, and some is near.
+Material form that is seen, that is heard, that is sensed, and that is cognized.
+Thus material form is classified in four ways.
+Sets of Four. ^1-586

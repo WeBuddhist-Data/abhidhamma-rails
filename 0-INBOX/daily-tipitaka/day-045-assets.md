@@ -119,40 +119,74 @@ Upādābhājanīye tevīsati upādārūpāni — cakkhādayo pañca pasādā, r�
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The visible form-base—this is that material form which is the object in visual contact. ^1-686
-The eye-base… and edible food—this is that material form which is not the object in visual contact. ^1-687
-The visible form-base—this is that material form which is the object for eye-consciousness. ^1-688
-The eye-base… and edible food—this is that material form which is not the object for eye-consciousness. ^1-689
-The tangible-base—this is that material form which is the object in bodily contact. ^1-690
-The eye-base… and edible food—this is that material form which is not the object in bodily contact. ^1-691
-The tangible-base—this is that material form which is the object for body-consciousness. ^1-692
-The eye-base… and edible food—this is that material form which is not the object for body-consciousness. ^1-693
-What is that material form which is the eye sense base? That eye, which is sensitive matter derived from the four great primaries… like an empty village—this is that material form which is the eye sense base. ^1-694
-What is that material form which is not the eye sense base? The ear sense base… and edible food—this is that material form which is not the eye sense base. ^1-695
-What is that material form which is the ear sense base… the nose sense base… the tongue sense base… the body sense base? That body, which is sensitive matter derived from the four great primaries… like an empty village—this is that material form which is the body sense base. ^1-696
-What is that material form which is not the body sense base? The eye sense base… and edible food—this is that material form which is not the body sense base. ^1-697
-What is that material form which is the visible form sense base? That visible form, which is color and appearance derived from the four great primaries… visible form element—this is that material form which is the visible form sense base. ^1-698
-What is that material form which is not the visible form sense base? The eye sense base… and edible food—this is that material form which is not the visible form sense base. ^1-699
-What is that material form which is the sound sense base… the smell sense base… the taste sense base… the tangible sense base? The earth element… tangible element—this is that material form which is the tangible sense base. ^1-700
-What is that material form which is not the tangible sense base? The eye sense base… and edible food—this is that material form which is not the tangible sense base. ^1-701
-What is that material form which is the eye element? The eye sense base—this is that material form which is the eye element. ^1-702
-What is that material form which is not the eye element? The ear sense base… and edible food—this is that material form which is not the eye element. ^1-703
-the body-element? The body-base—this material form is the body-element. ^1-704
-and edible food—this material form is not the body-element. ^1-705
-What is that material form which is the visible-form-element? The visible-form-base—this material form is the visible-form-element. ^1-706
-and edible food—this material form is not the visible-form-element. ^1-707
-the tangible-element? The tangible-base—this material form is the tangible-element. ^1-708
-and edible food—this material form is not the tangible-element. ^1-709
-like an empty village—this material form is the eye-faculty. ^1-710
-and edible food—this material form is not the eye-faculty. ^1-711
-like an empty village—this material form is the body-faculty. ^1-712
-and edible food—this material form is not the body-faculty. ^1-713
-That which is a woman's female sign, female mark, female characteristic, female appearance, femaleness, female state—this is that material phenomenon, the female faculty. ^1-714
-The eye-base...pe...edible food—this is that material phenomenon which is not the female faculty. ^1-715
-That which is a man's male sign, male mark, male characteristic, male appearance, maleness, male state—this is that material phenomenon, the male faculty. ^1-716
-The eye-base...pe...edible food—this is that material phenomenon which is not the male faculty. ^1-717
-That which is the life, duration, maintenance, sustenance, carrying on, continuance, preservation, life, life faculty of those material phenomena—this is that material phenomenon, the life faculty. ^1-718
-The eye-base...pe...edible food—this is that material phenomenon which is not the life faculty. ^1-719
-That which, when a wholesome mind, or an unwholesome mind, or an indeterminate mind is advancing or retreating, looking forward or around, bending or stretching, is the body's stiffening, making stiff, state of being stiffened, intimation, making known, state of being made known—this is that material phenomenon, bodily intimation. ^1-720
+What is the material form that is the object of eye-contact? The visible-form base – this is the material form that is the object of eye-contact. ^1-686
+
+What is the material form that is not the object of eye-contact? The eye base …pe… edible food – this is the material form that is not the object of eye-contact. ^1-687
+
+What is the material form that is the object of feeling born of eye-contact …pe… perception …pe… volition …pe… eye-consciousness? The visible-form base – this is the material form that is the object of eye-consciousness. ^1-688
+
+What is the material form that is not the object of eye-consciousness? The eye base …pe… edible food – this is the material form that is not the object of eye-consciousness. ^1-689
+
+What is the material form that is the object of ear-contact …pe… nose-contact …pe… tongue-contact …pe… body-contact? The tangible base – this is the material form that is the object of body-contact. ^1-690
+
+What is the material form that is not the object of body-contact? The eye base …pe… edible food – this is the material form that is not the object of body-contact. ^1-691
+
+What is the material form that is the object of feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness? The tangible base – this is the material form that is the object of body-consciousness. ^1-692
+
+What is the material form that is not the object of body-consciousness? The eye base …pe… edible food – this is the material form that is not the object of body-consciousness. ^1-693
+
+What is the material form that is the eye base? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the eye base. ^1-694
+
+What is the material form that is not the eye base? The ear base …pe… edible food – this is the material form that is not the eye base. ^1-695
+
+What is the material form that is the ear base …pe… the nose base …pe… the tongue base …pe… the body base? The body that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the body base. ^1-696
+
+What is the material form that is not the body base? The eye base …pe… edible food – this is the material form that is not the body base. ^1-697
+
+What is the material form that is the visible-form base? Visible form that is colour and appearance derived from the four great elements …pe… this is the visible-form element – this is the material form that is the visible-form base. ^1-698
+
+What is the material form that is not the visible-form base? The eye base …pe… edible food – this is the material form that is not the visible-form base. ^1-699
+
+What is the material form that is the sound base …pe… the smell base …pe… the taste base …pe… the tangible base? The earth element …pe… this is the tangible element – this is the material form that is the tangible base. ^1-700
+
+What is the material form that is not the tangible base? The eye base …pe… edible food – this is the material form that is not the tangible base. ^1-701
+
+What is the material form that is the eye element? The eye base – this is the material form that is the eye element. ^1-702
+
+What is the material form that is not the eye element? The ear base …pe… edible food – this is the material form that is not the eye element. ^1-703
+
+What is the material form that is the ear element …pe… the nose element …pe… the tongue element …pe… the body element? The body base – this is the material form that is the body element. ^1-704
+
+What is the material form that is not the body element? The eye base …pe… edible food – this is the material form that is not the body element. ^1-705
+
+What is the material form that is the visible-form element? The visible-form base – this is the material form that is the visible-form element. ^1-706
+
+What is the material form that is not the visible-form element? The eye base …pe… edible food – this is the material form that is not the visible-form element. ^1-707
+
+What is the material form that is the sound element …pe… the smell element …pe… the taste element …pe… the tangible element? The tangible base – this is the material form that is the tangible element. ^1-708
+
+What is the material form that is not the tangible element? The eye base …pe… edible food – this is the material form that is not the tangible element. ^1-709
+
+What is the material form that is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the eye faculty. ^1-710
+
+What is the material form that is not the eye faculty? The ear base …pe… edible food – this is the material form that is not the eye faculty. ^1-711
+
+What is the material form that is the ear faculty …pe… the nose faculty …pe… the tongue faculty …pe… the body faculty? The body that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the body faculty. ^1-712
+
+What is the material form that is not the body faculty? The eye base …pe… edible food – this is the material form that is not the body faculty. ^1-713
+
+What is the material form that is the faculty of femininity? Whatever in a woman is the feature of femininity, the sign of femininity, the conduct of femininity, the manner of femininity, femininity, the condition of femininity – this is the material form that is the faculty of femininity. ^1-714
+
+What is the material form that is not the faculty of femininity? The eye base …pe… edible food – this is the material form that is not the faculty of femininity. ^1-715
+
+What is the material form that is the faculty of masculinity? Whatever in a man is the feature of masculinity, the sign of masculinity, the conduct of masculinity, the manner of masculinity, masculinity, the condition of masculinity – this is the material form that is the faculty of masculinity. ^1-716
+
+What is the material form that is not the faculty of masculinity? The eye base …pe… edible food – this is the material form that is not the faculty of masculinity. ^1-717
+
+What is the material form that is the faculty of life? Whatever in those material states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – this is the material form that is the faculty of life. ^1-718
+
+What is the material form that is not the faculty of life? The eye base …pe… edible food – this is the material form that is not the faculty of life. ^1-719
+
+What is the material form that is bodily intimation? When one with a wholesome mind, an unwholesome mind, or an indeterminate mind goes forward, goes back, looks ahead, looks around, bends, or stretches, whatever is stiffening of the body, firm stiffening, a firmly stiffened state, intimation, making known, the state of having been made known – this is the material form that is bodily intimation. ^1-720

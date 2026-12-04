@@ -58,7 +58,7 @@ Example:
 
 ```bash
 python3 4-SYSTEM/Skills/pali-biterm-extraction/scripts/pali_biterm_extraction.py \
-    3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md \
+    3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md \
     0-INBOX/dhammasangani-keywords.md \
     --keywords-only
 ```

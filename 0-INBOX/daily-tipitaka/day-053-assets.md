@@ -107,37 +107,68 @@ Catukkaniddese rūpaṃ catubbidhasaṅgahena vitthārato vibhajiyati; avasāne 
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1543]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1660]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-What is that matter which is not grasped/graspable and is not a primary element? Sound base, bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or any other matter not produced by kamma: visible form base, smell base, taste base, space element, origination of matter, continuity of matter, edible food. This is that matter which is not grasped/graspable and is not a primary element. ^1-933
-What is that matter which is grasped/graspable and is gross? Eye base... body base, or any other matter produced by kamma: visible form base, smell base, taste base, tangible object base. This is that matter which is grasped/graspable and is gross. ^1-934
-What is that matter which is grasped/graspable and is subtle? Femininity faculty, masculinity faculty, life faculty, or any other matter produced by kamma: space element, water element, origination of matter, continuity of matter, edible food. This is that matter which is grasped/graspable and is subtle. ^1-935
-What is that matter which is not grasped/graspable and is gross? Sound base, or any other matter not produced by kamma: visible form base, smell base, taste base, tangible object base. This is that matter which is not grasped/graspable and is gross. ^1-936
-What is that matter which is not grasped/graspable and is subtle? Bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or any other matter not produced by kamma: space element, water element, origination of matter, continuity of matter, edible food. This is that matter which is not grasped/graspable and is subtle. ^1-937
-What is that matter, grasped and graspable, distant? The femininity faculty, masculinity faculty, life faculty, or any other matter that exists due to kamma: the space element, water element, production of matter, continuity of matter, edible food. This is that matter, grasped and graspable, distant. ^1-938
-What is that matter, grasped and graspable, near? The eye base... to... the body base, or any other matter that exists due to kamma: the visible form base, smell base, taste base, tangible object base. This is that matter, grasped and graspable, near. ^1-939
-What is that matter, ungrasped and ungraspable, distant? Bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or any other matter that exists not due to kamma: the space element, water element, production of matter, continuity of matter, edible food. This is that matter, ungrasped and ungraspable, distant. ^1-940
-What is that matter, ungrasped and ungraspable, near? The sound base, or any other matter that exists not due to kamma: the visible form base, smell base, taste base, tangible object base. This is that matter, ungrasped and ungraspable, near. ^1-941
-What is that matter, impinging and a faculty? The eye faculty... to... the body faculty. This is that matter, impinging and a faculty. ^1-942
-What is that matter, impinging and not a faculty? The visible form base... to... the tangible object base. This is that matter, impinging and not a faculty. ^1-943
-What is that matter, non-impinging and a faculty? The femininity faculty, masculinity faculty, life faculty. This is that matter, non-impinging and a faculty. ^1-944
-What is that matter, non-impinging and not a faculty? Bodily intimation, vocal intimation... to... edible food. This is that matter, non-impinging and not a faculty. ^1-945
-What is that matter, impinging and a great essential matter? The tangible object base. This is that matter, impinging and a great essential matter. ^1-946
-What is that matter, impinging and not a great essential matter? The eye base... to... the taste base. This is that matter, impinging and not a great essential matter. ^1-947
-The water element. This is that material phenomenon which is non-impinging and a primary element. ^1-948
-The femininity faculty…pe… nutriment taken in morsels. This is that material phenomenon which is non-impinging and not a primary element. ^1-949
-The eye faculty…pe… the body faculty. This is that material phenomenon which is a faculty and gross. ^1-950
-The femininity faculty, the masculinity faculty, the life faculty. This is that material phenomenon which is a faculty and subtle. ^1-951
-The visible object…pe… the tangible object. This is that material phenomenon which is not a faculty and gross. ^1-952
-Bodily intimation, verbal intimation…pe… nutriment taken in morsels. This is that material phenomenon which is not a faculty and subtle. ^1-953
-The femininity faculty, the masculinity faculty, the life faculty. This is that material phenomenon which is a faculty and remote. ^1-954
-The eye faculty…pe… the body faculty. This is that material phenomenon which is a faculty and proximate. ^1-955
-Bodily intimation, verbal intimation…pe… nutriment taken in morsels. This is that material phenomenon which is not a faculty and remote. ^1-956
-The visible object…pe… the tangible object. This is that material phenomenon which is not a faculty and proximate. ^1-957
-What is that matter which is a great element and is gross? The tangible sense base. This is that matter which is a great element and is gross. ^1-958
-What is that matter which is a great element and is subtle? The water element. This is that matter which is a great element and is subtle. ^1-959
-What is that matter which is not a great element but is gross? The eye sense base... the taste sense base. This is that matter which is not a great element but is gross. ^1-960
-What is that matter which is not a great element and is subtle? The female faculty... nutritive essence. This is that matter which is not a great element and is subtle. ^1-961
-What is that matter which is a great element and is remote? The water element. This is that matter which is a great element and is remote. ^1-962
-What is that matter which is a great element and is proximate? The tangible sense base. This is that matter which is a great element and is proximate. ^1-963
-What is that matter which is not a great element and is remote? The female faculty... nutritive essence. This is that matter which is not a great element and is remote. ^1-964
+What is the material form that is not clung to but subject to clinging, and is not a great element? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the space element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to but subject to clinging, and is not a great element. ^1-933
+
+What is the material form that is clung to and subject to clinging, and is gross? The eye base …pe… the body base, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is clung to and subject to clinging, and is gross. ^1-934
+
+What is the material form that is clung to and subject to clinging, and is subtle? The faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to and subject to clinging, and is subtle. ^1-935
+
+What is the material form that is not clung to but subject to clinging, and is gross? The sound base, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is not clung to but subject to clinging, and is gross. ^1-936
+
+What is the material form that is not clung to but subject to clinging, and is subtle? Bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to but subject to clinging, and is subtle. ^1-937
+
+What is the material form that is clung to and subject to clinging, and is far? The faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to and subject to clinging, and is far. ^1-938
+
+What is the material form that is clung to and subject to clinging, and is near? The eye base …pe… the body base, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is clung to and subject to clinging, and is near. ^1-939
+
+What is the material form that is not clung to but subject to clinging, and is far? Bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to but subject to clinging, and is far. ^1-940
+
+What is the material form that is not clung to but subject to clinging, and is near? The sound base, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is not clung to but subject to clinging, and is near. ^1-941
+
+What is the material form with impact that is a faculty? The eye faculty …pe… the body faculty – this is the material form with impact that is a faculty. ^1-942
+
+What is the material form with impact that is not a faculty? The visible-form base …pe… the tangible base – this is the material form with impact that is not a faculty. ^1-943
+
+What is the material form without impact that is a faculty? The faculty of femininity, the faculty of masculinity, and the faculty of life – this is the material form without impact that is a faculty. ^1-944
+
+What is the material form without impact that is not a faculty? Bodily intimation, verbal intimation …pe… edible food – this is the material form without impact that is not a faculty. ^1-945
+
+What is the material form with impact that is a great element? The tangible base – this is the material form with impact that is a great element. ^1-946
+
+What is the material form with impact that is not a great element? The eye base …pe… the taste base – this is the material form with impact that is not a great element. ^1-947
+
+What is the material form without impact that is a great element? The water element – this is the material form without impact that is a great element. ^1-948
+
+What is the material form without impact that is not a great element? The faculty of femininity …pe… edible food – this is the material form without impact that is not a great element. ^1-949
+
+What is the material form that is a faculty and is gross? The eye faculty …pe… the body faculty – this is the material form that is a faculty and is gross. ^1-950
+
+What is the material form that is a faculty and is subtle? The faculty of femininity, the faculty of masculinity, and the faculty of life – this is the material form that is a faculty and is subtle. ^1-951
+
+What is the material form that is not a faculty and is gross? The visible-form base …pe… the tangible base – this is the material form that is not a faculty and is gross. ^1-952
+
+What is the material form that is not a faculty and is subtle? Bodily intimation, verbal intimation …pe… edible food – this is the material form that is not a faculty and is subtle. ^1-953
+
+What is the material form that is a faculty and is far? The faculty of femininity, the faculty of masculinity, and the faculty of life – this is the material form that is a faculty and is far. ^1-954
+
+What is the material form that is a faculty and is near? The eye faculty …pe… the body faculty – this is the material form that is a faculty and is near. ^1-955
+
+What is the material form that is not a faculty and is far? Bodily intimation, verbal intimation …pe… edible food – this is the material form that is not a faculty and is far. ^1-956
+
+What is the material form that is not a faculty and is near? The visible-form base …pe… the tangible base – this is the material form that is not a faculty and is near. ^1-957
+
+What is the material form that is a great element and is gross? The tangible base – this is the material form that is a great element and is gross. ^1-958
+
+What is the material form that is a great element and is subtle? The water element – this is the material form that is a great element and is subtle. ^1-959
+
+What is the material form that is not a great element and is gross? The eye base …pe… the taste base – this is the material form that is not a great element and is gross. ^1-960
+
+What is the material form that is not a great element and is subtle? The faculty of femininity …pe… edible food – this is the material form that is not a great element and is subtle. ^1-961
+
+What is the material form that is a great element and is far? The water element – this is the material form that is a great element and is far. ^1-962
+
+What is the material form that is a great element and is near? The tangible base – this is the material form that is a great element and is near. ^1-963
+
+What is the material form that is not a great element and is far? The faculty of femininity …pe… edible food – this is the material form that is not a great element and is far. ^1-964

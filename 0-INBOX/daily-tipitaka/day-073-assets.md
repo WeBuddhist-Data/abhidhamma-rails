@@ -192,74 +192,66 @@ Nīvaraṇaatthuddhāre nīvaraṇāni ekato uppattivasena uddhaṭāni — kām
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which phenomena are fetters? The ten fetters: sensual craving, ill-will, conceit, wrong view, doubt, adherence to rites and rituals, craving for existence, envy, avarice, ignorance. Sensual craving arises in the eight greed-rooted consciousnesses. Ill-will arises in the two hate-rooted consciousnesses. Conceit arises in the four greed-rooted consciousnesses disjoined from wrong view. Wrong view arises in the four greed-rooted consciousnesses conjoined with wrong view. Doubt arises in the doubt-rooted consciousness. Adherence to rites and rituals arises in the four greed-rooted consciousnesses conjoined with wrong view. Craving for existence arises in the four greed-rooted consciousnesses disjoined from wrong view. Envy and avarice arise in the two hate-rooted consciousnesses. Ignorance arises in all unwholesome consciousnesses – these phenomena are fetters. ^1-1477
+What are states that are fetters? The ten fetters – the fetter of sensual lust, the fetter of aversion, the fetter of conceit, the fetter of views, the fetter of doubt, the fetter of misapprehension of rules and rituals, the fetter of lust for becoming, the fetter of envy, the fetter of stinginess, and the fetter of ignorance. The fetter of sensual lust arises in the eight arisings of mind accompanied by greed. The fetter of aversion arises in the two arisings of mind accompanied by displeasure. The fetter of conceit arises in the four arisings of mind accompanied by greed and dissociated from wrong view. The fetter of views arises in the four arisings of mind associated with wrong view. The fetter of doubt arises in arisings of mind accompanied by doubt. The fetter of misapprehension of rules and rituals arises in the four arisings of mind associated with wrong view. The fetter of lust for becoming arises in the four arisings of mind accompanied by greed and dissociated from wrong view. The fetter of envy and the fetter of stinginess arise in the two arisings of mind accompanied by displeasure. The fetter of ignorance arises in all unwholesome minds – these are states that are fetters. ^1-1477
 
-Which phenomena are not fetters? Excluding the fetters, the remaining unwholesome phenomena, wholesome phenomena in the four planes, resultant phenomena in the four planes, functional phenomena in the three planes, material phenomena, and Nibbāna – these phenomena are not fetters. ^1-1478
+What are states that are not fetters. Except for the fetters, the remaining unwholesome states; wholesome states in the four planes; results in the four planes; indeterminate functional states in the three planes; material form; and Nibbāna – these are states that are not fetters. ^1-1478
 
-Which phenomena are capable of being fettered? Wholesome phenomena in the three planes, unwholesome phenomena, resultant phenomena in the three planes, functional phenomena in the three planes, and all material phenomena – these phenomena are capable of being fettered. ^1-1479
+What are states subject to fetters? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states subject to fetters. ^1-1479
 
-Which phenomena are not capable of being fettered? The four supramundane paths, the four supramundane fruits, and Nibbāna – these phenomena are not capable of being fettered. ^1-1480
+What are states not subject to fetters? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states not subject to fetters. ^1-1480
 
-Which phenomena are associated with fetters? Excluding ignorance accompanied by restlessness, the remaining unwholesome phenomena – these phenomena are associated with fetters. ^1-1481
+What are states associated with fetters? Except for the delusion accompanied by restlessness, the remaining unwholesome states – these are states associated with fetters. ^1-1481
 
-Which dhammas are disjoined from fetters? Delusion accompanied by restlessness, wholesome consciousness in the four planes, resultant consciousness in the four planes, functional indeterminate consciousness in the three planes, matter, and Nibbana – these dhammas are disjoined from fetters. ^1-1482
+What are states dissociated from fetters? The delusion accompanied by restlessness, wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states dissociated from fetters. ^1-1482
 
-Which dhammas are both fetters and conducive to fetters? The fetters themselves are both fetters and conducive to fetters. ^1-1483
+What are states that are fetters and also subject to fetters? Those same fetters are states that are fetters and also subject to fetters. ^1-1483
 
-Which dhammas are conducive to fetters but are not fetters? Excluding the fetters, the remaining unwholesome dhammas, wholesome consciousness in the three planes, resultant consciousness in the three planes, functional indeterminate consciousness in the three planes, and all matter – these dhammas are conducive to fetters but are not fetters. Dhammas not conducive to fetters should not be called "both fetters and conducive to fetters" nor "conducive to fetters but not fetters." ^1-1484
+What are states that are subject to fetters but are not fetters? Except for the fetters, the remaining unwholesome states; wholesome states in the three planes; results in the three planes; indeterminate functional states in the three planes; and all material form – these are states that are subject to fetters but are not fetters. States not subject to fetters cannot be counted – either among states that are fetters and also subject to fetters or among states that are subject to fetters but are not fetters. ^1-1484
 
-Which dhammas are both fetters and conjoined with fetters? Where two or three fetters arise together – these dhammas are both fetters and conjoined with fetters. ^1-1485
+What are states that are fetters and also associated with fetters? Wherever two or three fetters arise together – these are states that are fetters and also associated with fetters. ^1-1485
 
-Which dhammas are conjoined with fetters but are not fetters? Excluding the fetters, the remaining unwholesome dhammas – these dhammas are conjoined with fetters but are not fetters. Dhammas disjoined from fetters should not be called "both fetters and conjoined with fetters" nor "conjoined with fetters but not fetters." ^1-1486
+What are states that are associated with fetters but are not fetters? Except for the fetters, the remaining unwholesome states – these are states that are associated with fetters but are not fetters. States dissociated from fetters cannot be counted – either among states that are fetters and also associated with fetters or among states that are associated with fetters but are not fetters. ^1-1486
 
-Which dhammas are disjoined from fetters but conducive to fetters? Delusion accompanied by restlessness, wholesome consciousness in the three planes, resultant consciousness in the three planes, functional indeterminate consciousness in the three planes, and all matter – these dhammas are disjoined from fetters but conducive to fetters. ^1-1487
+What are states dissociated from fetters but subject to fetters? The delusion accompanied by restlessness, wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states dissociated from fetters but subject to fetters. ^1-1487
 
-Which dhammas are disjoined from fetters and not conducive to fetters? The four supramundane paths, the four fruits of recluseship, and Nibbana – these dhammas are disjoined from fetters and not conducive to fetters. Dhammas conjoined with fetters should not be called "disjoined from fetters but conducive to fetters" nor "disjoined from fetters and not conducive to fetters." ^1-1488
+What are states dissociated from fetters and not subject to fetters? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states dissociated from fetters and not subject to fetters. States associated with fetters cannot be counted – either among states dissociated from fetters but subject to fetters or among states dissociated from fetters and not subject to fetters. ^1-1488
 
-##### Group of Bodily Ties ^1-4-2-5-0
+What are states that are knots? The four knots – the mental-body knot of covetousness, the mental-body knot of ill will, the mental-body knot of misapprehension of rules and rituals, and the mental-body knot of dogmatic belief that this alone is true. The mental-body knot of covetousness arises in the eight arisings of mind accompanied by greed. The mental-body knot of ill will arises in the two arisings of mind accompanied by displeasure. The mental-body knot of misapprehension of rules and rituals and the mental-body knot of dogmatic belief that this alone is true arise in the four arisings of mind associated with wrong view – these are states that are knots. ^1-1489
 
-Which dhammas are ties? There are four ties: covetousness bodily tie, ill-will bodily tie, attachment to rites and rituals bodily tie, and dogmatic adherence to 'this is the truth' bodily tie. The covetousness bodily tie arises in the eight consciousnesses accompanied by greed. The ill-will bodily tie arises in the two consciousnesses accompanied by displeasure. The attachment to rites and rituals bodily tie and the dogmatic adherence to 'this is the truth' bodily tie arise in the four consciousnesses conjoined with wrong view – these dhammas are ties. ^1-1489
+What are states that are not knots? Except for the knots, the remaining unwholesome states; wholesome states in the four planes; results in the four planes; indeterminate functional states in the three planes; material form; and Nibbāna – these are states that are not knots. ^1-1490
 
-Which dhammas are not ties? Excluding the ties, the remaining unwholesome dhammas, wholesome consciousness in the four planes, resultant consciousness in the four planes, functional indeterminate consciousness in the three planes, matter, and Nibbana – these dhammas are not ties. ^1-1490
+What are states subject to knots? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states subject to knots. ^1-1491
 
-Which phenomena are tied? Wholesome, unwholesome, resultant, and functional states in the three planes, and all matter – these phenomena are tied. ^1-1491
+What are states not subject to knots? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states not subject to knots. ^1-1492
 
-Which phenomena are untied? The four supramundane paths, the four fruits of recluseship, and Nibbāna – these phenomena are untied. ^1-1492
+What are states associated with knots? The four arisings of mind associated with wrong view; the four arisings of mind accompanied by greed and dissociated from wrong view, except the greed that has arisen in them; and the two arisings of mind accompanied by displeasure, except the aversion that has arisen in them – these are states associated with knots. ^1-1493
 
-Which phenomena are associated with ties? The four consciousnesses accompanied by wrong view, the four greed-rooted consciousnesses dissociated from wrong view (excluding the greed arising therein), and the two displeasure-accompanied consciousnesses (excluding the aversion arising therein) – these phenomena are associated with ties. ^1-1493
+What are states dissociated from knots? The greed that has arisen in the four arisings of mind accompanied by greed and dissociated from wrong view, the aversion that has arisen in the two arisings of mind accompanied by displeasure, the arising of mind accompanied by doubt, the arising of mind accompanied by restlessness, wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states dissociated from knots. ^1-1494
 
-Which phenomena are dissociated from ties? The greed arising in the four greed-rooted consciousnesses dissociated from wrong view, the aversion arising in the two displeasure-accompanied consciousnesses, the consciousness accompanied by doubt, the consciousness accompanied by restlessness, wholesome states in the four planes, resultant states in the four planes, functional states in the three planes, matter, and Nibbāna – these phenomena are dissociated from ties. ^1-1494
+What are states that are knots and also subject to knots? Those same knots are states that are knots and also subject to knots. ^1-1495
 
-Which phenomena are both ties and tied? The ties themselves are both ties and tied. ^1-1495
+What are states that are subject to knots but are not knots? Except for the knots, the remaining unwholesome states; wholesome states in the three planes; results in the three planes; indeterminate functional states in the three planes; and all material form – these are states that are subject to knots but are not knots. States not subject to knots cannot be counted – either among states that are knots and also subject to knots or among states that are subject to knots but are not knots. ^1-1496
 
-Which phenomena are tied but not ties? The remaining unwholesome states (excluding the ties), wholesome states in the three planes, resultant states in the three planes, functional states in the three planes, and all matter – these phenomena are tied but not ties. Untied phenomena are not to be called "both ties and tied" nor "tied but not ties." ^1-1496
+What are states that are knots and also associated with knots? Wherever view and greed arise together – these are states that are knots and also associated with knots. ^1-1497
 
-Which phenomena are both ties and associated with ties? Where wrong view and greed arise together – these phenomena are both ties and associated with ties. ^1-1497
+What are states that are associated with knots but are not knots? The eight arisings of mind accompanied by greed, and the two arisings of mind accompanied by displeasure, except the knots that have arisen in them – these are states that are associated with knots but are not knots. States dissociated from knots cannot be counted – either among states that are knots and also associated with knots or among states that are associated with knots but are not knots. ^1-1498
 
-Which phenomena are associated with ties but not ties? The eight greed-rooted consciousnesses and the two displeasure-accompanied consciousnesses, excluding the ties arising therein – these phenomena are associated with ties but not ties. Phenomena dissociated from ties are not to be called "both ties and associated with ties" nor "associated with ties but not ties." ^1-1498
+What are states dissociated from knots but subject to knots? The greed that has arisen in the four arisings of mind accompanied by greed and dissociated from wrong view, the aversion that has arisen in the two arisings of mind accompanied by displeasure, the arising of mind accompanied by doubt, the arising of mind accompanied by restlessness, wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states dissociated from knots but subject to knots. ^1-1499
 
-Which phenomena are dissociated from ties and tied? The greed arising in the four greed-rooted consciousnesses dissociated from wrong view, the aversion arising in the two displeasure-accompanied consciousnesses, the consciousness accompanied by doubt, the consciousness accompanied by restlessness, wholesome states in the three planes, resultant states in the three planes, functional states in the three planes, and all matter – these phenomena are dissociated from ties and tied. ^1-1499
+What are states dissociated from knots and not subject to knots? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states dissociated from knots and not subject to knots. States associated with knots cannot be counted – either among states dissociated from knots but subject to knots or among states dissociated from knots and not subject to knots. ^1-1500
 
-Which phenomena are dissociated from ties and untied? The four supramundane paths, the four fruits of recluseship, and Nibbāna – these phenomena are dissociated from ties and untied. Phenomena associated with ties are not to be called "dissociated from ties and tied" nor "dissociated from ties and untied." ^1-1500
+What are states that are floods …pe…. ^1-1501
 
-##### The Floods Group ^1-4-2-6-0
+What are states that are yokes …pe…. ^1-1502
 
-What are the phenomena that are floods...pe.... ^1-1501
+What are states that are hindrances? The six hindrances – the hindrance of sensual desire, the hindrance of ill will, the hindrance of sloth and torpor, the hindrance of restlessness and remorse, the hindrance of doubt, and the hindrance of ignorance. The hindrance of sensual desire arises in the eight arisings of mind accompanied by greed; the hindrance of ill will arises in the two arisings of mind accompanied by displeasure; the hindrance of sloth and torpor arises in prompted unwholesome minds; the hindrance of restlessness arises in arisings of mind accompanied by restlessness; the hindrance of remorse arises in the two arisings of mind accompanied by displeasure; the hindrance of doubt arises in arisings of mind accompanied by doubt; and the hindrance of ignorance arises in all unwholesome minds – these are states that are hindrances. ^1-1503
 
-##### The Yokes Group ^1-4-2-7-0
+What are states that are not hindrances? Except for the hindrances, the remaining unwholesome states; wholesome states in the four planes; results in the four planes; indeterminate functional states in the three planes; material form; and Nibbāna – these are states that are not hindrances. ^1-1504
 
-What are the phenomena that are yokes...pe.... ^1-1502
+What are states subject to hindrances? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states subject to hindrances. ^1-1505
 
-##### The Hindrances Group ^1-4-2-8-0
+What are states not subject to hindrances? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states not subject to hindrances. ^1-1506
 
-What are the phenomena that are hindrances? Six hindrances: sensual desire hindrance, ill will hindrance, sloth and torpor hindrance, restlessness and worry hindrance, skeptical doubt hindrance, ignorance hindrance. Sensual desire hindrance arises in the eight consciousnesses accompanied by greed; ill will hindrance arises in the two consciousnesses accompanied by displeasure; sloth and torpor hindrance arises in prompted unwholesome states; restlessness hindrance arises in consciousnesses accompanied by restlessness; worry hindrance arises in the two consciousnesses accompanied by displeasure; skeptical doubt hindrance arises in consciousnesses accompanied by skeptical doubt; ignorance hindrance arises in all unwholesome states. These phenomena are hindrances. ^1-1503
-
-What are the phenomena that are not hindrances? Apart from the hindrances, the remaining unwholesome states, wholesome states in the four planes, resultant states in the four planes, functional indeterminate states in the three planes, and matter, and Nibbāna. These phenomena are not hindrances. ^1-1504
-
-What are the phenomena that are hindrable? Wholesome states in the three planes, unwholesome states, resultant states in the three planes, functional indeterminate states in the three planes, and all matter. These phenomena are hindrable. ^1-1505
-
-What are the phenomena that are unhindrable? The four supramundane paths, and the four fruits of recluseship, and Nibbāna. These phenomena are unhindrable. ^1-1506
-
-What are the phenomena associated with hindrances? The twelve unwholesome consciousnesses. These phenomena are associated with hindrances. ^1-1507
+What are states associated with hindrances? The twelve unwholesome arisings of mind – these are states associated with hindrances. ^1-1507

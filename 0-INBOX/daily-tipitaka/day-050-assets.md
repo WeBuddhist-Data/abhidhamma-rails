@@ -114,38 +114,72 @@ Tikaniddese rūpaṃ tividhasaṅgahena vibhajiyati — ajjhattikadukaṃ sesehi
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-the body base – this is that internal material phenomenon which is not verbal intimation. ^1-849
-What is that external material phenomenon which is verbal intimation? That which is speech, utterance, declaration, sound, vocal action, speech, or verbal articulation, arising from a wholesome, unwholesome, or indeterminate consciousness – this is called speech. That which is the intimation, making known, or state of being made known by that speech – this is that external material phenomenon which is verbal intimation. ^1-850
-What is that external matter that is not verbal intimation? Visible form base...edible food. This is that external matter that is not verbal intimation. ^1-851
-What is that internal matter that is not the space element? Eye base...body base. This is that internal matter that is not the space element. ^1-852
-What is that external matter which is the space element? That space, space-related, obstruction, obstruction-related, aperture, aperture-related, not touched by the four great elements. This is that external matter which is the space element. ^1-853
-What is that external matter that is not the space element? Visible form base...edible food. This is that external matter that is not the space element. ^1-854
-What is that internal matter that is not the water element? Eye base...body base. This is that internal matter that is not the water element. ^1-855
-What is that external matter which is the water element? That water, water-related, cohesion, cohesion-related, the binding nature of matter. This is that external matter which is the water element. ^1-856
-What is that external matter that is not the water element? Visible form base...edible food. This is that external matter that is not the water element. ^1-857
-What is that internal matter that is not the lightness of matter? Eye base...body base. This is that internal matter that is not the lightness of matter. ^1-858
-What is that external matter which is the lightness of matter? That lightness of matter, quick changeability, non-sluggishness, non-unwieldiness. This is that external matter which is the lightness of matter. ^1-859
-What is that external matter that is not the lightness of matter? Visible form base...edible food. This is that external matter that is not the lightness of matter. ^1-860
-– this is that internal matter which is not pliability of matter. ^1-861
-– this is that external matter which is pliability of matter. ^1-862
-– this is that external matter which is not pliability of matter. ^1-863
-– this is that internal matter which is not workability of matter. ^1-864
-– this is that external matter which is workability of matter. ^1-865
-– this is that external matter which is not workability of matter. ^1-866
-– this is that internal matter which is not growth of matter. ^1-867
-– this is that external matter which is growth of matter. ^1-868
-– this is that external matter which is not growth of matter. ^1-869
-– this is that internal matter which is not continuity of matter. ^1-870
-What is that external matter which is the continuity of matter? That which is the production of matter, that is the continuity of matter – this is that external matter which is the continuity of matter. ^1-871
-edible food – this is that external matter which is not the continuity of matter. ^1-872
-body-base – this is that internal matter which is not the aging of matter. ^1-873
-What is that external matter which is the aging of matter? That which is the decay of matter, its wearing out, brokenness, graying, wrinkling of skin, decline of life, ripening of faculties – this is that external matter which is the aging of matter. ^1-874
-edible food – this is that external matter which is not the aging of matter. ^1-875
-body-base – this is that internal matter which is not the impermanence of matter. ^1-876
-What is that external matter which is the impermanence of matter? That which is the wasting away of matter, its dissolution, breaking up, complete breaking up, impermanence, disappearance – this is that external matter which is the impermanence of matter. ^1-877
-edible food – this is that external matter which is not the impermanence of matter. ^1-878
-body-base – this is that internal matter which is not edible food. ^1-879
-What is that external matter which is edible food? Cooked rice, gruel, flour, fish, meat, milk, curd, ghee, fresh butter, oil, honey, treacle, or whatever other matter exists which, in various countries, is taken into the mouth by various beings, chewed by the teeth, swallowed down the throat, filling the stomach, by the nutrient essence of which beings subsist – this is that external matter which is edible food. ^1-880
-Explanation of the Triads. ^1-881
+What is the material form that is internal and is not verbal intimation? The eye base …pe… the body base – this is the material form that is internal and is not verbal intimation. ^1-849
+
+What is the material form that is external and is verbal intimation? Whatever in one with a wholesome mind, an unwholesome mind, or an indeterminate mind is speech, utterance, speaking, uttering, voice, voicing, speech, breaking into speech; this is called speech. Whatever, by means of that speech, is intimation, making known, the state of having been made known – this is the material form that is external and is verbal intimation. ^1-850
+
+What is the material form that is external and is not verbal intimation? The visible-form base …pe… edible food – this is the material form that is external and is not verbal intimation. ^1-851
+
+What is the material form that is internal and is not the space element? The eye base …pe… the body base – this is the material form that is internal and is not the space element. ^1-852
+
+What is the material form that is external and is the space element? Whatever is space, counts as space, is void, counts as void, is an opening, counts as an opening, untouched by the four great elements – this is the material form that is external and is the space element. ^1-853
+
+What is the material form that is external and is not the space element? The visible-form base …pe… edible food – this is the material form that is external and is not the space element. ^1-854
+
+What is the material form that is internal and is not the water element? The eye base …pe… the body base – this is the material form that is internal and is not the water element. ^1-855
+
+What is the material form that is external and is the water element? Whatever is water, counts as water, is moisture, counts as moisture, is the binding of material form – this is the material form that is external and is the water element. ^1-856
+
+What is the material form that is external and is not the water element? The visible-form base …pe… edible food – this is the material form that is external and is not the water element. ^1-857
+
+What is the material form that is internal and is not lightness of material form? The eye base …pe… the body base – this is the material form that is internal and is not lightness of material form. ^1-858
+
+What is the material form that is external and is lightness of material form? Whatever in material form is lightness, quickness to change, freedom from slowness, freedom from sluggishness – this is the material form that is external and is lightness of material form. ^1-859
+
+What is the material form that is external and is not lightness of material form? The visible-form base …pe… edible food – this is the material form that is external and is not lightness of material form. ^1-860
+
+What is the material form that is internal and is not pliancy of material form? The eye base …pe… the body base – this is the material form that is internal and is not pliancy of material form. ^1-861
+
+What is the material form that is external and is pliancy of material form? Whatever in material form is pliancy, softness, freedom from hardness, freedom from rigidity – this is the material form that is external and is pliancy of material form. ^1-862
+
+What is the material form that is external and is not pliancy of material form? The visible-form base …pe… edible food – this is the material form that is external and is not pliancy of material form. ^1-863
+
+What is the material form that is internal and is not workability of material form? The eye base …pe… the body base – this is the material form that is internal and is not workability of material form. ^1-864
+
+What is the material form that is external and is workability of material form? Whatever in material form is workability, a workable state, a workable condition – this is the material form that is external and is workability of material form. ^1-865
+
+What is the material form that is external and is not workability of material form? The visible-form base …pe… edible food – this is the material form that is external and is not workability of material form. ^1-866
+
+What is the material form that is internal and is not growth of material form? The eye base …pe… the body base – this is the material form that is internal and is not growth of material form. ^1-867
+
+What is the material form that is external and is growth of material form? Whatever is the accumulation of the sense bases, that is growth of material form – this is the material form that is external and is growth of material form. ^1-868
+
+What is the material form that is external and is not growth of material form? The visible-form base …pe… edible food – this is the material form that is external and is not growth of material form. ^1-869
+
+What is the material form that is internal and is not continuity of material form? The eye base …pe… the body base – this is the material form that is internal and is not continuity of material form. ^1-870
+
+What is the material form that is external and is continuity of material form? Whatever is growth of material form, that is continuity of material form – this is the material form that is external and is continuity of material form. ^1-871
+
+What is the material form that is external and is not continuity of material form? The visible-form base …pe… edible food – this is the material form that is external and is not continuity of material form. ^1-872
+
+What is the material form that is internal and is not aging of material form? The eye base …pe… the body base – this is the material form that is internal and is not aging of material form. ^1-873
+
+What is the material form that is external and is aging of material form? Whatever in material form is aging, growing old, broken teeth, grey hair, wrinkled skin, the dwindling of the lifespan, the over-ripening of the faculties – this is the material form that is external and is aging of material form. ^1-874
+
+What is the material form that is external and is not aging of material form? The visible-form base …pe… edible food – this is the material form that is external and is not aging of material form. ^1-875
+
+What is the material form that is internal and is not impermanence of material form? The eye base …pe… the body base – this is the material form that is internal and is not impermanence of material form. ^1-876
+
+What is the material form that is external and is impermanence of material form? Whatever in material form is destruction, passing away, breaking up, falling apart, impermanence, disappearance – this is the material form that is external and is impermanence of material form. ^1-877
+
+What is the material form that is external and is not impermanence of material form? The visible-form base …pe… edible food – this is the material form that is external and is not impermanence of material form. ^1-878
+
+What is the material form that is internal and is not edible food? The eye base …pe… the body base – this is the material form that is internal and is not edible food. ^1-879
+
+What is the material form that is external and is edible food? Boiled rice, porridge, barley meal, fish, meat, milk, curd, ghee, butter, oil, honey, molasses, or whatever other material form there is, in whatever country, that beings of whatever kind eat with the mouth, chew with the teeth, and swallow down the throat, that fills the belly, and by the nutritive essence of which beings keep alive – this is the material form that is external and is edible food. ^1-880
+
+What is the material form that is external and is not edible food? The visible-form base …pe… impermanence of material form – this is the material form that is external and is not edible food.
+Thus material form is classified in three ways.
+Exposition of the Triads. ^1-881

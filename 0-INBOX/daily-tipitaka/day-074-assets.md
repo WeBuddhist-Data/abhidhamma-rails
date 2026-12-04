@@ -168,86 +168,82 @@ Mahantaradukaatthuddhāre sārammaṇādayo dukā uddhaṭā. Sekhāsekhānaṃ 
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which dhammas are dissociated from hindrances? Wholesome consciousness in the four planes, resultant consciousness in the four planes, functional consciousness in the three planes, and matter, and Nibbāna – these dhammas are dissociated from hindrances. ^1-1508
+What are states dissociated from hindrances? Wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states dissociated from hindrances. ^1-1508
 
-Which dhammas are hindrances and also liable to be hindered? The hindrances themselves are hindrances and also liable to be hindered. ^1-1509
+What are states that are hindrances and also subject to hindrances? Those same hindrances are states that are hindrances and also subject to hindrances. ^1-1509
 
-Which dhammas are liable to be hindered but are not hindrances themselves? Excluding the hindrances, the remaining unwholesome states, wholesome consciousness in the three planes, resultant consciousness in the three planes, functional consciousness in the three planes, and all matter – these dhammas are liable to be hindered but are not hindrances themselves. Dhammas not liable to be hindered should not be said to be hindrances and also liable to be hindered, or liable to be hindered but not hindrances themselves. ^1-1510
+What are states that are subject to hindrances but are not hindrances? Except for the hindrances, the remaining unwholesome states; wholesome states in the three planes; results in the three planes; indeterminate functional states in the three planes; and all material form – these are states that are subject to hindrances but are not hindrances. States not subject to hindrances cannot be counted – either among states that are hindrances and also subject to hindrances or among states that are subject to hindrances but are not hindrances. ^1-1510
 
-Which dhammas are hindrances and associated with hindrances? Where two or three hindrances arise together – these dhammas are hindrances and associated with hindrances. ^1-1511
+What are states that are hindrances and also associated with hindrances? Wherever two or three hindrances arise together – these are states that are hindrances and also associated with hindrances. ^1-1511
 
-Which dhammas are associated with hindrances but are not hindrances themselves? Excluding the hindrances, the remaining unwholesome states – these dhammas are associated with hindrances but are not hindrances themselves. Dhammas dissociated from hindrances should not be said to be hindrances and associated with hindrances, or associated with hindrances but not hindrances themselves. ^1-1512
+What are states that are associated with hindrances but are not hindrances? Except for the hindrances, the remaining unwholesome states – these are states that are associated with hindrances but are not hindrances. States dissociated from hindrances cannot be counted – either among states that are hindrances and also associated with hindrances or among states that are associated with hindrances but are not hindrances. ^1-1512
 
-Which dhammas are dissociated from hindrances but liable to be hindered? Wholesome consciousness in the three planes, resultant consciousness in the three planes, functional consciousness in the three planes, and all matter – these dhammas are dissociated from hindrances but liable to be hindered. ^1-1513
+What are states dissociated from hindrances but subject to hindrances? Wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states dissociated from hindrances but subject to hindrances. ^1-1513
 
-Which dhammas are dissociated from hindrances and not liable to be hindered? The four supramundane paths, and the four supramundane fruits, and Nibbāna – these dhammas are dissociated from hindrances and not liable to be hindered. Dhammas associated with hindrances should not be said to be dissociated from hindrances but liable to be hindered, or dissociated from hindrances and not liable to be hindered. ^1-1514
+What are states dissociated from hindrances and not subject to hindrances? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states dissociated from hindrances and not subject to hindrances. States associated with hindrances cannot be counted – either among states dissociated from hindrances but subject to hindrances or among states dissociated from hindrances and not subject to hindrances. ^1-1514
 
-##### Group concerning Misapprehension/Clinging ^1-4-2-9-0
+What are states that are misapprehensions? Misapprehension by view arises in the four arisings of mind associated with wrong view – these are states that are misapprehensions. ^1-1515
 
-Which dhammas are misapprehensions/clinging? Wrong view arises in the four types of consciousness associated with wrong view – these dhammas are misapprehensions/clinging. ^1-1515
+What are states that are not misapprehensions? Except for misapprehension, the remaining unwholesome states; wholesome states in the four planes; results in the four planes; indeterminate functional states in the three planes; material form; and Nibbāna – these are states that are not misapprehensions. ^1-1516
 
-Which dhammas are not misapprehensions/clinging? Excluding misapprehension/clinging, the remaining unwholesome states, wholesome consciousness in the four planes, resultant consciousness in the four planes, functional consciousness in the three planes, and matter, and Nibbāna – these dhammas are not misapprehensions/clinging. ^1-1516
+What are misapprehended states? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are misapprehended states. ^1-1517
 
-Which phenomena are clung to? Wholesome, unwholesome, resultant, and functional indeterminate phenomena in the three realms, and all matter – these phenomena are clung to. ^1-1517
+What are states that are not misapprehended? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states that are not misapprehended. ^1-1518
 
-Which phenomena are not clung to? The four supramundane paths, the four supramundane fruits, and Nibbana – these phenomena are not clung to. ^1-1518
+What are states associated with misapprehension? The four arisings of mind associated with wrong view, except the misapprehension that has arisen in them – these are states associated with misapprehension. ^1-1519
 
-Which phenomena are associated with wrong view? The four consciousnesses associated with wrong view, excluding the wrong view arising therein – these phenomena are associated with wrong view. ^1-1519
+What are states dissociated from misapprehension? The four arisings of mind accompanied by greed and dissociated from wrong view, the two arisings of mind accompanied by displeasure, the arising of mind accompanied by doubt, the arising of mind accompanied by restlessness, wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states dissociated from misapprehension. Misapprehension cannot be counted – either among states associated with misapprehension or among states dissociated from misapprehension. ^1-1520
 
-Which phenomena are disassociated from wrong view? The four consciousnesses rooted in greed and disassociated from wrong view, the two consciousnesses accompanied by displeasure, the consciousness accompanied by doubt, the consciousness accompanied by restlessness, wholesome and resultant phenomena in the four realms, functional indeterminate phenomena in the three realms, matter, and Nibbana – these phenomena are disassociated from wrong view. Wrong view itself is not to be classified as associated with wrong view, nor as disassociated from wrong view. ^1-1520
+What are states that are misapprehensions and also misapprehended? That same misapprehension is a state that is a misapprehension and also misapprehended. ^1-1521
 
-Which phenomena are wrong view and are clung to? Wrong view itself is wrong view and is clung to. ^1-1521
+What are states that are misapprehended but are not misapprehensions? Except for misapprehension, the remaining unwholesome states; wholesome states in the three planes; results in the three planes; indeterminate functional states in the three planes; and all material form – these are states that are misapprehended but are not misapprehensions. States that are not misapprehended cannot be counted – either among states that are misapprehensions and also misapprehended or among states that are misapprehended but are not misapprehensions. ^1-1522
 
-Which phenomena are clung to but are not wrong view? All unwholesome phenomena except wrong view, wholesome, resultant, and functional indeterminate phenomena in the three realms, and all matter – these phenomena are clung to but are not wrong view. Phenomena that are not clung to are not to be classified as wrong view and clung to, nor as clung to but not wrong view. ^1-1522
+What are states dissociated from misapprehension but misapprehended? The four arisings of mind accompanied by greed and dissociated from wrong view, the two arisings of mind accompanied by displeasure, the arising of mind accompanied by doubt, the arising of mind accompanied by restlessness, wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states dissociated from misapprehension but misapprehended. ^1-1523
 
-Which phenomena are disassociated from wrong view and are clung to? The four consciousnesses rooted in greed and disassociated from wrong view, the two consciousnesses accompanied by displeasure, the consciousness accompanied by doubt, the consciousness accompanied by restlessness, wholesome, resultant, and functional indeterminate phenomena in the three realms, and all matter – these phenomena are disassociated from wrong view and are clung to. ^1-1523
+What are states dissociated from misapprehension and not misapprehended? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states dissociated from misapprehension and not misapprehended. States that are misapprehensions and states associated with misapprehension cannot be counted – either among states dissociated from misapprehension but misapprehended or among states dissociated from misapprehension and not misapprehended. ^1-1524
 
-Which phenomena are disassociated from wrong view and are not clung to? The four supramundane paths, the four supramundane fruits, and Nibbana – these phenomena are disassociated from wrong view and are not clung to. Wrong view itself and phenomena associated with wrong view are not to be classified as disassociated from wrong view and clung to, nor as disassociated from wrong view and not clung to. ^1-1524
+What are states with an object? Wholesome states in the four planes, unwholesome states, results in the four planes, and indeterminate functional states in the three planes – these are states with an object. ^1-1525
 
-##### Mahantaradukaṃ ^1-4-2-10-0
+What are states without an object? Material form and Nibbāna – these are states without an object. ^1-1526
 
-Which phenomena have an object? Wholesome, unwholesome, and resultant phenomena in the four realms, and functional indeterminate phenomena in the three realms – these phenomena have an object. ^1-1525
+What are states that are mind? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, and the mind-consciousness element – these are states that are mind. ^1-1527
 
-What phenomena are without object? Matter and Nibbāna – these phenomena are without object. ^1-1526
+What are states that are not mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, material form, and Nibbāna – these are states that are not mind. ^1-1528
 
-What phenomena are consciousness? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, mind-element, mind-consciousness element – these phenomena are consciousness. ^1-1527
+What are states that are mental factors? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states that are mental factors. ^1-1529
 
-What phenomena are not consciousness? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations, matter, and Nibbāna – these phenomena are not consciousness. ^1-1528
+What are states that are not mental factors? Mind, material form, and Nibbāna – these are states that are not mental factors. ^1-1530
 
-What phenomena are mental factors? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations – these phenomena are mental factors. ^1-1529
+What are states associated with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states associated with mind. ^1-1531
 
-What phenomena are not mental factors? Consciousness, matter, and Nibbāna – these phenomena are not mental factors. ^1-1530
+What are states dissociated from mind? Material form and Nibbāna – these are states dissociated from mind. Mind cannot be described – either as associated with mind or as dissociated from mind. ^1-1532
 
-What phenomena are associated with consciousness? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations – these phenomena are associated with consciousness. ^1-1531
+What are states joined with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with mind. ^1-1533
 
-What phenomena are dissociated from consciousness? Matter and Nibbāna – these phenomena are dissociated from consciousness. Consciousness should not be said to be associated with consciousness, nor dissociated from consciousness. ^1-1532
+What are states not joined with mind? Material form and Nibbāna – these are states not joined with mind. Mind cannot be described – either as joined with mind or as not joined with mind. ^1-1534
 
-What phenomena are conjoined with consciousness? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations – these phenomena are conjoined with consciousness. ^1-1533
+What are states arising from mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, bodily intimation, verbal intimation, or whatever other material form there is that is born of mind, is caused by mind, and arises from mind – the visible-form base, the sound base, the smell base, the taste base, the tangible base, the space element, the water element, lightness of material form, pliancy of material form, workability of material form, growth of material form, continuity of material form, and edible food – these are states arising from mind. ^1-1535
 
-What phenomena are disjoined from consciousness? Matter and Nibbāna – these phenomena are disjoined from consciousness. Consciousness should not be said to be conjoined with consciousness, nor disjoined from consciousness. ^1-1534
+What are states not arising from mind? Mind, the remaining material form, and Nibbāna – these are states not arising from mind. ^1-1536
 
-What phenomena are originated by consciousness? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations, bodily intimation, verbal intimation, and whatever other matter there is that is mind-born, mind-caused, mind-originated – visual object, sound object, smell object, taste object, tangible object, space element, water element, lightness of matter, pliancy of matter, adaptability of matter, growth of matter, continuity of matter, nutriment – these phenomena are originated by consciousness. ^1-1535
+What are states existing together with mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, bodily intimation, and verbal intimation – these are states existing together with mind. ^1-1537
 
-What phenomena are not mind-originated? Consciousness, remaining matter, and Nibbāna – these phenomena are not mind-originated. ^1-1536
+What are states not existing together with mind? Mind, the remaining material form, and Nibbāna – these are states not existing together with mind. ^1-1538
 
-What phenomena are co-existent with mind? The feeling aggregate, the perception aggregate, the formations aggregate, bodily intimation, and verbal intimation – these phenomena are co-existent with mind. ^1-1537
+What are states accompanying mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, bodily intimation, and verbal intimation – these are states accompanying mind. ^1-1539
 
-What phenomena are not co-existent with mind? Consciousness, remaining matter, and Nibbāna – these phenomena are not co-existent with mind. ^1-1538
+What are states not accompanying mind? Mind, the remaining material form, and Nibbāna – these are states not accompanying mind. ^1-1540
 
-What phenomena accompany mind? The feeling aggregate, the perception aggregate, the formations aggregate, bodily intimation, and verbal intimation – these phenomena accompany mind. ^1-1539
+What are states joined with and arising from mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with and arising from mind. ^1-1541
 
-What phenomena do not accompany mind? Consciousness, remaining matter, and Nibbāna – these phenomena do not accompany mind. ^1-1540
+What are states other than those joined with and arising from mind? Mind, material form, and Nibbāna – these are states other than those joined with and arising from mind. ^1-1542
 
-What phenomena originate from and are associated with mind? The feeling aggregate, the perception aggregate, and the formations aggregate – these phenomena originate from and are associated with mind. ^1-1541
+What are states joined with, arising from, and existing together with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with, arising from, and existing together with mind. ^1-1543
 
-What phenomena do not originate from and are associated with mind? Consciousness, matter, and Nibbāna – these phenomena do not originate from and are associated with mind. ^1-1542
+What are states other than those joined with, arising from, and existing together with mind? Mind, material form, and Nibbāna – these are states other than those joined with, arising from, and existing together with mind. ^1-1544
 
-What phenomena are co-existent with, originate from, and are associated with mind? The feeling aggregate, the perception aggregate, and the formations aggregate – these phenomena are co-existent with, originate from, and are associated with mind. ^1-1543
+What are states joined with, arising from, and accompanying mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with, arising from, and accompanying mind. ^1-1545
 
-What phenomena are not co-existent with, originate from, and are associated with mind? Consciousness, matter, and Nibbāna – these phenomena are not co-existent with, originate from, and are associated with mind. ^1-1544
-
-What phenomena accompany, originate from, and are associated with mind? The feeling aggregate, the perception aggregate, and the formations aggregate – these phenomena accompany, originate from, and are associated with mind. ^1-1545
-
-Which phenomena do not arise in conjunction with, are not dependent on, and do not follow consciousness? Consciousness, matter, and Nibbana – these phenomena do not arise in conjunction with, are not dependent on, and do not follow consciousness. ^1-1546
+What are states other than those joined with, arising from, and accompanying mind? Mind, material form, and Nibbāna – these are states other than those joined with, arising from, and accompanying mind. ^1-1546

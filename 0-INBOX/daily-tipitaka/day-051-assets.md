@@ -99,33 +99,60 @@ Catukkaniddese rūpaṃ catubbidhasaṅgahena vitthārato vibhajiyati; avasāne 
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1543]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1660]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which matter is sustained by clinging and grasped by kamma? Eye-base... up to... body-base, femininity faculty, masculinity faculty, life faculty, or whatever other matter there is that is kamma-produced: visible form base, smell base, taste base, space element, production of matter, continuity of matter, physical nutriment – this is that matter sustained by clinging and grasped by kamma. ^1-882
-Which matter is sustained by clinging but not grasped by kamma? Sound base, bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or whatever other matter there is that is not kamma-produced: visible form base, smell base, taste base, space element, production of matter, continuity of matter, physical nutriment – this is that matter sustained by clinging but not grasped by kamma. ^1-883
-Which matter is not sustained by clinging but grasped by kamma? The tangible base and water element that are kamma-produced – this is that matter not sustained by clinging but grasped by kamma. ^1-884
-Which matter is neither sustained by clinging nor grasped by kamma? The tangible base and water element that are not kamma-produced – this is that matter neither sustained by clinging nor grasped by kamma. ^1-885
-Which matter is sustained by clinging, grasped by kamma, and an object of clinging? Eye-base... up to... body-base, femininity faculty, masculinity faculty, life faculty, or whatever other matter there is that is kamma-produced: visible form base, smell base, taste base, space element, production of matter, continuity of matter, physical nutriment – this is that matter sustained by clinging, grasped by kamma, and an object of clinging. ^1-886
-Which matter is sustained by clinging, not grasped by kamma, and an object of clinging? Sound base, bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or whatever other matter there is that is not kamma-produced: visible form base, smell base, taste base, space element, production of matter, continuity of matter, physical nutriment – this is that matter sustained by clinging, not grasped by kamma, and an object of clinging. ^1-887
-grasped and graspable? The tangible sphere and the water element, due to being produced by kamma – this is that matter which is not derived, grasped and graspable. ^1-888
-not grasped and graspable? The tangible sphere and the water element, not due to being produced by kamma – this is that matter which is not derived, not grasped and graspable. ^1-889
-with impingement? The eye-base... the taste-base – this is that matter which is derived, with impingement. ^1-890
-without impingement? The female faculty... nutritive essence – this is that matter which is derived, without impingement. ^1-891
-with impingement? The tangible sphere – this is that matter which is not derived, with impingement. ^1-892
-without impingement? The water element – this is that matter which is not derived, without impingement. ^1-893
-gross? The eye-base... the taste-base – this is that matter which is derived, gross. ^1-894
-subtle? The female faculty... nutritive essence – this is that matter which is derived, subtle. ^1-895
-gross? The tangible sphere – this is that matter which is not derived, gross. ^1-896
-subtle? The water element – this is that matter which is not derived, subtle. ^1-897
-Femininity faculty...pe... nutritive essence. This is that material form derived and far. ^1-898
-Eye-base...pe... taste-base. This is that material form derived and near. ^1-899
-Water element. This is that material form not derived and far. ^1-900
-Tangible object. This is that material form not derived and near. ^1-901
-Visible form due to kamma. This is that material form grasped and visible. ^1-902
-Eye-base...pe... body-base, femininity faculty, masculinity faculty, life faculty, or whatever other material form exists due to kamma: smell-base, taste-base, tangible object, space element, water element, growth of matter, continuity of matter, nutritive essence. This is that material form grasped and invisible. ^1-903
-Visible form not due to kamma. This is that material form not grasped and visible. ^1-904
-Sound-base, bodily intimation, vocal intimation, lightness of matter, pliancy of matter, wieldiness of matter, aging of matter, impermanence of matter, or whatever other material form exists not due to kamma: smell-base, taste-base, tangible object, space element, water element, growth of matter, continuity of matter, nutritive essence. This is that material form not grasped and invisible. ^1-905
-Eye-base...pe... body-base, or whatever other material form exists due to kamma: visible form, smell-base, taste-base, tangible object. This is that material form grasped and with impingement. ^1-906
-Femininity faculty, masculinity faculty, life faculty, or whatever other material form exists due to kamma: space element, water element, growth of matter, continuity of matter, nutritive essence. This is that material form grasped and without impingement. ^1-907
-The sound base, or any other matter not produced by kamma, such as the visible form base, smell base, taste base, and tangible base. This is that matter which is not grasped and with impingement. ^1-908
-Bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter, or any other matter not produced by kamma, such as the space element, water element, production of matter, continuity of matter, and edible food. This is that matter which is not grasped and without impingement. ^1-909
+What is the material form that is derived and clung to? The eye base …pe… the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the space element, growth of material form, continuity of material form, and edible food – this is the material form that is derived and clung to. ^1-882
+
+What is the material form that is derived and is not clung to? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the space element, growth of material form, continuity of material form, and edible food – this is the material form that is derived and is not clung to. ^1-883
+
+What is the material form that is not derived and is clung to? The tangible base and the water element that are due to past action – this is the material form that is not derived and is clung to. ^1-884
+
+What is the material form that is not derived and is not clung to? The tangible base and the water element that are not due to past action – this is the material form that is not derived and is not clung to. ^1-885
+
+What is the material form that is derived, and is clung to and subject to clinging? The eye base …pe… the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the space element, growth of material form, continuity of material form, and edible food – this is the material form that is derived, and is clung to and subject to clinging. ^1-886
+
+What is the material form that is derived, and is not clung to but subject to clinging? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the space element, growth of material form, continuity of material form, and edible food – this is the material form that is derived, and is not clung to but subject to clinging. ^1-887
+
+What is the material form that is not derived, and is clung to and subject to clinging? The tangible base and the water element that are due to past action – this is the material form that is not derived, and is clung to and subject to clinging. ^1-888
+
+What is the material form that is not derived, and is not clung to but subject to clinging? The tangible base and the water element that are not due to past action – this is the material form that is not derived, and is not clung to but subject to clinging. ^1-889
+
+What is the material form that is derived and with impact? The eye base …pe… the taste base – this is the material form that is derived and with impact. ^1-890
+
+What is the material form that is derived and without impact? The faculty of femininity …pe… edible food – this is the material form that is derived and without impact. ^1-891
+
+What is the material form that is not derived and is with impact? The tangible base – this is the material form that is not derived and is with impact. ^1-892
+
+What is the material form that is not derived and is without impact? The water element – this is the material form that is not derived and is without impact. ^1-893
+
+What is the material form that is derived and gross? The eye base …pe… the taste base – this is the material form that is derived and gross. ^1-894
+
+What is the material form that is derived and subtle? The faculty of femininity …pe… edible food – this is the material form that is derived and subtle. ^1-895
+
+What is the material form that is not derived and is gross? The tangible base – this is the material form that is not derived and is gross. ^1-896
+
+What is the material form that is not derived and is subtle? The water element – this is the material form that is not derived and is subtle. ^1-897
+
+What is the material form that is derived and far? The faculty of femininity …pe… edible food – this is the material form that is derived and far. ^1-898
+
+What is the material form that is derived and near? The eye base …pe… the taste base – this is the material form that is derived and near. ^1-899
+
+What is the material form that is not derived and is far? The water element – this is the material form that is not derived and is far. ^1-900
+
+What is the material form that is not derived and is near? The tangible base – this is the material form that is not derived and is near. ^1-901
+
+What is the material form that is clung to and visible? The visible-form base that is due to past action – this is the material form that is clung to and visible. ^1-902
+
+What is the material form that is clung to and invisible? The eye base …pe… the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to and invisible. ^1-903
+
+What is the material form that is not clung to and is visible? The visible-form base that is not due to past action – this is the material form that is not clung to and is visible. ^1-904
+
+What is the material form that is not clung to and is invisible? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to and is invisible. ^1-905
+
+What is the material form that is clung to and with impact? The eye base …pe… the body base, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is clung to and with impact. ^1-906
+
+What is the material form that is clung to and without impact? The faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to and without impact. ^1-907
+
+What is the material form that is not clung to and is with impact? The sound base, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, and the tangible base – this is the material form that is not clung to and is with impact. ^1-908
+
+What is the material form that is not clung to and is without impact? Bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to and is without impact. ^1-909

@@ -15,7 +15,7 @@ The marked files are the input for the subtitle copies (`^1-1` → `^1-1a`, `^1-
 
 1. **Root text.** `1-SOURCES/Text/pi-<N>.md`. If it already has markers and the request is to add translations only, keep them. Re-split the root only when asked, because re-splitting changes every translation's target counts and the published subtitle copies.
 2. **Translations to mark.** Either or both of:
-   - **AI translation tracks:** `3-TRANSFORMATIONS/Translations/<track>/pi-<N>-<language>-plain.md` and `en-dhammasangani-ai.md` (book 1 English). These have exactly the same `^id` tags as the root. Skip the `*-termbase-plain.md` glossaries; they have no segment tags.
+   - **AI translation tracks:** `3-TRANSFORMATIONS/Translations/<track>/pi-<N>-<language>-plain.md`. These have exactly the same `^id` tags as the root. Skip the `*-termbase-plain.md` glossaries; they have no segment tags.
    - **Human source translations:** `1-SOURCES/Translations/<Language>/<lang>-<N>-<translator>.md`. These are block-aligned through `![[1-SOURCES/Text/pi-<N>.md#^id]]` lines: one translation unit may cover several root segments (a merge), and the `^id` it carries may be the first, last or a middle covered ID. Always take the covered range from the `![[…]]` lines, not from the tag.
 3. **Piece window.** Default 90–120 **non-space** characters (`--min 90 --max 120`). Ask before using a different window.
 4. **Explicit instruction to write.** This skill rewrites files in `1-SOURCES/`, which `4-SYSTEM/CLAUDE.md` §2 otherwise keeps read-only. Run it only on a human contributor's explicit request that names the books and translations. The only change it makes there is inserting markers.

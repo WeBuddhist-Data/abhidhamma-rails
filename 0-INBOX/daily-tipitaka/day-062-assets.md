@@ -133,37 +133,68 @@ Mahantaraduke "kenaci viññeyyā kenaci na viññeyyā"tiādinā vīsati dukā 
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The unincluded paths, and their fruits, and the unconditioned element—these phenomena are not clung to. ^1-1184
-Those phenomena that are associated with them: the aggregate of feeling... up to... the aggregate of consciousness—these phenomena are associated with clinging to views. ^1-1185
-Those phenomena that are disassociated from them: the aggregate of feeling... up to... the aggregate of consciousness; and all matter, and the unconditioned element—these phenomena are disassociated from clinging to views. ^1-1186
-That very clinging is both clinging and clung to. ^1-1187
-Those phenomena that are clung to, excluding those (the clingings), the remaining defilement-associated wholesome, unwholesome, and indeterminate phenomena belonging to the sense sphere, fine-material sphere, immaterial sphere; the aggregate of form... up to... the aggregate of consciousness—these phenomena are clung to but not clinging. ^1-1188
-Those phenomena that are disassociated from them: defilement-associated wholesome, unwholesome, and indeterminate phenomena belonging to the sense sphere, fine-material sphere, immaterial sphere; the aggregate of form... up to... the aggregate of consciousness—these phenomena are disassociated from clinging but clung to. ^1-1189
-The unincluded paths, their fruits, and the unconditioned element. These phenomena are disjoined from clinging and not clung to. ^1-1190
-The aggregate of feeling, the aggregate of perception, the aggregate of formations, the aggregate of consciousness. These phenomena are with object. ^1-1191
-All matter, and the unconditioned element. These phenomena are without object. ^1-1192
-Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, mind-element, mind-consciousness element. These phenomena are consciousness. ^1-1193
-The aggregate of feeling, the aggregate of perception, the aggregate of formations, all matter, and the unconditioned element. These phenomena are not consciousness. ^1-1194
-The aggregate of feeling, the aggregate of perception, the aggregate of formations. These phenomena are mental factors. ^1-1195
-Consciousness, all matter, and the unconditioned element. These phenomena are not mental factors. ^1-1196
-The aggregate of feeling, the aggregate of perception, the aggregate of formations. These phenomena are associated with consciousness. ^1-1197
-All matter, and the unconditioned element. These phenomena are dissociated from consciousness. Consciousness should not be described as associated with consciousness, nor as dissociated from consciousness. ^1-1198
-The feeling aggregate, perception aggregate, and volitional formations aggregate. These states are conjoined with mind. ^1-1199
-All matter and the unconditioned element. These states are disjoined from mind. Mind should not be said to be conjoined with mind, nor disjoined from mind. ^1-1200
-The feeling aggregate, perception aggregate, volitional formations aggregate; bodily intimation, vocal intimation; and whatever other mind-born, mind-rooted, mind-originated matter there is, such as the visible form base, sound base, smell base, taste base, tangible object base, space element, water element, lightness of matter, malleability of matter, wieldiness of matter, production of matter, continuity of matter, and edible food. These states arise from mind. ^1-1201
-Mind, the remaining matter, and the unconditioned element. These states do not arise from mind. ^1-1202
-The feeling aggregate, perception aggregate, volitional formations aggregate, bodily intimation, and vocal intimation. These states are co-existent with mind. ^1-1203
-Mind, the remaining matter, and the unconditioned element. These states are not co-existent with mind. ^1-1204
-The feeling aggregate, perception aggregate, volitional formations aggregate, bodily intimation, and vocal intimation. These states follow the mind. ^1-1205
-Mind, the remaining matter, and the unconditioned element. These states do not follow the mind. ^1-1206
-The feeling aggregate, perception aggregate, and volitional formations aggregate. These states are conjoined with mind and arise from mind. ^1-1207
-Mind, all matter, and the unconditioned element. These states are not conjoined with mind and do not arise from mind. ^1-1208
-Which states are conjoined with, arisen from, and co-existent with consciousness? The feeling aggregate, the perception aggregate, the volitional formations aggregate – these states are conjoined with, arisen from, and co-existent with consciousness. ^1-1209
-Which states are not conjoined with, arisen from, and co-existent with consciousness? Consciousness, all matter, and the unconditioned element – these states are not conjoined with, arisen from, and co-existent with consciousness. ^1-1210
-Which states follow the arising of consciousness and are conjoined with it? The feeling aggregate, the perception aggregate, the volitional formations aggregate – these states follow the arising of consciousness and are conjoined with it. ^1-1211
-Which states do not follow the arising of consciousness and are conjoined with it? Consciousness, all matter, and the unconditioned element – these states do not follow the arising of consciousness and are conjoined with it. ^1-1212
-The eye-base... up to... the mind-base – these states are internal. ^1-1213
-The visible form-base... up to... the phenomena-base – these states are external. ^1-1214
-The eye-base... up to... edible food – these states are derived. ^1-1215
+What are states that are not misapprehended? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are states that are not misapprehended. ^1-1184
+
+What are states associated with misapprehension? Whatever states are associated with those states: the aggregate of feeling …pe… the aggregate of consciousness – these are states associated with misapprehension. ^1-1185
+
+What are states dissociated from misapprehension? Whatever states are dissociated from those states: the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states dissociated from misapprehension. ^1-1186
+
+What are states that are misapprehensions and also misapprehended? That same misapprehension is a state that is a misapprehension and also misapprehended. ^1-1187
+
+What are states that are misapprehended but are not misapprehensions? Whatever states are misapprehended by those states, except for those states themselves, that is, the remaining wholesome, unwholesome, and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are states that are misapprehended but are not misapprehensions. ^1-1188
+
+What are states dissociated from misapprehension but misapprehended? Whatever wholesome, unwholesome, and indeterminate states subject to taints are dissociated from those states, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are states dissociated from misapprehension but misapprehended. ^1-1189
+
+What are states dissociated from misapprehension and not misapprehended? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are states dissociated from misapprehension and not misapprehended. ^1-1190
+
+What are states with an object? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are states with an object. ^1-1191
+
+What are states without an object? All material form and the unconditioned element – these are states without an object. ^1-1192
+
+What are states that are mind? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, and the mind-consciousness element – these are states that are mind. ^1-1193
+
+What are states that are not mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, all material form, and the unconditioned element – these are states that are not mind. ^1-1194
+
+What are states that are mental factors? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states that are mental factors. ^1-1195
+
+What are states that are not mental factors? Mind, all material form, and the unconditioned element – these are states that are not mental factors. ^1-1196
+
+What are states associated with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states associated with mind. ^1-1197
+
+What are states dissociated from mind? All material form and the unconditioned element – these are states dissociated from mind. Mind cannot be described – either as associated with mind or as dissociated from mind. ^1-1198
+
+What are states joined with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with mind. ^1-1199
+
+What are states not joined with mind? All material form and the unconditioned element – these are states not joined with mind. Mind cannot be described – either as joined with mind or as not joined with mind. ^1-1200
+
+What are states arising from mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations; bodily intimation, verbal intimation, or whatever other material form there is that is born of mind, is caused by mind, and arises from mind: the visible-form base, the sound base, the smell base, the taste base, the tangible base, the space element, the water element, lightness of material form, pliancy of material form, workability of material form, growth of material form, continuity of material form, and edible food – these are states arising from mind. ^1-1201
+
+What are states not arising from mind? Mind, the remaining material form, and the unconditioned element – these are states not arising from mind. ^1-1202
+
+What are states existing together with mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, bodily intimation, and verbal intimation – these are states existing together with mind. ^1-1203
+
+What are states not existing together with mind? Mind, the remaining material form, and the unconditioned element – these are states not existing together with mind. ^1-1204
+
+What are states accompanying mind? The aggregate of feeling, the aggregate of perception, the aggregate of formations, bodily intimation, and verbal intimation – these are states accompanying mind. ^1-1205
+
+What are states not accompanying mind? Mind, the remaining material form, and the unconditioned element – these are states not accompanying mind. ^1-1206
+
+What are states joined with and arising from mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with and arising from mind. ^1-1207
+
+What are states other than those joined with and arising from mind? Mind, all material form, and the unconditioned element – these are states other than those joined with and arising from mind. ^1-1208
+
+What are states joined with, arising from, and existing together with mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with, arising from, and existing together with mind. ^1-1209
+
+What are states other than those joined with, arising from, and existing together with mind? Mind, all material form, and the unconditioned element – these are states other than those joined with, arising from, and existing together with mind. ^1-1210
+
+What are states joined with, arising from, and accompanying mind? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – these are states joined with, arising from, and accompanying mind. ^1-1211
+
+What are states other than those joined with, arising from, and accompanying mind? Mind, all material form, and the unconditioned element – these are states other than those joined with, arising from, and accompanying mind. ^1-1212
+
+What are internal states? The eye base …pe… the mind base – these are internal states. ^1-1213
+
+What are external states? The visible-form base …pe… the mind-object base – these are external states. ^1-1214
+
+What are derived states? The eye base …pe… edible food – these are derived states. ^1-1215

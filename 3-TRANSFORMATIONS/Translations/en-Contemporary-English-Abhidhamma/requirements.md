@@ -108,7 +108,7 @@ The set of locked term renderings is updated only after a fourth conversation am
 
 ## 4. Output files
 
-Translation files produced under these requirements sit directly in this folder, one per source-text section (e.g. `en-dhammasangani-ai.md`, `en-vibhanga-ai.md`, …). Each file's frontmatter records:
+Translation files produced under these requirements sit directly in this folder, one per source-text section (e.g. `pi-1-english-plain.md`, `en-vibhanga-ai.md`, …). Each file's frontmatter records:
 
 - `requirements: en-Contemporary-English-Abhidhamma`
 - `source_rails:` — the rail packages it draws from (verse rails, section rails, local-wiki pages, bilingual glossary entries)
@@ -121,7 +121,7 @@ This track is the **single English source for §4 (Reading for Meaning) of every
 
 | Book | Section | File | Verses | Daily Tipitaka days | Status |
 |---|---|---|---|---|---|
-| I — Dhammasaṅgaṇī | all | `en-dhammasangani-ai.md` | `^1-1` – `^1-1616` | 001–077 | draft |
+| I — Dhammasaṅgaṇī | all | `pi-1-english-plain.md` | `^1-1` – `^1-1616` | 001–077 | draft |
 | II — Vibhaṅga | 1. Khandhavibhaṅgo | `en-vibhanga-ai.md` | `^2-1` – `^2-153` | 078–093 | draft |
 | II — Vibhaṅga | 2. Āyatanavibhaṅgo | `en-vibhanga-ai.md` | `^2-154` – `^2-171` | 094–095 | draft — awaiting chapter review gate |
 | II — Vibhaṅga | 3. Dhātuvibhaṅgo onward | **missing** | `^2-172` – `^2-1044` | **096–173** | **not started** |

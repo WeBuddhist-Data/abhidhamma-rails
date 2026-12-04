@@ -109,88 +109,66 @@ Tikaatthuddhāre kusalādayo dhammā tikavasena uddhaṭā — catūsu bhūmīsu
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1885]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1888]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which phenomena are wholesome? Wholesome phenomena are the wholesome in the four planes. ^1-1384
+What are wholesome states? Wholesome states in the four planes – these are wholesome states. ^1-1384
 
-Which phenomena are unwholesome? Unwholesome phenomena are the twelve unwholesome states of consciousness. ^1-1385
+What are unwholesome states? The twelve unwholesome arisings of mind – these are unwholesome states. ^1-1385
 
-Which phenomena are indeterminate? Indeterminate phenomena are resultant in the four planes, functional indeterminate in the three planes, and matter, and Nibbāna. ^1-1386
+What are indeterminate states? Results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are indeterminate states. ^1-1386
 
-Which phenomena are associated with pleasant feeling? These phenomena are the four wholesome sense-sphere consciousnesses accompanied by joy; the four unwholesome (consciousnesses); the five resultant and functional from wholesome sense-sphere; the wholesome, resultant, and functional fine-material sphere 3rd and 4th jhānas; the wholesome and resultant supramundane 3rd and 4th jhānas; excluding the pleasant feeling that arises therein. ^1-1387
+What are states associated with pleasant feeling? The four wholesome arisings of mind of the sense sphere that are accompanied by joy; four unwholesome ones; five resulting from wholesome action of the sense sphere; five functional ones; three jhānas of the fine-material sphere by the fourfold method and four by the fivefold method, whether wholesome, resultant, or functional; and three supramundane jhānas by the fourfold method and four by the fivefold method, whether wholesome or resultant; except the pleasant feeling that has arisen in them – these are states associated with pleasant feeling. ^1-1387
 
-What phenomena are associated with painful feeling? The two consciousnesses accompanied by displeasure, and the body-consciousness accompanied by pain, excluding the painful feeling arising therein 
+What are states associated with painful feeling? The two arisings of mind accompanied by displeasure, and body-consciousness accompanied by pain, except the painful feeling that has arisen in them – these are states associated with painful feeling. ^1-1388
 
-– these phenomena are associated with painful feeling. ^1-1388
+What are states associated with neither-painful-nor-pleasant feeling? The four wholesome arisings of mind of the sense sphere that are accompanied by equanimity; six unwholesome ones; ten resulting from wholesome action of the sense sphere; six resulting from unwholesome action; six functional ones; the fourth jhāna of the fine-material sphere, whether wholesome, resultant, or functional; the four states of the formless sphere, whether wholesome, resultant, or functional; and the fourth supramundane jhāna, whether wholesome or resultant; except the neither-painful-nor-pleasant feeling that has arisen in them – these are states associated with neither-painful-nor-pleasant feeling. The three feelings, material form, and Nibbāna – these cannot be counted among states associated with pleasant feeling, states associated with painful feeling, or states associated with neither-painful-nor-pleasant feeling. ^1-1389
 
-What phenomena are associated with neither-painful-nor-pleasant feeling? The four wholesome sense-sphere consciousnesses accompanied by equanimity, the six unwholesome, the ten resultant wholesome sense-sphere, the six resultant unwholesome, the six functional, the fine-material sphere fourth jhána (wholesome, resultant, and functional), the four immaterial sphere (wholesome, resultant, and functional), and the supramundane fourth jhána (wholesome and resultant), excluding the neither-painful-nor-pleasant feeling arising therein 
+What are states that are results? Results in the four planes – these are states that are results. ^1-1390
 
-– these phenomena are associated with neither-painful-nor-pleasant feeling. The three feelings, and matter, and Nibbána 
+What are states that produce results? Wholesome states in the four planes and unwholesome states – these are states that produce results. ^1-1391
 
-– these phenomena are not said to be associated with pleasant feeling, nor with painful feeling, nor with neither-painful-nor-pleasant feeling. ^1-1389
+What are states that neither are results nor produce results? Indeterminate functional mind in the three planes, material form, and Nibbāna – these are states that neither are results nor produce results. ^1-1392
 
-What phenomena are resultants? Resultant phenomena in the four planes 
+What are states clung to and subject to clinging? Results in the three planes, and the material form that is due to past action – these are states clung to and subject to clinging. ^1-1393
 
-– these phenomena are resultants. ^1-1390
+What are states not clung to but subject to clinging? Wholesome states in the three planes, unwholesome states, indeterminate functional states in the three planes, and the material form that is not due to past action – these are states not clung to but subject to clinging. ^1-1394
 
-What phenomena are of the nature to produce resultants? Wholesome and unwholesome phenomena in the four planes 
+What are states neither clung to nor subject to clinging? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states neither clung to nor subject to clinging. ^1-1395
 
-– these phenomena are of the nature to produce resultants. ^1-1391
+What are states defiled and subject to defilement? The twelve unwholesome arisings of mind – these are states defiled and subject to defilement. ^1-1396
 
-What phenomena are neither resultant nor of the nature to produce resultants? Functional indeterminate phenomena in the three planes, and matter, and Nibbána 
+What are states undefiled but subject to defilement? Wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states undefiled but subject to defilement. ^1-1397
 
-– these phenomena are neither resultant nor of the nature to produce resultants. ^1-1392
+What are states undefiled and not subject to defilement? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states undefiled and not subject to defilement. ^1-1398
 
-What phenomena are clung to and graspable? Resultant phenomena in the three planes, and that matter which is produced by kamma 
+What are states with thinking and holding the thought? Wholesome states of the sense sphere; unwholesome states; eleven arisings of mind resulting from wholesome action of the sense sphere; two resulting from unwholesome action; eleven functional ones; the first jhāna of the fine-material sphere, whether wholesome, resultant, or functional; and the first supramundane jhāna, whether wholesome or resultant; except thinking and the holding of the thought, which have arisen in them – these are states with thinking and holding the thought. ^1-1399
 
-– these phenomena are clung to and graspable. ^1-1393
+What are states without thinking and with only holding the thought? The second jhāna of the fine-material sphere by the fivefold method, whether wholesome, resultant, or functional, and the second supramundane jhāna by the fivefold method, whether wholesome or resultant, except the holding of the thought, which has arisen in them; and thinking – these are states without thinking and with only holding the thought. ^1-1400
 
-What phenomena are not clung to but graspable? Wholesome phenomena in the three planes, unwholesome phenomena in the three planes, functional indeterminate phenomena in the three planes, and that matter which is not produced by kamma 
+What are states without thinking and without holding the thought? The two sets of five kinds of sense consciousness; three jhānas of the fine-material sphere by the fourfold method and three by the fivefold method, whether wholesome, resultant, or functional; the four formless attainments, whether wholesome, resultant, or functional; three supramundane jhānas by the fourfold method and three by the fivefold method, whether wholesome or resultant; the holding of the thought, when it arises in the second jhāna by the fivefold method; material form; and Nibbāna – these are states without thinking and without holding the thought. The holding of the thought, when it arises together with thinking, cannot be counted among states with thinking and holding the thought, states without thinking and with only holding the thought, or states without thinking and without holding the thought. ^1-1401
 
-– these phenomena are not clung to but graspable. ^1-1394
+What are states accompanied by rapture? The four wholesome arisings of mind of the sense sphere that are accompanied by joy; four unwholesome ones; five resulting from wholesome action of the sense sphere; five functional ones; two jhānas of the fine-material sphere by the fourfold method and three by the fivefold method, whether wholesome, resultant, or functional; and two supramundane jhānas by the fourfold method and three by the fivefold method, whether wholesome or resultant; except the rapture that has arisen in them – these are states accompanied by rapture. ^1-1402
 
-What phenomena are not clung to and not graspable? The four supramundane paths, the four fruitions of recluseship, and Nibbána 
+What are states accompanied by happiness? The four wholesome arisings of mind of the sense sphere that are accompanied by joy; four unwholesome ones; six arisings of mind resulting from wholesome action of the sense sphere; five functional ones; three jhānas of the fine-material sphere by the fourfold method and four by the fivefold method, whether wholesome, resultant, or functional; and three supramundane jhānas by the fourfold method and four by the fivefold method, whether wholesome or resultant; except the happiness that has arisen in them – these are states accompanied by happiness. ^1-1403
 
-– these phenomena are not clung to and not graspable. ^1-1395
+What are states accompanied by equanimity? The four wholesome arisings of mind of the sense sphere that are accompanied by equanimity; six unwholesome ones; ten resulting from wholesome action of the sense sphere; six resulting from unwholesome action; six functional ones; the fourth jhāna of the fine-material sphere, whether wholesome, resultant, or functional; the four formless attainments, whether wholesome, resultant, or functional; and the fourth supramundane jhāna, whether wholesome or resultant; except the equanimity that has arisen in them – these are states accompanied by equanimity. Rapture is not accompanied by rapture, is accompanied by happiness, and is not accompanied by equanimity. Happiness is not accompanied by happiness, is sometimes accompanied by rapture, is not accompanied by equanimity, and sometimes cannot be counted among states accompanied by rapture. The two arisings of mind accompanied by displeasure, body-consciousness accompanied by pain, the feeling that is equanimity, material form, and Nibbāna – these cannot be counted among states accompanied by rapture, states accompanied by happiness, or states accompanied by equanimity. ^1-1404
 
-What phenomena are defiled and defiling? The twelve unwholesome consciousnesses 
+What are states to be abandoned by seeing? The four arisings of mind associated with wrong view, and the arising of mind accompanied by doubt – these are states to be abandoned by seeing. ^1-1405
 
-– these phenomena are defiled and defiling. ^1-1396
+What are states to be abandoned by development? The arising of mind accompanied by restlessness – these are states to be abandoned by development. The four arisings of mind accompanied by greed and dissociated from wrong view, and the two arisings of mind accompanied by displeasure – these are sometimes states to be abandoned by seeing and sometimes states to be abandoned by development. ^1-1406
 
-What phenomena are undefiled but defiling? Wholesome phenomena in the three planes, resultant phenomena in the three planes, functional indeterminate phenomena in the three planes, and all matter 
+What are states to be abandoned neither by seeing nor by development? Wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states to be abandoned neither by seeing nor by development. ^1-1407
 
-– these phenomena are undefiled but defiling. ^1-1397
+What are states whose roots are to be abandoned by seeing? The four arisings of mind associated with wrong view; and the arising of mind accompanied by doubt, except the delusion that has arisen in it – these are states whose roots are to be abandoned by seeing. ^1-1408
 
-What phenomena are undefiled and non-defiling? The four supramundane paths, the four fruits of recluseship, and Nibbána – these phenomena are undefiled and non-defiling. ^1-1398
+What are states whose roots are to be abandoned by development? The arising of mind accompanied by restlessness, except the delusion that has arisen in it – these are states whose roots are to be abandoned by development. The four arisings of mind accompanied by greed and dissociated from wrong view, and the two arisings of mind accompanied by displeasure – these are sometimes states whose roots are to be abandoned by seeing and sometimes states whose roots are to be abandoned by development. ^1-1409
 
-What phenomena are accompanied by initial application and sustained application? Wholesome and unwholesome sense-sphere consciousnesses; eleven resultant wholesome sense-sphere consciousnesses; two resultant unwholesome consciousnesses; eleven functional consciousnesses; the first fine-material jhána, wholesome, resultant, and functional; the first supramundane jhána, wholesome and resultant – excluding the initial application and sustained application arising therein – these phenomena are accompanied by initial application and sustained application. ^1-1399
+What are states with no roots to be abandoned by seeing or by development? The delusion accompanied by doubt, the delusion accompanied by restlessness, wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states with no roots to be abandoned by seeing or by development. ^1-1410
 
-What phenomena are without initial application but with sustained application only? The second fine-material jhána in the five-fold system, wholesome, resultant, and functional; the second supramundane jhána in the five-fold system, wholesome and resultant – excluding the sustained application arising therein – and initial application – these phenomena are without initial application but with sustained application only. ^1-1400
+What are states leading to accumulation? Wholesome states in the three planes and unwholesome states – these are states leading to accumulation. ^1-1411
 
-What phenomena are without initial application and without sustained application? The two sets of fivefold sense consciousnesses; the fine-material jhána triads, wholesome, resultant, and functional; the four immaterial jhána consciousnesses, wholesome, resultant, and functional; the supramundane jhána triads, wholesome and resultant, and the second jhána in the five-fold system; and sustained application arising therein; and matter and Nibbána – these phenomena are without initial application and without sustained application. Sustained application co-arising with initial application should not be said to be accompanied by initial application and sustained application, nor only by sustained application, nor without initial application and without sustained application. ^1-1401
+What are states leading to dispersal? The four paths not included in the spheres of existence – these are states leading to dispersal. ^1-1412
 
-What phenomena are accompanied by rapture? Four wholesome sense-sphere consciousnesses accompanied by joy; four unwholesome consciousnesses; five resultant wholesome sense-sphere consciousnesses; five functional consciousnesses; the fine-material jhána dyads and triads, wholesome, resultant, and functional; the supramundane jhána dyads and triads, wholesome and resultant – excluding the rapture arising therein – these phenomena are accompanied by rapture. ^1-1402
+What are states leading neither to accumulation nor to dispersal? Results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states leading neither to accumulation nor to dispersal. ^1-1413
 
-What phenomena are accompanied by happiness? Four wholesome sense-sphere consciousnesses accompanied by joy; four unwholesome consciousnesses; six resultant wholesome sense-sphere consciousnesses; five functional consciousnesses; the fine-material jhána triads and tetrads, wholesome, resultant, and functional; the supramundane jhána triads and tetrads, wholesome and resultant – excluding the happiness arising therein – these phenomena are accompanied by happiness. ^1-1403
-
-What phenomena are accompanied by equanimity? Four wholesome sense-sphere consciousnesses accompanied by equanimity; six unwholesome consciousnesses; ten resultant wholesome sense-sphere consciousnesses; six resultant unwholesome consciousnesses; six functional consciousnesses; the fourth fine-material jhána, wholesome, resultant, and functional; the four immaterial jhána consciousnesses, wholesome, resultant, and functional; the fourth supramundane jhána, wholesome and resultant – excluding the equanimity arising therein – these phenomena are accompanied by equanimity. Rapture is not accompanied by rapture, is accompanied by happiness, is not accompanied by equanimity. Happiness is not accompanied by happiness, may be accompanied by rapture, is not accompanied by equanimity, and may not be said to be accompanied by rapture. The two consciousnesses accompanied by displeasure, body-consciousness accompanied by pain, the feeling of equanimity, and matter and Nibbána – these phenomena should not be said to be accompanied by rapture, nor by happiness, nor by equanimity. ^1-1404
-
-What phenomena are to be abandoned by insight? The four consciousnesses associated with wrong view, and the consciousness accompanied by doubt – these phenomena are to be abandoned by insight. ^1-1405
-
-What phenomena are to be abandoned by development? The consciousness accompanied by restlessness – these phenomena are to be abandoned by development. The four greed-rooted consciousnesses dissociated from wrong view, and the two consciousnesses accompanied by displeasure – these phenomena may be abandoned by insight or by development. ^1-1406
-
-What phenomena are to be abandoned neither by insight nor by development? Wholesome consciousnesses in the four planes; resultant consciousnesses in the four planes; functional indeterminate consciousnesses in the three planes; and matter and Nibbána – these phenomena are to be abandoned neither by insight nor by development. ^1-1407
-
-Which states have roots to be abandoned by seeing? The four consciousnesses associated with wrong view, the consciousness accompanied by doubt, excluding the delusion arising therein – these states have roots to be abandoned by seeing. ^1-1408
-
-Which states have roots to be abandoned by development? The consciousness accompanied by restlessness, excluding the delusion arising therein – these states have roots to be abandoned by development. The four consciousnesses accompanied by greed, dissociated from wrong view, and the two consciousnesses accompanied by displeasure – these states may have roots to be abandoned by seeing, or may have roots to be abandoned by development. ^1-1409
-
-Which states have roots to be abandoned neither by seeing nor by development? Delusion accompanied by doubt, delusion accompanied by restlessness, wholesome states in the four planes, resultant states in the four planes, functional indeterminate states in the three planes, and matter, and Nibbāna – these states have roots to be abandoned neither by seeing nor by development. ^1-1410
-
-Which states lead to accumulation? Wholesome states in the three planes, unwholesome states – these states lead to accumulation. ^1-1411
-
-Which states lead to reduction? The four supramundane paths – these states lead to reduction. ^1-1412
-
-Which states lead neither to accumulation nor to reduction? Resultant states in the four planes, functional indeterminate states in the three planes, and matter, and Nibbāna – these states lead neither to accumulation nor to reduction. ^1-1413
-
-Which states are learners? The four supramundane paths, and the three lower fruits of recluseship – these states are learners. ^1-1414
+What are states of a learner? The four paths not included in the spheres of existence and the three lower fruits of the contemplative life – these are states of a learner. ^1-1414

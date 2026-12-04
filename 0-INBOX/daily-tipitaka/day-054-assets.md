@@ -246,23 +246,54 @@ Ekādasakaniddesena rūpamātikā samattā; aḍḍhekādasa āyatanāni vibhatt
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1666]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1679]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-What is that matter which is not a great element and is proximate? The eye sense base... the taste sense base. This is that matter which is not a great element and is proximate. ^1-965
-The Tetrad. ^1-966
-What is the matter that is the earth element? That which is hardness, hard, the state of hardness, the nature of hardness, whether internal or external, grasped or not grasped – this is that matter, the earth element. ^1-967
-What is the matter that is the water element? That which is water, watery, cohesion, cohesive, the binding of matter, whether internal or external, grasped or not grasped – this is that matter, the water element. ^1-968
-What is the matter that is the fire element? That which is fire, fiery, heat, hot, warmth, warm, whether internal or external, grasped or not grasped – this is that matter, the fire element. ^1-969
-What is the matter that is the air element? That which is air, airy, the quality of support of matter, whether internal or external, grasped or not grasped – this is that matter, the air element. ^1-970
-The Pentad. ^1-971
-The Sixfold Way ^1-972
-The Sevenfold Way ^1-973
-The Eightfold Group. ^1-974
-What is that material form which is the eye-faculty? That eye, which is sensitive matter derived from the four great elements…pe… this is that material form which is the eye-faculty. ^1-975
-What is that material form which is the ear-faculty…pe… the nose-faculty…pe… the tongue-faculty…pe… the body-faculty…pe… the female-faculty…pe… the male-faculty…pe… the life-faculty? That which is the life, standing, maintaining, sustaining, carrying on, continuing, protecting, the life of those material phenomena, the life-faculty – this is that material form which is the life-faculty. ^1-976
-The Ninefold Group. ^1-977
-What is that material form which is the eye-faculty? That eye, which is sensitive matter derived from the four great elements…pe… this is that material form which is the eye-faculty. ^1-978
-What is that material form which is the ear-faculty…pe… the nose-faculty…pe… the tongue-faculty…pe… the body-faculty…pe… the female-faculty…pe… the male-faculty…pe… the life-faculty? That which is the life, standing, maintaining, sustaining, carrying on, continuing, protecting, the life of those material phenomena, the life-faculty – this is that material form which is the life-faculty. ^1-979
-What is that material phenomenon which is not a faculty and has impingement? Visible object... up to... tangible object – this is that material phenomenon which is not a faculty and has impingement. ^1-980
-The Decad. ^1-981
-What is that material phenomenon which is the eye-base? That eye which is a sensitive part dependent on the four great primaries... up to... a deserted village – this is that material phenomenon which is the eye-base. ^1-982
+What is the material form that is not a great element and is near? The eye base …pe… the taste base – this is the material form that is not a great element and is near. ^1-965
+
+The visible-form base is seen; the sound base is heard; the smell base, the taste base, and the tangible base are sensed; all material form is material form cognized by the mind.
+Thus material form is classified in four ways.
+Sets of Four. ^1-966
+
+What is the material form that is the earth element? Whatever is hard, counts as harsh, is hardness, is a hard condition, whether in oneself or outside oneself, clung to or not clung to – this is the material form that is the earth element. ^1-967
+
+What is the material form that is the water element? Whatever is water, counts as water, is moisture, counts as moisture, is the binding of material form, whether in oneself or outside oneself, clung to or not clung to – this is the material form that is the water element. ^1-968
+
+What is the material form that is the fire element? Whatever is fire, counts as fire, is warmth, counts as warmth, is heat, counts as heat, whether in oneself or outside oneself, clung to or not clung to – this is the material form that is the fire element. ^1-969
+
+What is the material form that is the air element? Whatever is air, counts as air, is a stiffened state of material form, whether in oneself or outside oneself, clung to or not clung to – this is the material form that is the air element. ^1-970
+
+What is the material form that is derived? The eye base …pe… edible food – this is the material form that is derived.
+Thus material form is classified in five ways.
+Set of Five. ^1-971
+
+The visible-form base is material form knowable by the eye; the sound base is material form knowable by the ear; the smell base is material form knowable by the nose; the taste base is material form knowable by the tongue; the tangible base is material form knowable by the body; all material form is material form knowable by the mind.
+Thus material form is classified in six ways.
+Set of Six. ^1-972
+
+The visible-form base is material form knowable by the eye; the sound base is material form knowable by the ear; the smell base is material form knowable by the nose; the taste base is material form knowable by the tongue; the tangible base is material form knowable by the body; the visible-form base, the sound base, the smell base, the taste base, and the tangible base are material form knowable by the mind element; all material form is material form knowable by the mind-consciousness element.
+Thus material form is classified in seven ways.
+Set of Seven. ^1-973
+
+The visible-form base is material form knowable by the eye; the sound base is material form knowable by the ear; the smell base is material form knowable by the nose; the taste base is material form knowable by the tongue; the agreeable tangible of pleasant touch is material form knowable by the body; the disagreeable tangible of painful touch is material form knowable by the body; the visible-form base, the sound base, the smell base, the taste base, and the tangible base are material form knowable by the mind element; all material form is material form knowable by the mind-consciousness element.
+Thus material form is classified in eight ways.
+Set of Eight. ^1-974
+
+What is the material form that is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the eye faculty. ^1-975
+
+What is the material form that is the ear faculty …pe… the nose faculty …pe… the tongue faculty …pe… the body faculty …pe… the faculty of femininity …pe… the faculty of masculinity …pe… the faculty of life? Whatever in those material states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – this is the material form that is the faculty of life. ^1-976
+
+What is the material form that is not a faculty? The visible-form base …pe… edible food – this is the material form that is not a faculty.
+Thus material form is classified in nine ways.
+Set of Nine. ^1-977
+
+What is the material form that is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the eye faculty. ^1-978
+
+What is the material form that is the ear faculty …pe… the nose faculty …pe… the tongue faculty …pe… the body faculty …pe… the faculty of femininity …pe… the faculty of masculinity …pe… the faculty of life? Whatever in those material states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – this is the material form that is the faculty of life. ^1-979
+
+What is the material form that is not a faculty and is with impact? The visible-form base …pe… the tangible base – this is the material form that is not a faculty and is with impact. ^1-980
+
+What is the material form that is not a faculty and is without impact? Bodily intimation …pe… edible food – this is the material form that is not a faculty and is without impact.
+Thus material form is classified in ten ways.
+Set of Ten. ^1-981
+
+What is the material form that is the eye base? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is the eye base. ^1-982

@@ -102,34 +102,62 @@ Tikaniddese rūpaṃ tividhasaṅgahena vibhajiyati — ajjhattikadukaṃ sesehi
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1541]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1661]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Visible form base…pe…edible food. ^1-786
-Eye base. ^1-787
-Ear base…pe…body base. ^1-788
-Visible form base…pe…edible food. ^1-789
-Body base. ^1-790
-The eye-base…pe… the tongue-base – this is that internal matter which is not a basis for body contact. ^1-791
-The visible-form-base…pe… edible food – this is that external matter which is not a basis for body consciousness. ^1-792
-The body-base – this is that internal matter which is a basis for body consciousness. ^1-793
-The eye-base…pe… the tongue-base – this is that internal matter which is not a basis for body consciousness. ^1-794
-The eye-base…pe… the body-base – this is that internal matter which is not an object for eye contact. ^1-795
-The visible-form-base – this is that external matter which is an object for eye contact. ^1-796
-The sound-base…pe… edible food – this is that external matter which is not an object for eye contact. ^1-797
-The eye-base…pe… the body-base – this is that internal matter which is not an object for eye consciousness. ^1-798
-The visible-form-base – this is that external matter which is an object for eye consciousness. ^1-799
-The sound-base…pe… edible food – this is that external matter which is not an object for eye consciousness. ^1-800
-body-base. This is that internal matter which is not an object for body-contact. ^1-801
-What is that external matter which is an object for body-contact? The tangible-base. This is that external matter which is an object for body-contact. ^1-802
-edible food. This is that external matter which is not an object for body-contact. ^1-803
-body-base. This is that internal matter which is not an object for body-consciousness. ^1-804
-What is that external matter which is an object for body-consciousness? The tangible-base. This is that external matter which is an object for body-consciousness. ^1-805
-edible food. This is that external matter which is not an object for body-consciousness. ^1-806
-edible food. This is that external matter which is not the eye-base. ^1-807
-(like) an empty village, a messenger. This is that internal matter which is the eye-base. ^1-808
-body-base. This is that internal matter which is not the eye-base. ^1-809
-edible food. This is that external matter which is not the body-base. ^1-810
-That body, derived from the four great elements, is sensitive matter...pe... an empty village simile - this is that internal body sense-base matter. ^1-811
-The eye sense-base...pe... the tongue sense-base - this is that internal matter that is not the body sense-base. ^1-812
-The eye sense-base...pe... the body sense-base - this is that internal matter that is not the visible form sense-base. ^1-813
-That matter, derived from the four great elements, is color and appearance...pe... the visible form element - this is that external visible form sense-base matter. ^1-814
+What is the material form that is external and is not the basis of feeling born of eye-contact …pe… perception …pe… volition …pe… eye-consciousness? The visible-form base …pe… edible food – this is the material form that is external and is not the basis of eye-consciousness. ^1-786
+
+What is the material form that is internal and is the basis of eye-consciousness? The eye base – this is the material form that is internal and is the basis of eye-consciousness. ^1-787
+
+What is the material form that is internal and is not the basis of eye-consciousness? The ear base …pe… the body base – this is the material form that is internal and is not the basis of eye-consciousness? ^1-788
+
+What is the material form that is external and is not the basis of ear-contact …pe… nose-contact …pe… tongue-contact …pe… body-contact? The visible-form base …pe… edible food – this is the material form that is external and is not the basis of body-contact. ^1-789
+
+What is the material form that is internal and is the basis of body-contact? The body base – this is the material form that is internal and is the basis of body-contact. ^1-790
+
+What is the material form that is internal and is not the basis of body-contact? The eye base …pe… the tongue base – this is the material form that is internal and is not the basis of body-contact. ^1-791
+
+What is the material form that is external and is not the basis of feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness? The visible-form base …pe… edible food – this is the material form that is external and is not the basis of body-consciousness. ^1-792
+
+What is the material form that is internal and is the basis of body-consciousness? The body base – this is the material form that is internal and is the basis of body-consciousness. ^1-793
+
+What is the material form that is internal and is not the basis of body-consciousness? The eye base …pe… the tongue base – this is the material form that is internal and is not the basis of body-consciousness. ^1-794
+
+What is the material form that is internal and is not the object of eye-contact? The eye base …pe… the body base – this is the material form that is internal and is not the object of eye-contact. ^1-795
+
+What is the material form that is external and is the object of eye-contact? The visible-form base – this is the material form that is external and is the object of eye-contact. ^1-796
+
+What is the material form that is external and is not the object of eye-contact? The sound base …pe… edible food – this is the material form that is external and is not the object of eye-contact. ^1-797
+
+What is the material form that is internal and is not the object of feeling born of eye-contact …pe… perception …pe… volition …pe… eye-consciousness? The eye base …pe… the body base – this is the material form that is internal and is not the object of eye-consciousness. ^1-798
+
+What is the material form that is external and is the object of eye-consciousness? The visible-form base – this is the material form that is external and is the object of eye-consciousness. ^1-799
+
+What is the material form that is external and is not the object of eye-consciousness? The sound base …pe… edible food – this is the material form that is external and is not the object of eye-consciousness. ^1-800
+
+What is the material form that is internal and is not the object of ear-contact …pe… nose-contact …pe… tongue-contact …pe… body-contact? The eye base …pe… the body base – this is the material form that is internal and is not the object of body-contact. ^1-801
+
+What is the material form that is external and is the object of body-contact? The tangible base – this is the material form that is external and is the object of body-contact. ^1-802
+
+What is the material form that is external and is not the object of body-contact? The visible-form base …pe… edible food – this is the material form that is external and is not the object of body-contact. ^1-803
+
+What is the material form that is internal and is not the object of feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness? The eye base …pe… the body base – this is the material form that is internal and is not the object of body-consciousness. ^1-804
+
+What is the material form that is external and is the object of body-consciousness? The tangible base – this is the material form that is external and is the object of body-consciousness. ^1-805
+
+What is the material form that is external and is not the object of body-consciousness? The visible-form base …pe… edible food – this is the material form that is external and is not the object of body-consciousness. ^1-806
+
+What is the material form that is external and is not the eye base? The visible-form base …pe… edible food – this is the material form that is external and is not the eye base. ^1-807
+
+What is the material form that is internal and is the eye base? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is internal and is the eye base. ^1-808
+
+What is the material form that is internal and is not the eye base? The ear base …pe… the body base – this is the material form that is internal and is not the eye base. ^1-809
+
+What is the material form that is external and is not the ear base …pe… not the nose base …pe… not the tongue base …pe… not the body base? The visible-form base …pe… edible food – this is the material form that is external and is not the body base. ^1-810
+
+What is the material form that is internal and is the body base? The body that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is internal and is the body base. ^1-811
+
+What is the material form that is internal and is not the body base? The eye base …pe… the tongue base – this is the material form that is internal and is not the body base. ^1-812
+
+What is the material form that is internal and is not the visible-form base? The eye base …pe… the body base – this is the material form that is internal and is not the visible-form base. ^1-813
+
+What is the material form that is external and is the visible-form base? Visible form that is colour and appearance derived from the four great elements …pe… this is the visible-form element – this is the material form that is external and is the visible-form base. ^1-814

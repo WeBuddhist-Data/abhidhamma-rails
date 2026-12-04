@@ -311,7 +311,7 @@ The BB-curated track termbase (`../../Translations/en-Contemporary-English-Abhid
 |---|---|
 | BB-curated track termbase (17 May) | _zest_ ← **ruled out** |
 | Daily Tipitaka plan termbase, row below (day-076) | _rapture_ (also _joy_) |
-| `en-dhammasangani-ai.md` (Book I, v.1596) | "rapture" |
+| `pi-1-english-plain.md` (Book I, v.1596) | "rapture" |
 | `en-vibhanga-ai.md` (Book II, v.77) | "joy" |
 
 **Standing rendering: _rapture_, with _joy_ acceptable where the surrounding sentence reads better for it** — which is what the existing plan-termbase row already says, and what days 076 and 084 publish. No published day needs changing.

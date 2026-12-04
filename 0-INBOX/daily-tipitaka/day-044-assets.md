@@ -124,42 +124,79 @@ Upādābhājanīye tevīsati upādārūpāni — cakkhādayo pañca pasādā, r�
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-What is that materiality, the tangible base? The earth element, fire element, air element; hard, soft, smooth, rough, pleasant to touch, painful to touch, heavy, light; that tangible, non-apparent, impinging, which has impinged, impinges, will impinge, or may impinge on the non-apparent, impinging body—this is that materiality, the tangible base. ^1-649
-body-consciousness has arisen, arises, will arise, or may arise—this is that materiality, the tangible base. ^1-650
-This is that materiality not clung to. ^1-651
-What is that materiality clung to? The eye base, ear base, nose base, tongue base, body base, femininity faculty, masculinity faculty, life faculty; or whatever other materiality there is produced by kamma, visible object base, smell base, taste base, tangible base, space element, water element, growth of materiality, continuity of materiality, bodily nutriment—this is that materiality clung to. ^1-652
-What is that materiality not clung to? The sound base, bodily intimation, vocal intimation, lightness of materiality, malleability of materiality, wieldiness of materiality, decay of materiality, impermanence of materiality; or whatever other materiality there is not produced by kamma, visible object base, smell base, taste base, tangible base, space element, water element, growth of materiality, continuity of materiality, bodily nutriment—this is that materiality not clung to. ^1-653
-The eye base...pe...body base, femininity faculty, masculinity faculty, life faculty; or whatever other matter exists due to kamma, including visible form base, smell base, taste base, tangible base, space element, water element, production of matter, continuity of matter, and edible food—this is that matter which is grasped and graspable. ^1-654
-Sound base, bodily intimation, vocal intimation, lightness of matter, malleability of matter, wieldiness of matter, decay of matter, impermanence of matter; or whatever other matter exists not due to kamma, including visible form base, smell base, taste base, tangible base, space element, water element, production of matter, continuity of matter, and edible food—this is that matter which is ungrasped but graspable. ^1-655
-The visible form base—this is that matter which is visible. ^1-656
-The eye base...pe...edible food—this is that matter which is invisible. ^1-657
-The eye base, ear base, nose base, tongue base, body base, visible form base, sound base, smell base, taste base, tangible base—this is that matter with impingement. ^1-658
-The femininity faculty...pe...edible food—this is that matter without impingement. ^1-659
-The eye faculty, ear faculty, nose faculty, tongue faculty, body faculty, femininity faculty, masculinity faculty, life faculty—this is that matter which is a faculty. ^1-660
-The visible form base...pe...edible food—this is that matter which is not a faculty. ^1-661
-The tangible base and the water element—this is that matter which is a great element. ^1-662
-The eye base...pe...edible food—this is that matter which is not a great element. ^1-663
-Bodily intimation, vocal intimation—this is that material form which is intimation. ^1-664
-The eye-base...edible food—this is that material form which is not intimation. ^1-665
-Bodily intimation, vocal intimation, or whatever other material form exists that is born of mind, caused by mind, has its source in mind: visible form, sound, smell, taste, tangible object, space element, water element, lightness of matter, malleability of matter, wieldiness of matter, production of matter, continuity of matter, edible food—this is that material form which is mind-originated. ^1-666
-The eye-base...body-base, femininity faculty, masculinity faculty, life faculty, decay of matter, impermanence of matter, or whatever other material form exists that is not born of mind, not caused by mind, does not have its source in mind: visible form, sound, smell, taste, tangible object, space element, water element, lightness of matter, malleability of matter, wieldiness of matter, production of matter, continuity of matter, edible food—this is that material form which is not mind-originated. ^1-667
-Bodily intimation, vocal intimation—this is that material form which is co-arising with mind. ^1-668
-The eye-base...edible food—this is that material form which is not co-arising with mind. ^1-669
-Bodily intimation, vocal intimation—this is that material form which is following the mind. ^1-670
-The eye-base...edible food—this is that material form which is not following the mind. ^1-671
-The eye-base...body-base—this is that material form which is internal. ^1-672
-Visible form...edible food—this is that material form which is external. ^1-673
-What is that gross material form? The eye-base... and so on... the tangible-base—this is that gross material form. ^1-674
-What is that subtle material form? The femininity faculty... and so on... nutriment—this is that subtle material form. ^1-675
-What is that distant material form? The femininity faculty... and so on... nutriment—this is that distant material form. ^1-676
-What is that near material form? The eye-base... and so on... the tangible-base—this is that near material form. ^1-677
-What is that material form which is the basis of eye-contact? The eye-base—this is that material form which is the basis of eye-contact. ^1-678
-What is that material form which is not the basis of eye-contact? The ear-base... and so on... nutriment—this is that material form which is not the basis of eye-contact. ^1-679
-What is that material form which is the basis of the feeling... and so on... the perception... and so on... the volition... and so on... the eye-consciousness born of eye-contact? The eye-base—this is that material form which is the basis of eye-consciousness. ^1-680
-What is that material form which is not the basis of eye-consciousness? The ear-base... and so on... nutriment—this is that material form which is not the basis of eye-consciousness. ^1-681
-What is that material form which is the basis of ear-contact... and so on... nose-contact... and so on... tongue-contact... and so on... body-contact? The body-base—this is that material form which is the basis of body-contact. ^1-682
-What is that material form which is not the basis of body-contact? The eye-base... and so on... nutriment—this is that material form which is not the basis of body-contact. ^1-683
-The body-base—this is that material form which is the basis for body-consciousness. ^1-684
-The eye-base… and edible food—this is that material form which is not the basis for body-consciousness. ^1-685
+What is the material form that is the tangible base? The earth element, the fire element, the air element, what is hard, soft, smooth, rough, of pleasant touch, of painful touch, heavy, or light; the tangible that, invisible and with impact, has struck, strikes, will strike, or would strike against the body that is invisible and with impact; this is the tangible, this is the tangible base, this is the tangible element – this is the material form that is the tangible base. ^1-649
+
+What is the material form that is the tangible base? The earth element, the fire element, the air element, what is hard, soft, smooth, rough, of pleasant touch, of painful touch, heavy, or light; the tangible taken as an object by body-contact that, depending on the body, has arisen, arises, will arise, or would arise …pe… the tangible taken as an object by feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness that, depending on the body, has arisen, arises, will arise, or would arise …pe… the tangible that is the object of body-contact that, depending on the body, has arisen, arises, will arise, or would arise …pe… the tangible that is the object of feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness that, depending on the body, has arisen, arises, will arise, or would arise; this is the tangible, this is the tangible base, this is the tangible element – this is the material form that is the tangible base. ^1-650
+
+What is the material form that is the water element? Whatever is water, counts as water, is moisture, counts as moisture, is the binding of material form – this is the material form that is the water element.
+This is the material form that is not derived. ^1-651
+
+What is the material form that is clung to? The eye base, the ear base, the nose base, the tongue base, the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to. ^1-652
+
+What is the material form that is not clung to? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to. ^1-653
+
+What is the material form that is clung to and subject to clinging? The eye base …pe… the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is clung to and subject to clinging. ^1-654
+
+What is the material form that is not clung to but subject to clinging? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is not clung to but subject to clinging. ^1-655
+
+What is the material form that is visible? The visible-form base – this is the material form that is visible. ^1-656
+
+What is the material form that is invisible? The eye base …pe… edible food – this is the material form that is invisible. ^1-657
+
+What is the material form with impact? The eye base, the ear base, the nose base, the tongue base, the body base, the visible-form base, the sound base, the smell base, the taste base, and the tangible base – this is the material form with impact. ^1-658
+
+What is the material form without impact? The faculty of femininity …pe… edible food – this is the material form without impact. ^1-659
+
+What is the material form that is a faculty? The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the faculty of femininity, the faculty of masculinity, and the faculty of life – this is the material form that is a faculty. ^1-660
+
+What is the material form that is not a faculty? The visible-form base …pe… edible food – this is the material form that is not a faculty. ^1-661
+
+What is the material form that is a great element? The tangible base and the water element – this is the material form that is a great element. ^1-662
+
+What is the material form that is not a great element? The eye base …pe… edible food – this is the material form that is not a great element. ^1-663
+
+What is the material form that is intimation? Bodily intimation and verbal intimation – this is the material form that is intimation. ^1-664
+
+What is the material form that is not intimation? The eye base …pe… edible food – this is the material form that is not intimation. ^1-665
+
+What is the material form that arises from mind? Bodily intimation, verbal intimation, or whatever other material form there is that is born of mind, is caused by mind, and arises from mind: the visible-form base, the sound base, the smell base, the taste base, the tangible base, the space element, the water element, lightness of material form, pliancy of material form, workability of material form, growth of material form, continuity of material form, and edible food – this is the material form that arises from mind. ^1-666
+
+What is the material form that does not arise from mind? The eye base …pe… the body base, the faculty of femininity, the faculty of masculinity, the faculty of life, aging of material form, impermanence of material form, or whatever other material form there is that is not born of mind, is not caused by mind, and does not arise from mind: the visible-form base, the sound base, the smell base, the taste base, the tangible base, the space element, the water element, lightness of material form, pliancy of material form, workability of material form, growth of material form, continuity of material form, and edible food – this is the material form that does not arise from mind. ^1-667
+
+What is the material form that exists together with mind? Bodily intimation and verbal intimation – this is the material form that exists together with mind. ^1-668
+
+What is the material form that does not exist together with mind? The eye base …pe… edible food – this is the material form that does not exist together with mind. ^1-669
+
+What is the material form that accompanies mind? Bodily intimation and verbal intimation – this is the material form that accompanies mind. ^1-670
+
+What is the material form that does not accompany mind? The eye base …pe… edible food – this is the material form that does not accompany mind. ^1-671
+
+What is the material form that is internal? The eye base …pe… the body base – this is the material form that is internal. ^1-672
+
+What is the material form that is external? The visible-form base …pe… edible food – this is the material form that is external. ^1-673
+
+What is the material form that is gross? The eye base …pe… the tangible base – this is the material form that is gross. ^1-674
+
+What is the material form that is subtle? The faculty of femininity …pe… edible food – this is the material form that is subtle. ^1-675
+
+What is the material form that is far? The faculty of femininity …pe… edible food – this is the material form that is far. ^1-676
+
+What is the material form that is near? The eye base …pe… the tangible base – this is the material form that is near. ^1-677
+
+What is the material form that is the basis of eye-contact? The eye base – this is the material form that is the basis of eye-contact. ^1-678
+
+What is the material form that is not the basis of eye-contact? The ear base …pe… edible food – this is the material form that is not the basis of eye-contact. ^1-679
+
+What is the material form that is the basis of feeling born of eye-contact …pe… perception …pe… volition …pe… eye-consciousness? The eye base – this is the material form that is the basis of eye-consciousness. ^1-680
+
+What is the material form that is not the basis of eye-consciousness? The ear base …pe… edible food – this is the material form that is not the basis of eye-consciousness. ^1-681
+
+What is the material form that is the basis of ear-contact …pe… nose-contact …pe… tongue-contact …pe… body-contact? The body base – this is the material form that is the basis of body-contact. ^1-682
+
+What is the material form that is not the basis of body-contact? The eye base …pe… edible food – this is the material form that is not the basis of body-contact. ^1-683
+
+What is the material form that is the basis of feeling born of body-contact …pe… perception …pe… volition …pe… body-consciousness? The body base – this is the material form that is the basis of body-consciousness. ^1-684
+
+What is the material form that is not the basis of body-consciousness? The eye base …pe… edible food – this is the material form that is not the basis of body-consciousness. ^1-685

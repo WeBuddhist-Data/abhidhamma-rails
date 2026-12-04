@@ -135,36 +135,70 @@ Hetugocchake dhammā sahetukā ahetukā, hetū na hetū cāti vavatthapiyanti. T
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Those consciousness and mental factors that arise taking future dhammas as their object. These dhammas have future objects. ^1-1048
-Those consciousness and mental factors that arise taking present dhammas as their object. These dhammas have present objects. ^1-1049
-Those phenomena of those beings that are internal, personal, fixed, pertaining to the individual, and appropriated: form, feeling, perception, mental formations, consciousness – these phenomena are internal. ^1-1050
-Those phenomena of other beings, other individuals, that are internal, personal, fixed, pertaining to the individual, and appropriated: form, feeling, perception, mental formations, consciousness – these phenomena are external. ^1-1051
-Both of these – these phenomena are internal and external. ^1-1052
-Those consciousness and mental factors that arise taking internal phenomena as object – these phenomena have internal objects. ^1-1053
-Those consciousness and mental factors that arise taking external phenomena as object – these phenomena have external objects. ^1-1054
-Those consciousness and mental factors that arise taking internal and external phenomena as object – these phenomena have internal and external objects. ^1-1055
-The visible object – these phenomena are visible and impinging. ^1-1056
-The eye-base, ear-base, nose-base, tongue-base, body-base, sound-base, smell-base, taste-base, tangible-base – these phenomena are invisible and impinging. ^1-1057
-The Triad. ^1-1058
-Which states are roots? Three wholesome roots, three unwholesome roots, three indeterminate roots, nine sense-sphere roots, six fine-material sphere roots, six immaterial sphere roots, six supramundane roots. ^1-1059
-Among these, which are the three wholesome roots? Non-greed, non-hatred, non-delusion. ^1-1060
-That which is non-greed, not being greedy, the state of not being greedy, non-attachment, not being attached, the state of not being attached, non-covetousness, non-greed, a wholesome root—this is called non-greed. ^1-1061
-That which is non-hatred, not being hateful, the state of not being hateful, loving-kindness, being loving, the state of being loving, sympathy, being sympathetic, the state of being sympathetic, wishing for welfare, compassion, non-ill-will, not being ill-willed, non-hatred, a wholesome root—this is called non-hatred. ^1-1062
+What are states with a future object? Mind and mental factors that arise taking future states as their object – these are states with a future object. ^1-1048
+
+What are states with a present object? Mind and mental factors that arise taking present states as their object – these are states with a present object. ^1-1049
+
+What are states that are internal? Whatever states are internal to particular beings, personal, bound to them, individual, and clung to: material form, feeling, perception, formations, and consciousness – these are states that are internal. ^1-1050
+
+What are states that are external? Whatever states are internal to other particular beings and other persons, personal, bound to them, individual, and clung to: material form, feeling, perception, formations, and consciousness – these are states that are external. ^1-1051
+
+What are states that are both internal and external? Both of these – these are states that are both internal and external. ^1-1052
+
+What are states with an internal object? Mind and mental factors that arise taking states that are internal as their object – these are states with an internal object. ^1-1053
+
+What are states with an external object? Mind and mental factors that arise taking states that are external as their object – these are states with an external object. ^1-1054
+
+What are states with an object that is both internal and external? Mind and mental factors that arise taking states that are both internal and external as their object – these are states with an object that is both internal and external. ^1-1055
+
+What are states that are visible and with impact? The visible-form base – these are states that are visible and with impact. ^1-1056
+
+What are states that are invisible and with impact? The eye base, the ear base, the nose base, the tongue base, the body base, the sound base, the smell base, the taste base, and the tangible base – these are states that are invisible and with impact. ^1-1057
+
+What are states that are invisible and without impact? The aggregate of feeling, the aggregate of perception, the aggregate of formations, the aggregate of consciousness, the material form that is invisible and without impact and is included in the mind-object base, and the unconditioned element – these are states that are invisible and without impact.
+Triads. ^1-1058
+
+What are states that are roots? The three wholesome roots, the three unwholesome roots, the three indeterminate roots, the nine roots of the sense sphere, the six roots of the fine-material sphere, the six roots of the formless sphere, and the six roots not included in the spheres of existence. ^1-1059
+
+Of these, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1060
+
+Of these, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1061
+
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, loving-kindness, being loving, the state of being loving, kindness, being kind, the state of being kind, seeking others' welfare, sympathy, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1062
+
+Of these, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, subtlety, clarity, reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, right view – this is called non-delusion.
 These are the three wholesome roots. ^1-1063
-Among these, which are the three unwholesome roots? Greed, hatred, delusion. ^1-1064
-greed as the root of evil—this is what is called greed. ^1-1065
-What is hatred? Resentment arises thinking: "He harmed me," "He is harming me," "He will harm me." Or thinking: "He harmed my dear and beloved one," "He is harming my dear and beloved one," "He will harm my dear and beloved one." Or thinking: "He benefited my disliked and unloved one," "He is benefiting my disliked and unloved one," "He will benefit my disliked and unloved one." Or resentment arises without reason. This mental resentment, repugnance, opposition, anger, wrath, ill-will, mental corruption, displeasure of mind, fury, fierceness, lack of satisfaction of mind—this is called hatred. ^1-1066
+
+Of these, what are the three unwholesome roots? Greed, hatred, and delusion. ^1-1064
+
+Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the thread, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, intense hankering, extreme hankering, hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called greed. ^1-1065
+
+Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called hatred. ^1-1066
+
+Of these, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states; whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called delusion.
 These are the three unwholesome roots. ^1-1067
-Which are the three indeterminate roots? Non-greed, non-hatred, non-delusion, whether as results of wholesome states or as functional indeterminate states—these are the three indeterminate roots. ^1-1068
-Which are the nine sense-sphere roots? The three wholesome roots, the three unwholesome roots, the three indeterminate roots—these are the nine sense-sphere roots. ^1-1069
-Which are the six fine-material-sphere roots? The three wholesome roots, the three indeterminate roots—these are the six fine-material-sphere roots. ^1-1070
-Which are the six immaterial-sphere roots? The three wholesome roots, the three indeterminate roots—these are the six immaterial-sphere roots. ^1-1071
-Which are the six unincluded roots? The three wholesome roots, the three indeterminate roots—these are the six unincluded roots. ^1-1072
-Which are the three wholesome roots? Non-greed, non-hatred, non-delusion. ^1-1073
-What is non-greed? That non-greed, not being greedy, the state of not being greedy, non-attachment, not being attached, the state of not being attached, non-covetousness, non-greed, the root of wholesome kamma—this is called non-greed. ^1-1074
-Therein, what is non-hatred? That which is non-hatred, non-aversion, non-malice, non-ill-will, non-harming, is the wholesome root of non-hatred. This is called non-hatred. ^1-1075
+
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – these are the three indeterminate roots. ^1-1068
+
+Of these, what are the nine roots of the sense sphere? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots – these are the nine roots of the sense sphere. ^1-1069
+
+Of these, what are the six roots of the fine-material sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the fine-material sphere. ^1-1070
+
+Of these, what are the six roots of the formless sphere? The three wholesome roots and the three indeterminate roots – these are the six roots of the formless sphere. ^1-1071
+
+Of these, what are the six roots not included in the spheres of existence? The three wholesome roots and the three indeterminate roots – these are the six roots not included in the spheres of existence. ^1-1072
+
+Of these, what are the three wholesome roots? Non-greed, non-hatred, and non-delusion. ^1-1073
+
+Of these, what is non-greed? Whatever is non-greed, not being greedy, the state of not being greedy, non-passion, not lusting, the state of not lusting, non-covetousness, non-greed, the wholesome root – this is called non-greed. ^1-1074
+
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating …pe… non-ill-will, absence of malice, non-hatred, the wholesome root – this is called non-hatred. ^1-1075
+
+Of these, what is non-delusion? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering, knowledge of the past, knowledge of the future, knowledge of the past and the future, knowledge of specific conditionality and dependently arisen states; whatever wisdom of this kind there is, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, subtlety, clarity, reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – this is called non-delusion.
 These are the three wholesome roots. ^1-1076
-Therein, what are the three indeterminate roots? Non-greed, non-hatred, non-delusion, as results of wholesome phenomena – these are the three indeterminate roots. These six are the unclassified roots – these phenomena are roots. ^1-1077
-Which phenomena are not roots? Excluding those phenomena, the remaining wholesome, unwholesome, and indeterminate phenomena of the sense sphere, fine-material sphere, immaterial sphere, and not included in any sphere; the feeling aggregate, the perception aggregate, the formation aggregate, the consciousness aggregate; all matter, and the unconditioned element – these phenomena are not roots. ^1-1078
+
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion as the result of wholesome states – these are the three indeterminate roots. These are the six roots not included in the spheres of existence – these are states that are roots. ^1-1077
+
+What are states that are not roots? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states that are not roots. ^1-1078

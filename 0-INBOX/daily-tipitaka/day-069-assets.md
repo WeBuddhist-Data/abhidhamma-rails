@@ -76,42 +76,58 @@ Suttantikadukesu vijjābhāgi-avijjābhāgi-bāla-paṇḍita-kaṇha-sukka-tapa
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1819]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1820]]
 
-## English translation (from `en-dhammasangani-ai.md`)
+## English translation (from `pi-1-english-plain.md`)
 
-Here, some person, without reflection, unskillfully takes food for sport, for intoxication, for adornment, for beautification. That dissatisfaction, immoderation, lack of reflection in food—this is called immoderation in food. ^1-1353
-What is guardedness of the sense doors?
-Here, perceiving forms with the eye, sounds with the ear, odors with the nose, flavors with the tongue, tangible objects with the body, or mental objects with the mind, one does not grasp at their general appearance nor details. Whereby, while the respective faculty dwells unguarded, evil unwholesome states of covetousness and displeasure might flow in; one practices for its restraint, protects that faculty, undertakes restraint in that faculty. The guarding, protection, restraint of these six faculties—this is called guardedness of the sense doors. ^1-1354
-What is moderation in food?
-Here, some person, with reflection, skillfully takes food—not for sport, not for intoxication, not for adornment, not for beautification, but solely for the maintenance and continuance of this body, for the cessation of discomfort, for the support of the holy life. "Thus I will end old feelings and not produce new feelings, and there will be sustenance for me, blamelessness, and comfortable living." That satisfaction, moderation, reflection in food—this is called moderation in food. ^1-1355
-What is forgetfulness?
-That which is absence of mindfulness, non-recollection, non-remembrance, inability to hold in mind, non-holding, letting slip, forgetting—this is called forgetfulness. ^1-1356
-What is lack of clear comprehension?
-That which is ignorance, non-seeing, delusion, the root of unwholesome states—this is called lack of clear comprehension. ^1-1357
-What is mindfulness?
-That which is mindfulness, recollection, remembrance, calling to mind, holding in mind, not letting slip, not forgetting; mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness—this is called mindfulness. ^1-1358
-What is clear comprehension?
-That which is wisdom, understanding, non-delusion, investigation of phenomena, right view—this is called clear comprehension. ^1-1359
-What is the power of reflection?
-That which is wisdom, understanding, non-delusion, investigation of phenomena, right view—this is called the power of reflection. ^1-1360
-What is the power of development? The repetition, development, and cultivation of wholesome states. This is called the power of development. The seven factors of enlightenment are also the power of development. ^1-1361
-What is tranquility? The stability of mind...pe...right concentration. This is called tranquility. ^1-1362
-What is insight? Wisdom, understanding...pe...non-delusion, investigation of phenomena, right view. This is called insight. ^1-1363
-What is the sign of tranquility? The stability of mind...pe...right concentration. This is called the sign of tranquility. ^1-1364
-What is the sign of exertion? Mental effort...pe...right effort. This is called the sign of exertion. ^1-1365
-What is exertion? Mental effort...pe...right effort. This is called exertion. ^1-1366
-What is non-distraction? The stability of mind...pe...right concentration. This is called non-distraction. ^1-1367
-What is moral transgression? Bodily transgression, verbal transgression, or both bodily and verbal transgression. This is called moral transgression. All immorality is moral transgression. ^1-1368
-What is wrong view?
-There is no giving, no sacrifice, no offering; there is no fruit or result of good or evil deeds; there is no this world, nor the next; there is no mother, nor father; there are no spontaneously arisen beings; there are no recluses or brahmins in the world who have gone rightly, practiced rightly, who, having directly known and realized this world and the next by themselves, proclaim it. Such a view, wrong view...pe...perverted grasp. This is called wrong view. All wrong views are wrong view. ^1-1369
-What is moral accomplishment? Bodily non-transgression, verbal non-transgression, or both bodily and verbal non-transgression. This is called moral accomplishment. All restraint in morality is moral accomplishment. ^1-1370
-What is accomplishment in view? There is what is given, offered, sacrificed; there is fruit and result of good and bad actions; there is this world, there is the other world; there is mother, there is father; there are spontaneously arisen beings; there are in the world ascetics and brahmins who are rightly gone and rightly practiced, who proclaim this world and the other world, having directly known and realized them themselves. Such wisdom, knowing... non-delusion, investigation of phenomena, right view 
-– this is called accomplishment in view. All right view is accomplishment in view. ^1-1371
-What is purity of virtue? Bodily non-transgression, verbal non-transgression, bodily and verbal non-transgression 
-– this is called purity of virtue. All virtuous restraint is purity of virtue. ^1-1372
-What is purity of view? The knowledge that beings are owners of their actions, knowledge conforming to the Noble Truths, the wisdom of one endowed with the path, the wisdom of one endowed with the fruit. ^1-1373
-Purity of view is that wisdom, knowing... non-delusion, investigation of phenomena, right view. ^1-1374
-Exertion for one with such a view is mental arousal of energy... right effort. ^1-1375
-Spiritual urgency is the fear of birth, the fear of old age, the fear of sickness, the fear of death. Grounds for spiritual urgency are birth, old age, sickness, death. ^1-1376
-Proper exertion for one who has a sense of urgency: Here, a practitioner arouses desire, strives, exerts energy, grasps the mind, and strives for the non-arising of unarisen evil, unwholesome states; for the abandoning of arisen evil, unwholesome states; for the arising of unarisen wholesome states; for the maintenance, non-forgetting, increase, development, cultivation, and perfection of arisen wholesome states. ^1-1377
-Non-contentment with wholesome states is the desire for more for one not content with the cultivation of wholesome states. ^1-1378
-Non-recoiling from exertion is diligent performance, continuous performance, unwavering performance, unflagging conduct, unabandoned desire, unabandoned burden in the repetition, development, and cultivation of wholesome states. ^1-1379
+Therein, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. Whatever lack of contentment, not knowing moderation, lack of reflection in eating there is in that – this is called not knowing moderation in eating. ^1-1353
+
+Therein, what is guarding the doors of the faculties? Here, someone, on seeing a visible form with the eye, does not grasp at its appearance or grasp at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, they practise to restrain it, they guard the eye faculty, they undertake restraint of the eye faculty. On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, they do not grasp at its appearance or grasp at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, they practise to restrain it, they guard the faculty of mind, they undertake restraint of the faculty of mind. Whatever guarding, protecting, watching, restraint of these six faculties there is – this is called guarding the doors of the faculties. ^1-1354
+
+Therein, what is knowing moderation in eating? Here, someone, reflecting wisely, takes food – "Not for fun, not for indulgence, not for looks, not for beautification, but only for the continuance of this body, for sustaining it, for ending discomfort, and for supporting the holy life; in this way I shall put an end to old feeling and not give rise to new feeling, and I shall keep going, and live blamelessly and at ease." Whatever contentment, knowing moderation, reflecting in eating there is in that – this is called knowing moderation in eating. ^1-1355
+
+Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, not remembering, not keeping in mind, floating away, forgetting – this is called forgetfulness. ^1-1356
+
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called lack of clear awareness. ^1-1357
+
+Therein, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, not forgetting, mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness – this is called mindfulness. ^1-1358
+
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called clear awareness. ^1-1359
+
+Therein, what is the power of reflection? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called the power of reflection. ^1-1360
+
+Therein, what is the power of development? Whatever is the practice, development, repeated practice of wholesome states – this is called the power of development. The seven factors of awakening are also the power of development. ^1-1361
+
+Therein, what is calm? Whatever is stability of mind …pe… right concentration – this is called calm. ^1-1362
+
+Therein, what is insight? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called insight. ^1-1363
+
+Therein, what is the sign of calm? Whatever is stability of mind …pe… right concentration – this is called the sign of calm. ^1-1364
+
+Therein, what is the sign of exertion? Whatever is mental arousing of energy …pe… right effort – this is called the sign of exertion. ^1-1365
+
+Therein, what is exertion? Whatever is mental arousing of energy …pe… right effort – this is called exertion. ^1-1366
+
+Therein, what is non-distraction? Whatever is stability of mind …pe… right concentration – this is called non-distraction. ^1-1367
+
+Therein, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, transgression by body and speech – this is called failure in moral discipline. All immorality is failure in moral discipline. ^1-1368
+
+Therein, what is failure in view? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; this world does not exist, the other world does not exist; there is no mother, there is no father; there are no spontaneously reborn beings; there are no ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": whatever view of this kind there is, holding views …pe… upside-down grasping – this is called failure in view. All wrong view is failure in view. ^1-1369
+
+Therein, what is accomplishment in moral discipline? Whatever is non-transgression by body, non-transgression by speech, non-transgression by body and speech – this is called accomplishment in moral discipline. All restraint through moral discipline is accomplishment in moral discipline. ^1-1370
+
+Therein, what is accomplishment in view? "There is what is given, what is offered, what is sacrificed; there is fruit and result of good and bad actions; this world exists, the other world exists; there is a mother, there is a father; there are spontaneously reborn beings; there are ascetics and brahmins in the world who have gone rightly and practise rightly, who, having realized this world and the other world by direct knowledge themselves, make them known": whatever wisdom of this kind there is, understanding …pe… non-delusion, investigation of states, right view – this is called accomplishment in view. All right view is accomplishment in view. ^1-1371
+
+Therein, what is purification of moral discipline? Whatever is non-transgression by body, non-transgression by speech, non-transgression by body and speech – this is called purification of moral discipline. All restraint through moral discipline is purification of moral discipline. ^1-1372
+
+Therein, what is purification of view? Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, and the knowledge of one who possesses the fruit. ^1-1373
+
+"And purification of view" – whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view. ^1-1374
+
+"Striving in keeping with that view" – whatever is mental arousing of energy …pe… right effort. ^1-1375
+
+"A sense of urgency" – fear of birth, fear of aging, fear of sickness, fear of death. "Things that should stir it" – birth, aging, sickness, death. ^1-1376
+
+"The wise striving of one who has been stirred" – here, a monk generates desire, makes an effort, arouses energy, exerts the mind, and strives for the non-arising of bad, unwholesome states that have not arisen; generates desire, makes an effort, arouses energy, exerts the mind, and strives for the abandoning of bad, unwholesome states that have arisen; generates desire, makes an effort, arouses energy, exerts the mind, and strives for the arising of wholesome states that have not arisen; generates desire, makes an effort, arouses energy, exerts the mind, and strives for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. ^1-1377
+
+"Not resting content with wholesome states" – whatever wish for more there is in one who does not rest content with the development of wholesome states. ^1-1378
+
+"Not turning back in striving" – whatever, in the development of wholesome states, is acting carefully, acting persistently, acting without stopping, conduct that is not sluggish, not putting down desire, not putting down the burden, practice, development, repeated practice. ^1-1379

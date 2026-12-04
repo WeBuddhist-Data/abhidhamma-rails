@@ -396,13 +396,44 @@ Ekakaniddese "sabbaṃ rūpaṃ na hetumeva…pe… aniccameva jarābhibhūtamev
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The Fivefold. ^1-587
-The Sixfold. ^1-588
-The Sevenfold. ^1-589
-The Octad. ^1-590
-The Nonad. ^1-591
-Tenfold. ^1-592
-Matika. ^1-593
-Section on Unities. ^1-594
+Material form is classified in five ways –
+The earth element, the water element, the fire element, the air element, and the material form that is derived.
+Thus material form is classified in five ways.
+Set of Five. ^1-587
+
+Material form is classified in six ways –
+Material form knowable by the eye, material form knowable by the ear, material form knowable by the nose, material form knowable by the tongue, material form knowable by the body, and material form knowable by the mind.
+Thus material form is classified in six ways.
+Set of Six. ^1-588
+
+Material form is classified in seven ways –
+Material form knowable by the eye, material form knowable by the ear, material form knowable by the nose, material form knowable by the tongue, material form knowable by the body, material form knowable by the mind element, and material form knowable by the mind-consciousness element.
+Thus material form is classified in seven ways.
+Set of Seven. ^1-589
+
+Material form is classified in eight ways –
+Material form knowable by the eye; material form knowable by the ear; material form knowable by the nose; material form knowable by the tongue; material form knowable by the body, of which some is of pleasant touch, and some is of painful touch; material form knowable by the mind element; and material form knowable by the mind-consciousness element.
+Thus material form is classified in eight ways.
+Set of Eight. ^1-590
+
+Material form is classified in nine ways –
+The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the faculty of femininity, the faculty of masculinity, the faculty of life, and the material form that is not a faculty.
+Thus material form is classified in nine ways.
+Set of Nine. ^1-591
+
+Material form is classified in ten ways –
+The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the faculty of femininity, the faculty of masculinity, the faculty of life, and the material form that is not a faculty, of which some is with impact, and some is without impact.
+Thus material form is classified in ten ways.
+Set of Ten. ^1-592
+
+Material form is classified in eleven ways –
+The eye base, the ear base, the nose base, the tongue base, the body base, the visible-form base, the sound base, the smell base, the taste base, the tangible base, and the material form that is invisible and without impact and is included in the mind-object base.
+Thus material form is classified in eleven ways.
+Set of Eleven.
+Matrix. ^1-593
+
+All material form is indeed not a root, indeed without roots, indeed dissociated from roots, indeed with conditions, indeed conditioned, indeed material form, indeed mundane, indeed subject to taints, indeed subject to fetters, indeed subject to knots, indeed subject to floods, indeed subject to yokes, indeed subject to hindrances, indeed misapprehended, indeed subject to clinging, indeed subject to defilement, indeed indeterminate, indeed without an object, indeed not a mental factor, indeed dissociated from mind, indeed neither a result nor producing results, indeed undefiled but subject to defilement, indeed not among the states with thinking and holding the thought, indeed not among the states without thinking and with only holding the thought, indeed without thinking and without holding the thought, indeed not accompanied by rapture, indeed not accompanied by happiness, indeed not accompanied by equanimity, indeed to be abandoned neither by seeing nor by development, indeed with no roots to be abandoned by seeing or by development, indeed leading neither to accumulation nor to dispersal, indeed of neither a learner nor an adept, indeed limited, indeed of the sense sphere, indeed not of the fine-material sphere, indeed not of the formless sphere, indeed included in the spheres of existence, indeed not among the states not included in the spheres of existence, indeed not fixed, indeed not leading out, indeed arisen and knowable by the six kinds of consciousness, indeed impermanent, and indeed overcome by aging.
+Thus material form is classified in one way.
+Exposition of the Set of One. ^1-594

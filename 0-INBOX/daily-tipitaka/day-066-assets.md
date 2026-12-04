@@ -72,43 +72,54 @@ Piṭṭhiduke dassanena bhāvanāya ca pahātabbā, tesañca hetū, micchattani
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1729]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1731]]
 
-## English translation (from `en-dhammasangani-ai.md`)
+## English translation (from `pi-1-english-plain.md`)
 
-Among these, what is clinging to rites and rituals? The view among recluses and brahmins outside [this dispensation] that purity comes from morality, purity comes from observances, purity comes from morality and observances – such a view, wrong view... mistaken apprehension – this is called clinging to rites and rituals. These three fetters, and defilements rooted in them, the feeling aggregate... consciousness aggregate associated with them, bodily action, vocal action, mental action originating from them – these states have causes to be abandoned by seeing. The three fetters – identity view, doubt, clinging to rites and rituals – these states are to be abandoned by seeing. Greed, hatred, and delusion rooted in them – these states are causes to be abandoned by seeing. And defilements rooted in them, the feeling aggregate... consciousness aggregate associated with them, bodily action, vocal action, mental action originating from them – these states have causes to be abandoned by seeing. ^1-1271
-Which states do not have causes to be abandoned by seeing? Excluding those states, the remaining wholesome, unwholesome, and indeterminate states in the sense sphere, fine-material sphere, immaterial sphere, and unincluded; the feeling aggregate... consciousness aggregate; all matter, and the unconditioned element – these states do not have causes to be abandoned by seeing. ^1-1272
-Which phenomena have causes to be abandoned by development? The remaining greed, hatred, delusion – these phenomena are causes to be abandoned by development. And defilements associated with them, the feeling aggregate...pe...the consciousness aggregate associated with them, and bodily, verbal, and mental kamma originated from them – these phenomena have causes to be abandoned by development. ^1-1273
-Which phenomena do not have causes to be abandoned by development? Excluding those phenomena, the remaining wholesome, unwholesome, and indeterminate phenomena in the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate...pe...the consciousness aggregate; and all material phenomena, and the unconditioned element – these phenomena do not have causes to be abandoned by development. ^1-1274
-Which phenomena are accompanied by initial application? In the sphere of initial application, in the sense sphere, fine-material sphere, and supramundane, excluding initial application, the feeling aggregate...pe...the consciousness aggregate associated with it – these phenomena are accompanied by initial application. ^1-1275
-Which phenomena are not accompanied by initial application? In the sphere without initial application, in the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate...pe...the consciousness aggregate; and initial application, and all material phenomena, and the unconditioned element – these phenomena are not accompanied by initial application. ^1-1276
-Which phenomena are accompanied by sustained application? In the sphere of sustained application, in the sense sphere, fine-material sphere, and supramundane, excluding sustained application, the feeling aggregate, the perception aggregate, the mental formations aggregate, the consciousness aggregate associated with it – these phenomena are accompanied by sustained application. ^1-1277
-Which phenomena are not accompanied by sustained application? In the sphere without sustained application, in the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate...pe...the consciousness aggregate; and sustained application, and all material phenomena, and the unconditioned element – these phenomena are not accompanied by sustained application. ^1-1278
-Which phenomena are accompanied by rapture? In the sphere of rapture, in the sense sphere, fine-material sphere, and supramundane, excluding rapture, the feeling aggregate...pe...the consciousness aggregate associated with it – these phenomena are accompanied by rapture. ^1-1279
-Which phenomena are not accompanied by rapture? In the sphere without rapture, in the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate...pe...the consciousness aggregate; and rapture, and all material phenomena, and the unconditioned element – these phenomena are not accompanied by rapture. ^1-1280
-Which phenomena are concomitant with rapture? In the sphere of rapture, in the sense sphere, fine-material sphere, and supramundane, excluding rapture, the feeling aggregate...pe...the consciousness aggregate associated with it – these phenomena are concomitant with rapture. ^1-1281
-Which phenomena are not concomitant with rapture? In the sphere without rapture, in the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate...pe...the consciousness aggregate; and rapture, and all material phenomena, and the unconditioned element – these phenomena are not concomitant with rapture. ^1-1282
-Which phenomena are accompanied by pleasure?
-In the plane of pleasure, in the sense-sphere, form-sphere, and the unincluded, excluding pleasure itself, the associated aggregate of perception, aggregate of formations, and aggregate of consciousness – these phenomena are accompanied by pleasure. ^1-1283
-Which phenomena are not accompanied by pleasure?
-Not in the plane of pleasure, in the sense-sphere, form-sphere, formless-sphere, or unincluded; the aggregate of feeling, perception, formations, and consciousness; and pleasure itself, all matter, and the unconditioned element – these phenomena are not accompanied by pleasure. ^1-1284
-Which phenomena are accompanied by equanimity?
-In the plane of equanimity, in the sense-sphere, form-sphere, formless-sphere, and the unincluded, excluding equanimity itself, the associated aggregate of perception, aggregate of formations, and aggregate of consciousness – these phenomena are accompanied by equanimity. ^1-1285
-Which phenomena are not accompanied by equanimity?
-Not in the plane of equanimity, in the sense-sphere, form-sphere, or unincluded; the aggregate of feeling, perception, formations, and consciousness; and equanimity itself, all matter, and the unconditioned element – these phenomena are not accompanied by equanimity. ^1-1286
-Which phenomena belong to the sense-sphere?
-Taking Avīci hell as the lower boundary, and the Paranimmita-vasavattī devas as the upper boundary, whatever aggregates, elements, and sense-bases are included within this range, namely matter, feeling, perception, formations, and consciousness – these phenomena belong to the sense-sphere. ^1-1287
-Which phenomena do not belong to the sense-sphere?
-Phenomena of the form-sphere, formless-sphere, and the unincluded – these phenomena do not belong to the sense-sphere. ^1-1288
-Which phenomena belong to the form-sphere?
-Taking the Brahma-world as the lower boundary, and the Akanittha devas as the upper boundary, whatever mental states and mental factors are included within this range, belonging to one who has attained, or one who has been reborn, or one who dwells in happiness in this very life – these phenomena belong to the form-sphere. ^1-1289
-Which phenomena do not belong to the form-sphere?
-Phenomena of the sense-sphere, formless-sphere, and the unincluded – these phenomena do not belong to the form-sphere. ^1-1290
-Which phenomena belong to the formless-sphere?
-Taking the devas of the base of infinite space as the lower boundary, and the devas of the base of neither perception nor non-perception as the upper boundary, whatever mental states and mental factors are included within this range, belonging to one who has attained, or one who has been reborn, or one who dwells in happiness in this very life – these phenomena belong to the formless-sphere. ^1-1291
-Which phenomena do not belong to the formless-sphere?
-Phenomena of the sense-sphere, form-sphere, and the unincluded – these phenomena do not belong to the formless-sphere. ^1-1292
-Which phenomena are included?
-Phenomena subject to taints, wholesome, unwholesome, and indeterminate, in the sense sphere, fine-material sphere, immaterial sphere; the form aggregate... up to... the consciousness aggregate—these phenomena are included. ^1-1293
-Which phenomena are not included?
-The paths, the path fruits, and the unconditioned element—these phenomena are not included. ^1-1294
-Which phenomena lead to liberation?
-The four not-included paths—these phenomena lead to liberation. ^1-1295
+Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called misapprehension of rules and rituals. These three fetters; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. The three fetters – identity view, doubt, and misapprehension of rules and rituals – these are states to be abandoned by seeing. Greed, hatred, and delusion that occur together with them – these are states that are roots to be abandoned by seeing. The defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ^1-1271
+
+What are states with no roots to be abandoned by seeing? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states with no roots to be abandoned by seeing. ^1-1272
+
+What are states whose roots are to be abandoned by development? The remaining greed, hatred, and delusion – these are states that are roots to be abandoned by development. The defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by development. ^1-1273
+
+What are states with no roots to be abandoned by development? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states with no roots to be abandoned by development. ^1-1274
+
+What are states with thinking? In the plane with thinking, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence, except for thinking: the aggregate of feeling …pe… the aggregate of consciousness associated with it – these are states with thinking. ^1-1275
+
+What are states without thinking? The aggregate of feeling …pe… the aggregate of consciousness in the plane without thinking, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence; thinking; all material form; and the unconditioned element – these are states without thinking. ^1-1276
+
+What are states with holding the thought? In the plane with holding the thought, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence, except for holding the thought: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with it – these are states with holding the thought. ^1-1277
+
+What are states without holding the thought? The aggregate of feeling …pe… the aggregate of consciousness in the plane without holding the thought, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence; holding the thought; all material form; and the unconditioned element – these are states without holding the thought. ^1-1278
+
+What are states with rapture? In the plane with rapture, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence, except for rapture: the aggregate of feeling …pe… the aggregate of consciousness associated with it – these are states with rapture. ^1-1279
+
+What are states without rapture? The aggregate of feeling …pe… the aggregate of consciousness in the plane without rapture, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence; rapture; all material form; and the unconditioned element – these are states without rapture. ^1-1280
+
+What are states accompanied by rapture? In the plane of rapture, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence, except for rapture: the aggregate of feeling …pe… the aggregate of consciousness associated with it – these are states accompanied by rapture. ^1-1281
+
+What are states not accompanied by rapture? The aggregate of feeling …pe… the aggregate of consciousness outside the plane of rapture, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence; rapture; all material form; and the unconditioned element – these are states not accompanied by rapture. ^1-1282
+
+What are states accompanied by happiness? In the plane of happiness, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence, except for happiness: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with it – these are states accompanied by happiness. ^1-1283
+
+What are states not accompanied by happiness? The aggregate of feeling …pe… the aggregate of consciousness outside the plane of happiness, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence; happiness; all material form; and the unconditioned element – these are states not accompanied by happiness. ^1-1284
+
+What are states accompanied by equanimity? In the plane of equanimity, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, except for equanimity: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with it – these are states accompanied by equanimity. ^1-1285
+
+What are states not accompanied by equanimity? The aggregate of feeling …pe… the aggregate of consciousness outside the plane of equanimity, whether of the sense sphere, of the fine-material sphere, or not included in the spheres of existence; equanimity; all material form; and the unconditioned element – these are states not accompanied by equanimity. ^1-1286
+
+What are states of the sense sphere? From the Avīci hell below, as the boundary, up to and including the gods who wield power over the creations of others above, whatever aggregates, elements, and sense bases in between have their sphere here and are included here: material form, feeling, perception, formations, and consciousness – these are states of the sense sphere. ^1-1287
+
+What are states not of the sense sphere? States of the fine-material sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the sense sphere. ^1-1288
+
+What are states of the fine-material sphere? From the Brahma world below, as the boundary, up to and including the Akaniṭṭha gods above, the mind and mental factors in between that have their sphere here and are included here, of one who has entered a meditative attainment, or has been reborn there, or dwells happily in this life – these are states of the fine-material sphere. ^1-1289
+
+What are states not of the fine-material sphere? States of the sense sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the fine-material sphere. ^1-1290
+
+What are states of the formless sphere? From the gods who have reached the base of infinite space below, as the boundary, up to and including the gods who have reached the base of neither perception nor non-perception above, the mind and mental factors in between that have their sphere here and are included here, of one who has entered a meditative attainment, or has been reborn there, or dwells happily in this life – these are states of the formless sphere. ^1-1291
+
+What are states not of the formless sphere? States of the sense sphere, states of the fine-material sphere, and states not included in the spheres of existence – these are states not of the formless sphere. ^1-1292
+
+What are states included in the spheres of existence? Wholesome, unwholesome, and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are states included in the spheres of existence. ^1-1293
+
+What are states not included in the spheres of existence? The paths, the fruits of the paths, and the unconditioned element – these are states not included in the spheres of existence. ^1-1294
+
+What are states that lead out? The four paths not included in the spheres of existence – these are states that lead out. ^1-1295
