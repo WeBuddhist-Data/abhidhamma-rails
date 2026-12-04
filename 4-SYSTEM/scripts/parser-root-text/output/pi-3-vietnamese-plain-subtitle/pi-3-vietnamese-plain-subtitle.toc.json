@@ -1,0 +1,579 @@
+{
+  "sections": [
+    {
+      "title": {
+        "vi": "Tạng Vi Diệu Pháp"
+      },
+      "span": {
+        "start": 60,
+        "end": 250794
+      },
+      "subsections": [
+        {
+          "title": {
+            "vi": "Thảo luận về các yếu tố"
+          },
+          "span": {
+            "start": 60,
+            "end": 250794
+          },
+          "subsections": [
+            {
+              "title": {
+                "vi": "Phần nêu đề mục"
+              },
+              "span": {
+                "start": 60,
+                "end": 1539
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Ma trận các phương pháp"
+                  },
+                  "span": {
+                    "start": 60,
+                    "end": 847
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Ma trận bên trong"
+                  },
+                  "span": {
+                    "start": 847,
+                    "end": 1329
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Ma trận lối vào các phương pháp"
+                  },
+                  "span": {
+                    "start": 1329,
+                    "end": 1444
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Ma trận các đặc tính"
+                  },
+                  "span": {
+                    "start": 1444,
+                    "end": 1465
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Ma trận bên ngoài"
+                  },
+                  "span": {
+                    "start": 1465,
+                    "end": 1539
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ nhất"
+              },
+              "span": {
+                "start": 1539,
+                "end": 50363
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về sự gộp vào và sự không gộp vào"
+                  },
+                  "span": {
+                    "start": 1539,
+                    "end": 50363
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các khối"
+                      },
+                      "span": {
+                        "start": 1539,
+                        "end": 6107
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các lĩnh vực nhận biết"
+                      },
+                      "span": {
+                        "start": 6107,
+                        "end": 8652
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các yếu tố"
+                      },
+                      "span": {
+                        "start": 8652,
+                        "end": 11427
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các sự thật"
+                      },
+                      "span": {
+                        "start": 11427,
+                        "end": 14379
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các năng lực"
+                      },
+                      "span": {
+                        "start": 14379,
+                        "end": 17613
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Sự sinh khởi tùy thuộc vào điều kiện và các mục khác"
+                      },
+                      "span": {
+                        "start": 17613,
+                        "end": 21495
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ ba"
+                      },
+                      "span": {
+                        "start": 21495,
+                        "end": 31540
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ đôi"
+                      },
+                      "span": {
+                        "start": 31540,
+                        "end": 50363
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ hai"
+              },
+              "span": {
+                "start": 50363,
+                "end": 54758
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều không được gộp vào dựa trên điều được gộp vào"
+                  },
+                  "span": {
+                    "start": 50363,
+                    "end": 54758
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ ba"
+              },
+              "span": {
+                "start": 54758,
+                "end": 65796
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều được gộp vào dựa trên điều không được gộp vào"
+                  },
+                  "span": {
+                    "start": 54758,
+                    "end": 65796
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ tư"
+              },
+              "span": {
+                "start": 65796,
+                "end": 71580
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều được gộp vào dựa trên điều được gộp vào"
+                  },
+                  "span": {
+                    "start": 65796,
+                    "end": 71580
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ năm"
+              },
+              "span": {
+                "start": 71580,
+                "end": 102532
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều không được gộp vào dựa trên điều không được gộp vào"
+                  },
+                  "span": {
+                    "start": 71580,
+                    "end": 102532
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Bộ ba"
+                      },
+                      "span": {
+                        "start": 83102,
+                        "end": 88641
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ đôi"
+                      },
+                      "span": {
+                        "start": 88641,
+                        "end": 102532
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ sáu"
+              },
+              "span": {
+                "start": 102532,
+                "end": 129848
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về sự gắn liền và sự không gắn liền"
+                  },
+                  "span": {
+                    "start": 102532,
+                    "end": 129848
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các khối"
+                      },
+                      "span": {
+                        "start": 102532,
+                        "end": 103451
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các lĩnh vực nhận biết"
+                      },
+                      "span": {
+                        "start": 103451,
+                        "end": 103984
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các yếu tố"
+                      },
+                      "span": {
+                        "start": 103984,
+                        "end": 104551
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các sự thật và các mục khác"
+                      },
+                      "span": {
+                        "start": 104551,
+                        "end": 112256
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ ba"
+                      },
+                      "span": {
+                        "start": 112256,
+                        "end": 119021
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ đôi"
+                      },
+                      "span": {
+                        "start": 119021,
+                        "end": 129848
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ bảy"
+              },
+              "span": {
+                "start": 129848,
+                "end": 134892
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều không gắn liền dựa trên điều gắn liền"
+                  },
+                  "span": {
+                    "start": 129848,
+                    "end": 134892
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ tám"
+              },
+              "span": {
+                "start": 134892,
+                "end": 136002
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều gắn liền dựa trên điều không gắn liền"
+                  },
+                  "span": {
+                    "start": 134892,
+                    "end": 136002
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ chín"
+              },
+              "span": {
+                "start": 136002,
+                "end": 149554
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều gắn liền dựa trên điều gắn liền"
+                  },
+                  "span": {
+                    "start": 136002,
+                    "end": 149554
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười"
+              },
+              "span": {
+                "start": 149554,
+                "end": 177420
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều không gắn liền dựa trên điều không gắn liền"
+                  },
+                  "span": {
+                    "start": 149554,
+                    "end": 177420
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Bộ ba"
+                      },
+                      "span": {
+                        "start": 157479,
+                        "end": 166058
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ đôi"
+                      },
+                      "span": {
+                        "start": 166058,
+                        "end": 177420
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười một"
+              },
+              "span": {
+                "start": 177420,
+                "end": 186264
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều gắn liền và điều không gắn liền dựa trên điều được gộp vào"
+                  },
+                  "span": {
+                    "start": 177420,
+                    "end": 186264
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười hai"
+              },
+              "span": {
+                "start": 186264,
+                "end": 199129
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều được gộp vào và điều không được gộp vào dựa trên điều gắn liền"
+                  },
+                  "span": {
+                    "start": 186264,
+                    "end": 199129
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười ba"
+              },
+              "span": {
+                "start": 199129,
+                "end": 215941
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều gắn liền và điều không gắn liền dựa trên điều không được gộp vào"
+                  },
+                  "span": {
+                    "start": 199129,
+                    "end": 215941
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười bốn"
+              },
+              "span": {
+                "start": 215941,
+                "end": 250794
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích đề mục về điều được gộp vào và điều không được gộp vào dựa trên điều không gắn liền"
+                  },
+                  "span": {
+                    "start": 215941,
+                    "end": 250794
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các khối và các mục khác"
+                      },
+                      "span": {
+                        "start": 215941,
+                        "end": 218066
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các sự thật và các mục khác"
+                      },
+                      "span": {
+                        "start": 218066,
+                        "end": 224378
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhóm bảy mục bắt đầu bằng sự tiếp xúc"
+                      },
+                      "span": {
+                        "start": 224378,
+                        "end": 225281
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ ba"
+                      },
+                      "span": {
+                        "start": 225281,
+                        "end": 235757
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bộ đôi"
+                      },
+                      "span": {
+                        "start": 235757,
+                        "end": 250794
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -348,3 +348,40 @@ pi-3-subtitle `yZKSuJ9O2pAfJD6Ljv17C`.
 **Open:** the Burmese text carries inline spelling-variant notes in roman Pāli,
 `[စာလုံးပေါင်းကွဲ (Sī., Syā.): …]`: 44 in pi-1, 64 in pi-2, 2 in pi-3. In the Hindi and Marathi copies
 such variants are durchens, outside the text; here they are part of the text and show in subtitles.
+
+## Tenth round: pi-1 to pi-3 Russian and Vietnamese subtitle copies (2026-12-04, 14:13–14:46)
+
+On the person's instruction (Tibetan pi-3 first if it exists, then Russian and Vietnamese). There is no
+Tibetan translation of pi-3 in the vault (`bo-Tibetan-Abhidhamma/` holds pi-1 and pi-2 only), so
+nothing was uploaded for it.
+
+Built from the AI track notes (`ru-Contemporary-Russian-Abhidhamma/pi-N-russian-plain.md`,
+`vi-Contemporary-Vietnamese-Abhidhamma/pi-N-vietnamese-plain.md`) with `build_subtitle_translation.py`
+against each book's subtitle root: no unit kept whole, every content piece aligned (only `^0`
+uncovered). Apart from the transclusion lines, which point at the subtitle root, the copies' text
+equals the track notes' text. The human Vietnamese translation (Tịnh Sự, `1-SOURCES/Translations/Vietnamese/`)
+was not used: the track notes record it as copyrighted, a reviewer reference only.
+
+| Note | Content | Segments | text_id | edition_id | toc_id |
+|------|---------|----------|---------|------------|--------|
+| `…/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain-subtitle.md` | 668,253 chars | 4,333 | `VpyQAhEiLv6YuugnUoqR2` | `tX8jPqaXa6DBoDEd9bELX` | `rmKPeGtAFUeY5tiR8BBCQ` |
+| `…/ru-Contemporary-Russian-Abhidhamma/pi-2-russian-plain-subtitle.md` | 1,097,612 chars | 6,746 | `trNIVRf4tIPYNTfcVwdF5` | `gimjgHakWRoD14kb7e1Ip` | `9LfiMWyExDQ5qdz3LT0em` |
+| `…/ru-Contemporary-Russian-Abhidhamma/pi-3-russian-plain-subtitle.md` | 217,472 chars | 1,423 | `HDfsfJdVhYqeTNiXM7z3A` | `Y3mvyTy4WXCF5KkV4IBW1` | `KK0XAHJQ0EKUGefigkkE7` |
+| `…/vi-Contemporary-Vietnamese-Abhidhamma/pi-1-vietnamese-plain-subtitle.md` | 641,496 chars | 4,333 | `UDluQvuJXywkkD8vVlHFZ` | `9nKemQXBzgOpro8uAKZSN` | `bCDctujpYPdM3ohQpBrby` |
+| `…/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain-subtitle.md` | 1,113,466 chars | 6,746 | `Mkw7v1Um0YQ4TFIdE0Zg0` | `AR9oiZ3kTyXi60exNb3fJ` | `WsWxkMR5y6QjCch7fL38I` |
+| `…/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md` | 250,794 chars | 1,423 | `wdEX9tshNqnBxYdFQS5av` | `81c3ZSiNUXM7j5hWaUxn5` | `3HMAyUxXhVCXhtbg6KcUU` |
+
+Aligned to pi-1-subtitle `3HVgyHTqmKI7lKjECtbsh`, pi-2-subtitle `7r4F04nq476FNYalLJO9e` and
+pi-3-subtitle `yZKSuJ9O2pAfJD6Ljv17C`; pair counts read back: 4,333, 6,746 and 1,423 each.
+
+- **pi-3 (both):** all requests returned normally.
+- **pi-1 (both):** alignment PUT returned 504, not resent; all 4,333 pairs seen about two minutes later.
+- **pi-2 (both):** edition POST returned 504, not resent; each edition appeared about two minutes later,
+  was identical to the note (content, references, spans and types) and only then recorded. Alignment
+  PUT returned 504, not resent; all 6,746 pairs seen within about seven minutes.
+- `translation verify --env prod`: all six `ok`, no flags. On prod the texts have language `ru` and `vi`.
+
+**Open:** like the Burmese copies, the text carries inline variant notes in roman Pāli
+(`[вариант написания (Syā.): …]` / `[вариант чтения …]`, `[khác chính tả (Syā.): …]` / `[dị bản …]`):
+Russian 65 / 108 / 4 and Vietnamese 64 / 106 / 9 in pi-1 / pi-2 / pi-3. They show in subtitles; the
+decision on Burmese (durchens and/or footnotes) applies here too.
