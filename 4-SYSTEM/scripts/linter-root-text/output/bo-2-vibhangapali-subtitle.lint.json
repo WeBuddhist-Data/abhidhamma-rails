@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/bo-Tibetan-Abhidhamma/bo-2-vibhangapali-subtitle.md",
+  "validated_at": "2026-12-04T02:34:00.176380+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-2-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "toc: 430 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "རྣམ་པར་དབྱེ་བ། (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": "T44X59xi9Yb2Yyw4IPmLJ",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

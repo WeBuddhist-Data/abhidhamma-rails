@@ -6,10 +6,18 @@ file_type: translation
 lang_tag: bo
 verse_id_format: book-verse
 root_text: 1-SOURCES/Text/pi-2-subtitle.md
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
 source_description: "AI draft translation from the Pali by Claude, not human-reviewed. Assembled with 0-INBOX/temp/pipeline/pi-2-tibetan/build.py."
 segment_id_coverage: 7176 of 7176
 status: draft
 alignment: "block-aligned to 1-SOURCES/Text/pi-2-subtitle.md: each text block carries the root block ID and is preceded by a transclusion of the root block; headings carry the root heading ID with no transclusion"
+translation_of: T44X59xi9Yb2Yyw4IPmLJ
+text_id: 98aXcDV0nDzcy2DjJm77D
+edition_id: oZ0goIXJtPctH5cFu9End
+toc_id: x9goy2bs8LuBD1vhDNZk4
 ---
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^T-1]]

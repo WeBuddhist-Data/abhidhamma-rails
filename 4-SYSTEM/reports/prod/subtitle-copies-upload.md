@@ -227,3 +227,34 @@ The tool wrote all three ids into the note's frontmatter and the prod ledger.
 ### Verify afterwards
 
 `translation verify --env prod`: `ok`, no flags.
+
+## Sixth round: pi-2 Tibetan subtitle copy (2026-12-04, 07:53–08:05)
+
+Sent straight to prod on the person's instruction ("Yes, upload pi-2 Tibetan", following the pi-1
+Tibetan upload); not uploaded to testing first. The note is an AI draft that nobody has reviewed
+(see its `source_description`). The same four frontmatter fields as for pi-1 Tibetan were added:
+`translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]`, `category_id: MZUUxphQ0yFwLBon3Vng8`,
+`license: public`, `source: https://webuddhist.com`.
+
+Tool: `library.py translation push --env prod --only text,edition,toc,alignment --yes --confirm prod`.
+Aligned to pi-2-subtitle's edition `7r4F04nq476FNYalLJO9e`.
+
+| Note | Language | Content | Segments | text_id | edition_id | toc_id |
+|------|----------|---------|----------|---------|------------|--------|
+| `3-TRANSFORMATIONS/Translations/bo-Tibetan-Abhidhamma/bo-2-vibhangapali-subtitle.md` | Tibetan | 933,848 chars | 6,746 | `98aXcDV0nDzcy2DjJm77D` | `oZ0goIXJtPctH5cFu9End` | `x9goy2bs8LuBD1vhDNZk4` |
+
+### What happened
+
+- **The edition POST returned `504 Gateway Time-out`.** It was not resent. The edition appeared at
+  07:56:23 and was compared read-only with the parser output: 933,848/933,848 chars, 6,746/6,746
+  segments, content, references, line spans and types all identical. Only then was its edition_id
+  recorded in the prod ledger and the note's frontmatter (the tool's own writers), and the table of
+  contents and alignment sent.
+- **The alignment PUT returned 504** at about 07:58. It was not resent. Polled read-only once a
+  minute: 0 pairs until 08:02:31, all 6,746 pairs at 08:03:59.
+- `aligned_to_edition_id` is not recorded (the PUT did not return normally); `verify` compares the
+  live pairs with the note.
+
+### Verify afterwards
+
+`translation verify --env prod`: `ok`, no flags.
