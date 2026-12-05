@@ -21,6 +21,9 @@ segment_ids: "^T-1 … ^2-1044 (1543 blocks, matching the source)"
 generated: 2026-12-05
 status: draft
 translation_of: T44X59xi9Yb2Yyw4IPmLJ
+text_id: nZbGFmbmdPkv9ajD8yVJS
+edition_id: wSmYTgesRGQNc2rafE6Ii
+toc_id: MMlY9U7IkOr8CePYtO7VM
 ---
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^T-1]]

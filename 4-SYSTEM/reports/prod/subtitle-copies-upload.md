@@ -385,3 +385,43 @@ pi-3-subtitle `yZKSuJ9O2pAfJD6Ljv17C`; pair counts read back: 4,333, 6,746 and 1
 (`[вариант написания (Syā.): …]` / `[вариант чтения …]`, `[khác chính tả (Syā.): …]` / `[dị bản …]`):
 Russian 65 / 108 / 4 and Vietnamese 64 / 106 / 9 in pi-1 / pi-2 / pi-3. They show in subtitles; the
 decision on Burmese (durchens and/or footnotes) applies here too.
+
+## Bengali language added to prod (2026-12-05, about 10:20)
+
+On the person's instruction ("add bn to the languages list and upload", then "Yes, prod"):
+`POST /v2/languages {"code": "bn", "name": "bengali"}` on prod returned
+`{"code": "bn", "name": "bengali"}`; the list now has 18 languages. The linter's cached list
+`4-SYSTEM/scripts/linter-root-text/languages.py` was rewritten with `constants._write_languages_file`
+from the live prod list, read with the prod key: the only change is `bn` / `bengali` and the timestamp.
+The key in `WEBUDDHIST_API_KEY` is rejected by prod (401); `LIBRARY_PROD_API_KEY` was passed to the
+tool as `PROD_API_KEY`.
+
+## Eleventh round: pi-1 to pi-3 Bengali subtitle copies (2026-12-05, 10:20–10:50)
+
+Same approval. Built from the Bengali track notes
+(`bn-Contemporary-Bengali-Abhidhamma/pi-N-bengali-plain.md`, Gemini 4 Carbon, term-locked, TPS passage
+as reference-only context with a copy guard) with `build_subtitle_translation.py` against each book's
+subtitle root: no unit kept whole, every content piece aligned (only `^0` uncovered). The copyrighted
+TPS Bengali translation (`1-SOURCES/Translations/Bengali/`) was not uploaded.
+
+Tool: `library.py translation push --env prod --only text,edition,toc,alignment --yes --confirm prod`.
+
+| Note | Content | Segments | text_id | edition_id | toc_id |
+|------|---------|----------|---------|------------|--------|
+| `…/bn-Contemporary-Bengali-Abhidhamma/pi-1-bengali-plain-subtitle.md` | 425,396 chars | 4,333 | `rBj9WvFKpUDVIzXDrjZZe` | `rj1cW7F19ISVvSun0Ks15` | `rI6aqLQc5Sli72TbMRowX` |
+| `…/bn-Contemporary-Bengali-Abhidhamma/pi-2-bengali-plain-subtitle.md` | 721,786 chars | 6,746 | `nZbGFmbmdPkv9ajD8yVJS` | `wSmYTgesRGQNc2rafE6Ii` | `MMlY9U7IkOr8CePYtO7VM` |
+| `…/bn-Contemporary-Bengali-Abhidhamma/pi-3-bengali-plain-subtitle.md` | 154,896 chars | 1,423 | `EHI9hfAX7KKh0qm53fZrt` | `TSBpGGjcMrVB66npHKcYb` | `gKUQsynHk5DWLOWLFRDcT` |
+
+Aligned to pi-1-subtitle `3HVgyHTqmKI7lKjECtbsh`, pi-2-subtitle `7r4F04nq476FNYalLJO9e` and
+pi-3-subtitle `yZKSuJ9O2pAfJD6Ljv17C`; pair counts read back: 4,333, 6,746 and 1,423.
+
+- **pi-3:** all requests returned normally.
+- **pi-1:** alignment PUT returned 504, not resent; all 4,333 pairs seen at 10:27:57.
+- **pi-2:** edition POST returned 504, not resent; the edition appeared at 10:27:56, was identical to the
+  note (content, 6,746 references, line spans and types) and, with the person's OK ("Yes, finish
+  pi-2"), was recorded with the tool's own frontmatter and ledger writers. Then
+  `push --only toc,alignment --yes --confirm prod`: table of contents sent; alignment PUT returned 504,
+  not resent; all 6,746 pairs seen at 10:48:36.
+- pi-1 and pi-2 have no `aligned_to_edition_id` in the frontmatter (the tool writes it only when the
+  PUT itself returns); the alignments are on prod.
+- `translation verify --env prod`: all three `ok`, no flags. On prod the texts have language `bn`.
