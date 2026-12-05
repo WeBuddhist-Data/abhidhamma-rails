@@ -7,7 +7,7 @@ verses: "832–849"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Khuddakavatthuvibhaṅgo
   - Ekakamātikādi (Khuddaka)
@@ -194,125 +194,51 @@ Ekakaniddese jātigottārogyayobbanādīni nissāya ‘ahaṃ evarūpo, avasesā
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1826]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1831]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-### Analysis of the Minor Topics ^2-17-0
+(1) Intoxication with birth; (2) intoxication with clan; (3) intoxication with health; (4) intoxication with youth; (5) intoxication with life; (6) intoxication with gain; (7) intoxication with honour; (8) intoxication with respect; (9) intoxication with being put first; (10) intoxication with followers; (11) intoxication with wealth; (12) intoxication with beauty; (13) intoxication with learning; (14) intoxication with ready understanding; (15) intoxication with seniority; (16) intoxication with being an alms-goer; (17) intoxication with not being despised; (18) intoxication with deportment; (19) intoxication with spiritual power; (20) intoxication with fame; (21) intoxication with moral discipline; (22) intoxication with jhāna; (23) intoxication with craft; (24) intoxication with height; (25) intoxication with build; (26) intoxication with figure; (27) intoxication with completeness; (28) intoxication; (29) heedlessness; (30) obstinacy; (31) contentiousness; (32) wanting ever more; (33) wanting a lot; (34) having bad wishes; (35) affectation; (36) greediness for more; (37) frivolity; (38) discordant conduct; (39) discontent; (40) listlessness; (41) stretching oneself; (42) drowsiness after a meal; (43) sluggishness of mind; (44) trickery; (45) wheedling; (46) hinting; (47) running others down; (48) seeking gain with gain; (49) the conceit "I am better"; (50) the conceit "I am equal"; (51) the conceit "I am inferior"; (52) the conceit "I am better" in one who is better; (53) the conceit "I am equal" in one who is better; (54) the conceit "I am inferior" in one who is better; (55) the conceit "I am better" in one who is equal; (56) the conceit "I am equal" in one who is equal; (57) the conceit "I am inferior" in one who is equal; (58) the conceit "I am better" in one who is inferior; (59) the conceit "I am equal" in one who is inferior; (60) the conceit "I am inferior" in one who is inferior; (61) conceit; (62) excessive conceit; (63) conceit upon conceit; (64) self-belittling conceit; (65) overestimating conceit; (66) the conceit "I am"; (67) wrong conceit; (68) the thought of relatives; (69) the thought of the home country; (70) the thought of immortality; (71) the thought connected with sympathy for others; (72) the thought connected with gain, honour, and renown; (73) the thought connected with not being despised.
+Ones. ^2-832
 
-#### The Matrix of Ones ^2-17-1-0
+(1) Anger and resentment; (2) belittling and domineering; (3) envy and stinginess; (4) deceit and craftiness; (5) ignorance and craving for becoming; (6) the view of becoming and the view of non-becoming; (7) the eternalist view and the annihilationist view; (8) the view that there is an end and the view that there is no end; (9) the view concerning the past and the view concerning the future; (10) shamelessness and fearlessness of wrongdoing; (11) being hard to correct and having bad friends; (12) lack of straightforwardness and lack of mildness; (13) lack of patience and lack of gentleness; (14) lack of courtesy and lack of hospitality; (15) failure to guard the doors of the faculties and not knowing moderation in eating; (16) forgetfulness and lack of clear awareness; (17) failure in moral discipline and failure in view; (18) the internal fetter and the external fetter.
+Pairs. ^2-833
 
-![[1-SOURCES/Text/pi-2.md#^2-832]]
+(1) Three unwholesome roots; (2) three unwholesome thoughts; (3) three unwholesome perceptions; (4) three unwholesome elements; (5) three kinds of misconduct; (6) three taints; (7) three fetters; (8) three kinds of craving; (9) another three kinds of craving; (10) another three kinds of craving; (11) three quests; (12) three modes of conceit; (13) three fears; (14) three kinds of darkness; (15) three sectarian grounds; (16) three impediments; (17) three blemishes; (18) three stains; (19) three kinds of unfairness; (20) another three kinds of unfairness; (21) three fires; (22) three impurities; (23) another three impurities; (24) the view of enjoyment, the view of self, and wrong view; (25) discontent, harming, and unrighteous conduct; (26) being hard to correct, having bad friends, and the perception of diversity; (27) restlessness, laziness, and heedlessness; (28) lack of contentment, lack of clear awareness, and wanting a lot; (29) shamelessness, fearlessness of wrongdoing, and heedlessness; (30) disregard, being hard to correct, and having bad friends; (31) lack of faith, being ungenerous, and laziness; (32) restlessness, lack of restraint, and immorality; (33) not wishing to see the noble ones, not wishing to hear the good teaching, and a fault-finding mind; (34) forgetfulness, lack of clear awareness, and distraction of mind; (35) unwise attention, associating with the wrong path, and sluggishness of mind.
+Triads. ^2-834
 
-(1) Intoxication with birth (2) intoxication with clan (3) intoxication with health (4) intoxication with youth (5) intoxication with life (6) intoxication with gain (7) intoxication with honour (8) intoxication with respect (9) intoxication with being put first (10) intoxication with one's following (11) intoxication with wealth (12) intoxication with beauty (13) intoxication with learning (14) intoxication with quick understanding (15) intoxication with seniority (16) intoxication with being an alms-goer (17) intoxication with not being despised (18) intoxication with deportment (19) intoxication with success (20) intoxication with fame (21) intoxication with virtue (22) intoxication with meditative absorption (23) intoxication with craft (24) intoxication with height (25) intoxication with build (26) intoxication with figure (27) intoxication with completeness (28) intoxication (29) heedlessness (30) obstinacy (31) contentiousness (32) excessive desire (33) great desire (34) evil desire (35) affectation (36) greediness (37) frivolity (38) discordant behaviour (39) discontent (40) sloth (41) stretching oneself (42) drowsiness after meals (43) sluggishness of mind (44) trickery (45) wheedling talk (46) hinting (47) belittling (48) chasing gain with gain (49) the conceit "I am better" (50) the conceit "I am equal" (51) the conceit "I am worse" (52) the conceit of one who is better, "I am better" (53) the conceit of one who is better, "I am equal" (54) the conceit of one who is better, "I am worse" (55) the conceit of one who is equal, "I am better" (56) the conceit of one who is equal, "I am equal" (57) the conceit of one who is equal, "I am worse" (58) the conceit of one who is worse, "I am better" (59) the conceit of one who is worse, "I am equal" (60) the conceit of one who is worse, "I am worse" (61) conceit (62) exaggerated conceit (63) conceit beyond conceit (64) self-belittling conceit (65) over-estimating conceit (66) the conceit "I am" (67) wrong conceit (68) thoughts about relatives (69) thoughts about one's home country (70) thoughts about not dying (71) thought connected with sympathy for others (72) thought connected with gain, honour, and renown (73) thought connected with not being despised
-The Ones. ^2-832
+(1) Four taints; (2) four knots; (3) four floods; (4) four yokes; (5) four kinds of clinging; (6) four arisings of craving; (7) four ways of going the wrong course; (8) four upside-down ways; (9) four ignoble ways of speech; (10) another four ignoble ways of speech; (11) four kinds of misconduct; (12) another four kinds of misconduct; (13) four fears; (14) another four fears; (15) four views.
+Fours. ^2-835
 
-##### The Matrix of Twos ^2-17-1-1-0
+(1) Five lower fetters; (2) five higher fetters; (3) five kinds of stinginess; (4) five attachments; (5) five darts; (6) five kinds of barrenness of mind; (7) five bonds of the mind; (8) five hindrances; (9) five actions with immediate result; (10) five views; (11) five hostilities; (12) five losses; (13) five dangers of lack of patience; (14) five fears; (15) five doctrines of Nibbāna in this very life.
+Fives. ^2-836
 
-![[1-SOURCES/Text/pi-2.md#^2-833]]
+(1) Six roots of dispute; (2) six kinds of desire and lust; (3) six grounds of opposition; (4) six groups of craving; (5) six kinds of disrespect; (6) six states that lead to decline; (7) another six states that lead to decline; (8) six explorations with joy; (9) six explorations with displeasure; (10) six explorations with equanimity; (11) six kinds of joy connected with the household life; (12) six kinds of displeasure connected with the household life; (13) six kinds of equanimity connected with the household life; (14) six views.
+Sixes. ^2-837
 
-(1) Anger and resentment (2) contempt and domineering (3) envy and stinginess (4) deceit and treachery (5) ignorance and craving for existence (6) the view of existence and the view of non-existence (7) the eternalist view and the annihilationist view (8) the view that things are finite and the view that things are infinite (9) speculation about the past and speculation about the future (10) shamelessness and lack of moral dread (11) being hard to correct and evil friendship (12) crookedness and harshness (13) impatience and immoderation (14) rough speech and lack of hospitality (15) not guarding the doors of the faculties and not knowing moderation in food (16) forgetfulness and lack of clear comprehension (17) failure in virtue and failure in view (18) the internal fetter and the external fetter
-The Twos. ^2-833
+(1) Seven underlying tendencies; (2) seven fetters; (3) seven obsessions; (4) seven bad qualities; (5) seven kinds of misconduct; (6) seven conceits; (7) seven views.
+Sevens. ^2-838
 
-##### The Matrix of Threes ^2-17-1-2-0
+(1) Eight bases of defilement; (2) eight grounds of laziness; (3) the mind's being struck by the eight conditions of the world; (4) eight ignoble ways of speech; (5) eight kinds of wrongness; (6) eight faults of a person; (7) eight doctrines of a non-percipient self; (8) eight doctrines of a neither percipient nor non-percipient self.
+Eights. ^2-839
 
-![[1-SOURCES/Text/pi-2.md#^2-834]]
+(1) Nine grounds of annoyance; (2) nine stains of a person; (3) nine kinds of conceit; (4) nine states rooted in craving; (5) nine stirrings; (6) nine imaginings; (7) nine waverings; (8) nine proliferations; (9) nine constructions.
+Nines. ^2-840
 
-(1) The three unwholesome roots (2) the three unwholesome thoughts (3) the three unwholesome perceptions (4) the three unwholesome elements (5) the three kinds of misconduct (6) the three mental taints (7) the three fetters (8) the three cravings (9) another three cravings (10) yet another three cravings (11) the three quests (12) the three modes of self-ranking (13) the three fears (14) the three darknesses (15) the three sectarian grounds (16) the three impediments (17) the three blemishes (18) the three stains (19) the three unevennesses (20) another three unevennesses (21) the three fires (22) the three corruptions (23) another three corruptions (24) the view of enjoyment, the view of self, wrong view (25) discontent, cruelty, unrighteous conduct (26) being hard to correct, evil friendship, perception of diversity (27) restlessness, laziness, heedlessness (28) discontentment, lack of clear comprehension, great desire (29) shamelessness, lack of moral dread, heedlessness (30) disrespect, being hard to correct, evil friendship (31) lack of confidence, uncharitableness, laziness (32) restlessness, non-restraint, bad conduct (33) not wishing to see the noble ones, not wishing to hear the good teaching, a fault-finding mind (34) forgetfulness, lack of clear comprehension, distraction of mind (35) unwise attention, following the wrong path, sluggishness of mind
-The Threes. ^2-834
+(1) Ten bases of defilement; (2) ten grounds of annoyance; (3) ten pathways of unwholesome action; (4) ten fetters; (5) ten kinds of wrongness; (6) wrong view with ten grounds; (7) the view with ten grounds that holds to an extreme.
+Tens. ^2-841
 
-##### The Matrix of Fours ^2-17-1-3-0
+Eighteen courses of craving concerning the internal, eighteen courses of craving concerning the external; gathered together and summed up as one, they are thirty-six courses of craving. Thus there are thirty-six past courses of craving, thirty-six future courses of craving, and thirty-six present courses of craving; gathered together and summed up as one, they are a hundred and eight courses of craving. And there are the sixty-two kinds of wrong view spoken of by the Blessed One in the exposition called the Supreme Net.
+Matrix. ^2-842
 
-![[1-SOURCES/Text/pi-2.md#^2-835]]
+Therein, what is intoxication with birth? On account of birth, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "intoxication with birth". ^2-843
 
-(1) The four mental taints (2) the four ties (3) the four floods (4) the four yokes (5) the four kinds of clinging (6) the four arisings of craving (7) the four ways of going astray (8) the four distortions (9) the four ignoble ways of speech (10) another four ignoble ways of speech (11) the four kinds of misconduct (12) another four kinds of misconduct (13) the four fears (14) another four fears (15) the four views
-The Fours. ^2-835
+Therein, what is intoxication with clan? On account of clan …pe… on account of health …pe… on account of youth …pe… on account of life …pe… on account of gain …pe… on account of honour …pe… on account of respect …pe… on account of being put first …pe… on account of followers …pe… on account of wealth …pe… on account of beauty …pe… on account of learning …pe… on account of ready understanding …pe… on account of seniority …pe… on account of being an alms-goer …pe… on account of not being despised …pe… on account of deportment …pe… on account of spiritual power …pe… on account of fame …pe… on account of moral discipline …pe… on account of jhāna …pe… on account of craft …pe… on account of height …pe… on account of build …pe… on account of figure …pe… on account of completeness, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "intoxication with completeness". ^2-844
 
-##### The Matrix of Fives ^2-17-1-4-0
+Therein, what is intoxication? Whatever is intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "intoxication". ^2-845
 
-![[1-SOURCES/Text/pi-2.md#^2-836]]
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; or, in the development of wholesome states, not acting carefully, not acting persistently, acting with interruptions, sluggish conduct, putting down desire, putting down the burden, lack of practice, lack of development, lack of repeated practice, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of being heedless – this is called "heedlessness". ^2-846
 
-(1) The five lower fetters (2) the five higher fetters (3) the five kinds of stinginess (4) the five attachments (5) the five darts (6) the five barrennesses of mind (7) the five bondages of mind (8) the five hindrances (9) the five actions with immediate result (10) the five views (11) the five hostilities (12) the five losses (13) the five dangers of impatience (14) the five fears (15) the five doctrines of Nibbāna in this very life
-The Fives. ^2-836
+Therein, what is obstinacy? Whatever is obstinacy, being obstinate, the state of being obstinate, toughness, roughness, an unbending mind, lack of pliancy – this is called "obstinacy". ^2-847
 
-##### The Matrix of Sixes ^2-17-1-5-0
+Therein, what is contentiousness? Whatever is contentiousness, counter-contentiousness, being contentious, being counter-contentious, the state of being counter-contentious – this is called "contentiousness". ^2-848
 
-![[1-SOURCES/Text/pi-2.md#^2-837]]
-
-(1) The six roots of dispute (2) the six desires-and-lusts (3) the six grounds of opposition (4) the six classes of craving (5) the six kinds of disrespect (6) the six things that lead to decline (7) another six things that lead to decline (8) the six explorations with joy (9) the six explorations with grief (10) the six explorations with equanimity (11) the six kinds of household joy (12) the six kinds of household grief (13) the six kinds of household equanimity (14) the six views
-The Sixes. ^2-837
-
-##### The Matrix of Sevens ^2-17-1-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-838]]
-
-(1) The seven underlying tendencies (2) the seven fetters (3) the seven obsessions (4) the seven bad qualities (5) the seven kinds of misconduct (6) the seven conceits (7) the seven views
-The Sevens. ^2-838
-
-##### The Matrix of Eights ^2-17-1-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-839]]
-
-(1) The eight grounds of defilement (2) the eight grounds of laziness (3) the mind's resistance to the eight worldly conditions (4) the eight ignoble ways of speech (5) the eight wrongnesses (6) the eight faults of a person (7) the eight doctrines of the non-percipient (8) the eight doctrines of the neither-percipient-nor-non-percipient
-The Eights. ^2-839
-
-##### The Matrix of Nines ^2-17-1-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-840]]
-
-(1) The nine grounds of resentment (2) the nine stains of a person (3) the nine kinds of conceit (4) the nine things rooted in craving (5) the nine agitations (6) the nine imaginings (7) the nine waverings (8) the nine proliferations (9) the nine constructions
-The Nines. ^2-840
-
-##### The Matrix of Tens ^2-17-1-9-0
-
-![[1-SOURCES/Text/pi-2.md#^2-841]]
-
-(1) The ten grounds of defilement (2) the ten grounds of resentment (3) the ten courses of unwholesome action (4) the ten fetters (5) the ten wrongnesses (6) the wrong view with ten grounds (7) the extremist view with ten grounds
-The Tens. ^2-841
-
-![[1-SOURCES/Text/pi-2.md#^2-842]]
-
-There are eighteen wanderings of craving concerning what is internal and eighteen wanderings of craving concerning what is external; gathering them together and summing them up, there are thirty-six wanderings of craving. So there are thirty-six past wanderings of craving, thirty-six future wanderings of craving, and thirty-six present wanderings of craving; gathering them together and summing them up, there are one hundred and eight wanderings of craving. And there are the sixty-two grounds of views spoken of by the Blessed One in the exposition of the Brahmajāla.
-The Matrix. ^2-842
-
-#### The Exposition of the Ones ^2-17-2-0
-
-##### (1) Intoxication with birth ^2-17-2-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-843]]
-
-Therein, what is intoxication with birth? On account of birth: the intoxication, being intoxicated, state of intoxication; the conceit, conceiving, state of conceiving; the loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "intoxication with birth". ^2-843
-
-##### (2-27) Intoxication with clan and the rest ^2-17-2-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-844]]
-
-Therein, what is intoxication with clan? On account of clan… on account of health… on account of youth… on account of life… on account of gain… on account of honour… on account of respect… on account of being put first… on account of one's following… on account of wealth… on account of beauty… on account of learning… on account of quick understanding… on account of seniority… on account of being an alms-goer… on account of not being despised… on account of deportment… on account of success… on account of fame… on account of virtue… on account of meditative absorption… on account of craft… on account of height… on account of build… on account of figure… on account of completeness: the intoxication, being intoxicated, state of intoxication; the conceit, conceiving, state of conceiving; the loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "intoxication with completeness". ^2-844
-
-##### (28) Intoxication ^2-17-2-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-845]]
-
-Therein, what is intoxication? The intoxication, being intoxicated, state of intoxication; the conceit, conceiving, state of conceiving; the loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "intoxication". ^2-845
-
-##### (29) Heedlessness ^2-17-2-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-846]]
-
-Therein, what is heedlessness? Letting the mind loose in bodily misconduct, verbal misconduct, mental misconduct, or the five strands of sense pleasure, and repeatedly letting it loose; acting without respect for the development of wholesome things, acting without perseverance, acting inconstantly, sluggish behaviour, putting down desire, putting down the responsibility, non-practice, non-development, non-cultivation, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of heedlessness — this is called "heedlessness". ^2-846
-
-##### (30) Obstinacy ^2-17-2-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-847]]
-
-Therein, what is obstinacy? The obstinacy, being obstinate, state of obstinacy; hardness, harshness, rigidity of mind, unpliability — this is called "obstinacy". ^2-847
-
-##### (31) Contentiousness ^2-17-2-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-848]]
-
-Therein, what is contentiousness? The contentiousness, counter-contentiousness, being contentious, being counter-contentious, the state of counter-contentiousness — this is called "contentiousness". ^2-848
-
-##### (32) Excessive desire ^2-17-2-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-849]]
-
-Therein, what is excessive desire? The wanting of more by one discontented with whatever robes, alms-food, dwelling place, and medicinal supports for the sick he has, or with the five strands of sense pleasure; whatever desire of this kind there is, being desirous, excessive desire, lust, passion, passion of the mind — this is called "excessive desire". ^2-849
+Therein, what is wanting ever more? In one who is discontented with whatever robes, alms-food, lodging, and medicine and requisites for the sick there are, or with the five strands of sensual pleasure, the wish for more; whatever wanting of this kind there is, being given to wanting, wanting ever more, lust, passion, passion of mind – this is called "wanting ever more". ^2-849

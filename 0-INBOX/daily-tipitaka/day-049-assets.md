@@ -114,39 +114,72 @@ Tikaniddese rūpaṃ tividhasaṅgahena vibhajiyati — ajjhattikadukaṃ sesehi
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The sound sense-base...pe... edible food - this is that external matter that is not the visible form sense-base. ^1-815
-The eye sense-base...pe... the body sense-base - this is that internal matter that is not the tangible sense-base. ^1-816
-The earth element...pe... the tangible element - this is that external tangible sense-base matter. ^1-817
-The visible form sense-base...pe... edible food - this is that external matter that is not the tangible sense-base. ^1-818
-The visible form sense-base...pe... edible food - this is that external matter that is not the eye element. ^1-819
-The eye sense-base - this is that internal eye element matter. ^1-820
-The ear-base...body-base – this is that internal matter that is not the eye-element. ^1-821
-The visible-form-base...edible food – this is that external matter that is not the body-element. ^1-822
-The body-base – this is that internal matter that is the body-element. ^1-823
-The eye-base...tongue-base – this is that internal matter that is not the body-element. ^1-824
-The eye-base...body-base – this is that internal matter that is not the visible-form-element. ^1-825
-The visible-form-base – this is that external matter that is the visible-form-element. ^1-826
-The sound-base...edible food – this is that external matter that is not the visible-form-element. ^1-827
-The eye-base...body-base – this is that internal matter that is not the tangible-element. ^1-828
-The tangible-base – this is that external matter that is the tangible-element. ^1-829
-The visible-form-base...edible food – this is that external matter that is not the tangible-element. ^1-830
-What is that material form which is external and not the eye-faculty? Visible form…pe… edible food – this is that material form which is external and not the eye-faculty. ^1-831
-What is that material form which is internal and is the eye-faculty? That eye, which is the sensitive matter derived from the four great primary elements…pe… – this is that material form which is internal and is the eye-faculty. ^1-832
-What is that material form which is internal and not the eye-faculty? The ear-base…pe… the body-base – this is that material form which is internal and not the eye-faculty. ^1-833
-What is that material form which is external and not the ear-faculty…pe… not the nose-faculty…pe… not the tongue-faculty…pe… not the body-faculty? Visible form…pe… edible food – this is that material form which is external and not the body-faculty. ^1-834
-What is that material form which is internal and is the body-faculty? That body, which is the sensitive matter derived from the four great primary elements…pe… – this is that material form which is internal and is the body-faculty. ^1-835
-What is that material form which is internal and not the body-faculty? The eye-base…pe… the tongue-base – this is that material form which is internal and not the body-faculty. ^1-836
-What is that material form which is internal and not the female-faculty? The eye-base…pe… the body-base – this is that material form which is internal and not the female-faculty. ^1-837
-What is that material form which is external and is the female-faculty? That which is the woman's female characteristic, female sign, female form, female appearance, femaleness, female state – this is that material form which is external and is the female-faculty. ^1-838
-What is that material form which is external and not the female-faculty? Visible form…pe… edible food – this is that material form which is external and not the female-faculty. ^1-839
-What is that material form which is internal and not the male-faculty? The eye-base…pe… the body-base – this is that material form which is internal and not the male-faculty. ^1-840
-What is that external material phenomenon which is the masculinity faculty? That which is a man's male characteristic, male sign, male feature, male appearance, masculinity, male nature – this is that external material phenomenon which is the masculinity faculty. ^1-841
-edible food – this is that external material phenomenon which is not the masculinity faculty. ^1-842
-the body base – this is that internal material phenomenon which is not the life faculty. ^1-843
-What is that external material phenomenon which is the life faculty? That which is the life, duration, maintenance, sustenance, activity, functioning, preservation, and vitality of those material phenomena, the life faculty – this is that external material phenomenon which is the life faculty. ^1-844
-edible food – this is that external material phenomenon which is not the life faculty. ^1-845
-the body base – this is that internal material phenomenon which is not bodily intimation. ^1-846
-What is that external material phenomenon which is bodily intimation? That which is the body's stiffening, firm stiffening, state of being firmly stiffened, intimation, making known, or state of being made known, arising from a wholesome, unwholesome, or indeterminate consciousness, when advancing, retreating, looking, observing, bending, or stretching – this is that external material phenomenon which is bodily intimation. ^1-847
-edible food – this is that external material phenomenon which is not bodily intimation. ^1-848
+What is the material form that is external and is not the visible-form base? The sound base …pe… edible food – this is the material form that is external and is not the visible-form base. ^1-815
+
+What is the material form that is internal and is not the sound base …pe… not the smell base …pe… not the taste base …pe… not the tangible base? The eye base …pe… the body base – this is the material form that is internal and is not the tangible base. ^1-816
+
+What is the material form that is external and is the tangible base? The earth element …pe… this is the tangible element – this is the material form that is external and is the tangible base. ^1-817
+
+What is the material form that is external and is not the tangible base? The visible-form base …pe… edible food – this is the material form that is external and is not the tangible base. ^1-818
+
+What is the material form that is external and is not the eye element? The visible-form base …pe… edible food – this is the material form that is external and is not the eye element. ^1-819
+
+What is the material form that is internal and is the eye element? The eye base – this is the material form that is internal and is the eye element. ^1-820
+
+What is the material form that is internal and is not the eye element? The ear base …pe… the body base – this is the material form that is internal and is not the eye element. ^1-821
+
+What is the material form that is external and is not the ear element …pe… not the nose element …pe… not the tongue element …pe… not the body element? The visible-form base …pe… edible food – this is the material form that is external and is not the body element. ^1-822
+
+What is the material form that is internal and is the body element? The body base – this is the material form that is internal and is the body element. ^1-823
+
+What is the material form that is internal and is not the body element? The eye base …pe… the tongue base – this is the material form that is internal and is not the body element. ^1-824
+
+What is the material form that is internal and is not the visible-form element? The eye base …pe… the body base – this is the material form that is internal and is not the visible-form element. ^1-825
+
+What is the material form that is external and is the visible-form element? The visible-form base – this is the material form that is external and is the visible-form element. ^1-826
+
+What is the material form that is external and is not the visible-form element? The sound base …pe… edible food – this is the material form that is external and is not the visible-form element. ^1-827
+
+What is the material form that is internal and is not the sound element …pe… not the smell element …pe… not the taste element …pe… not the tangible element? The eye base …pe… the body base – this is the material form that is internal and is not the tangible element. ^1-828
+
+What is the material form that is external and is the tangible element? The tangible base – this is the material form that is external and is the tangible element. ^1-829
+
+What is the material form that is external and is not the tangible element? The visible-form base …pe… edible food – this is the material form that is external and is not the tangible element. ^1-830
+
+What is the material form that is external and is not the eye faculty? The visible-form base …pe… edible food – this is the material form that is external and is not the eye faculty. ^1-831
+
+What is the material form that is internal and is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is internal and is the eye faculty. ^1-832
+
+What is the material form that is internal and is not the eye faculty? The ear base …pe… the body base – this is the material form that is internal and is not the eye faculty. ^1-833
+
+What is the material form that is external and is not the ear faculty …pe… not the nose faculty …pe… not the tongue faculty …pe… not the body faculty? The visible-form base …pe… edible food – this is the material form that is external and is not the body faculty. ^1-834
+
+What is the material form that is internal and is the body faculty? The body that is sensitivity derived from the four great elements …pe… this is an empty village – this is the material form that is internal and is the body faculty. ^1-835
+
+What is the material form that is internal and is not the body faculty? The eye base …pe… the tongue base – this is the material form that is internal and is not the body faculty. ^1-836
+
+What is the material form that is internal and is not the faculty of femininity? The eye base …pe… the body base – this is the material form that is internal and is not the faculty of femininity. ^1-837
+
+What is the material form that is external and is the faculty of femininity? Whatever in a woman is the feature of femininity, the sign of femininity, the conduct of femininity, the manner of femininity, femininity, the condition of femininity – this is the material form that is external and is the faculty of femininity. ^1-838
+
+What is the material form that is external and is not the faculty of femininity? The visible-form base …pe… edible food – this is the material form that is external and is not the faculty of femininity. ^1-839
+
+What is the material form that is internal and is not the faculty of masculinity? The eye base …pe… the body base – this is the material form that is internal and is not the faculty of masculinity. ^1-840
+
+What is the material form that is external and is the faculty of masculinity? Whatever in a man is the feature of masculinity, the sign of masculinity, the conduct of masculinity, the manner of masculinity, masculinity, the condition of masculinity – this is the material form that is external and is the faculty of masculinity. ^1-841
+
+What is the material form that is external and is not the faculty of masculinity? The visible-form base …pe… edible food – this is the material form that is external and is not the faculty of masculinity. ^1-842
+
+What is the material form that is internal and is not the faculty of life? The eye base …pe… the body base – this is the material form that is internal and is not the faculty of life. ^1-843
+
+What is the material form that is external and is the faculty of life? Whatever in those material states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – this is the material form that is external and is the faculty of life. ^1-844
+
+What is the material form that is external and is not the faculty of life? The visible-form base …pe… edible food – this is the material form that is external and is not the faculty of life. ^1-845
+
+What is the material form that is internal and is not bodily intimation? The eye base …pe… the body base – this is the material form that is internal and is not bodily intimation. ^1-846
+
+What is the material form that is external and is bodily intimation? When one with a wholesome mind, an unwholesome mind, or an indeterminate mind goes forward, goes back, looks ahead, looks around, bends, or stretches, whatever is stiffening of the body, firm stiffening, a firmly stiffened state, intimation, making known, the state of having been made known – this is the material form that is external and is bodily intimation. ^1-847
+
+What is the material form that is external and is not bodily intimation? The visible-form base …pe… edible food – this is the material form that is external and is not bodily intimation. ^1-848

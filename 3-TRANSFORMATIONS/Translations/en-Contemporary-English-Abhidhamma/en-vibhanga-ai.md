@@ -42,7 +42,7 @@ provenance_note: >
   Produced by the `AI_translation/` pipeline (see its `skills/` and `scripts/`)
   and originally written to AI_translation/english/khandhavibhango-english-plain.md.
   Relocated here on 2026-07-30 and renamed as the Book II counterpart to
-  en-dhammasangani-ai.md.
+  en-dhammasangani-ai.md (now pi-1-english-plain.md).
 
   CORRECTION (2026-07-31): an earlier version of this note claimed the three
   files its original frontmatter cited "were never in the vault". That was

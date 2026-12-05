@@ -1,0 +1,249 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 9 (agg-part9.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 8).
+# Not reused (other value): kammāni (prior «nghiệp»; here the kamma condition in 'cha kammāni', §2.3), likhitaṃ
+# (pi-4 «được đánh bóng»), anuttaro (pi-5 «không có ai cao hơn», pi-4 «vô song»), Saraṇaṃ pi-5 «nơi nương tựa»
+# (pi-2 reused), Kāmāvacaraṃ / Rūpāvacaraṃ / Arūpāvacaraṃ pi-6 «cõi …» (pi-5 reused), upekkhāya pi-6 «có sự bình
+# thản đi kèm» (pi-5 reused), sukhañca pi-6 «sự dễ chịu» (pi-2 reused).
+# Adapted (example or label): sukhañca (pi-2 label 'accusative' → 'nominative', 'sukhañca cittasamuṭṭhānañca rūpaṃ'),
+# upekkhāti (pi-6 'question particle' → 'quotation particle', 'upekkhāti nānāupekkhā'), arūpāvacare (pi-1 'or in that
+# sphere (locative and heading)' → 'arūpāvacare khandhe' (accusative pl.)), dhamma (pi-5 example → the text's dhamma
+# for dhammaṃ, 7-47-11), Araṇaṃ (pi-6 'of a mind' dropped, said of phenomena), niyatassa (pi-5 'of one certain of
+# destiny' is a person; here a state, pi-5 / pi-2 niyataṃ wording).
+# Polarity is not a meaning: «không phải là X» / «không phải loại X» and «không X» / «không phải loại X» are ONE sense
+# (parts 7 and 8); «thuật ngữ X» in a note = X (§3.1).
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 9
+Upādānavippayuttaṃ: {dissociated from clinging (neuter sg. participle)}
+viññāṇā: {kinds of consciousness, the five sense consciousnesses (nominative pl.)}
+arūpaṃyeva: {only the immaterial part of a count, in 'arūpaṃyeva kātabbaṃ' (nominative/accusative sg. in a note, with eva 'only')}
+upādānavippayuttassa: {dissociated from clinging (genitive/dative sg. participle)}
+upādānavippayuttā: {dissociated from clinging (nominative pl. participle)}
+Upādānasampayutto: {associated with clinging (masculine nominative sg. participle)}
+kammapaccaye: {in the case of the kamma condition, in a count line or note (locative sg.)}
+Upādānañceva: {clinging, a grasping (nominative sg., with ca eva 'both')}
+upādāniyo: {subject to clinging, a possible object of clinging (masculine nominative sg.)}
+ninnānā: {without difference, the same in every respect, in 'upādānadukasadisā ninnānā' (note)}
+upādānadukasadisā: {like the clinging pair, the questions set out the same way (nominative pl., note)}
+ghaṭanādhipatipi: {the predominance condition in the combinations, in 'ghaṭanādhipatipi tīṇi' (note, with pi 'also')}
+bhāgo: {part, a division of the book, in 'tatiyo bhāgo niṭṭhito' (nominative sg., closing line)}
+Kilesaṃ: {a defilement, mental stain (accusative sg.)}
+thinaṃ: {sloth, mental stiffness (neuter sg.)}
+ahirikaṃ: {absence of moral shame, shamelessness (neuter sg.)}
+anottappaṃ: {absence of moral dread, lack of fear of wrongdoing (neuter sg.)}
+vicikicchaṃ: {doubt, sceptical wavering (accusative sg.)}
+nokileso: {not a defilement, the negative member of the defilement pair (masculine nominative sg.)}
+Nokilesaṃ: {not a defilement, not of the defilement kind, also the negated defilement of the negative chapters (accusative sg.)}
+kileso: {a defilement, mental stain (nominative sg.)}
+nokilesañca: {not a defilement, the negative member of the defilement pair (neuter sg., with ca 'and')}
+vicikicchañca: {doubt, sceptical wavering (accusative sg., with ca 'and')}
+nokilesā: {not a defilement, the negative member of the defilement pair (nominative pl.)}
+kilesassa: {a defilement, mental stain (genitive/dative sg.)}
+nokilesānaṃ: {not a defilement, the negative member of the defilement pair (genitive/dative pl.)}
+kilesānaṃ: {of the defilements (genitive pl.)}
+nokilesassa: {not a defilement, the negative member of the defilement pair (genitive/dative sg.)}
+thinassa: {sloth, mental stiffness (genitive/dative sg.)}
+uddhaccassa: {restlessness, agitation of mind (genitive/dative sg.)}
+ahirikassa: {absence of moral shame, shamelessness (genitive/dative sg.)}
+anottappassa: {absence of moral dread, lack of fear of wrongdoing (genitive/dative sg.)}
+Saṃkilesikaṃ: {liable to defilement, defileable (neuter sg.)}
+Saṃkiliṭṭhaṃ: {defiled, stained by defilements (neuter sg. participle)}
+asaṃkiliṭṭho: {undefiled, not stained by defilements (masculine nominative sg. participle)}
+Saṃkiliṭṭhañca: {defiled, stained by defilements (neuter sg. participle, with ca 'and')}
+asaṃkiliṭṭhañca: {undefiled, not stained by defilements (neuter sg. participle, with ca 'and')}
+Asaṃkiliṭṭhaṃ: {undefiled, not stained by defilements (neuter sg. participle)}
+saṃkiliṭṭho: {defiled, stained by defilements (masculine nominative sg. participle)}
+asaṃkiliṭṭhassa: {undefiled, not stained by defilements (genitive/dative sg. participle)}
+uddhacca: {restlessness, agitation of mind (stem and compound member)}
+saṃkiliṭṭhacittasamaṅgissa: {of one possessed of a defiled mind (genitive/dative sg.)}
+saṃkiliṭṭhassa: {defiled, stained by defilements (genitive/dative sg. participle)}
+Kilesasampayuttaṃ: {associated with the defilements (neuter sg. participle)}
+saṃkilesiko: {liable to defilement, defileable (masculine nominative sg.)}
+kilesadukasadisaṃ: {like the defilement pair, the questions set out the same way (neuter sg., note)}
+kilesadukasadisā: {like the defilement pair, the questions set out the same way (nominative pl., note)}
+Kilesañceva: {a defilement, mental stain (neuter sg., with ca eva 'both')}
+Saṃkiliṭṭhañceva: {defiled, stained by defilements (neuter sg. participle, with ca eva 'both')}
+kilesānañca: {of the defilements (genitive pl., with ca 'and')}
+kilesasampayutto: {associated with the defilements (masculine nominative sg. participle)}
+Nadassanena: {not by seeing, the path of seeing the truth, in 'nadassanena pahātabbo' 'not to be abandoned by seeing', also the negated member of the negative chapters (instrumental sg. with na)}
+dassanadukaṃ: {the pair of what is to be abandoned by seeing, a pair of the matrix (nominative/accusative sg., note)}
+uddharitabbo: {to be brought out, to be extracted and stated (masculine nominative sg. gerundive)}
+pahātabbā: {to be abandoned (nominative pl. gerundive)}
+vibhajitabbo: {to be analysed, to be divided out case by case (masculine nominative sg. gerundive)}
+pahātabbahetukādhipati: {predominance having roots to be abandoned, a dominant factor whose roots are to be abandoned, also after na (nominative sg.)}
+pahātabbahetukadukasadisā: {like the pair of what has roots to be abandoned, the questions set out the same way (nominative pl., note)}
+Anantarapaccaye: {in the case of the proximity condition, in a count line or note (locative sg.)}
+pahātabbabhājanakāraṇe: {by reason of the division into what is to be abandoned, in 'nabhāvanāya pahātabbabhājanakāraṇe' (locative sg., note)}
+Savitakkaṃ: {with directed thought (neuter sg.)}
+avitakko: {without directed thought (masculine nominative sg.)}
+Avitakkaṃ: {without directed thought (neuter sg.)}
+savitakko: {with directed thought (masculine nominative sg.)}
+paṭisandhiyāpi: {at rebirth-linking too, the linking moment of a new life, in 'paṭisandhiyāpi dve' (locative sg., with pi 'also')}
+niyāmetabbā: {to be determined, to be specified (plural gerundive)}
+pañcaviññāṇā: {the five kinds of sense consciousness taken together (nominative pl.)}
+avitakkā: {without directed thought (nominative pl.)}
+savitakkassa: {with directed thought (genitive/dative sg.)}
+avitakkassa: {without directed thought (genitive/dative sg.)}
+parikammañca: {preliminary work, the preparation for an attainment (nominative sg., with ca 'and')}
+likhitaṃ: {written out, set down in the text, in 'heṭṭhā likhitaṃ lekhaṃ' (neuter sg. past participle)}
+dutiyavāre: {the second time, the second round of a case, in 'dutiyavāre likhitapadā sabbe kātabbā' (locative sg., note)}
+nānākkhaṇikāpi: {of different moments, kamma acting from another time (sub-kind label, nominative pl., with pi 'also')}
+Savicāraṃ: {with sustained thought (neuter sg.)}
+Savicāraduke: {the pair of what has sustained thought, a pair of the matrix (locative sg., note)}
+Sappītikaṃ: {with rapture, having rapture (neuter sg.)}
+appītiko: {without rapture (masculine nominative sg.)}
+pīti: {rapture, joyful interest (stem and nominative)}
+pītiṃ: {rapture (accusative sg.)}
+sappītiko: {with rapture, having rapture (masculine nominative sg.)}
+pītiñca: {rapture, joyful interest (nominative/accusative sg., with ca 'and')}
+savitakkaduke: {the pair of what has directed thought, a pair of the matrix (locative sg., note)}
+anulomapaccayavāraṃ: {the positive order of the conditioned-by section, Paccayavāra, in a note (accusative sg.)}
+Appītikaṃ: {without rapture (neuter sg.)}
+appītikassa: {without rapture (genitive/dative sg.)}
+pītiyā: {of rapture (genitive/ablative sg.)}
+sappītikassa: {with rapture, having rapture (genitive/dative sg.)}
+sappītikādhipati: {predominance with rapture, a dominant factor having rapture (nominative sg.)}
+pacchimāya: {later, of the subsequent one, in 'pacchimāya pacchimāya' (feminine genitive/dative sg.)}
+sappītikānaṃ: {with rapture, having rapture (genitive/dative pl.)}
+dutiyavārasadisaṃ: {like the second time, the questions set out the same way as the second round (neuter sg., note)}
+sappītikadukasadisaṃ: {like the pair of what has rapture, the questions set out the same way (neuter sg., note)}
+āmasanaṃ: {touching on, the reference to the terms, in 'āmasanaṃ ninnānaṃ' (nominative sg., note)}
+nasukhasahagato: {not accompanied by happiness, also the negated accompanied-by-happiness of the negative chapters (masculine nominative sg. participle)}
+sappītikadukassa: {the pair of what has rapture, a pair of the matrix (genitive sg., note)}
+anulomapaṭiccavāro: {the positive order of the dependence section, Paṭiccavāra, in a note (nominative sg.)}
+sukhañca: {and happiness (nominative with ca)}
+sappītike: {the pair of what has rapture, a pair of the matrix, in 'yathā sappītike' (locative sg., note)}
+sabbatthameva: {everywhere, in every case of the section (adverb, with eva 'just')}
+sappītikaduke: {the pair of what has rapture, a pair of the matrix (locative sg., note)}
+nissayavāropi: {the support section, Nissayavāra, fourth of the seven rounds (nominative sg. in a note, with pi 'also')}
+sappītikadukasadisā: {like the pair of what has rapture, the questions set out the same way (nominative pl., note)}
+kusalākusalañca: {wholesome and unwholesome, the wholesome or unwholesome mind, in 'sukhasahagataṃ kusalākusalañca' (neuter sg., with ca 'and')}
+kammāni: {the kamma condition, its cases, in 'cha kammāni' (nominative pl. in a note)}
+naupekkhāsahagato: {not accompanied by equanimity, also the negated accompanied-by-equanimity of the negative chapters (masculine nominative sg. participle)}
+upekkhā: {equanimity, neutral feeling or mental balance (stem and nominative)}
+upekkhaṃ: {equanimity, neutral feeling or mental balance (accusative sg.)}
+upekkhāsahagatā: {accompanied by equanimity (feminine sg. and nominative pl. participle)}
+vatthupi: {the physical support of cognition (nominative sg., with pi 'also')}
+savitakkadukassa: {the pair of what has directed thought, a pair of the matrix (genitive sg., note)}
+upekkhāya: {equanimity, neutral feeling or mental balance (genitive/dative sg.)}
+upekkhāsahagatānaṃ: {accompanied by equanimity (genitive/dative pl. participle)}
+kāyaviññāṇadhātu: {the element of body-consciousness (nominative sg.)}
+dutiyagamanasadisā: {like the second course, the questions going the same way as the second (nominative pl., note)}
+naupekkhāsahagatassa: {not accompanied by equanimity (genitive/dative sg. participle)}
+Kāmāvacaraṃ: {belonging to the sense sphere (neuter sg.)}
+nakāmāvacaro: {not belonging to the sense sphere, also the negated sense-sphere member of the negative chapters (masculine nominative sg.)}
+Nakāmāvacaraṃ: {not belonging to the sense sphere, also the negated sense-sphere member of the negative chapters (neuter sg.)}
+kāmāvacaro: {belonging to the sense sphere (masculine nominative sg.)}
+Kāmāvacarañca: {belonging to the sense sphere (neuter sg., with ca 'and')}
+nakāmāvacarañca: {not belonging to the sense sphere, also the negated sense-sphere member of the negative chapters (neuter sg., with ca 'and')}
+nakāmāvacare: {not belonging to the sense sphere, said of the aggregates in 'nakāmāvacare khandhe', also the term in a note (accusative pl., locative in a note)}
+nakāmāvacarādhipati: {predominance not of the sense sphere, a dominant factor not belonging to the sense sphere (nominative sg.)}
+pākatikā: {as usual, in the ordinary way, in 'itare dve pākatikā' (nominative pl., note)}
+arūpamissake: {in the part mixed with the immaterial, the cases mixed with immaterial states (locative sg., note)}
+nakāmāvacarassa: {not belonging to the sense sphere (genitive/dative sg.)}
+paṭhamaṃ: {first, as in 'paṭhamaṃ jhānaṃ' the first jhāna (ordinal, neuter sg.)}
+tatiyaṃ: {third, as in 'tatiyaṃ jhānaṃ' the third jhāna (ordinal, neuter sg.)}
+catutthaṃ: {fourth, as in 'catutthaṃ jhānaṃ' the fourth jhāna (ordinal, neuter sg.)}
+atthapaṭisambhidāya: {of analytical knowledge of meaning (genitive/dative sg.)}
+Rūpāvacaraṃ: {belonging to the fine-material sphere, or that sphere (neuter sg.)}
+narūpāvacaro: {not belonging to the fine-material sphere, also the negated fine-material-sphere member of the negative chapters (masculine nominative sg.)}
+Narūpāvacaraṃ: {not belonging to the fine-material sphere, also the negated fine-material-sphere member of the negative chapters (neuter sg.)}
+rūpāvacaro: {belonging to the fine-material sphere (masculine nominative sg.)}
+Rūpāvacarañca: {belonging to the fine-material sphere (neuter sg., with ca 'and')}
+narūpāvacarassa: {not belonging to the fine-material sphere (genitive/dative sg.)}
+Arūpāvacaraṃ: {belonging to the immaterial sphere (neuter sg.)}
+naarūpāvacaro: {not belonging to the immaterial sphere, also the negated immaterial-sphere member of the negative chapters (masculine nominative sg.)}
+Naarūpāvacaraṃ: {not belonging to the immaterial sphere, also the negated immaterial-sphere member of the negative chapters (neuter sg.)}
+arūpāvacare: {belonging to the immaterial sphere, said of the aggregates in 'arūpāvacare khandhe' (accusative pl.)}
+arūpāvacaro: {belonging to the immaterial sphere (masculine nominative sg.)}
+naarūpāvacarassa: {not belonging to the immaterial sphere (genitive/dative sg.)}
+Pariyāpannaṃ: {included in the rounds of existence (neuter sg.)}
+Niyyānikaṃ: {leading out, emancipating (neuter sg.)}
+aniyyāniko: {not leading out, not leading to liberation (masculine nominative sg.)}
+Niyyānikañca: {leading out, emancipating (neuter sg., with ca 'and')}
+Aniyyānikaṃ: {not leading out, not emancipating (neuter sg.)}
+niyyānikādhipati: {predominance leading out, a dominant factor leading to liberation (nominative sg.)}
+niyyāniko: {leading out, leading to liberation (masculine nominative sg.)}
+aniyyānikassa: {not leading out, not leading to liberation (genitive/dative sg.)}
+niyyānikassa: {leading out, leading to liberation (genitive/dative sg.)}
+arūpadukasadisā: {like the pair of what belongs to the immaterial sphere, the questions set out the same way (nominative pl., note)}
+āmasanā: {touching on, the reference to the terms, in 'āmasanā nānāpadāyeva' (nominative, note)}
+niyato: {fixed, certain in its result (masculine nominative sg.)}
+Pañcapi: {all five, the five together, in 'Pañcapi pañhā kātabbā' (numeral, with pi 'all')}
+niyatassa: {fixed, certain in its result (genitive/dative sg.)}
+arūpadukasadisaṃ: {like the pair of what belongs to the immaterial sphere, the questions set out the same way (neuter sg., note)}
+arūpāvacaradukasadisaṃ: {like the pair of what belongs to the immaterial sphere, the questions set out the same way (neuter sg., note)}
+Sauttaraṃ: {surpassable, having something higher (neuter sg.)}
+Saraṇaṃ: {with conflict, accompanied by strife (neuter sg.)}
+arūpāvacaradukasadisā: {like the pair of what belongs to the immaterial sphere, the questions set out the same way (nominative pl., note)}
+Araṇaṃ: {without conflict, free of mental strife (neuter sg.)}
+arūpāvacaradukassa: {the pair of what belongs to the immaterial sphere, a pair of the matrix (genitive sg., note)}
+Saraṇo: {with conflict, accompanied by strife (masculine nominative sg.)}
+araṇassa: {without conflict, free from strife (genitive/dative sg.)}
+Araṇo: {without conflict, free from strife (masculine nominative sg.)}
+saraṇassa: {with conflict, accompanied by strife (genitive/dative sg.)}
+saraṇādhipati: {predominance with conflict, a dominant factor having conflict (nominative sg.)}
+anuloma: {direct order, the positive half of a section, written short in 'anuloma paccanīyaṃ' (note)}
+anulomampi: {direct order, the positive half of a section (heading, with pi 'also')}
+anulomapaccanīyampi: {positive then negated order, the positive-negative half of a section (in a note, with pi 'also')}
+sampayuttañca: {associated, joined with a feeling, in 'sukhāya vedanāya sampayuttañca' (neuter sg. participle, with ca 'and')}
+asekkhañca: {beyond training, belonging to those who have completed it (neuter sg., with ca 'and')}
+gaṇitaṃ: {counted, reckoned (neuter sg. past participle)}
+hīno: {inferior, low, in the inferior-superior triad (masculine nominative sg.)}
+paṇīto: {superior, excellent (masculine nominative sg.)}
+Imamhi: {in this, in 'imamhi dukatike' (locative sg. pronoun)}
+Hetuvippayuttaṃ: {dissociated from roots (neuter sg. participle)}
+Sahajātavārepi: {the co-arising section, Sahajātavāra, second of the seven rounds (in a note, with pi 'also')}
+Rūpiṃ: {material, having material form (accusative sg.)}
+Noāsavaṃ: {not a taint, not of the taint kind, also the negated taint of the negative chapters (accusative sg.)}
+Anāsavo: {free from the taints, not an object of the taints, in the classifications (masculine nominative sg.)}
+sāsavassa: {liable to the taints, with taints (genitive/dative sg.)}
+Nosaññojanaṃ: {not a fetter, not of the fetter kind, also the negated fetter of the negative chapters (accusative sg.)}
+lokiyalokuttaragamanasadisaṃ: {like the course of the mundane and the world-transcending, the questions going the same way (neuter sg., note)}
+aganthaniyo: {not liable to the ties (masculine nominative sg.)}
+Cittadukakusalasadisaṃ: {like the wholesome term of the mind pair, the questions set out the same way (neuter sg., note)}
+ādimhi: {at the beginning, the first cases of a count, in 'ādimhi tīṇi' (locative sg., note)}
+cetasikadukamūlā: {rooted in the mental-concomitant pair, the courses that start from it (nominative pl., note)}
+cittānuparivattī: {following upon the mind (nominative sg.)}
+mahantaraduke: {the major intermediate pairs, the long group set between the clusters (locative sg., note)}
+Cittasaṃsaṭṭhasamuṭṭhānadukaabyākatasadisaṃ: {like the ethically indeterminate term of the pair of what is both conjoined with and originating from the mind, the questions set out the same way (neuter sg., note)}
+cittasaṃsaṭṭhasamuṭṭhānānuparivattī: {conjoined with, originating from and following the mind, said of phenomena (nominative sg., fused compound)}
+Lokiyadukaabyākatasadisaṃ: {like the ethically indeterminate term of the mundane pair, the questions set out the same way (neuter sg., note)}
+upādānavippayutte: {dissociated from clinging, the term in a count note, in 'upādānavippayutte ekaṃ' (locative sg., note)}
+upādānadukaakusalasadisaṃ: {like the unwholesome term of the clinging pair, the questions set out the same way (neuter sg., note)}
+Lokiyadukakusalasadisaṃ: {like the wholesome term of the mundane pair, the questions set out the same way (neuter sg., note)}
+Asaṃkilesikaṃ: {not liable to defilement, not defileable (neuter sg.)}
+Kilesavippayuttaṃ: {dissociated from the defilements (neuter sg. participle)}
+kilesadukaakusalasadisaṃ: {like the unwholesome term of the defilement pair, the questions set out the same way (neuter sg., note)}
+dassane: {the term to be abandoned by seeing, in 'dassane ekaṃ' (locative sg., note)}
+nadassane: {the term not to be abandoned by seeing, in 'nadassane dve' (locative sg., note)}
+dhamma: {phenomena, states, the text's dhamma for dhammaṃ in 'kusalaṃ dhamma paṭicca' (accusative sg.)}
+avitakke: {without directed thought, the term in a count note, in 'avitakke ekaṃ' (locative sg., note)}
+pañhāvāraṃ: {the question section, Pañhāvāra, seventh of the seven rounds (accusative sg., in a note)}
+Avicāraṃ: {without sustained thought (neuter sg.)}
+Savicāro: {with sustained thought (masculine nominative sg.)}
+pañhāvāre: {the question section, Pañhāvāra, seventh of the seven rounds (locative sg., in a note)}
+upekkhāti: {equanimity, neutral feeling or mental balance (nominative sg., with the quotation particle -ti)}
+abyākate: {ethically indeterminate, the term in a count note, in 'abyākate tīṇi' (locative sg., note)}
+narūpāvacare: {not belonging to the fine-material sphere, the term in a note (locative sg.)}
+kāmāvacaradukaabyākatasadisaṃ: {like the ethically indeterminate term of the sense-sphere pair, the questions set out the same way (neuter sg., note)}
+naarūpāvacare: {not belonging to the immaterial sphere, the term in a note (locative sg.)}
+Apariyāpannaṃ: {not included in the rounds of existence (neuter sg.)}
+Anuttaraṃ: {unsurpassable, having nothing higher (neuter sg.)}
+nahetuñca: {not a root, not of the root kind, also the negated root of the negative chapters (neuter sg., with ca 'and')}
+nahetu: {not a root, not of the root kind, also the negated root of the negative chapters (nominative sg.)}
+saṅkhato: {conditioned, made by conditions (masculine nominative sg.)}
+sappaccayadukasadisaṃ: {like the pair of what has conditions, the questions set out the same way (neuter sg., note)}
+asaṃkilesiko: {not liable to defilement, not defileable (masculine nominative sg.)}
+kilesavippayutto: {dissociated from the defilements (masculine nominative sg. participle)}
+nasukhasahagataṃ: {not accompanied by happiness, also the negated accompanied-by-happiness of the negative chapters (neuter sg. participle)}
+pariyāpanno: {included in the rounds of existence (masculine nominative sg.)}
+apariyāpanno: {not included in the rounds of existence (masculine nominative sg.)}
+niyataṃ: {fixed, certain in its result (neuter sg.)}
+sauttaro: {surpassable, having something higher (masculine nominative sg.)}
+anuttaro: {unsurpassable, having nothing higher (masculine nominative sg.)}
+saraṇañca: {with conflict, accompanied by strife (neuter sg., with ca 'and')}
+vitthāro: {detailed treatment, exposition in full (nominative sg.)}
+Kusalattikasanidassanattikaṃ: {the wholesome triad combined with the triad of what is visible and impinging (heading)}
+lokuttarañca: {world-transcending (neuter sg., with ca 'and')}

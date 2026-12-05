@@ -7,7 +7,7 @@ verses: "1013–1019"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Dhammadassanavāro – Bhūmantaradassanavāro
 status: assets-gathered
@@ -94,60 +94,40 @@ Dhammadassanavāre upapattikkhaṇe sabbesaṃ ekaṃ dukkhasaccameva pātubhava
 [[1-SOURCES/Text/pi-2.md#^2-1017]]
 [[1-SOURCES/Text/pi-2.md#^2-1020]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-![[1-SOURCES/Text/pi-2.md#^2-1013]]
+At the moment of rebirth in the sense world, for whom do three roots appear? For gods of the sense sphere, humans of the first eon, and womb-born beings who have roots and are associated with knowledge, three roots appear at the moment of rebirth – non-greed as a resultant root, non-hatred as a resultant root, and non-delusion as a resultant root. At the moment of rebirth in the sense world, these three roots appear for them.
+At the moment of rebirth in the sense world, for whom do two roots appear? For gods of the sense sphere, humans of the first eon, and womb-born beings who have roots and are dissociated from knowledge, two roots appear at the moment of rebirth – non-greed as a resultant root and non-hatred as a resultant root. At the moment of rebirth in the sense world, these two roots appear for them. The remaining beings appear without roots. ^2-1013
 
-At the moment of rebirth in the sense-pleasure element, for whom do three roots appear? For the gods of the sense sphere, for humans of the first eon, and for womb-born beings who have roots and are associated with knowledge, at the moment of rebirth three roots appear: non-greed as a resultant root, non-hate as a resultant root, non-delusion as a resultant root. At the moment of rebirth in the sense-pleasure element, these three roots appear for them.
-At the moment of rebirth in the sense-pleasure element, for whom do two roots appear? For the gods of the sense sphere, for humans of the first eon, and for womb-born beings who have roots but are dissociated from knowledge, at the moment of rebirth two roots appear: non-greed as a resultant root, non-hate as a resultant root. At the moment of rebirth in the sense-pleasure element, these two roots appear for them. The remaining beings appear without roots. ^2-1013
+At the moment of rebirth in the sense world, which four nutriments appear for all. The nutriment of edible food, the nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – at the moment of rebirth in the sense world, these four nutriments appear for all.
+At the moment of rebirth in the sense world, which one contact appears for all? Mind-consciousness-element contact – at the moment of rebirth in the sense world, this one contact appears for all.
+At the moment of rebirth in the sense world, which one feeling … one perception … one volition … one type of mind appears for all? The mind-consciousness element – at the moment of rebirth in the sense world, this one type of mind appears for all. ^2-1014
 
-![[1-SOURCES/Text/pi-2.md#^2-1014]]
+At the moment of rebirth in the fine-material world, how many aggregates appear …pe… how many types of mind appear?
+At the moment of rebirth in the fine-material world, except for the gods who are non-percipient beings, five aggregates appear, five sense bases appear, five elements appear, one truth appears, ten faculties appear, three roots appear, three nutriments appear, one contact appears, and one feeling … one perception … one volition … one type of mind appears. ^2-1015
 
-At the moment of rebirth in the sense-pleasure element, which four nutriments appear for all? The nutriment of solid food, the nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — at the moment of rebirth in the sense-pleasure element, these four nutriments appear for all.
-At the moment of rebirth in the sense-pleasure element, which one contact appears for all? Mind-consciousness-element contact — at the moment of rebirth in the sense-pleasure element, this one contact appears for all.
-At the moment of rebirth in the sense-pleasure element, which one feeling… one perception… one intention… one mind appears for all? The mind-consciousness element — at the moment of rebirth in the sense-pleasure element, this one mind appears for all. ^2-1014
+At the moment of rebirth in the fine-material world, which five aggregates appear? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – at the moment of rebirth in the fine-material world, these five aggregates appear.
+At the moment of rebirth in the fine-material world, which five sense bases appear? The eye base, the visible-form base, the ear base, the mind base, and the mind-object base – at the moment of rebirth in the fine-material world, these five sense bases appear.
+At the moment of rebirth in the fine-material world, which five elements appear? The eye element, the visible-form element, the ear element, the mind-consciousness element, and the mind-object element – at the moment of rebirth in the fine-material world, these five elements appear.
+At the moment of rebirth in the fine-material world, which one truth appears? The truth of suffering – at the moment of rebirth in the fine-material world, this one truth appears.
+At the moment of rebirth in the fine-material world, which ten faculties appear? The eye faculty, the ear faculty, the faculty of mind, the faculty of life, the faculty of joy or the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, and the faculty of wisdom – at the moment of rebirth in the fine-material world, these ten faculties appear.
+At the moment of rebirth in the fine-material world, which three roots appear? Non-greed as a resultant root, non-hatred as a resultant root, and non-delusion as a resultant root – at the moment of rebirth in the fine-material world, these three roots appear.
+At the moment of rebirth in the fine-material world, which three nutriments appear? The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – at the moment of rebirth in the fine-material world, these three nutriments appear.
+At the moment of rebirth in the fine-material world, which one contact appears? Mind-consciousness-element contact – at the moment of rebirth in the fine-material world, this one contact appears.
+At the moment of rebirth in the fine-material world, which one feeling … one perception … one volition … one type of mind appears? The mind-consciousness element – at the moment of rebirth in the fine-material world, this one type of mind appears. ^2-1016
 
-##### The Material-Form Element ^2-18-4-2-0
+At the moment of rebirth of the gods who are non-percipient beings, how many aggregates appear …pe… how many types of mind appear?
+At the moment of rebirth of the gods who are non-percipient beings, one aggregate appears – the aggregate of material form; two sense bases appear – the visible-form base and the mind-object base; two elements appear – the visible-form element and the mind-object element; one truth appears – the truth of suffering; one faculty appears – the material faculty of life. The gods who are non-percipient beings appear without roots, without nutriment, without contact, without feeling, without perception, without volition, and without mind. ^2-1017
 
-![[1-SOURCES/Text/pi-2.md#^2-1015]]
+At the moment of rebirth in the formless world, how many aggregates appear …pe… how many types of mind appear?
+At the moment of rebirth in the formless world, four aggregates appear, two sense bases appear, two elements appear, one truth appears, eight faculties appear, three roots appear, three nutriments appear, one contact appears, and one feeling … one perception … one volition … one type of mind appears. ^2-1018
 
-At the moment of rebirth in the material-form element, how many aggregates appear… how many minds appear?
-At the moment of rebirth in the material-form element — setting aside the non-percipient gods — five aggregates appear, five sense-fields appear, five elements appear, one truth appears, ten faculties appear, three roots appear, three nutriments appear, one contact appears, one feeling… one perception… one intention… one mind appears. ^2-1015
-
-![[1-SOURCES/Text/pi-2.md#^2-1016]]
-
-At the moment of rebirth in the material-form element, which five aggregates appear? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — at the moment of rebirth in the material-form element, these five aggregates appear.
-At the moment of rebirth in the material-form element, which five sense-fields appear? The eye sense-field, the sight sense-field, the ear sense-field, the mind sense-field, the mental-object sense-field — at the moment of rebirth in the material-form element, these five sense-fields appear.
-At the moment of rebirth in the material-form element, which five elements appear? The eye element, the sight element, the ear element, the mind-consciousness element, the mental-object element — at the moment of rebirth in the material-form element, these five elements appear.
-At the moment of rebirth in the material-form element, which one truth appears? The truth of suffering — at the moment of rebirth in the material-form element, this one truth appears.
-At the moment of rebirth in the material-form element, which ten faculties appear? The eye faculty, the ear faculty, the mind faculty, the life faculty, the joy faculty or the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom — at the moment of rebirth in the material-form element, these ten faculties appear.
-At the moment of rebirth in the material-form element, which three roots appear? Non-greed as a resultant root, non-hate as a resultant root, non-delusion as a resultant root — at the moment of rebirth in the material-form element, these three roots appear.
-At the moment of rebirth in the material-form element, which three nutriments appear? The nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — at the moment of rebirth in the material-form element, these three nutriments appear.
-At the moment of rebirth in the material-form element, which one contact appears? Mind-consciousness-element contact — at the moment of rebirth in the material-form element, this one contact appears.
-At the moment of rebirth in the material-form element, which one feeling… one perception… one intention… one mind appears? The mind-consciousness element — at the moment of rebirth in the material-form element, this one mind appears. ^2-1016
-
-##### The Non-Percipient Beings ^2-18-4-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1017]]
-
-At the moment of rebirth of the non-percipient gods, how many aggregates appear… how many minds appear?
-At the moment of rebirth of the non-percipient gods, one aggregate appears — the aggregate of material form; two sense-fields appear — the sight sense-field and the mental-object sense-field; two elements appear — the sight element and the mental-object element; one truth appears — the truth of suffering; one faculty appears — the material life faculty. The non-percipient gods appear without roots, without nutriment, without contact, without feeling, without perception, without intention, without mind. ^2-1017
-
-##### The Immaterial Element ^2-18-4-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1018]]
-
-At the moment of rebirth in the immaterial element, how many aggregates appear… how many minds appear?
-At the moment of rebirth in the immaterial element, four aggregates appear, two sense-fields appear, two elements appear, one truth appears, eight faculties appear, three roots appear, three nutriments appear, one contact appears, one feeling… one perception… one intention… one mind appears. ^2-1018
-
-![[1-SOURCES/Text/pi-2.md#^2-1019]]
-
-At the moment of rebirth in the immaterial element, which four aggregates appear? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — at the moment of rebirth in the immaterial element, these four aggregates appear.
-At the moment of rebirth in the immaterial element, which two sense-fields appear? The mind sense-field and the mental-object sense-field — at the moment of rebirth in the immaterial element, these two sense-fields appear.
-At the moment of rebirth in the immaterial element, which two elements appear? The mind-consciousness element and the mental-object element — at the moment of rebirth in the immaterial element, these two elements appear.
-At the moment of rebirth in the immaterial element, which one truth appears? The truth of suffering — at the moment of rebirth in the immaterial element, this one truth appears.
-At the moment of rebirth in the immaterial element, which eight faculties appear? The mind faculty, the life faculty, the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom — at the moment of rebirth in the immaterial element, these eight faculties appear.
-At the moment of rebirth in the immaterial element, which three roots appear? Non-greed as a resultant root, non-hate as a resultant root, non-delusion as a resultant root — at the moment of rebirth in the immaterial element, these three roots appear.
-At the moment of rebirth in the immaterial element, which three nutriments appear? The nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — at the moment of rebirth in the immaterial element, these three nutriments appear.
-At the moment of rebirth in the immaterial element, which one contact appears? Mind-consciousness-element contact — at the moment of rebirth in the immaterial element, this one contact appears.
-At the moment of rebirth in the immaterial element, which one feeling… one perception… one intention… one mind appears? The mind-consciousness element — at the moment of rebirth in the immaterial element, this one mind appears. ^2-1019
+At the moment of rebirth in the formless world, which four aggregates appear? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – at the moment of rebirth in the formless world, these four aggregates appear.
+At the moment of rebirth in the formless world, which two sense bases appear? The mind base and the mind-object base – at the moment of rebirth in the formless world, these two sense bases appear.
+At the moment of rebirth in the formless world, which two elements appear? The mind-consciousness element and the mind-object element – at the moment of rebirth in the formless world, these two elements appear.
+At the moment of rebirth in the formless world, which one truth appears? The truth of suffering – at the moment of rebirth in the formless world, this one truth appears.
+At the moment of rebirth in the formless world, which eight faculties appear? The faculty of mind, the faculty of life, the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, and the faculty of wisdom – at the moment of rebirth in the formless world, these eight faculties appear.
+At the moment of rebirth in the formless world, which three roots appear? Non-greed as a resultant root, non-hatred as a resultant root, and non-delusion as a resultant root – at the moment of rebirth in the formless world, these three roots appear.
+At the moment of rebirth in the formless world, which three nutriments appear? The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – at the moment of rebirth in the formless world, these three nutriments appear.
+At the moment of rebirth in the formless world, which one contact appears? Mind-consciousness-element contact – at the moment of rebirth in the formless world, this one contact appears.
+At the moment of rebirth in the formless world, which one feeling …pe… one perception … one volition … one type of mind appears? The mind-consciousness element – at the moment of rebirth in the formless world, this one type of mind appears. ^2-1019

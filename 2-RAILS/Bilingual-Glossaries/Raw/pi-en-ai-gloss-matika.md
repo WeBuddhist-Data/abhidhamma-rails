@@ -1,7 +1,8 @@
 ---
 source_file: 1-SOURCES/Text/pi-1.md
 source_language: pi
-target_file: 1-SOURCES/Translations/en-dhammasangani-ai.md
+target_file: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md
+target_file_note: "Built from the earlier English text, en-dhammasangani-ai.md, which pi-1-english-plain.md replaced in December 2026."
 target_language: English
 target_lang_tag: en-ai
 translator: AI (CSCD-aligned, tipitaka.org Mūla edition)

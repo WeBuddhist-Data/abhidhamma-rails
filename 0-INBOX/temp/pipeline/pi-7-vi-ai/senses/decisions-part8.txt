@@ -1,0 +1,244 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 8 (agg-part8.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 7).
+# Not reused (other value): Yogaṃ (pi-5 «sự kết hợp», pi-2 «dấn thân»), bāhiro (pi-5 «người ở bên ngoài»),
+# padā (pi-5 «câu»), ārammaṇaṃ (prior = object of the mind; here the object condition named in a note, §2.3).
+# Adapted (example or label): majjhe (pi-2 / pi-5 example saṅghamajjhe), parāmāso (pi-5 example sīlabbataparāmāso,
+# its own headword here), Cetasikaṃ (pi-5 example acetasikaṃ), ajjhattikassa / bāhirassa (pi-2 example
+# 'ajjhattikassa upādāya'), Upādā (pi-3 label), upādāne (pi-2 example 'upādāne ñāṇaṃ'), arūpaṃ (part 2 arūpe).
+# Polarity is not a meaning: no- headwords with «không phải là X» / «không phải loại X» are ONE sense (part 7 Nahetuṃ).
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 8
+Saññojanagocchake: {the fetter cluster, the group of pairs on the fetters (locative sg., note)}
+paṭhamadukasadisaṃ: {like the first pair, the questions set out the same way (neuter sg., note)}
+Saññojanasampayuttañceva: {associated with the fetters (neuter sg. participle, with ca eva 'both')}
+diṭṭhisaññojanassa: {the fetter of views (genitive/dative sg.)}
+avijjāsaññojanassa: {the fetter of ignorance (genitive/dative sg.)}
+Tīsuyeva: {only in three, in 'tīsuyeva padesu parivattetabbā' (locative numeral, with eva 'only')}
+Ganthaṃ: {tie, knot binding to existence (accusative sg.)}
+sīlabbataparāmāsaṃ: {misapprehension of rules and rituals (accusative sg.)}
+kāyaganthaṃ: {bodily tie, a knot binding the body (accusative sg.)}
+abhijjhākāyagantho: {the bodily tie of covetousness (nominative sg.)}
+idaṃsaccābhinivesaṃ: {dogmatic adherence, the conviction that only this is true (accusative sg.)}
+gantho: {tie, knot binding to existence (nominative sg.)}
+Ganthañca: {tie, knot binding to existence (nominative/accusative sg., with ca 'and')}
+noganthañca: {not a tie, not of the tie kind, also the negated tie of the negative chapters (neuter sg., with ca 'and')}
+kāyaganthañca: {bodily tie, a knot binding the body (accusative sg., with ca 'and')}
+Noganthaṃ: {not a tie, not of the tie kind, also the negated tie of the negative chapters (accusative sg.)}
+sīlabbataparāmāso: {misapprehension of rules and rituals (nominative sg.)}
+ganthassa: {tie, knot binding to existence (genitive/dative sg.)}
+noganthādhipati: {predominance that is not a tie, a dominant factor not a tie (nominative sg.)}
+majjhe: {in the midst of, in the middle cases of a count, as in 'majjhe tiṇṇaṃ' (locative sg., note)}
+Nogantho: {not a tie, the negative member of the tie pair (masculine nominative sg.)}
+kāyagantho: {bodily tie, a knot binding the body (nominative sg.)}
+abhijjhākāyaganthassa: {the bodily tie of covetousness (genitive/dative sg.)}
+Ganthaniyaṃ: {liable to the ties (neuter sg.)}
+Ganthasampayuttaṃ: {associated with the ties (neuter sg. participle)}
+ganthavippayutto: {dissociated from the ties (masculine nominative sg. participle)}
+diṭṭhigatavippayuttalobhasahagate: {accompanied by greed and dissociated from wrong views (accusative pl. participle)}
+paṭighaṃ: {aversion, repugnance (neuter sg.)}
+paṭighañca: {aversion, repugnance (neuter sg., with ca 'and')}
+Ganthavippayuttaṃ: {dissociated from the ties (neuter sg. participle)}
+ganthasampayutto: {associated with the ties (masculine nominative sg. participle)}
+diṭṭhigatavippayuttalobhasahagataṃ: {accompanied by greed and dissociated from wrong views (neuter sg. participle)}
+vibhajantena: {when analysing, by one dividing out the cases (instrumental sg. present participle)}
+arūpaṃ: {the immaterial part of a count, in 'arūpaṃ paṭhamaṃ kātabbaṃ' (nominative/accusative sg. in a note)}
+pacchā: {later on}
+ganthasampayuttakā: {associated with the ties (nominative pl.)}
+diṭṭhigatavippayuttalobhasahagatā: {accompanied by greed and dissociated from wrong views (nominative pl. participle)}
+ganthavippayuttassa: {dissociated from the ties (genitive/dative sg. participle)}
+diṭṭhigatavippayuttalobhasahagato: {accompanied by greed and dissociated from wrong views (masculine nominative sg. participle)}
+lobhassa: {greed, wanting (genitive/dative sg.)}
+paṭighassa: {of resentment}
+ganthasampayuttassa: {associated with the ties (genitive/dative sg. participle)}
+diṭṭhigatavippayutto: {dissociated from wrong views (masculine nominative sg. participle)}
+diṭṭhigatavippayuttalobhasahagatādhipati: {predominance accompanied by greed and dissociated from wrong views, a dominant factor of that mind (nominative sg.)}
+diṭṭhigatavippayuttalobhasahagatānaṃ: {accompanied by greed and dissociated from wrong views (genitive/dative pl. participle)}
+upanissayā: {strong supports, the kinds of the strong-support condition, in 'tīṇi upanissayā' (nominative pl., note)}
+Ganthañceva: {tie, knot binding to existence (neuter sg., with ca eva 'both')}
+ganthaniyo: {liable to the ties (masculine nominative sg.)}
+idaṃsaccābhinivesakāyaganthaṃ: {the bodily tie of dogmatic adherence that only this is true (accusative sg.)}
+ganthadukasadisaṃ: {like the tie pair, the questions set out the same way (neuter sg., note)}
+ganthasampayuttañca: {associated with the ties (neuter sg. participle, with ca 'and')}
+idaṃsaccābhiniveso: {dogmatic adherence, the conviction that only this is true (nominative sg.)}
+anantarepi: {in the case of the proximity condition, in a count line or note (locative sg., with pi 'also')}
+Ārammaṇañca: {the object condition, named in a note (nominative/accusative sg., with ca 'and')}
+pañhāvārepi: {the question section, Pañhāvāra, seventh of the seven rounds (in a note, with pi 'also')}
+Oghaṃ: {flood, sweeping one away (accusative sg.)}
+Yogaṃ: {yoke, binding to existence (accusative sg.)}
+Nīvaraṇaṃ: {hindrance, obstruction of the mind (nominative sg.)}
+thinamiddhanīvaraṇaṃ: {the hindrance of sloth and torpor (nominative sg.)}
+uddhaccanīvaraṇaṃ: {the hindrance of restlessness (nominative sg.)}
+avijjānīvaraṇaṃ: {the hindrance of ignorance (nominative sg.)}
+byāpādanīvaraṇaṃ: {the hindrance of ill will (nominative sg.)}
+vicikicchānīvaraṇaṃ: {the hindrance of doubt (nominative sg.)}
+Nonīvaraṇaṃ: {not a hindrance, not of the hindrance kind, also the negated hindrance of the negative chapters (neuter sg.)}
+nīvaraṇo: {hindrance, obstruction of the mind (masculine nominative sg.)}
+nonīvaraṇo: {not a hindrance, the negative member of the hindrance pair (masculine nominative sg.)}
+nonīvaraṇe: {not a hindrance, said of the aggregates in 'nonīvaraṇe khandhe' (accusative pl.)}
+nonīvaraṇañca: {not a hindrance, the negative member of the hindrance pair (neuter sg., with ca 'and')}
+nonīvaraṇā: {not a hindrance, the negative member of the hindrance pair (nominative pl.)}
+nīvaraṇassa: {hindrance, obstruction of the mind (genitive/dative sg.)}
+nonīvaraṇānaṃ: {not a hindrance, the negative member of the hindrance pair (genitive/dative pl.)}
+nīvaraṇānaṃ: {hindrance, obstruction of the mind (genitive/dative pl.)}
+thinamiddhanīvaraṇassa: {the hindrance of sloth and torpor (genitive/dative sg.)}
+uddhaccanīvaraṇassa: {the hindrance of restlessness (genitive/dative sg.)}
+avijjānīvaraṇassa: {the hindrance of ignorance (genitive/dative sg.)}
+Nīvaraṇiyaṃ: {liable to the hindrances (neuter sg.)}
+nīvaraṇiyo: {liable to the hindrances (masculine nominative sg.)}
+Dvikkhattuṃ: {twice, two times, in the summary verse (adverb)}
+kāmacchandena: {with sensual desire, in the summary verse (instrumental sg.)}
+catukkhattuṃ: {four times, in the summary verse (adverb)}
+paṭighena: {with aversion, in 'catukkhattuṃ paṭighena ca' (instrumental sg.)}
+ubhopete: {both of these, in 'ubhopete sakiṃ sakiṃ' (pronoun, with pi 'both')}
+Nīvaraṇadukassa: {the hindrance pair, a pair of the matrix (genitive sg., summary verse)}
+Nīvaraṇasampayuttaṃ: {associated with the hindrances (neuter sg. participle)}
+nīvaraṇavippayutto: {dissociated from the hindrances (masculine nominative sg. participle)}
+Nīvaraṇavippayuttaṃ: {dissociated from the hindrances (neuter sg. participle)}
+nīvaraṇasampayutte: {associated with the hindrances, said of the aggregates in 'nīvaraṇasampayutte khandhe' (accusative pl. participle)}
+nīvaraṇavippayuttañca: {dissociated from the hindrances (neuter sg. participle, with ca 'and')}
+nīvaraṇasampayutto: {associated with the hindrances (masculine nominative sg. participle)}
+nīvaraṇasampayuttassa: {associated with the hindrances (genitive/dative sg. participle)}
+nīvaraṇiyañca: {liable to the hindrances (neuter sg., with ca 'and')}
+nīvaraṇānañca: {hindrance, obstruction of the mind (genitive/dative pl., with ca 'and')}
+paccavekkhitvā: {having reviewed, after looking back over (absolutive)}
+Nīvaraṇañceva: {hindrance, obstruction of the mind (neuter sg., with ca eva 'both')}
+nīvaraṇasampayuttañca: {associated with the hindrances (neuter sg. participle, with ca 'and')}
+Nīvaraṇasampayuttañceva: {associated with the hindrances (neuter sg. participle, with ca eva 'both')}
+parivattetabbā: {to be rotated, to be interchanged among the terms (plural gerundive)}
+Parāmāsaṃ: {misapprehension, wrong grasping by views (accusative sg.)}
+noparāmāso: {not a misapprehension, not of the misapprehension kind, also the negated misapprehension of the negative chapters (masculine nominative sg.)}
+Noparāmāsaṃ: {not a misapprehension, not of the misapprehension kind, also the negated misapprehension of the negative chapters (accusative sg.)}
+parāmāso: {misapprehension, wrong grasping by views (nominative sg.)}
+Parāmāsañca: {misapprehension, wrong grasping by views (accusative sg., with ca 'and')}
+noparāmāsañca: {not a misapprehension, the negative member of the misapprehension pair (accusative sg., with ca 'and')}
+parāmāse: {misapprehension, wrong grasping by views, in 'parāmāse ca mahābhūte ca paṭicca' (accusative pl.)}
+parāmāsassa: {misapprehension, wrong grasping by views (genitive/dative sg.)}
+noparāmāsā: {not a misapprehension, the negative member of the misapprehension pair (nominative pl.)}
+noparāmāsānaṃ: {not a misapprehension, the negative member of the misapprehension pair (genitive/dative pl.)}
+noparāmāsassa: {not a misapprehension, the negative member of the misapprehension pair (genitive/dative sg.)}
+Parāmaṭṭhaṃ: {misapprehended, grasped by wrong views (neuter sg. participle)}
+Parāmāsasampayuttaṃ: {associated with misapprehension (neuter sg. participle)}
+parāmāsavippayutto: {dissociated from misapprehension (masculine nominative sg. participle)}
+Parāmāsavippayuttaṃ: {dissociated from misapprehension (neuter sg. participle)}
+parāmāsasampayutte: {associated with misapprehension, said of the aggregates in 'parāmāsasampayutte khandhe' (accusative pl. participle)}
+parāmāsasampayutto: {associated with misapprehension (masculine nominative sg. participle)}
+parāmāsavippayuttassa: {dissociated from misapprehension (genitive/dative sg. participle)}
+parāmāsasampayuttassa: {associated with misapprehension (genitive/dative sg. participle)}
+parāmaṭṭho: {misapprehended, grasped by wrong views (masculine nominative sg. participle)}
+parāmāsadukasadisaṃ: {like the misapprehension pair, the questions set out the same way (neuter sg., note)}
+anārammaṇo: {without an object, objectless (masculine nominative sg.)}
+Anārammaṇaṃ: {without an object, objectless (neuter sg.)}
+anārammaṇañca: {without an object, objectless (neuter sg., with ca 'and')}
+cittañca: {and the mind, mind with ca (nominative sg.)}
+cakkhuviññāṇasahagatā: {accompanied by eye-consciousness (nominative pl. participle)}
+kāyaviññāṇasahagatā: {accompanied by body-consciousness (nominative pl. participle)}
+cakkhuviññāṇañca: {eye-consciousness, seeing consciousness (nominative sg., with ca 'and')}
+paṭhamagamanasadisaṃ: {like the first course, the questions going the same way as the first (neuter sg., note)}
+cittādhipati: {consciousness-predominance, the mind as the dominant factor (nominative sg.)}
+cittassa: {of the mind (genitive sg.)}
+gamanā: {courses, the ways the questions go, in 'dvepi gamanā' (nominative pl., note)}
+purimaṃ: {preceding, earlier, in 'purimaṃ purimaṃ cittaṃ' (neuter sg. adjective, repeated)}
+pūretukāmena: {by one wishing to fill it out in full (instrumental sg.)}
+Cetasikaṃ: {a mental concomitant, member of the mental-concomitant pair (neuter sg.)}
+acetasiko: {not a mental concomitant, not accompanying the mind (masculine nominative sg.)}
+Acetasikaṃ: {not a mental concomitant, not accompanying the mind (neuter sg.)}
+cetasiko: {a mental concomitant, member of the mental-concomitant pair (masculine nominative sg.)}
+Cetasikañca: {a mental concomitant, member of the mental-concomitant pair (neuter sg., with ca 'and')}
+dvepi: {both, the two together, in 'paṭisandhikkhaṇe dvepi kātabbā' (numeral, with pi 'both')}
+pavattipaṭisandhiyā: {the course of existence and rebirth-linking, in 'pavattipaṭisandhiyā kātabbā' (compound, note)}
+acetasikassa: {not a mental concomitant, not accompanying the mind (genitive/dative sg.)}
+uppajanti: {arise, come into being, the text's uppajanti for uppajjanti (3rd pl. present)}
+cetasikassa: {a mental concomitant, member of the mental-concomitant pair (genitive/dative sg.)}
+cittavippayutto: {dissociated from the mind (masculine nominative sg. participle)}
+Cittavippayuttaṃ: {dissociated from the mind (neuter sg. participle)}
+cittavippayuttassa: {dissociated from the mind (genitive/dative sg. participle)}
+Cittasaṃsaṭṭhaṃ: {conjoined with the mind (neuter sg. participle)}
+nocittasamuṭṭhāno: {not originating from the mind, not mind-produced, also the negated mind-produced of the negative chapters (masculine nominative sg.)}
+nocittasamuṭṭhānañca: {not originating from the mind, not mind-produced (neuter sg., with ca 'and')}
+cittasamuṭṭhāno: {originating from the mind, mind-produced (masculine nominative sg.)}
+cakkhuviññāṇasahagate: {accompanied by eye-consciousness (accusative pl. participle)}
+kāyaviññāṇasahagate: {accompanied by body-consciousness (accusative pl. participle)}
+Nocittasamuṭṭhānaṃ: {not originating from the mind, not mind-produced, also the negated mind-produced of the negative chapters (neuter sg.)}
+cittasaṃsaṭṭhā: {conjoined with the mind (nominative pl. participle)}
+nocittasamuṭṭhānassa: {not originating from the mind, not mind-produced (genitive/dative sg.)}
+cittasamuṭṭhānādhipati: {mind-produced predominance, a dominant factor originating from the mind (nominative sg.)}
+itare: {the others, the remaining ones (nominative pl. pronoun)}
+iminākāreneva: {in just this way, in 'iminākāreneva pacchājāto vitthāretabbo' (instrumental sg., with eva 'just')}
+upekkhindriyañca: {the controlling faculty of equanimity (nominative/accusative sg., with ca 'and')}
+cittasamuṭṭhānassa: {originating from the mind, mind-produced (genitive/dative sg.)}
+Cittasahabhuṃ: {coexisting with the mind (accusative sg.)}
+cittasahabhū: {coexisting with the mind (nominative sg.)}
+nocittasahabhū: {not coexisting with the mind, also the negated coexisting-with-the-mind of the negative chapters (nominative sg.)}
+Cittasahabhuñca: {coexisting with the mind (accusative sg., with ca 'and')}
+uddharitabbaṃ: {to be brought out, to be extracted and stated (gerundive)}
+Cittasamuṭṭhānadukasadisaṃ: {like the pair of what originates from the mind, the questions set out the same way (neuter sg., note)}
+pañhesu: {questions, the cases asked about in a count (locative pl.)}
+cittasamuṭṭhānaduke: {the pair of what originates from the mind, a pair of the matrix (locative sg., note)}
+Paccayavārassa: {the conditioned-by section, Paccayavāra, third of the seven rounds (genitive sg., in a note)}
+nocittasahabhūnaṃ: {not coexisting with the mind (genitive/dative pl.)}
+cittasahabhūnañca: {coexisting with the mind (genitive/dative pl., with ca 'and')}
+nocittasahabhūnañca: {not coexisting with the mind (genitive/dative pl., with ca 'and')}
+cittasamuṭṭhānadukasadisā: {like the pair of what originates from the mind, the questions set out the same way (nominative pl., note)}
+nocittasahabhussa: {not coexisting with the mind (genitive/dative sg.)}
+cittasahabhūnaṃ: {coexisting with the mind (genitive/dative pl.)}
+cittasahabhussa: {coexisting with the mind (genitive/dative sg.)}
+Cittānuparivattiṃ: {following upon the mind (accusative sg.)}
+cittānuparivatti: {following upon the mind (neuter sg.)}
+Cittasaṃsaṭṭhasamuṭṭhānaṃ: {both conjoined with and originating from the mind, said of phenomena (neuter sg., fused compound)}
+cittasaṃsaṭṭhasamuṭṭhāno: {both conjoined with and originating from the mind, said of phenomena (masculine nominative sg., fused compound)}
+nocittasaṃsaṭṭhasamuṭṭhāno: {not both conjoined with and originating from the mind, also the negated member of the negative chapters (masculine nominative sg., fused compound)}
+Cittasaṃsaṭṭhasamuṭṭhānañca: {both conjoined with and originating from the mind, said of phenomena (neuter sg., fused compound, with ca 'and')}
+cittasaṃsaṭṭhasamuṭṭhāne: {both conjoined with and originating from the mind, said of the aggregates in 'cittasaṃsaṭṭhasamuṭṭhāne khandhe' (accusative pl., fused compound)}
+cittasahabhūduke: {the pair of what coexists with the mind, a pair of the matrix (locative sg., note)}
+ārammaṇaṃ: {the object condition, named in a note (nominative/accusative sg.)}
+adhipatī: {the dominant factor, a state that predominates over its co-arisen states (nominative pl.)}
+cittasahabhūdukasadisā: {like the pair of what coexists with the mind, the questions set out the same way (nominative pl., note)}
+nocittasaṃsaṭṭhasamuṭṭhānassa: {not both conjoined with and originating from the mind (genitive/dative sg., fused compound)}
+cittasaṃsaṭṭhasamuṭṭhānassa: {both conjoined with and originating from the mind, said of phenomena (genitive/dative sg., fused compound)}
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ: {conjoined with, originating from and following the mind, said of phenomena (accusative sg., fused compound)}
+Ajjhattikaṃ: {internal, belonging to oneself (neuter sg.)}
+bāhiro: {external, outside oneself (masculine nominative sg.)}
+ajjhattikañca: {internal, belonging to oneself (neuter sg., with ca 'and')}
+bāhirañca: {external, outside oneself (neuter sg., with ca 'and')}
+ajjhattiko: {internal, belonging to oneself (masculine nominative sg.)}
+pavesetvā: {having brought in, including, in 'pañcaviññāṇampi pavesetvā' (absolutive)}
+bāhirānañca: {external, outside oneself (genitive/dative pl., with ca 'and')}
+ajjhattikassa: {internal, belonging to oneself (genitive/dative sg.)}
+ajjhattikānañca: {internal, belonging to oneself (genitive/dative pl., with ca 'and')}
+bāhiracittasamaṅgissa: {of one possessed of an external mind (genitive/dative sg.)}
+bāhirassa: {external, outside oneself (genitive/dative sg.)}
+pacchājātasadisaṃ: {like the post-arising condition, counted the same way (note)}
+sabbaṭṭhāne: {in every place, everywhere in a count (locative sg., note)}
+padā: {terms, the items of a section named in a note (nominative pl.)}
+Upādā: {derived, of matter dependent on the great elements (indeclinable, used as an adjective)}
+noupādā: {not derived, not of the derived kind, also the negated derived of the negative chapters (indeclinable, used as an adjective)}
+noupādācittasamaṅgissa: {of one possessed of a mind that is not derived (genitive/dative sg.)}
+rasasampadaṃ: {excellence of taste, of flavours (accusative sg.)}
+Upādinnaṃ: {clung to, produced by kamma (neuter sg.)}
+anupādinno: {not clung to, not produced by kamma (masculine nominative sg.)}
+Anupādinnaṃ: {not clung to, not produced by kamma (neuter sg.)}
+upādinne: {clung to, produced by kamma, said of the aggregates in 'upādinne khandhe' (accusative pl.)}
+Upādinnañca: {clung to, produced by kamma (neuter sg., with ca 'and')}
+Upādinno: {clung to, produced by kamma (masculine nominative sg.)}
+anupādinnassa: {not clung to, not produced by kamma (genitive/dative sg.)}
+upādinnassa: {clung to, produced by kamma (genitive/dative sg.)}
+ākāsānañcāyatanakusalaṃ: {the wholesome of the base of infinite space, the first formless wholesome mind (nominative sg.)}
+Upādinnamūlake: {in the part beginning with the clung-to, the questions rooted in it (locative sg., note)}
+paṭhamasseva: {only in the first case, in 'paṭhamasseva rūpajīvitindriyaṃ' (genitive sg., with eva 'only')}
+upādāno: {clinging, a grasping (masculine nominative sg.)}
+diṭṭhupādānaṃ: {clinging to views, one of the four clingings (nominative sg.)}
+kāmupādānaṃ: {clinging to sensual pleasures (nominative sg.)}
+attavādupādānaṃ: {clinging to a doctrine of self (nominative sg.)}
+Upādānañca: {clinging, a grasping (nominative/accusative sg., with ca 'and')}
+noupādānañca: {not a clinging, the negative member of the clinging pair (neuter sg., with ca 'and')}
+diṭṭhupādānañca: {clinging to views, one of the four clingings (nominative/accusative sg., with ca 'and')}
+cakkā: {cycles, the rotations of the questions, in 'sabbe cakkā kātabbā' (nominative pl., note)}
+upādāne: {clinging, the clingings, in 'upādāne paṭicca' (accusative pl.)}
+noupādāno: {not a clinging, the negative member of the clinging pair (masculine nominative sg.)}
+upādānassa: {clinging, a grasping (genitive/dative sg.)}
+ekoyeva: {only one, a single, in 'ekoyeva kabaḷīkāro āhāro' (masculine nominative sg., with eva 'only')}
+kāmupādānassa: {clinging to sensual pleasures (genitive/dative sg.)}
+Upādāniyaṃ: {subject to clinging, a possible object of clinging (neuter sg.)}
+upādānavippayutto: {dissociated from clinging (masculine nominative sg. participle)}

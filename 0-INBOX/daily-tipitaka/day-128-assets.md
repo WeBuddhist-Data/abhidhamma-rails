@@ -7,7 +7,7 @@ verses: "486–495"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Maggaṅga)
   - Abhidhammabhājanīyaṃ (Maggaṅga)
@@ -113,65 +113,43 @@ Abhidhammabhājanīye "ariyo"ti avuttepi ayaṃ ariyova, lokuttaramaggo ca aṭ�
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1224]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1233]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The noble eight-factored path, namely – right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, and right concentration. ^2-486
 
-The noble eightfold path, namely: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration. ^2-486
+Of these, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, and knowledge of the practice leading to the cessation of suffering – this is called "right view".
+Of these, what is right intention? The intention of renunciation, the intention of non-ill-will, and the intention of harmlessness – this is called "right intention".
+Of these, what is right speech? Abstinence from false speech, abstinence from divisive speech, abstinence from harsh speech, and abstinence from idle chatter – this is called "right speech".
+Of these, what is right action? Abstinence from killing living beings, abstinence from taking what is not given, and abstinence from sexual misconduct – this is called "right action".
+Of these, what is right livelihood? Here, a noble disciple, having abandoned wrong livelihood, makes a living by right livelihood – this is called "right livelihood".
+Of these, what is right effort? Here, a monk generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the non-arising of bad, unwholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the abandoning of bad, unwholesome states that have arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the arising of wholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen – this is called "right effort".
+Of these, what is right mindfulness? Here, a monk dwells contemplating the body in the body, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world; dwells contemplating feelings in feelings, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world; dwells contemplating the mind in the mind, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world; dwells contemplating states in states, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world – this is called "right mindfulness".
+Of these, what is right concentration? Here, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, enters and dwells in the first jhāna, which has thinking and holding the thought, with rapture and happiness born of seclusion; with the stilling of thinking and holding the thought, enters and dwells in the second jhāna, which has internal confidence and unification of mind, is without thinking and without holding the thought, and has rapture and happiness born of concentration; with the fading away of rapture, dwells equanimous, mindful and clearly aware, experiences happiness with the body, and enters and dwells in the third jhāna, of which the noble ones declare: "One who is equanimous and mindful dwells in happiness"; with the abandoning of pleasure and the abandoning of pain, and with the earlier disappearance of joy and displeasure, enters and dwells in the fourth jhāna, which is neither painful nor pleasant and has mindfulness purified by equanimity – this is called "right concentration". ^2-487
 
-![[1-SOURCES/Text/pi-2.md#^2-487]]
+The noble eight-factored path, namely – right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, and right concentration. ^2-488
 
-Therein, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the way leading to the cessation of suffering — this is called "right view".
-Therein, what is right intention? The intention of renunciation, the intention of non-ill-will, the intention of harmlessness — this is called "right intention".
-Therein, what is right speech? Abstaining from false speech, abstaining from divisive speech, abstaining from harsh speech, abstaining from idle chatter — this is called "right speech".
-Therein, what is right action? Abstaining from killing living beings, abstaining from taking what is not given, abstaining from sexual misconduct — this is called "right action".
-Therein, what is right livelihood? Here a noble disciple, having abandoned wrong livelihood, makes his living by right livelihood — this is called "right livelihood".
-Therein, what is right effort? Here a monk generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the abandoning of evil, unwholesome things that have arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the arising of wholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection — this is called "right effort".
-Therein, what is right mindfulness? Here a monk dwells contemplating the body in the body — ardent, clearly comprehending, mindful, having removed covetousness and grief with regard to the world; he dwells contemplating feelings in feelings — ardent, clearly comprehending, mindful, having removed covetousness and grief with regard to the world; he dwells contemplating the mind in the mind — ardent, clearly comprehending, mindful, having removed covetousness and grief with regard to the world; he dwells contemplating mental objects in mental objects — ardent, clearly comprehending, mindful, having removed covetousness and grief with regard to the world — this is called "right mindfulness".
-Therein, what is right concentration? Here a monk, secluded from sense pleasures, secluded from unwholesome things, enters and dwells in the first meditative absorption, which is with thought and with examination, with joy and happiness born of seclusion; with the stilling of thought and examination, he enters and dwells in the second meditative absorption, which has inner confidence and unification of mind, is without thought and without examination, with joy and happiness born of concentration; with the fading away of joy he dwells equanimous, mindful and clearly comprehending, and experiences happiness with the body — that of which the noble ones declare, "equanimous, mindful, one who dwells happily" — he enters and dwells in the third meditative absorption; with the abandoning of happiness and the abandoning of pain, and with the earlier disappearance of joy and grief, he enters and dwells in the fourth meditative absorption, which is neither painful nor pleasant and has purity of mindfulness through equanimity — this is called "right concentration". ^2-487
+Of these, what is right view? Here, a monk cultivates right view, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go; cultivates right intention …pe… cultivates right speech …pe… cultivates right action …pe… cultivates right livelihood …pe… cultivates right effort …pe… cultivates right mindfulness …pe… cultivates right concentration, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go.
+Classification by the Discourses. ^2-489
 
-![[1-SOURCES/Text/pi-2.md#^2-488]]
+The eight-factored path – right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, and right concentration. ^2-490
 
-The noble eightfold path, namely: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration. ^2-488
+Therein, what is the eight-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, at that time there is an eight-factored path – right view …pe… right concentration. ^2-491
 
-![[1-SOURCES/Text/pi-2.md#^2-489]]
+Of these, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – this is called "right view".
+Of these, what is right intention? Whatever is reasoning, thinking, intention, fixing, firm fixing, directing of the mind, right intention, a path factor, included in the path – this is called "right intention".
+Of these, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, destroying the bridge to it, right speech, a path factor, included in the path – this is called "right speech".
+Of these, what is right action? Whatever is avoidance of the three kinds of bodily misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, destroying the bridge to it, right action, a path factor, included in the path – this is called "right action".
+Of these, what is right livelihood? Whatever is avoidance of wrong livelihood, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, destroying the bridge to it, right livelihood, a path factor, included in the path – this is called "right livelihood".
+Of these, what is right effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "right effort".
+Of these, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness".
+Of these, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "right concentration". This is called "the eight-factored path". The remaining states are associated with the eight-factored path. ^2-492
 
-Therein, what is right view? Here a monk develops right view, based on seclusion, based on dispassion, based on cessation, ripening in release; he develops right intention… he develops right speech… he develops right action… he develops right livelihood… he develops right effort… he develops right mindfulness… he develops right concentration, based on seclusion, based on dispassion, based on cessation, ripening in release.
-The Classification According to the Discourses is finished. ^2-489
+The five-factored path – right view, right intention, right effort, right mindfulness, and right concentration. ^2-493
 
-#### Classification According to the Abhidhamma ^2-11-2-0
+Therein, what is the five-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, at that time there is a five-factored path – right view, right intention, right effort, right mindfulness, and right concentration. ^2-494
 
-![[1-SOURCES/Text/pi-2.md#^2-490]]
-
-The eightfold path: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration. ^2-490
-
-![[1-SOURCES/Text/pi-2.md#^2-491]]
-
-Therein, what is the eightfold path? Here a monk, on the occasion when he develops the meditative absorption that is beyond the world, leading out, leading to dismantling, for the abandoning of views, for reaching the first stage — secluded from sense pleasures… he enters and dwells in the first meditative absorption, of difficult practice and slow direct knowledge — on that occasion there is the eightfold path: right view… right concentration. ^2-491
-
-![[1-SOURCES/Text/pi-2.md#^2-492]]
-
-Therein, what is right view? The wisdom, understanding… non-delusion, investigation of things, right view, the awakening factor of investigation of things, a path factor, included in the path — this is called "right view".
-Therein, what is right intention? The thinking, thought, intention, absorption, full absorption, application of the mind, right intention, a path factor, included in the path — this is called "right intention".
-Therein, what is right speech? The refraining from the four kinds of verbal misconduct, abstaining, desisting, abstinence, not doing, not committing, not transgressing, not overstepping the limit, destroying the bridge to them — right speech, a path factor, included in the path — this is called "right speech".
-Therein, what is right action? The refraining from the three kinds of bodily misconduct, abstaining, desisting, abstinence, not doing, not committing, not transgressing, not overstepping the limit, destroying the bridge to them — right action, a path factor, included in the path — this is called "right action".
-Therein, what is right livelihood? The refraining from wrong livelihood, abstaining, desisting, abstinence, not doing, not committing, not transgressing, not overstepping the limit, destroying the bridge to it — right livelihood, a path factor, included in the path — this is called "right livelihood".
-Therein, what is right effort? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "right effort".
-Therein, what is right mindfulness? The mindfulness, recollection… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path — this is called "right mindfulness".
-Therein, what is right concentration? The steadiness of the mind… right concentration, the awakening factor of concentration, a path factor, included in the path — this is called "right concentration". This is called "the eightfold path". The remaining things are associated with the eightfold path. ^2-492
-
-![[1-SOURCES/Text/pi-2.md#^2-493]]
-
-The fivefold path: right view, right intention, right effort, right mindfulness, right concentration. ^2-493
-
-![[1-SOURCES/Text/pi-2.md#^2-494]]
-
-Therein, what is the fivefold path? Here a monk, on the occasion when he develops the meditative absorption that is beyond the world, leading out, leading to dismantling, for the abandoning of views, for reaching the first stage — secluded from sense pleasures… he enters and dwells in the first meditative absorption, of difficult practice and slow direct knowledge — on that occasion there is the fivefold path: right view, right intention, right effort, right mindfulness, right concentration. ^2-494
-
-![[1-SOURCES/Text/pi-2.md#^2-495]]
-
-Therein, what is right view? The wisdom, understanding… non-delusion, investigation of things, right view, the awakening factor of investigation of things, a path factor, included in the path — this is called "right view".
-Therein, what is right intention? The thinking, thought… right intention, a path factor, included in the path — this is called "right intention".
-Therein, what is right effort? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "right effort".
-Therein, what is right mindfulness? The mindfulness, recollection… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path — this is called "right mindfulness".
-Therein, what is right concentration? The steadiness of the mind… right concentration, the awakening factor of concentration, a path factor, included in the path — this is called "right concentration". This is called "the fivefold path". The remaining things are associated with the fivefold path. ^2-495
+Of these, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – this is called "right view".
+Of these, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – this is called "right intention".
+Of these, what is right effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "right effort".
+Of these, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness".
+Of these, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "right concentration". This is called "the five-factored path". The remaining states are associated with the five-factored path. ^2-495

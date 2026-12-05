@@ -1,0 +1,239 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 10 (agg-part10.tsv, 226 headwords, the last part).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 8).
+# Reused verbatim: sahetukā, cittasampayuttakā, vattabbaṃ, Asaṅkhataṃ, ogho, yogo, avicāro, nānākaraṇaṃ, Namo, bhagavato,
+# sammāsambuddhassa. Adapted (example and label): Akusalena (pi-5 'by unskilful', here 'Akusalena tīṇiyeva' in a note).
+# Not reused: chattiṃsa, aṭṭhārasa, ekūnavīsati (count-line numerals take the pi-7 family tag, as parts 3 to 6 did);
+# Abyākatamūlaṃ (pi-1 «gốc rễ …», another value); mūlakaṃ (pi-2 «dựa trên», another value); citto (pi-5 compound final).
+# Negated members of the negative chapters «không phải loại X»: `not X, not of the X kind, the negated X of the negative
+# chapters (…)`, for a multi-word X `not of the kind X, the negated member of the negative chapters (…)` (§4.6, parts 7 and 8).
+# Polarity is not a meaning: no- headwords with «không …» / «không phải là X» / «không phải loại X» are ONE sense (parts 7, 8).
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 10
+cittavisaṃsaṭṭhaṃ: {disjoined from the mind, not conjoined with it (neuter sg.)}
+nocittasahabhuṃ: {not coexisting with the mind, also the negated coexisting-with-the-mind of the negative chapters (accusative sg.)}
+nocittānuparivattī: {not following upon the mind, also the negated following-the-mind of the negative chapters (nominative sg.)}
+nocittasaṃsaṭṭhasamuṭṭhānasahabhuṃ: {not conjoined with, originating from and coexisting with the mind, also the negated member of the negative chapters (accusative sg., fused compound)}
+nocittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ: {not conjoined with, originating from and following the mind, also the negated member of the negative chapters (accusative sg., fused compound)}
+Nakusalaṃ: {not wholesome, not of the wholesome kind, the negated wholesome of the negative chapters (neuter sg.)}
+naakusalo: {not unwholesome, not of the unwholesome kind, the negated unwholesome of the negative chapters (masculine nominative sg.)}
+naabyākato: {not ethically indeterminate, not of the ethically indeterminate kind, the negated ethically indeterminate of the negative chapters (masculine nominative sg.)}
+Naakusalaṃ: {not unwholesome, not of the unwholesome kind, the negated unwholesome of the negative chapters (neuter sg.)}
+nakusalo: {not wholesome, not of the wholesome kind, the negated wholesome of the negative chapters (masculine nominative sg.)}
+naabyākatañca: {not ethically indeterminate, not of the ethically indeterminate kind, the negated ethically indeterminate of the negative chapters (neuter sg., with ca 'and')}
+naakusalassa: {not unwholesome, not of the unwholesome kind, the negated unwholesome of the negative chapters (genitive/dative sg.)}
+chattiṃsa: {thirty-six, the number of cases (count-line numeral)}
+aṭṭhārasa: {eighteen, the number of cases (count-line numeral)}
+Nasukhāya: {not pleasant, of the feeling, the negated pleasant-feeling member of the negative chapters (feminine dative/genitive sg.)}
+nadukkhāya: {not painful, of the feeling, the negated painful-feeling member of the negative chapters (feminine dative/genitive sg.)}
+Navipākadhammadhammaṃ: {not of the kind having the nature of yielding results, the negated member of the negative chapters (neuter sg.)}
+Nanevavipākanavipākadhammadhammaṃ: {not of the kind neither result nor having the nature of yielding results, the negated member of the negative chapters (neuter sg.)}
+Naupādinnupādāniyaṃ: {not of the kind clung to and subject to clinging, the negated member of the negative chapters (neuter sg.)}
+Nasaṃkiliṭṭhasaṃkilesikaṃ: {not of the kind defiled and liable to defilement, the negated member of the negative chapters (neuter sg.)}
+Naasaṃkiliṭṭhasaṃkilesikaṃ: {not of the kind undefiled but liable to defilement, the negated member of the negative chapters (neuter sg.)}
+Naasaṃkiliṭṭhaasaṃkilesikaṃ: {not of the kind undefiled and not liable to defilement, the negated member of the negative chapters (neuter sg.)}
+Naavitakkaavicāraṃ: {not of the kind without directed and sustained thought, the negated member of the negative chapters (neuter sg.)}
+Napītisahagataṃ: {not of the kind accompanied by rapture, the negated member of the negative chapters (neuter sg. participle)}
+naupekkhāsahagataṃ: {not accompanied by equanimity, also the negated accompanied-by-equanimity of the negative chapters (neuter sg. participle)}
+Naparittārammaṇaṃ: {not of the kind having a limited object, the negated member of the negative chapters (neuter sg.)}
+namahaggatārammaṇaṃ: {not of the kind having an exalted object, the negated member of the negative chapters (neuter sg.)}
+naappamāṇārammaṇaṃ: {not of the kind having an immeasurable object, the negated member of the negative chapters (neuter sg.)}
+Nahīnaṃ: {not inferior, not of the inferior kind, the negated inferior of the negative chapters (neuter sg.)}
+namajjhimaṃ: {not middling, not of the middling kind, the negated middling of the negative chapters (neuter sg.)}
+napaṇītaṃ: {not superior, not of the superior kind, the negated superior of the negative chapters (neuter sg.)}
+Namicchattaniyataṃ: {not of the kind fixed in wrongness, the negated member of the negative chapters (neuter sg.)}
+Namaggārammaṇaṃ: {not of the kind having the path as object, the negated member of the negative chapters (neuter sg.)}
+namaggahetukaṃ: {not of the kind having the path as its root, the negated member of the negative chapters (neuter sg.)}
+Naanuppannaṃ: {not of the not-yet-arisen kind, the negated not-yet-arisen of the negative chapters (neuter sg. participle)}
+Naanuppannañca: {not of the not-yet-arisen kind, the negated not-yet-arisen of the negative chapters (neuter sg. participle, with ca 'and')}
+Naatītārammaṇaṃ: {not of the kind having a past object, the negated member of the negative chapters (neuter sg.)}
+naanāgatārammaṇaṃ: {not of the kind having a future object, the negated member of the negative chapters (neuter sg.)}
+napaccuppannārammaṇaṃ: {not of the kind having a present object, the negated member of the negative chapters (neuter sg.)}
+Naajjhattārammaṇaṃ: {not of the kind having an internal object, the negated member of the negative chapters (neuter sg.)}
+nabahiddhārammaṇo: {not of the kind having an external object, the negated member of the negative chapters (masculine nominative sg.)}
+Nasanidassanasappaṭighaṃ: {not of the kind visible and impinging, the negated member of the negative chapters (neuter sg.)}
+naanidassanasappaṭigho: {not of the kind invisible but impinging, the negated member of the negative chapters (masculine nominative sg.)}
+naanidassanaappaṭigho: {not of the kind invisible and non-impinging, the negated member of the negative chapters (masculine nominative sg.)}
+Naanidassanasappaṭighaṃ: {not of the kind invisible but impinging, the negated member of the negative chapters (neuter sg.)}
+nasanidassanasappaṭigho: {not of the kind visible and impinging, the negated member of the negative chapters (masculine nominative sg.)}
+Naanidassanaappaṭighaṃ: {not of the kind invisible and non-impinging, the negated member of the negative chapters (neuter sg.)}
+sahetukā: {having roots, with a root condition, said of phenomena (nominative pl.)}
+nahetuvippayutto: {not of the kind dissociated from roots, the negated member of the negative chapters (masculine nominative sg. participle)}
+Naasaṅkhataṃ: {not unconditioned, not of the unconditioned kind, the negated unconditioned of the negative chapters (neuter sg.)}
+naanidassano: {not invisible, not of the invisible kind, the negated invisible of the negative chapters (masculine nominative sg.)}
+Nasappaṭighañca: {not impinging, not of the impinging kind, the negated impinging of the negative chapters (neuter sg., with ca 'and')}
+Narūpiṃ: {not material, not of the material kind, the negated material of the negative chapters (accusative sg.)}
+Naarūpiṃ: {not immaterial, not of the immaterial kind, the negated immaterial of the negative chapters (accusative sg.)}
+Narūpiñca: {not material, not of the material kind, the negated material of the negative chapters (accusative sg., with ca 'and')}
+nalokuttaro: {not world-transcending, not of the supramundane kind, the negated supramundane of the negative chapters (masculine nominative sg.)}
+nanoāsavo: {not of the non-taint kind, the negated non-taint of the negative chapters (masculine nominative sg.)}
+nanoāsavañca: {not of the non-taint kind, the negated non-taint of the negative chapters (neuter sg., with ca 'and')}
+naanāsavo: {not of the taint-free kind, the negated taint-free of the negative chapters (masculine nominative sg.)}
+Nasāsavañca: {not of the kind liable to the taints, the negated member of the negative chapters (neuter sg., with ca 'and')}
+naanāsavañca: {not of the taint-free kind, the negated taint-free of the negative chapters (neuter sg., with ca 'and')}
+naāsavo: {not a taint, not of the taint kind, the negated taint of the negative chapters (masculine nominative sg.)}
+nanosaññojanañca: {not of the non-fetter kind, the negated non-fetter of the negative chapters (neuter sg., with ca 'and')}
+Nasaññojanañceva: {not a fetter, not of the fetter kind, the negated fetter of the negative chapters (neuter sg., with ca eva 'both')}
+nanoganthañca: {not of the non-tie kind, the negated non-tie of the negative chapters (neuter sg., with ca 'and')}
+naaganthaniyo: {not of the kind not liable to the ties, the negated member of the negative chapters (masculine nominative sg.)}
+naaganthaniyañca: {not of the kind not liable to the ties, the negated member of the negative chapters (neuter sg., with ca 'and')}
+Nooghaṃ: {not a flood, not of the flood kind, also the negated flood of the negative chapters (accusative sg.)}
+noyogaṃ: {not a yoke, not of the yoke kind, also the negated yoke of the negative chapters (accusative sg.)}
+āsavagocchake: {the taint cluster, the group of pairs on the taints (locative sg., note)}
+Nīvaraṇagocchake: {the hindrance cluster, the group of pairs on the hindrances (locative sg., note)}
+naaparāmaṭṭhañca: {not of the kind not misapprehended, the negated member of the negative chapters (neuter sg., with ca 'and')}
+naaparāmaṭṭho: {not of the kind not misapprehended, the negated member of the negative chapters (masculine nominative sg.)}
+Nasārammaṇañca: {not of the kind having an object, the negated member of the negative chapters (neuter sg., with ca 'and')}
+Nacetasikaṃ: {not a mental concomitant, not of the mental-concomitant kind, the negated member of the negative chapters (neuter sg.)}
+cittasampayuttakā: {associated with the mind (nominative pl. adjective)}
+Paccanīyadukamattāni: {only the pairs in the negative order, the negated pairs alone (nominative pl., note)}
+vattabbaṃ: {to be said, describable as (neuter sg. gerundive)}
+pañhāni: {questions, the cases asked about in a count (nominative/accusative pl.)}
+Nacittasaṃsaṭṭhaṃ: {not of the kind conjoined with the mind, the negated member of the negative chapters (neuter sg. participle)}
+Nacittānuparivattiṃ: {not of the kind following upon the mind, the negated member of the negative chapters (accusative sg.)}
+Nacittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ: {not of the kind conjoined with, originating from and following the mind, the negated member of the negative chapters (accusative sg., fused compound)}
+Naajjhattikaṃ: {not internal, not of the internal kind, the negated internal of the negative chapters (neuter sg.)}
+nanoupādā: {not of the non-derived kind, the negated non-derived of the negative chapters (indeclinable, used as an adjective)}
+Nasaṃkilesikañca: {not of the kind liable to defilement, the negated member of the negative chapters (neuter sg., with ca 'and')}
+Nakilesavippayuttaṃ: {not of the kind dissociated from the defilements, the negated member of the negative chapters (neuter sg. participle)}
+nakilesavippayuttañca: {not of the kind dissociated from the defilements, the negated member of the negative chapters (neuter sg. participle, with ca 'and')}
+Naapariyāpannaṃ: {not of the kind not included in the rounds of existence, the negated member of the negative chapters (neuter sg.)}
+Naniyyānikaṃ: {not of the kind leading out to liberation, the negated member of the negative chapters (neuter sg.)}
+Nasauttaraṃ: {not of the surpassable kind, the negated surpassable of the negative chapters (neuter sg.)}
+Naanuttaraṃ: {not of the unsurpassable kind, the negated unsurpassable of the negative chapters (neuter sg.)}
+Nasaraṇaṃ: {not of the kind having conflict, the negated member of the negative chapters (neuter sg.)}
+nakusalañca: {not wholesome, not of the wholesome kind, the negated wholesome of the negative chapters (neuter sg., with ca 'and')}
+nabahiddhārammaṇaṃ: {not of the kind having an external object, the negated member of the negative chapters (neuter sg.)}
+Ekapañhameva: {only a single question, just one case (with eva 'only', note)}
+nalokuttaraṃ: {not world-transcending, not of the supramundane kind, the negated supramundane of the negative chapters (neuter sg.)}
+nanakenaci: {not by some one or other, the negated 'nakenaci viññeyya' of the negative chapters (instrumental indefinite pronoun with na)}
+naanāsavaṃ: {not of the taint-free kind, the negated taint-free of the negative chapters (neuter sg.)}
+naanāsavañceva: {not of the taint-free kind, the negated taint-free of the negative chapters (neuter sg., with ca eva 'both')}
+naāsavavippayuttañceva: {not of the kind dissociated from the taints, the negated member of the negative chapters (neuter sg. participle, with ca eva 'both')}
+nanosaññojanaṃ: {not of the non-fetter kind, the negated non-fetter of the negative chapters (neuter sg.)}
+Nocittānuparivattiṃ: {not following upon the mind, also the negated following-the-mind of the negative chapters (accusative sg.)}
+nanokilesaṃ: {not of the non-defilement kind, the negated non-defilement of the negative chapters (neuter sg.)}
+Nakilesañceva: {not a defilement, not of the defilement kind, the negated defilement of the negative chapters (neuter sg., with ca eva 'both')}
+nahetuvippayuttaṃ: {not of the kind dissociated from roots, the negated member of the negative chapters (neuter sg. participle)}
+nahetuvippayuttañca: {not of the kind dissociated from roots, the negated member of the negative chapters (neuter sg. participle, with ca 'and')}
+naaraṇaṃ: {not of the kind without conflict, the negated member of the negative chapters (neuter sg.)}
+naaraṇo: {not of the kind without conflict, the negated member of the negative chapters (masculine nominative sg.)}
+navipākañca: {not resultant, not of the resultant kind, the negated resultant of the negative chapters (neuter sg., with ca 'and')}
+ekūnapaññāsa: {forty-nine, the number of cases (count-line numeral)}
+aṭṭhacattālīsa: {forty-eight, the number of cases (count-line numeral)}
+naanupādinnaṃ: {not of the not-clung-to kind, the negated not-clung-to of the negative chapters (neuter sg.)}
+noupādānaṃ: {not a clinging, not of the clinging kind, also the negated clinging of the negative chapters (neuter sg.)}
+Cittasamuṭṭhānarūpameva: {only mind-produced matter, matter originating from the mind alone (nominative sg., with eva 'only')}
+ekūnavīsati: {nineteen, the number of cases (count-line numeral)}
+ekūnavīsa: {nineteen, the number of cases (count-line numeral)}
+chabbīsa: {twenty-six, the number of cases (count-line numeral)}
+nakusalassa: {not wholesome, not of the wholesome kind, the negated wholesome of the negative chapters (genitive/dative sg.)}
+navipākadhammadhammo: {not of the kind having the nature of yielding results, the negated member of the negative chapters (masculine nominative sg.)}
+nanevavipākanavipākadhammadhammo: {not of the kind neither result nor having the nature of yielding results, the negated member of the negative chapters (masculine nominative sg.)}
+nanevavipākanavipākadhammadhammassa: {not of the kind neither result nor having the nature of yielding results, the negated member of the negative chapters (genitive/dative sg.)}
+nasaṃkiliṭṭhasaṃkilesiko: {not of the kind defiled and liable to defilement, the negated member of the negative chapters (masculine nominative sg.)}
+naasaṃkiliṭṭhasaṃkilesiko: {not of the kind undefiled but liable to defilement, the negated member of the negative chapters (masculine nominative sg.)}
+namahaggato: {not exalted, not of the exalted kind, the negated exalted of the negative chapters (masculine nominative sg.)}
+napaccuppannārammaṇo: {not of the kind having a present object, the negated member of the negative chapters (masculine nominative sg.)}
+nasanidassanasappaṭighassa: {not of the kind visible and impinging, the negated member of the negative chapters (genitive/dative sg.)}
+naanidassanasappaṭighassa: {not of the kind invisible but impinging, the negated member of the negative chapters (genitive/dative sg.)}
+sahetukañca: {having roots, with a root condition, said of phenomena (neuter sg. adjective, with ca 'and')}
+sappaccayasadisaṃ: {like the part on what has conditions, the questions set out the same way (neuter sg., note)}
+nasappaṭigho: {not impinging, not of the impinging kind, the negated impinging of the negative chapters (masculine nominative sg.)}
+noāsavañca: {not a taint, the negative member of the taint pair (neuter sg., with ca 'and')}
+āsavasampayuttañca: {associated with the taints (neuter sg. participle, with ca 'and')}
+noogho: {not a flood, not of the flood kind, also the negated flood of the negative chapters (masculine nominative sg.)}
+noyogo: {not a yoke, not of the yoke kind, also the negated yoke of the negative chapters (masculine nominative sg.)}
+naajjhattiko: {not internal, not of the internal kind, the negated internal of the negative chapters (masculine nominative sg.)}
+nabāhiro: {not external, not of the external kind, the negated external of the negative chapters (masculine nominative sg.)}
+naanupādinno: {not of the not-clung-to kind, the negated not-clung-to of the negative chapters (masculine nominative sg.)}
+apariyāpannañca: {not included in the rounds of existence (neuter sg., with ca 'and')}
+naanuttaro: {not of the unsurpassable kind, the negated unsurpassable of the negative chapters (masculine nominative sg.)}
+nanaaraṇo: {not of the kind not without conflict, the doubly negated conflict-free of the negative chapters (masculine nominative sg.)}
+nanevasekkhanāsekkho: {not of the kind neither in training nor beyond training, the negated member of the negative chapters (masculine nominative sg.)}
+naaniyato: {not of the unfixed kind, the negated unfixed of the negative chapters (masculine nominative sg.)}
+maggādhipatiṃ: {having the path as predominance, with the path as its dominant factor (accusative sg.)}
+naanuppannassa: {not of the not-yet-arisen kind, the negated not-yet-arisen of the negative chapters (genitive/dative sg. participle)}
+nasāsavo: {not of the kind liable to the taints, the negated member of the negative chapters (masculine nominative sg.)}
+Āsavaāsavasampayuttadukaṃ: {the pair of what is both a taint and associated with the taints, a pair of the matrix (nominative sg., note)}
+Abyākatamūlaṃ: {the series beginning with the ethically indeterminate term, the questions rooted in it (neuter sg., note)}
+paccayavasena: {by way of conditioning, as conditions (instrumental sg., note)}
+Abyākatamūle: {the series beginning with the ethically indeterminate term, the questions rooted in it (locative sg., note)}
+naappaccayassa: {not of the unconditioned kind, the negated unconditioned of the negative chapters (genitive/dative sg.)}
+Asaṅkhataṃ: {unconditioned, not made by conditions (neuter sg.)}
+Akusalena: {unwholesome, with the unwholesome term, in 'Akusalena tīṇiyeva' (instrumental sg., note)}
+Abyākatena: {ethically indeterminate, with the ethically indeterminate term, in 'Abyākatena tīṇiyeva' (instrumental sg., note)}
+sārammaṇaṃ: {having an object (neuter sg.)}
+Abyākatāni: {ethically indeterminate, neither wholesome nor unwholesome (neuter nominative pl.)}
+Acetasikāni: {not a mental concomitant, not accompanying the mind (neuter nominative pl.)}
+Cittavippayutte: {dissociated from the mind, the term in 'Cittavippayutte tīṇi' (locative sg., note)}
+Ete: {these, the parts just given, in 'Ete saṃkhittā' (nominative pl. pronoun, note)}
+namajjhimo: {not middling, not of the middling kind, the negated middling of the negative chapters (masculine nominative sg.)}
+atītasadisaṃ: {like the past term, the questions set out the same way (neuter sg., note)}
+nocittasaṃsaṭṭhasamuṭṭhānasahabhū: {not conjoined with, originating from and coexisting with the mind, also the negated member of the negative chapters (nominative sg., fused compound)}
+naasaṅkhatassa: {not unconditioned, not of the unconditioned kind, the negated unconditioned of the negative chapters (genitive/dative sg.)}
+nasauttaro: {not of the surpassable kind, the negated surpassable of the negative chapters (masculine nominative sg.)}
+Naabyākataṃ: {not ethically indeterminate, not of the ethically indeterminate kind, the negated ethically indeterminate of the negative chapters (neuter sg.)}
+chabbīsati: {twenty-six, the number of cases (count-line numeral)}
+dvāvīsa: {twenty-two, the number of cases (count-line numeral)}
+Naanuppanno: {not of the not-yet-arisen kind, the negated not-yet-arisen of the negative chapters (masculine nominative sg. participle)}
+Nasappaṭighaṃ: {not impinging, not of the impinging kind, the negated impinging of the negative chapters (neuter sg.)}
+Nalokiyaṃ: {not mundane, not of the mundane kind, the negated mundane of the negative chapters (neuter sg.)}
+Nalokiyañca: {not mundane, not of the mundane kind, the negated mundane of the negative chapters (neuter sg., with ca 'and')}
+Nanoāsavaṃ: {not of the non-taint kind, the negated non-taint of the negative chapters (neuter sg.)}
+ogho: {flood, sweeping one away (nominative sg.)}
+yogo: {yoke, binding to existence (nominative sg.)}
+citto: {mind, consciousness, said of a phenomenon that is mind, member of the mind pair (masculine nominative sg.)}
+cittasaṃsaṭṭho: {conjoined with the mind (masculine nominative sg. participle)}
+Nabāhiraṃ: {not external, not of the external kind, the negated external of the negative chapters (neuter sg.)}
+Naajjhattikañca: {not internal, not of the internal kind, the negated internal of the negative chapters (neuter sg., with ca 'and')}
+Nasauttarañca: {not of the surpassable kind, the negated surpassable of the negative chapters (neuter sg., with ca 'and')}
+Naabyākate: {not ethically indeterminate, the negated term of the negative chapters, in 'Naabyākate tīṇi' (locative sg., note)}
+nanevasekkhanāsekkhaṃ: {not of the kind neither in training nor beyond training, the negated member of the negative chapters (neuter sg.)}
+nasammattaniyataṃ: {not of the kind fixed in rightness, the negated member of the negative chapters (neuter sg.)}
+Ajjhattattiko: {the internal triad, twentieth triad of the matrix (nominative sg., note)}
+hetuhetusampayuttaduke: {the pair of what is both a root and associated with roots, a pair of the matrix (locative sg., note)}
+purimanayena: {by the former method, in the way set out before (instrumental sg.)}
+Āsavaāsavasampayuttaduke: {the pair of what is both a taint and associated with the taints, a pair of the matrix (locative sg., note)}
+nocittasaṃsaṭṭhasamuṭṭhānānuparivattī: {not conjoined with, originating from and following the mind, the negative member of that pair (nominative sg., fused compound)}
+avicāro: {without sustained thought (masculine nominative sg.)}
+sappaccayassa: {having conditions, conditioned (genitive/dative sg.)}
+nasāsavaṃ: {not of the kind liable to the taints, the negated member of the negative chapters (neuter sg.)}
+naaraṇañca: {not of the kind without conflict, the negated member of the negative chapters (neuter sg., with ca 'and')}
+ovattā: {reversed, turned round, in 'nahetu nanahetu ovattā' (participle, note)}
+cittavisaṃsaṭṭho: {disjoined from the mind, not conjoined with it (masculine nominative sg.)}
+Nasaraṇo: {not of the kind having conflict, the negated member of the negative chapters (masculine nominative sg.)}
+sauttarassa: {surpassable, having something higher (genitive/dative sg.)}
+Anulomadukatikapaṭṭhānato: {from the conditional relations of the pairs combined with the triads, third of the six paṭṭhānas, in the positive order (ablative sg., closing line)}
+Navipākaṃ: {not by the kamma-result condition, the negated kamma-result condition of the negative method (note)}
+namaggaṃ: {not by the path condition, the negated path condition of the negative method (note)}
+navippayuttaṃ: {not by the dissociation condition, the negated dissociation condition of the negative method (note)}
+Avasesāni: {remaining, the rest (neuter nominative pl.)}
+ekasadisāni: {all alike, the same as one another (neuter nominative pl., note)}
+Naaññamaññamūlakaṃ: {the series beginning with the negated mutuality condition (heading)}
+Nanissayamūlakaṃ: {the series beginning with the negated support condition (heading)}
+mūlakaṃ: {the series, the counts rooted in a condition (note)}
+naārammaṇa: {not by the object condition, the negated object condition (fragment of a hyphenated run in a count line)}
+nanissaya: {not by the support condition, the negated support condition (fragment of a hyphenated run in a count line)}
+naupanissaya: {not by the strong-support condition, the negated strong-support condition (fragment of a hyphenated run in a count line)}
+napurejāta: {not by the pre-arising condition, the negated pre-arising condition (fragment of a hyphenated run in a count line)}
+naāsevana: {not by the repetition condition, the negated repetition condition (fragment of a hyphenated run in a count line)}
+nasampayutta: {not by the association condition, the negated association condition (fragment of a hyphenated run in a count line)}
+navippayutta: {not by the dissociation condition, the negated dissociation condition (fragment of a hyphenated run in a count line)}
+sajjhāyamaggo: {the method of recitation, the recited pattern (nominative sg.)}
+upādinnattike: {the clung-to triad, fourth triad of the matrix (locative sg., note)}
+gambhīrā: {deep, profound (nominative pl.)}
+sukhumatarā: {subtler, more refined (comparative, nominative pl.)}
+Mahābhūtesu: {the great elements, the four primaries (locative pl.)}
+niṭṭhitesu: {finished, when they are done, in 'mahābhūtesu niṭṭhitesu' (locative pl. participle)}
+paripuṇṇo: {complete, in full, as in 'sampayuttavāropi paripuṇṇo' (masculine nominative sg.)}
+dassetabbāni: {to be shown, to be pointed out (neuter plural gerundive)}
+kāmupādāna: {clinging to sensual pleasures (nominative sg., before the quotation particle -ti)}
+upādānadukaṃ: {the clinging pair, a pair of the matrix (accusative sg., note)}
+paṭiccavāropi: {the dependence section, Paṭiccavāra, first of the seven rounds (nominative sg. in a note, with pi 'also')}
+nānākaraṇaṃ: {distinction, diversity}
+vicikicchāsahagatamohaṭṭhāne: {in the place of the delusion accompanied by doubt (locative sg., note)}
+Namo: {homage, veneration (indeclinable, title line)}
+bhagavato: {the Blessed One, in the homage line (genitive sg.)}
+sammāsambuddhassa: {the perfectly self-awakened Buddha, in the homage line (genitive sg.)}

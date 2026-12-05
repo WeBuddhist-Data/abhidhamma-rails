@@ -7,7 +7,7 @@ verses: "978–994"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Dhammahadayavibhaṅgo (chapter introduction only)
   - Sabbasaṅgāhikavāro
@@ -168,110 +168,66 @@ Uppattānuppattivāre kāmadhātuyā nava hetū, rūpadhātuyā arūpadhātuyā 
 [[1-SOURCES/Text/pi-2.md#^2-995]]
 [[1-SOURCES/Text/pi-2.md#^2-997]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-### Analysis of the Heart of the Teaching ^2-18-0
+How many aggregates are there, how many sense bases, how many elements, how many truths, how many faculties, how many roots, how many nutriments, how many contacts, how many feelings, how many perceptions, how many volitions, and how many types of mind?
+There are five aggregates, twelve sense bases, eighteen elements, four truths, twenty-two faculties, nine roots, four nutriments, seven contacts, seven feelings, seven perceptions, seven volitions, and seven types of mind. ^2-978
 
-#### The Section Comprising Everything ^2-18-1-0
+Of these, what are the five aggregates? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are called "the five aggregates". ^2-979
 
-![[1-SOURCES/Text/pi-2.md#^2-978]]
+Of these, what are the twelve sense bases? The eye base, the visible-form base, the ear base, the sound base, the nose base, the smell base, the tongue base, the taste base, the body base, the tangible base, the mind base, and the mind-object base – these are called "the twelve sense bases". ^2-980
 
-How many aggregates are there, how many sense-fields, how many elements, how many truths, how many faculties, how many roots, how many nutriments, how many contacts, how many feelings, how many perceptions, how many intentions, how many minds?
-There are five aggregates, twelve sense-fields, eighteen elements, four truths, twenty-two faculties, nine roots, four nutriments, seven contacts, seven feelings, seven perceptions, seven intentions, seven minds. ^2-978
+Of these, what are the eighteen elements? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, the body element, the tangible element, the body-consciousness element, the mind element, the mind-object element, and the mind-consciousness element – these are called "the eighteen elements". ^2-981
 
-![[1-SOURCES/Text/pi-2.md#^2-979]]
+Of these, what are the four truths? The truth of suffering, the truth of the origin, the truth of cessation, and the truth of the path – these are called "the four truths". ^2-982
 
-Therein, what are the five aggregates? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these are called "the five aggregates". ^2-979
+Of these, what are the twenty-two faculties? The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the faculty of mind, the faculty of femininity, the faculty of masculinity, the faculty of life, the faculty of pleasure, the faculty of pain, the faculty of joy, the faculty of displeasure, the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of coming to know what is not yet known, the faculty of final knowledge, and the faculty of one who has final knowledge – these are called "the twenty-two faculties". ^2-983
 
-![[1-SOURCES/Text/pi-2.md#^2-980]]
+Of these, what are the nine roots? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots.
+Of these, what are the three wholesome roots? Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – these are the three wholesome roots.
+Of these, what are the three unwholesome roots? Greed as an unwholesome root, hatred as an unwholesome root, and delusion as an unwholesome root – these are the three unwholesome roots.
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – these are the three indeterminate roots. These are called "the nine roots". ^2-984
 
-Therein, what are the twelve sense-fields? The eye sense-field, the sight sense-field, the ear sense-field, the sound sense-field, the nose sense-field, the smell sense-field, the tongue sense-field, the taste sense-field, the body sense-field, the tangible sense-field, the mind sense-field, the mental-object sense-field — these are called "the twelve sense-fields". ^2-980
+Of these, what are the four nutriments? The nutriment of edible food, the nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the four nutriments". ^2-985
 
-![[1-SOURCES/Text/pi-2.md#^2-981]]
+Of these, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-element contact, and mind-consciousness-element contact – these are called "the seven contacts". ^2-986
 
-Therein, what are the eighteen elements? The eye element, the sight element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, the body element, the tangible element, the body-consciousness element, the mind element, the mental-object element, the mind-consciousness element — these are called "the eighteen elements". ^2-981
+Of these, what are the seven feelings? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, feeling born of mind-element contact, and feeling born of mind-consciousness-element contact – these are called "the seven feelings". ^2-987
 
-![[1-SOURCES/Text/pi-2.md#^2-982]]
+Of these, what are the seven perceptions? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, perception born of mind-element contact, and perception born of mind-consciousness-element contact – these are called "the seven perceptions". ^2-988
 
-Therein, what are the four truths? The truth of suffering, the truth of the origin, the truth of cessation, the truth of the path — these are called "the four truths". ^2-982
+Of these, what are the seven volitions? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, volition born of mind-element contact, and volition born of mind-consciousness-element contact – these are called "the seven volitions". ^2-989
 
-![[1-SOURCES/Text/pi-2.md#^2-983]]
+Of these, what are the seven types of mind? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, and the mind-consciousness element – these are called "the seven types of mind". ^2-990
 
-Therein, what are the twenty-two faculties? The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the mind faculty, the faculty of femininity, the faculty of masculinity, the life faculty, the happiness faculty, the pain faculty, the joy faculty, the grief faculty, the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of "I shall know what is not yet known", the faculty of final knowledge, the faculty of one who has fully known — these are called "the twenty-two faculties". ^2-983
+In the sense world, how many aggregates are there, how many sense bases, how many elements, how many truths, how many faculties, how many roots, how many nutriments, how many contacts, how many feelings, how many perceptions, how many volitions, and how many types of mind?
+In the sense world there are five aggregates, twelve sense bases, eighteen elements, three truths, twenty-two faculties, nine roots, four nutriments, seven contacts, seven feelings, seven perceptions, seven volitions, and seven types of mind. ^2-991
 
-![[1-SOURCES/Text/pi-2.md#^2-984]]
+Of these, what are the five aggregates in the sense world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are called "the five aggregates in the sense world".
+Of these, what are the twelve sense bases in the sense world? The eye base, the visible-form base, the ear base, the sound base, the nose base, the smell base, the tongue base, the taste base, the body base, the tangible base, the mind base, and the mind-object base – these are called "the twelve sense bases in the sense world".
+Of these, what are the eighteen elements in the sense world? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, the body element, the tangible element, the body-consciousness element, the mind element, the mind-object element, and the mind-consciousness element – these are called "the eighteen elements in the sense world".
+Of these, what are the three truths in the sense world? The truth of suffering, the truth of the origin, and the truth of the path – these are called "the three truths in the sense world".
+Of these, what are the twenty-two faculties in the sense world? The eye faculty, the ear faculty …pe… the faculty of one who has final knowledge – these are called "the twenty-two faculties in the sense world".
+Of these, what are the nine roots in the sense world? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots …pe… these are called "the nine roots in the sense world".
+Of these, what are the four nutriments in the sense world? The nutriment of edible food, the nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the four nutriments in the sense world".
+Of these, what are the seven contacts in the sense world? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-element contact, and mind-consciousness-element contact – these are called "the seven contacts in the sense world".
+Of these, what are the seven feelings in the sense world? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, feeling born of mind-element contact, and feeling born of mind-consciousness-element contact – these are called "the seven feelings in the sense world".
+Of these, what are the seven perceptions in the sense world? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, perception born of mind-element contact, and perception born of mind-consciousness-element contact – these are called "the seven perceptions in the sense world".
+Of these, what are the seven volitions in the sense world? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, volition born of mind-element contact, and volition born of mind-consciousness-element contact – these are called "the seven volitions in the sense world".
+Of these, what are the seven types of mind in the sense world? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, and the mind-consciousness element – these are called "the seven types of mind in the sense world". ^2-992
 
-Therein, what are the nine roots? Three wholesome roots, three unwholesome roots, three neutral roots.
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-hate is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
-Therein, what are the three unwholesome roots? Greed is an unwholesome root, hate is an unwholesome root, delusion is an unwholesome root — these are the three unwholesome roots.
-Therein, what are the three neutral roots? Non-greed, non-hate, and non-delusion in the results of wholesome things or in functional neutral things — these are the three neutral roots. These are called "the nine roots". ^2-984
+In the fine-material world, how many aggregates are there, how many sense bases, how many elements, how many truths, how many faculties …pe… how many types of mind?
+In the fine-material world there are five aggregates, six sense bases, nine elements, three truths, fourteen faculties, eight roots, three nutriments, four contacts, four feelings, four perceptions, four volitions, and four types of mind. ^2-993
 
-![[1-SOURCES/Text/pi-2.md#^2-985]]
-
-Therein, what are the four nutriments? The nutriment of solid food, the nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — these are called "the four nutriments". ^2-985
-
-![[1-SOURCES/Text/pi-2.md#^2-986]]
-
-Therein, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-element contact, mind-consciousness-element contact — these are called "the seven contacts". ^2-986
-
-![[1-SOURCES/Text/pi-2.md#^2-987]]
-
-Therein, what are the seven feelings? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, feeling born of mind-element contact, feeling born of mind-consciousness-element contact — these are called "the seven feelings". ^2-987
-
-![[1-SOURCES/Text/pi-2.md#^2-988]]
-
-Therein, what are the seven perceptions? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, perception born of mind-element contact, perception born of mind-consciousness-element contact — these are called "the seven perceptions". ^2-988
-
-![[1-SOURCES/Text/pi-2.md#^2-989]]
-
-Therein, what are the seven intentions? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-element contact, intention born of mind-consciousness-element contact — these are called "the seven intentions". ^2-989
-
-![[1-SOURCES/Text/pi-2.md#^2-990]]
-
-Therein, what are the seven minds? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, the mind-consciousness element — these are called "the seven minds". ^2-990
-
-#### The Section on Occurrence and Non-Occurrence ^2-18-2-0
-
-##### The Sense-Pleasure Element ^2-18-2-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-991]]
-
-In the sense-pleasure element, how many aggregates are there, how many sense-fields, how many elements, how many truths, how many faculties, how many roots, how many nutriments, how many contacts, how many feelings, how many perceptions, how many intentions, how many minds?
-In the sense-pleasure element there are five aggregates, twelve sense-fields, eighteen elements, three truths, twenty-two faculties, nine roots, four nutriments, seven contacts, seven feelings, seven perceptions, seven intentions, seven minds. ^2-991
-
-![[1-SOURCES/Text/pi-2.md#^2-992]]
-
-Therein, what are the five aggregates in the sense-pleasure element? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these are called "the five aggregates in the sense-pleasure element".
-Therein, what are the twelve sense-fields in the sense-pleasure element? The eye sense-field, the sight sense-field, the ear sense-field, the sound sense-field, the nose sense-field, the smell sense-field, the tongue sense-field, the taste sense-field, the body sense-field, the tangible sense-field, the mind sense-field, the mental-object sense-field — these are called "the twelve sense-fields in the sense-pleasure element".
-Therein, what are the eighteen elements in the sense-pleasure element? The eye element, the sight element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, the body element, the tangible element, the body-consciousness element, the mind element, the mental-object element, the mind-consciousness element — these are called "the eighteen elements in the sense-pleasure element".
-Therein, what are the three truths in the sense-pleasure element? The truth of suffering, the truth of the origin, the truth of the path — these are called "the three truths in the sense-pleasure element".
-Therein, what are the twenty-two faculties in the sense-pleasure element? The eye faculty, the ear faculty… the faculty of one who has fully known — these are called "the twenty-two faculties in the sense-pleasure element".
-Therein, what are the nine roots in the sense-pleasure element? Three wholesome roots, three unwholesome roots, three neutral roots… these are called "the nine roots in the sense-pleasure element".
-Therein, what are the four nutriments in the sense-pleasure element? The nutriment of solid food, the nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — these are called "the four nutriments in the sense-pleasure element".
-Therein, what are the seven contacts in the sense-pleasure element? Eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, mind-element contact, mind-consciousness-element contact — these are called "the seven contacts in the sense-pleasure element".
-Therein, what are the seven feelings in the sense-pleasure element? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, feeling born of body-contact, feeling born of mind-element contact, feeling born of mind-consciousness-element contact — these are called "the seven feelings in the sense-pleasure element".
-Therein, what are the seven perceptions in the sense-pleasure element? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, perception born of mind-element contact, perception born of mind-consciousness-element contact — these are called "the seven perceptions in the sense-pleasure element".
-Therein, what are the seven intentions in the sense-pleasure element? Intention born of eye-contact, intention born of ear-contact, intention born of nose-contact, intention born of tongue-contact, intention born of body-contact, intention born of mind-element contact, intention born of mind-consciousness-element contact — these are called "the seven intentions in the sense-pleasure element".
-Therein, what are the seven minds in the sense-pleasure element? Eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, the mind element, the mind-consciousness element — these are called "the seven minds in the sense-pleasure element". ^2-992
-
-##### The Material-Form Element ^2-18-2-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-993]]
-
-In the material-form element, how many aggregates are there, how many sense-fields, how many elements, how many truths, how many faculties… how many minds?
-In the material-form element there are five aggregates, six sense-fields, nine elements, three truths, fourteen faculties, eight roots, three nutriments, four contacts, four feelings, four perceptions, four intentions, four minds. ^2-993
-
-![[1-SOURCES/Text/pi-2.md#^2-994]]
-
-Therein, what are the five aggregates in the material-form element? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these are called "the five aggregates in the material-form element".
-Therein, what are the six sense-fields in the material-form element? The eye sense-field, the sight sense-field, the ear sense-field, the sound sense-field, the mind sense-field, the mental-object sense-field — these are called "the six sense-fields in the material-form element".
-Therein, what are the nine elements in the material-form element? The eye element, the sight element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the mind element, the mental-object element, the mind-consciousness element — these are called "the nine elements in the material-form element".
-Therein, what are the three truths in the material-form element? The truth of suffering, the truth of the origin, the truth of the path — these are called "the three truths in the material-form element".
-Therein, what are the fourteen faculties in the material-form element? The eye faculty, the ear faculty, the mind faculty, the life faculty, the joy faculty, the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of "I shall know what is not yet known", the faculty of final knowledge, the faculty of one who has fully known — these are called "the fourteen faculties in the material-form element".
-Therein, what are the eight roots in the material-form element? Three wholesome roots, two unwholesome roots, three neutral roots.
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-hate is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
-Therein, what are the two unwholesome roots? Greed is an unwholesome root, delusion is an unwholesome root — these are the two unwholesome roots.
-Therein, what are the three neutral roots? Non-greed, non-hate, and non-delusion in the results of wholesome things or in functional neutral things — these are the three neutral roots. These are called the eight roots in the material-form element.
-Therein, what are the three nutriments in the material-form element? The nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — these are called "the three nutriments in the material-form element".
-Therein, what are the four contacts in the material-form element? Eye-contact, ear-contact, mind-element contact, mind-consciousness-element contact — these are called "the four contacts in the material-form element".
-Therein, what are the four feelings in the material-form element… the four perceptions… the four intentions… the four minds? Eye-consciousness, ear-consciousness, the mind element, the mind-consciousness element — these are called "the four minds in the material-form element". ^2-994
+Of these, what are the five aggregates in the fine-material world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are called "the five aggregates in the fine-material world".
+Of these, what are the six sense bases in the fine-material world? The eye base, the visible-form base, the ear base, the sound base, the mind base, and the mind-object base – these are called "the six sense bases in the fine-material world".
+Of these, what are the nine elements in the fine-material world? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the mind element, the mind-object element, and the mind-consciousness element – these are called "the nine elements in the fine-material world".
+Of these, what are the three truths in the fine-material world? The truth of suffering, the truth of the origin, and the truth of the path – these are called "the three truths in the fine-material world".
+Of these, what are the fourteen faculties in the fine-material world? The eye faculty, the ear faculty, the faculty of mind, the faculty of life, the faculty of joy, the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of coming to know what is not yet known, the faculty of final knowledge, and the faculty of one who has final knowledge – these are called "the fourteen faculties in the fine-material world".
+Of these, what are the eight roots in the fine-material world? The three wholesome roots, the two unwholesome roots, and the three indeterminate roots.
+Of these, what are the three wholesome roots? Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – these are the three wholesome roots.
+Of these, what are the two unwholesome roots? Greed as an unwholesome root and delusion as an unwholesome root – these are the two unwholesome roots.
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – these are the three indeterminate roots. These are called the eight roots in the fine-material world.
+Of these, what are the three nutriments in the fine-material world? The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in the fine-material world".
+Of these, what are the four contacts in the fine-material world? Eye-contact, ear-contact, mind-element contact, and mind-consciousness-element contact – these are called "the four contacts in the fine-material world".
+Of these, what are the four feelings in the fine-material world …pe… the four perceptions …pe… the four volitions …pe… the four types of mind? Eye-consciousness, ear-consciousness, the mind element, and the mind-consciousness element – these are called "the four types of mind in the fine-material world". ^2-994

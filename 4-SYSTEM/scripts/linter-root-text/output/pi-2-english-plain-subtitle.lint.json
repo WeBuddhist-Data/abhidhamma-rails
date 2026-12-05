@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-subtitle.md",
+  "validated_at": "2026-12-04T22:24:50.113458+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-2-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 9 from 9 durchen definition(s); footnotes: 1 from 1 footnote definition(s), placed by position",
+    "toc: 430 headers found"
+  ],
+  "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "The Book of Analysis - Plain English (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "T44X59xi9Yb2Yyw4IPmLJ",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

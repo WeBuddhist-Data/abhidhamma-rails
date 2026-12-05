@@ -120,42 +120,78 @@ Tikanikkhepe paṭhamaṃ kusalattikaṃ nikkhittaṃ — "katame dhammā kusal�
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which phenomena are to be abandoned by development? The remaining greed, hatred, delusion; and defilements associated with them; the feeling aggregate... up to the consciousness aggregate associated with them; bodily action, vocal action, mental action arising from them – these phenomena are to be abandoned by development. ^1-1011
-Which phenomena are to be abandoned neither by seeing nor by development? Wholesome and indeterminate phenomena belonging to the sense sphere, fine-material sphere, immaterial sphere, and unincluded; the feeling aggregate... up to the consciousness aggregate; and all matter, and the unconditioned element – these phenomena are to be abandoned neither by seeing nor by development. ^1-1012
-Which phenomena have causes to be abandoned by seeing? The three fetters: identity view, doubt, clinging to rites and rituals. ^1-1013
-Therein, what is identity view?... This is called identity view. ^1-1014
-Therein, what is doubt?... This is called doubt. ^1-1015
-Therein, what is clinging to rites and rituals?... This is called clinging to rites and rituals. ^1-1016
-These three fetters; and defilements associated with them; the feeling aggregate... up to the consciousness aggregate associated with them; bodily action, vocal action, mental action arising from them – these phenomena have causes to be abandoned by seeing. The three fetters – identity view, doubt, clinging to rites and rituals – these phenomena are to be abandoned by seeing. Greed, hatred, delusion associated with them – these phenomena are the causes to be abandoned by seeing. And defilements associated with them; the feeling aggregate... up to the consciousness aggregate associated with them; bodily action, vocal action, mental action arising from them – these phenomena have causes to be abandoned by seeing. ^1-1017
-Which phenomena have causes to be abandoned by development? The remaining greed, hatred, delusion – these phenomena are the causes to be abandoned by development. And defilements associated with them; the feeling aggregate... up to the consciousness aggregate associated with them; bodily action, vocal action, mental action arising from them – these phenomena have causes to be abandoned by development. ^1-1018
-Which phenomena have causes to be abandoned neither by seeing nor by development? Excluding those phenomena, the remaining wholesome, unwholesome, and indeterminate phenomena belonging to the sense sphere, fine-material sphere, immaterial sphere, and unincluded; the feeling aggregate, perception aggregate, formation aggregate, consciousness aggregate; and all matter, and the unconditioned element – these phenomena have causes to be abandoned neither by seeing nor by development. ^1-1019
-States that lead to accumulation are: Tainted wholesome and unwholesome phenomena of the sense sphere, fine-material sphere, and immaterial sphere; the feeling aggregate, perception aggregate, mental formations aggregate, and consciousness aggregate. ^1-1020
-States that lead to reduction are: The four supramundane paths. ^1-1021
-States that lead neither to accumulation nor to reduction are: Results of wholesome and unwholesome phenomena of the sense sphere, fine-material sphere, immaterial sphere, and supramundane; the feeling aggregate, perception aggregate, mental formations aggregate, and consciousness aggregate; functional states that are neither wholesome nor unwholesome nor kamma-results; all material phenomena; and the unconditioned element. ^1-1022
-States of trainees are: The four supramundane paths, and the three lower fruits of spiritual attainment. ^1-1023
-States of perfected ones are: The highest fruit, Arahantship. ^1-1024
-States that are neither of trainees nor of perfected ones are: Excluding those states, the remaining wholesome, unwholesome, and indeterminate phenomena of the sense sphere, fine-material sphere, and immaterial sphere; the feeling aggregate, perception aggregate, mental formations aggregate, and consciousness aggregate; all material phenomena; and the unconditioned element. ^1-1025
-Limited states are: All wholesome, unwholesome, and indeterminate phenomena of the sense sphere; the matter aggregate, feeling aggregate, perception aggregate, mental formations aggregate, and consciousness aggregate. ^1-1026
-Sublime states are: Wholesome and indeterminate phenomena of the fine-material and immaterial spheres; the feeling aggregate, perception aggregate, mental formations aggregate, and consciousness aggregate. ^1-1027
-Illimitable states are: The supramundane paths, the fruits of the paths, and the unconditioned element. ^1-1028
-States with limited objects are: Those consciousness and mental factors that arise taking limited states as their object. ^1-1029
-Which are the states that have a sublime object? Mental states and mental factors that arise taking sublime phenomena as their object are states with a sublime object. ^1-1030
-Which are the states that have an immeasurable object? Mental states and mental factors that arise taking immeasurable phenomena as their object are states with an immeasurable object. ^1-1031
-Which are the inferior states? The three unwholesome roots—greed, hatred, delusion—and associated defilements; the feeling aggregate up to the consciousness aggregate associated with them; and bodily, verbal, and mental kamma originating from them are inferior states. ^1-1032
-Which are the middling states? Wholesome and indeterminate states subject to taints, belonging to the sense sphere, fine-material sphere, and immaterial sphere; and the form aggregate up to the consciousness aggregate are middling states. ^1-1033
-Which are the sublime states? The unincluded paths, the fruits of the paths, and the unconditioned element (Nibbāna) are sublime states. ^1-1034
-Which are the states fixed in wrongness? The five heinous actions and wrong view fixed in certainty are states fixed in wrongness. ^1-1035
-Which are the states fixed in rightness? The four unincluded paths are states fixed in rightness. ^1-1036
-Which are the indeterminate states? Except for those states, the remaining wholesome, unwholesome, and indeterminate states belonging to the sense sphere, fine-material sphere, immaterial sphere, and unincluded; the feeling aggregate up to the consciousness aggregate; all matter; and the unconditioned element (Nibbāna) are indeterminate states. ^1-1037
-Which are the states that have the Noble Path as their object? Mental states and mental factors that arise taking the Noble Path as their object are states with the Noble Path as their object. ^1-1038
-Which are the states rooted in the Path? For one endowed with the Noble Path, the feeling aggregate up to the consciousness aggregate associated with the path factors (excluding the path factors themselves) are states rooted in the Path. For one endowed with the Noble Path, right view is both path and root; the feeling aggregate up to the consciousness aggregate associated with it (excluding right view itself) are states rooted in the Path. For one endowed with the Noble Path, non-greed, non-hatred, and non-delusion are the roots of the Path; the feeling aggregate up to the consciousness aggregate associated with them are states rooted in the Path. ^1-1039
-Which are the dhammas that have the path as their dominant condition? Those consciousness and mental factors that arise making the Noble Path predominant. These dhammas have the path as their dominant condition. For one endowed with the Noble Path, cultivating the path with investigation as predominance, excluding investigation; the associated feeling aggregate...pe...consciousness aggregate. These dhammas have the path as their dominant condition. ^1-1040
-Those dhammas that are born, become, arisen, produced, manifested, appeared, arisen, come to pass, supervened, caused to arise, and are included in the category of arisen: form, feeling, perception, mental formations, consciousness. These dhammas are arisen. ^1-1041
-Which are the not arisen dhammas? Those dhammas that are not born, not become, not arisen, not produced, not manifested, not appeared, not arisen, not come to pass, not supervened, not caused to arise, and are included in the category of not arisen: form, feeling, perception, mental formations, consciousness. These dhammas are not arisen. ^1-1042
-Which are the dhammas capable of arising? The unripened results of wholesome and unwholesome dhammas, which are resultant, belonging to the sense sphere, fine-material sphere, immaterial sphere, and not included in these; the feeling aggregate...pe...consciousness aggregate; and also the form that will arise due to kamma. These dhammas are capable of arising. ^1-1043
-Which are the past dhammas? Those dhammas that are past, ceased, gone, changed, set, completely set, having arisen and then gone, past, and are included in the category of past: form, feeling, perception, mental formations, consciousness. These dhammas are past. ^1-1044
-Which are the future dhammas? Those dhammas that are not born, not become, not arisen, not produced, not manifested, not appeared, not arisen, not come to pass, not supervened, not caused to arise, future, and are included in the category of future: form, feeling, perception, mental formations, consciousness. These dhammas are future. ^1-1045
-Those dhammas that are born, become, arisen, produced, manifested, appeared, arisen, come to pass, supervened, caused to arise, present, and are included in the category of present: form, feeling, perception, mental formations, consciousness. These dhammas are present. ^1-1046
-Those consciousness and mental factors that arise taking past dhammas as their object. These dhammas have past objects. ^1-1047
+What are states to be abandoned by development? The remaining greed, hatred, and delusion; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states to be abandoned by development. ^1-1011
+
+What are states to be abandoned neither by seeing nor by development? Wholesome and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states to be abandoned neither by seeing nor by development. ^1-1012
+
+What are states whose roots are to be abandoned by seeing? The three fetters – identity view, doubt, and misapprehension of rules and rituals. ^1-1013
+
+Of these, what is identity view …pe… this is called identity view. ^1-1014
+
+Of these, what is doubt …pe… this is called doubt. ^1-1015
+
+Of these, what is misapprehension of rules and rituals …pe… this is called misapprehension of rules and rituals. ^1-1016
+
+These three fetters; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. The three fetters – identity view, doubt, and misapprehension of rules and rituals – these are states to be abandoned by seeing. Greed, hatred, and delusion that occur together with them – these are states that are roots to be abandoned by seeing. The defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by seeing. ^1-1017
+
+What are states whose roots are to be abandoned by development? The remaining greed, hatred, and delusion – these are states that are roots to be abandoned by development. The defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states whose roots are to be abandoned by development. ^1-1018
+
+What are states with no roots to be abandoned by seeing or by development? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness; all material form; and the unconditioned element – these are states with no roots to be abandoned by seeing or by development. ^1-1019
+
+What are states leading to accumulation? Wholesome and unwholesome states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere, that is, the aggregate of feeling …pe… the aggregate of consciousness – these are states leading to accumulation. ^1-1020
+
+What are states leading to dispersal? The four paths not included in the spheres of existence – these are states leading to dispersal. ^1-1021
+
+What are states leading neither to accumulation nor to dispersal? The results of wholesome and unwholesome states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; states that are functional, neither wholesome nor unwholesome and not the result of action; all material form; and the unconditioned element – these are states leading neither to accumulation nor to dispersal. ^1-1022
+
+What are states of a learner? The four paths not included in the spheres of existence and the three lower fruits of the contemplative life – these are states of a learner. ^1-1023
+
+What are states of an adept? The highest fruit, that of arahantship – these are states of an adept. ^1-1024
+
+What are states of neither a learner nor an adept? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, or of the formless sphere, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states of neither a learner nor an adept. ^1-1025
+
+What are limited states? All wholesome, unwholesome, and indeterminate states of the sense sphere: the aggregate of material form …pe… the aggregate of consciousness – these are limited states. ^1-1026
+
+What are exalted states? Wholesome and indeterminate states of the fine-material sphere and of the formless sphere, that is, the aggregate of feeling …pe… the aggregate of consciousness – these are exalted states. ^1-1027
+
+What are measureless states? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are measureless states. ^1-1028
+
+What are states with a limited object? Mind and mental factors that arise taking limited states as their object – these are states with a limited object. ^1-1029
+
+What are states with an exalted object? Mind and mental factors that arise taking exalted states as their object – these are states with an exalted object. ^1-1030
+
+What are states with a measureless object? Mind and mental factors that arise taking measureless states as their object – these are states with a measureless object. ^1-1031
+
+What are inferior states? The three unwholesome roots – greed, hatred, and delusion; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are inferior states. ^1-1032
+
+What are middling states? Wholesome and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are middling states. ^1-1033
+
+What are superior states? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are superior states. ^1-1034
+
+What are states fixed in wrongness? The five actions with immediate result and wrong view that is fixed – these are states fixed in wrongness. ^1-1035
+
+What are states fixed in rightness? The four paths not included in the spheres of existence – these are states fixed in rightness. ^1-1036
+
+What are states that are not fixed? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states that are not fixed. ^1-1037
+
+What are states with the path as their object? Mind and mental factors that arise taking the noble path as their object – these are states with the path as their object. ^1-1038
+
+What are states with the path as their root? For one who possesses the noble path, except for the path factors: the aggregate of feeling …pe… the aggregate of consciousness associated with them – these are states with the path as their root. For one who possesses the noble path, right view is both the path and a root; except for right view: the aggregate of feeling …pe… the aggregate of consciousness associated with it – these are states with the path as their root. For one who possesses the noble path, non-greed, non-hatred, and non-delusion – these are states that are roots of the path. The aggregate of feeling …pe… the aggregate of consciousness associated with them – these are states with the path as their root. ^1-1039
+
+What are states under the predominance of the path? Mind and mental factors that arise making the noble path predominant – these are states under the predominance of the path. For one who possesses the noble path and cultivates the path under the predominance of inquiry, except for inquiry: the aggregate of feeling …pe… the aggregate of consciousness associated with it – these are states under the predominance of the path. ^1-1040
+
+What are arisen states? Whatever states are born, come to be, produced, generated, fully generated, manifest, arisen, fully arisen, risen, fully risen, arisen, and included under the heading of the arisen: material form, feeling, perception, formations, and consciousness – these are arisen states. ^1-1041
+
+What are states that have not arisen? Whatever states are not born, not come to be, not produced, not generated, not fully generated, not manifest, not arisen, not fully arisen, not risen, not fully risen, not arisen, and included under the heading of the not arisen: material form, feeling, perception, formations, and consciousness – these are states that have not arisen. ^1-1042
+
+What are states bound to arise? The results of wholesome and unwholesome states whose results have not yet ripened, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; and the material form that will arise due to past action – these are states bound to arise. ^1-1043
+
+What are past states? Whatever states are past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: material form, feeling, perception, formations, and consciousness – these are past states. ^1-1044
+
+What are future states? Whatever states are not born, not come to be, not produced, not generated, not fully generated, not manifest, not arisen, not fully arisen, not risen, not fully risen, future, and included under the heading of the future: material form, feeling, perception, formations, and consciousness – these are future states. ^1-1045
+
+What are present states? Whatever states are born, come to be, produced, generated, fully generated, manifest, arisen, fully arisen, risen, fully risen, present, and included under the heading of the present: material form, feeling, perception, formations, and consciousness – these are present states. ^1-1046
+
+What are states with a past object? Mind and mental factors that arise taking past states as their object – these are states with a past object. ^1-1047

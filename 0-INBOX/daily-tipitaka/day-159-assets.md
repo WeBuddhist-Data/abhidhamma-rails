@@ -8,7 +8,7 @@ verses_extended: "933–938 + U36–U39"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Tikaniddeso (Khuddaka)
   - Catukkaniddeso (Khuddaka)
@@ -187,139 +187,49 @@ Catukkaniddese cīvarādihetu cattāro taṇhuppādā, tesaṃ pahānatthāya ca
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1877]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1881]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (32a) Restlessness ^2-17-4-48-0
+Therein, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-933
 
-![[1-SOURCES/Text/pi-2.md#^2-933]]
+Therein, what is lack of restraint? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, they do not practise to restrain it, they do not guard the eye faculty, they do not undertake restraint of the eye faculty. On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, they grasp at its appearance and grasp at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, they do not practise to restrain it, they do not guard the faculty of mind, they do not undertake restraint of the faculty of mind – this is called "lack of restraint". ^2-U24
 
-Therein, what is restlessness? The restlessness of the mind, lack of calm, mental distraction, agitation of the mind — this is called "restlessness". ^2-933
+Therein, what is immorality? Transgression by body, transgression by speech, transgression by body and speech – this is called "immorality". ^2-U25
 
-##### (b) Non-restraint ^2-17-4-49-0
+Therein, what is not wishing to see the noble ones? Therein, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. Whatever, regarding these noble ones, is not wishing to see them, not wishing to behold them, not wishing to meet them, not wishing to come together with them – this is called "not wishing to see the noble ones". ^2-934
 
-![[1-SOURCES/Text/pi-2.md#^2-U24]]
+Therein, what is not wishing to hear the good teaching? Therein, what is the good teaching? The four foundations of mindfulness, the four right strivings, the four bases of spiritual power, the five faculties, the five powers, the seven factors of awakening, and the noble eight-factored path – this is called "the good teaching". Whatever, regarding this good teaching, is not wishing to hear it, not wishing to listen to it, not wishing to take it up, not wishing to retain it – this is called "not wishing to hear the good teaching". ^2-U26
 
-Therein, what is non-restraint? Here someone, having seen a sight with the eye, grasps at its signs and grasps at its details. Since, if he dwelt with the eye faculty unrestrained, covetousness and grief, evil, unwholesome things, might flow in upon him, he does not practise for its restraint, he does not guard the eye faculty, he does not undertake restraint of the eye faculty. Having heard a sound with the ear… having smelled a smell with the nose… having tasted a taste with the tongue… having touched a tangible thing with the body… having known a mental object with the mind, he grasps at its signs and grasps at its details. Since, if he dwelt with the mind faculty unrestrained, covetousness and grief, evil, unwholesome things, might flow in upon him, he does not practise for its restraint, he does not guard the mind faculty, he does not undertake restraint of the mind faculty — this is called "non-restraint". ^2-U24
+Therein, what is a fault-finding mind? Therein, what is fault-finding? Whatever is fault-finding, constant fault-finding, being a fault-finder, constantly finding fault, the state of constantly finding fault, contempt, scorn, disparagement, looking for weak points – this is called "a fault-finding mind". ^2-U27
 
-##### (c) Bad conduct ^2-17-4-50-0
+Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, not remembering, not keeping in mind, floating away, forgetting – this is called "forgetfulness". ^2-935
 
-![[1-SOURCES/Text/pi-2.md#^2-U25]]
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U28
 
-Therein, what is bad conduct? Transgression in body, transgression in speech, transgression in body and speech — this is called "bad conduct". ^2-U25
+Therein, what is distraction of mind? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "distraction of mind". ^2-U29
 
-##### (33a) Not wishing to see the noble ones ^2-17-4-51-0
+Therein, what is unwise attention? Unwise attention to the impermanent as "permanent", unwise attention to suffering as "happiness", unwise attention to what is not self as "self", unwise attention to what is not beautiful as "beautiful", or, in opposition to the truths, the turning of the mind towards something, repeated turning, engagement, turning of attention, attention – this is called "unwise attention". ^2-936
 
-![[1-SOURCES/Text/pi-2.md#^2-934]]
+Therein, what is associating with the wrong path? Therein, what is the wrong path? Wrong view, wrong intention, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, and wrong concentration – this is called "the wrong path". Whatever, regarding this wrong path, is associating with it, frequenting it, keeping company with it, going to it, resorting to it, devotion to it, attachment to it, leaning towards it – this is called "associating with the wrong path". ^2-U30
 
-Therein, what is not wishing to see the noble ones? Therein, who are the noble ones? The Buddhas and the Buddhas' disciples are called the noble ones. The not wishing to see these noble ones, the not wishing to behold them, the not wishing to meet them, the not wishing to come together with them — this is called "not wishing to see the noble ones". ^2-934
+Therein, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called "sluggishness of mind".
+Triads. ^2-U31
 
-##### (b) Not wishing to hear the good teaching ^2-17-4-52-0
+Therein, what are the four taints? The taint of sensual desire, the taint of becoming, the taint of views, and the taint of ignorance. ^2-937
 
-![[1-SOURCES/Text/pi-2.md#^2-U26]]
+Of these, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called "the taint of sensual desire". ^2-U32
 
-Therein, what is not wishing to hear the good teaching? Therein, what is the good teaching? The four foundations of mindfulness, the four right efforts, the four bases of success, the five faculties, the five powers, the seven awakening factors, the noble eightfold path — this is called "the good teaching". The not wishing to hear this good teaching, the not wishing to listen to it, the not wishing to learn it, the not wishing to retain it — this is called "not wishing to hear the good teaching". ^2-U26
+Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming". ^2-U33
 
-##### (c) A fault-finding mind ^2-17-4-53-0
+Of these, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death". Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the taint of views". All wrong view is the taint of views. ^2-U34
 
-![[1-SOURCES/Text/pi-2.md#^2-U27]]
+Of these, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states. Whatever lack of knowledge of this kind there is, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "the taint of ignorance". These are the four taints. ^2-U35
 
-Therein, what is a fault-finding mind? Therein, what is fault-finding? The fault-finding, constant fault-finding, being a fault-finder, constantly finding fault, the state of constant fault-finding, the contempt, the scorn, the disparagement, the seeking of weak points — this is called "a fault-finding mind". ^2-U27
+Therein, what are the four knots …pe… the four floods …pe… the four yokes …pe… the four kinds of clinging? Clinging to sensual pleasures, clinging to views, clinging to rules and rituals, and clinging to a doctrine of self. ^2-938
 
-##### (34a) Forgetfulness ^2-17-4-54-0
+Of these, what is clinging to sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire …pe… holding fast to sensual pleasures – this is called "clinging to sensual pleasures". ^2-U36
 
-![[1-SOURCES/Text/pi-2.md#^2-935]]
+Of these, what is clinging to views? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known". Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "clinging to views". Except for clinging to rules and rituals and clinging to a doctrine of self, all wrong view is clinging to views. ^2-U37
 
-Therein, what is forgetfulness? The absence of mindfulness, absence of recollection, absence of remembering; the absence of mindfulness, the not bearing in mind, the floating away, the forgetting — this is called "forgetfulness". ^2-935
+Of these, what is clinging to rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals". Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "clinging to rules and rituals". ^2-U38
 
-##### (b) Lack of clear comprehension ^2-17-4-55-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U28]]
-
-Therein, what is lack of clear comprehension? The lack of knowledge, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "lack of clear comprehension". ^2-U28
-
-##### (c) Distraction of mind ^2-17-4-56-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U29]]
-
-Therein, what is distraction of mind? The restlessness of the mind, lack of calm, mental distraction, agitation of the mind — this is called "distraction of mind". ^2-U29
-
-##### (35a) Unwise attention ^2-17-4-57-0
-
-![[1-SOURCES/Text/pi-2.md#^2-936]]
-
-Therein, what is unwise attention? Unwise attention taking the impermanent as "permanent", unwise attention taking the painful as "pleasant", unwise attention taking what is not self as "self", unwise attention taking the unattractive as "attractive"; or the turning of the mind, repeated turning, engagement, bringing-to-mind, attention contrary to the truth — this is called "unwise attention". ^2-936
-
-##### (b) Following the wrong path ^2-17-4-58-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U30]]
-
-Therein, what is following the wrong path? Therein, what is the wrong path? Wrong view, wrong intention, wrong speech, wrong action, wrong livelihood, wrong effort, wrong mindfulness, wrong concentration — this is called "the wrong path". The resorting to this wrong path, the frequenting, the close frequenting, the associating with it, the fully associating, the devotion, the full devotion, the being inclined towards it — this is called "following the wrong path". ^2-U30
-
-##### (c) Sluggishness of mind ^2-17-4-59-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U31]]
-
-Therein, what is sluggishness of mind? The mind's lack of readiness, its unworkableness, its sagging, its slumping; sloth, being slothful, the mind's slothfulness; dullness, being dull, the mind's state of dullness — this is called "sluggishness of mind".
-The Threes. ^2-U31
-
-#### The Exposition of the Fours ^2-17-5-0
-
-##### (1) The four mental taints ^2-17-5-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-937]]
-
-Therein, what are the four mental taints? The taint of sense pleasure, the taint of existence, the taint of views, the taint of ignorance. ^2-937
-
-##### (a) The taint of sense pleasure ^2-17-5-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U32]]
-
-Therein, what is the taint of sense pleasure? The desire for sense pleasures with regard to sense pleasures, the lust for sense pleasures, the delight in sense pleasures, the craving for sense pleasures, the affection for sense pleasures, the burning for sense pleasures, the infatuation with sense pleasures, the holding fast to sense pleasures — this is called "the taint of sense pleasure". ^2-U32
-
-##### (b) The taint of existence ^2-17-5-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U33]]
-
-Therein, what is the taint of existence? The desire for existence with regard to states of existence… the holding fast to existence — this is called "the taint of existence". ^2-U33
-
-##### (c) The taint of views ^2-17-5-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U34]]
-
-Therein, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world is finite", or "the world is infinite", or "the soul and the body are the same", or "the soul is one thing and the body another", or "a Tathāgata exists after death", or "a Tathāgata does not exist after death", or "a Tathāgata both exists and does not exist after death", or "a Tathāgata neither exists nor does not exist after death". Whatever view of this kind there is, resort to views… the distorted grip — this is called "the taint of views". All wrong view is the taint of views. ^2-U34
-
-##### (d) The taint of ignorance ^2-17-5-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U35]]
-
-Therein, what is the taint of ignorance? Not knowing suffering, not knowing the origin of suffering, not knowing the cessation of suffering, not knowing the way leading to the cessation of suffering; not knowing the past, not knowing the future, not knowing the past and the future; not knowing things that are dependently arisen through specific conditionality. Whatever lack of knowledge of this kind there is, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "the taint of ignorance". These are the four mental taints. ^2-U35
-
-##### (2-5) The four ties and the rest ^2-17-5-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-938]]
-
-Therein, what are the four ties… the four floods… the four yokes… the four kinds of clinging? Clinging to sense pleasures, clinging to views, clinging to rules and observances, clinging to a doctrine of self. ^2-938
-
-##### (a) Clinging to sense pleasures ^2-17-5-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U36]]
-
-Therein, what is clinging to sense pleasures? The desire for sense pleasures with regard to sense pleasures… the holding fast to sense pleasures — this is called "clinging to sense pleasures". ^2-U36
-
-##### (b) Clinging to views ^2-17-5-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U37]]
-
-Therein, what is clinging to views? "There is nothing given, there is nothing offered… who declare this world and the other world, having realised them for themselves by direct knowledge." Whatever view of this kind there is, resort to views… the distorted grip — this is called "clinging to views". Setting aside clinging to rules and observances and clinging to a doctrine of self, all wrong view is clinging to views. ^2-U37
-
-##### (c) Clinging to rules and observances ^2-17-5-9-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U38]]
-
-Therein, what is clinging to rules and observances? "Purity comes through virtue, purity comes through observances, purity comes through virtue-and-observances of ascetics and brahmins outside this teaching." Whatever view of this kind there is, resort to views… the distorted grip — this is called "clinging to rules and observances". ^2-U38
-
-##### (d) Clinging to a doctrine of self ^2-17-5-10-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U39]]
-
-Therein, what is clinging to a doctrine of self? Here an unlearned ordinary person — who has no regard for the noble ones, is unskilled in the teaching of the noble ones, untrained in the teaching of the noble ones; who has no regard for good people, is unskilled in the teaching of good people, untrained in the teaching of good people — regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. He regards feeling… perception… formations… consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, resort to views… the distorted grip — this is called "clinging to a doctrine of self". These are the four kinds of clinging. ^2-U39
+Of these, what is clinging to a doctrine of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, who does not see good people and is unskilled and undisciplined in the teaching of good people – regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "clinging to a doctrine of self". These are the four kinds of clinging. ^2-U39

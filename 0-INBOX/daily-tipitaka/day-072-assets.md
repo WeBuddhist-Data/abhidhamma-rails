@@ -158,80 +158,74 @@ Cūḷantaradukaatthuddhāre sappaccaya-saṅkhatādayo dukā uddhaṭā — ya�
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-What are the phenomena that are not roots? Excluding the roots, wholesome in the four planes, unwholesome, resultant in the four planes, functional in the three planes, and matter, and Nibbāna – these phenomena are not roots. ^1-1442
+What are states that are not roots? Except for the roots, wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states that are not roots. ^1-1442
 
-What are the phenomena that are associated with roots? The remaining unwholesome states, excluding the delusion accompanied by doubt and the delusion accompanied by restlessness; wholesome in the four planes; resultant in the four planes, excluding the rootless consciousnesses of the sensuous resultant; functional in the three planes, excluding the rootless consciousnesses of the sensuous functional – these phenomena are associated with roots. ^1-1443
+What are states with roots? Except for the delusion accompanied by doubt or by restlessness, the remaining unwholesome states; wholesome states in the four planes; results in the four planes, except the arisings of mind without roots among the results of the sense sphere; and indeterminate functional states in the three planes, except the arisings of mind without roots among the functional minds of the sense sphere – these are states with roots. ^1-1443
 
-What are the phenomena that are rootless? The delusion accompanied by doubt, the delusion accompanied by restlessness, the two five-fold consciousnesses, the three mind-elements, the five rootless mind-consciousness-elements, and matter, and Nibbāna – these phenomena are rootless. ^1-1444
+What are states without roots? The delusion accompanied by doubt, the delusion accompanied by restlessness, the two sets of five kinds of sense consciousness, the three mind elements, the five mind-consciousness elements without roots, material form, and Nibbāna – these are states without roots. ^1-1444
 
-Which phenomena are associated with roots? Excluding delusion accompanied by doubt and delusion accompanied by restlessness, the remaining unwholesome; wholesome in the four planes; resultant in the four planes, excluding rootless consciousness of the sense sphere; functional indeterminate in the three planes, excluding rootless consciousness of the sense sphere – these phenomena are associated with roots. ^1-1445
+What are states associated with roots? Except for the delusion accompanied by doubt or by restlessness, the remaining unwholesome states; wholesome states in the four planes; results in the four planes, except the arisings of mind without roots among the results of the sense sphere; and indeterminate functional states in the three planes, except the arisings of mind without roots among the functional minds of the sense sphere – these are states associated with roots. ^1-1445
 
-Which phenomena are dissociated from roots? Delusion accompanied by doubt, delusion accompanied by restlessness, the two sets of fivefold sense consciousness, the three mind-elements, the five rootless mind-consciousness elements, matter, and Nibbāna – these phenomena are dissociated from roots. ^1-1446
+What are states dissociated from roots? The delusion accompanied by doubt, the delusion accompanied by restlessness, the two sets of five kinds of sense consciousness, the three mind elements, the five mind-consciousness elements without roots, material form, and Nibbāna – these are states dissociated from roots. ^1-1446
 
-Which phenomena are roots and are rooted? Where two or three roots arise together – these phenomena are roots and are rooted. ^1-1447
+What are states that are roots and also have roots? Wherever two or three roots arise together – these are states that are roots and also have roots. ^1-1447
 
-Which phenomena are rooted but are not roots? Wholesome in the four planes, unwholesome, resultant in the four planes, excluding rootless consciousness of the sense sphere; functional indeterminate in the three planes, excluding rootless consciousness of the sense sphere, excluding the roots that arise therein – these phenomena are rooted but are not roots. Rootless phenomena should not be called "roots and rooted" nor "rooted but not roots." ^1-1448
+What are states that have roots but are not roots? Wholesome states in the four planes; unwholesome states; results in the four planes, except the arisings of mind without roots among the results of the sense sphere; and indeterminate functional states in the three planes, except the arisings of mind without roots among the functional minds of the sense sphere; except the roots that have arisen in them – these are states that have roots but are not roots. States without roots cannot be counted – either among states that are roots and also have roots or among states that have roots but are not roots. ^1-1448
 
-Which phenomena are roots and are associated with roots? Where two or three roots arise together – these phenomena are roots and are associated with roots. ^1-1449
+What are states that are roots and also associated with roots? Wherever two or three roots arise together – these are states that are roots and also associated with roots. ^1-1449
 
-Which phenomena are associated with roots but are not roots? Wholesome in the four planes, unwholesome, resultant in the four planes, excluding rootless consciousness of the sense sphere; functional indeterminate in the three planes, excluding rootless consciousness of the sense sphere, excluding the roots that arise therein – these phenomena are associated with roots but are not roots. Phenomena dissociated from roots should not be called "roots and associated with roots" nor "associated with roots but not roots." ^1-1450
+What are states that are associated with roots but are not roots? Wholesome states in the four planes; unwholesome states; results in the four planes, except the arisings of mind without roots among the results of the sense sphere; and indeterminate functional states in the three planes, except the arisings of mind without roots among the functional minds of the sense sphere; except the roots that have arisen in them – these are states that are associated with roots but are not roots. States dissociated from roots cannot be counted – either among states that are roots and also associated with roots or among states that are associated with roots but are not roots. ^1-1450
 
-Which phenomena are not roots but are rooted? Wholesome in the four planes, unwholesome, resultant in the four planes, excluding rootless consciousness of the sense sphere; functional indeterminate in the three planes, excluding rootless consciousness of the sense sphere, excluding the roots that arise therein – these phenomena are not roots but are rooted. ^1-1451
+What are states that are not roots but have roots? Wholesome states in the four planes; unwholesome states; results in the four planes, except the arisings of mind without roots among the results of the sense sphere; and indeterminate functional states in the three planes, except the arisings of mind without roots among the functional minds of the sense sphere; except the roots that have arisen in them – these are states that are not roots but have roots. ^1-1451
 
-Which phenomena are not roots and are rootless? The two sets of fivefold sense consciousness, the three mind-elements, the five rootless mind-consciousness elements, matter, and Nibbāna – these phenomena are not roots and are rootless. Roots should not be called "not roots but rooted" nor "not roots and rootless." ^1-1452
+What are states that are not roots and have no roots? The two sets of five kinds of sense consciousness, the three mind elements, the five mind-consciousness elements without roots, material form, and Nibbāna – these are states that are not roots and have no roots. States that are roots cannot be counted – either among states that are not roots but have roots or among states that are not roots and have no roots. ^1-1452
 
-##### Minor Intermediate Dyad ^1-4-2-2-0
+What are states with conditions? Wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, and all material form – these are states with conditions. ^1-1453
 
-Which phenomena are with conditions? Wholesome in the four planes, unwholesome, resultant in the four planes, functional indeterminate in the three planes, and all matter – these phenomena are with conditions. ^1-1453
+What are states without conditions? Nibbāna – these are states without conditions. ^1-1454
 
-What are the unconditioned phenomena? Nibbana – these are the unconditioned phenomena. ^1-1454
+What are conditioned states? Wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, and all material form – these are conditioned states. ^1-1455
 
-What are the conditioned phenomena? Wholesome in the four planes, unwholesome, resultant in the four planes, functional in the three planes, and all matter – these are the conditioned phenomena. ^1-1455
+What are unconditioned states? Nibbāna – these are unconditioned states. ^1-1456
 
-What are the unconditioned phenomena? Nibbana – these are the unconditioned phenomena. ^1-1456
+What are visible states? The visible-form base – these are visible states. ^1-1457
 
-What are the visible phenomena? The visible object – these are the visible phenomena. ^1-1457
+What are invisible states? The eye base …pe… the tangible base, wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, the material form that is invisible and without impact and is included in the mind-object base, and Nibbāna – these are invisible states. ^1-1458
 
-What are the invisible phenomena? The eye-base...pe... the tangible-base, wholesome in the four planes, unwholesome, resultant in the four planes, functional in the three planes, and that matter which is invisible, non-impinging, included in the dhamma-base, and Nibbana – these are the invisible phenomena. ^1-1458
+What are states with impact? The eye base …pe… the tangible base – these are states with impact. ^1-1459
 
-What are the impinging phenomena? The eye-base...pe... the tangible-base – these are the impinging phenomena. ^1-1459
+What are states without impact? Wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, the material form that is invisible and without impact and is included in the mind-object base, and Nibbāna – these are states without impact. ^1-1460
 
-What are the non-impinging phenomena? Wholesome in the four planes, unwholesome, resultant in the four planes, functional in the three planes, and that matter which is invisible, non-impinging, included in the dhamma-base, and Nibbana – these are the non-impinging phenomena. ^1-1460
+What are material states? The four great elements, and the material form derived from the four great elements – these are material states. ^1-1461
 
-What are the material phenomena? The four great primaries, and derivative matter dependent on the four great primaries – these are the material phenomena. ^1-1461
+What are immaterial states? Wholesome states in the four planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, and Nibbāna – these are immaterial states. ^1-1462
 
-What are the immaterial phenomena? Wholesome in the four planes, unwholesome, resultant in the four planes, functional in the three planes, and Nibbana – these are the immaterial phenomena. ^1-1462
+What are mundane states? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are mundane states. ^1-1463
 
-What are the mundane phenomena? Wholesome in the three planes, unwholesome, resultant in the three planes, functional in the three planes, and all matter – these are the mundane phenomena. ^1-1463
+What are supramundane states? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are supramundane states. All states can be known in some ways and cannot be known in some ways. ^1-1464
 
-What are the transcendent states? The four supramundane paths, the four fruition states, and Nibbāna 
+What are states that are taints? The four taints – the taint of sensual desire, the taint of becoming, the taint of views, and the taint of ignorance. The taint of sensual desire arises in the eight arisings of mind accompanied by greed. The taint of becoming arises in the four arisings of mind accompanied by greed and dissociated from wrong view. The taint of views arises in the four arisings of mind associated with wrong view. The taint of ignorance arises in all unwholesome minds – these are states that are taints. ^1-1465
 
-– these states are transcendent. All states are knowable by some, not knowable by some. ^1-1464
+What are states that are not taints? Except for the taints, the remaining unwholesome states; wholesome states in the four planes; results in the four planes; indeterminate functional states in the three planes; material form; and Nibbāna – these are states that are not taints. ^1-1466
 
-##### The Section on Taints ^1-4-2-3-0
+What are states subject to taints? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states subject to taints. ^1-1467
 
-What are the taints? The four taints: taint of sensual desire, taint of existence, taint of views, taint of ignorance. The taint of sensual desire arises in the eight consciousnesses accompanied by greed. The taint of existence arises in the four consciousnesses accompanied by greed dissociated from wrong view. The taint of views arises in the four consciousnesses associated with wrong view. The taint of ignorance arises in all unwholesome states. These states are taints. ^1-1465
+What are states free of taints? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states free of taints. ^1-1468
 
-What are not taints? Excluding the taints, the remaining unwholesome states, wholesome states in the four planes, resultant states in the four planes, functional indeterminate states in the three planes, matter, and Nibbāna – these states are not taints. ^1-1466
+What are states associated with taints? The two arisings of mind accompanied by displeasure, except the delusion that has arisen in them; and, except for the delusion accompanied by doubt or by restlessness, the remaining unwholesome states – these are states associated with taints. ^1-1469
 
-What are tainted states? Wholesome states in the three planes, unwholesome states, resultant states in the three planes, functional indeterminate states in the three planes, and all matter – these states are tainted. ^1-1467
+What are states dissociated from taints? The delusion that has arisen in the two arisings of mind accompanied by displeasure, the delusion accompanied by doubt, the delusion accompanied by restlessness, wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states dissociated from taints. ^1-1470
 
-What are untainted states? The four supramundane paths, the four fruition states, and Nibbāna – these states are untainted. ^1-1468
+What are states that are taints and also subject to taints? Those same taints are states that are taints and also subject to taints. ^1-1471
 
-What are states concomitant with taints? Excluding the delusion arising in the two consciousnesses accompanied by displeasure, excluding the delusion accompanied by doubt and restlessness, the remaining unwholesome states – these states are concomitant with taints. ^1-1469
+What are states that are subject to taints but are not taints? Except for the taints, the remaining unwholesome states; wholesome states in the three planes; results in the three planes; indeterminate functional states in the three planes; and all material form – these are states that are subject to taints but are not taints. States free of taints cannot be counted – either among states that are taints and also subject to taints or among states that are subject to taints but are not taints. ^1-1472
 
-What are states dissociated from taints? The delusion arising in the two consciousnesses accompanied by displeasure, the delusion accompanied by doubt, the delusion accompanied by restlessness, wholesome states in the four planes, resultant states in the four planes, functional indeterminate states in the three planes, matter, and Nibbāna – these states are dissociated from taints. ^1-1470
+What are states that are taints and also associated with taints? Wherever two or three taints arise together – these are states that are taints and also associated with taints. ^1-1473
 
-What are states that are both taints and tainted? Those same taints are both taints and tainted. ^1-1471
+What are states that are associated with taints but are not taints? Except for the taints, the remaining unwholesome states – these are states that are associated with taints but are not taints. States dissociated from taints cannot be counted – either among states that are taints and also associated with taints or among states that are associated with taints but are not taints. ^1-1474
 
-What are states that are tainted but not taints? Excluding the taints, the remaining unwholesome states, wholesome states in the three planes, resultant states in the three planes, functional indeterminate states in the three planes, and all matter – these states are tainted but not taints. Untainted states are not to be called “both taints and tainted” nor “tainted but not taints.” ^1-1472
+What are states dissociated from taints but subject to taints? The delusion that has arisen in the two arisings of mind accompanied by displeasure, the delusion accompanied by doubt, the delusion accompanied by restlessness, wholesome states in the three planes, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states dissociated from taints but subject to taints. ^1-1475
 
-Which phenomena are both cankers and associated with cankers? Where two or three cankers arise together – these phenomena are both cankers and associated with cankers. ^1-1473
-
-Which phenomena are associated with cankers but are not cankers themselves? Excluding the cankers, the remaining unwholesome phenomena – these phenomena are associated with cankers but are not cankers themselves. Phenomena disjoined from cankers are not to be called 'both cankers and associated with cankers' nor 'associated with cankers but not cankers themselves'. ^1-1474
-
-Which phenomena are disjoined from cankers but still have cankers? Ignorance arising in the two consciousnesses accompanied by displeasure, ignorance accompanied by doubt, ignorance accompanied by restlessness, wholesome phenomena in the three planes, resultant phenomena in the three planes, functional phenomena in the three planes, and all material phenomena – these phenomena are disjoined from cankers but still have cankers. ^1-1475
-
-Which phenomena are disjoined from cankers and are without cankers? The four supramundane paths, the four supramundane fruits, and Nibbāna – these phenomena are disjoined from cankers and are without cankers. Phenomena associated with cankers are not to be called 'disjoined from cankers but having cankers' nor 'disjoined from cankers and without cankers'. ^1-1476
+What are states dissociated from taints and free of taints? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states dissociated from taints and free of taints. States associated with taints cannot be counted – either among states dissociated from taints but subject to taints or among states dissociated from taints and free of taints. ^1-1476

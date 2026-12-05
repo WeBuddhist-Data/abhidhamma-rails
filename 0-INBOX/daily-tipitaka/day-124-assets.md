@@ -7,7 +7,7 @@ verses: "431–446"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Iddhipāda)
   - Abhidhammabhājanīyaṃ (Iddhipāda)
@@ -148,99 +148,55 @@ Abhidhammabhājanīye uttaracūḷabhājanīyavasena "chandoyeva chandiddhipādo
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1179]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1181]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The four bases of spiritual power – here, a monk cultivates the basis of spiritual power possessing both concentration through the wish to act and formations of striving; cultivates the basis of spiritual power possessing both concentration through energy and formations of striving; cultivates the basis of spiritual power possessing both concentration through mind and formations of striving; and cultivates the basis of spiritual power possessing both concentration through inquiry and formations of striving. ^2-431
 
-There are four bases of success. Here a monk develops the basis of success endowed with concentration through desire and the formations of endeavour; he develops the basis of success endowed with concentration through energy and the formations of endeavour; he develops the basis of success endowed with concentration through mind and the formations of endeavour; he develops the basis of success endowed with concentration through investigation and the formations of endeavour. ^2-431
+And how does a monk cultivate the basis of spiritual power possessing both concentration through the wish to act and formations of striving? If a monk, making the wish to act predominant, obtains concentration, obtains one-pointedness of mind – this is called "concentration through the wish to act". They generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen; generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the abandoning of bad, unwholesome states that have arisen; generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the arising of wholesome states that have not arisen; generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. These are called "formations of striving". Thus there are this concentration through the wish to act and these formations of striving. All of it, gathered together and summed up as one, is reckoned simply as "concentration through the wish to act and formations of striving". ^2-432
 
-##### The Basis of Success Through Desire ^2-9-1-1-0
+Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
+Therein, what is concentration? Whatever is stability of mind, steadiness, firmness, non-scattering, non-distraction, an unscattered mind, calm, the faculty of concentration, the power of concentration, right concentration – this is called "concentration".
+Therein, what is the formation of striving? Whatever is mental arousing of energy, setting out, pressing forward, striving, effort, zeal, ardour, strength, steadfastness, not slackening in pressing forward, not putting down desire, not putting down the burden, grasping the burden, energy, the faculty of energy, the power of energy, right effort – this is called "the formation of striving". Thus one is provided with this wish to act, this concentration, and this formation of striving, fully provided with them, has come to them, has fully come to them, is supplied with them, is accomplished in them, and possesses them. Therefore it is said: "possessing both concentration through the wish to act and formations of striving". ^2-433
 
-![[1-SOURCES/Text/pi-2.md#^2-432]]
+"Spiritual power". Whatever in those states is spiritual power, prospering, succeeding, fully succeeding, gaining, obtaining, attainment, full attainment, touching, realization, entering upon.
+"Basis of spiritual power". In one who has become like this: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness.
+"Cultivates the basis of spiritual power". One practises, cultivates, and repeatedly practises those states. Therefore it is said: "cultivates the basis of spiritual power". ^2-434
 
-And how does a monk develop the basis of success endowed with concentration through desire and the formations of endeavour? If a monk, making desire the dominant factor, obtains concentration, obtains one-pointedness of mind — this is called "concentration through desire". He generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the abandoning of evil, unwholesome things that have arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the arising of wholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection. These are called "the formations of endeavour". So there is this concentration through desire and there are these formations of endeavour. Gathering them together and summing them up, they are reckoned simply as "concentration through desire and the formations of endeavour". ^2-432
+And how does a monk cultivate the basis of spiritual power possessing both concentration through energy and formations of striving? If a monk, making energy predominant, obtains concentration, obtains one-pointedness of mind – this is called "concentration through energy". They generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen; for the abandoning of bad, unwholesome states that have arisen …pe… for the arising of wholesome states that have not arisen …pe… and generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. These are called "formations of striving". Thus there are this concentration through energy and these formations of striving; all of it, gathered together and summed up as one, is reckoned simply as "concentration through energy and formations of striving". ^2-435
 
-![[1-SOURCES/Text/pi-2.md#^2-433]]
+Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy".
+Therein, what is concentration? Whatever is stability of mind, steadiness, firmness, non-scattering, non-distraction, an unscattered mind, calm, the faculty of concentration, the power of concentration, right concentration – this is called "concentration".
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort – this is called "the formation of striving". Thus one is provided with this energy, this concentration, and this formation of striving …pe… and possesses them. Therefore it is said: "possessing both concentration through energy and formations of striving". ^2-436
 
-Therein, what is desire? The desire, wishing, wish to act, wholesome desire for the Dhamma — this is called "desire".
-Therein, what is concentration? The steadiness of the mind, its stability, its firm standing, its non-wavering, non-distraction, the state of an undistracted mind, calm, the faculty of concentration, the power of concentration, right concentration — this is called "concentration".
-Therein, what is the formation of endeavour? The mental initiation of energy, exertion, striving forward, effort, striving, zeal, vigour, firmness, steadiness, unrelaxed striving, undiminished desire, undiminished responsibility, taking up the burden, energy, the faculty of energy, the power of energy, right effort — this is called "the formation of endeavour". So he is endowed with this desire, this concentration, and this formation of endeavour, fully endowed, having reached them, fully reached them, possessed of them, complete in them, furnished with them. Therefore it is said, "endowed with concentration through desire and the formations of endeavour". ^2-433
+"Spiritual power". Whatever in those states is spiritual power, prospering, succeeding, fully succeeding, gaining, obtaining, attainment, full attainment, touching, realization, entering upon.
+"Basis of spiritual power". In one who has become like this: the aggregate of feeling …pe… the aggregate of consciousness.
+"Cultivates the basis of spiritual power". One practises, cultivates, and repeatedly practises those states. Therefore it is said: "cultivates the basis of spiritual power". ^2-437
 
-![[1-SOURCES/Text/pi-2.md#^2-434]]
+And how does a monk cultivate the basis of spiritual power possessing both concentration through mind and formations of striving? If a monk, making mind predominant, obtains concentration, obtains one-pointedness of mind – this is called "concentration through mind". They generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen; for the abandoning of bad, unwholesome states that have arisen …pe… for the arising of wholesome states that have not arisen …pe… and generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. These are called "formations of striving". Thus there are this concentration through mind and these formations of striving; all of it, gathered together and summed up as one, is reckoned simply as "concentration through mind and formations of striving". ^2-438
 
-"Success": the success of those things, their prospering, succeeding, fully succeeding, gain, obtaining, attainment, full attainment, touching, realisation, achievement.
-"Basis of success": for one who is such, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness.
-"Develops the basis of success": he practises those things, develops them, cultivates them. Therefore it is said, "develops the basis of success". ^2-434
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind".
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… right concentration – this is called "concentration".
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort – this is called "the formation of striving". Thus one is provided with this mind, this concentration, and this formation of striving …pe… and possesses them. Therefore it is said: "possessing both concentration through mind and formations of striving". ^2-439
 
-##### The Basis of Success Through Energy ^2-9-1-2-0
+"Spiritual power". Whatever in those states is spiritual power, prospering, succeeding, fully succeeding, gaining, obtaining, attainment, full attainment, touching, realization, entering upon.
+"Basis of spiritual power". In one who has become like this: the aggregate of feeling …pe… the aggregate of consciousness.
+"Cultivates the basis of spiritual power". One practises, cultivates, and repeatedly practises those states. Therefore it is said: "cultivates the basis of spiritual power". ^2-440
 
-![[1-SOURCES/Text/pi-2.md#^2-435]]
+And how does a monk cultivate the basis of spiritual power possessing both concentration through inquiry and formations of striving? If a monk, making inquiry predominant, obtains concentration, obtains one-pointedness of mind – this is called "concentration through inquiry". They generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen; for the abandoning of bad, unwholesome states that have arisen …pe… for the arising of wholesome states that have not arisen …pe… and generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. These are called "formations of striving". Thus there are this concentration through inquiry and these formations of striving; all of it, gathered together and summed up as one, is reckoned simply as "concentration through inquiry and formations of striving". ^2-441
 
-And how does a monk develop the basis of success endowed with concentration through energy and the formations of endeavour? If a monk, making energy the dominant factor, obtains concentration, obtains one-pointedness of mind — this is called "concentration through energy". He generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; for the abandoning of evil, unwholesome things that have arisen… for the arising of wholesome things that have not yet arisen… for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection he generates desire, strives, initiates energy, exerts his mind, and endeavours. These are called "the formations of endeavour". So there is this concentration through energy and there are these formations of endeavour; gathering them together and summing them up, they are reckoned simply as "concentration through energy and the formations of endeavour". ^2-435
+Therein, what is inquiry? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "inquiry".
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… right concentration – this is called "concentration".
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort – this is called "the formation of striving". Thus one is provided with this inquiry, this concentration, and this formation of striving …pe… and possesses them. Therefore it is said: "possessing both concentration through inquiry and formations of striving". ^2-442
 
-![[1-SOURCES/Text/pi-2.md#^2-436]]
+"Spiritual power". Whatever in those states is spiritual power, prospering, succeeding, fully succeeding, gaining, obtaining, attainment, full attainment, touching, realization, entering upon.
+"Basis of spiritual power". In one who has become like this: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness.
+"Cultivates the basis of spiritual power". One practises, cultivates, and repeatedly practises those states. Therefore it is said: "cultivates the basis of spiritual power".
+Classification by the Discourses. ^2-443
 
-Therein, what is energy? The mental initiation of energy… right effort — this is called "energy".
-Therein, what is concentration? The steadiness of the mind, its stability, its firm standing, its non-wavering, non-distraction, the state of an undistracted mind, calm, the faculty of concentration, the power of concentration, right concentration — this is called "concentration".
-Therein, what is the formation of endeavour? The mental initiation of energy… right effort — this is called "the formation of endeavour". So he is endowed with this energy, this concentration, and this formation of endeavour… furnished with them. Therefore it is said, "endowed with concentration through energy and the formations of endeavour". ^2-436
+The four bases of spiritual power – here, a monk cultivates the basis of spiritual power possessing both concentration through the wish to act and formations of striving; cultivates the basis of spiritual power possessing both concentration through energy and formations of striving; cultivates the basis of spiritual power possessing both concentration through mind and formations of striving; and cultivates the basis of spiritual power possessing both concentration through inquiry and formations of striving. ^2-444
 
-![[1-SOURCES/Text/pi-2.md#^2-437]]
+And how does a monk cultivate the basis of spiritual power possessing both concentration through the wish to act and formations of striving? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, at that time they cultivate the basis of spiritual power possessing both concentration through the wish to act and formations of striving. ^2-445
 
-"Success": the success of those things, their prospering, succeeding, fully succeeding, gain, obtaining, attainment, full attainment, touching, realisation, achievement.
-"Basis of success": for one who is such, the aggregate of feeling… the aggregate of consciousness.
-"Develops the basis of success": he practises those things, develops them, cultivates them. Therefore it is said, "develops the basis of success". ^2-437
-
-##### The Basis of Success Through Mind ^2-9-1-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-438]]
-
-And how does a monk develop the basis of success endowed with concentration through mind and the formations of endeavour? If a monk, making mind the dominant factor, obtains concentration, obtains one-pointedness of mind — this is called "concentration through mind". He generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; for the abandoning of evil, unwholesome things that have arisen… for the arising of wholesome things that have not yet arisen… for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection he generates desire, strives, initiates energy, exerts his mind, and endeavours. These are called "the formations of endeavour". So there is this concentration through mind and there are these formations of endeavour; gathering them together and summing them up, they are reckoned simply as "concentration through mind and the formations of endeavour". ^2-438
-
-![[1-SOURCES/Text/pi-2.md#^2-439]]
-
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind".
-Therein, what is concentration? The steadiness of the mind, its stability… right concentration — this is called "concentration".
-Therein, what is the formation of endeavour? The mental initiation of energy… right effort — this is called "the formation of endeavour". So he is endowed with this mind, this concentration, and this formation of endeavour… furnished with them. Therefore it is said, "endowed with concentration through mind and the formations of endeavour". ^2-439
-
-![[1-SOURCES/Text/pi-2.md#^2-440]]
-
-"Success": the success of those things, their prospering, succeeding, fully succeeding, gain, obtaining, attainment, full attainment, touching, realisation, achievement.
-"Basis of success": for one who is such, the aggregate of feeling… the aggregate of consciousness.
-"Develops the basis of success": he practises those things, develops them, cultivates them. Therefore it is said, "develops the basis of success". ^2-440
-
-##### The Basis of Success Through Investigation ^2-9-1-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-441]]
-
-And how does a monk develop the basis of success endowed with concentration through investigation and the formations of endeavour? If a monk, making investigation the dominant factor, obtains concentration, obtains one-pointedness of mind — this is called "concentration through investigation". He generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; for the abandoning of evil, unwholesome things that have arisen… for the arising of wholesome things that have not yet arisen… for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection he generates desire, strives, initiates energy, exerts his mind, and endeavours. These are called "the formations of endeavour". So there is this concentration through investigation and there are these formations of endeavour; gathering them together and summing them up, they are reckoned simply as "concentration through investigation and the formations of endeavour". ^2-441
-
-![[1-SOURCES/Text/pi-2.md#^2-442]]
-
-Therein, what is investigation? The wisdom, understanding… non-delusion, investigation of things, right view — this is called "investigation".
-Therein, what is concentration? The steadiness of the mind, its stability… right concentration — this is called "concentration".
-Therein, what is the formation of endeavour? The mental initiation of energy… right effort — this is called "the formation of endeavour". So he is endowed with this investigation, this concentration, and this formation of endeavour… furnished with them. Therefore it is said, "endowed with concentration through investigation and the formations of endeavour". ^2-442
-
-![[1-SOURCES/Text/pi-2.md#^2-443]]
-
-"Success": the success of those things, their prospering, succeeding, fully succeeding, gain, obtaining, attainment, full attainment, touching, realisation, achievement.
-"Basis of success": for one who is such, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness.
-"Develops the basis of success": he practises those things, develops them, cultivates them. Therefore it is said, "develops the basis of success".
-The Classification According to the Discourses is finished. ^2-443
-
-#### Classification According to the Abhidhamma ^2-9-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-444]]
-
-There are four bases of success. Here a monk develops the basis of success endowed with concentration through desire and the formations of endeavour; he develops the basis of success endowed with concentration through energy and the formations of endeavour; he develops the basis of success endowed with concentration through mind and the formations of endeavour; he develops the basis of success endowed with concentration through investigation and the formations of endeavour. ^2-444
-
-##### The Basis of Success Through Desire ^2-9-2-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-445]]
-
-And how does a monk develop the basis of success endowed with concentration through desire and the formations of endeavour? Here a monk, on the occasion when he develops the meditative absorption that is beyond the world, leading out, leading to dismantling, for the abandoning of views, for reaching the first stage — secluded from sense pleasures… he enters and dwells in the first meditative absorption, of difficult practice and slow direct knowledge — on that occasion he develops the basis of success endowed with concentration through desire and the formations of endeavour. ^2-445
-
-![[1-SOURCES/Text/pi-2.md#^2-446]]
-
-Therein, what is desire? The desire, wishing, wish to act, wholesome desire for the Dhamma — this is called "desire".
-Therein, what is concentration? The steadiness of the mind, its stability… right concentration, the awakening factor of concentration, a path factor, included in the path — this is called "concentration".
-Therein, what is the formation of endeavour? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "the formation of endeavour". So he is endowed with this desire, this concentration, and this formation of endeavour… furnished with them. Therefore it is said, "endowed with concentration through desire and the formations of endeavour". ^2-446
+Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "concentration".
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "the formation of striving". Thus one is provided with this wish to act, this concentration, and this formation of striving …pe… and possesses them. Therefore it is said: "possessing both concentration through the wish to act and formations of striving". ^2-446

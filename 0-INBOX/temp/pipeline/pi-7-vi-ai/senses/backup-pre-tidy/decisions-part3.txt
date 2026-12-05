@@ -1,0 +1,239 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 3 (agg-part3.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample, part 1 and part 2).
+# Condition-form rule (§3.1): the form / position variants of ONE condition are one sense with " / " candidates.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 3
+gotrabhuṃ: {change-of-lineage, the moment that crosses into the noble lineage (accusative sg.)}
+paccavekkhanti: {review, look back over (3rd pl. verb)}
+vodānaṃ: {cleansing, purification of the attainments (accusative sg.)}
+maggā: {paths, the four noble paths (ablative sg., in 'maggā vuṭṭhahitvā')}
+puthujjanā: {ordinary persons, worldlings (nominative pl.)}
+aniccato: {as transient}
+dukkhato: {as pain}
+anattato: {as not-self, regarded as without a self (adverb in -to)}
+vipassanti: {see clearly, with insight (3rd pl. verb)}
+cetopariyañāṇena: {by the knowledge that encompasses others' minds (instrumental sg.)}
+kusalacittasamaṅgissa: {of one possessed of a wholesome mind (genitive/dative sg.)}
+cittaṃ: {mind, a state of mind (nominative/accusative sg.)}
+jānanti: {they are aware}
+iddhividhañāṇassa: {of the knowledge of the kinds of supernormal power (genitive/dative sg.)}
+pubbenivāsānussatiñāṇassa: {of the knowledge that recollects past lives (genitive/dative sg.)}
+yathākammūpagañāṇassa: {of the knowledge of beings faring according to their kamma (genitive/dative sg.)}
+anāgataṃsañāṇassa: {of the knowledge of the future (genitive/dative sg.)}
+akusalassa: {unwholesome, often standing for the unwholesome mind (genitive sg.)}
+assādeti: {savours}
+abhinandati: {takes pleasure in, delights in (3rd sg. verb)}
+rāgo: {lust, passion (nominative sg.)}
+diṭṭhi: {view, opinion, right or wrong (stem and nominative)}
+vicikicchā: {doubt, sceptical wavering (stem and nominative)}
+uddhaccaṃ: {restlessness, agitation of mind (neuter sg.)}
+domanassaṃ: {sadness, mental displeasure (nominative sg.)}
+parihīne: {having declined, of a lost jhāna, in 'jhāne parihīne' (locative absolute of the past participle)}
+vippaṭisārissa: {of one who feels remorse, the remorseful (genitive/dative sg.)}
+arahā: {the perfected one (nominative sg.)}
+jānāti: {knows, understands (3rd sg. present)}
+niruddhe: {having ceased}
+vipāko: {resultant, a result of kamma, said of phenomena (masculine nominative sg.)}
+tadārammaṇatā: {as registration, by taking that same object, in 'vipāko tadārammaṇatā uppajjati' (abstract noun, ablative)}
+viññāṇañcāyatanavipākassa: {of the resultant of the base of infinite consciousness (genitive/dative sg.)}
+kiriyassa: {merely functional, producing no result (genitive/dative sg.)}
+āvajjanāya: {adverting, the mind's turning to its object (genitive/dative sg.)}
+rāgaṃ: {lust, passion (accusative sg.)}
+kusalassa: {wholesome, often standing for the wholesome mind (genitive sg.)}
+pahīne: {abandoned, of defilements given up (accusative pl. participle)}
+kilese: {defilements, the mental stains (accusative pl.)}
+vikkhambhite: {suppressed, of defilements held down (accusative pl. participle)}
+samudāciṇṇe: {habitually arisen before, of defilements that used to occur (accusative pl. participle)}
+akusalacittasamaṅgissa: {of one possessed of an unwholesome mind (genitive/dative sg.)}
+vipassati: {sees clearly}
+phalaṃ: {fruit of the path, fruition (nominative/accusative sg.)}
+nibbānaṃ: {nibbāna, the unconditioned, taken as object (nominative/accusative sg.)}
+cakkhuṃ: {the eye, the seeing organ (nominative/accusative sg.): mắt; the divine eye, in 'dibbaṃ cakkhuṃ paccavekkhati' (accusative sg.): nhãn}
+Sotaṃ: {the ear, the hearing organ (nominative/accusative sg.)}
+ghānaṃ: {the nose, the smelling organ (nominative/accusative sg.)}
+jivhaṃ: {the tongue, the tasting organ (accusative sg.)}
+kāyaṃ: {the physical body, the organ of touch (accusative sg.)}
+rūpe: {visible forms, the objects of the eye (accusative pl.)}
+sadde: {sounds, the objects of the ear (accusative pl.)}
+gandhe: {smells, the objects of the nose (accusative pl.)}
+rase: {tastes, the objects of the tongue (accusative pl.)}
+phoṭṭhabbe: {tangibles, the objects of touch (accusative pl.)}
+dibbena: {heavenly (instrumental)}
+cakkhunā: {with the divine eye, in 'dibbena cakkhunā' of the knowledge of beings' passing away and rebirth (instrumental sg.)}
+passati: {sees, beholds with the eye (3rd sg. verb)}
+sotadhātuyā: {with the divine ear element, in 'dibbāya sotadhātuyā' (instrumental sg.)}
+suṇāti: {hears (3rd sg. present)}
+vipākābyākatakiriyābyākatacittasamaṅgissa: {of one possessed of a resultant or functional ethically indeterminate mind (genitive/dative sg.)}
+viññāṇañcāyatanakiriyassa: {of the functional state of the base of infinite consciousness (genitive/dative sg.)}
+cakkhuviññāṇassa: {of eye-consciousness (genitive sg.)}
+sotaviññāṇassa: {of ear-consciousness, hearing consciousness (genitive sg.)}
+ghānaviññāṇassa: {of nose-consciousness, smelling consciousness (genitive sg.)}
+jivhāviññāṇassa: {of tongue-consciousness, tasting consciousness (genitive sg.)}
+kāyaviññāṇassa: {of body-consciousness, tactile consciousness (genitive sg.)}
+gotrabhussa: {change-of-lineage, the moment that crosses into the noble lineage (genitive/dative sg.)}
+vodānassa: {cleansing, purification of the attainments (genitive/dative sg.)}
+maggassa: {of the way (genitive)}
+suṇanti: {listen}
+Abyākatā: {ethically indeterminate, neither wholesome nor unwholesome (nominative pl.)}
+Ārammaṇādhipati: {object-predominance, predominance by way of the object (sub-kind label): chủ đạo theo đối tượng; object and predominance, the object and predominance conditions fused in a ghaṭanā run (compound stem): đối tượng chủ đạo}
+sahajātādhipati: {co-arising predominance, predominance by way of co-arising (sub-kind label)}
+kusalādhipati: {wholesome predominance, a wholesome dominant factor (nominative sg.)}
+akusalādhipati: {unwholesome predominance, an unwholesome dominant factor (nominative sg.)}
+pacchimānaṃ: {later, of the subsequent ones, in 'pacchimānaṃ pacchimānaṃ' (genitive/dative pl.)}
+gotrabhu: {change-of-lineage, the moment that crosses into the noble lineage (nominative sg.)}
+vuṭṭhānassa: {of emergence, the moment of emerging into the path (genitive/dative sg.)}
+phalassa: {of the fruition of the path (genitive)}
+sekkhāya: {of one still in training, of a trainee (genitive/dative sg.)}
+phalasamāpattiyā: {of the attainment of fruition (genitive/dative sg.)}
+nirodhā: {stoppings, endings (ablative sg., in 'nirodhā vuṭṭhahantassa')}
+vuṭṭhahantassa: {of one rising out of}
+nevasaññānāsaññāyatanakusalaṃ: {wholesome of the base of neither perception nor non-perception (neuter sg.)}
+Bhavaṅgaṃ: {the life-continuum, the passive stream of being (nominative sg.)}
+arahato: {the Worthy One, the arahant (genitive sg.)}
+nevasaññānāsaññāyatanakiriyaṃ: {functional, of the base of neither perception nor non-perception (neuter sg.)}
+khandho: {aggregate, a group of phenomena (nominative sg.)}
+vipākābyākato: {ethically indeterminate as the result of kamma (masculine nominative sg.)}
+vipākābyākatānaṃ: {ethically indeterminate as the result of kamma (genitive/dative pl.)}
+kiriyābyākatānaṃ: {merely functional and undetermined (genitive/dative pl.)}
+ārammaṇūpanissayo: {object strong-support, strong support by way of the object (sub-kind label)}
+anantarūpanissayo: {proximity strong-support, strong support by way of proximity (sub-kind label)}
+pakatūpanissayo: {natural strong-support, strong support by habit and nature (sub-kind label)}
+saddhaṃ: {confidence in the teaching (accusative)}
+upanissāya: {relying on, depending strongly on, as in 'saddhaṃ upanissāya dānaṃ deti' (absolutive)}
+deti: {gives (3rd sg. verb)}
+samādiyati: {undertakes, takes upon oneself (3rd sg. verb)}
+karoti: {performs, does (3rd sg. verb): thực hành; plunders, in 'gāmaghātaṃ karoti' (3rd sg. verb): cướp phá}
+uppādeti: {produces, brings into being (3rd sg. verb)}
+vipassanaṃ: {insight, insight meditation (accusative sg.)}
+abhiññaṃ: {direct knowledge, higher knowledge (accusative sg.)}
+samāpattiṃ: {a meditative state entered into}
+sutaṃ: {learning, erudition, in 'sutaṃ upanissāya' (accusative sg.)}
+cāgaṃ: {generosity, giving up (accusative sg.)}
+paññaṃ: {understanding (accusative)}
+parikammaṃ: {preliminary work, the preparation for an attainment (accusative sg.)}
+Dutiyassa: {of the second, the second jhāna or path (ordinal, genitive/dative sg.)}
+Tatiyassa: {of the third, the third jhāna or path (ordinal, genitive/dative sg.)}
+Catutthassa: {of the fourth, the fourth jhāna or path (ordinal, genitive/dative sg.)}
+Ākāsānañcāyatanassa: {of the base of infinite space, the first formless attainment (genitive sg.)}
+Viññāṇañcāyatanassa: {of the base of infinite consciousness, the second formless attainment (genitive sg.)}
+Ākiñcaññāyatanassa: {of the base of nothingness, the third formless attainment (genitive sg.)}
+Nevasaññānāsaññāyatanassa: {of the base of neither perception nor non-perception, the fourth formless attainment (genitive sg.)}
+Dibbassa: {heavenly, divine, in 'dibbassa cakkhussa' (genitive/dative sg.)}
+cakkhussa: {the divine eye, in 'dibbassa cakkhussa parikammaṃ' (genitive/dative sg.)}
+Cetopariyañāṇassa: {of the knowledge that encompasses others' minds (genitive/dative sg.)}
+Dibbacakkhu: {heavenly eye}
+Dibbasotadhātu: {the divine ear element (nominative sg.)}
+anuppannaṃ: {not yet arisen (neuter sg. participle)}
+uppādenti: {produce, bring into being (3rd pl. verb)}
+uppannaṃ: {arisen, come into being (neuter sg. participle)}
+samāpajjanti: {go into an attainment}
+saṅkhāre: {formations, the volitional factors of the fourth aggregate (accusative pl.)}
+atthappaṭisambhidāya: {of analytical knowledge of meaning (genitive/dative sg.)}
+dhammappaṭisambhidāya: {of analytical knowledge of phenomena (genitive/dative sg.)}
+niruttippaṭisambhidāya: {of analytical knowledge of language and expression (genitive/dative sg.)}
+paṭibhānappaṭisambhidāya: {of analytical knowledge of ready wit (genitive/dative sg.)}
+ṭhānāṭhānakosallassa: {of skill in the possible and the impossible (genitive/dative sg.)}
+mānaṃ: {conceit, pride (accusative sg.)}
+jappeti: {produces, nurses, of conceit (3rd sg. present)}
+diṭṭhiṃ: {view, opinion, right or wrong (accusative sg.)}
+gaṇhāti: {adopts, grasps, of a view (3rd sg. verb)}
+dosassa: {of hatred, aversion (genitive/dative sg.)}
+mohassa: {of delusion, bewilderment (genitive/dative sg.)}
+patthanāya: {longing, aspiration (genitive/dative sg.)}
+attānaṃ: {oneself, reflexive (accusative sg.)}
+ātāpeti: {torments, makes oneself suffer (3rd sg. verb)}
+paritāpeti: {torments severely, afflicts (3rd sg. verb)}
+pariyiṭṭhimūlakaṃ: {rooted in seeking, sprung from the search (neuter sg.)}
+paccanubhoti: {undergoes, experiences in turn (3rd sg. verb)}
+kāyikassa: {bodily, of the body, in 'kāyikassa sukhassa' (genitive/dative sg.)}
+vipākassa: {resultant, a result of kamma, said of phenomena (genitive/dative sg.)}
+kiriyasamāpattiṃ: {the functional attainment, an arahant's attainment (accusative sg.)}
+samāpajjati: {goes into an attainment}
+pāṇaṃ: {a breathing creature}
+hanati: {kills (3rd sg. verb)}
+adinnaṃ: {what is not given (accusative sg.)}
+ādiyati: {takes, takes up (3rd sg. verb)}
+musā: {false, lying, in 'musā bhaṇati' (adverb)}
+bhaṇati: {says, speaks (3rd sg. verb)}
+pisuṇaṃ: {slanderous (accusative)}
+pharusaṃ: {rough, of speech (accusative)}
+samphaṃ: {frivolously}
+palapati: {chatters, talks idly (3rd sg. verb)}
+sandhiṃ: {joint, breach in a house wall}
+chindati: {breaks in, cuts through a house wall (3rd sg. verb)}
+nillopaṃ: {pillage}
+harati: {carries off, robs, in 'nillopaṃ harati' (3rd sg. verb)}
+ekāgārikaṃ: {robbing a single house, plunder of one dwelling (accusative sg.)}
+paripanthe: {on the road, waylaying}
+tiṭṭhati: {stands in wait, lies in ambush, in 'paripanthe tiṭṭhati' (3rd sg. verb)}
+paradāraṃ: {another man's wife (accusative sg.)}
+gāmaghātaṃ: {plundering a village, a village raid (accusative sg.)}
+nigamaghātaṃ: {plundering a market town, a town raid (accusative sg.)}
+mātaraṃ: {mother (accusative sg.)}
+pitaraṃ: {father (accusative sg.)}
+arahantaṃ: {a fully liberated one}
+cittena: {with a mind (instrumental sg.)}
+saṅghaṃ: {the Order, the monastic community (accusative sg.)}
+bhindati: {splits, causes a schism in, in 'saṅghaṃ bhindati' (3rd sg. verb)}
+Pāṇātipāto: {killing living beings, destruction of life (nominative sg.)}
+adinnādānassa: {of taking what is not given (genitive/dative sg.)}
+kāmesumicchācārassa: {of sexual misconduct, wrong conduct in sensual pleasures (genitive/dative sg.)}
+musāvādassa: {of false speech, lying (genitive/dative sg.)}
+vācāya: {by speech, in 'pisuṇāya vācāya' and 'pharusāya vācāya' (genitive/dative sg.)}
+samphappalāpassa: {of frivolous talk, idle chatter (genitive/dative sg.)}
+abhijjhāya: {covetousness (locative/dative)}
+byāpādassa: {of ill will (genitive/dative sg.)}
+Adinnādānaṃ: {taking what is not given (nominative sg.)}
+Cakkaṃ: {wheel, the cycle of cases to be built up, in 'cakkaṃ kātabbaṃ' (nominative sg., note)}
+bandhitabbaṃ: {to be linked, to be bound into a cycle (gerundive)}
+pisuṇavācā: {divisive speech, slander (nominative sg.)}
+pharusavācā: {harsh speech (nominative sg.)}
+Mātughātikammaṃ: {the deed of matricide, killing one's mother (nominative/accusative sg.)}
+pitughātikammassa: {of the deed of parricide, killing one's father (genitive/dative sg.)}
+arahantaghātikammassa: {of the deed of killing an arahant (genitive/dative sg.)}
+ruhiruppādakammassa: {of the deed of drawing the Buddha's blood (genitive/dative sg.)}
+saṅghabhedakammassa: {of the deed of splitting the Order (genitive/dative sg.)}
+niyatamicchādiṭṭhiyā: {of fixed wrong view, wrong view with fixed destiny (genitive/dative sg.)}
+kātabbaṃ: {to be done, to be made, as in 'paripuṇṇaṃ kātabbaṃ' and 'cakkaṃ kātabbaṃ' (gerundive)}
+hantvā: {having slain}
+paṭighātatthāya: {in order to counteract, for warding off (dative of purpose)}
+ādiyitvā: {having taken (absolutive)}
+bhaṇitvā: {having said}
+uppādetvā: {having drawn, made the blood flow, in 'lohitaṃ uppādetvā' (absolutive)}
+bhinditvā: {having split, after causing a schism (absolutive)}
+kiriyaṃ: {merely functional, producing no result (neuter sg.)}
+Utu: {temperature, climate, the season as a support (nominative sg.)}
+Bhojanaṃ: {food, a meal (nominative/accusative sg.)}
+Senāsanaṃ: {lodging, a monk's dwelling place (accusative sg.)}
+ārammaṇapurejātaṃ: {object pre-arising, pre-arising by way of the object (sub-kind label)}
+vatthupurejātaṃ: {base pre-arising, pre-arising by way of the physical support (sub-kind label)}
+sahajātā: {co-arisen, arising together with what it supports (nominative pl. adjective, also the sub-kind label Sahajātā)}
+nānākkhaṇikā: {of different moments, kamma acting from another time (sub-kind label, nominative pl.)}
+āhārā: {nutriments, sustaining conditions (nominative pl.)}
+vipākābyākatāni: {ethically indeterminate as the result of kamma (neuter nominative pl.)}
+kiriyābyākatāni: {merely functional and undetermined (neuter nominative pl.)}
+sahajātaṃ: {co-arisen, arising together with what it supports (sub-kind label, neuter sg.)}
+pacchājātaṃ: {post-arisen, arising after what it supports (sub-kind label, neuter sg.)}
+purejātassa: {arisen before, in 'purejātassa imassa kāyassa' (genitive/dative sg. participle)}
+āhāraṃ: {nutriment, a sustaining condition (accusative sg., also the sub-kind label Āhāraṃ)}
+indriyaṃ: {controlling faculty, one of the twenty-two (nominative sg.)}
+anantarapaccayaṃ: {the proximity condition, fourth of the twenty-four (accusative sg.)}
+atthipaccayaṃ: {the presence condition, twenty-first of the twenty-four (accusative sg.)}
+Pañhāvārassa: {the question section, Pañhāvāra, seventh of the seven rounds (genitive heading)}
+terasa: {thirteen, the number of cases (count-line numeral)}
+vippayutta: {dissociation, the dissociation condition, twentieth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+magga: {path, the path condition, eighteenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Hetādhipati: {root and predominance, the root and predominance conditions fused in a ghaṭanā run (compound stem)}
+Ārammaṇa: {object, the object condition, second of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+purejāta: {pre-arising, the pre-arising condition, tenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+āhāra: {nutriment, the nutriment condition, fifteenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+sampayutta: {association, the association condition, nineteenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+samanantara: {contiguity, the contiguity condition, fifth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+āsevana: {repetition, the repetition condition, twelfth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+nissaye: {in the case of the support condition, in a count line or note (locative sg.)}
+Pacchājāta: {post-arising, the post-arising condition, eleventh of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+vipāke: {in the case of the kamma-result condition, in a count line or note (locative sg.): trường hợp điều kiện quả của nghiệp; resultant, a result of kamma, said of the aggregates in 'vipāke khandhe' (accusative pl. adjective): quả của nghiệp}
+vipāka: {result of kamma, the kamma-result condition, fourteenth of the twenty-four (stem in a ghaṭanā run or heading fragment)}
+Āhārādhipati: {nutriment and predominance, the nutriment and predominance conditions fused in a ghaṭanā run (compound stem)}

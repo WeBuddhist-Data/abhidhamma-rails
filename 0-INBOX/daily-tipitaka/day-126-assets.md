@@ -7,7 +7,7 @@ verses: "466–474"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Bojjhaṅga)
   - Abhidhammabhājanīyaṃ (Bojjhaṅga)
@@ -127,61 +127,41 @@ Abhidhammabhājanīye upekkhāsambojjhaṅgo "upekkhitabbayutte samappavatte dha
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1213]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1214]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The seven factors of awakening – the awakening factor of mindfulness, the awakening factor of investigation of states, the awakening factor of energy, the awakening factor of rapture, the awakening factor of tranquillity, the awakening factor of concentration, and the awakening factor of equanimity. ^2-466
 
-There are seven awakening factors: the awakening factor of mindfulness, the awakening factor of investigation of things, the awakening factor of energy, the awakening factor of joy, the awakening factor of tranquillity, the awakening factor of concentration, the awakening factor of equanimity. ^2-466
+Of these, what is the awakening factor of mindfulness? Here, a monk is mindful, possessing the highest mindfulness and discernment, and remembers and recalls even what was done long ago and what was said long ago – this is called "the awakening factor of mindfulness".
+Dwelling mindful in this way, the monk investigates that state closely with wisdom, explores it closely, and undertakes a full inquiry into it – this is called "the awakening factor of investigation of states".
+In one who investigates that state closely with wisdom, explores it closely, and undertakes a full inquiry into it, energy is aroused and does not slacken – this is called "the awakening factor of energy".
+In one whose energy is aroused, unworldly rapture arises – this is called "the awakening factor of rapture".
+In one whose mind is full of rapture, the mental body becomes tranquil, and the mind too becomes tranquil – this is called "the awakening factor of tranquillity".
+In one whose mental body is tranquil and who is happy, the mind becomes concentrated – this is called "the awakening factor of concentration".
+The monk looks on carefully, with equanimity, at the mind that is concentrated in this way – this is called "the awakening factor of equanimity". ^2-467
 
-![[1-SOURCES/Text/pi-2.md#^2-467]]
+The seven factors of awakening – the awakening factor of mindfulness, the awakening factor of investigation of states, the awakening factor of energy, the awakening factor of rapture, the awakening factor of tranquillity, the awakening factor of concentration, and the awakening factor of equanimity. ^2-468
 
-Therein, what is the awakening factor of mindfulness? Here a monk is mindful, endowed with the highest mindfulness and care; he remembers and recalls what was done long ago and said long ago — this is called "the awakening factor of mindfulness".
-Dwelling thus mindful, he investigates that teaching with wisdom, examines it, and enters into a full inquiry of it — this is called "the awakening factor of investigation of things".
-As he investigates that teaching with wisdom, examines it, and enters into a full inquiry of it, energy is initiated in him without slackening — this is called "the awakening factor of energy".
-In one whose energy is initiated, unworldly joy arises — this is called "the awakening factor of joy".
-In one whose mind is joyful, the body becomes tranquil and the mind becomes tranquil — this is called "the awakening factor of tranquillity".
-In one whose body is tranquil and who is happy, the mind becomes concentrated — this is called "the awakening factor of concentration".
-He is one who watches well over the mind thus concentrated, with equanimity — this is called "the awakening factor of equanimity". ^2-467
+Of these, what is the awakening factor of mindfulness? There is mindfulness of internal states, and there is mindfulness of external states. Whatever mindfulness of internal states there is, that too is the awakening factor of mindfulness and leads to direct knowledge, to awakening, and to Nibbāna. Whatever mindfulness of external states there is, that too is the awakening factor of mindfulness and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of investigation of states? There is close investigation of internal states, and there is close investigation of external states. Whatever close investigation of internal states there is, that too is the awakening factor of investigation of states and leads to direct knowledge, to awakening, and to Nibbāna. Whatever close investigation of external states there is, that too is the awakening factor of investigation of states and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of energy? There is bodily energy, and there is mental energy. Whatever bodily energy there is, that too is the awakening factor of energy and leads to direct knowledge, to awakening, and to Nibbāna. Whatever mental energy there is, that too is the awakening factor of energy and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of rapture? There is rapture with thinking and holding the thought, and there is rapture without thinking and without holding the thought. Whatever rapture with thinking and holding the thought there is, that too is the awakening factor of rapture and leads to direct knowledge, to awakening, and to Nibbāna. Whatever rapture without thinking and without holding the thought there is, that too is the awakening factor of rapture and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of tranquillity? There is tranquillity of the mental body, and there is tranquillity of mind. Whatever tranquillity of the mental body there is, that too is the awakening factor of tranquillity and leads to direct knowledge, to awakening, and to Nibbāna. Whatever tranquillity of mind there is, that too is the awakening factor of tranquillity and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of concentration? There is concentration with thinking and holding the thought, and there is concentration without thinking and without holding the thought. Whatever concentration with thinking and holding the thought there is, that too is the awakening factor of concentration and leads to direct knowledge, to awakening, and to Nibbāna. Whatever concentration without thinking and without holding the thought there is, that too is the awakening factor of concentration and leads to direct knowledge, to awakening, and to Nibbāna.
+Of these, what is the awakening factor of equanimity? There is equanimity towards internal states, and there is equanimity towards external states. Whatever equanimity towards internal states there is, that too is the awakening factor of equanimity and leads to direct knowledge, to awakening, and to Nibbāna. Whatever equanimity towards external states there is, that too is the awakening factor of equanimity and leads to direct knowledge, to awakening, and to Nibbāna. ^2-469
 
-![[1-SOURCES/Text/pi-2.md#^2-468]]
+The seven factors of awakening – the awakening factor of mindfulness, the awakening factor of investigation of states, the awakening factor of energy, the awakening factor of rapture, the awakening factor of tranquillity, the awakening factor of concentration, and the awakening factor of equanimity. ^2-470
 
-There are seven awakening factors: the awakening factor of mindfulness, the awakening factor of investigation of things, the awakening factor of energy, the awakening factor of joy, the awakening factor of tranquillity, the awakening factor of concentration, the awakening factor of equanimity. ^2-468
+Of these, what is the awakening factor of mindfulness? Here, a monk cultivates the awakening factor of mindfulness, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go; cultivates the awakening factor of investigation of states …pe… cultivates the awakening factor of energy … cultivates the awakening factor of rapture … cultivates the awakening factor of tranquillity … cultivates the awakening factor of concentration … cultivates the awakening factor of equanimity, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go.
+Classification by the Discourses. ^2-471
 
-![[1-SOURCES/Text/pi-2.md#^2-469]]
+The seven factors of awakening – the awakening factor of mindfulness, the awakening factor of investigation of states, the awakening factor of energy, the awakening factor of rapture, the awakening factor of tranquillity, the awakening factor of concentration, and the awakening factor of equanimity. ^2-472
 
-Therein, what is the awakening factor of mindfulness? There is mindfulness with regard to internal things; there is mindfulness with regard to external things. The mindfulness with regard to internal things is itself the awakening factor of mindfulness, and it leads to direct knowledge, to awakening, to Nibbāna. The mindfulness with regard to external things is itself the awakening factor of mindfulness, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of investigation of things? There is investigation of internal things; there is investigation of external things. The investigation of internal things is itself the awakening factor of investigation of things, and it leads to direct knowledge, to awakening, to Nibbāna. The investigation of external things is itself the awakening factor of investigation of things, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of energy? There is bodily energy; there is mental energy. The bodily energy is itself the awakening factor of energy, and it leads to direct knowledge, to awakening, to Nibbāna. The mental energy is itself the awakening factor of energy, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of joy? There is joy with thought and with examination; there is joy without thought and without examination. The joy with thought and with examination is itself the awakening factor of joy, and it leads to direct knowledge, to awakening, to Nibbāna. The joy without thought and without examination is itself the awakening factor of joy, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of tranquillity? There is tranquillity of the body; there is tranquillity of the mind. The tranquillity of the body is itself the awakening factor of tranquillity, and it leads to direct knowledge, to awakening, to Nibbāna. The tranquillity of the mind is itself the awakening factor of tranquillity, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of concentration? There is concentration with thought and with examination; there is concentration without thought and without examination. The concentration with thought and with examination is itself the awakening factor of concentration, and it leads to direct knowledge, to awakening, to Nibbāna. The concentration without thought and without examination is itself the awakening factor of concentration, and it leads to direct knowledge, to awakening, to Nibbāna.
-Therein, what is the awakening factor of equanimity? There is equanimity with regard to internal things; there is equanimity with regard to external things. The equanimity with regard to internal things is itself the awakening factor of equanimity, and it leads to direct knowledge, to awakening, to Nibbāna. The equanimity with regard to external things is itself the awakening factor of equanimity, and it leads to direct knowledge, to awakening, to Nibbāna. ^2-469
+Therein, what are the seven factors of awakening? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, at that time there are seven factors of awakening – the awakening factor of mindfulness …pe… the awakening factor of equanimity. ^2-473
 
-![[1-SOURCES/Text/pi-2.md#^2-470]]
-
-There are seven awakening factors: the awakening factor of mindfulness, the awakening factor of investigation of things, the awakening factor of energy, the awakening factor of joy, the awakening factor of tranquillity, the awakening factor of concentration, the awakening factor of equanimity. ^2-470
-
-![[1-SOURCES/Text/pi-2.md#^2-471]]
-
-Therein, what is the awakening factor of mindfulness? Here a monk develops the awakening factor of mindfulness, based on seclusion, based on dispassion, based on cessation, ripening in release; he develops the awakening factor of investigation of things… he develops the awakening factor of energy… he develops the awakening factor of joy… he develops the awakening factor of tranquillity… he develops the awakening factor of concentration… he develops the awakening factor of equanimity, based on seclusion, based on dispassion, based on cessation, ripening in release.
-The Classification According to the Discourses is finished. ^2-471
-
-#### Classification According to the Abhidhamma ^2-10-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-472]]
-
-There are seven awakening factors: the awakening factor of mindfulness, the awakening factor of investigation of things, the awakening factor of energy, the awakening factor of joy, the awakening factor of tranquillity, the awakening factor of concentration, the awakening factor of equanimity. ^2-472
-
-![[1-SOURCES/Text/pi-2.md#^2-473]]
-
-Therein, what are the seven awakening factors? Here a monk, on the occasion when he develops the meditative absorption that is beyond the world, leading out, leading to dismantling, for the abandoning of views, for reaching the first stage — secluded from sense pleasures… he enters and dwells in the first meditative absorption, of difficult practice and slow direct knowledge — on that occasion there are seven awakening factors: the awakening factor of mindfulness… the awakening factor of equanimity. ^2-473
-
-![[1-SOURCES/Text/pi-2.md#^2-474]]
-
-Therein, what is the awakening factor of mindfulness? The mindfulness, recollection… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path — this is called "the awakening factor of mindfulness".
-Therein, what is the awakening factor of investigation of things? The wisdom, understanding… non-delusion, investigation of things, right view, the awakening factor of investigation of things, a path factor, included in the path — this is called "the awakening factor of investigation of things".
-Therein, what is the awakening factor of energy? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "the awakening factor of energy".
-Therein, what is the awakening factor of joy? The joy, gladness, rejoicing, delight, mirth, merriment, felicity, elation, satisfaction of the mind, the awakening factor of joy — this is called "the awakening factor of joy".
-Therein, what is the awakening factor of tranquillity? The tranquillity of the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, and the aggregate of consciousness, their calming down, becoming tranquil, calming, state of being calmed, the awakening factor of tranquillity — this is called "the awakening factor of tranquillity".
-Therein, what is the awakening factor of concentration? The steadiness of the mind… right concentration, the awakening factor of concentration, a path factor, included in the path — this is called "the awakening factor of concentration".
-Therein, what is the awakening factor of equanimity? The equanimity, being equanimous, watching over with equanimity, neutrality of the mind, the awakening factor of equanimity — this is called "the awakening factor of equanimity". These are called the seven awakening factors. The remaining things are associated with the seven awakening factors. ^2-474
+Of these, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "the awakening factor of mindfulness".
+Of these, what is the awakening factor of investigation of states? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – this is called "the awakening factor of investigation of states".
+Of these, what is the awakening factor of energy? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "the awakening factor of energy".
+Of these, what is the awakening factor of rapture? Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind, the awakening factor of rapture – this is called "the awakening factor of rapture".
+Of these, what is the awakening factor of tranquillity? Whatever, in the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness, is tranquillity, full tranquillity, calming, full calming, a fully calmed state, the awakening factor of tranquillity – this is called "the awakening factor of tranquillity".
+Of these, what is the awakening factor of concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "the awakening factor of concentration".
+Of these, what is the awakening factor of equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness, the awakening factor of equanimity – this is called "the awakening factor of equanimity". These are called the seven factors of awakening. The remaining states are associated with the seven factors of awakening. ^2-474

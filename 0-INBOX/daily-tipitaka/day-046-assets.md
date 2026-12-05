@@ -134,36 +134,68 @@ Tikaniddese rūpaṃ tividhasaṅgahena vibhajiyati — ajjhattikadukaṃ sesehi
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1541]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1661]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The eye-base...pe...edible food—this is that material phenomenon which is not bodily intimation. ^1-721
-That which, when a wholesome mind, or an unwholesome mind, or an indeterminate mind, is speech, utterance, declaration, articulation, sound, act of sounding, speech, differentiation of speech—this is called speech. That which is the intimation, making known, state of being made known by that speech—this is that material phenomenon, vocal intimation. ^1-722
-The eye-base...pe...edible food—this is that material phenomenon which is not vocal intimation. ^1-723
-That space, spatial, gap, characterized by gap, opening, characterized by opening, uncontacted by the four great elements – this is that matter, the space element. ^1-724
-The eye-base… up to edible food – this is that matter which is not the space element. ^1-725
-That water, watery, cohesion, characterized by cohesion, the binding nature of matter – this is that matter, the water element. ^1-726
-The eye-base… up to edible food – this is that matter which is not the water element. ^1-727
-That lightness of matter, quick changeability, non-sluggishness, non-expansiveness – this is that matter, the lightness of matter. ^1-728
-The eye-base… up to edible food – this is that matter which is not the lightness of matter. ^1-729
-That malleability of matter, softness, non-harshness, non-stiffness – this is that matter, the malleability of matter. ^1-730
-The eye-base… up to edible food – this is that matter which is not the malleability of matter. ^1-731
-That workability of matter, suitability for action, state of being workable – this is that matter, the workability of matter. ^1-732
-The eye-base… up to edible food – this is that matter which is not the workability of matter. ^1-733
-What is the growth of matter? That which is the accumulation of the bases is the growth of matter. This is the growth of matter. ^1-734
-What is not the growth of matter? The eye-base…etc.…edible food—this is not the growth of matter. ^1-735
-What is the continuity of matter? That which is the growth of matter is the continuity of matter. This is the continuity of matter. ^1-736
-What is not the continuity of matter? The eye-base…etc.…edible food—this is not the continuity of matter. ^1-737
-What is the aging of matter? That which is the decay of matter, its wearing out, breaking up, greying, wrinkling, decline of life-span, and ripening of the faculties—this is the aging of matter. ^1-738
-What is not the aging of matter? The eye-base…etc.…edible food—this is not the aging of matter. ^1-739
-What is the impermanence of matter? That which is the wearing away of matter, its dissolution, breaking up, complete breaking up, impermanence, and disappearance—this is the impermanence of matter. ^1-740
-What is not the impermanence of matter? The eye-base…etc.…edible food—this is not the impermanence of matter. ^1-741
-What is edible food? Rice, gruel, flour, fish, meat, milk, curd, ghee, fresh butter, oil, honey, molasses, or whatever other matter exists in any country, which is put into the mouth, chewed by the teeth, swallowed down the throat, filling the stomach, by the nutrient essence of which beings subsist—this is edible food. ^1-742
-Explanation by Dyads. ^1-743
-The eye base...pe...the body base. This is that matter which is internal and derived. ^1-744
-The visible form base...pe...edible food. This is that matter which is external and derived. ^1-745
-The tangible object base and the water element. This is that matter which is external and not derived. ^1-746
-The eye base...pe...the body base. This is that matter which is internal and grasped. ^1-747
-The femininity faculty, the masculinity faculty, the life faculty, or whatever other matter exists as karmically produced; the visible form base, the smell base, the taste base, the tangible object base, the space element, the water element, the production of matter, the continuity of matter, edible food. This is that matter which is external and grasped. ^1-748
-The sound base, bodily intimation, vocal intimation, the lightness of matter, the malleability of matter, the wieldiness of matter, the decay of matter, the impermanence of matter, or whatever other matter exists as not karmically produced; the visible form base, the smell base, the taste base, the tangible object base, the space element, the water element, the production of matter, the continuity of matter, edible food. This is that matter which is external and not grasped. ^1-749
-The eye base...pe...the body base. This is that matter which is internal, grasped, and graspable. ^1-750
-The femininity faculty, the masculinity faculty, the life faculty; and any other matter produced by kamma: the visible form sphere, the smell sphere, the taste sphere, the tangible sphere, the space element, the water element, the growth of matter, the continuity of matter, edible food—this is that matter which is external, clung-to, and graspable. ^1-751
+What is the material form that is not bodily intimation? The eye base …pe… edible food – this is the material form that is not bodily intimation. ^1-721
+
+What is the material form that is verbal intimation? Whatever in one with a wholesome mind, an unwholesome mind, or an indeterminate mind is speech, utterance, speaking, uttering, voice, voicing, speech, breaking into speech; this is called speech. Whatever, by means of that speech, is intimation, making known, the state of having been made known – this is the material form that is verbal intimation. ^1-722
+
+What is the material form that is not verbal intimation? The eye base …pe… edible food – this is the material form that is not verbal intimation. ^1-723
+
+What is the material form that is the space element? Whatever is space, counts as space, is void, counts as void, is an opening, counts as an opening, untouched by the four great elements – this is the material form that is the space element. ^1-724
+
+What is the material form that is not the space element? The eye base …pe… edible food – this is the material form that is not the space element. ^1-725
+
+What is the material form that is the water element? Whatever is water, counts as water, is moisture, counts as moisture, is the binding of material form – this is the material form that is the water element. ^1-726
+
+What is the material form that is not the water element? The eye base …pe… edible food – this is the material form that is not the water element. ^1-727
+
+What is the material form that is lightness of material form? Whatever in material form is lightness, quickness to change, freedom from slowness, freedom from sluggishness – this is the material form that is lightness of material form. ^1-728
+
+What is the material form that is not lightness of material form? The eye base …pe… edible food – this is the material form that is not lightness of material form. ^1-729
+
+What is the material form that is pliancy of material form? Whatever in material form is pliancy, softness, freedom from hardness, freedom from rigidity – this is the material form that is pliancy of material form. ^1-730
+
+What is the material form that is not pliancy of material form? The eye base …pe… edible food – this is the material form that is not pliancy of material form. ^1-731
+
+What is the material form that is workability of material form? Whatever in material form is workability, a workable state, a workable condition – this is the material form that is workability of material form. ^1-732
+
+What is the material form that is not workability of material form? The eye base …pe… edible food – this is the material form that is not workability of material form. ^1-733
+
+What is the material form that is growth of material form? Whatever is the accumulation of the sense bases, that is growth of material form – this is the material form that is growth of material form. ^1-734
+
+What is the material form that is not growth of material form? The eye base …pe… edible food – this is the material form that is not growth of material form. ^1-735
+
+What is the material form that is continuity of material form? Whatever is growth of material form, that is continuity of material form – this is the material form that is continuity of material form. ^1-736
+
+What is the material form that is not continuity of material form? The eye base …pe… edible food – this is the material form that is not continuity of material form. ^1-737
+
+What is the material form that is aging of material form? Whatever in material form is aging, growing old, broken teeth, grey hair, wrinkled skin, the dwindling of the lifespan, the over-ripening of the faculties – this is the material form that is aging of material form. ^1-738
+
+What is the material form that is not aging of material form? The eye base …pe… edible food – this is the material form that is not aging of material form. ^1-739
+
+What is the material form that is impermanence of material form? Whatever in material form is destruction, passing away, breaking up, falling apart, impermanence, disappearance – this is the material form that is impermanence of material form. ^1-740
+
+What is the material form that is not impermanence of material form? The eye base …pe… edible food – this is the material form that is not impermanence of material form. ^1-741
+
+What is the material form that is edible food? Boiled rice, porridge, barley meal, fish, meat, milk, curd, ghee, butter, oil, honey, molasses, or whatever other material form there is, in whatever country, that beings of whatever kind eat with the mouth, chew with the teeth, and swallow down the throat, that fills the belly, and by the nutritive essence of which beings keep alive – this is the material form that is edible food. ^1-742
+
+What is the material form that is not edible food? The eye base …pe… impermanence of material form – this is the material form that is not edible food.
+Thus material form is classified in two ways.
+Exposition of the Pairs. ^1-743
+
+What is the material form that is internal and derived? The eye base …pe… the body base – this is the material form that is internal and derived. ^1-744
+
+What is the material form that is external and derived? The visible-form base …pe… edible food – this is the material form that is external and derived. ^1-745
+
+What is the material form that is external and is not derived? The tangible base and the water element – this is the material form that is external and is not derived. ^1-746
+
+What is the material form that is internal and clung to? The eye base …pe… the body base – this is the material form that is internal and clung to. ^1-747
+
+What is the material form that is external and clung to? The faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is external and clung to. ^1-748
+
+What is the material form that is external and is not clung to? The sound base, bodily intimation, verbal intimation, lightness of material form, pliancy of material form, workability of material form, aging of material form, impermanence of material form, or whatever other material form there is that is not due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is external and is not clung to. ^1-749
+
+What is the material form that is internal, and is clung to and subject to clinging. The eye base …pe… the body base – this is the material form that is internal, and is clung to and subject to clinging. ^1-750
+
+What is the material form that is external, and is clung to and subject to clinging? The faculty of femininity, the faculty of masculinity, the faculty of life, or whatever other material form there is that is due to past action: the visible-form base, the smell base, the taste base, the tangible base, the space element, the water element, growth of material form, continuity of material form, and edible food – this is the material form that is external, and is clung to and subject to clinging. ^1-751

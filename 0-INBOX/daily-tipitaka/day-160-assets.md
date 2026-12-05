@@ -8,7 +8,7 @@ verses_extended: "939–942 + U57–U59"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Catukkaniddeso (Khuddaka)
   - Pañcakaniddeso (Khuddaka)
@@ -192,153 +192,55 @@ Pañcakaniddese orambhāgiyāni saṃyojanāni bhavaggepi nibbatte ākaḍḍhit
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1891]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1894]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (6) The four arisings of craving ^2-17-5-11-0
+Therein, what are the four arisings of craving? In a monk, craving arises, when it arises, because of robes; in a monk, craving arises, when it arises, because of alms-food; in a monk, craving arises, when it arises, because of lodging; or in a monk, craving arises, when it arises, because of one kind of becoming or another – these are the four arisings of craving. ^2-939
 
-![[1-SOURCES/Text/pi-2.md#^2-939]]
+Therein, what are the four ways of going the wrong course? One goes the wrong course through desire, goes the wrong course through hatred, goes the wrong course through delusion, and goes the wrong course through fear. Whatever wrong course of this kind there is, going the wrong course, going by desire, going by faction, going like water – these are the four ways of going the wrong course. ^2-U40
 
-Therein, what are the four arisings of craving? Craving, when it arises in a monk, arises because of robes; craving, when it arises in a monk, arises because of alms-food; craving, when it arises in a monk, arises because of a dwelling place; craving, when it arises in a monk, arises because of this or that state of being — these are the four arisings of craving. ^2-939
+Therein, what are the four upside-down ways? With the impermanent taken as "permanent", there is upside-down perception, an upside-down mind, and an upside-down view; with suffering taken as "happiness", there is upside-down perception, an upside-down mind, and an upside-down view; with what is not self taken as "self", there is upside-down perception, an upside-down mind, and an upside-down view; with what is not beautiful taken as "beautiful", there is upside-down perception, an upside-down mind, and an upside-down view – these are the four upside-down ways. ^2-U41
 
-##### (7) The four ways of going astray ^2-17-5-12-0
+Therein, what are the four ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, saying one has sensed what one has not sensed, and saying one has cognized what one has not cognized – these are the four ignoble ways of speech. ^2-U42
 
-![[1-SOURCES/Text/pi-2.md#^2-U40]]
+Therein, what are another four ignoble ways of speech? Saying one has not seen what one has seen, saying one has not heard what one has heard, saying one has not sensed what one has sensed, and saying one has not cognized what one has cognized – these are the four ignoble ways of speech. ^2-U43
 
-Therein, what are the four ways of going astray? One goes astray through desire, one goes astray through hate, one goes astray through delusion, one goes astray through fear. Whatever going astray of this kind there is, the wrong course, going by desire, going by faction, going by evasion — these are the four ways of going astray. ^2-U40
+Therein, what are the four kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, and false speech – these are the four kinds of misconduct. ^2-U44
 
-##### (8) The four distortions ^2-17-5-13-0
+Therein, what are another four kinds of misconduct? False speech, divisive speech, harsh speech, and idle chatter – these are the four kinds of misconduct. ^2-U45
 
-![[1-SOURCES/Text/pi-2.md#^2-U41]]
+Therein, what are the four fears? Fear of birth, fear of aging, fear of sickness, and fear of death – these are the four fears. ^2-U46
 
-Therein, what are the four distortions? Taking the impermanent as "permanent" is a distortion of perception, a distortion of mind, a distortion of view; taking the painful as "pleasant" is a distortion of perception, a distortion of mind, a distortion of view; taking what is not self as "self" is a distortion of perception, a distortion of mind, a distortion of view; taking the unattractive as "attractive" is a distortion of perception, a distortion of mind, a distortion of view — these are the four distortions. ^2-U41
+Therein, what are another four fears? Fear of kings, fear of thieves, fear of fire, and fear of water – these are the four fears.
+Therein, what are another four fears? Fear of waves, fear of crocodiles, fear of whirlpools, and fear of sharks – these are the four fears.
+Therein, what are another four fears? Fear of self-reproach, fear of others' reproach, fear of punishment, and fear of a bad destination – these are the four fears. ^2-U47
 
-##### (9) The four ignoble ways of speech ^2-17-5-14-0
+Therein, what are the four views? The view "Happiness and suffering are made by oneself" arises as true and certain, the view "Happiness and suffering are made by another" arises as true and certain, the view "Happiness and suffering are made both by oneself and by another" arises as true and certain, and the view "Happiness and suffering are made neither by oneself nor by another, but have arisen by chance" arises as true and certain – these are the four views.
+Fours. ^2-U48
 
-![[1-SOURCES/Text/pi-2.md#^2-U42]]
+Therein, what are the five lower fetters? Identity view, doubt, misapprehension of rules and rituals, sensual desire, and ill will – these are the five lower fetters. ^2-940
 
-Therein, what are the four ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, saying one has sensed what one has not sensed, saying one has known what one has not known — these are the four ignoble ways of speech. ^2-U42
+Therein, what are the five higher fetters? Lust for the fine-material sphere, lust for the formless sphere, conceit, restlessness, and ignorance – these are the five higher fetters. ^2-U49
 
-##### (10) Another four ignoble ways of speech ^2-17-5-15-0
+Therein, what are the five kinds of stinginess? Stinginess about dwellings, stinginess about families, stinginess about gain, stinginess about praise, and stinginess about the teaching – these are the five kinds of stinginess. ^2-U50
 
-![[1-SOURCES/Text/pi-2.md#^2-U43]]
+Therein, what are the five attachments? Attachment through lust, attachment through hatred, attachment through delusion, attachment through conceit, and attachment through views – these are the five attachments. ^2-U51
 
-Therein, what are another four ignoble ways of speech? Saying one has not seen what one has seen, saying one has not heard what one has heard, saying one has not sensed what one has sensed, saying one has not known what one has known — these are the four ignoble ways of speech. ^2-U43
+Therein, what are the five darts? The dart of lust, the dart of hatred, the dart of delusion, the dart of conceit, and the dart of views – these are the five darts. ^2-U52
 
-##### (11) The four kinds of misconduct ^2-17-5-16-0
+Therein, what are the five kinds of barrenness of mind? One is uncertain and in doubt about the Teacher, is not resolved, and is not confident; one is uncertain and in doubt about the teaching, is not resolved, and is not confident; one is uncertain and in doubt about the monastic community, is not resolved, and is not confident; one is uncertain and in doubt about the training, is not resolved, and is not confident; one is angry with companions in the holy life, displeased, with a hurt mind, with a barren mind – these are the five kinds of barrenness of mind. ^2-941
 
-![[1-SOURCES/Text/pi-2.md#^2-U44]]
+Therein, what are the five bonds of the mind? One is not free of lust for sensual pleasures, not free of desire, not free of affection, not free of thirst, not free of fever, not free of craving; one is not free of lust for the body … one is not free of lust for material form … having eaten as much as one wants, as much as one's belly will hold, one dwells devoted to the pleasure of lying down, the pleasure of lying on one's side, and the pleasure of sleep; one lives the holy life aspiring to one order of gods or another – "Through this moral discipline, or ritual, or austerity, or holy life, I shall become a god or one of the gods" – these are the five bonds of the mind. ^2-U53
 
-Therein, what are the four kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, false speech — these are the four kinds of misconduct. ^2-U44
+Therein, what are the five hindrances? The hindrance of sensual desire, the hindrance of ill will, the hindrance of sloth and torpor, the hindrance of restlessness and remorse, and the hindrance of doubt – these are the five hindrances. ^2-U54
 
-##### (12) Another four kinds of misconduct ^2-17-5-17-0
+Therein, what are the five actions with immediate result? One's mother has been deprived of life, one's father has been deprived of life, an arahant has been deprived of life, the blood of a Tathāgata has been shed with a mind of hatred, and the monastic community has been split – these are the five actions with immediate result. ^2-U55
 
-![[1-SOURCES/Text/pi-2.md#^2-U45]]
+Therein, what are the five views? Some assert, "The self is percipient and is unimpaired after death"; some assert, "The self is non-percipient and is unimpaired after death"; some assert, "The self is neither percipient nor non-percipient, and is unimpaired after death"; some describe, for an existing being, annihilation, destruction, and non-becoming; or some assert Nibbāna in this very life – these are the five views. ^2-U56
 
-Therein, what are another four kinds of misconduct? False speech, divisive speech, harsh speech, idle chatter — these are the four kinds of misconduct. ^2-U45
+Therein, what are the five hostilities? Killing living beings, taking what is not given, sexual misconduct, false speech, and liquor, spirits, and intoxicants that cause heedlessness – these are the five hostilities. ^2-942
 
-##### (13) The four fears ^2-17-5-18-0
+Therein, what are the five losses? Loss of relatives, loss of wealth, loss through illness, loss of moral discipline, and loss of view – these are the five losses. ^2-U57
 
-![[1-SOURCES/Text/pi-2.md#^2-U46]]
+Therein, what are the five dangers of lack of patience? One is unloved by many people and displeasing to them; one has much hostility; one has many faults; one dies confused; on the breakup of the body, after death, one is reborn in a state of misery, in a bad destination, in a place of ruin, in hell – these are the five dangers of lack of patience. ^2-U58
 
-Therein, what are the four fears? The fear of birth, the fear of aging, the fear of sickness, the fear of death — these are the four fears. ^2-U46
-
-##### (14) Another four fears ^2-17-5-19-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U47]]
-
-Therein, what are another four fears? The fear of kings, the fear of thieves, the fear of fire, the fear of water — these are the four fears.
-Therein, what are another four fears? The fear of waves, the fear of crocodiles, the fear of whirlpools, the fear of sharks — these are the four fears.
-Therein, what are another four fears? The fear of self-reproach, the fear of others' reproach, the fear of punishment, the fear of a bad destination — these are the four fears. ^2-U47
-
-##### (15) The four views ^2-17-5-20-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U48]]
-
-Therein, what are the four views? The view arises as true and established, "Happiness and suffering are made by oneself"; the view arises as true and established, "Happiness and suffering are made by another"; the view arises as true and established, "Happiness and suffering are made both by oneself and by another"; the view arises as true and established, "Happiness and suffering are made neither by oneself nor by another, but arisen by chance" — these are the four views.
-The Fours. ^2-U48
-
-#### The Exposition of the Fives ^2-17-6-0
-
-##### (1) The five lower fetters ^2-17-6-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-940]]
-
-Therein, what are the five lower fetters? The view of a self in the body, doubt, wrong grasping of virtue and observances, sense desire, ill will — these are the five lower fetters. ^2-940
-
-##### (2) The five higher fetters ^2-17-6-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U49]]
-
-Therein, what are the five higher fetters? Lust for material form, lust for the immaterial, conceit, restlessness, ignorance — these are the five higher fetters. ^2-U49
-
-##### (3) The five kinds of stinginess ^2-17-6-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U50]]
-
-Therein, what are the five kinds of stinginess? Stinginess about dwellings, stinginess about families, stinginess about gains, stinginess about praise, stinginess about the teaching — these are the five kinds of stinginess. ^2-U50
-
-##### (4) The five attachments ^2-17-6-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U51]]
-
-Therein, what are the five attachments? The attachment of lust, the attachment of hate, the attachment of delusion, the attachment of conceit, the attachment of views — these are the five attachments. ^2-U51
-
-##### (5) The five darts ^2-17-6-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U52]]
-
-Therein, what are the five darts? The dart of lust, the dart of hate, the dart of delusion, the dart of conceit, the dart of views — these are the five darts. ^2-U52
-
-##### (6) The five barrennesses of mind ^2-17-6-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-941]]
-
-Therein, what are the five barrennesses of mind? One doubts and is perplexed about the Teacher, does not resolve, does not settle in confidence; one doubts and is perplexed about the teaching, does not resolve, does not settle in confidence; one doubts and is perplexed about the Order, does not resolve, does not settle in confidence; one doubts and is perplexed about the training, does not resolve, does not settle in confidence; one is angry with one's companions in the holy life, displeased, with a struck-down mind, become barren — these are the five barrennesses of mind. ^2-941
-
-##### (7) The five bondages of mind ^2-17-6-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U53]]
-
-Therein, what are the five bondages of mind? One is not without lust for sense pleasures, not without desire, not without affection, not without thirst, not without burning, not without craving; one is not without lust for the body… one is not without lust for material form… having eaten as much as one's belly will hold, one dwells devoted to the pleasure of lying down, the pleasure of lolling, the pleasure of sleep; one lives the holy life aspiring to some order of gods — "By this virtue, or observance, or austerity, or holy life, I shall become a god or one among the gods" — these are the five bondages of mind. ^2-U53
-
-##### (8) The five hindrances ^2-17-6-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U54]]
-
-Therein, what are the five hindrances? The hindrance of sense desire, the hindrance of ill will, the hindrance of dullness and drowsiness, the hindrance of restlessness and remorse, the hindrance of doubt — these are the five hindrances. ^2-U54
-
-##### (9) The five actions with immediate result ^2-17-6-9-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U55]]
-
-Therein, what are the five actions with immediate result? One's mother has been deprived of life, one's father has been deprived of life, an arahant has been deprived of life, the blood of a Tathāgata has been shed with a mind of hatred, the Order has been split — these are the five actions with immediate result. ^2-U55
-
-##### (10) The five views ^2-17-6-10-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U56]]
-
-Therein, what are the five views? Some declare, "The self is percipient and unimpaired after death"; some declare, "The self is non-percipient and unimpaired after death"; some declare, "The self is neither percipient nor non-percipient and unimpaired after death"; or they proclaim the cutting off, destruction, and non-existence of an existing being; or some declare Nibbāna in this very life — these are the five views. ^2-U56
-
-##### (11) The five hostilities ^2-17-6-11-0
-
-![[1-SOURCES/Text/pi-2.md#^2-942]]
-
-Therein, what are the five hostilities? Killing living beings, taking what is not given, sexual misconduct, false speech, wine, spirits, and intoxicants that cause heedlessness — these are the five hostilities. ^2-942
-
-##### (12) The five losses ^2-17-6-12-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U57]]
-
-Therein, what are the five losses? Loss of relatives, loss of wealth, loss through illness, loss of virtue, loss of view — these are the five losses. ^2-U57
-
-##### (13) The five dangers of impatience ^2-17-6-13-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U58]]
-
-Therein, what are the five dangers of impatience? One is disliked and displeasing to many people; one has much hostility; one has many faults; one dies confused; with the breakup of the body after death one is reborn in a state of loss, a bad destination, a place of ruin, hell — these are the five dangers of impatience. ^2-U58
-
-##### (14) The five fears ^2-17-6-14-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U59]]
-
-Therein, what are the five fears? The fear about livelihood, the fear of disrepute, the fear of timidity in assemblies, the fear of death, the fear of a bad destination — these are the five fears. ^2-U59
+Therein, what are the five fears? Fear about livelihood, fear of disrepute, fear of timidity in assemblies, fear of death, and fear of a bad destination – these are the five fears. ^2-U59

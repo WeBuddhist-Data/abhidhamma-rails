@@ -7,7 +7,7 @@ verses: "1020–1027"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Dhammadassanavāro – Bhūmantaradassanavāro
   - Uppādakakammaāyuppamāṇavāro
@@ -181,77 +181,53 @@ Uppādakakamme dānaṃ datvā, sīlaṃ samādiyitvā, cātuddasādīsu aṭṭ
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1963]]
 [[1-SOURCES/Text/pi-2.md#^2-1029]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-#### The Section Showing the Different Planes ^2-18-5-0
+States of the sense sphere, states not of the sense sphere, states of the fine-material sphere, states not of the fine-material sphere, states of the formless sphere, states not of the formless sphere, states included in the spheres of existence, and states not included in the spheres of existence.
+What are states of the sense sphere? From the Avīci hell below, as the boundary, up to and including the gods who wield power over the creations of others above, whatever aggregates, elements, and sense bases in between have their sphere here and are included here: material form, feeling, perception, formations, and consciousness – these are states of the sense sphere.
+What are states not of the sense sphere? States of the fine-material sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the sense sphere.
+What are states of the fine-material sphere? From the Brahma world below, as the boundary, up to and including the Akaniṭṭha gods above, the mind and mental factors in between that have their sphere here and are included here, of one who has entered a meditative attainment, or has been reborn there, or dwells happily in this life – these are states of the fine-material sphere.
+What are states not of the fine-material sphere? States of the sense sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the fine-material sphere.
+What are states of the formless sphere? From the gods who have reached the base of infinite space below, as the boundary, up to and including the gods who have reached the base of neither perception nor non-perception above, the mind and mental factors in between that have their sphere here and are included here, of one who has entered a meditative attainment, or has been reborn there, or dwells happily in this life – these are states of the formless sphere.
+What are states not of the formless sphere? States of the sense sphere, states of the fine-material sphere, and states not included in the spheres of existence – these are states not of the formless sphere.
+What are states included in the spheres of existence? Wholesome, unwholesome, and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are states included in the spheres of existence.
+What are states not included in the spheres of existence? The paths, the fruits of the paths, and the unconditioned element – these are states not included in the spheres of existence. ^2-1020
 
-![[1-SOURCES/Text/pi-2.md#^2-1020]]
+"Gods". There are three kinds of gods – gods by convention, gods by rebirth, and gods by purification.
+Gods by convention – kings, queens, and princes.
+Gods by rebirth – the gods of the Four Great Kings and the gods from there upwards.
+Gods by purification – this is what arahants are called.
+Where are those reborn who have given gifts, undertaken moral discipline, and kept the observance day? Of those who have given gifts, undertaken moral discipline, and kept the observance day, some are reborn in the company of wealthy nobles, some are reborn in the company of wealthy brahmins, some are reborn in the company of wealthy householders, some are reborn in the company of the gods of the Four Great Kings, some are reborn in the company of the Thirty-three gods, some are reborn in the company of the Yāma gods, some are reborn in the company of the Tusita gods, some are reborn in the company of the gods who delight in creating, and some are reborn in the company of the gods who wield power over the creations of others. ^2-1021
 
-There are things of the sense sphere and things not of the sense sphere; things of the fine-material sphere and things not of the fine-material sphere; things of the immaterial sphere and things not of the immaterial sphere; things included in a sphere and things not included in any sphere.
-Which things are of the sense sphere? Taking as the lower limit the Avīci hell below, and taking as the upper limit the gods who wield power over others' creations, the aggregates, elements, and sense-fields that move in this interval and are included here — material form, feeling, perception, formations, consciousness — these things are of the sense sphere.
-Which things are not of the sense sphere? Things of the fine-material sphere, things of the immaterial sphere, and things not included in any sphere — these things are not of the sense sphere.
-Which things are of the fine-material sphere? Taking as the lower limit the Brahmā world below, and taking as the upper limit the Akaniṭṭha gods above, the mind and mental factors of one who has attained, or one who has been reborn there, or one dwelling happily in this very life, that move in this interval and are included here — these things are of the fine-material sphere.
-Which things are not of the fine-material sphere? Things of the sense sphere, things of the immaterial sphere, and things not included in any sphere — these things are not of the fine-material sphere.
-Which things are of the immaterial sphere? Taking as the lower limit the gods who have reached the field of infinite space below, and taking as the upper limit the gods who have reached the field of neither-perception-nor-non-perception above, the mind and mental factors of one who has attained, or one who has been reborn there, or one dwelling happily in this very life, that move in this interval and are included here — these things are of the immaterial sphere.
-Which things are not of the immaterial sphere? Things of the sense sphere, things of the fine-material sphere, and things not included in any sphere — these things are not of the immaterial sphere.
-Which things are included? The wholesome, unwholesome, and neutral things subject to mental taints, of the sense sphere, the fine-material sphere, and the immaterial sphere: the aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these things are included.
-Which things are not included? The paths, the fruits of the paths, and the unconditioned element — these things are not included. ^2-1020
+What is the length of life of humans? A hundred years, or a little more. ^2-1022
 
-#### The Section on Generating Action and the Measure of Life ^2-18-6-0
+What is the length of life of the gods of the Four Great Kings? Fifty human years are one day and night for the gods of the Four Great Kings. Thirty such nights make a month. Twelve such months make a year. Five hundred such divine years are the length of life of the gods of the Four Great Kings. How much is that in human reckoning? Nine million years.
+What is the length of life of the Thirty-three gods? A hundred human years are one day and night for the Thirty-three gods. Thirty such nights make a month. Twelve such months make a year. A thousand such divine years are the length of life of the Thirty-three gods. How much is that in human reckoning? Thirty-six million years.
+What is the length of life of the Yāma gods? Two hundred human years are one day and night for the Yāma gods. Thirty such nights make a month. Twelve such months make a year. Two thousand such divine years are the length of life of the Yāma gods. How much is that in human reckoning? One hundred and forty-four million years.
+What is the length of life of the Tusita gods? Four hundred human years are one day and night for the Tusita gods. Thirty such nights make a month. Twelve such months make a year. Four thousand such divine years are the length of life of the Tusita gods. How much is that in human reckoning? Five hundred and seventy-six million years.
+What is the length of life of the gods who delight in creating? Eight hundred human years are one day and night for the gods who delight in creating. Thirty such nights make a month. Twelve such months make a year. Eight thousand such divine years are the length of life of the gods who delight in creating. How much is that in human reckoning? Two billion three hundred and four million years.
+What is the length of life of the gods who wield power over the creations of others? Sixteen hundred human years are one day and night for the gods who wield power over the creations of others. Thirty such nights make a month. Twelve such months make a year. Sixteen thousand such divine years are the length of life of the gods who wield power over the creations of others. How much is that in human reckoning? Nine billion two hundred and sixteen million years.
+These six classes of the sense sphere are prosperous in all sensual pleasures;
+when all are counted together, how long is their lifespan.
+Twelve billion, two hundred and eighty million,
+and five million more: this is proclaimed as the count of their years. ^2-1023
 
-##### The Generating Action ^2-18-6-1-0
+Where are those reborn who have cultivated the first jhāna at a limited level? Those who have cultivated the first jhāna at a limited level are reborn in the company of the gods of Brahmā's retinue. What is the length of their life? A third of an eon.
+Where are those reborn who have cultivated the first jhāna at a middling level? Those who have cultivated the first jhāna at a middling level are reborn in the company of the gods who are Brahmā's ministers. What is the length of their life? Half an eon.
+Where are those reborn who have cultivated the first jhāna at a superior level? Those who have cultivated the first jhāna at a superior level are reborn in the company of the Great Brahmā gods. What is the length of their life? An eon. ^2-1024
 
-![[1-SOURCES/Text/pi-2.md#^2-1021]]
+Where are those reborn who have cultivated the second jhāna at a limited level? Those who have cultivated the second jhāna at a limited level are reborn in the company of the gods of limited radiance. What is the length of their life? Two eons.
+Where are those reborn who have cultivated the second jhāna at a middling level? Those who have cultivated the second jhāna at a middling level are reborn in the company of the gods of measureless radiance. What is the length of their life? Four eons.
+Where are those reborn who have cultivated the second jhāna at a superior level? Those who have cultivated the second jhāna at a superior level are reborn in the company of the gods of streaming radiance. What is the length of their life? Eight eons. ^2-1025
 
-"Gods": there are three kinds of gods — gods by convention, gods by rebirth, gods by purity.
-Gods by convention are kings, queens, and princes.
-Gods by rebirth are the gods from the realm of the Four Great Kings upwards.
-Gods by purity are the arahants.
-Having given gifts, undertaken virtue, and kept the observance day, where are beings reborn? Having given gifts, undertaken virtue, and kept the observance day, some are reborn in the company of wealthy nobles, some are reborn in the company of wealthy brahmins, some are reborn in the company of wealthy householders, some are reborn in the company of the gods of the Four Great Kings, some are reborn in the company of the gods of the Thirty-Three, some are reborn in the company of the Yāma gods, some are reborn in the company of the Tusita gods, some are reborn in the company of the gods who delight in creating, some are reborn in the company of the gods who wield power over others' creations. ^2-1021
+Where are those reborn who have cultivated the third jhāna at a limited level? Those who have cultivated the third jhāna at a limited level are reborn in the company of the gods of limited beauty. What is the length of their life? Sixteen eons.
+Where are those reborn who have cultivated the third jhāna at a middling level? Those who have cultivated the third jhāna at a middling level are reborn in the company of the gods of measureless beauty. What is the length of their life? Thirty-two eons.
+Where are those reborn who have cultivated the third jhāna at a superior level? Those who have cultivated the third jhāna at a superior level are reborn in the company of the gods of complete beauty. What is the length of their life? Sixty-four eons. ^2-1026
 
-##### The Measure of Life ^2-18-6-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1022]]
-
-What is the measure of life of human beings? One hundred years, or a little more. ^2-1022
-
-![[1-SOURCES/Text/pi-2.md#^2-1023]]
-
-What is the measure of life of the gods of the Four Great Kings? Fifty human years are one day and night of the gods of the Four Great Kings. Thirty such nights make a month; twelve such months make a year; five hundred such divine years are the measure of life of the gods of the Four Great Kings. How much is that in human reckoning? Nine million years.
-What is the measure of life of the gods of the Thirty-Three? One hundred human years are one day and night of the gods of the Thirty-Three. Thirty such nights make a month; twelve such months make a year; one thousand such divine years are the measure of life of the gods of the Thirty-Three. How much is that in human reckoning? Thirty-six million years.
-What is the measure of life of the Yāma gods? Two hundred human years are one day and night of the Yāma gods. Thirty such nights make a month; twelve such months make a year; two thousand such divine years are the measure of life of the Yāma gods. How much is that in human reckoning? One hundred and forty-four million years.
-What is the measure of life of the Tusita gods? Four hundred human years are one day and night of the Tusita gods. Thirty such nights make a month; twelve such months make a year; four thousand such divine years are the measure of life of the Tusita gods. How much is that in human reckoning? Five hundred and seventy-six million years.
-What is the measure of life of the gods who delight in creating? Eight hundred human years are one day and night of the gods who delight in creating. Thirty such nights make a month; twelve such months make a year; eight thousand such divine years are the measure of life of the gods who delight in creating. How much is that in human reckoning? Two thousand three hundred and four million years.
-What is the measure of life of the gods who wield power over others' creations? Sixteen hundred human years are one day and night of the gods who wield power over others' creations. Thirty such nights make a month; twelve such months make a year; sixteen thousand such divine years are the measure of life of the gods who wield power over others' creations. How much is that in human reckoning? Nine thousand two hundred and sixteen million years.
-These six sense-sphere realms, all abounding in every sense pleasure;
-How long is the life of all of them counted as one?
-Twelve hundred and twenty-eight crores of years,
-And fifty hundred thousand — so it is proclaimed by way of years. ^2-1023
-
-![[1-SOURCES/Text/pi-2.md#^2-1024]]
-
-Having developed the first meditative absorption to a limited degree, where are they reborn? Having developed the first meditative absorption to a limited degree, they are reborn in the company of the gods of Brahmā's retinue. What is their measure of life? A third part of an eon.
-Having developed the first meditative absorption to a middling degree, where are they reborn? Having developed the first meditative absorption to a middling degree, they are reborn in the company of the gods who are Brahmā's ministers. What is their measure of life? Half an eon.
-Having developed the first meditative absorption to a refined degree, where are they reborn? Having developed the first meditative absorption to a refined degree, they are reborn in the company of the Great Brahmā gods. What is their measure of life? An eon. ^2-1024
-
-![[1-SOURCES/Text/pi-2.md#^2-1025]]
-
-Having developed the second meditative absorption to a limited degree, where are they reborn? Having developed the second meditative absorption to a limited degree, they are reborn in the company of the gods of limited radiance. What is their measure of life? Two eons.
-Having developed the second meditative absorption to a middling degree, where are they reborn? Having developed the second meditative absorption to a middling degree, they are reborn in the company of the gods of measureless radiance. What is their measure of life? Four eons.
-Having developed the second meditative absorption to a refined degree, where are they reborn? Having developed the second meditative absorption to a refined degree, they are reborn in the company of the gods of streaming radiance. What is their measure of life? Eight eons. ^2-1025
-
-![[1-SOURCES/Text/pi-2.md#^2-1026]]
-
-Having developed the third meditative absorption to a limited degree, where are they reborn? Having developed the third meditative absorption to a limited degree, they are reborn in the company of the gods of limited beauty. What is their measure of life? Sixteen eons.
-Having developed the third meditative absorption to a middling degree, where are they reborn? Having developed the third meditative absorption to a middling degree, they are reborn in the company of the gods of measureless beauty. What is their measure of life? Thirty-two eons.
-Having developed the third meditative absorption to a refined degree, where are they reborn? Having developed the third meditative absorption to a refined degree, they are reborn in the company of the gods of complete beauty. What is their measure of life? Sixty-four eons. ^2-1026
-
-![[1-SOURCES/Text/pi-2.md#^2-1027]]
-
-Having developed the fourth meditative absorption — according to the difference of object, the difference of attention, the difference of desire, the difference of aspiration, the difference of decision, the difference of resolve, the difference of wisdom — some are reborn in the company of the non-percipient gods, some in the company of the Vehapphala gods, some in the company of the Aviha gods, some in the company of the Atappa gods, some in the company of the Sudassa gods, some in the company of the Sudassī gods, some in the company of the Akaniṭṭha gods, some in the company of the gods who have reached the field of infinite space, some in the company of the gods who have reached the field of infinite consciousness, some in the company of the gods who have reached the field of nothingness, some in the company of the gods who have reached the field of neither-perception-nor-non-perception.
-What is the measure of life of the non-percipient gods and the Vehapphala gods? Five hundred eons.
-What is the measure of life of the Aviha gods? A thousand eons.
-What is the measure of life of the Atappa gods? Two thousand eons.
-What is the measure of life of the Sudassa gods? Four thousand eons.
-What is the measure of life of the Sudassī gods? Eight thousand eons.
-What is the measure of life of the Akaniṭṭha gods? Sixteen thousand eons. ^2-1027
+Of those who have cultivated the fourth jhāna, because of a difference in object, a difference in attention, a difference in desire, a difference in aspiration, a difference in decision, a difference in resolve, and a difference in wisdom, some are reborn in the company of the gods who are non-percipient beings, some are reborn in the company of the Vehapphala gods, some are reborn in the company of the Aviha gods, some are reborn in the company of the Atappa gods, some are reborn in the company of the Sudassa gods, some are reborn in the company of the Sudassī gods, some are reborn in the company of the Akaniṭṭha gods, some are reborn in the company of the gods who have reached the base of infinite space, some are reborn in the company of the gods who have reached the base of infinite consciousness, some are reborn in the company of the gods who have reached the base of nothingness, and some are reborn in the company of the gods who have reached the base of neither perception nor non-perception.
+What is the length of life of the gods who are non-percipient beings and of the Vehapphala gods? Five hundred eons.
+What is the length of life of the Aviha gods? A thousand eons.
+What is the length of life of the Atappa gods? Two thousand eons.
+What is the length of life of the Sudassa gods? Four thousand eons.
+What is the length of life of the Sudassī gods? Eight thousand eons.
+What is the length of life of the Akaniṭṭha gods? Sixteen thousand eons. ^2-1027

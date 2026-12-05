@@ -1,0 +1,4002 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "In the Abhidhamma Piṭaka"
+      },
+      "span": {
+        "start": 65,
+        "end": 1128168
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "The Book of Analysis"
+          },
+          "span": {
+            "start": 65,
+            "end": 1128168
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "Analysis of the Aggregates"
+              },
+              "span": {
+                "start": 65,
+                "end": 178164
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 65,
+                    "end": 30361
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Aggregate of Material Form"
+                      },
+                      "span": {
+                        "start": 238,
+                        "end": 3704
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Feeling"
+                      },
+                      "span": {
+                        "start": 3704,
+                        "end": 9134
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Perception"
+                      },
+                      "span": {
+                        "start": 9134,
+                        "end": 16227
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Formations"
+                      },
+                      "span": {
+                        "start": 16227,
+                        "end": 23228
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Consciousness"
+                      },
+                      "span": {
+                        "start": 23228,
+                        "end": 30361
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 30361,
+                    "end": 149968
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Aggregate of Material Form"
+                      },
+                      "span": {
+                        "start": 30534,
+                        "end": 37971
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Feeling"
+                      },
+                      "span": {
+                        "start": 37971,
+                        "end": 66277
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Perception"
+                      },
+                      "span": {
+                        "start": 66277,
+                        "end": 93679
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Formations"
+                      },
+                      "span": {
+                        "start": 93679,
+                        "end": 122688
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Aggregate of Consciousness"
+                      },
+                      "span": {
+                        "start": 122688,
+                        "end": 149968
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 149968,
+                    "end": 178164
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 150309,
+                        "end": 155938
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 155938,
+                        "end": 178164
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Sense Bases"
+              },
+              "span": {
+                "start": 178164,
+                "end": 219222
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 178164,
+                    "end": 179258
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 179258,
+                    "end": 191069
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 191069,
+                    "end": 219222
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 191469,
+                        "end": 197666
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 197666,
+                        "end": 219222
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Elements"
+              },
+              "span": {
+                "start": 219222,
+                "end": 269402
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 219222,
+                    "end": 231386
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 231386,
+                    "end": 239515
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 239515,
+                    "end": 269402
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 240140,
+                        "end": 247292
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 247292,
+                        "end": 269402
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Truths"
+              },
+              "span": {
+                "start": 269402,
+                "end": 330966
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 269402,
+                    "end": 288229
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Truth of Suffering"
+                      },
+                      "span": {
+                        "start": 269620,
+                        "end": 274709
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Truth of the Origin"
+                      },
+                      "span": {
+                        "start": 274709,
+                        "end": 280155
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Truth of Cessation"
+                      },
+                      "span": {
+                        "start": 280155,
+                        "end": 284728
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Truth of the Path"
+                      },
+                      "span": {
+                        "start": 284728,
+                        "end": 288229
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 288229,
+                    "end": 303248
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 303248,
+                    "end": 330966
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 303636,
+                        "end": 311048
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 311048,
+                        "end": 330966
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Faculties"
+              },
+              "span": {
+                "start": 330966,
+                "end": 371139
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 330966,
+                    "end": 339104
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 339104,
+                    "end": 371139
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 339868,
+                        "end": 348750
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 348750,
+                        "end": 371139
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of Dependent Origination"
+              },
+              "span": {
+                "start": 371139,
+                "end": 528040
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 371139,
+                    "end": 379033
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 379033,
+                    "end": 528040
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Conditions"
+                      },
+                      "span": {
+                        "start": 379033,
+                        "end": 381450
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Causes"
+                      },
+                      "span": {
+                        "start": 381450,
+                        "end": 384556
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Association"
+                      },
+                      "span": {
+                        "start": 384556,
+                        "end": 387914
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Mutuality"
+                      },
+                      "span": {
+                        "start": 387914,
+                        "end": 392234
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix"
+                      },
+                      "span": {
+                        "start": 392234,
+                        "end": 393263
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Conditions"
+                      },
+                      "span": {
+                        "start": 393263,
+                        "end": 405659
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Causes"
+                      },
+                      "span": {
+                        "start": 405659,
+                        "end": 419136
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Association"
+                      },
+                      "span": {
+                        "start": 419136,
+                        "end": 432400
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fourfold Group of Mutuality"
+                      },
+                      "span": {
+                        "start": 432400,
+                        "end": 453407
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Unwholesome"
+                      },
+                      "span": {
+                        "start": 453407,
+                        "end": 464279
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Wholesome"
+                      },
+                      "span": {
+                        "start": 464279,
+                        "end": 478283
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Indeterminate"
+                      },
+                      "span": {
+                        "start": 478283,
+                        "end": 506344
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Wholesome Rooted in Ignorance"
+                      },
+                      "span": {
+                        "start": 506344,
+                        "end": 514234
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of Results Rooted in the Wholesome"
+                      },
+                      "span": {
+                        "start": 514234,
+                        "end": 521990
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of Results Rooted in the Unwholesome"
+                      },
+                      "span": {
+                        "start": 521990,
+                        "end": 528040
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Foundations of Mindfulness"
+              },
+              "span": {
+                "start": 528040,
+                "end": 566760
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 528040,
+                    "end": 553021
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Exposition of Contemplating the Body"
+                      },
+                      "span": {
+                        "start": 529220,
+                        "end": 533987
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of Contemplating Feelings"
+                      },
+                      "span": {
+                        "start": 533987,
+                        "end": 538674
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of Contemplating the Mind"
+                      },
+                      "span": {
+                        "start": 538674,
+                        "end": 543727
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of Contemplating States"
+                      },
+                      "span": {
+                        "start": 543727,
+                        "end": 553021
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 553021,
+                    "end": 561709
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 561709,
+                    "end": 566760
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 562512,
+                        "end": 564242
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 564242,
+                        "end": 566760
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Right Strivings"
+              },
+              "span": {
+                "start": 566760,
+                "end": 586651
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 566760,
+                    "end": 574112
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 574112,
+                    "end": 582009
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 582009,
+                    "end": 586651
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 582720,
+                        "end": 584216
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 584216,
+                        "end": 586651
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Bases of Spiritual Power"
+              },
+              "span": {
+                "start": 586651,
+                "end": 613646
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 586651,
+                    "end": 596646
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through the Wish to Act"
+                      },
+                      "span": {
+                        "start": 587161,
+                        "end": 590066
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Energy"
+                      },
+                      "span": {
+                        "start": 590066,
+                        "end": 592290
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Mind"
+                      },
+                      "span": {
+                        "start": 592290,
+                        "end": 594412
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Inquiry"
+                      },
+                      "span": {
+                        "start": 594412,
+                        "end": 596646
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 596646,
+                    "end": 607475
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through the Wish to Act"
+                      },
+                      "span": {
+                        "start": 597156,
+                        "end": 599001
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Energy"
+                      },
+                      "span": {
+                        "start": 599001,
+                        "end": 600831
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Mind"
+                      },
+                      "span": {
+                        "start": 600831,
+                        "end": 602621
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Basis of Spiritual Power through Inquiry"
+                      },
+                      "span": {
+                        "start": 602621,
+                        "end": 607475
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 607475,
+                    "end": 613646
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 608010,
+                        "end": 609421
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 609421,
+                        "end": 613646
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Factors of Awakening"
+              },
+              "span": {
+                "start": 613646,
+                "end": 634089
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 613646,
+                    "end": 619786
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 619786,
+                    "end": 628317
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 628317,
+                    "end": 634089
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 628795,
+                        "end": 630808
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 630808,
+                        "end": 634089
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Path Factors"
+              },
+              "span": {
+                "start": 634089,
+                "end": 653955
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 634089,
+                    "end": 638300
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 638300,
+                    "end": 648435
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 648435,
+                    "end": 653955
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 648777,
+                        "end": 650804
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 650804,
+                        "end": 653955
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Jhānas"
+              },
+              "span": {
+                "start": 653955,
+                "end": 722526
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 653955,
+                    "end": 698918
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Matrix"
+                      },
+                      "span": {
+                        "start": 657897,
+                        "end": 698918
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 698918,
+                    "end": 714383
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Wholesome Mind of the Fine-Material Sphere"
+                      },
+                      "span": {
+                        "start": 698918,
+                        "end": 702817
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Wholesome Mind of the Formless Sphere"
+                      },
+                      "span": {
+                        "start": 702817,
+                        "end": 703286
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Supramundane Wholesome Mind"
+                      },
+                      "span": {
+                        "start": 703286,
+                        "end": 708007
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Results of the Fine-Material Sphere"
+                      },
+                      "span": {
+                        "start": 708007,
+                        "end": 709732
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Results of the Formless Sphere"
+                      },
+                      "span": {
+                        "start": 709732,
+                        "end": 710624
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Supramundane Results"
+                      },
+                      "span": {
+                        "start": 710624,
+                        "end": 712551
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Functional Mind of the Fine-Material and Formless Spheres"
+                      },
+                      "span": {
+                        "start": 712551,
+                        "end": 714383
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 714383,
+                    "end": 722526
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 715530,
+                        "end": 719257
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 719257,
+                        "end": 722526
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Boundless States"
+              },
+              "span": {
+                "start": 722526,
+                "end": 757814
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 722526,
+                    "end": 733255
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Loving-Kindness"
+                      },
+                      "span": {
+                        "start": 723990,
+                        "end": 726449
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Compassion"
+                      },
+                      "span": {
+                        "start": 726449,
+                        "end": 728757
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Sympathetic Joy"
+                      },
+                      "span": {
+                        "start": 728757,
+                        "end": 731004
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Equanimity"
+                      },
+                      "span": {
+                        "start": 731004,
+                        "end": 733255
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 733255,
+                    "end": 751200
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 751200,
+                    "end": 757814
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 752826,
+                        "end": 754849
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 754849,
+                        "end": 757814
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Training Rules"
+              },
+              "span": {
+                "start": 757814,
+                "end": 778877
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 757814,
+                    "end": 774985
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 774985,
+                    "end": 778877
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 775510,
+                        "end": 776679
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 776679,
+                        "end": 778877
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Analytical Knowledges"
+              },
+              "span": {
+                "start": 778877,
+                "end": 821365
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Classification by the Discourses"
+                  },
+                  "span": {
+                    "start": 778877,
+                    "end": 784273
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Summary Section"
+                      },
+                      "span": {
+                        "start": 778877,
+                        "end": 779423
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on the Truths"
+                      },
+                      "span": {
+                        "start": 779423,
+                        "end": 780176
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Causes"
+                      },
+                      "span": {
+                        "start": 780176,
+                        "end": 780738
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on States"
+                      },
+                      "span": {
+                        "start": 780738,
+                        "end": 781481
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Dependent Origination"
+                      },
+                      "span": {
+                        "start": 781481,
+                        "end": 783262
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Scripture"
+                      },
+                      "span": {
+                        "start": 783262,
+                        "end": 784273
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Classification by the Abhidhamma"
+                  },
+                  "span": {
+                    "start": 784273,
+                    "end": 812745
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Section on the Wholesome"
+                      },
+                      "span": {
+                        "start": 784273,
+                        "end": 789934
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on the Unwholesome"
+                      },
+                      "span": {
+                        "start": 789934,
+                        "end": 792582
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on Results"
+                      },
+                      "span": {
+                        "start": 792582,
+                        "end": 807583
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Section on the Functional"
+                      },
+                      "span": {
+                        "start": 807583,
+                        "end": 812745
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section of Questions"
+                  },
+                  "span": {
+                    "start": 812745,
+                    "end": 821365
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triads"
+                      },
+                      "span": {
+                        "start": 813120,
+                        "end": 817493
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Pairs"
+                      },
+                      "span": {
+                        "start": 817493,
+                        "end": 821365
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of Knowledge"
+              },
+              "span": {
+                "start": 821365,
+                "end": 914474
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Matrix of Ones"
+                  },
+                  "span": {
+                    "start": 821365,
+                    "end": 824623
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Pairs"
+                  },
+                  "span": {
+                    "start": 824623,
+                    "end": 827446
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Triads"
+                  },
+                  "span": {
+                    "start": 827446,
+                    "end": 835216
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Fours"
+                  },
+                  "span": {
+                    "start": 835216,
+                    "end": 837250
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Fives"
+                  },
+                  "span": {
+                    "start": 837250,
+                    "end": 837446
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Sixes"
+                  },
+                  "span": {
+                    "start": 837446,
+                    "end": 837589
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Sevens"
+                  },
+                  "span": {
+                    "start": 837589,
+                    "end": 837737
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Eights"
+                  },
+                  "span": {
+                    "start": 837737,
+                    "end": 837893
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Nines"
+                  },
+                  "span": {
+                    "start": 837893,
+                    "end": 838067
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Tens"
+                  },
+                  "span": {
+                    "start": 838067,
+                    "end": 842828
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix"
+                  },
+                  "span": {
+                    "start": 842828,
+                    "end": 914474
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Exposition of the Ones"
+                      },
+                      "span": {
+                        "start": 842828,
+                        "end": 851932
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Pairs"
+                      },
+                      "span": {
+                        "start": 851932,
+                        "end": 859260
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Triads"
+                      },
+                      "span": {
+                        "start": 859260,
+                        "end": 868325
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Fours"
+                      },
+                      "span": {
+                        "start": 868325,
+                        "end": 884185
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Fives"
+                      },
+                      "span": {
+                        "start": 884185,
+                        "end": 885445
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Sixes"
+                      },
+                      "span": {
+                        "start": 885445,
+                        "end": 885871
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Sevens"
+                      },
+                      "span": {
+                        "start": 885871,
+                        "end": 887908
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Eights"
+                      },
+                      "span": {
+                        "start": 887908,
+                        "end": 888387
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Nines"
+                      },
+                      "span": {
+                        "start": 888387,
+                        "end": 889151
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Exposition of the Tens"
+                      },
+                      "span": {
+                        "start": 889151,
+                        "end": 914474
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of Minor Matters"
+              },
+              "span": {
+                "start": 914474,
+                "end": 1038754
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Matrix of Ones"
+                  },
+                  "span": {
+                    "start": 914474,
+                    "end": 922015
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Matrix of Pairs"
+                      },
+                      "span": {
+                        "start": 916827,
+                        "end": 917714
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Triads"
+                      },
+                      "span": {
+                        "start": 917714,
+                        "end": 919148
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Fours"
+                      },
+                      "span": {
+                        "start": 919148,
+                        "end": 919547
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Fives"
+                      },
+                      "span": {
+                        "start": 919547,
+                        "end": 919958
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Sixes"
+                      },
+                      "span": {
+                        "start": 919958,
+                        "end": 920501
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Sevens"
+                      },
+                      "span": {
+                        "start": 920501,
+                        "end": 920673
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Eights"
+                      },
+                      "span": {
+                        "start": 920673,
+                        "end": 921015
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Nines"
+                      },
+                      "span": {
+                        "start": 921015,
+                        "end": 921251
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Matrix of Tens"
+                      },
+                      "span": {
+                        "start": 921251,
+                        "end": 922015
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Ones"
+                  },
+                  "span": {
+                    "start": 922015,
+                    "end": 941247
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Intoxication with Birth"
+                      },
+                      "span": {
+                        "start": 922015,
+                        "end": 922325
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2-27) Intoxication with Clan and So On"
+                      },
+                      "span": {
+                        "start": 922325,
+                        "end": 923360
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(28) Intoxication"
+                      },
+                      "span": {
+                        "start": 923360,
+                        "end": 923639
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(29) Heedlessness"
+                      },
+                      "span": {
+                        "start": 923639,
+                        "end": 924246
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(30) Obstinacy"
+                      },
+                      "span": {
+                        "start": 924246,
+                        "end": 924430
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(31) Contentiousness"
+                      },
+                      "span": {
+                        "start": 924430,
+                        "end": 924638
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(32) Wanting Ever More"
+                      },
+                      "span": {
+                        "start": 924638,
+                        "end": 925009
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(33) Wanting a Lot"
+                      },
+                      "span": {
+                        "start": 925009,
+                        "end": 925368
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(34) Having Bad Wishes"
+                      },
+                      "span": {
+                        "start": 925368,
+                        "end": 926195
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(35) Affectation"
+                      },
+                      "span": {
+                        "start": 926195,
+                        "end": 926337
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(36) Greediness for More"
+                      },
+                      "span": {
+                        "start": 926337,
+                        "end": 926596
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(37) Frivolity"
+                      },
+                      "span": {
+                        "start": 926596,
+                        "end": 926888
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(38) Discordant Conduct"
+                      },
+                      "span": {
+                        "start": 926888,
+                        "end": 927252
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(39) Discontent"
+                      },
+                      "span": {
+                        "start": 927252,
+                        "end": 927485
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(40) Listlessness"
+                      },
+                      "span": {
+                        "start": 927485,
+                        "end": 927662
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(41) Stretching Oneself"
+                      },
+                      "span": {
+                        "start": 927662,
+                        "end": 927880
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(42) Drowsiness after a Meal"
+                      },
+                      "span": {
+                        "start": 927880,
+                        "end": 928089
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(43) Sluggishness of Mind"
+                      },
+                      "span": {
+                        "start": 928089,
+                        "end": 928347
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(44) Trickery"
+                      },
+                      "span": {
+                        "start": 928347,
+                        "end": 928703
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(45) Wheedling"
+                      },
+                      "span": {
+                        "start": 928703,
+                        "end": 929063
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(46) Hinting"
+                      },
+                      "span": {
+                        "start": 929063,
+                        "end": 929320
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(47) Running Others Down"
+                      },
+                      "span": {
+                        "start": 929320,
+                        "end": 929650
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(48) Seeking Gain with Gain"
+                      },
+                      "span": {
+                        "start": 929650,
+                        "end": 930035
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(49) Conceit \"I Am Better\""
+                      },
+                      "span": {
+                        "start": 930035,
+                        "end": 930514
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(50) Conceit \"I Am Equal\""
+                      },
+                      "span": {
+                        "start": 930514,
+                        "end": 930991
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(51) Conceit \"I Am Inferior\""
+                      },
+                      "span": {
+                        "start": 930991,
+                        "end": 931567
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(52) Conceit \"I Am Better\" in One Who Is Better"
+                      },
+                      "span": {
+                        "start": 931567,
+                        "end": 932168
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(53) Conceit \"I Am Equal\" in One Who Is Better"
+                      },
+                      "span": {
+                        "start": 932168,
+                        "end": 932764
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(54) Conceit \"I Am Inferior\" in One Who Is Better"
+                      },
+                      "span": {
+                        "start": 932764,
+                        "end": 933462
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(55) Conceit \"I Am Better\" in One Who Is Equal"
+                      },
+                      "span": {
+                        "start": 933462,
+                        "end": 933890
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(56) Conceit \"I Am Equal\" in One Who Is Equal"
+                      },
+                      "span": {
+                        "start": 933890,
+                        "end": 934364
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(57) Conceit \"I Am Inferior\" in One Who Is Equal"
+                      },
+                      "span": {
+                        "start": 934364,
+                        "end": 934940
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(58) Conceit \"I Am Better\" in One Who Is Inferior"
+                      },
+                      "span": {
+                        "start": 934940,
+                        "end": 935428
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(59) Conceit \"I Am Equal\" in One Who Is Inferior"
+                      },
+                      "span": {
+                        "start": 935428,
+                        "end": 935911
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(60) Conceit \"I Am Inferior\" in One Who Is Inferior"
+                      },
+                      "span": {
+                        "start": 935911,
+                        "end": 936493
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(61) Conceit"
+                      },
+                      "span": {
+                        "start": 936493,
+                        "end": 936703
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(62) Excessive Conceit"
+                      },
+                      "span": {
+                        "start": 936703,
+                        "end": 937087
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(63) Conceit upon Conceit"
+                      },
+                      "span": {
+                        "start": 937087,
+                        "end": 937507
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(64) Self-Belittling Conceit"
+                      },
+                      "span": {
+                        "start": 937507,
+                        "end": 938075
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(65) Overestimating Conceit"
+                      },
+                      "span": {
+                        "start": 938075,
+                        "end": 938527
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(66) Conceit \"I Am\""
+                      },
+                      "span": {
+                        "start": 938527,
+                        "end": 938991
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(67) Wrong Conceit"
+                      },
+                      "span": {
+                        "start": 938991,
+                        "end": 939461
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(68) Thought of Relatives"
+                      },
+                      "span": {
+                        "start": 939461,
+                        "end": 939641
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(69) Thought of the Home Country"
+                      },
+                      "span": {
+                        "start": 939641,
+                        "end": 939842
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(70) Thought of Immortality"
+                      },
+                      "span": {
+                        "start": 939842,
+                        "end": 940084
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(71) Thought Connected with Sympathy for Others"
+                      },
+                      "span": {
+                        "start": 940084,
+                        "end": 940529
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(72) Thought Connected with Gain and So On"
+                      },
+                      "span": {
+                        "start": 940529,
+                        "end": 940777
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(73) Thought Connected with Not Being Despised"
+                      },
+                      "span": {
+                        "start": 940777,
+                        "end": 941247
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Pairs"
+                  },
+                  "span": {
+                    "start": 941247,
+                    "end": 950578
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Anger and Resentment"
+                      },
+                      "span": {
+                        "start": 941247,
+                        "end": 941782
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Belittling and Domineering"
+                      },
+                      "span": {
+                        "start": 941782,
+                        "end": 942127
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Envy and Stinginess"
+                      },
+                      "span": {
+                        "start": 942127,
+                        "end": 942738
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Deceit and Craftiness"
+                      },
+                      "span": {
+                        "start": 942738,
+                        "end": 943536
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Ignorance and Craving for Becoming"
+                      },
+                      "span": {
+                        "start": 943536,
+                        "end": 943988
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) View of Becoming and the View of Non-Becoming"
+                      },
+                      "span": {
+                        "start": 943988,
+                        "end": 944392
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Eternalist View and the Annihilationist View"
+                      },
+                      "span": {
+                        "start": 944392,
+                        "end": 944802
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) View That There Is an End and the View That There Is No End"
+                      },
+                      "span": {
+                        "start": 944802,
+                        "end": 945234
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(9) View Concerning the Past and the View Concerning the Future"
+                      },
+                      "span": {
+                        "start": 945234,
+                        "end": 945600
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(10) Shamelessness and Fearlessness of Wrongdoing"
+                      },
+                      "span": {
+                        "start": 945600,
+                        "end": 945954
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(11) Being Hard to Correct and Having Bad Friends"
+                      },
+                      "span": {
+                        "start": 945954,
+                        "end": 946602
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(12) Lack of Straightforwardness and Lack of Mildness"
+                      },
+                      "span": {
+                        "start": 946602,
+                        "end": 947017
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(13) Lack of Patience and Lack of Gentleness"
+                      },
+                      "span": {
+                        "start": 947017,
+                        "end": 947402
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(14) Lack of Courtesy and Lack of Hospitality"
+                      },
+                      "span": {
+                        "start": 947402,
+                        "end": 948004
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(15) Failure to Guard the Doors of the Faculties and Not Knowing Moderation in Eating"
+                      },
+                      "span": {
+                        "start": 948004,
+                        "end": 949437
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(16) Forgetfulness and Lack of Clear Awareness"
+                      },
+                      "span": {
+                        "start": 949437,
+                        "end": 949847
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(17) Failure in Moral Discipline and Failure in View"
+                      },
+                      "span": {
+                        "start": 949847,
+                        "end": 950415
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(18) Internal Fetter and the External Fetter"
+                      },
+                      "span": {
+                        "start": 950415,
+                        "end": 950578
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Triads"
+                  },
+                  "span": {
+                    "start": 950578,
+                    "end": 978672
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Three Unwholesome Roots"
+                      },
+                      "span": {
+                        "start": 950578,
+                        "end": 953871
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Three Unwholesome Thoughts"
+                      },
+                      "span": {
+                        "start": 953871,
+                        "end": 954523
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Three Unwholesome Perceptions"
+                      },
+                      "span": {
+                        "start": 954523,
+                        "end": 955259
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Three Unwholesome Elements"
+                      },
+                      "span": {
+                        "start": 955259,
+                        "end": 956094
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Three Kinds of Misconduct"
+                      },
+                      "span": {
+                        "start": 956094,
+                        "end": 957056
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Three Taints"
+                      },
+                      "span": {
+                        "start": 957056,
+                        "end": 957841
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Three Fetters"
+                      },
+                      "span": {
+                        "start": 957841,
+                        "end": 959609
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) Three Kinds of Craving"
+                      },
+                      "span": {
+                        "start": 959609,
+                        "end": 960539
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(9) Another Three Kinds of Craving"
+                      },
+                      "span": {
+                        "start": 960539,
+                        "end": 961208
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(10) Another Three Kinds of Craving"
+                      },
+                      "span": {
+                        "start": 961208,
+                        "end": 961904
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(11) Three Quests"
+                      },
+                      "span": {
+                        "start": 961904,
+                        "end": 963360
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(12) Three Modes of Conceit"
+                      },
+                      "span": {
+                        "start": 963360,
+                        "end": 963554
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(13) Three Fears"
+                      },
+                      "span": {
+                        "start": 963554,
+                        "end": 964132
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(14) Three Kinds of Darkness"
+                      },
+                      "span": {
+                        "start": 964132,
+                        "end": 964501
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(15) Three Sectarian Grounds"
+                      },
+                      "span": {
+                        "start": 964501,
+                        "end": 965209
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(16) Three Impediments"
+                      },
+                      "span": {
+                        "start": 965209,
+                        "end": 965362
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(17) Three Blemishes"
+                      },
+                      "span": {
+                        "start": 965362,
+                        "end": 965499
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(18) Three Stains"
+                      },
+                      "span": {
+                        "start": 965499,
+                        "end": 965624
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(19) Three Kinds of Unfairness"
+                      },
+                      "span": {
+                        "start": 965624,
+                        "end": 965793
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(20) Another Three Kinds of Unfairness"
+                      },
+                      "span": {
+                        "start": 965793,
+                        "end": 965953
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(21) Three Fires"
+                      },
+                      "span": {
+                        "start": 965953,
+                        "end": 966079
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(22) Three Impurities"
+                      },
+                      "span": {
+                        "start": 966079,
+                        "end": 966227
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(23) Another Three Impurities"
+                      },
+                      "span": {
+                        "start": 966227,
+                        "end": 966363
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(24. a) View of Enjoyment"
+                      },
+                      "span": {
+                        "start": 966363,
+                        "end": 966595
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) View of Self"
+                      },
+                      "span": {
+                        "start": 966595,
+                        "end": 967278
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Wrong View"
+                      },
+                      "span": {
+                        "start": 967278,
+                        "end": 967686
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(25. a) Discontent"
+                      },
+                      "span": {
+                        "start": 967686,
+                        "end": 967919
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Harming"
+                      },
+                      "span": {
+                        "start": 967919,
+                        "end": 968221
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Unrighteous Conduct"
+                      },
+                      "span": {
+                        "start": 968221,
+                        "end": 968422
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(26. a) Being Hard to Correct"
+                      },
+                      "span": {
+                        "start": 968422,
+                        "end": 968723
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Having Bad Friends"
+                      },
+                      "span": {
+                        "start": 968723,
+                        "end": 969062
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Perception of Diversity"
+                      },
+                      "span": {
+                        "start": 969062,
+                        "end": 969309
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(27. a) Restlessness"
+                      },
+                      "span": {
+                        "start": 969309,
+                        "end": 969455
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Laziness"
+                      },
+                      "span": {
+                        "start": 969455,
+                        "end": 969966
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Heedlessness"
+                      },
+                      "span": {
+                        "start": 969966,
+                        "end": 970574
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(28. a) Lack of Contentment"
+                      },
+                      "span": {
+                        "start": 970574,
+                        "end": 970951
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Lack of Clear Awareness"
+                      },
+                      "span": {
+                        "start": 970951,
+                        "end": 971134
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Wanting a Lot"
+                      },
+                      "span": {
+                        "start": 971134,
+                        "end": 971493
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(29. a) Shamelessness"
+                      },
+                      "span": {
+                        "start": 971493,
+                        "end": 971666
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Fearlessness of Wrongdoing"
+                      },
+                      "span": {
+                        "start": 971666,
+                        "end": 971839
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Heedlessness"
+                      },
+                      "span": {
+                        "start": 971839,
+                        "end": 972447
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(30. a) Disregard"
+                      },
+                      "span": {
+                        "start": 972447,
+                        "end": 972685
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Being Hard to Correct"
+                      },
+                      "span": {
+                        "start": 972685,
+                        "end": 972986
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Having Bad Friends"
+                      },
+                      "span": {
+                        "start": 972986,
+                        "end": 973344
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(31. a) Lack of Faith"
+                      },
+                      "span": {
+                        "start": 973344,
+                        "end": 973620
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Being Ungenerous"
+                      },
+                      "span": {
+                        "start": 973620,
+                        "end": 974001
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Laziness"
+                      },
+                      "span": {
+                        "start": 974001,
+                        "end": 974512
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(32. a) Restlessness"
+                      },
+                      "span": {
+                        "start": 974512,
+                        "end": 974658
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Lack of Restraint"
+                      },
+                      "span": {
+                        "start": 974658,
+                        "end": 975603
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Immorality"
+                      },
+                      "span": {
+                        "start": 975603,
+                        "end": 975743
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(33. a) Not Wishing to See the Noble Ones"
+                      },
+                      "span": {
+                        "start": 975743,
+                        "end": 976111
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Not Wishing to Hear the Good Teaching"
+                      },
+                      "span": {
+                        "start": 976111,
+                        "end": 976645
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Fault-Finding Mind"
+                      },
+                      "span": {
+                        "start": 976645,
+                        "end": 976949
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(34. a) Forgetfulness"
+                      },
+                      "span": {
+                        "start": 976949,
+                        "end": 977169
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Lack of Clear Awareness"
+                      },
+                      "span": {
+                        "start": 977169,
+                        "end": 977352
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Distraction of Mind"
+                      },
+                      "span": {
+                        "start": 977352,
+                        "end": 977512
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(35. a) Unwise Attention"
+                      },
+                      "span": {
+                        "start": 977512,
+                        "end": 977923
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Associating with the Wrong Path"
+                      },
+                      "span": {
+                        "start": 977923,
+                        "end": 978407
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Sluggishness of Mind"
+                      },
+                      "span": {
+                        "start": 978407,
+                        "end": 978672
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Fours"
+                  },
+                  "span": {
+                    "start": 978672,
+                    "end": 985664
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Four Taints"
+                      },
+                      "span": {
+                        "start": 978672,
+                        "end": 978806
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(a) Taint of Sensual Desire"
+                      },
+                      "span": {
+                        "start": 978806,
+                        "end": 979094
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Taint of Becoming"
+                      },
+                      "span": {
+                        "start": 979094,
+                        "end": 979259
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Taint of Views"
+                      },
+                      "span": {
+                        "start": 979259,
+                        "end": 979867
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(d) Taint of Ignorance"
+                      },
+                      "span": {
+                        "start": 979867,
+                        "end": 980485
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2-5) Four Knots and So On"
+                      },
+                      "span": {
+                        "start": 980485,
+                        "end": 980707
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(a) Clinging to Sensual Pleasures"
+                      },
+                      "span": {
+                        "start": 980707,
+                        "end": 980901
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(b) Clinging to Views"
+                      },
+                      "span": {
+                        "start": 980901,
+                        "end": 981312
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(c) Clinging to Rules and Rituals"
+                      },
+                      "span": {
+                        "start": 981312,
+                        "end": 981666
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(d) Clinging to a Doctrine of Self"
+                      },
+                      "span": {
+                        "start": 981666,
+                        "end": 982416
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Four Arisings of Craving"
+                      },
+                      "span": {
+                        "start": 982416,
+                        "end": 982781
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Four Ways of Going the Wrong Course"
+                      },
+                      "span": {
+                        "start": 982781,
+                        "end": 983172
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) Four Upside-Down Ways"
+                      },
+                      "span": {
+                        "start": 983172,
+                        "end": 983736
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(9) Four Ignoble Ways of Speech"
+                      },
+                      "span": {
+                        "start": 983736,
+                        "end": 984019
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(10) Another Four Ignoble Ways of Speech"
+                      },
+                      "span": {
+                        "start": 984019,
+                        "end": 984306
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(11) Four Kinds of Misconduct"
+                      },
+                      "span": {
+                        "start": 984306,
+                        "end": 984480
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(12) Another Four Kinds of Misconduct"
+                      },
+                      "span": {
+                        "start": 984480,
+                        "end": 984635
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(13) Four Fears"
+                      },
+                      "span": {
+                        "start": 984635,
+                        "end": 984762
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(14) Another Four Fears"
+                      },
+                      "span": {
+                        "start": 984762,
+                        "end": 985194
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(15) Four Views"
+                      },
+                      "span": {
+                        "start": 985194,
+                        "end": 985664
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Fives"
+                  },
+                  "span": {
+                    "start": 985664,
+                    "end": 992535
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Five Lower Fetters"
+                      },
+                      "span": {
+                        "start": 985664,
+                        "end": 985829
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Five Higher Fetters"
+                      },
+                      "span": {
+                        "start": 985829,
+                        "end": 986009
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Five Kinds of Stinginess"
+                      },
+                      "span": {
+                        "start": 986009,
+                        "end": 986234
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Five Attachments"
+                      },
+                      "span": {
+                        "start": 986234,
+                        "end": 986445
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Five Darts"
+                      },
+                      "span": {
+                        "start": 986445,
+                        "end": 986609
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Five Kinds of Barrenness of Mind"
+                      },
+                      "span": {
+                        "start": 986609,
+                        "end": 987173
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Five Bonds of the Mind"
+                      },
+                      "span": {
+                        "start": 987173,
+                        "end": 987850
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) Five Hindrances"
+                      },
+                      "span": {
+                        "start": 987850,
+                        "end": 988085
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(9) Five Actions with Immediate Result"
+                      },
+                      "span": {
+                        "start": 988085,
+                        "end": 988415
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(10) Five Views"
+                      },
+                      "span": {
+                        "start": 988415,
+                        "end": 988837
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(11) Five Hostilities"
+                      },
+                      "span": {
+                        "start": 988837,
+                        "end": 989053
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(12) Five Losses"
+                      },
+                      "span": {
+                        "start": 989053,
+                        "end": 989216
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(13) Five Dangers of Lack of Patience"
+                      },
+                      "span": {
+                        "start": 989216,
+                        "end": 989566
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(14) Five Fears"
+                      },
+                      "span": {
+                        "start": 989566,
+                        "end": 989746
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(15) Five Doctrines of Nibbāna in This Very Life"
+                      },
+                      "span": {
+                        "start": 989746,
+                        "end": 992535
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Sixes"
+                  },
+                  "span": {
+                    "start": 992535,
+                    "end": 999270
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Six Roots of Dispute"
+                      },
+                      "span": {
+                        "start": 992535,
+                        "end": 992710
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Six Kinds of Desire and Lust"
+                      },
+                      "span": {
+                        "start": 992710,
+                        "end": 993192
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Six Grounds of Opposition"
+                      },
+                      "span": {
+                        "start": 993192,
+                        "end": 993644
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Six Groups of Craving"
+                      },
+                      "span": {
+                        "start": 993644,
+                        "end": 993866
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Six Kinds of Disrespect"
+                      },
+                      "span": {
+                        "start": 993866,
+                        "end": 994368
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Six States That Lead to Decline"
+                      },
+                      "span": {
+                        "start": 994368,
+                        "end": 994596
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Another Six States That Lead to Decline"
+                      },
+                      "span": {
+                        "start": 994596,
+                        "end": 994824
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) Six Explorations with Joy"
+                      },
+                      "span": {
+                        "start": 994824,
+                        "end": 995254
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(9) Six Explorations with Displeasure"
+                      },
+                      "span": {
+                        "start": 995254,
+                        "end": 995716
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(10) Six Explorations with Equanimity"
+                      },
+                      "span": {
+                        "start": 995716,
+                        "end": 996174
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(11) Six Kinds of Joy Connected with the Household Life"
+                      },
+                      "span": {
+                        "start": 996174,
+                        "end": 996867
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(12) Six Kinds of Displeasure Connected with the Household Life"
+                      },
+                      "span": {
+                        "start": 996867,
+                        "end": 997594
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(13) Six Kinds of Equanimity Connected with the Household Life"
+                      },
+                      "span": {
+                        "start": 997594,
+                        "end": 998511
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(14) Six Views"
+                      },
+                      "span": {
+                        "start": 998511,
+                        "end": 999270
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Sevens"
+                  },
+                  "span": {
+                    "start": 999270,
+                    "end": 1005155
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Seven Underlying Tendencies"
+                      },
+                      "span": {
+                        "start": 999270,
+                        "end": 999633
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Seven Fetters"
+                      },
+                      "span": {
+                        "start": 999633,
+                        "end": 999877
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Seven Obsessions"
+                      },
+                      "span": {
+                        "start": 999877,
+                        "end": 1000148
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Seven Bad Qualities"
+                      },
+                      "span": {
+                        "start": 1000148,
+                        "end": 1000384
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Seven Kinds of Misconduct"
+                      },
+                      "span": {
+                        "start": 1000384,
+                        "end": 1000604
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Seven Conceits"
+                      },
+                      "span": {
+                        "start": 1000604,
+                        "end": 1000810
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Seven Views"
+                      },
+                      "span": {
+                        "start": 1000810,
+                        "end": 1005155
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Eights"
+                  },
+                  "span": {
+                    "start": 1005155,
+                    "end": 1013572
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Eight Bases of Defilement"
+                      },
+                      "span": {
+                        "start": 1005155,
+                        "end": 1005317
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Eight Grounds of Laziness"
+                      },
+                      "span": {
+                        "start": 1005317,
+                        "end": 1008449
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) The Mind's Being Struck by the Eight Conditions of the World"
+                      },
+                      "span": {
+                        "start": 1008449,
+                        "end": 1008793
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Eight Ignoble Ways of Speech"
+                      },
+                      "span": {
+                        "start": 1008793,
+                        "end": 1009264
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Eight Kinds of Wrongness"
+                      },
+                      "span": {
+                        "start": 1009264,
+                        "end": 1009484
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Eight Faults of a Person"
+                      },
+                      "span": {
+                        "start": 1009484,
+                        "end": 1011616
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) Eight Doctrines of a Non-Percipient Self"
+                      },
+                      "span": {
+                        "start": 1011616,
+                        "end": 1012369
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(8) Eight Doctrines of a Neither Percipient Nor Non-Percipient Self"
+                      },
+                      "span": {
+                        "start": 1012369,
+                        "end": 1013572
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Nines"
+                  },
+                  "span": {
+                    "start": 1013572,
+                    "end": 1016487
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Nine Grounds of Annoyance"
+                      },
+                      "span": {
+                        "start": 1013572,
+                        "end": 1014122
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Nine Stains of a Person"
+                      },
+                      "span": {
+                        "start": 1014122,
+                        "end": 1014313
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Nine Kinds of Conceit"
+                      },
+                      "span": {
+                        "start": 1014313,
+                        "end": 1014835
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Nine States Rooted in Craving"
+                      },
+                      "span": {
+                        "start": 1014835,
+                        "end": 1015441
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Nine Stirrings"
+                      },
+                      "span": {
+                        "start": 1015441,
+                        "end": 1015905
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6-9) Nine Imaginings and So On"
+                      },
+                      "span": {
+                        "start": 1015905,
+                        "end": 1016487
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Tens"
+                  },
+                  "span": {
+                    "start": 1016487,
+                    "end": 1019217
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Ten Bases of Defilement"
+                      },
+                      "span": {
+                        "start": 1016487,
+                        "end": 1016687
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Ten Grounds of Annoyance"
+                      },
+                      "span": {
+                        "start": 1016687,
+                        "end": 1017272
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(3) Ten Pathways of Unwholesome Action"
+                      },
+                      "span": {
+                        "start": 1017272,
+                        "end": 1017546
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(4) Ten Fetters"
+                      },
+                      "span": {
+                        "start": 1017546,
+                        "end": 1017883
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(5) Ten Kinds of Wrongness"
+                      },
+                      "span": {
+                        "start": 1017883,
+                        "end": 1018134
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(6) Wrong View with Ten Grounds"
+                      },
+                      "span": {
+                        "start": 1018134,
+                        "end": 1018665
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(7) View with Ten Grounds That Holds to an Extreme"
+                      },
+                      "span": {
+                        "start": 1018665,
+                        "end": 1019217
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Exposition of the Courses of Craving"
+                  },
+                  "span": {
+                    "start": 1019217,
+                    "end": 1038754
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "(1) Concerning the Internal"
+                      },
+                      "span": {
+                        "start": 1019217,
+                        "end": 1028686
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Concerning the External"
+                      },
+                      "span": {
+                        "start": 1028686,
+                        "end": 1038754
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Analysis of the Heart of the Teaching"
+              },
+              "span": {
+                "start": 1038754,
+                "end": 1128168
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Section Comprising Everything"
+                  },
+                  "span": {
+                    "start": 1038754,
+                    "end": 1043485
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section on Arising and Non-Arising"
+                  },
+                  "span": {
+                    "start": 1043485,
+                    "end": 1056646
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Sense World"
+                      },
+                      "span": {
+                        "start": 1043485,
+                        "end": 1047624
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fine-Material World"
+                      },
+                      "span": {
+                        "start": 1047624,
+                        "end": 1051129
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Formless World"
+                      },
+                      "span": {
+                        "start": 1051129,
+                        "end": 1053421
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Not Included in the Spheres of Existence"
+                      },
+                      "span": {
+                        "start": 1053421,
+                        "end": 1056646
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section on What Is Included and Not Included"
+                  },
+                  "span": {
+                    "start": 1056646,
+                    "end": 1064339
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Sense World"
+                      },
+                      "span": {
+                        "start": 1056646,
+                        "end": 1058476
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fine-Material World"
+                      },
+                      "span": {
+                        "start": 1058476,
+                        "end": 1060488
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Formless World"
+                      },
+                      "span": {
+                        "start": 1060488,
+                        "end": 1062345
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Included and Not Included in the Spheres of Existence"
+                      },
+                      "span": {
+                        "start": 1062345,
+                        "end": 1064339
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section Showing States"
+                  },
+                  "span": {
+                    "start": 1064339,
+                    "end": 1085653
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Sense World"
+                      },
+                      "span": {
+                        "start": 1064339,
+                        "end": 1079570
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Fine-Material World"
+                      },
+                      "span": {
+                        "start": 1079570,
+                        "end": 1082452
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Non-Percipient Beings"
+                      },
+                      "span": {
+                        "start": 1082452,
+                        "end": 1083118
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Formless World"
+                      },
+                      "span": {
+                        "start": 1083118,
+                        "end": 1085653
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section Showing the Different Planes"
+                  },
+                  "span": {
+                    "start": 1085653,
+                    "end": 1088371
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section on Producing Action and Length of Life"
+                  },
+                  "span": {
+                    "start": 1088371,
+                    "end": 1096655
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Producing Action"
+                      },
+                      "span": {
+                        "start": 1088371,
+                        "end": 1089389
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Length of Life"
+                      },
+                      "span": {
+                        "start": 1089389,
+                        "end": 1096655
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "en": "Section on What Is to Be Directly Known and So On"
+                  },
+                  "span": {
+                    "start": 1096655,
+                    "end": 1101567
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section on What Has and Does Not Have an Object"
+                  },
+                  "span": {
+                    "start": 1101567,
+                    "end": 1105010
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section Showing the Seen and Heard and So On"
+                  },
+                  "span": {
+                    "start": 1105010,
+                    "end": 1106782
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Section Showing the Triads and So On"
+                  },
+                  "span": {
+                    "start": 1106782,
+                    "end": 1128168
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "en": "Triad of the Wholesome"
+                      },
+                      "span": {
+                        "start": 1106782,
+                        "end": 1108505
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Triad of Feeling"
+                      },
+                      "span": {
+                        "start": 1108505,
+                        "end": 1114084
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Triad of Results"
+                      },
+                      "span": {
+                        "start": 1114084,
+                        "end": 1116912
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Triad of What Is Clung To"
+                      },
+                      "span": {
+                        "start": 1116912,
+                        "end": 1120366
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "Triad of Thinking"
+                      },
+                      "span": {
+                        "start": 1120366,
+                        "end": 1125317
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(1) Pair of Material Form"
+                      },
+                      "span": {
+                        "start": 1125317,
+                        "end": 1126264
+                      }
+                    },
+                    {
+                      "title": {
+                        "en": "(2) Pair of the Mundane"
+                      },
+                      "span": {
+                        "start": 1126264,
+                        "end": 1128168
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

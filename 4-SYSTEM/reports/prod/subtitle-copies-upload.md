@@ -113,7 +113,7 @@ text → root) to pi-1-subtitle's prod edition `3HVgyHTqmKI7lKjECtbsh`.
 | Note | Language | Content | text_id | edition_id | toc_id |
 |------|----------|---------|---------|------------|--------|
 | `1-SOURCES/Translations/Thai/th-1-thai_tipitaka-subtitle.md` | Thai | 460,903 chars | `3jLbwO9yQrYovbWvi84hn` | `R2WnBcDLtnXxoGR8xhG39` | `o8iaHsn7F3ci7JTvEtnWE` |
-| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai-subtitle.md` | English | 583,199 chars | `gy3gEvX5nxlvr10Ey3QH2` | `jmEnobZUU91yucW0YSoW1` | `Y7G1NOA2FRTaeYuUuVNUC` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai-subtitle.md` (now `pi-1-english-plain-subtitle.md`) | English | 583,199 chars | `gy3gEvX5nxlvr10Ey3QH2` | `jmEnobZUU91yucW0YSoW1` | `Y7G1NOA2FRTaeYuUuVNUC` |
 | `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-1-hindi-plain-subtitle.md` | Hindi | 531,061 chars | `mPKjcSomaU7QQas16Le2b` | `jMfBXf76IMTMETbHKQHb7` | `yEoQB68TWGAYIDGQbTNae` |
 | `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-1-marathi-plain-subtitle.md` | Marathi | 524,813 chars | `lDgMQdK8MkYYjTH4PyRDN` | `Gk0RU5pnYtpzvW40neXVK` | `S32wHF7lDo4q6phuoVWoA` |
 
@@ -166,7 +166,7 @@ from the Pāḷi. Each of those is aligned to all its Pāḷi pieces, so Thai ha
 | Note | Language | Content | Segments | text_id | edition_id | toc_id |
 |------|----------|---------|----------|---------|------------|--------|
 | `1-SOURCES/Translations/Thai/th-2-thai_tipitaka-subtitle.md` | Thai | 785,582 chars | 6,215 | `XGZ2i29IN5IgvBeKRxKn4` | `EFwkPWvN0f58z46Mhcx3d` | `MqaYxHCCI411lV7f0dIT2` |
-| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot-subtitle.md` | English | 1,076,824 chars | 6,746 | `3FvazdST0AeiL1AvE8wXD` | `I41E17b1lMVteGaZwDWty` | `nBWvjCMpoJzbaGjnA5kg7` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot-subtitle.md` (now `pi-2-english-plain-subtitle.md`) | English | 1,076,824 chars | 6,746 | `3FvazdST0AeiL1AvE8wXD` | `I41E17b1lMVteGaZwDWty` | `nBWvjCMpoJzbaGjnA5kg7` |
 | `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-subtitle.md` | Hindi | 960,291 chars | 6,746 | `qanP6aPPFfxp9NSqGnE9G` | `yCDR8sKxGtWXJ1orPbiC2` | `mNc4v2qjyg2unFXRQ9zMv` |
 | `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain-subtitle.md` | Marathi | 959,093 chars | 6,746 | `46JjKZrUKoH4ciJPjog0E` | `A1yVxC3c54ylyuXm5rvVc` | `HStR1XeK4ci1Yxf96Mi4r` |
 

@@ -7,7 +7,7 @@ verses: "642–678"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Appamaññā)
 status: assets-gathered
@@ -147,171 +147,89 @@ Suttantabhājanīye idaṃ appamaññākammaṭṭhānaṃ dosacaritassa sappāy
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1441]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1448]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The four boundless states – here, a monk dwells pervading one direction with a mind accompanied by loving-kindness, likewise the second, likewise the third, and likewise the fourth. Thus, above, below, and across, they dwell pervading the entire world everywhere, to all as to oneself, with a mind accompanied by loving-kindness, abundant, exalted, measureless, without hostility, and without malice. They dwell pervading one direction with a mind accompanied by compassion, likewise the second, likewise the third, and likewise the fourth. Thus, above, below, and across, they dwell pervading the entire world everywhere, to all as to oneself, with a mind accompanied by compassion, abundant, exalted, measureless, without hostility, and without malice. They dwell pervading one direction with a mind accompanied by sympathetic joy, likewise the second, likewise the third, and likewise the fourth. Thus, above, below, and across, they dwell pervading the entire world everywhere, to all as to oneself, with a mind accompanied by sympathetic joy, abundant, exalted, measureless, without hostility, and without malice. They dwell pervading one direction with a mind accompanied by equanimity, likewise the second, likewise the third, and likewise the fourth. Thus, above, below, and across, they dwell pervading the entire world everywhere, to all as to oneself, with a mind accompanied by equanimity, abundant, exalted, measureless, without hostility, and without malice. ^2-642
 
-There are four measureless states. Here a monk dwells pervading one direction with a mind accompanied by loving-kindness, likewise the second, likewise the third, likewise the fourth. So above, below, across, everywhere, regarding all as himself, he dwells pervading the entire world with a mind accompanied by loving-kindness — abundant, expanded, measureless, without hostility, without ill will. He dwells pervading one direction with a mind accompanied by compassion, likewise the second, likewise the third, likewise the fourth. So above, below, across, everywhere, regarding all as himself, he dwells pervading the entire world with a mind accompanied by compassion — abundant, expanded, measureless, without hostility, without ill will. He dwells pervading one direction with a mind accompanied by sympathetic joy, likewise the second, likewise the third, likewise the fourth. So above, below, across, everywhere, regarding all as himself, he dwells pervading the entire world with a mind accompanied by sympathetic joy — abundant, expanded, measureless, without hostility, without ill will. He dwells pervading one direction with a mind accompanied by equanimity, likewise the second, likewise the third, likewise the fourth. So above, below, across, everywhere, regarding all as himself, he dwells pervading the entire world with a mind accompanied by equanimity — abundant, expanded, measureless, without hostility, without ill will. ^2-642
+And how does a monk dwell pervading one direction with a mind accompanied by loving-kindness? Just as someone, on seeing one person who is dear and pleasing, would feel loving-kindness, in the same way the monk pervades all beings with loving-kindness.
+Therein, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – this is called "loving-kindness".
+Therein, what is mind? Whatever is mind, intellect, mental activity, heart, purity, intellect, the mind base, the faculty of mind, consciousness, the aggregate of consciousness, the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this loving-kindness, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by loving-kindness". ^2-643
 
-##### Loving-Kindness ^2-13-1-1-0
+"One direction". The eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-644
 
-![[1-SOURCES/Text/pi-2.md#^2-643]]
+"Pervading". Pervading and resolving. ^2-645
 
-And how does a monk dwell pervading one direction with a mind accompanied by loving-kindness? Just as, on seeing one person who is dear and pleasing, he would feel loving-kindness, in the same way he pervades all beings with loving-kindness.
-Therein, what is loving-kindness? The friendliness towards beings, being friendly, the state of friendliness, the liberation of mind through loving-kindness — this is called "loving-kindness".
-Therein, what is the mind? The mind, mentality, mental activity, heart, the bright one, mind, the mind sense-field, the mind faculty, consciousness, the aggregate of consciousness, the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this loving-kindness, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by loving-kindness". ^2-643
+"Dwells". One moves, goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. Therefore it is said: "dwells". ^2-646
 
-![[1-SOURCES/Text/pi-2.md#^2-644]]
+"Likewise the second". As with one direction, likewise the second direction, likewise the third direction, likewise the fourth direction, likewise above, likewise below, likewise across, likewise an intermediate direction. ^2-647
 
-"One direction": the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-644
+"The entire world everywhere, to all as to oneself". Completely, entirely in every way, fully, without remainder. This is an all-inclusive expression – "the entire world everywhere, to all as to oneself". ^2-648
 
-![[1-SOURCES/Text/pi-2.md#^2-645]]
+"With a mind accompanied by loving-kindness". Therein, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – this is called "loving-kindness".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this loving-kindness, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by loving-kindness". ^2-649
 
-"Pervading": pervading and resolving upon. ^2-645
+"Abundant". What is abundant is exalted, what is exalted is measureless, what is measureless is without hostility, what is without hostility is without malice. ^2-650
 
-![[1-SOURCES/Text/pi-2.md#^2-646]]
+"Pervading". Pervading and resolving. ^2-651
 
-"Dwells": he moves, goes on, keeps going, maintains himself, carries on, conducts himself, dwells. Therefore it is said, "dwells". ^2-646
+"Dwells" …pe… therefore it is said: "dwells". ^2-652
 
-![[1-SOURCES/Text/pi-2.md#^2-647]]
+And how does a monk dwell pervading one direction with a mind accompanied by compassion? Just as someone, on seeing one person who is wretched and in misery, would feel compassion, in the same way the monk pervades all beings with compassion.
+Therein, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – this is called "compassion".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this compassion, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by compassion". ^2-653
 
-"Likewise the second": just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so the intermediate directions. ^2-647
+"One direction". The eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-654
 
-![[1-SOURCES/Text/pi-2.md#^2-648]]
+"Pervading". Pervading and resolving. ^2-655
 
-"Everywhere, regarding all as himself, the entire world": completely, in every respect, in every way, fully, without remainder. This is an all-inclusive expression — "everywhere, regarding all as himself, the entire world". ^2-648
+"Dwells". One moves, goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. Therefore it is said: "dwells". ^2-656
 
-![[1-SOURCES/Text/pi-2.md#^2-649]]
+"Likewise the second". As with one direction, likewise the second direction, likewise the third direction, likewise the fourth direction, likewise above, likewise below, likewise across, likewise an intermediate direction. ^2-657
 
-"With a mind accompanied by loving-kindness": therein, what is loving-kindness? The friendliness towards beings, being friendly, the state of friendliness, the liberation of mind through loving-kindness — this is called "loving-kindness".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this loving-kindness, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by loving-kindness". ^2-649
+"The entire world everywhere, to all as to oneself". Completely, entirely in every way, fully, without remainder. This is an all-inclusive expression – "the entire world everywhere, to all as to oneself". ^2-658
 
-![[1-SOURCES/Text/pi-2.md#^2-650]]
+"With a mind accompanied by compassion". Therein, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – this is called "compassion".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this compassion, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by compassion". ^2-659
 
-"Abundant": what is abundant is expanded; what is expanded is measureless; what is measureless is without hostility; what is without hostility is without ill will. ^2-650
+"Abundant". What is abundant is exalted, what is exalted is measureless, what is measureless is without hostility, what is without hostility is without malice. ^2-660
 
-![[1-SOURCES/Text/pi-2.md#^2-651]]
+"Pervading". Pervading and resolving. ^2-661
 
-"Pervading": pervading and resolving upon. ^2-651
+"Dwells" …pe… therefore it is said: "dwells". ^2-662
 
-![[1-SOURCES/Text/pi-2.md#^2-652]]
+And how does a monk dwell pervading one direction with a mind accompanied by sympathetic joy? Just as someone, on seeing one person who is dear and pleasing, would be glad, in the same way the monk pervades all beings with sympathetic joy.
+Therein, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – this is called "sympathetic joy".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this sympathetic joy, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by sympathetic joy". ^2-663
 
-"Dwells"… therefore it is said, "dwells". ^2-652
+"One direction". The eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-664
 
-##### Compassion ^2-13-1-2-0
+"Pervading". Pervading and resolving. ^2-665
 
-![[1-SOURCES/Text/pi-2.md#^2-653]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-666
 
-And how does a monk dwell pervading one direction with a mind accompanied by compassion? Just as, on seeing one person who is wretched and miserable, he would feel compassion, in the same way he pervades all beings with compassion.
-Therein, what is compassion? The compassion towards beings, being compassionate, the state of compassion, the liberation of mind through compassion — this is called "compassion".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this compassion, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by compassion". ^2-653
+"Likewise the second". As with one direction, likewise the second direction, likewise the third direction, likewise the fourth direction, likewise above, likewise below, likewise across, likewise an intermediate direction. ^2-667
 
-![[1-SOURCES/Text/pi-2.md#^2-654]]
+"The entire world everywhere, to all as to oneself". Completely, entirely in every way, fully, without remainder. This is an all-inclusive expression – "the entire world everywhere, to all as to oneself". ^2-668
 
-"One direction": the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-654
+"With a mind accompanied by sympathetic joy". Therein, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – this is called "sympathetic joy".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this sympathetic joy, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by sympathetic joy". ^2-669
 
-![[1-SOURCES/Text/pi-2.md#^2-655]]
+"Abundant". What is abundant is exalted, what is exalted is measureless, what is measureless is without hostility, what is without hostility is without malice. ^2-670
 
-"Pervading": pervading and resolving upon. ^2-655
+"Pervading". Pervading and resolving. ^2-671
 
-![[1-SOURCES/Text/pi-2.md#^2-656]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-672
 
-"Dwells": he moves, goes on, keeps going, maintains himself, carries on, conducts himself, dwells. Therefore it is said, "dwells". ^2-656
+And how does a monk dwell pervading one direction with a mind accompanied by equanimity? Just as someone, on seeing one person who is neither pleasing nor displeasing, would be equanimous, in the same way the monk pervades all beings with equanimity.
+Therein, what is equanimity? Whatever, towards beings, is equanimity, being equanimous, the state of being equanimous, liberation of mind through equanimity – this is called "equanimity".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is accompanied by this equanimity, arisen together with it, joined with it, and associated with it. Therefore it is said: "with a mind accompanied by equanimity". ^2-673
 
-![[1-SOURCES/Text/pi-2.md#^2-657]]
+"One direction". The eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-674
 
-"Likewise the second": just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so the intermediate directions. ^2-657
+"Pervading". Pervading and resolving. ^2-675
 
-![[1-SOURCES/Text/pi-2.md#^2-658]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-676
 
-"Everywhere, regarding all as himself, the entire world": completely, in every respect, in every way, fully, without remainder. This is an all-inclusive expression — "everywhere, regarding all as himself, the entire world". ^2-658
+"Likewise the second". As with one direction, likewise the second direction, likewise the third direction, likewise the fourth direction, likewise above, likewise below, likewise across, likewise an intermediate direction. ^2-677
 
-![[1-SOURCES/Text/pi-2.md#^2-659]]
-
-"With a mind accompanied by compassion": therein, what is compassion? The compassion towards beings, being compassionate, the state of compassion, the liberation of mind through compassion — this is called "compassion".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this compassion, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by compassion". ^2-659
-
-![[1-SOURCES/Text/pi-2.md#^2-660]]
-
-"Abundant": what is abundant is expanded; what is expanded is measureless; what is measureless is without hostility; what is without hostility is without ill will. ^2-660
-
-![[1-SOURCES/Text/pi-2.md#^2-661]]
-
-"Pervading": pervading and resolving upon. ^2-661
-
-![[1-SOURCES/Text/pi-2.md#^2-662]]
-
-"Dwells"… therefore it is said, "dwells". ^2-662
-
-##### Sympathetic Joy ^2-13-1-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-663]]
-
-And how does a monk dwell pervading one direction with a mind accompanied by sympathetic joy? Just as, on seeing one person who is dear and pleasing, he would be glad, in the same way he pervades all beings with sympathetic joy.
-Therein, what is sympathetic joy? The gladness towards beings, being glad, the state of gladness, the liberation of mind through sympathetic joy — this is called "sympathetic joy".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this sympathetic joy, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by sympathetic joy". ^2-663
-
-![[1-SOURCES/Text/pi-2.md#^2-664]]
-
-"One direction": the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-664
-
-![[1-SOURCES/Text/pi-2.md#^2-665]]
-
-"Pervading": pervading and resolving upon. ^2-665
-
-![[1-SOURCES/Text/pi-2.md#^2-666]]
-
-"Dwells"… therefore it is said, "dwells". ^2-666
-
-![[1-SOURCES/Text/pi-2.md#^2-667]]
-
-"Likewise the second": just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so the intermediate directions. ^2-667
-
-![[1-SOURCES/Text/pi-2.md#^2-668]]
-
-"Everywhere, regarding all as himself, the entire world": completely, in every respect, in every way, fully, without remainder. This is an all-inclusive expression — "everywhere, regarding all as himself, the entire world". ^2-668
-
-![[1-SOURCES/Text/pi-2.md#^2-669]]
-
-"With a mind accompanied by sympathetic joy": therein, what is sympathetic joy? The gladness towards beings, being glad, the state of gladness, the liberation of mind through sympathetic joy — this is called "sympathetic joy".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this sympathetic joy, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by sympathetic joy". ^2-669
-
-![[1-SOURCES/Text/pi-2.md#^2-670]]
-
-"Abundant": what is abundant is expanded; what is expanded is measureless; what is measureless is without hostility; what is without hostility is without ill will. ^2-670
-
-![[1-SOURCES/Text/pi-2.md#^2-671]]
-
-"Pervading": pervading and resolving upon. ^2-671
-
-![[1-SOURCES/Text/pi-2.md#^2-672]]
-
-"Dwells"… therefore it is said, "dwells". ^2-672
-
-##### Equanimity ^2-13-1-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-673]]
-
-And how does a monk dwell pervading one direction with a mind accompanied by equanimity? Just as, on seeing one person who is neither pleasing nor displeasing, he would be equanimous, in the same way he pervades all beings with equanimity.
-Therein, what is equanimity? The equanimity towards beings, being equanimous, the state of equanimity, the liberation of mind through equanimity — this is called "equanimity".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is accompanied by this equanimity, arisen together with it, conjoined with it, associated with it. Therefore it is said, "with a mind accompanied by equanimity". ^2-673
-
-![[1-SOURCES/Text/pi-2.md#^2-674]]
-
-"One direction": the eastern direction, or the western direction, or the northern direction, or the southern direction, or above, or below, or across, or an intermediate direction. ^2-674
-
-![[1-SOURCES/Text/pi-2.md#^2-675]]
-
-"Pervading": pervading and resolving upon. ^2-675
-
-![[1-SOURCES/Text/pi-2.md#^2-676]]
-
-"Dwells"… therefore it is said, "dwells". ^2-676
-
-![[1-SOURCES/Text/pi-2.md#^2-677]]
-
-"Likewise the second": just as the first direction, so the second direction, so the third direction, so the fourth direction, so above, so below, so across, so the intermediate directions. ^2-677
-
-![[1-SOURCES/Text/pi-2.md#^2-678]]
-
-"Everywhere, regarding all as himself, the entire world": completely, in every respect, in every way, fully, without remainder. This is an all-inclusive expression — "everywhere, regarding all as himself, the entire world". ^2-678
+"The entire world everywhere, to all as to oneself". Completely, entirely in every way, fully, without remainder. This is an all-inclusive expression – "the entire world everywhere, to all as to oneself". ^2-678

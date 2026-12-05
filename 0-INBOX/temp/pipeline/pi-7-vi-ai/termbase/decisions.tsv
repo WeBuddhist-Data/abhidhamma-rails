@@ -1,0 +1,157 @@
+# pi-7 Paṭṭhāna Pāli→Vietnamese plain termbase, builder decisions 2026-11-28. CITATION FORM (pi-1 … pi-6 rule): noun headwords with their nominaliser as used alone; stems, compound members, adjectives and predicates bare; tense words only where the tense is the point; «có» / «điều» / «khi» dropped unless part of the meaning; the unbroken form over a gapped « … » form. Paṭṭhāna variant kinds: (i) a condition = its name «điều kiện X» (the case words «do» / «trường hợp» and the bare run stem are frame); a negated condition = «không do điều kiện X» (the frame words «trường hợp» / «phần» dropped); (ii) a negated category = «không phải loại X» (5-03 user-approved map rule), «có thể được … nhận biết» positive (the negation sits on nakenaci); (iii) a note frame «thuật ngữ X» / «phần về những gì X» = the bare category; (iv) synonyms = the plainest attested form that keeps the whole meaning. Single-candidate senses keep their own form (the rails keep each form in its frame).
+Anantara|0	điều kiện kế cận	rule (i): condition name; pi-5 «kế cận» is the stem form of the same condition (cross-book, citation variant)
+Natthi|1	điều kiện vắng mặt	rule (i): condition name (approved split from the verb «không có»)
+vigatapaccayā|0	điều kiện đã mất đi	rule (i): condition name; user map decision «do …» / «điều kiện …» by form is frame
+Naanantara|0	không do điều kiện kế cận	rule (i) negated: «phần» is the heading frame
+Napacchājāta|0	không do điều kiện sinh sau	rule (i) negated
+Nonatthi|0	không do điều kiện vắng mặt	rule (i) negated
+Nissaya|0	điều kiện nương tựa	rule (i): condition name; the bare run stem «nương tựa» is frame
+Kamma|0	điều kiện nghiệp	rule (i): condition name; = Kammapaccayo
+indriya|0	điều kiện năng lực	rule (i): condition name; = Indriyapaccayo
+Sahajāta|0	điều kiện cùng sinh	rule (i): condition name; = Sahajātapaccayo
+adhipati|1	điều kiện chủ đạo	rule (i): condition name (approved split from the state «yếu tố chủ đạo»); = pi-5 user decision adhipatipaccaya «điều kiện chủ đạo»
+Aññamañña|0	điều kiện lẫn nhau	rule (i): condition name
+Upanissaya|0	điều kiện nương tựa mạnh mẽ	rule (i): condition name
+purejātapaccayā|0	điều kiện sinh trước	rule (i): condition name
+upanissayapaccayā|0	điều kiện nương tựa mạnh mẽ	rule (i): condition name
+pacchājātā|0	sinh ra sau	pi-7 term list (vi-zeroshot-terms «sinh ra sau»); majority; adjective, apart from the condition name Pacchājāta «điều kiện sinh sau»
+kiriyābyākatā|0	không xác định về mặt đạo đức mang tính chức năng	= pi-5 termbase; unbroken over the gapped form
+hetupaccayā|0	điều kiện gốc rễ	rule (i): condition name; = pi-5 user decision «điều kiện gốc rễ»
+akusalaṃ|0	bất thiện	rule (iii): note frame «thuật ngữ» dropped; = pi-1 / pi-2 / pi-5; majority
+abyākataṃ|0	không xác định về mặt đạo đức	rule (iii); core term; = pi-1 / pi-2 / pi-5; majority
+ārammaṇapaccayā|0	điều kiện đối tượng	rule (i): condition name
+adhipatipaccayā|0	điều kiện chủ đạo	rule (i): condition name; = pi-5 user decision
+anantarapaccayā|0	điều kiện kế cận	rule (i): condition name
+samanantarapaccayā|0	điều kiện kế cận liền ngay	rule (i): condition name; = pi-5 user decision samanantara «kế cận liền ngay»
+sahajātapaccayā|0	điều kiện cùng sinh	rule (i): condition name
+āsevanapaccayā|0	điều kiện thực hành	rule (i): condition name; = pi-5 user decision āsevanā «thực hành»
+kammapaccayā|0	điều kiện nghiệp	rule (i): condition name
+natthipaccayā|0	điều kiện vắng mặt	rule (i): condition name
+avigatapaccayā|0	điều kiện chưa mất đi	rule (i): condition name
+naadhipatipaccayā|0	không do điều kiện chủ đạo	rule (i) negated; majority
+Atthi|0	điều kiện hiện diện	rule (i): condition name (approved split from the verb «có», like Natthi)
+Naadhipati|0	không do điều kiện chủ đạo	rule (i) negated
+kiriyābyākataṃ|0	không xác định về mặt đạo đức mang tính chức năng	= pi-5 kiriyābyākatā / kiriyābyākate; unbroken over the gapped form
+ārammaṇe|0	điều kiện đối tượng	rule (i): condition name; «trường hợp» is the count-line frame
+adhipatiyā|0	điều kiện chủ đạo	rule (i): condition name
+anantare|0	điều kiện kế cận	rule (i): condition name
+samanantare|0	điều kiện kế cận liền ngay	rule (i): condition name
+sahajāte|0	điều kiện cùng sinh	rule (i): condition name
+aññamaññe|0	điều kiện lẫn nhau	rule (i): condition name
+upanissaye|0	điều kiện nương tựa mạnh mẽ	rule (i): condition name
+purejāte|0	điều kiện sinh trước	rule (i): condition name
+āsevane|0	điều kiện thực hành	rule (i): condition name
+kamme|0	điều kiện nghiệp	rule (i): condition name
+āhāre|0	điều kiện dưỡng chất	rule (i): condition name
+indriye|0	điều kiện năng lực	rule (i): condition name
+magge|0	điều kiện con đường	rule (i): condition name
+vippayutte|0	điều kiện không gắn liền	rule (i): condition name
+atthiyā|0	điều kiện hiện diện	rule (i): condition name
+natthiyā|0	điều kiện vắng mặt	rule (i): condition name
+vigate|0	điều kiện đã mất đi	rule (i): condition name
+avigate|0	điều kiện chưa mất đi	rule (i): condition name
+jhāne|0	trường hợp điều kiện tầng thiền	rule (i) exception: the bare name «điều kiện tầng thiền» is not attested here; unbroken over the gapped «phần … điều kiện tầng thiền»; majority
+moho|0	sự si mê	noun headword with its nominaliser; = pi-1 / pi-2 / pi-4 / pi-5; majority
+kiriyābyākate|0	không xác định về mặt đạo đức mang tính chức năng	= pi-5 termbase; unbroken over the gapped form
+Nahetuyā|0	phần không do điều kiện gốc rễ	rule (i) negated, exception: «không do điều kiện gốc rễ» is not attested here; the name form of nahetupaccayo over the count-line «trường hợp …»
+naadhipatiyā|0	không do điều kiện chủ đạo	rule (i) negated: «trường hợp» is the count-line frame
+naanantare|0	không do điều kiện kế cận	rule (i) negated
+nasamanantare|0	không do điều kiện kế cận liền ngay	rule (i) negated
+naaññamaññe|0	không do điều kiện lẫn nhau	rule (i) negated
+naupanissaye|0	không do điều kiện nương tựa mạnh mẽ	rule (i) negated
+napurejāte|0	không do điều kiện sinh trước	rule (i) negated
+napacchājāte|0	không do điều kiện sinh sau	rule (i) negated
+naāsevane|0	không do điều kiện thực hành	rule (i) negated
+nakamme|0	không do điều kiện nghiệp	rule (i) negated
+navipāke|0	không do điều kiện quả của nghiệp	rule (i) negated
+naāhāre|0	không do điều kiện dưỡng chất	rule (i) negated
+naindriye|0	không do điều kiện năng lực	rule (i) negated
+namagge|0	không do điều kiện con đường	rule (i) negated
+nasampayutte|0	không do điều kiện gắn liền	rule (i) negated
+navippayutte|0	không do điều kiện không gắn liền	rule (i) negated
+nonatthiyā|0	không do điều kiện vắng mặt	rule (i) negated
+novigate|0	không do điều kiện đã mất đi	rule (i) negated
+naārammaṇapaccayā|0	không do điều kiện đối tượng	rule (i) negated; majority
+pacchājāte|0	điều kiện sinh sau	rule (i): condition name
+akusale|0	bất thiện	rule (iii): note frame «thuật ngữ» dropped; = pi-4 / pi-5; majority
+gaṇetabbaṃ|0	nên đếm	unbroken over the gapped form; majority (329)
+vicikicchā|0	sự hoài nghi	noun headword with its nominaliser; core term; = pi-1 / pi-2 / pi-5; majority
+uddhaccaṃ|0	sự xao động	noun headword with its nominaliser; = pi-1 / pi-2 / pi-5; majority
+mohassa|0	sự si mê	moha family: noun headword with its nominaliser (= moho, pi-1)
+sandhiṃ|0	nhà	= pi-5 termbase (same use); majority; the full verb phrase of 1-01 / 4-01
+nillopaṃ|0	cướp bóc	= pi-5 termbase; majority; unbroken verb-phrase form
+ekāgārikaṃ|0	cướp một ngôi nhà	majority; the full verb phrase of 1-01 / 4-01 over the cut 3-10 form
+gāmaghātaṃ|0	cướp phá làng	majority; the full verb phrase over the cut 3-10 form
+kātabbaṃ|0	nên được làm	harmonise decision kātabba «nên được làm»; majority
+sahajātaṃ|0	cùng sinh	sub-kind label; = pi-2; majority; «với» is the vāra-verb frame
+vippayutta|0	điều kiện không gắn liền	rule (i): condition name
+magga|0	điều kiện con đường	rule (i): condition name
+Ārammaṇa|0	điều kiện đối tượng	rule (i): condition name
+purejāta|0	điều kiện sinh trước	rule (i): condition name
+āhāra|0	điều kiện dưỡng chất	rule (i): condition name
+sampayutta|0	điều kiện gắn liền	rule (i): condition name
+Pacchājāta|0	điều kiện sinh sau	rule (i): condition name
+vipāka|0	điều kiện quả của nghiệp	rule (i): condition name
+Vigata|0	điều kiện đã mất đi	rule (i): condition name
+Avigata|0	chưa mất đi	rule (i) exception: «điều kiện chưa mất đi» is not attested here; the bare name over the count-line case form; majority
+nanissaye|0	không do điều kiện nương tựa	rule (i) negated
+noatthiyā|0	không do điều kiện hiện diện	rule (i) negated
+noavigate|0	không do điều kiện chưa mất đi	rule (i) negated
+mohaṃ|0	sự si mê	noun headword with its nominaliser; = pi-1 / pi-5; majority
+kātabbā|0	nên được làm	as kātabbaṃ; majority
+gaṇetabbā|0	nên đếm	as gaṇetabbaṃ (family); majority
+dassetabbo|0	nên được chỉ ra	family: dassetabbaṃ / dassetabbāni «nên được chỉ ra»
+uddharitabbā|0	nên được trích xuất	family: uddharitabbaṃ / uddharitabbo «nên được trích xuất»; uddhāra «trích xuất»
+anumajjantena|0	rà soát lần lượt	rule (iv): plain and keeps the 'one by one' of anu-; majority (6 of 11)
+passitvā|0	sau khi xem xét	rule (iv): plainest, keeps 'after examining'; majority; pi-4 «sau khi thấy» is the bodily 'having seen'
+nabhāvanāya|0	không phải loại … sự tu tập	rule (ii): negated category; gapped as attested (both candidates gapped)
+pahātabbahetukaṃ|0	có gốc rễ cần dứt bỏ	= pi-2 pahātabbahetuko; majority; «nào» is frame
+pahātabbahetuko|0	có gốc rễ cần dứt bỏ	= pi-2 termbase; majority
+mohañca|0	sự si mê	moha family: noun headword with its nominaliser
+Uppādī|0	sẽ sinh khởi	rule (iii): note frame dropped; = pi-2 termbase; majority
+pañcāyatanāni|0	năm lĩnh vực nhận biết	core term āyatana «lĩnh vực nhận biết»; majority
+Anidassanasappaṭighe|0	không thấy được nhưng có tính va chạm	rule (iii): note frame dropped; pi-1 matrix member; majority
+Nahetuṃ|0	không phải loại gốc rễ	rule (ii): negated category
+vajjetabbā|0	nên được loại trừ	gerundive «nên được …» as kātabbaṃ; «loại trừ» = exclude, the sense 'left out' (ṭhapetvā «ngoại trừ»)
+ekāyeva|0	chỉ một	unbroken over the gapped form
+Saṅkhataṃ|0	do điều kiện tạo thành	rule (iii): note frame dropped; = pi-1 / pi-2 / pi-5
+jānitvā|0	sau khi đã biết rõ	jānāti «biết» (pi-2 / pi-4 / pi-5), apart from pajānāti «hiểu rõ»
+Lokuttaraṃ|0	vượt thế gian	rule (iii): note frame dropped; = pi-1 / pi-2 / pi-5; majority
+suddhake|0	phần đơn thuần	Suddhaṃ «đơn thuần», suddhikaṃ «phần đơn thuần»; pi-1 suddhika «đơn thuần»
+viññeyyaṃ|0	có thể được … nhận biết	rule (ii): positive form, the negation sits on nakenaci; = viññeyyo; majority
+labbhati|0	có thể có	matches the approved «na labbhati» = «không thể có» (zero-shot rules, 1-02); 'is obtainable, applies'
+noganthañca|0	không phải loại nút thắt	rule (ii): negated category
+Noganthaṃ|0	không phải loại nút thắt	rule (ii): negated category
+Nonīvaraṇaṃ|0	không phải loại chướng ngại	rule (ii): negated category; majority
+paccavekkhitvā|0	sau khi đã quán xét	paccavekkhati «quán xét» (pi-7 map rule 1-01, = pi-2)
+noparāmāso|0	không phải loại sự hiểu sai lệch	rule (ii): negated category
+Noparāmāsaṃ|0	không phải loại sự hiểu sai lệch	rule (ii): negated category; majority
+nocittasamuṭṭhāno|0	không phải loại do tâm sinh ra	rule (ii): negated category
+Nocittasamuṭṭhānaṃ|0	không phải loại do tâm sinh ra	rule (ii): negated category
+nocittasahabhū|0	không phải loại cùng tồn tại với tâm	rule (ii): negated category
+nocittasaṃsaṭṭhasamuṭṭhāno|0	không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra	rule (ii): negated category
+noupādā|0	không phải loại phái sinh	rule (ii): negated category
+Nokilesaṃ|0	không phải loại phiền não	rule (ii): negated category
+Nadassanena|0	không phải loại … sự thấy chân lý	rule (ii): negated category; gapped as attested (both candidates gapped)
+pahātabbahetukādhipati|0	yếu tố chủ đạo có gốc rễ cần dứt bỏ	unbroken over the gapped form; = pahātabbahetuka
+nasukhasahagato|0	không phải loại có hạnh phúc đi kèm	rule (ii): negated category
+naupekkhāsahagato|0	không phải loại có sự bình thản đi kèm	rule (ii): negated category; = naupekkhāsahagataṃ
+nakāmāvacaro|0	không phải loại thuộc cõi dục lạc	rule (ii): negated category
+Nakāmāvacaraṃ|0	không phải loại thuộc cõi dục lạc	rule (ii): negated category
+nakāmāvacarañca|0	không phải loại thuộc cõi dục lạc	rule (ii): negated category
+nakāmāvacare|0	không thuộc cõi dục lạc	rule (iii): note frame «thuật ngữ» dropped (no «không phải loại» form attested)
+narūpāvacaro|0	không phải loại thuộc cõi hình sắc	rule (ii): negated category
+Narūpāvacaraṃ|0	không phải loại thuộc cõi hình sắc	rule (ii): negated category
+naarūpāvacaro|0	không phải loại thuộc cõi không hình sắc	rule (ii): negated category
+Naarūpāvacaraṃ|0	không phải loại thuộc cõi không hình sắc	rule (ii): negated category
+Noāsavaṃ|0	không phải loại ô nhiễm	rule (ii): negated category; = naāsavo
+Nosaññojanaṃ|0	không phải loại xiềng xích	rule (ii): negated category; majority
+nahetuñca|0	không phải loại gốc rễ	rule (ii): negated category
+nahetu|0	không phải loại gốc rễ	rule (ii): negated category
+nasukhasahagataṃ|0	không phải loại có hạnh phúc đi kèm	rule (ii): negated category; majority
+nocittasahabhuṃ|0	không phải loại cùng tồn tại với tâm	rule (ii): negated category
+nocittānuparivattī|0	không phải loại vận hành theo tâm	rule (ii): negated category; = Nacittānuparivattiṃ
+nocittasaṃsaṭṭhasamuṭṭhānasahabhuṃ|0	không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	rule (ii): negated category
+nocittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ|0	không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	rule (ii): negated category
+Nooghaṃ|0	không phải loại dòng lũ	rule (ii): negated category; majority; = noogho
+noyogaṃ|0	không phải loại ách	rule (ii): negated category; majority; = noyogo

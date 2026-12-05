@@ -7,7 +7,7 @@ verses: "557–587"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Jhāna)
 status: assets-gathered
@@ -130,142 +130,80 @@ Suttantabhājanīye jhānassa pubbabhāgo vitthārena dassito — sīlavisuddhi,
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1329]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1401]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+"Having abandoned doubt". Therein, what is doubt? Whatever is uncertainty, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, failure to take a definite stand, hesitation, faltering, not fathoming, stiffness of mind, mental scratching – this is called "doubt". This doubt is made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned doubt". ^2-557
 
-"Having abandoned doubt": therein, what is doubt? The doubt, doubting, state of doubting, perplexity, uncertainty, being of two minds, being at a crossroads, wavering, grasping at many sides, hesitation, vacillation, failure to plunge in, rigidity of the mind, mental confusion — this is called "doubt". This doubt is stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned doubt". ^2-557
+"Having crossed over doubt". One has crossed over this doubt, crossed out of it, crossed beyond it, gone to the far shore, and reached the far shore. Therefore it is said: "having crossed over doubt". ^2-558
 
-![[1-SOURCES/Text/pi-2.md#^2-558]]
+"Without perplexity about wholesome states". This doubt does not make one uncertain or in doubt about wholesome states; one is without perplexity, free of perplexity, rid of perplexity. Therefore it is said: "without perplexity about wholesome states". ^2-559
 
-"Having crossed over doubt": he has crossed this doubt, crossed over it, crossed beyond it, gone to the far shore, reached the far shore. Therefore it is said, "having crossed over doubt". ^2-558
+"Purifies the mind of doubt". Therein, what is doubt? Whatever is uncertainty, being uncertain, the state of being uncertain, stiffness of mind, mental scratching – this is called "doubt".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One cleanses this mind of this doubt, thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. Therefore it is said: "purifies the mind of doubt". ^2-560
 
-![[1-SOURCES/Text/pi-2.md#^2-559]]
+"Having abandoned these five hindrances". These five hindrances are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned these five hindrances". ^2-561
 
-"Without perplexity about wholesome things": through this doubt he does not doubt about wholesome things, is not perplexed; he is without perplexity, free of perplexity, rid of perplexity. Therefore it is said, "without perplexity about wholesome things". ^2-559
+"Corruptions of the mind". These five hindrances are corruptions of the mind. ^2-562
 
-![[1-SOURCES/Text/pi-2.md#^2-560]]
+"That weaken wisdom". Because of these five hindrances, unarisen wisdom does not arise, and arisen wisdom ceases. Therefore it is said: "that weaken wisdom". ^2-563
 
-"He purifies his mind of doubt": therein, what is doubt? The doubt, doubting, state of doubting… rigidity of the mind, mental confusion — this is called "doubt".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". He cleanses this mind of this doubt, purifies it, thoroughly purifies it, frees it, releases it, fully releases it. Therefore it is said, "he purifies his mind of doubt". ^2-560
+"Quite secluded from sensual pleasures, secluded from unwholesome states". Therein, what are sensual pleasures? Desire is sensual pleasure, lust is sensual pleasure, desire and lust are sensual pleasure, intention is sensual pleasure, lust is sensual pleasure, intention and lust are sensual pleasure – these are called "sensual pleasures".
+Therein, what are unwholesome states? Sensual desire, ill will, sloth, torpor, restlessness, remorse, and doubt – these are called "unwholesome states". Thus one is secluded from these sensual pleasures and these unwholesome states. Therefore it is said: "quite secluded from sensual pleasures, secluded from unwholesome states". ^2-564
 
-![[1-SOURCES/Text/pi-2.md#^2-561]]
+"Has thinking and holding the thought". There is thinking, there is holding the thought.
+Of these, what is thinking? Whatever is reasoning, thinking, intention, fixing, firm fixing, directing of the mind, right intention – this is called "thinking".
+Of these, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – this is called holding the thought. Thus one is provided with this thinking and this holding of the thought …pe… and possesses them. Therefore it is said: "has thinking and holding the thought". ^2-565
 
-"Having abandoned these five hindrances": these five hindrances are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned these five hindrances". ^2-561
+"Born of seclusion". Thinking, holding the thought, rapture, happiness, and one-pointedness of mind – in this seclusion these are born, produced, generated, fully generated, and manifest. Therefore it is said: "born of seclusion". ^2-566
 
-![[1-SOURCES/Text/pi-2.md#^2-562]]
+"Rapture and happiness". There is rapture, there is happiness.
+Of these, what is rapture? Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – this is called "rapture".
+Of these, what is happiness? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – this is called "happiness". This happiness is accompanied by this rapture, arisen together with it, joined with it, and associated with it. Therefore it is said: "rapture and happiness". ^2-567
 
-"Corruptions of the mind": these five hindrances are corruptions of the mind. ^2-562
+"First". It is first in the order of counting. One attains it first, and so it is first. ^2-568
 
-![[1-SOURCES/Text/pi-2.md#^2-563]]
+"Jhāna". Thinking, holding the thought, rapture, happiness, and one-pointedness of mind. ^2-569
 
-"That weaken wisdom": because of these five hindrances, wisdom not yet arisen does not arise, and wisdom that has arisen ceases. Therefore it is said, "that weaken wisdom". ^2-563
+"Enters". Whatever, for the first jhāna, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-570
 
-![[1-SOURCES/Text/pi-2.md#^2-564]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-571
 
-"Secluded from sense pleasures, secluded from unwholesome things": therein, what are sense pleasures? Desire is a sense pleasure, lust is a sense pleasure, desire-and-lust is a sense pleasure, intention is a sense pleasure, lust is a sense pleasure, intention-and-lust is a sense pleasure — these are called "sense pleasures".
-Therein, what are unwholesome things? Sense desire, ill will, dullness, drowsiness, restlessness, remorse, doubt — these are called "unwholesome things". So he is secluded from these sense pleasures and these unwholesome things. Therefore it is said, "secluded from sense pleasures, secluded from unwholesome things". ^2-564
+"With the stilling of thinking and holding the thought". There is thinking, there is holding the thought.
+Of these, what is thinking? Whatever is reasoning, thinking …pe… right intention – this is called "thinking".
+Of these, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – this is called "holding the thought". Thus this thinking and this holding of the thought are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "with the stilling of thinking and holding the thought". ^2-572
 
-![[1-SOURCES/Text/pi-2.md#^2-565]]
+"Internal". Whatever is internal and personal. ^2-573
 
-"With thought and with examination": there is thought, there is examination.
-Therein, what is thought? The thinking, thought, intention, absorption, full absorption, application of the mind, right intention — this is called "thought".
-Therein, what is examination? The moving about, examination, following up, scrutiny, the mind's continuous connection and careful consideration — this is called examination. So he is endowed with this thought and this examination… furnished with them. Therefore it is said, "with thought and with examination". ^2-565
+"Confidence". Whatever is faith, trusting, firm trust, confidence. ^2-574
 
-![[1-SOURCES/Text/pi-2.md#^2-566]]
+"Unification of mind". Whatever is stability of mind …pe… right concentration. ^2-575
 
-"Born of seclusion": thought, examination, joy, happiness, and one-pointedness of mind — these are born in this seclusion, brought forth, produced, brought into being, made manifest. Therefore it is said, "born of seclusion". ^2-566
+"Is without thinking and without holding the thought". There is thinking, there is holding the thought.
+Of these, what is thinking? Whatever is reasoning, thinking …pe… right intention – this is called "thinking".
+Of these, what is holding the thought? Whatever is exploring, exploring onward, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – this is called "holding the thought". Thus this thinking and this holding of the thought are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "is without thinking and without holding the thought". ^2-576
 
-![[1-SOURCES/Text/pi-2.md#^2-567]]
+"Born of concentration". Confidence, and rapture and happiness – in this concentration these are born, produced, generated, fully generated, and manifest. Therefore it is said: "born of concentration". ^2-577
 
-"Joy and happiness": there is joy, there is happiness.
-Therein, what is joy? The joy, gladness, rejoicing, delight, mirth, merriment, felicity, elation, satisfaction of the mind — this is called "joy".
-Therein, what is happiness? Mental comfort, mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact — this is called "happiness". This happiness is accompanied by this joy, arisen together with it, conjoined with it, associated with it. Therefore it is said, "joy and happiness". ^2-567
+"Rapture and happiness". There is rapture, there is happiness.
+Therein, what is rapture …pe… this is called "rapture".
+Therein, what is happiness …pe… this is called "happiness". This happiness is accompanied by this rapture, arisen together with it, joined with it, and associated with it. Therefore it is said: "rapture and happiness". ^2-578
 
-![[1-SOURCES/Text/pi-2.md#^2-568]]
+"Second". It is second in the order of counting. One attains it second, and so it is second. ^2-579
 
-"First": first in numerical order. It is first because one attains it first. ^2-568
+"Jhāna". Confidence, rapture and happiness, and one-pointedness of mind. ^2-580
 
-![[1-SOURCES/Text/pi-2.md#^2-569]]
+"Enters". Whatever, for the second jhāna, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-581
 
-"Meditative absorption": thought, examination, joy, happiness, one-pointedness of mind. ^2-569
+"Dwells" …pe… therefore it is said: "dwells". ^2-582
 
-![[1-SOURCES/Text/pi-2.md#^2-570]]
+"With the fading away of rapture". Of these, what is rapture? Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – this is called "rapture". This rapture is made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "with the fading away of rapture". ^2-583
 
-"Enters": the gaining of the first meditative absorption, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-570
+"Equanimous". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – this is called "equanimity". One is provided with this equanimity …pe… and possesses it. Therefore it is said: "equanimous". ^2-584
 
-![[1-SOURCES/Text/pi-2.md#^2-571]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-585
 
-"Dwells"… therefore it is said, "dwells". ^2-571
+"Mindful and clearly aware". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness".
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". Thus one is provided with this mindfulness and this clear awareness …pe… and possesses them. Therefore it is said: "mindful and clearly aware". ^2-586
 
-![[1-SOURCES/Text/pi-2.md#^2-572]]
-
-"With the stilling of thought and examination": there is thought, there is examination.
-Therein, what is thought? The thinking, thought… right intention — this is called "thought".
-Therein, what is examination? The moving about, examination, following up, scrutiny, the mind's continuous connection and careful consideration — this is called "examination". So this thought and this examination are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "with the stilling of thought and examination". ^2-572
-
-![[1-SOURCES/Text/pi-2.md#^2-573]]
-
-"Inner": what is internal, one's own. ^2-573
-
-![[1-SOURCES/Text/pi-2.md#^2-574]]
-
-"Confidence": the confidence, trusting, reliance, full confidence. ^2-574
-
-![[1-SOURCES/Text/pi-2.md#^2-575]]
-
-"Unification of mind": the steadiness of the mind… right concentration. ^2-575
-
-![[1-SOURCES/Text/pi-2.md#^2-576]]
-
-"Without thought and without examination": there is thought, there is examination.
-Therein, what is thought? The thinking, thought… right intention — this is called "thought".
-Therein, what is examination? The moving about, following along, examination, following up, scrutiny, the mind's continuous connection and careful consideration — this is called "examination". So this thought and this examination are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "without thought and without examination". ^2-576
-
-![[1-SOURCES/Text/pi-2.md#^2-577]]
-
-"Born of concentration": confidence, joy, and happiness — these are born in this concentration, brought forth, produced, brought into being, made manifest. Therefore it is said, "born of concentration". ^2-577
-
-![[1-SOURCES/Text/pi-2.md#^2-578]]
-
-"Joy and happiness": there is joy, there is happiness.
-Therein, what is joy… this is called "joy".
-Therein, what is happiness… this is called "happiness". This happiness is accompanied by this joy, arisen together with it, conjoined with it, associated with it. Therefore it is said, "joy and happiness". ^2-578
-
-![[1-SOURCES/Text/pi-2.md#^2-579]]
-
-"Second": second in numerical order. It is second because one attains it second. ^2-579
-
-![[1-SOURCES/Text/pi-2.md#^2-580]]
-
-"Meditative absorption": confidence, joy and happiness, one-pointedness of mind. ^2-580
-
-![[1-SOURCES/Text/pi-2.md#^2-581]]
-
-"Enters": the gaining of the second meditative absorption, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-581
-
-![[1-SOURCES/Text/pi-2.md#^2-582]]
-
-"Dwells"… therefore it is said, "dwells". ^2-582
-
-![[1-SOURCES/Text/pi-2.md#^2-583]]
-
-"With the fading away of joy": therein, what is joy? The joy, gladness, rejoicing, delight, mirth, merriment, felicity, elation, satisfaction of the mind — this is called "joy". This joy is stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "with the fading away of joy". ^2-583
-
-![[1-SOURCES/Text/pi-2.md#^2-584]]
-
-"Equanimous": therein, what is equanimity? The equanimity, being equanimous, watching over with equanimity, neutrality of the mind — this is called "equanimity". He is endowed with this equanimity… furnished with it. Therefore it is said, "equanimous". ^2-584
-
-![[1-SOURCES/Text/pi-2.md#^2-585]]
-
-"Dwells"… therefore it is said, "dwells". ^2-585
-
-![[1-SOURCES/Text/pi-2.md#^2-586]]
-
-"Mindful and clearly comprehending": therein, what is mindfulness? The mindfulness, recollection… right mindfulness — this is called "mindfulness".
-Therein, what is clear comprehension? The wisdom, understanding… non-delusion, investigation of things, right view — this is called "clear comprehension". So he is endowed with this mindfulness and this clear comprehension… furnished with them. Therefore it is said, "mindful and clearly comprehending". ^2-586
-
-![[1-SOURCES/Text/pi-2.md#^2-587]]
-
-"And experiences happiness with the body": therein, what is happiness? Mental comfort, mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact — this is called "happiness".
-Therein, what is the body? The aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — this is called "the body". He experiences this happiness with this body. Therefore it is said, "and experiences happiness with the body". ^2-587
+"Experiences happiness with the body". Of these, what is happiness? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – this is called "happiness".
+Therein, what is the body? The aggregate of perception, the aggregate of formations, and the aggregate of consciousness – this is called "the body". One experiences this happiness with this body. Therefore it is said: "experiences happiness with the body". ^2-587

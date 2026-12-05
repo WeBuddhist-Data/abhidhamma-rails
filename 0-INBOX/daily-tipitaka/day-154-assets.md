@@ -7,7 +7,7 @@ verses: "850–876"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakaniddeso (Khuddaka)
 status: assets-gathered
@@ -180,166 +180,58 @@ Ekakaniddese jātigottārogyayobbanādīni nissāya ‘ahaṃ evarūpo, avasesā
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1826]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1831]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (33) Great desire ^2-17-2-8-0
+Therein, what is wanting a lot? In one who is discontented with whatever robes, alms-food, lodging, and medicine and requisites for the sick there are, or with the five strands of sensual pleasure, the wish for more; whatever wanting of this kind there is, being given to wanting, wanting a lot, lust, passion, passion of mind – this is called "wanting a lot". ^2-850
 
-![[1-SOURCES/Text/pi-2.md#^2-850]]
+Therein, what is having bad wishes? Here, someone, being without faith, wishes, "May people know me as having faith"; being immoral, wishes, "May people know me as virtuous"; being of little learning, wishes, "May people know me as learned"; being one who delights in company, wishes, "May people know me as secluded"; being lazy, wishes, "May people know me as energetic"; being forgetful, wishes, "May people know me as one of established mindfulness"; being unconcentrated, wishes, "May people know me as concentrated"; being lacking in wisdom, wishes, "May people know me as wise"; not having destroyed the taints, wishes, "May people know me as having destroyed the taints" – whatever wanting of this kind there is, being given to wanting, having bad wishes, lust, passion, passion of mind – this is called "having bad wishes". ^2-851
 
-Therein, what is great desire? The wanting of more by one discontented with whatever robes, alms-food, dwelling place, and medicinal supports for the sick he has, or with the five strands of sense pleasure; whatever desire of this kind there is, being desirous, great desire, lust, passion, passion of the mind — this is called "great desire". ^2-850
+Therein, what is affectation? Whatever is affectation, being affected, cleverness, artfulness, wiliness, guile – this is called "affectation". ^2-852
 
-##### (34) Evil desire ^2-17-2-9-0
+Therein, what is greediness for more? Whatever is greediness for more, being greedy for more, the state of being greedy for more, voracity, being voracious, the state of being voracious, fawning, the wish for fine things – this is called "greediness for more". ^2-853
 
-![[1-SOURCES/Text/pi-2.md#^2-851]]
+Therein, what is frivolity? Adorning the robes, adorning the bowl, adorning the lodging, adorning this putrid body or external requisites, beautifying them, playing with them, playing about with them, being greedy, the state of being greedy, fickleness, frivolity – this is called "frivolity". ^2-854
 
-Therein, what is evil desire? Here someone without confidence wishes, "May people know me as one with confidence"; being of bad conduct, he wishes, "May people know me as virtuous"; being of little learning, he wishes, "May people know me as learned"; delighting in company, he wishes, "May people know me as secluded"; being lazy, he wishes, "May people know me as energetic"; being forgetful, he wishes, "May people know me as one of established mindfulness"; being unconcentrated, he wishes, "May people know me as concentrated"; being without wisdom, he wishes, "May people know me as wise"; not having destroyed the mental taints, he wishes, "May people know me as one who has destroyed the mental taints" — whatever desire of this kind there is, being desirous, evil desire, lust, passion, passion of the mind — this is called "evil desire". ^2-851
+Therein, what is discordant conduct? Towards one's mother or father, or an elder or a brother, or teachers or one's preceptor, or the Buddha or disciples, or any others who are in the place of respected persons, taking the opposite side, delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called "discordant conduct". ^2-855
 
-##### (35) Affectation ^2-17-2-10-0
+Therein, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, discontent, being discontented, dissatisfaction, not delighting, being fed up, restless longing – this is called "discontent". ^2-856
 
-![[1-SOURCES/Text/pi-2.md#^2-852]]
+Therein, what is listlessness? Whatever is listlessness, being listless, a listless state of mind, laziness, being lazy, the state of being lazy – this is called "listlessness". ^2-857
 
-Therein, what is affectation? The affectation, being affected, cleverness, artfulness, studied elegance, the state of studied elegance — this is called "affectation". ^2-852
+Therein, what is stretching oneself? Whatever in the body is stretching, stretching oneself, bending forward, bending backward, bending every way, straightening up, feeling unwell – this is called "stretching oneself". ^2-858
 
-##### (36) Greediness ^2-17-2-11-0
+Therein, what is drowsiness after a meal? Whatever, in one who has eaten, is faintness after a meal, weariness after a meal, fever after a meal, heaviness of the body – this is called "drowsiness after a meal". ^2-859
 
-![[1-SOURCES/Text/pi-2.md#^2-853]]
+Therein, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called "sluggishness of mind". ^2-860
 
-Therein, what is greediness? The greediness, being greedy, the state of greediness; covetousness, being covetous, the state of covetousness; itching desire, the wish for what is nice — this is called "greediness". ^2-853
+Therein, what is trickery? In one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, whether through what is reckoned as the use of requisites, or through roundabout talk, or in deportment, setting up, posing, composing, frowning, a frowning look, trickery, being tricky, the state of being tricky – this is called "trickery". ^2-861
 
-##### (37) Frivolity ^2-17-2-12-0
+Therein, what is wheedling? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, is addressing, wheedling, talking along, talking up, talking round, pressing, fully pressing, coaxing, fully coaxing, constant pleasant talk, flattery, half-truthful talk, fondling children – this is called "wheedling". ^2-862
 
-![[1-SOURCES/Text/pi-2.md#^2-854]]
+Therein, what is hinting? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, is a sign, giving signs, a suggestion, giving suggestions, roundabout talk, indirect talk – this is called "hinting". ^2-863
 
-Therein, what is frivolity? Adorning the robes, adorning the bowl, adorning the dwelling place, adorning and beautifying this putrid body or one's outward requisites; playing, playing about, delighting, the state of delighting, fickleness, frivolity — this is called "frivolity". ^2-854
+Therein, what is running others down? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, is abusing, disparaging, blaming, deriding, ridiculing, mocking, scoffing, discrediting, defaming, carrying tales of criticism, backbiting – this is called "running others down". ^2-864
 
-##### (38) Discordant behaviour ^2-17-2-13-0
+Therein, what is seeking gain with gain? One who is bent on gain, honour, and renown, has bad wishes, and is driven by desire carries material things obtained here elsewhere, or brings here material things obtained elsewhere; whatever pursuit of material things of this kind there is, hunting, hunting about, questing, looking around, searching – this is called "seeking gain with gain". ^2-865
 
-![[1-SOURCES/Text/pi-2.md#^2-855]]
+Therein, what is the conceit "I am better"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another; whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am better'". ^2-866
 
-Therein, what is discordant behaviour? Towards mother, or father, or elder brother, or teachers, or preceptor, or the Buddha, or the disciples, or towards any others who stand in the place of respect: contrary grasping, delight in opposition, disrespect, disrespectfulness, lack of reverence, lack of deference — this is called "discordant behaviour". ^2-855
+Therein, what is the conceit "I am equal"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another; whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am equal'". ^2-867
 
-##### (39) Discontent ^2-17-2-14-0
+Therein, what is the conceit "I am inferior"? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another; whatever self-belittling conceit of this kind there is, thinking little of oneself, the state of thinking little of oneself, despising oneself, looking down on oneself, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement – this is called "the conceit 'I am inferior'". ^2-868
 
-![[1-SOURCES/Text/pi-2.md#^2-856]]
+Therein, what is the conceit "I am better" in one who is better? Here, someone who is better, because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another, regards themselves as better than others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am better' in one who is better". ^2-869
 
-Therein, what is discontent? Discontent with remote dwelling places or with any of the higher wholesome things; being discontented, dissatisfaction, not delighting, restlessness, anxiety — this is called "discontent". ^2-856
+Therein, what is the conceit "I am equal" in one who is better? Here, someone who is better, because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another, regards themselves as equal to others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am equal' in one who is better". ^2-870
 
-##### (40) Sloth ^2-17-2-15-0
+Therein, what is the conceit "I am inferior" in one who is better? Here, someone who is better, because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another, regards themselves as inferior to others; depending on that, they nurse self-belittling conceit. Whatever self-belittling conceit of this kind there is, thinking little of oneself, the state of thinking little of oneself, despising oneself, looking down on oneself, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement – this is called "the conceit 'I am inferior' in one who is better". ^2-871
 
-![[1-SOURCES/Text/pi-2.md#^2-857]]
+Therein, what is the conceit "I am better" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… or one ground or another, regards themselves as better than others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited …pe… the mind's wish to fly its banner – this is called "the conceit 'I am better' in one who is equal". ^2-872
 
-Therein, what is sloth? The sloth, being slothful, mental sluggishness; laziness, being lazy, the state of laziness — this is called "sloth". ^2-857
+Therein, what is the conceit "I am equal" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… or one ground or another, regards themselves as equal to others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am equal' in one who is equal". ^2-873
 
-##### (41) Stretching oneself ^2-17-2-16-0
+Therein, what is the conceit "I am inferior" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… or one ground or another, regards themselves as inferior to others; depending on that, they nurse self-belittling conceit. Whatever self-belittling conceit of this kind there is, thinking little of oneself, the state of thinking little of oneself, despising oneself, looking down on oneself, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement – this is called "the conceit 'I am inferior' in one who is equal". ^2-874
 
-![[1-SOURCES/Text/pi-2.md#^2-858]]
+Therein, what is the conceit "I am better" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… or one ground or another, regards themselves as better than others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am better' in one who is inferior". ^2-875
 
-Therein, what is stretching oneself? The stretching of the body, stretching out, bending forward, bending sideways, bending together, bending back, restlessness of body — this is called "stretching oneself". ^2-858
-
-##### (42) Drowsiness after meals ^2-17-2-17-0
-
-![[1-SOURCES/Text/pi-2.md#^2-859]]
-
-Therein, what is drowsiness after meals? The faintness after food of one who has eaten, the weariness after food, the burning after food, the heaviness of the body — this is called "drowsiness after meals". ^2-859
-
-##### (43) Sluggishness of mind ^2-17-2-18-0
-
-![[1-SOURCES/Text/pi-2.md#^2-860]]
-
-Therein, what is sluggishness of mind? The mind's lack of readiness, its unworkableness, its sagging, its slumping; sloth, being slothful, the mind's slothfulness; dullness, being dull, the mind's state of dullness — this is called "sluggishness of mind". ^2-860
-
-##### (44) Trickery ^2-17-2-19-0
-
-![[1-SOURCES/Text/pi-2.md#^2-861]]
-
-Therein, what is trickery? For one relying on gain, honour, and renown, of evil desires, driven by desire: the setting up, arranging, and composing of deportment, the frowning, the frowning look, by what is reckoned as the use of requisites, or by roundabout talk — the trickery, being tricky, the state of trickery — this is called "trickery". ^2-861
-
-##### (45) Wheedling talk ^2-17-2-20-0
-
-![[1-SOURCES/Text/pi-2.md#^2-862]]
-
-Therein, what is wheedling talk? For one relying on gain, honour, and renown, of evil desires, driven by desire: the addressing of others, the talking, the talking along, the talking up, the talking round, the flattering, the excessive flattering, the coaxing, the excessive coaxing, the constant pleasant talk, the fawning, the half-truthful talk, the fondling of children — this is called "wheedling talk". ^2-862
-
-##### (46) Hinting ^2-17-2-21-0
-
-![[1-SOURCES/Text/pi-2.md#^2-863]]
-
-Therein, what is hinting? For one relying on gain, honour, and renown, of evil desires, driven by desire: the sign made to others, the making of signs, the suggestion, the making of suggestions, the roundabout talk, the indirect talk — this is called "hinting". ^2-863
-
-##### (47) Belittling ^2-17-2-22-0
-
-![[1-SOURCES/Text/pi-2.md#^2-864]]
-
-Therein, what is belittling? For one relying on gain, honour, and renown, of evil desires, driven by desire: the abusing of others, the disparaging, the blaming, the deriding, the ridiculing, the mocking, the scoffing, the discrediting, the defaming, the carrying about of criticism, the backbiting — this is called "belittling". ^2-864
-
-##### (48) Chasing gain with gain ^2-17-2-23-0
-
-![[1-SOURCES/Text/pi-2.md#^2-865]]
-
-Therein, what is chasing gain with gain? One relying on gain, honour, and renown, of evil desires, driven by desire, carries goods received here to there, or brings goods received there to here; whatever seeking, seeking out, and seeking around, searching, searching out, and searching around for goods of this kind there is — this is called "chasing gain with gain". ^2-865
-
-##### (49) The conceit "I am better" ^2-17-2-24-0
-
-![[1-SOURCES/Text/pi-2.md#^2-866]]
-
-Therein, what is the conceit "I am better"? Here someone nurses conceit on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another; whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit 'I am better'". ^2-866
-
-##### (50) The conceit "I am equal" ^2-17-2-25-0
-
-![[1-SOURCES/Text/pi-2.md#^2-867]]
-
-Therein, what is the conceit "I am equal"? Here someone nurses conceit on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another; whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit 'I am equal'". ^2-867
-
-##### (51) The conceit "I am worse" ^2-17-2-26-0
-
-![[1-SOURCES/Text/pi-2.md#^2-868]]
-
-Therein, what is the conceit "I am worse"? Here someone nurses self-belittling on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another; whatever self-belittling of this kind there is, belittling oneself, the state of belittling oneself, the despising, the looking down, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement — this is called "the conceit 'I am worse'". ^2-868
-
-##### (52) The conceit of one who is better, "I am better" ^2-17-2-27-0
-
-![[1-SOURCES/Text/pi-2.md#^2-869]]
-
-Therein, what is the conceit of one who is better, "I am better"? Here someone is better on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another, and he regards himself as better than others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit of one who is better, 'I am better'". ^2-869
-
-##### (53) The conceit of one who is better, "I am equal" ^2-17-2-28-0
-
-![[1-SOURCES/Text/pi-2.md#^2-870]]
-
-Therein, what is the conceit of one who is better, "I am equal"? Here someone is better on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another, and he regards himself as equal to others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit of one who is better, 'I am equal'". ^2-870
-
-##### (54) The conceit of one who is better, "I am worse" ^2-17-2-29-0
-
-![[1-SOURCES/Text/pi-2.md#^2-871]]
-
-Therein, what is the conceit of one who is better, "I am worse"? Here someone is better on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another, and he regards himself as worse than others; relying on that, he nurses self-belittling. Whatever self-belittling of this kind there is, belittling oneself, the state of belittling oneself, the despising, the looking down, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement — this is called "the conceit of one who is better, 'I am worse'". ^2-871
-
-##### (55) The conceit of one who is equal, "I am better" ^2-17-2-30-0
-
-![[1-SOURCES/Text/pi-2.md#^2-872]]
-
-Therein, what is the conceit of one who is equal, "I am better"? Here someone is equal on account of birth, or clan, or good family… or on one ground or another, and he regards himself as better than others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving… the mind's desire for a flag — this is called "the conceit of one who is equal, 'I am better'". ^2-872
-
-##### (56) The conceit of one who is equal, "I am equal" ^2-17-2-31-0
-
-![[1-SOURCES/Text/pi-2.md#^2-873]]
-
-Therein, what is the conceit of one who is equal, "I am equal"? Here someone is equal on account of birth, or clan, or good family… or on one ground or another, and he regards himself as equal to others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit of one who is equal, 'I am equal'". ^2-873
-
-##### (57) The conceit of one who is equal, "I am worse" ^2-17-2-32-0
-
-![[1-SOURCES/Text/pi-2.md#^2-874]]
-
-Therein, what is the conceit of one who is equal, "I am worse"? Here someone is equal on account of birth, or clan, or good family… or on one ground or another, and he regards himself as worse than others; relying on that, he nurses self-belittling. Whatever self-belittling of this kind there is, belittling oneself, the state of belittling oneself, the despising, the looking down, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement — this is called "the conceit of one who is equal, 'I am worse'". ^2-874
-
-##### (58) The conceit of one who is worse, "I am better" ^2-17-2-33-0
-
-![[1-SOURCES/Text/pi-2.md#^2-875]]
-
-Therein, what is the conceit of one who is worse, "I am better"? Here someone is worse on account of birth, or clan, or good family… or on one ground or another, and he regards himself as better than others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit of one who is worse, 'I am better'". ^2-875
-
-##### (59) The conceit of one who is worse, "I am equal" ^2-17-2-34-0
-
-![[1-SOURCES/Text/pi-2.md#^2-876]]
-
-Therein, what is the conceit of one who is worse, "I am equal"? Here someone is worse on account of birth, or clan, or good family… or on one ground or another, and he regards himself as equal to others; relying on that, he nurses conceit. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit of one who is worse, 'I am equal'". ^2-876
+Therein, what is the conceit "I am equal" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… or one ground or another, regards themselves as equal to others; depending on that, they nurse conceit. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am equal' in one who is inferior". ^2-876

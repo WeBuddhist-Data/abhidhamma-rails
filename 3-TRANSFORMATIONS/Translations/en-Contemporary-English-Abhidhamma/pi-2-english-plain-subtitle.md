@@ -24,7 +24,7 @@ status: draft
 translation_of: T44X59xi9Yb2Yyw4IPmLJ
 text_id: 3FvazdST0AeiL1AvE8wXD
 edition_id: I41E17b1lMVteGaZwDWty
-toc_id: nBWvjCMpoJzbaGjnA5kg7
+toc_id: gt2X3pdMClWjK6awX8WKc
 ---
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^T-1]]
@@ -47,7 +47,7 @@ The five aggregates – the aggregate of material form, the aggregate of feeling
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-2a]]
 
-In this context, what is the aggregate of material form? Whatever material form there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-2a
+Of these, what is the aggregate of material form? Whatever material form there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-2a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-2b]]
 
@@ -55,7 +55,7 @@ far or near, all of it gathered together and summed up as one – this is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3a]]
 
-In this context, what is past material form? Whatever material form is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, ^2-3a
+Of these, what is past material form? Whatever material form is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, ^2-3a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3b]]
 
@@ -63,7 +63,7 @@ and included under the heading of the past: the four great elements, and the mat
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3c]]
 
-In this context, what is future material form? Whatever material form is not born, not come to be, not produced, not generated, not fully generated, ^2-3c
+Of these, what is future material form? Whatever material form is not born, not come to be, not produced, not generated, not fully generated, ^2-3c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3d]]
 
@@ -72,7 +72,7 @@ not manifest, not arisen, not fully arisen, not risen, not fully risen, future, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3e]]
 
 the four great elements, and the material form derived from the four great elements – this is called future material form.
-In this context, what is present material form? ^2-3e
+Of these, what is present material form? ^2-3e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-3f]]
 
@@ -84,12 +84,12 @@ the four great elements, and the material form derived from the four great eleme
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-4a]]
 
-In this context, what is internal material form? Whatever material form is internal to particular beings, personal, their own, individual, and clung to: ^2-4a
+Of these, what is internal material form? Whatever material form is internal to particular beings, personal, their own, individual, and clung to: ^2-4a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-4b]]
 
 the four great elements, and the material form derived from the four great elements – this is called internal material form.
-In this context, what is external material form? ^2-4b
+Of these, what is external material form? ^2-4b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-4c]]
 
@@ -101,20 +101,20 @@ the four great elements, and the material form derived from the four great eleme
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-5a]]
 
-In this context, what is gross material form? The eye base …pe… the tangible base – this is called gross material form. ^2-5a
+Of these, what is gross material form? The eye base …pe… the tangible base – this is called gross material form. ^2-5a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-5b]]
 
-In this context, what is subtle material form? The faculty of femininity …pe… edible food – this is called subtle material form. ^2-5b
+Of these, what is subtle material form? The faculty of femininity …pe… edible food – this is called subtle material form. ^2-5b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-6a]]
 
-In this context, what is inferior material form? Whatever material form is, for particular beings, looked down on, despised, scorned, treated with contempt, disregarded, inferior, considered inferior, agreed to be inferior, ^2-6a
+Of these, what is inferior material form? Whatever material form is, for particular beings, looked down on, despised, scorned, treated with contempt, disregarded, inferior, considered inferior, agreed to be inferior, ^2-6a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-6b]]
 
 unwanted, not liked, and displeasing: visible forms, sounds, smells, tastes, and tangibles – this is called inferior material form.
-In this context, what is superior material form? ^2-6b
+Of these, what is superior material form? ^2-6b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-6c]]
 
@@ -126,12 +126,12 @@ liked, and pleasing: visible forms, sounds, smells, tastes, and tangibles – th
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-7a]]
 
-In this context, what is material form that is far? The faculty of femininity …pe… edible food, or whatever other material form there is that is not close, not nearby, far, and not near – ^2-7a
+Of these, what is material form that is far? The faculty of femininity …pe… edible food, or whatever other material form there is that is not close, not nearby, far, and not near – ^2-7a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-7b]]
 
 this is called material form that is far.
-In this context, what is material form that is near? The eye base …pe… the tangible base, or whatever other material form there is that is close, ^2-7b
+Of these, what is material form that is near? The eye base …pe… the tangible base, or whatever other material form there is that is close, ^2-7b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-7c]]
 
@@ -141,7 +141,7 @@ nearby, not far, and near – this is called material form that is near. Or agai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-8a]]
 
-In this context, what is the aggregate of feeling? Whatever feeling there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-8a
+Of these, what is the aggregate of feeling? Whatever feeling there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-8a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-8b]]
 
@@ -149,12 +149,12 @@ far or near, all of it gathered together and summed up as one – this is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-9a]]
 
-In this context, what is past feeling? Whatever feeling is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-9a
+Of these, what is past feeling? Whatever feeling is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-9a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-9b]]
 
 pleasant feeling, painful feeling, and neither-painful-nor-pleasant feeling – this is called past feeling.
-In this context, what is future feeling? ^2-9b
+Of these, what is future feeling? ^2-9b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-9c]]
 
@@ -163,7 +163,7 @@ Whatever feeling is not born, not come to be, not produced, not generated, not f
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-9d]]
 
 pleasant feeling, painful feeling, and neither-painful-nor-pleasant feeling – this is called future feeling.
-In this context, what is present feeling? ^2-9d
+Of these, what is present feeling? ^2-9d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-9e]]
 
@@ -175,12 +175,12 @@ pleasant feeling, painful feeling, and neither-painful-nor-pleasant feeling – 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-10a]]
 
-In this context, what is internal feeling? Whatever feeling is internal to particular beings, personal, their own, individual, and clung to: ^2-10a
+Of these, what is internal feeling? Whatever feeling is internal to particular beings, personal, their own, individual, and clung to: ^2-10a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-10b]]
 
 pleasant feeling, painful feeling, and neither-painful-nor-pleasant feeling – this is called internal feeling.
-In this context, what is external feeling? ^2-10b
+Of these, what is external feeling? ^2-10b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-10c]]
 
@@ -192,7 +192,7 @@ pleasant feeling, painful feeling, and neither-painful-nor-pleasant feeling – 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-11a]]
 
-In this context, what is gross feeling, and what is subtle feeling? Unwholesome feeling is gross; wholesome and indeterminate feelings are subtle. ^2-11a
+Of these, what is gross feeling, and what is subtle feeling? Unwholesome feeling is gross; wholesome and indeterminate feelings are subtle. ^2-11a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-11b]]
 
@@ -208,7 +208,7 @@ Feeling subject to taints is gross; feeling free of taints is subtle. Or again, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-12a]]
 
-In this context, what is inferior feeling, and what is superior feeling? Unwholesome feeling is inferior; wholesome and indeterminate feelings are superior. ^2-12a
+Of these, what is inferior feeling, and what is superior feeling? Unwholesome feeling is inferior; wholesome and indeterminate feelings are superior. ^2-12a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-12b]]
 
@@ -224,7 +224,7 @@ Feeling subject to taints is inferior; feeling free of taints is superior. Or ag
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-13a]]
 
-In this context, what is feeling that is far? Unwholesome feeling is far from wholesome and indeterminate feelings; wholesome and indeterminate feelings are far from unwholesome feeling; ^2-13a
+Of these, what is feeling that is far? Unwholesome feeling is far from wholesome and indeterminate feelings; wholesome and indeterminate feelings are far from unwholesome feeling; ^2-13a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-13b]]
 
@@ -256,7 +256,7 @@ Feeling subject to taints is far from feeling free of taints; feeling free of ta
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-13i]]
 
-In this context, what is feeling that is near? Unwholesome feeling is near to unwholesome feeling; wholesome feeling is near to wholesome feeling; ^2-13i
+Of these, what is feeling that is near? Unwholesome feeling is near to unwholesome feeling; wholesome feeling is near to wholesome feeling; ^2-13i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-13j]]
 
@@ -278,7 +278,7 @@ This is called feeling that is near. Or again, feeling is to be seen as far or n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-14a]]
 
-In this context, what is the aggregate of perception? Whatever perception there is, whether past, future, or present, internal or external, gross or subtle, ^2-14a
+Of these, what is the aggregate of perception? Whatever perception there is, whether past, future, or present, internal or external, gross or subtle, ^2-14a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-14b]]
 
@@ -286,7 +286,7 @@ inferior or superior, far or near, all of it gathered together and summed up as 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15a]]
 
-In this context, what is past perception? Whatever perception is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-15a
+Of these, what is past perception? Whatever perception is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-15a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15b]]
 
@@ -295,7 +295,7 @@ perception born of eye-contact, perception born of ear-contact, perception born 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15c]]
 
 and perception born of mind-contact – this is called past perception.
-In this context, what is future perception? Whatever perception is not born, not come to be, not produced, not generated, not fully generated, ^2-15c
+Of these, what is future perception? Whatever perception is not born, not come to be, not produced, not generated, not fully generated, ^2-15c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15d]]
 
@@ -307,7 +307,7 @@ perception born of nose-contact, perception born of tongue-contact, perception b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15f]]
 
-In this context, what is present perception? Whatever perception is born, come to be, produced, generated, fully generated, manifest, arisen, fully arisen, risen, fully risen, present, and included under the heading of the present: ^2-15f
+Of these, what is present perception? Whatever perception is born, come to be, produced, generated, fully generated, manifest, arisen, fully arisen, risen, fully risen, present, and included under the heading of the present: ^2-15f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-15g]]
 
@@ -319,7 +319,7 @@ perception born of tongue-contact, perception born of body-contact, and percepti
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-16a]]
 
-In this context, what is internal perception? Whatever perception is internal to particular beings, personal, their own, individual, and clung to: ^2-16a
+Of these, what is internal perception? Whatever perception is internal to particular beings, personal, their own, individual, and clung to: ^2-16a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-16b]]
 
@@ -328,7 +328,7 @@ perception born of eye-contact, perception born of ear-contact, perception born 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-16c]]
 
 perception born of body-contact, and perception born of mind-contact – this is called internal perception.
-In this context, what is external perception? ^2-16c
+Of these, what is external perception? ^2-16c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-16d]]
 
@@ -344,7 +344,7 @@ perception born of body-contact, and perception born of mind-contact – this is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-17a]]
 
-In this context, what is gross perception, and what is subtle perception? Perception born of impact-contact is gross; perception born of naming-contact is subtle. Unwholesome perception is gross; ^2-17a
+Of these, what is gross perception, and what is subtle perception? Perception born of impact-contact is gross; perception born of naming-contact is subtle. Unwholesome perception is gross; ^2-17a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-17b]]
 
@@ -364,7 +364,7 @@ Perception subject to taints is gross; perception free of taints is subtle. Or a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-18a]]
 
-In this context, what is inferior perception, and what is superior perception? Unwholesome perception is inferior; wholesome and indeterminate perceptions are superior. Wholesome and unwholesome perceptions are inferior; indeterminate perception is superior. ^2-18a
+Of these, what is inferior perception, and what is superior perception? Unwholesome perception is inferior; wholesome and indeterminate perceptions are superior. Wholesome and unwholesome perceptions are inferior; indeterminate perception is superior. ^2-18a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-18b]]
 
@@ -380,7 +380,7 @@ the perception of one who has entered a meditative attainment is superior. Perce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-19a]]
 
-In this context, what is perception that is far? Unwholesome perception is far from wholesome and indeterminate perceptions; wholesome and indeterminate perceptions are far from unwholesome perception; ^2-19a
+Of these, what is perception that is far? Unwholesome perception is far from wholesome and indeterminate perceptions; wholesome and indeterminate perceptions are far from unwholesome perception; ^2-19a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-19b]]
 
@@ -424,7 +424,7 @@ Perception subject to taints is far from perception free of taints; perception f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-19l]]
 
-In this context, what is perception that is near? Unwholesome perception is near to unwholesome perception; wholesome perception is near to wholesome perception; ^2-19l
+Of these, what is perception that is near? Unwholesome perception is near to unwholesome perception; wholesome perception is near to wholesome perception; ^2-19l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-19m]]
 
@@ -454,7 +454,7 @@ This is called perception that is near. Or again, perception is to be seen as fa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-20a]]
 
-In this context, what is the aggregate of formations? Whatever formations there are, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-20a
+Of these, what is the aggregate of formations? Whatever formations there are, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-20a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-20b]]
 
@@ -462,7 +462,7 @@ far or near, all of them gathered together and summed up as one – this is call
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21a]]
 
-In this context, what are past formations? Whatever formations are past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-21a
+Of these, what are past formations? Whatever formations are past, ceased, gone, changed, ended, completely ended, arisen and gone, past, and included under the heading of the past: ^2-21a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21b]]
 
@@ -471,7 +471,7 @@ volition born of eye-contact, volition born of ear-contact, volition born of nos
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21c]]
 
 and volition born of mind-contact – these are called past formations.
-In this context, what are future formations? Whatever formations are not born, not come to be, not produced, not generated, ^2-21c
+Of these, what are future formations? Whatever formations are not born, not come to be, not produced, not generated, ^2-21c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21d]]
 
@@ -484,7 +484,7 @@ volition born of ear-contact, volition born of nose-contact, volition born of to
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21f]]
 
 these are called future formations.
-In this context, what are present formations? Whatever formations are born, come to be, produced, generated, fully generated, manifest, ^2-21f
+Of these, what are present formations? Whatever formations are born, come to be, produced, generated, fully generated, manifest, ^2-21f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-21g]]
 
@@ -496,7 +496,7 @@ volition born of nose-contact, volition born of tongue-contact, volition born of
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-22a]]
 
-In this context, what are internal formations? Whatever formations are internal to particular beings, personal, their own, individual, and clung to: ^2-22a
+Of these, what are internal formations? Whatever formations are internal to particular beings, personal, their own, individual, and clung to: ^2-22a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-22b]]
 
@@ -505,7 +505,7 @@ volition born of eye-contact, volition born of ear-contact, volition born of nos
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-22c]]
 
 volition born of body-contact, and volition born of mind-contact – these are called internal formations.
-In this context, what are external formations? ^2-22c
+Of these, what are external formations? ^2-22c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-22d]]
 
@@ -521,7 +521,7 @@ volition born of body-contact, and volition born of mind-contact – these are c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-23a]]
 
-In this context, what are gross formations, and what are subtle formations? Unwholesome formations are gross; wholesome and indeterminate formations are subtle. ^2-23a
+Of these, what are gross formations, and what are subtle formations? Unwholesome formations are gross; wholesome and indeterminate formations are subtle. ^2-23a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-23b]]
 
@@ -541,7 +541,7 @@ Formations subject to taints are gross; formations free of taints are subtle. Or
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-24a]]
 
-In this context, what are inferior formations, and what are superior formations? Unwholesome formations are inferior; wholesome and indeterminate formations are superior. ^2-24a
+Of these, what are inferior formations, and what are superior formations? Unwholesome formations are inferior; wholesome and indeterminate formations are superior. ^2-24a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-24b]]
 
@@ -561,7 +561,7 @@ Formations subject to taints are inferior; formations free of taints are superio
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-25a]]
 
-In this context, what are formations that are far? Unwholesome formations are far from wholesome and indeterminate formations; wholesome and indeterminate formations are far from unwholesome formations; ^2-25a
+Of these, what are formations that are far? Unwholesome formations are far from wholesome and indeterminate formations; wholesome and indeterminate formations are far from unwholesome formations; ^2-25a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-25b]]
 
@@ -606,7 +606,7 @@ Formations subject to taints are far from formations free of taints; formations 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-25l]]
 
 These are called formations that are far.
-In this context, what are formations that are near? Unwholesome formations are near to unwholesome formations; ^2-25l
+Of these, what are formations that are near? Unwholesome formations are near to unwholesome formations; ^2-25l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-25m]]
 
@@ -640,7 +640,7 @@ These are called formations that are near. Or again, formations are to be seen a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-26a]]
 
-In this context, what is the aggregate of consciousness? Whatever consciousness there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-26a
+Of these, what is the aggregate of consciousness? Whatever consciousness there is, whether past, future, or present, internal or external, gross or subtle, inferior or superior, ^2-26a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-26b]]
 
@@ -648,7 +648,7 @@ far or near, all of it gathered together and summed up as one – this is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27a]]
 
-In this context, what is past consciousness? Whatever consciousness is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, ^2-27a
+Of these, what is past consciousness? Whatever consciousness is past, ceased, gone, changed, ended, completely ended, arisen and gone, past, ^2-27a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27b]]
 
@@ -657,7 +657,7 @@ and included under the heading of the past: eye-consciousness, ear-consciousness
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27c]]
 
 this is called past consciousness.
-In this context, what is future consciousness? Whatever consciousness is not born, not come to be, not produced, not generated, ^2-27c
+Of these, what is future consciousness? Whatever consciousness is not born, not come to be, not produced, not generated, ^2-27c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27d]]
 
@@ -669,7 +669,7 @@ eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27f]]
 
-In this context, what is present consciousness? Whatever consciousness is born, come to be, produced, generated, fully generated, manifest, ^2-27f
+Of these, what is present consciousness? Whatever consciousness is born, come to be, produced, generated, fully generated, manifest, ^2-27f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-27g]]
 
@@ -681,7 +681,7 @@ eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-28a]]
 
-In this context, what is internal consciousness? Whatever consciousness is internal to particular beings, personal, their own, individual, and clung to: ^2-28a
+Of these, what is internal consciousness? Whatever consciousness is internal to particular beings, personal, their own, individual, and clung to: ^2-28a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-28b]]
 
@@ -689,7 +689,7 @@ eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-28c]]
 
-In this context, what is external consciousness? Whatever consciousness is internal to other particular beings and other persons, personal, their own, individual, and clung to: ^2-28c
+Of these, what is external consciousness? Whatever consciousness is internal to other particular beings and other persons, personal, their own, individual, and clung to: ^2-28c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-28d]]
 
@@ -697,7 +697,7 @@ eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-29a]]
 
-In this context, what is gross consciousness, and what is subtle consciousness? Unwholesome consciousness is gross; wholesome and indeterminate kinds of consciousness are subtle. ^2-29a
+Of these, what is gross consciousness, and what is subtle consciousness? Unwholesome consciousness is gross; wholesome and indeterminate kinds of consciousness are subtle. ^2-29a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-29b]]
 
@@ -717,7 +717,7 @@ Consciousness subject to taints is gross; consciousness free of taints is subtle
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-30a]]
 
-In this context, what is inferior consciousness, and what is superior consciousness? Unwholesome consciousness is inferior; wholesome and indeterminate kinds of consciousness are superior. ^2-30a
+Of these, what is inferior consciousness, and what is superior consciousness? Unwholesome consciousness is inferior; wholesome and indeterminate kinds of consciousness are superior. ^2-30a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-30b]]
 
@@ -737,7 +737,7 @@ Consciousness subject to taints is inferior; consciousness free of taints is sup
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-31a]]
 
-In this context, what is consciousness that is far? Unwholesome consciousness is far from wholesome and indeterminate kinds of consciousness; wholesome and indeterminate kinds of consciousness are far from unwholesome consciousness; ^2-31a
+Of these, what is consciousness that is far? Unwholesome consciousness is far from wholesome and indeterminate kinds of consciousness; wholesome and indeterminate kinds of consciousness are far from unwholesome consciousness; ^2-31a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-31b]]
 
@@ -781,7 +781,7 @@ Consciousness subject to taints is far from consciousness free of taints; consci
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-31l]]
 
-In this context, what is consciousness that is near? Unwholesome consciousness is near to unwholesome consciousness; ^2-31l
+Of these, what is consciousness that is near? Unwholesome consciousness is near to unwholesome consciousness; ^2-31l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-31m]]
 
@@ -822,7 +822,7 @@ The five aggregates – the aggregate of material form, the aggregate of feeling
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-33a]]
 
-In this context, what is the aggregate of material form? The aggregate of material form is classified in one way – all material form is not a root, without roots, dissociated from roots, with conditions, conditioned, material form, ^2-33a
+Of these, what is the aggregate of material form? The aggregate of material form is classified in one way – all material form is not a root, without roots, dissociated from roots, with conditions, conditioned, material form, ^2-33a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-33b]]
 
@@ -983,7 +983,7 @@ This is called the aggregate of material form. ^2-33al
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-34a]]
 
-In this context, what is the aggregate of feeling? The aggregate of feeling is classified in one way – it is associated with contact.
+Of these, what is the aggregate of feeling? The aggregate of feeling is classified in one way – it is associated with contact.
 The aggregate of feeling is classified in two ways – some is with roots, and some is without roots. ^2-34a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-34b]]
@@ -1659,7 +1659,7 @@ This is called the aggregate of feeling. ^2-61ag
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-62a]]
 
-In this context, what is the aggregate of perception? The aggregate of perception is classified in one way – it is associated with contact.
+Of these, what is the aggregate of perception? The aggregate of perception is classified in one way – it is associated with contact.
 The aggregate of perception is classified in two ways – some is with roots, and some is without roots. ^2-62a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-62b]]
@@ -2295,7 +2295,7 @@ This is called the aggregate of perception. ^2-91af
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-92a]]
 
-In this context, what is the aggregate of formations? The aggregate of formations is classified in one way – it is associated with mind.
+Of these, what is the aggregate of formations? The aggregate of formations is classified in one way – it is associated with mind.
 The aggregate of formations is classified in two ways – ^2-92a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-92b]]
@@ -3013,7 +3013,7 @@ This is called the aggregate of formations. ^2-120ai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-121a]]
 
-In this context, what is the aggregate of consciousness? The aggregate of consciousness is classified in one way – it is associated with contact.
+Of these, what is the aggregate of consciousness? The aggregate of consciousness is classified in one way – it is associated with contact.
 The aggregate of consciousness is classified in two ways – ^2-121a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-121b]]
@@ -4350,7 +4350,7 @@ the visible-form base, the sound base, the smell base, the taste base, the tangi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-156a]]
 
-In this context, what is the eye base? The eye that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the eye, ^2-156a
+Of these, what is the eye base? The eye that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the eye, ^2-156a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-156b]]
 
@@ -4366,7 +4366,7 @@ this is a field, this is a basis, this is a guide, this is a leader, this is the
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-157a]]
 
-In this context, what is the ear base? The ear that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the ear, ^2-157a
+Of these, what is the ear base? The ear that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the ear, ^2-157a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-157b]]
 
@@ -4382,7 +4382,7 @@ this is an ocean, this is purity, this is a field, this is a basis, this is the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-158a]]
 
-In this context, what is the nose base? The nose that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the nose, ^2-158a
+Of these, what is the nose base? The nose that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the nose, ^2-158a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-158b]]
 
@@ -4398,7 +4398,7 @@ this is an ocean, this is purity, this is a field, this is a basis, this is the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-159a]]
 
-In this context, what is the tongue base? The tongue that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the tongue, ^2-159a
+Of these, what is the tongue base? The tongue that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the tongue, ^2-159a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-159b]]
 
@@ -4414,7 +4414,7 @@ this is an ocean, this is purity, this is a field, this is a basis, this is the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-160a]]
 
-In this context, what is the body base? The body that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the body, ^2-160a
+Of these, what is the body base? The body that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the body, ^2-160a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-160b]]
 
@@ -4430,7 +4430,7 @@ this is an ocean, this is purity, this is a field, this is a basis, this is the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-161a]]
 
-In this context, what is the mind base? The mind base is classified in one way – it is associated with contact.
+Of these, what is the mind base? The mind base is classified in one way – it is associated with contact.
 The mind base is classified in two ways – ^2-161a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-161b]]
@@ -4499,7 +4499,7 @@ and some is associated with neither-painful-nor-pleasant feeling …pe…. Thus 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-162a]]
 
-In this context, what is the visible-form base? Visible form that is colour and appearance derived from the four great elements, visible and with impact: blue, yellow, red, white, ^2-162a
+Of these, what is the visible-form base? Visible form that is colour and appearance derived from the four great elements, visible and with impact: blue, yellow, red, white, ^2-162a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-162b]]
 
@@ -4527,7 +4527,7 @@ this is visible form, this is the visible-form base, this is the visible-form el
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-163a]]
 
-In this context, what is the sound base? Sound that is derived from the four great elements, invisible and with impact: the sound of drums, the sound of tabors, the sound of conches, ^2-163a
+Of these, what is the sound base? Sound that is derived from the four great elements, invisible and with impact: the sound of drums, the sound of tabors, the sound of conches, ^2-163a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-163b]]
 
@@ -4547,7 +4547,7 @@ this is sound, this is the sound base, this is the sound element. This is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-164a]]
 
-In this context, what is the smell base? Smell that is derived from the four great elements, invisible and with impact: the smell of roots, ^2-164a
+Of these, what is the smell base? Smell that is derived from the four great elements, invisible and with impact: the smell of roots, ^2-164a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-164b]]
 
@@ -4567,7 +4567,7 @@ this is smell, this is the smell base, this is the smell element. This is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-165a]]
 
-In this context, what is the taste base? Taste that is derived from the four great elements, invisible and with impact: the taste of roots, ^2-165a
+Of these, what is the taste base? Taste that is derived from the four great elements, invisible and with impact: the taste of roots, ^2-165a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-165b]]
 
@@ -4583,7 +4583,7 @@ this is taste, this is the taste base, this is the taste element. This is called
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-166a]]
 
-In this context, what is the tangible base? The earth element, the fire element, the air element, what is hard, soft, smooth, rough, of pleasant touch, ^2-166a
+Of these, what is the tangible base? The earth element, the fire element, the air element, what is hard, soft, smooth, rough, of pleasant touch, ^2-166a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-166b]]
 
@@ -4595,12 +4595,12 @@ this is the tangible, this is the tangible base, this is the tangible element. T
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167a]]
 
-In this context, what is the mind-object base? The aggregate of feeling, the aggregate of perception, the aggregate of formations, ^2-167a
+Of these, what is the mind-object base? The aggregate of feeling, the aggregate of perception, the aggregate of formations, ^2-167a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167b]]
 
 the material form that is invisible and without impact and is included in the mind-object base, and the unconditioned element.
-In this context, what is the aggregate of feeling? ^2-167b
+Of these, what is the aggregate of feeling? ^2-167b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167c]]
 
@@ -4613,7 +4613,7 @@ The aggregate of feeling is classified in three ways – some is wholesome, some
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167e]]
 
 thus the aggregate of feeling is classified in many ways. This is called "the aggregate of feeling".
-In this context, what is the aggregate of perception? ^2-167e
+Of these, what is the aggregate of perception? ^2-167e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167f]]
 
@@ -4626,7 +4626,7 @@ some is wholesome, some is unwholesome, and some is indeterminate …pe… thus 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167h]]
 
 This is called "the aggregate of perception".
-In this context, what is the aggregate of formations? The aggregate of formations is classified in one way – it is associated with mind. ^2-167h
+Of these, what is the aggregate of formations? The aggregate of formations is classified in one way – it is associated with mind. ^2-167h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167i]]
 
@@ -4638,12 +4638,12 @@ thus the aggregate of formations is classified in ten ways …pe… thus the agg
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167k]]
 
-In this context, what is the material form that is invisible and without impact and is included in the mind-object base? The faculty of femininity, the faculty of masculinity …pe… edible food. ^2-167k
+Of these, what is the material form that is invisible and without impact and is included in the mind-object base? The faculty of femininity, the faculty of masculinity …pe… edible food. ^2-167k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167l]]
 
 This is called the material form that "is invisible and without impact and is included in the mind-object base".
-In this context, what is the unconditioned element? ^2-167l
+Of these, what is the unconditioned element? ^2-167l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-167m]]
 
@@ -5325,7 +5325,7 @@ The six elements – the earth element, the water element, the fire element, the
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-173a]]
 
-In this context, what is the earth element? The earth element is twofold – some is internal, and some is external. In this context, what is the internal earth element? ^2-173a
+Of these, what is the earth element? The earth element is twofold – some is internal, and some is external. Of these, what is the internal earth element? ^2-173a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-173b]]
 
@@ -5342,7 +5342,7 @@ excrement, or whatever else there is that is internal and personal and is hard, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-173e]]
 
 this is called "the internal earth element".
-In this context, what is the external earth element? ^2-173e
+Of these, what is the external earth element? ^2-173e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-173f]]
 
@@ -5362,7 +5362,7 @@ The internal earth element and the external earth element, both of them gathered
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-174a]]
 
-In this context, what is the water element? The water element is twofold – some is internal, and some is external. In this context, what is the internal water element? ^2-174a
+Of these, what is the water element? The water element is twofold – some is internal, and some is external. Of these, what is the internal water element? ^2-174a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-174b]]
 
@@ -5375,7 +5375,7 @@ bile, phlegm, pus, blood, sweat, fat, tears, grease, saliva, mucus, fluid of the
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-174d]]
 
 is moisture, counts as moisture, is the binding of material form, internal and clung to – this is called "the internal water element".
-In this context, what is the external water element? ^2-174d
+Of these, what is the external water element? ^2-174d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-174e]]
 
@@ -5395,7 +5395,7 @@ The internal water element and the external water element, both of them gathered
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-175a]]
 
-In this context, what is the fire element? The fire element is twofold – some is internal, and some is external. In this context, what is the internal fire element? ^2-175a
+Of these, what is the fire element? The fire element is twofold – some is internal, and some is external. Of these, what is the internal fire element? ^2-175a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-175b]]
 
@@ -5411,7 +5411,7 @@ or whatever else there is that is internal and personal and is fire, counts as f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-175e]]
 
-In this context, what is the external fire element? Whatever is external and is fire, counts as fire, is warmth, counts as warmth, is heat, counts as heat, external and not clung to, namely – ^2-175e
+Of these, what is the external fire element? Whatever is external and is fire, counts as fire, is warmth, counts as warmth, is heat, counts as heat, external and not clung to, namely – ^2-175e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-175f]]
 
@@ -5431,7 +5431,7 @@ The internal fire element and the external fire element, both of them gathered t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-176a]]
 
-In this context, what is the air element? The air element is twofold – some is internal, and some is external. In this context, what is the internal air element? ^2-176a
+Of these, what is the air element? The air element is twofold – some is internal, and some is external. Of these, what is the internal air element? ^2-176a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-176b]]
 
@@ -5447,7 +5447,7 @@ or whatever else there is that is internal and personal and is air, counts as ai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-176e]]
 
-In this context, what is the external air element? Whatever is external and is air, counts as air, is a stiffened state of material form, external and not clung to, namely – ^2-176e
+Of these, what is the external air element? Whatever is external and is air, counts as air, is a stiffened state of material form, external and not clung to, namely – ^2-176e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-176f]]
 
@@ -5467,7 +5467,7 @@ The internal air element and the external air element, both of them gathered tog
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-177a]]
 
-In this context, what is the space element? The space element is twofold – some is internal, and some is external. In this context, what is the internal space element? ^2-177a
+Of these, what is the space element? The space element is twofold – some is internal, and some is external. Of these, what is the internal space element? ^2-177a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-177b]]
 
@@ -5488,7 +5488,7 @@ or whatever else there is that is internal and personal and is space, counts as 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-177f]]
 
 this is called "the internal space element".
-In this context, what is the external space element? Whatever is external and is space, counts as space, is void, counts as void, ^2-177f
+Of these, what is the external space element? Whatever is external and is space, counts as space, is void, counts as void, ^2-177f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-177g]]
 
@@ -5500,7 +5500,7 @@ The internal space element and the external space element, both of them gathered
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-178a]]
 
-In this context, what is the consciousness element? The eye-consciousness element, the ear-consciousness element, the nose-consciousness element, ^2-178a
+Of these, what is the consciousness element? The eye-consciousness element, the ear-consciousness element, the nose-consciousness element, ^2-178a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-178b]]
 
@@ -5513,17 +5513,17 @@ Another six elements – the pleasure element, the pain element, the joy element
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180a]]
 
-In this context, what is the pleasure element? Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience born of body-contact, comfortable and pleasant feeling born of body-contact – ^2-180a
+Of these, what is the pleasure element? Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience born of body-contact, comfortable and pleasant feeling born of body-contact – ^2-180a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180b]]
 
 this is called "the pleasure element".
-In this context, what is the pain element? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-180b
+Of these, what is the pain element? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-180b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180c]]
 
 uncomfortable and painful feeling born of body-contact – this is called "the pain element".
-In this context, what is the joy element? ^2-180c
+Of these, what is the joy element? ^2-180c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180d]]
 
@@ -5532,12 +5532,12 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180e]]
 
 this is called "the joy element".
-In this context, what is the displeasure element? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-180e
+Of these, what is the displeasure element? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-180e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180f]]
 
 uncomfortable and painful feeling born of mind-contact – this is called "the displeasure element".
-In this context, what is the equanimity element? ^2-180f
+Of these, what is the equanimity element? ^2-180f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180g]]
 
@@ -5546,7 +5546,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180h]]
 
 this is called "the equanimity element".
-In this context, what is the ignorance element? Whatever is not knowing, not seeing, no breakthrough, not understanding, not awakening, not penetrating, ^2-180h
+Of these, what is the ignorance element? Whatever is not knowing, not seeing, no breakthrough, not understanding, not awakening, not penetrating, ^2-180h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-180i]]
 
@@ -5563,7 +5563,7 @@ Another six elements – the sensual element, the element of ill will, the eleme
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182a]]
 
-In this context, what is the sensual element? Reasoning, thinking, intention, fixing, firm fixing, directing of the mind, wrong intention connected with sensual pleasures – ^2-182a
+Of these, what is the sensual element? Reasoning, thinking, intention, fixing, firm fixing, directing of the mind, wrong intention connected with sensual pleasures – ^2-182a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182b]]
 
@@ -5575,7 +5575,7 @@ material form, feeling, perception, formations, and consciousness – this is ca
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182d]]
 
-In this context, what is the element of ill will? Reasoning, thinking …pe… wrong intention connected with ill will – this is called "the element of ill will". Or, ^2-182d
+Of these, what is the element of ill will? Reasoning, thinking …pe… wrong intention connected with ill will – this is called "the element of ill will". Or, ^2-182d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182e]]
 
@@ -5588,7 +5588,7 @@ anger, being angry, the state of being angry, hatred, hating, the state of hatin
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182g]]
 
 this is called "the element of ill will".
-In this context, what is the element of cruelty? Reasoning, thinking …pe… wrong intention connected with cruelty – ^2-182g
+Of these, what is the element of cruelty? Reasoning, thinking …pe… wrong intention connected with cruelty – ^2-182g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182h]]
 
@@ -5597,7 +5597,7 @@ this is called "the element of cruelty". Here, someone harasses beings with a ha
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182i]]
 
 whatever tormenting of this kind there is, harassing, hurting, injuring, provoking, enraging, attacking others – this is called "the element of cruelty".
-In this context, what is the element of renunciation? ^2-182i
+Of these, what is the element of renunciation? ^2-182i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182j]]
 
@@ -5605,12 +5605,12 @@ Reasoning, thinking …pe… right intention connected with renunciation – thi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182k]]
 
-In this context, what is the element of non-ill-will? Reasoning, thinking …pe… right intention connected with non-ill-will – this is called "the element of non-ill-will". ^2-182k
+Of these, what is the element of non-ill-will? Reasoning, thinking …pe… right intention connected with non-ill-will – this is called "the element of non-ill-will". ^2-182k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182l]]
 
 Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – this is called "the element of non-ill-will".
-In this context, what is the element of harmlessness? ^2-182l
+Of these, what is the element of harmlessness? ^2-182l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-182m]]
 
@@ -5642,16 +5642,16 @@ the body element, the tangible element, the body-consciousness element, the mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184a]]
 
-In this context, what is the eye element? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is called "the eye element". ^2-184a
+Of these, what is the eye element? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is called "the eye element". ^2-184a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184b]]
 
-In this context, what is the visible-form element? Visible form that is colour and appearance derived from the four great elements …pe… this is the visible-form element – ^2-184b
+Of these, what is the visible-form element? Visible form that is colour and appearance derived from the four great elements …pe… this is the visible-form element – ^2-184b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184c]]
 
 this is called "the visible-form element".
-In this context, what is the eye-consciousness element? Dependent on the eye and visible forms there arises mind, ^2-184c
+Of these, what is the eye-consciousness element? Dependent on the eye and visible forms there arises mind, ^2-184c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184d]]
 
@@ -5660,17 +5660,17 @@ intellect, mental activity, heart, purity, intellect, the mind base, the faculty
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184e]]
 
 this is called "the eye-consciousness element".
-In this context, what is the ear element? The ear that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184e
+Of these, what is the ear element? The ear that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184f]]
 
 this is called "the ear element".
-In this context, what is the sound element? Sound that is derived from the four great elements, invisible and with impact …pe… ^2-184f
+Of these, what is the sound element? Sound that is derived from the four great elements, invisible and with impact …pe… ^2-184f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184g]]
 
 this is the sound element – this is called "the sound element".
-In this context, what is the ear-consciousness element? Dependent on the ear and sounds there arises mind, ^2-184g
+Of these, what is the ear-consciousness element? Dependent on the ear and sounds there arises mind, ^2-184g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184h]]
 
@@ -5679,17 +5679,17 @@ intellect, mental activity, heart, purity, intellect, the mind base, the faculty
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184i]]
 
 this is called "the ear-consciousness element".
-In this context, what is the nose element? The nose that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184i
+Of these, what is the nose element? The nose that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184j]]
 
 this is called "the nose element".
-In this context, what is the smell element? Smell that is derived from the four great elements, invisible and with impact …pe… ^2-184j
+Of these, what is the smell element? Smell that is derived from the four great elements, invisible and with impact …pe… ^2-184j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184k]]
 
 this is the smell element – this is called "the smell element".
-In this context, what is the nose-consciousness element? Dependent on the nose and smells there arises mind, ^2-184k
+Of these, what is the nose-consciousness element? Dependent on the nose and smells there arises mind, ^2-184k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184l]]
 
@@ -5698,17 +5698,17 @@ intellect, mental activity, heart, purity, intellect, the mind base, the faculty
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184m]]
 
 this is called "the nose-consciousness element".
-In this context, what is the tongue element? The tongue that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184m
+Of these, what is the tongue element? The tongue that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184n]]
 
 this is called "the tongue element".
-In this context, what is the taste element? Taste that is derived from the four great elements, invisible and with impact …pe… ^2-184n
+Of these, what is the taste element? Taste that is derived from the four great elements, invisible and with impact …pe… ^2-184n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184o]]
 
 this is the taste element – this is called "the taste element".
-In this context, what is the tongue-consciousness element? Dependent on the tongue and tastes there arises mind, ^2-184o
+Of these, what is the tongue-consciousness element? Dependent on the tongue and tastes there arises mind, ^2-184o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184p]]
 
@@ -5717,17 +5717,17 @@ intellect, mental activity, heart, purity, intellect, the mind base, the faculty
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184q]]
 
 this is called "the tongue-consciousness element".
-In this context, what is the body element? The body that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184q
+Of these, what is the body element? The body that is sensitivity derived from the four great elements …pe… this is an empty village – ^2-184q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184r]]
 
 this is called "the body element".
-In this context, what is the tangible element? The earth element …pe… this is the tangible element – ^2-184r
+Of these, what is the tangible element? The earth element …pe… this is the tangible element – ^2-184r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184s]]
 
 this is called "the tangible element".
-In this context, what is the body-consciousness element? Dependent on the body and tangibles there arises mind, ^2-184s
+Of these, what is the body-consciousness element? Dependent on the body and tangibles there arises mind, ^2-184s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184t]]
 
@@ -5736,7 +5736,7 @@ intellect, mental activity, heart, purity, intellect, the mind base, the faculty
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184u]]
 
 this is called "the body-consciousness element".
-In this context, what is the mind element? Immediately after the eye-consciousness element has arisen and ceased, there arises mind, ^2-184u
+Of these, what is the mind element? Immediately after the eye-consciousness element has arisen and ceased, there arises mind, ^2-184u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184v]]
 
@@ -5757,12 +5757,12 @@ there arises mind, intellect, mental activity, heart, purity, intellect, the min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184z]]
 
 this is called "the mind element".
-In this context, what is the mind-object element? The aggregate of feeling, the aggregate of perception, the aggregate of formations, ^2-184z
+Of these, what is the mind-object element? The aggregate of feeling, the aggregate of perception, the aggregate of formations, ^2-184z
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184aa]]
 
 the material form that is invisible and without impact and is included in the mind-object base, and the unconditioned element.
-In this context, what is the aggregate of feeling? ^2-184aa
+Of these, what is the aggregate of feeling? ^2-184aa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ab]]
 
@@ -5775,7 +5775,7 @@ some is wholesome, some is unwholesome, and some is indeterminate …pe… thus 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ad]]
 
 This is called "the aggregate of feeling".
-In this context, what is the aggregate of perception? The aggregate of perception is classified in one way – it is associated with contact. ^2-184ad
+Of these, what is the aggregate of perception? The aggregate of perception is classified in one way – it is associated with contact. ^2-184ad
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ae]]
 
@@ -5784,7 +5784,7 @@ The aggregate of perception is classified in two ways – some is with roots, an
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184af]]
 
 thus the aggregate of perception is classified in ten ways …pe… thus the aggregate of perception is classified in many ways. This is called "the aggregate of perception".
-In this context, what is the aggregate of formations? ^2-184af
+Of these, what is the aggregate of formations? ^2-184af
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ag]]
 
@@ -5797,7 +5797,7 @@ some is wholesome, some is unwholesome, and some is indeterminate …pe… thus 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ai]]
 
 this is called "the aggregate of formations".
-In this context, what is the material form that is invisible and without impact and is included in the mind-object base? ^2-184ai
+Of these, what is the material form that is invisible and without impact and is included in the mind-object base? ^2-184ai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184aj]]
 
@@ -5805,11 +5805,11 @@ The faculty of femininity …pe… edible food – this is called the material f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184ak]]
 
-In this context, what is the unconditioned element? The destruction of lust, the destruction of hatred, and the destruction of delusion – this is called "the unconditioned element". This is called "the mind-object element". ^2-184ak
+Of these, what is the unconditioned element? The destruction of lust, the destruction of hatred, and the destruction of delusion – this is called "the unconditioned element". This is called "the mind-object element". ^2-184ak
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184al]]
 
-In this context, what is the mind-consciousness element? Immediately after the eye-consciousness element has arisen and ceased, ^2-184al
+Of these, what is the mind-consciousness element? Immediately after the eye-consciousness element has arisen and ceased, ^2-184al
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-184am]]
 
@@ -6553,7 +6553,7 @@ the noble truth of the cessation of suffering, and the noble truth of the practi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-190a]]
 
-In this context, what is the noble truth of suffering? Birth is suffering, aging is suffering, death is suffering; sorrow, lamentation, pain, displeasure, and despair are suffering; ^2-190a
+Of these, what is the noble truth of suffering? Birth is suffering, aging is suffering, death is suffering; sorrow, lamentation, pain, displeasure, and despair are suffering; ^2-190a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-190b]]
 
@@ -6561,7 +6561,7 @@ association with the unloved is suffering, separation from the loved is sufferin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-191a]]
 
-In this context, what is birth? Whatever, for particular beings in a particular class of beings, is birth, being born, descent, ^2-191a
+Of these, what is birth? Whatever, for particular beings in a particular class of beings, is birth, being born, descent, ^2-191a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-191b]]
 
@@ -6569,7 +6569,7 @@ coming forth, the appearance of the aggregates, the obtaining of the sense bases
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-192a]]
 
-In this context, what is aging? Whatever, for particular beings in a particular class of beings, is aging, growing old, ^2-192a
+Of these, what is aging? Whatever, for particular beings in a particular class of beings, is aging, growing old, ^2-192a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-192b]]
 
@@ -6577,7 +6577,7 @@ broken teeth, grey hair, wrinkled skin, the dwindling of the lifespan, the over-
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-193a]]
 
-In this context, what is death? Whatever, for particular beings, is passing away from a particular class of beings, falling away, breaking up, disappearance, mortality, ^2-193a
+Of these, what is death? Whatever, for particular beings, is passing away from a particular class of beings, falling away, breaking up, disappearance, mortality, ^2-193a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-193b]]
 
@@ -6585,7 +6585,7 @@ death, completing one's time, the breaking up of the aggregates, the laying down
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-194a]]
 
-In this context, what is sorrow? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-194a
+Of these, what is sorrow? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-194a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-194b]]
 
@@ -6597,7 +6597,7 @@ sorrow, sorrowing, the state of sorrowing, inner sorrow, deep inner sorrow, burn
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-195a]]
 
-In this context, what is lamentation? In one touched by loss of relatives, touched by loss of wealth, ^2-195a
+Of these, what is lamentation? In one touched by loss of relatives, touched by loss of wealth, ^2-195a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-195b]]
 
@@ -6613,7 +6613,7 @@ speech, raving, wild talk, wailing, the act of wailing, the state of wailing –
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-196a]]
 
-In this context, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-196a
+Of these, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-196a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-196b]]
 
@@ -6621,7 +6621,7 @@ uncomfortable and painful feeling born of body-contact – this is called "pain"
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-197a]]
 
-In this context, what is displeasure? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-197a
+Of these, what is displeasure? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-197a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-197b]]
 
@@ -6629,7 +6629,7 @@ uncomfortable and painful feeling born of mind-contact – this is called "displ
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-198a]]
 
-In this context, what is despair? In one touched by loss of relatives, touched by loss of wealth, ^2-198a
+Of these, what is despair? In one touched by loss of relatives, touched by loss of wealth, ^2-198a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-198b]]
 
@@ -6641,7 +6641,7 @@ or in one touched by one painful state or another: distress, despair, the state 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-199a]]
 
-In this context, what is the suffering of association with the unloved? Here, there are visible forms, sounds, smells, tastes, and tangibles that are unwanted, not liked, and displeasing to someone, ^2-199a
+Of these, what is the suffering of association with the unloved? Here, there are visible forms, sounds, smells, tastes, and tangibles that are unwanted, not liked, and displeasing to someone, ^2-199a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-199b]]
 
@@ -6653,7 +6653,7 @@ whatever is coming together with these, meeting, joining together, mingling – 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-200a]]
 
-In this context, what is the suffering of separation from the loved? Here, there are visible forms, sounds, smells, tastes, and tangibles that are wanted, liked, and pleasing to someone, ^2-200a
+Of these, what is the suffering of separation from the loved? Here, there are visible forms, sounds, smells, tastes, and tangibles that are wanted, liked, and pleasing to someone, ^2-200a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-200b]]
 
@@ -6665,7 +6665,7 @@ whatever is not coming together with these, not meeting, not joining together, n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-201a]]
 
-In this context, what is the suffering of not obtaining what one wants? In beings subject to birth this wanting arises – ^2-201a
+Of these, what is the suffering of not obtaining what one wants? In beings subject to birth this wanting arises – ^2-201a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-201b]]
 
@@ -6690,7 +6690,7 @@ pain, displeasure, and despair would not come to us!" But this cannot be gained 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-202a]]
 
-In this context, what are the five aggregates subject to clinging that, in brief, are suffering? Namely – the aggregate of material form subject to clinging, ^2-202a
+Of these, what are the five aggregates subject to clinging that, in brief, are suffering? Namely – the aggregate of material form subject to clinging, ^2-202a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-202b]]
 
@@ -6705,7 +6705,7 @@ This is called "the noble truth of suffering". ^2-202c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-203a]]
 
-In this context, what is the noble truth of the origin of suffering? The craving that leads to renewed becoming, accompanied by lustful delight, delighting now here and now there, namely – ^2-203a
+Of these, what is the noble truth of the origin of suffering? The craving that leads to renewed becoming, accompanied by lustful delight, delighting now here and now there, namely – ^2-203a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-203b]]
 
@@ -6842,7 +6842,7 @@ This is called "the noble truth of the origin of suffering". ^2-203af
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-204a]]
 
-In this context, what is the noble truth of the cessation of suffering? The remainderless fading away and cessation of that same craving, giving it up, relinquishing it, release from it, not holding on to it. ^2-204a
+Of these, what is the noble truth of the cessation of suffering? The remainderless fading away and cessation of that same craving, giving it up, relinquishing it, release from it, not holding on to it. ^2-204a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-204b]]
 
@@ -6946,7 +6946,7 @@ This is called "the noble truth of the cessation of suffering". ^2-204x
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205a]]
 
-In this context, what is the noble truth of the practice leading to the cessation of suffering? It is just this noble eight-factored path, namely – ^2-205a
+Of these, what is the noble truth of the practice leading to the cessation of suffering? It is just this noble eight-factored path, namely – ^2-205a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205b]]
 
@@ -6954,32 +6954,32 @@ right view, right intention, right speech, right action, right livelihood, right
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205c]]
 
-In this context, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, and knowledge of the practice leading to the cessation of suffering – ^2-205c
+Of these, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, and knowledge of the practice leading to the cessation of suffering – ^2-205c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205d]]
 
 this is called "right view".
-In this context, what is right intention? The intention of renunciation, the intention of non-ill-will, and the intention of harmlessness – ^2-205d
+Of these, what is right intention? The intention of renunciation, the intention of non-ill-will, and the intention of harmlessness – ^2-205d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205e]]
 
 this is called "right intention".
-In this context, what is right speech? Abstinence from false speech, abstinence from divisive speech, ^2-205e
+Of these, what is right speech? Abstinence from false speech, abstinence from divisive speech, ^2-205e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205f]]
 
 abstinence from harsh speech, and abstinence from idle chatter – this is called "right speech".
-In this context, what is right action? ^2-205f
+Of these, what is right action? ^2-205f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205g]]
 
 Abstinence from killing living beings, abstinence from taking what is not given, and abstinence from sexual misconduct – this is called "right action".
-In this context, what is right livelihood? ^2-205g
+Of these, what is right livelihood? ^2-205g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205h]]
 
 Here, a noble disciple, having abandoned wrong livelihood, makes a living by right livelihood – this is called "right livelihood".
-In this context, what is right effort? ^2-205h
+Of these, what is right effort? ^2-205h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205i]]
 
@@ -7000,7 +7000,7 @@ They generate the wish to act, make an effort, arouse energy, exert the mind, an
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205m]]
 
 This is called "right effort".
-In this context, what is right mindfulness? ^2-205m
+Of these, what is right mindfulness? ^2-205m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205n]]
 
@@ -7013,7 +7013,7 @@ In feelings …pe… in the mind …pe… they dwell contemplating states in sta
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205p]]
 
 This is called "right mindfulness".
-In this context, what is right concentration? Here, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, ^2-205p
+Of these, what is right concentration? Here, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, ^2-205p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-205q]]
 
@@ -7046,12 +7046,12 @@ Classification by the Discourses. ^2-205v
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206a]]
 
 The four truths – suffering, the origin of suffering, the cessation of suffering, and the practice leading to the cessation of suffering.
-In this context, what is the origin of suffering? ^2-206a
+Of these, what is the origin of suffering? ^2-206a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206b]]
 
 Craving – this is called "the origin of suffering".
-In this context, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-206b
+Of these, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-206b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206c]]
 
@@ -7063,8 +7063,8 @@ states that are functional, neither wholesome nor unwholesome and not the result
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206e]]
 
-In this context, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-206e
+Of these, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
+Of these, what is the practice leading to the cessation of suffering? ^2-206e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206f]]
 
@@ -7077,7 +7077,7 @@ quite secluded from sensual pleasures …pe… enters and dwells in the first jh
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206h]]
 
 at that time there is an eight-factored path: right view …pe… right concentration.
-In this context, what is right view? Whatever is wisdom, understanding …pe… ^2-206h
+Of these, what is right view? Whatever is wisdom, understanding …pe… ^2-206h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206i]]
 
@@ -7085,16 +7085,16 @@ non-delusion, investigation of states, right view, the awakening factor of inves
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206j]]
 
-In this context, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – this is called "right intention". ^2-206j
+Of these, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – this is called "right intention". ^2-206j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206k]]
 
-In this context, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-206k
+Of these, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-206k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206l]]
 
 destroying the bridge to it, right speech, a path factor, included in the path – this is called "right speech".
-In this context, what is right action? ^2-206l
+Of these, what is right action? ^2-206l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206m]]
 
@@ -7103,7 +7103,7 @@ Whatever is avoidance of the three kinds of bodily misconduct, abstaining, refra
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206n]]
 
 right action, a path factor, included in the path – this is called "right action".
-In this context, what is right livelihood? ^2-206n
+Of these, what is right livelihood? ^2-206n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206o]]
 
@@ -7112,17 +7112,17 @@ Whatever is avoidance of wrong livelihood, abstaining, refraining, abstinence, n
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206p]]
 
 included in the path – this is called "right livelihood".
-In this context, what is right effort? Whatever is mental arousing of energy …pe… ^2-206p
+Of these, what is right effort? Whatever is mental arousing of energy …pe… ^2-206p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206q]]
 
 right effort, the awakening factor of energy, a path factor, included in the path – this is called "right effort".
-In this context, what is right mindfulness? ^2-206q
+Of these, what is right mindfulness? ^2-206q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206r]]
 
 Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness".
-In this context, what is right concentration? ^2-206r
+Of these, what is right concentration? ^2-206r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-206s]]
 
@@ -7134,8 +7134,8 @@ This is called "the practice leading to the cessation of suffering". The remaini
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-207a]]
 
-In this context, what is the origin of suffering? Craving and the remaining defilements – this is called "the origin of suffering".
-In this context, what is suffering? ^2-207a
+Of these, what is the origin of suffering? Craving and the remaining defilements – this is called "the origin of suffering".
+Of these, what is suffering? ^2-207a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-207b]]
 
@@ -7144,12 +7144,12 @@ The remaining unwholesome states; the three wholesome roots subject to taints; t
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-207c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-207c
+Of these, what is the cessation of suffering? ^2-207c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-207d]]
 
 The abandoning of craving and the remaining defilements – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-207d
+Of these, what is the practice leading to the cessation of suffering? ^2-207d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-207e]]
 
@@ -7169,16 +7169,16 @@ at that time there is an eight-factored path – right view …pe… right conce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208a]]
 
-In this context, what is the origin of suffering? Craving, the remaining defilements, and the remaining unwholesome states – this is called "the origin of suffering". ^2-208a
+Of these, what is the origin of suffering? Craving, the remaining defilements, and the remaining unwholesome states – this is called "the origin of suffering". ^2-208a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208b]]
 
-In this context, what is suffering? The three wholesome roots subject to taints; the remaining wholesome states subject to taints; those results of wholesome and unwholesome states that are subject to taints; ^2-208b
+Of these, what is suffering? The three wholesome roots subject to taints; the remaining wholesome states subject to taints; those results of wholesome and unwholesome states that are subject to taints; ^2-208b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-208c
+Of these, what is the cessation of suffering? ^2-208c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208d]]
 
@@ -7186,7 +7186,7 @@ The abandoning of craving, the remaining defilements, and the remaining unwholes
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208e]]
 
-In this context, what is the practice leading to the cessation of suffering? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-208e
+Of these, what is the practice leading to the cessation of suffering? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-208e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-208f]]
 
@@ -7202,17 +7202,17 @@ right concentration. This is called "the practice leading to the cessation of su
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209a]]
 
-In this context, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, and the three wholesome roots subject to taints – ^2-209a
+Of these, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, and the three wholesome roots subject to taints – ^2-209a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209b]]
 
 this is called "the origin of suffering".
-In this context, what is suffering? The remaining wholesome states subject to taints; those results of wholesome and unwholesome states that are subject to taints; ^2-209b
+Of these, what is suffering? The remaining wholesome states subject to taints; those results of wholesome and unwholesome states that are subject to taints; ^2-209b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-209c
+Of these, what is the cessation of suffering? ^2-209c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209d]]
 
@@ -7221,7 +7221,7 @@ The abandoning of craving, the remaining defilements, the remaining unwholesome 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209e]]
 
 this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-209e
+Of these, what is the practice leading to the cessation of suffering? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-209e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-209f]]
 
@@ -7237,17 +7237,17 @@ right concentration. This is called "the practice leading to the cessation of su
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210a]]
 
-In this context, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-210a
+Of these, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-210a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210b]]
 
 and the remaining wholesome states subject to taints – this is called "the origin of suffering".
-In this context, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-210b
+Of these, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-210b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-210c
+Of these, what is the cessation of suffering? ^2-210c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210d]]
 
@@ -7256,7 +7256,7 @@ The abandoning of craving, the remaining defilements, the remaining unwholesome 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210e]]
 
 and the remaining wholesome states subject to taints – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-210e
+Of these, what is the practice leading to the cessation of suffering? ^2-210e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-210f]]
 
@@ -7277,12 +7277,12 @@ This is called "the practice leading to the cessation of suffering". The remaini
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211a]]
 
 The four truths – suffering, the origin of suffering, the cessation of suffering, and the practice leading to the cessation of suffering.
-In this context, what is the origin of suffering? ^2-211a
+Of these, what is the origin of suffering? ^2-211a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211b]]
 
 Craving – this is called "the origin of suffering".
-In this context, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-211b
+Of these, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-211b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211c]]
 
@@ -7294,8 +7294,8 @@ states that are functional, neither wholesome nor unwholesome and not the result
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211e]]
 
-In this context, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-211e
+Of these, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
+Of these, what is the practice leading to the cessation of suffering? ^2-211e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211f]]
 
@@ -7308,7 +7308,7 @@ quite secluded from sensual pleasures …pe… enters and dwells in the first jh
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211h]]
 
 right view, right intention, right effort, right mindfulness, and right concentration.
-In this context, what is right view? ^2-211h
+Of these, what is right view? ^2-211h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211i]]
 
@@ -7317,22 +7317,22 @@ Whatever is wisdom, understanding …pe… non-delusion, investigation of states
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211j]]
 
 this is called "right view".
-In this context, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – ^2-211j
+Of these, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – ^2-211j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211k]]
 
 this is called "right intention".
-In this context, what is right effort? Whatever is mental arousing of energy …pe… ^2-211k
+Of these, what is right effort? Whatever is mental arousing of energy …pe… ^2-211k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211l]]
 
 right effort, the awakening factor of energy, a path factor, included in the path – this is called "right effort".
-In this context, what is right mindfulness? ^2-211l
+Of these, what is right mindfulness? ^2-211l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211m]]
 
 Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness".
-In this context, what is right concentration? ^2-211m
+Of these, what is right concentration? ^2-211m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-211n]]
 
@@ -7344,17 +7344,17 @@ This is called "the practice leading to the cessation of suffering". The remaini
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212a]]
 
-In this context, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-212a
+Of these, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-212a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212b]]
 
 and the remaining wholesome states subject to taints – this is called "the origin of suffering".
-In this context, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-212b
+Of these, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-212b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-212c
+Of these, what is the cessation of suffering? ^2-212c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212d]]
 
@@ -7363,7 +7363,7 @@ The abandoning of craving, the remaining defilements, the remaining unwholesome 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212e]]
 
 and the remaining wholesome states subject to taints – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-212e
+Of these, what is the practice leading to the cessation of suffering? ^2-212e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-212f]]
 
@@ -7384,12 +7384,12 @@ This is called "the practice leading to the cessation of suffering". The remaini
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-213a]]
 
 The four truths – suffering, the origin of suffering, the cessation of suffering, and the practice leading to the cessation of suffering.
-In this context, what is the origin of suffering? ^2-213a
+Of these, what is the origin of suffering? ^2-213a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-213b]]
 
 Craving – this is called "the origin of suffering".
-In this context, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-213b
+Of these, what is suffering? The remaining defilements; the remaining unwholesome states; ^2-213b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-213c]]
 
@@ -7401,8 +7401,8 @@ states that are functional, neither wholesome nor unwholesome and not the result
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-213e]]
 
-In this context, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-213e
+Of these, what is the cessation of suffering? The abandoning of craving – this is called "the cessation of suffering".
+Of these, what is the practice leading to the cessation of suffering? ^2-213e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-213f]]
 
@@ -7418,17 +7418,17 @@ at that time there is contact …pe… there is non-distraction. This is called 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214a]]
 
-In this context, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-214a
+Of these, what is the origin of suffering? Craving, the remaining defilements, the remaining unwholesome states, the three wholesome roots subject to taints, ^2-214a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214b]]
 
 and the remaining wholesome states subject to taints – this is called "the origin of suffering".
-In this context, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-214b
+Of these, what is suffering? Those results of wholesome and unwholesome states that are subject to taints; ^2-214b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214c]]
 
 states that are functional, neither wholesome nor unwholesome and not the result of action; and all material form – this is called "suffering".
-In this context, what is the cessation of suffering? ^2-214c
+Of these, what is the cessation of suffering? ^2-214c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214d]]
 
@@ -7437,7 +7437,7 @@ The abandoning of craving, the remaining defilements, the remaining unwholesome 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214e]]
 
 and the remaining wholesome states subject to taints – this is called "the cessation of suffering".
-In this context, what is the practice leading to the cessation of suffering? ^2-214e
+Of these, what is the practice leading to the cessation of suffering? ^2-214e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-214f]]
 
@@ -8128,16 +8128,16 @@ the faculty of mindfulness, the faculty of concentration, the faculty of wisdom,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220a]]
 
-In this context, what is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is called "the eye faculty". ^2-220a
+Of these, what is the eye faculty? The eye that is sensitivity derived from the four great elements …pe… this is an empty village – this is called "the eye faculty". ^2-220a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220b]]
 
-In this context, what is the ear faculty …pe… the nose faculty …pe… the tongue faculty …pe… the body faculty? The body that is sensitivity derived from the four great elements …pe… ^2-220b
+Of these, what is the ear faculty …pe… the nose faculty …pe… the tongue faculty …pe… the body faculty? The body that is sensitivity derived from the four great elements …pe… ^2-220b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220c]]
 
 this is an empty village – this is called "the body faculty".
-In this context, what is the faculty of mind? The faculty of mind is classified in one way – it is associated with contact. ^2-220c
+Of these, what is the faculty of mind? The faculty of mind is classified in one way – it is associated with contact. ^2-220c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220d]]
 
@@ -8186,7 +8186,7 @@ and some is accompanied by pain; the mind element; and the mind-consciousness el
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220n]]
 
 Thus the faculty of mind is classified in ten ways …pe… thus the faculty of mind is classified in many ways. This is called "the faculty of mind".
-In this context, what is the faculty of femininity? ^2-220n
+Of these, what is the faculty of femininity? ^2-220n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220o]]
 
@@ -8194,17 +8194,17 @@ Whatever in a woman is the feature of femininity, the sign of femininity, the co
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220p]]
 
-In this context, what is the faculty of masculinity? Whatever in a man is the feature of masculinity, the sign of masculinity, the conduct of masculinity, the manner of masculinity, masculinity, the condition of masculinity – ^2-220p
+Of these, what is the faculty of masculinity? Whatever in a man is the feature of masculinity, the sign of masculinity, the conduct of masculinity, the manner of masculinity, masculinity, the condition of masculinity – ^2-220p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220q]]
 
 this is called "the faculty of masculinity".
-In this context, what is the faculty of life? The faculty of life is classified in two ways – ^2-220q
+Of these, what is the faculty of life? The faculty of life is classified in two ways – ^2-220q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220r]]
 
 there is the material faculty of life, and there is the immaterial faculty of life.
-In this context, what is the material faculty of life? ^2-220r
+Of these, what is the material faculty of life? ^2-220r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220s]]
 
@@ -8212,12 +8212,12 @@ Whatever in those material states is lifespan, persistence, carrying on, keeping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220t]]
 
-In this context, what is the immaterial faculty of life? Whatever in those immaterial states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – ^2-220t
+Of these, what is the immaterial faculty of life? Whatever in those immaterial states is lifespan, persistence, carrying on, keeping going, moving, continuing, protection, life, the faculty of life – ^2-220t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220u]]
 
 this is called "the immaterial faculty of life". This is called "the faculty of life".
-In this context, what is the faculty of pleasure? ^2-220u
+Of these, what is the faculty of pleasure? ^2-220u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220v]]
 
@@ -8226,12 +8226,12 @@ Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220w]]
 
 this is called "the faculty of pleasure".
-In this context, what is the faculty of pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-220w
+Of these, what is the faculty of pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-220w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220x]]
 
 uncomfortable and painful feeling born of body-contact – this is called "the faculty of pain".
-In this context, what is the faculty of joy? ^2-220x
+Of these, what is the faculty of joy? ^2-220x
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220y]]
 
@@ -8240,12 +8240,12 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220z]]
 
 this is called "the faculty of joy".
-In this context, what is the faculty of displeasure? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-220z
+Of these, what is the faculty of displeasure? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, ^2-220z
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220aa]]
 
 uncomfortable and painful feeling born of mind-contact – this is called "the faculty of displeasure".
-In this context, what is the faculty of equanimity? ^2-220aa
+Of these, what is the faculty of equanimity? ^2-220aa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ab]]
 
@@ -8254,12 +8254,12 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ac]]
 
 this is called "the faculty of equanimity".
-In this context, what is the faculty of faith? Whatever is faith, trusting, firm trust, confidence, ^2-220ac
+Of these, what is the faculty of faith? Whatever is faith, trusting, firm trust, confidence, ^2-220ac
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ad]]
 
 faith, the faculty of faith, the power of faith – this is called "the faculty of faith".
-In this context, what is the faculty of energy? ^2-220ad
+Of these, what is the faculty of energy? ^2-220ad
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ae]]
 
@@ -8268,7 +8268,7 @@ Whatever is mental arousing of energy, setting out, pressing forward, striving, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220af]]
 
 grasping the burden, energy, the faculty of energy, the power of energy – this is called "the faculty of energy".
-In this context, what is the faculty of mindfulness? ^2-220af
+Of these, what is the faculty of mindfulness? ^2-220af
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ag]]
 
@@ -8277,17 +8277,17 @@ Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ah]]
 
 this is called "the faculty of mindfulness".
-In this context, what is the faculty of concentration? Whatever is stability of mind, steadiness, firmness, non-scattering, non-distraction, an unscattered mind, ^2-220ah
+Of these, what is the faculty of concentration? Whatever is stability of mind, steadiness, firmness, non-scattering, non-distraction, an unscattered mind, ^2-220ah
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ai]]
 
 calm, the faculty of concentration, the power of concentration, right concentration – this is called "the faculty of concentration".
-In this context, what is the faculty of wisdom? ^2-220ai
+Of these, what is the faculty of wisdom? ^2-220ai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220aj]]
 
 Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "the faculty of wisdom".
-In this context, what is the faculty of coming to know what is not yet known? ^2-220aj
+Of these, what is the faculty of coming to know what is not yet known? ^2-220aj
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ak]]
 
@@ -8299,7 +8299,7 @@ non-delusion, investigation of states, right view, the awakening factor of inves
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220am]]
 
-In this context, what is the faculty of final knowledge? Whatever, for the realization of those states that are known, seen, reached, discovered, and realized, is wisdom, understanding …pe… ^2-220am
+Of these, what is the faculty of final knowledge? Whatever, for the realization of those states that are known, seen, reached, discovered, and realized, is wisdom, understanding …pe… ^2-220am
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220an]]
 
@@ -8307,7 +8307,7 @@ non-delusion, investigation of states, right view, the awakening factor of inves
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ao]]
 
-In this context, what is the faculty of one who has final knowledge? Whatever, for the realization of those states that are fully known, seen, reached, discovered, and realized, ^2-220ao
+Of these, what is the faculty of one who has final knowledge? Whatever, for the realization of those states that are fully known, seen, reached, discovered, and realized, ^2-220ao
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-220ap]]
 
@@ -9071,27 +9071,27 @@ with birth as condition, aging and death, sorrow, lamentation, pain, displeasure
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226a]]
 
-In this context, what is ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, and lack of knowledge of the practice leading to the cessation of suffering – ^2-226a
+Therein, what is ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, and lack of knowledge of the practice leading to the cessation of suffering – ^2-226a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226b]]
 
 this is called "ignorance".
-In this context, what are formations that have ignorance as condition? The meritorious formation, the demeritorious formation, the unshakable formation, the bodily formation, ^2-226b
+Therein, what are formations that have ignorance as condition? The meritorious formation, the demeritorious formation, the unshakable formation, the bodily formation, ^2-226b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226c]]
 
 the verbal formation, and the mental formation.
-In this context, what is the meritorious formation? Wholesome volition of the sense sphere or of the fine-material sphere that comes from giving, from moral discipline, or from development – ^2-226c
+Of these, what is the meritorious formation? Wholesome volition of the sense sphere or of the fine-material sphere that comes from giving, from moral discipline, or from development – ^2-226c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226d]]
 
 this is called "the meritorious formation".
-In this context, what is the demeritorious formation? Unwholesome volition of the sense sphere – this is called "the demeritorious formation". ^2-226d
+Of these, what is the demeritorious formation? Unwholesome volition of the sense sphere – this is called "the demeritorious formation". ^2-226d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226e]]
 
-In this context, what is the unshakable formation? Wholesome volition of the formless sphere – this is called "the unshakable formation".
-In this context, what is the bodily formation? ^2-226e
+Of these, what is the unshakable formation? Wholesome volition of the formless sphere – this is called "the unshakable formation".
+Of these, what is the bodily formation? ^2-226e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-226f]]
 
@@ -9099,7 +9099,7 @@ Bodily volition is the bodily formation, verbal volition is the verbal formation
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-227a]]
 
-In this context, what is consciousness that has formations as condition? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-227a
+Therein, what is consciousness that has formations as condition? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-227a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-227b]]
 
@@ -9107,11 +9107,11 @@ tongue-consciousness, body-consciousness, and mind-consciousness – this is cal
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-228a]]
 
-In this context, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. In this context, what is mentality? ^2-228a
+Therein, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. Of these, what is mentality? ^2-228a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-228b]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? The four great elements, ^2-228b
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? The four great elements, ^2-228b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-228c]]
 
@@ -9119,7 +9119,7 @@ and the material form derived from the four great elements – this is called "m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-229a]]
 
-In this context, what are the six sense bases that have mentality and material form as condition? The eye base, the ear base, the nose base, ^2-229a
+Therein, what are the six sense bases that have mentality and material form as condition? The eye base, the ear base, the nose base, ^2-229a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-229b]]
 
@@ -9127,7 +9127,7 @@ the tongue base, the body base, and the mind base – these are called "the six 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-230a]]
 
-In this context, what is contact that has the six sense bases as condition? Eye-contact, ear-contact, nose-contact, ^2-230a
+Therein, what is contact that has the six sense bases as condition? Eye-contact, ear-contact, nose-contact, ^2-230a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-230b]]
 
@@ -9135,7 +9135,7 @@ tongue-contact, body-contact, and mind-contact – this is called "contact that 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-231a]]
 
-In this context, what is feeling that has contact as condition? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, ^2-231a
+Therein, what is feeling that has contact as condition? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, ^2-231a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-231b]]
 
@@ -9143,7 +9143,7 @@ feeling born of tongue-contact, feeling born of body-contact, and feeling born o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-232a]]
 
-In this context, what is craving that has feeling as condition? Craving for visible forms, craving for sounds, craving for smells, ^2-232a
+Therein, what is craving that has feeling as condition? Craving for visible forms, craving for sounds, craving for smells, ^2-232a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-232b]]
 
@@ -9151,7 +9151,7 @@ craving for tastes, craving for tangibles, and craving for mind-objects – this
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-233a]]
 
-In this context, what is clinging that has craving as condition? Clinging to sensual pleasures, clinging to views, ^2-233a
+Therein, what is clinging that has craving as condition? Clinging to sensual pleasures, clinging to views, ^2-233a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-233b]]
 
@@ -9159,16 +9159,16 @@ clinging to rules and rituals, and clinging to a doctrine of self – this is ca
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-234a]]
 
-In this context, what is becoming that has clinging as condition? Becoming is classified in two ways – there is becoming as action, and there is becoming as rebirth. ^2-234a
+Therein, what is becoming that has clinging as condition? Becoming is classified in two ways – there is becoming as action, and there is becoming as rebirth. ^2-234a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-234b]]
 
-In this context, what is becoming as action? The meritorious formation, the demeritorious formation, and the unshakable formation – this is called "becoming as action". ^2-234b
+Of these, what is becoming as action? The meritorious formation, the demeritorious formation, and the unshakable formation – this is called "becoming as action". ^2-234b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-234c]]
 
 All action leading to becoming is also becoming as action.
-In this context, what is becoming as rebirth? Sense-sphere becoming, fine-material-sphere becoming, formless-sphere becoming, ^2-234c
+Of these, what is becoming as rebirth? Sense-sphere becoming, fine-material-sphere becoming, formless-sphere becoming, ^2-234c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-234d]]
 
@@ -9180,7 +9180,7 @@ this is called "becoming as rebirth". Thus this is becoming as action, and this 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-235a]]
 
-In this context, what is birth that has becoming as condition? Whatever, for particular beings in a particular class of beings, is birth, being born, descent, coming forth, ^2-235a
+Therein, what is birth that has becoming as condition? Whatever, for particular beings in a particular class of beings, is birth, being born, descent, coming forth, ^2-235a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-235b]]
 
@@ -9188,7 +9188,7 @@ the appearance of the aggregates, the obtaining of the sense bases – this is c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-236a]]
 
-In this context, what are aging and death that have birth as condition? There is aging, and there is death. In this context, what is aging? ^2-236a
+Therein, what are aging and death that have birth as condition? There is aging, and there is death. Of these, what is aging? ^2-236a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-236b]]
 
@@ -9197,7 +9197,7 @@ Whatever, for particular beings in a particular class of beings, is aging, growi
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-236c]]
 
 this is called "aging".
-In this context, what is death? Whatever, for particular beings, is passing away from a particular class of beings, falling away, breaking up, ^2-236c
+Of these, what is death? Whatever, for particular beings, is passing away from a particular class of beings, falling away, breaking up, ^2-236c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-236d]]
 
@@ -9209,7 +9209,7 @@ this is called "death". Thus this is aging, and this is death. These are called 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-237a]]
 
-In this context, what is sorrow? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, touched by loss of moral discipline, ^2-237a
+Therein, what is sorrow? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, touched by loss of moral discipline, ^2-237a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-237b]]
 
@@ -9221,7 +9221,7 @@ sorrow, sorrowing, the state of sorrowing, inner sorrow, deep inner sorrow, burn
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-238a]]
 
-In this context, what is lamentation? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-238a
+Therein, what is lamentation? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-238a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-238b]]
 
@@ -9237,7 +9237,7 @@ speech, raving, wild talk, wailing, the act of wailing, the state of wailing –
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-239a]]
 
-In this context, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-239a
+Therein, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, ^2-239a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-239b]]
 
@@ -9245,7 +9245,7 @@ uncomfortable and painful feeling born of body-contact – this is called "pain"
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-240a]]
 
-In this context, what is displeasure? Whatever is mental discomfort, mental pain, ^2-240a
+Therein, what is displeasure? Whatever is mental discomfort, mental pain, ^2-240a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-240b]]
 
@@ -9253,7 +9253,7 @@ uncomfortable and painful experience born of mind-contact, uncomfortable and pai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-241a]]
 
-In this context, what is despair? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-241a
+Therein, what is despair? In one touched by loss of relatives, touched by loss of wealth, touched by loss through illness, ^2-241a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-241b]]
 
@@ -9584,25 +9584,25 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-249a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-249a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-249b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-249b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249c]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity, heart, purity, intellect, the mind base, the faculty of mind, ^2-249c
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity, heart, purity, intellect, the mind base, the faculty of mind, ^2-249c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249d]]
 
 consciousness, the aggregate of consciousness, the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition".
-In this context, what is mentality that has consciousness as condition? ^2-249d
+Therein, what is mentality that has consciousness as condition? ^2-249d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249e]]
 
 The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition".
-In this context, what is the sixth sense base that has mentality as condition? ^2-249e
+Therein, what is the sixth sense base that has mentality as condition? ^2-249e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249f]]
 
@@ -9611,12 +9611,12 @@ Whatever is mind, intellect, mental activity, heart, purity, intellect, the mind
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249g]]
 
 this is called "the sixth sense base that has mentality as condition".
-In this context, what is contact that has the sixth sense base as condition? ^2-249g
+Therein, what is contact that has the sixth sense base as condition? ^2-249g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249h]]
 
 Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-249h
+Therein, what is feeling that has contact as condition? ^2-249h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249i]]
 
@@ -9625,12 +9625,12 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249j]]
 
 this is called "feeling that has contact as condition".
-In this context, what is craving that has feeling as condition? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind – ^2-249j
+Therein, what is craving that has feeling as condition? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind – ^2-249j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249k]]
 
 this is called "craving that has feeling as condition".
-In this context, what is clinging that has craving as condition? ^2-249k
+Therein, what is clinging that has craving as condition? ^2-249k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249l]]
 
@@ -9643,7 +9643,7 @@ the wavering of views, the fetter of views, grasping, fixation, adherence, misap
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249n]]
 
 this is called "clinging that has craving as condition".
-In this context, what is becoming that has clinging as condition? Except for clinging: ^2-249n
+Therein, what is becoming that has clinging as condition? Except for clinging: ^2-249n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249o]]
 
@@ -9651,20 +9651,20 @@ the aggregate of feeling, the aggregate of perception, the aggregate of formatio
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249p]]
 
-In this context, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-249p
+Therein, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-249p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249q]]
 
 this is called "birth that has becoming as condition".
-In this context, what are aging and death that have birth as condition? There is aging, and there is death. ^2-249q
+Therein, what are aging and death that have birth as condition? There is aging, and there is death. ^2-249q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249r]]
 
-In this context, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called "aging". ^2-249r
+Of these, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called "aging". ^2-249r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249s]]
 
-In this context, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-249s
+Of these, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-249s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-249t]]
 
@@ -9692,28 +9692,28 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-251a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-251a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-251b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-251b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251c]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition". ^2-251c
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition". ^2-251c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251d]]
 
-In this context, what is mentality that has consciousness as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition". ^2-251d
+Therein, what is mentality that has consciousness as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition". ^2-251d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251e]]
 
-"With mentality as condition there is contact". In this context, what is mentality? Except for contact: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-251e
+"With mentality as condition there is contact". Therein, what is mentality? Except for contact: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-251e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251f]]
 
 this is called "mentality".
-In this context, what is contact that has mentality as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-251f
+Therein, what is contact that has mentality as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-251f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-251g]]
 
@@ -9733,24 +9733,24 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-253a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-253a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-253b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-253b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253c]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-253c
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-253c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253d]]
 
 this is called "consciousness that has the formation as condition".
-In this context, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-253d
+Therein, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-253d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253e]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-253e
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-253e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253f]]
 
@@ -9767,16 +9767,16 @@ Thus this is mentality, and this is material form. These are called "mentality a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253i]]
 
-There is mentality, and there is material form. In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-253i
+There is mentality, and there is material form. Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-253i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253j]]
 
-this is called "mentality". In this context, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-253j
+this is called "mentality". Of these, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-253j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253k]]
 
 Thus this is mentality, and this is material form. These are called "mentality and material form".
-In this context, what is the sixth sense base that has mentality and material form as condition? ^2-253k
+Therein, what is the sixth sense base that has mentality and material form as condition? ^2-253k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253l]]
 
@@ -9784,7 +9784,7 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253m]]
 
-In this context, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-253m
+Therein, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-253m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-253n]]
 
@@ -9804,24 +9804,24 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-255a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-255a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-255b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-255b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255c]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-255c
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-255c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255d]]
 
 this is called "consciousness that has the formation as condition".
-In this context, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-255d
+Therein, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-255d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255e]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-255e
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-255e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255f]]
 
@@ -9838,7 +9838,7 @@ These are called "mentality and material form that have consciousness as conditi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255i]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-255i
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-255i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255j]]
 
@@ -9847,12 +9847,12 @@ The four great elements, and the material form depending on which the mind-consc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255k]]
 
 These are called "mentality and material form".
-In this context, what are the six sense bases that have mentality and material form as condition? The eye base, the ear base, the nose base, the tongue base, ^2-255k
+Therein, what are the six sense bases that have mentality and material form as condition? The eye base, the ear base, the nose base, the tongue base, ^2-255k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255l]]
 
 the body base, and the mind base – these are called "the six sense bases that have mentality and material form as condition".
-In this context, what is contact that has the sixth sense base as condition? ^2-255l
+Therein, what is contact that has the sixth sense base as condition? ^2-255l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-255m]]
 
@@ -9883,16 +9883,16 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-257a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-257a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257b]]
 
-In this context, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-257b
+Therein, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-257b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257c]]
 
 this is called "the formation that has ignorance as condition and is caused by ignorance".
-In this context, what is consciousness that has the formation as condition and is caused by the formation? ^2-257c
+Therein, what is consciousness that has the formation as condition and is caused by the formation? ^2-257c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257d]]
 
@@ -9900,12 +9900,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257e]]
 
-In this context, what is mentality that has consciousness as condition and is caused by consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-257e
+Therein, what is mentality that has consciousness as condition and is caused by consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-257e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257f]]
 
 this is called "mentality that has consciousness as condition and is caused by consciousness".
-In this context, what is the sixth sense base that has mentality as condition and is caused by mentality? ^2-257f
+Therein, what is the sixth sense base that has mentality as condition and is caused by mentality? ^2-257f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257g]]
 
@@ -9913,12 +9913,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257h]]
 
-In this context, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-257h
+Therein, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-257h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257i]]
 
 this is called "contact that has the sixth sense base as condition and is caused by the sixth sense base".
-In this context, what is feeling that has contact as condition and is caused by contact? ^2-257i
+Therein, what is feeling that has contact as condition and is caused by contact? ^2-257i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257j]]
 
@@ -9927,7 +9927,7 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257k]]
 
 this is called "feeling that has contact as condition and is caused by contact".
-In this context, what is craving that has feeling as condition and is caused by feeling? ^2-257k
+Therein, what is craving that has feeling as condition and is caused by feeling? ^2-257k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257l]]
 
@@ -9935,7 +9935,7 @@ Whatever is lust, passion …pe… passion of mind – this is called "craving t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257m]]
 
-In this context, what is clinging that has craving as condition and is caused by craving? Whatever is view, holding views …pe… sectarian ground, upside-down grasping – ^2-257m
+Therein, what is clinging that has craving as condition and is caused by craving? Whatever is view, holding views …pe… sectarian ground, upside-down grasping – ^2-257m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-257n]]
 
@@ -9959,16 +9959,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-259a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-259a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259b]]
 
-In this context, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-259b
+Therein, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-259b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259c]]
 
 this is called "the formation that has ignorance as condition and is caused by ignorance".
-In this context, what is consciousness that has the formation as condition and is caused by the formation? ^2-259c
+Therein, what is consciousness that has the formation as condition and is caused by the formation? ^2-259c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259d]]
 
@@ -9976,12 +9976,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259e]]
 
-In this context, what is mentality that has consciousness as condition and is caused by consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-259e
+Therein, what is mentality that has consciousness as condition and is caused by consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-259e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259f]]
 
 this is called "mentality that has consciousness as condition and is caused by consciousness".
-"With mentality as condition there is contact caused by mentality". In this context, what is mentality? ^2-259f
+"With mentality as condition there is contact caused by mentality". Of these, what is mentality? ^2-259f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259g]]
 
@@ -9989,7 +9989,7 @@ Except for contact: the aggregate of feeling, the aggregate of perception, the a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259h]]
 
-In this context, what is contact that has mentality as condition and is caused by mentality? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-259h
+Therein, what is contact that has mentality as condition and is caused by mentality? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-259h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-259i]]
 
@@ -10017,16 +10017,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-261a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-261a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261b]]
 
-In this context, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-261b
+Therein, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-261b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261c]]
 
 this is called "the formation that has ignorance as condition and is caused by ignorance".
-In this context, what is consciousness that has the formation as condition and is caused by the formation? ^2-261c
+Therein, what is consciousness that has the formation as condition and is caused by the formation? ^2-261c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261d]]
 
@@ -10034,11 +10034,11 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261e]]
 
-In this context, what are mentality and material form that have consciousness as condition and are caused by consciousness? There is mentality, and there is material form. In this context, what is mentality? ^2-261e
+Therein, what are mentality and material form that have consciousness as condition and are caused by consciousness? There is mentality, and there is material form. Of these, what is mentality? ^2-261e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261f]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-261f
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-261f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261g]]
 
@@ -10055,7 +10055,7 @@ These are called "mentality and material form that have consciousness as conditi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261j]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-261j
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-261j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261k]]
 
@@ -10063,12 +10063,12 @@ The material form depending on which the mind-consciousness element occurs – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261l]]
 
-In this context, what is the sixth sense base that has mentality and material form as condition and is caused by mentality and material form? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-261l
+Therein, what is the sixth sense base that has mentality and material form as condition and is caused by mentality and material form? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-261l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261m]]
 
 this is called "the sixth sense base that has mentality and material form as condition and is caused by mentality and material form".
-In this context, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? ^2-261m
+Therein, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? ^2-261m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-261n]]
 
@@ -10096,16 +10096,16 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-263a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-263a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263b]]
 
-In this context, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-263b
+Therein, what is the formation that has ignorance as condition and is caused by ignorance? Whatever is volition, willing, the state of having willed – ^2-263b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263c]]
 
 this is called "the formation that has ignorance as condition and is caused by ignorance".
-In this context, what is consciousness that has the formation as condition and is caused by the formation? ^2-263c
+Therein, what is consciousness that has the formation as condition and is caused by the formation? ^2-263c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263d]]
 
@@ -10113,11 +10113,11 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263e]]
 
-In this context, what are mentality and material form that have consciousness as condition and are caused by consciousness? There is mentality, and there is material form. In this context, what is mentality? ^2-263e
+Therein, what are mentality and material form that have consciousness as condition and are caused by consciousness? There is mentality, and there is material form. Of these, what is mentality? ^2-263e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263f]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-263f
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-263f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263g]]
 
@@ -10134,7 +10134,7 @@ These are called "mentality and material form that have consciousness as conditi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263j]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-263j
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-263j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263k]]
 
@@ -10143,7 +10143,7 @@ The four great elements, and the material form depending on which the mind-consc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263l]]
 
 These are called "mentality and material form".
-In this context, what are the six sense bases that have mentality and material form as condition and are caused by mentality and material form? The eye base, the ear base, the nose base, ^2-263l
+Therein, what are the six sense bases that have mentality and material form as condition and are caused by mentality and material form? The eye base, the ear base, the nose base, ^2-263l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263m]]
 
@@ -10151,12 +10151,12 @@ the tongue base, the body base, and the mind base – these are called "the six 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263n]]
 
-In this context, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-263n
+Therein, what is contact that has the sixth sense base as condition and is caused by the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-263n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263o]]
 
 this is called "contact that has the sixth sense base as condition and is caused by the sixth sense base".
-In this context, what is feeling that has contact as condition and is caused by contact? ^2-263o
+Therein, what is feeling that has contact as condition and is caused by contact? ^2-263o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263p]]
 
@@ -10165,12 +10165,12 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263q]]
 
 this is called "feeling that has contact as condition and is caused by contact".
-In this context, what is craving that has feeling as condition and is caused by feeling? Whatever is lust, passion …pe… passion of mind – ^2-263q
+Therein, what is craving that has feeling as condition and is caused by feeling? Whatever is lust, passion …pe… passion of mind – ^2-263q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263r]]
 
 this is called "craving that has feeling as condition and is caused by feeling".
-In this context, what is clinging that has craving as condition and is caused by craving? ^2-263r
+Therein, what is clinging that has craving as condition and is caused by craving? ^2-263r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-263s]]
 
@@ -10205,16 +10205,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265f]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-265f
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-265f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265g]]
 
-In this context, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-265g
+Therein, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-265g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265h]]
 
 this is called "the formation that has ignorance as condition and is associated with ignorance".
-In this context, what is consciousness that has the formation as condition and is associated with the formation? ^2-265h
+Therein, what is consciousness that has the formation as condition and is associated with the formation? ^2-265h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265i]]
 
@@ -10222,12 +10222,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265j]]
 
-In this context, what is mentality that has consciousness as condition and is associated with consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-265j
+Therein, what is mentality that has consciousness as condition and is associated with consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-265j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265k]]
 
 this is called "mentality that has consciousness as condition and is associated with consciousness".
-In this context, what is the sixth sense base that has mentality as condition and is associated with mentality? ^2-265k
+Therein, what is the sixth sense base that has mentality as condition and is associated with mentality? ^2-265k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265l]]
 
@@ -10235,12 +10235,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265m]]
 
-In this context, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-265m
+Therein, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-265m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265n]]
 
 this is called "contact that has the sixth sense base as condition and is associated with the sixth sense base".
-In this context, what is feeling that has contact as condition and is associated with contact? ^2-265n
+Therein, what is feeling that has contact as condition and is associated with contact? ^2-265n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265o]]
 
@@ -10249,7 +10249,7 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265p]]
 
 this is called "feeling that has contact as condition and is associated with contact".
-In this context, what is craving that has feeling as condition and is associated with feeling? ^2-265p
+Therein, what is craving that has feeling as condition and is associated with feeling? ^2-265p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265q]]
 
@@ -10257,7 +10257,7 @@ Whatever is lust, passion …pe… passion of mind – this is called "craving t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265r]]
 
-In this context, what is clinging that has craving as condition and is associated with craving? Whatever is view, holding views …pe… sectarian ground, upside-down grasping – ^2-265r
+Therein, what is clinging that has craving as condition and is associated with craving? Whatever is view, holding views …pe… sectarian ground, upside-down grasping – ^2-265r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-265s]]
 
@@ -10281,16 +10281,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-267a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-267a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267b]]
 
-In this context, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-267b
+Therein, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-267b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267c]]
 
 this is called "the formation that has ignorance as condition and is associated with ignorance".
-In this context, what is consciousness that has the formation as condition and is associated with the formation? ^2-267c
+Therein, what is consciousness that has the formation as condition and is associated with the formation? ^2-267c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267d]]
 
@@ -10298,12 +10298,12 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267e]]
 
-In this context, what is mentality that has consciousness as condition and is associated with consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-267e
+Therein, what is mentality that has consciousness as condition and is associated with consciousness? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-267e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267f]]
 
 this is called "mentality that has consciousness as condition and is associated with consciousness".
-"With mentality as condition there is contact associated with mentality". In this context, what is mentality? ^2-267f
+"With mentality as condition there is contact associated with mentality". Of these, what is mentality? ^2-267f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267g]]
 
@@ -10311,7 +10311,7 @@ Except for contact: the aggregate of feeling, the aggregate of perception, the a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267h]]
 
-In this context, what is contact that has mentality as condition and is associated with mentality? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-267h
+Therein, what is contact that has mentality as condition and is associated with mentality? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-267h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-267i]]
 
@@ -10339,16 +10339,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-269a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-269a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269b]]
 
-In this context, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-269b
+Therein, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-269b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269c]]
 
 this is called "the formation that has ignorance as condition and is associated with ignorance".
-In this context, what is consciousness that has the formation as condition and is associated with the formation? ^2-269c
+Therein, what is consciousness that has the formation as condition and is associated with the formation? ^2-269c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269d]]
 
@@ -10356,11 +10356,11 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269e]]
 
-In this context, what are mentality and material form that have consciousness as condition, of which mentality is associated with consciousness? There is mentality, and there is material form. In this context, what is mentality? ^2-269e
+Therein, what are mentality and material form that have consciousness as condition, of which mentality is associated with consciousness? There is mentality, and there is material form. Of these, what is mentality? ^2-269e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269f]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-269f
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-269f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269g]]
 
@@ -10376,11 +10376,11 @@ Thus this is mentality, and this is material form. These are called "mentality a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269j]]
 
-"With mentality and material form as condition there is the sixth sense base associated with mentality". There is mentality, and there is material form. In this context, what is mentality? ^2-269j
+"With mentality and material form as condition there is the sixth sense base associated with mentality". There is mentality, and there is material form. Of these, what is mentality? ^2-269j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269k]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-269k
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-269k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269l]]
 
@@ -10388,12 +10388,12 @@ The material form depending on which the mind-consciousness element occurs – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269m]]
 
-In this context, what is the sixth sense base that has mentality and material form as condition and is associated with mentality? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-269m
+Therein, what is the sixth sense base that has mentality and material form as condition and is associated with mentality? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-269m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269n]]
 
 this is called "the sixth sense base that has mentality and material form as condition and is associated with mentality".
-In this context, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? ^2-269n
+Therein, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? ^2-269n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-269o]]
 
@@ -10425,16 +10425,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-271a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-271a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271b]]
 
-In this context, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-271b
+Therein, what is the formation that has ignorance as condition and is associated with ignorance? Whatever is volition, willing, the state of having willed – ^2-271b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271c]]
 
 this is called "the formation that has ignorance as condition and is associated with ignorance".
-In this context, what is consciousness that has the formation as condition and is associated with the formation? ^2-271c
+Therein, what is consciousness that has the formation as condition and is associated with the formation? ^2-271c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271d]]
 
@@ -10442,11 +10442,11 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271e]]
 
-In this context, what are mentality and material form that have consciousness as condition, of which mentality is associated with consciousness? There is mentality, and there is material form. In this context, what is mentality? ^2-271e
+Therein, what are mentality and material form that have consciousness as condition, of which mentality is associated with consciousness? There is mentality, and there is material form. Of these, what is mentality? ^2-271e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271f]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-271f
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-271f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271g]]
 
@@ -10462,11 +10462,11 @@ Thus this is mentality, and this is material form. These are called "mentality a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271j]]
 
-"With mentality and material form as condition there are the six sense bases, of which the sixth sense base is associated with mentality". There is mentality, and there is material form. In this context, what is mentality? ^2-271j
+"With mentality and material form as condition there are the six sense bases, of which the sixth sense base is associated with mentality". There is mentality, and there is material form. Of these, what is mentality? ^2-271j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271k]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-271k
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-271k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271l]]
 
@@ -10475,7 +10475,7 @@ The four great elements, and the material form depending on which the mind-consc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271m]]
 
 These are called "mentality and material form".
-In this context, what are the six sense bases that have mentality and material form as condition, of which the sixth sense base is associated with mentality? The eye base, the ear base, ^2-271m
+Therein, what are the six sense bases that have mentality and material form as condition, of which the sixth sense base is associated with mentality? The eye base, the ear base, ^2-271m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271n]]
 
@@ -10483,7 +10483,7 @@ the nose base, the tongue base, the body base, and the mind base – these are c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271o]]
 
-In this context, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-271o
+Therein, what is contact that has the sixth sense base as condition and is associated with the sixth sense base? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-271o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-271p]]
 
@@ -10518,40 +10518,40 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-273a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-273a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-273b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-273b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273c]]
 
-In this context, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-273c
+Therein, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-273c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273d]]
 
 this is called "ignorance that also has the formation as condition".
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… ^2-273d
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… ^2-273d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273e]]
 
 the corresponding mind-consciousness element – this is called consciousness that has the formation as condition.
-In this context, what is the formation that also has consciousness as condition? ^2-273e
+Therein, what is the formation that also has consciousness as condition? ^2-273e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273f]]
 
 Whatever is volition, willing, the state of having willed – this is called "the formation that also has consciousness as condition".
-In this context, what is mentality that has consciousness as condition? ^2-273f
+Therein, what is mentality that has consciousness as condition? ^2-273f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273g]]
 
 The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition".
-In this context, what is consciousness that also has mentality as condition? ^2-273g
+Therein, what is consciousness that also has mentality as condition? ^2-273g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273h]]
 
 Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that also has mentality as condition".
-In this context, what is the sixth sense base that has mentality as condition? ^2-273h
+Therein, what is the sixth sense base that has mentality as condition? ^2-273h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273i]]
 
@@ -10559,22 +10559,22 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273j]]
 
-In this context, what is mentality that also has the sixth sense base as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-273j
+Therein, what is mentality that also has the sixth sense base as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-273j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273k]]
 
 this is called "mentality that also has the sixth sense base as condition".
-In this context, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-273k
+Therein, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-273k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273l]]
 
 this is called "contact that has the sixth sense base as condition".
-In this context, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… ^2-273l
+Therein, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… ^2-273l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273m]]
 
 the corresponding mind-consciousness element – this is called "the sixth sense base that also has contact as condition".
-In this context, what is feeling that has contact as condition? ^2-273m
+Therein, what is feeling that has contact as condition? ^2-273m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273n]]
 
@@ -10583,17 +10583,17 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273o]]
 
 this is called "feeling that has contact as condition".
-In this context, what is contact that also has feeling as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-273o
+Therein, what is contact that also has feeling as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – ^2-273o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273p]]
 
 this is called "contact that also has feeling as condition".
-In this context, what is craving that has feeling as condition? Whatever is lust, passion …pe… ^2-273p
+Therein, what is craving that has feeling as condition? Whatever is lust, passion …pe… ^2-273p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273q]]
 
 passion of mind – this is called "craving that has feeling as condition".
-In this context, what is feeling that also has craving as condition? ^2-273q
+Therein, what is feeling that also has craving as condition? ^2-273q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273r]]
 
@@ -10602,17 +10602,17 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273s]]
 
 this is called "feeling that also has craving as condition".
-In this context, what is clinging that has craving as condition? Whatever is view, holding views …pe… ^2-273s
+Therein, what is clinging that has craving as condition? Whatever is view, holding views …pe… ^2-273s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273t]]
 
 sectarian ground, upside-down grasping – this is called "clinging that has craving as condition".
-In this context, what is craving that also has clinging as condition? ^2-273t
+Therein, what is craving that also has clinging as condition? ^2-273t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273u]]
 
 Whatever is lust …pe… passion of mind – this is called "craving that also has clinging as condition".
-In this context, what is becoming that has clinging as condition? ^2-273u
+Therein, what is becoming that has clinging as condition? ^2-273u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273v]]
 
@@ -10620,20 +10620,20 @@ Except for clinging: the aggregate of feeling, the aggregate of perception, the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273w]]
 
-In this context, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-273w
+Therein, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-273w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273x]]
 
 this is called "birth that has becoming as condition".
-In this context, what are aging and death that have birth as condition? There is aging, and there is death. ^2-273x
+Therein, what are aging and death that have birth as condition? There is aging, and there is death. ^2-273x
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273y]]
 
-In this context, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called "aging". ^2-273y
+Of these, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called "aging". ^2-273y
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273z]]
 
-In this context, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-273z
+Of these, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-273z
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-273aa]]
 
@@ -10665,40 +10665,40 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-275a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-275a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-275b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-275b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275c]]
 
-In this context, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-275c
+Therein, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-275c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275d]]
 
 this is called "ignorance that also has the formation as condition".
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… ^2-275d
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… ^2-275d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275e]]
 
 the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition".
-In this context, what is the formation that also has consciousness as condition? ^2-275e
+Therein, what is the formation that also has consciousness as condition? ^2-275e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275f]]
 
 Whatever is volition, willing, the state of having willed – this is called "the formation that also has consciousness as condition".
-In this context, what is mentality that has consciousness as condition? ^2-275f
+Therein, what is mentality that has consciousness as condition? ^2-275f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275g]]
 
 The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition".
-In this context, what is consciousness that also has mentality as condition? ^2-275g
+Therein, what is consciousness that also has mentality as condition? ^2-275g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275h]]
 
 Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that also has mentality as condition".
-"With mentality as condition there is contact". In this context, what is mentality? ^2-275h
+"With mentality as condition there is contact". Of these, what is mentality? ^2-275h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275i]]
 
@@ -10706,11 +10706,11 @@ Except for contact: the aggregate of feeling, the aggregate of perception, the a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275j]]
 
-In this context, what is contact that has mentality as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has mentality as condition". ^2-275j
+Therein, what is contact that has mentality as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has mentality as condition". ^2-275j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275k]]
 
-In this context, what is mentality that also has contact as condition? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-275k
+Therein, what is mentality that also has contact as condition? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-275k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-275l]]
 
@@ -10738,34 +10738,34 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-277a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-277a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-277b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-277b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277c]]
 
-In this context, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-277c
+Therein, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-277c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277d]]
 
 this is called "ignorance that also has the formation as condition".
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277d
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277e]]
 
 this is called "consciousness that has the formation as condition".
-In this context, what is the formation that also has consciousness as condition? Whatever is volition, willing, the state of having willed – ^2-277e
+Therein, what is the formation that also has consciousness as condition? Whatever is volition, willing, the state of having willed – ^2-277e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277f]]
 
 this is called "the formation that also has consciousness as condition".
-In this context, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-277f
+Therein, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-277f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277g]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-277g
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-277g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277h]]
 
@@ -10782,16 +10782,16 @@ Thus this is mentality, and this is material form. These are called "mentality a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277k]]
 
-There is mentality, and there is material form. In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". ^2-277k
+There is mentality, and there is material form. Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". ^2-277k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277l]]
 
-In this context, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". Thus this is mentality, and this is material form. ^2-277l
+Of these, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". Thus this is mentality, and this is material form. ^2-277l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277m]]
 
 These are called "mentality and material form".
-In this context, what is consciousness that also has mentality and material form as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277m
+Therein, what is consciousness that also has mentality and material form as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277n]]
 
@@ -10800,7 +10800,7 @@ this is called "consciousness that also has mentality and material form as condi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277o]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-277o
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-277o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277p]]
 
@@ -10808,16 +10808,16 @@ The material form depending on which the mind-consciousness element occurs – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277q]]
 
-In this context, what is the sixth sense base that has mentality and material form as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277q
+Therein, what is the sixth sense base that has mentality and material form as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277r]]
 
 this is called "the sixth sense base that has mentality and material form as condition".
-In this context, what are mentality and material form that also have the sixth sense base as condition? There is mentality, and there is material form. ^2-277r
+Therein, what are mentality and material form that also have the sixth sense base as condition? There is mentality, and there is material form. ^2-277r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277s]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-277s
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-277s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277t]]
 
@@ -10830,7 +10830,7 @@ the growth of the body base, or whatever other material form there is that is bo
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277v]]
 
 Thus this is mentality, and this is material form. These are called "mentality and material form that also have the sixth sense base as condition".
-In this context, what is contact that has the sixth sense base as condition? ^2-277v
+Therein, what is contact that has the sixth sense base as condition? ^2-277v
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277w]]
 
@@ -10838,7 +10838,7 @@ Whatever is contact, touching, coming into contact, the state of having come int
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277x]]
 
-In this context, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277x
+Therein, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-277x
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-277y]]
 
@@ -10866,34 +10866,34 @@ with clinging as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-279a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-279a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-279b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition". ^2-279b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279c]]
 
-In this context, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-279c
+Therein, what is ignorance that also has the formation as condition? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-279c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279d]]
 
 this is called "ignorance that also has the formation as condition".
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-279d
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-279d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279e]]
 
 this is called "consciousness that has the formation as condition".
-In this context, what is the formation that also has consciousness as condition? Whatever is volition, willing, the state of having willed – ^2-279e
+Therein, what is the formation that also has consciousness as condition? Whatever is volition, willing, the state of having willed – ^2-279e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279f]]
 
 this is called "the formation that also has consciousness as condition".
-In this context, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-279f
+Therein, what are mentality and material form that have consciousness as condition? There is mentality, and there is material form. ^2-279f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279g]]
 
-In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called mentality. In this context, what is material form? ^2-279g
+Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called mentality. Of these, what is material form? ^2-279g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279h]]
 
@@ -10910,16 +10910,16 @@ Thus this is mentality, and this is material form. These are called "mentality a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279k]]
 
-There is mentality, and there is material form. In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-279k
+There is mentality, and there is material form. Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – ^2-279k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279l]]
 
-this is called "mentality". In this context, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-279l
+this is called "mentality". Of these, what is material form? The material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-279l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279m]]
 
 Thus this is mentality, and this is material form. These are called "mentality and material form".
-In this context, what is consciousness that also has mentality and material form as condition? ^2-279m
+Therein, what is consciousness that also has mentality and material form as condition? ^2-279m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279n]]
 
@@ -10928,16 +10928,16 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279o]]
 
-There is mentality, and there is material form. In this context, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". ^2-279o
+There is mentality, and there is material form. Of these, what is mentality? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". ^2-279o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279p]]
 
-In this context, what is material form? The four great elements, and the material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-279p
+Of these, what is material form? The four great elements, and the material form depending on which the mind-consciousness element occurs – this is called "material form". ^2-279p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279q]]
 
 Thus this is mentality, and this is material form. These are called "mentality and material form".
-In this context, what are the six sense bases that have mentality and material form as condition? ^2-279q
+Therein, what are the six sense bases that have mentality and material form as condition? ^2-279q
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279r]]
 
@@ -10945,11 +10945,11 @@ The eye base, the ear base, the nose base, the tongue base, the body base, and t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279s]]
 
-In this context, what are mentality and material form that also have the sixth sense base as condition? There is mentality, and there is material form. In this context, what is mentality? ^2-279s
+Therein, what are mentality and material form that also have the sixth sense base as condition? There is mentality, and there is material form. Of these, what is mentality? ^2-279s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279t]]
 
-The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". In this context, what is material form? ^2-279t
+The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality". Of these, what is material form? ^2-279t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279u]]
 
@@ -10962,7 +10962,7 @@ the growth of the body base, or whatever other material form there is that is bo
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279w]]
 
 Thus this is mentality, and this is material form. These are called "mentality and material form that also have the sixth sense base as condition".
-In this context, what is contact that has the sixth sense base as condition? ^2-279w
+Therein, what is contact that has the sixth sense base as condition? ^2-279w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279x]]
 
@@ -10970,12 +10970,12 @@ Whatever is contact, touching, coming into contact, the state of having come int
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279y]]
 
-In this context, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-279y
+Therein, what is the sixth sense base that also has contact as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-279y
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279z]]
 
 this is called "the sixth sense base that also has contact as condition".
-In this context, what is feeling that has contact as condition? ^2-279z
+Therein, what is feeling that has contact as condition? ^2-279z
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-279aa]]
 
@@ -11014,19 +11014,19 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-281a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-281a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance". ^2-281a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-281b]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called the formation that has ignorance as condition …pe…. ^2-281b
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called the formation that has ignorance as condition …pe…. ^2-281b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-281c]]
 
-In this context, what is decision that has craving as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has craving as condition". ^2-281c
+Therein, what is decision that has craving as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has craving as condition". ^2-281c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-281d]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-281d
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-281d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-281e]]
 
@@ -11054,8 +11054,8 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-283a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called ignorance …pe….
-In this context, what is feeling that has contact as condition? ^2-283a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called ignorance …pe….
+Therein, what is feeling that has contact as condition? ^2-283a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-283b]]
 
@@ -11091,7 +11091,7 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-285]]
 
-In this context, what is ignorance …pe… therefore it is said: "Such is the origin of this whole mass of suffering." ^2-285
+Therein, what is ignorance …pe… therefore it is said: "Such is the origin of this whole mass of suffering." ^2-285
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-286a]]
 
@@ -11119,12 +11119,12 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-287a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-287a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287b]]
 
 this is called "ignorance" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-287b
+Therein, what is feeling that has contact as condition? ^2-287b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287c]]
 
@@ -11133,12 +11133,12 @@ Whatever is mental discomfort, mental pain, uncomfortable and painful experience
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287d]]
 
 this is called "feeling that has contact as condition".
-In this context, what is aversion that has feeling as condition? Whatever is annoyance of mind …pe… ^2-287d
+Therein, what is aversion that has feeling as condition? Whatever is annoyance of mind …pe… ^2-287d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287e]]
 
 fierceness, abusiveness, discontent of mind – this is called "aversion that has feeling as condition".
-In this context, what is decision that has aversion as condition? ^2-287e
+Therein, what is decision that has aversion as condition? ^2-287e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287f]]
 
@@ -11146,7 +11146,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-287g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-287g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-287h]]
 
@@ -11174,12 +11174,12 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-289a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-289a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289b]]
 
 this is called "ignorance" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-289b
+Therein, what is feeling that has contact as condition? ^2-289b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289c]]
 
@@ -11188,7 +11188,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289d]]
 
 this is called "feeling that has contact as condition".
-In this context, what is doubt that has feeling as condition? ^2-289d
+Therein, what is doubt that has feeling as condition? ^2-289d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289e]]
 
@@ -11200,7 +11200,7 @@ faltering, not fathoming, stiffness of mind, mental scratching – this is calle
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289g]]
 
-In this context, what is becoming that has doubt as condition? Except for doubt: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-289g
+Therein, what is becoming that has doubt as condition? Except for doubt: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-289g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-289h]]
 
@@ -11228,12 +11228,12 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291a]]
 
-In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-291a
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-291a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291b]]
 
 this is called "ignorance" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-291b
+Therein, what is feeling that has contact as condition? ^2-291b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291c]]
 
@@ -11242,7 +11242,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291d]]
 
 this is called "feeling that has contact as condition".
-In this context, what is restlessness that has feeling as condition? ^2-291d
+Therein, what is restlessness that has feeling as condition? ^2-291d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291e]]
 
@@ -11250,12 +11250,12 @@ Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291f]]
 
-In this context, what is decision that has restlessness as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-291f
+Therein, what is decision that has restlessness as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-291f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291g]]
 
 this is called "decision that has restlessness as condition".
-In this context, what is becoming that has decision as condition? ^2-291g
+Therein, what is becoming that has decision as condition? ^2-291g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-291h]]
 
@@ -11290,8 +11290,8 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293a]]
 
-In this context, what are the wholesome roots? Non-greed, non-hatred, and non-delusion.
-In this context, what is non-greed? ^2-293a
+Therein, what are the wholesome roots? Non-greed, non-hatred, and non-delusion.
+Of these, what is non-greed? ^2-293a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293b]]
 
@@ -11299,8 +11299,8 @@ Whatever is non-greed, not being greedy, the state of not being greedy, non-pass
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293c]]
 
-In this context, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called "non-hatred".
-In this context, what is non-delusion? ^2-293c
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called "non-hatred".
+Of these, what is non-delusion? ^2-293c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293d]]
 
@@ -11308,11 +11308,11 @@ Whatever is wisdom, understanding …pe… non-delusion, investigation of states
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293e]]
 
-In this context, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has the wholesome roots as condition". ^2-293e
+Therein, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has the wholesome roots as condition". ^2-293e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293f]]
 
-In this context, what is consciousness that has the formation as condition …pe… mentality that has consciousness as condition …pe… the sixth sense base that has mentality as condition …pe… ^2-293f
+Therein, what is consciousness that has the formation as condition …pe… mentality that has consciousness as condition …pe… the sixth sense base that has mentality as condition …pe… ^2-293f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293g]]
 
@@ -11320,15 +11320,15 @@ contact that has the sixth sense base as condition …pe… feeling that has con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293h]]
 
-In this context, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – this is called "confidence that has feeling as condition". ^2-293h
+Therein, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – this is called "confidence that has feeling as condition". ^2-293h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293i]]
 
-In this context, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has confidence as condition". ^2-293i
+Therein, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has confidence as condition". ^2-293i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293j]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-293j
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-293j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-293k]]
 
@@ -11364,8 +11364,8 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295a]]
 
-In this context, what are the wholesome roots? Non-greed and non-hatred.
-In this context, what is non-greed? ^2-295a
+Therein, what are the wholesome roots? Non-greed and non-hatred.
+Of these, what is non-greed? ^2-295a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295b]]
 
@@ -11373,17 +11373,17 @@ Whatever is non-greed, not being greedy, the state of not being greedy, non-pass
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295c]]
 
-In this context, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called "non-hatred". ^2-295c
+Of these, what is non-hatred? Whatever is non-hatred, not hating, the state of not hating, non-ill-will, absence of malice, non-hatred, the wholesome root – this is called "non-hatred". ^2-295c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295d]]
 
 These are called "the wholesome roots".
-In this context, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-295d
+Therein, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-295d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295e]]
 
 this is called "the formation that has the wholesome roots as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-295e
+Therein, what is feeling that has contact as condition? ^2-295e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-295f]]
 
@@ -11419,8 +11419,8 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-297a]]
 
-In this context, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots".
-In this context, what is the formation that has the wholesome roots as condition? ^2-297a
+Therein, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots".
+Therein, what is the formation that has the wholesome roots as condition? ^2-297a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-297b]]
 
@@ -11429,7 +11429,7 @@ Whatever is volition, willing, the state of having willed – this is called "th
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-297c]]
 
 this is called – "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-297c
+Therein, what is feeling that has contact as condition? ^2-297c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-297d]]
 
@@ -11466,8 +11466,8 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-299a]]
 
-In this context, what are the wholesome roots? Non-greed and non-hatred – these are called "the wholesome roots".
-In this context, what is the formation that has the wholesome roots as condition? ^2-299a
+Therein, what are the wholesome roots? Non-greed and non-hatred – these are called "the wholesome roots".
+Therein, what is the formation that has the wholesome roots as condition? ^2-299a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-299b]]
 
@@ -11499,11 +11499,11 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-301a]]
 
-In this context, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots". ^2-301a
+Therein, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots". ^2-301a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-301b]]
 
-In this context, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-301b
+Therein, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-301b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-301c]]
 
@@ -11531,8 +11531,8 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-303a]]
 
-In this context, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots".
-In this context, what is the formation that has the wholesome roots as condition? ^2-303a
+Therein, what are the wholesome roots? Non-greed, non-hatred, and non-delusion – these are called "the wholesome roots".
+Therein, what is the formation that has the wholesome roots as condition? ^2-303a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-303b]]
 
@@ -11541,7 +11541,7 @@ Whatever is volition, willing, the state of having willed – this is called "th
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-303c]]
 
 this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-303c
+Therein, what is feeling that has contact as condition? ^2-303c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-303d]]
 
@@ -11573,8 +11573,8 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305a]]
 
-In this context, what are the wholesome roots? Non-greed, non-hatred, and non-delusion.
-In this context, what is non-greed …pe… non-hatred …pe… non-delusion? ^2-305a
+Therein, what are the wholesome roots? Non-greed, non-hatred, and non-delusion.
+Therein, what is non-greed …pe… non-hatred …pe… non-delusion? ^2-305a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305b]]
 
@@ -11583,12 +11583,12 @@ Whatever is wisdom, understanding …pe… non-delusion, investigation of states
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305c]]
 
 These are called "the wholesome roots".
-In this context, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-305c
+Therein, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-305c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305d]]
 
 this is called "the formation that has the wholesome roots as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-305d
+Therein, what is feeling that has contact as condition? ^2-305d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305e]]
 
@@ -11597,17 +11597,17 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305f]]
 
 this is called "feeling that has contact as condition".
-In this context, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – ^2-305f
+Therein, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – ^2-305f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305g]]
 
 this is called "confidence that has feeling as condition".
-In this context, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-305g
+Therein, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-305g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305h]]
 
 this is called "decision that has confidence as condition".
-In this context, what is becoming that has decision as condition? Except for decision: ^2-305h
+Therein, what is becoming that has decision as condition? Except for decision: ^2-305h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-305i]]
 
@@ -11643,18 +11643,18 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
-In this context, what is consciousness that has the formation as condition? ^2-307a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
+Therein, what is consciousness that has the formation as condition? ^2-307a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307b]]
 
 Whatever is mind, intellect, mental activity …pe… the corresponding eye-consciousness element – this is called "consciousness that has the formation as condition".
-In this context, what is mentality that has consciousness as condition? ^2-307b
+Therein, what is mentality that has consciousness as condition? ^2-307b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307c]]
 
 The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition".
-In this context, what is the sixth sense base that has mentality as condition? ^2-307c
+Therein, what is the sixth sense base that has mentality as condition? ^2-307c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307d]]
 
@@ -11662,11 +11662,11 @@ Whatever is mind, intellect, mental activity …pe… the corresponding eye-cons
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307e]]
 
-In this context, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has the sixth sense base as condition". ^2-307e
+Therein, what is contact that has the sixth sense base as condition? Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has the sixth sense base as condition". ^2-307e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307f]]
 
-In this context, what is feeling that has contact as condition? Whatever is neither mental comfort nor mental discomfort, experience born of mind-contact that is neither painful nor pleasant, ^2-307f
+Therein, what is feeling that has contact as condition? Whatever is neither mental comfort nor mental discomfort, experience born of mind-contact that is neither painful nor pleasant, ^2-307f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307g]]
 
@@ -11674,7 +11674,7 @@ feeling born of mind-contact that is neither painful nor pleasant – this is ca
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307h]]
 
-In this context, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-307h
+Therein, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-307h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-307i]]
 
@@ -11746,11 +11746,11 @@ with birth as condition there are aging and death. Such is the origin of this wh
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-312a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation" …pe… this is called "contact that has the sixth sense base as condition". ^2-312a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation" …pe… this is called "contact that has the sixth sense base as condition". ^2-312a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-312b]]
 
-In this context, what is feeling that has contact as condition? Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience born of body-contact, ^2-312b
+Therein, what is feeling that has contact as condition? Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience born of body-contact, ^2-312b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-312c]]
 
@@ -11758,7 +11758,7 @@ comfortable and pleasant feeling born of body-contact – this is called "feelin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-312d]]
 
-In this context, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-312d
+Therein, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-312d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-312e]]
 
@@ -11786,16 +11786,16 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-314a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-314a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind element – ^2-314b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind element – ^2-314b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314c]]
 
 this is called "consciousness that has the formation as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-314c
+Therein, what is feeling that has contact as condition? ^2-314c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314d]]
 
@@ -11804,7 +11804,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314e]]
 
 this is called "feeling that has contact as condition".
-In this context, what is decision that has feeling as condition? ^2-314e
+Therein, what is decision that has feeling as condition? ^2-314e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314f]]
 
@@ -11812,7 +11812,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-314g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-314g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-314h]]
 
@@ -11840,16 +11840,16 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-316a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-316a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-316b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-316b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316c]]
 
 this is called "consciousness that has the formation as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-316c
+Therein, what is feeling that has contact as condition? ^2-316c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316d]]
 
@@ -11858,7 +11858,7 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316e]]
 
 this is called "feeling that has contact as condition".
-In this context, what is decision that has feeling as condition? ^2-316e
+Therein, what is decision that has feeling as condition? ^2-316e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316f]]
 
@@ -11866,7 +11866,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-316g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-316g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-316h]]
 
@@ -11894,16 +11894,16 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-318a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-318a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-318b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-318b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318c]]
 
 this is called "consciousness that has the formation as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-318c
+Therein, what is feeling that has contact as condition? ^2-318c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318d]]
 
@@ -11912,7 +11912,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318e]]
 
 this is called "feeling that has contact as condition".
-In this context, what is decision that has feeling as condition? ^2-318e
+Therein, what is decision that has feeling as condition? ^2-318e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318f]]
 
@@ -11920,7 +11920,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-318g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-318g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-318h]]
 
@@ -11960,8 +11960,8 @@ with becoming as condition there is birth; with birth as condition there are agi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
-In this context, what is consciousness that has the formation as condition? ^2-320a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
+Therein, what is consciousness that has the formation as condition? ^2-320a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320b]]
 
@@ -11969,15 +11969,15 @@ Whatever is mind, intellect, mental activity …pe… the corresponding mind-con
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320c]]
 
-In this context, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – this is called "confidence that has feeling as condition". ^2-320c
+Therein, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – this is called "confidence that has feeling as condition". ^2-320c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320d]]
 
-In this context, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has confidence as condition". ^2-320d
+Therein, what is decision that has confidence as condition? Whatever is decision of mind, deciding, the state of being decided upon it – this is called "decision that has confidence as condition". ^2-320d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320e]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-320e
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-320e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-320f]]
 
@@ -12087,8 +12087,8 @@ with feeling as condition there is becoming; with becoming as condition there is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
-In this context, what is consciousness that has the formation as condition? ^2-325a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation".
+Therein, what is consciousness that has the formation as condition? ^2-325a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325b]]
 
@@ -12097,7 +12097,7 @@ Whatever is mind, intellect, mental activity …pe… the corresponding body-con
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325c]]
 
 this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? Whatever is bodily discomfort, bodily pain, ^2-325c
+Therein, what is feeling that has contact as condition? Whatever is bodily discomfort, bodily pain, ^2-325c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325d]]
 
@@ -12105,7 +12105,7 @@ uncomfortable and painful experience born of body-contact, uncomfortable and pai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325e]]
 
-In this context, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-325e
+Therein, what is becoming that has feeling as condition? Except for feeling: the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-325e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-325f]]
 
@@ -12129,16 +12129,16 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called the formation. ^2-327a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called the formation. ^2-327a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind element – ^2-327b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind element – ^2-327b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327c]]
 
 this is called "consciousness that has the formation as condition" …pe… this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-327c
+Therein, what is feeling that has contact as condition? ^2-327c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327d]]
 
@@ -12147,7 +12147,7 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327e]]
 
 this is called "feeling that has contact as condition".
-In this context, what is decision that has feeling as condition? ^2-327e
+Therein, what is decision that has feeling as condition? ^2-327e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327f]]
 
@@ -12155,7 +12155,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-327g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-327g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-327h]]
 
@@ -12179,11 +12179,11 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-329a]]
 
-In this context, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-329a
+Therein, what is the formation? Whatever is volition, willing, the state of having willed – this is called "the formation". ^2-329a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-329b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-329b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-329b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-329c]]
 
@@ -12310,12 +12310,12 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335a]]
 
-In this context, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition" …pe… ^2-335a
+Therein, what is the formation that has ignorance as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has ignorance as condition" …pe… ^2-335a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335b]]
 
 this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-335b
+Therein, what is feeling that has contact as condition? ^2-335b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335c]]
 
@@ -12324,12 +12324,12 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335d]]
 
 this is called "feeling that has contact as condition".
-In this context, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – ^2-335d
+Therein, what is confidence that has feeling as condition? Whatever is faith, trusting, firm trust, confidence – ^2-335d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335e]]
 
 this is called "confidence that has feeling as condition".
-In this context, what is decision that has confidence as condition? ^2-335e
+Therein, what is decision that has confidence as condition? ^2-335e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335f]]
 
@@ -12337,7 +12337,7 @@ Whatever is decision of mind, deciding, the state of being decided upon it – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335g]]
 
-In this context, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-335g
+Therein, what is becoming that has decision as condition? Except for decision: the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-335g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-335h]]
 
@@ -12488,7 +12488,7 @@ with feeling as condition there is becoming; with becoming as condition there is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-344a]]
 
-In this context, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-344a
+Therein, what is the formation that has the wholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-344a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-344b]]
 
@@ -12669,7 +12669,7 @@ with feeling as condition there is becoming; with becoming as condition there is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-351a]]
 
-In this context, what is the formation that has the unwholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-351a
+Therein, what is the formation that has the unwholesome roots as condition? Whatever is volition, willing, the state of having willed – ^2-351a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-351b]]
 
@@ -12721,29 +12721,29 @@ with decision as condition there is becoming; with becoming as condition there i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354a]]
 
-In this context, what is the formation that has the unwholesome roots as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has the unwholesome roots as condition". ^2-354a
+Therein, what is the formation that has the unwholesome roots as condition? Whatever is volition, willing, the state of having willed – this is called "the formation that has the unwholesome roots as condition". ^2-354a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354b]]
 
-In this context, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition". ^2-354b
+Therein, what is consciousness that has the formation as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "consciousness that has the formation as condition". ^2-354b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354c]]
 
-In this context, what is mentality that has consciousness as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition". ^2-354c
+Therein, what is mentality that has consciousness as condition? The aggregate of feeling, the aggregate of perception, and the aggregate of formations – this is called "mentality that has consciousness as condition". ^2-354c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354d]]
 
-In this context, what is the sixth sense base that has mentality as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-354d
+Therein, what is the sixth sense base that has mentality as condition? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-354d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354e]]
 
 this is called "the sixth sense base that has mentality as condition".
-In this context, what is contact that has the sixth sense base as condition? ^2-354e
+Therein, what is contact that has the sixth sense base as condition? ^2-354e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354f]]
 
 Whatever is contact, touching, coming into contact, the state of having come into contact – this is called "contact that has the sixth sense base as condition".
-In this context, what is feeling that has contact as condition? ^2-354f
+Therein, what is feeling that has contact as condition? ^2-354f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354g]]
 
@@ -12752,12 +12752,12 @@ Whatever is neither mental comfort nor mental discomfort, experience born of min
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354h]]
 
 this is called "feeling that has contact as condition".
-In this context, what is decision that has feeling as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-354h
+Therein, what is decision that has feeling as condition? Whatever is decision of mind, deciding, the state of being decided upon it – ^2-354h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354i]]
 
 this is called "decision that has feeling as condition".
-In this context, what is becoming that has decision as condition? Except for decision: ^2-354i
+Therein, what is becoming that has decision as condition? Except for decision: ^2-354i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354j]]
 
@@ -12765,20 +12765,20 @@ the aggregate of feeling, the aggregate of perception, the aggregate of formatio
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354k]]
 
-In this context, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-354k
+Therein, what is birth that has becoming as condition? Whatever in particular states is birth, being born, coming into being, coming forth, appearance – ^2-354k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354l]]
 
 this is called "birth that has becoming as condition".
-In this context, what are aging and death that have birth as condition? There is aging, and there is death. ^2-354l
+Therein, what are aging and death that have birth as condition? There is aging, and there is death. ^2-354l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354m]]
 
-In this context, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called aging. ^2-354m
+Of these, what is aging? Whatever in particular states is aging, growing old, the dwindling of the lifespan – this is called aging. ^2-354m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354n]]
 
-In this context, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-354n
+Of these, what is death? Whatever in particular states is destruction, passing away, breaking up, falling apart, impermanence, disappearance – ^2-354n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-354o]]
 
@@ -12896,7 +12896,7 @@ Thus a monk dwells contemplating the body in the body both internally and extern
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-357a]]
 
-"Contemplating". In this context, what is contemplation? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "contemplation". ^2-357a
+"Contemplating". Therein, what is contemplation? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "contemplation". ^2-357a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-357b]]
 
@@ -12908,7 +12908,7 @@ One is provided with this contemplation, fully provided with it, has come to it,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-359a]]
 
-"Ardent". In this context, what is ardour? Whatever is mental arousing of energy …pe… right effort – this is called "ardour". ^2-359a
+"Ardent". Therein, what is ardour? Whatever is mental arousing of energy …pe… right effort – this is called "ardour". ^2-359a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-359b]]
 
@@ -12916,7 +12916,7 @@ One is provided with this ardour, fully provided with it, has come to it, has fu
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-360a]]
 
-"Clearly aware". In this context, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-360a
+"Clearly aware". Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-360a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-360b]]
 
@@ -12924,7 +12924,7 @@ One is provided with this clear awareness, fully provided with it, has come to i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-361a]]
 
-"Mindful". In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-361a
+"Mindful". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-361a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-361b]]
 
@@ -12932,11 +12932,11 @@ One is provided with this mindfulness, fully provided with it, has come to it, h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-362a]]
 
-"Having removed covetousness and displeasure regarding the world". In this context, what is the world? That same body is the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-362a
+"Having removed covetousness and displeasure regarding the world". Therein, what is the world? That same body is the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-362a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-362b]]
 
-In this context, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". In this context, what is displeasure? ^2-362b
+Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". Therein, what is displeasure? ^2-362b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-362c]]
 
@@ -13071,11 +13071,11 @@ Thus a monk dwells contemplating feelings in feelings both internally and extern
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-364b]]
 
-In this context, what is the world? That same feeling is the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-364b
+Therein, what is the world? That same feeling is the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-364b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-364c]]
 
-In this context, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". In this context, what is displeasure? ^2-364c
+Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". Therein, what is displeasure? ^2-364c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-364d]]
 
@@ -13218,11 +13218,11 @@ Thus a monk dwells contemplating the mind in the mind both internally and extern
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-366b]]
 
-In this context, what is the world? That same mind is the world. The five aggregates subject to clinging are also the world – in this context, what is covetousness? ^2-366b
+Therein, what is the world? That same mind is the world. The five aggregates subject to clinging are also the world – therein, what is covetousness? ^2-366b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-366c]]
 
-Whatever is lust, passion …pe… passion of mind – this is called "covetousness". In this context, what is displeasure? ^2-366c
+Whatever is lust, passion …pe… passion of mind – this is called "covetousness". Therein, what is displeasure? ^2-366c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-366d]]
 
@@ -13426,7 +13426,7 @@ Thus a monk dwells contemplating states in states both internally and externally
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-368a]]
 
-"Contemplating". In this context, what is contemplation? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called contemplation. ^2-368a
+"Contemplating". Therein, what is contemplation? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called contemplation. ^2-368a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-368b]]
 
@@ -13438,7 +13438,7 @@ One is provided with this contemplation, fully provided with it, has come to it,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-370a]]
 
-"Ardent". In this context, what is ardour? Whatever is mental arousing of energy …pe… right effort – ^2-370a
+"Ardent". Therein, what is ardour? Whatever is mental arousing of energy …pe… right effort – ^2-370a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-370b]]
 
@@ -13446,7 +13446,7 @@ this is called "ardour". One is provided with this ardour …pe… and possesses
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-371a]]
 
-"Clearly aware". In this context, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – ^2-371a
+"Clearly aware". Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – ^2-371a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-371b]]
 
@@ -13454,7 +13454,7 @@ this is called "clear awareness". One is provided with this clear awareness …p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-372a]]
 
-"Mindful". In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-372a
+"Mindful". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-372a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-372b]]
 
@@ -13462,11 +13462,11 @@ One is provided with this mindfulness …pe… and possesses it. Therefore it is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-373a]]
 
-"Having removed covetousness and displeasure regarding the world". In this context, what is the world? Those same states are the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-373a
+"Having removed covetousness and displeasure regarding the world". Therein, what is the world? Those same states are the world. The five aggregates subject to clinging are also the world. This is called "the world". ^2-373a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-373b]]
 
-In this context, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". In this context, what is displeasure? ^2-373b
+Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". Therein, what is displeasure? ^2-373b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-373c]]
 
@@ -13562,7 +13562,7 @@ the awakening factor of mindfulness, a path factor, included in the path – thi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-379a]]
 
-In this context, what is the foundation of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-379a
+Therein, what is the foundation of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-379a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-379b]]
 
@@ -13682,7 +13682,7 @@ right mindfulness, the awakening factor of mindfulness, a path factor, included 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-385a]]
 
-In this context, what is the foundation of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-385a
+Therein, what is the foundation of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-385a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-385b]]
 
@@ -13857,7 +13857,7 @@ And how does a monk generate the wish to act, make an effort, arouse energy, exe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-391b]]
 
-unwholesome states that have not arisen? In this context, what are bad, unwholesome states that have not arisen? The three unwholesome roots – greed, hatred, and delusion. ^2-391b
+unwholesome states that have not arisen? Therein, what are bad, unwholesome states that have not arisen? The three unwholesome roots – greed, hatred, and delusion. ^2-391b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-391c]]
 
@@ -13873,7 +13873,7 @@ Thus they generate the wish to act, make an effort, arouse energy, exert the min
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-392a]]
 
-"Generates the wish to act". In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-392a
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-392a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-392b]]
 
@@ -13881,7 +13881,7 @@ One generates this wish to act, brings it forth, raises it, rouses it, produces 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-393a]]
 
-"Makes an effort". In this context, what is effort? Whatever is mental arousing of energy …pe… right effort – this is called "effort". ^2-393a
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort – this is called "effort". ^2-393a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-393b]]
 
@@ -13889,7 +13889,7 @@ One is provided with this effort, fully provided with it, has come to it, has fu
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-394a]]
 
-"Arouses energy". In this context, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". ^2-394a
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". ^2-394a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-394b]]
 
@@ -13897,7 +13897,7 @@ One arouses this energy, undertakes it, practises it, cultivates it, repeatedly 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-395a]]
 
-"Exerts the mind". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-395a
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-395a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-395b]]
 
@@ -13905,7 +13905,7 @@ One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-396a]]
 
-"Strives". In this context, what is striving? Whatever is mental arousing of energy …pe… right effort – ^2-396a
+"Strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – ^2-396a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-396b]]
 
@@ -13917,7 +13917,7 @@ And how does a monk generate the wish to act, make an effort, arouse energy, exe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-397b]]
 
-In this context, what are bad, unwholesome states that have arisen? The three unwholesome roots – greed, hatred, and delusion. ^2-397b
+Therein, what are bad, unwholesome states that have arisen? The three unwholesome roots – greed, hatred, and delusion. ^2-397b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-397c]]
 
@@ -13933,7 +13933,7 @@ Thus they generate the wish to act, make an effort, arouse energy, exert the min
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-398a]]
 
-"Generates the wish to act". In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-398a
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-398a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-398b]]
 
@@ -13941,7 +13941,7 @@ One generates this wish to act, brings it forth, raises it, rouses it, produces 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-399a]]
 
-"Makes an effort". In this context, what is effort? Whatever is mental arousing of energy …pe… right effort – ^2-399a
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort – ^2-399a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-399b]]
 
@@ -13949,7 +13949,7 @@ this is called "effort". One is provided with this effort …pe… and possesses
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-400a]]
 
-"Arouses energy". In this context, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". ^2-400a
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". ^2-400a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-400b]]
 
@@ -13957,7 +13957,7 @@ One arouses this energy, undertakes it, practises it, cultivates it, repeatedly 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-401a]]
 
-"Exerts the mind". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-401a
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-401a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-401b]]
 
@@ -13965,7 +13965,7 @@ One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-402a]]
 
-"Strives". In this context, what is striving? Whatever is mental arousing of energy …pe… right effort – ^2-402a
+"Strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – ^2-402a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-402b]]
 
@@ -13977,7 +13977,7 @@ And how does a monk generate the wish to act, make an effort, arouse energy, exe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-403b]]
 
-In this context, what are wholesome states that have not arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. The aggregate of feeling, the aggregate of perception, ^2-403b
+Therein, what are wholesome states that have not arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. The aggregate of feeling, the aggregate of perception, ^2-403b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-403c]]
 
@@ -13993,7 +13993,7 @@ Thus they generate the wish to act, make an effort, arouse energy, exert the min
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-404b]]
 
-In this context, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". ^2-404b
+Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". ^2-404b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-404c]]
 
@@ -14005,7 +14005,7 @@ And how does a monk generate the wish to act, make an effort, arouse energy, exe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-405b]]
 
-In this context, what are wholesome states that have arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. ^2-405b
+Therein, what are wholesome states that have arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. ^2-405b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-405c]]
 
@@ -14029,7 +14029,7 @@ arouse energy, exert the mind, and strive for the continuance, non-decline, incr
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-407b]]
 
-In this context, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". ^2-407b
+Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". ^2-407b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-407c]]
 
@@ -14076,7 +14076,7 @@ make an effort, arouse energy, exert the mind, and strive for the non-arising of
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-410a]]
 
-"Generates the wish to act". In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-410a
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-410a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-410b]]
 
@@ -14084,7 +14084,7 @@ One generates this wish to act, brings it forth, raises it, rouses it, produces 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-411a]]
 
-"Makes an effort". In this context, what is effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-411a
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-411a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-411b]]
 
@@ -14092,7 +14092,7 @@ this is called "effort". One is provided with this effort, fully provided with i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-412a]]
 
-"Arouses energy". In this context, what is energy? Whatever is mental arousing of energy …pe… ^2-412a
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… ^2-412a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-412b]]
 
@@ -14104,7 +14104,7 @@ One arouses this energy, undertakes it, practises it, cultivates it, repeatedly 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-413a]]
 
-"Exerts the mind". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-413a
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-413a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-413b]]
 
@@ -14112,7 +14112,7 @@ One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-414a]]
 
-"Strives". In this context, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, ^2-414a
+"Strives". Therein, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, ^2-414a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-414b]]
 
@@ -14140,7 +14140,7 @@ at that time they generate the wish to act, make an effort, arouse energy, exert
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-416b]]
 
-In this context, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-416b
+Therein, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-416b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-416c]]
 
@@ -14168,7 +14168,7 @@ at that time they generate the wish to act, make an effort, arouse energy, exert
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-418b]]
 
-In this context, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-418b
+Therein, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-418b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-418c]]
 
@@ -14200,7 +14200,7 @@ arouse energy, exert the mind, and strive for the continuance, non-decline, incr
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-421a]]
 
-"Generates the wish to act". In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-421a
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ^2-421a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-421b]]
 
@@ -14208,7 +14208,7 @@ One generates this wish to act, brings it forth, raises it, rouses it, produces 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-422a]]
 
-"Makes an effort". In this context, what is effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-422a
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-422a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-422b]]
 
@@ -14216,7 +14216,7 @@ this is called "effort". One is provided with this effort …pe… and possesses
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-423a]]
 
-"Arouses energy". In this context, what is energy? Whatever is mental arousing of energy …pe… ^2-423a
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… ^2-423a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-423b]]
 
@@ -14228,7 +14228,7 @@ One arouses this energy, undertakes it, practises it, cultivates it, repeatedly 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-424a]]
 
-"Exerts the mind". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-424a
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-424a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-424b]]
 
@@ -14236,7 +14236,7 @@ One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-425a]]
 
-"Strives". In this context, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, ^2-425a
+"Strives". Therein, what is right striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, ^2-425a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-425b]]
 
@@ -14244,7 +14244,7 @@ a path factor, included in the path – this is called "right striving". The rem
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-426a]]
 
-In this context, what is right striving? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-426a
+Therein, what is right striving? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-426a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-426b]]
 
@@ -14419,8 +14419,8 @@ All of it, gathered together and summed up as one, is reckoned simply as "concen
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-433a]]
 
-In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
-In this context, what is concentration? ^2-433a
+Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
+Therein, what is concentration? ^2-433a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-433b]]
 
@@ -14429,7 +14429,7 @@ Whatever is stability of mind, steadiness, firmness, non-scattering, non-distrac
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-433c]]
 
 this is called "concentration".
-In this context, what is the formation of striving? Whatever is mental arousing of energy, setting out, pressing forward, striving, effort, zeal, ardour, strength, steadfastness, ^2-433c
+Therein, what is the formation of striving? Whatever is mental arousing of energy, setting out, pressing forward, striving, effort, zeal, ardour, strength, steadfastness, ^2-433c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-433d]]
 
@@ -14487,8 +14487,8 @@ all of it, gathered together and summed up as one, is reckoned simply as "concen
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-436a]]
 
-In this context, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy".
-In this context, what is concentration? ^2-436a
+Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy".
+Therein, what is concentration? ^2-436a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-436b]]
 
@@ -14497,7 +14497,7 @@ Whatever is stability of mind, steadiness, firmness, non-scattering, non-distrac
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-436c]]
 
 this is called "concentration".
-In this context, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort – this is called "the formation of striving". ^2-436c
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort – this is called "the formation of striving". ^2-436c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-436d]]
 
@@ -14552,13 +14552,13 @@ all of it, gathered together and summed up as one, is reckoned simply as "concen
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-439a]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind".
-In this context, what is concentration? ^2-439a
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind".
+Therein, what is concentration? ^2-439a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-439b]]
 
 Whatever is stability of mind, steadiness …pe… right concentration – this is called "concentration".
-In this context, what is the formation of striving? ^2-439b
+Therein, what is the formation of striving? ^2-439b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-439c]]
 
@@ -14613,13 +14613,13 @@ all of it, gathered together and summed up as one, is reckoned simply as "concen
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-442a]]
 
-In this context, what is inquiry? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "inquiry".
-In this context, what is concentration? ^2-442a
+Therein, what is inquiry? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "inquiry".
+Therein, what is concentration? ^2-442a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-442b]]
 
 Whatever is stability of mind, steadiness …pe… right concentration – this is called "concentration".
-In this context, what is the formation of striving? ^2-442b
+Therein, what is the formation of striving? ^2-442b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-442c]]
 
@@ -14677,8 +14677,8 @@ at that time they cultivate the basis of spiritual power possessing both concent
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-446a]]
 
-In this context, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
-In this context, what is concentration? ^2-446a
+Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act".
+Therein, what is concentration? ^2-446a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-446b]]
 
@@ -14686,7 +14686,7 @@ Whatever is stability of mind, steadiness …pe… right concentration, the awak
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-446c]]
 
-In this context, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-446c
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-446c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-446d]]
 
@@ -14729,17 +14729,17 @@ at that time they cultivate the basis of spiritual power possessing both concent
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-449a]]
 
-In this context, what is energy? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-449a
+Therein, what is energy? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – ^2-449a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-449b]]
 
 this is called "energy".
-In this context, what is concentration? Whatever is stability of mind, steadiness …pe… ^2-449b
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… ^2-449b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-449c]]
 
 right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "concentration".
-In this context, what is the formation of striving? ^2-449c
+Therein, what is the formation of striving? ^2-449c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-449d]]
 
@@ -14786,16 +14786,16 @@ at that time they cultivate the basis of spiritual power possessing both concent
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-452a]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-452a
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-452a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-452b]]
 
-In this context, what is concentration? Whatever is stability of mind, steadiness …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-452b
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-452b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-452c]]
 
 this is called "concentration".
-In this context, what is the formation of striving? Whatever is mental arousing of energy …pe… ^2-452c
+Therein, what is the formation of striving? Whatever is mental arousing of energy …pe… ^2-452c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-452d]]
 
@@ -14838,17 +14838,17 @@ at that time they cultivate the basis of spiritual power possessing both concent
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-455a]]
 
-In this context, what is inquiry? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – ^2-455a
+Therein, what is inquiry? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – ^2-455a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-455b]]
 
 this is called "inquiry".
-In this context, what is concentration? Whatever is stability of mind, steadiness …pe… ^2-455b
+Therein, what is concentration? Whatever is stability of mind, steadiness …pe… ^2-455b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-455c]]
 
 right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "concentration".
-In this context, what is the formation of striving? ^2-455c
+Therein, what is the formation of striving? ^2-455c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-455d]]
 
@@ -14881,7 +14881,7 @@ The four bases of spiritual power – the basis of spiritual power through the w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-458a]]
 
-In this context, what is the basis of spiritual power through the wish to act? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-458a
+Of these, what is the basis of spiritual power through the wish to act? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-458a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-458b]]
 
@@ -14893,7 +14893,7 @@ wishing, wanting to do, the genuine, wholesome wish to act – this is called "t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-459a]]
 
-In this context, what is the basis of spiritual power through energy? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-459a
+Of these, what is the basis of spiritual power through energy? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-459a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-459b]]
 
@@ -14909,7 +14909,7 @@ right effort, the awakening factor of energy, a path factor, included in the pat
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-460a]]
 
-In this context, what is the basis of spiritual power through mind? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-460a
+Of these, what is the basis of spiritual power through mind? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-460a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-460b]]
 
@@ -14925,7 +14925,7 @@ the corresponding mind-consciousness element – this is called "the basis of sp
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-461a]]
 
-In this context, what is the basis of spiritual power through inquiry? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-461a
+Of these, what is the basis of spiritual power through inquiry? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-461a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-461b]]
 
@@ -15087,7 +15087,7 @@ the awakening factor of rapture, the awakening factor of tranquillity, the awake
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-467a]]
 
-In this context, what is the awakening factor of mindfulness? Here, a monk is mindful, possessing the highest mindfulness and discernment, ^2-467a
+Of these, what is the awakening factor of mindfulness? Here, a monk is mindful, possessing the highest mindfulness and discernment, ^2-467a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-467b]]
 
@@ -15128,7 +15128,7 @@ the awakening factor of rapture, the awakening factor of tranquillity, the awake
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469a]]
 
-In this context, what is the awakening factor of mindfulness? There is mindfulness of internal states, and there is mindfulness of external states. ^2-469a
+Of these, what is the awakening factor of mindfulness? There is mindfulness of internal states, and there is mindfulness of external states. ^2-469a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469b]]
 
@@ -15140,7 +15140,7 @@ Whatever mindfulness of external states there is, that too is the awakening fact
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469d]]
 
-In this context, what is the awakening factor of investigation of states? There is close investigation of internal states, and there is close investigation of external states. ^2-469d
+Of these, what is the awakening factor of investigation of states? There is close investigation of internal states, and there is close investigation of external states. ^2-469d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469e]]
 
@@ -15152,7 +15152,7 @@ Whatever close investigation of external states there is, that too is the awaken
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469g]]
 
-In this context, what is the awakening factor of energy? There is bodily energy, and there is mental energy. ^2-469g
+Of these, what is the awakening factor of energy? There is bodily energy, and there is mental energy. ^2-469g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469h]]
 
@@ -15164,7 +15164,7 @@ Whatever mental energy there is, that too is the awakening factor of energy and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469j]]
 
-In this context, what is the awakening factor of rapture? There is rapture with thinking and holding the thought, and there is rapture without thinking and without holding the thought. ^2-469j
+Of these, what is the awakening factor of rapture? There is rapture with thinking and holding the thought, and there is rapture without thinking and without holding the thought. ^2-469j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469k]]
 
@@ -15176,7 +15176,7 @@ Whatever rapture without thinking and without holding the thought there is, that
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469m]]
 
-In this context, what is the awakening factor of tranquillity? There is tranquillity of the mental body, and there is tranquillity of mind. ^2-469m
+Of these, what is the awakening factor of tranquillity? There is tranquillity of the mental body, and there is tranquillity of mind. ^2-469m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469n]]
 
@@ -15188,7 +15188,7 @@ Whatever tranquillity of mind there is, that too is the awakening factor of tran
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469p]]
 
-In this context, what is the awakening factor of concentration? There is concentration with thinking and holding the thought, and there is concentration without thinking and without holding the thought. ^2-469p
+Of these, what is the awakening factor of concentration? There is concentration with thinking and holding the thought, and there is concentration without thinking and without holding the thought. ^2-469p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469q]]
 
@@ -15200,7 +15200,7 @@ Whatever concentration without thinking and without holding the thought there is
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469s]]
 
-In this context, what is the awakening factor of equanimity? There is equanimity towards internal states, and there is equanimity towards external states. ^2-469s
+Of these, what is the awakening factor of equanimity? There is equanimity towards internal states, and there is equanimity towards external states. ^2-469s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-469t]]
 
@@ -15220,7 +15220,7 @@ the awakening factor of rapture, the awakening factor of tranquillity, the awake
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-471a]]
 
-In this context, what is the awakening factor of mindfulness? Here, a monk cultivates the awakening factor of mindfulness, which depends on seclusion, depends on fading away, ^2-471a
+Of these, what is the awakening factor of mindfulness? Here, a monk cultivates the awakening factor of mindfulness, which depends on seclusion, depends on fading away, ^2-471a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-471b]]
 
@@ -15247,7 +15247,7 @@ the awakening factor of rapture, the awakening factor of tranquillity, the awake
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-473a]]
 
-In this context, what are the seven factors of awakening? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-473a
+Therein, what are the seven factors of awakening? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-473a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-473b]]
 
@@ -15259,12 +15259,12 @@ at that time there are seven factors of awakening – the awakening factor of mi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474a]]
 
-In this context, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – ^2-474a
+Of these, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – ^2-474a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474b]]
 
 this is called "the awakening factor of mindfulness".
-In this context, what is the awakening factor of investigation of states? Whatever is wisdom, understanding …pe… ^2-474b
+Of these, what is the awakening factor of investigation of states? Whatever is wisdom, understanding …pe… ^2-474b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474c]]
 
@@ -15273,12 +15273,12 @@ non-delusion, investigation of states, right view, the awakening factor of inves
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474d]]
 
 this is called "the awakening factor of investigation of states".
-In this context, what is the awakening factor of energy? Whatever is mental arousing of energy …pe… ^2-474d
+Of these, what is the awakening factor of energy? Whatever is mental arousing of energy …pe… ^2-474d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474e]]
 
 right effort, the awakening factor of energy, a path factor, included in the path – this is called "the awakening factor of energy".
-In this context, what is the awakening factor of rapture? ^2-474e
+Of these, what is the awakening factor of rapture? ^2-474e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474f]]
 
@@ -15286,7 +15286,7 @@ Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfactio
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474g]]
 
-In this context, what is the awakening factor of tranquillity? Whatever, in the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness, ^2-474g
+Of these, what is the awakening factor of tranquillity? Whatever, in the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness, ^2-474g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474h]]
 
@@ -15295,7 +15295,7 @@ is tranquillity, full tranquillity, calming, full calming, a fully calmed state,
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474i]]
 
 this is called "the awakening factor of tranquillity".
-In this context, what is the awakening factor of concentration? Whatever is stability of mind …pe… ^2-474i
+Of these, what is the awakening factor of concentration? Whatever is stability of mind …pe… ^2-474i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474j]]
 
@@ -15303,7 +15303,7 @@ right concentration, the awakening factor of concentration, a path factor, inclu
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474k]]
 
-In this context, what is the awakening factor of equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness, the awakening factor of equanimity – ^2-474k
+Of these, what is the awakening factor of equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness, the awakening factor of equanimity – ^2-474k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-474l]]
 
@@ -15315,7 +15315,7 @@ The seven factors of awakening – the awakening factor of mindfulness …pe… 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-476a]]
 
-In this context, what is the awakening factor of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-476a
+Of these, what is the awakening factor of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-476a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-476b]]
 
@@ -15339,7 +15339,7 @@ the remaining states are associated with the awakening factor of tranquillity �
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-476g]]
 
-In this context, what is the awakening factor of equanimity? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-476g
+Of these, what is the awakening factor of equanimity? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-476g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-476h]]
 
@@ -15359,7 +15359,7 @@ The seven factors of awakening – the awakening factor of mindfulness …pe… 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-478a]]
 
-In this context, what are the seven factors of awakening? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-478a
+Therein, what are the seven factors of awakening? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-478a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-478b]]
 
@@ -15379,12 +15379,12 @@ which is empty, with painful progress and slow direct knowledge, at that time th
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-479a]]
 
-In this context, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – ^2-479a
+Of these, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – ^2-479a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-479b]]
 
 this is called "the awakening factor of mindfulness" …pe….
-In this context, what is the awakening factor of equanimity? ^2-479b
+Of these, what is the awakening factor of equanimity? ^2-479b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-479c]]
 
@@ -15400,7 +15400,7 @@ The seven factors of awakening – the awakening factor of mindfulness …pe… 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-481a]]
 
-In this context, what is the awakening factor of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-481a
+Of these, what is the awakening factor of mindfulness? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-481a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-481b]]
 
@@ -15432,7 +15432,7 @@ the remaining states are associated with the awakening factor of tranquillity �
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-481i]]
 
-In this context, what is the awakening factor of equanimity? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-481i
+Of these, what is the awakening factor of equanimity? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-481i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-481j]]
 
@@ -15590,32 +15590,32 @@ right action, right livelihood, right effort, right mindfulness, and right conce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487a]]
 
-In this context, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, and knowledge of the practice leading to the cessation of suffering – ^2-487a
+Of these, what is right view? Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, and knowledge of the practice leading to the cessation of suffering – ^2-487a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487b]]
 
 this is called "right view".
-In this context, what is right intention? The intention of renunciation, the intention of non-ill-will, and the intention of harmlessness – ^2-487b
+Of these, what is right intention? The intention of renunciation, the intention of non-ill-will, and the intention of harmlessness – ^2-487b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487c]]
 
 this is called "right intention".
-In this context, what is right speech? Abstinence from false speech, abstinence from divisive speech, ^2-487c
+Of these, what is right speech? Abstinence from false speech, abstinence from divisive speech, ^2-487c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487d]]
 
 abstinence from harsh speech, and abstinence from idle chatter – this is called "right speech".
-In this context, what is right action? ^2-487d
+Of these, what is right action? ^2-487d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487e]]
 
 Abstinence from killing living beings, abstinence from taking what is not given, and abstinence from sexual misconduct – this is called "right action".
-In this context, what is right livelihood? ^2-487e
+Of these, what is right livelihood? ^2-487e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487f]]
 
 Here, a noble disciple, having abandoned wrong livelihood, makes a living by right livelihood – this is called "right livelihood".
-In this context, what is right effort? ^2-487f
+Of these, what is right effort? ^2-487f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487g]]
 
@@ -15639,7 +15639,7 @@ this is called "right effort". ^2-487k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487l]]
 
-In this context, what is right mindfulness? Here, a monk dwells contemplating the body in the body, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world; ^2-487l
+Of these, what is right mindfulness? Here, a monk dwells contemplating the body in the body, ardent, clearly aware, and mindful, having removed covetousness and displeasure regarding the world; ^2-487l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487m]]
 
@@ -15655,7 +15655,7 @@ dwells contemplating states in states, ardent, clearly aware, and mindful, havin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487p]]
 
-In this context, what is right concentration? Here, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, ^2-487p
+Of these, what is right concentration? Here, a monk, quite secluded from sensual pleasures, secluded from unwholesome states, ^2-487p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-487q]]
 
@@ -15691,7 +15691,7 @@ right action, right livelihood, right effort, right mindfulness, and right conce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-489a]]
 
-In this context, what is right view? Here, a monk cultivates right view, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go; ^2-489a
+Of these, what is right view? Here, a monk cultivates right view, which depends on seclusion, depends on fading away, depends on cessation, and matures in letting go; ^2-489a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-489b]]
 
@@ -15714,7 +15714,7 @@ The eight-factored path – right view, right intention, right speech, right act
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-491a]]
 
-In this context, what is the eight-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-491a
+Therein, what is the eight-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-491a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-491b]]
 
@@ -15726,12 +15726,12 @@ at that time there is an eight-factored path – right view …pe… right conce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492a]]
 
-In this context, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, ^2-492a
+Of these, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, ^2-492a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492b]]
 
 a path factor, included in the path – this is called "right view".
-In this context, what is right intention? ^2-492b
+Of these, what is right intention? ^2-492b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492c]]
 
@@ -15740,7 +15740,7 @@ Whatever is reasoning, thinking, intention, fixing, firm fixing, directing of th
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492d]]
 
 this is called "right intention".
-In this context, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence, not doing it, not performing it, ^2-492d
+Of these, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence, not doing it, not performing it, ^2-492d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492e]]
 
@@ -15748,7 +15748,7 @@ not committing it, not overstepping the boundary, destroying the bridge to it, r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492f]]
 
-In this context, what is right action? Whatever is avoidance of the three kinds of bodily misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-492f
+Of these, what is right action? Whatever is avoidance of the three kinds of bodily misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-492f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492g]]
 
@@ -15756,12 +15756,12 @@ destroying the bridge to it, right action, a path factor, included in the path �
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492h]]
 
-In this context, what is right livelihood? Whatever is avoidance of wrong livelihood, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-492h
+Of these, what is right livelihood? Whatever is avoidance of wrong livelihood, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, ^2-492h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492i]]
 
 destroying the bridge to it, right livelihood, a path factor, included in the path – this is called "right livelihood".
-In this context, what is right effort? ^2-492i
+Of these, what is right effort? ^2-492i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492j]]
 
@@ -15769,11 +15769,11 @@ Whatever is mental arousing of energy …pe… right effort, the awakening facto
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492k]]
 
-In this context, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness". ^2-492k
+Of these, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness". ^2-492k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492l]]
 
-In this context, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-492l
+Of these, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-492l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-492m]]
 
@@ -15785,7 +15785,7 @@ The five-factored path – right view, right intention, right effort, right mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-494a]]
 
-In this context, what is the five-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-494a
+Therein, what is the five-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-494a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-494b]]
 
@@ -15797,17 +15797,17 @@ at that time there is a five-factored path – right view, right intention, righ
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495a]]
 
-In this context, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, ^2-495a
+Of these, what is right view? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view, the awakening factor of investigation of states, ^2-495a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495b]]
 
 a path factor, included in the path – this is called "right view".
-In this context, what is right intention? ^2-495b
+Of these, what is right intention? ^2-495b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495c]]
 
 Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – this is called "right intention".
-In this context, what is right effort? ^2-495c
+Of these, what is right effort? ^2-495c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495d]]
 
@@ -15815,11 +15815,11 @@ Whatever is mental arousing of energy …pe… right effort, the awakening facto
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495e]]
 
-In this context, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness". ^2-495e
+Of these, what is right mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – this is called "right mindfulness". ^2-495e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495f]]
 
-In this context, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-495f
+Of these, what is right concentration? Whatever is stability of mind …pe… right concentration, the awakening factor of concentration, a path factor, included in the path – ^2-495f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-495g]]
 
@@ -15831,7 +15831,7 @@ The five-factored path – right view, right intention, right effort, right mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-497a]]
 
-In this context, what is right view? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-497a
+Of these, what is right view? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-497a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-497b]]
 
@@ -15848,7 +15848,7 @@ this is called "right view". The remaining states are associated with right view
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-497e]]
 
 the remaining states are associated with right effort …pe… the remaining states are associated with right mindfulness.
-In this context, what is right concentration? ^2-497e
+Of these, what is right concentration? ^2-497e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-497f]]
 
@@ -15872,7 +15872,7 @@ The eight-factored path – right view …pe… right concentration. ^2-498
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-499a]]
 
-In this context, what is the eight-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-499a
+Therein, what is the eight-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-499a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-499b]]
 
@@ -15900,7 +15900,7 @@ The five-factored path – right view, right intention, right effort, right mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-501a]]
 
-In this context, what is the five-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-501a
+Therein, what is the five-factored path? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-501a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-501b]]
 
@@ -15932,7 +15932,7 @@ The five-factored path – right view, right intention, right effort, right mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-503a]]
 
-In this context, what is right view? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-503a
+Of these, what is right view? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-503a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-503b]]
 
@@ -15961,7 +15961,7 @@ The remaining states are associated with right view …pe… the remaining state
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-503h]]
 
 the remaining states are associated with right effort …pe… the remaining states are associated with right mindfulness.
-In this context, what is right concentration? Here, ^2-503h
+Of these, what is right concentration? Here, ^2-503h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-503i]]
 
@@ -16268,7 +16268,7 @@ fully provided with it, has come to it, has fully come to it, is supplied with i
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-513a]]
 
 "Accomplished in proper conduct and proper places of resort". There is proper conduct, there is improper conduct.
-In this context, what is improper conduct? Transgression by body, ^2-513a
+Of these, what is improper conduct? Transgression by body, ^2-513a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-513b]]
 
@@ -16285,7 +16285,7 @@ or by half-truthful talk, or by fondling children, or by carrying messages on fo
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-513e]]
 
 this is called "improper conduct".
-In this context, what is proper conduct? Non-transgression by body, non-transgression by speech, non-transgression by body and speech – this is called "proper conduct". ^2-513e
+Of these, what is proper conduct? Non-transgression by body, non-transgression by speech, non-transgression by body and speech – this is called "proper conduct". ^2-513e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-513f]]
 
@@ -16302,7 +16302,7 @@ not by carrying messages on foot, not by one or another wrong livelihood condemn
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-514a]]
 
 "Proper places of resort". There are proper places of resort, there are improper places of resort.
-In this context, what are improper places of resort? Here, someone resorts to prostitutes, ^2-514a
+Of these, what are improper places of resort? Here, someone resorts to prostitutes, ^2-514a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-514b]]
 
@@ -16323,7 +16323,7 @@ that abuse and revile, that wish harm to monks, nuns, lay followers, and female 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-514f]]
 
 wish them ill, wish them discomfort, and wish them no security – these are called "improper places of resort".
-In this context, what are proper places of resort? ^2-514f
+Of these, what are proper places of resort? ^2-514f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-514g]]
 
@@ -16347,7 +16347,7 @@ these are called "proper places of resort". Thus one is provided with this prope
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-515a]]
 
-"Seeing danger in the slightest faults". In this context, what are the slightest faults? Whatever faults are slight, minor, light, considered light, ^2-515a
+"Seeing danger in the slightest faults". Therein, what are the slightest faults? Whatever faults are slight, minor, light, considered light, ^2-515a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-515b]]
 
@@ -16363,7 +16363,7 @@ sees the danger, sees the drawback, and sees the escape. Therefore it is said: "
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-516a]]
 
-"Having undertaken the training rules, trains in them". In this context, what are the trainings? The four trainings – for monks the training of monks, ^2-516a
+"Having undertaken the training rules, trains in them". Therein, what are the trainings? The four trainings – for monks the training of monks, ^2-516a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-516b]]
 
@@ -16379,7 +16379,7 @@ Thus, having undertaken these trainings completely, entirely in every way, fully
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-517b]]
 
-In this context, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-517b
+Of these, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-517b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-517c]]
 
@@ -16411,7 +16411,7 @@ Whatever lack of guarding, lack of protecting, lack of watching, lack of restrai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-517j]]
 
-In this context, what is guarding the doors of the faculties? Here, someone, on seeing a visible form with the eye, does not grasp at its appearance or grasp at its details. ^2-517j
+Of these, what is guarding the doors of the faculties? Here, someone, on seeing a visible form with the eye, does not grasp at its appearance or grasp at its details. ^2-517j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-517k]]
 
@@ -16448,7 +16448,7 @@ One is provided with this guarding of the doors of the faculties, fully provided
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-518a]]
 
 "Knows moderation in eating". There is knowing moderation in eating, there is not knowing moderation in eating.
-In this context, what is not knowing moderation in eating? ^2-518a
+Of these, what is not knowing moderation in eating? ^2-518a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-518b]]
 
@@ -16460,7 +16460,7 @@ Whatever lack of contentment, not knowing moderation, lack of reflection in eati
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-518d]]
 
-In this context, what is knowing moderation in eating? Here, someone, reflecting wisely, takes food – ^2-518d
+Of these, what is knowing moderation in eating? Here, someone, reflecting wisely, takes food – ^2-518d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-518e]]
 
@@ -16508,7 +16508,7 @@ Thus a monk is devoted to wakefulness in the first and last parts of the night. 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-522a]]
 
-"Devoted to the cultivation of the states that side with awakening". In this context, what are states that side with awakening? ^2-522a
+"Devoted to the cultivation of the states that side with awakening". Therein, what are states that side with awakening? ^2-522a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-522b]]
 
@@ -16552,7 +16552,7 @@ acts with mindfulness and clear awareness in defecating and urinating; acts with
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-524a]]
 
-In this context, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, ^2-524a
+Therein, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, ^2-524a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-524b]]
 
@@ -16560,7 +16560,7 @@ not forgetting, mindfulness, the faculty of mindfulness, the power of mindfulnes
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-525a]]
 
-"Clearly aware". In this context, what is clear awareness? Whatever is wisdom, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, ^2-525a
+"Clearly aware". Therein, what is clear awareness? Whatever is wisdom, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, ^2-525a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-525b]]
 
@@ -16676,7 +16676,7 @@ Whatever is without the breath of crowds is fit for privacy from people. Whateve
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-537a]]
 
-"Establishing mindfulness in front". In this context, what is mindfulness? Whatever is mindfulness, recollection, recall …pe… right mindfulness – this is called "mindfulness". ^2-537a
+"Establishing mindfulness in front". Therein, what is mindfulness? Whatever is mindfulness, recollection, recall …pe… right mindfulness – this is called "mindfulness". ^2-537a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-537b]]
 
@@ -16684,11 +16684,11 @@ This mindfulness is established, well established, at the tip of the nose or at 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-538a]]
 
-"Having abandoned covetousness regarding the world". In this context, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". ^2-538a
+"Having abandoned covetousness regarding the world". Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". ^2-538a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-538b]]
 
-In this context, what is the world? The five aggregates subject to clinging are the world – this is called "the world". Regarding this world, this covetousness is made peaceful, calmed, stilled, ended, ^2-538b
+Therein, what is the world? The five aggregates subject to clinging are the world – this is called "the world". Regarding this world, this covetousness is made peaceful, calmed, stilled, ended, ^2-538b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-538c]]
 
@@ -16696,7 +16696,7 @@ completely ended, extinguished, fully extinguished, dried up, completely dried u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-539a]]
 
-"With a mind free of covetousness". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-539a
+"With a mind free of covetousness". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-539a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-539b]]
 
@@ -16708,11 +16708,11 @@ this is called "mind". This mind is free of covetousness. Therefore it is said: 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-541a]]
 
-"Purifies the mind of covetousness". In this context, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". ^2-541a
+"Purifies the mind of covetousness". Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness". ^2-541a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-541b]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-541b
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-541b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-541c]]
 
@@ -16721,7 +16721,7 @@ One cleanses this mind of this covetousness, thoroughly cleanses it, purifies it
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-542a]]
 
 "Having abandoned ill will and hatefulness". There is ill will, there is hatefulness.
-In this context, what is ill will? Whatever is annoyance of mind, resentment, aversion, antagonism, irritation, ^2-542a
+Of these, what is ill will? Whatever is annoyance of mind, resentment, aversion, antagonism, irritation, ^2-542a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-542b]]
 
@@ -16733,7 +16733,7 @@ being malicious, the state of being malicious, hostility, antagonism, fierceness
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-542d]]
 
-In this context, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will. Thus this ill will and this hatefulness are made peaceful, calmed, stilled, ended, ^2-542d
+Of these, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will. Thus this ill will and this hatefulness are made peaceful, calmed, stilled, ended, ^2-542d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-542e]]
 
@@ -16741,7 +16741,7 @@ completely ended, extinguished, fully extinguished, dried up, completely dried u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-543a]]
 
-"With a mind free of ill will". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-543a
+"With a mind free of ill will". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – ^2-543a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-543b]]
 
@@ -16754,16 +16754,16 @@ this is called "mind". This mind is free of ill will. Therefore it is said: "wit
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-545a]]
 
 "Purifies the mind of ill will and hatefulness". There is ill will, there is hatefulness.
-In this context, what is ill will? Whatever is annoyance of mind …pe… ^2-545a
+Of these, what is ill will? Whatever is annoyance of mind …pe… ^2-545a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-545b]]
 
 fierceness, abusiveness, discontent of mind – this is called "ill will".
-In this context, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will. ^2-545b
+Of these, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will. ^2-545b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-545c]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One cleanses this mind of this ill will and hatefulness, ^2-545c
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One cleanses this mind of this ill will and hatefulness, ^2-545c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-545d]]
 
@@ -16772,12 +16772,12 @@ thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. T
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-546a]]
 
 "Having abandoned sloth and torpor". There is sloth, there is torpor.
-In this context, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-546a
+Of these, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-546a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-546b]]
 
 being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called "sloth".
-In this context, what is torpor? ^2-546b
+Of these, what is torpor? ^2-546b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-546c]]
 
@@ -16805,7 +16805,7 @@ have been abandoned, have been relinquished, have been abandoned and relinquishe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-549a]]
 
-"Perceiving light". In this context, what is perception? Whatever is perception, perceiving, the state of having perceived – this is called "perception". ^2-549a
+"Perceiving light". Therein, what is perception? Whatever is perception, perceiving, the state of having perceived – this is called "perception". ^2-549a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-549b]]
 
@@ -16813,11 +16813,11 @@ This perception is bright, opened up, purified, and cleansed. Therefore it is sa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-550a]]
 
-"Mindful and clearly aware". In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-550a
+"Mindful and clearly aware". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-550a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-550b]]
 
-In this context, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-550b
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-550b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-550c]]
 
@@ -16826,12 +16826,12 @@ Thus one is provided with this mindfulness and this clear awareness …pe… and
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-551a]]
 
 "Purifies the mind of sloth and torpor". There is sloth, there is torpor.
-In this context, what is sloth …pe… this is called "sloth". ^2-551a
+Therein, what is sloth …pe… this is called "sloth". ^2-551a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-551b]]
 
-In this context, what is torpor …pe… this is called "torpor".
-In this context, what is mind …pe… this is called "mind". One cleanses this mind of this sloth and torpor, ^2-551b
+Therein, what is torpor …pe… this is called "torpor".
+Therein, what is mind …pe… this is called "mind". One cleanses this mind of this sloth and torpor, ^2-551b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-551c]]
 
@@ -16840,7 +16840,7 @@ thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. T
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-552a]]
 
 "Having abandoned restlessness and remorse". There is restlessness, there is remorse.
-In this context, what is restlessness? ^2-552a
+Of these, what is restlessness? ^2-552a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-552b]]
 
@@ -16848,7 +16848,7 @@ Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-552c]]
 
-In this context, what is remorse? Perceiving what is not allowable as allowable, perceiving what is allowable as not allowable, ^2-552c
+Of these, what is remorse? Perceiving what is not allowable as allowable, perceiving what is allowable as not allowable, ^2-552c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-552d]]
 
@@ -16876,7 +16876,7 @@ have been abandoned, have been relinquished, have been abandoned and relinquishe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-555a]]
 
-"With a stilled mind". In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-555a
+"With a stilled mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-555a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-555b]]
 
@@ -16885,7 +16885,7 @@ This mind is internally made peaceful, calmed, stilled. Therefore it is said: "w
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-556a]]
 
 "Purifies the mind of restlessness and remorse". There is restlessness, there is remorse.
-In this context, what is restlessness? ^2-556a
+Of these, what is restlessness? ^2-556a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-556b]]
 
@@ -16893,8 +16893,8 @@ Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-556c]]
 
-In this context, what is remorse …pe… this is called "remorse".
-In this context, what is mind …pe… this is called "mind". ^2-556c
+Therein, what is remorse …pe… this is called "remorse".
+Therein, what is mind …pe… this is called "mind". ^2-556c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-556d]]
 
@@ -16902,7 +16902,7 @@ One cleanses this mind of this restlessness and remorse, thoroughly cleanses it,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-557a]]
 
-"Having abandoned doubt". In this context, what is doubt? Whatever is uncertainty, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, ^2-557a
+"Having abandoned doubt". Therein, what is doubt? Whatever is uncertainty, being uncertain, the state of being uncertain, perplexity, doubt, indecision, a forked road, wavering, ^2-557a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-557b]]
 
@@ -16926,12 +16926,12 @@ one is without perplexity, free of perplexity, rid of perplexity. Therefore it i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-560a]]
 
-"Purifies the mind of doubt". In this context, what is doubt? ^2-560a
+"Purifies the mind of doubt". Therein, what is doubt? ^2-560a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-560b]]
 
 Whatever is uncertainty, being uncertain, the state of being uncertain, stiffness of mind, mental scratching – this is called "doubt".
-In this context, what is mind? ^2-560b
+Therein, what is mind? ^2-560b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-560c]]
 
@@ -16963,12 +16963,12 @@ and arisen wisdom ceases. Therefore it is said: "that weaken wisdom". ^2-563b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-564a]]
 
-"Quite secluded from sensual pleasures, secluded from unwholesome states". In this context, what are sensual pleasures? Desire is sensual pleasure, lust is sensual pleasure, desire and lust are sensual pleasure, ^2-564a
+"Quite secluded from sensual pleasures, secluded from unwholesome states". Therein, what are sensual pleasures? Desire is sensual pleasure, lust is sensual pleasure, desire and lust are sensual pleasure, ^2-564a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-564b]]
 
 intention is sensual pleasure, lust is sensual pleasure, intention and lust are sensual pleasure – these are called "sensual pleasures".
-In this context, what are unwholesome states? ^2-564b
+Therein, what are unwholesome states? ^2-564b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-564c]]
 
@@ -16981,7 +16981,7 @@ Thus one is secluded from these sensual pleasures and these unwholesome states. 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-565a]]
 
 "Has thinking and holding the thought". There is thinking, there is holding the thought.
-In this context, what is thinking? ^2-565a
+Of these, what is thinking? ^2-565a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-565b]]
 
@@ -16989,7 +16989,7 @@ Whatever is reasoning, thinking, intention, fixing, firm fixing, directing of th
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-565c]]
 
-In this context, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – this is called holding the thought. ^2-565c
+Of these, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – this is called holding the thought. ^2-565c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-565d]]
 
@@ -17006,12 +17006,12 @@ in this seclusion these are born, produced, generated, fully generated, and mani
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-567a]]
 
 "Rapture and happiness". There is rapture, there is happiness.
-In this context, what is rapture? ^2-567a
+Of these, what is rapture? ^2-567a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-567b]]
 
 Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – this is called "rapture".
-In this context, what is happiness? ^2-567b
+Of these, what is happiness? ^2-567b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-567c]]
 
@@ -17040,12 +17040,12 @@ This happiness is accompanied by this rapture, arisen together with it, joined w
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-572a]]
 
 "With the stilling of thinking and holding the thought". There is thinking, there is holding the thought.
-In this context, what is thinking? Whatever is reasoning, thinking …pe… right intention – ^2-572a
+Of these, what is thinking? Whatever is reasoning, thinking …pe… right intention – ^2-572a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-572b]]
 
 this is called "thinking".
-In this context, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – ^2-572b
+Of these, what is holding the thought? Whatever is exploring, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – ^2-572b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-572c]]
 
@@ -17070,11 +17070,11 @@ completely ended, extinguished, fully extinguished, dried up, completely dried u
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-576a]]
 
 "Is without thinking and without holding the thought". There is thinking, there is holding the thought.
-In this context, what is thinking? Whatever is reasoning, thinking …pe… right intention – this is called "thinking". ^2-576a
+Of these, what is thinking? Whatever is reasoning, thinking …pe… right intention – this is called "thinking". ^2-576a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-576b]]
 
-In this context, what is holding the thought? Whatever is exploring, exploring onward, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – ^2-576b
+Of these, what is holding the thought? Whatever is exploring, exploring onward, holding the thought, continued holding of the thought, close holding of the thought, the mind's staying connected, its observing – ^2-576b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-576c]]
 
@@ -17095,8 +17095,8 @@ produced, generated, fully generated, and manifest. Therefore it is said: "born 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-578a]]
 
 "Rapture and happiness". There is rapture, there is happiness.
-In this context, what is rapture …pe… this is called "rapture".
-In this context, what is happiness …pe… this is called "happiness". ^2-578a
+Therein, what is rapture …pe… this is called "rapture".
+Therein, what is happiness …pe… this is called "happiness". ^2-578a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-578b]]
 
@@ -17120,7 +17120,7 @@ This happiness is accompanied by this rapture, arisen together with it, joined w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-583a]]
 
-"With the fading away of rapture". In this context, what is rapture? Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – ^2-583a
+"With the fading away of rapture". Of these, what is rapture? Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – ^2-583a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-583b]]
 
@@ -17132,7 +17132,7 @@ fully extinguished, dried up, completely dried up, brought to an end. Therefore 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-584a]]
 
-"Equanimous". In this context, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-584a
+"Equanimous". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-584a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-584b]]
 
@@ -17144,11 +17144,11 @@ this is called "equanimity". One is provided with this equanimity …pe… and p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-586a]]
 
-"Mindful and clearly aware". In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-586a
+"Mindful and clearly aware". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-586a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-586b]]
 
-In this context, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-586b
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". ^2-586b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-586c]]
 
@@ -17156,12 +17156,12 @@ Thus one is provided with this mindfulness and this clear awareness …pe… and
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-587a]]
 
-"Experiences happiness with the body". In this context, what is happiness? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, ^2-587a
+"Experiences happiness with the body". Of these, what is happiness? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, ^2-587a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-587b]]
 
 comfortable and pleasant feeling born of mind-contact – this is called "happiness".
-In this context, what is the body? The aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-587b
+Therein, what is the body? The aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-587b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-587c]]
 
@@ -17169,7 +17169,7 @@ this is called "the body". One experiences this happiness with this body. Theref
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-588a]]
 
-"Of which the noble ones declare". In this context, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. They declare this, teach it, describe it, ^2-588a
+"Of which the noble ones declare". Therein, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. They declare this, teach it, describe it, ^2-588a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-588b]]
 
@@ -17177,13 +17177,13 @@ establish it, disclose it, analyse it, make it plain, and proclaim it. Therefore
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-589a]]
 
-"One who is equanimous and mindful dwells in happiness". In this context, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-589a
+"One who is equanimous and mindful dwells in happiness". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-589a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-589b]]
 
 this is called "equanimity".
-In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness".
-In this context, what is happiness? ^2-589b
+Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness".
+Of these, what is happiness? ^2-589b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-589c]]
 
@@ -17216,7 +17216,7 @@ goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. T
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-594a]]
 
 "With the abandoning of pleasure and the abandoning of pain". There is pleasure, there is pain.
-In this context, what is pleasure? ^2-594a
+Of these, what is pleasure? ^2-594a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-594b]]
 
@@ -17224,7 +17224,7 @@ Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-594c]]
 
-In this context, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, uncomfortable and painful feeling born of body-contact – ^2-594c
+Of these, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, uncomfortable and painful feeling born of body-contact – ^2-594c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-594d]]
 
@@ -17237,7 +17237,7 @@ completely ended, extinguished, fully extinguished, dried up, completely dried u
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-595a]]
 
 "With the earlier disappearance of joy and displeasure". There is joy, there is displeasure.
-In this context, what is joy? ^2-595a
+Of these, what is joy? ^2-595a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-595b]]
 
@@ -17246,7 +17246,7 @@ Whatever is mental comfort, mental happiness, comfortable and pleasant experienc
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-595c]]
 
 this is called "joy".
-In this context, what is displeasure? Whatever is mental discomfort, mental pain, ^2-595c
+Of these, what is displeasure? Whatever is mental discomfort, mental pain, ^2-595c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-595d]]
 
@@ -17270,12 +17270,12 @@ feeling born of mind-contact that is neither painful nor pleasant. Therefore it 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-597a]]
 
-"Has mindfulness purified by equanimity". In this context, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-597a
+"Has mindfulness purified by equanimity". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – ^2-597a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-597b]]
 
 this is called "equanimity".
-In this context, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-597b
+Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". ^2-597b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-597c]]
 
@@ -17299,7 +17299,7 @@ This mindfulness is opened up, purified, and cleansed by this equanimity. Theref
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-602a]]
 
-"Completely passing beyond perceptions of material form". In this context, what are perceptions of material form? Whatever, in one who has entered a meditative attainment of the fine-material sphere, ^2-602a
+"Completely passing beyond perceptions of material form". Therein, what are perceptions of material form? Whatever, in one who has entered a meditative attainment of the fine-material sphere, ^2-602a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-602b]]
 
@@ -17311,7 +17311,7 @@ One has passed beyond these perceptions of material form, transcended them, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-603a]]
 
-"With the disappearance of perceptions of impact". In this context, what are perceptions of impact? Perception of visible forms, perception of sounds …pe… perception of tangibles – ^2-603a
+"With the disappearance of perceptions of impact". Therein, what are perceptions of impact? Perception of visible forms, perception of sounds …pe… perception of tangibles – ^2-603a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-603b]]
 
@@ -17323,7 +17323,7 @@ fully extinguished, dried up, completely dried up, brought to an end. Therefore 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-604a]]
 
-"Not attending to perceptions of diversity". In this context, what are perceptions of diversity? Whatever, in one who has not entered a meditative attainment and possesses the mind element or possesses the mind-consciousness element, ^2-604a
+"Not attending to perceptions of diversity". Therein, what are perceptions of diversity? Whatever, in one who has not entered a meditative attainment and possesses the mind element or possesses the mind-consciousness element, ^2-604a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-604b]]
 
@@ -17335,7 +17335,7 @@ One does not attend to these perceptions of diversity. Therefore it is said: "no
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-605a]]
 
-"Space is infinite". In this context, what is space? Whatever is space, counts as space, is void, counts as void, is an opening, counts as an opening, untouched by the four great elements – ^2-605a
+"Space is infinite". Therein, what is space? Whatever is space, counts as space, is void, counts as void, is an opening, counts as an opening, untouched by the four great elements – ^2-605a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-605b]]
 
@@ -17444,7 +17444,7 @@ The four jhānas – the first jhāna, the second jhāna, the third jhāna, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624a]]
 
-In this context, what is the first jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-624a
+Of these, what is the first jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-624a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624b]]
 
@@ -17456,7 +17456,7 @@ thinking, holding the thought, rapture, happiness, and one-pointedness of mind. 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624d]]
 
-In this context, what is the second jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the stilling of thinking and holding the thought …pe… ^2-624d
+Of these, what is the second jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the stilling of thinking and holding the thought …pe… ^2-624d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624e]]
 
@@ -17465,7 +17465,7 @@ enters and dwells in the second jhāna, using the earth meditation device, at th
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624f]]
 
 This is called "the second jhāna". The remaining states are associated with jhāna.
-In this context, what is the third jhāna? ^2-624f
+Of these, what is the third jhāna? ^2-624f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624g]]
 
@@ -17477,7 +17477,7 @@ at that time there is a two-factored jhāna – happiness and one-pointedness of
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624i]]
 
-In this context, what is the fourth jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-624i
+Of these, what is the fourth jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-624i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-624j]]
 
@@ -17566,7 +17566,7 @@ The four jhānas – the first jhāna, the second jhāna, the third jhāna, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628a]]
 
-In this context, what is the first jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-628a
+Of these, what is the first jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-628a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628b]]
 
@@ -17579,7 +17579,7 @@ at that time there is a five-factored jhāna – thinking, holding the thought, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628d]]
 
 The remaining states are associated with jhāna.
-In this context, what is the second jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-628d
+Of these, what is the second jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-628d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628e]]
 
@@ -17592,7 +17592,7 @@ enters and dwells in the second jhāna, with painful progress and slow direct kn
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628g]]
 
 rapture, happiness, and one-pointedness of mind. This is called "the second jhāna". The remaining states are associated with jhāna.
-In this context, what is the third jhāna? ^2-628g
+Of these, what is the third jhāna? ^2-628g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628h]]
 
@@ -17605,7 +17605,7 @@ with the fading away of rapture …pe… enters and dwells in the third jhāna, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628j]]
 
 happiness and one-pointedness of mind. This is called "the third jhāna". The remaining states are associated with jhāna.
-In this context, what is the fourth jhāna? ^2-628j
+Of these, what is the fourth jhāna? ^2-628j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-628k]]
 
@@ -17694,7 +17694,7 @@ The four jhānas – the first jhāna, the second jhāna, the third jhāna, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-631a]]
 
-In this context, what is the first jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-631a
+Of these, what is the first jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-631a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-631b]]
 
@@ -17714,7 +17714,7 @@ thinking, holding the thought, rapture, happiness, and one-pointedness of mind. 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-631f]]
 
-In this context, what is the second jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the stilling of thinking and holding the thought …pe… ^2-631f
+Of these, what is the second jhāna? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the stilling of thinking and holding the thought …pe… ^2-631f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-631g]]
 
@@ -17762,7 +17762,7 @@ The four jhānas – the first jhāna, the second jhāna, the third jhāna, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-634a]]
 
-In this context, what is the first jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-634a
+Of these, what is the first jhāna? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, ^2-634a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-634b]]
 
@@ -17783,7 +17783,7 @@ enters and dwells in the first jhāna, which is empty, with painful progress and
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-634f]]
 
 rapture, happiness, and one-pointedness of mind. This is called "the first jhāna". The remaining states are associated with jhāna.
-In this context, what is the second jhāna? ^2-634f
+Of these, what is the second jhāna? ^2-634f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-634g]]
 
@@ -17817,7 +17817,7 @@ The four jhānas – the first jhāna, the second jhāna, the third jhāna, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-636a]]
 
-In this context, what is the first jhāna? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-636a
+Of these, what is the first jhāna? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-636a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-636b]]
 
@@ -17830,7 +17830,7 @@ at that time there is a five-factored jhāna – thinking, holding the thought, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-636d]]
 
 This is called "the first jhāna". The remaining states are associated with jhāna.
-In this context, what is the second jhāna? ^2-636d
+Of these, what is the second jhāna? ^2-636d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-636e]]
 
@@ -18100,12 +18100,12 @@ And how does a monk dwell pervading one direction with a mind accompanied by lov
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-643b]]
 
 in the same way the monk pervades all beings with loving-kindness.
-In this context, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – ^2-643b
+Therein, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – ^2-643b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-643c]]
 
 this is called "loving-kindness".
-In this context, what is mind? Whatever is mind, intellect, mental activity, heart, purity, intellect, ^2-643c
+Therein, what is mind? Whatever is mind, intellect, mental activity, heart, purity, intellect, ^2-643c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-643d]]
 
@@ -18145,11 +18145,11 @@ This is an all-inclusive expression – "the entire world everywhere, to all as 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-649a]]
 
-"With a mind accompanied by loving-kindness". In this context, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – this is called "loving-kindness". ^2-649a
+"With a mind accompanied by loving-kindness". Therein, what is loving-kindness? Whatever, towards beings, is loving-kindness, being loving, the state of being loving, liberation of mind through loving-kindness – this is called "loving-kindness". ^2-649a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-649b]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-649b
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-649b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-649c]]
 
@@ -18179,11 +18179,11 @@ Just as someone, on seeing one person who is wretched and in misery, would feel 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-653c]]
 
-In this context, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – this is called "compassion". ^2-653c
+Therein, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – this is called "compassion". ^2-653c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-653d]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-653d
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-653d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-653e]]
 
@@ -18219,12 +18219,12 @@ This is an all-inclusive expression – "the entire world everywhere, to all as 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-659a]]
 
-"With a mind accompanied by compassion". In this context, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – ^2-659a
+"With a mind accompanied by compassion". Therein, what is compassion? Whatever, towards beings, is compassion, being compassionate, the state of being compassionate, liberation of mind through compassion – ^2-659a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-659b]]
 
 this is called "compassion".
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-659b
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-659b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-659c]]
 
@@ -18251,12 +18251,12 @@ And how does a monk dwell pervading one direction with a mind accompanied by sym
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-663b]]
 
 in the same way the monk pervades all beings with sympathetic joy.
-In this context, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – ^2-663b
+Therein, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – ^2-663b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-663c]]
 
 this is called "sympathetic joy".
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-663c
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-663c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-663d]]
 
@@ -18292,12 +18292,12 @@ This is an all-inclusive expression – "the entire world everywhere, to all as 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-669a]]
 
-"With a mind accompanied by sympathetic joy". In this context, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – ^2-669a
+"With a mind accompanied by sympathetic joy". Therein, what is sympathetic joy? Whatever, towards beings, is sympathetic joy, being glad, the state of being glad, liberation of mind through sympathetic joy – ^2-669a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-669b]]
 
 this is called "sympathetic joy".
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-669b
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-669b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-669c]]
 
@@ -18327,11 +18327,11 @@ Just as someone, on seeing one person who is neither pleasing nor displeasing, w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-673c]]
 
-In this context, what is equanimity? Whatever, towards beings, is equanimity, being equanimous, the state of being equanimous, liberation of mind through equanimity – this is called "equanimity". ^2-673c
+Therein, what is equanimity? Whatever, towards beings, is equanimity, being equanimous, the state of being equanimous, liberation of mind through equanimity – this is called "equanimity". ^2-673c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-673d]]
 
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-673d
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-673d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-673e]]
 
@@ -18367,12 +18367,12 @@ This is an all-inclusive expression – "the entire world everywhere, to all as 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-679a]]
 
-"With a mind accompanied by equanimity". In this context, what is equanimity? Whatever, towards beings, is equanimity, being equanimous, the state of being equanimous, liberation of mind through equanimity – ^2-679a
+"With a mind accompanied by equanimity". Therein, what is equanimity? Whatever, towards beings, is equanimity, being equanimous, the state of being equanimous, liberation of mind through equanimity – ^2-679a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-679b]]
 
 this is called "equanimity".
-In this context, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-679b
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". ^2-679b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-679c]]
 
@@ -18399,7 +18399,7 @@ The four boundless states – loving-kindness, compassion, sympathetic joy, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684a]]
 
-In this context, what is loving-kindness? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-684a
+Of these, what is loving-kindness? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-684a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684b]]
 
@@ -18408,7 +18408,7 @@ enters and dwells in the first jhāna, accompanied by loving-kindness, whatever 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684c]]
 
 this is called "loving-kindness". The remaining states are associated with loving-kindness.
-In this context, what is loving-kindness? ^2-684c
+Of these, what is loving-kindness? ^2-684c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684d]]
 
@@ -18421,7 +18421,7 @@ enters and dwells in the second jhāna, accompanied by loving-kindness, whatever
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684f]]
 
 this is called "loving-kindness". The remaining states are associated with loving-kindness.
-In this context, what is loving-kindness? ^2-684f
+Of these, what is loving-kindness? ^2-684f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-684g]]
 
@@ -18470,7 +18470,7 @@ whatever at that time is loving-kindness, being loving, the state of being lovin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686a]]
 
-In this context, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, ^2-686a
+Of these, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, ^2-686a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686b]]
 
@@ -18479,7 +18479,7 @@ accompanied by compassion, whatever at that time is compassion, being compassion
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686c]]
 
 The remaining states are associated with compassion.
-In this context, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the fading away of rapture …pe… ^2-686c
+Of these, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the fading away of rapture …pe… ^2-686c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686d]]
 
@@ -18488,7 +18488,7 @@ enters and dwells in the second jhāna, accompanied by compassion, whatever at t
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686e]]
 
 this is called "compassion". The remaining states are associated with compassion.
-In this context, what is compassion? ^2-686e
+Of these, what is compassion? ^2-686e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-686f]]
 
@@ -18537,7 +18537,7 @@ whatever at that time is compassion, being compassionate, the state of being com
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688a]]
 
-In this context, what is sympathetic joy? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-688a
+Of these, what is sympathetic joy? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-688a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688b]]
 
@@ -18546,7 +18546,7 @@ enters and dwells in the first jhāna, accompanied by sympathetic joy, whatever 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688c]]
 
 this is called "sympathetic joy". The remaining states are associated with sympathetic joy.
-In this context, what is sympathetic joy? ^2-688c
+Of these, what is sympathetic joy? ^2-688c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688d]]
 
@@ -18559,7 +18559,7 @@ enters and dwells in the second jhāna, accompanied by sympathetic joy, whatever
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688f]]
 
 this is called "sympathetic joy". The remaining states are associated with sympathetic joy.
-In this context, what is sympathetic joy? ^2-688f
+Of these, what is sympathetic joy? ^2-688f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-688g]]
 
@@ -18608,7 +18608,7 @@ whatever at that time is sympathetic joy, being glad, the state of being glad, l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-690a]]
 
-In this context, what is equanimity? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-690a
+Of these, what is equanimity? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-690a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-690b]]
 
@@ -18624,7 +18624,7 @@ The four boundless states – loving-kindness, compassion, sympathetic joy, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-692a]]
 
-In this context, what is loving-kindness? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-692a
+Of these, what is loving-kindness? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-692a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-692b]]
 
@@ -18641,7 +18641,7 @@ enters and dwells in the first jhāna, accompanied by loving-kindness, whatever 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-692e]]
 
 this is called "loving-kindness". The remaining states are associated with loving-kindness.
-In this context, what is loving-kindness? ^2-692e
+Of these, what is loving-kindness? ^2-692e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-692f]]
 
@@ -18665,7 +18665,7 @@ whatever at that time is loving-kindness, being loving, the state of being lovin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-693a]]
 
-In this context, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-693a
+Of these, what is compassion? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-693a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-693b]]
 
@@ -18682,7 +18682,7 @@ enters and dwells in the first jhāna, accompanied by compassion, whatever at th
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-693e]]
 
 this is called "compassion". The remaining states are associated with compassion.
-In this context, what is compassion? ^2-693e
+Of these, what is compassion? ^2-693e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-693f]]
 
@@ -18706,7 +18706,7 @@ whatever at that time is compassion, being compassionate, the state of being com
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-694a]]
 
-In this context, what is sympathetic joy? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-694a
+Of these, what is sympathetic joy? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, quite secluded from sensual pleasures …pe… ^2-694a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-694b]]
 
@@ -18723,7 +18723,7 @@ enters and dwells in the first jhāna, accompanied by sympathetic joy, whatever 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-694e]]
 
 this is called "sympathetic joy". The remaining states are associated with sympathetic joy.
-In this context, what is sympathetic joy? ^2-694e
+Of these, what is sympathetic joy? ^2-694e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-694f]]
 
@@ -18747,7 +18747,7 @@ whatever at that time is sympathetic joy, being glad, the state of being glad, l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-695a]]
 
-In this context, what is equanimity? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-695a
+Of these, what is equanimity? Here, at a time when a monk cultivates the path to rebirth in the fine-material sphere and, with the abandoning of pleasure …pe… ^2-695a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-695b]]
 
@@ -18771,7 +18771,7 @@ The four boundless states – loving-kindness, compassion, sympathetic joy, and 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-697a]]
 
-In this context, what is loving-kindness? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-697a
+Of these, what is loving-kindness? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-697a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-697b]]
 
@@ -18783,7 +18783,7 @@ whatever at that time is loving-kindness, being loving, the state of being lovin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-697d]]
 
-In this context, what is loving-kindness? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-697d
+Of these, what is loving-kindness? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, neither wholesome nor unwholesome and not the result of action, as a happy abiding in this life, and, ^2-697d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-697e]]
 
@@ -18799,7 +18799,7 @@ whatever at that time is loving-kindness, being loving, the state of being lovin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-698a]]
 
-In this context, what is compassion …pe… in this context, what is sympathetic joy …pe… in this context, what is equanimity? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, ^2-698a
+Of these, what is compassion …pe… of these, what is sympathetic joy …pe… of these, what is equanimity? Here, at a time when a monk cultivates functional jhāna of the fine-material sphere, ^2-698a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-698b]]
 
@@ -18977,7 +18977,7 @@ the training rule of abstinence from sexual misconduct, the training rule of abs
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704a]]
 
-In this context, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, ^2-704a
+Of these, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, ^2-704a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704b]]
 
@@ -18990,7 +18990,7 @@ whatever at that time is avoidance of killing living beings, abstaining, refrain
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704d]]
 
 this is called "the training rule of abstinence from killing living beings". The remaining states are associated with abstinence.
-In this context, what is the training rule of abstinence from killing living beings? ^2-704d
+Of these, what is the training rule of abstinence from killing living beings? ^2-704d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704e]]
 
@@ -19002,7 +19002,7 @@ whatever at that time is volition, willing, the state of having willed – this 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704g]]
 
-In this context, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, ^2-704g
+Of these, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, ^2-704g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704h]]
 
@@ -19011,7 +19011,7 @@ accompanied by joy, associated with knowledge, in one who is abstaining from kil
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704i]]
 
 this is called "the training rule of abstinence from killing living beings".
-In this context, what is the training rule of abstinence from killing living beings? ^2-704i
+Of these, what is the training rule of abstinence from killing living beings? ^2-704i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-704j]]
 
@@ -19039,7 +19039,7 @@ this is called "the training rule of abstinence from killing living beings". The
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-705a]]
 
-In this context, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, accompanied by equanimity, ^2-705a
+Of these, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, accompanied by equanimity, ^2-705a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-705b]]
 
@@ -19048,7 +19048,7 @@ dissociated from knowledge, with prompting, in one who is abstaining from killin
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-705c]]
 
 this is called "the training rule of abstinence from killing living beings". The remaining states are associated with volition.
-In this context, what is the training rule of abstinence from killing living beings? ^2-705c
+Of these, what is the training rule of abstinence from killing living beings? ^2-705c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-705d]]
 
@@ -19060,7 +19060,7 @@ in one who is abstaining from killing living beings, contact …pe… exertion a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706a]]
 
-In this context, what is the training rule of abstinence from taking what is not given …pe… the training rule of abstinence from sexual misconduct …pe… the training rule of abstinence from false speech …pe… ^2-706a
+Of these, what is the training rule of abstinence from taking what is not given …pe… the training rule of abstinence from sexual misconduct …pe… the training rule of abstinence from false speech …pe… ^2-706a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706b]]
 
@@ -19080,7 +19080,7 @@ this is called "the training rule of abstinence from liquor, spirits, and intoxi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706f]]
 
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-706f
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-706f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706g]]
 
@@ -19092,7 +19092,7 @@ this is called "the training rule of abstinence from liquor, spirits, and intoxi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706i]]
 
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-706i
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-706i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706j]]
 
@@ -19101,7 +19101,7 @@ accompanied by joy, associated with knowledge, in one who is abstaining from liq
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706k]]
 
 this is called "the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness".
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-706k
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-706k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-706l]]
 
@@ -19129,7 +19129,7 @@ this is called "the training rule of abstinence from liquor, spirits, and intoxi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-707a]]
 
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-707a
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? At a time when a wholesome mind of the sense sphere has arisen, ^2-707a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-707b]]
 
@@ -19142,7 +19142,7 @@ and intoxicants that cause heedlessness, whatever at that time is volition, will
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-707d]]
 
 The remaining states are associated with volition.
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-707d
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-707d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-707e]]
 
@@ -19162,7 +19162,7 @@ the training rule of abstinence from sexual misconduct, the training rule of abs
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709a]]
 
-In this context, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, accompanied by joy, ^2-709a
+Of these, what is the training rule of abstinence from killing living beings? At a time when a wholesome mind of the sense sphere has arisen, accompanied by joy, ^2-709a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709b]]
 
@@ -19183,7 +19183,7 @@ whatever at that time is avoidance of killing living beings, abstaining, refrain
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709f]]
 
 this is called "the training rule of abstinence from killing living beings". The remaining states are associated with abstinence.
-In this context, what is the training rule of abstinence from killing living beings? ^2-709f
+Of these, what is the training rule of abstinence from killing living beings? ^2-709f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709g]]
 
@@ -19204,7 +19204,7 @@ under the predominance of inquiry, inferior … middling … superior, in one wh
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709k]]
 
 this is called "the training rule of abstinence from killing living beings". The remaining states are associated with volition.
-In this context, what is the training rule of abstinence from killing living beings? ^2-709k
+Of these, what is the training rule of abstinence from killing living beings? ^2-709k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709l]]
 
@@ -19225,7 +19225,7 @@ under the predominance of inquiry, inferior … middling … superior, in one wh
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709p]]
 
 this is called "the training rule of abstinence from killing living beings".
-In this context, what is the training rule of abstinence from killing living beings? ^2-709p
+Of these, what is the training rule of abstinence from killing living beings? ^2-709p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-709q]]
 
@@ -19265,7 +19265,7 @@ the remaining states are associated with volition …pe… contact …pe… exer
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-710a]]
 
-In this context, what is the training rule of abstinence from taking what is not given …pe… the training rule of abstinence from sexual misconduct …pe… ^2-710a
+Of these, what is the training rule of abstinence from taking what is not given …pe… the training rule of abstinence from sexual misconduct …pe… ^2-710a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-710b]]
 
@@ -19301,7 +19301,7 @@ exertion and non-distraction – this is called "the training rule of abstinence
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-711a]]
 
-In this context, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-711a
+Of these, what is the training rule of abstinence from liquor, spirits, and intoxicants that cause heedlessness? ^2-711a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-711b]]
 
@@ -19589,7 +19589,7 @@ The four analytical knowledges – the analytical knowledge of meaning, the anal
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-724b]]
 
 and the analytical knowledge of ready understanding.
-In this context, what is the analytical knowledge of states? Here, a monk knows the teaching[^f1] – ^2-724b
+Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f1] – ^2-724b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-724c]]
 
@@ -21489,7 +21489,7 @@ wisdom dissociated from thinking is wisdom without thinking.
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-767ah]]
 
 wisdom in the four paths and the four fruits is unsurpassable wisdom.
-(35) In this context, what is wisdom that brings about a goal? ^2-767ah
+(35) Therein, what is wisdom that brings about a goal? ^2-767ah
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-767ai]]
 
@@ -21505,7 +21505,7 @@ Pairs. ^2-767aj
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-768a]]
 
-(1. a) In this context, what is wisdom that comes from reflection?
+(1. a) Therein, what is wisdom that comes from reflection?
 In fields of work arranged with skill, or in fields of craft arranged with skill, ^2-768a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-768b]]
@@ -21519,7 +21519,7 @@ or that consciousness is impermanent, whatever one obtains of this kind without 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-768d]]
 
 this is called "wisdom that comes from reflection".
-(b) In this context, what is wisdom that comes from hearing? In fields of work arranged with skill, ^2-768d
+(b) Therein, what is wisdom that comes from hearing? In fields of work arranged with skill, ^2-768d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-768e]]
 
@@ -21536,12 +21536,12 @@ this is called "wisdom that comes from hearing".
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-769a]]
 
-(2. a) In this context, what is wisdom that comes from giving? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning giving, in one who comes to giving – ^2-769a
+(2. a) Therein, what is wisdom that comes from giving? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning giving, in one who comes to giving – ^2-769a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-769b]]
 
 this is called "wisdom that comes from giving".
-(b) In this context, what is wisdom that comes from moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning moral discipline, ^2-769b
+(b) Therein, what is wisdom that comes from moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning moral discipline, ^2-769b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-769c]]
 
@@ -21550,12 +21550,12 @@ in one who comes to moral discipline – this is called "wisdom that comes from 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-770a]]
 
-(3. a) In this context, what is wisdom in higher moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises in one who restrains themselves with the restraint of the monastic code – ^2-770a
+(3. a) Therein, what is wisdom in higher moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises in one who restrains themselves with the restraint of the monastic code – ^2-770a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-770b]]
 
 this is called "wisdom in higher moral discipline".
-(b) In this context, what is wisdom in the higher mind? ^2-770b
+(b) Therein, what is wisdom in the higher mind? ^2-770b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-770c]]
 
@@ -21563,11 +21563,11 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-770d]]
 
-(c) In this context, what is wisdom in higher wisdom? Wisdom in the four paths and the four fruits – this is called "wisdom in higher wisdom". ^2-770d
+(c) Therein, what is wisdom in higher wisdom? Wisdom in the four paths and the four fruits – this is called "wisdom in higher wisdom". ^2-770d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-771a]]
 
-(4. a) In this context, what is skill in growth? "In one who attends to these states, unwholesome states that have not arisen do not arise, ^2-771a
+(4. a) Therein, what is skill in growth? "In one who attends to these states, unwholesome states that have not arisen do not arise, ^2-771a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-771b]]
 
@@ -21580,7 +21580,7 @@ and wholesome states that have arisen lead to increase, abundance, development, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-771d]]
 
 non-delusion, investigation of states, right view – this is called "skill in growth".
-(b) In this context, what is skill in decline? ^2-771d
+(b) Therein, what is skill in decline? ^2-771d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-771e]]
 
@@ -21662,7 +21662,7 @@ without thinking and with only holding the thought.
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-779a]]
 
-(12. a) In this context, what is wisdom with a limited object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-779a
+(12. a) Therein, what is wisdom with a limited object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-779a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-779b]]
 
@@ -21670,7 +21670,7 @@ right view arises concerning limited states – this is called "wisdom with a li
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-780a]]
 
-(b) In this context, what is wisdom with an exalted object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-780a
+(b) Therein, what is wisdom with an exalted object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-780a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-780b]]
 
@@ -21678,7 +21678,7 @@ right view arises concerning exalted states – this is called "wisdom with an e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-781a]]
 
-(c) In this context, what is wisdom with a measureless object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-781a
+(c) Therein, what is wisdom with a measureless object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-781a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-781b]]
 
@@ -21686,7 +21686,7 @@ right view arises concerning measureless states – this is called "wisdom with 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-782a]]
 
-(13. a) In this context, what is wisdom with the path as its object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-782a
+(13. a) Therein, what is wisdom with the path as its object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-782a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-782b]]
 
@@ -21695,7 +21695,7 @@ right view arises concerning the noble path – this is called "wisdom with the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-783a]]
 
-(c) In this context, what is wisdom under the predominance of the path? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises making the noble path predominant – ^2-783a
+(c) Therein, what is wisdom under the predominance of the path? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises making the noble path predominant – ^2-783a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-783b]]
 
@@ -21715,7 +21715,7 @@ Wisdom in the wholesome states of the four planes and in the indeterminate funct
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-786a]]
 
-(16. a) In this context, what is wisdom with a past object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-786a
+(16. a) Therein, what is wisdom with a past object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-786a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-786b]]
 
@@ -21723,7 +21723,7 @@ right view arises concerning past states – this is called "wisdom with a past 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-787a]]
 
-(b) In this context, what is wisdom with a future object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-787a
+(b) Therein, what is wisdom with a future object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-787a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-787b]]
 
@@ -21731,7 +21731,7 @@ right view arises concerning future states – this is called "wisdom with a fut
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-788a]]
 
-(c) In this context, what is wisdom with a present object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-788a
+(c) Therein, what is wisdom with a present object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-788a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-788b]]
 
@@ -21743,7 +21743,7 @@ right view arises concerning present states – this is called "wisdom with a pr
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-790a]]
 
-(18. a) In this context, what is wisdom with an internal object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-790a
+(18. a) Therein, what is wisdom with an internal object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-790a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-790b]]
 
@@ -21751,7 +21751,7 @@ right view arises concerning internal states – this is called "wisdom with an 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-791a]]
 
-(b) In this context, what is wisdom with an external object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-791a
+(b) Therein, what is wisdom with an external object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, ^2-791a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-791b]]
 
@@ -21759,7 +21759,7 @@ right view arises concerning external states – this is called "wisdom with an 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-792a]]
 
-(c) In this context, what is wisdom with an object that is both internal and external? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning states that are both internal and external – ^2-792a
+(c) Therein, what is wisdom with an object that is both internal and external? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning states that are both internal and external – ^2-792a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-792b]]
 
@@ -21771,7 +21771,7 @@ Triads. ^2-792b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-793a]]
 
-(1. a) In this context, what is knowledge of the ownership of action? "There is what is given, what is offered, what is sacrificed; ^2-793a
+(1. a) Therein, what is knowledge of the ownership of action? "There is what is given, what is offered, what is sacrificed; ^2-793a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-793b]]
 
@@ -21788,7 +21788,7 @@ whatever wisdom of this kind there is, understanding …pe… non-delusion, inve
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-793e]]
 
 all wholesome wisdom subject to taints is knowledge of the ownership of action.
-(b) In this context, what is knowledge in conformity with the truths? "Material form is impermanent", or feeling …pe… perception … ^2-793e
+(b) Therein, what is knowledge in conformity with the truths? "Material form is impermanent", or feeling …pe… perception … ^2-793e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-793f]]
 
@@ -21807,7 +21807,7 @@ this is called "knowledge in conformity with the truths".
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-794b]]
 
 and also knowledge of the practice leading to the cessation of suffering.
-(a) In this context, what is knowledge of suffering? Whatever wisdom, understanding …pe… ^2-794b
+(a) Therein, what is knowledge of suffering? Whatever wisdom, understanding …pe… ^2-794b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-794c]]
 
@@ -21832,7 +21832,7 @@ wisdom in the wholesome and indeterminate states of the formless sphere is wisdo
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-796a]]
 
-(4. a) In this context, what is knowledge of states? Wisdom in the four paths and the four fruits is knowledge of states. ^2-796a
+(4. a) Therein, what is knowledge of states? Wisdom in the four paths and the four fruits is knowledge of states. ^2-796a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-796b]]
 
@@ -21869,7 +21869,7 @@ it is this very cessation of suffering that they will directly know, and it is t
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-796j]]
 
 this is called "inferential knowledge".
-(c) In this context, what is knowledge of others' minds? Here, a monk, having encompassed with the mind the minds of other beings and other persons, understands them. ^2-796j
+(c) Therein, what is knowledge of others' minds? Here, a monk, having encompassed with the mind the minds of other beings and other persons, understands them. ^2-796j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-796k]]
 
@@ -21910,7 +21910,7 @@ this is called "knowledge of others' minds".
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-797a]]
 
-(5. a) In this context, what is wisdom for accumulation and not for dispersal? Wisdom in the wholesome states of the sense sphere is for accumulation and not for dispersal.
+(5. a) Therein, what is wisdom for accumulation and not for dispersal? Wisdom in the wholesome states of the sense sphere is for accumulation and not for dispersal.
 (b) Wisdom in the four paths is for dispersal ^2-797a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-797b]]
@@ -21921,7 +21921,7 @@ and not for accumulation.
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-798a]]
 
-(6. a) In this context, what is wisdom for disenchantment and not for penetration? The wisdom by which one becomes free of lust for sensual pleasures, ^2-798a
+(6. a) Therein, what is wisdom for disenchantment and not for penetration? The wisdom by which one becomes free of lust for sensual pleasures, ^2-798a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-798b]]
 
@@ -21938,7 +21938,7 @@ but penetrates neither the direct knowledges nor the truths – this is called "
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-799a]]
 
-(7. a) In this context, what is wisdom that leads to decline? When perception and attention accompanied by sensual pleasures press upon one who has gained the first jhāna, this is wisdom that leads to decline. ^2-799a
+(7. a) Therein, what is wisdom that leads to decline? When perception and attention accompanied by sensual pleasures press upon one who has gained the first jhāna, this is wisdom that leads to decline. ^2-799a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-799b]]
 
@@ -22023,7 +22023,7 @@ this is wisdom that leads to distinction. When perception and attention accompan
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-800a]]
 
-(8) In this context, what are the four analytical knowledges? The analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ^2-800a
+(8) Therein, what are the four analytical knowledges? The analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ^2-800a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-800b]]
 
@@ -22035,12 +22035,12 @@ in this regard, knowledge of the utterance of the language for states is the ana
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801a]]
 
-(9) In this context, what are the four modes of progress? Wisdom with painful progress and slow direct knowledge, wisdom with painful progress and quick direct knowledge, ^2-801a
+(9) Therein, what are the four modes of progress? Wisdom with painful progress and slow direct knowledge, wisdom with painful progress and quick direct knowledge, ^2-801a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801b]]
 
 wisdom with pleasant progress and slow direct knowledge, and wisdom with pleasant progress and quick direct knowledge.
-(a) In this context, what is wisdom with painful progress and slow direct knowledge? ^2-801b
+(a) Of these, what is wisdom with painful progress and slow direct knowledge? ^2-801b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801c]]
 
@@ -22052,7 +22052,7 @@ this is called "wisdom with painful progress and slow direct knowledge". ^2-801d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801e]]
 
-(b) In this context, what is wisdom with painful progress and quick direct knowledge? ^2-801e
+(b) Of these, what is wisdom with painful progress and quick direct knowledge? ^2-801e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801f]]
 
@@ -22061,7 +22061,7 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801g]]
 
 this is called "wisdom with painful progress and quick direct knowledge".
-(c) In this context, what is wisdom with pleasant progress and slow direct knowledge? ^2-801g
+(c) Of these, what is wisdom with pleasant progress and slow direct knowledge? ^2-801g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801h]]
 
@@ -22070,7 +22070,7 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801i]]
 
 this is called "wisdom with pleasant progress and slow direct knowledge".
-(d) In this context, what is wisdom with pleasant progress and quick direct knowledge? ^2-801i
+(d) Of these, what is wisdom with pleasant progress and quick direct knowledge? ^2-801i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-801j]]
 
@@ -22082,12 +22082,12 @@ this is called "wisdom with pleasant progress and quick direct knowledge". These
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802a]]
 
-(10) In this context, what are the four objects? Limited wisdom with a limited object, limited wisdom with a measureless object, ^2-802a
+(10) Therein, what are the four objects? Limited wisdom with a limited object, limited wisdom with a measureless object, ^2-802a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802b]]
 
 measureless wisdom with a limited object, and measureless wisdom with a measureless object.
-(a) In this context, what is limited wisdom with a limited object? ^2-802b
+(a) Of these, what is limited wisdom with a limited object? ^2-802b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802c]]
 
@@ -22096,7 +22096,7 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802d]]
 
 this is called "limited wisdom with a limited object".
-(b) In this context, what is limited wisdom with a measureless object? ^2-802d
+(b) Of these, what is limited wisdom with a measureless object? ^2-802d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802e]]
 
@@ -22105,7 +22105,7 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802f]]
 
 this is called "limited wisdom with a measureless object".
-(c) In this context, what is measureless wisdom with a limited object? ^2-802f
+(c) Of these, what is measureless wisdom with a limited object? ^2-802f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802g]]
 
@@ -22114,7 +22114,7 @@ Whatever wisdom, understanding …pe… non-delusion, investigation of states, r
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802h]]
 
 this is called "measureless wisdom with a limited object".
-(d) In this context, what is measureless wisdom with a measureless object? ^2-802h
+(d) Of these, what is measureless wisdom with a measureless object? ^2-802h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802i]]
 
@@ -22131,7 +22131,7 @@ also knowledge of the origin of aging and death, also knowledge of the cessation
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802l]]
 
-(a) In this context, what is knowledge of aging and death? Whatever wisdom, understanding …pe… ^2-802l
+(a) Therein, what is knowledge of aging and death? Whatever wisdom, understanding …pe… ^2-802l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-802m]]
 
@@ -22160,7 +22160,7 @@ also knowledge of formations, also knowledge of the origin of formations, also k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-803d]]
 
-In this context, what is knowledge of formations? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning formations – ^2-803d
+Therein, what is knowledge of formations? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning formations – ^2-803d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-803e]]
 
@@ -22180,7 +22180,7 @@ Fours. ^2-803g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-804a]]
 
-(1) In this context, what is five-factored right concentration? Pervasion with rapture, pervasion with happiness, pervasion of minds, pervasion with light, and the sign of review. ^2-804a
+(1) Therein, what is five-factored right concentration? Pervasion with rapture, pervasion with happiness, pervasion of minds, pervasion with light, and the sign of review. ^2-804a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-804b]]
 
@@ -22193,7 +22193,7 @@ The divine eye is pervasion with light. The reviewing knowledge of one who has e
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-804d]]
 
 This is called five-factored right concentration.
-(2) In this context, what is right concentration with five kinds of knowledge? ^2-804d
+(2) Therein, what is right concentration with five kinds of knowledge? ^2-804d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-804e]]
 
@@ -22220,7 +22220,7 @@ Fives. ^2-804i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-805a]]
 
-In this context, what is wisdom in the six direct knowledges? Knowledge of the kinds of spiritual power, knowledge of the purification of the ear element, knowledge of others' minds, knowledge of the recollection of past lives, ^2-805a
+Therein, what is wisdom in the six direct knowledges? Knowledge of the kinds of spiritual power, knowledge of the purification of the ear element, knowledge of others' minds, knowledge of the recollection of past lives, ^2-805a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-805b]]
 
@@ -22231,7 +22231,7 @@ Sixes. ^2-805b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-806a]]
 
-In this context, what are the seventy-seven bases of knowledge? Knowledge that with birth as condition there are aging and death, knowledge that when there is no birth there are no aging and death, ^2-806a
+Therein, what are the seventy-seven bases of knowledge? Knowledge that with birth as condition there are aging and death, knowledge that when there is no birth there are no aging and death, ^2-806a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-806b]]
 
@@ -22278,7 +22278,7 @@ Sevens. ^2-806k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-807a]]
 
-In this context, what is wisdom in the four paths and the four fruits? Wisdom in the path of stream-entry, wisdom in the fruit of stream-entry, ^2-807a
+Therein, what is wisdom in the four paths and the four fruits? Wisdom in the path of stream-entry, wisdom in the fruit of stream-entry, ^2-807a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-807b]]
 
@@ -22293,7 +22293,7 @@ Eights. ^2-807c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-808a]]
 
-In this context, what is wisdom in the nine meditative attainments of successive abidings? Wisdom in the attainment of the first jhāna, ^2-808a
+Therein, what is wisdom in the nine meditative attainments of successive abidings? Wisdom in the attainment of the first jhāna, ^2-808a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-808b]]
 
@@ -22316,7 +22316,7 @@ Nines. ^2-808e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-809a]]
 
-(1) In this context, what is the Tathāgata's knowledge, as it really is, of the possible as possible and the impossible as impossible? Here, ^2-809a
+(1) Therein, what is the Tathāgata's knowledge, as it really is, of the possible as possible and the impossible as impossible? Here, ^2-809a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-809b]]
 
@@ -22514,7 +22514,7 @@ non-delusion, investigation of states, right view – this is the Tathāgata's k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-810a]]
 
-(2) In this context, what is the Tathāgata's knowledge, as it really is, of the result, according to circumstance and according to cause, of past, future, and present undertakings of action? ^2-810a
+(2) Therein, what is the Tathāgata's knowledge, as it really is, of the result, according to circumstance and according to cause, of past, future, and present undertakings of action? ^2-810a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-810b]]
 
@@ -22576,7 +22576,7 @@ this is the Tathāgata's knowledge, as it really is, of the result, according to
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-811a]]
 
-(3) In this context, what is the Tathāgata's knowledge, as it really is, of the practice leading everywhere? ^2-811a
+(3) Therein, what is the Tathāgata's knowledge, as it really is, of the practice leading everywhere? ^2-811a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-811b]]
 
@@ -22596,7 +22596,7 @@ Whatever wisdom there is in this, understanding …pe… non-delusion, investiga
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-812a]]
 
-(4) In this context, what is the Tathāgata's knowledge, as it really is, of the world with its many elements and its different elements? Here, the Tathāgata understands the diversity of the aggregates, ^2-812a
+(4) Therein, what is the Tathāgata's knowledge, as it really is, of the world with its many elements and its different elements? Here, the Tathāgata understands the diversity of the aggregates, ^2-812a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-812b]]
 
@@ -22608,7 +22608,7 @@ Whatever wisdom there is in this, understanding …pe… non-delusion, investiga
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-813a]]
 
-(5) In this context, what is the Tathāgata's knowledge, as it really is, of the different inclinations of beings? Here, the Tathāgata understands – ^2-813a
+(5) Therein, what is the Tathāgata's knowledge, as it really is, of the different inclinations of beings? Here, the Tathāgata understands – ^2-813a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-813b]]
 
@@ -22640,7 +22640,7 @@ Whatever wisdom there is in this, understanding …pe… non-delusion, investiga
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-814a]]
 
-(6) In this context, what is the Tathāgata's knowledge, as it really is, of the higher and lower faculties of other beings and other persons? ^2-814a
+(6) Therein, what is the Tathāgata's knowledge, as it really is, of the higher and lower faculties of other beings and other persons? ^2-814a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-814b]]
 
@@ -22788,7 +22788,7 @@ non-delusion, investigation of states, right view – this is the Tathāgata's k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-828a]]
 
-(7) In this context, what is the Tathāgata's knowledge, as it really is, of the defilement and the cleansing of the jhānas, liberations, concentrations, and meditative attainments? "Meditator". The four meditators. ^2-828a
+(7) Therein, what is the Tathāgata's knowledge, as it really is, of the defilement and the cleansing of the jhānas, liberations, concentrations, and meditative attainments? "Meditator". The four meditators. ^2-828a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-828b]]
 
@@ -22884,7 +22884,7 @@ this is the Tathāgata's knowledge, as it really is, of the defilement, the clea
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-829a]]
 
-(8) In this context, what is the Tathāgata's knowledge, as it really is, of the recollection of past lives? Here, the Tathāgata recollects manifold past lives, ^2-829a
+(8) Therein, what is the Tathāgata's knowledge, as it really is, of the recollection of past lives? Here, the Tathāgata recollects manifold past lives, ^2-829a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-829b]]
 
@@ -22912,7 +22912,7 @@ Whatever wisdom there is in this, understanding …pe… non-delusion, investiga
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-830a]]
 
-(9) In this context, what is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings? Here, with the divine eye, purified and surpassing the human, ^2-830a
+(9) Therein, what is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings? Here, with the divine eye, purified and surpassing the human, ^2-830a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-830b]]
 
@@ -22948,7 +22948,7 @@ non-delusion, investigation of states, right view – this is the Tathāgata's k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-831a]]
 
-(10) In this context, what is the Tathāgata's knowledge, as it really is, of the destruction of the taints? Here, with the destruction of the taints, the Tathāgata has realized, ^2-831a
+(10) Therein, what is the Tathāgata's knowledge, as it really is, of the destruction of the taints? Here, with the destruction of the taints, the Tathāgata has realized, ^2-831a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-831b]]
 
@@ -23187,7 +23187,7 @@ Matrix. ^2-842e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-843a]]
 
-In this context, what is intoxication with birth? On account of birth, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ^2-843a
+Therein, what is intoxication with birth? On account of birth, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ^2-843a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-843b]]
 
@@ -23197,7 +23197,7 @@ loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly it
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-844a]]
 
-In this context, what is intoxication with clan? On account of clan …pe… on account of health …pe… on account of youth …pe… on account of life …pe… on account of gain …pe… ^2-844a
+Therein, what is intoxication with clan? On account of clan …pe… on account of health …pe… on account of youth …pe… on account of life …pe… on account of gain …pe… ^2-844a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-844b]]
 
@@ -23223,7 +23223,7 @@ being conceited, the state of being conceited, loftiness, haughtiness, flag-rais
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-845a]]
 
-In this context, what is intoxication? Whatever is intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ^2-845a
+Therein, what is intoxication? Whatever is intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ^2-845a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-845b]]
 
@@ -23233,7 +23233,7 @@ loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly it
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-846a]]
 
-In this context, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-846a
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-846a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-846b]]
 
@@ -23251,19 +23251,19 @@ lack of repeated practice, non-resolution, non-application, heedlessness; whatev
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-847]]
 
-In this context, what is obstinacy? Whatever is obstinacy, being obstinate, the state of being obstinate, toughness, roughness, an unbending mind, lack of pliancy – this is called "obstinacy". ^2-847
+Therein, what is obstinacy? Whatever is obstinacy, being obstinate, the state of being obstinate, toughness, roughness, an unbending mind, lack of pliancy – this is called "obstinacy". ^2-847
 
 ##### (31) Contentiousness ^2-17-2-6-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-848]]
 
-In this context, what is contentiousness? Whatever is contentiousness, counter-contentiousness, being contentious, being counter-contentious, the state of being counter-contentious – this is called "contentiousness". ^2-848
+Therein, what is contentiousness? Whatever is contentiousness, counter-contentiousness, being contentious, being counter-contentious, the state of being counter-contentious – this is called "contentiousness". ^2-848
 
 ##### (32) Wanting Ever More ^2-17-2-7-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-849a]]
 
-In this context, what is wanting ever more? In one who is discontented with whatever robes, ^2-849a
+Therein, what is wanting ever more? In one who is discontented with whatever robes, ^2-849a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-849b]]
 
@@ -23273,7 +23273,7 @@ alms-food, lodging, and medicine and requisites for the sick there are, or with 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-850a]]
 
-In this context, what is wanting a lot? In one who is discontented with whatever robes, ^2-850a
+Therein, what is wanting a lot? In one who is discontented with whatever robes, ^2-850a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-850b]]
 
@@ -23283,7 +23283,7 @@ alms-food, lodging, and medicine and requisites for the sick there are, or with 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-851a]]
 
-In this context, what is having bad wishes? Here, someone, being without faith, wishes, "May people know me as having faith"; ^2-851a
+Therein, what is having bad wishes? Here, someone, being without faith, wishes, "May people know me as having faith"; ^2-851a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-851b]]
 
@@ -23309,13 +23309,13 @@ whatever wanting of this kind there is, being given to wanting, having bad wishe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-852]]
 
-In this context, what is affectation? Whatever is affectation, being affected, cleverness, artfulness, wiliness, guile – this is called "affectation". ^2-852
+Therein, what is affectation? Whatever is affectation, being affected, cleverness, artfulness, wiliness, guile – this is called "affectation". ^2-852
 
 ##### (36) Greediness for More ^2-17-2-11-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-853a]]
 
-In this context, what is greediness for more? Whatever is greediness for more, being greedy for more, the state of being greedy for more, voracity, ^2-853a
+Therein, what is greediness for more? Whatever is greediness for more, being greedy for more, the state of being greedy for more, voracity, ^2-853a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-853b]]
 
@@ -23325,7 +23325,7 @@ being voracious, the state of being voracious, fawning, the wish for fine things
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-854a]]
 
-In this context, what is frivolity? Adorning the robes, adorning the bowl, adorning the lodging, adorning this putrid body or external requisites, ^2-854a
+Therein, what is frivolity? Adorning the robes, adorning the bowl, adorning the lodging, adorning this putrid body or external requisites, ^2-854a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-854b]]
 
@@ -23335,7 +23335,7 @@ beautifying them, playing with them, playing about with them, being greedy, the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-855a]]
 
-In this context, what is discordant conduct? Towards one's mother or father, or an elder or a brother, or teachers or one's preceptor, or the Buddha or disciples, or any others who are in the place of respected persons, ^2-855a
+Therein, what is discordant conduct? Towards one's mother or father, or an elder or a brother, or teachers or one's preceptor, or the Buddha or disciples, or any others who are in the place of respected persons, ^2-855a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-855b]]
 
@@ -23345,7 +23345,7 @@ taking the opposite side, delight in opposing, disregard, the state of disregard
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-856a]]
 
-In this context, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, ^2-856a
+Therein, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, ^2-856a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-856b]]
 
@@ -23355,19 +23355,19 @@ discontent, being discontented, dissatisfaction, not delighting, being fed up, r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-857]]
 
-In this context, what is listlessness? Whatever is listlessness, being listless, a listless state of mind, laziness, being lazy, the state of being lazy – this is called "listlessness". ^2-857
+Therein, what is listlessness? Whatever is listlessness, being listless, a listless state of mind, laziness, being lazy, the state of being lazy – this is called "listlessness". ^2-857
 
 ##### (41) Stretching Oneself ^2-17-2-16-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-858]]
 
-In this context, what is stretching oneself? Whatever in the body is stretching, stretching oneself, bending forward, bending backward, bending every way, straightening up, feeling unwell – this is called "stretching oneself". ^2-858
+Therein, what is stretching oneself? Whatever in the body is stretching, stretching oneself, bending forward, bending backward, bending every way, straightening up, feeling unwell – this is called "stretching oneself". ^2-858
 
 ##### (42) Drowsiness after a Meal ^2-17-2-17-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-859a]]
 
-In this context, what is drowsiness after a meal? Whatever, in one who has eaten, is faintness after a meal, weariness after a meal, ^2-859a
+Therein, what is drowsiness after a meal? Whatever, in one who has eaten, is faintness after a meal, weariness after a meal, ^2-859a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-859b]]
 
@@ -23377,7 +23377,7 @@ fever after a meal, heaviness of the body – this is called "drowsiness after a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-860a]]
 
-In this context, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-860a
+Therein, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-860a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-860b]]
 
@@ -23387,7 +23387,7 @@ being sluggish, the state of being sluggish, sloth, being slothful, a slothful s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-861a]]
 
-In this context, what is trickery? In one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-861a
+Therein, what is trickery? In one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-861a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-861b]]
 
@@ -23397,7 +23397,7 @@ whether through what is reckoned as the use of requisites[^d5], or through round
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-862a]]
 
-In this context, what is wheedling? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-862a
+Therein, what is wheedling? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-862a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-862b]]
 
@@ -23411,7 +23411,7 @@ coaxing, fully coaxing, constant pleasant talk, flattery, half-truthful talk, fo
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-863a]]
 
-In this context, what is hinting? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-863a
+Therein, what is hinting? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, ^2-863a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-863b]]
 
@@ -23421,7 +23421,7 @@ is a sign, giving signs, a suggestion, giving suggestions, roundabout talk, indi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-864a]]
 
-In this context, what is running others down? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, is abusing, disparaging, blaming, ^2-864a
+Therein, what is running others down? Whatever, towards others, in one who is bent on gain, honour, and renown, has bad wishes, and is driven by desire, is abusing, disparaging, blaming, ^2-864a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-864b]]
 
@@ -23431,7 +23431,7 @@ deriding, ridiculing, mocking, scoffing, discrediting, defaming, carrying tales 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-865a]]
 
-In this context, what is seeking gain with gain? One who is bent on gain, ^2-865a
+Therein, what is seeking gain with gain? One who is bent on gain, ^2-865a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-865b]]
 
@@ -23445,7 +23445,7 @@ whatever pursuit of material things of this kind there is, hunting, hunting abou
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-866a]]
 
-In this context, what is the conceit "I am better"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-866a
+Therein, what is the conceit "I am better"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-866a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-866b]]
 
@@ -23459,7 +23459,7 @@ whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-867a]]
 
-In this context, what is the conceit "I am equal"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-867a
+Therein, what is the conceit "I am equal"? Here, someone nurses conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-867a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-867b]]
 
@@ -23473,7 +23473,7 @@ whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-868a]]
 
-In this context, what is the conceit "I am inferior"? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-868a
+Therein, what is the conceit "I am inferior"? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, ^2-868a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-868b]]
 
@@ -23487,7 +23487,7 @@ whatever self-belittling conceit of this kind there is, thinking little of onese
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-869a]]
 
-In this context, what is the conceit "I am better" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-869a
+Therein, what is the conceit "I am better" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-869a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-869b]]
 
@@ -23505,7 +23505,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-870a]]
 
-In this context, what is the conceit "I am equal" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-870a
+Therein, what is the conceit "I am equal" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-870a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-870b]]
 
@@ -23523,7 +23523,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-871a]]
 
-In this context, what is the conceit "I am inferior" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-871a
+Therein, what is the conceit "I am inferior" in one who is better? Here, someone who is better, because of birth, clan, good family, ^2-871a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-871b]]
 
@@ -23541,7 +23541,7 @@ despising oneself, looking down on oneself, the state of looking down on oneself
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-872a]]
 
-In this context, what is the conceit "I am better" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-872a
+Therein, what is the conceit "I am better" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-872a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-872b]]
 
@@ -23555,7 +23555,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-873a]]
 
-In this context, what is the conceit "I am equal" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-873a
+Therein, what is the conceit "I am equal" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-873a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-873b]]
 
@@ -23569,7 +23569,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-874a]]
 
-In this context, what is the conceit "I am inferior" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-874a
+Therein, what is the conceit "I am inferior" in one who is equal? Here, someone who is equal, because of birth, clan, good family …pe… ^2-874a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-874b]]
 
@@ -23583,7 +23583,7 @@ despising oneself, looking down on oneself, the state of looking down on oneself
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-875a]]
 
-In this context, what is the conceit "I am better" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-875a
+Therein, what is the conceit "I am better" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-875a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-875b]]
 
@@ -23597,7 +23597,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-876a]]
 
-In this context, what is the conceit "I am equal" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-876a
+Therein, what is the conceit "I am equal" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-876a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-876b]]
 
@@ -23611,7 +23611,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-877a]]
 
-In this context, what is the conceit "I am inferior" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-877a
+Therein, what is the conceit "I am inferior" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… ^2-877a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-877b]]
 
@@ -23625,13 +23625,13 @@ despising oneself, looking down on oneself, the state of looking down on oneself
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-878]]
 
-In this context, what is conceit? Whatever is conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "conceit". ^2-878
+Therein, what is conceit? Whatever is conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "conceit". ^2-878
 
 ##### (62) Excessive Conceit ^2-17-2-37-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-879a]]
 
-In this context, what is excessive conceit? Here, someone, because of birth, clan, good family …pe… or one ground or another, thinks too highly of themselves compared with others. ^2-879a
+Therein, what is excessive conceit? Here, someone, because of birth, clan, good family …pe… or one ground or another, thinks too highly of themselves compared with others. ^2-879a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-879b]]
 
@@ -23641,7 +23641,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-880a]]
 
-In this context, what is conceit upon conceit? Here, someone, because of birth, clan, good family …pe… ^2-880a
+Therein, what is conceit upon conceit? Here, someone, because of birth, clan, good family …pe… ^2-880a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-880b]]
 
@@ -23655,7 +23655,7 @@ Whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-881a]]
 
-In this context, what is self-belittling conceit? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, ^2-881a
+Therein, what is self-belittling conceit? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, ^2-881a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-881b]]
 
@@ -23669,7 +23669,7 @@ Whatever self-belittling conceit of this kind there is, thinking little of onese
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-882a]]
 
-In this context, what is overestimating conceit? Perceiving as reached what has not been reached, perceiving as done what has not been done, perceiving as attained what has not been attained, perceiving as realized what has not been realized; ^2-882a
+Therein, what is overestimating conceit? Perceiving as reached what has not been reached, perceiving as done what has not been done, perceiving as attained what has not been attained, perceiving as realized what has not been realized; ^2-882a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-882b]]
 
@@ -23679,7 +23679,7 @@ whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-883a]]
 
-In this context, what is the conceit "I am"? The conceit "I am material form", the desire "I am", the underlying tendency "I am"; feeling …pe… ^2-883a
+Therein, what is the conceit "I am"? The conceit "I am material form", the desire "I am", the underlying tendency "I am"; feeling …pe… ^2-883a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-883b]]
 
@@ -23693,7 +23693,7 @@ whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-884a]]
 
-In this context, what is wrong conceit? Here, someone nurses conceit because of a bad field of work, a bad field of craft, ^2-884a
+Therein, what is wrong conceit? Here, someone nurses conceit because of a bad field of work, a bad field of craft, ^2-884a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-884b]]
 
@@ -23711,19 +23711,19 @@ whatever conceit of this kind there is, being conceited, the state of being conc
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-885]]
 
-In this context, what is the thought of relatives? Concerning relatives, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of relatives". ^2-885
+Therein, what is the thought of relatives? Concerning relatives, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of relatives". ^2-885
 
 ##### (69) Thought of the Home Country ^2-17-2-44-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-886]]
 
-In this context, what is the thought of the home country? Concerning the home country, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of the home country". ^2-886
+Therein, what is the thought of the home country? Concerning the home country, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of the home country". ^2-886
 
 ##### (70) Thought of Immortality ^2-17-2-45-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-887a]]
 
-In this context, what is the thought of immortality? Reasoning, thinking, wrong intention connected with the household life, whether connected with the practice of austerities or connected with wrong view – ^2-887a
+Therein, what is the thought of immortality? Reasoning, thinking, wrong intention connected with the household life, whether connected with the practice of austerities or connected with wrong view – ^2-887a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-887b]]
 
@@ -23733,7 +23733,7 @@ this is called "the thought of immortality". ^2-887b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-888a]]
 
-In this context, what is the thought connected with sympathy for others? Here, someone dwells mixed up with householders, rejoicing with them, sorrowing with them, ^2-888a
+Therein, what is the thought connected with sympathy for others? Here, someone dwells mixed up with householders, rejoicing with them, sorrowing with them, ^2-888a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-888b]]
 
@@ -23747,7 +23747,7 @@ Whatever in that is reasoning, thinking, wrong intention connected with the hous
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-889a]]
 
-In this context, what is the thought connected with gain, honour, and renown? Concerning gain, honour, and renown, reasoning, thinking, ^2-889a
+Therein, what is the thought connected with gain, honour, and renown? Concerning gain, honour, and renown, reasoning, thinking, ^2-889a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-889b]]
 
@@ -23757,7 +23757,7 @@ wrong intention connected with the household life – this is called "the though
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-890a]]
 
-In this context, what is the thought connected with not being despised? Here, someone, because of birth, clan, good family, ^2-890a
+Therein, what is the thought connected with not being despised? Here, someone, because of birth, clan, good family, ^2-890a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-890b]]
 
@@ -23778,7 +23778,7 @@ Ones. ^2-890d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-891a]]
 
-(a) In this context, what is anger? Whatever is anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, ^2-891a
+(a) Therein, what is anger? Whatever is anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, ^2-891a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-891b]]
 
@@ -23786,7 +23786,7 @@ being malicious, the state of being malicious, hostility, antagonism, fierceness
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-891c]]
 
-(b) In this context, what is resentment? First there is anger, later there is resentment. Whatever resentment of this kind there is, bearing a grudge, ^2-891c
+(b) Therein, what is resentment? First there is anger, later there is resentment. Whatever resentment of this kind there is, bearing a grudge, ^2-891c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-891d]]
 
@@ -23796,22 +23796,22 @@ being resentful, not letting go, keeping, fixing, joining, prolonging, strengthe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-892a]]
 
-(a) In this context, what is belittling? Whatever is belittling, acting belittlingly, the state of belittling, callousness, callous behaviour – this is called "belittling". ^2-892a
+(a) Therein, what is belittling? Whatever is belittling, acting belittlingly, the state of belittling, callousness, callous behaviour – this is called "belittling". ^2-892a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-892b]]
 
-(b) In this context, what is domineering? Whatever is domineering, acting domineeringly, a domineering manner, cause of dispute, rivalry, refusing to give up – this is called "domineering". ^2-892b
+(b) Therein, what is domineering? Whatever is domineering, acting domineeringly, a domineering manner, cause of dispute, rivalry, refusing to give up – this is called "domineering". ^2-892b
 
 ##### (3) Envy and Stinginess ^2-17-3-3-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-893a]]
 
-(a) In this context, what is envy? Whatever, regarding the gain, honour, respect, reverence, salutation, and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – ^2-893a
+(a) Therein, what is envy? Whatever, regarding the gain, honour, respect, reverence, salutation, and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – ^2-893a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-893b]]
 
 this is called "envy".
-(b) In this context, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ^2-893b
+(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ^2-893b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-893c]]
 
@@ -23825,7 +23825,7 @@ being stingy, the state of being stingy, meanness, miserliness, tight-fistedness
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-894a]]
 
-(a) In this context, what is deceit? Here, someone, having done wrong by body, having done wrong by speech, ^2-894a
+(a) Therein, what is deceit? Here, someone, having done wrong by body, having done wrong by speech, ^2-894a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-894b]]
 
@@ -23842,7 +23842,7 @@ Whatever deceit of this kind there is, deceitfulness, cunning, trickery, fraud, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-894e]]
 
 concealment, wrongdoing – this is called "deceit".
-(b) In this context, what is craftiness? Here, someone is crafty, thoroughly crafty. ^2-894e
+(b) Therein, what is craftiness? Here, someone is crafty, thoroughly crafty. ^2-894e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-894f]]
 
@@ -23852,12 +23852,12 @@ Whatever crafty behaviour there is in that, being crafty, craftiness, scheming, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-895a]]
 
-(a) In this context, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-895a
+(a) Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – ^2-895a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-895b]]
 
 this is called "ignorance".
-(b) In this context, what is craving for becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, ^2-895b
+(b) Therein, what is craving for becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, ^2-895b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-895c]]
 
@@ -23867,12 +23867,12 @@ craving for becoming, affection for becoming, fever for becoming, infatuation wi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-896a]]
 
-(a) In this context, what is the view of becoming? "The self and the world will exist" – whatever view of this kind there is, holding views …pe… ^2-896a
+(a) Therein, what is the view of becoming? "The self and the world will exist" – whatever view of this kind there is, holding views …pe… ^2-896a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-896b]]
 
 upside-down grasping – this is called "the view of becoming".
-(b) In this context, what is the view of non-becoming? ^2-896b
+(b) Therein, what is the view of non-becoming? ^2-896b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-896c]]
 
@@ -23882,12 +23882,12 @@ upside-down grasping – this is called "the view of becoming".
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-897a]]
 
-(a) In this context, what is the eternalist view? "The self and the world are eternal" – whatever view of this kind there is, holding views …pe… upside-down grasping – ^2-897a
+(a) Therein, what is the eternalist view? "The self and the world are eternal" – whatever view of this kind there is, holding views …pe… upside-down grasping – ^2-897a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-897b]]
 
 this is called "the eternalist view".
-(b) In this context, what is the annihilationist view? "The self and the world will be annihilated" – ^2-897b
+(b) Therein, what is the annihilationist view? "The self and the world will be annihilated" – ^2-897b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-897c]]
 
@@ -23897,12 +23897,12 @@ whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-898a]]
 
-(a) In this context, what is the view that there is an end? "The self and the world have an end" – whatever view of this kind there is, holding views …pe… upside-down grasping – ^2-898a
+(a) Therein, what is the view that there is an end? "The self and the world have an end" – whatever view of this kind there is, holding views …pe… upside-down grasping – ^2-898a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-898b]]
 
 this is called "the view that there is an end".
-(b) In this context, what is the view that there is no end? "The self and the world have no end" – ^2-898b
+(b) Therein, what is the view that there is no end? "The self and the world have no end" – ^2-898b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-898c]]
 
@@ -23912,12 +23912,12 @@ whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-899a]]
 
-(a) In this context, what is the view concerning the past? Whatever view, holding views …pe… ^2-899a
+(a) Therein, what is the view concerning the past? Whatever view, holding views …pe… ^2-899a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-899b]]
 
 upside-down grasping arises concerning the past – this is called "the view concerning the past".
-(b) In this context, what is the view concerning the future? ^2-899b
+(b) Therein, what is the view concerning the future? ^2-899b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-899c]]
 
@@ -23927,12 +23927,12 @@ Whatever view, holding views …pe… upside-down grasping arises concerning the
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-900a]]
 
-(a) In this context, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – ^2-900a
+(a) Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – ^2-900a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-900b]]
 
 this is called "shamelessness".
-(b) In this context, what is fearlessness of wrongdoing? ^2-900b
+(b) Therein, what is fearlessness of wrongdoing? ^2-900b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-900c]]
 
@@ -23942,7 +23942,7 @@ Not fearing what one should fear, not fearing to engage in bad, unwholesome stat
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-901a]]
 
-(a) In this context, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-901a
+(a) Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-901a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-901b]]
 
@@ -23950,7 +23950,7 @@ taking the opposite side, delight in opposing, disregard, the state of disregard
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-901c]]
 
-(b) In this context, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-901c
+(b) Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-901c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-901d]]
 
@@ -23960,8 +23960,8 @@ associating with them, frequenting them, keeping company with them, going to the
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-902a]]
 
-(a) In this context, what is lack of straightforwardness? Whatever is lack of straightforwardness, being without straightforwardness, deviousness, crookedness, twistedness – this is called "lack of straightforwardness".
-(b) In this context, what is lack of mildness? ^2-902a
+(a) Therein, what is lack of straightforwardness? Whatever is lack of straightforwardness, being without straightforwardness, deviousness, crookedness, twistedness – this is called "lack of straightforwardness".
+(b) Therein, what is lack of mildness? ^2-902a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-902b]]
 
@@ -23971,12 +23971,12 @@ Whatever is lack of pliancy, being without mildness, toughness, roughness, hardn
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-903a]]
 
-(a) In this context, what is lack of patience? Whatever is lack of patience, lack of forbearance, lack of endurance, fierceness, abusiveness, discontent of mind – ^2-903a
+(a) Therein, what is lack of patience? Whatever is lack of patience, lack of forbearance, lack of endurance, fierceness, abusiveness, discontent of mind – ^2-903a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-903b]]
 
 this is called "lack of patience".
-(b) In this context, what is lack of gentleness? ^2-903b
+(b) Therein, what is lack of gentleness? ^2-903b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-903c]]
 
@@ -23986,7 +23986,7 @@ Transgression by body, transgression by speech, transgression by body and speech
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-904a]]
 
-(a) In this context, what is lack of courtesy? One speaks the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, and not conducive to concentration. ^2-904a
+(a) Therein, what is lack of courtesy? One speaks the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, and not conducive to concentration. ^2-904a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-904b]]
 
@@ -23994,7 +23994,7 @@ Whatever in that is speech that is not smooth, discourteous speech, harsh speech
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-904c]]
 
-(b) In this context, what is lack of hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. ^2-904c
+(b) Therein, what is lack of hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. ^2-904c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-904d]]
 
@@ -24004,7 +24004,7 @@ Here, someone is lacking in hospitality, either in hospitality with material thi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-905a]]
 
-(a) In this context, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-905a
+(a) Therein, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-905a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-905b]]
 
@@ -24036,7 +24036,7 @@ Whatever lack of guarding, lack of protecting, lack of watching, lack of restrai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-905i]]
 
-(b) In this context, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. ^2-905i
+(b) Therein, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. ^2-905i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-905j]]
 
@@ -24046,12 +24046,12 @@ Whatever lack of contentment, not knowing moderation, lack of reflection in eati
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-906a]]
 
-(a) In this context, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, not remembering, not keeping in mind, floating away, forgetting – ^2-906a
+(a) Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, not remembering, not keeping in mind, floating away, forgetting – ^2-906a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-906b]]
 
 this is called "forgetfulness".
-(b) In this context, what is lack of clear awareness? ^2-906b
+(b) Therein, what is lack of clear awareness? ^2-906b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-906c]]
 
@@ -24061,12 +24061,12 @@ Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-907a]]
 
-(a) In this context, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, transgression by body and speech – ^2-907a
+(a) Therein, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, transgression by body and speech – ^2-907a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-907b]]
 
 this is called "failure in moral discipline". All immorality is failure in moral discipline.
-(b) In this context, what is failure in view? ^2-907b
+(b) Therein, what is failure in view? ^2-907b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-907c]]
 
@@ -24080,7 +24080,7 @@ whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-908a]]
 
-(a) In this context, what is the internal fetter? The five lower fetters – ^2-908a
+(a) Therein, what is the internal fetter? The five lower fetters – ^2-908a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-908b]]
 
@@ -24093,8 +24093,8 @@ Pairs. ^2-908b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909a]]
 
-In this context, what are the three unwholesome roots? Greed, hatred, and delusion.
-(a) In this context, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, ^2-909a
+Therein, what are the three unwholesome roots? Greed, hatred, and delusion.
+(a) Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, ^2-909a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909b]]
 
@@ -24126,7 +24126,7 @@ the river of craving, the net of craving, the leash of craving, the ocean of cra
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909i]]
 
-(b) In this context, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-909i
+(b) Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-909i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909j]]
 
@@ -24147,7 +24147,7 @@ fury, hatred, hatefulness, intense hatefulness, malice of mind, mental hatefulne
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909n]]
 
 being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called "hatred".
-(c) In this context, what is delusion? ^2-909n
+(c) Of these, what is delusion? ^2-909n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-909o]]
 
@@ -24165,18 +24165,18 @@ whatever lack of knowledge of this kind there is, not seeing …pe… the barrie
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-910a]]
 
-In this context, what are the three unwholesome thoughts? The thought of sensual pleasures, the thought of ill will, and the thought of cruelty.
-(a) In this context, what is the thought of sensual pleasures? ^2-910a
+Therein, what are the three unwholesome thoughts? The thought of sensual pleasures, the thought of ill will, and the thought of cruelty.
+(a) Of these, what is the thought of sensual pleasures? ^2-910a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-910b]]
 
 Reasoning, thinking, wrong intention connected with sensual pleasures – this is called "the thought of sensual pleasures".
-(b) In this context, what is the thought of ill will? ^2-910b
+(b) Of these, what is the thought of ill will? ^2-910b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-910c]]
 
 Reasoning, thinking, wrong intention connected with ill will – this is called "the thought of ill will".
-(c) In this context, what is the thought of cruelty? ^2-910c
+(c) Of these, what is the thought of cruelty? ^2-910c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-910d]]
 
@@ -24186,18 +24186,18 @@ Reasoning, thinking, wrong intention connected with cruelty – this is called "
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-911a]]
 
-In this context, what are the three unwholesome perceptions? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty.
-(a) In this context, what is the perception of sensual pleasures? ^2-911a
+Therein, what are the three unwholesome perceptions? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty.
+(a) Of these, what is the perception of sensual pleasures? ^2-911a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-911b]]
 
 Perception connected with sensual pleasures, perceiving, the state of having perceived – this is called "the perception of sensual pleasures".
-(b) In this context, what is the perception of ill will? ^2-911b
+(b) Of these, what is the perception of ill will? ^2-911b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-911c]]
 
 Perception connected with ill will, perceiving, the state of having perceived – this is called "the perception of ill will".
-(c) In this context, what is the perception of cruelty? ^2-911c
+(c) Of these, what is the perception of cruelty? ^2-911c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-911d]]
 
@@ -24207,23 +24207,23 @@ Perception connected with cruelty, perceiving, the state of having perceived –
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-912a]]
 
-In this context, what are the three unwholesome elements? The sensual element, the element of ill will, and the element of cruelty.
-In this context, what is the sensual element? ^2-912a
+Therein, what are the three unwholesome elements? The sensual element, the element of ill will, and the element of cruelty.
+Of these, what is the sensual element? ^2-912a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-912b]]
 
 The thought of sensual pleasures is the sensual element. The thought of ill will is the element of ill will. The thought of cruelty is the element of cruelty.
-(a) In this context, what is the thought of sensual pleasures? ^2-912b
+(a) Of these, what is the thought of sensual pleasures? ^2-912b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-912c]]
 
 Reasoning, thinking, wrong intention connected with sensual pleasures – this is called "the thought of sensual pleasures".
-(b) In this context, what is the thought of ill will? ^2-912c
+(b) Of these, what is the thought of ill will? ^2-912c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-912d]]
 
 Reasoning, thinking, wrong intention connected with ill will – this is called "the thought of ill will".
-(c) In this context, what is the thought of cruelty? ^2-912d
+(c) Of these, what is the thought of cruelty? ^2-912d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-912e]]
 
@@ -24233,23 +24233,23 @@ Reasoning, thinking, wrong intention connected with cruelty – this is called "
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913a]]
 
-In this context, what are the three kinds of misconduct? Bodily misconduct, verbal misconduct, and mental misconduct.
-(a) In this context, what is bodily misconduct? ^2-913a
+Therein, what are the three kinds of misconduct? Bodily misconduct, verbal misconduct, and mental misconduct.
+(a) Of these, what is bodily misconduct? ^2-913a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913b]]
 
 Killing living beings, taking what is not given, and sexual misconduct – this is called "bodily misconduct".
-(b) In this context, what is verbal misconduct? ^2-913b
+(b) Of these, what is verbal misconduct? ^2-913b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913c]]
 
 False speech, divisive speech, harsh speech, and idle chatter – this is called "verbal misconduct".
-(c) In this context, what is mental misconduct? ^2-913c
+(c) Of these, what is mental misconduct? ^2-913c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913d]]
 
 Covetousness, ill will, and wrong view – this is called "mental misconduct".
-(a-c) In this context, what is bodily misconduct? ^2-913d
+(a-c) Of these, what is bodily misconduct? ^2-913d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913e]]
 
@@ -24257,7 +24257,7 @@ Unwholesome bodily action is bodily misconduct, unwholesome verbal action is ver
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913f]]
 
-In this context, what is unwholesome bodily action? Unwholesome bodily volition is unwholesome bodily action, ^2-913f
+Therein, what is unwholesome bodily action? Unwholesome bodily volition is unwholesome bodily action, ^2-913f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-913g]]
 
@@ -24267,8 +24267,8 @@ unwholesome verbal volition is unwholesome verbal action, and unwholesome mental
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-914a]]
 
-In this context, what are the three taints? The taint of sensual desire, the taint of becoming, and the taint of ignorance.
-(a) In this context, what is the taint of sensual desire? ^2-914a
+Therein, what are the three taints? The taint of sensual desire, the taint of becoming, and the taint of ignorance.
+(a) Of these, what is the taint of sensual desire? ^2-914a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-914b]]
 
@@ -24276,18 +24276,18 @@ Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-914c]]
 
-(b) In this context, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming". ^2-914c
+(b) Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming". ^2-914c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-914d]]
 
-(c) In this context, what is the taint of ignorance? Lack of knowledge of suffering …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "the taint of ignorance". These are the three taints. ^2-914d
+(c) Of these, what is the taint of ignorance? Lack of knowledge of suffering …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "the taint of ignorance". These are the three taints. ^2-914d
 
 ##### (7) Three Fetters ^2-17-4-7-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915a]]
 
-In this context, what are the three fetters? Identity view, doubt, and misapprehension of rules and rituals.
-(a) In this context, what is identity view? ^2-915a
+Therein, what are the three fetters? Identity view, doubt, and misapprehension of rules and rituals.
+(a) Of these, what is identity view? ^2-915a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915b]]
 
@@ -24304,7 +24304,7 @@ Feeling …pe… perception …pe… formations …pe… they regard consciousne
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915e]]
 
 Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "identity view".
-(b) In this context, what is doubt? ^2-915e
+(b) Of these, what is doubt? ^2-915e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915f]]
 
@@ -24324,7 +24324,7 @@ Whatever uncertainty of this kind there is, being uncertain, the state of being 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915j]]
 
-(c) In this context, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ^2-915j
+(c) Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – ^2-915j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-915k]]
 
@@ -24334,13 +24334,13 @@ whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916a]]
 
-In this context, what are the three kinds of craving? Sensual craving, craving for becoming, and craving for non-becoming.
-In this context, what is craving for becoming? ^2-916a
+Therein, what are the three kinds of craving? Sensual craving, craving for becoming, and craving for non-becoming.
+Of these, what is craving for becoming? ^2-916a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916b]]
 
 Lust accompanied by the view of becoming, passion, passion of mind – this is called "craving for becoming".
-In this context, what is craving for non-becoming? ^2-916b
+Of these, what is craving for non-becoming? ^2-916b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916c]]
 
@@ -24348,11 +24348,11 @@ Lust accompanied by the annihilationist view, passion, passion of mind – this 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916d]]
 
-In this context, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving". ^2-916d
+Of these, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving". ^2-916d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916e]]
 
-( ) [(In this context, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ^2-916e
+( ) [(Of these, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ^2-916e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916f]]
 
@@ -24362,18 +24362,18 @@ In this context, what is sensual craving? Lust connected with the sense world, p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-917a]]
 
-In this context, what are another three kinds of craving? Sensual craving, craving for the fine-material sphere, and craving for the formless sphere.
-(a) In this context, what is sensual craving? ^2-917a
+Therein, what are another three kinds of craving? Sensual craving, craving for the fine-material sphere, and craving for the formless sphere.
+(a) Of these, what is sensual craving? ^2-917a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-917b]]
 
 Lust connected with the sense world, passion, passion of mind – this is called "sensual craving".
-(b) In this context, what is craving for the fine-material sphere? ^2-917b
+(b) Of these, what is craving for the fine-material sphere? ^2-917b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-917c]]
 
 Lust connected with the fine-material world, passion, passion of mind – this is called "craving for the fine-material sphere".
-(c) In this context, what is craving for the formless sphere? ^2-917c
+(c) Of these, what is craving for the formless sphere? ^2-917c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-917d]]
 
@@ -24383,18 +24383,18 @@ Lust connected with the formless world, passion, passion of mind – this is cal
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-918a]]
 
-In this context, what are another three kinds of craving? Craving for the fine-material sphere, craving for the formless sphere, and craving for cessation.
-(a) In this context, what is craving for the fine-material sphere? ^2-918a
+Therein, what are another three kinds of craving? Craving for the fine-material sphere, craving for the formless sphere, and craving for cessation.
+(a) Of these, what is craving for the fine-material sphere? ^2-918a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-918b]]
 
 Lust connected with the fine-material world, passion, passion of mind – this is called "craving for the fine-material sphere".
-(b) In this context, what is craving for the formless sphere? ^2-918b
+(b) Of these, what is craving for the formless sphere? ^2-918b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-918c]]
 
 Lust connected with the formless world, passion, passion of mind – this is called "craving for the formless sphere".
-(c) In this context, what is craving for cessation? ^2-918c
+(c) Of these, what is craving for cessation? ^2-918c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-918d]]
 
@@ -24404,18 +24404,18 @@ Lust accompanied by the annihilationist view, passion, passion of mind – this 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919a]]
 
-In this context, what are the three quests? The quest for sensual pleasures, the quest for becoming, and the quest for a holy life.
-(a) In this context, what is the quest for sensual pleasures? ^2-919a
+Therein, what are the three quests? The quest for sensual pleasures, the quest for becoming, and the quest for a holy life.
+(a) Of these, what is the quest for sensual pleasures? ^2-919a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919b]]
 
 Whatever, regarding sensual pleasures, is sensual desire …pe… holding fast to sensual pleasures – this is called "the quest for sensual pleasures".
-(b) In this context, what is the quest for becoming? ^2-919b
+(b) Of these, what is the quest for becoming? ^2-919b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919c]]
 
 Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the quest for becoming".
-(c) In this context, what is the quest for a holy life? ^2-919c
+(c) Of these, what is the quest for a holy life? ^2-919c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919d]]
 
@@ -24424,17 +24424,17 @@ Whatever, regarding becoming, is desire for becoming …pe… holding fast to be
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919e]]
 
 upside-down grasping – this is called "the quest for a holy life".
-(a) In this context, what is the quest for sensual pleasures? ^2-919e
+(a) Of these, what is the quest for sensual pleasures? ^2-919e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919f]]
 
 Sensual lust and the unwholesome bodily action, verbal action, and mental action that occur together with it – this is called "the quest for sensual pleasures".
-(b) In this context, what is the quest for becoming? ^2-919f
+(b) Of these, what is the quest for becoming? ^2-919f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919g]]
 
 Lust for becoming and the unwholesome bodily action, verbal action, and mental action that occur together with it – this is called "the quest for becoming".
-(c) In this context, what is the quest for a holy life? ^2-919g
+(c) Of these, what is the quest for a holy life? ^2-919g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-919h]]
 
@@ -24444,24 +24444,24 @@ The view that holds to an extreme and the unwholesome bodily action, verbal acti
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-920]]
 
-In this context, what are the three modes of conceit? The mode of conceit "I am better", the mode of conceit "I am equal", and the mode of conceit "I am inferior" – these are the three modes of conceit. ^2-920
+Therein, what are the three modes of conceit? The mode of conceit "I am better", the mode of conceit "I am equal", and the mode of conceit "I am inferior" – these are the three modes of conceit. ^2-920
 
 ##### (13) Three Fears ^2-17-4-13-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-921a]]
 
-In this context, what are the three fears? Fear of birth, fear of aging, and fear of death.
-(a) In this context, what is fear of birth? ^2-921a
+Therein, what are the three fears? Fear of birth, fear of aging, and fear of death.
+(a) Of these, what is fear of birth? ^2-921a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-921b]]
 
 On account of birth, fear, fearfulness, trembling, hair standing on end, alarm of mind – this is called "fear of birth".
-(b) In this context, what is fear of aging? ^2-921b
+(b) Of these, what is fear of aging? ^2-921b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-921c]]
 
 On account of aging, fear, fearfulness, trembling, hair standing on end, alarm of mind – this is called "fear of aging".
-(c) In this context, what is fear of death? ^2-921c
+(c) Of these, what is fear of death? ^2-921c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-921d]]
 
@@ -24471,7 +24471,7 @@ On account of death, fear, fearfulness, trembling, hair standing on end, alarm o
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-922a]]
 
-In this context, what are the three kinds of darkness? One is uncertain and in doubt concerning past time, is not resolved, and is not confident; ^2-922a
+Therein, what are the three kinds of darkness? One is uncertain and in doubt concerning past time, is not resolved, and is not confident; ^2-922a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-922b]]
 
@@ -24485,7 +24485,7 @@ or now one is uncertain and in doubt concerning present time, is not resolved, a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-923a]]
 
-In this context, what are the three sectarian grounds? Here, some ascetic or brahmin says this and holds this view – ^2-923a
+Therein, what are the three sectarian grounds? Here, some ascetic or brahmin says this and holds this view – ^2-923a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-923b]]
 
@@ -24511,55 +24511,55 @@ or neither painful nor pleasant, all of it is without cause and without conditio
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-924]]
 
-In this context, what are the three impediments? Lust is an impediment, hatred is an impediment, and delusion is an impediment – these are the three impediments. ^2-924
+Therein, what are the three impediments? Lust is an impediment, hatred is an impediment, and delusion is an impediment – these are the three impediments. ^2-924
 
 ##### (17) Three Blemishes ^2-17-4-17-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U1]]
 
-In this context, what are the three blemishes? Lust is a blemish, hatred is a blemish, and delusion is a blemish – these are the three blemishes. ^2-U1
+Therein, what are the three blemishes? Lust is a blemish, hatred is a blemish, and delusion is a blemish – these are the three blemishes. ^2-U1
 
 ##### (18) Three Stains ^2-17-4-18-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U2]]
 
-In this context, what are the three stains? Lust is a stain, hatred is a stain, and delusion is a stain – these are the three stains. ^2-U2
+Therein, what are the three stains? Lust is a stain, hatred is a stain, and delusion is a stain – these are the three stains. ^2-U2
 
 ##### (19) Three Kinds of Unfairness ^2-17-4-19-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U3]]
 
-In this context, what are the three kinds of unfairness? Lust is an unfairness, hatred is an unfairness, and delusion is an unfairness – these are the three kinds of unfairness. ^2-U3
+Therein, what are the three kinds of unfairness? Lust is an unfairness, hatred is an unfairness, and delusion is an unfairness – these are the three kinds of unfairness. ^2-U3
 
 ##### (20) Another Three Kinds of Unfairness ^2-17-4-20-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U4]]
 
-In this context, what are another three kinds of unfairness? Unfairness by body, unfairness by speech, and unfairness by mind – these are the three kinds of unfairness. ^2-U4
+Therein, what are another three kinds of unfairness? Unfairness by body, unfairness by speech, and unfairness by mind – these are the three kinds of unfairness. ^2-U4
 
 ##### (21) Three Fires ^2-17-4-21-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U5]]
 
-In this context, what are the three fires? The fire of lust, the fire of hatred, and the fire of delusion – these are the three fires. ^2-U5
+Therein, what are the three fires? The fire of lust, the fire of hatred, and the fire of delusion – these are the three fires. ^2-U5
 
 ##### (22) Three Impurities ^2-17-4-22-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U6]]
 
-In this context, what are the three impurities? The impurity of lust, the impurity of hatred, and the impurity of delusion – these are the three impurities. ^2-U6
+Therein, what are the three impurities? The impurity of lust, the impurity of hatred, and the impurity of delusion – these are the three impurities. ^2-U6
 
 ##### (23) Another Three Impurities ^2-17-4-23-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U7]]
 
-In this context, what are another three impurities? Impurity of body, impurity of speech, and impurity of mind – these are the three impurities. ^2-U7
+Therein, what are another three impurities? Impurity of body, impurity of speech, and impurity of mind – these are the three impurities. ^2-U7
 
 ##### (24. a) View of Enjoyment ^2-17-4-24-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-925a]]
 
-In this context, what is the view of enjoyment? Here, some ascetic or brahmin says this and holds this view – ^2-925a
+Therein, what is the view of enjoyment? Here, some ascetic or brahmin says this and holds this view – ^2-925a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-925b]]
 
@@ -24569,7 +24569,7 @@ In this context, what is the view of enjoyment? Here, some ascetic or brahmin sa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U8a]]
 
-In this context, what is the view of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ^2-U8a
+Therein, what is the view of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ^2-U8a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U8b]]
 
@@ -24591,7 +24591,7 @@ Whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U9a]]
 
-In this context, what is wrong view? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known" – ^2-U9a
+Therein, what is wrong view? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known" – ^2-U9a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U9b]]
 
@@ -24605,7 +24605,7 @@ The eternalist view is the view of enjoyment, identity view is the view of self,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-926a]]
 
-In this context, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, ^2-926a
+Therein, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, ^2-926a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-926b]]
 
@@ -24615,7 +24615,7 @@ discontent, being discontented, dissatisfaction, not delighting, being fed up, r
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U10a]]
 
-In this context, what is harming? Here, someone harasses beings with a hand, or with a clod, or with a stick, or with a sword, or with a rope, or with one thing or another; ^2-U10a
+Therein, what is harming? Here, someone harasses beings with a hand, or with a clod, or with a stick, or with a sword, or with a rope, or with one thing or another; ^2-U10a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U10b]]
 
@@ -24625,7 +24625,7 @@ whatever tormenting of this kind there is, harassing, hurting, injuring, provoki
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U11a]]
 
-In this context, what is unrighteous conduct? Unrighteous and unfair conduct by body, unrighteous and unfair conduct by speech, ^2-U11a
+Therein, what is unrighteous conduct? Unrighteous and unfair conduct by body, unrighteous and unfair conduct by speech, ^2-U11a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U11b]]
 
@@ -24635,7 +24635,7 @@ and unrighteous and unfair conduct by mind – this is called "unrighteous condu
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-927a]]
 
-In this context, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-927a
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-927a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-927b]]
 
@@ -24645,7 +24645,7 @@ taking the opposite side, delight in opposing, disregard, the state of disregard
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U12a]]
 
-In this context, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-U12a
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-U12a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U12b]]
 
@@ -24655,19 +24655,19 @@ associating with them, frequenting them, keeping company with them, going to the
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U13]]
 
-In this context, what is the perception of diversity? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty – this is called "the perception of diversity". All unwholesome perception is the perception of diversity. ^2-U13
+Therein, what is the perception of diversity? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty – this is called "the perception of diversity". All unwholesome perception is the perception of diversity. ^2-U13
 
 ##### (27. a) Restlessness ^2-17-4-33-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-928]]
 
-In this context, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-928
+Therein, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-928
 
 ##### (b) Laziness ^2-17-4-34-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U14a]]
 
-In this context, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; ^2-U14a
+Therein, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; ^2-U14a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U14b]]
 
@@ -24681,7 +24681,7 @@ lack of practice, lack of development, lack of repeated practice, non-resolution
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U15a]]
 
-In this context, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-U15a
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-U15a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U15b]]
 
@@ -24699,7 +24699,7 @@ lack of repeated practice, non-resolution, non-application, heedlessness; whatev
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-929a]]
 
-In this context, what is lack of contentment? In one who is discontented with whatever robes, alms-food, lodging, ^2-929a
+Therein, what is lack of contentment? In one who is discontented with whatever robes, alms-food, lodging, ^2-929a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-929b]]
 
@@ -24709,13 +24709,13 @@ and medicine and requisites for the sick there are, or with the five strands of 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U16]]
 
-In this context, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U16
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U16
 
 ##### (c) Wanting a Lot ^2-17-4-38-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U17a]]
 
-In this context, what is wanting a lot? In one who is discontented with whatever robes, ^2-U17a
+Therein, what is wanting a lot? In one who is discontented with whatever robes, ^2-U17a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U17b]]
 
@@ -24725,7 +24725,7 @@ alms-food, lodging, and medicine and requisites for the sick there are, or with 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-930a]]
 
-In this context, what is shamelessness? Not being ashamed of what one should be ashamed of, ^2-930a
+Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, ^2-930a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-930b]]
 
@@ -24735,7 +24735,7 @@ not being ashamed of engaging in bad, unwholesome states – this is called "sha
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U18a]]
 
-In this context, what is fearlessness of wrongdoing? Not fearing what one should fear, ^2-U18a
+Therein, what is fearlessness of wrongdoing? Not fearing what one should fear, ^2-U18a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U18b]]
 
@@ -24745,7 +24745,7 @@ not fearing to engage in bad, unwholesome states – this is called "fearlessnes
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U19a]]
 
-In this context, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-U19a
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, ^2-U19a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U19b]]
 
@@ -24763,7 +24763,7 @@ lack of repeated practice, non-resolution, non-application, heedlessness; whatev
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-931a]]
 
-In this context, what is disregard? Whatever is disregard, the state of disregarding, disrespect, lack of deference, ^2-931a
+Therein, what is disregard? Whatever is disregard, the state of disregarding, disrespect, lack of deference, ^2-931a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-931b]]
 
@@ -24773,7 +24773,7 @@ lack of regard, absence of regard, the state of having no regard, discourtesy, l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U20a]]
 
-In this context, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-U20a
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, ^2-U20a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U20b]]
 
@@ -24783,7 +24783,7 @@ taking the opposite side, delight in opposing, disregard, the state of disregard
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U21a]]
 
-In this context, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-U21a
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; ^2-U21a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U21b]]
 
@@ -24793,7 +24793,7 @@ associating with them, frequenting them, keeping company with them, attending on
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-932a]]
 
-In this context, what is lack of faith? Here, someone is without faith and has no faith in the Buddha, or in the teaching, or in the monastic community; ^2-932a
+Therein, what is lack of faith? Here, someone is without faith and has no faith in the Buddha, or in the teaching, or in the monastic community; ^2-932a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-932b]]
 
@@ -24803,7 +24803,7 @@ whatever lack of faith of this kind there is, not trusting, lack of firm trust, 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U22a]]
 
-In this context, what is being ungenerous? The five kinds of stinginess – stinginess about dwellings, stinginess about families, stinginess about gain, ^2-U22a
+Therein, what is being ungenerous? The five kinds of stinginess – stinginess about dwellings, stinginess about families, stinginess about gain, ^2-U22a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U22b]]
 
@@ -24817,7 +24817,7 @@ meanness, miserliness, tight-fistedness, tightness of mind – this is called "b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U23a]]
 
-In this context, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, ^2-U23a
+Therein, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, ^2-U23a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U23b]]
 
@@ -24831,13 +24831,13 @@ putting down desire, putting down the burden, lack of practice, lack of developm
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-933]]
 
-In this context, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-933
+Therein, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-933
 
 ##### (b) Lack of Restraint ^2-17-4-49-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U24a]]
 
-In this context, what is lack of restraint? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-U24a
+Therein, what is lack of restraint? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. ^2-U24a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U24b]]
 
@@ -24867,13 +24867,13 @@ they do not practise to restrain it, they do not guard the faculty of mind, they
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U25]]
 
-In this context, what is immorality? Transgression by body, transgression by speech, transgression by body and speech – this is called "immorality". ^2-U25
+Therein, what is immorality? Transgression by body, transgression by speech, transgression by body and speech – this is called "immorality". ^2-U25
 
 ##### (33. a) Not Wishing to See the Noble Ones ^2-17-4-51-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-934a]]
 
-In this context, what is not wishing to see the noble ones? In this context, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. ^2-934a
+Therein, what is not wishing to see the noble ones? Therein, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. ^2-934a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-934b]]
 
@@ -24883,7 +24883,7 @@ Whatever, regarding these noble ones, is not wishing to see them, not wishing to
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U26a]]
 
-In this context, what is not wishing to hear the good teaching? In this context, what is the good teaching? The four foundations of mindfulness, the four right strivings, ^2-U26a
+Therein, what is not wishing to hear the good teaching? Therein, what is the good teaching? The four foundations of mindfulness, the four right strivings, ^2-U26a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U26b]]
 
@@ -24897,7 +24897,7 @@ Whatever, regarding this good teaching, is not wishing to hear it, not wishing t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U27a]]
 
-In this context, what is a fault-finding mind? In this context, what is fault-finding? Whatever is fault-finding, constant fault-finding, being a fault-finder, ^2-U27a
+Therein, what is a fault-finding mind? Therein, what is fault-finding? Whatever is fault-finding, constant fault-finding, being a fault-finder, ^2-U27a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U27b]]
 
@@ -24907,7 +24907,7 @@ constantly finding fault, the state of constantly finding fault, contempt, scorn
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-935a]]
 
-In this context, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, ^2-935a
+Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, ^2-935a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-935b]]
 
@@ -24917,19 +24917,19 @@ not remembering, not keeping in mind, floating away, forgetting – this is call
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U28]]
 
-In this context, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U28
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U28
 
 ##### (c) Distraction of Mind ^2-17-4-56-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U29]]
 
-In this context, what is distraction of mind? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "distraction of mind". ^2-U29
+Therein, what is distraction of mind? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "distraction of mind". ^2-U29
 
 ##### (35. a) Unwise Attention ^2-17-4-57-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-936a]]
 
-In this context, what is unwise attention? Unwise attention to the impermanent as "permanent", unwise attention to suffering as "happiness", ^2-936a
+Therein, what is unwise attention? Unwise attention to the impermanent as "permanent", unwise attention to suffering as "happiness", ^2-936a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-936b]]
 
@@ -24943,7 +24943,7 @@ the turning of the mind towards something, repeated turning, engagement, turning
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U30a]]
 
-In this context, what is associating with the wrong path? In this context, what is the wrong path? Wrong view, wrong intention, wrong speech, ^2-U30a
+Therein, what is associating with the wrong path? Therein, what is the wrong path? Wrong view, wrong intention, wrong speech, ^2-U30a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U30b]]
 
@@ -24957,7 +24957,7 @@ Whatever, regarding this wrong path, is associating with it, frequenting it, kee
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U31a]]
 
-In this context, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-U31a
+Therein, what is sluggishness of mind? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, ^2-U31a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U31b]]
 
@@ -24970,13 +24970,13 @@ Triads. ^2-U31b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-937]]
 
-In this context, what are the four taints? The taint of sensual desire, the taint of becoming, the taint of views, and the taint of ignorance. ^2-937
+Therein, what are the four taints? The taint of sensual desire, the taint of becoming, the taint of views, and the taint of ignorance. ^2-937
 
 ##### (a) Taint of Sensual Desire ^2-17-5-2-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U32a]]
 
-In this context, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ^2-U32a
+Of these, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, ^2-U32a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U32b]]
 
@@ -24986,13 +24986,13 @@ sensual affection, sensual fever, sensual infatuation, holding fast to sensual p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U33]]
 
-In this context, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming". ^2-U33
+Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming". ^2-U33
 
 ##### (c) Taint of Views ^2-17-5-4-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U34a]]
 
-In this context, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ^2-U34a
+Of these, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ^2-U34a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U34b]]
 
@@ -25010,7 +25010,7 @@ Whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U35a]]
 
-In this context, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ^2-U35a
+Of these, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ^2-U35a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U35b]]
 
@@ -25024,7 +25024,7 @@ Whatever lack of knowledge of this kind there is, not seeing …pe… the barrie
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-938a]]
 
-In this context, what are the four knots …pe… the four floods …pe… the four yokes …pe… the four kinds of clinging? ^2-938a
+Therein, what are the four knots …pe… the four floods …pe… the four yokes …pe… the four kinds of clinging? ^2-938a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-938b]]
 
@@ -25034,13 +25034,13 @@ Clinging to sensual pleasures, clinging to views, clinging to rules and rituals,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U36]]
 
-In this context, what is clinging to sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire …pe… holding fast to sensual pleasures – this is called "clinging to sensual pleasures". ^2-U36
+Of these, what is clinging to sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire …pe… holding fast to sensual pleasures – this is called "clinging to sensual pleasures". ^2-U36
 
 ##### (b) Clinging to Views ^2-17-5-8-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U37a]]
 
-In this context, what is clinging to views? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known". ^2-U37a
+Of these, what is clinging to views? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known". ^2-U37a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U37b]]
 
@@ -25054,7 +25054,7 @@ Except for clinging to rules and rituals and clinging to a doctrine of self, all
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U38a]]
 
-In this context, what is clinging to rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals". ^2-U38a
+Of these, what is clinging to rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals". ^2-U38a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U38b]]
 
@@ -25064,7 +25064,7 @@ Whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U39a]]
 
-In this context, what is clinging to a doctrine of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ^2-U39a
+Of these, what is clinging to a doctrine of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, ^2-U39a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U39b]]
 
@@ -25086,7 +25086,7 @@ Whatever view of this kind there is, holding views …pe… upside-down grasping
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-939a]]
 
-In this context, what are the four arisings of craving? In a monk, craving arises, when it arises, because of robes; ^2-939a
+Therein, what are the four arisings of craving? In a monk, craving arises, when it arises, because of robes; ^2-939a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-939b]]
 
@@ -25100,7 +25100,7 @@ or in a monk, craving arises, when it arises, because of one kind of becoming or
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U40a]]
 
-In this context, what are the four ways of going the wrong course? One goes the wrong course through desire, goes the wrong course through hatred, goes the wrong course through delusion, and goes the wrong course through fear. ^2-U40a
+Therein, what are the four ways of going the wrong course? One goes the wrong course through desire, goes the wrong course through hatred, goes the wrong course through delusion, and goes the wrong course through fear. ^2-U40a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U40b]]
 
@@ -25110,7 +25110,7 @@ Whatever wrong course of this kind there is, going the wrong course, going by de
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U41a]]
 
-In this context, what are the four upside-down ways? With the impermanent taken as "permanent", there is upside-down perception, an upside-down mind, and an upside-down view; ^2-U41a
+Therein, what are the four upside-down ways? With the impermanent taken as "permanent", there is upside-down perception, an upside-down mind, and an upside-down view; ^2-U41a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U41b]]
 
@@ -25124,7 +25124,7 @@ and an upside-down view; with what is not beautiful taken as "beautiful", there 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U42a]]
 
-In this context, what are the four ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, ^2-U42a
+Therein, what are the four ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, ^2-U42a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U42b]]
 
@@ -25134,7 +25134,7 @@ saying one has sensed what one has not sensed, and saying one has cognized what 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U43a]]
 
-In this context, what are another four ignoble ways of speech? Saying one has not seen what one has seen, saying one has not heard what one has heard, ^2-U43a
+Therein, what are another four ignoble ways of speech? Saying one has not seen what one has seen, saying one has not heard what one has heard, ^2-U43a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U43b]]
 
@@ -25144,39 +25144,39 @@ saying one has not sensed what one has sensed, and saying one has not cognized w
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U44]]
 
-In this context, what are the four kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, and false speech – these are the four kinds of misconduct. ^2-U44
+Therein, what are the four kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, and false speech – these are the four kinds of misconduct. ^2-U44
 
 ##### (12) Another Four Kinds of Misconduct ^2-17-5-17-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U45]]
 
-In this context, what are another four kinds of misconduct? False speech, divisive speech, harsh speech, and idle chatter – these are the four kinds of misconduct. ^2-U45
+Therein, what are another four kinds of misconduct? False speech, divisive speech, harsh speech, and idle chatter – these are the four kinds of misconduct. ^2-U45
 
 ##### (13) Four Fears ^2-17-5-18-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U46]]
 
-In this context, what are the four fears? Fear of birth, fear of aging, fear of sickness, and fear of death – these are the four fears. ^2-U46
+Therein, what are the four fears? Fear of birth, fear of aging, fear of sickness, and fear of death – these are the four fears. ^2-U46
 
 ##### (14) Another Four Fears ^2-17-5-19-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U47a]]
 
-In this context, what are another four fears? Fear of kings, fear of thieves, fear of fire, and fear of water – these are the four fears. ^2-U47a
+Therein, what are another four fears? Fear of kings, fear of thieves, fear of fire, and fear of water – these are the four fears. ^2-U47a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U47b]]
 
-In this context, what are another four fears? Fear of waves, fear of crocodiles, fear of whirlpools, and fear of sharks – these are the four fears. ^2-U47b
+Therein, what are another four fears? Fear of waves, fear of crocodiles, fear of whirlpools, and fear of sharks – these are the four fears. ^2-U47b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U47c]]
 
-In this context, what are another four fears? Fear of self-reproach, fear of others' reproach, fear of punishment, and fear of a bad destination – these are the four fears. ^2-U47c
+Therein, what are another four fears? Fear of self-reproach, fear of others' reproach, fear of punishment, and fear of a bad destination – these are the four fears. ^2-U47c
 
 ##### (15) Four Views ^2-17-5-20-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U48a]]
 
-In this context, what are the four views? The view "Happiness and suffering are made by oneself" arises as true and certain, the view "Happiness and suffering are made by another" arises as true and certain, ^2-U48a
+Therein, what are the four views? The view "Happiness and suffering are made by oneself" arises as true and certain, the view "Happiness and suffering are made by another" arises as true and certain, ^2-U48a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U48b]]
 
@@ -25193,7 +25193,7 @@ Fours. ^2-U48c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-940a]]
 
-In this context, what are the five lower fetters? Identity view, doubt, ^2-940a
+Therein, what are the five lower fetters? Identity view, doubt, ^2-940a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-940b]]
 
@@ -25203,7 +25203,7 @@ misapprehension of rules and rituals, sensual desire, and ill will – these are
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U49a]]
 
-In this context, what are the five higher fetters? Lust for the fine-material sphere, lust for the formless sphere, ^2-U49a
+Therein, what are the five higher fetters? Lust for the fine-material sphere, lust for the formless sphere, ^2-U49a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U49b]]
 
@@ -25213,7 +25213,7 @@ conceit, restlessness, and ignorance – these are the five higher fetters. ^2-U
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U50a]]
 
-In this context, what are the five kinds of stinginess? Stinginess about dwellings, stinginess about families, ^2-U50a
+Therein, what are the five kinds of stinginess? Stinginess about dwellings, stinginess about families, ^2-U50a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U50b]]
 
@@ -25223,19 +25223,19 @@ stinginess about gain, stinginess about praise, and stinginess about the teachin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U51]]
 
-In this context, what are the five attachments? Attachment through lust, attachment through hatred, attachment through delusion, attachment through conceit, and attachment through views – these are the five attachments. ^2-U51
+Therein, what are the five attachments? Attachment through lust, attachment through hatred, attachment through delusion, attachment through conceit, and attachment through views – these are the five attachments. ^2-U51
 
 ##### (5) Five Darts ^2-17-6-5-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U52]]
 
-In this context, what are the five darts? The dart of lust, the dart of hatred, the dart of delusion, the dart of conceit, and the dart of views – these are the five darts. ^2-U52
+Therein, what are the five darts? The dart of lust, the dart of hatred, the dart of delusion, the dart of conceit, and the dart of views – these are the five darts. ^2-U52
 
 ##### (6) Five Kinds of Barrenness of Mind ^2-17-6-6-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-941a]]
 
-In this context, what are the five kinds of barrenness of mind? One is uncertain and in doubt about the Teacher, is not resolved, and is not confident; ^2-941a
+Therein, what are the five kinds of barrenness of mind? One is uncertain and in doubt about the Teacher, is not resolved, and is not confident; ^2-941a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-941b]]
 
@@ -25249,7 +25249,7 @@ is not resolved, and is not confident; one is angry with companions in the holy 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U53a]]
 
-In this context, what are the five bonds of the mind? One is not free of lust for sensual pleasures, not free of desire, not free of affection, not free of thirst, not free of fever, not free of craving; ^2-U53a
+Therein, what are the five bonds of the mind? One is not free of lust for sensual pleasures, not free of desire, not free of affection, not free of thirst, not free of fever, not free of craving; ^2-U53a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U53b]]
 
@@ -25267,7 +25267,7 @@ one dwells devoted to the pleasure of lying down, the pleasure of lying on one's
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U54a]]
 
-In this context, what are the five hindrances? The hindrance of sensual desire, the hindrance of ill will, ^2-U54a
+Therein, what are the five hindrances? The hindrance of sensual desire, the hindrance of ill will, ^2-U54a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U54b]]
 
@@ -25277,7 +25277,7 @@ the hindrance of sloth and torpor, the hindrance of restlessness and remorse, an
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U55a]]
 
-In this context, what are the five actions with immediate result? One's mother has been deprived of life, one's father has been deprived of life, an arahant has been deprived of life, ^2-U55a
+Therein, what are the five actions with immediate result? One's mother has been deprived of life, one's father has been deprived of life, an arahant has been deprived of life, ^2-U55a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U55b]]
 
@@ -25287,7 +25287,7 @@ the blood of a Tathāgata has been shed with a mind of hatred, and the monastic 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U56a]]
 
-In this context, what are the five views? Some assert, "The self is percipient and is unimpaired after death"; ^2-U56a
+Therein, what are the five views? Some assert, "The self is percipient and is unimpaired after death"; ^2-U56a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U56b]]
 
@@ -25301,19 +25301,19 @@ some describe, for an existing being, annihilation, destruction, and non-becomin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-942]]
 
-In this context, what are the five hostilities? Killing living beings, taking what is not given, sexual misconduct, false speech, and liquor, spirits, and intoxicants that cause heedlessness – these are the five hostilities. ^2-942
+Therein, what are the five hostilities? Killing living beings, taking what is not given, sexual misconduct, false speech, and liquor, spirits, and intoxicants that cause heedlessness – these are the five hostilities. ^2-942
 
 ##### (12) Five Losses ^2-17-6-12-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U57]]
 
-In this context, what are the five losses? Loss of relatives, loss of wealth, loss through illness, loss of moral discipline, and loss of view – these are the five losses. ^2-U57
+Therein, what are the five losses? Loss of relatives, loss of wealth, loss through illness, loss of moral discipline, and loss of view – these are the five losses. ^2-U57
 
 ##### (13) Five Dangers of Lack of Patience ^2-17-6-13-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U58a]]
 
-In this context, what are the five dangers of lack of patience? One is unloved by many people and displeasing to them; one has much hostility; one has many faults; one dies confused; ^2-U58a
+Therein, what are the five dangers of lack of patience? One is unloved by many people and displeasing to them; one has much hostility; one has many faults; one dies confused; ^2-U58a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U58b]]
 
@@ -25323,13 +25323,13 @@ on the breakup of the body, after death, one is reborn in a state of misery, in 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U59]]
 
-In this context, what are the five fears? Fear about livelihood, fear of disrepute, fear of timidity in assemblies, fear of death, and fear of a bad destination – these are the five fears. ^2-U59
+Therein, what are the five fears? Fear about livelihood, fear of disrepute, fear of timidity in assemblies, fear of death, and fear of a bad destination – these are the five fears. ^2-U59
 
 ##### (15) Five Doctrines of Nibbāna in This Very Life ^2-17-6-15-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-943a]]
 
-In this context, what are the five doctrines of Nibbāna in this very life?
+Therein, what are the five doctrines of Nibbāna in this very life?
 (a) Here, some ascetic or brahmin says this and holds this view – ^2-943a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-943b]]
@@ -25418,13 +25418,13 @@ Fives. ^2-943t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-944]]
 
-In this context, what are the six roots of dispute? Anger, belittling, envy, craftiness, having bad wishes, and misapprehension of one's own view – these are the six roots of dispute. ^2-944
+Therein, what are the six roots of dispute? Anger, belittling, envy, craftiness, having bad wishes, and misapprehension of one's own view – these are the six roots of dispute. ^2-944
 
 ##### (2) Six Kinds of Desire and Lust ^2-17-7-2-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U60a]]
 
-In this context, what are the six kinds of desire and lust? Desire and lust are states connected with the household life. Regarding pleasing visible forms, lust connected with the household life, passion, passion of mind; ^2-U60a
+Therein, what are the six kinds of desire and lust? Desire and lust are states connected with the household life. Regarding pleasing visible forms, lust connected with the household life, passion, passion of mind; ^2-U60a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U60b]]
 
@@ -25438,7 +25438,7 @@ regarding pleasing mind-objects, lust connected with the household life, passion
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U61a]]
 
-In this context, what are the six grounds of opposition? Regarding displeasing visible forms, annoyance of mind, resentment, fierceness, abusiveness, discontent of mind; ^2-U61a
+Therein, what are the six grounds of opposition? Regarding displeasing visible forms, annoyance of mind, resentment, fierceness, abusiveness, discontent of mind; ^2-U61a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U61b]]
 
@@ -25452,13 +25452,13 @@ regarding displeasing mind-objects, annoyance of mind, resentment, fierceness, a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U62]]
 
-In this context, what are the six groups of craving? Craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, and craving for mind-objects – these are the six groups of craving. ^2-U62
+Therein, what are the six groups of craving? Craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, and craving for mind-objects – these are the six groups of craving. ^2-U62
 
 ##### (5) Six Kinds of Disrespect ^2-17-7-5-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-945a]]
 
-In this context, what are the six kinds of disrespect? One dwells without respect and without deference towards the Teacher, dwells without respect and without deference towards the teaching, dwells without respect and without deference towards the monastic community, ^2-945a
+Therein, what are the six kinds of disrespect? One dwells without respect and without deference towards the Teacher, dwells without respect and without deference towards the teaching, dwells without respect and without deference towards the monastic community, ^2-945a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-945b]]
 
@@ -25468,7 +25468,7 @@ dwells without respect and without deference towards the training, dwells withou
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U63a]]
 
-In this context, what are the six states that lead to decline? Delight in activity, delight in talk, delight in sleep, ^2-U63a
+Therein, what are the six states that lead to decline? Delight in activity, delight in talk, delight in sleep, ^2-U63a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U63b]]
 
@@ -25478,7 +25478,7 @@ delight in company, delight in mingling, and delight in proliferation – these 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-946a]]
 
-In this context, what are another six states that lead to decline? Delight in activity, delight in talk, ^2-946a
+Therein, what are another six states that lead to decline? Delight in activity, delight in talk, ^2-946a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-946b]]
 
@@ -25488,7 +25488,7 @@ delight in sleep, delight in company, being hard to correct, and having bad frie
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U64a]]
 
-In this context, what are the six explorations with joy? On seeing a visible form with the eye, one explores a visible form that is a basis for joy; ^2-U64a
+Therein, what are the six explorations with joy? On seeing a visible form with the eye, one explores a visible form that is a basis for joy; ^2-U64a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U64b]]
 
@@ -25502,7 +25502,7 @@ on knowing a mind-object with the mind, one explores a mind-object that is a bas
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U65a]]
 
-In this context, what are the six explorations with displeasure? On seeing a visible form with the eye, one explores a visible form that is a basis for displeasure; ^2-U65a
+Therein, what are the six explorations with displeasure? On seeing a visible form with the eye, one explores a visible form that is a basis for displeasure; ^2-U65a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U65b]]
 
@@ -25516,7 +25516,7 @@ on knowing a mind-object with the mind, one explores a mind-object that is a bas
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U66a]]
 
-In this context, what are the six explorations with equanimity? On seeing a visible form with the eye, one explores a visible form that is a basis for equanimity; ^2-U66a
+Therein, what are the six explorations with equanimity? On seeing a visible form with the eye, one explores a visible form that is a basis for equanimity; ^2-U66a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U66b]]
 
@@ -25530,7 +25530,7 @@ on knowing a mind-object with the mind, one explores a mind-object that is a bas
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-947a]]
 
-In this context, what are the six kinds of joy connected with the household life? Regarding pleasing visible forms, mental comfort connected with the household life, mental happiness, ^2-947a
+Therein, what are the six kinds of joy connected with the household life? Regarding pleasing visible forms, mental comfort connected with the household life, mental happiness, ^2-947a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-947b]]
 
@@ -25548,7 +25548,7 @@ comfortable and pleasant experience born of mind-contact, comfortable and pleasa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U67a]]
 
-In this context, what are the six kinds of displeasure connected with the household life? Regarding displeasing visible forms, mental discomfort connected with the household life, mental pain, uncomfortable and painful experience born of mind-contact, ^2-U67a
+Therein, what are the six kinds of displeasure connected with the household life? Regarding displeasing visible forms, mental discomfort connected with the household life, mental pain, uncomfortable and painful experience born of mind-contact, ^2-U67a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U67b]]
 
@@ -25566,7 +25566,7 @@ uncomfortable and painful experience born of mind-contact, uncomfortable and pai
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U68a]]
 
-In this context, what are the six kinds of equanimity connected with the household life? Regarding visible forms that are a basis for equanimity, neither mental comfort nor mental discomfort connected with the household life, experience born of mind-contact that is neither painful nor pleasant, ^2-U68a
+Therein, what are the six kinds of equanimity connected with the household life? Regarding visible forms that are a basis for equanimity, neither mental comfort nor mental discomfort connected with the household life, experience born of mind-contact that is neither painful nor pleasant, ^2-U68a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U68b]]
 
@@ -25584,7 +25584,7 @@ experience born of mind-contact that is neither painful nor pleasant, feeling bo
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-948a]]
 
-In this context, what are the six views? The view "I have a self" arises in one as true and certain; ^2-948a
+Therein, what are the six views? The view "I have a self" arises in one as true and certain; ^2-948a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-948b]]
 
@@ -25613,7 +25613,7 @@ Sixes. ^2-948f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-949a]]
 
-In this context, what are the seven underlying tendencies? The underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, ^2-949a
+Therein, what are the seven underlying tendencies? The underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, ^2-949a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-949b]]
 
@@ -25623,7 +25623,7 @@ the underlying tendency to views, the underlying tendency to doubt, the underlyi
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U69a]]
 
-In this context, what are the seven fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, ^2-U69a
+Therein, what are the seven fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, ^2-U69a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U69b]]
 
@@ -25633,7 +25633,7 @@ the fetter of views, the fetter of doubt, the fetter of lust for becoming, and t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U70a]]
 
-In this context, what are the seven obsessions? The obsession of sensual lust, the obsession of aversion, the obsession of conceit, the obsession of views, ^2-U70a
+Therein, what are the seven obsessions? The obsession of sensual lust, the obsession of aversion, the obsession of conceit, the obsession of views, ^2-U70a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U70b]]
 
@@ -25643,7 +25643,7 @@ the obsession of doubt, the obsession of lust for becoming, and the obsession of
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-950a]]
 
-In this context, what are the seven bad qualities? One is without faith, one is shameless, one is fearless of wrongdoing, ^2-950a
+Therein, what are the seven bad qualities? One is without faith, one is shameless, one is fearless of wrongdoing, ^2-950a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-950b]]
 
@@ -25653,7 +25653,7 @@ one is of little learning, one is lazy, one is forgetful, and one is lacking in 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U71a]]
 
-In this context, what are the seven kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, ^2-U71a
+Therein, what are the seven kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, ^2-U71a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U71b]]
 
@@ -25663,13 +25663,13 @@ false speech, divisive speech, harsh speech, and idle chatter – these are the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-U72]]
 
-In this context, what are the seven conceits? Conceit, excessive conceit, conceit upon conceit, self-belittling conceit, overestimating conceit, the conceit "I am", and wrong conceit – these are the seven conceits. ^2-U72
+Therein, what are the seven conceits? Conceit, excessive conceit, conceit upon conceit, self-belittling conceit, overestimating conceit, the conceit "I am", and wrong conceit – these are the seven conceits. ^2-U72
 
 ##### (7) Seven Views ^2-17-8-7-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-951a]]
 
-(a) In this context, what are the seven views? Here, some ascetic or brahmin says this and holds this view – ^2-951a
+(a) Therein, what are the seven views? Here, some ascetic or brahmin says this and holds this view – ^2-951a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-951b]]
 
@@ -25788,13 +25788,13 @@ Sevens. ^2-951aa
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-952]]
 
-In this context, what are the eight bases of defilement? Greed, hatred, delusion, conceit, view, doubt, sloth, and restlessness – these are the eight bases of defilement. ^2-952
+Therein, what are the eight bases of defilement? Greed, hatred, delusion, conceit, view, doubt, sloth, and restlessness – these are the eight bases of defilement. ^2-952
 
 ##### (2) Eight Grounds of Laziness ^2-17-9-2-0
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-953a]]
 
-In this context, what are the eight grounds of laziness?
+Therein, what are the eight grounds of laziness?
 (a) Here, a monk has work to do. It occurs to them – "I shall have work to do. ^2-953a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-953b]]
@@ -25897,7 +25897,7 @@ for attaining the unattained, for realizing the unrealized. This is the eighth g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-954a]]
 
-In this context, what is the mind's being struck by the eight conditions of the world? Passion for gain, antagonism towards loss, passion for fame, antagonism towards disrepute, ^2-954a
+Therein, what is the mind's being struck by the eight conditions of the world? Passion for gain, antagonism towards loss, passion for fame, antagonism towards disrepute, ^2-954a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-954b]]
 
@@ -25907,7 +25907,7 @@ passion for praise, antagonism towards blame, passion for happiness, and antagon
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-955a]]
 
-In this context, what are the eight ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, saying one has sensed what one has not sensed, saying one has cognized what one has not cognized, ^2-955a
+Therein, what are the eight ignoble ways of speech? Saying one has seen what one has not seen, saying one has heard what one has not heard, saying one has sensed what one has not sensed, saying one has cognized what one has not cognized, ^2-955a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-955b]]
 
@@ -25917,7 +25917,7 @@ saying one has not seen what one has seen, saying one has not heard what one has
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-956a]]
 
-In this context, what are the eight kinds of wrongness? Wrong view, wrong intention, wrong speech, wrong action, ^2-956a
+Therein, what are the eight kinds of wrongness? Wrong view, wrong intention, wrong speech, wrong action, ^2-956a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-956b]]
 
@@ -25927,7 +25927,7 @@ wrong livelihood, wrong effort, wrong mindfulness, and wrong concentration – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-957a]]
 
-In this context, what are the eight faults of a person? (a) Here, monks accuse a monk of an offence. ^2-957a
+Therein, what are the eight faults of a person? (a) Here, monks accuse a monk of an offence. ^2-957a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-957b]]
 
@@ -26003,7 +26003,7 @@ Now I shall renounce the training and return to the lower life." Having renounce
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-958a]]
 
-In this context, what are the eight doctrines of a non-percipient self? "The self possesses material form and is unimpaired after death" – they describe it as non-percipient; ^2-958a
+Therein, what are the eight doctrines of a non-percipient self? "The self possesses material form and is unimpaired after death" – they describe it as non-percipient; ^2-958a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-958b]]
 
@@ -26021,7 +26021,7 @@ they describe it as non-percipient; "The self is neither finite nor infinite, an
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-959a]]
 
-In this context, what are the eight doctrines of a neither percipient nor non-percipient self? "The self possesses material form and is unimpaired after death" – they describe it as neither percipient nor non-percipient; ^2-959a
+Therein, what are the eight doctrines of a neither percipient nor non-percipient self? "The self possesses material form and is unimpaired after death" – they describe it as neither percipient nor non-percipient; ^2-959a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-959b]]
 
@@ -26050,7 +26050,7 @@ Eights. ^2-959f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-960a]]
 
-In this context, what are the nine grounds of annoyance? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-960a
+Therein, what are the nine grounds of annoyance? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-960a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-960b]]
 
@@ -26068,7 +26068,7 @@ annoyance arises at the thought "They will do me harm"; annoyance arises at the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-961a]]
 
-In this context, what are the nine stains of a person? Anger, belittling, envy, stinginess, deceit, ^2-961a
+Therein, what are the nine stains of a person? Anger, belittling, envy, stinginess, deceit, ^2-961a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-961b]]
 
@@ -26078,7 +26078,7 @@ craftiness, false speech, having bad wishes, and wrong view – these are the ni
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-962a]]
 
-In this context, what are the nine kinds of conceit? The conceit "I am better" in one who is better, the conceit "I am equal" in one who is better, the conceit "I am inferior" in one who is better, ^2-962a
+Therein, what are the nine kinds of conceit? The conceit "I am better" in one who is better, the conceit "I am equal" in one who is better, the conceit "I am inferior" in one who is better, ^2-962a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-962b]]
 
@@ -26092,7 +26092,7 @@ the conceit "I am better" in one who is inferior, the conceit "I am equal" in on
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-963a]]
 
-In this context, what are the nine states rooted in craving? On account of craving, searching; on account of searching, gain; on account of gain, judgement; ^2-963a
+Therein, what are the nine states rooted in craving? On account of craving, searching; on account of searching, gain; on account of gain, judgement; ^2-963a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-963b]]
 
@@ -26110,7 +26110,7 @@ and many bad, unwholesome states come to be – these are the nine states rooted
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-964a]]
 
-In this context, what are the nine stirrings? "I am": this is a stirring; "I myself am": this is a stirring; "I am this": ^2-964a
+Therein, what are the nine stirrings? "I am": this is a stirring; "I myself am": this is a stirring; "I am this": ^2-964a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-964b]]
 
@@ -26124,7 +26124,7 @@ this is a stirring; "I shall be": this is a stirring; "I shall possess material 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-965a]]
 
-In this context, what are the nine imaginings … the nine waverings … the nine proliferations … the nine constructions? ^2-965a
+Therein, what are the nine imaginings … the nine waverings … the nine proliferations … the nine constructions? ^2-965a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-965b]]
 
@@ -26145,7 +26145,7 @@ Nines. ^2-965d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-966a]]
 
-In this context, what are the ten bases of defilement? Greed, hatred, delusion, conceit, view, doubt, ^2-966a
+Therein, what are the ten bases of defilement? Greed, hatred, delusion, conceit, view, doubt, ^2-966a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-966b]]
 
@@ -26155,7 +26155,7 @@ sloth, restlessness, shamelessness, and fearlessness of wrongdoing – these are
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-967a]]
 
-In this context, what are the ten grounds of annoyance? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-967a
+Therein, what are the ten grounds of annoyance? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ^2-967a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-967b]]
 
@@ -26173,7 +26173,7 @@ annoyance arises at the thought "They will do me harm"; annoyance arises at the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-968a]]
 
-In this context, what are the ten pathways of unwholesome action? Killing living beings, taking what is not given, sexual misconduct, false speech, ^2-968a
+Therein, what are the ten pathways of unwholesome action? Killing living beings, taking what is not given, sexual misconduct, false speech, ^2-968a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-968b]]
 
@@ -26183,7 +26183,7 @@ divisive speech, harsh speech, idle chatter, covetousness, ill will, and wrong v
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-969a]]
 
-In this context, what are the ten fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, ^2-969a
+Therein, what are the ten fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, ^2-969a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-969b]]
 
@@ -26197,7 +26197,7 @@ the fetter of envy, the fetter of stinginess, and the fetter of ignorance – th
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-970a]]
 
-In this context, what are the ten kinds of wrongness? Wrong view, wrong intention, wrong speech, wrong action, wrong livelihood, ^2-970a
+Therein, what are the ten kinds of wrongness? Wrong view, wrong intention, wrong speech, wrong action, wrong livelihood, ^2-970a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-970b]]
 
@@ -26207,7 +26207,7 @@ wrong effort, wrong mindfulness, wrong concentration, wrong knowledge, and wrong
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-971a]]
 
-In this context, what is wrong view with ten grounds? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ^2-971a
+Therein, what is wrong view with ten grounds? "There is nothing given, nothing offered, nothing sacrificed; there is no fruit or result of good and bad actions; ^2-971a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-971b]]
 
@@ -26221,7 +26221,7 @@ who, having realized this world and the other world by direct knowledge themselv
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-972a]]
 
-In this context, what is the view with ten grounds that holds to an extreme? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ^2-972a
+Therein, what is the view with ten grounds that holds to an extreme? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", ^2-972a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-972b]]
 
@@ -26238,7 +26238,7 @@ Tens. ^2-972c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-973a]]
 
-In this context, what are the eighteen courses of craving concerning the internal? There is the thought "I am", there is the thought "I am such", there is the thought "I am just so", ^2-973a
+Therein, what are the eighteen courses of craving concerning the internal? There is the thought "I am", there is the thought "I am such", there is the thought "I am just so", ^2-973a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-973b]]
 
@@ -26466,7 +26466,7 @@ These are the eighteen courses of craving concerning the internal. ^2-974ax
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-975a]]
 
-In this context, what are the eighteen courses of craving concerning the external? There is the thought "By this I am", there is the thought "By this I am such", ^2-975a
+Therein, what are the eighteen courses of craving concerning the external? There is the thought "By this I am", there is the thought "By this I am such", ^2-975a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-975b]]
 
@@ -26701,7 +26701,7 @@ and thirty-six present courses of craving; gathered together and summed up as on
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-977a]]
 
-In this context, what are the sixty-two kinds of wrong view spoken of by the Blessed One in the exposition called the Supreme Net? ^2-977a
+Therein, what are the sixty-two kinds of wrong view spoken of by the Blessed One in the exposition called the Supreme Net? ^2-977a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-977b]]
 
@@ -26735,7 +26735,7 @@ twenty-two faculties, nine roots, four nutriments, seven contacts, seven feeling
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-979a]]
 
-In this context, what are the five aggregates? The aggregate of material form, the aggregate of feeling, the aggregate of perception, ^2-979a
+Of these, what are the five aggregates? The aggregate of material form, the aggregate of feeling, the aggregate of perception, ^2-979a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-979b]]
 
@@ -26743,7 +26743,7 @@ the aggregate of formations, and the aggregate of consciousness – these are ca
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-980a]]
 
-In this context, what are the twelve sense bases? The eye base, the visible-form base, the ear base, the sound base, the nose base, the smell base, ^2-980a
+Of these, what are the twelve sense bases? The eye base, the visible-form base, the ear base, the sound base, the nose base, the smell base, ^2-980a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-980b]]
 
@@ -26751,7 +26751,7 @@ the tongue base, the taste base, the body base, the tangible base, the mind base
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-981a]]
 
-In this context, what are the eighteen elements? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, ^2-981a
+Of these, what are the eighteen elements? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, ^2-981a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-981b]]
 
@@ -26763,11 +26763,11 @@ the tangible element, the body-consciousness element, the mind element, the mind
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-982]]
 
-In this context, what are the four truths? The truth of suffering, the truth of the origin, the truth of cessation, and the truth of the path – these are called "the four truths". ^2-982
+Of these, what are the four truths? The truth of suffering, the truth of the origin, the truth of cessation, and the truth of the path – these are called "the four truths". ^2-982
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-983a]]
 
-In this context, what are the twenty-two faculties? The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, ^2-983a
+Of these, what are the twenty-two faculties? The eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, ^2-983a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-983b]]
 
@@ -26783,18 +26783,18 @@ the faculty of wisdom, the faculty of coming to know what is not yet known, the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-984a]]
 
-In this context, what are the nine roots? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots.
-In this context, what are the three wholesome roots? ^2-984a
+Of these, what are the nine roots? The three wholesome roots, the three unwholesome roots, and the three indeterminate roots.
+Of these, what are the three wholesome roots? ^2-984a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-984b]]
 
 Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – these are the three wholesome roots.
-In this context, what are the three unwholesome roots? ^2-984b
+Of these, what are the three unwholesome roots? ^2-984b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-984c]]
 
 Greed as an unwholesome root, hatred as an unwholesome root, and delusion as an unwholesome root – these are the three unwholesome roots.
-In this context, what are the three indeterminate roots? ^2-984c
+Of these, what are the three indeterminate roots? ^2-984c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-984d]]
 
@@ -26802,11 +26802,11 @@ Non-greed, non-hatred, and non-delusion, whether as the result of wholesome stat
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-985]]
 
-In this context, what are the four nutriments? The nutriment of edible food, the nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the four nutriments". ^2-985
+Of these, what are the four nutriments? The nutriment of edible food, the nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the four nutriments". ^2-985
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-986a]]
 
-In this context, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, ^2-986a
+Of these, what are the seven contacts? Eye-contact, ear-contact, nose-contact, tongue-contact, ^2-986a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-986b]]
 
@@ -26814,7 +26814,7 @@ body-contact, mind-element contact, and mind-consciousness-element contact – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-987a]]
 
-In this context, what are the seven feelings? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, ^2-987a
+Of these, what are the seven feelings? Feeling born of eye-contact, feeling born of ear-contact, feeling born of nose-contact, feeling born of tongue-contact, ^2-987a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-987b]]
 
@@ -26822,7 +26822,7 @@ feeling born of body-contact, feeling born of mind-element contact, and feeling 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-988a]]
 
-In this context, what are the seven perceptions? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, ^2-988a
+Of these, what are the seven perceptions? Perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, ^2-988a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-988b]]
 
@@ -26830,7 +26830,7 @@ perception born of body-contact, perception born of mind-element contact, and pe
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-989a]]
 
-In this context, what are the seven volitions? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, ^2-989a
+Of these, what are the seven volitions? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, ^2-989a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-989b]]
 
@@ -26838,7 +26838,7 @@ volition born of body-contact, volition born of mind-element contact, and voliti
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-990a]]
 
-In this context, what are the seven types of mind? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-990a
+Of these, what are the seven types of mind? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-990a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-990b]]
 
@@ -26863,12 +26863,12 @@ twenty-two faculties, nine roots, four nutriments, seven contacts, seven feeling
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992a]]
 
-In this context, what are the five aggregates in the sense world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-992a
+Of these, what are the five aggregates in the sense world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-992a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992b]]
 
 these are called "the five aggregates in the sense world".
-In this context, what are the twelve sense bases in the sense world? The eye base, the visible-form base, the ear base, ^2-992b
+Of these, what are the twelve sense bases in the sense world? The eye base, the visible-form base, the ear base, ^2-992b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992c]]
 
@@ -26877,7 +26877,7 @@ the sound base, the nose base, the smell base, the tongue base, the taste base, 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992d]]
 
 and the mind-object base – these are called "the twelve sense bases in the sense world".
-In this context, what are the eighteen elements in the sense world? ^2-992d
+Of these, what are the eighteen elements in the sense world? ^2-992d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992e]]
 
@@ -26890,22 +26890,22 @@ the tongue element, the taste element, the tongue-consciousness element, the bod
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992g]]
 
 and the mind-consciousness element – these are called "the eighteen elements in the sense world".
-In this context, what are the three truths in the sense world? ^2-992g
+Of these, what are the three truths in the sense world? ^2-992g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992h]]
 
 The truth of suffering, the truth of the origin, and the truth of the path – these are called "the three truths in the sense world".
-In this context, what are the twenty-two faculties in the sense world? ^2-992h
+Of these, what are the twenty-two faculties in the sense world? ^2-992h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992i]]
 
 The eye faculty, the ear faculty …pe… the faculty of one who has final knowledge – these are called "the twenty-two faculties in the sense world".
-In this context, what are the nine roots in the sense world? ^2-992i
+Of these, what are the nine roots in the sense world? ^2-992i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992j]]
 
 The three wholesome roots, the three unwholesome roots, and the three indeterminate roots …pe… these are called "the nine roots in the sense world".
-In this context, what are the four nutriments in the sense world? ^2-992j
+Of these, what are the four nutriments in the sense world? ^2-992j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992k]]
 
@@ -26913,7 +26913,7 @@ The nutriment of edible food, the nutriment of contact, the nutriment of mental 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992l]]
 
-In this context, what are the seven contacts in the sense world? Eye-contact, ear-contact, nose-contact, tongue-contact, ^2-992l
+Of these, what are the seven contacts in the sense world? Eye-contact, ear-contact, nose-contact, tongue-contact, ^2-992l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992m]]
 
@@ -26921,7 +26921,7 @@ body-contact, mind-element contact, and mind-consciousness-element contact – t
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992n]]
 
-In this context, what are the seven feelings in the sense world? Feeling born of eye-contact, feeling born of ear-contact, ^2-992n
+Of these, what are the seven feelings in the sense world? Feeling born of eye-contact, feeling born of ear-contact, ^2-992n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992o]]
 
@@ -26930,7 +26930,7 @@ feeling born of nose-contact, feeling born of tongue-contact, feeling born of bo
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992p]]
 
 and feeling born of mind-consciousness-element contact – these are called "the seven feelings in the sense world".
-In this context, what are the seven perceptions in the sense world? ^2-992p
+Of these, what are the seven perceptions in the sense world? ^2-992p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992q]]
 
@@ -26942,7 +26942,7 @@ perception born of mind-element contact, and perception born of mind-consciousne
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992s]]
 
-In this context, what are the seven volitions in the sense world? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, ^2-992s
+Of these, what are the seven volitions in the sense world? Volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, ^2-992s
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992t]]
 
@@ -26951,7 +26951,7 @@ volition born of tongue-contact, volition born of body-contact, volition born of
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992u]]
 
 these are called "the seven volitions in the sense world".
-In this context, what are the seven types of mind in the sense world? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-992u
+Of these, what are the seven types of mind in the sense world? Eye-consciousness, ear-consciousness, nose-consciousness, ^2-992u
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-992v]]
 
@@ -26973,12 +26973,12 @@ three nutriments, four contacts, four feelings, four perceptions, four volitions
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994a]]
 
-In this context, what are the five aggregates in the fine-material world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-994a
+Of these, what are the five aggregates in the fine-material world? The aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-994a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994b]]
 
 these are called "the five aggregates in the fine-material world".
-In this context, what are the six sense bases in the fine-material world? ^2-994b
+Of these, what are the six sense bases in the fine-material world? ^2-994b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994c]]
 
@@ -26986,17 +26986,17 @@ The eye base, the visible-form base, the ear base, the sound base, the mind base
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994d]]
 
-In this context, what are the nine elements in the fine-material world? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, ^2-994d
+Of these, what are the nine elements in the fine-material world? The eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, ^2-994d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994e]]
 
 the mind element, the mind-object element, and the mind-consciousness element – these are called "the nine elements in the fine-material world".
-In this context, what are the three truths in the fine-material world? ^2-994e
+Of these, what are the three truths in the fine-material world? ^2-994e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994f]]
 
 The truth of suffering, the truth of the origin, and the truth of the path – these are called "the three truths in the fine-material world".
-In this context, what are the fourteen faculties in the fine-material world? ^2-994f
+Of these, what are the fourteen faculties in the fine-material world? ^2-994f
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994g]]
 
@@ -27009,31 +27009,31 @@ the faculty of mindfulness, the faculty of concentration, the faculty of wisdom,
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994i]]
 
 these are called "the fourteen faculties in the fine-material world".
-In this context, what are the eight roots in the fine-material world? The three wholesome roots, the two unwholesome roots, ^2-994i
+Of these, what are the eight roots in the fine-material world? The three wholesome roots, the two unwholesome roots, ^2-994i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994j]]
 
 and the three indeterminate roots.
-In this context, what are the three wholesome roots? Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – ^2-994j
+Of these, what are the three wholesome roots? Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – ^2-994j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994k]]
 
 these are the three wholesome roots.
-In this context, what are the two unwholesome roots? Greed as an unwholesome root and delusion as an unwholesome root – these are the two unwholesome roots. ^2-994k
+Of these, what are the two unwholesome roots? Greed as an unwholesome root and delusion as an unwholesome root – these are the two unwholesome roots. ^2-994k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994l]]
 
-In this context, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – ^2-994l
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, whether as the result of wholesome states or in functional indeterminate states – ^2-994l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994m]]
 
 these are the three indeterminate roots. These are called the eight roots in the fine-material world.
-In this context, what are the three nutriments in the fine-material world? ^2-994m
+Of these, what are the three nutriments in the fine-material world? ^2-994m
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994n]]
 
 The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in the fine-material world".
-In this context, what are the four contacts in the fine-material world? ^2-994n
+Of these, what are the four contacts in the fine-material world? ^2-994n
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994o]]
 
@@ -27041,7 +27041,7 @@ Eye-contact, ear-contact, mind-element contact, and mind-consciousness-element c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994p]]
 
-In this context, what are the four feelings in the fine-material world …pe… the four perceptions …pe… the four volitions …pe… the four types of mind? ^2-994p
+Of these, what are the four feelings in the fine-material world …pe… the four perceptions …pe… the four volitions …pe… the four types of mind? ^2-994p
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-994q]]
 
@@ -27060,27 +27060,27 @@ three truths, eleven faculties, eight roots, three nutriments, one contact, one 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996a]]
 
-In this context, what are the four aggregates in the formless world? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-996a
+Of these, what are the four aggregates in the formless world? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-996a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996b]]
 
 these are called "the four aggregates in the formless world".
-In this context, what are the two sense bases in the formless world? The mind base and the mind-object base – ^2-996b
+Of these, what are the two sense bases in the formless world? The mind base and the mind-object base – ^2-996b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996c]]
 
 these are called "the two sense bases in the formless world".
-In this context, what are the two elements in the formless world? The mind-consciousness element and the mind-object element – ^2-996c
+Of these, what are the two elements in the formless world? The mind-consciousness element and the mind-object element – ^2-996c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996d]]
 
 these are called "the two elements in the formless world".
-In this context, what are the three truths in the formless world? The truth of suffering, the truth of the origin, and the truth of the path – ^2-996d
+Of these, what are the three truths in the formless world? The truth of suffering, the truth of the origin, and the truth of the path – ^2-996d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996e]]
 
 these are called "the three truths in the formless world".
-In this context, what are the eleven faculties in the formless world? ^2-996e
+Of these, what are the eleven faculties in the formless world? ^2-996e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996f]]
 
@@ -27089,22 +27089,22 @@ The faculty of mind, the faculty of life, the faculty of joy, the faculty of equ
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996g]]
 
 the faculty of wisdom, the faculty of final knowledge, and the faculty of one who has final knowledge – these are called "the eleven faculties in the formless world".
-In this context, what are the eight roots in the formless world? ^2-996g
+Of these, what are the eight roots in the formless world? ^2-996g
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996h]]
 
 The three wholesome roots, the two unwholesome roots, and the three indeterminate roots …pe… these are called "the eight roots in the formless world".
-In this context, what are the three nutriments in the formless world? ^2-996h
+Of these, what are the three nutriments in the formless world? ^2-996h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996i]]
 
 The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in the formless world".
-In this context, what is the one contact in the formless world? ^2-996i
+Of these, what is the one contact in the formless world? ^2-996i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996j]]
 
 Mind-consciousness-element contact – this is called "the one contact in the formless world".
-In this context, what is the one feeling in the formless world …pe… ^2-996j
+Of these, what is the one feeling in the formless world …pe… ^2-996j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-996k]]
 
@@ -27123,27 +27123,27 @@ two truths, twelve faculties, six roots, three nutriments, one contact, one feel
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998a]]
 
-In this context, what are the four aggregates in what is not included in the spheres of existence? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-998a
+Of these, what are the four aggregates in what is not included in the spheres of existence? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – ^2-998a
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998b]]
 
 these are called "the four aggregates in what is not included in the spheres of existence".
-In this context, what are the two sense bases in what is not included in the spheres of existence? ^2-998b
+Of these, what are the two sense bases in what is not included in the spheres of existence? ^2-998b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998c]]
 
 The mind base and the mind-object base – these are called "the two sense bases in what is not included in the spheres of existence".
-In this context, what are the two elements in what is not included in the spheres of existence? ^2-998c
+Of these, what are the two elements in what is not included in the spheres of existence? ^2-998c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998d]]
 
 The mind-consciousness element and the mind-object element – these are called "the two elements in what is not included in the spheres of existence".
-In this context, ^2-998d
+Of these, ^2-998d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998e]]
 
 what are the two truths in what is not included in the spheres of existence? The truth of the path and the truth of cessation – these are called "the two truths in what is not included in the spheres of existence".
-In this context, what are the twelve faculties in what is not included in the spheres of existence? ^2-998e
+Of these, what are the twelve faculties in what is not included in the spheres of existence? ^2-998e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998f]]
 
@@ -27155,28 +27155,28 @@ the faculty of wisdom, the faculty of coming to know what is not yet known, the 
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998h]]
 
-In this context, what are the six roots in what is not included in the spheres of existence? The three wholesome roots and the three indeterminate roots.
-In this context, what are the three wholesome roots? Non-greed as a wholesome root, ^2-998h
+Of these, what are the six roots in what is not included in the spheres of existence? The three wholesome roots and the three indeterminate roots.
+Of these, what are the three wholesome roots? Non-greed as a wholesome root, ^2-998h
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998i]]
 
 non-hatred as a wholesome root, and non-delusion as a wholesome root – these are the three wholesome roots.
-In this context, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, as the result of wholesome states – ^2-998i
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, as the result of wholesome states – ^2-998i
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998j]]
 
 these are the three indeterminate roots. These are called "the six roots in what is not included in the spheres of existence".
-In this context, what are the three nutriments in what is not included in the spheres of existence? ^2-998j
+Of these, what are the three nutriments in what is not included in the spheres of existence? ^2-998j
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998k]]
 
 The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in what is not included in the spheres of existence".
-In this context, what is the one contact in what is not included in the spheres of existence? ^2-998k
+Of these, what is the one contact in what is not included in the spheres of existence? ^2-998k
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998l]]
 
 Mind-consciousness-element contact – this is called "the one contact in what is not included in the spheres of existence".
-In this context, what is the one feeling in what is not included in the spheres of existence …pe… ^2-998l
+Of these, what is the one feeling in what is not included in the spheres of existence …pe… ^2-998l
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-998m]]
 
@@ -29134,5 +29134,5 @@ The Book of Analysis is complete. ^2-1044k
 [^d5]: what is reckoned as the use of requisites ༼Sri Lankan edition༽ what is reckoned as the refusal of requisites
 [^d6]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip (Dha. Sa. 1127)
 [^d7]: scheming, schemingness ༼Thai edition༽ hardness, toughness
-[^d8]: ( ) ༼editor's suggestion༽ (In this context, what is craving for non-becoming?)
+[^d8]: ( ) ༼editor's suggestion༽ (Of these, what is craving for non-becoming?)
 [^d9]: who have gone rightly ༼Cambodian edition༽ who are united

@@ -8,7 +8,7 @@ verses_extended: "925–932 + U22–U23"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Tikaniddeso (Khuddaka)
 status: assets-gathered
@@ -164,148 +164,52 @@ Tikaniddese rāgadosamohā satte anudahanaṭṭhena aggī, cittaṃ malinaṃ k
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1870]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1871]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (24a) The view of enjoyment ^2-17-4-24-0
+Therein, what is the view of enjoyment? Here, some ascetic or brahmin says this and holds this view – "There is no fault in sensual pleasures". They plunge into indulgence in sensual pleasures. This is called "the view of enjoyment". ^2-925
 
-![[1-SOURCES/Text/pi-2.md#^2-925]]
+Therein, what is the view of self? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, who does not see good people and is unskilled and undisciplined in the teaching of good people – regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the view of self". ^2-U8
 
-Therein, what is the view of enjoyment? Here some ascetic or brahmin speaks thus and holds this view: "There is no fault in sense pleasures." He plunges into sense pleasures. This is called "the view of enjoyment". ^2-925
+Therein, what is wrong view? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "wrong view". The eternalist view is the view of enjoyment, identity view is the view of self, and the annihilationist view is wrong view. ^2-U9
 
-##### (b) The view of self ^2-17-4-25-0
+Therein, what is discontent? Regarding remote lodgings, or regarding one higher wholesome state or another, discontent, being discontented, dissatisfaction, not delighting, being fed up, restless longing – this is called "discontent". ^2-926
 
-![[1-SOURCES/Text/pi-2.md#^2-U8]]
+Therein, what is harming? Here, someone harasses beings with a hand, or with a clod, or with a stick, or with a sword, or with a rope, or with one thing or another; whatever tormenting of this kind there is, harassing, hurting, injuring, provoking, enraging, attacking others – this is called "harming". ^2-U10
 
-Therein, what is the view of self? Here an unlearned ordinary person — who has no regard for the noble ones, is unskilled in the teaching of the noble ones, untrained in the teaching of the noble ones; who has no regard for good people, is unskilled in the teaching of good people, untrained in the teaching of good people — regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. He regards feeling… perception… formations… consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, resort to views… the distorted grip — this is called "the view of self". ^2-U8
+Therein, what is unrighteous conduct? Unrighteous and unfair conduct by body, unrighteous and unfair conduct by speech, and unrighteous and unfair conduct by mind – this is called "unrighteous conduct". ^2-U11
 
-##### (c) Wrong view ^2-17-4-26-0
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called "being hard to correct". ^2-927
 
-![[1-SOURCES/Text/pi-2.md#^2-U9]]
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called "having bad friends". ^2-U12
 
-Therein, what is wrong view? "There is nothing given, there is nothing offered… who declare this world and the other world, having realised them for themselves by direct knowledge" — whatever view of this kind there is, resort to views… the distorted grip — this is called "wrong view". The eternalist view is the view of enjoyment; the view of a self in the body is the view of self; the annihilationist view is wrong view. ^2-U9
+Therein, what is the perception of diversity? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty – this is called "the perception of diversity". All unwholesome perception is the perception of diversity. ^2-U13
 
-##### (25a) Discontent ^2-17-4-27-0
+Therein, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness". ^2-928
 
-![[1-SOURCES/Text/pi-2.md#^2-926]]
+Therein, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, in the development of wholesome states, not acting carefully, not acting persistently, acting with interruptions, sluggish conduct, putting down desire, putting down the burden, lack of practice, lack of development, lack of repeated practice, non-resolution, non-application, heedlessness – this is called "laziness". ^2-U14
 
-Therein, what is discontent? Discontent with remote dwelling places or with any of the higher wholesome things; being discontented, dissatisfaction, not delighting, restlessness, anxiety — this is called "discontent". ^2-926
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, in the development of wholesome states, not acting carefully, not acting persistently, acting with interruptions, sluggish conduct, putting down desire, putting down the burden, lack of practice, lack of development, lack of repeated practice, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of being heedless – this is called "heedlessness". ^2-U15
 
-##### (b) Cruelty ^2-17-4-28-0
+Therein, what is lack of contentment? In one who is discontented with whatever robes, alms-food, lodging, and medicine and requisites for the sick there are, or with the five strands of sensual pleasure, the wish for more; whatever wanting of this kind there is, being given to wanting, lack of contentment, lust, passion, passion of mind – this is called "lack of contentment". ^2-929
 
-![[1-SOURCES/Text/pi-2.md#^2-U10]]
+Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-U16
 
-Therein, what is cruelty? Here someone harms beings with the hand, or a clod, or a stick, or a knife, or a rope, or with one thing or another; whatever harming of this kind there is, harassing, hurting, injuring, provoking, enraging, doing violence to others — this is called "cruelty". ^2-U10
+Therein, what is wanting a lot? In one who is discontented with whatever robes, alms-food, lodging, and medicine and requisites for the sick there are, or with the five strands of sensual pleasure, the wish for more; whatever wanting of this kind there is, being given to wanting, wanting a lot, lust, passion, passion of mind – this is called "wanting a lot". ^2-U17
 
-##### (c) Unrighteous conduct ^2-17-4-29-0
+Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called "shamelessness". ^2-930
 
-![[1-SOURCES/Text/pi-2.md#^2-U11]]
+Therein, what is fearlessness of wrongdoing? Not fearing what one should fear, not fearing to engage in bad, unwholesome states – this is called "fearlessness of wrongdoing". ^2-U18
 
-Therein, what is unrighteous conduct? Unrighteous conduct and uneven conduct with the body, unrighteous conduct and uneven conduct with speech, unrighteous conduct and uneven conduct with the mind — this is called "unrighteous conduct". ^2-U11
+Therein, what is heedlessness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, in the development of wholesome states, not acting carefully, not acting persistently, acting with interruptions, sluggish conduct, putting down desire, putting down the burden, lack of practice, lack of development, lack of repeated practice, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of being heedless – this is called "heedlessness". ^2-U19
 
-##### (26a) Being hard to correct ^2-17-4-30-0
+Therein, what is disregard? Whatever is disregard, the state of disregarding, disrespect, lack of deference, lack of regard, absence of regard, the state of having no regard, discourtesy, lack of consideration – this is called "disregard". ^2-931
 
-![[1-SOURCES/Text/pi-2.md#^2-927]]
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called "being hard to correct". ^2-U20
 
-Therein, what is being hard to correct? When one is addressed in accordance with the teaching: the being hard to speak to, the difficulty in correcting, the state of being hard to correct, contrary grasping, delight in opposition, disrespect, disrespectfulness, lack of reverence, lack of deference — this is called "being hard to correct". ^2-927
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; associating with them, frequenting them, keeping company with them, attending on them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called "having bad friends". ^2-U21
 
-##### (b) Evil friendship ^2-17-4-31-0
+Therein, what is lack of faith? Here, someone is without faith and has no faith in the Buddha, or in the teaching, or in the monastic community; whatever lack of faith of this kind there is, not trusting, lack of firm trust, lack of confidence – this is called "lack of faith". ^2-932
 
-![[1-SOURCES/Text/pi-2.md#^2-U12]]
+Therein, what is being ungenerous? The five kinds of stinginess – stinginess about dwellings, stinginess about families, stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness of mind – this is called "being ungenerous". ^2-U22
 
-Therein, what is evil friendship? Those persons who are without confidence, of bad conduct, of little learning, stingy, and without wisdom — the resorting to them, the frequenting, the close frequenting, the associating with them, the fully associating, the devotion, the full devotion, the being inclined towards them — this is called "evil friendship". ^2-U12
-
-##### (c) Perception of diversity ^2-17-4-32-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U13]]
-
-Therein, what is perception of diversity? The perception of sense pleasure, the perception of ill will, the perception of cruelty — this is called "perception of diversity". All unwholesome perception is perception of diversity. ^2-U13
-
-##### (27a) Restlessness ^2-17-4-33-0
-
-![[1-SOURCES/Text/pi-2.md#^2-928]]
-
-Therein, what is restlessness? The restlessness of the mind, lack of calm, mental distraction, agitation of the mind — this is called "restlessness". ^2-928
-
-##### (b) Laziness ^2-17-4-34-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U14]]
-
-Therein, what is laziness? Letting the mind loose in bodily misconduct, verbal misconduct, mental misconduct, or the five strands of sense pleasure, and repeatedly letting it loose; acting without respect for the development of wholesome things, acting without perseverance, acting inconstantly, sluggish behaviour, putting down desire, putting down the responsibility, non-practice, non-development, non-cultivation, non-resolution, non-application, heedlessness — this is called "laziness". ^2-U14
-
-##### (c) Heedlessness ^2-17-4-35-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U15]]
-
-Therein, what is heedlessness? Letting the mind loose in bodily misconduct, verbal misconduct, mental misconduct, or the five strands of sense pleasure, and repeatedly letting it loose; acting without respect for the development of wholesome things, acting without perseverance, acting inconstantly, sluggish behaviour, putting down desire, putting down the responsibility, non-practice, non-development, non-cultivation, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of heedlessness — this is called "heedlessness". ^2-U15
-
-##### (28a) Discontentment ^2-17-4-36-0
-
-![[1-SOURCES/Text/pi-2.md#^2-929]]
-
-Therein, what is discontentment? The wanting of more by one discontented with whatever robes, alms-food, dwelling place, and medicinal supports for the sick he has, or with the five strands of sense pleasure; whatever desire of this kind there is, being desirous, discontentment, lust, passion, passion of the mind — this is called "discontentment". ^2-929
-
-##### (b) Lack of clear comprehension ^2-17-4-37-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U16]]
-
-Therein, what is lack of clear comprehension? The lack of knowledge, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "lack of clear comprehension". ^2-U16
-
-##### (c) Great desire ^2-17-4-38-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U17]]
-
-Therein, what is great desire? The wanting of more by one discontented with whatever robes, alms-food, dwelling place, and medicinal supports for the sick he has, or with the five strands of sense pleasure; whatever desire of this kind there is, being desirous, great desire, lust, passion, passion of the mind — this is called "great desire". ^2-U17
-
-##### (29a) Shamelessness ^2-17-4-39-0
-
-![[1-SOURCES/Text/pi-2.md#^2-930]]
-
-Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of taking up evil, unwholesome things — this is called "shamelessness". ^2-930
-
-##### (b) Lack of moral dread ^2-17-4-40-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U18]]
-
-Therein, what is lack of moral dread? Not dreading what one should dread, not dreading taking up evil, unwholesome things — this is called "lack of moral dread". ^2-U18
-
-##### (c) Heedlessness ^2-17-4-41-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U19]]
-
-Therein, what is heedlessness? Letting the mind loose in bodily misconduct, verbal misconduct, mental misconduct, or the five strands of sense pleasure, and repeatedly letting it loose; acting without respect for the development of wholesome things, acting without perseverance, acting inconstantly, sluggish behaviour, putting down desire, putting down the responsibility, non-practice, non-development, non-cultivation, non-resolution, non-application, heedlessness; whatever heedlessness of this kind there is, being heedless, the state of heedlessness — this is called "heedlessness". ^2-U19
-
-##### (30a) Disrespect ^2-17-4-42-0
-
-![[1-SOURCES/Text/pi-2.md#^2-931]]
-
-Therein, what is disrespect? The disrespect, disrespectfulness, lack of reverence, lack of deference, lack of regard, absence of regard, the state of having no regard, lack of virtue, lack of consideration — this is called "disrespect". ^2-931
-
-##### (b) Being hard to correct ^2-17-4-43-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U20]]
-
-Therein, what is being hard to correct? When one is addressed in accordance with the teaching: the being hard to speak to, the difficulty in correcting, the state of being hard to correct, contrary grasping, delight in opposition, disrespect, disrespectfulness, lack of reverence, lack of deference — this is called "being hard to correct". ^2-U20
-
-##### (c) Evil friendship ^2-17-4-44-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U21]]
-
-Therein, what is evil friendship? Those persons who are without confidence, of bad conduct, of little learning, stingy, and without wisdom — the resorting to them, the frequenting, the close frequenting, the attending upon them, the associating with them, the fully associating, the devotion, the full devotion, the being inclined towards them — this is called "evil friendship". ^2-U21
-
-##### (31a) Lack of confidence ^2-17-4-45-0
-
-![[1-SOURCES/Text/pi-2.md#^2-932]]
-
-Therein, what is lack of confidence? Here someone is without confidence: he does not have confidence in the Buddha, or the teaching, or the Order; whatever lack of confidence of this kind there is, absence of trusting, absence of reliance, absence of full confidence — this is called "lack of confidence". ^2-932
-
-##### (b) Uncharitableness ^2-17-4-46-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U22]]
-
-Therein, what is uncharitableness? The five kinds of stinginess: stinginess about dwellings, stinginess about families, stinginess about gains, stinginess about praise, stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of stinginess; meanness, miserliness, tight-fistedness, the ungenerous grip of the mind — this is called "uncharitableness". ^2-U22
-
-##### (c) Laziness ^2-17-4-47-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U23]]
-
-Therein, what is laziness? Letting the mind loose in bodily misconduct, verbal misconduct, mental misconduct, or the five strands of sense pleasure, and repeatedly letting it loose; acting without respect for the development of wholesome things, acting without perseverance, acting inconstantly, sluggish behaviour, putting down desire, putting down the responsibility, non-practice, non-development, non-cultivation, non-resolution, non-application, heedlessness — this is called "laziness". ^2-U23
+Therein, what is laziness? In bodily misconduct, in verbal misconduct, in mental misconduct, or in the five strands of sensual pleasure, letting the mind loose, repeatedly letting it loose; and, in the development of wholesome states, not acting carefully, not acting persistently, acting with interruptions, sluggish conduct, putting down desire, putting down the burden, lack of practice, lack of development, lack of repeated practice, non-resolution, non-application, heedlessness – this is called "laziness". ^2-U23

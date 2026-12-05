@@ -7,7 +7,7 @@ verses: "948–953"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Chakkaniddeso (Khuddaka)
   - Sattakaniddeso (Khuddaka)
@@ -164,84 +164,40 @@ Aṭṭhakaniddese kusītavatthūni ‘handāhaṃ nipajjāmī’ti osīdanakār
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1914]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1915]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (14) The six views ^2-17-7-14-0
+Therein, what are the six views? The view "I have a self" arises in one as true and certain; or the view "I have no self" arises in one as true and certain; or the view "By self I perceive self" arises in one as true and certain; or the view "By self I perceive not-self" arises in one as true and certain; or the view "By not-self I perceive self" arises in one as true and certain; or else one holds this view – "This self of mine, one who speaks and feels, experiences here and there, for a long time, the result of good and bad actions. It was not born and did not come to exist, it is not born and will not come to exist; it is permanent, stable, eternal, not subject to change", and this view arises in one as true and certain. These are the six views.
+Sixes. ^2-948
 
-![[1-SOURCES/Text/pi-2.md#^2-948]]
+Therein, what are the seven underlying tendencies? The underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for becoming, and the underlying tendency to ignorance – these are the seven underlying tendencies. ^2-949
 
-Therein, what are the six views? The view arises in one as true and established, "There is a self for me"; or the view arises in one as true and established, "There is no self for me"; or the view arises in one as true and established, "By self I perceive self"; or the view arises in one as true and established, "By self I perceive non-self"; or the view arises in one as true and established, "By non-self I perceive self"; or else one holds a view like this: "It is this self of mine that speaks and feels, that experiences here and there the result of good and evil actions. It was not born and did not exist before; it was not born and will not exist; it is permanent, stable, eternal, not subject to change" — the view arises in one as true and established. These are the six views.
-The Sixes. ^2-948
+Therein, what are the seven fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, the fetter of views, the fetter of doubt, the fetter of lust for becoming, and the fetter of ignorance – these are the seven fetters. ^2-U69
 
-#### The Exposition of the Sevens ^2-17-8-0
+Therein, what are the seven obsessions? The obsession of sensual lust, the obsession of aversion, the obsession of conceit, the obsession of views, the obsession of doubt, the obsession of lust for becoming, and the obsession of ignorance – these are the seven obsessions. ^2-U70
 
-##### (1) The seven underlying tendencies ^2-17-8-1-0
+Therein, what are the seven bad qualities? One is without faith, one is shameless, one is fearless of wrongdoing, one is of little learning, one is lazy, one is forgetful, and one is lacking in wisdom – these are the seven bad qualities. ^2-950
 
-![[1-SOURCES/Text/pi-2.md#^2-949]]
+Therein, what are the seven kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, false speech, divisive speech, harsh speech, and idle chatter – these are the seven kinds of misconduct. ^2-U71
 
-Therein, what are the seven underlying tendencies? The underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for existence, the underlying tendency to ignorance — these are the seven underlying tendencies. ^2-949
+Therein, what are the seven conceits? Conceit, excessive conceit, conceit upon conceit, self-belittling conceit, overestimating conceit, the conceit "I am", and wrong conceit – these are the seven conceits. ^2-U72
 
-##### (2) The seven fetters ^2-17-8-2-0
+(a) Therein, what are the seven views? Here, some ascetic or brahmin says this and holds this view – "When, sir, this self, possessing material form, made of the four great elements, produced from mother and father, is annihilated and destroyed on the breakup of the body and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(b) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, divine, possessing material form, of the sense sphere, feeding on edible food. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(c) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, divine, possessing material form, made of mind, complete in all its limbs, not lacking in faculties. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(d) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, which, completely passing beyond perceptions of material form, with the disappearance of perceptions of impact, not attending to perceptions of diversity, with the idea 'Space is infinite', has reached the base of infinite space. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(e) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, which, having completely passed beyond the base of infinite space, with the idea 'Consciousness is infinite', has reached the base of infinite consciousness. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(f) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, which, having completely passed beyond the base of infinite consciousness, with the idea 'There is nothing', has reached the base of nothingness. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming.
+(g) Another says this to them – "The self you speak of does indeed exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, been fully cut off. There is, sir, another self, which, having completely passed beyond the base of nothingness, has reached the base of neither perception nor non-perception. You do not know it, you do not see it. I know it, I see it. When that self, sir, on the breakup of the body, is annihilated and destroyed and does not exist after death, to this extent, sir, this self is fully cut off." Thus some describe, for an existing being, annihilation, destruction, and non-becoming. These are the seven views.
+Sevens. ^2-951
 
-![[1-SOURCES/Text/pi-2.md#^2-U69]]
-
-Therein, what are the seven fetters? The fetter of sensual lust, the fetter of aversion, the fetter of conceit, the fetter of views, the fetter of doubt, the fetter of lust for existence, the fetter of ignorance — these are the seven fetters. ^2-U69
-
-##### (3) The seven obsessions ^2-17-8-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U70]]
-
-Therein, what are the seven obsessions? The obsession of sensual lust, the obsession of aversion, the obsession of conceit, the obsession of views, the obsession of doubt, the obsession of lust for existence, the obsession of ignorance — these are the seven obsessions. ^2-U70
-
-##### (4) The seven bad qualities ^2-17-8-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-950]]
-
-Therein, what are the seven bad qualities? One is without confidence, one is shameless, one is without moral dread, one is of little learning, one is lazy, one is forgetful, one is without wisdom — these are the seven bad qualities. ^2-950
-
-##### (5) The seven kinds of misconduct ^2-17-8-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U71]]
-
-Therein, what are the seven kinds of misconduct? Killing living beings, taking what is not given, sexual misconduct, false speech, divisive speech, harsh speech, idle chatter — these are the seven kinds of misconduct. ^2-U71
-
-##### (6) The seven conceits ^2-17-8-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U72]]
-
-Therein, what are the seven conceits? Conceit, exaggerated conceit, conceit beyond conceit, self-belittling conceit, over-estimating conceit, the conceit "I am", wrong conceit — these are the seven conceits. ^2-U72
-
-##### (7) The seven views ^2-17-8-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-951]]
-
-(a) Therein, what are the seven views? Here some ascetic or brahmin speaks thus and holds this view: "Since, sir, this self, having material form, made of the four great elements, produced by mother and father, is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(b) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self — divine, having material form, belonging to the sense sphere, feeding on solid food. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(c) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self — divine, having material form, made of mind, complete in all its limbs, not lacking in faculties. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(d) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self which, completely passing beyond perceptions of material form, with the disappearance of perceptions of resistance, not attending to perceptions of diversity, aware that 'space is infinite', has reached the field of infinite space. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(e) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self which, completely passing beyond the field of infinite space, aware that 'consciousness is infinite', has reached the field of infinite consciousness. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(f) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self which, completely passing beyond the field of infinite consciousness, aware that 'there is nothing', has reached the field of nothingness. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being.
-(g) Another says to him: "There is that self of which you speak; I do not say it does not exist. But this self, sir, is not to that extent completely cut off. There is, sir, another self which, completely passing beyond the field of nothingness, has reached the field of neither-perception-nor-non-perception. That you do not know or see; that I know and see. Since, sir, that self is cut off and destroyed with the breakup of the body and does not exist after death, to that extent, sir, this self is completely cut off." Thus some declare the cutting off, destruction, and non-existence of an existing being. These are the seven views.
-The Sevens. ^2-951
-
-#### The Exposition of the Eights ^2-17-9-0
-
-##### (1) The eight grounds of defilement ^2-17-9-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-952]]
-
-Therein, what are the eight grounds of defilement? Greed, hate, delusion, conceit, views, doubt, dullness, restlessness — these are the eight grounds of defilement. ^2-952
-
-##### (2) The eight grounds of laziness ^2-17-9-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-953]]
+Therein, what are the eight bases of defilement? Greed, hatred, delusion, conceit, view, doubt, sloth, and restlessness – these are the eight bases of defilement. ^2-952
 
 Therein, what are the eight grounds of laziness?
-(a) Here a monk has work to do. He thinks: "I shall have work to do. But while doing the work my body will get tired. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the first ground of laziness.
-(b) Further, a monk has done work. He thinks: "I have done work. But while doing the work my body got tired. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the second ground of laziness.
-(c) Further, a monk has a journey to make. He thinks: "I shall have a journey to make. But while making the journey my body will get tired. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the third ground of laziness.
-(d) Further, a monk has made a journey. He thinks: "I have made a journey. But while making the journey my body got tired. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the fourth ground of laziness.
-(e) Further, a monk, walking for alms in a village or town, does not get his fill of coarse or fine food as much as he needs. He thinks: "Walking for alms in a village or town, I did not get my fill of coarse or fine food as much as I needed. My body is tired and unworkable. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the fifth ground of laziness.
-(f) Further, a monk, walking for alms in a village or town, gets his fill of coarse or fine food as much as he needs. He thinks: "Walking for alms in a village or town, I got my fill of coarse or fine food as much as I needed. My body is heavy and unworkable, like a load of soaked beans, I think. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the sixth ground of laziness.
-(g) Further, a slight illness has arisen in a monk. He thinks: "This slight illness has arisen in me. There is reason enough to lie down. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the seventh ground of laziness.
-(h) Further, a monk has recovered from illness, has recently recovered from sickness. He thinks: "I have recovered from illness, recently recovered from sickness. My body is weak and unworkable. Well then, let me lie down." He lies down; he does not initiate energy for reaching the unreached, attaining the unattained, realising the unrealised. This is the eighth ground of laziness. These are the eight grounds of laziness. ^2-953
+(a) Here, a monk has work to do. It occurs to them – "I shall have work to do. But while I am doing the work, my body will get tired. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the first ground of laziness.
+(b) Again, a monk has done some work. It occurs to them – "I have done the work. But while I was doing the work, my body got tired. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the second ground of laziness.
+(c) Again, a monk has a road to travel. It occurs to them – "I shall have a road to travel. But while I am travelling the road, my body will get tired. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the third ground of laziness.
+(d) Again, a monk has travelled a road. It occurs to them – "I have travelled the road. But while I was travelling the road, my body got tired. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the fourth ground of laziness.
+(e) Again, a monk, walking for alms in a village or a town, does not obtain as much coarse or fine food as they need, their fill. It occurs to them – "Walking for alms in a village or a town, I did not get as much coarse or fine food as I need, my fill. My body is tired and unworkable. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the fifth ground of laziness.
+(f) Again, a monk, walking for alms in a village or a town, obtains as much coarse or fine food as they need, their fill. It occurs to them – "Walking for alms in a village or a town, I got as much coarse or fine food as I need, my fill. My body is tired and unworkable, like a load of soaked beans. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the sixth ground of laziness.
+(g) Again, a slight illness has arisen in a monk. It occurs to them – "This slight illness has arisen in me. It is fitting to lie down. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the seventh ground of laziness.
+(h) Again, a monk has recovered from illness and has not long recovered from sickness. It occurs to them – "I have recovered from illness and have not long recovered from sickness. My body is weak and unworkable. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the eighth ground of laziness. These are the eight grounds of laziness. ^2-953

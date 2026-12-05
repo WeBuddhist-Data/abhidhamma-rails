@@ -73,41 +73,52 @@ Suttantikadukesu vijjābhāgi-avijjābhāgi-bāla-paṇḍita-kaṇha-sukka-tapa
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1819]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1820]]
 
-## English translation (from `en-dhammasangani-ai.md`)
+## English translation (from `pi-1-english-plain.md`)
 
-What is fearlessness of wrongdoing? That which is not afraid of what should be feared, is not afraid of committing evil, unwholesome states – this is called fearlessness of wrongdoing. ^1-1329
-What is moral shame? That which is ashamed of what should be ashamed of, is ashamed of committing evil, unwholesome states – this is called moral shame. ^1-1330
-What is fear of wrongdoing? The fear of what should be feared, the fear of committing evil unwholesome phenomena – this is called fear of wrongdoing. ^1-1331
-What is unruliness? When spoken to by fellow Dhamma practitioners, unruliness, taking advice adversely, habitual antagonism, disrespect, lack of deference, lack of reverence, not heeding – this is called unruliness. ^1-1332
-What is bad friendship? The association, frequent association, close companionship, devotion, or inclination towards those individuals who are faithless, immoral, unlearned, stingy, unwise – this is called bad friendship. ^1-1333
-What is docility? When spoken to by fellow Dhamma practitioners, docility, not taking advice adversely, not habitually antagonistic, respect, deference, reverence, heeding – this is called docility. ^1-1334
-What is good friendship? The association, frequent association, close companionship, devotion, or inclination towards those individuals who are faithful, virtuous, learned, generous, wise – this is called good friendship. ^1-1335
-What is skill in offenses? The five categories of offenses, the seven categories of offenses. The wisdom, understanding, non-delusion, investigation of phenomena, right view concerning those offenses – this is called skill in offenses. ^1-1336
-What is skill in rising from offenses? The wisdom, understanding, non-delusion, investigation of phenomena, right view concerning rising from those offenses – this is called skill in rising from offenses. ^1-1337
-What is skill in attainments? There is attainment with initial and sustained application, there is attainment with only sustained application, there is attainment without initial and sustained application. The wisdom, understanding, non-delusion, investigation of phenomena, right view concerning those attainments – this is called skill in attainments. ^1-1338
-What is skill in rising from attainments? The wisdom, understanding, non-delusion, investigation of phenomena, right view concerning rising from those attainments – this is called skill in rising from attainments. ^1-1339
-What is skill in elements? The eighteen elements: eye element, form element, eye-consciousness element; ear element, sound element, ear-consciousness element; nose element, smell element, nose-consciousness element; tongue element, taste element, tongue-consciousness element; body element, tangible element, body-consciousness element; mind element, phenomena element, mind-consciousness element. The wisdom, understanding, non-delusion, investigation of phenomena, right view concerning those elements – this is called skill in elements. ^1-1340
-What is skillfulness in attention?
-That wisdom, understanding, non-delusion, investigation of phenomena, right view, which is skillfulness in attending to those elements—this is called skillfulness in attention. ^1-1341
-What is skillfulness in sense bases?
-The twelve sense bases: eye base, visible form base, ear base, sound base, nose base, smell base, tongue base, taste base, body base, tangible base, mind base, mental object base. That wisdom, understanding, non-delusion, investigation of phenomena, right view, which is skillfulness in these sense bases—this is called skillfulness in sense bases. ^1-1342
-What is skillfulness in dependent origination?
-Ignorance conditions formations; formations condition consciousness; consciousness conditions mind-and-matter; mind-and-matter conditions the six sense bases; the six sense bases condition contact; contact conditions feeling; feeling conditions craving; craving conditions clinging; clinging conditions existence; existence conditions birth; birth conditions decay-and-death, sorrow, lamentation, pain, displeasure, and despair. Thus arises this entire mass of suffering. That wisdom, understanding, non-delusion, investigation of phenomena, right view, concerning this—this is called skillfulness in dependent origination. ^1-1343
-What is skillfulness in what is possible?
-That which is the understanding that whatever phenomena are causes and conditions for the arising of whatever other phenomena, that is the possible. That wisdom, understanding, non-delusion, investigation of phenomena, right view, concerning this—this is called skillfulness in what is possible. ^1-1344
-What is skillfulness in what is impossible?
-That which is the understanding that whatever phenomena are not causes and conditions for the arising of whatever other phenomena, that is the impossible. That wisdom, understanding, non-delusion, investigation of phenomena, right view, concerning this—this is called skillfulness in what is impossible. ^1-1345
-What is uprightness?
-That which is straightforwardness, not being crooked, not being devious, not being dishonest—this is called uprightness. ^1-1346
-What is gentleness?
-That which is softness, gentleness, not harshness, not rigidity, humble-mindedness—this is called gentleness. ^1-1347
-What is patience?
-That which is patience, endurance, tolerance, absence of fierceness, absence of resentment, contentment of mind—this is called patience. ^1-1348
-What is temperance in conduct?
-That which is bodily non-transgression, verbal non-transgression, bodily and verbal non-transgression—this is called temperance in conduct. All moral restraint is temperance in conduct. ^1-1349
-What is amiability in speech?
-That speech which is harsh, rough, hurtful to others, abusive to others, bordering on anger, not conducive to concentration—having abandoned such speech, that speech which is gentle, pleasing to the ear, affectionate, heartwarming, courteous, agreeable to many, pleasant to many, is spoken; that which is polished speech, friendly speech, gentle speech—this is called amiability in speech. ^1-1350
-What is hospitality?
-There are two types of hospitality: material hospitality and Dharma hospitality. Here, some person is hospitable with material hospitality or Dharma hospitality—this is called hospitality. ^1-1351
-What is unguardedness of the sense doors?
-Here, perceiving forms with the eye, sounds with the ear, odors with the nose, flavors with the tongue, tangible objects with the body, or mental objects with the mind, one grasps at their general appearance and details. Whereby, while the respective faculty dwells unguarded, evil unwholesome states of covetousness and displeasure might flow in; one does not practice for its restraint, does not protect that faculty, does not undertake restraint in that faculty. The unguardedness, non-protection, non-guarding, non-restraint of these six faculties—this is called unguardedness of the sense doors. ^1-1352
+Therein, what is fearlessness of wrongdoing? Not fearing what one should fear, not fearing to engage in bad, unwholesome states – this is called fearlessness of wrongdoing. ^1-1329
+
+Therein, what is moral shame? Being ashamed of what one should be ashamed of, being ashamed of engaging in bad, unwholesome states – this is called moral shame. ^1-1330
+
+Therein, what is fear of wrongdoing? Fearing what one should fear, fearing to engage in bad, unwholesome states – this is called fear of wrongdoing. ^1-1331
+
+Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called being hard to correct. ^1-1332
+
+Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having bad friends. ^1-1333
+
+Therein, what is being easy to correct? When one is spoken to in accordance with the teaching, tractability, compliance, being easy to correct, not taking the opposite side, no delight in opposing, respect, regard, the state of regarding, deference – this is called being easy to correct. ^1-1334
+
+Therein, what is having good friends? There are those persons who have faith, are virtuous, have much learning, are generous, and are wise; associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called having good friends. ^1-1335
+
+Therein, what is skill regarding offences? The five classes of offences are offences, and the seven classes of offences are offences. Whatever, regarding those offences, is skill regarding offences, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill regarding offences. ^1-1336
+
+Therein, what is skill in emerging from offences? Whatever is skill in emerging from those offences, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in emerging from offences. ^1-1337
+
+Therein, what is skill in meditative attainments? There is a meditative attainment with thinking and holding the thought, there is a meditative attainment without thinking and with only holding the thought, there is a meditative attainment without thinking and without holding the thought. Whatever, regarding those meditative attainments, is skill in meditative attainments, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in meditative attainments. ^1-1338
+
+Therein, what is skill in emerging from meditative attainments? Whatever is skill in emerging from those meditative attainments, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in emerging from meditative attainments. ^1-1339
+
+Therein, what is skill in the elements? The eighteen elements: the eye element, the visible-form element, the eye-consciousness element, the ear element, the sound element, the ear-consciousness element, the nose element, the smell element, the nose-consciousness element, the tongue element, the taste element, the tongue-consciousness element, the body element, the tangible element, the body-consciousness element, the mind element, the mind-object element, and the mind-consciousness element. Whatever, regarding those elements, is skill in the elements, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the elements. ^1-1340
+
+Therein, what is skill in attention? Whatever, regarding those elements, is skill in attention, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in attention. ^1-1341
+
+Therein, what is skill in the sense bases? The twelve sense bases – the eye base, the visible-form base, the ear base, the sound base, the nose base, the smell base, the tongue base, the taste base, the body base, the tangible base, the mind base, and the mind-object base. Whatever, regarding those sense bases, is skill in the sense bases, wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in the sense bases. ^1-1342
+
+Therein, what is skill in dependent origination? "With ignorance as condition there are formations; with formations as condition there is consciousness; with consciousness as condition there are mentality and material form; with mentality and material form as condition there are the six sense bases; with the six sense bases as condition there is contact; with contact as condition there is feeling; with feeling as condition there is craving; with craving as condition there is clinging; with clinging as condition there is becoming; with becoming as condition there is birth; with birth as condition, aging and death, sorrow, lamentation, pain, displeasure, and despair come to be. Such is the origin of this whole mass of suffering." Whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in dependent origination. ^1-1343
+
+Therein, what is skill in what is possible? "When certain states are causes and conditions for the arising of certain other states, each such case is possible"; whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is possible. ^1-1344
+
+Therein, what is skill in what is impossible? "When certain states are not causes and not conditions for the arising of certain other states, each such case is impossible"; whatever in that is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called skill in what is impossible. ^1-1345
+
+Therein, what is straightforwardness? Whatever is being straightforward, freedom from deviousness, freedom from crookedness, freedom from twistedness – this is called straightforwardness. ^1-1346
+
+Therein, what is mildness? Whatever is pliancy, softness, freedom from hardness, freedom from rigidity, humility of mind – this is called mildness. ^1-1347
+
+Therein, what is patience? Whatever is patience, forbearance, endurance, non-ferocity, non-abusiveness, contentment of mind – this is called patience. ^1-1348
+
+Therein, what is gentleness? Whatever is non-transgression by body, non-transgression by speech, non-transgression by body and speech – this is called gentleness. All restraint through moral discipline is gentleness. ^1-1349
+
+Therein, what is courtesy? Giving up the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, and not conducive to concentration, one speaks the kind of speech that is blameless, pleasant to the ear, lovable, going to the heart, polite, liked by many people, and pleasing to many people; whatever in that is smooth speech, courteous speech, non-harsh speech – this is called courtesy. ^1-1350
+
+Therein, what is hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. Here, someone is hospitable either through hospitality with material things or through hospitality with the teaching – this is called hospitality. ^1-1351
+
+Therein, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, they do not practise to restrain it, they do not guard the eye faculty, they do not undertake restraint of the eye faculty. On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, they grasp at its appearance and grasp at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, they do not practise to restrain it, they do not guard the faculty of mind, they do not undertake restraint of the faculty of mind. Whatever lack of guarding, lack of protecting, lack of watching, lack of restraint of these six faculties there is – this is called failure to guard the doors of the faculties. ^1-1352

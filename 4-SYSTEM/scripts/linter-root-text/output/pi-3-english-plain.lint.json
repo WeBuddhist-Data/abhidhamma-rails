@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-3-english-plain.md",
-  "validated_at": "2026-12-02T04:15:00.451245+00:00",
+  "validated_at": "2026-12-04T19:19:19.001063+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,6 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-3.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 5 from 5 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 59 headers found"
   ],
   "warnings": [

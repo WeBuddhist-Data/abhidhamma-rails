@@ -7,7 +7,7 @@ verses: "766–767"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakaniddeso (Ñāṇa)
   - Dukaniddeso (Ñāṇa)
@@ -137,68 +137,62 @@ Dukaniddese catūsu bhūmīsu kusalapaññā attano bhūmipariyāpannaṃ vipāk
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1563]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1564]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+"The five kinds of consciousness are without engagement". For the five kinds of consciousness there is no turning towards, or engagement, or turning of attention, or attention.
+"Through the five kinds of consciousness one does not cognize any state". Through the five kinds of consciousness one does not cognize any state.
+"Except for an object merely falling upon them". Except for an object merely coming into range.
+"Even immediately after the five kinds of consciousness one does not cognize any state". Immediately after the five kinds of consciousness, even through the mind element one does not cognize any state.
+"Through the five kinds of consciousness one does not adopt any posture". Through the five kinds of consciousness one does not adopt any posture – walking, standing, sitting, or lying down.
+"Even immediately after the five kinds of consciousness one does not adopt any posture". Immediately after the five kinds of consciousness, even through the mind element one does not adopt any posture – walking, standing, sitting, or lying down.
+"Through the five kinds of consciousness one does not undertake bodily action or verbal action". Through the five kinds of consciousness one does not undertake bodily action or verbal action.
+"Even immediately after the five kinds of consciousness one does not undertake bodily action or verbal action". Immediately after the five kinds of consciousness, even through the mind element one does not undertake bodily action or verbal action.
+"Through the five kinds of consciousness one does not take up a wholesome or unwholesome state". Through the five kinds of consciousness one does not take up a wholesome or unwholesome state.
+"Even immediately after the five kinds of consciousness one does not take up a wholesome or unwholesome state". Immediately after the five kinds of consciousness, even through the mind element one does not take up a wholesome or unwholesome state.
+"Through the five kinds of consciousness one does not enter a meditative attainment and does not emerge from one". Through the five kinds of consciousness one does not enter a meditative attainment and does not emerge from one.
+"Even immediately after the five kinds of consciousness one does not enter a meditative attainment and does not emerge from one". Immediately after the five kinds of consciousness, even through the mind element one does not enter a meditative attainment and does not emerge from one.
+"Through the five kinds of consciousness one does not pass away and is not reborn". Through the five kinds of consciousness one does not pass away and is not reborn.
+"Even immediately after the five kinds of consciousness one does not pass away and is not reborn". Immediately after the five kinds of consciousness, even through the mind element one does not pass away and is not reborn.
+"Through the five kinds of consciousness one does not sleep, does not wake, and does not dream". Through the five kinds of consciousness one does not sleep, does not wake, and does not dream.
+"Even immediately after the five kinds of consciousness one does not sleep, does not wake, and does not dream". Immediately after the five kinds of consciousness, even through the mind element one does not sleep, does not wake, and does not dream. Such is the wisdom that makes matters plain as they really are.
+Thus the basis of knowledge is classified in one way.
+Ones. ^2-766
 
-"The five kinds of consciousness are without engagement": for the five kinds of consciousness there is no turning towards, no engagement, no bringing-to-mind, no attention.
-"By the five kinds of consciousness one does not cognise any thing": by the five kinds of consciousness one does not cognise any thing.
-"Except as a mere falling upon": except as a mere coming into range.
-"Even in immediate succession to the five kinds of consciousness one does not cognise any thing": even by the mind element in immediate succession to the five kinds of consciousness one does not cognise any thing.
-"By the five kinds of consciousness one does not adopt any posture": by the five kinds of consciousness one does not adopt any posture — walking, standing, sitting, or lying down.
-"Even in immediate succession to the five kinds of consciousness one does not adopt any posture": even by the mind element in immediate succession to the five kinds of consciousness one does not adopt any posture — walking, standing, sitting, or lying down.
-"By the five kinds of consciousness one does not undertake bodily action or verbal action": by the five kinds of consciousness one does not undertake bodily action or verbal action.
-"Even in immediate succession to the five kinds of consciousness one does not undertake bodily action or verbal action": even by the mind element in immediate succession to the five kinds of consciousness one does not undertake bodily action or verbal action.
-"By the five kinds of consciousness one does not take up a wholesome or unwholesome thing": by the five kinds of consciousness one does not take up a wholesome or unwholesome thing.
-"Even in immediate succession to the five kinds of consciousness one does not take up a wholesome or unwholesome thing": even by the mind element in immediate succession to the five kinds of consciousness one does not take up a wholesome or unwholesome thing.
-"By the five kinds of consciousness one does not enter an attainment or emerge from it": by the five kinds of consciousness one does not enter an attainment or emerge from it.
-"Even in immediate succession to the five kinds of consciousness one does not enter an attainment or emerge from it": even by the mind element in immediate succession to the five kinds of consciousness one does not enter an attainment or emerge from it.
-"By the five kinds of consciousness one does not pass away or get reborn": by the five kinds of consciousness one does not pass away or get reborn.
-"Even in immediate succession to the five kinds of consciousness one does not pass away or get reborn": even by the mind element in immediate succession to the five kinds of consciousness one does not pass away or get reborn.
-"By the five kinds of consciousness one does not sleep, wake, or dream": by the five kinds of consciousness one does not sleep, wake, or dream.
-"Even in immediate succession to the five kinds of consciousness one does not sleep, wake, or dream": even by the mind element in immediate succession to the five kinds of consciousness one does not sleep, wake, or dream. Thus there is the wisdom that makes the bases plain as they really are.
-Thus is the ground of knowledge by way of one.
-The Ones. ^2-766
-
-##### The Exposition of the Twos ^2-16-11-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-767]]
-
-(1) Wisdom in the wholesome and neutral of the three planes is worldly wisdom; wisdom in the four paths and the four fruits is wisdom beyond the world.
-(2) All wisdom can be known by one means and cannot be known by another.
-(3) Wisdom in the wholesome and neutral of the three planes is wisdom subject to mental taints; wisdom in the four paths and the four fruits is wisdom without mental taints.
-(4) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from mental taints but subject to them; wisdom in the four paths and the four fruits is wisdom dissociated from mental taints and without them.
-(5) Wisdom in the wholesome and neutral of the three planes is wisdom that can be bound by fetters; wisdom in the four paths and the four fruits is wisdom that cannot be bound by fetters.
-(6) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from fetters but able to be bound by them; wisdom in the four paths and the four fruits is wisdom dissociated from fetters and not able to be bound by them.
-(7) Wisdom in the wholesome and neutral of the three planes is wisdom that can be bound by ties; wisdom in the four paths and the four fruits is wisdom that cannot be bound by ties.
-(8) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from ties but able to be bound by them; wisdom in the four paths and the four fruits is wisdom dissociated from ties and not able to be bound by them.
-(9) Wisdom in the wholesome and neutral of the three planes is wisdom that can be swept by floods; wisdom in the four paths and the four fruits is wisdom that cannot be swept by floods.
-(10) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from floods but able to be swept by them; wisdom in the four paths and the four fruits is wisdom dissociated from floods and not able to be swept by them.
-(11) Wisdom in the wholesome and neutral of the three planes is wisdom that can be bound by yokes; wisdom in the four paths and the four fruits is wisdom that cannot be bound by yokes.
-(12) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from yokes but able to be bound by them; wisdom in the four paths and the four fruits is wisdom dissociated from yokes and not able to be bound by them.
-(13) Wisdom in the wholesome and neutral of the three planes is wisdom that can be obstructed by hindrances; wisdom in the four paths and the four fruits is wisdom that cannot be obstructed by hindrances.
-(14) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from hindrances but able to be obstructed by them; wisdom in the four paths and the four fruits is wisdom dissociated from hindrances and not able to be obstructed by them.
-(15) Wisdom in the wholesome and neutral of the three planes is wisdom that can be wrongly grasped; wisdom in the four paths and the four fruits is wisdom that cannot be wrongly grasped.
-(16) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from wrong grasping but able to be wrongly grasped; wisdom in the four paths and the four fruits is wisdom dissociated from wrong grasping and not able to be wrongly grasped.
-(17) Wisdom in the results of the three planes is wisdom taken up at birth; wisdom in the wholesome of the three planes, in the functional neutral of the three planes, and in the four paths and the four fruits is wisdom not taken up at birth.
-(18) Wisdom in the wholesome and neutral of the three planes is wisdom that can be clung to; wisdom in the four paths and the four fruits is wisdom that cannot be clung to.
-(19) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from clinging but able to be clung to; wisdom in the four paths and the four fruits is wisdom dissociated from clinging and not able to be clung to.
-(20) Wisdom in the wholesome and neutral of the three planes is wisdom connected with defilement; wisdom in the four paths and the four fruits is wisdom not connected with defilement.
-(21) Wisdom in the wholesome and neutral of the three planes is wisdom dissociated from defilements but connected with defilement; wisdom in the four paths and the four fruits is wisdom dissociated from defilements and not connected with defilement.
-(22) Wisdom associated with thought is wisdom with thought; wisdom dissociated from thought is wisdom without thought.
-(23) Wisdom associated with examination is wisdom with examination; wisdom dissociated from examination is wisdom without examination.
-(24) Wisdom associated with joy is wisdom with joy; wisdom dissociated from joy is wisdom without joy.
-(25) Wisdom associated with joy is wisdom accompanied by joy; wisdom dissociated from joy is wisdom not accompanied by joy.
+(1) Wisdom in the wholesome and indeterminate states of the three planes is mundane wisdom; wisdom in the four paths and the four fruits is supramundane wisdom.
+(2) All wisdom can be known in some ways and cannot be known in some ways.
+(3) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to taints; wisdom in the four paths and the four fruits is wisdom free of taints.
+(4) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from taints but subject to taints; wisdom in the four paths and the four fruits is wisdom dissociated from taints and free of taints.
+(5) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to fetters; wisdom in the four paths and the four fruits is wisdom not subject to fetters.
+(6) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from fetters but subject to fetters; wisdom in the four paths and the four fruits is wisdom dissociated from fetters and not subject to fetters.
+(7) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to knots; wisdom in the four paths and the four fruits is wisdom not subject to knots.
+(8) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from knots but subject to knots; wisdom in the four paths and the four fruits is wisdom dissociated from knots and not subject to knots.
+(9) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to floods; wisdom in the four paths and the four fruits is wisdom not subject to floods.
+(10) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from floods but subject to floods; wisdom in the four paths and the four fruits is wisdom dissociated from floods and not subject to floods.
+(11) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to yokes; wisdom in the four paths and the four fruits is wisdom not subject to yokes.
+(12) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from yokes but subject to yokes; wisdom in the four paths and the four fruits is wisdom dissociated from yokes and not subject to yokes.
+(13) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to hindrances; wisdom in the four paths and the four fruits is wisdom not subject to hindrances.
+(14) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from hindrances but subject to hindrances; wisdom in the four paths and the four fruits is wisdom dissociated from hindrances and not subject to hindrances.
+(15) Wisdom in the wholesome and indeterminate states of the three planes is wisdom that is misapprehended; wisdom in the four paths and the four fruits is wisdom that is not misapprehended.
+(16) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from misapprehension but misapprehended; wisdom in the four paths and the four fruits is wisdom dissociated from misapprehension and not misapprehended.
+(17) Wisdom in the results of the three planes is wisdom that is clung to; wisdom in the wholesome states of the three planes, in the indeterminate functional states of the three planes, and in the four paths and the four fruits is wisdom that is not clung to.
+(18) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to clinging; wisdom in the four paths and the four fruits is wisdom not subject to clinging.
+(19) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from clinging but subject to clinging; wisdom in the four paths and the four fruits is wisdom dissociated from clinging and not subject to clinging.
+(20) Wisdom in the wholesome and indeterminate states of the three planes is wisdom subject to defilement; wisdom in the four paths and the four fruits is wisdom not subject to defilement.
+(21) Wisdom in the wholesome and indeterminate states of the three planes is wisdom dissociated from defilements but subject to defilement; wisdom in the four paths and the four fruits is wisdom dissociated from defilements and not subject to defilement.
+(22) Wisdom associated with thinking is wisdom with thinking; wisdom dissociated from thinking is wisdom without thinking.
+(23) Wisdom associated with holding the thought is wisdom with holding the thought; wisdom dissociated from holding the thought is wisdom without holding the thought.
+(24) Wisdom associated with rapture is wisdom with rapture; wisdom dissociated from rapture is wisdom without rapture.
+(25) Wisdom associated with rapture is wisdom accompanied by rapture; wisdom dissociated from rapture is wisdom not accompanied by rapture.
 (26) Wisdom associated with happiness is wisdom accompanied by happiness; wisdom dissociated from happiness is wisdom not accompanied by happiness.
 (27) Wisdom associated with equanimity is wisdom accompanied by equanimity; wisdom dissociated from equanimity is wisdom not accompanied by equanimity.
-(28) Wisdom in the wholesome and neutral of the sense sphere is wisdom of the sense sphere; wisdom of the fine-material sphere, wisdom of the immaterial sphere, and wisdom not included in any sphere are wisdom not of the sense sphere.
-(29) Wisdom in the wholesome and neutral of the fine-material sphere is wisdom of the fine-material sphere; wisdom of the sense sphere, wisdom of the immaterial sphere, and wisdom not included in any sphere are wisdom not of the fine-material sphere.
-(30) Wisdom in the wholesome and neutral of the immaterial sphere is wisdom of the immaterial sphere; wisdom of the sense sphere, wisdom of the fine-material sphere, and wisdom not included in any sphere are wisdom not of the immaterial sphere.
-(31) Wisdom in the wholesome and neutral of the three planes is wisdom included in a sphere; wisdom in the four paths and the four fruits is wisdom not included in any sphere.
-(32) Wisdom in the four paths is wisdom that leads out; wisdom in the wholesome of the three planes, in the results of the four planes, and in the functional neutral of the three planes is wisdom that does not lead out.
-(33) Wisdom in the four paths is fixed wisdom; wisdom in the wholesome of the three planes, in the results of the four planes, and in the functional neutral of the three planes is unfixed wisdom.
-(34) Wisdom in the wholesome and neutral of the three planes is surpassable wisdom; wisdom in the four paths and the four fruits is unsurpassed wisdom.
+(28) Wisdom in the wholesome and indeterminate states of the sense sphere is wisdom of the sense sphere; wisdom of the fine-material sphere, wisdom of the formless sphere, and wisdom not included in the spheres of existence are wisdom not of the sense sphere.
+(29) Wisdom in the wholesome and indeterminate states of the fine-material sphere is wisdom of the fine-material sphere; wisdom of the sense sphere, wisdom of the formless sphere, and wisdom not included in the spheres of existence are wisdom not of the fine-material sphere.
+(30) Wisdom in the wholesome and indeterminate states of the formless sphere is wisdom of the formless sphere; wisdom of the sense sphere, wisdom of the fine-material sphere, and wisdom not included in the spheres of existence are wisdom not of the formless sphere.
+(31) Wisdom in the wholesome and indeterminate states of the three planes is wisdom included in the spheres of existence; wisdom in the four paths and the four fruits is wisdom not included in the spheres of existence.
+(32) Wisdom in the four paths is wisdom that leads out; wisdom in the wholesome states of the three planes, in the results of the four planes, and in the indeterminate functional states of the three planes is wisdom that does not lead out.
+(33) Wisdom in the four paths is fixed wisdom; wisdom in the wholesome states of the three planes, in the results of the four planes, and in the indeterminate functional states of the three planes is wisdom that is not fixed.
+(34) Wisdom in the wholesome and indeterminate states of the three planes is surpassable wisdom; wisdom in the four paths and the four fruits is unsurpassable wisdom.
 (35) Therein, what is wisdom that brings about a goal?
-Wisdom in the wholesome of the four planes, and in the functional neutral of an arahant producing a direct knowledge or producing an attainment, is wisdom that brings about a goal; wisdom in the results of the four planes, and in the functional neutral of an arahant when the direct knowledge has been produced and the attainment has been produced, is wisdom whose goal has been brought about.
-Thus is the ground of knowledge by way of two.
-The Twos. ^2-767
+Wisdom in the wholesome states of the four planes, and in the indeterminate functional states of an arahant who is producing direct knowledge or producing a meditative attainment, is wisdom that brings about a goal; wisdom in the results of the four planes, and in the indeterminate functional states of an arahant in whom direct knowledge has been produced or a meditative attainment has been produced, is wisdom whose goal has been brought about.
+Thus the basis of knowledge is classified in two ways.
+Pairs. ^2-767

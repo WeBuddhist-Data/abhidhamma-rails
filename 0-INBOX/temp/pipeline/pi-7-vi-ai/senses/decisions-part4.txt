@@ -1,0 +1,243 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 4 (agg-part4.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 3).
+# Condition-form rule (§3.1): the form / position variants of ONE condition are one sense with " / " candidates.
+# Matrix pairs (Xdukaṃ «bộ đôi về …»): `the X pair, a pair of the matrix (heading)`, no ordinal (no pi-7 file gives the
+# pair numbers; coordinator 2026-11-28); the bare
+# -duka stem opening a combined dukatika / dukaduka heading ('Hetuduka-kusalattikaṃ', 'Hetuduka-sahetukadukaṃ'):
+# same tag with `, first member of a combined heading (heading fragment)`.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 4
+Indriyādhipati: {faculty and predominance, the faculty and predominance conditions fused in a ghaṭanā run (compound stem)}
+Vigata: {disappearance, the disappearance condition, twenty-third of the twenty-four (stem in a ghaṭanā run or note)}
+Avigata: {non-disappearance, the non-disappearance condition, last of the twenty-four (stem in a ghaṭanā run or count line)}
+anulomagaṇanā: {counting in the positive order (heading member)}
+purejātaṃ: {pre-arisen, arising before what it supports (sub-kind label, neuter sg.)}
+pannarasa: {fifteen, the number of cases (count-line numeral)}
+ekādasa: {eleven, the number of cases (count-line numeral)}
+nanissaye: {in the case of not the support condition, in a count line or note (locative sg.)}
+noatthiyā: {in the case of not the presence condition, in a count line or note (locative sg.)}
+noavigate: {in the case of not the non-disappearance condition, in a count line or note (locative sg.)}
+nasahajāte: {in the case of not the co-arising condition, in a count line or note (locative sg.)}
+Noavigatapaccayā: {not by the non-disappearance condition, the negated non-disappearance condition of the negative method (ablative sg.)}
+paccanīyagaṇanā: {counting in the negative order (heading member)}
+avigatanti: {non-disappearance, the non-disappearance condition, last of the twenty-four (stem closing a ghaṭanā run, with the quotation particle -ti)}
+Nasahajātapaccayā: {not by the co-arising condition, the negated co-arising condition of the negative method (ablative sg.)}
+Nanissayapaccayā: {not by the support condition, the negated support condition of the negative method (ablative sg.)}
+noatthimūlakaṃ: {the series beginning with the negated presence condition (heading)}
+niṭṭhitaṃ: {finished, completed, closing a section (neuter sg. participle)}
+vedanāya: {feeling, with which states are conjoined (instrumental-dative sg.)}
+Adukkhamasukhāya: {neither painful nor pleasant, of the neutral feeling (feminine dative sg.)}
+Hetugocchakaṃ: {the root cluster, the group of pairs on roots (heading)}
+Sahetukadukaṃ: {the pair of what has roots, a pair of the matrix (heading)}
+Hetusampayuttadukaṃ: {the pair of what is associated with roots, a pair of the matrix (heading)}
+Hetusahetukadukaṃ: {the pair of what is both a root and has roots, a pair of the matrix (heading)}
+Hetuhetusampayuttadukaṃ: {the pair of what is both a root and associated with roots, a pair of the matrix (heading)}
+Nahetusahetukadukaṃ: {the pair of what is not a root but has roots, a pair of the matrix (heading)}
+Cūḷantaradukaṃ: {the minor intermediate pairs, the short group set between the clusters (heading)}
+Sappaccayadukaṃ: {the pair of what has conditions, a pair of the matrix (heading)}
+Saṅkhatadukaṃ: {the pair of what is conditioned, made by conditions, a pair of the matrix (heading)}
+Sanidassanadukaṃ: {the pair of what is visible, a pair of the matrix (heading)}
+Sappaṭighadukaṃ: {the pair of what is impinging, a pair of the matrix (heading)}
+Rūpīdukaṃ: {the pair of what is material, a pair of the matrix (heading)}
+Vipākāhārapaccayā: {because of the kamma-result and nutriment conditions (ablative pl., the bare names in a heading)}
+Lokiyadukaṃ: {the mundane pair, a pair of the matrix (heading)}
+Kenaciviññeyyadukaṃ: {the pair of what is knowable by some consciousness, a pair of the matrix (heading)}
+Āsavagocchakaṃ: {the taint cluster, the group of pairs on the taints (heading)}
+Āsavadukaṃ: {the taint pair, a pair of the matrix (heading)}
+Sāsavadukaṃ: {the pair of what is liable to the taints, a pair of the matrix (heading)}
+Āsavasampayuttadukaṃ: {the pair of what is associated with the taints, a pair of the matrix (heading)}
+Āsavasāsavadukaṃ: {the pair of what is both a taint and liable to the taints, a pair of the matrix (heading)}
+Āsavavippayuttasāsavadukaṃ: {the pair of what is dissociated from the taints but liable to the taints, a pair of the matrix (heading)}
+Saññojanagocchakaṃ: {the fetter cluster, the group of pairs on the fetters (heading)}
+Saññojanadukaṃ: {the fetter pair, a pair of the matrix (heading)}
+Saññojaniyadukaṃ: {the pair of what is subject to the fetters, a pair of the matrix (heading)}
+Paṭiccavārādi: {the dependence section and the rest (heading)}
+Saññojanasampayuttadukaṃ: {the pair of what is associated with the fetters, a pair of the matrix (heading)}
+Saññojanasaññojaniyadukaṃ: {the pair of what is both a fetter and subject to the fetters, a pair of the matrix (heading)}
+Saññojanasaññojanasampayuttadukaṃ: {the pair of what is both a fetter and associated with the fetters, a pair of the matrix (heading)}
+Saññojanavippayuttasaññojaniyadukaṃ: {the pair of what is dissociated from the fetters but subject to the fetters, a pair of the matrix (heading)}
+Ganthagocchakaṃ: {the tie cluster, the group of pairs on the ties (heading)}
+Ganthadukaṃ: {the tie pair, a pair of the matrix (heading)}
+Ganthaniyadukaṃ: {the pair of what is liable to the ties, a pair of the matrix (heading)}
+Ganthasampayuttadukaṃ: {the pair of what is associated with the ties, a pair of the matrix (heading)}
+Ganthaganthaniyadukaṃ: {the pair of what is both a tie and liable to the ties, a pair of the matrix (heading)}
+Ganthaganthasampayuttadukaṃ: {the pair of what is both a tie and associated with the ties, a pair of the matrix (heading)}
+Ganthavippayuttaganthaniyadukaṃ: {the pair of what is dissociated from the ties but liable to the ties, a pair of the matrix (heading)}
+Oghayogagocchakaṃ: {the flood and yoke clusters, the groups of pairs on the floods and on the yokes (heading)}
+Nīvaraṇagocchakaṃ: {the hindrance cluster, the group of pairs on the hindrances (heading)}
+Nīvaraṇadukaṃ: {the hindrance pair, a pair of the matrix (heading)}
+Nīvaraṇiyadukaṃ: {the pair of what is liable to the hindrances, a pair of the matrix (heading)}
+Pacchājātāsevanapaccayā: {because of the post-arising and repetition conditions (ablative pl., the bare names in a heading)}
+Nīvaraṇanīvaraṇiyadukaṃ: {the pair of what is both a hindrance and liable to the hindrances, a pair of the matrix (heading)}
+Nīvaraṇanīvaraṇasampayuttadukaṃ: {the pair of what is both a hindrance and associated with the hindrances, a pair of the matrix (heading)}
+Nīvaraṇavippayuttanīvaraṇiyadukaṃ: {the pair of what is dissociated from the hindrances but liable to the hindrances, a pair of the matrix (heading)}
+Parāmaṭṭhadukaṃ: {the pair of what is held by misapprehension, a pair of the matrix (heading)}
+Parāmāsasampayuttadukaṃ: {the pair of what is associated with misapprehension, a pair of the matrix (heading)}
+Parāmāsaparāmaṭṭhadukaṃ: {the pair of what is both misapprehension and held by misapprehension, a pair of the matrix (heading)}
+Parāmāsavippayuttaparāmaṭṭhadukaṃ: {the pair of what is dissociated from misapprehension but held by misapprehension, a pair of the matrix (heading)}
+Mahantaradukaṃ: {the major intermediate pairs, the long group set between the clusters (heading)}
+Sārammaṇadukaṃ: {the pair of what has an object, a pair of the matrix (heading)}
+Cetasikadukaṃ: {the mental-concomitant pair, what accompanies the mind, a pair of the matrix (heading)}
+Cittasampayuttadukaṃ: {the pair of what is associated with the mind, a pair of the matrix (heading)}
+Cittasaṃsaṭṭhadukaṃ: {the pair of what is conjoined with the mind, a pair of the matrix (heading)}
+Cittasamuṭṭhānadukaṃ: {the pair of what originates from the mind, a pair of the matrix (heading)}
+Cittasahabhūdukaṃ: {the pair of what coexists with the mind, a pair of the matrix (heading)}
+Cittānuparivattidukaṃ: {the pair of what follows the mind, a pair of the matrix (heading)}
+Cittasaṃsaṭṭhasamuṭṭhānadukaṃ: {the pair of what is both conjoined with and originates from the mind, a pair of the matrix (heading)}
+Cittasaṃsaṭṭhasamuṭṭhānasahabhūdukaṃ: {the pair of what is conjoined with, originates from and coexists with the mind, a pair of the matrix (heading)}
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattidukaṃ: {the pair of what is conjoined with, originates from and follows the mind, a pair of the matrix (heading)}
+Ajjhattikadukaṃ: {the internal pair, what belongs to the inner side, a pair of the matrix (heading)}
+Upādādukaṃ: {the derived pair, what is derived matter, a pair of the matrix (heading)}
+Upādinnadukaṃ: {the clung-to pair, what is produced by kamma, a pair of the matrix (heading)}
+Upādānagocchakaṃ: {the clinging cluster, the group of pairs on clinging (heading)}
+Upādāniyadukaṃ: {the pair of what is subject to clinging, a pair of the matrix (heading)}
+Upādānasampayuttadukaṃ: {the pair of what is associated with clinging, a pair of the matrix (heading)}
+Upādānaupādāniyadukaṃ: {the pair of what is both clinging and subject to clinging, a pair of the matrix (heading)}
+Upādānaupādānasampayuttadukaṃ: {the pair of what is both clinging and associated with clinging, a pair of the matrix (heading)}
+Upādānavippayuttaupādāniyadukaṃ: {the pair of what is dissociated from clinging but subject to clinging, a pair of the matrix (heading)}
+sampayuttaṃ: {associated as co-arising mental states (neuter sg. participle)}
+Sukhāya: {pleasant, of the feeling (feminine dative/genitive sg.)}
+dukkhasahagataṃ: {accompanied by bodily pain, of body-consciousness (neuter sg. participle)}
+kāyaviññāṇasahagataṃ: {accompanied by body-consciousness (neuter sg. participle)}
+kusalattikassa: {the wholesome triad, first triad of the matrix (genitive sg., note)}
+dukkhāya: {painful, of the feeling (feminine dative/genitive sg.)}
+catuviññāṇasahagataṃ: {accompanied by the four kinds of sense consciousness (neuter sg.)}
+phalā: {fruits of the path, fruition (ablative sg., in 'phalā vuṭṭhahitvā')}
+Ariyā: {the noble ones (nominative pl.)}
+sampayuttacittasamaṅgissa: {of one possessed of a mind associated with that feeling (genitive/dative sg.)}
+sampayutto: {associated as co-arising mental states (masculine sg. participle)}
+dosaṃ: {hatred, aversion (accusative sg.)}
+Ākāsānañcāyatanaṃ: {the base of infinite space, the first formless attainment (nominative/accusative sg.)}
+Ākiñcaññāyatanaṃ: {the base of nothingness, the third formless attainment (nominative/accusative sg.)}
+sampayuttādhipati: {the associated dominant factor, a predominance associated with that feeling (nominative sg.)}
+upapatticittassa: {the first consciousness of a new life}
+Sukhasahagataṃ: {accompanied by happiness, of the mind in general (neuter sg. participle): có hạnh phúc đi kèm; accompanied by bodily pleasure, of body-consciousness (neuter sg. participle): có sự dễ chịu đi kèm}
+vipākamanodhātuyā: {of the resultant mind element (genitive/dative sg.)}
+vipākamanoviññāṇadhātu: {resultant mind-consciousness element (nominative sg.)}
+nevasaññānāsaññāyatanaṃ: {the base of neither perception nor non-perception, the fourth formless attainment (nominative/accusative sg.)}
+Āvajjanā: {adverting, the mind's turning to its object (nominative sg.)}
+Vipākamanodhātu: {resultant mind element (nominative sg.)}
+jhānaṃ: {meditative absorption, jhāna (nominative/accusative sg.)}
+maggaṃ: {path, way (accusative sg.)}
+mohaṃ: {delusion, bewilderment (accusative sg.)}
+patthanaṃ: {longing, aspiration (accusative sg.)}
+saddhāpañcamakesu: {in the five beginning with confidence, the cases from confidence to understanding (locative pl., note)}
+jīvitā: {from life, in 'jīvitā voropeti' (ablative sg.)}
+duṭṭhena: {with a malicious, corrupted mind (instrumental sg.)}
+tathāgatassa: {of the Tathāgata, the Buddha (genitive sg.)}
+lohitaṃ: {blood, the Tathāgata's blood drawn with a malicious mind (accusative sg.)}
+dukkhasahagatassa: {accompanied by bodily pain, of body-consciousness (genitive/dative sg. participle)}
+saddhāya: {confidence in the teaching (genitive/dative sg.)}
+sukhasahagatassa: {accompanied by happiness, of the mind in general (genitive/dative sg. participle): có hạnh phúc đi kèm; accompanied by bodily pleasure, of body-consciousness (genitive/dative sg. participle): có sự dễ chịu đi kèm}
+sajjhāyamaggena: {by the method of recitation, following the recited pattern (instrumental sg.)}
+gaṇitā: {counted, reckoned (past participle, feminine nominative sg.)}
+nevavipākanavipākadhammadhammo: {neither result nor having the nature of yielding results (masculine nominative sg.)}
+Kilesagocchakaṃ: {the defilement cluster, the group of pairs on the defilements (heading)}
+Kilesadukaṃ: {the defilement pair, a pair of the matrix (heading)}
+Saṃkilesikadukaṃ: {the pair of what is liable to defilement, a pair of the matrix (heading)}
+Saṃkiliṭṭhadukaṃ: {the defiled pair, what is defiled by the defilements, a pair of the matrix (heading)}
+Kilesasampayuttadukaṃ: {the pair of what is associated with the defilements, a pair of the matrix (heading)}
+Kilesasaṃkilesikadukaṃ: {the pair of what is both a defilement and liable to defilement, a pair of the matrix (heading)}
+Kilesasaṃkiliṭṭhadukaṃ: {the pair of what is both a defilement and defiled, a pair of the matrix (heading)}
+Kilesakilesasampayuttadukaṃ: {the pair of what is both a defilement and associated with the defilements, a pair of the matrix (heading)}
+Kilesavippayuttasaṃkilesikadukaṃ: {the pair of what is dissociated from the defilements but liable to defilement, a pair of the matrix (heading)}
+Piṭṭhidukaṃ: {the final pairs, the last group of the matrix pairs (heading)}
+Dassanenapahātabbahetukadukaṃ: {the pair of what has roots to be abandoned by seeing, a pair of the matrix (heading)}
+Bhāvanāyapahātabbahetukadukaṃ: {the pair of what has roots to be abandoned by development, a pair of the matrix (heading)}
+Savitakkadukaṃ: {the pair of what has directed thought, a pair of the matrix (heading)}
+Savicāradukaṃ: {the pair of what has sustained thought, a pair of the matrix (heading)}
+Sappītikadukaṃ: {the pair of what has rapture, a pair of the matrix (heading)}
+Pītisahagatadukaṃ: {the pair of what is accompanied by rapture, a pair of the matrix (heading)}
+Sukhasahagatadukaṃ: {the pair of what is accompanied by happiness, a pair of the matrix (heading)}
+Upekkhāsahagatadukaṃ: {the pair of what is accompanied by equanimity, a pair of the matrix (heading)}
+Kāmāvacaradukaṃ: {the pair of what belongs to the sense sphere, a pair of the matrix (heading)}
+Rūpāvacaradukaṃ: {the pair of what belongs to the fine-material sphere, a pair of the matrix (heading)}
+Arūpāvacaradukaṃ: {the pair of what belongs to the immaterial sphere, a pair of the matrix (heading)}
+Pariyāpannadukaṃ: {the pair of what is included in the rounds of existence, a pair of the matrix (heading)}
+Niyyānikadukaṃ: {the pair of what leads out to liberation, a pair of the matrix (heading)}
+Niyatadukaṃ: {the pair of what is fixed in its destiny, a pair of the matrix (heading)}
+Sauttaradukaṃ: {the pair of what is surpassable, what has something higher, a pair of the matrix (heading)}
+Saraṇadukaṃ: {the pair of what has conflict, a pair of the matrix (heading)}
+Vipākadhammadhammaṃ: {having the nature of yielding results (neuter sg.)}
+dukatikapaṭṭhānaṃ: {title of the conditional relations of the pairs combined with the triads, third of the six paṭṭhānas (heading)}
+Hetuduka: {the root pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Vipākadhammapadaṃ: {the term having the nature of yielding results, the part that starts from it (heading)}
+Anupādinnupādāniyapadaṃ: {the term not clung to but subject to clinging, the part that starts from it (heading)}
+Anupādinnaanupādāniyapadaṃ: {the term neither clung to nor subject to clinging, the part that starts from it (heading)}
+Saṃkiliṭṭhasaṃkilesikapadaṃ: {the term defiled and liable to defilement, the part that starts from it (heading)}
+Asaṃkiliṭṭhasaṃkilesikapadaṃ: {the term undefiled but liable to defilement, the part that starts from it (heading)}
+Asaṃkiliṭṭhaasaṃkilesikapadaṃ: {the term undefiled and not liable to defilement, the part that starts from it (heading)}
+Savitakkasavicārapadaṃ: {the term with directed and sustained thought, the part that starts from it (heading)}
+Avitakkavicāramattapadaṃ: {the term without directed thought, with sustained thought only, the part that starts from it (heading)}
+Avitakkaavicārapadaṃ: {the term without directed and sustained thought, the part that starts from it (heading)}
+Dassanenapahātabbapadaṃ: {the term to be abandoned by seeing, the part that starts from it (heading)}
+Bhāvanāyapahātabbapadaṃ: {the term to be abandoned by development, the part that starts from it (heading)}
+Nevadassanenanabhāvanāyapahātabbapadaṃ: {the term to be abandoned neither by seeing nor by development, the part that starts from it (heading)}
+Dassanenapahātabbahetukapadaṃ: {the term having roots to be abandoned by seeing, the part that starts from it (heading)}
+Bhāvanāyapahātabbahetukapadaṃ: {the term having roots to be abandoned by development, the part that starts from it (heading)}
+Nevadassanenanabhāvanāyapahātabbahetukapadaṃ: {the term having no roots to be abandoned by seeing or by development, the part that starts from it (heading)}
+Ācayagāmipadaṃ: {the term leading to accumulation, the part that starts from it (heading)}
+Apacayagāmipadaṃ: {the term leading to dismantling, the part that starts from it (heading)}
+Nevācayagāmināpacayagāmipadaṃ: {the term leading neither to accumulation nor to dismantling, the part that starts from it (heading)}
+Sekkhapadaṃ: {the trainee term, what belongs to those in training, the part that starts from it (heading)}
+Asekkhapadaṃ: {the beyond-training term, what belongs to those whose training is complete, the part that starts from it (heading)}
+Nevasekkhanāsekkhapadaṃ: {the term neither of the trainee nor of the one beyond training, the part that starts from it (heading)}
+Mahaggatārammaṇapadaṃ: {the term with an exalted object, the part that starts from it (heading)}
+Appamāṇārammaṇapadaṃ: {the term with an immeasurable object, the part that starts from it (heading)}
+Hīnapadaṃ: {the inferior term, the part that starts from the inferior (heading)}
+Sammattaniyatapadaṃ: {the term fixed in rightness, the part that starts from it (heading)}
+Maggahetukapadaṃ: {the term having the path as its root, the part that starts from it (heading)}
+Anāgatārammaṇapadaṃ: {the term with a future object, the part that starts from it (heading)}
+Paccuppannārammaṇapadaṃ: {the term with a present object, the part that starts from it (heading)}
+Ajjhattapadaṃ: {the internal term, the part that starts from the internal (heading)}
+Bahiddhārammaṇapadaṃ: {the term with an external object, the part that starts from it (heading)}
+Anidassanasappaṭighapadaṃ: {the term invisible but impinging, the part that starts from it (heading)}
+Anidassanaappaṭighapadaṃ: {the term invisible and non-impinging, the part that starts from it (heading)}
+Sahetukaduka: {the pair of what has roots, a pair of the matrix, first member of a combined heading (heading fragment)}
+Hetusampayuttaduka: {the pair of what is associated with roots, a pair of the matrix, first member of a combined heading (heading fragment)}
+Hetusahetukaduka: {the pair of what is both a root and has roots, a pair of the matrix, first member of a combined heading (heading fragment)}
+Hetuhetusampayuttaduka: {the pair of what is both a root and associated with roots, a pair of the matrix, first member of a combined heading (heading fragment)}
+Nahetusahetukaduka: {the pair of what is not a root but has roots, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kusalākusalapadaṃ: {the wholesome and unwholesome term, the part that starts from both together (heading)}
+Sappaccayaduka: {the pair of what has conditions, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saṅkhataduka: {the pair of what is conditioned, made by conditions, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sanidassanaduka: {the pair of what is visible, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sappaṭighaduka: {the pair of what is impinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Rūpīduka: {the pair of what is material, a pair of the matrix, first member of a combined heading (heading fragment)}
+Lokiyaduka: {the mundane pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kenaciviññeyyaduka: {the pair of what is knowable by some consciousness, a pair of the matrix, first member of a combined heading (heading fragment)}
+Āsavaduka: {the taint pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sāsavaduka: {the pair of what is liable to the taints, a pair of the matrix, first member of a combined heading (heading fragment)}
+Āsavasampayuttaduka: {the pair of what is associated with the taints, a pair of the matrix, first member of a combined heading (heading fragment)}
+Āsavasāsavaduka: {the pair of what is both a taint and liable to the taints, a pair of the matrix, first member of a combined heading (heading fragment)}
+Āsavavippayuttasāsavaduka: {the pair of what is dissociated from the taints but liable to the taints, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojanaduka: {the fetter pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojaniyaduka: {the pair of what is subject to the fetters, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojanasampayuttaduka: {the pair of what is associated with the fetters, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojanasaññojaniyaduka: {the pair of what is both a fetter and subject to the fetters, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojanasaññojanasampayuttaduka: {the pair of what is both a fetter and associated with the fetters, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saññojanavippayuttasaññojaniyaduka: {the pair of what is dissociated from the fetters but subject to the fetters, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthaduka: {the tie pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthaniyaduka: {the pair of what is liable to the ties, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthasampayuttaduka: {the pair of what is associated with the ties, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthaganthaniyaduka: {the pair of what is both a tie and liable to the ties, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthaganthasampayuttaduka: {the pair of what is both a tie and associated with the ties, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ganthavippayuttaganthaniyaduka: {the pair of what is dissociated from the ties but liable to the ties, a pair of the matrix, first member of a combined heading (heading fragment)}
+Nīvaraṇaduka: {the hindrance pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Nīvaraṇanīvaraṇiyaduka: {the pair of what is both a hindrance and liable to the hindrances, a pair of the matrix, first member of a combined heading (heading fragment)}
+Nīvaraṇanīvaraṇasampayuttaduka: {the pair of what is both a hindrance and associated with the hindrances, a pair of the matrix, first member of a combined heading (heading fragment)}
+Nīvaraṇavippayuttanīvaraṇiyaduka: {the pair of what is dissociated from the hindrances but liable to the hindrances, a pair of the matrix, first member of a combined heading (heading fragment)}
+Parāmaṭṭhaduka: {the pair of what is held by misapprehension, a pair of the matrix, first member of a combined heading (heading fragment)}
+Parāmāsasampayuttaduka: {the pair of what is associated with misapprehension, a pair of the matrix, first member of a combined heading (heading fragment)}
+Parāmāsaparāmaṭṭhaduka: {the pair of what is both misapprehension and held by misapprehension, a pair of the matrix, first member of a combined heading (heading fragment)}
+Parāmāsavippayuttaparāmaṭṭhaduka: {the pair of what is dissociated from misapprehension but held by misapprehension, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sārammaṇaduka: {the pair of what has an object, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cetasikaduka: {the mental-concomitant pair, what accompanies the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasampayuttaduka: {the pair of what is associated with the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasaṃsaṭṭhaduka: {the pair of what is conjoined with the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasamuṭṭhānaduka: {the pair of what originates from the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasahabhūduka: {the pair of what coexists with the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittānuparivattiduka: {the pair of what follows the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasaṃsaṭṭhasamuṭṭhānaduka: {the pair of what is both conjoined with and originates from the mind, a pair of the matrix, first member of a combined heading (heading fragment)}

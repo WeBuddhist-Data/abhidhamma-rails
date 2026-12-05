@@ -102,46 +102,71 @@ Suttantikadukesu vijjābhāgi-avijjābhāgi-bāla-paṇḍita-kaṇha-sukka-tapa
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1819]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1820]]
 
-## English translation (from `en-dhammasangani-ai.md`)
+## English translation (from `pi-1-english-plain.md`)
 
-Apart from those phenomena, the remaining wholesome, unwholesome, and indeterminate phenomena in the sense sphere, fine-material sphere, immaterial sphere, and the not-included; the feeling aggregate... up to... the consciousness aggregate, all matter, and the unconditioned element—these phenomena do not lead to liberation. ^1-1296
-Which phenomena are fixed?
-The five heinous actions, fixed wrong view, and the four not-included paths—these phenomena are fixed. ^1-1297
-Which phenomena are not fixed?
-Apart from those phenomena, the remaining wholesome, unwholesome, and indeterminate phenomena in the sense sphere, fine-material sphere, immaterial sphere, and the not-included; the feeling aggregate... up to... the consciousness aggregate, all matter, and the unconditioned element—these phenomena are not fixed. ^1-1298
-Which phenomena have a superior?
-Phenomena subject to taints, wholesome, unwholesome, and indeterminate, in the sense sphere, fine-material sphere, immaterial sphere; the form aggregate... up to... the consciousness aggregate—these phenomena have a superior. ^1-1299
-Which phenomena have no superior?
-The not-included paths, the path fruits, and the unconditioned element—these phenomena have no superior. ^1-1300
-Which phenomena are with danger?
-The three unwholesome roots: greed, hatred, delusion; and defilements associated with them; the feeling aggregate... up to... the consciousness aggregate associated with them; bodily action, verbal action, and mental action arising from them—these phenomena are with danger. ^1-1301
-Which phenomena are without danger?
-Wholesome and indeterminate phenomena in the sense sphere, fine-material sphere, immaterial sphere, and the not-included; the feeling aggregate... up to... the consciousness aggregate, all matter, and the unconditioned element—these phenomena are without danger.
-Abhidhamma Dyads. ^1-1302
-#### Exposition of Suttanta Dyads ^1-3-3-0
-Which are the states partaking of knowledge? States associated with knowledge – these states partake of knowledge. ^1-1303
-Which are the states partaking of ignorance? States associated with ignorance – these states partake of ignorance. ^1-1304
-Which are the states like lightning? Wisdom in the three lower noble paths – these states are like lightning. ^1-1305
-Which are the states like a diamond? Wisdom in the Arahant path – these states are like a diamond. ^1-1306
-Which are the states that are foolish? Shamelessness and fearlessness of wrongdoing – these states are foolish. All unwholesome states are foolish. ^1-1307
-Which are the states that are wise? Shame and fear of wrongdoing – these states are wise. All wholesome states are wise. ^1-1308
-Which are the states that are dark? Shamelessness and fearlessness of wrongdoing – these states are dark. All unwholesome states are dark. ^1-1309
-Which are the states that are bright? Shame and fear of wrongdoing – these states are bright. All wholesome states are bright. ^1-1310
-What are the states that are to be tormented? Bodily misconduct, verbal misconduct, mental misconduct – these states are to be tormented. All unwholesome states are to be tormented. ^1-1311
-What are the states that are not to be tormented? Bodily good conduct, verbal good conduct, mental good conduct – these states are not to be tormented. All wholesome states are not to be tormented. ^1-1312
-What are the states that are designations? The reckoning, appellation, concept, usage, name, naming, nomenclature, expression, indication, and utterance of those various states – these states are designations. All states are paths of designation. ^1-1313
-What are the states that are expressions? The reckoning, appellation, concept, usage, name, naming, nomenclature, expression, indication, and utterance of those various states – these states are expressions. All states are paths of expression. ^1-1314
-What are the states that are concepts? The reckoning, appellation, concept, usage, name, naming, nomenclature, expression, indication, and utterance of those various states – these states are concepts. All states are paths of concepts. ^1-1315
-Therein, what is name? The feeling aggregate, the perception aggregate, the volitional formations aggregate, the consciousness aggregate, and the unconditioned element – this is called name. ^1-1316
-Therein, what is form? The four great primary elements, and form derived from the four great primary elements – this is called form. ^1-1317
-Therein, what is ignorance? That which is not knowing, not seeing...pe... the fetter of ignorance, delusion, the root of unwholesome states – this is called ignorance. ^1-1318
-Therein, what is craving for existence? That which is desire for existence in states of being...pe... clinging to existence – this is called craving for existence. ^1-1319
-Therein, what is view of existence? The view 'there will be a self and a world,' such a view, a wrong view...pe... a perverted grasp – this is called view of existence. ^1-1320
-What is the view of non-existence? The view, 'There will be no self and no world,' such a view, wrong view, perverted grasping – this is called the view of non-existence. ^1-1321
-What is the view of eternalism? The view, 'The self and the world are eternal,' such a view, wrong view, perverted grasping – this is called the view of eternalism. ^1-1322
-What is the view of annihilationism? The view, 'The self and the world will be annihilated,' such a view, wrong view, perverted grasping – this is called the view of annihilationism. ^1-1323
-What is the view of finitude? The view, 'The self and the world are finite,' such a view, wrong view, perverted grasping – this is called the view of finitude. ^1-1324
-What is the view of infinitude? The view, 'The self and the world are infinite,' such a view, wrong view, perverted grasping – this is called the view of infinitude. ^1-1325
-What is speculation about the past? The view that arises concerning the past, wrong view, perverted grasping – this is called speculation about the past. ^1-1326
-What is speculation about the future? The view that arises concerning the future, wrong view, perverted grasping – this is called speculation about the future. ^1-1327
-What is shamelessness? That which is not ashamed of what should be ashamed of, is not ashamed of committing evil, unwholesome states – this is called shamelessness. ^1-1328
+What are states that do not lead out? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states that do not lead out. ^1-1296
+
+What are fixed states? The five actions with immediate result, wrong view that is fixed, and the four paths not included in the spheres of existence – these are fixed states. ^1-1297
+
+What are states that are not fixed? Except for those states, the remaining wholesome, unwholesome, and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states that are not fixed. ^1-1298
+
+What are surpassable states? Wholesome, unwholesome, and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are surpassable states. ^1-1299
+
+What are unsurpassable states? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are unsurpassable states. ^1-1300
+
+What are states with conflict? The three unwholesome roots, greed, hatred, and delusion; the defilements that occur together with them; the aggregate of feeling …pe… the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action arising from them – these are states with conflict. ^1-1301
+
+What are states without conflict? Wholesome and indeterminate states, whether of the sense sphere, of the fine-material sphere, of the formless sphere, or not included in the spheres of existence, that is, the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states without conflict.
+Abhidhamma Pairs. ^1-1302
+
+What are states that share in true knowledge? States associated with true knowledge – these are states that share in true knowledge. ^1-1303
+
+What are states that share in ignorance? States associated with ignorance – these are states that share in ignorance. ^1-1304
+
+What are states like lightning? The wisdom in the three lower noble paths – these are states like lightning. ^1-1305
+
+What are states like a diamond? The wisdom in the highest path, that of arahantship – these are states like a diamond. ^1-1306
+
+What are foolish states? Shamelessness and fearlessness of wrongdoing – these are foolish states. All unwholesome states are also foolish states. ^1-1307
+
+What are wise states? Moral shame and fear of wrongdoing – these are wise states. All wholesome states are also wise states. ^1-1308
+
+What are dark states? Shamelessness and fearlessness of wrongdoing – these are dark states. All unwholesome states are also dark states. ^1-1309
+
+What are bright states? Moral shame and fear of wrongdoing – these are bright states? All wholesome states are also bright states. ^1-1310
+
+What are states that cause torment? Bodily misconduct, verbal misconduct, and mental misconduct – these are states that cause torment. All unwholesome states are also states that cause torment. ^1-1311
+
+What are states that do not cause torment? Good bodily conduct, good verbal conduct, and good mental conduct – these are states that do not cause torment. All wholesome states are also states that do not cause torment. ^1-1312
+
+What are states that are names? Whatever, for particular states, is a reckoning, a label, a designation, a usage, a name, an act of naming, an appellation, an expression, a wording, an utterance – these are states that are names. All states are pathways of names. ^1-1313
+
+What are states that are expressions? Whatever, for particular states, is a reckoning, a label, a designation, a usage, a name, an act of naming, an appellation, an expression, a wording, an utterance – these are states that are expressions. All states are pathways of expressions. ^1-1314
+
+What are states that are designations? Whatever, for particular states, is a reckoning, a label, a designation, a usage, a name, an act of naming, an appellation, an expression, a wording, an utterance – these are states that are designations. All states are pathways of designations. ^1-1315
+
+Therein, what is mentality? The aggregate of feeling, the aggregate of perception, the aggregate of formations, the aggregate of consciousness, and the unconditioned element – this is called mentality. ^1-1316
+
+Therein, what is material form? The four great elements, and the material form derived from the four great elements – this is called material form. ^1-1317
+
+Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called ignorance. ^1-1318
+
+Therein, what is craving for becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called craving for becoming. ^1-1319
+
+Therein, what is the view of becoming? "The self and the world will exist"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of becoming. ^1-1320
+
+Therein, what is the view of non-becoming? "The self and the world will not exist"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of non-becoming. ^1-1321
+
+Therein, what is the eternalist view? "The self and the world are eternal"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the eternalist view. ^1-1322
+
+Therein, what is the annihilationist view? "The self and the world will be annihilated"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the annihilationist view. ^1-1323
+
+Therein, what is the view that there is an end? "The self and the world have an end"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is an end. ^1-1324
+
+Therein, what is the view that there is no end? "The self and the world have no end"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view that there is no end. ^1-1325
+
+Therein, what is the view concerning the past? Whatever view arises concerning the past, holding views …pe… upside-down grasping – this is called the view concerning the past. ^1-1326
+
+Therein, what is the view concerning the future? Whatever view arises concerning the future, holding views …pe… upside-down grasping – this is called the view concerning the future. ^1-1327
+
+Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called shamelessness. ^1-1328

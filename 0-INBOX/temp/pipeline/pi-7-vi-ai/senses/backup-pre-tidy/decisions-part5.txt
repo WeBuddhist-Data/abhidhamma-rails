@@ -1,0 +1,244 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 5 (agg-part5.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 4).
+# Matrix pairs: `the X pair, a pair of the matrix`, no ordinal (as in part 4); the bare -duka / -ttika / -gocchaka stem
+# opening a combined heading ('Kilesaduka-kusalattikaṃ', 'Vedanāttika-hetudukaṃ', 'Āsavagocchaka-hetudukaṃ'):
+# the full-heading tag with `, first member of a combined heading (heading fragment)`.
+# Triad ordinals: from the heading numbers of the pi-7 text (3-1. Vipākattika-hetudukaṃ, 22-1. Sanidassanattika-
+# kusalattikaṃ, 100-15. Saraṇaduka-micchattattikaṃ, 8-100. Dassanattika-saraṇadukaṃ), as in part 2.
+# Count-line numerals take the pi-7 family tag (as parts 3 and 4 did for terasa, pannarasa, ekādasa), not pi-5's.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 5
+Cittasaṃsaṭṭhasamuṭṭhānasahabhūduka: {the pair of what is conjoined with, originates from and coexists with the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattiduka: {the pair of what is conjoined with, originates from and follows the mind, a pair of the matrix, first member of a combined heading (heading fragment)}
+Ajjhattikaduka: {the internal pair, what belongs to the inner side, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādāduka: {the derived pair, what is derived matter, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādinnaduka: {the clung-to pair, what is produced by kamma, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādāniyaduka: {the pair of what is subject to clinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādānasampayuttaduka: {the pair of what is associated with clinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādānaupādāniyaduka: {the pair of what is both clinging and subject to clinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādānaupādānasampayuttaduka: {the pair of what is both clinging and associated with clinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upādānavippayuttaupādāniyaduka: {the pair of what is dissociated from clinging but subject to clinging, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kilesaduka: {the defilement pair, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saṃkilesikaduka: {the pair of what is subject to defilement, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saṃkiliṭṭhaduka: {the defiled pair, what is defiled by the defilements, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kilesasampayuttaduka: {the pair of what is associated with the defilements, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kilesasaṃkiliṭṭhaduka: {the pair of what is both a defilement and defiled, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kilesakilesasampayuttaduka: {the pair of what is both a defilement and associated with the defilements, a pair of the matrix, first member of a combined heading (heading fragment)}
+Kilesavippayuttasaṃkilesikaduka: {the pair of what is dissociated from the defilements but subject to defilement, a pair of the matrix, first member of a combined heading (heading fragment)}
+Dassanenapahātabbahetukaduka: {the pair of what has roots to be abandoned by seeing, a pair of the matrix, first member of a combined heading (heading fragment)}
+Bhāvanāyapahātabbahetukaduka: {the pair of what has roots to be abandoned by development, a pair of the matrix, first member of a combined heading (heading fragment)}
+Savitakkaduka: {the pair of what has applied thought, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sappītikaduka: {the pair of what has rapture, a pair of the matrix, first member of a combined heading (heading fragment)}
+Upekkhāsahagataduka: {the pair of what is accompanied by equanimity, a pair of the matrix, first member of a combined heading (heading fragment)}
+Pariyāpannaduka: {the pair of what is included in the planes of existence, a pair of the matrix, first member of a combined heading (heading fragment)}
+Niyyānikaduka: {the pair of what leads out to liberation, a pair of the matrix, first member of a combined heading (heading fragment)}
+Niyataduka: {the pair of what is fixed in its destiny, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sauttaraduka: {the pair of what is surpassable, what has something higher, a pair of the matrix, first member of a combined heading (heading fragment)}
+Saraṇaduka: {the pair of what has conflict, a pair of the matrix, first member of a combined heading (heading fragment)}
+micchattattikaṃ: {the triad of what is fixed in wrongness, fifteenth triad of the matrix (heading)}
+sanidassanattikaṃ: {the triad of what is visible and impinging, twenty-second triad of the matrix (heading)}
+Nevavipākanavipākadhammadhammaṃ: {neither result nor having the nature of yielding results (neuter sg.)}
+tikadukapaṭṭhānaṃ: {title of the conditional relations of the triads combined with the pairs, fourth of the six paṭṭhānas (heading)}
+Kusalattika: {the wholesome triad, first triad of the matrix, first member of a combined heading (heading fragment)}
+Nahetupadaṃ: {the term not a root, the part that starts from it (heading)}
+Vedanāttika: {the feeling triad, second triad of the matrix, first member of a combined heading (heading fragment)}
+Vipākattika: {the triad of results, third triad of the matrix, first member of a combined heading (heading fragment)}
+Upādinnattika: {the clung-to triad, fourth triad of the matrix, first member of a combined heading (heading fragment)}
+Saṃkiliṭṭhattika: {the defiled triad, fifth triad of the matrix, first member of a combined heading (heading fragment)}
+Vitakkattika: {the applied-thought triad, sixth triad of the matrix, first member of a combined heading (heading fragment)}
+Pītittika: {the rapture triad, seventh triad of the matrix, first member of a combined heading (heading fragment)}
+Dassanenapahātabbattika: {the triad of what is to be abandoned by seeing, eighth triad of the matrix, first member of a combined heading (heading fragment)}
+Dassanenapahātabbahetukattika: {the triad of what has roots to be abandoned by seeing, ninth triad of the matrix, first member of a combined heading (heading fragment)}
+Ācayagāmittika: {the accumulation triad, what leads to accumulation, tenth triad of the matrix, first member of a combined heading (heading fragment)}
+Sekkhattika: {the trainee triad, what belongs to those in training, eleventh triad of the matrix, first member of a combined heading (heading fragment)}
+Parittattika: {the limited triad, twelfth triad of the matrix, first member of a combined heading (heading fragment)}
+Parittārammaṇattika: {the limited-object triad, thirteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Hīnattika: {the inferior triad, fourteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Micchattaniyatattika: {the triad of what is fixed in wrongness, fifteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Maggārammaṇattika: {the path-object triad, sixteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Uppannattika: {the arisen triad, seventeenth triad of the matrix, first member of a combined heading (heading fragment)}
+Atītattika: {the past triad, eighteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Atītārammaṇattika: {the past-object triad, nineteenth triad of the matrix, first member of a combined heading (heading fragment)}
+Ajjhattattika: {the internal triad, twentieth triad of the matrix, first member of a combined heading (heading fragment)}
+Ajjhattārammaṇattika: {the internal-object triad, twenty-first triad of the matrix, first member of a combined heading (heading fragment)}
+Hetuvippayuttapadaṃ: {the term dissociated from roots, the part that starts from it (heading)}
+Sahetukanahetupadaṃ: {the term 'having roots but not a root', the part that starts from it (heading)}
+Hetusampayuttanahetupadaṃ: {the term 'associated with roots but not a root', the part that starts from it (heading)}
+Nahetuahetukapadaṃ: {the term 'not a root and without roots', the part that starts from it (heading)}
+Anāsavapadaṃ: {the taint-free term, what is not subject to the taints, the part that starts from it (heading)}
+saññojanādidukāni: {the fetter pairs and the rest, the pairs from the fetter pair onwards (heading, plural)}
+Hetusahajātapaccayādi: {the root and co-arising conditions and the rest (heading)}
+Araṇapadaṃ: {the term without conflict, the part that starts from it (heading)}
+Dassanattika: {the triad of what is to be abandoned by seeing, eighth triad of the matrix, first member of a combined heading (heading fragment)}
+Dassanahetuttika: {the triad of what has roots to be abandoned by seeing, ninth triad of the matrix, first member of a combined heading (heading fragment)}
+Sanidassanattika: {the triad of what is visible and impinging, twenty-second triad of the matrix, first member of a combined heading (heading fragment)}
+Vipākañca: {resultant, a result of kamma, said of phenomena (neuter sg. adjective, with ca 'and')}
+nevavipākanavipākadhammadhammañca: {neither result nor having the nature of yielding results (neuter sg., with ca 'and')}
+Vipākadhammadhammañca: {having the nature of yielding results (neuter sg., with ca 'and')}
+vipākadhammadhamme: {having the nature of yielding results, said of the aggregates in 'vipākadhammadhamme khandhe' (accusative pl.)}
+ahetuke: {without roots, rootless, said of the aggregates in 'ahetuke vipāke khandhe' (accusative pl. adjective)}
+dvādasa: {twelve, the number of cases (count-line numeral)}
+vipākadhammadhammo: {having the nature of yielding results (masculine nominative sg.)}
+cakkhuviññāṇasahagataṃ: {accompanied by eye-consciousness (neuter sg. participle)}
+sota: {the ear, the hearing organ, as in sotāyatana, sotadhātu and the ear faculty sotindriya (stem and compound member)}
+ghāna: {the nose, the smelling organ, as in ghānāyatana, ghānadhātu and the nose faculty ghānindriya (stem and compound member)}
+jivhā: {the tongue, the tasting organ, as in jivhāyatana, jivhādhātu and the tongue faculty jivhindriya (stem and compound member)}
+kāya: {the physical body, or bodily, including the body sense (compound member, as in kāyāyatana, kāyindriya and kāyaviññāṇa)}
+kusalattike: {the wholesome triad, first triad of the matrix (locative sg., note)}
+vibhajitabbāni: {to be analysed, to be divided out case by case (neuter plural gerundive)}
+nevavipākanavipākadhammadhammassa: {neither result nor having the nature of yielding results (genitive/dative sg.)}
+kusalākusale: {skilful and unskilful}
+vipākadhammadhammassa: {having the nature of yielding results (genitive/dative sg.)}
+assādenti: {savour, enjoy (3rd pl. verb)}
+abhinandanti: {take pleasure in, delight in (3rd pl. verb)}
+vipākadhammadhammacittasamaṅgissa: {of one possessed of a mind having the nature of yielding results (genitive/dative sg.)}
+nevasaññānāsaññāyatanakusalassa: {of the wholesome of the base of neither perception nor non-perception (genitive/dative sg.)}
+dhammassa: {of a phenomenon, a state in general (genitive/dative sg.)}
+vipākādhipati: {resultant predominance, a dominant factor that is a result of kamma (nominative sg.)}
+vipākadhammadhammādhipati: {productive predominance, a dominant factor having the nature of yielding results (nominative sg.)}
+Pañcaviññāṇaṃ: {the five kinds of sense consciousness taken together (nominative sg.)}
+sekkhānaṃ: {of those still in training (genitive/dative pl.)}
+viññāṇānaṃ: {of the kinds of consciousness, in 'pañcannaṃ viññāṇānaṃ' (genitive/dative pl.)}
+cakkhāyatanañca: {the eye base, the eye as a sense field (nominative sg., with ca 'and')}
+kāyikaṃ: {bodily, of the body (neuter sg. adjective)}
+jhānassa: {of the meditative absorption (genitive sg.)}
+tatiyo: {third, as in 'tatiyo maggo' the third path (ordinal, masculine nominative sg.)}
+dukkhaṃ: {pain, painful feeling of mind or body, as in 'kāyikaṃ dukkhaṃ' (neuter sg.): sự khó chịu; suffering in general, as in 'pariyiṭṭhimūlakaṃ dukkhaṃ paccanubhoti' (accusative sg.): khổ đau}
+utuṃ: {climate, weather and temperature, in 'utuṃ upanissāya' (accusative sg.)}
+saddaṃ: {sound, the object of the ear (accusative sg.)}
+kātabbā: {to be done, to be made, as in 'paṭisandhi kātabbā' and 'vatthuṃ paccayāti kātabbā' (plural gerundive)}
+cittasamuṭṭhānānañca: {originating from the mind, mind-produced (genitive/dative pl., with ca 'and')}
+cakkhuviññāṇasahagatānaṃ: {accompanied by eye-consciousness (genitive/dative pl. participle)}
+kāyaviññāṇasahagatānaṃ: {accompanied by body-consciousness (genitive/dative pl. participle)}
+jhānaṅgā: {the jhāna factors, the components of meditative absorption (nominative pl.)}
+maggaṅgā: {path factors, factors of the path (nominative pl.)}
+rūpajīvitindriyañca: {the controlling faculty of material life, vitality of matter (nominative sg., with ca 'and')}
+vigataṃ: {disappearance, the disappearance condition, twenty-third of the twenty-four, named in a note (nominative sg.)}
+avigataṃ: {non-disappearance, the non-disappearance condition, last of the twenty-four, named in a note (nominative sg.)}
+soḷasa: {sixteen, the number of cases (count-line numeral)}
+cuddasa: {fourteen, the number of cases (count-line numeral)}
+Upādinnupādāniyaṃ: {clung to and subject to clinging, produced by kamma and an object of clinging (neuter sg.)}
+upādinnupādāniyo: {clung to and subject to clinging, produced by kamma and an object of clinging (masculine nominative sg.)}
+anupādinnupādāniyo: {not clung to but subject to clinging, not produced by kamma yet an object of clinging (masculine nominative sg.)}
+Anupādinnupādāniyaṃ: {not clung to but subject to clinging, not produced by kamma yet an object of clinging (neuter sg.)}
+Anupādinnaanupādāniyaṃ: {neither clung to nor subject to clinging, neither produced by kamma nor an object of clinging (neuter sg.)}
+anupādinnaanupādāniyo: {neither clung to nor subject to clinging, neither produced by kamma nor an object of clinging (masculine nominative sg.)}
+Anupādinnupādāniyañca: {not clung to but subject to clinging, not produced by kamma yet an object of clinging (neuter sg., with ca 'and')}
+tikatikapaṭṭhānaṃ: {title of the conditional relations of the triads combined with the triads, fifth of the six paṭṭhānas (heading)}
+dassanattikaṃ: {the triad of what is to be abandoned by seeing, eighth triad of the matrix (heading)}
+Micchattattika: {the triad of what is fixed in wrongness, fifteenth triad of the matrix, first member of a combined heading (heading fragment)}
+dukadukapaṭṭhānaṃ: {title of the conditional relations of the pairs combined with the pairs, sixth of the six paṭṭhānas (heading)}
+Cūḷantaraduka: {the minor intermediate pairs, the short group set between the clusters, first member of a combined heading (heading fragment)}
+Āsavagocchaka: {the taint cluster, the group of pairs on the taints, first member of a combined heading (heading fragment)}
+Saññojanādiduka: {the fetter pairs and the rest, the pairs from the fetter pair onwards, first member of a combined heading (heading fragment)}
+Mahantaraduka: {the major intermediate pairs, the long group set between the clusters, first member of a combined heading (heading fragment)}
+Upādānagocchaka: {the clinging cluster, the group of pairs on clinging, first member of a combined heading (heading fragment)}
+Kilesagocchaka: {the defilement cluster, the group of pairs on the defilements, first member of a combined heading (heading fragment)}
+Piṭṭhiduka: {the final pairs, the last group of the matrix pairs, first member of a combined heading (heading fragment)}
+anupādinnaanupādāniye: {neither clung to nor subject to clinging, neither produced by kamma nor an object of clinging (accusative pl.)}
+Dhammapaccanīye: {in the reverse method by phenomena, the second of the four great divisions (locative heading)}
+Dassanahetuttikaṃ: {the triad of what has roots to be abandoned by seeing, ninth triad of the matrix (heading)}
+Hetusahetukadukādi: {the pair of what is both a root and has roots and the rest, that pair of the matrix and those after it (heading)}
+Cūḷantaradukāni: {the minor intermediate pairs, the short group set between the clusters (heading, plural)}
+saññojanādigocchakāni: {the fetter cluster and the rest, the clusters from the fetters onwards (heading, plural)}
+mahantaradukāni: {the major intermediate pairs, the long group set between the clusters (heading, plural)}
+hetvādidukāni: {the root pair and the rest, the pairs from the root pair onwards (heading, plural)}
+sahetukādidukāni: {the pair of what has roots and the rest, the pairs from that pair onwards (heading, plural)}
+Dhammānulomapaccanīye: {in the forward then reverse method by phenomena, the third of the four great divisions (locative heading)}
+Pītisahagataduka: {the pair of what is accompanied by rapture, a pair of the matrix, first member of a combined heading (heading fragment)}
+Sukhasahagataduka: {the pair of what is accompanied by happiness, a pair of the matrix, first member of a combined heading (heading fragment)}
+saññojanādigocchakaṃ: {the fetter cluster and the rest, the clusters from the fetters onwards (heading)}
+mahantaradukādi: {the major intermediate pairs and the rest, the long group set between the clusters and those after it (heading)}
+ekā: {one, the number of cases, closing an abridged count (feminine numeral)}
+Dhammapaccanīyānulome: {in the reverse then forward method by phenomena, the fourth of the four great divisions (locative heading)}
+Saññojanādichagocchakāni: {the six clusters beginning with the fetters (heading)}
+Piṭṭhidukāni: {the final pairs, the last group of the matrix pairs (heading, plural)}
+āsavagocchakāni: {the taint cluster, the group of pairs on the taints (heading, plural)}
+atītattikadvayaṃ: {the pair of past triads, two matrix triads on the past taken together (heading)}
+ajjhattattikadvayaṃ: {the pair of internal triads, two matrix triads on the internal taken together (heading)}
+gaṇetabbā: {to be counted (plural gerundive)}
+anupādinnupādāniyā: {not clung to but subject to clinging, not produced by kamma yet an object of clinging (nominative pl.)}
+anupādinnaanupādāniyā: {neither clung to nor subject to clinging, neither produced by kamma nor an object of clinging (nominative pl.)}
+Upādinnupādāniyañca: {clung to and subject to clinging, produced by kamma and an object of clinging (neuter sg., with ca 'and')}
+upādinnupādāniye: {clung to and subject to clinging, produced by kamma and an object of clinging (accusative pl.)}
+Paccayavāropi: {the conditioned-by section, Paccayavāra, third of the seven rounds (nominative sg. in a note, with pi 'also')}
+Saṃsaṭṭhavāropi: {the conjoined section, Saṃsaṭṭhavāra, fifth of the seven rounds (nominative sg. in a note, with pi 'also')}
+sampayuttavāropi: {the association section, Sampayuttavāra, sixth of the seven rounds (nominative sg. in a note, with pi 'also')}
+anupādinnupādāniyassa: {not clung to but subject to clinging, not produced by kamma yet an object of clinging (genitive/dative sg.)}
+upādinnupādāniyassa: {clung to and subject to clinging, produced by kamma and an object of clinging (genitive/dative sg.)}
+upādinnupādāniyā: {clung to and subject to clinging, produced by kamma and an object of clinging (nominative pl.)}
+anupādinnaanupādāniyassa: {neither clung to nor subject to clinging, neither produced by kamma nor an object of clinging (genitive/dative sg.)}
+dukkhassa: {of pain (genitive sg.)}
+sutassa: {learning, erudition (genitive/dative sg.)}
+cāgassa: {generosity, giving up (genitive/dative sg.)}
+paññāya: {wisdom, discernment (genitive/dative sg.)}
+rāgassa: {lust, passion (genitive/dative sg.)}
+mānassa: {conceit, pride (genitive/dative sg.)}
+diṭṭhiyā: {view, belief (genitive/dative sg.)}
+niyatamicchādiṭṭhi: {fixed wrong view, wrong view with fixed destiny (nominative sg.)}
+maggo: {the path, as a set of factors (nominative sg.)}
+rūpāyatanañca: {the base of visible forms, the visible as a sense field (nominative sg., with ca 'and')}
+tevīsa: {twenty-three, the number of cases (count-line numeral)}
+Saṃkiliṭṭhasaṃkilesikaṃ: {defiled and liable to defilement (neuter sg.)}
+asaṃkiliṭṭhasaṃkilesiko: {undefiled but liable to defilement (masculine nominative sg.)}
+Asaṃkiliṭṭhaasaṃkilesikaṃ: {undefiled and not liable to defilement (neuter sg.)}
+saṃkiliṭṭhasaṃkilesike: {defiled and liable to defilement (accusative pl.)}
+Asaṃkiliṭṭhasaṃkilesikaṃ: {undefiled but liable to defilement (neuter sg.)}
+Saṃkiliṭṭhasaṃkilesiko: {defiled and liable to defilement (masculine nominative sg.)}
+asaṃkiliṭṭhasaṃkilesikassa: {undefiled but liable to defilement (genitive/dative sg.)}
+Asaṃkiliṭṭhaasaṃkilesiko: {undefiled and not liable to defilement (masculine nominative sg.)}
+saṃkiliṭṭhasaṃkilesikacittasamaṅgissa: {of one possessed of a mind defiled and liable to defilement (genitive/dative sg.)}
+saṃkiliṭṭhasaṃkilesikassa: {defiled and liable to defilement (genitive/dative sg.)}
+asaṃkiliṭṭhasaṃkilesikādhipati: {undefiled predominance, a dominant factor undefiled but liable to defilement (nominative sg.)}
+asaṃkiliṭṭhaasaṃkilesikassa: {undefiled and not liable to defilement (genitive/dative sg.)}
+patthanā: {longing, aspiring (nominative sg.)}
+Savitakkasavicāraṃ: {with directed and sustained thought (neuter sg.)}
+avitakkavicāramatto: {without directed thought, with sustained thought only (masculine nominative sg.)}
+vitakko: {directed thought, initial application of mind (nominative sg.)}
+avitakkaavicāro: {without directed and sustained thought (masculine nominative sg.)}
+Avitakkavicāramattaṃ: {without directed thought, with sustained thought only (neuter sg.)}
+savitakkasavicāro: {with directed and sustained thought (masculine nominative sg.)}
+vitakkaṃ: {directed thought, initial application of mind (accusative sg.)}
+vicāro: {sustained thought, keeping the mind on its object (nominative sg.)}
+Avitakkaavicāraṃ: {without directed and sustained thought (neuter sg. adjective)}
+vicāraṃ: {sustained thought, keeping the mind on its object (accusative sg.)}
+Savitakkasavicārañca: {with directed and sustained thought (neuter sg., with ca 'and')}
+vitakkañca: {directed thought, initial application of mind (accusative sg., with ca 'and')}
+vicārañca: {sustained thought, keeping the mind on its object (accusative sg., with ca 'and')}
+avasesā: {remaining, the rest (nominative pl.)}
+vīsatipaccayā: {the twenty conditions, the remaining twenty named in a note (nominative pl.)}
+vibhajitabbā: {to be analysed, to be divided out case by case (plural gerundive)}
+sattatiṃsa: {thirty-seven, the number of cases (count-line numeral)}
+ekavīsa: {twenty-one, the number of cases (count-line numeral)}
+aṭṭhavīsa: {twenty-eight, the number of cases (count-line numeral)}
+vicikicchāsahagataṃ: {accompanied by doubt (neuter sg. participle)}
+uddhaccasahagataṃ: {accompanied by restlessness (neuter sg. participle)}
+Avitakkavicāramattañca: {without directed thought, with sustained thought only (neuter sg., with ca 'and')}
+savitakkasavicāre: {with directed and sustained thought, said of the aggregates in 'savitakkasavicāre khandhe' (accusative pl.)}
+avitakkavicāramatte: {without directed thought, with sustained thought only, said of the aggregates (accusative pl.)}
+suddhikaṃ: {the plain counts, each condition taken singly (neuter sg., note)}
+gacchantena: {going along with, when taken together with, in 'vipākena saha gacchantena' (instrumental sg. present participle)}
+dassetabbo: {to be shown, to be pointed out (masculine nominative sg. gerundive)}
+tettiṃsa: {thirty-three, the number of cases (count-line numeral)}
+bāvīsa: {twenty-two, the number of cases (count-line numeral)}
+paṭiccavārasadisā: {like the dependence section, the questions set out the same way (nominative pl., note)}
+paṭhamaudāharaṇe: {in the first example (locative sg., note)}
+Paccanīye: {opposite order, the negated half of a section (locative heading)}
+sattasu: {in seven, in 'sattasu ṭhānesu' (locative pl. numeral)}
+ṭhānesu: {in places, the spots of the text, in 'sattasu ṭhānesu' (locative pl.)}
+uddharitabbā: {to be brought out, to be extracted and stated (plural gerundive)}
+cittasamuṭṭhānā: {originating from the mind, mind-produced (nominative pl.)}
+āgacchati: {occurs, comes in (3rd sg. verb)}
+Naanantarampi: {not by the proximity condition, the negated proximity condition of the negative method (note, with pi 'also')}
+Naāhāra: {not by the nutriment condition, the negated nutriment condition (fragment of a hyphenated run in a note)}
+naindriya: {not by the faculty condition, the negated faculty condition (fragment of a hyphenated run in a note)}
+namagga: {not by the path condition, the negated path condition (fragment of a hyphenated run in a note)}
+avitakkavicāramattassa: {without directed thought, with sustained thought only (genitive/dative sg.)}
+avitakkaavicārassa: {without directed and sustained thought (genitive/dative sg.)}
+savitakkasavicārassa: {with directed and sustained thought (genitive/dative sg.)}
+vicārassa: {sustained thought, keeping the mind on its object (genitive/dative sg.)}
+vitakkassa: {directed thought, initial application of mind (genitive/dative sg.)}
+pañcannaṃ: {of the five, in 'pañcannaṃ viññāṇānaṃ' (genitive/dative pl. numeral)}
+purimo: {preceding, the earlier one, in 'purimo purimo' (masculine nominative sg.)}

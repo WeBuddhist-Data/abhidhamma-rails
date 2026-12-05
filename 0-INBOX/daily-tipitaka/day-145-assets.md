@@ -7,7 +7,7 @@ verses: "754"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakamātikādi (Ñāṇa)
 status: assets-gathered
@@ -68,20 +68,18 @@ Ekakamātikāyaṃ pañca viññāṇā "aniccā jarābhibhūtā"tiādīhi amāt
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1513]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1514]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
-
-The ground of knowledge by way of four:
-(1) Knowledge that action is one's own, knowledge in conformity with the truths, the knowledge of one endowed with the path, the knowledge of one endowed with the fruit
-(2) Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the way leading to the cessation of suffering
-(3) Wisdom of the sense sphere, wisdom of the fine-material sphere, wisdom of the immaterial sphere, wisdom not included in any sphere
-(4) Knowledge of the teaching, inferential knowledge, knowledge of encompassing others' minds, conventional knowledge
-(5) There is wisdom for accumulation and not for dismantling; there is wisdom for dismantling and not for accumulation; there is wisdom both for accumulation and for dismantling; there is wisdom neither for accumulation nor for dismantling
+The basis of knowledge is classified in four ways –
+(1) Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, the knowledge of one who possesses the fruit
+(2) Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering
+(3) Wisdom of the sense sphere, wisdom of the fine-material sphere, wisdom of the formless sphere, wisdom not included in the spheres of existence
+(4) Knowledge of states, inferential knowledge, knowledge of others' minds, conventional knowledge
+(5) There is wisdom for accumulation and not for dispersal; there is wisdom for dispersal and not for accumulation; there is wisdom both for accumulation and for dispersal; there is wisdom neither for accumulation nor for dispersal
 (6) There is wisdom for disenchantment and not for penetration; there is wisdom for penetration and not for disenchantment; there is wisdom both for disenchantment and for penetration; there is wisdom neither for disenchantment nor for penetration
-(7) Wisdom that shares in decline, wisdom that shares in stability, wisdom that shares in distinction, wisdom that shares in breaking through
+(7) Wisdom that leads to decline, wisdom that leads to stability, wisdom that leads to distinction, wisdom that leads to breaking through
 (8) The four analytical knowledges
-(9) The four modes of practice
+(9) The four modes of progress
 (10) The four objects
-(11) Knowledge of aging and death, knowledge of the origin of aging and death, knowledge of the cessation of aging and death, knowledge of the way leading to the cessation of aging and death
-(12-21) Knowledge of birth… knowledge of existence… knowledge of clinging… knowledge of craving… knowledge of feeling… knowledge of contact… knowledge of the six sense-fields… knowledge of mentality and material form… knowledge of consciousness… knowledge of formations, knowledge of the origin of formations, knowledge of the cessation of formations, knowledge of the way leading to the cessation of formations. Thus is the ground of knowledge by way of four. ^2-754
+(11) Knowledge of aging and death, knowledge of the origin of aging and death, knowledge of the cessation of aging and death, knowledge of the practice leading to the cessation of aging and death
+(12-21) Knowledge of birth …pe… knowledge of becoming …pe… knowledge of clinging …pe… knowledge of craving …pe… knowledge of feeling …pe… knowledge of contact …pe… knowledge of the six sense bases …pe… knowledge of mentality and material form …pe… knowledge of consciousness …pe… knowledge of formations, knowledge of the origin of formations, knowledge of the cessation of formations, knowledge of the practice leading to the cessation of formations. Thus the basis of knowledge is classified in four ways. ^2-754

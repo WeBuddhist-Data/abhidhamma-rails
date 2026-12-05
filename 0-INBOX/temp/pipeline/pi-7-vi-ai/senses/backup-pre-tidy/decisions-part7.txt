@@ -1,0 +1,242 @@
+# pi-7 (Paṭṭhāna) Pāli→Vietnamese senses, part 7 (agg-part7.tsv, 232 headwords).
+# Hand-written tag table, headword by headword (senses-conventions.md, READ-ONLY; senses_tool_vi.py, READ-ONLY).
+# Tag source order (senses-conventions.md §2): the approved pi-6, then pi-5, pi-4, pi-3, pi-2, pi-1 Vietnamese tag
+# where the Vietnamese values match in the same use (example or label adapted where it does not occur in pi-7);
+# otherwise the pi-7 family tags of senses-conventions.md §4 (same wording as the sample and parts 1 to 6).
+# Not reused (other value): paro (pi-5 «một người»), kāraṇena (pi-5 «lý do»), ante (pi-2 «cực đoan»), agge (pi-2 «chóp»),
+# rūpī (pi-1 / pi-2 «có hình sắc»), arūpī (pi-2 «không có hình sắc»): pi-7 tags written.
+# Adapted: lokuttaro (pi-5 tag 'supramundane' is the bare English hint: written as 'world-transcending, supramundane (...)').
+# viññeyyaṃ: ONE sense (coordinator decision); «không thể được … nhận biết» (7-50-48) is the polarity of 'nakenaci viññeyyaṃ'.
+# Build: python -I -X utf8 -B senses_tool_vi.py build --part 7
+bhavaṅgassa: {the life-continuum, the passive stream of being (genitive/dative sg.)}
+aniccānupassanā: {contemplation of impermanence, insight into the impermanent (nominative sg.)}
+Ajjhattaṃ: {internally, within oneself (adverb and adjective)}
+Bahiddhā: {externally, external, of what lies outside oneself (adverb and adjective)}
+ninnānākaraṇaṃ: {without difference, the same in every respect (neuter sg., note)}
+pañcāyatanāni: {the five sense bases, the five sense fields (nominative/accusative pl.)}
+Ajjhatto: {internal, one's own (masculine nominative sg.)}
+paro: {another person, someone else (nominative sg.)}
+cittasamaṅgissa: {of one possessed of a mind, in 'bahiddhā cittasamaṅgissa cittaṃ jānāti' (genitive/dative sg.)}
+ajjhattassa: {internal, one's own (genitive/dative sg.)}
+mātikāpadāni: {the terms of the matrix, in 'mātikāpadāni anumajjantena' (nominative/accusative pl.)}
+gaṇetabbāni: {to be counted (neuter plural gerundive)}
+Ajjhattārammaṇaṃ: {having an internal object (neuter sg.)}
+Bahiddhārammaṇaṃ: {having an external object (neuter sg.)}
+ajjhattārammaṇe: {having an internal object, said of the aggregates in 'ajjhattārammaṇe khandhe' (accusative pl.)}
+Ajjhattārammaṇo: {having an internal object (masculine nominative sg.)}
+Bahiddhārammaṇo: {having an external object (masculine nominative sg.)}
+bahiddhārammaṇassa: {having an external object (genitive/dative sg.)}
+ajjhattārammaṇabahiddhācittasamaṅgissa: {of one possessed of a mind both with an internal object and external (genitive/dative sg.)}
+ajjhattārammaṇassa: {having an internal object (genitive/dative sg.)}
+Anidassanasappaṭighaṃ: {invisible and impinging, written as one compound (neuter sg.)}
+sanidassanasappaṭigho: {visible and impinging (masculine nominative sg.)}
+anidassanaappaṭigho: {invisible and non-impinging (masculine nominative sg.)}
+āpodhātu: {the water element, cohesion (nominative sg.)}
+itthindriyaṃ: {the controlling faculty of femininity (nominative sg.)}
+sanidassanasappaṭighañca: {visible and impinging (neuter sg., with ca 'and')}
+anidassanaappaṭighañca: {invisible and non-impinging (neuter sg., with ca 'and')}
+anidassanasappaṭighañca: {invisible but impinging (neuter sg., with ca 'and')}
+Anidassanaappaṭighaṃ: {invisible and non-impinging (neuter sg.)}
+Āpodhātuṃ: {the water element, cohesion (accusative sg.)}
+anidassanasappaṭigho: {invisible but impinging (masculine nominative sg.)}
+anidassanaappaṭighe: {invisible and non-impinging, said of the aggregates in 'anidassanaappaṭighe khandhe' (accusative pl.)}
+Anidassanasappaṭighe: {invisible but impinging, said of the great elements, also the term in a note (accusative pl., locative in a note)}
+āpodhātuñca: {the water element, cohesion (nominative/accusative sg., with ca 'and')}
+Phoṭṭhabbāyatanañca: {the base of tangibles, the touchable as a sense field (nominative sg., with ca 'and')}
+mahābhūtañca: {the great elements, the four primaries (nominative/accusative sg., with ca 'and')}
+Anidassanasappaṭighamūlake: {in the part beginning with the invisible but impinging, the questions rooted in it (locative sg., note)}
+kāraṇena: {by this method, in this way, in 'iminā kāraṇena' (instrumental sg.)}
+pariyosānapadā: {the final terms, the closing members of a question, in 'pariyosānapadā natthi' (nominative pl., note)}
+anidassanaappaṭighamūlake: {in the part beginning with the invisible and non-impinging, the questions rooted in it (locative sg., note)}
+Anidassanasappaṭighamūlakā: {beginning with what is invisible but impinging, in 'Anidassanasappaṭighamūlakā satta pañhā' (nominative pl.)}
+sattapi: {all seven, in 'sattapi pañhā' (numeral, with pi 'all')}
+Anidassanaappaṭighamūlakā: {beginning with what is invisible and non-impinging, said of the questions (nominative pl.)}
+Ghaṭane: {combination, in the ghaṭanā of conditions, as in 'Ghaṭane iminā kāraṇena' (locative sg., note)}
+vibhajitvā: {having analysed, after dividing out, in 'kammaṃ vibhajitvā' (absolutive)}
+nakammeneva: {only by not the kamma condition, the negated kamma condition alone, in 'nakammeneva ekavīsa pañhā' (instrumental sg., with eva 'only')}
+anidassanaappaṭighānañca: {invisible and non-impinging (genitive/dative pl., with ca 'and')}
+sanidassanasappaṭighassa: {visible and impinging (genitive/dative sg.)}
+anidassanaappaṭighassa: {invisible and non-impinging (genitive/dative sg.)}
+purisindriyaṃ: {the controlling faculty of masculinity (nominative sg.)}
+jīvitindriyaṃ: {the controlling faculty of life, vitality (nominative sg.)}
+kabaḷīkāraṃ: {edible, made into mouthfuls (accusative sg.)}
+tividharūpasaṅgahena: {by the threefold classification of matter (instrumental sg.)}
+sādhukaṃ: {carefully, thoroughly (adverb)}
+patthayamāno: {wishing for, longing for, in 'vaṇṇasampadaṃ patthayamāno' (masculine nominative sg. present participle)}
+phoṭṭhabbasampadaṃ: {excellence of touch, of tangible objects (accusative sg.)}
+tividharūpasaṅgaho: {the threefold classification of matter (nominative sg.)}
+ante: {at the end, in 'ante ante' at each end (locative sg., repeated)}
+kāyindriyañca: {the controlling faculty of the body (nominative/accusative sg., with ca 'and')}
+cakkhāyatanassa: {of the eye base, the eye as a sense field (genitive sg.)}
+rasāyatanassa: {of the base of tastes, flavour as a sense field (genitive/dative sg.)}
+Utusamuṭṭhānā: {originating from temperature, temperature-produced (nominative pl.)}
+yāva: {up to, as far as, in 'yāva asaññasattā' (adverb)}
+ninnānākaraṇā: {without difference, the same in every respect (nominative pl., note)}
+asaññasattā: {non-percipient beings and their plane}
+Natthivigatapaccayaṃ: {the absence and disappearance conditions, named together in a note (nominative/accusative sg.)}
+Avigatapaccayaṃ: {the non-disappearance condition, last of the twenty-four (nominative/accusative sg.)}
+gaṇetabbo: {to be counted (masculine nominative sg. gerundive)}
+anidassanasappaṭighassa: {invisible but impinging (genitive/dative sg.)}
+catuvīsa: {twenty-four, the number of cases (count-line numeral)}
+niṭṭhito: {completed, finished, in a closing colophon (masculine nominative sg. participle)}
+Hetuṃ: {root, a root phenomenon, member of the root pair (accusative sg.)}
+adoso: {absence of hatred (nominative sg.)}
+amoho: {absence of delusion (nominative sg.)}
+lobhaṃ: {greed, wanting (accusative sg.)}
+Nahetuṃ: {not a root, not of the root kind, also the negated root of the negative chapters (accusative sg.)}
+alobhañca: {absence of greed (accusative sg., with ca 'and')}
+sampayuttake: {associated, the states associated with it, in 'sampayuttake ca khandhe' (accusative pl.)}
+Lobhañca: {greed, wanting (accusative sg., with ca 'and')}
+adosassa: {absence of hatred (genitive/dative sg.)}
+amohassa: {absence of delusion (genitive/dative sg.)}
+Lobho: {greed, wanting (nominative sg.)}
+nahetucittasamaṅgissa: {of one possessed of a mind that is not a root (genitive/dative sg.)}
+kāyaviññāṇassāti: {of body-consciousness, tactile consciousness (genitive sg., with the quotation particle -ti)}
+dutiyagamanasadisaṃ: {like the second course, the questions going the same way as the second (neuter sg., note)}
+hetūnañca: {roots, of the roots (genitive/dative pl., with ca 'and')}
+Sahetukaṃ: {having roots, with a root condition, said of phenomena (neuter sg. adjective)}
+ahetuko: {without roots, rootless (masculine nominative sg.)}
+sahetuko: {with roots, accompanied by root conditions (masculine nominative sg.)}
+sahetuke: {having roots, said of the aggregates in 'sahetuke khandhe' (accusative pl. adjective)}
+bāhirā: {external, outside oneself (nominative pl.)}
+pavatteyeva: {only during the course of existence, in 'nava pañhā pavatteyeva' (locative sg., with eva 'only')}
+ahetukassa: {without roots, rootless (genitive/dative sg.)}
+sahetukassa: {having roots, with a root condition, said of phenomena (genitive/dative sg.)}
+sahetukādhipati: {predominance with roots, a dominant factor that has roots (nominative sg.)}
+vajjetabbā: {to be excluded, to be left out (plural gerundive)}
+hetuvippayutto: {dissociated from roots (masculine nominative sg. participle)}
+sahetukānañceva: {having roots, with a root condition, said of phenomena (genitive/dative pl., with ca eva 'and also')}
+ekasadisā: {all alike, the same as one another (nominative pl., note)}
+pañhānaṃ: {questions, the cases asked about in a count (genitive pl.)}
+Sappaccayaṃ: {having conditions, conditioned (neuter sg.)}
+Sappaccayo: {having supporting conditions}
+Appaccayo: {without conditions, unconditioned (masculine nominative sg.)}
+ekāyeva: {only one, a single, in 'sabbattha ekāyeva pañhā' (feminine nominative sg., with eva 'only')}
+Saṅkhataṃ: {conditioned, made by conditions (neuter sg.)}
+Anidassanaṃ: {invisible, not seen by the eye (neuter sg.)}
+sanidassano: {visible, seen by the eye (masculine nominative sg.)}
+sanidassanañca: {visible, seen by the eye (neuter sg., with ca 'and')}
+anidassanañca: {invisible, not seen by the eye (neuter sg., with ca 'and')}
+Anidassano: {invisible, not seen by the eye (masculine nominative sg.)}
+sanidassanassa: {visible, seen by the eye (genitive/dative sg.)}
+sanidassanānañca: {visible, seen by the eye (genitive/dative pl., with ca 'and')}
+anidassanānañca: {invisible, not seen by the eye (genitive/dative pl., with ca 'and')}
+anidassanassa: {invisible, not seen by the eye (genitive/dative sg.)}
+anidassanacittasamaṅgissa: {of one possessed of an invisible mind (genitive/dative sg.)}
+anidassanādhipati: {invisible predominance, an invisible dominant factor (nominative sg.)}
+Sappaṭighaṃ: {impinging, capable of striking against (neuter sg.)}
+appaṭigho: {non-impinging, not capable of striking against (masculine nominative sg.)}
+sappaṭighañca: {impinging, capable of striking against (neuter sg., with ca 'and')}
+Appaṭighaṃ: {non-impinging, not capable of striking against (neuter sg.)}
+sappaṭigho: {impinging, capable of striking against (masculine nominative sg.)}
+appaṭighe: {non-impinging, said of the aggregates in 'appaṭighe khandhe' (accusative pl.)}
+kaṭattārūpā: {matter produced by kamma that has been done (nominative pl.)}
+jānitvā: {having understood, after knowing well (absolutive)}
+sappaṭighassa: {impinging, capable of striking against (genitive/dative sg.)}
+sappaṭighānañca: {impinging, capable of striking against (genitive/dative pl., with ca 'and')}
+appaṭighassa: {of what lacks resistance}
+dvinnampi: {both, of the two together (genitive/dative numeral, with pi 'both')}
+appaṭighānañca: {non-impinging, not capable of striking against (genitive/dative pl., with ca 'and')}
+agge: {at the front, first in order, in 'agge kātabbaṃ' (locative sg., note)}
+kabaḷīkārassa: {edible, made into mouthfuls (genitive/dative sg.)}
+āhārassa: {nutriment, a sustaining condition (genitive/dative sg.)}
+mahābhūtānaṃ: {of the great elements, the four primaries (genitive pl.)}
+phoṭṭhabbāyatanassa: {of the base of tangibles, the touchable as a sense field (genitive/dative sg.)}
+anulomamātikā: {the matrix of the positive order (note)}
+rūpī: {material, having material form (masculine nominative sg.)}
+arūpī: {without material form, immaterial (masculine nominative sg.)}
+Arūpiṃ: {without material form, immaterial (accusative sg.)}
+gaṇanāpi: {counts, the ways of counting, in 'gaṇanāpi … kātabbā' (nominative pl., with pi 'also')}
+arūpissa: {without material form, immaterial (genitive/dative sg.)}
+rūpissa: {material, having material form (genitive/dative sg.)}
+arūpicittasamaṅgissa: {of one possessed of an immaterial mind (genitive/dative sg.)}
+Lokiyaṃ: {mundane, belonging to the world (neuter sg.)}
+lokiyo: {mundane, belonging to the world (masculine nominative sg.)}
+Lokuttaraṃ: {world-transcending (neuter sg.)}
+Lokiyañca: {mundane, belonging to the world (neuter sg., with ca 'and')}
+lokuttare: {world-transcending, the supramundane part of a count, in a note (locative sg.)}
+suddhake: {the plain counts, each condition taken singly (locative sg., note)}
+lokuttaro: {world-transcending, supramundane (masculine nominative sg.)}
+vipākanti: {resultant, a result of kamma, in 'vipākanti niyāmetabbaṃ' (with the quotation particle -ti)}
+lokiyā: {mundane, belonging to the world (nominative pl.)}
+lokiyassa: {mundane, belonging to the world (genitive/dative sg.)}
+lokiyādhipati: {mundane predominance, a mundane dominant factor (nominative sg.)}
+lokuttarādhipati: {world-transcending predominance, a supramundane dominant factor (nominative sg.)}
+lokuttarassa: {world-transcending (genitive/dative sg.)}
+lokuttarasa: {world-transcending, the text's lokuttarasa for lokuttarassa (genitive/dative sg.)}
+Kenaci: {by some one or other, in 'kenaci viññeyya' (instrumental indefinite pronoun)}
+viññeyyaṃ: {cognisable, to be known (neuter sg. gerundive, the negated form when nakenaci precedes)}
+naviññeyyo: {not cognisable, not to be known (masculine nominative sg. gerundive with na)}
+naviññeyyaṃ: {not cognisable, not to be known (neuter sg. gerundive with na)}
+viññeyyo: {cognisable, to be known (masculine nominative sg. gerundive)}
+cattāripi: {all four, in 'cattāripi gaṇanā' (numeral, with pi 'all')}
+Āsavaṃ: {a taint, an influx (neuter sg.)}
+diṭṭhāsavo: {the taint of views (nominative sg.)}
+avijjāsavo: {the taint of ignorance (nominative sg.)}
+bhavāsavaṃ: {the taint of existence, craving for becoming (accusative sg.)}
+ekekampi: {each one singly, one by one, in 'ekekampi cakkaṃ kātabbaṃ' (with pi 'even')}
+āsavo: {taint, an influx (nominative sg.)}
+Āsavañca: {a taint, an influx (accusative sg., with ca 'and')}
+diṭṭhāsavassa: {the taint of views (genitive/dative sg.)}
+avijjāsavassa: {the taint of ignorance (genitive/dative sg.)}
+bhavāsavo: {the taint of existence, craving for becoming (nominative sg.)}
+āsavassa: {taint, an influx (genitive/dative sg.)}
+garukārammaṇā: {the weighty objects, objects held in high regard, in 'garukārammaṇā kātabbā' (nominative pl., note)}
+dassetabbaṃ: {to be shown, to be pointed out (neuter sg. gerundive)}
+Noāsavo: {not a taint, the negative member of the taint pair (masculine nominative sg.)}
+Sāsavaṃ: {liable to the taints, with taints (neuter sg.)}
+Anāsavaṃ: {free from the taints, not an object of the taints, in the classifications (neuter sg.)}
+cūḷantaraduke: {the minor intermediate pairs, the short group set between the clusters (locative sg., note)}
+āsavavippayutto: {dissociated from the taints (masculine nominative sg. participle)}
+domanassasahagate: {accompanied by sadness, mental displeasure (accusative pl. participle)}
+Āsavavippayuttaṃ: {dissociated from the taints (neuter sg. participle)}
+domanassasahagataṃ: {accompanied by sadness, mental displeasure (neuter sg. participle)}
+Āsavasampayuttaṃ: {conjoined with the taints (neuter sg. participle)}
+āsavavippayuttassa: {dissociated from the taints (genitive/dative sg. participle)}
+āsavasampayuttassa: {conjoined with the taints (genitive/dative sg. participle)}
+domanassasahagatā: {accompanied by sadness, mental displeasure (nominative pl. participle)}
+assādanā: {enjoyment, savouring, in 'idha assādanā natthi' (nominative sg.)}
+āsavavippayuttacittasamaṅgissa: {of one possessed of a mind dissociated from the taints (genitive/dative sg.)}
+Āsavasampayutto: {conjoined with the taints (masculine nominative sg. participle)}
+domanassasahagatādhipati: {predominance accompanied by sadness, a dominant factor with sadness (nominative sg.)}
+domanassasahagatassa: {accompanied by sadness, mental displeasure (genitive/dative sg. participle)}
+domanassasahagatānaṃ: {accompanied by sadness, mental displeasure (genitive/dative pl. participle)}
+sāsavañca: {liable to the taints, with taints (neuter sg., with ca 'and')}
+ceva: {both, in 'X ceva Y ca' 'both X and Y' (particle ca eva)}
+sāsavo: {liable to the taints, with taints (masculine nominative sg.)}
+Sāsavañceva: {liable to the taints, with taints (neuter sg., with ca eva 'both')}
+Āsavadukepi: {the taint pair, a pair of the matrix (locative sg., note, with pi 'also')}
+anantaraṃ: {the proximity condition, named in a note (nominative/accusative sg.)}
+sahajātavārampi: {the co-arising section, Sahajātavāra, second of the seven rounds (in a note, with pi 'also')}
+sampayuttavārampi: {the association section, Sampayuttavāra, sixth of the seven rounds (in a note, with pi 'also')}
+Upanissayaṃ: {the strong-support condition, named in a note (nominative/accusative sg.)}
+Saññojanaṃ: {fetter, a bond binding to existence (nominative/accusative sg.)}
+kāmarāgasaññojanaṃ: {the fetter of sensual lust (nominative/accusative sg.)}
+diṭṭhisaññojanaṃ: {the fetter of views (nominative/accusative sg.)}
+avijjāsaññojanaṃ: {the fetter of ignorance (nominative/accusative sg.)}
+sīlabbataparāmāsasaññojanaṃ: {the fetter of clinging to rules and rites (nominative/accusative sg.)}
+mānasaññojanaṃ: {the fetter of conceit (nominative/accusative sg.)}
+vicikicchāsaññojanaṃ: {the fetter of doubt (nominative/accusative sg.)}
+saññojano: {fetter, a bond binding to existence (masculine nominative sg.)}
+Saññojanañca: {fetter, a bond binding to existence (nominative/accusative sg., with ca 'and')}
+Ārammaṇapaccaye: {in the case of the object condition, in a count line or note (locative sg.)}
+nosaññojanañca: {not a fetter, the negative member of the fetter pair (neuter sg., with ca 'and')}
+labbhati: {is obtained, is applicable (passive sg.)}
+ninnetabbaṃ: {to be brought in, to be applied where it fits, in 'tattha tattha ninnetabbaṃ' (gerundive)}
+Nosaññojano: {not a fetter, the negative member of the fetter pair (masculine nominative sg.)}
+saññojanassa: {fetter, a bond binding to existence (genitive/dative sg.)}
+saññojanasampayuttakā: {associated with the fetters (nominative pl.)}
+tiṇṇampi: {of all three, in 'tiṇṇampi ārammaṇādhipati' (genitive/dative numeral, with pi 'all')}
+sahajātādhipatipi: {co-arising predominance, predominance by way of co-arising (sub-kind label, with pi 'also')}
+Saññojaniyaṃ: {subject to the fetters, an object of the fetters (neuter sg.)}
+saññojaniyo: {subject to the fetters, an object of the fetters (masculine nominative sg.)}
+lokiyadukasadisaṃ: {like the mundane pair, the questions set out the same way (neuter sg., note)}
+Saññojanasampayuttaṃ: {associated with the fetters (neuter sg. participle)}
+saññojanavippayutto: {dissociated from the fetters (masculine nominative sg. participle)}
+Saññojanavippayuttaṃ: {dissociated from the fetters (neuter sg. participle)}
+saññojanasampayutto: {associated with the fetters (masculine nominative sg. participle)}
+saññojanavippayuttañca: {dissociated from the fetters (neuter sg. participle, with ca 'and')}
+saññojanasampayuttassa: {associated with the fetters (genitive/dative sg. participle)}
+Saññojanañceva: {fetter, a bond binding to existence (neuter sg., with ca eva 'both')}
+saññojaniyañca: {subject to the fetters, an object of the fetters (neuter sg., with ca 'and')}
+Saññojaniyañceva: {subject to the fetters, an object of the fetters (neuter sg., with ca eva 'both')}

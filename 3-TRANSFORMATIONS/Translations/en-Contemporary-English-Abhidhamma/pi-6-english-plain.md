@@ -319,9 +319,9 @@ The outline of the section on roots. ^6-1-48
 
 ![[1-SOURCES/Text/pi-6.md#^6-1-49]]
 
-Whatever phenomena are wholesome – are they all wholesome causes…pe… wholesome sources…pe… wholesome generators…pe… wholesome beginnings…pe… ↩️ wholesome producers…pe… wholesome nourishment…pe… wholesome objects…pe… wholesome conditions…pe… wholesome origins…pe…
-Root, cause and source, generator and beginning; ↩️
-Producer, nourishment and object [variant: samuṭṭhānāhārārammaṇaṃ (Ka.)], condition and origin.
+Whatever phenomena are wholesome – are they all wholesome causes…pe… wholesome sources…pe… wholesome generators…pe… wholesome beginnings…pe… ↩️ wholesome producers…pe… wholesome nourishment…pe… wholesome objects…pe… wholesome conditions…pe… wholesome origins…pe… ↩️
+Root, cause and source, generator and beginning;
+Producer, nourishment and object, condition and origin.
 The section of outlines is complete. ^6-1-49
 
 ##### (b) Explanation ^6-1-11-1-0
@@ -997,13 +997,13 @@ The outline of the section on terms. ^6-2-25
 Form in the sense of what is dear and pleasant is material form, but not the aggregate of form. The aggregate of form is both material form and the aggregate of form. ↩️
 (b) Is the aggregate of form material form? Yes.
 (a) Is feeling the aggregate of feeling? Yes.
-(b) Is the aggregate of feeling feeling? Yes.
-(a) Is perception the aggregate of perception? ↩️
+(b) Is the aggregate of feeling feeling? Yes. ↩️
+(a) Is perception the aggregate of perception?
 Perception in the sense of a view is perception, but not the aggregate of perception. The aggregate of perception is both perception and the aggregate of perception. ↩️
 (b) Is the aggregate of perception perception? Yes.
 (a) Are formations the aggregate of formations?
-Apart from the aggregate of formations, the remaining formations [variant: ↩️ avasesā saṅkhārā saṅkhārā (Syā.)] are formations, but not the aggregate of formations. The aggregate of formations is both formations and the aggregate of formations. ↩️
-(b) Is the aggregate of formations formations? Yes.
+Apart from the aggregate of formations, the remaining formations are formations, ↩️ but not the aggregate of formations. The aggregate of formations is both formations and the aggregate of formations.
+(b) Is the aggregate of formations formations? ↩️ Yes.
 (a) Is consciousness the aggregate of consciousness? Yes.
 (b) Is the aggregate of consciousness consciousness? Yes. ^6-2-26
 
@@ -1035,11 +1035,11 @@ Apart from the aggregate of formations, the remaining formations are not the agg
 Form in the sense of what is dear and pleasant is material form, but not the aggregate of form. The aggregate of form is both material form and the aggregate of form. ↩️
 (b) Are the aggregates the aggregate of feeling?
 The aggregate of feeling is both an aggregate and the aggregate of feeling.
-The remaining aggregates [variant: avasesā khandhā khandhā (Syā.) ↩️ and likewise below] are not the aggregate of feeling.
+The remaining aggregates[^d1] are not the aggregate of feeling. ↩️
 (a) Is material form the aggregate of form?
-Form in the sense of what is dear and pleasant is material form, but not the aggregate of form. ↩️ The aggregate of form is both material form and the aggregate of form.
+Form in the sense of what is dear and pleasant is material form, but not the aggregate of form. The aggregate of form is both material form and the aggregate of form. ↩️
 (b) Are the aggregates the aggregate of perception?
-The aggregate of perception is both an aggregate and the aggregate of perception. ↩️ The remaining aggregates are not the aggregate of perception.
+The aggregate of perception is both an aggregate and the aggregate of perception. The remaining aggregates are not the aggregate of perception. ↩️
 (a) Is material form the aggregate of form?
 Form in the sense of what is dear and pleasant is material form, but not the aggregate of form. The aggregate of form is both material form and the aggregate of form. ↩️
 (b) Are the aggregates the aggregate of formations?
@@ -1675,7 +1675,7 @@ For those in their final existence being reborn in five-aggregate existence, the
 (a) For whomever the aggregate of feeling does not arise, will the aggregate of perception not arise for them? ↩️
 For all those passing away and those being reborn as non-percipient beings, the aggregate of feeling does not arise, but the aggregate of perception will arise. ↩️ For those attaining final nibbāna, the aggregate of feeling does not arise, and the aggregate of perception will not arise either. ↩️
 (b) And for whomever the aggregate of perception will not arise, does the aggregate of feeling not arise for them? ↩️
-For those in their final existence being reborn [variant: pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ (Sī, Syā.)], the aggregate of perception will not arise, but the aggregate of feeling does arise. ↩️ For those attaining final nibbāna, the aggregate of perception will not arise, and the aggregate of feeling does not arise either. ^6-2-87
+For those in their final existence being reborn[^d2], the aggregate of perception will not arise, but the aggregate of feeling does arise. ↩️ For those attaining final nibbāna, the aggregate of perception will not arise, and the aggregate of feeling does not arise either. ^6-2-87
 
 ##### (e) Negative: Place ^6-2-16-5-0
 
@@ -2912,33 +2912,33 @@ Apart from the mind-object base, any other phenomenon is a phenomenon, but not t
 
 (a) Is what is not the eye not the eye base? Yes.
 (b) Is what is not the eye base not the eye?
-The divine eye and the eye of wisdom are not the eye base, but they are eyes. ↩️ Apart from the eye and the eye base, the rest [variant: avasesā (Syā., Pī.)] are neither the eye nor the eye base.
-(a) Is what is not the ear not the ear base? Yes. ↩️
+The divine eye and the eye of wisdom are not the eye base, but they are eyes. ↩️ Apart from the eye and the eye base, the rest are neither the eye nor the eye base.
+(a) Is what is not the ear not the ear base? ↩️ Yes.
 (b) Is what is not the ear base not the ear?
 The divine ear and the stream of craving are not the ear base, but they are "ear" (sota). ↩️ Apart from the ear and the ear base, the rest are neither the ear nor the ear base.
-(a) Is what is not the nose not the nose base? Yes.
-(b) Is what is not the nose base not the nose? ↩️ Yes.
+(a) Is what is not the nose not the nose base? Yes. ↩️
+(b) Is what is not the nose base not the nose? Yes.
 (a) Is what is not the tongue not the tongue base? Yes.
-(b) Is what is not the tongue base not the tongue? Yes.
-(a) Is what is not the body not the body base? Yes. ↩️
+(b) Is what is not the tongue base not the tongue? Yes. ↩️
+(a) Is what is not the body not the body base? Yes.
 (b) Is what is not the body base not the body?
-Apart from the body base, any other body is not the body base, but it is a body. Apart from the body and the body base, the rest [variant: avaseso (Syā.)] are neither the body nor the body base. ↩️
-(a) Is what is not material form not the visible-form base? Yes.
-(b) Is what is not the visible-form base not material form? ↩️
+Apart from the body base, any other body is not the body base, but it is a body. ↩️ Apart from the body and the body base, the rest are neither the body nor the body base.
+(a) Is what is not material form not the visible-form base? ↩️ Yes.
+(b) Is what is not the visible-form base not material form?
 Apart from the visible-form base, any other material form is not the visible-form base, but it is material form. ↩️ Apart from material form and the visible-form base, the rest are neither material form nor the visible-form base.
 (a) Is what is not sound not the sound base? ↩️ Yes.
 (b) Is what is not the sound base not sound? Yes.
 (a) Is what is not scent not the scent base? Yes. ↩️
 (b) Is what is not the scent base not scent?
-The scent of virtue, the scent of concentration and the scent of wisdom are not the scent base, but they are scents. ↩️ Apart from scent and the scent base, the rest [variant: avasesā (Syā.)] are neither scent nor the scent base.
+The scent of virtue, the scent of concentration and the scent of wisdom are not the scent base, but they are scents. ↩️ Apart from scent and the scent base, the rest are neither scent nor the scent base.
 (a) Is what is not taste not the taste base? ↩️ Yes.
 (b) Is what is not the taste base not taste?
 The taste of meaning, the taste of the Dhamma and the taste of liberation are not the taste base, but they are tastes. ↩️ Apart from taste and the taste base, the rest are neither taste nor the taste base.
 (a) Is what is not the tangible not the tangible base? Yes. ↩️
 (b) Is what is not the tangible base not the tangible? Yes.
 (a) Is what is not the mind not the mind base? Yes.
-(b) Is what is not the mind base not the mind? Yes.
-(a) Is what is not a phenomenon not the mind-object base? ↩️ Yes.
+(b) Is what is not the mind base not the mind? Yes. ↩️
+(a) Is what is not a phenomenon not the mind-object base? Yes.
 (b) Is what is not the mind-object base not a phenomenon?
 Apart from the mind-object base, any other phenomenon is not the mind-object base, but it is a phenomenon. ↩️ Apart from a phenomenon and the mind-object base, the rest are neither a phenomenon nor the mind-object base. ^6-3-11
 
@@ -3142,11 +3142,11 @@ Among non-percipient beings and in the formless sphere, the mind-object base ari
 
 (a) Wherever the nose base arises, does the visible-form base arise there? Yes. ↩️
 (b) And wherever the visible-form base arises, does the nose base arise there?
-In the fine-material sphere, the visible-form base arises there, but the nose base does not arise there. ↩️ In the sense sphere, the visible-form base arises there, and the nose base arises there too. ↩️
-(Wherever the nose base arises, the mind base and the mind-object base are treated alike; there is no difference. It should be understood, however, ↩️ that the sections further on are abbreviated [variant: uparivāre saṅkhepo (Syā.), uparivāre saṅkhepaṃ (Sī., Ka.)].)
-(a) Wherever the nose base arises, does the mind-object base arise there? ↩️ Yes.
+In the fine-material sphere, the visible-form base arises there, ↩️ but the nose base does not arise there. In the sense sphere, the visible-form base arises there, and the nose base arises there too. ↩️
+(Wherever the nose base arises, the mind base and the mind-object base are treated alike; there is no difference. ↩️ It should be understood, however, that the sections further on are abbreviated.)
+(a) Wherever the nose base arises, does the mind-object base arise there? Yes. ↩️
 (b) And wherever the mind-object base arises, does the nose base arise there?
-In the fine-material sphere and in the formless sphere, ↩️ the mind-object base arises there, but the nose base does not arise there. In the sense sphere, the mind-object base arises there, and the nose base arises there too. (Based on the nose base.) ^6-3-23
+In the fine-material sphere and in the formless sphere, the mind-object base arises there, ↩️ but the nose base does not arise there. In the sense sphere, the mind-object base arises there, and the nose base arises there too. (Based on the nose base.) ^6-3-23
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-24]]
 
@@ -3171,7 +3171,7 @@ Among non-percipient beings, the mind-object base arises there, but the mind bas
 (a) For whomever and wherever the eye base arises, does the ear base arise for them there? ↩️
 For those being reborn with eyes but without ears, the eye base arises there, but the ear base does not arise there. ↩️ For those being reborn with eyes and ears, the eye base arises there, and the ear base arises there too. ↩️
 (b) And for whomever and wherever the ear base arises, does the eye base arise for them there? ↩️
-For those being reborn with ears but without eyes, the ear base arises there, but the eye base does not arise there. For those being reborn with ears and eyes, the ear base arises there, and the eye base arises there too. ↩️ (Abbreviated: the same as the section on persons [variant: yassakampi sadisaṃ (Sī.), yassekasadisaṃ (Syā.)].) ^6-3-26
+For those being reborn with ears but without eyes, the ear base arises there, but the eye base does not arise there. For those being reborn with ears and eyes, the ear base arises there, and the eye base arises there too. ↩️ (Abbreviated: the same as the section on persons.) ^6-3-26
 
 ![[1-SOURCES/Text/pi-6.md#^6-3-27]]
 
@@ -4308,7 +4308,7 @@ For whomever and wherever the eye base does not cease, does the ear base not cea
 ![[1-SOURCES/Text/pi-6.md#^6-3-132]]
 
 For whomever the eye base has ceased, has the ear base ceased for them?
-Yes. (In the sections on arising, on ending, ↩️ and on arising and ending, the question on the past is the same, both positive and negative [variant: paccaniyampi (Sī., Syā., Ka.)].) ^6-3-132
+Yes. ↩️ (In the sections on arising, on ending, and on arising and ending, the question on the past is the same, both positive and negative.) ^6-3-132
 
 #### (3) Future ^6-3-21-0
 
@@ -5340,8 +5340,8 @@ For those in their final existence being reborn and non-percipient beings, the m
 
 (a) For whomever the eye base arises, has the ear base ceased for them? Yes. ↩️
 (b) And for whomever the ear base has ceased, does the eye base arise for them? ↩️
-For all those passing away and those being reborn without eyes, the ear base has ceased, but the eye base does not arise. For those being reborn with eyes, the ear base has ceased, and the eye base arises too. ↩️
-(Just as the present-and-past question was analysed in the section on arising, ↩️ so too the present-and-past question should be analysed in arising and ending, both positive and negative [variant: vibhajitabbaṃ (Sī syā., Ka.)].) ^6-3-229
+For all those passing away and those being reborn without eyes, the ear base has ceased, but the eye base does not arise. ↩️ For those being reborn with eyes, the ear base has ceased, and the eye base arises too.
+(Just as the present-and-past question was analysed in the section on arising, ↩️ so too the present-and-past question should be analysed in arising and ending, both positive and negative.) ^6-3-229
 
 #### (5) Present and Future ^6-3-30-0
 
@@ -5540,9 +5540,9 @@ For all those passing away and those being reborn without mind, the mind base do
 ![[1-SOURCES/Text/pi-6.md#^6-3-248]]
 
 (a) For whomever the eye base has arisen, will the ear base cease for them?
-For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, ↩️ the eye base has arisen, but the ear base will not cease. For the others, the eye base has arisen, and the ear base will cease too. ↩️
+For those attaining final nibbāna in five-aggregate existence, ↩️ those in their final existence in the formless sphere and those passing away who will be reborn in the formless sphere and attain final nibbāna, the eye base has arisen, ↩️ but the ear base will not cease. For the others, the eye base has arisen, and the ear base will cease too. ↩️
 (b) And for whomever the ear base will cease, has the eye base arisen for them? Yes. ↩️
-(Just as the past-and-future [variant: atītenānāgatā (Syā.)] question was analysed in the section on ending – for persons, for places, and for person and place, both positive and negative – ↩️ so too the past-and-future question should be analysed in arising and ending.)
+(Just as the past-and-future question was analysed in the section on ending – for persons, for places, and for person and place, both positive and negative – ↩️ so too the past-and-future question should be analysed in arising and ending.)
 The section on arising and ending.
 The section on occurrence is complete. ^6-3-248
 
@@ -5664,8 +5664,8 @@ There are eighteen elements – the eye element, the ear element, the nose eleme
 ![[1-SOURCES/Text/pi-6.md#^6-4-4]]
 
 (a) Is the eye the eye element?
-(b) Are the elements [variant: dhātu (Sī., Ka.) aññehi yamakehi saṃsanditabbaṃ] the ear element?…pe… ↩️
-(a) Is the eye the eye element?
+(b) Are the elements the ear element?…pe…
+(a) Is the eye the eye element? ↩️
 (b) Are the elements the mind-object element?
 (Just as the cycle was linked up in the Pairs on Bases, so the cycle should be linked up here.) ^6-4-4
 
@@ -5768,16 +5768,16 @@ The outline of the section on terms. ^6-4-9
 ![[1-SOURCES/Text/pi-6.md#^6-4-10]]
 
 (a) Is the eye the eye element?
-The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element.
-(b) Is the eye element the eye? ↩️ Yes.
+The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element. ↩️
+(b) Is the eye element the eye? Yes.
 (a) Is the ear the ear element?
-The divine ear and the stream of craving are "ear" (sota), but not the ear element. The ear element is both the ear and the ear element. ↩️
+The divine ear and the stream of craving are "ear" (sota), but not the ear element. ↩️ The ear element is both the ear and the ear element.
 (b) Is the ear element the ear? Yes.
 (a) Is the nose the nose element? Yes.
-(b) Is the nose element the nose? Yes. (The tongue too is like the nose element.)
-(a) Is the body the body element? ↩️
-Apart from the body element, any other body [variant: avaseso kāyo kāyo (Syā.)] is a body, but not the body element. The body element is both the body and the body element.
-(b) Is the body element the body? Yes. ↩️
+(b) Is the nose element the nose? Yes. ↩️ (The tongue too is like the nose element.)
+(a) Is the body the body element?
+Apart from the body element, any other body is a body, but not the body element. The body element is both the body and the body element. ↩️
+(b) Is the body element the body? Yes.
 (a) Is material form the visible-form element?
 Apart from the visible-form element, any other material form is material form, but not the visible-form element. ↩️ The visible-form element is both material form and the visible-form element.
 (b) Is the visible-form element material form? Yes. (Sound is like the nose.)
@@ -5785,12 +5785,12 @@ Apart from the visible-form element, any other material form is material form, b
 The scent of virtue, the scent of concentration and the scent of wisdom are scents, but not the scent element. The scent element is both scent and the scent element.
 (b) Is the scent element scent? ↩️ Yes.
 (a) Is taste the taste element?
-The taste of meaning, the taste of the Dhamma and the taste of liberation are tastes, but not the taste element. ↩️ The taste element is both taste and the taste element.
+The taste of meaning, the taste of the Dhamma and the taste of liberation are tastes, but not the taste element. The taste element is both taste and the taste element. ↩️
 (b) Is the taste element taste? Yes. (The tangible is like the nose.)
 (a) Is eye-consciousness the eye-consciousness element? Yes. ↩️
 (b) Is the eye-consciousness element eye-consciousness? Yes.
-Ear-consciousness…pe… nose-consciousness… tongue-consciousness… body-consciousness…
-(a) Is the mind the mind-element? ↩️
+Ear-consciousness…pe… nose-consciousness… tongue-consciousness… body-consciousness… ↩️
+(a) Is the mind the mind-element?
 Apart from the mind-element, any other mind is a mind, but not the mind-element. The mind-element is both the mind and the mind-element.
 (b) Is the mind-element the mind? Yes. ↩️
 (a) Is mind-consciousness the mind-consciousness element? Yes.
@@ -5806,15 +5806,15 @@ Apart from the mind-object element, any other phenomenon is a phenomenon, but no
 (a) Is what is not the eye not the eye element? Yes.
 (b) Is what is not the eye element not the eye?
 The divine eye and the eye of wisdom are not the eye element, but they are eyes. ↩️ Apart from the eye and the eye element, the rest are neither the eye nor the eye element.
-(a) Is what is not the ear not the ear element? Yes.
-(b) Is what is not the ear element not the ear? ↩️
-The divine ear and the stream of craving are not the ear element, but they are "ear" (sota). Apart from the ear and the ear element, the rest are neither the ear nor the ear element.
-(a) Is what is not the nose not the nose element? Yes. ↩️
+(a) Is what is not the ear not the ear element? Yes. ↩️
+(b) Is what is not the ear element not the ear?
+The divine ear and the stream of craving are not the ear element, but they are "ear" (sota). Apart from the ear and the ear element, ↩️ the rest are neither the ear nor the ear element.
+(a) Is what is not the nose not the nose element? Yes.
 (b) Is what is not the nose element not the nose? Yes.
-Not the tongue… (Abbreviated [variant: yaṃ saṃkhittaṃ (Syā.)]; the answer is "Yes" in both directions.)
-(a) Is what is not the body not the body element? Yes. ↩️
+Not the tongue… (Abbreviated; the answer is "Yes" in both directions.) ↩️
+(a) Is what is not the body not the body element? Yes.
 (b) Is what is not the body element not the body?
-Apart from the body element, any other body is not the body element, but it is a body. ↩️ Apart from the body and the body element, the rest [variant: avaseso kāyo (Syā.)] are neither the body nor the body element.
+Apart from the body element, any other body is not the body element, but it is a body. ↩️ Apart from the body and the body element, the rest[^d3] are neither the body nor the body element.
 (a) Is what is not material form not the visible-form element? Yes.
 (b) Is what is not the visible-form element not material form? ↩️
 Apart from the visible-form element, any other material form is not the visible-form element, but it is material form. Apart from material form and the visible-form element, the rest are neither material form nor the visible-form element.
@@ -5826,8 +5826,8 @@ The scent of virtue, the scent of concentration and the scent of wisdom are not 
 The taste of meaning, the taste of the Dhamma and the taste of liberation are not the taste element, but they are tastes. ↩️ Apart from taste and the taste element, the rest are neither taste nor the taste element.
 Not the tangible…pe… is what is not eye-consciousness not the eye-consciousness element? Yes. ↩️
 Is what is not the eye-consciousness element not eye-consciousness? Yes.
-Not ear-consciousness…pe… not nose-consciousness… not tongue-consciousness… not body-consciousness…
-(a) Is what is not the mind not the mind-element? ↩️ Yes.
+Not ear-consciousness…pe… not nose-consciousness… not tongue-consciousness… not body-consciousness… ↩️
+(a) Is what is not the mind not the mind-element? Yes.
 (b) Is what is not the mind-element not the mind?
 Apart from the mind-element, any other mind is not the mind-element, but it is a mind. ↩️ Apart from the mind and the mind-element, the rest are neither the mind nor the mind-element.
 (a) Is what is not mind-consciousness not the mind-consciousness element? Yes. ↩️
@@ -5843,9 +5843,9 @@ Apart from the mind-object element, any other phenomenon is not the mind-object 
 ![[1-SOURCES/Text/pi-6.md#^6-4-12]]
 
 (a) Is the eye the eye element?
-The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element.
-(b) Are the elements the ear element? ↩️
-The ear element is both an element and the ear element. The remaining elements [variant: avasesā dhātū dhātū (Syā.)] are not the ear element.
+The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element. ↩️
+(b) Are the elements the ear element?
+The ear element is both an element and the ear element. The remaining elements[^d4] are not the ear element.
 (a) Is the eye the eye element? ↩️
 The divine eye and the eye of wisdom are eyes, but not the eye element. The eye element is both the eye and the eye element. ↩️ Are the elements the nose element?…pe… are the elements the mind-object element?
 The mind-object element is both an element and the mind-object element. The remaining elements are not the mind-object element. ↩️
@@ -6148,9 +6148,9 @@ The outline of the section on terms. ^6-5-9
 
 (a) Is suffering the truth of suffering? Yes.
 (b) Is the truth of suffering suffering?
-Apart from bodily suffering and mental suffering, the remaining truth of suffering [variant: avasesaṃ dukkhasaccaṃ dukkhasaccaṃ (Syā.) ↩️ and likewise below] is the truth of suffering, but not suffering. Bodily suffering and mental suffering are both suffering and the truth of suffering. ↩️
-(a) Is origin the truth of the origin?
-Apart from the truth of the origin, any other origin is an origin, but not the truth of the origin. ↩️ The truth of the origin is both origin and the truth of the origin.
+Apart from bodily suffering and mental suffering, the remaining truth of suffering is the truth of suffering, ↩️ but not suffering. Bodily suffering and mental suffering are both suffering and the truth of suffering.
+(a) Is origin the truth of the origin? ↩️
+Apart from the truth of the origin, any other origin is an origin, but not the truth of the origin. The truth of the origin is both origin and the truth of the origin. ↩️
 (b) Is the truth of the origin origin? Yes.
 (a) Is ending the truth of the ending?
 Apart from the truth of the ending, any other ending is an ending, but not the truth of the ending. ↩️ The truth of the ending is both ending and the truth of the ending.
@@ -6164,11 +6164,11 @@ Apart from the truth of the path, any other path is a path, but not the truth of
 ![[1-SOURCES/Text/pi-6.md#^6-5-11]]
 
 (a) Is what is not suffering not the truth of suffering?
-Apart from bodily suffering and mental suffering, the rest is not suffering [variant: avasesaṃ dukkhasaccaṃ na dukkhaṃ (Sī., Syā., Ka.) ↩️ evaṃ avasesesu tīsu saccesu], but it is the truth of suffering. Apart from suffering and the truth of suffering, the rest are neither suffering nor the truth of suffering. ↩️
-(b) Is what is not the truth of suffering not suffering? Yes.
+Apart from bodily suffering and mental suffering, the rest is not suffering[^d5], but it is the truth of suffering. ↩️ Apart from suffering and the truth of suffering, the rest are neither suffering nor the truth of suffering.
+(b) Is what is not the truth of suffering not suffering? Yes. ↩️
 (a) Is what is not origin not the truth of the origin? Yes.
-(b) Is what is not the truth of the origin not origin? ↩️
-Apart from the truth of the origin, any other origin is not the truth of the origin, but it is an origin. Apart from origin and the truth of the origin, the rest are neither origin nor the truth of the origin.
+(b) Is what is not the truth of the origin not origin?
+Apart from the truth of the origin, any other origin is not the truth of the origin, ↩️ but it is an origin. Apart from origin and the truth of the origin, the rest are neither origin nor the truth of the origin.
 (a) Is what is not ending not the truth of the ending? ↩️ Yes.
 (b) Is what is not the truth of the ending not ending?
 Apart from the truth of the ending, any other ending is not the truth of the ending, but it is an ending. ↩️ Apart from ending and the truth of the ending, the rest are neither ending nor the truth of the ending.
@@ -6184,7 +6184,7 @@ Apart from the truth of the path, any other path is not the truth of the path, b
 
 (a) Is suffering the truth of suffering? Yes.
 (b) Are the truths the truth of the origin?
-The truth of the origin is both a truth and the truth of the origin. ↩️ The remaining truths [variant: avasesā saccā saccā (Syā.)] are not the truth of the origin.
+The truth of the origin is both a truth and the truth of the origin. ↩️ The remaining truths[^d6] are not the truth of the origin.
 Is suffering the truth of suffering? Yes.
 Are the truths the truth of the ending?…pe… ↩️ are the truths the truth of the path?
 The truth of the path is both a truth and the truth of the path. The remaining truths are not the truth of the path. ^6-5-12
@@ -6378,9 +6378,9 @@ For all those being reborn, during life, at the moment of arising of consciousne
 ![[1-SOURCES/Text/pi-6.md#^6-5-33]]
 
 (a) For whomever the truth of the origin does not arise, does the truth of the path not arise for them?
-At the moment of arising of the path, the truth of the origin does not arise, but the truth of the path does arise. ↩️ For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with craving or with the path, ↩️ for those in the attainment of cessation, for non-percipient beings, the truth of the origin does not arise, and the truth of the path does not arise either. ↩️
+At the moment of arising of the path, the truth of the origin does not arise, ↩️ but the truth of the path does arise. For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with craving or with the path, ↩️ for those in the attainment of cessation, for non-percipient beings, the truth of the origin does not arise, and the truth of the path does not arise either. ↩️
 (b) And for whomever the truth of the path does not arise, does the truth of the origin not arise for them?
-At the moment of arising of craving, the truth of the path does not arise, but the truth of the origin does arise. ↩️ For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with the path or with craving [variant: taṇhāvippayuttamaggavippayuttacittassa (Sī.) ↩️ evaṃ puggalokāsepi nirodhavārepi], for those in the attainment of cessation, for non-percipient beings, the truth of the path does not arise, and the truth of the origin does not arise either. ^6-5-33
+At the moment of arising of craving, the truth of the path does not arise, ↩️ but the truth of the origin does arise. For everyone, at the moment of dissolution of consciousness, at the moment of arising of consciousness not associated with the path or with craving, ↩️ for those in the attainment of cessation, for non-percipient beings, the truth of the path does not arise, and the truth of the origin does not arise either. ^6-5-33
 
 ##### (e) Negative: Place ^6-5-12-5-0
 
@@ -6612,13 +6612,13 @@ Wherever the truth of suffering arises…pe… (The sections on place are all th
 ![[1-SOURCES/Text/pi-6.md#^6-5-61]]
 
 (a) For whomever and wherever the truth of suffering arises, has the truth of the origin arisen for them there? ↩️
-For those in the Pure Abodes, at the moment of arising of the rebirth consciousness [variant: uppatticittassa (Syā.)], for those being reborn as non-percipient beings, ↩️ the truth of suffering arises there, but the truth of the origin has not arisen there. ↩️ For the others being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of suffering arises there, and the truth of the origin has arisen there too. ↩️
+For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, for those being reborn as non-percipient beings, the truth of suffering arises there, ↩️ but the truth of the origin has not arisen there. For the others being reborn in four- or five-aggregate existence, ↩️ during life, at the moment of arising of consciousness, the truth of suffering arises there, and the truth of the origin has arisen there too. ↩️
 (b) And for whomever and wherever the truth of the origin has arisen, does the truth of suffering arise for them there? ↩️
-For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, in the formless sphere, ↩️ at the moment of arising of the path and its fruit, the truth of the origin has arisen there, but the truth of suffering does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin has arisen there, and the truth of suffering arises there too. ↩️
+For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the path and its fruit, ↩️ the truth of the origin has arisen there, but the truth of suffering does not arise there. ↩️ For those being reborn in four- or five-aggregate existence, during life, at the moment of arising of consciousness, the truth of the origin has arisen there, ↩️ and the truth of suffering arises there too.
 (a) For whomever and wherever the truth of suffering arises, has the truth of the path arisen for them there? ↩️
 For those in the Pure Abodes, at the moment of arising of the rebirth consciousness, for those who have not realized the truths being reborn, during life, at the moment of arising of consciousness, ↩️ for those being reborn as non-percipient beings, the truth of suffering arises there, but the truth of the path has not arisen there. ↩️ For those who have realized the truths being reborn, during life, at the moment of arising of consciousness, the truth of suffering arises there, and the truth of the path has arisen there too. ↩️
 (b) And for whomever and wherever the truth of the path has arisen, does the truth of suffering arise for them there? ↩️
-For those who have realized the truths passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, ↩️ at the moment of arising of the path and its fruit, the truth of the path has arisen there, but the truth of suffering does not arise there. ↩️ For those who have realized the truths being reborn, during life, at the moment of arising of consciousness, the truth of the path has arisen there, and the truth of suffering arises there too. ^6-5-61
+For those who have realized the truths passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the path and its fruit, ↩️ the truth of the path has arisen there, but the truth of suffering does not arise there. ↩️ For those who have realized the truths being reborn, during life, at the moment of arising of consciousness, the truth of the path has arisen there, and the truth of suffering arises there too. ^6-5-61
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-62]]
 
@@ -6689,10 +6689,10 @@ For those who will attain the highest path immediately after a given consciousne
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-69]]
 
-(a) For whomever the truth of the origin arises, will the truth of the path arise for them? ↩️
-For ordinary persons who will not attain the path, at the moment of arising of craving, the truth of the origin arises, but the truth of the path will not arise. ↩️ For those who will attain the path, at the moment of arising of craving, the truth of the origin arises, and the truth of the path will arise too.
+(a) For whomever the truth of the origin arises, will the truth of the path arise for them?
+For ordinary persons who will not attain the path, ↩️ at the moment of arising of craving, the truth of the origin arises, but the truth of the path will not arise. ↩️ For those who will attain the path, at the moment of arising of craving, the truth of the origin arises, and the truth of the path will arise too. ↩️
 (b) And for whomever the truth of the path will arise, does the truth of the origin arise for them? ↩️
-For those who will attain the highest path immediately after a given consciousness, for others who will attain the path [variant: paṭilabhissanti tassa cittassa uppādakkhaṇe ye (Sī., Syā.) ↩️ puggalokāsavārepi], at the moment of dissolution of craving, ↩️ while consciousness not associated with craving is occurring, for those in the attainment of cessation, for non-percipient beings, the truth of the path will arise, but the truth of the origin does not arise. ↩️ For those who will attain the path, at the moment of arising of craving, the truth of the path will arise, and the truth of the origin arises too. ^6-5-69
+For those who will attain the highest path immediately after a given consciousness[^d7], for others who will attain the path, at the moment of dissolution of craving, ↩️ while consciousness not associated with craving is occurring, for those in the attainment of cessation, for non-percipient beings, the truth of the path will arise, but the truth of the origin does not arise. ↩️ For those who will attain the path, at the moment of arising of craving, the truth of the path will arise, and the truth of the origin arises too. ^6-5-69
 
 ##### (b) Positive: Place ^6-5-16-2-0
 
@@ -6913,7 +6913,7 @@ Wherever the truth of suffering does not cease…pe… ^6-5-94
 ![[1-SOURCES/Text/pi-6.md#^6-5-95]]
 
 For whomever and wherever the truth of suffering does not cease…pe…
-(The section on persons [variant: yassakampi yatthakampi (Sī., Syā.)] and the section on person and place are the same, ↩️ but in the section on person and place, "those in the attainment of cessation" is not to be included.) ^6-5-95
+(The section on persons[^d8] and the section on person and place are the same, ↩️ but in the section on person and place, "those in the attainment of cessation" is not to be included.) ^6-5-95
 
 #### (2) Past ^6-5-20-0
 
@@ -6931,10 +6931,10 @@ For whomever the truth of suffering has ceased, has the truth of the origin ceas
 ![[1-SOURCES/Text/pi-6.md#^6-5-97]]
 
 (a) For whomever the truth of suffering will cease, will the truth of the origin cease for them? ↩️
-For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness [variant: paṭilabhissanti tassa cittassa uppādakkhaṇe (Sī., Syā.) ↩️ uppādavāre pana pāṭhantaraṃ natthi], the truth of suffering will cease, but the truth of the origin will not cease. ↩️ For the others, the truth of suffering will cease, and the truth of the origin will cease too.
+For those possessing the highest path, arahants and those who will attain the highest path immediately after a given consciousness[^d9], the truth of suffering will cease, ↩️ but the truth of the origin will not cease. For the others, the truth of suffering will cease, and the truth of the origin will cease too. ↩️
 (b) And for whomever…pe…? Yes.
 (a) For whomever the truth of suffering will cease, will the truth of the path cease for them? ↩️
-At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, ↩️ the truth of suffering will cease, but the truth of the path will not cease. At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, ↩️ for others who will attain the path, the truth of suffering will cease, and the truth of the path will cease too.
+At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, the truth of suffering will cease, ↩️ but the truth of the path will not cease. At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, for others who will attain the path, ↩️ the truth of suffering will cease, and the truth of the path will cease too.
 (b) And for whomever…pe…? Yes. ^6-5-97
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-98]]
@@ -7155,9 +7155,9 @@ At the moment of dissolution of the highest path, for arahants, at the moment of
 ![[1-SOURCES/Text/pi-6.md#^6-5-122]]
 
 (a) For whomever the truth of the origin does not cease, will the truth of the path not cease for them? ↩️
-At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, for others who will attain the path, at the moment of arising of craving, ↩️ while consciousness not associated with craving is occurring, for those in the attainment of cessation, for non-percipient beings, the truth of the origin does not cease, but the truth of the path will cease. ↩️ At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, at the moment of arising of craving, ↩️ while consciousness not associated with craving is occurring, the truth of the origin does not cease, and the truth of the path will not cease either. ↩️
+At the moment of arising of the highest path, for those who will attain the highest path immediately after a given consciousness, for others who will attain the path, at the moment of arising of craving, ↩️ while consciousness not associated with craving is occurring, for those in the attainment of cessation, for non-percipient beings, the truth of the origin does not cease, ↩️ but the truth of the path will cease. At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, ↩️ at the moment of arising of craving, while consciousness not associated with craving is occurring, the truth of the origin does not cease, and the truth of the path will not cease either. ↩️
 (b) And for whomever the truth of the path will not cease, does the truth of the origin not cease for them? ↩️
-For ordinary persons who will not attain the path, at the moment of dissolution of craving, the truth of the path will not cease, but the truth of the origin does cease. ↩️ At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, at the moment of arising of craving, while consciousness not associated with craving is occurring [variant: ↩️ vattamāne, nirodhasamāpannānaṃ asaññasattānaṃ (Sī., Syā.)], the truth of the path will not cease, and the truth of the origin does not cease either. ^6-5-122
+For ordinary persons who will not attain the path, at the moment of dissolution of craving, the truth of the path will not cease, ↩️ but the truth of the origin does cease. At the moment of dissolution of the highest path, for arahants, for ordinary persons who will not attain the path, ↩️ at the moment of arising of craving, while consciousness not associated with craving is occurring[^d10], the truth of the path will not cease, and the truth of the origin does not cease either. ^6-5-122
 
 ##### (e) Negative: Place ^6-5-23-5-0
 
@@ -7415,7 +7415,7 @@ For whomever and wherever the truth of suffering will not arise…pe…
 
 For whomever the truth of suffering arises, has the truth of the origin ceased for them? Yes.
 And for whomever…pe…
-(The present-and-past question [variant: ↩️ paccuppannenātītā (Syā.)] is the same in the section on arising and in the section on arising and ending – for persons, for places, and for person and place, both positive and negative. It should be analysed without confusion.) ^6-5-153
+(The present-and-past question is the same in the section on arising and in the section on arising and ending – ↩️ for persons, for places, and for person and place, both positive and negative. It should be analysed without confusion.) ^6-5-153
 
 #### (5) Present and Future ^6-5-30-0
 
@@ -7496,13 +7496,13 @@ Wherever the truth of suffering does not arise…pe… ^6-5-161
 ![[1-SOURCES/Text/pi-6.md#^6-5-162]]
 
 (a) For whomever and wherever the truth of suffering does not arise, will the truth of the origin not cease for them there? ↩️
-For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, in the formless sphere, ↩️ at the moment of arising of the path and its fruit, the truth of suffering does not arise there, but the truth of the origin will cease there. ↩️ At the moment of dissolution of the highest path, for arahants, at the moment of dissolution of consciousness, for those who will attain the highest path immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, in the formless sphere, at the moment of arising of the highest path and its fruit, ↩️ for those passing away from among non-percipient beings, the truth of suffering does not arise there, and the truth of the origin will not cease there either. ↩️
+For those passing away from four- or five-aggregate existence, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the path and its fruit, ↩️ the truth of suffering does not arise there, but the truth of the origin will cease there. ↩️ At the moment of dissolution of the highest path, for arahants, ↩️ at the moment of dissolution of consciousness, for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, in the formless sphere, at the moment of arising of the highest path and its fruit, ↩️ for those passing away from among non-percipient beings, the truth of suffering does not arise there, and the truth of the origin will not cease there either. ↩️
 (b) And for whomever and wherever the truth of the origin will not cease, does the truth of suffering not arise for them there? ↩️
-At the moment of arising of the highest path, for arahants, at the moment of arising of consciousness, for those who will attain the highest path immediately after a given consciousness, at the moment of arising of that consciousness, for those being reborn as non-percipient beings, the truth of the origin will not cease there, but the truth of suffering does arise there. ↩️ At the moment of dissolution of the highest path, ↩️ for arahants, at the moment of dissolution of consciousness, for those who will attain the highest path immediately after a given consciousness, ↩️ at the moment of dissolution of that consciousness, in the formless sphere, at the moment of arising of the highest path and its fruit, ↩️ for those passing away from among non-percipient beings, the truth of the origin will not cease there, and the truth of suffering does not arise there either. ↩️
+At the moment of arising of the highest path, for arahants, at the moment of arising of consciousness, for those who will attain the highest path immediately after a given consciousness, ↩️ at the moment of arising of that consciousness, for those being reborn as non-percipient beings, the truth of the origin will not cease there, ↩️ but the truth of suffering does arise there. At the moment of dissolution of the highest path, for arahants, at the moment of dissolution of consciousness, ↩️ for those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, in the formless sphere, at the moment of arising of the highest path and its fruit, ↩️ for those passing away from among non-percipient beings, the truth of the origin will not cease there, and the truth of suffering does not arise there either. ↩️
 (a) For whomever and wherever the truth of suffering does not arise, will the truth of the path not cease for them there? ↩️
-For those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for others who will attain the path, for those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the path and its fruit, the truth of suffering does not arise there, but the truth of the path will cease there. ↩️ At the moment of dissolution of the highest path, ↩️ for arahants, at the moment of dissolution of consciousness, for those in the states of misery, for ordinary persons who will not attain the path, for those passing away, ↩️ during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the highest fruit, for those passing away from among non-percipient beings [variant: ↩️ apāyā asaññasattā (Syā.)], the truth of suffering does not arise there, and the truth of the path will not cease there either. ↩️
+For those who will attain the highest path immediately after a given consciousness, at the moment of dissolution of that consciousness, for others who will attain the path, for those passing away, ↩️ during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the path and its fruit, the truth of suffering does not arise there, ↩️ but the truth of the path will cease there. At the moment of dissolution of the highest path, for arahants, at the moment of dissolution of consciousness, for those in the states of misery, ↩️ for ordinary persons who will not attain the path, for those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the highest fruit, ↩️ for those passing away from among non-percipient beings[^d11], the truth of suffering does not arise there, and the truth of the path will not cease there either. ↩️
 (b) And for whomever and wherever the truth of the path will not cease, does the truth of suffering not arise for them there? ↩️
-For arahants, at the moment of arising of consciousness, for those in the states of misery, for ordinary persons who will not attain the path, for those being reborn, during life, at the moment of arising of consciousness, for those being reborn as non-percipient beings [variant: ↩️ apāyaṃ asaññasattaṃ (Syā.)], the truth of the path will not cease there, ↩️ but the truth of suffering does arise there. ↩️ At the moment of dissolution of the highest path, for arahants, at the moment of dissolution of consciousness, for those in the states of misery, for ordinary persons who will not attain the path, for those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the highest fruit, ↩️ for those passing away from among non-percipient beings, the truth of the path will not cease there, and the truth of suffering does not arise there either. ^6-5-162
+For arahants, at the moment of arising of consciousness, for those in the states of misery, for ordinary persons who will not attain the path, for those being reborn, ↩️ during life, at the moment of arising of consciousness, for those being reborn as non-percipient beings[^d12], the truth of the path will not cease there, ↩️ but the truth of suffering does arise there. At the moment of dissolution of the highest path, for arahants, at the moment of dissolution of consciousness, for those in the states of misery, ↩️ for ordinary persons who will not attain the path, for those passing away, during life, at the moment of dissolution of consciousness, in the formless sphere, at the moment of arising of the highest fruit, ↩️ for those passing away from among non-percipient beings, the truth of the path will not cease there, and the truth of suffering does not arise there either. ^6-5-162
 
 ![[1-SOURCES/Text/pi-6.md#^6-5-163]]
 
@@ -7518,7 +7518,7 @@ For those in the states of misery, for ordinary persons who will not attain the 
 ![[1-SOURCES/Text/pi-6.md#^6-5-164]]
 
 For whomever the truth of suffering has arisen, will the truth of the origin cease for them?
-(Just as the past-and-future question [variant: atītenānāgatā (Syā.)] was analysed in the section on ending, ↩️ both positive and negative, so too it should be analysed without confusion in the section on arising and ending.)
+(Just as the past-and-future question was analysed in the section on ending, both positive and negative, ↩️ so too it should be analysed without confusion in the section on arising and ending.)
 The section on arising and ending.
 The section on occurrence is complete. ^6-5-164
 
@@ -7720,7 +7720,7 @@ Consciousness is not the mental formation, but it is consciousness. Apart from c
 
 (a) Is the body the bodily formation? No.
 (b) Are the formations the verbal formation?
-The verbal formation is both a formation and the verbal formation. ↩️ The remaining formations [variant: avasesā saṅkhārā saṅkhārā (Sī., Syā., Kaṃ.)] are not the verbal formation.
+The verbal formation is both a formation and the verbal formation. ↩️ The remaining formations[^d13] are not the verbal formation.
 (a) Is the body the bodily formation? No.
 (b) Are the formations the mental formation? ↩️
 The mental formation is both a formation and the mental formation. The remaining formations are not the mental formation. ^6-6-10
@@ -11737,14 +11737,14 @@ And for whomever the underlying tendency to ignorance is abandoned, is the under
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-270]]
 
-(a) For whomever the underlying tendencies to sensual desire and aversion are abandoned [variant: pahīno (Sī., Ka.) anusayavārena pana na sameti], is the underlying tendency to conceit abandoned for them? ↩️
-For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, but the underlying tendency to conceit is not abandoned. ↩️ For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to conceit is abandoned too.
-(b) And for whomever the underlying tendency to conceit is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? ↩️ Yes.
+(a) For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to conceit abandoned for them?
+For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, ↩️ but the underlying tendency to conceit is not abandoned. For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to conceit is abandoned too. ↩️
+(b) And for whomever the underlying tendency to conceit is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? Yes. ↩️
 For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to wrong view…pe… to doubt abandoned for them? ↩️ Yes.
 And for whomever the underlying tendency to doubt is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? ↩️
 For two kinds of person, the underlying tendency to doubt is abandoned, but the underlying tendencies to sensual desire and aversion are not abandoned. ↩️ For two kinds of person, the underlying tendency to doubt is abandoned, and the underlying tendencies to sensual desire and aversion are abandoned too. ↩️
-For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence…pe… to ignorance abandoned for them? ↩️
-For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, but the underlying tendency to ignorance is not abandoned. For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to ignorance is abandoned too. ↩️
+For whomever the underlying tendencies to sensual desire and aversion are abandoned, is the underlying tendency to desire for existence…pe… to ignorance abandoned for them?
+For a non-returner, the underlying tendencies to sensual desire and aversion are abandoned, ↩️ but the underlying tendency to ignorance is not abandoned. For an arahant, the underlying tendencies to sensual desire and aversion are abandoned, and the underlying tendency to ignorance is abandoned too. ↩️
 And for whomever the underlying tendency to ignorance is abandoned, are the underlying tendencies to sensual desire and aversion abandoned for them? Yes. (Based on two.) ^6-7-270
 
 ![[1-SOURCES/Text/pi-6.md#^6-7-271]]
@@ -15551,7 +15551,7 @@ In the Abhidhamma Piṭaka ^6-9-229
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-1]]
 
-There are twenty-two faculties – the eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the mind faculty, the feminine faculty, the masculine faculty, the life faculty, ↩️ the pleasure faculty, the pain faculty, the joy faculty, the faculty of displeasure, the equanimity faculty, the faith faculty, the energy faculty [variant: viriyindiyaṃ (Sī., Syā.)], the mindfulness faculty, ↩️ the concentration faculty, the wisdom faculty, the faculty "I shall know what is yet unknown", the faculty of knowledge, the faculty of final knowledge. ^6-10-1
+There are twenty-two faculties – the eye faculty, the ear faculty, the nose faculty, the tongue faculty, the body faculty, the mind faculty, the feminine faculty, the masculine faculty, ↩️ the life faculty, the pleasure faculty, the pain faculty, the joy faculty, the faculty of displeasure, the equanimity faculty, the faith faculty, the energy faculty, ↩️ the mindfulness faculty, the concentration faculty, the wisdom faculty, the faculty "I shall know what is yet unknown", the faculty of knowledge, the faculty of final knowledge. ^6-10-1
 
 #### The Section on Clarifying the Terms ^6-10-2-0
 
@@ -16407,41 +16407,41 @@ The divine ear and the stream of craving are "ear" (sota), but not the ear facul
 (a) Is the tongue the tongue faculty? Yes.
 (b) Is the tongue faculty the tongue? Yes.
 (a) Is the body the body faculty? ↩️
-Apart from the body faculty, any other body [variant: avasesā kāyo (Sī., Syā., Ka.)] is a body, but not the body faculty. The body faculty is both the body and the body faculty. ↩️
-(b) Is the body faculty the body? Yes.
+Apart from the body faculty, any other body is a body, but not the body faculty. The body faculty is both the body and the body faculty.
+(b) Is the body faculty the body? ↩️ Yes.
 (a) Is the mind the mind faculty? Yes.
-(b) Is the mind faculty the mind? Yes. ↩️
-(a) Is a woman the feminine faculty? No.
+(b) Is the mind faculty the mind? Yes.
+(a) Is a woman the feminine faculty? ↩️ No.
 (b) Is the feminine faculty a woman? No.
-(a) Is a man the masculine faculty? No. ↩️
-(b) Is the masculine faculty a man? No.
+(a) Is a man the masculine faculty? No.
+(b) Is the masculine faculty a man? No. ↩️
 (a) Is life the life faculty? Yes.
 (b) Is the life faculty life? Yes.
 (a) Is pleasure the pleasure faculty? Yes. ↩️
 (b) Is the pleasure faculty pleasure? Yes.
 (a) Is pain the pain faculty? Yes.
-(b) Is the pain faculty pain? Yes.
-(a) Is joy the joy faculty? Yes. ↩️
-(b) Is the joy faculty joy? Yes.
+(b) Is the pain faculty pain? ↩️ Yes.
+(a) Is joy the joy faculty? Yes.
+(b) Is the joy faculty joy? Yes. ↩️
 (a) Is displeasure the faculty of displeasure? Yes.
-(b) Is the faculty of displeasure displeasure? ↩️ Yes.
-(a) Is equanimity the equanimity faculty?
-Apart from the equanimity faculty, any other equanimity is equanimity, but not the equanimity faculty. ↩️ The equanimity faculty is both equanimity and the equanimity faculty.
-(b) Is the equanimity faculty equanimity? Yes. ↩️
+(b) Is the faculty of displeasure displeasure? Yes.
+(a) Is equanimity the equanimity faculty? ↩️
+Apart from the equanimity faculty, any other equanimity is equanimity, but not the equanimity faculty. The equanimity faculty is both equanimity and the equanimity faculty. ↩️
+(b) Is the equanimity faculty equanimity? Yes.
 (a) Is faith the faith faculty? Yes.
-(b) Is the faith faculty faith? Yes.
+(b) Is the faith faculty faith? Yes. ↩️
 (a) Is energy the energy faculty? Yes.
-(b) Is the energy faculty energy? Yes. ↩️
-(a) Is mindfulness the mindfulness faculty? Yes.
+(b) Is the energy faculty energy? Yes.
+(a) Is mindfulness the mindfulness faculty? Yes. ↩️
 (b) Is the mindfulness faculty mindfulness? Yes.
-(a) Is concentration the concentration faculty? ↩️ Yes.
-(b) Is the concentration faculty concentration? Yes.
+(a) Is concentration the concentration faculty? Yes.
+(b) Is the concentration faculty concentration? Yes. ↩️
 (a) Is wisdom the wisdom faculty? Yes.
-(b) Is the wisdom faculty wisdom? ↩️ Yes.
-(a) Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"? Yes.
-(b) Is the faculty "I shall know what is yet unknown" "I shall know what is yet unknown"? ↩️ Yes.
-(a) Is final knowledge the faculty of knowledge? Yes.
-(b) Is the faculty of knowledge final knowledge? ↩️ Yes.
+(b) Is the wisdom faculty wisdom? Yes.
+(a) Is "I shall know what is yet unknown" the faculty "I shall know what is yet unknown"? ↩️ Yes.
+(b) Is the faculty "I shall know what is yet unknown" "I shall know what is yet unknown"? Yes.
+(a) Is final knowledge the faculty of knowledge? Yes. ↩️
+(b) Is the faculty of knowledge final knowledge? Yes.
 (a) Is one who has final knowledge the faculty of final knowledge? Yes.
 (b) Is the faculty of final knowledge one who has final knowledge? Yes. ^6-10-94
 
@@ -21073,13 +21073,13 @@ One who possesses the path of non-returning does not realize the faculty of fina
 ![[1-SOURCES/Text/pi-6.md#^6-10-441]]
 
 (a) Whoever does not cultivate the faculty "I shall know what is yet unknown" – does that person not cultivate the faculty of knowledge? ↩️
-Those possessing the three paths [variant: tayo puggalā (Pī.)] do not cultivate the faculty "I shall know what is yet unknown", but do cultivate the faculty of knowledge. ↩️ Apart from those possessing the four paths [variant: aṭṭhamakañca tayo maggasamaṅgino ca (Pī.)], the remaining persons do not cultivate the faculty "I shall know what is yet unknown" and do not cultivate the faculty of knowledge either. ↩️
+Those possessing the three paths[^d14] do not cultivate the faculty "I shall know what is yet unknown", but do cultivate the faculty of knowledge. ↩️ Apart from those possessing the four paths[^d15], the remaining persons do not cultivate the faculty "I shall know what is yet unknown" and do not cultivate the faculty of knowledge either. ↩️
 (b) And whoever does not cultivate the faculty of knowledge – does that person not cultivate the faculty "I shall know what is yet unknown"? ↩️
 One at the eighth stage does not cultivate the faculty of knowledge, but does cultivate the faculty "I shall know what is yet unknown". ↩️ Apart from those possessing the four paths, the remaining persons do not cultivate the faculty of knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. ↩️
 (a) Whoever does not cultivate the faculty "I shall know what is yet unknown" – does that person not realize the faculty of final knowledge? ↩️
 One who realizes the highest fruit does not cultivate the faculty "I shall know what is yet unknown", but does realize the faculty of final knowledge. ↩️ Apart from one at the eighth stage and an arahant, the remaining persons do not cultivate the faculty "I shall know what is yet unknown" and do not realize the faculty of final knowledge either. ↩️
 (b) And whoever does not realize the faculty of final knowledge – does that person not cultivate the faculty "I shall know what is yet unknown"? ↩️
-One at the eighth stage does not realize the faculty of final knowledge, but does cultivate the faculty "I shall know what is yet unknown". ↩️ Apart from one at the eighth stage and an arahant, the remaining persons do not realize the faculty of final knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. (Based on the faculty "I shall know what is yet unknown".) ^6-10-441
+One at the eighth stage does not realize the faculty of final knowledge, but does cultivate the faculty "I shall know what is yet unknown". Apart from one at the eighth stage and an arahant, ↩️ the remaining persons do not realize the faculty of final knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. (Based on the faculty "I shall know what is yet unknown".) ^6-10-441
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-442]]
 
@@ -21339,20 +21339,20 @@ One who possesses the path of non-returning has not realized the faculty of fina
 ![[1-SOURCES/Text/pi-6.md#^6-10-465]]
 
 (a) Whoever does not cultivate the faculty "I shall know what is yet unknown" – has that person not cultivated the faculty of knowledge?
-An arahant does not cultivate the faculty "I shall know what is yet unknown", but has cultivated the faculty of knowledge. ↩️ Seven kinds of person do not cultivate the faculty "I shall know what is yet unknown" and have not cultivated the faculty of knowledge either. ↩️
-(b) And whoever has not cultivated the faculty of knowledge – does that person not cultivate the faculty "I shall know what is yet unknown"? ↩️
-One at the eighth stage has not cultivated the faculty of knowledge, but does cultivate the faculty "I shall know what is yet unknown". Seven kinds of person have not cultivated the faculty of knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. ↩️
-(a) Whoever does not cultivate the faculty "I shall know what is yet unknown" – has that person not realized the faculty of final knowledge? ↩️
-An arahant does not cultivate the faculty "I shall know what is yet unknown", but has realized the faculty of final knowledge. Eight kinds of person [variant: satta (Sī., Syā., Ka.)] do not cultivate the faculty "I shall know what is yet unknown" and have not realized the faculty of final knowledge either. ↩️
+An arahant does not cultivate the faculty "I shall know what is yet unknown", ↩️ but has cultivated the faculty of knowledge. Seven kinds of person do not cultivate the faculty "I shall know what is yet unknown" and have not cultivated the faculty of knowledge either. ↩️
+(b) And whoever has not cultivated the faculty of knowledge – does that person not cultivate the faculty "I shall know what is yet unknown"?
+One at the eighth stage has not cultivated the faculty of knowledge, ↩️ but does cultivate the faculty "I shall know what is yet unknown". Seven kinds of person have not cultivated the faculty of knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. ↩️
+(a) Whoever does not cultivate the faculty "I shall know what is yet unknown" – has that person not realized the faculty of final knowledge?
+An arahant does not cultivate the faculty "I shall know what is yet unknown", ↩️ but has realized the faculty of final knowledge. Eight kinds of person[^d16] do not cultivate the faculty "I shall know what is yet unknown" and have not realized the faculty of final knowledge either. ↩️
 (b) And whoever has not realized the faculty of final knowledge – does that person not cultivate the faculty "I shall know what is yet unknown"? ↩️
 One at the eighth stage has not realized the faculty of final knowledge, but does cultivate the faculty "I shall know what is yet unknown". ↩️ Eight kinds of person have not realized the faculty of final knowledge and do not cultivate the faculty "I shall know what is yet unknown" either. (Based on the faculty "I shall know what is yet unknown".) ^6-10-465
 
 ![[1-SOURCES/Text/pi-6.md#^6-10-466]]
 
 (a) Whoever does not cultivate the faculty of knowledge – has that person not realized the faculty of final knowledge?
-An arahant does not cultivate the faculty of knowledge, ↩️ but has realized the faculty of final knowledge. Six kinds of person [variant: pañca (Sī., Syā., Ka.)] do not cultivate the faculty of knowledge and have not realized the faculty of final knowledge either. ↩️
+An arahant does not cultivate the faculty of knowledge, ↩️ but has realized the faculty of final knowledge. Six kinds of person[^d17] do not cultivate the faculty of knowledge and have not realized the faculty of final knowledge either. ↩️
 (b) And whoever has not realized the faculty of final knowledge – does that person not cultivate the faculty of knowledge?
-Those possessing the three paths have not realized the faculty of final knowledge, but do cultivate the faculty of knowledge. ↩️ Six kinds of person [variant: pañca (Sī., Syā., Ka.)] have not realized the faculty of final knowledge and do not cultivate the faculty of knowledge either. (Based on the faculty of knowledge.) ^6-10-466
+Those possessing the three paths have not realized the faculty of final knowledge, ↩️ but do cultivate the faculty of knowledge. Six kinds of person[^d18] have not realized the faculty of final knowledge and do not cultivate the faculty of knowledge either. (Based on the faculty of knowledge.) ^6-10-466
 
 #### Present and Future ^6-10-23-0
 
@@ -21544,3 +21544,22 @@ An arahant will not realize the faculty of final knowledge, but has cultivated t
 The section on full understanding.
 The Pairs on Faculties are complete.
 The Book of Pairs is complete. ^6-10-482
+
+[^d1]: The remaining aggregates ༼Thai edition༽ The remaining aggregates are aggregates (likewise further on)
+[^d2]: For those in their final existence being reborn ༼Sri Lankan edition | Thai edition༽ For those in their final existence being reborn in five-aggregate existence
+[^d3]: the rest ༼Thai edition༽ any other body
+[^d4]: The remaining elements ༼Thai edition༽ The remaining elements are elements
+[^d5]: the rest is not suffering ༼Sri Lankan edition | Thai edition | Cambodian edition༽ the remaining truth of suffering is not suffering (likewise for the other three truths)
+[^d6]: The remaining truths ༼Thai edition༽ The remaining truths are truths
+[^d7]: immediately after a given consciousness ༼Sri Lankan edition | Thai edition༽ immediately after a given consciousness, at the moment of arising of that consciousness (likewise in the section on person and place)
+[^d8]: The section on persons ༼Sri Lankan edition | Thai edition༽ The sections on persons and on places
+[^d9]: immediately after a given consciousness ༼Sri Lankan edition | Thai edition༽ immediately after a given consciousness, at the moment of arising of that consciousness (but there is no variant in the section on arising)
+[^d10]: is occurring ༼Sri Lankan edition | Thai edition༽ is occurring, for those in the attainment of cessation, for non-percipient beings
+[^d11]: from among non-percipient beings ༼Thai edition༽ from the states of misery and from among non-percipient beings
+[^d12]: being reborn as non-percipient beings ༼Thai edition༽ being reborn in the states of misery and as non-percipient beings
+[^d13]: The remaining formations ༼Sri Lankan edition | Thai edition | Cambodian edition༽ The remaining formations are formations
+[^d14]: Those possessing the three paths ༼Pali Text Society edition༽ Three persons
+[^d15]: those possessing the four paths ༼Pali Text Society edition༽ one at the eighth stage and those possessing the three paths
+[^d16]: Eight kinds of person ༼Sri Lankan edition | Thai edition | Cambodian edition༽ Seven kinds of person
+[^d17]: Six kinds of person ༼Sri Lankan edition | Thai edition | Cambodian edition༽ Five kinds of person
+[^d18]: Six kinds of person ༼Sri Lankan edition | Thai edition | Cambodian edition༽ Five kinds of person

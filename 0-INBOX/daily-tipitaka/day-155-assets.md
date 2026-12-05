@@ -7,7 +7,7 @@ verses: "877–899"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakaniddeso (Khuddaka)
   - Dukaniddeso (Khuddaka)
@@ -206,154 +206,60 @@ Dukaniddese upanāho veraṃ appaṭinissajjanaraso, makkho parena sukatānaṃ 
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1847]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1848]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (60) The conceit of one who is worse, "I am worse" ^2-17-2-35-0
+Therein, what is the conceit "I am inferior" in one who is inferior? Here, someone who is inferior, because of birth, clan, good family …pe… or one ground or another, regards themselves as equal to others; depending on that, they nurse self-belittling conceit. Whatever self-belittling conceit of this kind there is, thinking little of oneself, the state of thinking little of oneself, despising oneself, looking down on oneself, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement – this is called "the conceit 'I am inferior' in one who is inferior". ^2-877
 
-![[1-SOURCES/Text/pi-2.md#^2-877]]
+Therein, what is conceit? Whatever is conceit, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "conceit". ^2-878
 
-Therein, what is the conceit of one who is worse, "I am worse"? Here someone is worse on account of birth, or clan, or good family… or on one ground or another, and he regards himself as equal to others; relying on that, he nurses self-belittling. Whatever self-belittling of this kind there is, belittling oneself, the state of belittling oneself, the despising, the looking down, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement — this is called "the conceit of one who is worse, 'I am worse'". ^2-877
+Therein, what is excessive conceit? Here, someone, because of birth, clan, good family …pe… or one ground or another, thinks too highly of themselves compared with others. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "excessive conceit". ^2-879
 
-##### (61) Conceit ^2-17-2-36-0
+Therein, what is conceit upon conceit? Here, someone, because of birth, clan, good family …pe… or one ground or another, first regards themselves as equal to others, and later regards themselves as better. Whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "conceit upon conceit". ^2-880
 
-![[1-SOURCES/Text/pi-2.md#^2-878]]
+Therein, what is self-belittling conceit? Here, someone nurses self-belittling conceit because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another. Whatever self-belittling conceit of this kind there is, thinking little of oneself, the state of thinking little of oneself, despising oneself, looking down on oneself, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement – this is called "self-belittling conceit". ^2-881
 
-Therein, what is conceit? The conceit, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "conceit". ^2-878
+Therein, what is overestimating conceit? Perceiving as reached what has not been reached, perceiving as done what has not been done, perceiving as attained what has not been attained, perceiving as realized what has not been realized; whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "overestimating conceit". ^2-882
 
-##### (62) Exaggerated conceit ^2-17-2-37-0
+Therein, what is the conceit "I am"? The conceit "I am material form", the desire "I am", the underlying tendency "I am"; feeling …pe… perception …pe… formations …pe… the conceit "I am consciousness", the desire "I am", the underlying tendency "I am"; whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "the conceit 'I am'". ^2-883
 
-![[1-SOURCES/Text/pi-2.md#^2-879]]
+Therein, what is wrong conceit? Here, someone nurses conceit because of a bad field of work, a bad field of craft, a bad branch of science, bad learning, bad ready understanding, bad rules, bad rituals, bad rules and rituals, a bad view, or one ground or another; whatever conceit of this kind there is, being conceited, the state of being conceited, loftiness, haughtiness, flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "wrong conceit". ^2-884
 
-Therein, what is exaggerated conceit? Here someone despises others on account of birth, or clan, or good family… or on one ground or another. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "exaggerated conceit". ^2-879
+Therein, what is the thought of relatives? Concerning relatives, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of relatives". ^2-885
 
-##### (63) Conceit beyond conceit ^2-17-2-38-0
+Therein, what is the thought of the home country? Concerning the home country, reasoning, thinking, wrong intention connected with the household life – this is called "the thought of the home country". ^2-886
 
-![[1-SOURCES/Text/pi-2.md#^2-880]]
+Therein, what is the thought of immortality? Reasoning, thinking, wrong intention connected with the household life, whether connected with the practice of austerities or connected with wrong view – this is called "the thought of immortality". ^2-887
 
-Therein, what is conceit beyond conceit? Here someone, on account of birth, or clan, or good family… or on one ground or another, at an earlier time regards himself as equal to others, and at a later time regards himself as better. Whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "conceit beyond conceit". ^2-880
+Therein, what is the thought connected with sympathy for others? Here, someone dwells mixed up with householders, rejoicing with them, sorrowing with them, happy when they are happy, pained when they are pained, and, when tasks and duties have arisen, personally makes an effort over them. Whatever in that is reasoning, thinking, wrong intention connected with the household life – this is called "the thought connected with sympathy for others". ^2-888
 
-##### (64) Self-belittling conceit ^2-17-2-39-0
+Therein, what is the thought connected with gain, honour, and renown? Concerning gain, honour, and renown, reasoning, thinking, wrong intention connected with the household life – this is called "the thought connected with gain, honour, and renown". ^2-889
 
-![[1-SOURCES/Text/pi-2.md#^2-881]]
+Therein, what is the thought connected with not being despised? Here, someone, because of birth, clan, good family, beauty of complexion, wealth, study, a field of work, a field of craft, a branch of science, learning, ready understanding, or one ground or another, has the thought, "May others not despise me". Whatever in that is reasoning, thinking, wrong intention connected with the household life – this is called "the thought connected with not being despised".
+Ones. ^2-890
 
-Therein, what is self-belittling conceit? Here someone nurses self-belittling on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another. Whatever self-belittling of this kind there is, belittling oneself, the state of belittling oneself, the despising, the looking down, the state of looking down on oneself, self-contempt, self-scorn, self-disparagement — this is called "self-belittling conceit". ^2-881
+(a) Therein, what is anger? Whatever is anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called "anger".
+(b) Therein, what is resentment? First there is anger, later there is resentment. Whatever resentment of this kind there is, bearing a grudge, being resentful, not letting go, keeping, fixing, joining, prolonging, strengthening of anger – this is called "resentment". ^2-891
 
-##### (65) Over-estimating conceit ^2-17-2-40-0
+(a) Therein, what is belittling? Whatever is belittling, acting belittlingly, the state of belittling, callousness, callous behaviour – this is called "belittling".
+(b) Therein, what is domineering? Whatever is domineering, acting domineeringly, a domineering manner, cause of dispute, rivalry, refusing to give up – this is called "domineering". ^2-892
 
-![[1-SOURCES/Text/pi-2.md#^2-882]]
+(a) Therein, what is envy? Whatever, regarding the gain, honour, respect, reverence, salutation, and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – this is called "envy".
+(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness of mind – this is called "stinginess". ^2-893
 
-Therein, what is over-estimating conceit? Perceiving what has not been reached as reached, perceiving what has not been done as done, perceiving what has not been attained as attained, perceiving what has not been realised as realised; whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "over-estimating conceit". ^2-882
+(a) Therein, what is deceit? Here, someone, having done wrong by body, having done wrong by speech, having done wrong by mind, forms a bad wish for the sake of hiding it. They wish, "Let no one know about me". They intend, "Let no one know about me". They speak, "Let no one know about me". They act with the body, "Let no one know about me". Whatever deceit of this kind there is, deceitfulness, cunning, trickery, fraud, evasion, side-stepping, hiding, thorough hiding, covering, covering up, not making plain, not bringing to light, concealment, wrongdoing – this is called "deceit".
+(b) Therein, what is craftiness? Here, someone is crafty, thoroughly crafty. Whatever crafty behaviour there is in that, being crafty, craftiness, scheming, schemingness, wiliness, guile – this is called "craftiness". ^2-894
 
-##### (66) The conceit "I am" ^2-17-2-41-0
+(a) Therein, what is ignorance? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "ignorance".
+(b) Therein, what is craving for becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called "craving for becoming". ^2-895
 
-![[1-SOURCES/Text/pi-2.md#^2-883]]
+(a) Therein, what is the view of becoming? "The self and the world will exist" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the view of becoming".
+(b) Therein, what is the view of non-becoming? "The self and the world will not exist" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called the view of non-becoming. ^2-896
 
-Therein, what is the conceit "I am"? The conceit "I am" with regard to material form, the desire "I am", the underlying tendency "I am"; with regard to feeling… perception… formations… the conceit "I am" with regard to consciousness, the desire "I am", the underlying tendency "I am"; whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "the conceit 'I am'". ^2-883
+(a) Therein, what is the eternalist view? "The self and the world are eternal" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the eternalist view".
+(b) Therein, what is the annihilationist view? "The self and the world will be annihilated" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the annihilationist view". ^2-897
 
-##### (67) Wrong conceit ^2-17-2-42-0
+(a) Therein, what is the view that there is an end? "The self and the world have an end" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the view that there is an end".
+(b) Therein, what is the view that there is no end? "The self and the world have no end" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the view that there is no end". ^2-898
 
-![[1-SOURCES/Text/pi-2.md#^2-884]]
-
-Therein, what is wrong conceit? Here someone nurses conceit on account of an evil field of work, or an evil field of craft, or an evil branch of science, or evil learning, or evil quick understanding, or evil virtue, or an evil observance, or evil virtue-and-observance, or an evil view, or on one ground or another; whatever conceit of this kind there is, conceiving, state of conceiving, loftiness, haughtiness, the banner, arrogance, the mind's desire for a flag — this is called "wrong conceit". ^2-884
-
-##### (68) Thoughts about relatives ^2-17-2-43-0
-
-![[1-SOURCES/Text/pi-2.md#^2-885]]
-
-Therein, what are thoughts about relatives? The thinking, thought, wrong intention connected with the household life, concerning relatives — this is called "thoughts about relatives". ^2-885
-
-##### (69) Thoughts about one's home country ^2-17-2-44-0
-
-![[1-SOURCES/Text/pi-2.md#^2-886]]
-
-Therein, what are thoughts about one's home country? The thinking, thought, wrong intention connected with the household life, concerning one's home country — this is called "thoughts about one's home country". ^2-886
-
-##### (70) Thoughts about not dying ^2-17-2-45-0
-
-![[1-SOURCES/Text/pi-2.md#^2-887]]
-
-Therein, what are thoughts about not dying? The thinking, thought, wrong intention connected with the household life, connected either with the practice of austerities or with resort to views — this is called "thoughts about not dying". ^2-887
-
-##### (71) Thought connected with sympathy for others ^2-17-2-46-0
-
-![[1-SOURCES/Text/pi-2.md#^2-888]]
-
-Therein, what is thought connected with sympathy for others? Here someone dwells mixed up with householders, rejoicing with them and sorrowing with them, happy when they are happy, pained when they are pained, and when tasks and duties arise he takes up the effort himself. The thinking, thought, wrong intention connected with the household life therein — this is called "thought connected with sympathy for others". ^2-888
-
-##### (72) Thought connected with gain and the rest ^2-17-2-47-0
-
-![[1-SOURCES/Text/pi-2.md#^2-889]]
-
-Therein, what is thought connected with gain, honour, and renown? The thinking, thought, wrong intention connected with the household life, concerning gain, honour, and renown — this is called "thought connected with gain, honour, and renown". ^2-889
-
-##### (73) Thought connected with not being despised ^2-17-2-48-0
-
-![[1-SOURCES/Text/pi-2.md#^2-890]]
-
-Therein, what is thought connected with not being despised? Here someone thinks, "May others not despise me", on account of birth, or clan, or good family, or beauty of complexion, or wealth, or study, or field of work, or field of craft, or branch of science, or learning, or quick understanding, or on one ground or another. The thinking, thought, wrong intention connected with the household life therein — this is called "thought connected with not being despised".
-The Ones. ^2-890
-
-#### The Exposition of the Twos ^2-17-3-0
-
-##### (1) Anger and resentment ^2-17-3-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-891]]
-
-(a) Therein, what is anger? The anger, being angry, the state of anger; the hate, hating, state of hating; the malice, being malicious, state of being malicious; the opposition, hostility, fierceness, rudeness, the mind's dissatisfaction — this is called "anger".
-(b) Therein, what is resentment? First there is anger, afterwards resentment. Whatever resentment of this kind there is, resenting, the state of resentment; the keeping up, maintaining, and fixing of anger, its continuing on, its being carried on, its being made firm — this is called "resentment". ^2-891
-
-##### (2) Contempt and domineering ^2-17-3-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-892]]
-
-(a) Therein, what is contempt? The contempt, being contemptuous, the state of contempt, disdain, an act of disdain — this is called "contempt".
-(b) Therein, what is domineering? The domineering, being domineering, the taking up of a position for dispute, holding one's own side, refusing to give up — this is called "domineering". ^2-892
-
-##### (3) Envy and stinginess ^2-17-3-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-893]]
-
-(a) Therein, what is envy? The envy at the gain, honour, respect, esteem, salutation, and veneration of others, the being envious, the state of envy; the jealousy, being jealous, the state of jealousy — this is called "envy".
-(b) Therein, what is stinginess? The five kinds of stinginess: stinginess about dwellings, stinginess about families, stinginess about gains, stinginess about praise, stinginess about the teaching. Whatever stinginess of this kind there is, being stingy, the state of stinginess; meanness, miserliness, tight-fistedness, the ungenerous grip of the mind — this is called "stinginess". ^2-893
-
-##### (4) Deceit and treachery ^2-17-3-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-894]]
-
-(a) Therein, what is deceit? Here someone, having done misconduct with the body, having done misconduct with speech, having done misconduct with the mind, forms an evil wish in order to conceal it. He wishes, "May no one know me"; he intends, "May no one know me"; he speaks words, "May no one know me"; he strives with the body, "May no one know me". Whatever deceit of this kind there is, being deceitful, the going beyond bounds, the cheating, the fraud, the distracting, the evading, the hiding, the concealing, the covering up, the covering over, the not laying open, the not making plain, the keeping covered, the evil act — this is called "deceit".
-(b) Therein, what is treachery? Here someone is treacherous, thoroughly treacherous. The treacherousness therein, being treacherous, the state of treachery; the roughness, the crookedness, the studied elegance, the state of studied elegance — this is called "treachery". ^2-894
-
-##### (5) Ignorance and craving for existence ^2-17-3-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-895]]
-
-(a) Therein, what is ignorance? The lack of knowledge, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "ignorance".
-(b) Therein, what is craving for existence? The desire for existence with regard to states of existence, the lust for existence, the delight in existence, the craving for existence, the affection for existence, the burning for existence, the infatuation with existence, the holding fast to existence — this is called "craving for existence". ^2-895
-
-##### (6) The view of existence and the view of non-existence ^2-17-3-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-896]]
-
-(a) Therein, what is the view of existence? "The self and the world will exist" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the view of existence".
-(b) Therein, what is the view of non-existence? "The self and the world will not exist" — whatever view of this kind there is, resort to views… the distorted grip — this is called the view of non-existence. ^2-896
-
-##### (7) The eternalist view and the annihilationist view ^2-17-3-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-897]]
-
-(a) Therein, what is the eternalist view? "The self and the world are eternal" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the eternalist view".
-(b) Therein, what is the annihilationist view? "The self and the world will be cut off" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the annihilationist view". ^2-897
-
-##### (8) The finite view and the infinite view ^2-17-3-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-898]]
-
-(a) Therein, what is the view that things are finite? "The self and the world are finite" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the view that things are finite".
-(b) Therein, what is the view that things are infinite? "The self and the world are infinite" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the view that things are infinite". ^2-898
-
-##### (9) Speculation about the past and about the future ^2-17-3-9-0
-
-![[1-SOURCES/Text/pi-2.md#^2-899]]
-
-(a) Therein, what is speculation about the past? The view that arises concerning the past, resort to views… the distorted grip — this is called "speculation about the past".
-(b) Therein, what is speculation about the future? The view that arises concerning the future, resort to views… the distorted grip — this is called "speculation about the future". ^2-899
+(a) Therein, what is the view concerning the past? Whatever view, holding views …pe… upside-down grasping arises concerning the past – this is called "the view concerning the past".
+(b) Therein, what is the view concerning the future? Whatever view, holding views …pe… upside-down grasping arises concerning the future – this is called "the view concerning the future". ^2-899

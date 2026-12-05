@@ -1,0 +1,78 @@
+ok  build_sample_vi.py 1s wrote preview-1-01-vi.md: 36 non-empty lines, 55 lines, 20 segments | line checks: OK
+ok  build_1-01A_vi.py 0s wrote 1-01-kusalattika-A.md: 864 lines, 380 segments; preview lines kept: 55 | line checks: OK
+ok  build_1-01B_vi.py 1s line checks: OK | wrote 1-01-kusalattika-B.md: 2027 lines, 711 segments
+ok  build_1-01C_vi.py 0s wrote 1-01-kusalattika-C.md: 1350 lines, 600 segments | line checks: OK
+ok  JOIN 0s joined D:\Work\OpenPecha\abhidhamma-rails\AI_translation\vietnamese\pi-7-vietnamese-plain-zeroshot_split_chapters\1-01-kusalattika.md 4241 lines
+ok  build_1-02_vi.py 1s wrote 1-02-vedanattika.md: 655 lines, 271 segments | line checks: OK
+ok  build_1-03_vi.py 1s wrote 1-03-vipakattika.md: 826 lines, 283 segments | line checks: OK
+ok  build_1-04_vi.py 1s wrote 1-04-upadinnattika.md: 703 lines, 219 segments | line checks: OK
+ok  build_1-05_vi.py 0s wrote 1-05-sankilitthattika.md: 274 lines, 91 segments | line checks: OK
+ok  build_2-01_vi.py 1s wrote 2-01-vitakkattika.md: 975 lines, 244 segments | line checks: OK
+ok  build_2-02_vi.py 0s wrote 2-02-pitittika.md: 305 lines, 103 segments | line checks: OK
+ok  build_2-03_vi.py 1s lines identical in Pāli with 6 finished chapters: 121; Vietnamese differs: 0 | wrote 2-03-dassanenapahatabbattika.md: 594 lines, 215 segments; line checks OK
+ok  build_2-04_vi.py 1s wrote 2-04-dassanenapahatabbahetukattika.md: 697 lines, 222 segments | line checks: OK
+ok  build_2-05_vi.py 1s lines identical in Pāli with 1-01 / 1-02: 109; Vietnamese differs: 0 | wrote 2-05-acayagamittika.md: 516 lines, 180 segments; line checks OK
+ok  build_2-06_vi.py 1s lines identical in Pāli with finished chapters: 105; Vietnamese differs: 0 | wrote 2-06-sekkhattika.md: 483 lines, 174 segments; line checks OK
+ok  build_2-07_vi.py 1s lines identical in Pāli with the models: 109; Vietnamese differs: 0 | wrote 2-07-parittattika.md: 571 lines, 187 segments; line checks OK
+ok  build_2-08_vi.py 1s lines identical in Pāli with the models: 49; Vietnamese differs: 0 | wrote 2-08-parittarammanattika.md: 227 lines, 85 segments; line checks OK
+ok  build_2-09_vi.py 0s cross-book asserts: 10 strings found | wrote 2-09-hinattika.md: 23 lines, 10 segments; line checks OK
+ok  build_2-10_vi.py 1s lines identical in Pāli with 1-01 / 1-02: 97; Vietnamese differs: 0 | wrote 2-10-micchattaniyatattika.md: 405 lines, 151 segments; line checks OK
+ok  build_2-11_vi.py 1s lines identical in Pāli with 1-01 / 1-02: 49; Vietnamese differs: 0 | wrote 2-11-maggarammanattika.md: 316 lines, 104 segments; line checks OK
+ok  build_2-12_vi.py 1s lines identical in Pāli with 1-01 / 1-02: 28; Vietnamese differs: 0 | wrote 2-12-uppannattika.md: 110 lines, 50 segments; line checks OK
+ok  build_2-13_vi.py 1s build_2-12_vi.py shared frames: 'PATTHAYA = "trong khi mong ước {x}, {v}"' OK, 'SAMPADA = "sự thành tựu về {x}"' OK, '"vaṇṇa": "vẻ đẹp"' OK | wrote 2-13-atitattika.md: 107 lines, 47 segments; line che
+ok  build_2-14_vi.py 1s lines identical in Pāli with the models: 57; Vietnamese differs: 0 | wrote 2-14-atitarammanattika.md: 237 lines, 93 segments; line checks OK
+ok  build_2-15_vi.py 1s lines identical in Pāli with 1-01 / 1-02: 70; Vietnamese differs: 0 | wrote 2-15-ajjhattattika.md: 310 lines, 128 segments; line checks OK
+ok  build_2-16_vi.py 1s lines identical in Pāli with the models: 48; Vietnamese differs: 0 | wrote 2-16-ajjhattarammanattika.md: 165 lines, 67 segments; line checks OK
+ok  build_2-17_vi.py 1s lines identical in Pāli with the models: 69; Vietnamese differs: 0 | wrote 2-17-sanidassanasappatighattika.md: 373 lines, 133 segments; line checks OK
+ok  build_3-01_vi.py 1s wrote 3-01-hetugocchaka.md: 1271 lines, 467 segments | line checks: OK
+ok  build_3-02_vi.py 2s build_3-01_vi.py exists: shared Duka frames to be aligned (see notes-3-02.md) | wrote 3-02-culantaraduka.md: 1232 lines, 499 segments; line checks OK
+ok  build_3-03_vi.py 1s wrote 3-03-asavagocchaka.md: 850 lines, 318 segments | line checks: OK
+ok  build_3-04_vi.py 1s wrote 3-04-sannojanagocchaka.md: 744 lines, 288 segments | line checks: OK
+ok  build_3-05_vi.py 1s wrote 3-05-ganthagocchaka.md: 713 lines, 283 segments | line checks: OK
+ok  build_3-06_vi.py 0s wrote 3-06-oghayogagocchaka.md: 5 non-empty lines, 8 lines, 4 segments | line checks: OK
+ok  build_3-07_vi.py 1s wrote 3-07-nivaranagocchaka.md: 688 lines, 282 segments | line checks: OK
+ok  build_3-08_vi.py 1s wrote 3-08-paramasagocchaka.md: 566 lines, 238 segments | line checks: OK
+ok  build_3-09_vi.py 4s lines identical in Pāli with the models: 662; Vietnamese differs: 0 | wrote 3-09-mahantaraduka.md: 3025 lines, 1159 segments; line checks OK
+ok  build_3-10_vi.py 1s wrote 3-10-upadanagocchaka.md: 705 lines, 273 segments | line checks: OK
+ok  build_4-01_vi.py 4s wrote 4-01-kilesagocchaka.md: 2904 lines, 1191 segments | line checks: OK
+ok  build_4-02_vi.py 1s 0 problems, 0 model differences, 0 family-B differences | wrote 4-02-dukatika-hetuduka.md: 2926 lines, 1118 segments; line checks OK
+ok  build_4-03_vi.py 0s lines identical in Pāli with finished chapters: 208; Vietnamese differs: 0 | wrote 4-03-dukatika-sahetukaduka.md: 589 lines, 232 segments; line checks OK
+ok  build_4-04_vi.py 0s lines identical in Pāli with finished chapters: 99; Vietnamese differs: 0 | wrote 4-04-dukatika-sappaccayaduka.md: 336 lines, 139 segments; line checks OK
+ok  build_4-05_vi.py 0s 0 problems, 0 model differences, 0 family-B differences | wrote 4-05-dukatika-asavaduka.md: 286 lines, 117 segments; line checks OK
+ok  build_4-06_vi.py 0s lines identical in Pāli with finished Dukatika chapters: 76; Vietnamese differs: 0 | wrote 4-06-dukatika-sannojanaduka.md: 228 lines, 90 segments; line checks OK
+ok  build_4-07_vi.py 0s family-B count lines: 31 identical, 27 not parsable by B (runs / notes) | wrote 4-07-dukatika-ganthaduka.md: 184 lines, 69 segments; line checks OK
+ok  build_4-08_vi.py 0s family-B count lines: 18 identical, 17 not parsable by B (runs / notes) | wrote 4-08-dukatika-nivaranaduka.md: 148 lines, 60 segments; line checks OK
+ok  build_4-09_vi.py 0s family-B count lines: 11 identical, 18 not parsable by B (runs / notes) | wrote 4-09-dukatika-paramasaduka.md: 132 lines, 54 segments; line checks OK
+ok  build_4-10_vi.py 0s 4-10 cross-book asserts: 37 strings found | wrote 4-10-dukatika-sarammanaduka.md: 442 lines, 164 segments; line checks OK
+ok  build_4-11_vi.py 0s family-B count lines: 7 identical, 19 not parsable by B (notes) | wrote 4-11-dukatika-upadanaduka.md: 138 lines, 54 segments; line checks OK
+ok  build_4-12_vi.py 0s family-B count lines: 11 identical, 21 not parsable by B (runs / notes) | wrote 4-12-dukatika-kilesaduka.md: 152 lines, 57 segments; line checks OK
+ok  build_4-13_vi.py 0s 0 problems, 0 model differences, 0 family-B differences | wrote 4-13-dukatika-dassanenapahatabbaduka.md: 458 lines, 167 segments; line checks OK
+ok  build_4-14_vi.py 0s family-B count lines: 7 identical, 53 not parsable by B (runs / notes) | wrote 4-14-dukatika-saranaduka.md: 356 lines, 136 segments; line checks OK
+ok  build_4-15_vi.py 1s 0 problems, 0 model differences, 0 family-B differences | wrote 4-15-tikaduka-hetuduka.md: 1929 lines, 579 segments; line checks OK
+ok  build_4-16_vi.py 0s 4-16 cross-book asserts: 19 strings found | wrote 4-16-tikaduka-sappaccayaduka.md: 267 lines, 93 segments; line checks OK
+ok  build_4-17_vi.py 0s 4-17 cross-book asserts: 21 strings found | wrote 4-17-tikaduka-asavaduka.md: 202 lines, 66 segments; line checks OK
+ok  build_4-18_vi.py 0s 4-18 cross-book asserts: 3 strings found | wrote 4-18-tikaduka-sarammanaduka.md: 182 lines, 60 segments; line checks OK
+ok  build_4-19_vi.py 0s 4-19 cross-book asserts: 17 strings found | wrote 4-19-tikaduka-kilesaduka.md: 164 lines, 60 segments; line checks OK
+ok  build_4-20_vi.py 0s 4-20 cross-book asserts: 32 strings found | wrote 4-20-tikaduka-dassanenapahatabbaduka.md: 290 lines, 105 segments; line checks OK
+ok  build_4-21_vi.py 1s 0 problems, 0 model differences, 0 family-B differences | wrote 4-21-tikaduka-sauttaraduka.md: 481 lines, 158 segments; line checks OK
+ok  build_5-01_vi.py 1s 0 problems, 0 model differences, 0 family-B differences | wrote 5-01-anuloma-tikatika.md: 848 lines, 284 segments; line checks OK
+ok  build_5-02_vi.py 1s 0 problems, 0 model differences, 0 family-B differences | wrote 5-02-anuloma-dukaduka.md: 517 lines, 165 segments; line checks OK
+ok  build_5-03_vi.py 0s 5-03 cross-book asserts: 69 strings found | wrote 5-03-paccaniya-tika.md: 201 lines, 85 segments; line checks OK (build_1-01B_vi present)
+ok  build_5-04_vi.py 0s 5-04 cross-book asserts: 126 strings found | wrote 5-04-paccaniya-duka.md: 598 lines, 194 segments; line checks OK
+ok  build_5-05_vi.py 1s lines identical in Pāli with finished chapters: 18; Vietnamese differs: 0 | wrote 5-05-paccaniya-dukatika.md: 334 lines, 119 segments; line checks OK
+ok  build_5-06_vi.py 1s 5-06 cross-book asserts: 90 strings found | wrote 5-06-paccaniya-tikaduka.md: 300 lines, 114 segments; line checks OK (build_5-04_vi present)
+ok  build_5-07_vi.py 0s 5-07 cross-book asserts: 8 strings found | wrote 5-07-paccaniya-tikatika.md: 294 lines, 110 segments; line checks OK
+ok  build_5-08_vi.py 0s 5-08 cross-book asserts: 7 strings found | wrote 5-08-paccaniya-dukaduka.md: 291 lines, 82 segments; line checks OK
+ok  build_5-09_vi.py 0s 5-09 cross-book asserts: 5 strings found | wrote 5-09-anulomapaccaniya-tika.md: 373 lines, 145 segments; line checks OK
+ok  build_5-10_vi.py 1s lines identical in Pāli with finished chapters: 13; Vietnamese differs: 0 | wrote 5-10-anulomapaccaniya-duka.md: 352 lines, 127 segments; line checks OK
+ok  build_5-11_vi.py 1s as written (positive triplet word in the negated slot): ['nasappītiko akusalo'] | wrote 5-11-anulomapaccaniya-dukatika.md: 580 lines, 203 segments; line checks OK
+ok  build_5-12_vi.py 1s as written (lenient readings): ['Sanidassanasappaṭigho nasanidassano'] | wrote 5-12-anulomapaccaniya-tikaduka.md: 659 lines, 252 segments; line checks OK
+ok  build_5-13_vi.py 1s as written (lenient readings): ['kusalo naanidassanasappaṭigho', 'nakusalo nanevavipākanavipākadhammadhammo ca naakusalo nevavipākanavipākadhammadhammo ca'] | wrote 5-13-anulomapaccaniya-tikatika.md: 
+ok  build_5-14_vi.py 1s lines identical in Pāli with finished chapters: 4; Vietnamese differs: 0 | wrote 5-14-anulomapaccaniya-dukaduka.md: 351 lines, 126 segments; line checks OK
+ok  build_5-15_vi.py 0s 5-15 cross-book asserts: 22 strings found | wrote 5-15-paccaniyanuloma-tika.md: 192 lines, 70 segments; line checks OK (build_5-09_vi present)
+ok  build_5-16_vi.py 1s 5-16 cross-book asserts: 11 strings found | wrote 5-16-paccaniyanuloma-duka.md: 204 lines, 76 segments; line checks OK
+ok  build_5-17_vi.py 1s 5-17 cross-book asserts: 15 strings found | wrote 5-17-paccaniyanuloma-dukatika.md: 526 lines, 199 segments; line checks OK; family B keys re-aligned from «và cho»: 1
+ok  build_5-18_vi.py 1s 5-18 cross-book asserts: 13 strings found | wrote 5-18-paccaniyanuloma-tikaduka.md: 416 lines, 155 segments; line checks OK; family B keys re-aligned from «và cho»: 0
+ok  build_5-19_vi.py 1s build_5-13_vi present: check its shared Tikatika parts by hand | wrote 5-19-paccaniyanuloma-tikatika.md: 379 lines, 127 segments; line checks OK; family B keys re-aligned from «và cho»: 0
+ok  build_5-20_vi.py 1s lines identical in Pāli with finished chapters: 3; Vietnamese differs: 0 | wrote 5-20-paccaniyanuloma-dukaduka.md: 326 lines, 121 segments; line checks OK; family B keys re-aligned from «và cho»: 0
+builders failed: 0

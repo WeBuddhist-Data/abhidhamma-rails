@@ -143,33 +143,61 @@ Cūḷantaradukanikkhepe sappaccaya-appaccaya, saṅkhata-asaṅkhata, sanidassa
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-The feeling aggregate, the perception aggregate, the formation aggregate, the consciousness aggregate, which are root-conditioned by those phenomena (the roots) – these phenomena are root-conditioned. ^1-1079
-Which phenomena are rootless? The feeling aggregate, the perception aggregate, the formation aggregate, the consciousness aggregate, which are rootless by those phenomena (the roots); all matter, and the unconditioned element – these phenomena are rootless. ^1-1080
-The feeling aggregate, the perception aggregate, the formation aggregate, the consciousness aggregate, which are associated with those phenomena (the roots) – these phenomena are associated with roots. ^1-1081
-The feeling aggregate, the perception aggregate, the formation aggregate, the consciousness aggregate, which are dissociated from those phenomena (the roots); all matter, and the unconditioned element – these phenomena are dissociated from roots. ^1-1082
-Non-greed, non-hatred, non-delusion, they are mutually both roots and root-conditioned – these phenomena are both roots and root-conditioned. ^1-1083
-The aggregates of feeling, perception, mental formations, and consciousness, excluding the roots themselves, are rooted but not roots. ^1-1084
-Greed with delusion, delusion with greed, hatred with delusion, delusion with hatred; non-greed, non-hatred, non-delusion are mutually roots and associated with roots. ^1-1085
-The aggregates of feeling, perception, mental formations, and consciousness, excluding the roots themselves, are associated with roots but not roots. ^1-1086
-The aggregates of feeling, perception, mental formations, and consciousness are not roots but are rooted. ^1-1087
-The aggregates of feeling, perception, mental formations, and consciousness, all matter, and the unconditioned element are not roots and are rootless. ^1-1088
-The five aggregates: the aggregate of form, feeling, perception, mental formations, and consciousness are conditioned. ^1-1089
-The unconditioned element is unconditioned. ^1-1090
-Those phenomena that are conditioned (sappaccayā) are also conditioned (saṅkhatā). ^1-1091
-That phenomenon which is unconditioned (appaccayā) is also unconditioned (asaṅkhatā). ^1-1092
-Visible objects. These are visible phenomena. ^1-1093
-The eye-base... up to the tangible-object-base, the feeling aggregate... up to the consciousness aggregate, and matter that is invisible, non-impinging, included in the Dhamma-base, and the unconditioned element. These are invisible phenomena. ^1-1094
-The eye-base... up to the tangible-object-base. These are impinging phenomena. ^1-1095
-The feeling aggregate... up to the consciousness aggregate, and matter that is invisible, non-impinging, included in the Dhamma-base, and the unconditioned element. These are non-impinging phenomena. ^1-1096
-The four great primary elements and derived matter dependent on the four great primary elements. These are material phenomena. ^1-1097
-The feeling aggregate... up to the consciousness aggregate, and the unconditioned element. These are immaterial phenomena. ^1-1098
-Tainted wholesome, unwholesome, and indeterminate phenomena belonging to the sense sphere, fine-material sphere, immaterial sphere, and the matter aggregate... up to the consciousness aggregate. These are mundane phenomena. ^1-1099
-The unincluded paths, and the fruits of the paths, and the unconditioned element. These are supramundane phenomena. ^1-1100
-Those phenomena knowable by body-consciousness are not knowable by tongue-consciousness; conversely, those phenomena knowable by tongue-consciousness are not knowable by body-consciousness. These are phenomena knowable by some (senses), not knowable by others. ^1-1101
-Which are the states that are cankers? Four cankers – the canker of sensual desire, the canker of existence, the canker of views, and the canker of ignorance. ^1-1102
-Therein, what is the canker of sensual desire? That desire, lust, delight, craving, affection, torment, infatuation, and clinging for sensual objects – this is called the canker of sensual desire. ^1-1103
-Therein, what is the canker of existence? That desire, lust, delight, craving, affection, torment, infatuation, and clinging for existence – this is called the canker of existence. ^1-1104
-Therein, what is the canker of views? Whether the world is eternal, or not eternal, or finite, or infinite, or the soul is the same as the body, or different from the body, or a Tathagata exists after death, or does not exist, or both exists and does not exist, or neither exists nor does not exist after death; whatever such view, wrong view, thicket of views, wilderness of views, perversion of views, agitation of views, fetter of views, grasping, adherence, dogmatic belief, perverted grasping, wrong path, false way, wrongness, heretical ground, perverted grasping – this is called the canker of views. All wrong views are the canker of views. ^1-1105
-These states are cankers. ^1-1106
+What are states with roots? Whatever states have roots among those states: the aggregate of feeling …pe… the aggregate of consciousness – these are states with roots. ^1-1079
+
+What are states without roots? Whatever states have no roots among those states: the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states without roots. ^1-1080
+
+What are states associated with roots? Whatever states are associated with those states: the aggregate of feeling …pe… the aggregate of consciousness – these are states associated with roots. ^1-1081
+
+What are states dissociated from roots? Whatever states are dissociated from those states: the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states dissociated from roots. ^1-1082
+
+What are states that are roots and also have roots? Together with delusion, greed is a root and also has a root; together with greed, delusion is a root and also has a root; together with delusion, hatred is a root and also has a root; together with hatred, delusion is a root and also has a root; together with one another, non-greed, non-hatred, and non-delusion are roots and also have roots – these are states that are roots and also have roots. ^1-1083
+
+What are states that have roots but are not roots? Whatever states have roots among those states, except for those states themselves: the aggregate of feeling …pe… the aggregate of consciousness – these are states that have roots but are not roots. ^1-1084
+
+What are states that are roots and also associated with roots? Together with delusion, greed is a root and also associated with a root; together with greed, delusion is a root and also associated with a root; together with delusion, hatred is a root and also associated with a root; together with hatred, delusion is a root and also associated with a root; together with one another, non-greed, non-hatred, and non-delusion are roots and also associated with roots – these are states that are roots and also associated with roots. ^1-1085
+
+What are states that are associated with roots but are not roots? Whatever states are associated with those states, except for those states themselves: the aggregate of feeling …pe… the aggregate of consciousness – these are states that are associated with roots but are not roots. ^1-1086
+
+What are states that are not roots but have roots? Whatever states are not roots but have roots among those states: the aggregate of feeling …pe… the aggregate of consciousness – these are states that are not roots but have roots. ^1-1087
+
+What are states that are not roots and have no roots? Whatever states are not roots and have no roots among those states: the aggregate of feeling …pe… the aggregate of consciousness; all material form; and the unconditioned element – these are states that are not roots and have no roots. ^1-1088
+
+What are states with conditions? The five aggregates – the aggregate of material form, the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are states with conditions. ^1-1089
+
+What are states without conditions? The unconditioned element – these are states without conditions. ^1-1090
+
+What are conditioned states? Whatever states are states with conditions, those same states are conditioned states. ^1-1091
+
+What are unconditioned states? Whatever state is a state without conditions, that same state is an unconditioned state. ^1-1092
+
+What are visible states? The visible-form base – these are visible states. ^1-1093
+
+What are invisible states? The eye base …pe… the tangible base; the aggregate of feeling …pe… the aggregate of consciousness; the material form that is invisible and without impact and is included in the mind-object base; and the unconditioned element – these are invisible states. ^1-1094
+
+What are states with impact? The eye base …pe… the tangible base – these are states with impact. ^1-1095
+
+What are states without impact? The aggregate of feeling …pe… the aggregate of consciousness; the material form that is invisible and without impact and is included in the mind-object base; and the unconditioned element – these are states without impact. ^1-1096
+
+What are material states? The four great elements, and the material form derived from the four great elements – these are material states. ^1-1097
+
+What are immaterial states? The aggregate of feeling …pe… the aggregate of consciousness; and the unconditioned element – these are immaterial states. ^1-1098
+
+What are mundane states? Wholesome, unwholesome, and indeterminate states subject to taints, whether of the sense sphere, of the fine-material sphere, or of the formless sphere: the aggregate of material form …pe… the aggregate of consciousness – these are mundane states. ^1-1099
+
+What are supramundane states? The paths and the fruits of the paths not included in the spheres of existence, and the unconditioned element – these are supramundane states. ^1-1100
+
+What are states that can be known in some ways and cannot be known in some ways? States knowable by the eye are not knowable by the ear; and states knowable by the ear are not knowable by the eye. States knowable by the eye are not knowable by the nose; and states knowable by the nose are not knowable by the eye. States knowable by the eye are not knowable by the tongue; and states knowable by the tongue are not knowable by the eye. States knowable by the eye are not knowable by the body; and states knowable by the body are not knowable by the eye. States knowable by the ear are not knowable by the nose; and states knowable by the nose are not knowable by the ear. States knowable by the ear are not knowable by the tongue; and states knowable by the tongue are not knowable by the ear. States knowable by the ear are not knowable by the body; and states knowable by the body are not knowable by the ear. States knowable by the ear are not knowable by the eye; and states knowable by the eye are not knowable by the ear. States knowable by the nose are not knowable by the tongue; and states knowable by the tongue are not knowable by the nose. States knowable by the nose are not knowable by the body; and states knowable by the body are not knowable by the nose. States knowable by the nose are not knowable by the eye; and states knowable by the eye are not knowable by the nose. States knowable by the nose are not knowable by the ear; and states knowable by the ear are not knowable by the nose. States knowable by the tongue are not knowable by the body; and states knowable by the body are not knowable by the tongue. States knowable by the tongue are not knowable by the eye; and states knowable by the eye are not knowable by the tongue. States knowable by the tongue are not knowable by the ear; and states knowable by the ear are not knowable by the tongue. States knowable by the tongue are not knowable by the nose; and states knowable by the nose are not knowable by the tongue. States knowable by the body are not knowable by the eye; and states knowable by the eye are not knowable by the body. States knowable by the body are not knowable by the ear; and states knowable by the ear are not knowable by the body. States knowable by the body are not knowable by the nose; and states knowable by the nose are not knowable by the body. States knowable by the body are not knowable by the tongue; and states knowable by the tongue are not knowable by the body. These are states that can be known in some ways and cannot be known in some ways. ^1-1101
+
+What are states that are taints? The four taints – the taint of sensual desire, the taint of becoming, the taint of views, and the taint of ignorance. ^1-1102
+
+Of these, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called the taint of sensual desire. ^1-1103
+
+Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming, lust for becoming, delight in becoming, craving for becoming, affection for becoming, fever for becoming, infatuation with becoming, holding fast to becoming – this is called the taint of becoming. ^1-1104
+
+Of these, what is the taint of views? "The world is eternal", or "the world is not eternal", or "the world has an end", or "the world has no end", or "the soul and the body are the same thing", or "the soul is one thing and the body another", or "the Tathāgata exists after death", or "the Tathāgata does not exist after death", or "the Tathāgata both exists and does not exist after death", or "the Tathāgata neither exists nor does not exist after death"; whatever view of this kind there is, holding views, the thicket of views, the wilderness of views, the distortion of views, the wavering of views, the fetter of views, grasping, seizing, adherence, misapprehension, a wrong path, a wrong road, wrongness, sectarian ground, upside-down grasping – this is called the taint of views. All wrong view is the taint of views. ^1-1105
+
+Of these, what is the taint of ignorance? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states: whatever lack of knowledge of this kind there is, not seeing, no breakthrough, not understanding, not awakening, not penetrating, not comprehending, not fathoming, not considering impartially, not reviewing, not seeing directly, dullness, foolishness, lack of clear awareness, delusion, deep delusion, utter delusion, ignorance, the flood of ignorance, the yoke of ignorance, the underlying tendency to ignorance, the obsession of ignorance, the barrier of ignorance, delusion, the unwholesome root – this is called the taint of ignorance.
+These are states that are taints. ^1-1106

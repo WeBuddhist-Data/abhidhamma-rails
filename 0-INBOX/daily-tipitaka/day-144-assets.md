@@ -7,7 +7,7 @@ verses: "751–753"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakamātikādi (Ñāṇa)
 status: assets-gathered
@@ -228,159 +228,149 @@ Ekakamātikāyaṃ pañca viññāṇā "aniccā jarābhibhūtā"tiādīhi amāt
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1513]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1514]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
-
-The ground of knowledge by way of one: the five kinds of consciousness are not roots, are without roots, are dissociated from roots, have conditions, are conditioned, are immaterial, are worldly, are subject to mental taints, can be bound by fetters, can be bound by ties, can be swept by floods, can be bound by yokes, can be obstructed by hindrances, can be wrongly grasped, can be clung to, can be defiled, are neutral, have objects, are not mental factors, are results, are taken up at birth and able to be clung to, are undefiled but connected with defilement, are not with thought and with examination, are not without thought but with examination only, are without thought and without examination, are not accompanied by joy, are to be abandoned neither by seeing nor by meditative development, have causes to be abandoned neither by seeing nor by meditative development, are leading neither to accumulation nor to dismantling, belong to one neither in training nor beyond training, are limited, belong to the sense sphere, do not belong to the fine-material sphere, do not belong to the immaterial sphere, are included in a sphere, are not outside any sphere, are unfixed, are not leading out,
-They have arisen bases and arisen objects,
-(3) They have bases arisen before them and objects arisen before them
-(4) They have internal bases and external objects
-(5) They have unbroken bases and unbroken objects
-(6) They have different bases and different objects
+The basis of knowledge is classified in one way – the five kinds of consciousness are not roots, without roots, dissociated from roots, with conditions, conditioned, immaterial, mundane, subject to taints, subject to fetters, subject to knots, subject to floods, subject to yokes, subject to hindrances, misapprehended, subject to clinging, subject to defilement, indeterminate, with an object, not mental factors, results, clung to and subject to clinging, undefiled but subject to defilement, not among the states with thinking and holding the thought, not among the states without thinking and with only holding the thought, without thinking and without holding the thought, not accompanied by rapture, to be abandoned neither by seeing nor by development, with no roots to be abandoned by seeing or by development, leading neither to accumulation nor to dispersal, of neither a learner nor an adept, limited, of the sense sphere, not of the fine-material sphere, not of the formless sphere, included in the spheres of existence, not among the states not included in the spheres of existence, not fixed, not leading out,
+Having arisen bases and arisen objects,
+(3) Having bases that arose before and objects that arose before
+(4) Having internal bases and external objects
+(5) Having unbroken bases and unbroken objects
+(6) Having different bases and different objects
 (7) They do not experience one another's field and range
-(8) They do not arise without bringing-to-mind
+(8) They do not arise without a turning of attention
 (9) They do not arise without attention
 (10) They do not arise uninterruptedly
-(11) They do not arise not-before and not-after
-(12) They do not arise in immediate succession to one another
+(11) They do not arise at one and the same time
+(12) They do not arise immediately after one another
 (13) The five kinds of consciousness are without engagement
-(14) By the five kinds of consciousness one does not cognise any thing, except as a mere falling upon
-(15) Even in immediate succession to the five kinds of consciousness one does not cognise any thing
-(16) By the five kinds of consciousness one does not adopt any posture
-(17) Even in immediate succession to the five kinds of consciousness one does not adopt any posture
-(18) By the five kinds of consciousness one does not undertake bodily action or verbal action
-(19) Even in immediate succession to the five kinds of consciousness one does not undertake bodily action or verbal action
-(20) By the five kinds of consciousness one does not take up a wholesome or unwholesome thing
-(21) Even in immediate succession to the five kinds of consciousness one does not take up a wholesome or unwholesome thing
-(22) By the five kinds of consciousness one does not enter an attainment or emerge from it
-(23) Even in immediate succession to the five kinds of consciousness one does not enter an attainment or emerge from it
-(24) By the five kinds of consciousness one does not pass away or get reborn
-(25) Even in immediate succession to the five kinds of consciousness one does not pass away or get reborn
-(26) By the five kinds of consciousness one does not sleep, wake, or dream
-(27) Even in immediate succession to the five kinds of consciousness one does not sleep, wake, or dream; the wisdom that makes the bases plain as they really are
-Thus is the ground of knowledge by way of one. ^2-751
+(14) Through the five kinds of consciousness one does not cognize any state, except for an object merely falling upon them
+(15) Even immediately after the five kinds of consciousness one does not cognize any state
+(16) Through the five kinds of consciousness one does not adopt any posture
+(17) Even immediately after the five kinds of consciousness one does not adopt any posture
+(18) Through the five kinds of consciousness one does not undertake bodily action or verbal action
+(19) Even immediately after the five kinds of consciousness one does not undertake bodily action or verbal action
+(20) Through the five kinds of consciousness one does not take up a wholesome or unwholesome state
+(21) Even immediately after the five kinds of consciousness one does not take up a wholesome or unwholesome state
+(22) Through the five kinds of consciousness one does not enter a meditative attainment and does not emerge from one
+(23) Even immediately after the five kinds of consciousness one does not enter a meditative attainment and does not emerge from one
+(24) Through the five kinds of consciousness one does not pass away and is not reborn
+(25) Even immediately after the five kinds of consciousness one does not pass away and is not reborn
+(26) Through the five kinds of consciousness one does not sleep, does not wake, and does not dream
+(27) Even immediately after the five kinds of consciousness one does not sleep, does not wake, and does not dream; this is wisdom that makes matters plain as they really are
+Thus the basis of knowledge is classified in one way. ^2-751
 
-#### The Matrix of Twos ^2-16-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-752]]
-
-The ground of knowledge by way of two:
-(1) Worldly wisdom, wisdom beyond the world
-(2) Wisdom that can be known by one means, wisdom that cannot be known by another
-(3) Wisdom subject to mental taints, wisdom without mental taints
-(4) Wisdom dissociated from mental taints but subject to them, wisdom dissociated from mental taints and without them
-(5) Wisdom that can be bound by fetters, wisdom that cannot be bound by fetters
-(6) Wisdom dissociated from fetters but able to be bound by them, wisdom dissociated from fetters and not able to be bound by them
-(7) Wisdom that can be bound by ties, wisdom that cannot be bound by ties
-(8) Wisdom dissociated from ties but able to be bound by them, wisdom dissociated from ties and not able to be bound by them
-(9) Wisdom that can be swept by floods, wisdom that cannot be swept by floods
-(10) Wisdom dissociated from floods but able to be swept by them, wisdom dissociated from floods and not able to be swept by them
-(11) Wisdom that can be bound by yokes, wisdom that cannot be bound by yokes
-(12) Wisdom dissociated from yokes but able to be bound by them, wisdom dissociated from yokes and not able to be bound by them
-(13) Wisdom that can be obstructed by hindrances, wisdom that cannot be obstructed by hindrances
-(14) Wisdom dissociated from hindrances but able to be obstructed by them, wisdom dissociated from hindrances and not able to be obstructed by them
-(15) Wisdom that can be wrongly grasped, wisdom that cannot be wrongly grasped
-(16) Wisdom dissociated from wrong grasping but able to be wrongly grasped, wisdom dissociated from wrong grasping and not able to be wrongly grasped
-(17) Wisdom taken up at birth, wisdom not taken up at birth
-(18) Wisdom that can be clung to, wisdom that cannot be clung to
-(19) Wisdom dissociated from clinging but able to be clung to, wisdom dissociated from clinging and not able to be clung to
-(20) Wisdom connected with defilement, wisdom not connected with defilement
-(21) Wisdom dissociated from defilements but connected with defilement, wisdom dissociated from defilements and not connected with defilement
-(22) Wisdom with thought, wisdom without thought
-(23) Wisdom with examination, wisdom without examination
-(24) Wisdom with joy, wisdom without joy
-(25) Wisdom accompanied by joy, wisdom not accompanied by joy
+The basis of knowledge is classified in two ways –
+(1) Mundane wisdom, supramundane wisdom
+(2) Wisdom that can be known in some ways, wisdom that cannot be known in some ways
+(3) Wisdom subject to taints, wisdom free of taints
+(4) Wisdom dissociated from taints but subject to taints, wisdom dissociated from taints and free of taints
+(5) Wisdom subject to fetters, wisdom not subject to fetters
+(6) Wisdom dissociated from fetters but subject to fetters, wisdom dissociated from fetters and not subject to fetters
+(7) Wisdom subject to knots, wisdom not subject to knots
+(8) Wisdom dissociated from knots but subject to knots, wisdom dissociated from knots and not subject to knots
+(9) Wisdom subject to floods, wisdom not subject to floods
+(10) Wisdom dissociated from floods but subject to floods, wisdom dissociated from floods and not subject to floods
+(11) Wisdom subject to yokes, wisdom not subject to yokes
+(12) Wisdom dissociated from yokes but subject to yokes, wisdom dissociated from yokes and not subject to yokes
+(13) Wisdom subject to hindrances, wisdom not subject to hindrances
+(14) Wisdom dissociated from hindrances but subject to hindrances, wisdom dissociated from hindrances and not subject to hindrances
+(15) Wisdom that is misapprehended, wisdom that is not misapprehended
+(16) Wisdom dissociated from misapprehension but misapprehended, wisdom dissociated from misapprehension and not misapprehended
+(17) Wisdom that is clung to, wisdom that is not clung to
+(18) Wisdom subject to clinging, wisdom not subject to clinging
+(19) Wisdom dissociated from clinging but subject to clinging, wisdom dissociated from clinging and not subject to clinging
+(20) Wisdom subject to defilement, wisdom not subject to defilement
+(21) Wisdom dissociated from defilements but subject to defilement, wisdom dissociated from defilements and not subject to defilement
+(22) Wisdom with thinking, wisdom without thinking
+(23) Wisdom with holding the thought, wisdom without holding the thought
+(24) Wisdom with rapture, wisdom without rapture
+(25) Wisdom accompanied by rapture, wisdom not accompanied by rapture
 (26) Wisdom accompanied by happiness, wisdom not accompanied by happiness
 (27) Wisdom accompanied by equanimity, wisdom not accompanied by equanimity
 (28) Wisdom of the sense sphere, wisdom not of the sense sphere
 (29) Wisdom of the fine-material sphere, wisdom not of the fine-material sphere
-(30) Wisdom of the immaterial sphere, wisdom not of the immaterial sphere
-(31) Wisdom included in a sphere, wisdom not included in any sphere
+(30) Wisdom of the formless sphere, wisdom not of the formless sphere
+(31) Wisdom included in the spheres of existence, wisdom not included in the spheres of existence
 (32) Wisdom that leads out, wisdom that does not lead out
-(33) Fixed wisdom, unfixed wisdom
-(34) Surpassable wisdom, unsurpassed wisdom
+(33) Fixed wisdom, wisdom that is not fixed
+(34) Surpassable wisdom, unsurpassable wisdom
 (35) Wisdom that brings about a goal, wisdom whose goal has been brought about
-Thus is the ground of knowledge by way of two. ^2-752
+Thus the basis of knowledge is classified in two ways. ^2-752
 
-#### The Matrix of Threes ^2-16-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-753]]
-
-The ground of knowledge by way of three:
-(1) Wisdom made of reflection, wisdom made of learning, wisdom made of meditative development
-(2) Wisdom made of giving, wisdom made of virtue, wisdom made of meditative development
-(3) Wisdom concerning higher virtue, wisdom concerning the higher mind, wisdom concerning higher wisdom
-(4) Skill in gain, skill in loss, skill in means
-(5) Wisdom that is a result, wisdom that is a thing subject to result, wisdom that is neither a result nor a thing subject to result
-(6) Wisdom taken up at birth and able to be clung to, wisdom not taken up at birth but able to be clung to, wisdom not taken up at birth and not able to be clung to
-(7) Wisdom with thought and with examination, wisdom without thought but with examination only, wisdom without thought and without examination
-(8) Wisdom accompanied by joy, wisdom accompanied by happiness, wisdom accompanied by equanimity
-(9) Wisdom leading to accumulation, wisdom leading to dismantling, wisdom leading neither to accumulation nor to dismantling
-(10) Wisdom of one in training, wisdom of one beyond training, wisdom of one neither in training nor beyond training
-(11) Limited wisdom, expanded wisdom, measureless wisdom
-(12) Wisdom with a limited object, wisdom with an expanded object, wisdom with a measureless object
-(13) Wisdom with the path as its object, wisdom with the path as its cause, wisdom with the path as its dominant factor
-(14) Arisen wisdom, unarisen wisdom, wisdom due to arise
+The basis of knowledge is classified in three ways –
+(1) Wisdom that comes from reflection, wisdom that comes from hearing, wisdom that comes from development
+(2) Wisdom that comes from giving, wisdom that comes from moral discipline, wisdom that comes from development
+(3) Wisdom in higher moral discipline, wisdom in the higher mind, wisdom in higher wisdom
+(4) Skill in growth, skill in decline, skill in means
+(5) Wisdom that is a result, wisdom that produces results, wisdom that neither is a result nor produces results
+(6) Wisdom that is clung to and subject to clinging, wisdom that is not clung to but subject to clinging, wisdom that is neither clung to nor subject to clinging
+(7) Wisdom with thinking and holding the thought, wisdom without thinking and with only holding the thought, wisdom without thinking and without holding the thought
+(8) Wisdom accompanied by rapture, wisdom accompanied by happiness, wisdom accompanied by equanimity
+(9) Wisdom leading to accumulation, wisdom leading to dispersal, wisdom leading neither to accumulation nor to dispersal
+(10) Wisdom of a learner, wisdom of an adept, wisdom of neither a learner nor an adept
+(11) Limited wisdom, exalted wisdom, measureless wisdom
+(12) Wisdom with a limited object, wisdom with an exalted object, wisdom with a measureless object
+(13) Wisdom with the path as its object, wisdom with the path as its root, wisdom under the predominance of the path
+(14) Arisen wisdom, unarisen wisdom, wisdom bound to arise
 (15) Past wisdom, future wisdom, present wisdom
 (16) Wisdom with a past object, wisdom with a future object, wisdom with a present object
-(17) Internal wisdom, external wisdom, wisdom both internal and external
-(18) Wisdom with an internal object, wisdom with an external object, wisdom with both an internal and external object
-(19) Wisdom with thought and with examination may be a result, may be a thing subject to result, may be neither a result nor a thing subject to result
-(20) It may be taken up at birth and able to be clung to, may be not taken up at birth but able to be clung to, may be not taken up at birth and not able to be clung to
-(21) It may be accompanied by joy, may be accompanied by happiness, may be accompanied by equanimity
-(22) It may be leading to accumulation, may be leading to dismantling, may be leading neither to accumulation nor to dismantling
-(23) It may belong to one in training, may belong to one beyond training, may belong to one neither in training nor beyond training
-(24) It may be limited, may be expanded, may be measureless
-(25) It may have a limited object, may have an expanded object, may have a measureless object
-(26) It may have the path as its object, may have the path as its cause, may have the path as its dominant factor
-(27) It may be arisen, may be unarisen, may be due to arise
-(28) It may be past, may be future, may be present
-(29) It may have a past object, may have a future object, may have a present object
-(30) It may be internal, may be external, may be both internal and external
-(31) It may have an internal object, may have an external object, may have both an internal and external object
-(32) Wisdom without thought but with examination only may be a result, may be a thing subject to result, may be neither a result nor a thing subject to result
-(33) It may be taken up at birth and able to be clung to, may be not taken up at birth but able to be clung to, may be not taken up at birth and not able to be clung to
-(34) It may be leading to accumulation, may be leading to dismantling, may be leading neither to accumulation nor to dismantling
-(35) It may belong to one in training, may belong to one beyond training, may belong to one neither in training nor beyond training
-(36) It may be arisen, may be unarisen, may be due to arise
-(37) It may be past, may be future, may be present
-(38) It may be internal, may be external, may be both internal and external
-(39) Wisdom without thought and without examination may be a result, may be a thing subject to result, may be neither a result nor a thing subject to result
-(40) It may be taken up at birth and able to be clung to, may be not taken up at birth but able to be clung to, may be not taken up at birth and not able to be clung to
-(41) It may be accompanied by joy, may be accompanied by happiness, may be accompanied by equanimity
-(42) It may be leading to accumulation, may be leading to dismantling, may be leading neither to accumulation nor to dismantling
-(43) It may belong to one in training, may belong to one beyond training, may belong to one neither in training nor beyond training
-(44) It may have a limited object, may have an expanded object, may have a measureless object
-(45) It may have the path as its object, may have the path as its cause, may have the path as its dominant factor
-(46) It may be arisen, may be unarisen, may be due to arise
-(47) It may be past, may be future, may be present
-(48) It may have a past object, may have a future object, may have a present object
-(49) It may be internal, may be external, may be both internal and external
-(50) It may have an internal object, may have an external object, may have both an internal and external object
-(51) Wisdom accompanied by joy and wisdom accompanied by happiness may be a result, may be a thing subject to result, may be neither a result nor a thing subject to result
-(52) It may be taken up at birth and able to be clung to, may be not taken up at birth but able to be clung to, may be not taken up at birth and not able to be clung to
-(53) It may be with thought and with examination, may be without thought but with examination only, may be without thought and without examination
-(54) It may be leading to accumulation, may be leading to dismantling, may be leading neither to accumulation nor to dismantling
-(55) It may belong to one in training, may belong to one beyond training, may belong to one neither in training nor beyond training
-(56) It may be limited, may be expanded, may be measureless
-(57) It may have a limited object, may have an expanded object, may have a measureless object
-(58) It may have the path as its object, may have the path as its cause, may have the path as its dominant factor
-(59) It may be arisen, may be unarisen, may be due to arise
-(60) It may be past, may be future, may be present
-(61) It may have a past object, may have a future object, may have a present object
-(62) It may be internal, may be external, may be both internal and external
-(63) It may have an internal object, may have an external object, may have both an internal and external object
-(64) Wisdom accompanied by equanimity may be a result, may be a thing subject to result, may be neither a result nor a thing subject to result
-(65) It may be taken up at birth and able to be clung to, may be not taken up at birth but able to be clung to, may be not taken up at birth and not able to be clung to
-(66) It may be leading to accumulation, may be leading to dismantling, may be leading neither to accumulation nor to dismantling
-(67) It may belong to one in training, may belong to one beyond training, may belong to one neither in training nor beyond training
-(68) It may be limited, may be expanded, may be measureless
-(69) It may have a limited object, may have an expanded object, may have a measureless object
-(70) It may have the path as its object, may have the path as its cause, may have the path as its dominant factor
-(71) It may be arisen, may be unarisen, may be due to arise
-(72) It may be past, may be future, may be present
-(73) It may have a past object, may have a future object, may have a present object
-(74) It may be internal, may be external, may be both internal and external
-(75) It may have an internal object, may have an external object, may have both an internal and external object
-Thus is the ground of knowledge by way of three. ^2-753
+(17) Internal wisdom, external wisdom, wisdom that is both internal and external
+(18) Wisdom with an internal object, wisdom with an external object, wisdom with an object that is both internal and external
+(19) Of wisdom with thinking and holding the thought, some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results
+(20) Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging
+(21) Some is accompanied by rapture, some is accompanied by happiness, and some is accompanied by equanimity
+(22) Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal
+(23) Some is of a learner, some is of an adept, and some is of neither a learner nor an adept
+(24) Some is limited, some is exalted, and some is measureless
+(25) Some has a limited object, some has an exalted object, and some has a measureless object
+(26) Some is with the path as its object, some is with the path as its root, and some is under the predominance of the path
+(27) Some is arisen, some is unarisen, and some is bound to arise
+(28) Some is past, some is future, and some is present
+(29) Some has a past object, some has a future object, and some has a present object
+(30) Some is internal, some is external, and some is both internal and external
+(31) Some has an internal object, some has an external object, and some has an object that is both internal and external
+(32) Of wisdom without thinking and with only holding the thought, some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results
+(33) Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging
+(34) Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal
+(35) Some is of a learner, some is of an adept, and some is of neither a learner nor an adept
+(36) Some is arisen, some is unarisen, and some is bound to arise
+(37) Some is past, some is future, and some is present
+(38) Some is internal, some is external, and some is both internal and external
+(39) Of wisdom without thinking and without holding the thought, some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results
+(40) Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging
+(41) Some is accompanied by rapture, some is accompanied by happiness, and some is accompanied by equanimity
+(42) Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal
+(43) Some is of a learner, some is of an adept, and some is of neither a learner nor an adept
+(44) Some has a limited object, some has an exalted object, and some has a measureless object
+(45) Some is with the path as its object, some is with the path as its root, and some is under the predominance of the path
+(46) Some is arisen, some is unarisen, and some is bound to arise
+(47) Some is past, some is future, and some is present
+(48) Some has a past object, some has a future object, and some has a present object
+(49) Some is internal, some is external, and some is both internal and external
+(50) Some has an internal object, some has an external object, and some has an object that is both internal and external
+(51) Of wisdom accompanied by rapture and wisdom accompanied by happiness, some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results
+(52) Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging
+(53) Some is with thinking and holding the thought, some is without thinking and with only holding the thought, and some is without thinking and without holding the thought
+(54) Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal
+(55) Some is of a learner, some is of an adept, and some is of neither a learner nor an adept
+(56) Some is limited, some is exalted, and some is measureless
+(57) Some has a limited object, some has an exalted object, and some has a measureless object
+(58) Some is with the path as its object, some is with the path as its root, and some is under the predominance of the path
+(59) Some is arisen, some is unarisen, and some is bound to arise
+(60) Some is past, some is future, and some is present
+(61) Some has a past object, some has a future object, and some has a present object
+(62) Some is internal, some is external, and some is both internal and external
+(63) Some has an internal object, some has an external object, and some has an object that is both internal and external
+(64) Of wisdom accompanied by equanimity, some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results
+(65) Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging
+(66) Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal
+(67) Some is of a learner, some is of an adept, and some is of neither a learner nor an adept
+(68) Some is limited, some is exalted, and some is measureless
+(69) Some has a limited object, some has an exalted object, and some has a measureless object
+(70) Some is with the path as its object, some is with the path as its root, and some is under the predominance of the path
+(71) Some is arisen, some is unarisen, and some is bound to arise
+(72) Some is past, some is future, and some is present
+(73) Some has a past object, some has a future object, and some has a present object
+(74) Some is internal, some is external, and some is both internal and external
+(75) Some has an internal object, some has an external object, and some has an object that is both internal and external
+Thus the basis of knowledge is classified in three ways. ^2-753

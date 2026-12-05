@@ -86,50 +86,46 @@ Piṭṭhidukaatthuddhāre ānantarikāni kammāni niyatamicchādiṭṭhi ca sa
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1885]]
 [[1-SOURCES/Commentaries/pi-dhammasangani-atthakatha.md#^1-1936]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-dhammasangani-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-1-english-plain.md`)
 
-Which phenomena are associated with happiness? Four sense-sphere wholesome consciousnesses accompanied by joy, four unwholesome consciousnesses, six resultant sense-sphere wholesome consciousnesses, five functional consciousnesses, the third and fourth fine-material jhānas (wholesome, resultant, and functional types), the third and fourth supramundane jhānas (wholesome and resultant types), excluding happiness itself that arises therein – these phenomena are associated with happiness. ^1-1597
+What are states accompanied by happiness? The four wholesome arisings of mind of the sense sphere that are accompanied by joy; four unwholesome ones; six arisings of mind resulting from wholesome action of the sense sphere; five functional ones; three jhānas of the fine-material sphere by the fourfold method and four by the fivefold method, whether wholesome, resultant, or functional; and three supramundane jhānas by the fourfold method and four by the fivefold method, whether wholesome or resultant; except the happiness that has arisen in them – these are states accompanied by happiness. ^1-1597
 
-Which phenomena are not associated with happiness? Four sense-sphere wholesome consciousnesses accompanied by equanimity, eight unwholesome consciousnesses, ten resultant sense-sphere wholesome consciousnesses, seven resultant unwholesome consciousnesses, six functional consciousnesses, the fourth fine-material jhāna (wholesome, resultant, and functional types), the four immaterial consciousnesses (wholesome, resultant, and functional types), the fourth supramundane jhāna (wholesome and resultant types), happiness itself, all material phenomena, and Nibbāna – these phenomena are not associated with happiness. ^1-1598
+What are states not accompanied by happiness? The four wholesome arisings of mind of the sense sphere that are accompanied by equanimity; eight unwholesome arisings of mind; ten arisings of mind resulting from wholesome action of the sense sphere; seven arisings of mind resulting from unwholesome action; six functional arisings of mind; the fourth jhāna of the fine-material sphere, whether wholesome, resultant, or functional; the four formless attainments, whether wholesome, resultant, or functional; the fourth supramundane jhāna, whether wholesome or resultant; happiness; material form; and Nibbāna – these are states not accompanied by happiness. ^1-1598
 
-Which phenomena are associated with equanimity? Four sense-sphere wholesome consciousnesses accompanied by equanimity, six unwholesome consciousnesses, ten resultant sense-sphere wholesome consciousnesses, six resultant unwholesome consciousnesses, six functional consciousnesses, the fourth fine-material jhāna (wholesome, resultant, and functional types), the four immaterial consciousnesses (wholesome, resultant, and functional types), the fourth supramundane jhāna (wholesome and resultant types), excluding equanimity itself that arises therein – these phenomena are associated with equanimity. ^1-1599
+What are states accompanied by equanimity? The four wholesome arisings of mind of the sense sphere that are accompanied by equanimity; six unwholesome ones; ten resulting from wholesome action of the sense sphere; six resulting from unwholesome action; six functional ones; the fourth jhāna of the fine-material sphere, whether wholesome, resultant, or functional; the four formless attainments, whether wholesome, resultant, or functional; and the fourth supramundane jhāna, whether wholesome or resultant; except the equanimity that has arisen in them – these are states accompanied by equanimity. ^1-1599
 
-Which phenomena are not associated with equanimity? Four sense-sphere wholesome consciousnesses accompanied by joy, six unwholesome consciousnesses, six resultant sense-sphere wholesome consciousnesses, one resultant unwholesome consciousness, five functional consciousnesses, the third and fourth fine-material jhānas (wholesome, resultant, and functional types), the third and fourth supramundane jhānas (wholesome and resultant types), equanimity itself, all material phenomena, and Nibbāna – these phenomena are not associated with equanimity. ^1-1600
+What are states not accompanied by equanimity? The four wholesome arisings of mind of the sense sphere that are accompanied by joy; six unwholesome arisings of mind; six arisings of mind resulting from wholesome action of the sense sphere; one arising of mind resulting from unwholesome action; five functional arisings of mind; three jhānas of the fine-material sphere by the fourfold method and four by the fivefold method, whether wholesome, resultant, or functional; three supramundane jhānas by the fourfold method and four by the fivefold method, whether wholesome or resultant; equanimity; material form; and Nibbāna – these are states not accompanied by equanimity. ^1-1600
 
-Which phenomena belong to the sense-sphere? All sense-sphere wholesome consciousnesses, all unwholesome consciousnesses, all resultant sense-sphere consciousnesses, all functional sense-sphere consciousnesses, and all material phenomena – these phenomena belong to the sense-sphere. ^1-1601
+What are states of the sense sphere? Wholesome states of the sense sphere, unwholesome states, all results of the sense sphere, indeterminate functional states of the sense sphere, and all material form – these are states of the sense sphere. ^1-1601
 
-Which phenomena do not belong to the sense-sphere? All fine-material sphere phenomena, all immaterial sphere phenomena, and all unincluded phenomena – these phenomena do not belong to the sense-sphere. ^1-1602
+What are states not of the sense sphere? States of the fine-material sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the sense sphere. ^1-1602
 
-Which phenomena are fine-material sphere? The fourfold and fivefold fine-material absorptions, whether wholesome, resultant, or functional – these phenomena are fine-material sphere. ^1-1603
+What are states of the fine-material sphere? Four jhānas of the fine-material sphere by the fourfold method and five by the fivefold method, whether wholesome, resultant, or functional – these are states of the fine-material sphere. ^1-1603
 
-Which phenomena are not fine-material sphere? Sense-sphere, immaterial-sphere, and unincluded phenomena – these phenomena are not fine-material sphere. ^1-1604
+What are states not of the fine-material sphere? States of the sense sphere, states of the formless sphere, and states not included in the spheres of existence – these are states not of the fine-material sphere. ^1-1604
 
-Which phenomena are immaterial sphere? The four immaterial attainments, whether wholesome, resultant, or functional – these phenomena are immaterial sphere. ^1-1605
+What are states of the formless sphere? The four formless attainments, whether wholesome, resultant, or functional – these are states of the formless sphere. ^1-1605
 
-Which phenomena are not immaterial sphere? Sense-sphere, fine-material sphere, and unincluded phenomena – these phenomena are not immaterial sphere. ^1-1606
+What are states not of the formless sphere? States of the sense sphere, states of the fine-material sphere, and states not included in the spheres of existence – these are states not of the formless sphere. ^1-1606
 
-Which phenomena are included? Wholesome, unwholesome, resultant, and functional indeterminate phenomena in the three planes, and all matter – these phenomena are included. ^1-1607
+What are states included in the spheres of existence? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are states included in the spheres of existence. ^1-1607
 
-Which phenomena are unincluded? The four transcendent paths, the four transcendent fruits, and Nibbāna – these phenomena are unincluded. ^1-1608
+What are states not included in the spheres of existence? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are states not included in the spheres of existence. ^1-1608
 
-Which phenomena lead to liberation? The four transcendent paths – these phenomena lead to liberation. ^1-1609
+What are states that lead out? The four paths not included in the spheres of existence – these are states that lead out. ^1-1609
 
-Which phenomena do not lead to liberation? Wholesome and unwholesome phenomena in the three planes, resultant phenomena in the four planes, functional indeterminate phenomena in the three planes, matter, and Nibbāna – these phenomena do not lead to liberation. ^1-1610
+What are states that do not lead out? Wholesome states in the three planes, unwholesome states, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states that do not lead out. ^1-1610
 
-Which phenomena are fixed? The four consciousnesses associated with wrong view and the two consciousnesses accompanied by displeasure – these phenomena are sometimes fixed, sometimes unfixed. The four transcendent paths – these phenomena are fixed. ^1-1611
+What are fixed states? The four arisings of mind associated with wrong view, and the two arisings of mind accompanied by displeasure – these are sometimes fixed states and sometimes states that are not fixed. The four paths not included in the spheres of existence – these are fixed states. ^1-1611
 
-Which phenomena are unfixed? The four consciousnesses rooted in greed dissociated from wrong view, the consciousness accompanied by doubt, the consciousness accompanied by restlessness, wholesome phenomena in the three planes, resultant phenomena in the four planes, functional indeterminate phenomena in the three planes, matter, and Nibbāna – these phenomena are unfixed. ^1-1612
+What are states that are not fixed? The four arisings of mind accompanied by greed and dissociated from wrong view, the arising of mind accompanied by doubt, the arising of mind accompanied by restlessness, wholesome states in the three planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states that are not fixed. ^1-1612
 
-Which phenomena are with superior? Wholesome, unwholesome, resultant, and functional indeterminate phenomena in the three planes, and all matter 
-– these phenomena are with superior. ^1-1613
+What are surpassable states? Wholesome states in the three planes, unwholesome states, results in the three planes, indeterminate functional states in the three planes, and all material form – these are surpassable states. ^1-1613
 
-Which phenomena are without superior? The four supramundane paths, the four fruitions of recluseship, and Nibbāna 
-– these phenomena are without superior. ^1-1614
+What are unsurpassable states? The four paths not included in the spheres of existence, the four fruits of the contemplative life, and Nibbāna – these are unsurpassable states. ^1-1614
 
-Which phenomena are with refuge/defilement? The twelve unwholesome consciousness-arisings 
-– these phenomena are with refuge/defilement. ^1-1615
+What are states with conflict? The twelve unwholesome arisings of mind – these are states with conflict. ^1-1615
 
-Which phenomena are without refuge/defilement? Wholesome and resultant phenomena in the four planes, functional indeterminate phenomena in the three planes, matter, and Nibbāna 
-– these phenomena are without refuge/defilement.
-The summary of meanings is concluded.
-The treatise Dhammasaṅgaṇī is concluded. ^1-1616
+What are states without conflict? Wholesome states in the four planes, results in the four planes, indeterminate functional states in the three planes, material form, and Nibbāna – these are states without conflict.
+The explanation is complete.
+The treatise, The Enumeration of Phenomena, is complete. ^1-1616
