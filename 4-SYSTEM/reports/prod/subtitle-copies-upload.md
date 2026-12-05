@@ -166,7 +166,7 @@ from the Pāḷi. Each of those is aligned to all its Pāḷi pieces, so Thai ha
 | Note | Language | Content | Segments | text_id | edition_id | toc_id |
 |------|----------|---------|----------|---------|------------|--------|
 | `1-SOURCES/Translations/Thai/th-2-thai_tipitaka-subtitle.md` | Thai | 785,582 chars | 6,215 | `XGZ2i29IN5IgvBeKRxKn4` | `EFwkPWvN0f58z46Mhcx3d` | `MqaYxHCCI411lV7f0dIT2` |
-| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot-subtitle.md` | English | 1,076,824 chars | 6,746 | `3FvazdST0AeiL1AvE8wXD` | `I41E17b1lMVteGaZwDWty` | `nBWvjCMpoJzbaGjnA5kg7` |
+| `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot-subtitle.md` (now `pi-2-english-plain-subtitle.md`) | English | 1,076,824 chars | 6,746 | `3FvazdST0AeiL1AvE8wXD` | `I41E17b1lMVteGaZwDWty` | `nBWvjCMpoJzbaGjnA5kg7` |
 | `3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-subtitle.md` | Hindi | 960,291 chars | 6,746 | `qanP6aPPFfxp9NSqGnE9G` | `yCDR8sKxGtWXJ1orPbiC2` | `mNc4v2qjyg2unFXRQ9zMv` |
 | `3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain-subtitle.md` | Marathi | 959,093 chars | 6,746 | `46JjKZrUKoH4ciJPjog0E` | `A1yVxC3c54ylyuXm5rvVc` | `HStR1XeK4ci1Yxf96Mi4r` |
 

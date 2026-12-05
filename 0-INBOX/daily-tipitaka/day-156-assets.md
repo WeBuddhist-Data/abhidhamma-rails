@@ -7,7 +7,7 @@ verses: "900–913"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Dukaniddeso (Khuddaka)
   - Tikaniddeso (Khuddaka)
@@ -180,117 +180,59 @@ Tikaniddese rāgadosamohā satte anudahanaṭṭhena aggī, cittaṃ malinaṃ k
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1870]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1871]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (10) Shamelessness and lack of moral dread ^2-17-3-10-0
+(a) Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of engaging in bad, unwholesome states – this is called "shamelessness".
+(b) Therein, what is fearlessness of wrongdoing? Not fearing what one should fear, not fearing to engage in bad, unwholesome states – this is called "fearlessness of wrongdoing". ^2-900
 
-![[1-SOURCES/Text/pi-2.md#^2-900]]
+(a) Therein, what is being hard to correct? When one is spoken to in accordance with the teaching, intractability, unruliness, being hard to correct, taking the opposite side, delight in opposing, disregard, the state of disregarding, disrespect, lack of deference – this is called "being hard to correct".
+(b) Therein, what is having bad friends? There are those persons who are without faith, immoral, of little learning, stingy, and lacking wisdom; associating with them, frequenting them, keeping company with them, going to them, resorting to them, devotion to them, attachment to them, leaning towards them – this is called "having bad friends". ^2-901
 
-(a) Therein, what is shamelessness? Not being ashamed of what one should be ashamed of, not being ashamed of taking up evil, unwholesome things — this is called "shamelessness".
-(b) Therein, what is lack of moral dread? Not dreading what one should dread, not dreading taking up evil, unwholesome things — this is called "lack of moral dread". ^2-900
+(a) Therein, what is lack of straightforwardness? Whatever is lack of straightforwardness, being without straightforwardness, deviousness, crookedness, twistedness – this is called "lack of straightforwardness".
+(b) Therein, what is lack of mildness? Whatever is lack of pliancy, being without mildness, toughness, roughness, hardness, rigidity, an unbending mind, lack of pliancy – this is called "lack of mildness". ^2-902
 
-##### (11) Being hard to correct and evil friendship ^2-17-3-11-0
+(a) Therein, what is lack of patience? Whatever is lack of patience, lack of forbearance, lack of endurance, fierceness, abusiveness, discontent of mind – this is called "lack of patience".
+(b) Therein, what is lack of gentleness? Transgression by body, transgression by speech, transgression by body and speech – this is called "lack of gentleness". All immorality is lack of gentleness. ^2-903
 
-![[1-SOURCES/Text/pi-2.md#^2-901]]
+(a) Therein, what is lack of courtesy? One speaks the kind of speech that is rough, harsh, hurtful to others, offensive to others, bordering on anger, and not conducive to concentration. Whatever in that is speech that is not smooth, discourteous speech, harsh speech – this is called "lack of courtesy".
+(b) Therein, what is lack of hospitality? The two kinds of hospitality – hospitality with material things and hospitality with the teaching. Here, someone is lacking in hospitality, either in hospitality with material things or in hospitality with the teaching – this is called "lack of hospitality". ^2-904
 
-(a) Therein, what is being hard to correct? When one is addressed in accordance with the teaching: the being hard to speak to, the difficulty in correcting, the state of being hard to correct, contrary grasping, delight in opposition, disrespect, disrespectfulness, lack of reverence, lack of deference — this is called "being hard to correct".
-(b) Therein, what is evil friendship? Those persons who are without confidence, of bad conduct, of little learning, stingy, and without wisdom — the resorting to them, the frequenting, the close frequenting, the associating with them, the fully associating, the devotion, the full devotion, the being inclined towards them — this is called "evil friendship". ^2-901
+(a) Therein, what is failure to guard the doors of the faculties? Here, someone, on seeing a visible form with the eye, grasps at its appearance and grasps at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the eye faculty unrestrained, they do not practise to restrain it, they do not guard the eye faculty, they do not undertake restraint of the eye faculty. On hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, they grasp at its appearance and grasp at its details. Since bad, unwholesome states of covetousness and displeasure might flow in upon them if they leave the faculty of mind unrestrained, they do not practise to restrain it, they do not guard the faculty of mind, they do not undertake restraint of the faculty of mind. Whatever lack of guarding, lack of protecting, lack of watching, lack of restraint of these six faculties there is – this is called "failure to guard the doors of the faculties".
+(b) Therein, what is not knowing moderation in eating? Here, someone, without reflecting, unwisely takes food for fun, for indulgence, for looks, for beautification. Whatever lack of contentment, not knowing moderation, lack of reflection in eating there is in that – this is called "not knowing moderation in eating". ^2-905
 
-##### (12) Crookedness and harshness ^2-17-3-12-0
+(a) Therein, what is forgetfulness? Whatever is lack of mindfulness, lack of recollection, lack of recall, lack of mindfulness, not remembering, not keeping in mind, floating away, forgetting – this is called "forgetfulness".
+(b) Therein, what is lack of clear awareness? Whatever is not knowing, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "lack of clear awareness". ^2-906
 
-![[1-SOURCES/Text/pi-2.md#^2-902]]
+(a) Therein, what is failure in moral discipline? Whatever is transgression by body, transgression by speech, transgression by body and speech – this is called "failure in moral discipline". All immorality is failure in moral discipline.
+(b) Therein, what is failure in view? "There is nothing given, nothing offered …pe… who, having realized this world and the other world by direct knowledge themselves, make them known" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "failure in view". All wrong view is failure in view. ^2-907
 
-(a) Therein, what is crookedness? The crookedness, being crooked, the deviousness, the twistedness, the windingness — this is called "crookedness".
-(b) Therein, what is harshness? The unpliability, harshness; hardness, roughness, rigidity, stiffness, unyieldingness of mind, unpliability — this is called "harshness". ^2-902
+(a) Therein, what is the internal fetter? The five lower fetters – these are the internal fetter. (b) The five higher fetters – these are the external fetter.
+Pairs. ^2-908
 
-##### (13) Impatience and immoderation ^2-17-3-13-0
+Therein, what are the three unwholesome roots? Greed, hatred, and delusion.
+(a) Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the current, spreading, the accumulator, the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy, affection, concern, kinship, hope, hoping, the state of hoping, hope for visible forms, hope for sounds, hope for smells, hope for tastes, hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, extreme hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for sounds, craving for visible forms, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, the hindrance, covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's domain, the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called "greed".
+(b) Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… "They will do harm"; annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… "They will do good"; or annoyance arises without reason. Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called "hatred".
+(c) Of these, what is delusion? Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states; whatever lack of knowledge of this kind there is, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "delusion". These are the three unwholesome roots. ^2-909
 
-![[1-SOURCES/Text/pi-2.md#^2-903]]
+Therein, what are the three unwholesome thoughts? The thought of sensual pleasures, the thought of ill will, and the thought of cruelty.
+(a) Of these, what is the thought of sensual pleasures? Reasoning, thinking, wrong intention connected with sensual pleasures – this is called "the thought of sensual pleasures".
+(b) Of these, what is the thought of ill will? Reasoning, thinking, wrong intention connected with ill will – this is called "the thought of ill will".
+(c) Of these, what is the thought of cruelty? Reasoning, thinking, wrong intention connected with cruelty – this is called "the thought of cruelty". These are the three unwholesome thoughts. ^2-910
 
-(a) Therein, what is impatience? The impatience, being impatient, the not enduring, the fierceness, the rudeness, the mind's dissatisfaction — this is called "impatience".
-(b) Therein, what is immoderation? Transgression in body, transgression in speech, transgression in body and speech — this is called "immoderation". All bad conduct is immoderation. ^2-903
+Therein, what are the three unwholesome perceptions? The perception of sensual pleasures, the perception of ill will, and the perception of cruelty.
+(a) Of these, what is the perception of sensual pleasures? Perception connected with sensual pleasures, perceiving, the state of having perceived – this is called "the perception of sensual pleasures".
+(b) Of these, what is the perception of ill will? Perception connected with ill will, perceiving, the state of having perceived – this is called "the perception of ill will".
+(c) Of these, what is the perception of cruelty? Perception connected with cruelty, perceiving, the state of having perceived – this is called "the perception of cruelty". These are the three unwholesome perceptions. ^2-911
 
-##### (14) Rough speech and lack of hospitality ^2-17-3-14-0
+Therein, what are the three unwholesome elements? The sensual element, the element of ill will, and the element of cruelty.
+Of these, what is the sensual element? The thought of sensual pleasures is the sensual element. The thought of ill will is the element of ill will. The thought of cruelty is the element of cruelty.
+(a) Of these, what is the thought of sensual pleasures? Reasoning, thinking, wrong intention connected with sensual pleasures – this is called "the thought of sensual pleasures".
+(b) Of these, what is the thought of ill will? Reasoning, thinking, wrong intention connected with ill will – this is called "the thought of ill will".
+(c) Of these, what is the thought of cruelty? Reasoning, thinking, wrong intention connected with cruelty – this is called "the thought of cruelty". These are the three unwholesome elements. ^2-912
 
-![[1-SOURCES/Text/pi-2.md#^2-904]]
-
-(a) Therein, what is rough speech? Whatever speech is prickly, rough, bitter to others, offensive to others, bordering on anger, not conducive to concentration — being a speaker of such speech; the ungentleness of speech therein, the unkindness of speech, the harshness of speech — this is called "rough speech".
-(b) Therein, what is lack of hospitality? There are two kinds of hospitality: hospitality with material things and hospitality with the teaching. Here someone shows no hospitality, whether with material things or with the teaching — this is called "lack of hospitality". ^2-904
-
-##### (15) Not guarding the doors of the faculties and not knowing moderation in food ^2-17-3-15-0
-
-![[1-SOURCES/Text/pi-2.md#^2-905]]
-
-(a) Therein, what is not guarding the doors of the faculties? Here someone, having seen a sight with the eye, grasps at its signs and grasps at its details. Since, if he dwelt with the eye faculty unrestrained, covetousness and grief, evil, unwholesome things, might flow in upon him, he does not practise for its restraint, he does not guard the eye faculty, he does not undertake restraint of the eye faculty. Having heard a sound with the ear… having smelled a smell with the nose… having tasted a taste with the tongue… having touched a tangible thing with the body… having known a mental object with the mind, he grasps at its signs and grasps at its details. Since, if he dwelt with the mind faculty unrestrained, covetousness and grief, evil, unwholesome things, might flow in upon him, he does not practise for its restraint, he does not guard the mind faculty, he does not undertake restraint of the mind faculty. The lack of guarding, lack of protection, lack of watching over, lack of restraint of these six faculties — this is called "not guarding the doors of the faculties".
-(b) Therein, what is not knowing moderation in food? Here someone takes food without reflection and unwisely — for amusement, for intoxication, for adornment, for beautification. The lack of contentment there, the lack of moderation, the lack of reflection with regard to food — this is called "not knowing moderation in food". ^2-905
-
-##### (16) Forgetfulness and lack of clear comprehension ^2-17-3-16-0
-
-![[1-SOURCES/Text/pi-2.md#^2-906]]
-
-(a) Therein, what is forgetfulness? The absence of mindfulness, absence of recollection, absence of remembering; the absence of mindfulness, the not bearing in mind, the floating away, the forgetting — this is called "forgetfulness".
-(b) Therein, what is lack of clear comprehension? The lack of knowledge, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "lack of clear comprehension". ^2-906
-
-##### (17) Failure in virtue and failure in view ^2-17-3-17-0
-
-![[1-SOURCES/Text/pi-2.md#^2-907]]
-
-(a) Therein, what is failure in virtue? Transgression in body, transgression in speech, transgression in body and speech — this is called "failure in virtue". All bad conduct is failure in virtue.
-(b) Therein, what is failure in view? "There is nothing given, there is nothing offered… there are in the world no ascetics and brahmins of right conduct and right practice who declare this world and the other world, having realised them for themselves by direct knowledge" — whatever view of this kind there is, resort to views… the distorted grip — this is called "failure in view". All wrong view is failure in view. ^2-907
-
-##### (18) The internal fetter and the external fetter ^2-17-3-18-0
-
-![[1-SOURCES/Text/pi-2.md#^2-908]]
-
-(a) Therein, what is the internal fetter? The five lower fetters are the internal fetter. (b) The five higher fetters are the external fetter.
-The Twos. ^2-908
-
-#### The Exposition of the Threes ^2-17-4-0
-
-##### (1) The three unwholesome roots ^2-17-4-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-909]]
-
-Therein, what are the three unwholesome roots? Greed, hate, delusion.
-(a) Therein, what is greed? The lust, passion, compliance, attraction, delight, delight-and-lust, passion of the mind; wishing, infatuation, holding fast; greed, thorough greed; attachment, the mire, allure, deception; the begetter, the generator, the seamstress, the netter, the river, the clinging vine, the stream, the spreading; the toiler, the companion, the aspiration, what leads on to existence; the forest, the jungle; intimacy, affection, regard, kinship; wishing, the act of wishing, the state of wishing; wishing for sights, wishing for sounds, wishing for smells, wishing for tastes, wishing for tangible things, wishing for gain, wishing for wealth, wishing for children, wishing for life; muttering desire, excessive muttering desire, the act of muttering desire, the state of muttering desire; greediness, being greedy, the state of greediness; itching desire, the wish for what is nice; unrighteous lust, uneven greed; longing, the act of longing, aspiration, envy of what is good, full aspiration; craving for sense pleasures, craving for existence, craving for non-existence, craving for material form, craving for the immaterial, craving for cessation; craving for sounds, craving for sights, craving for smells, craving for tastes, craving for tangible things, craving for mental objects; the flood, the yoke, the tie, the clinging; the obstruction, the hindrance, the covering, the bond; the corruption, the underlying tendency, the obsession; the creeper, the meanness; the root of suffering, the source of suffering, the origin of suffering; Māra's snare, Māra's hook, Māra's range; the river of craving, the net of craving, the leash of craving, the ocean of craving; covetousness, greed, the unwholesome root — this is called "greed".
-(b) Therein, what is hate? Resentment arises: "He has done me harm"; resentment arises: "He is doing me harm"; resentment arises: "He will do me harm"; "He has done harm… is doing harm… will do harm to one dear and pleasing to me" — resentment arises; "He has done good… is doing good… will do good to one disliked and displeasing to me" — resentment arises; or resentment arises groundlessly. Whatever resentment of the mind of this kind there is, repugnance, resistance, opposition, anger, being angered, great anger; hate, hating, great hating; the mind's malice, mental hatred; wrath, being wrathful, wrathfulness; hate, hating, state of hating; malice, being malicious, state of being malicious; opposition, hostility, fierceness, rudeness, the mind's dissatisfaction — this is called "hate".
-(c) Therein, what is delusion? Not knowing suffering, not knowing the origin of suffering, not knowing the cessation of suffering, not knowing the way leading to the cessation of suffering; not knowing the past, not knowing the future, not knowing the past and the future; not knowing things that are dependently arisen through specific conditionality. Whatever lack of knowledge of this kind there is, lack of vision… the barrier of ignorance, delusion, the unwholesome root — this is called "delusion". These are the three unwholesome roots. ^2-909
-
-##### (2) The three unwholesome thoughts ^2-17-4-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-910]]
-
-Therein, what are the three unwholesome thoughts? The thought of sense pleasure, the thought of ill will, the thought of cruelty.
-(a) Therein, what is the thought of sense pleasure? The thinking, thought, wrong intention connected with sense pleasure — this is called "the thought of sense pleasure".
-(b) Therein, what is the thought of ill will? The thinking, thought, wrong intention connected with ill will — this is called "the thought of ill will".
-(c) Therein, what is the thought of cruelty? The thinking, thought, wrong intention connected with cruelty — this is called "the thought of cruelty". These are the three unwholesome thoughts. ^2-910
-
-##### (3) The three unwholesome perceptions ^2-17-4-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-911]]
-
-Therein, what are the three unwholesome perceptions? The perception of sense pleasure, the perception of ill will, the perception of cruelty.
-(a) Therein, what is the perception of sense pleasure? The perception, perceiving, state of having perceived connected with sense pleasure — this is called "the perception of sense pleasure".
-(b) Therein, what is the perception of ill will? The perception, perceiving, state of having perceived connected with ill will — this is called "the perception of ill will".
-(c) Therein, what is the perception of cruelty? The perception, perceiving, state of having perceived connected with cruelty — this is called "the perception of cruelty". These are the three unwholesome perceptions. ^2-911
-
-##### (4) The three unwholesome elements ^2-17-4-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-912]]
-
-Therein, what are the three unwholesome elements? The element of sense pleasure, the element of ill will, the element of cruelty.
-Therein, what is the element of sense pleasure? The thought of sense pleasure is the element of sense pleasure. The thought of ill will is the element of ill will. The thought of cruelty is the element of cruelty.
-(a) Therein, what is the thought of sense pleasure? The thinking, thought, wrong intention connected with sense pleasure — this is called "the thought of sense pleasure".
-(b) Therein, what is the thought of ill will? The thinking, thought, wrong intention connected with ill will — this is called "the thought of ill will".
-(c) Therein, what is the thought of cruelty? The thinking, thought, wrong intention connected with cruelty — this is called "the thought of cruelty". These are the three unwholesome elements. ^2-912
-
-##### (5) The three kinds of misconduct ^2-17-4-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-913]]
-
-Therein, what are the three kinds of misconduct? Bodily misconduct, verbal misconduct, mental misconduct.
-(a) Therein, what is bodily misconduct? Killing living beings, taking what is not given, sexual misconduct — this is called "bodily misconduct".
-(b) Therein, what is verbal misconduct? False speech, divisive speech, harsh speech, idle chatter — this is called "verbal misconduct".
-(c) Therein, what is mental misconduct? Covetousness, ill will, wrong view — this is called "mental misconduct".
-(a–c) Therein, what is bodily misconduct? Unwholesome bodily action is bodily misconduct; unwholesome verbal action is verbal misconduct; unwholesome mental action is mental misconduct.
-Therein, what is unwholesome bodily action? Unwholesome bodily intention is unwholesome bodily action; unwholesome verbal intention is unwholesome verbal action; unwholesome mental intention is unwholesome mental action. These are the three kinds of misconduct. ^2-913
+Therein, what are the three kinds of misconduct? Bodily misconduct, verbal misconduct, and mental misconduct.
+(a) Of these, what is bodily misconduct? Killing living beings, taking what is not given, and sexual misconduct – this is called "bodily misconduct".
+(b) Of these, what is verbal misconduct? False speech, divisive speech, harsh speech, and idle chatter – this is called "verbal misconduct".
+(c) Of these, what is mental misconduct? Covetousness, ill will, and wrong view – this is called "mental misconduct".
+(a-c) Of these, what is bodily misconduct? Unwholesome bodily action is bodily misconduct, unwholesome verbal action is verbal misconduct, and unwholesome mental action is mental misconduct.
+Therein, what is unwholesome bodily action? Unwholesome bodily volition is unwholesome bodily action, unwholesome verbal volition is unwholesome verbal action, and unwholesome mental volition is unwholesome mental action. These are the three kinds of misconduct. ^2-913

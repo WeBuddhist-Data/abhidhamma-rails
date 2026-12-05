@@ -97,57 +97,57 @@ Saññākkhandhādayo vedanākkhandhe vuttena upāyena veditabbā. Saññākkhan
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-141]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-142]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-vibhanga-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-110. As a single category: Formations is associated with mind.
-As two categories: there is formations that associated with taints, and formations that dissociated from taints.
-As three categories: there is formations that belonging to one still in training; formations that belonging to one beyond training; and formations that belonging to neither. Thus, as ten categories, this is the aggregate of formations. ^2-110
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is associated with taints, and some is dissociated from taints.
+The aggregate of formations is classified in three ways – some is of a learner, some is of an adept, and some is of neither a learner nor an adept …pe…. Thus the aggregate of formations is classified in ten ways. ^2-110
 
-111. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a taint and affected by taints, and formations that is affected by taints but not itself a taint.
-As three categories: there is formations that limited; formations that exalted; and formations that measureless. Thus, as ten categories, this is the aggregate of formations. ^2-111
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a taint and also subject to taints, and some is subject to taints but not a taint.
+The aggregate of formations is classified in three ways – some is limited, some is exalted, and some is measureless …pe…. Thus the aggregate of formations is classified in ten ways. ^2-111
 
-112. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a taint and associated with taints, and formations that is associated with taints but not itself a taint.
-As three categories: there is formations that having a limited object; formations that having an exalted object; and formations that having a measureless object. Thus, as ten categories, this is the aggregate of formations. ^2-112
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a taint and also associated with taints, and some is associated with taints but not a taint.
+The aggregate of formations is classified in three ways – some has a limited object, some has an exalted object, and some has a measureless object …pe…. Thus the aggregate of formations is classified in ten ways. ^2-112
 
-113. As a single category: Formations is associated with mind.
-As two categories: there is formations that dissociated from taints yet still affected by them, and formations that dissociated from taints and unaffected by them.
-As three categories: there is formations that inferior; formations that middling; and formations that superior. Thus, as ten categories, this is the aggregate of formations. ^2-113
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is dissociated from taints but subject to taints, and some is dissociated from taints and free of taints.
+The aggregate of formations is classified in three ways – some is inferior, some is middling, and some is superior …pe…. Thus the aggregate of formations is classified in ten ways. ^2-113
 
-114. As a single category: Formations is associated with mind.
-As two categories: there is formations that is a fetter, and formations that is not a fetter.
-As three categories: there is formations that fixed in wrongness; formations that fixed in rightness; and formations that undetermined. Thus, as ten categories, this is the aggregate of formations. ^2-114
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a fetter, and some is not a fetter.
+The aggregate of formations is classified in three ways – some is fixed in wrongness, some is fixed in rightness, and some is not fixed …pe…. Thus the aggregate of formations is classified in ten ways. ^2-114
 
-115. As a single category: Formations is associated with mind.
-As two categories: there is formations that capable of being fettered, and formations that not capable of being fettered.
-As three categories: there is formations that having the path as object; formations that having the path as root-cause; and formations that having the path as ruling condition. Thus, as ten categories, this is the aggregate of formations. ^2-115
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is subject to fetters, and some is not subject to fetters.
+The aggregate of formations is classified in three ways – some is with the path as its object, some is with the path as its root, and some is under the predominance of the path …pe…. Thus the aggregate of formations is classified in ten ways. ^2-115
 
-116. As a single category: Formations is associated with mind.
-As two categories: there is formations that associated with fetters, and formations that dissociated from fetters.
-As three categories: there is formations that arisen; formations that not yet arisen; and formations that bound to arise. Thus, as ten categories, this is the aggregate of formations. ^2-116
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is associated with fetters, and some is dissociated from fetters.
+The aggregate of formations is classified in three ways – some is arisen, some is unarisen, and some is bound to arise …pe…. Thus the aggregate of formations is classified in ten ways. ^2-116
 
-117. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a fetter and capable of being fettered, and formations that is capable of being fettered but is not itself a fetter.
-As three categories: there is formations that past; formations that future; and formations that present. Thus, as ten categories, this is the aggregate of formations. ^2-117
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a fetter and also subject to fetters, and some is subject to fetters but not a fetter.
+The aggregate of formations is classified in three ways – some is past, some is future, and some is present …pe…. Thus the aggregate of formations is classified in ten ways. ^2-117
 
-118. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a fetter and associated with fetters, and formations that is associated with fetters but is not itself a fetter.
-As three categories: there is formations that having a past object; formations that having a future object; and formations that having a present object. Thus, as ten categories, this is the aggregate of formations. ^2-118
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a fetter and also associated with fetters, and some is associated with fetters but not a fetter.
+The aggregate of formations is classified in three ways – some has a past object, some has a future object, and some has a present object …pe…. Thus the aggregate of formations is classified in ten ways. ^2-118
 
-119. As a single category: Formations is associated with mind.
-As two categories: there is formations that dissociated from fetters yet still capable of being fettered, and formations that dissociated from fetters and not capable of being fettered.
-As three categories: there is formations that internal; formations that external; and formations that both internal and external. Thus, as ten categories, this is the aggregate of formations. ^2-119
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is dissociated from fetters but subject to fetters, and some is dissociated from fetters and not subject to fetters.
+The aggregate of formations is classified in three ways – some is internal, some is external, and some is both internal and external …pe…. Thus the aggregate of formations is classified in ten ways. ^2-119
 
-120. As a single category: Formations are associated with mind.
-As two categories: there is a formation that is a tie, and a formation that is not a tie.
-As three categories: there is a formation with an internal object, a formation with an external object, and a formation with both an internal and an external object. Thus, as ten categories, this is the aggregate of formations.
-(This covers both directions of expansion.)
-As seven categories: there is a formation that is wholesome, a formation that is unwholesome, a formation that is indeterminate, a formation belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and a formation that is unincluded. Thus, as seven categories, this is the aggregate of formations.
-As a further seven categories: there is a formation that is a result, a formation that produces results, a formation that is neither … up to … a formation with an internal object, a formation with an external object, a formation with both, a formation belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and a formation that is unincluded. Thus, as seven categories, this is the aggregate of formations.
-As twenty-four categories: a formation conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each wholesome, unwholesome, or indeterminate; volition born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of formations.
-As a further twenty-four categories: a formation conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each a result, produces a result, or is neither, and has an internal object, an external object, or both; volition born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of formations.
-As thirty categories: a formation conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; volition born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as thirty categories, this is the aggregate of formations.
-As many categories: a formation conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is wholesome, unwholesome, or indeterminate, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; volition born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of formations.
-As a further many categories: a formation conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is a result, produces a result, or is neither, has an internal object, an external object, or both, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; volition born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of formations.
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a knot, and some is not a knot.
+The aggregate of formations is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of formations is classified in ten ways.
+Expanding on Both Sides.
+The aggregate of formations is classified in seven ways – some is wholesome, some is unwholesome, and some is indeterminate; some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of formations is classified in seven ways.
+The aggregate of formations is classified in another seven ways – some is associated with pleasant feeling, some is associated with painful feeling, and some is associated with neither-painful-nor-pleasant feeling; some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of formations is classified in seven ways.
+The aggregate of formations is classified in twenty-four ways – with eye-contact as condition there is the aggregate of formations, of which some is wholesome, some is unwholesome, and some is indeterminate; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of formations, of which some is wholesome, some is unwholesome, and some is indeterminate; and there is volition born of eye-contact …pe… volition born of mind-contact. Thus the aggregate of formations is classified in twenty-four ways.
+The aggregate of formations is classified in another twenty-four ways – with eye-contact as condition there is the aggregate of formations, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; there is volition born of eye-contact …pe… volition born of mind-contact; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of formations, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; and there is volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, and volition born of mind-contact. Thus the aggregate of formations is classified in twenty-four ways.
+The aggregate of formations is classified in thirty ways – with eye-contact as condition there is the aggregate of formations, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of formations, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is volition born of eye-contact …pe… volition born of mind-contact. Thus the aggregate of formations is classified in thirty ways.
+The aggregate of formations is classified in many ways – with eye-contact as condition there is the aggregate of formations, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of formations, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, and volition born of mind-contact. Thus the aggregate of formations is classified in many ways.
+The aggregate of formations is classified in many other ways – with eye-contact as condition there is the aggregate of formations, of which some is associated with pleasant feeling, some is associated with painful feeling, and some is associated with neither-painful-nor-pleasant feeling …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of formations, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is volition born of eye-contact, volition born of ear-contact, volition born of nose-contact, volition born of tongue-contact, volition born of body-contact, and volition born of mind-contact. Thus the aggregate of formations is classified in many ways.
 This is called the aggregate of formations. ^2-120

@@ -17,7 +17,7 @@ For the category-wide convention (what `requirements.md` and `termbase.md` must 
 
 ## Current tracks
 
-- **`en-Contemporary-English-Abhidhamma/`** — English, modelled on the NIV translation philosophy: optimal equivalence + reader-accessible English + committee review. Requirements in English. Covers Book I (`pi-1-english-plain.md`) and Book II so far (`en-vibhanga-ai.md`, Khandhavibhaṅga only).
+- **`en-Contemporary-English-Abhidhamma/`** — English, modelled on the NIV translation philosophy: optimal equivalence + reader-accessible English + committee review. Requirements in English. Covers Book I (`pi-1-english-plain.md`) and Book II (`pi-2-english-plain.md`).
 - **`bn-Contemporary-Bengali-Abhidhamma/`** — Bengali, same NIV-derived approach, adapted to Bengali. Requirements in Bengali.
 - **`si-Contemporary-Sinhala-Abhidhamma/`** — Sinhala, same NIV-derived approach, adapted to Sinhala. Requirements in Sinhala.
 

@@ -228,6 +228,8 @@ Full day-by-day detail lives in the source spreadsheet (`0-INBOX/ITCC_2026_Bodhg
 >
 > **Still genuinely blocked:** days 174–195 need `1-SOURCES/Text/pi-3.md` (Dhātukathā) and its commentary. Neither is in this working copy.
 
+> ✅ **2026-12-05 — all of Book II comes from one translation.** §4 of days 078–173 is now verbatim from `en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`, which replaced the earlier English texts of this book (`en-vibhanga-ai.md`, `pi-2-english-plain-zeroshot.md`). The blocks above describe those earlier texts.
+
 ### Plan 7 — Days 94–95 · Analysis of the Sense Bases (15–16 Aug)
 
 | Day | Date | Section | Verses |

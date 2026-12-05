@@ -270,6 +270,8 @@ Alphabetical by Pāli lemma. New rows are appended by the `daily-tipitaka-day` s
 
 ## Known §1/§5 ↔ §4 wording divergences (Book II)
 
+> **2026-12-05:** §4 of days 078–173 now comes from `pi-2-english-plain.md`. The wording notes below, and the later ones about the one-shot (zeroshot) text, describe the earlier English texts. In those days the guides (§1, §5, §8) use the translation's own words wherever they quote, list or name something from the verses, even where a row below says otherwise.
+
 `en-vibhanga-ai.md` was drafted against `AI_translation/english/pi-2-english-termbase-plain.md`, and several of its renderings differ from that termbase, from the BB-curated track termbase, and from rows locked above. **§1/§5 keep the locked rendering; §4 stays verbatim from the translation.** Both sides are individually correct, so these are not day-file bugs — but they are reader-visible, and the clean fix is to revise the *translation* rather than bend §1 away from a locked term.
 
 | Pāli | Locked here (used in §1/§5) | `en-vibhanga-ai.md` (appears in §4) | Seen in |

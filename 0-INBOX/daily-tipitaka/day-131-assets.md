@@ -7,7 +7,7 @@ verses: "524–556"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Jhāna)
 status: assets-gathered
@@ -138,154 +138,88 @@ Suttantabhājanīye jhānassa pubbabhāgo vitthārena dassito — sīlavisuddhi,
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1329]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1401]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+Therein, what is mindfulness? Whatever is mindfulness, recollection, recall, mindfulness, remembering, keeping in mind, not floating away, not forgetting, mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness – this is called "mindfulness". ^2-524
 
-Therein, what is mindfulness? The mindfulness, recollection, remembering, mindfulness, bearing in mind, keeping in mind, not floating away, not forgetting; mindfulness, the faculty of mindfulness, the power of mindfulness, right mindfulness — this is called "mindfulness". ^2-524
+"Clearly aware". Therein, what is clear awareness? Whatever is wisdom, understanding, investigation, close investigation, investigation of states, discernment, discrimination, close discrimination, learning, skill, subtlety, clarity, reflection, examination, breadth, intelligence, guidance, insight, clear awareness, a goad, wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom, non-delusion, investigation of states, right view – this is called "clear awareness". Thus one is provided with this mindfulness and this clear awareness …pe… and possesses them. Thus a monk, mindful and clearly aware, goes forward; mindful and clearly aware, returns; mindful and clearly aware, looks ahead; mindful and clearly aware, looks aside; mindful and clearly aware, bends; mindful and clearly aware, stretches; acts with mindfulness and clear awareness; acts with mindfulness and clear awareness in wearing the outer robe, carrying the bowl, and wearing the robes; acts with mindfulness and clear awareness in eating, drinking, chewing, and tasting; acts with mindfulness and clear awareness in defecating and urinating; acts with clear awareness in walking, standing, sitting, sleeping, waking, speaking, and keeping silent. ^2-525
 
-![[1-SOURCES/Text/pi-2.md#^2-525]]
+"Secluded". A lodging may be nearby, and it is not crowded with householders and renunciants. For that reason it is secluded. A lodging may be far away, and it is not crowded with householders and renunciants. For that reason it is secluded. ^2-526
 
-"Clearly comprehending": therein, what is clear comprehension? The wisdom, understanding, investigation, close investigation, investigation of things, discerning, discrimination, differentiation, erudition, proficiency, subtlety, clarification, consideration, close examination, breadth, cleverness, guidance, insight, clear comprehension, the goad; wisdom, the faculty of wisdom, the power of wisdom, the sword of wisdom, the tower of wisdom, the light of wisdom, the radiance of wisdom, the lamp of wisdom, the jewel of wisdom; non-delusion, investigation of things, right view — this is called "clear comprehension". So he is endowed with this mindfulness and this clear comprehension… furnished with them. Thus a monk goes forward mindful and clearly comprehending, returns mindful and clearly comprehending, looks ahead mindful and clearly comprehending, looks away mindful and clearly comprehending, bends mindful and clearly comprehending, stretches mindful and clearly comprehending; he acts mindful and clearly comprehending; he acts mindful and clearly comprehending when carrying the outer robe, the bowl, and the robes; he acts mindful and clearly comprehending when eating, drinking, chewing, and tasting; he acts mindful and clearly comprehending when defecating and urinating; he acts with clear comprehension when walking, standing, sitting, sleeping, waking, speaking, and keeping silent. ^2-525
+"Lodging". A bed is a lodging, a chair is a lodging, a mattress is a lodging, a pillow is a lodging, a monastery building is a lodging, a lean-to is a lodging, a mansion is a lodging, a watchtower is a lodging, a pavilion is a lodging, a cave-dwelling is a lodging, a cave is a lodging, the foot of a tree is a lodging, and a bamboo bush is a lodging. Or wherever monks withdraw to, all of that is a lodging. ^2-527
 
-![[1-SOURCES/Text/pi-2.md#^2-526]]
+"Resorts to a secluded lodging". One resorts to this secluded lodging, resorts to it fully, frequents it, frequents it closely, frequents it thoroughly. Therefore it is said: "resorts to a secluded lodging". ^2-528
 
-"Secluded": even if a dwelling place is nearby, if it is not crowded with householders and renunciants, then it is secluded. Even if a dwelling place is far away, if it is not crowded with householders and renunciants, then it is secluded. ^2-526
+"A forest". Everything outside, once one has gone out beyond the boundary post, is forest. ^2-529
 
-![[1-SOURCES/Text/pi-2.md#^2-527]]
+"The foot of a tree". The foot of a tree is simply the foot of a tree. A mountain is simply a mountain. A ravine is simply a ravine. A hillside cave is simply a hillside cave. A charnel ground is simply a charnel ground. The open air is simply the open air. A heap of straw is simply a heap of straw. ^2-530
 
-"Dwelling place": a bed is a dwelling place, a chair is a dwelling place, a mattress is a dwelling place, a pillow is a dwelling place, a monastery is a dwelling place, a lean-to is a dwelling place, a mansion is a dwelling place, a watchtower is a dwelling place, a pavilion is a dwelling place, a cave-dwelling is a dwelling place, a cave is a dwelling place, the foot of a tree is a dwelling place, a bamboo thicket is a dwelling place. Or wherever monks retire — all that is a dwelling place. ^2-527
+"A forest thicket" is a name for distant lodgings. "A forest thicket" is a name for lodgings in dense woods. "A forest thicket" is a name for frightening lodgings. "A forest thicket" is a name for hair-raising lodgings. "A forest thicket" is a name for outlying lodgings. "A forest thicket" is a name for lodgings without human traffic. "A forest thicket" is a name for lodgings hard to endure. ^2-531
 
-![[1-SOURCES/Text/pi-2.md#^2-528]]
+"With little sound". A lodging may be nearby, and it is not crowded with householders and renunciants. For that reason it has little sound. A lodging may be far away, and it is not crowded with householders and renunciants. For that reason it has little sound. ^2-532
 
-"Resorts to a secluded dwelling place": he resorts to this secluded dwelling place, resorts to it fully, frequents it, frequents it closely, frequents it thoroughly. Therefore it is said, "resorts to a secluded dwelling place". ^2-528
+"With little noise". Whatever has little sound has little noise. Whatever has little noise is without the breath of crowds. Whatever is without the breath of crowds is fit for privacy from people. Whatever is fit for privacy from people is suited to retreat. ^2-533
 
-![[1-SOURCES/Text/pi-2.md#^2-529]]
+"Having gone to a forest, or to the foot of a tree, or to an empty hut". One has gone to a forest, or to the foot of a tree, or to an empty hut. ^2-534
 
-"Forest": having gone out beyond the boundary post, all that is forest. ^2-529
+"Sits down, folding the legs crosswise". One is seated with the legs folded crosswise. ^2-535
 
-![[1-SOURCES/Text/pi-2.md#^2-530]]
+"Setting the body straight". The body is upright, placed, and directed. ^2-536
 
-"The foot of a tree": the foot of a tree is just the foot of a tree. A mountain is just a mountain. A glen is just a glen. A mountain cave is just a mountain cave. A charnel ground is just a charnel ground. The open air is just the open air. A heap of straw is just a heap of straw. ^2-530
+"Establishing mindfulness in front". Therein, what is mindfulness? Whatever is mindfulness, recollection, recall …pe… right mindfulness – this is called "mindfulness". This mindfulness is established, well established, at the tip of the nose or at the mark above the mouth. Therefore it is said: "establishing mindfulness in front". ^2-537
 
-![[1-SOURCES/Text/pi-2.md#^2-531]]
+"Having abandoned covetousness regarding the world". Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness".
+Therein, what is the world? The five aggregates subject to clinging are the world – this is called "the world". Regarding this world, this covetousness is made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned covetousness regarding the world". ^2-538
 
-"Remote forest": this is a designation for distant dwelling places. "Remote forest": this is a designation for dwelling places in forest thickets. "Remote forest": this is a designation for frightening dwelling places. "Remote forest": this is a designation for hair-raising dwelling places. "Remote forest": this is a designation for outlying dwelling places. "Remote forest": this is a designation for dwelling places not near human traffic. "Remote forest": this is a designation for dwelling places hard to endure. ^2-531
+"With a mind free of covetousness". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is free of covetousness. Therefore it is said: "with a mind free of covetousness". ^2-539
 
-![[1-SOURCES/Text/pi-2.md#^2-532]]
+"Dwells". One moves, goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. Therefore it is said: "dwells". ^2-540
 
-"With little sound": even if a dwelling place is nearby, if it is not crowded with householders and renunciants, then it has little sound. Even if a dwelling place is far away, if it is not crowded with householders and renunciants, then it has little sound. ^2-532
+"Purifies the mind of covetousness". Therein, what is covetousness? Whatever is lust, passion …pe… passion of mind – this is called "covetousness".
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One cleanses this mind of this covetousness, thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. Therefore it is said: "purifies the mind of covetousness". ^2-541
 
-![[1-SOURCES/Text/pi-2.md#^2-533]]
+"Having abandoned ill will and hatefulness". There is ill will, there is hatefulness.
+Of these, what is ill will? Whatever is annoyance of mind, resentment, aversion, antagonism, irritation, exasperation, fury, hatred, hatefulness, intense hatefulness, malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called "ill will".
+Of these, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will. Thus this ill will and this hatefulness are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned ill will and hatefulness". ^2-542
 
-"Little noise": what has little sound has little noise. What has little noise is without the breath of crowds. What is without the breath of crowds is hidden from people. What is hidden from people is suitable for retreat. ^2-533
+"With a mind free of ill will". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is free of ill will. Therefore it is said: "with a mind free of ill will". ^2-543
 
-![[1-SOURCES/Text/pi-2.md#^2-534]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-544
 
-"Gone to the forest, or to the foot of a tree, or to an empty hut": he has gone to the forest, or to the foot of a tree, or to an empty hut. ^2-534
+"Purifies the mind of ill will and hatefulness". There is ill will, there is hatefulness.
+Of these, what is ill will? Whatever is annoyance of mind …pe… fierceness, abusiveness, discontent of mind – this is called "ill will".
+Of these, what is hatefulness? What is ill will is hatefulness, what is hatefulness is ill will.
+Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One cleanses this mind of this ill will and hatefulness, thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. Therefore it is said: "purifies the mind of ill will and hatefulness". ^2-545
 
-![[1-SOURCES/Text/pi-2.md#^2-535]]
+"Having abandoned sloth and torpor". There is sloth, there is torpor.
+Of these, what is sloth? Whatever in the mind is indisposition, unworkability, drooping, sagging, sluggishness, being sluggish, the state of being sluggish, sloth, being slothful, a slothful state of mind – this is called "sloth".
+Of these, what is torpor? Whatever in the mental body is indisposition, unworkability, enveloping, complete enveloping, inner confinement, torpor, sleep, drowsiness, sleep, sleeping, the state of being asleep – this is called "torpor". Thus this sloth and this torpor are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned sloth and torpor". ^2-546
 
-"He sits down, having folded his legs crosswise": he is seated, having folded his legs crosswise. ^2-535
+"Free of sloth and torpor". Because this sloth and this torpor have been given up, have been vomited out, have been released, have been abandoned, have been relinquished, have been abandoned and relinquished. Therefore it is said: "free of sloth and torpor". ^2-547
 
-![[1-SOURCES/Text/pi-2.md#^2-536]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-548
 
-"Having set his body straight": his body is straight, placed and directed upright. ^2-536
+"Perceiving light". Therein, what is perception? Whatever is perception, perceiving, the state of having perceived – this is called "perception". This perception is bright, opened up, purified, and cleansed. Therefore it is said: "perceiving light". ^2-549
 
-![[1-SOURCES/Text/pi-2.md#^2-537]]
+"Mindful and clearly aware". Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness".
+Therein, what is clear awareness? Whatever is wisdom, understanding …pe… non-delusion, investigation of states, right view – this is called "clear awareness". Thus one is provided with this mindfulness and this clear awareness …pe… and possesses them. Therefore it is said: "mindful and clearly aware". ^2-550
 
-"Having established mindfulness in front of him": therein, what is mindfulness? The mindfulness, recollection, remembering… right mindfulness — this is called "mindfulness". This mindfulness is established, well established, at the tip of the nose or at the sign of the mouth. Therefore it is said, "having established mindfulness in front of him". ^2-537
+"Purifies the mind of sloth and torpor". There is sloth, there is torpor.
+Therein, what is sloth …pe… this is called "sloth".
+Therein, what is torpor …pe… this is called "torpor".
+Therein, what is mind …pe… this is called "mind". One cleanses this mind of this sloth and torpor, thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. Therefore it is said: "purifies the mind of sloth and torpor". ^2-551
 
-![[1-SOURCES/Text/pi-2.md#^2-538]]
+"Having abandoned restlessness and remorse". There is restlessness, there is remorse.
+Of these, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness".
+Of these, what is remorse? Perceiving what is not allowable as allowable, perceiving what is allowable as not allowable, perceiving what is blameless as blameworthy, perceiving what is blameworthy as blameless; whatever remorse of this kind there is, being remorseful, the state of being remorseful, regret of mind, mental scratching – this is called "remorse". Thus this restlessness and this remorse are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "having abandoned restlessness and remorse". ^2-552
 
-"Having abandoned covetousness with regard to the world": therein, what is covetousness? The lust, passion… passion of the mind — this is called "covetousness".
-Therein, what is the world? The five aggregates that can be clung to are the world — this is called "the world". This covetousness is stilled in this world, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned covetousness with regard to the world". ^2-538
+"Unagitated". Because this restlessness and this remorse have been given up, have been vomited out, have been released, have been abandoned, have been relinquished, have been abandoned and relinquished. Therefore it is said: "unagitated". ^2-553
 
-![[1-SOURCES/Text/pi-2.md#^2-539]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-554
 
-"With a mind free of covetousness": therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is free of covetousness. Therefore it is said, "with a mind free of covetousness". ^2-539
+"With a stilled mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". This mind is internally made peaceful, calmed, stilled. Therefore it is said: "with an internally stilled mind". ^2-555
 
-![[1-SOURCES/Text/pi-2.md#^2-540]]
-
-"Dwells": he moves, goes on, keeps going, maintains himself, carries on, conducts himself, dwells. Therefore it is said, "dwells". ^2-540
-
-![[1-SOURCES/Text/pi-2.md#^2-541]]
-
-"He purifies his mind of covetousness": therein, what is covetousness? The lust, passion… passion of the mind — this is called "covetousness".
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". He cleanses this mind of this covetousness, purifies it, thoroughly purifies it, frees it, releases it, fully releases it. Therefore it is said, "he purifies his mind of covetousness". ^2-541
-
-![[1-SOURCES/Text/pi-2.md#^2-542]]
-
-"Having abandoned ill will and hatred": there is ill will, there is hatred.
-Therein, what is ill will? The resentment of the mind, repugnance, resistance, opposition, anger, being angered, great anger; hate, hating, great hating; the mind's malice, mental hatred; wrath, being wrathful, wrathfulness; hate, hating, state of hating; malice, being malicious, state of being malicious; opposition, hostility, fierceness, rudeness, the mind's dissatisfaction — this is called "ill will".
-Therein, what is hatred? What is ill will is hatred; what is hatred is ill will. So this ill will and this hatred are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned ill will and hatred". ^2-542
-
-![[1-SOURCES/Text/pi-2.md#^2-543]]
-
-"With a mind free of ill will": therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is free of ill will. Therefore it is said, "with a mind free of ill will". ^2-543
-
-![[1-SOURCES/Text/pi-2.md#^2-544]]
-
-"Dwells"… therefore it is said, "dwells". ^2-544
-
-![[1-SOURCES/Text/pi-2.md#^2-545]]
-
-"He purifies his mind of ill will and hatred": there is ill will, there is hatred.
-Therein, what is ill will? The resentment of the mind… fierceness, rudeness, the mind's dissatisfaction — this is called "ill will".
-Therein, what is hatred? What is ill will is hatred; what is hatred is ill will.
-Therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". He cleanses this mind of this ill will and hatred, purifies it, thoroughly purifies it, frees it, releases it, fully releases it. Therefore it is said, "he purifies his mind of ill will and hatred". ^2-545
-
-![[1-SOURCES/Text/pi-2.md#^2-546]]
-
-"Having abandoned dullness and drowsiness": there is dullness, there is drowsiness.
-Therein, what is dullness? The mind's lack of readiness, its unworkableness, its sagging, its slumping; sloth, being slothful, the mind's slothfulness; dullness, being dull, the mind's state of dullness — this is called "dullness".
-Therein, what is drowsiness? The body's lack of readiness, its unworkableness, its being covered, being enveloped, being blocked up inside; drowsiness, sleep, nodding; sleep, sleeping, state of sleeping — this is called "drowsiness". So this dullness and this drowsiness are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned dullness and drowsiness". ^2-546
-
-![[1-SOURCES/Text/pi-2.md#^2-547]]
-
-"Free of dullness and drowsiness": because that dullness and drowsiness have been given up, vomited out, let go, abandoned, relinquished, abandoned and relinquished. Therefore it is said, "free of dullness and drowsiness". ^2-547
-
-![[1-SOURCES/Text/pi-2.md#^2-548]]
-
-"Dwells"… therefore it is said, "dwells". ^2-548
-
-![[1-SOURCES/Text/pi-2.md#^2-549]]
-
-"Percipient of light": therein, what is perception? The perception, perceiving, state of having perceived — this is called "perception". This perception is luminous, open, purified, cleansed. Therefore it is said, "percipient of light". ^2-549
-
-![[1-SOURCES/Text/pi-2.md#^2-550]]
-
-"Mindful and clearly comprehending": therein, what is mindfulness? The mindfulness, recollection… right mindfulness — this is called "mindfulness".
-Therein, what is clear comprehension? The wisdom, understanding… non-delusion, investigation of things, right view — this is called "clear comprehension". So he is endowed with this mindfulness and this clear comprehension… furnished with them. Therefore it is said, "mindful and clearly comprehending". ^2-550
-
-![[1-SOURCES/Text/pi-2.md#^2-551]]
-
-"He purifies his mind of dullness and drowsiness": there is dullness, there is drowsiness.
-Therein, what is dullness… this is called "dullness".
-Therein, what is drowsiness… this is called "drowsiness".
-Therein, what is the mind… this is called "the mind". He cleanses this mind of this dullness and drowsiness, purifies it, thoroughly purifies it, frees it, releases it, fully releases it. Therefore it is said, "he purifies his mind of dullness and drowsiness". ^2-551
-
-![[1-SOURCES/Text/pi-2.md#^2-552]]
-
-"Having abandoned restlessness and remorse": there is restlessness, there is remorse.
-Therein, what is restlessness? The restlessness of the mind, lack of calm, mental distraction, agitation of the mind — this is called "restlessness".
-Therein, what is remorse? Perceiving what is allowable as unallowable, perceiving what is unallowable as allowable, perceiving what is blameless as blameworthy, perceiving what is blameworthy as blameless; whatever remorse of this kind there is, being remorseful, the state of remorse, the mind's regret, mental confusion — this is called "remorse". So this restlessness and this remorse are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "having abandoned restlessness and remorse". ^2-552
-
-![[1-SOURCES/Text/pi-2.md#^2-553]]
-
-"Unagitated": because that restlessness and remorse have been given up, vomited out, let go, abandoned, relinquished, abandoned and relinquished. Therefore it is said, "unagitated". ^2-553
-
-![[1-SOURCES/Text/pi-2.md#^2-554]]
-
-"Dwells"… therefore it is said, "dwells". ^2-554
-
-![[1-SOURCES/Text/pi-2.md#^2-555]]
-
-"With a mind stilled": therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". This mind is inwardly still, calm, quieted. Therefore it is said, "with a mind inwardly stilled". ^2-555
-
-![[1-SOURCES/Text/pi-2.md#^2-556]]
-
-"He purifies his mind of restlessness and remorse": there is restlessness, there is remorse.
-Therein, what is restlessness? The restlessness of the mind, lack of calm, mental distraction, agitation of the mind — this is called "restlessness".
-Therein, what is remorse… this is called "remorse".
-Therein, what is the mind… this is called "the mind". He cleanses this mind of this restlessness and remorse, purifies it, thoroughly purifies it, frees it, releases it, fully releases it. Therefore it is said, "he purifies his mind of restlessness and remorse". ^2-556
+"Purifies the mind of restlessness and remorse". There is restlessness, there is remorse.
+Of these, what is restlessness? Whatever is restlessness of mind, disquiet, distraction of mind, agitation of mind – this is called "restlessness".
+Therein, what is remorse …pe… this is called "remorse".
+Therein, what is mind …pe… this is called "mind". One cleanses this mind of this restlessness and remorse, thoroughly cleanses it, purifies it, frees it, releases it, fully releases it. Therefore it is said: "purifies the mind of restlessness and remorse". ^2-556

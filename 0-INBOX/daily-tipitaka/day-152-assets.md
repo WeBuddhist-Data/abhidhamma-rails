@@ -7,7 +7,7 @@ verses: "816–831"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Dasakaniddeso (Ñāṇa)
 status: assets-gathered
@@ -115,86 +115,54 @@ Dasakaniddese yathā nimbabījakosātakībījādīni amadhurameva phalaṃ nibba
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1709]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1731]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+And what is the underlying tendency of beings? The seven underlying tendencies – the underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for becoming, and the underlying tendency to ignorance. Wherever in the world there is a lovely and pleasant thing, there beings' underlying tendency to lust lies latent. Wherever in the world there is an unlovely and unpleasant thing, there beings' underlying tendency to aversion lies latent. Thus ignorance has fallen upon these two states. Conceit, view, and doubt are to be seen as occurring together with it. This is the underlying tendency of beings. ^2-816
 
-And what are the underlying tendencies of beings? There are seven underlying tendencies: the underlying tendency to sensual lust, the underlying tendency to aversion, the underlying tendency to conceit, the underlying tendency to views, the underlying tendency to doubt, the underlying tendency to lust for existence, the underlying tendency to ignorance. Whatever in the world is a dear and agreeable form — there the underlying tendency of beings to lust lies latent. Whatever in the world is a disagreeable and unpleasant form — there the underlying tendency of beings to aversion lies latent. So ignorance lies fallen upon these two things; and conceit, views, and doubt, standing together with it, should be seen there too. This is the underlying tendency of beings. ^2-816
+And what is the conduct of beings? The meritorious formation, the demeritorious formation, or the unshakable formation, whether of a limited plane or of a great plane – this is the conduct of beings. ^2-817
 
-![[1-SOURCES/Text/pi-2.md#^2-817]]
+And what is the inclination of beings? There are beings of inferior inclination, and there are beings of superior inclination. Beings of inferior inclination frequent, resort to, and attend upon beings of inferior inclination. Beings of superior inclination frequent, resort to, and attend upon beings of superior inclination.
+In the past too, beings of inferior inclination frequented, resorted to, and attended upon beings of inferior inclination. Beings of superior inclination frequented, resorted to, and attended upon beings of superior inclination.
+In the future too, beings of inferior inclination will frequent, resort to, and attend upon beings of inferior inclination. Beings of superior inclination will frequent, resort to, and attend upon beings of superior inclination. This is the inclination of beings. ^2-818
 
-And what is the conduct of beings? The meritorious formation, the demeritorious formation, the imperturbable formation, whether on a limited plane or on a great plane — this is the conduct of beings. ^2-817
+Who are the beings with much dust in their eyes? The ten bases of defilement – greed, hatred, delusion, conceit, view, doubt, sloth, restlessness, shamelessness, and fearlessness of wrongdoing. Those beings in whom these ten bases of defilement are practised, cultivated, practised repeatedly, and heaped up, these are the beings with much dust in their eyes. ^2-819
 
-![[1-SOURCES/Text/pi-2.md#^2-818]]
+Who are the beings with little dust in their eyes? Those beings in whom these ten bases of defilement are not practised, not cultivated, not practised repeatedly, and not heaped up, these are the beings with little dust in their eyes. ^2-820
 
-And what is the inclination of beings? There are beings of inferior inclination; there are beings of refined inclination. Beings of inferior inclination resort to, frequent, and attend upon beings of inferior inclination. Beings of refined inclination resort to, frequent, and attend upon beings of refined inclination.
-In the past too, beings of inferior inclination resorted to, frequented, and attended upon beings of inferior inclination; beings of refined inclination resorted to, frequented, and attended upon beings of refined inclination.
-In the future too, beings of inferior inclination will resort to, frequent, and attend upon beings of inferior inclination; beings of refined inclination will resort to, frequent, and attend upon beings of refined inclination. This is the inclination of beings. ^2-818
+Who are the beings with dull faculties? The five faculties – the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, and the faculty of wisdom. Those beings in whom these five faculties are not practised, not cultivated, not practised repeatedly, and not heaped up, these are the beings with dull faculties. ^2-821
 
-![[1-SOURCES/Text/pi-2.md#^2-819]]
+Who are the beings with sharp faculties? Those beings in whom these five faculties are practised, cultivated, practised repeatedly, and heaped up, these are the beings with sharp faculties. ^2-822
 
-Which beings have much dust in their eyes? The ten grounds of defilement: greed, hate, delusion, conceit, views, doubt, dullness, restlessness, shamelessness, lack of moral dread. Those beings by whom these ten grounds of defilement have been practised, developed, cultivated, and heaped up — these are the beings with much dust in their eyes. ^2-819
+Who are the beings of bad character? Those beings who have bad dispositions, bad underlying tendencies, bad conduct, and bad inclinations, with much dust in their eyes and with dull faculties, these are the beings of bad character. ^2-823
 
-![[1-SOURCES/Text/pi-2.md#^2-820]]
+Who are the beings of good character? Those beings who have good dispositions, good conduct, and good inclinations, with little dust in their eyes and with sharp faculties, these are the beings of good character. ^2-824
 
-Which beings have little dust in their eyes? Those beings by whom these ten grounds of defilement have not been practised, not developed, not cultivated, and not heaped up — these are the beings with little dust in their eyes. ^2-820
+Who are the beings who are hard to instruct? The beings of bad character are the very beings who are hard to instruct. The beings of good character are the very beings who are easy to instruct. ^2-825
 
-![[1-SOURCES/Text/pi-2.md#^2-821]]
+Who are the incapable beings? Those beings who possess the obstruction of action, possess the obstruction of defilements, possess the obstruction of results, are without faith, without the wish to act, and lacking wisdom, and are incapable of entering the fixed course of rightness in wholesome states, these are the incapable beings. ^2-826
 
-Which beings have dull faculties? The five faculties: the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom. Those beings by whom these five faculties have not been practised, not developed, not cultivated, and not heaped up — these are the beings with dull faculties. ^2-821
+Who are the capable beings? Those beings who do not possess the obstruction of action, do not possess the obstruction of defilements, do not possess the obstruction of results, have faith, have the wish to act, are wise, and are capable of entering the fixed course of rightness in wholesome states, these are the capable beings. Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the higher and lower faculties of other beings and other persons. ^2-827
 
-![[1-SOURCES/Text/pi-2.md#^2-822]]
+(7) Therein, what is the Tathāgata's knowledge, as it really is, of the defilement and the cleansing of the jhānas, liberations, concentrations, and meditative attainments? "Meditator". The four meditators. There is a meditator who takes what is really success for failure, there is a meditator who takes what is really failure for success, there is a meditator who takes what is really success for success, and there is a meditator who takes what is really failure for failure – these are the four meditators.
+Another four meditators. There is a meditator who enters slowly and emerges quickly, there is a meditator who enters quickly and emerges slowly, there is a meditator who enters slowly and emerges slowly, and there is a meditator who enters quickly and emerges quickly – these are the four meditators.
+Another four meditators. There is a meditator who is skilled in concentration with regard to concentration, but not skilled in meditative attainment with regard to concentration; there is a meditator who is skilled in meditative attainment with regard to concentration, but not skilled in concentration with regard to concentration; there is a meditator who is skilled in concentration with regard to concentration, and skilled in meditative attainment with regard to concentration; and there is a meditator who is neither skilled in concentration with regard to concentration, nor skilled in meditative attainment with regard to concentration – these are the four meditators.
+"Jhāna". The four jhānas – the first jhāna, the second jhāna, the third jhāna, and the fourth jhāna.
+"Liberation". The eight liberations. Possessing material form, one sees visible forms – this is the first liberation.
+Not perceiving material form in oneself, one sees external visible forms – this is the second liberation.
+One is resolved only on the beautiful – this is the third liberation.
+Completely passing beyond perceptions of material form, with the disappearance of perceptions of impact, not attending to perceptions of diversity, with the idea "Space is infinite", one enters and dwells in the base of infinite space – this is the fourth liberation.
+Having completely passed beyond the base of infinite space, with the idea "Consciousness is infinite", one enters and dwells in the base of infinite consciousness – this is the fifth liberation.
+Having completely passed beyond the base of infinite consciousness, with the idea "There is nothing", one enters and dwells in the base of nothingness – this is the sixth liberation.
+Having completely passed beyond the base of nothingness, one enters and dwells in the base of neither perception nor non-perception – this is the seventh liberation.
+Having completely passed beyond the base of neither perception nor non-perception, one enters and dwells in the cessation of perception and feeling – this is the eighth liberation.
+"Concentration". The three concentrations – concentration with thinking and holding the thought, concentration without thinking and with only holding the thought, and concentration without thinking and without holding the thought.
+"Meditative attainment". The nine meditative attainments of successive abidings – the attainment of the first jhāna, the attainment of the second jhāna, the attainment of the third jhāna, the attainment of the fourth jhāna, the attainment of the base of infinite space, the attainment of the base of infinite consciousness, the attainment of the base of nothingness, the attainment of the base of neither perception nor non-perception, and the attainment of the cessation of perception and feeling.
+"Defilement". A state that leads to decline. "Cleansing". A state that leads to distinction. "Emergence". Cleansing is also emergence, and emerging from this or that concentration is also emergence. Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the defilement, the cleansing, and the emergence of the jhānas, liberations, concentrations, and meditative attainments. ^2-828
 
-Which beings have sharp faculties? Those beings by whom these five faculties have been practised, developed, cultivated, and heaped up — these are the beings with sharp faculties. ^2-822
+(8) Therein, what is the Tathāgata's knowledge, as it really is, of the recollection of past lives? Here, the Tathāgata recollects manifold past lives, namely – one birth, two births, three births, four births, five births, ten births, twenty births, thirty births, forty births, fifty births, a hundred births, a thousand births, a hundred thousand births, many eons of contraction, many eons of expansion, and many eons of contraction and expansion: "There I was of such a name, of such a clan, of such an appearance, with such food, experiencing such pleasure and pain, and with such a limit to my lifespan; having passed away from there, I appeared elsewhere; there too I was of such a name, of such a clan, of such an appearance, with such food, experiencing such pleasure and pain, and with such a limit to my lifespan; having passed away from there, I was reborn here." Thus the Tathāgata recollects manifold past lives, with their aspects and particulars. Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the recollection of past lives. ^2-829
 
-![[1-SOURCES/Text/pi-2.md#^2-823]]
+(9) Therein, what is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings? Here, with the divine eye, purified and surpassing the human, the Tathāgata sees beings passing away and being reborn, inferior and superior, beautiful and ugly, in good destinations and in bad destinations, and understands beings as faring according to their actions – "These beings indeed, sirs, possess bodily misconduct, possess verbal misconduct, possess mental misconduct, are revilers of the noble ones, have wrong view, and undertake action through wrong view. On the breakup of the body, after death, they have been reborn in a state of misery, in a bad destination, in a place of ruin, in hell. But these beings, sirs, possess good bodily conduct, possess good verbal conduct, possess good mental conduct, are not revilers of the noble ones, have right view, and undertake action through right view. On the breakup of the body, after death, they have been reborn in a good destination, in the heavenly world." Thus, with the divine eye, purified and surpassing the human, the Tathāgata sees beings passing away and being reborn, inferior and superior, beautiful and ugly, in good destinations and in bad destinations, and understands beings as faring according to their actions. Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings. ^2-830
 
-Which beings are of bad character? Those beings who have evil dispositions, evil underlying tendencies, evil conduct, and evil inclinations, with much dust in their eyes and dull faculties — these are the beings of bad character. ^2-823
-
-![[1-SOURCES/Text/pi-2.md#^2-824]]
-
-Which beings are of good character? Those beings who have good dispositions, good conduct, and good inclinations, with little dust in their eyes and sharp faculties — these are the beings of good character. ^2-824
-
-![[1-SOURCES/Text/pi-2.md#^2-825]]
-
-Which beings are hard to instruct? Those beings who are of bad character are the very beings hard to instruct. And those beings who are of good character are the very beings easy to instruct. ^2-825
-
-![[1-SOURCES/Text/pi-2.md#^2-826]]
-
-Which beings are incapable? Those beings who possess the obstruction of action, possess the obstruction of defilement, possess the obstruction of result, who are without confidence, without desire, and without wisdom, and are incapable of entering the fixed course of rightness in wholesome things — these are the incapable beings. ^2-826
-
-![[1-SOURCES/Text/pi-2.md#^2-827]]
-
-Which beings are capable? Those beings who do not possess the obstruction of action, do not possess the obstruction of defilement, do not possess the obstruction of result, who have confidence, desire, and wisdom, and are capable of entering the fixed course of rightness in wholesome things — these are the capable beings. The wisdom, understanding… non-delusion, investigation of things, right view therein — this is the Tathāgata's knowledge, as it really is, of the higher and lower state of the faculties of other beings, of other persons. ^2-827
-
-![[1-SOURCES/Text/pi-2.md#^2-828]]
-
-(7) Therein, what is the Tathāgata's knowledge, as it really is, of the defilement, the cleansing, and the emergence in the meditative absorptions, liberations, concentrations, and attainments? "A meditator": there are four meditators. There is one meditator who takes what is truly success to be failure; there is one meditator who takes what is truly failure to be success; there is one meditator who takes what is truly success to be success; there is one meditator who takes what is truly failure to be failure — these are the four meditators.
-There are another four meditators. There is one meditator who enters slowly and emerges quickly; there is one meditator who enters quickly and emerges slowly; there is one meditator who enters slowly and emerges slowly; there is one meditator who enters quickly and emerges quickly — these are the four meditators.
-There are another four meditators. There is one meditator who is skilled in the concentration within concentration but not skilled in the attainment within concentration; there is one meditator who is skilled in the attainment within concentration but not skilled in the concentration within concentration; there is one meditator who is skilled both in the concentration within concentration and in the attainment within concentration; there is one meditator who is skilled neither in the concentration within concentration nor in the attainment within concentration — these are the four meditators.
-"Meditative absorption": there are four meditative absorptions — the first meditative absorption, the second meditative absorption, the third meditative absorption, the fourth meditative absorption.
-"Liberation": there are eight liberations. Possessing material form, one sees material forms — this is the first liberation.
-Not perceiving material form internally, one sees material forms externally — this is the second liberation.
-One is resolved only upon the beautiful — this is the third liberation.
-Completely passing beyond perceptions of material form, with the disappearance of perceptions of resistance, not attending to perceptions of diversity, aware that "space is infinite", one enters and dwells in the field of infinite space — this is the fourth liberation.
-Completely passing beyond the field of infinite space, aware that "consciousness is infinite", one enters and dwells in the field of infinite consciousness — this is the fifth liberation.
-Completely passing beyond the field of infinite consciousness, aware that "there is nothing", one enters and dwells in the field of nothingness — this is the sixth liberation.
-Completely passing beyond the field of nothingness, one enters and dwells in the field of neither-perception-nor-non-perception — this is the seventh liberation.
-Completely passing beyond the field of neither-perception-nor-non-perception, one enters and dwells in the cessation of perception and feeling — this is the eighth liberation.
-"Concentration": there are three concentrations — concentration with thought and with examination, concentration without thought but with examination only, concentration without thought and without examination.
-"Attainment": there are nine successive dwelling attainments — the attainment of the first meditative absorption, the attainment of the second meditative absorption, the attainment of the third meditative absorption, the attainment of the fourth meditative absorption, the attainment of the field of infinite space, the attainment of the field of infinite consciousness, the attainment of the field of nothingness, the attainment of the field of neither-perception-nor-non-perception, the attainment of the cessation of perception and feeling.
-"Defilement": the state that shares in decline. "Cleansing": the state that shares in distinction. "Emergence": cleansing is also emergence; emerging from this or that concentration is also emergence. The wisdom, understanding… non-delusion, investigation of things, right view therein — this is the Tathāgata's knowledge, as it really is, of the defilement, the cleansing, and the emergence in the meditative absorptions, liberations, concentrations, and attainments. ^2-828
-
-![[1-SOURCES/Text/pi-2.md#^2-829]]
-
-(8) Therein, what is the Tathāgata's knowledge, as it really is, of the recollection of past lives? Here the Tathāgata recollects his manifold past lives, that is: one birth, two births, three births, four births, five births, ten births, twenty births, thirty births, forty births, fifty births, a hundred births, a thousand births, a hundred thousand births, many eons of world-contraction, many eons of world-expansion, many eons of world-contraction and expansion: "There I was so named, of such a clan, of such appearance, with such food, experiencing such happiness and pain, with such a life span; passing away from there, I arose elsewhere; and there too I was so named, of such a clan, of such appearance, with such food, experiencing such happiness and pain, with such a life span; passing away from there, I was reborn here." Thus with its aspects and details he recollects his manifold past lives. The wisdom, understanding… non-delusion, investigation of things, right view therein — this is the Tathāgata's knowledge, as it really is, of the recollection of past lives. ^2-829
-
-![[1-SOURCES/Text/pi-2.md#^2-830]]
-
-(9) Therein, what is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings? Here the Tathāgata, with the divine eye, purified and surpassing the human, sees beings passing away and being reborn — inferior and refined, beautiful and ugly, fortunate and unfortunate — and he knows beings faring according to their actions: "These beings, indeed, endowed with bodily misconduct, endowed with verbal misconduct, endowed with mental misconduct, revilers of the noble ones, of wrong view, undertaking action based on wrong view — with the breakup of the body after death they have been reborn in a state of loss, a bad destination, a place of ruin, hell. But these beings, endowed with good bodily conduct, endowed with good verbal conduct, endowed with good mental conduct, not revilers of the noble ones, of right view, undertaking action based on right view — with the breakup of the body after death they have been reborn in a good destination, in a heavenly world." Thus with the divine eye, purified and surpassing the human, he sees beings passing away and being reborn — inferior and refined, beautiful and ugly, fortunate and unfortunate — and he knows beings faring according to their actions. The wisdom, understanding… non-delusion, investigation of things, right view therein — this is the Tathāgata's knowledge, as it really is, of the passing away and rebirth of beings. ^2-830
-
-![[1-SOURCES/Text/pi-2.md#^2-831]]
-
-(10) Therein, what is the Tathāgata's knowledge, as it really is, of the destruction of the mental taints? Here the Tathāgata, with the destruction of the mental taints, having realised for himself with direct knowledge, in this very life, the taintless liberation of mind and liberation by wisdom, enters and dwells in it. The wisdom, understanding… non-delusion, investigation of things, right view therein — this is the Tathāgata's knowledge, as it really is, of the destruction of the mental taints.
-The Tens.
-The Analysis of Knowledge is finished. ^2-831
+(10) Therein, what is the Tathāgata's knowledge, as it really is, of the destruction of the taints? Here, with the destruction of the taints, the Tathāgata has realized, by personal direct knowledge and in this very life, the liberation of mind and liberation by wisdom that are free of taints, and enters and dwells in them. Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the destruction of the taints.
+Tens.
+The analysis of knowledge is complete. ^2-831

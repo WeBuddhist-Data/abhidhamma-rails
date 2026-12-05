@@ -7,7 +7,7 @@ verses: "768–787"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Tikaniddeso (Ñāṇa)
 status: assets-gathered
@@ -122,107 +122,68 @@ Tikaniddese paññavā ‘mayhaṃ evaṃ manasikaroto anuppannā akusalā dhamm
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1581]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1582]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+(1. a) Therein, what is wisdom that comes from reflection?
+In fields of work arranged with skill, or in fields of craft arranged with skill, or in branches of science arranged with skill, concerning the ownership of action, or in conformity with the truths, or to the effect that material form is impermanent, or that feeling …pe… perception … formations … or that consciousness is impermanent, whatever one obtains of this kind without hearing it from another: conforming acceptance, view, preference, approval, consideration, acceptance through pondering states – this is called "wisdom that comes from reflection".
+(b) Therein, what is wisdom that comes from hearing? In fields of work arranged with skill, or in fields of craft arranged with skill, or in branches of science arranged with skill, concerning the ownership of action, or in conformity with the truths, or to the effect that material form is impermanent, or that feeling …pe… perception … formations … or that consciousness is impermanent, whatever one obtains of this kind by hearing it from another: conforming acceptance, view, preference, approval, consideration, acceptance through pondering states – this is called "wisdom that comes from hearing".
+(c) All the wisdom of one who has entered a meditative attainment is wisdom that comes from development. ^2-768
 
-(1a) Therein, what is wisdom made of reflection? In the fields of work arranged with skill, or the fields of craft arranged with skill, or the branches of science arranged with skill, whether concerning ownership of action or in conformity with the truths — "material form is impermanent", or "feeling… perception… formations… consciousness is impermanent" — whatever conforming acceptance, view, preference, understanding, consideration, acceptance upon reflection on things of such a kind one obtains without hearing it from another: this is called "wisdom made of reflection".
-(1b) Therein, what is wisdom made of learning? In the fields of work arranged with skill, or the fields of craft arranged with skill, or the branches of science arranged with skill, whether concerning ownership of action or in conformity with the truths — "material form is impermanent", or "feeling… perception… formations… consciousness is impermanent" — whatever conforming acceptance, view, preference, understanding, consideration, acceptance upon reflection on things of such a kind one obtains by hearing it from another: this is called "wisdom made of learning".
-(1c) All wisdom of one who has entered an attainment is wisdom made of meditative development. ^2-768
+(2. a) Therein, what is wisdom that comes from giving? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning giving, in one who comes to giving – this is called "wisdom that comes from giving".
+(b) Therein, what is wisdom that comes from moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning moral discipline, in one who comes to moral discipline – this is called "wisdom that comes from moral discipline".
+(c) All the wisdom of one who has entered a meditative attainment is wisdom that comes from development. ^2-769
 
-![[1-SOURCES/Text/pi-2.md#^2-769]]
+(3. a) Therein, what is wisdom in higher moral discipline? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises in one who restrains themselves with the restraint of the monastic code – this is called "wisdom in higher moral discipline".
+(b) Therein, what is wisdom in the higher mind? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises in one who is entering a meditative attainment of the fine-material sphere or the formless sphere – this is called "wisdom in the higher mind".
+(c) Therein, what is wisdom in higher wisdom? Wisdom in the four paths and the four fruits – this is called "wisdom in higher wisdom". ^2-770
 
-(2a) Therein, what is wisdom made of giving? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning giving, in relation to giving: this is called "wisdom made of giving".
-(2b) Therein, what is wisdom made of virtue? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning virtue, in relation to virtue: this is called "wisdom made of virtue".
-(2c) All wisdom of one who has entered an attainment is wisdom made of meditative development. ^2-769
+(4. a) Therein, what is skill in growth? "In one who attends to these states, unwholesome states that have not arisen do not arise, and unwholesome states that have arisen are abandoned. Or again, in one who attends to these states, wholesome states that have not arisen arise, and wholesome states that have arisen lead to increase, abundance, development, and fulfilment" – whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is called "skill in growth".
+(b) Therein, what is skill in decline? "In one who attends to these states, wholesome states that have not arisen do not arise, and wholesome states that have arisen cease. Or again, in one who attends to these states, unwholesome states that have not arisen arise, and unwholesome states that have arisen lead to increase and abundance" – whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is called "skill in decline".
+(c) All wisdom about the means for it is skill in means. ^2-771
 
-![[1-SOURCES/Text/pi-2.md#^2-770]]
+(5. a) Wisdom in the results of the four planes is wisdom that is a result.
+(b) Wisdom in the wholesome states of the four planes is wisdom that produces results.
+(c) Wisdom in the indeterminate functional states of the three planes is wisdom that neither is a result nor produces results. ^2-772
 
-(3a) Therein, what is wisdom concerning higher virtue? The wisdom, understanding… non-delusion, investigation of things, right view that arises in one restraining himself with the restraint of the monastic code: this is called "wisdom concerning higher virtue".
-(3b) Therein, what is wisdom concerning the higher mind? The wisdom, understanding… non-delusion, investigation of things, right view that arises in one entering a fine-material-sphere or immaterial-sphere attainment: this is called "wisdom concerning the higher mind".
-(3c) Therein, what is wisdom concerning higher wisdom? Wisdom in the four paths and the four fruits: this is called "wisdom concerning higher wisdom". ^2-770
+(6. a) Wisdom in the results of the three planes is wisdom that is clung to and subject to clinging.
+(b) Wisdom in the wholesome states of the three planes and in the indeterminate functional states of the three planes is wisdom that is not clung to but subject to clinging.
+(c) Wisdom in the four paths and the four fruits is wisdom that is neither clung to nor subject to clinging. ^2-773
 
-![[1-SOURCES/Text/pi-2.md#^2-771]]
+(7. a) Wisdom associated with thinking and holding the thought is wisdom with thinking and holding the thought.
+(b) Wisdom dissociated from thinking but associated with holding the thought is wisdom without thinking and with only holding the thought.
+(c) Wisdom dissociated from thinking and holding the thought is wisdom without thinking and without holding the thought. ^2-774
 
-(4a) Therein, what is skill in gain? "When attending to these things, unwholesome things not yet arisen do not arise, and unwholesome things that have arisen are abandoned. Or, when attending to these things, wholesome things not yet arisen arise, and wholesome things that have arisen lead to increase, expansion, development, and perfection" — the wisdom, understanding… non-delusion, investigation of things, right view therein: this is called "skill in gain".
-(4b) Therein, what is skill in loss? "When attending to these things, wholesome things not yet arisen do not arise, and wholesome things that have arisen cease. Or, when attending to these things, unwholesome things not yet arisen arise, and unwholesome things that have arisen lead to increase and expansion" — the wisdom, understanding… non-delusion, investigation of things, right view therein: this is called "skill in loss".
-(4c) All wisdom about the means in each case is skill in means. ^2-771
+(8. a) Wisdom associated with rapture is wisdom accompanied by rapture.
+(b) Wisdom associated with happiness is wisdom accompanied by happiness.
+(c) Wisdom associated with equanimity is wisdom accompanied by equanimity. ^2-775
 
-![[1-SOURCES/Text/pi-2.md#^2-772]]
+(9. a) Wisdom in the wholesome states of the three planes is wisdom leading to accumulation.
+(b) Wisdom in the four paths is wisdom leading to dispersal.
+(c) Wisdom in the results of the four planes and in the indeterminate functional states of the three planes is wisdom leading neither to accumulation nor to dispersal. ^2-776
 
-(5a) Wisdom in the results of the four planes is wisdom that is a result.
-(5b) Wisdom in the wholesome of the four planes is wisdom that is a thing subject to result.
-(5c) Wisdom in the functional neutral of the three planes is wisdom that is neither a result nor a thing subject to result. ^2-772
+(10. a) Wisdom in the four paths and three fruits is wisdom of a learner.
+(b) Wisdom in the highest fruit, that of arahantship, is wisdom of an adept.
+(c) Wisdom in the wholesome states of the three planes, in the results of the three planes, and in the indeterminate functional states of the three planes is wisdom of neither a learner nor an adept. ^2-777
 
-![[1-SOURCES/Text/pi-2.md#^2-773]]
+(11. a) Wisdom in the wholesome and indeterminate states of the sense sphere is limited wisdom.
+(b) Wisdom in the wholesome and indeterminate states of the fine-material sphere and the formless sphere is exalted wisdom.
+(c) Wisdom in the four paths and the four fruits is measureless wisdom. ^2-778
 
-(6a) Wisdom in the results of the three planes is wisdom taken up at birth and able to be clung to.
-(6b) Wisdom in the wholesome of the three planes and in the functional neutral of the three planes is wisdom not taken up at birth but able to be clung to.
-(6c) Wisdom in the four paths and the four fruits is wisdom not taken up at birth and not able to be clung to. ^2-773
+(12. a) Therein, what is wisdom with a limited object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning limited states – this is called "wisdom with a limited object". ^2-779
 
-![[1-SOURCES/Text/pi-2.md#^2-774]]
+(b) Therein, what is wisdom with an exalted object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning exalted states – this is called "wisdom with an exalted object". ^2-780
 
-(7a) Wisdom associated with thought and examination is wisdom with thought and with examination.
-(7b) Wisdom dissociated from thought but associated with examination is wisdom without thought but with examination only.
-(7c) Wisdom dissociated from thought and examination is wisdom without thought and without examination. ^2-774
+(c) Therein, what is wisdom with a measureless object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning measureless states – this is called "wisdom with a measureless object". ^2-781
 
-![[1-SOURCES/Text/pi-2.md#^2-775]]
+(13. a) Therein, what is wisdom with the path as its object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning the noble path – this is called "wisdom with the path as its object".
+(b) Wisdom in the four paths is wisdom with the path as its root. ^2-782
 
-(8a) Wisdom associated with joy is wisdom accompanied by joy.
-(8b) Wisdom associated with happiness is wisdom accompanied by happiness.
-(8c) Wisdom associated with equanimity is wisdom accompanied by equanimity. ^2-775
+(c) Therein, what is wisdom under the predominance of the path? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises making the noble path predominant – this is called "wisdom under the predominance of the path". ^2-783
 
-![[1-SOURCES/Text/pi-2.md#^2-776]]
+(14) Wisdom in the results of the four planes is sometimes arisen and sometimes bound to arise, and cannot be counted as "unarisen". Wisdom in the wholesome states of the four planes and in the indeterminate functional states of the three planes is sometimes arisen and sometimes unarisen, and cannot be counted as "bound to arise". ^2-784
 
-(9a) Wisdom in the wholesome of the three planes is wisdom leading to accumulation.
-(9b) Wisdom in the four paths is wisdom leading to dismantling.
-(9c) Wisdom in the results of the four planes and in the functional neutral of the three planes is wisdom leading neither to accumulation nor to dismantling. ^2-776
+(15) All wisdom is sometimes past, sometimes future, and sometimes present. ^2-785
 
-![[1-SOURCES/Text/pi-2.md#^2-777]]
+(16. a) Therein, what is wisdom with a past object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning past states – this is called "wisdom with a past object". ^2-786
 
-(10a) Wisdom in the four paths and in three fruits is wisdom of one in training.
-(10b) Wisdom in the highest fruit, the fruit of arahantship, is wisdom of one beyond training.
-(10c) Wisdom in the wholesome of the three planes, in the results of the three planes, and in the functional neutral of the three planes is wisdom of one neither in training nor beyond training. ^2-777
-
-![[1-SOURCES/Text/pi-2.md#^2-778]]
-
-(11a) Wisdom in the wholesome and neutral of the sense sphere is limited wisdom.
-(11b) Wisdom in the wholesome and neutral of the fine-material and immaterial spheres is expanded wisdom.
-(11c) Wisdom in the four paths and the four fruits is measureless wisdom. ^2-778
-
-![[1-SOURCES/Text/pi-2.md#^2-779]]
-
-(12a) Therein, what is wisdom with a limited object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning limited things: this is called "wisdom with a limited object". ^2-779
-
-![[1-SOURCES/Text/pi-2.md#^2-780]]
-
-(12b) Therein, what is wisdom with an expanded object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning expanded things: this is called "wisdom with an expanded object". ^2-780
-
-![[1-SOURCES/Text/pi-2.md#^2-781]]
-
-(12c) Therein, what is wisdom with a measureless object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning measureless things: this is called "wisdom with a measureless object". ^2-781
-
-![[1-SOURCES/Text/pi-2.md#^2-782]]
-
-(13a) Therein, what is wisdom with the path as its object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning the noble path: this is called "wisdom with the path as its object".
-(13b) Wisdom in the four paths is wisdom with the path as its cause. ^2-782
-
-![[1-SOURCES/Text/pi-2.md#^2-783]]
-
-(13c) Therein, what is wisdom with the path as its dominant factor? The wisdom, understanding… non-delusion, investigation of things, right view that arises making the noble path the dominant factor: this is called "wisdom with the path as its dominant factor". ^2-783
-
-![[1-SOURCES/Text/pi-2.md#^2-784]]
-
-(14) Wisdom in the results of the four planes may be arisen, may be due to arise; it is not describable as unarisen. Wisdom in the wholesome of the four planes and in the functional neutral of the three planes may be arisen, may be unarisen; it is not describable as due to arise. ^2-784
-
-![[1-SOURCES/Text/pi-2.md#^2-785]]
-
-(15) All wisdom may be past, may be future, may be present. ^2-785
-
-![[1-SOURCES/Text/pi-2.md#^2-786]]
-
-(16a) Therein, what is wisdom with a past object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning past things: this is called "wisdom with a past object". ^2-786
-
-![[1-SOURCES/Text/pi-2.md#^2-787]]
-
-(16b) Therein, what is wisdom with a future object? The wisdom, understanding… non-delusion, investigation of things, right view that arises concerning future things: this is called "wisdom with a future object". ^2-787
+(b) Therein, what is wisdom with a future object? Whatever wisdom, understanding …pe… non-delusion, investigation of states, right view arises concerning future states – this is called "wisdom with a future object". ^2-787

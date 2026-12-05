@@ -101,61 +101,61 @@ Saññākkhandhādayo vedanākkhandhe vuttena upāyena veditabbā. Saññākkhan
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-141]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-142]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-vibhanga-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-96. As a single category: Formations is associated with mind.
-As two categories: there is formations that is a root-cause, and formations that is not a root-cause.
-As three categories: there is formations that wholesome; formations that unwholesome; and formations that indeterminate. Thus, as ten categories, this is the aggregate of formations. ^2-96
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a root, and some is not a root.
+The aggregate of formations is classified in three ways – some is wholesome, some is unwholesome, and some is indeterminate …pe…. Thus the aggregate of formations is classified in ten ways. ^2-96
 
-97. As a single category: Formations is associated with mind.
-As two categories: there is formations that with strife, and formations that without strife.
-As three categories: there is formations that wholesome; formations that unwholesome; and formations that indeterminate. Thus, as ten categories, this is the aggregate of formations. ^2-97
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is with conflict, and some is without conflict.
+The aggregate of formations is classified in three ways – some is wholesome, some is unwholesome, and some is indeterminate …pe…. Thus the aggregate of formations is classified in ten ways. ^2-97
 
-98. As a single category: Formations is associated with mind.
-As two categories: there is formations that is a root-cause, and formations that is not a root-cause.
-As three categories: there is formations that having an internal object; formations that having an external object; and formations that having both an internal and an external object. Thus, as ten categories, this is the aggregate of formations. ^2-98
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a root, and some is not a root.
+The aggregate of formations is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of formations is classified in ten ways. ^2-98
 
-99. As a single category: Formations are associated with mind.
-As two categories: there is formations that with strife, and formations that without strife.
-As three categories: there is formations that having an internal object; formations that having an external object; and formations that having both an internal and an external object. Thus, as ten categories, this is the aggregate of formations.
-[End of] the triad-rooted section. ^2-99
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is with conflict, and some is without conflict.
+The aggregate of formations is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of formations is classified in ten ways.
+Rooted in the Triads. ^2-99
 
-100. As a single category: Formations is associated with mind.
-As two categories: there is formations that is a root-cause, and formations that is not a root-cause.
-As three categories: there is formations that wholesome; formations that unwholesome; and formations that indeterminate. Thus, as ten categories, this is the aggregate of formations. ^2-100
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a root, and some is not a root.
+The aggregate of formations is classified in three ways – some is wholesome, some is unwholesome, and some is indeterminate …pe…. Thus the aggregate of formations is classified in ten ways. ^2-100
 
-101. As a single category: Formations is associated with mind.
-As two categories: there is formations that has a root-cause, and formations that is without a root-cause.
-As three categories: there is formations that associated with pleasant feeling; formations that associated with painful feeling; and formations that associated with neutral feeling. Thus, as ten categories, this is the aggregate of formations. ^2-101
+The aggregate of formations is classified in one way: it is associated with mind.
+The aggregate of formations is classified in two ways: some is with roots, and some is without roots.
+The aggregate of formations is classified in three ways – some is associated with pleasant feeling, some is associated with painful feeling, and some is associated with neither-painful-nor-pleasant feeling …pe…. Thus the aggregate of formations is classified in ten ways. ^2-101
 
-102. As a single category: Formations is associated with mind.
-As two categories: there is formations that associated with a root-cause, and formations that dissociated from a root-cause.
-As three categories: there is formations that a result; formations that productive of a result; and formations that neither a result nor productive of a result. Thus, as ten categories, this is the aggregate of formations. ^2-102
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is associated with roots, and some is dissociated from roots.
+The aggregate of formations is classified in three ways – some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results …pe…. Thus the aggregate of formations is classified in ten ways. ^2-102
 
-103. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a root-cause and has a root-cause, and formations that has a root-cause but is not itself a root-cause.
-As three categories: there is formations that clung to and capable of being clung to; formations that not clung to but capable of being clung to; and formations that neither clung to nor capable of being clung to. Thus, as ten categories, this is the aggregate of formations. ^2-103
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a root and also with roots, and some is with roots but not a root.
+The aggregate of formations is classified in three ways – some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging …pe…. Thus the aggregate of formations is classified in ten ways. ^2-103
 
-104. As a single category: Formations is associated with mind.
-As two categories: there is formations that is both a root-cause and associated with a root-cause, and formations that is associated with a root-cause but is not itself a root-cause.
-As three categories: there is formations that defiled and productive of defilement; formations that undefiled but productive of defilement; and formations that neither defiled nor productive of defilement. Thus, as ten categories, this is the aggregate of formations. ^2-104
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a root and also associated with roots, and some is associated with roots but not a root.
+The aggregate of formations is classified in three ways – some is defiled and subject to defilement, some is undefiled but subject to defilement, and some is undefiled and not subject to defilement …pe…. Thus the aggregate of formations is classified in ten ways. ^2-104
 
-105. As a single category: Formations is associated with mind.
-As two categories: there is formations that is not a root-cause but has one, and formations that is not a root-cause and is without one.
-As three categories: there is formations that with applied and sustained thought; formations that without applied thought but with sustained thought only; and formations that without either applied or sustained thought. Thus, as ten categories, this is the aggregate of formations. ^2-105
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is not a root but with roots, and some is not a root and without roots.
+The aggregate of formations is classified in three ways – some is with thinking and holding the thought, some is without thinking and with only holding the thought, and some is without thinking and without holding the thought …pe…. Thus the aggregate of formations is classified in ten ways. ^2-105
 
-106. As a single category: Formations is associated with mind.
-As two categories: there is formations that mundane, and formations that supramundane.
-As three categories: there is formations that accompanied by joy; formations that accompanied by pleasure; and formations that accompanied by equanimity. Thus, as ten categories, this is the aggregate of formations. ^2-106
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is mundane, and some is supramundane.
+The aggregate of formations is classified in three ways – some is accompanied by rapture, some is accompanied by happiness, and some is accompanied by equanimity …pe…. Thus the aggregate of formations is classified in ten ways. ^2-106
 
-107. As a single category: Formations is associated with mind.
-As two categories: there is formations that cognizable by some [consciousness], and formations that not cognizable by some [consciousness].
-As three categories: there is formations that to be abandoned by seeing; formations that to be abandoned by development; and formations that to be abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of formations. ^2-107
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some can be known in some ways, and some cannot be known in some ways.
+The aggregate of formations is classified in three ways – some is to be abandoned by seeing, some is to be abandoned by development, and some is to be abandoned neither by seeing nor by development …pe…. Thus the aggregate of formations is classified in ten ways. ^2-107
 
-108. As a single category: Formations is associated with mind.
-As two categories: there is formations that is a taint, and formations that is not a taint.
-As three categories: there is formations that having as root-cause what is abandoned by seeing; formations that having as root-cause what is abandoned by development; and formations that having as root-cause what is abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of formations. ^2-108
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is a taint, and some is not a taint.
+The aggregate of formations is classified in three ways – some has roots to be abandoned by seeing, some has roots to be abandoned by development, and some has no roots to be abandoned by seeing or by development …pe…. Thus the aggregate of formations is classified in ten ways. ^2-108
 
-109. As a single category: Formations is associated with mind.
-As two categories: there is formations that affected by taints, and formations that unaffected by taints.
-As three categories: there is formations that leading to accumulation; formations that leading to dispersal; and formations that leading neither to accumulation nor to dispersal. Thus, as ten categories, this is the aggregate of formations. ^2-109
+The aggregate of formations is classified in one way – it is associated with mind.
+The aggregate of formations is classified in two ways – some is subject to taints, and some is free of taints.
+The aggregate of formations is classified in three ways – some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal …pe…. Thus the aggregate of formations is classified in ten ways. ^2-109

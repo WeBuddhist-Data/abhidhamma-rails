@@ -7,7 +7,7 @@ verses: "755–765"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Ekakamātikādi (Ñāṇa)
   - Dasakamātikā (Ñāṇa)
@@ -173,90 +173,54 @@ Ekakaniddese pañcaviññāṇāni dassanasavanādimattāneva, kusalākusalapa�
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1559]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1560]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The basis of knowledge is classified in five ways –
+(1) Five-factored right concentration (2) right concentration with five kinds of knowledge
+Thus the basis of knowledge is classified in five ways. ^2-755
 
-The ground of knowledge by way of five:
-(1) Five-factored right concentration (2) five-knowledged right concentration
-Thus is the ground of knowledge by way of five. ^2-755
-
-#### The Matrix of Sixes ^2-16-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-756]]
-
-The ground of knowledge by way of six:
+The basis of knowledge is classified in six ways –
 (1) Wisdom in the six direct knowledges
-Thus is the ground of knowledge by way of six. ^2-756
+Thus the basis of knowledge is classified in six ways. ^2-756
 
-#### The Matrix of Sevens ^2-16-7-0
+The basis of knowledge is classified in seven ways –
+(1) The seventy-seven bases of knowledge
+Thus the basis of knowledge is classified in seven ways. ^2-757
 
-![[1-SOURCES/Text/pi-2.md#^2-757]]
+The basis of knowledge is classified in eight ways –
+(1) Wisdom in the four paths and the four fruits
+Thus the basis of knowledge is classified in eight ways. ^2-758
 
-The ground of knowledge by way of seven:
-(1) The seventy-seven grounds of knowledge
-Thus is the ground of knowledge by way of seven. ^2-757
+The basis of knowledge is classified in nine ways –
+(1) Wisdom in the nine meditative attainments of successive abidings
+Thus the basis of knowledge is classified in nine ways. ^2-759
 
-#### The Matrix of Eights ^2-16-8-0
+The basis of knowledge is classified in ten ways – the Tathāgata's ten powers as a Tathāgata; possessing these powers, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. What are the ten?
+(1) Here, the Tathāgata understands, as it really is, the possible as possible and the impossible as impossible. The fact that the Tathāgata understands, as it really is, the possible as possible and the impossible as impossible is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(2) Again, the Tathāgata understands, as it really is, the result, according to circumstance and according to cause, of past, future, and present undertakings of action. The fact that the Tathāgata understands, as it really is, the result, according to circumstance and according to cause, of past, future, and present undertakings of action is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(3) Again, the Tathāgata understands, as it really is, the practice leading everywhere. The fact that the Tathāgata understands, as it really is, the practice leading everywhere is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(4) Again, the Tathāgata understands, as it really is, the world with its many elements and its different elements. The fact that the Tathāgata understands, as it really is, the world with its many elements and its different elements is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(5) Again, the Tathāgata understands, as they really are, the different inclinations of beings. The fact that the Tathāgata understands, as they really are, the different inclinations of beings is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(6) Again, the Tathāgata understands, as they really are, the higher and lower faculties of other beings and other persons. The fact that the Tathāgata understands, as they really are, the higher and lower faculties of other beings and other persons is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(7) Again, the Tathāgata understands, as they really are, the defilement, the cleansing, and the emergence of the jhānas, liberations, concentrations, and meditative attainments. The fact that the Tathāgata understands, as they really are, the defilement, the cleansing, and the emergence of the jhānas, liberations, concentrations, and meditative attainments is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(8) Again, the Tathāgata understands, as it really is, the recollection of past lives. The fact that the Tathāgata understands, as it really is, the recollection of past lives is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(9) Again, the Tathāgata understands, as it really is, the passing away and rebirth of beings. The fact that the Tathāgata understands, as it really is, the passing away and rebirth of beings is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+(10) Again, the Tathāgata understands, as it really is, the destruction of the taints. The fact that the Tathāgata understands, as it really is, the destruction of the taints is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. These are the Tathāgata's ten powers as a Tathāgata; possessing these powers, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel.
+Thus the basis of knowledge is classified in ten ways. ^2-760
 
-![[1-SOURCES/Text/pi-2.md#^2-758]]
+The five kinds of consciousness are indeed not roots, indeed without roots, indeed dissociated from roots, indeed with conditions, indeed conditioned, indeed immaterial, indeed mundane, indeed subject to taints, indeed subject to fetters, indeed subject to knots, indeed subject to floods, indeed subject to yokes, indeed subject to hindrances, indeed misapprehended, indeed subject to clinging, indeed subject to defilement, indeed indeterminate, indeed with an object, indeed not mental factors, indeed results, indeed clung to and subject to clinging, indeed undefiled but subject to defilement, indeed not among the states with thinking and holding the thought, indeed not among the states without thinking and with only holding the thought, indeed without thinking and without holding the thought, indeed not accompanied by rapture, indeed to be abandoned neither by seeing nor by development, indeed with no roots to be abandoned by seeing or by development, indeed leading neither to accumulation nor to dispersal, indeed of neither a learner nor an adept, indeed limited, indeed of the sense sphere, indeed not of the fine-material sphere, indeed not of the formless sphere, indeed included in the spheres of existence, indeed not among the states not included in the spheres of existence, indeed not fixed, indeed not leading out, indeed arisen and knowable by mind-consciousness, indeed impermanent, and indeed overcome by aging. ^2-761
 
-The ground of knowledge by way of eight:
-(1) Wisdom in the four paths and in the four fruits
-Thus is the ground of knowledge by way of eight. ^2-758
+"The five kinds of consciousness, having arisen bases and arisen objects". They arise when the basis has arisen and the object has arisen.
+"Having bases that arose before and objects that arose before". They arise when the basis arose before and the object arose before.
+"Having internal bases and external objects". The bases of the five kinds of consciousness are internal, and their objects are external.
+"Having unbroken bases and unbroken objects". They arise when the basis is unbroken and the object is unbroken.
+"Having different bases and different objects". The basis and the object of eye-consciousness are one thing, the basis and the object of ear-consciousness are another, the basis and the object of nose-consciousness are another, the basis and the object of tongue-consciousness are another, and the basis and the object of body-consciousness are another. ^2-762
 
-#### The Matrix of Nines ^2-16-9-0
+"They do not experience one another's field and range". Ear-consciousness does not experience the field and range of eye-consciousness, and eye-consciousness does not experience the field and range of ear-consciousness either. Nose-consciousness does not experience the field and range of eye-consciousness, and eye-consciousness does not experience the field and range of nose-consciousness either. Tongue-consciousness does not experience the field and range of eye-consciousness, and eye-consciousness does not experience the field and range of tongue-consciousness either. Body-consciousness does not experience the field and range of eye-consciousness, and eye-consciousness does not experience the field and range of body-consciousness either. As for ear-consciousness …pe… as for nose-consciousness …pe… as for tongue-consciousness …pe… eye-consciousness does not experience the field and range of body-consciousness, and body-consciousness does not experience the field and range of eye-consciousness either. Ear-consciousness does not experience the field and range of body-consciousness, and body-consciousness does not experience the field and range of ear-consciousness either. Nose-consciousness does not experience the field and range of body-consciousness, and body-consciousness does not experience the field and range of nose-consciousness either. Tongue-consciousness does not experience the field and range of body-consciousness, and body-consciousness does not experience the field and range of tongue-consciousness either. ^2-763
 
-![[1-SOURCES/Text/pi-2.md#^2-759]]
+"They do not arise without a turning of attention". They arise in one who is turning attention.
+"They do not arise without attention". They arise in one who is attending.
+"They do not arise uninterruptedly". They do not arise in unbroken succession.
+"They do not arise at one and the same time". They do not arise at a single moment. ^2-764
 
-The ground of knowledge by way of nine:
-(1) Wisdom in the nine successive dwelling attainments
-Thus is the ground of knowledge by way of nine. ^2-759
-
-#### The Matrix of Tens ^2-16-10-0
-
-![[1-SOURCES/Text/pi-2.md#^2-760]]
-
-The ground of knowledge by way of ten: the ten Tathāgata-powers of the Tathāgata, endowed with which the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā. Which ten?
-(1) Here the Tathāgata knows as it really is the possible as possible and the impossible as impossible. That the Tathāgata knows as it really is the possible as possible and the impossible as impossible — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(2) Further, the Tathāgata knows as it really is the result of past, future, and present undertakings of action, according to circumstance and according to cause. That the Tathāgata knows as it really is the result of past, future, and present undertakings of action, according to circumstance and according to cause — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(3) Further, the Tathāgata knows as it really is the way that leads everywhere. That the Tathāgata knows as it really is the way that leads everywhere — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(4) Further, the Tathāgata knows as it really is the world with its many and different elements. That the Tathāgata knows as it really is the world with its many and different elements — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(5) Further, the Tathāgata knows as it really is the different inclinations of beings. That the Tathāgata knows as it really is the different inclinations of beings — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(6) Further, the Tathāgata knows as it really is the higher and lower state of the faculties of other beings, of other persons. That the Tathāgata knows as it really is the higher and lower state of the faculties of other beings, of other persons — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(7) Further, the Tathāgata knows as it really is the defilement, the cleansing, and the emergence in the meditative absorptions, liberations, concentrations, and attainments. That the Tathāgata knows as it really is the defilement, the cleansing, and the emergence in the meditative absorptions, liberations, concentrations, and attainments — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(8) Further, the Tathāgata knows as it really is the recollection of past lives. That the Tathāgata knows as it really is the recollection of past lives — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(9) Further, the Tathāgata knows as it really is the passing away and rebirth of beings. That the Tathāgata knows as it really is the passing away and rebirth of beings — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-(10) Further, the Tathāgata knows as it really is the destruction of the mental taints. That the Tathāgata knows as it really is the destruction of the mental taints — this too is a Tathāgata-power of the Tathāgata, relying on which power the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā. These are the ten Tathāgata-powers of the Tathāgata, endowed with which the Tathāgata claims the place of the bull, roars his lion's roar in the assemblies, and sets rolling the wheel of Brahmā.
-Thus is the ground of knowledge by way of ten. ^2-760
-
-#### The Matrix ^2-16-11-0
-
-##### The Exposition of the Ones ^2-16-11-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-761]]
-
-The five kinds of consciousness are simply not roots, simply without roots, simply dissociated from roots, simply having conditions, simply conditioned, simply immaterial, simply worldly, simply subject to mental taints, simply able to be bound by fetters, simply able to be bound by ties, simply able to be swept by floods, simply able to be bound by yokes, simply able to be obstructed by hindrances, simply able to be wrongly grasped, simply able to be clung to, simply able to be defiled, simply neutral, simply having objects, simply not mental factors, simply results, simply taken up at birth and able to be clung to, simply undefiled but connected with defilement, simply not with thought and with examination, simply not without thought but with examination only, simply without thought and without examination, simply not accompanied by joy, simply to be abandoned neither by seeing nor by meditative development, simply having causes to be abandoned neither by seeing nor by meditative development, simply leading neither to accumulation nor to dismantling, simply belonging to one neither in training nor beyond training, simply limited, simply of the sense sphere, simply not of the fine-material sphere, simply not of the immaterial sphere, simply included in a sphere, simply not outside any sphere, simply unfixed, simply not leading out, simply arisen and knowable by mind-consciousness, simply impermanent, simply overcome by aging. ^2-761
-
-![[1-SOURCES/Text/pi-2.md#^2-762]]
-
-"The five kinds of consciousness have arisen bases and arisen objects": they arise when the basis has arisen and the object has arisen.
-"They have bases arisen before them and objects arisen before them": they arise when the basis has arisen before and the object has arisen before.
-"They have internal bases and external objects": the bases of the five kinds of consciousness are internal; their objects are external.
-"They have unbroken bases and unbroken objects": they arise when the basis is unbroken and the object is unbroken.
-"They have different bases and different objects": the basis and object of eye-consciousness are one thing; the basis and object of ear-consciousness are another; the basis and object of nose-consciousness are another; the basis and object of tongue-consciousness are another; the basis and object of body-consciousness are another. ^2-762
-
-![[1-SOURCES/Text/pi-2.md#^2-763]]
-
-"They do not experience one another's field and range": ear-consciousness does not experience the field and range of eye-consciousness, nor does eye-consciousness experience the field and range of ear-consciousness. Nose-consciousness does not experience the field and range of eye-consciousness, nor does eye-consciousness experience the field and range of nose-consciousness. Tongue-consciousness does not experience the field and range of eye-consciousness, nor does eye-consciousness experience the field and range of tongue-consciousness. Body-consciousness does not experience the field and range of eye-consciousness, nor does eye-consciousness experience the field and range of body-consciousness. Of ear-consciousness… of nose-consciousness… of tongue-consciousness… eye-consciousness does not experience the field and range of body-consciousness, nor does body-consciousness experience the field and range of eye-consciousness. Ear-consciousness does not experience the field and range of body-consciousness, nor does body-consciousness experience the field and range of ear-consciousness. Nose-consciousness does not experience the field and range of body-consciousness, nor does body-consciousness experience the field and range of nose-consciousness. Tongue-consciousness does not experience the field and range of body-consciousness, nor does body-consciousness experience the field and range of tongue-consciousness. ^2-763
-
-![[1-SOURCES/Text/pi-2.md#^2-764]]
-
-"They do not arise without bringing-to-mind": they arise for one who brings to mind.
-"They do not arise without attention": they arise for one who attends.
-"They do not arise uninterruptedly": they do not arise in unbroken succession.
-"They do not arise not-before and not-after": they do not arise at a single moment. ^2-764
-
-![[1-SOURCES/Text/pi-2.md#^2-765]]
-
-"They do not arise in immediate succession to one another": ear-consciousness does not arise in immediate succession to the arising of eye-consciousness, nor does eye-consciousness arise in immediate succession to the arising of ear-consciousness. Nose-consciousness does not arise in immediate succession to the arising of eye-consciousness, nor does eye-consciousness arise in immediate succession to the arising of nose-consciousness. Tongue-consciousness does not arise in immediate succession to the arising of eye-consciousness, nor does eye-consciousness arise in immediate succession to the arising of tongue-consciousness. Body-consciousness does not arise in immediate succession to the arising of eye-consciousness, nor does eye-consciousness arise in immediate succession to the arising of body-consciousness. Of ear-consciousness… of nose-consciousness… of tongue-consciousness… eye-consciousness does not arise in immediate succession to the arising of body-consciousness, nor does body-consciousness arise in immediate succession to the arising of eye-consciousness. Ear-consciousness does not arise in immediate succession to the arising of body-consciousness, nor does body-consciousness arise in immediate succession to the arising of ear-consciousness. Nose-consciousness does not arise in immediate succession to the arising of body-consciousness, nor does body-consciousness arise in immediate succession to the arising of nose-consciousness. Tongue-consciousness does not arise in immediate succession to the arising of body-consciousness, nor does body-consciousness arise in immediate succession to the arising of tongue-consciousness. ^2-765
+"They do not arise immediately after one another". Immediately after eye-consciousness has arisen, ear-consciousness does not arise, and immediately after ear-consciousness has arisen, eye-consciousness does not arise either. Immediately after eye-consciousness has arisen, nose-consciousness does not arise, and immediately after nose-consciousness has arisen, eye-consciousness does not arise either. Immediately after eye-consciousness has arisen, tongue-consciousness does not arise, and immediately after tongue-consciousness has arisen, eye-consciousness does not arise either. Immediately after eye-consciousness has arisen, body-consciousness does not arise, and immediately after body-consciousness has arisen, eye-consciousness does not arise either. As for ear-consciousness …pe… as for nose-consciousness …pe… as for tongue-consciousness …pe… immediately after body-consciousness has arisen, eye-consciousness does not arise, and immediately after eye-consciousness has arisen, body-consciousness does not arise either. Immediately after body-consciousness has arisen, ear-consciousness does not arise, and immediately after ear-consciousness has arisen, body-consciousness does not arise either. Immediately after body-consciousness has arisen, nose-consciousness does not arise, and immediately after nose-consciousness has arisen, body-consciousness does not arise either. Immediately after body-consciousness has arisen, tongue-consciousness does not arise, and immediately after tongue-consciousness has arisen, body-consciousness does not arise either. ^2-765

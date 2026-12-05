@@ -7,7 +7,7 @@ verses: "390–412"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Sammappadhāna)
   - Abhidhammabhājanīyaṃ (Sammappadhāna)
@@ -142,99 +142,51 @@ Abhidhammabhājanīye sammappadhānāni nibbattitalokuttarāneva vīsatinayasaha
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1160]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1161]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+The four right strivings – here, a monk generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the non-arising of bad, unwholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the abandoning of bad, unwholesome states that have arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the arising of wholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. ^2-390
 
-There are four right efforts. Here a monk generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the abandoning of evil, unwholesome things that have arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the arising of wholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection. ^2-390
+And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen? Therein, what are bad, unwholesome states that have not arisen? The three unwholesome roots – greed, hatred, and delusion. The defilements that occur together with them. The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with them, and the bodily action, verbal action, and mental action arising from them – these are called "bad, unwholesome states that have not arisen". Thus they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of these bad, unwholesome states that have not arisen. ^2-391
 
-![[1-SOURCES/Text/pi-2.md#^2-391]]
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". One generates this wish to act, brings it forth, raises it, rouses it, produces it, fully produces it. Therefore it is said: "generates the wish to act". ^2-392
 
-And how does a monk generate desire, strive, initiate energy, exert his mind, and endeavour for the non-arising of evil, unwholesome things that have not yet arisen? Therein, what are the evil, unwholesome things that have not yet arisen? The three unwholesome roots — greed, hate, delusion — and the defilements that stand together with them; the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, and the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action originated by them — these are called "the evil, unwholesome things that have not yet arisen". So he generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of these evil, unwholesome things that have not yet arisen. ^2-391
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort – this is called "effort". One is provided with this effort, fully provided with it, has come to it, has fully come to it, is supplied with it, is accomplished in it, and possesses it. Therefore it is said: "makes an effort". ^2-393
 
-![[1-SOURCES/Text/pi-2.md#^2-392]]
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". One arouses this energy, undertakes it, practises it, cultivates it, repeatedly practises it. Therefore it is said: "arouses energy". ^2-394
 
-"Generates desire": therein, what is desire? The desire, wishing, wish to act, wholesome desire for the Dhamma — this is called "desire". He generates this desire, brings it forth, raises it, rouses it, produces it, brings it into being. Therefore it is said, "generates desire". ^2-392
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is said: "exerts the mind". ^2-395
 
-![[1-SOURCES/Text/pi-2.md#^2-393]]
+"Strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". One is provided with this striving …pe… and possesses it. Therefore it is said: "strives". ^2-396
 
-"Strives": therein, what is striving? The mental initiation of energy… right effort — this is called "striving". He is endowed with this striving, fully endowed, having reached it, fully reached it, possessed of it, complete in it, furnished with it. Therefore it is said, "strives". ^2-393
+And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the abandoning of bad, unwholesome states that have arisen? Therein, what are bad, unwholesome states that have arisen? The three unwholesome roots – greed, hatred, and delusion. The defilements that occur together with them. The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with them, and the bodily action, verbal action, and mental action arising from them – these are called "bad, unwholesome states that have arisen". Thus they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the abandoning of these bad, unwholesome states that have arisen. ^2-397
 
-![[1-SOURCES/Text/pi-2.md#^2-394]]
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". One generates this wish to act, brings it forth, raises it, rouses it, produces it, fully produces it. Therefore it is said: "generates the wish to act". ^2-398
 
-"Initiates energy": therein, what is energy? The mental initiation of energy… right effort — this is called "energy". He initiates this energy, undertakes it, practises it, develops it, cultivates it. Therefore it is said, "initiates energy". ^2-394
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort – this is called "effort". One is provided with this effort …pe… and possesses it. Therefore it is said: "makes an effort". ^2-399
 
-![[1-SOURCES/Text/pi-2.md#^2-395]]
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… right effort – this is called "energy". One arouses this energy, undertakes it, practises it, cultivates it, repeatedly practises it. Therefore it is said: "arouses energy". ^2-400
 
-"Exerts his mind": therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". He exerts this mind, fully exerts it, supports it, upholds it. Therefore it is said, "exerts his mind". ^2-395
+"Exerts the mind". Therein, what is mind? Whatever is mind, intellect, mental activity …pe… the corresponding mind-consciousness element – this is called "mind". One exerts this mind, fully exerts it, supports it, upholds it. Therefore it is said: "exerts the mind". ^2-401
 
-![[1-SOURCES/Text/pi-2.md#^2-396]]
+"Strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". One is provided with this striving …pe… and possesses it. Therefore it is said: "strives". ^2-402
 
-"Endeavours": therein, what is endeavour? The mental initiation of energy… right effort — this is called "endeavour". He is endowed with this endeavour… furnished with it. Therefore it is said, "endeavours". ^2-396
+And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the arising of wholesome states that have not arisen? Therein, what are wholesome states that have not arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with them. The bodily action, verbal action, and mental action arising from them – these are called "wholesome states that have not arisen". Thus they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the arising of these wholesome states that have not arisen. ^2-403
 
-![[1-SOURCES/Text/pi-2.md#^2-397]]
+"Generates the wish to act" …pe… "makes an effort" …pe… "arouses energy" …pe… "exerts the mind" …pe… "strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". One is provided with this striving …pe… and possesses it. Therefore it is said: "strives". ^2-404
 
-And how does a monk generate desire, strive, initiate energy, exert his mind, and endeavour for the abandoning of evil, unwholesome things that have arisen? Therein, what are the evil, unwholesome things that have arisen? The three unwholesome roots — greed, hate, delusion — and the defilements that stand together with them; the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, and the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action originated by them — these are called "the evil, unwholesome things that have arisen". So he generates desire, strives, initiates energy, exerts his mind, and endeavours for the abandoning of these evil, unwholesome things that have arisen. ^2-397
+And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen? Therein, what are wholesome states that have arisen? The three wholesome roots – non-greed, non-hatred, and non-delusion. The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with them, and the bodily action, verbal action, and mental action arising from them – these are called "wholesome states that have arisen". Thus they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the continuance, non-decline, increase, abundance, development, and fulfilment of these wholesome states that have arisen. ^2-405
 
-![[1-SOURCES/Text/pi-2.md#^2-398]]
+"For the continuance". What is continuance is non-decline, what is non-decline is increase, what is increase is abundance, what is abundance is development, what is development is fulfilment. ^2-406
 
-"Generates desire": therein, what is desire? The desire, wishing, wish to act, wholesome desire for the Dhamma — this is called "desire". He generates this desire, brings it forth, raises it, rouses it, produces it, brings it into being. Therefore it is said, "generates desire". ^2-398
+"Generates the wish to act" …pe… "makes an effort" …pe… "arouses energy" …pe… "exerts the mind" …pe… "strives". Therein, what is striving? Whatever is mental arousing of energy …pe… right effort – this is called "striving". One is provided with this striving …pe… and possesses it. Therefore it is said: "strives".
+Classification by the Discourses. ^2-407
 
-![[1-SOURCES/Text/pi-2.md#^2-399]]
+The four right strivings – here, a monk generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the non-arising of bad, unwholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the abandoning of bad, unwholesome states that have arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the arising of wholesome states that have not arisen; generates the wish to act, makes an effort, arouses energy, exerts the mind, and strives for the continuance, non-decline, increase, abundance, development, and fulfilment of wholesome states that have arisen. ^2-408
 
-"Strives": therein, what is striving? The mental initiation of energy… right effort — this is called "striving". He is endowed with this striving… furnished with it. Therefore it is said, "strives". ^2-399
+And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen? Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, at that time they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, unwholesome states that have not arisen. ^2-409
 
-![[1-SOURCES/Text/pi-2.md#^2-400]]
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing, wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". One generates this wish to act, brings it forth, raises it, rouses it, produces it, fully produces it. Therefore it is said: "generates the wish to act". ^2-410
 
-"Initiates energy": therein, what is energy? The mental initiation of energy… right effort — this is called "energy". He initiates this energy, undertakes it, practises it, develops it, cultivates it. Therefore it is said, "initiates energy". ^2-400
+"Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "effort". One is provided with this effort, fully provided with it, has come to it, has fully come to it, is supplied with it, is accomplished in it, and possesses it. Therefore it is said: "makes an effort". ^2-411
 
-![[1-SOURCES/Text/pi-2.md#^2-401]]
-
-"Exerts his mind": therein, what is the mind? The mind, mentality, mental activity… the corresponding mind-consciousness element — this is called "the mind". He exerts this mind, fully exerts it, supports it, upholds it. Therefore it is said, "exerts his mind". ^2-401
-
-![[1-SOURCES/Text/pi-2.md#^2-402]]
-
-"Endeavours": therein, what is endeavour? The mental initiation of energy… right effort — this is called "endeavour". He is endowed with this endeavour… furnished with it. Therefore it is said, "endeavours". ^2-402
-
-![[1-SOURCES/Text/pi-2.md#^2-403]]
-
-And how does a monk generate desire, strive, initiate energy, exert his mind, and endeavour for the arising of wholesome things that have not yet arisen? Therein, what are the wholesome things that have not yet arisen? The three wholesome roots — non-greed, non-hate, non-delusion; the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, and the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action originated by them — these are called "the wholesome things that have not yet arisen". So he generates desire, strives, initiates energy, exerts his mind, and endeavours for the arising of these wholesome things that have not yet arisen. ^2-403
-
-![[1-SOURCES/Text/pi-2.md#^2-404]]
-
-"Generates desire"… "strives"… "initiates energy"… "exerts his mind"… "endeavours": therein, what is endeavour? The mental initiation of energy… right effort — this is called "endeavour". He is endowed with this endeavour… furnished with it. Therefore it is said, "endeavours". ^2-404
-
-![[1-SOURCES/Text/pi-2.md#^2-405]]
-
-And how does a monk generate desire, strive, initiate energy, exert his mind, and endeavour for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection? Therein, what are the wholesome things that have arisen? The three wholesome roots — non-greed, non-hate, non-delusion; the aggregate of feeling, the aggregate of perception, the aggregate of mental formations, and the aggregate of consciousness associated with them; and the bodily action, verbal action, and mental action originated by them — these are called "the wholesome things that have arisen". So he generates desire, strives, initiates energy, exerts his mind, and endeavours for the persistence of these wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection. ^2-405
-
-![[1-SOURCES/Text/pi-2.md#^2-406]]
-
-"For their persistence": that persistence is the non-confusion; that non-confusion is the increase; that increase is the expansion; that expansion is the development; that development is the perfection. ^2-406
-
-![[1-SOURCES/Text/pi-2.md#^2-407]]
-
-"Generates desire"… "strives"… "initiates energy"… "exerts his mind"… "endeavours": therein, what is endeavour? The mental initiation of energy… right effort — this is called "endeavour". He is endowed with this endeavour… furnished with it. Therefore it is said, "endeavours".
-The Classification According to the Discourses is finished. ^2-407
-
-#### Classification According to the Abhidhamma ^2-8-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-408]]
-
-There are four right efforts. Here a monk generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the abandoning of evil, unwholesome things that have arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the arising of wholesome things that have not yet arisen; he generates desire, strives, initiates energy, exerts his mind, and endeavours for the persistence of wholesome things that have arisen, for their non-confusion, their increase, their expansion, their development, their perfection. ^2-408
-
-![[1-SOURCES/Text/pi-2.md#^2-409]]
-
-And how does a monk generate desire, strive, initiate energy, exert his mind, and endeavour for the non-arising of evil, unwholesome things that have not yet arisen? Here a monk, on the occasion when he develops the meditative absorption that is beyond the world, leading out, leading to dismantling, for the abandoning of views, for reaching the first stage — secluded from sense pleasures… he enters and dwells in the first meditative absorption, of difficult practice and slow direct knowledge — on that occasion he generates desire, strives, initiates energy, exerts his mind, and endeavours for the non-arising of evil, unwholesome things that have not yet arisen. ^2-409
-
-![[1-SOURCES/Text/pi-2.md#^2-410]]
-
-"Generates desire": therein, what is desire? The desire, wishing, wish to act, wholesome desire for the Dhamma — this is called "desire". He generates this desire, brings it forth, raises it, rouses it, produces it, brings it into being. Therefore it is said, "generates desire". ^2-410
-
-![[1-SOURCES/Text/pi-2.md#^2-411]]
-
-"Strives": therein, what is striving? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "striving". He is endowed with this striving, fully endowed, having reached it, fully reached it, possessed of it, complete in it, furnished with it. Therefore it is said, "strives". ^2-411
-
-![[1-SOURCES/Text/pi-2.md#^2-412]]
-
-"Initiates energy": therein, what is energy? The mental initiation of energy… right effort, the awakening factor of energy, a path factor, included in the path — this is called "energy". He initiates this energy, undertakes it, practises it, develops it, cultivates it. Therefore it is said, "initiates energy". ^2-412
+"Arouses energy". Therein, what is energy? Whatever is mental arousing of energy …pe… right effort, the awakening factor of energy, a path factor, included in the path – this is called "energy". One arouses this energy, undertakes it, practises it, cultivates it, repeatedly practises it. Therefore it is said: "arouses energy". ^2-412

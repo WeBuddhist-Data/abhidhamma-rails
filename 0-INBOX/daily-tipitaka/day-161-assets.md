@@ -8,7 +8,7 @@ verses_extended: "943–947 + U67–U68"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Pañcakaniddeso (Khuddaka)
   - Chakkaniddeso (Khuddaka)
@@ -155,96 +155,38 @@ Chakkaniddese kodhādayo kalahaviggahavivādānaṃ mūlāni, satthari dhamme sa
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1902]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1905]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
-
-##### (15) The five doctrines of Nibbāna in this very life ^2-17-6-15-0
-
-![[1-SOURCES/Text/pi-2.md#^2-943]]
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
 Therein, what are the five doctrines of Nibbāna in this very life?
-(a) Here some ascetic or brahmin speaks thus and holds this view: "When this self, sir, furnished and provided with the five strands of sense pleasure, amuses itself, to that extent, sir, this self has reached the highest Nibbāna in this very life." Thus some declare the highest Nibbāna in this very life of an existing being.
-(b) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, has not to that extent reached the highest Nibbāna in this very life. Why is that? Because, sir, sense pleasures are impermanent, painful, and subject to change; with their change and alteration arise sorrow, lamentation, pain, grief, and despair. When this self, sir, secluded from sense pleasures… enters and dwells in the first meditative absorption, to that extent, sir, this self has reached the highest Nibbāna in this very life." Thus some declare the highest Nibbāna in this very life of an existing being.
-(c) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, has not to that extent reached the highest Nibbāna in this very life. Why is that? Because whatever there is of thought and examination there, by that it is reckoned gross. When this self, sir, with the stilling of thought and examination… enters and dwells in the second meditative absorption, to that extent, sir, this self has reached the highest Nibbāna in this very life." Thus some declare the highest Nibbāna in this very life of an existing being.
-(d) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, has not to that extent reached the highest Nibbāna in this very life. Why is that? Because whatever there is of joy and mental elation there, by that it is reckoned gross. When this self, sir, with the fading away of joy… enters and dwells in the third meditative absorption, to that extent, sir, this self has reached the highest Nibbāna in this very life." Thus some declare the highest Nibbāna in this very life of an existing being.
-(e) Another says to him: "There is, sir, that self of which you speak; I do not say it does not exist. But this self, sir, has not to that extent reached the highest Nibbāna in this very life. Why is that? Because whatever there is of the mind's engagement with happiness and joy there, by that it is reckoned gross. When this self, sir, with the abandoning of happiness… enters and dwells in the fourth meditative absorption, to that extent, sir, this self has reached the highest Nibbāna in this very life." Thus some declare the highest Nibbāna in this very life of an existing being. These are the five doctrines of Nibbāna in this very life.
-The Fives. ^2-943
+(a) Here, some ascetic or brahmin says this and holds this view – "When, sir, this self enjoys itself, provided and endowed with the five strands of sensual pleasure, to this extent, sir, this self has reached the highest Nibbāna in this very life." Thus some describe, for an existing being, the highest Nibbāna in this very life.
+(b) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, reached the highest Nibbāna in this very life. Why? Because, sir, sensual pleasures are impermanent, suffering, and subject to change. From their change and alteration arise sorrow, lamentation, pain, displeasure, and despair. When, sir, this self, quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, to this extent, sir, this self has reached the highest Nibbāna in this very life." Thus some describe, for an existing being, the highest Nibbāna in this very life.
+(c) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, reached the highest Nibbāna in this very life. Why? Whatever thinking and holding the thought there is in it, by that it is reckoned gross. When, sir, this self, with the stilling of thinking and holding the thought …pe… enters and dwells in the second jhāna, to this extent, sir, this self has reached the highest Nibbāna in this very life." Thus some describe, for an existing being, the highest Nibbāna in this very life.
+(d) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, reached the highest Nibbāna in this very life. Why? Whatever rapture and elation of mind there is in it, by that it is reckoned gross. When, sir, this self, with the fading away of rapture …pe… enters and dwells in the third jhāna, to this extent, sir, this self has reached the highest Nibbāna in this very life." Thus some describe, for an existing being, the highest Nibbāna in this very life.
+(e) Another says this to them – "The self you speak of, sir, does exist; I do not say, 'It does not exist'. But, sir, this self has not, to this extent, reached the highest Nibbāna in this very life. Why? Whatever engagement of the mind with happiness and rapture there is in it, by that it is reckoned gross. When, sir, this self, with the abandoning of pleasure …pe… enters and dwells in the fourth jhāna, to this extent, sir, this self has reached the highest Nibbāna in this very life." Thus some describe, for an existing being, the highest Nibbāna in this very life. These are the five doctrines of Nibbāna in this very life.
+Fives. ^2-943
 
-#### The Exposition of the Sixes ^2-17-7-0
+Therein, what are the six roots of dispute? Anger, belittling, envy, craftiness, having bad wishes, and misapprehension of one's own view – these are the six roots of dispute. ^2-944
 
-##### (1) The six roots of dispute ^2-17-7-1-0
+Therein, what are the six kinds of desire and lust? Desire and lust are states connected with the household life. Regarding pleasing visible forms, lust connected with the household life, passion, passion of mind; regarding pleasing sounds …pe… regarding pleasing smells …pe… regarding pleasing tastes …pe… regarding pleasing tangibles …pe… regarding pleasing mind-objects, lust connected with the household life, passion, passion of mind – these are the six kinds of desire and lust. ^2-U60
 
-![[1-SOURCES/Text/pi-2.md#^2-944]]
+Therein, what are the six grounds of opposition? Regarding displeasing visible forms, annoyance of mind, resentment, fierceness, abusiveness, discontent of mind; regarding displeasing sounds …pe… regarding displeasing smells …pe… regarding displeasing tastes …pe… regarding displeasing tangibles …pe… regarding displeasing mind-objects, annoyance of mind, resentment, fierceness, abusiveness, discontent of mind – these are the six grounds of opposition. ^2-U61
 
-Therein, what are the six roots of dispute? Anger, contempt, envy, treachery, evil desire, holding to one's own view — these are the six roots of dispute. ^2-944
+Therein, what are the six groups of craving? Craving for visible forms, craving for sounds, craving for smells, craving for tastes, craving for tangibles, and craving for mind-objects – these are the six groups of craving. ^2-U62
 
-##### (2) The six desires-and-lusts ^2-17-7-2-0
+Therein, what are the six kinds of disrespect? One dwells without respect and without deference towards the Teacher, dwells without respect and without deference towards the teaching, dwells without respect and without deference towards the monastic community, dwells without respect and without deference towards the training, dwells without respect and without deference towards heedfulness, and dwells without respect and without deference towards hospitality – these are the six kinds of disrespect. ^2-945
 
-![[1-SOURCES/Text/pi-2.md#^2-U60]]
+Therein, what are the six states that lead to decline? Delight in activity, delight in talk, delight in sleep, delight in company, delight in mingling, and delight in proliferation – these are the six states that lead to decline. ^2-U63
 
-Therein, what are the six desires-and-lusts? Desires-and-lusts are things connected with the household life. Household lust for pleasing sights, passion, passion of the mind; for pleasing sounds… for pleasing smells… for pleasing tastes… for pleasing tangible things… household lust for pleasing mental objects, passion, passion of the mind — these are the six desires-and-lusts. ^2-U60
+Therein, what are another six states that lead to decline? Delight in activity, delight in talk, delight in sleep, delight in company, being hard to correct, and having bad friends – these are the six states that lead to decline. ^2-946
 
-##### (3) The six grounds of opposition ^2-17-7-3-0
+Therein, what are the six explorations with joy? On seeing a visible form with the eye, one explores a visible form that is a basis for joy; on hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, one explores a mind-object that is a basis for joy – these are the six explorations with joy. ^2-U64
 
-![[1-SOURCES/Text/pi-2.md#^2-U61]]
+Therein, what are the six explorations with displeasure? On seeing a visible form with the eye, one explores a visible form that is a basis for displeasure; on hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, one explores a mind-object that is a basis for displeasure – these are the six explorations with displeasure. ^2-U65
 
-Therein, what are the six grounds of opposition? Concerning displeasing sights: the resentment of the mind, repugnance, fierceness, rudeness, the mind's dissatisfaction; concerning displeasing sounds… concerning displeasing smells… concerning displeasing tastes… concerning displeasing tangible things… concerning displeasing mental objects: the resentment of the mind, repugnance, fierceness, rudeness, the mind's dissatisfaction — these are the six grounds of opposition. ^2-U61
+Therein, what are the six explorations with equanimity? On seeing a visible form with the eye, one explores a visible form that is a basis for equanimity; on hearing a sound with the ear …pe… on smelling a smell with the nose …pe… on tasting a taste with the tongue …pe… on touching a tangible with the body …pe… on knowing a mind-object with the mind, one explores a mind-object that is a basis for equanimity – these are the six explorations with equanimity. ^2-U66
 
-##### (4) The six classes of craving ^2-17-7-4-0
+Therein, what are the six kinds of joy connected with the household life? Regarding pleasing visible forms, mental comfort connected with the household life, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact; regarding pleasing sounds …pe… regarding pleasing smells …pe… regarding pleasing tastes …pe… regarding pleasing tangibles …pe… regarding pleasing mind-objects, mental comfort connected with the household life, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – these are the six kinds of joy connected with the household life. ^2-947
 
-![[1-SOURCES/Text/pi-2.md#^2-U62]]
+Therein, what are the six kinds of displeasure connected with the household life? Regarding displeasing visible forms, mental discomfort connected with the household life, mental pain, uncomfortable and painful experience born of mind-contact, uncomfortable and painful feeling born of mind-contact; regarding displeasing sounds …pe… regarding displeasing smells …pe… regarding displeasing tastes …pe… regarding displeasing tangibles …pe… regarding displeasing mind-objects, mental discomfort connected with the household life, mental pain, uncomfortable and painful experience born of mind-contact, uncomfortable and painful feeling born of mind-contact – these are the six kinds of displeasure connected with the household life. ^2-U67
 
-Therein, what are the six classes of craving? Craving for sights, craving for sounds, craving for smells, craving for tastes, craving for tangible things, craving for mental objects — these are the six classes of craving. ^2-U62
-
-##### (5) The six kinds of disrespect ^2-17-7-5-0
-
-![[1-SOURCES/Text/pi-2.md#^2-945]]
-
-Therein, what are the six kinds of disrespect? One dwells without respect and without deference for the Teacher; one dwells without respect and without deference for the teaching; one dwells without respect and without deference for the Order; one dwells without respect and without deference for the training; one dwells without respect and without deference for heedfulness; one dwells without respect and without deference for hospitality — these are the six kinds of disrespect. ^2-945
-
-##### (6) The six things that lead to decline ^2-17-7-6-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U63]]
-
-Therein, what are the six things that lead to decline? Delight in activity, delight in talk, delight in sleep, delight in company, delight in mingling, delight in proliferation — these are the six things that lead to decline. ^2-U63
-
-##### (7) Another six things that lead to decline ^2-17-7-7-0
-
-![[1-SOURCES/Text/pi-2.md#^2-946]]
-
-Therein, what are another six things that lead to decline? Delight in activity, delight in talk, delight in sleep, delight in company, being hard to correct, evil friendship — these are the six things that lead to decline. ^2-946
-
-##### (8) The six explorations with joy ^2-17-7-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U64]]
-
-Therein, what are the six explorations with joy? Having seen a sight with the eye, one explores a sight that is a basis for joy; having heard a sound with the ear… having smelled a smell with the nose… having tasted a taste with the tongue… having touched a tangible thing with the body… having known a mental object with the mind, one explores a mental object that is a basis for joy — these are the six explorations with joy. ^2-U64
-
-##### (9) The six explorations with grief ^2-17-7-9-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U65]]
-
-Therein, what are the six explorations with grief? Having seen a sight with the eye, one explores a sight that is a basis for grief; having heard a sound with the ear… having smelled a smell with the nose… having tasted a taste with the tongue… having touched a tangible thing with the body… having known a mental object with the mind, one explores a mental object that is a basis for grief — these are the six explorations with grief. ^2-U65
-
-##### (10) The six explorations with equanimity ^2-17-7-10-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U66]]
-
-Therein, what are the six explorations with equanimity? Having seen a sight with the eye, one explores a sight that is a basis for equanimity; having heard a sound with the ear… having smelled a smell with the nose… having tasted a taste with the tongue… having touched a tangible thing with the body… having known a mental object with the mind, one explores a mental object that is a basis for equanimity — these are the six explorations with equanimity. ^2-U66
-
-##### (11) The six kinds of household joy ^2-17-7-11-0
-
-![[1-SOURCES/Text/pi-2.md#^2-947]]
-
-Therein, what are the six kinds of household joy? Concerning pleasing sights: the mental comfort connected with the household life, the mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact; concerning pleasing sounds… concerning pleasing smells… concerning pleasing tastes… concerning pleasing tangible things… concerning pleasing mental objects: the mental comfort connected with the household life, the mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact — these are the six kinds of household joy. ^2-947
-
-##### (12) The six kinds of household grief ^2-17-7-12-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U67]]
-
-Therein, what are the six kinds of household grief? Concerning displeasing sights: the mental discomfort connected with the household life, the mental pain, the uncomfortable painful experience born of mind-contact, the uncomfortable painful feeling born of mind-contact; concerning displeasing sounds… concerning displeasing smells… concerning displeasing tastes… concerning displeasing tangible things… concerning displeasing mental objects: the mental discomfort connected with the household life, the mental pain, the uncomfortable painful experience born of mind-contact, the uncomfortable painful feeling born of mind-contact — these are the six kinds of household grief. ^2-U67
-
-##### (13) The six kinds of household equanimity ^2-17-7-13-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U68]]
-
-Therein, what are the six kinds of household equanimity? Concerning sights that are a basis for equanimity: the mental experience connected with the household life that is neither comfortable nor uncomfortable, the neither-painful-nor-pleasant experience born of mind-contact, the neither-painful-nor-pleasant feeling born of mind-contact; concerning sounds that are a basis for equanimity… concerning smells that are a basis for equanimity… concerning tastes that are a basis for equanimity… concerning tangible things that are a basis for equanimity… concerning mental objects that are a basis for equanimity: the mental experience connected with the household life that is neither comfortable nor uncomfortable, the neither-painful-nor-pleasant experience born of mind-contact, the neither-painful-nor-pleasant feeling born of mind-contact — these are the six kinds of household equanimity. ^2-U68
+Therein, what are the six kinds of equanimity connected with the household life? Regarding visible forms that are a basis for equanimity, neither mental comfort nor mental discomfort connected with the household life, experience born of mind-contact that is neither painful nor pleasant, feeling born of mind-contact that is neither painful nor pleasant; regarding sounds that are a basis for equanimity …pe… regarding smells that are a basis for equanimity …pe… regarding tastes that are a basis for equanimity …pe… regarding tangibles that are a basis for equanimity …pe… regarding mind-objects that are a basis for equanimity, neither mental comfort nor mental discomfort connected with the household life, experience born of mind-contact that is neither painful nor pleasant, feeling born of mind-contact that is neither painful nor pleasant – these are the six kinds of equanimity connected with the household life. ^2-U68

@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 65,
-        "end": 1137293
+        "end": 1128168
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 65,
-            "end": 1137293
+            "end": 1128168
           },
           "subsections": [
             {
@@ -24,7 +24,7 @@
               },
               "span": {
                 "start": 65,
-                "end": 178563
+                "end": 178164
               },
               "subsections": [
                 {
@@ -33,7 +33,7 @@
                   },
                   "span": {
                     "start": 65,
-                    "end": 30725
+                    "end": 30361
                   },
                   "subsections": [
                     {
@@ -42,7 +42,7 @@
                       },
                       "span": {
                         "start": 238,
-                        "end": 3788
+                        "end": 3704
                       }
                     },
                     {
@@ -50,8 +50,8 @@
                         "en": "Aggregate of Feeling"
                       },
                       "span": {
-                        "start": 3788,
-                        "end": 9288
+                        "start": 3704,
+                        "end": 9134
                       }
                     },
                     {
@@ -59,8 +59,8 @@
                         "en": "Aggregate of Perception"
                       },
                       "span": {
-                        "start": 9288,
-                        "end": 16451
+                        "start": 9134,
+                        "end": 16227
                       }
                     },
                     {
@@ -68,8 +68,8 @@
                         "en": "Aggregate of Formations"
                       },
                       "span": {
-                        "start": 16451,
-                        "end": 23522
+                        "start": 16227,
+                        "end": 23228
                       }
                     },
                     {
@@ -77,8 +77,8 @@
                         "en": "Aggregate of Consciousness"
                       },
                       "span": {
-                        "start": 23522,
-                        "end": 30725
+                        "start": 23228,
+                        "end": 30361
                       }
                     }
                   ]
@@ -88,8 +88,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 30725,
-                    "end": 150367
+                    "start": 30361,
+                    "end": 149968
                   },
                   "subsections": [
                     {
@@ -97,8 +97,8 @@
                         "en": "Aggregate of Material Form"
                       },
                       "span": {
-                        "start": 30898,
-                        "end": 38342
+                        "start": 30534,
+                        "end": 37971
                       }
                     },
                     {
@@ -106,8 +106,8 @@
                         "en": "Aggregate of Feeling"
                       },
                       "span": {
-                        "start": 38342,
-                        "end": 66655
+                        "start": 37971,
+                        "end": 66277
                       }
                     },
                     {
@@ -115,8 +115,8 @@
                         "en": "Aggregate of Perception"
                       },
                       "span": {
-                        "start": 66655,
-                        "end": 94064
+                        "start": 66277,
+                        "end": 93679
                       }
                     },
                     {
@@ -124,8 +124,8 @@
                         "en": "Aggregate of Formations"
                       },
                       "span": {
-                        "start": 94064,
-                        "end": 123080
+                        "start": 93679,
+                        "end": 122688
                       }
                     },
                     {
@@ -133,8 +133,8 @@
                         "en": "Aggregate of Consciousness"
                       },
                       "span": {
-                        "start": 123080,
-                        "end": 150367
+                        "start": 122688,
+                        "end": 149968
                       }
                     }
                   ]
@@ -144,8 +144,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 150367,
-                    "end": 178563
+                    "start": 149968,
+                    "end": 178164
                   },
                   "subsections": [
                     {
@@ -153,8 +153,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 150708,
-                        "end": 156337
+                        "start": 150309,
+                        "end": 155938
                       }
                     },
                     {
@@ -162,8 +162,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 156337,
-                        "end": 178563
+                        "start": 155938,
+                        "end": 178164
                       }
                     }
                   ]
@@ -175,8 +175,8 @@
                 "en": "Analysis of the Sense Bases"
               },
               "span": {
-                "start": 178563,
-                "end": 219740
+                "start": 178164,
+                "end": 219222
               },
               "subsections": [
                 {
@@ -184,8 +184,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 178563,
-                    "end": 179657
+                    "start": 178164,
+                    "end": 179258
                   }
                 },
                 {
@@ -193,8 +193,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 179657,
-                    "end": 191587
+                    "start": 179258,
+                    "end": 191069
                   }
                 },
                 {
@@ -202,8 +202,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 191587,
-                    "end": 219740
+                    "start": 191069,
+                    "end": 219222
                   },
                   "subsections": [
                     {
@@ -211,8 +211,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 191987,
-                        "end": 198184
+                        "start": 191469,
+                        "end": 197666
                       }
                     },
                     {
@@ -220,8 +220,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 198184,
-                        "end": 219740
+                        "start": 197666,
+                        "end": 219222
                       }
                     }
                   ]
@@ -233,8 +233,8 @@
                 "en": "Analysis of the Elements"
               },
               "span": {
-                "start": 219740,
-                "end": 270277
+                "start": 219222,
+                "end": 269402
               },
               "subsections": [
                 {
@@ -242,8 +242,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 219740,
-                    "end": 232100
+                    "start": 219222,
+                    "end": 231386
                   }
                 },
                 {
@@ -251,8 +251,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 232100,
-                    "end": 240390
+                    "start": 231386,
+                    "end": 239515
                   }
                 },
                 {
@@ -260,8 +260,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 240390,
-                    "end": 270277
+                    "start": 239515,
+                    "end": 269402
                   },
                   "subsections": [
                     {
@@ -269,8 +269,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 241015,
-                        "end": 248167
+                        "start": 240140,
+                        "end": 247292
                       }
                     },
                     {
@@ -278,8 +278,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 248167,
-                        "end": 270277
+                        "start": 247292,
+                        "end": 269402
                       }
                     }
                   ]
@@ -291,8 +291,8 @@
                 "en": "Analysis of the Truths"
               },
               "span": {
-                "start": 270277,
-                "end": 332352
+                "start": 269402,
+                "end": 330966
               },
               "subsections": [
                 {
@@ -300,8 +300,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 270277,
-                    "end": 289272
+                    "start": 269402,
+                    "end": 288229
                   },
                   "subsections": [
                     {
@@ -309,8 +309,8 @@
                         "en": "Truth of Suffering"
                       },
                       "span": {
-                        "start": 270495,
-                        "end": 275675
+                        "start": 269620,
+                        "end": 274709
                       }
                     },
                     {
@@ -318,8 +318,8 @@
                         "en": "Truth of the Origin"
                       },
                       "span": {
-                        "start": 275675,
-                        "end": 281128
+                        "start": 274709,
+                        "end": 280155
                       }
                     },
                     {
@@ -327,8 +327,8 @@
                         "en": "Truth of Cessation"
                       },
                       "span": {
-                        "start": 281128,
-                        "end": 285708
+                        "start": 280155,
+                        "end": 284728
                       }
                     },
                     {
@@ -336,8 +336,8 @@
                         "en": "Truth of the Path"
                       },
                       "span": {
-                        "start": 285708,
-                        "end": 289272
+                        "start": 284728,
+                        "end": 288229
                       }
                     }
                   ]
@@ -347,8 +347,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 289272,
-                    "end": 304634
+                    "start": 288229,
+                    "end": 303248
                   }
                 },
                 {
@@ -356,8 +356,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 304634,
-                    "end": 332352
+                    "start": 303248,
+                    "end": 330966
                   },
                   "subsections": [
                     {
@@ -365,8 +365,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 305022,
-                        "end": 312434
+                        "start": 303636,
+                        "end": 311048
                       }
                     },
                     {
@@ -374,8 +374,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 312434,
-                        "end": 332352
+                        "start": 311048,
+                        "end": 330966
                       }
                     }
                   ]
@@ -387,8 +387,8 @@
                 "en": "Analysis of the Faculties"
               },
               "span": {
-                "start": 332352,
-                "end": 372672
+                "start": 330966,
+                "end": 371139
               },
               "subsections": [
                 {
@@ -396,8 +396,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 332352,
-                    "end": 340637
+                    "start": 330966,
+                    "end": 339104
                   }
                 },
                 {
@@ -405,8 +405,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 340637,
-                    "end": 372672
+                    "start": 339104,
+                    "end": 371139
                   },
                   "subsections": [
                     {
@@ -414,8 +414,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 341401,
-                        "end": 350283
+                        "start": 339868,
+                        "end": 348750
                       }
                     },
                     {
@@ -423,8 +423,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 350283,
-                        "end": 372672
+                        "start": 348750,
+                        "end": 371139
                       }
                     }
                   ]
@@ -436,8 +436,8 @@
                 "en": "Analysis of Dependent Origination"
               },
               "span": {
-                "start": 372672,
-                "end": 532093
+                "start": 371139,
+                "end": 528040
               },
               "subsections": [
                 {
@@ -445,8 +445,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 372672,
-                    "end": 380772
+                    "start": 371139,
+                    "end": 379033
                   }
                 },
                 {
@@ -454,8 +454,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 380772,
-                    "end": 532093
+                    "start": 379033,
+                    "end": 528040
                   },
                   "subsections": [
                     {
@@ -463,8 +463,8 @@
                         "en": "Fourfold Group of Conditions"
                       },
                       "span": {
-                        "start": 380772,
-                        "end": 383189
+                        "start": 379033,
+                        "end": 381450
                       }
                     },
                     {
@@ -472,8 +472,8 @@
                         "en": "Fourfold Group of Causes"
                       },
                       "span": {
-                        "start": 383189,
-                        "end": 386295
+                        "start": 381450,
+                        "end": 384556
                       }
                     },
                     {
@@ -481,8 +481,8 @@
                         "en": "Fourfold Group of Association"
                       },
                       "span": {
-                        "start": 386295,
-                        "end": 389653
+                        "start": 384556,
+                        "end": 387914
                       }
                     },
                     {
@@ -490,8 +490,8 @@
                         "en": "Fourfold Group of Mutuality"
                       },
                       "span": {
-                        "start": 389653,
-                        "end": 393973
+                        "start": 387914,
+                        "end": 392234
                       }
                     },
                     {
@@ -499,8 +499,8 @@
                         "en": "Matrix"
                       },
                       "span": {
-                        "start": 393973,
-                        "end": 395002
+                        "start": 392234,
+                        "end": 393263
                       }
                     },
                     {
@@ -508,8 +508,8 @@
                         "en": "Fourfold Group of Conditions"
                       },
                       "span": {
-                        "start": 395002,
-                        "end": 407708
+                        "start": 393263,
+                        "end": 405659
                       }
                     },
                     {
@@ -517,8 +517,8 @@
                         "en": "Fourfold Group of Causes"
                       },
                       "span": {
-                        "start": 407708,
-                        "end": 421480
+                        "start": 405659,
+                        "end": 419136
                       }
                     },
                     {
@@ -526,8 +526,8 @@
                         "en": "Fourfold Group of Association"
                       },
                       "span": {
-                        "start": 421480,
-                        "end": 435015
+                        "start": 419136,
+                        "end": 432400
                       }
                     },
                     {
@@ -535,8 +535,8 @@
                         "en": "Fourfold Group of Mutuality"
                       },
                       "span": {
-                        "start": 435015,
-                        "end": 456571
+                        "start": 432400,
+                        "end": 453407
                       }
                     },
                     {
@@ -544,8 +544,8 @@
                         "en": "Exposition of the Unwholesome"
                       },
                       "span": {
-                        "start": 456571,
-                        "end": 467611
+                        "start": 453407,
+                        "end": 464279
                       }
                     },
                     {
@@ -553,8 +553,8 @@
                         "en": "Exposition of the Wholesome"
                       },
                       "span": {
-                        "start": 467611,
-                        "end": 481858
+                        "start": 464279,
+                        "end": 478283
                       }
                     },
                     {
@@ -562,8 +562,8 @@
                         "en": "Exposition of the Indeterminate"
                       },
                       "span": {
-                        "start": 481858,
-                        "end": 510247
+                        "start": 478283,
+                        "end": 506344
                       }
                     },
                     {
@@ -571,8 +571,8 @@
                         "en": "Exposition of the Wholesome Rooted in Ignorance"
                       },
                       "span": {
-                        "start": 510247,
-                        "end": 518177
+                        "start": 506344,
+                        "end": 514234
                       }
                     },
                     {
@@ -580,8 +580,8 @@
                         "en": "Exposition of Results Rooted in the Wholesome"
                       },
                       "span": {
-                        "start": 518177,
-                        "end": 525941
+                        "start": 514234,
+                        "end": 521990
                       }
                     },
                     {
@@ -589,8 +589,8 @@
                         "en": "Exposition of Results Rooted in the Unwholesome"
                       },
                       "span": {
-                        "start": 525941,
-                        "end": 532093
+                        "start": 521990,
+                        "end": 528040
                       }
                     }
                   ]
@@ -602,8 +602,8 @@
                 "en": "Analysis of the Foundations of Mindfulness"
               },
               "span": {
-                "start": 532093,
-                "end": 570989
+                "start": 528040,
+                "end": 566760
               },
               "subsections": [
                 {
@@ -611,8 +611,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 532093,
-                    "end": 557234
+                    "start": 528040,
+                    "end": 553021
                   },
                   "subsections": [
                     {
@@ -620,8 +620,8 @@
                         "en": "Exposition of Contemplating the Body"
                       },
                       "span": {
-                        "start": 533273,
-                        "end": 538096
+                        "start": 529220,
+                        "end": 533987
                       }
                     },
                     {
@@ -629,8 +629,8 @@
                         "en": "Exposition of Contemplating Feelings"
                       },
                       "span": {
-                        "start": 538096,
-                        "end": 542807
+                        "start": 533987,
+                        "end": 538674
                       }
                     },
                     {
@@ -638,8 +638,8 @@
                         "en": "Exposition of Contemplating the Mind"
                       },
                       "span": {
-                        "start": 542807,
-                        "end": 547884
+                        "start": 538674,
+                        "end": 543727
                       }
                     },
                     {
@@ -647,8 +647,8 @@
                         "en": "Exposition of Contemplating States"
                       },
                       "span": {
-                        "start": 547884,
-                        "end": 557234
+                        "start": 543727,
+                        "end": 553021
                       }
                     }
                   ]
@@ -658,8 +658,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 557234,
-                    "end": 565938
+                    "start": 553021,
+                    "end": 561709
                   }
                 },
                 {
@@ -667,8 +667,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 565938,
-                    "end": 570989
+                    "start": 561709,
+                    "end": 566760
                   },
                   "subsections": [
                     {
@@ -676,8 +676,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 566741,
-                        "end": 568471
+                        "start": 562512,
+                        "end": 564242
                       }
                     },
                     {
@@ -685,8 +685,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 568471,
-                        "end": 570989
+                        "start": 564242,
+                        "end": 566760
                       }
                     }
                   ]
@@ -698,8 +698,8 @@
                 "en": "Analysis of the Right Strivings"
               },
               "span": {
-                "start": 570989,
-                "end": 591112
+                "start": 566760,
+                "end": 586651
               },
               "subsections": [
                 {
@@ -707,8 +707,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 570989,
-                    "end": 578469
+                    "start": 566760,
+                    "end": 574112
                   }
                 },
                 {
@@ -716,8 +716,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 578469,
-                    "end": 586470
+                    "start": 574112,
+                    "end": 582009
                   }
                 },
                 {
@@ -725,8 +725,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 586470,
-                    "end": 591112
+                    "start": 582009,
+                    "end": 586651
                   },
                   "subsections": [
                     {
@@ -734,8 +734,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 587181,
-                        "end": 588677
+                        "start": 582720,
+                        "end": 584216
                       }
                     },
                     {
@@ -743,8 +743,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 588677,
-                        "end": 591112
+                        "start": 584216,
+                        "end": 586651
                       }
                     }
                   ]
@@ -756,8 +756,8 @@
                 "en": "Analysis of the Bases of Spiritual Power"
               },
               "span": {
-                "start": 591112,
-                "end": 618327
+                "start": 586651,
+                "end": 613646
               },
               "subsections": [
                 {
@@ -765,8 +765,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 591112,
-                    "end": 601203
+                    "start": 586651,
+                    "end": 596646
                   },
                   "subsections": [
                     {
@@ -774,8 +774,8 @@
                         "en": "Basis of Spiritual Power through the Wish to Act"
                       },
                       "span": {
-                        "start": 591622,
-                        "end": 594551
+                        "start": 587161,
+                        "end": 590066
                       }
                     },
                     {
@@ -783,8 +783,8 @@
                         "en": "Basis of Spiritual Power through Energy"
                       },
                       "span": {
-                        "start": 594551,
-                        "end": 596799
+                        "start": 590066,
+                        "end": 592290
                       }
                     },
                     {
@@ -792,8 +792,8 @@
                         "en": "Basis of Spiritual Power through Mind"
                       },
                       "span": {
-                        "start": 596799,
-                        "end": 598945
+                        "start": 592290,
+                        "end": 594412
                       }
                     },
                     {
@@ -801,8 +801,8 @@
                         "en": "Basis of Spiritual Power through Inquiry"
                       },
                       "span": {
-                        "start": 598945,
-                        "end": 601203
+                        "start": 594412,
+                        "end": 596646
                       }
                     }
                   ]
@@ -812,8 +812,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 601203,
-                    "end": 612156
+                    "start": 596646,
+                    "end": 607475
                   },
                   "subsections": [
                     {
@@ -821,8 +821,8 @@
                         "en": "Basis of Spiritual Power through the Wish to Act"
                       },
                       "span": {
-                        "start": 601713,
-                        "end": 603582
+                        "start": 597156,
+                        "end": 599001
                       }
                     },
                     {
@@ -830,8 +830,8 @@
                         "en": "Basis of Spiritual Power through Energy"
                       },
                       "span": {
-                        "start": 603582,
-                        "end": 605436
+                        "start": 599001,
+                        "end": 600831
                       }
                     },
                     {
@@ -839,8 +839,8 @@
                         "en": "Basis of Spiritual Power through Mind"
                       },
                       "span": {
-                        "start": 605436,
-                        "end": 607250
+                        "start": 600831,
+                        "end": 602621
                       }
                     },
                     {
@@ -848,8 +848,8 @@
                         "en": "Basis of Spiritual Power through Inquiry"
                       },
                       "span": {
-                        "start": 607250,
-                        "end": 612156
+                        "start": 602621,
+                        "end": 607475
                       }
                     }
                   ]
@@ -859,8 +859,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 612156,
-                    "end": 618327
+                    "start": 607475,
+                    "end": 613646
                   },
                   "subsections": [
                     {
@@ -868,8 +868,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 612691,
-                        "end": 614102
+                        "start": 608010,
+                        "end": 609421
                       }
                     },
                     {
@@ -877,8 +877,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 614102,
-                        "end": 618327
+                        "start": 609421,
+                        "end": 613646
                       }
                     }
                   ]
@@ -890,8 +890,8 @@
                 "en": "Analysis of the Factors of Awakening"
               },
               "span": {
-                "start": 618327,
-                "end": 638940
+                "start": 613646,
+                "end": 634089
               },
               "subsections": [
                 {
@@ -899,8 +899,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 618327,
-                    "end": 624530
+                    "start": 613646,
+                    "end": 619786
                   }
                 },
                 {
@@ -908,8 +908,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 624530,
-                    "end": 633168
+                    "start": 619786,
+                    "end": 628317
                   }
                 },
                 {
@@ -917,8 +917,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 633168,
-                    "end": 638940
+                    "start": 628317,
+                    "end": 634089
                   },
                   "subsections": [
                     {
@@ -926,8 +926,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 633646,
-                        "end": 635659
+                        "start": 628795,
+                        "end": 630808
                       }
                     },
                     {
@@ -935,8 +935,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 635659,
-                        "end": 638940
+                        "start": 630808,
+                        "end": 634089
                       }
                     }
                   ]
@@ -948,8 +948,8 @@
                 "en": "Analysis of the Path Factors"
               },
               "span": {
-                "start": 638940,
-                "end": 659020
+                "start": 634089,
+                "end": 653955
               },
               "subsections": [
                 {
@@ -957,8 +957,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 638940,
-                    "end": 643214
+                    "start": 634089,
+                    "end": 638300
                   }
                 },
                 {
@@ -966,8 +966,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 643214,
-                    "end": 653500
+                    "start": 638300,
+                    "end": 648435
                   }
                 },
                 {
@@ -975,8 +975,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 653500,
-                    "end": 659020
+                    "start": 648435,
+                    "end": 653955
                   },
                   "subsections": [
                     {
@@ -984,8 +984,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 653842,
-                        "end": 655869
+                        "start": 648777,
+                        "end": 650804
                       }
                     },
                     {
@@ -993,8 +993,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 655869,
-                        "end": 659020
+                        "start": 650804,
+                        "end": 653955
                       }
                     }
                   ]
@@ -1006,8 +1006,8 @@
                 "en": "Analysis of the Jhānas"
               },
               "span": {
-                "start": 659020,
-                "end": 728249
+                "start": 653955,
+                "end": 722526
               },
               "subsections": [
                 {
@@ -1015,8 +1015,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 659020,
-                    "end": 704543
+                    "start": 653955,
+                    "end": 698918
                   },
                   "subsections": [
                     {
@@ -1024,8 +1024,8 @@
                         "en": "Matrix"
                       },
                       "span": {
-                        "start": 662962,
-                        "end": 704543
+                        "start": 657897,
+                        "end": 698918
                       }
                     }
                   ]
@@ -1035,8 +1035,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 704543,
-                    "end": 720106
+                    "start": 698918,
+                    "end": 714383
                   },
                   "subsections": [
                     {
@@ -1044,8 +1044,8 @@
                         "en": "Wholesome Mind of the Fine-Material Sphere"
                       },
                       "span": {
-                        "start": 704543,
-                        "end": 708470
+                        "start": 698918,
+                        "end": 702817
                       }
                     },
                     {
@@ -1053,8 +1053,8 @@
                         "en": "Wholesome Mind of the Formless Sphere"
                       },
                       "span": {
-                        "start": 708470,
-                        "end": 708939
+                        "start": 702817,
+                        "end": 703286
                       }
                     },
                     {
@@ -1062,8 +1062,8 @@
                         "en": "Supramundane Wholesome Mind"
                       },
                       "span": {
-                        "start": 708939,
-                        "end": 713688
+                        "start": 703286,
+                        "end": 708007
                       }
                     },
                     {
@@ -1071,8 +1071,8 @@
                         "en": "Results of the Fine-Material Sphere"
                       },
                       "span": {
-                        "start": 713688,
-                        "end": 715427
+                        "start": 708007,
+                        "end": 709732
                       }
                     },
                     {
@@ -1080,8 +1080,8 @@
                         "en": "Results of the Formless Sphere"
                       },
                       "span": {
-                        "start": 715427,
-                        "end": 716319
+                        "start": 709732,
+                        "end": 710624
                       }
                     },
                     {
@@ -1089,8 +1089,8 @@
                         "en": "Supramundane Results"
                       },
                       "span": {
-                        "start": 716319,
-                        "end": 718260
+                        "start": 710624,
+                        "end": 712551
                       }
                     },
                     {
@@ -1098,8 +1098,8 @@
                         "en": "Functional Mind of the Fine-Material and Formless Spheres"
                       },
                       "span": {
-                        "start": 718260,
-                        "end": 720106
+                        "start": 712551,
+                        "end": 714383
                       }
                     }
                   ]
@@ -1109,8 +1109,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 720106,
-                    "end": 728249
+                    "start": 714383,
+                    "end": 722526
                   },
                   "subsections": [
                     {
@@ -1118,8 +1118,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 721253,
-                        "end": 724980
+                        "start": 715530,
+                        "end": 719257
                       }
                     },
                     {
@@ -1127,8 +1127,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 724980,
-                        "end": 728249
+                        "start": 719257,
+                        "end": 722526
                       }
                     }
                   ]
@@ -1140,8 +1140,8 @@
                 "en": "Analysis of the Boundless States"
               },
               "span": {
-                "start": 728249,
-                "end": 763819
+                "start": 722526,
+                "end": 757814
               },
               "subsections": [
                 {
@@ -1149,8 +1149,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 728249,
-                    "end": 739106
+                    "start": 722526,
+                    "end": 733255
                   },
                   "subsections": [
                     {
@@ -1158,8 +1158,8 @@
                         "en": "Loving-Kindness"
                       },
                       "span": {
-                        "start": 729713,
-                        "end": 732204
+                        "start": 723990,
+                        "end": 726449
                       }
                     },
                     {
@@ -1167,8 +1167,8 @@
                         "en": "Compassion"
                       },
                       "span": {
-                        "start": 732204,
-                        "end": 734544
+                        "start": 726449,
+                        "end": 728757
                       }
                     },
                     {
@@ -1176,8 +1176,8 @@
                         "en": "Sympathetic Joy"
                       },
                       "span": {
-                        "start": 734544,
-                        "end": 736823
+                        "start": 728757,
+                        "end": 731004
                       }
                     },
                     {
@@ -1185,8 +1185,8 @@
                         "en": "Equanimity"
                       },
                       "span": {
-                        "start": 736823,
-                        "end": 739106
+                        "start": 731004,
+                        "end": 733255
                       }
                     }
                   ]
@@ -1196,8 +1196,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 739106,
-                    "end": 757205
+                    "start": 733255,
+                    "end": 751200
                   }
                 },
                 {
@@ -1205,8 +1205,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 757205,
-                    "end": 763819
+                    "start": 751200,
+                    "end": 757814
                   },
                   "subsections": [
                     {
@@ -1214,8 +1214,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 758831,
-                        "end": 760854
+                        "start": 752826,
+                        "end": 754849
                       }
                     },
                     {
@@ -1223,8 +1223,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 760854,
-                        "end": 763819
+                        "start": 754849,
+                        "end": 757814
                       }
                     }
                   ]
@@ -1236,8 +1236,8 @@
                 "en": "Analysis of the Training Rules"
               },
               "span": {
-                "start": 763819,
-                "end": 785008
+                "start": 757814,
+                "end": 778877
               },
               "subsections": [
                 {
@@ -1245,8 +1245,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 763819,
-                    "end": 781116
+                    "start": 757814,
+                    "end": 774985
                   }
                 },
                 {
@@ -1254,8 +1254,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 781116,
-                    "end": 785008
+                    "start": 774985,
+                    "end": 778877
                   },
                   "subsections": [
                     {
@@ -1263,8 +1263,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 781641,
-                        "end": 782810
+                        "start": 775510,
+                        "end": 776679
                       }
                     },
                     {
@@ -1272,8 +1272,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 782810,
-                        "end": 785008
+                        "start": 776679,
+                        "end": 778877
                       }
                     }
                   ]
@@ -1285,8 +1285,8 @@
                 "en": "Analysis of the Analytical Knowledges"
               },
               "span": {
-                "start": 785008,
-                "end": 827503
+                "start": 778877,
+                "end": 821365
               },
               "subsections": [
                 {
@@ -1294,8 +1294,8 @@
                     "en": "Classification by the Discourses"
                   },
                   "span": {
-                    "start": 785008,
-                    "end": 790411
+                    "start": 778877,
+                    "end": 784273
                   },
                   "subsections": [
                     {
@@ -1303,8 +1303,8 @@
                         "en": "Summary Section"
                       },
                       "span": {
-                        "start": 785008,
-                        "end": 785554
+                        "start": 778877,
+                        "end": 779423
                       }
                     },
                     {
@@ -1312,8 +1312,8 @@
                         "en": "Section on the Truths"
                       },
                       "span": {
-                        "start": 785554,
-                        "end": 786307
+                        "start": 779423,
+                        "end": 780176
                       }
                     },
                     {
@@ -1321,8 +1321,8 @@
                         "en": "Section on Causes"
                       },
                       "span": {
-                        "start": 786307,
-                        "end": 786869
+                        "start": 780176,
+                        "end": 780738
                       }
                     },
                     {
@@ -1330,8 +1330,8 @@
                         "en": "Section on States"
                       },
                       "span": {
-                        "start": 786869,
-                        "end": 787612
+                        "start": 780738,
+                        "end": 781481
                       }
                     },
                     {
@@ -1339,8 +1339,8 @@
                         "en": "Section on Dependent Origination"
                       },
                       "span": {
-                        "start": 787612,
-                        "end": 789393
+                        "start": 781481,
+                        "end": 783262
                       }
                     },
                     {
@@ -1348,8 +1348,8 @@
                         "en": "Section on Scripture"
                       },
                       "span": {
-                        "start": 789393,
-                        "end": 790411
+                        "start": 783262,
+                        "end": 784273
                       }
                     }
                   ]
@@ -1359,8 +1359,8 @@
                     "en": "Classification by the Abhidhamma"
                   },
                   "span": {
-                    "start": 790411,
-                    "end": 818883
+                    "start": 784273,
+                    "end": 812745
                   },
                   "subsections": [
                     {
@@ -1368,8 +1368,8 @@
                         "en": "Section on the Wholesome"
                       },
                       "span": {
-                        "start": 790411,
-                        "end": 796072
+                        "start": 784273,
+                        "end": 789934
                       }
                     },
                     {
@@ -1377,8 +1377,8 @@
                         "en": "Section on the Unwholesome"
                       },
                       "span": {
-                        "start": 796072,
-                        "end": 798720
+                        "start": 789934,
+                        "end": 792582
                       }
                     },
                     {
@@ -1386,8 +1386,8 @@
                         "en": "Section on Results"
                       },
                       "span": {
-                        "start": 798720,
-                        "end": 813721
+                        "start": 792582,
+                        "end": 807583
                       }
                     },
                     {
@@ -1395,8 +1395,8 @@
                         "en": "Section on the Functional"
                       },
                       "span": {
-                        "start": 813721,
-                        "end": 818883
+                        "start": 807583,
+                        "end": 812745
                       }
                     }
                   ]
@@ -1406,8 +1406,8 @@
                     "en": "Section of Questions"
                   },
                   "span": {
-                    "start": 818883,
-                    "end": 827503
+                    "start": 812745,
+                    "end": 821365
                   },
                   "subsections": [
                     {
@@ -1415,8 +1415,8 @@
                         "en": "Triads"
                       },
                       "span": {
-                        "start": 819258,
-                        "end": 823631
+                        "start": 813120,
+                        "end": 817493
                       }
                     },
                     {
@@ -1424,8 +1424,8 @@
                         "en": "Pairs"
                       },
                       "span": {
-                        "start": 823631,
-                        "end": 827503
+                        "start": 817493,
+                        "end": 821365
                       }
                     }
                   ]
@@ -1437,8 +1437,8 @@
                 "en": "Analysis of Knowledge"
               },
               "span": {
-                "start": 827503,
-                "end": 921068
+                "start": 821365,
+                "end": 914474
               },
               "subsections": [
                 {
@@ -1446,8 +1446,8 @@
                     "en": "Matrix of Ones"
                   },
                   "span": {
-                    "start": 827503,
-                    "end": 830761
+                    "start": 821365,
+                    "end": 824623
                   }
                 },
                 {
@@ -1455,8 +1455,8 @@
                     "en": "Matrix of Pairs"
                   },
                   "span": {
-                    "start": 830761,
-                    "end": 833584
+                    "start": 824623,
+                    "end": 827446
                   }
                 },
                 {
@@ -1464,8 +1464,8 @@
                     "en": "Matrix of Triads"
                   },
                   "span": {
-                    "start": 833584,
-                    "end": 841354
+                    "start": 827446,
+                    "end": 835216
                   }
                 },
                 {
@@ -1473,8 +1473,8 @@
                     "en": "Matrix of Fours"
                   },
                   "span": {
-                    "start": 841354,
-                    "end": 843388
+                    "start": 835216,
+                    "end": 837250
                   }
                 },
                 {
@@ -1482,8 +1482,8 @@
                     "en": "Matrix of Fives"
                   },
                   "span": {
-                    "start": 843388,
-                    "end": 843584
+                    "start": 837250,
+                    "end": 837446
                   }
                 },
                 {
@@ -1491,8 +1491,8 @@
                     "en": "Matrix of Sixes"
                   },
                   "span": {
-                    "start": 843584,
-                    "end": 843727
+                    "start": 837446,
+                    "end": 837589
                   }
                 },
                 {
@@ -1500,8 +1500,8 @@
                     "en": "Matrix of Sevens"
                   },
                   "span": {
-                    "start": 843727,
-                    "end": 843875
+                    "start": 837589,
+                    "end": 837737
                   }
                 },
                 {
@@ -1509,8 +1509,8 @@
                     "en": "Matrix of Eights"
                   },
                   "span": {
-                    "start": 843875,
-                    "end": 844031
+                    "start": 837737,
+                    "end": 837893
                   }
                 },
                 {
@@ -1518,8 +1518,8 @@
                     "en": "Matrix of Nines"
                   },
                   "span": {
-                    "start": 844031,
-                    "end": 844205
+                    "start": 837893,
+                    "end": 838067
                   }
                 },
                 {
@@ -1527,8 +1527,8 @@
                     "en": "Matrix of Tens"
                   },
                   "span": {
-                    "start": 844205,
-                    "end": 848966
+                    "start": 838067,
+                    "end": 842828
                   }
                 },
                 {
@@ -1536,8 +1536,8 @@
                     "en": "Matrix"
                   },
                   "span": {
-                    "start": 848966,
-                    "end": 921068
+                    "start": 842828,
+                    "end": 914474
                   },
                   "subsections": [
                     {
@@ -1545,8 +1545,8 @@
                         "en": "Exposition of the Ones"
                       },
                       "span": {
-                        "start": 848966,
-                        "end": 858070
+                        "start": 842828,
+                        "end": 851932
                       }
                     },
                     {
@@ -1554,8 +1554,8 @@
                         "en": "Exposition of the Pairs"
                       },
                       "span": {
-                        "start": 858070,
-                        "end": 865406
+                        "start": 851932,
+                        "end": 859260
                       }
                     },
                     {
@@ -1563,8 +1563,8 @@
                         "en": "Exposition of the Triads"
                       },
                       "span": {
-                        "start": 865406,
-                        "end": 874631
+                        "start": 859260,
+                        "end": 868325
                       }
                     },
                     {
@@ -1572,8 +1572,8 @@
                         "en": "Exposition of the Fours"
                       },
                       "span": {
-                        "start": 874631,
-                        "end": 890651
+                        "start": 868325,
+                        "end": 884185
                       }
                     },
                     {
@@ -1581,8 +1581,8 @@
                         "en": "Exposition of the Fives"
                       },
                       "span": {
-                        "start": 890651,
-                        "end": 891927
+                        "start": 884185,
+                        "end": 885445
                       }
                     },
                     {
@@ -1590,8 +1590,8 @@
                         "en": "Exposition of the Sixes"
                       },
                       "span": {
-                        "start": 891927,
-                        "end": 892361
+                        "start": 885445,
+                        "end": 885871
                       }
                     },
                     {
@@ -1599,8 +1599,8 @@
                         "en": "Exposition of the Sevens"
                       },
                       "span": {
-                        "start": 892361,
-                        "end": 894406
+                        "start": 885871,
+                        "end": 887908
                       }
                     },
                     {
@@ -1608,8 +1608,8 @@
                         "en": "Exposition of the Eights"
                       },
                       "span": {
-                        "start": 894406,
-                        "end": 894893
+                        "start": 887908,
+                        "end": 888387
                       }
                     },
                     {
@@ -1617,8 +1617,8 @@
                         "en": "Exposition of the Nines"
                       },
                       "span": {
-                        "start": 894893,
-                        "end": 895665
+                        "start": 888387,
+                        "end": 889151
                       }
                     },
                     {
@@ -1626,8 +1626,8 @@
                         "en": "Exposition of the Tens"
                       },
                       "span": {
-                        "start": 895665,
-                        "end": 921068
+                        "start": 889151,
+                        "end": 914474
                       }
                     }
                   ]
@@ -1639,8 +1639,8 @@
                 "en": "Analysis of Minor Matters"
               },
               "span": {
-                "start": 921068,
-                "end": 1047466
+                "start": 914474,
+                "end": 1038754
               },
               "subsections": [
                 {
@@ -1648,8 +1648,8 @@
                     "en": "Matrix of Ones"
                   },
                   "span": {
-                    "start": 921068,
-                    "end": 928609
+                    "start": 914474,
+                    "end": 922015
                   },
                   "subsections": [
                     {
@@ -1657,8 +1657,8 @@
                         "en": "Matrix of Pairs"
                       },
                       "span": {
-                        "start": 923421,
-                        "end": 924308
+                        "start": 916827,
+                        "end": 917714
                       }
                     },
                     {
@@ -1666,8 +1666,8 @@
                         "en": "Matrix of Triads"
                       },
                       "span": {
-                        "start": 924308,
-                        "end": 925742
+                        "start": 917714,
+                        "end": 919148
                       }
                     },
                     {
@@ -1675,8 +1675,8 @@
                         "en": "Matrix of Fours"
                       },
                       "span": {
-                        "start": 925742,
-                        "end": 926141
+                        "start": 919148,
+                        "end": 919547
                       }
                     },
                     {
@@ -1684,8 +1684,8 @@
                         "en": "Matrix of Fives"
                       },
                       "span": {
-                        "start": 926141,
-                        "end": 926552
+                        "start": 919547,
+                        "end": 919958
                       }
                     },
                     {
@@ -1693,8 +1693,8 @@
                         "en": "Matrix of Sixes"
                       },
                       "span": {
-                        "start": 926552,
-                        "end": 927095
+                        "start": 919958,
+                        "end": 920501
                       }
                     },
                     {
@@ -1702,8 +1702,8 @@
                         "en": "Matrix of Sevens"
                       },
                       "span": {
-                        "start": 927095,
-                        "end": 927267
+                        "start": 920501,
+                        "end": 920673
                       }
                     },
                     {
@@ -1711,8 +1711,8 @@
                         "en": "Matrix of Eights"
                       },
                       "span": {
-                        "start": 927267,
-                        "end": 927609
+                        "start": 920673,
+                        "end": 921015
                       }
                     },
                     {
@@ -1720,8 +1720,8 @@
                         "en": "Matrix of Nines"
                       },
                       "span": {
-                        "start": 927609,
-                        "end": 927845
+                        "start": 921015,
+                        "end": 921251
                       }
                     },
                     {
@@ -1729,8 +1729,8 @@
                         "en": "Matrix of Tens"
                       },
                       "span": {
-                        "start": 927845,
-                        "end": 928609
+                        "start": 921251,
+                        "end": 922015
                       }
                     }
                   ]
@@ -1740,8 +1740,8 @@
                     "en": "Exposition of the Ones"
                   },
                   "span": {
-                    "start": 928609,
-                    "end": 948225
+                    "start": 922015,
+                    "end": 941247
                   },
                   "subsections": [
                     {
@@ -1749,8 +1749,8 @@
                         "en": "(1) Intoxication with Birth"
                       },
                       "span": {
-                        "start": 928609,
-                        "end": 928927
+                        "start": 922015,
+                        "end": 922325
                       }
                     },
                     {
@@ -1758,8 +1758,8 @@
                         "en": "(2-27) Intoxication with Clan and So On"
                       },
                       "span": {
-                        "start": 928927,
-                        "end": 929970
+                        "start": 922325,
+                        "end": 923360
                       }
                     },
                     {
@@ -1767,8 +1767,8 @@
                         "en": "(28) Intoxication"
                       },
                       "span": {
-                        "start": 929970,
-                        "end": 930257
+                        "start": 923360,
+                        "end": 923639
                       }
                     },
                     {
@@ -1776,8 +1776,8 @@
                         "en": "(29) Heedlessness"
                       },
                       "span": {
-                        "start": 930257,
-                        "end": 930872
+                        "start": 923639,
+                        "end": 924246
                       }
                     },
                     {
@@ -1785,8 +1785,8 @@
                         "en": "(30) Obstinacy"
                       },
                       "span": {
-                        "start": 930872,
-                        "end": 931064
+                        "start": 924246,
+                        "end": 924430
                       }
                     },
                     {
@@ -1794,8 +1794,8 @@
                         "en": "(31) Contentiousness"
                       },
                       "span": {
-                        "start": 931064,
-                        "end": 931280
+                        "start": 924430,
+                        "end": 924638
                       }
                     },
                     {
@@ -1803,8 +1803,8 @@
                         "en": "(32) Wanting Ever More"
                       },
                       "span": {
-                        "start": 931280,
-                        "end": 931659
+                        "start": 924638,
+                        "end": 925009
                       }
                     },
                     {
@@ -1812,8 +1812,8 @@
                         "en": "(33) Wanting a Lot"
                       },
                       "span": {
-                        "start": 931659,
-                        "end": 932026
+                        "start": 925009,
+                        "end": 925368
                       }
                     },
                     {
@@ -1821,8 +1821,8 @@
                         "en": "(34) Having Bad Wishes"
                       },
                       "span": {
-                        "start": 932026,
-                        "end": 932861
+                        "start": 925368,
+                        "end": 926195
                       }
                     },
                     {
@@ -1830,8 +1830,8 @@
                         "en": "(35) Affectation"
                       },
                       "span": {
-                        "start": 932861,
-                        "end": 933011
+                        "start": 926195,
+                        "end": 926337
                       }
                     },
                     {
@@ -1839,8 +1839,8 @@
                         "en": "(36) Greediness for More"
                       },
                       "span": {
-                        "start": 933011,
-                        "end": 933278
+                        "start": 926337,
+                        "end": 926596
                       }
                     },
                     {
@@ -1848,8 +1848,8 @@
                         "en": "(37) Frivolity"
                       },
                       "span": {
-                        "start": 933278,
-                        "end": 933578
+                        "start": 926596,
+                        "end": 926888
                       }
                     },
                     {
@@ -1857,8 +1857,8 @@
                         "en": "(38) Discordant Conduct"
                       },
                       "span": {
-                        "start": 933578,
-                        "end": 933950
+                        "start": 926888,
+                        "end": 927252
                       }
                     },
                     {
@@ -1866,8 +1866,8 @@
                         "en": "(39) Discontent"
                       },
                       "span": {
-                        "start": 933950,
-                        "end": 934191
+                        "start": 927252,
+                        "end": 927485
                       }
                     },
                     {
@@ -1875,8 +1875,8 @@
                         "en": "(40) Listlessness"
                       },
                       "span": {
-                        "start": 934191,
-                        "end": 934376
+                        "start": 927485,
+                        "end": 927662
                       }
                     },
                     {
@@ -1884,8 +1884,8 @@
                         "en": "(41) Stretching Oneself"
                       },
                       "span": {
-                        "start": 934376,
-                        "end": 934602
+                        "start": 927662,
+                        "end": 927880
                       }
                     },
                     {
@@ -1893,8 +1893,8 @@
                         "en": "(42) Drowsiness after a Meal"
                       },
                       "span": {
-                        "start": 934602,
-                        "end": 934819
+                        "start": 927880,
+                        "end": 928089
                       }
                     },
                     {
@@ -1902,8 +1902,8 @@
                         "en": "(43) Sluggishness of Mind"
                       },
                       "span": {
-                        "start": 934819,
-                        "end": 935085
+                        "start": 928089,
+                        "end": 928347
                       }
                     },
                     {
@@ -1911,8 +1911,8 @@
                         "en": "(44) Trickery"
                       },
                       "span": {
-                        "start": 935085,
-                        "end": 935449
+                        "start": 928347,
+                        "end": 928703
                       }
                     },
                     {
@@ -1920,8 +1920,8 @@
                         "en": "(45) Wheedling"
                       },
                       "span": {
-                        "start": 935449,
-                        "end": 935817
+                        "start": 928703,
+                        "end": 929063
                       }
                     },
                     {
@@ -1929,8 +1929,8 @@
                         "en": "(46) Hinting"
                       },
                       "span": {
-                        "start": 935817,
-                        "end": 936082
+                        "start": 929063,
+                        "end": 929320
                       }
                     },
                     {
@@ -1938,8 +1938,8 @@
                         "en": "(47) Running Others Down"
                       },
                       "span": {
-                        "start": 936082,
-                        "end": 936420
+                        "start": 929320,
+                        "end": 929650
                       }
                     },
                     {
@@ -1947,8 +1947,8 @@
                         "en": "(48) Seeking Gain with Gain"
                       },
                       "span": {
-                        "start": 936420,
-                        "end": 936813
+                        "start": 929650,
+                        "end": 930035
                       }
                     },
                     {
@@ -1956,8 +1956,8 @@
                         "en": "(49) Conceit \"I Am Better\""
                       },
                       "span": {
-                        "start": 936813,
-                        "end": 937300
+                        "start": 930035,
+                        "end": 930514
                       }
                     },
                     {
@@ -1965,8 +1965,8 @@
                         "en": "(50) Conceit \"I Am Equal\""
                       },
                       "span": {
-                        "start": 937300,
-                        "end": 937785
+                        "start": 930514,
+                        "end": 930991
                       }
                     },
                     {
@@ -1974,8 +1974,8 @@
                         "en": "(51) Conceit \"I Am Inferior\""
                       },
                       "span": {
-                        "start": 937785,
-                        "end": 938369
+                        "start": 930991,
+                        "end": 931567
                       }
                     },
                     {
@@ -1983,8 +1983,8 @@
                         "en": "(52) Conceit \"I Am Better\" in One Who Is Better"
                       },
                       "span": {
-                        "start": 938369,
-                        "end": 938978
+                        "start": 931567,
+                        "end": 932168
                       }
                     },
                     {
@@ -1992,8 +1992,8 @@
                         "en": "(53) Conceit \"I Am Equal\" in One Who Is Better"
                       },
                       "span": {
-                        "start": 938978,
-                        "end": 939582
+                        "start": 932168,
+                        "end": 932764
                       }
                     },
                     {
@@ -2001,8 +2001,8 @@
                         "en": "(54) Conceit \"I Am Inferior\" in One Who Is Better"
                       },
                       "span": {
-                        "start": 939582,
-                        "end": 940288
+                        "start": 932764,
+                        "end": 933462
                       }
                     },
                     {
@@ -2010,8 +2010,8 @@
                         "en": "(55) Conceit \"I Am Better\" in One Who Is Equal"
                       },
                       "span": {
-                        "start": 940288,
-                        "end": 940724
+                        "start": 933462,
+                        "end": 933890
                       }
                     },
                     {
@@ -2019,8 +2019,8 @@
                         "en": "(56) Conceit \"I Am Equal\" in One Who Is Equal"
                       },
                       "span": {
-                        "start": 940724,
-                        "end": 941206
+                        "start": 933890,
+                        "end": 934364
                       }
                     },
                     {
@@ -2028,8 +2028,8 @@
                         "en": "(57) Conceit \"I Am Inferior\" in One Who Is Equal"
                       },
                       "span": {
-                        "start": 941206,
-                        "end": 941790
+                        "start": 934364,
+                        "end": 934940
                       }
                     },
                     {
@@ -2037,8 +2037,8 @@
                         "en": "(58) Conceit \"I Am Better\" in One Who Is Inferior"
                       },
                       "span": {
-                        "start": 941790,
-                        "end": 942286
+                        "start": 934940,
+                        "end": 935428
                       }
                     },
                     {
@@ -2046,8 +2046,8 @@
                         "en": "(59) Conceit \"I Am Equal\" in One Who Is Inferior"
                       },
                       "span": {
-                        "start": 942286,
-                        "end": 942777
+                        "start": 935428,
+                        "end": 935911
                       }
                     },
                     {
@@ -2055,8 +2055,8 @@
                         "en": "(60) Conceit \"I Am Inferior\" in One Who Is Inferior"
                       },
                       "span": {
-                        "start": 942777,
-                        "end": 943367
+                        "start": 935911,
+                        "end": 936493
                       }
                     },
                     {
@@ -2064,8 +2064,8 @@
                         "en": "(61) Conceit"
                       },
                       "span": {
-                        "start": 943367,
-                        "end": 943585
+                        "start": 936493,
+                        "end": 936703
                       }
                     },
                     {
@@ -2073,8 +2073,8 @@
                         "en": "(62) Excessive Conceit"
                       },
                       "span": {
-                        "start": 943585,
-                        "end": 943977
+                        "start": 936703,
+                        "end": 937087
                       }
                     },
                     {
@@ -2082,8 +2082,8 @@
                         "en": "(63) Conceit upon Conceit"
                       },
                       "span": {
-                        "start": 943977,
-                        "end": 944405
+                        "start": 937087,
+                        "end": 937507
                       }
                     },
                     {
@@ -2091,8 +2091,8 @@
                         "en": "(64) Self-Belittling Conceit"
                       },
                       "span": {
-                        "start": 944405,
-                        "end": 944981
+                        "start": 937507,
+                        "end": 938075
                       }
                     },
                     {
@@ -2100,8 +2100,8 @@
                         "en": "(65) Overestimating Conceit"
                       },
                       "span": {
-                        "start": 944981,
-                        "end": 945441
+                        "start": 938075,
+                        "end": 938527
                       }
                     },
                     {
@@ -2109,8 +2109,8 @@
                         "en": "(66) Conceit \"I Am\""
                       },
                       "span": {
-                        "start": 945441,
-                        "end": 945913
+                        "start": 938527,
+                        "end": 938991
                       }
                     },
                     {
@@ -2118,8 +2118,8 @@
                         "en": "(67) Wrong Conceit"
                       },
                       "span": {
-                        "start": 945913,
-                        "end": 946391
+                        "start": 938991,
+                        "end": 939461
                       }
                     },
                     {
@@ -2127,8 +2127,8 @@
                         "en": "(68) Thought of Relatives"
                       },
                       "span": {
-                        "start": 946391,
-                        "end": 946579
+                        "start": 939461,
+                        "end": 939641
                       }
                     },
                     {
@@ -2136,8 +2136,8 @@
                         "en": "(69) Thought of the Home Country"
                       },
                       "span": {
-                        "start": 946579,
-                        "end": 946788
+                        "start": 939641,
+                        "end": 939842
                       }
                     },
                     {
@@ -2145,8 +2145,8 @@
                         "en": "(70) Thought of Immortality"
                       },
                       "span": {
-                        "start": 946788,
-                        "end": 947038
+                        "start": 939842,
+                        "end": 940084
                       }
                     },
                     {
@@ -2154,8 +2154,8 @@
                         "en": "(71) Thought Connected with Sympathy for Others"
                       },
                       "span": {
-                        "start": 947038,
-                        "end": 947491
+                        "start": 940084,
+                        "end": 940529
                       }
                     },
                     {
@@ -2163,8 +2163,8 @@
                         "en": "(72) Thought Connected with Gain and So On"
                       },
                       "span": {
-                        "start": 947491,
-                        "end": 947747
+                        "start": 940529,
+                        "end": 940777
                       }
                     },
                     {
@@ -2172,8 +2172,8 @@
                         "en": "(73) Thought Connected with Not Being Despised"
                       },
                       "span": {
-                        "start": 947747,
-                        "end": 948225
+                        "start": 940777,
+                        "end": 941247
                       }
                     }
                   ]
@@ -2183,8 +2183,8 @@
                     "en": "Exposition of the Pairs"
                   },
                   "span": {
-                    "start": 948225,
-                    "end": 957836
+                    "start": 941247,
+                    "end": 950578
                   },
                   "subsections": [
                     {
@@ -2192,8 +2192,8 @@
                         "en": "(1) Anger and Resentment"
                       },
                       "span": {
-                        "start": 948225,
-                        "end": 948776
+                        "start": 941247,
+                        "end": 941782
                       }
                     },
                     {
@@ -2201,8 +2201,8 @@
                         "en": "(2) Belittling and Domineering"
                       },
                       "span": {
-                        "start": 948776,
-                        "end": 949137
+                        "start": 941782,
+                        "end": 942127
                       }
                     },
                     {
@@ -2210,8 +2210,8 @@
                         "en": "(3) Envy and Stinginess"
                       },
                       "span": {
-                        "start": 949137,
-                        "end": 949764
+                        "start": 942127,
+                        "end": 942738
                       }
                     },
                     {
@@ -2219,8 +2219,8 @@
                         "en": "(4) Deceit and Craftiness"
                       },
                       "span": {
-                        "start": 949764,
-                        "end": 950578
+                        "start": 942738,
+                        "end": 943536
                       }
                     },
                     {
@@ -2228,8 +2228,8 @@
                         "en": "(5) Ignorance and Craving for Becoming"
                       },
                       "span": {
-                        "start": 950578,
-                        "end": 951046
+                        "start": 943536,
+                        "end": 943988
                       }
                     },
                     {
@@ -2237,8 +2237,8 @@
                         "en": "(6) View of Becoming and the View of Non-Becoming"
                       },
                       "span": {
-                        "start": 951046,
-                        "end": 951466
+                        "start": 943988,
+                        "end": 944392
                       }
                     },
                     {
@@ -2246,8 +2246,8 @@
                         "en": "(7) Eternalist View and the Annihilationist View"
                       },
                       "span": {
-                        "start": 951466,
-                        "end": 951892
+                        "start": 944392,
+                        "end": 944802
                       }
                     },
                     {
@@ -2255,8 +2255,8 @@
                         "en": "(8) View That There Is an End and the View That There Is No End"
                       },
                       "span": {
-                        "start": 951892,
-                        "end": 952340
+                        "start": 944802,
+                        "end": 945234
                       }
                     },
                     {
@@ -2264,8 +2264,8 @@
                         "en": "(9) View Concerning the Past and the View Concerning the Future"
                       },
                       "span": {
-                        "start": 952340,
-                        "end": 952722
+                        "start": 945234,
+                        "end": 945600
                       }
                     },
                     {
@@ -2273,8 +2273,8 @@
                         "en": "(10) Shamelessness and Fearlessness of Wrongdoing"
                       },
                       "span": {
-                        "start": 952722,
-                        "end": 953092
+                        "start": 945600,
+                        "end": 945954
                       }
                     },
                     {
@@ -2282,8 +2282,8 @@
                         "en": "(11) Being Hard to Correct and Having Bad Friends"
                       },
                       "span": {
-                        "start": 953092,
-                        "end": 953756
+                        "start": 945954,
+                        "end": 946602
                       }
                     },
                     {
@@ -2291,8 +2291,8 @@
                         "en": "(12) Lack of Straightforwardness and Lack of Mildness"
                       },
                       "span": {
-                        "start": 953756,
-                        "end": 954187
+                        "start": 946602,
+                        "end": 947017
                       }
                     },
                     {
@@ -2300,8 +2300,8 @@
                         "en": "(13) Lack of Patience and Lack of Gentleness"
                       },
                       "span": {
-                        "start": 954187,
-                        "end": 954588
+                        "start": 947017,
+                        "end": 947402
                       }
                     },
                     {
@@ -2309,8 +2309,8 @@
                         "en": "(14) Lack of Courtesy and Lack of Hospitality"
                       },
                       "span": {
-                        "start": 954588,
-                        "end": 955206
+                        "start": 947402,
+                        "end": 948004
                       }
                     },
                     {
@@ -2318,8 +2318,8 @@
                         "en": "(15) Failure to Guard the Doors of the Faculties and Not Knowing Moderation in Eating"
                       },
                       "span": {
-                        "start": 955206,
-                        "end": 956655
+                        "start": 948004,
+                        "end": 949437
                       }
                     },
                     {
@@ -2327,8 +2327,8 @@
                         "en": "(16) Forgetfulness and Lack of Clear Awareness"
                       },
                       "span": {
-                        "start": 956655,
-                        "end": 957081
+                        "start": 949437,
+                        "end": 949847
                       }
                     },
                     {
@@ -2336,8 +2336,8 @@
                         "en": "(17) Failure in Moral Discipline and Failure in View"
                       },
                       "span": {
-                        "start": 957081,
-                        "end": 957665
+                        "start": 949847,
+                        "end": 950415
                       }
                     },
                     {
@@ -2345,8 +2345,8 @@
                         "en": "(18) Internal Fetter and the External Fetter"
                       },
                       "span": {
-                        "start": 957665,
-                        "end": 957836
+                        "start": 950415,
+                        "end": 950578
                       }
                     }
                   ]
@@ -2356,8 +2356,8 @@
                     "en": "Exposition of the Triads"
                   },
                   "span": {
-                    "start": 957836,
-                    "end": 986736
+                    "start": 950578,
+                    "end": 978672
                   },
                   "subsections": [
                     {
@@ -2365,8 +2365,8 @@
                         "en": "(1) Three Unwholesome Roots"
                       },
                       "span": {
-                        "start": 957836,
-                        "end": 961158
+                        "start": 950578,
+                        "end": 953871
                       }
                     },
                     {
@@ -2374,8 +2374,8 @@
                         "en": "(2) Three Unwholesome Thoughts"
                       },
                       "span": {
-                        "start": 961158,
-                        "end": 961839
+                        "start": 953871,
+                        "end": 954523
                       }
                     },
                     {
@@ -2383,8 +2383,8 @@
                         "en": "(3) Three Unwholesome Perceptions"
                       },
                       "span": {
-                        "start": 961839,
-                        "end": 962604
+                        "start": 954523,
+                        "end": 955259
                       }
                     },
                     {
@@ -2392,8 +2392,8 @@
                         "en": "(4) Three Unwholesome Elements"
                       },
                       "span": {
-                        "start": 962604,
-                        "end": 963475
+                        "start": 955259,
+                        "end": 956094
                       }
                     },
                     {
@@ -2401,8 +2401,8 @@
                         "en": "(5) Three Kinds of Misconduct"
                       },
                       "span": {
-                        "start": 963475,
-                        "end": 964481
+                        "start": 956094,
+                        "end": 957056
                       }
                     },
                     {
@@ -2410,8 +2410,8 @@
                         "en": "(6) Three Taints"
                       },
                       "span": {
-                        "start": 964481,
-                        "end": 965295
+                        "start": 957056,
+                        "end": 957841
                       }
                     },
                     {
@@ -2419,8 +2419,8 @@
                         "en": "(7) Three Fetters"
                       },
                       "span": {
-                        "start": 965295,
-                        "end": 967092
+                        "start": 957841,
+                        "end": 959609
                       }
                     },
                     {
@@ -2428,8 +2428,8 @@
                         "en": "(8) Three Kinds of Craving"
                       },
                       "span": {
-                        "start": 967092,
-                        "end": 968058
+                        "start": 959609,
+                        "end": 960539
                       }
                     },
                     {
@@ -2437,8 +2437,8 @@
                         "en": "(9) Another Three Kinds of Craving"
                       },
                       "span": {
-                        "start": 968058,
-                        "end": 968756
+                        "start": 960539,
+                        "end": 961208
                       }
                     },
                     {
@@ -2446,8 +2446,8 @@
                         "en": "(10) Another Three Kinds of Craving"
                       },
                       "span": {
-                        "start": 968756,
-                        "end": 969481
+                        "start": 961208,
+                        "end": 961904
                       }
                     },
                     {
@@ -2455,8 +2455,8 @@
                         "en": "(11) Three Quests"
                       },
                       "span": {
-                        "start": 969481,
-                        "end": 970987
+                        "start": 961904,
+                        "end": 963360
                       }
                     },
                     {
@@ -2464,8 +2464,8 @@
                         "en": "(12) Three Modes of Conceit"
                       },
                       "span": {
-                        "start": 970987,
-                        "end": 971189
+                        "start": 963360,
+                        "end": 963554
                       }
                     },
                     {
@@ -2473,8 +2473,8 @@
                         "en": "(13) Three Fears"
                       },
                       "span": {
-                        "start": 971189,
-                        "end": 971796
+                        "start": 963554,
+                        "end": 964132
                       }
                     },
                     {
@@ -2482,8 +2482,8 @@
                         "en": "(14) Three Kinds of Darkness"
                       },
                       "span": {
-                        "start": 971796,
-                        "end": 972173
+                        "start": 964132,
+                        "end": 964501
                       }
                     },
                     {
@@ -2491,8 +2491,8 @@
                         "en": "(15) Three Sectarian Grounds"
                       },
                       "span": {
-                        "start": 972173,
-                        "end": 972889
+                        "start": 964501,
+                        "end": 965209
                       }
                     },
                     {
@@ -2500,8 +2500,8 @@
                         "en": "(16) Three Impediments"
                       },
                       "span": {
-                        "start": 972889,
-                        "end": 973050
+                        "start": 965209,
+                        "end": 965362
                       }
                     },
                     {
@@ -2509,8 +2509,8 @@
                         "en": "(17) Three Blemishes"
                       },
                       "span": {
-                        "start": 973050,
-                        "end": 973195
+                        "start": 965362,
+                        "end": 965499
                       }
                     },
                     {
@@ -2518,8 +2518,8 @@
                         "en": "(18) Three Stains"
                       },
                       "span": {
-                        "start": 973195,
-                        "end": 973328
+                        "start": 965499,
+                        "end": 965624
                       }
                     },
                     {
@@ -2527,8 +2527,8 @@
                         "en": "(19) Three Kinds of Unfairness"
                       },
                       "span": {
-                        "start": 973328,
-                        "end": 973505
+                        "start": 965624,
+                        "end": 965793
                       }
                     },
                     {
@@ -2536,8 +2536,8 @@
                         "en": "(20) Another Three Kinds of Unfairness"
                       },
                       "span": {
-                        "start": 973505,
-                        "end": 973673
+                        "start": 965793,
+                        "end": 965953
                       }
                     },
                     {
@@ -2545,8 +2545,8 @@
                         "en": "(21) Three Fires"
                       },
                       "span": {
-                        "start": 973673,
-                        "end": 973807
+                        "start": 965953,
+                        "end": 966079
                       }
                     },
                     {
@@ -2554,8 +2554,8 @@
                         "en": "(22) Three Impurities"
                       },
                       "span": {
-                        "start": 973807,
-                        "end": 973963
+                        "start": 966079,
+                        "end": 966227
                       }
                     },
                     {
@@ -2563,8 +2563,8 @@
                         "en": "(23) Another Three Impurities"
                       },
                       "span": {
-                        "start": 973963,
-                        "end": 974107
+                        "start": 966227,
+                        "end": 966363
                       }
                     },
                     {
@@ -2572,8 +2572,8 @@
                         "en": "(24. a) View of Enjoyment"
                       },
                       "span": {
-                        "start": 974107,
-                        "end": 974347
+                        "start": 966363,
+                        "end": 966595
                       }
                     },
                     {
@@ -2581,8 +2581,8 @@
                         "en": "(b) View of Self"
                       },
                       "span": {
-                        "start": 974347,
-                        "end": 975038
+                        "start": 966595,
+                        "end": 967278
                       }
                     },
                     {
@@ -2590,8 +2590,8 @@
                         "en": "(c) Wrong View"
                       },
                       "span": {
-                        "start": 975038,
-                        "end": 975454
+                        "start": 967278,
+                        "end": 967686
                       }
                     },
                     {
@@ -2599,8 +2599,8 @@
                         "en": "(25. a) Discontent"
                       },
                       "span": {
-                        "start": 975454,
-                        "end": 975695
+                        "start": 967686,
+                        "end": 967919
                       }
                     },
                     {
@@ -2608,8 +2608,8 @@
                         "en": "(b) Harming"
                       },
                       "span": {
-                        "start": 975695,
-                        "end": 976005
+                        "start": 967919,
+                        "end": 968221
                       }
                     },
                     {
@@ -2617,8 +2617,8 @@
                         "en": "(c) Unrighteous Conduct"
                       },
                       "span": {
-                        "start": 976005,
-                        "end": 976214
+                        "start": 968221,
+                        "end": 968422
                       }
                     },
                     {
@@ -2626,8 +2626,8 @@
                         "en": "(26. a) Being Hard to Correct"
                       },
                       "span": {
-                        "start": 976214,
-                        "end": 976523
+                        "start": 968422,
+                        "end": 968723
                       }
                     },
                     {
@@ -2635,8 +2635,8 @@
                         "en": "(b) Having Bad Friends"
                       },
                       "span": {
-                        "start": 976523,
-                        "end": 976870
+                        "start": 968723,
+                        "end": 969062
                       }
                     },
                     {
@@ -2644,8 +2644,8 @@
                         "en": "(c) Perception of Diversity"
                       },
                       "span": {
-                        "start": 976870,
-                        "end": 977125
+                        "start": 969062,
+                        "end": 969309
                       }
                     },
                     {
@@ -2653,8 +2653,8 @@
                         "en": "(27. a) Restlessness"
                       },
                       "span": {
-                        "start": 977125,
-                        "end": 977279
+                        "start": 969309,
+                        "end": 969455
                       }
                     },
                     {
@@ -2662,8 +2662,8 @@
                         "en": "(b) Laziness"
                       },
                       "span": {
-                        "start": 977279,
-                        "end": 977798
+                        "start": 969455,
+                        "end": 969966
                       }
                     },
                     {
@@ -2671,8 +2671,8 @@
                         "en": "(c) Heedlessness"
                       },
                       "span": {
-                        "start": 977798,
-                        "end": 978414
+                        "start": 969966,
+                        "end": 970574
                       }
                     },
                     {
@@ -2680,8 +2680,8 @@
                         "en": "(28. a) Lack of Contentment"
                       },
                       "span": {
-                        "start": 978414,
-                        "end": 978799
+                        "start": 970574,
+                        "end": 970951
                       }
                     },
                     {
@@ -2689,8 +2689,8 @@
                         "en": "(b) Lack of Clear Awareness"
                       },
                       "span": {
-                        "start": 978799,
-                        "end": 978990
+                        "start": 970951,
+                        "end": 971134
                       }
                     },
                     {
@@ -2698,8 +2698,8 @@
                         "en": "(c) Wanting a Lot"
                       },
                       "span": {
-                        "start": 978990,
-                        "end": 979357
+                        "start": 971134,
+                        "end": 971493
                       }
                     },
                     {
@@ -2707,8 +2707,8 @@
                         "en": "(29. a) Shamelessness"
                       },
                       "span": {
-                        "start": 979357,
-                        "end": 979538
+                        "start": 971493,
+                        "end": 971666
                       }
                     },
                     {
@@ -2716,8 +2716,8 @@
                         "en": "(b) Fearlessness of Wrongdoing"
                       },
                       "span": {
-                        "start": 979538,
-                        "end": 979719
+                        "start": 971666,
+                        "end": 971839
                       }
                     },
                     {
@@ -2725,8 +2725,8 @@
                         "en": "(c) Heedlessness"
                       },
                       "span": {
-                        "start": 979719,
-                        "end": 980335
+                        "start": 971839,
+                        "end": 972447
                       }
                     },
                     {
@@ -2734,8 +2734,8 @@
                         "en": "(30. a) Disregard"
                       },
                       "span": {
-                        "start": 980335,
-                        "end": 980581
+                        "start": 972447,
+                        "end": 972685
                       }
                     },
                     {
@@ -2743,8 +2743,8 @@
                         "en": "(b) Being Hard to Correct"
                       },
                       "span": {
-                        "start": 980581,
-                        "end": 980890
+                        "start": 972685,
+                        "end": 972986
                       }
                     },
                     {
@@ -2752,8 +2752,8 @@
                         "en": "(c) Having Bad Friends"
                       },
                       "span": {
-                        "start": 980890,
-                        "end": 981256
+                        "start": 972986,
+                        "end": 973344
                       }
                     },
                     {
@@ -2761,8 +2761,8 @@
                         "en": "(31. a) Lack of Faith"
                       },
                       "span": {
-                        "start": 981256,
-                        "end": 981540
+                        "start": 973344,
+                        "end": 973620
                       }
                     },
                     {
@@ -2770,8 +2770,8 @@
                         "en": "(b) Being Ungenerous"
                       },
                       "span": {
-                        "start": 981540,
-                        "end": 981929
+                        "start": 973620,
+                        "end": 974001
                       }
                     },
                     {
@@ -2779,8 +2779,8 @@
                         "en": "(c) Laziness"
                       },
                       "span": {
-                        "start": 981929,
-                        "end": 982448
+                        "start": 974001,
+                        "end": 974512
                       }
                     },
                     {
@@ -2788,8 +2788,8 @@
                         "en": "(32. a) Restlessness"
                       },
                       "span": {
-                        "start": 982448,
-                        "end": 982602
+                        "start": 974512,
+                        "end": 974658
                       }
                     },
                     {
@@ -2797,8 +2797,8 @@
                         "en": "(b) Lack of Restraint"
                       },
                       "span": {
-                        "start": 982602,
-                        "end": 983555
+                        "start": 974658,
+                        "end": 975603
                       }
                     },
                     {
@@ -2806,8 +2806,8 @@
                         "en": "(c) Immorality"
                       },
                       "span": {
-                        "start": 983555,
-                        "end": 983703
+                        "start": 975603,
+                        "end": 975743
                       }
                     },
                     {
@@ -2815,8 +2815,8 @@
                         "en": "(33. a) Not Wishing to See the Noble Ones"
                       },
                       "span": {
-                        "start": 983703,
-                        "end": 984087
+                        "start": 975743,
+                        "end": 976111
                       }
                     },
                     {
@@ -2824,8 +2824,8 @@
                         "en": "(b) Not Wishing to Hear the Good Teaching"
                       },
                       "span": {
-                        "start": 984087,
-                        "end": 984637
+                        "start": 976111,
+                        "end": 976645
                       }
                     },
                     {
@@ -2833,8 +2833,8 @@
                         "en": "(c) Fault-Finding Mind"
                       },
                       "span": {
-                        "start": 984637,
-                        "end": 984957
+                        "start": 976645,
+                        "end": 976949
                       }
                     },
                     {
@@ -2842,8 +2842,8 @@
                         "en": "(34. a) Forgetfulness"
                       },
                       "span": {
-                        "start": 984957,
-                        "end": 985185
+                        "start": 976949,
+                        "end": 977169
                       }
                     },
                     {
@@ -2851,8 +2851,8 @@
                         "en": "(b) Lack of Clear Awareness"
                       },
                       "span": {
-                        "start": 985185,
-                        "end": 985376
+                        "start": 977169,
+                        "end": 977352
                       }
                     },
                     {
@@ -2860,8 +2860,8 @@
                         "en": "(c) Distraction of Mind"
                       },
                       "span": {
-                        "start": 985376,
-                        "end": 985544
+                        "start": 977352,
+                        "end": 977512
                       }
                     },
                     {
@@ -2869,8 +2869,8 @@
                         "en": "(35. a) Unwise Attention"
                       },
                       "span": {
-                        "start": 985544,
-                        "end": 985963
+                        "start": 977512,
+                        "end": 977923
                       }
                     },
                     {
@@ -2878,8 +2878,8 @@
                         "en": "(b) Associating with the Wrong Path"
                       },
                       "span": {
-                        "start": 985963,
-                        "end": 986463
+                        "start": 977923,
+                        "end": 978407
                       }
                     },
                     {
@@ -2887,8 +2887,8 @@
                         "en": "(c) Sluggishness of Mind"
                       },
                       "span": {
-                        "start": 986463,
-                        "end": 986736
+                        "start": 978407,
+                        "end": 978672
                       }
                     }
                   ]
@@ -2898,8 +2898,8 @@
                     "en": "Exposition of the Fours"
                   },
                   "span": {
-                    "start": 986736,
-                    "end": 993896
+                    "start": 978672,
+                    "end": 985664
                   },
                   "subsections": [
                     {
@@ -2907,8 +2907,8 @@
                         "en": "(1) Four Taints"
                       },
                       "span": {
-                        "start": 986736,
-                        "end": 986878
+                        "start": 978672,
+                        "end": 978806
                       }
                     },
                     {
@@ -2916,8 +2916,8 @@
                         "en": "(a) Taint of Sensual Desire"
                       },
                       "span": {
-                        "start": 986878,
-                        "end": 987173
+                        "start": 978806,
+                        "end": 979094
                       }
                     },
                     {
@@ -2925,8 +2925,8 @@
                         "en": "(b) Taint of Becoming"
                       },
                       "span": {
-                        "start": 987173,
-                        "end": 987345
+                        "start": 979094,
+                        "end": 979259
                       }
                     },
                     {
@@ -2934,8 +2934,8 @@
                         "en": "(c) Taint of Views"
                       },
                       "span": {
-                        "start": 987345,
-                        "end": 987960
+                        "start": 979259,
+                        "end": 979867
                       }
                     },
                     {
@@ -2943,8 +2943,8 @@
                         "en": "(d) Taint of Ignorance"
                       },
                       "span": {
-                        "start": 987960,
-                        "end": 988585
+                        "start": 979867,
+                        "end": 980485
                       }
                     },
                     {
@@ -2952,8 +2952,8 @@
                         "en": "(2-5) Four Knots and So On"
                       },
                       "span": {
-                        "start": 988585,
-                        "end": 988815
+                        "start": 980485,
+                        "end": 980707
                       }
                     },
                     {
@@ -2961,8 +2961,8 @@
                         "en": "(a) Clinging to Sensual Pleasures"
                       },
                       "span": {
-                        "start": 988815,
-                        "end": 989016
+                        "start": 980707,
+                        "end": 980901
                       }
                     },
                     {
@@ -2970,8 +2970,8 @@
                         "en": "(b) Clinging to Views"
                       },
                       "span": {
-                        "start": 989016,
-                        "end": 989434
+                        "start": 980901,
+                        "end": 981312
                       }
                     },
                     {
@@ -2979,8 +2979,8 @@
                         "en": "(c) Clinging to Rules and Rituals"
                       },
                       "span": {
-                        "start": 989434,
-                        "end": 989795
+                        "start": 981312,
+                        "end": 981666
                       }
                     },
                     {
@@ -2988,8 +2988,8 @@
                         "en": "(d) Clinging to a Doctrine of Self"
                       },
                       "span": {
-                        "start": 989795,
-                        "end": 990552
+                        "start": 981666,
+                        "end": 982416
                       }
                     },
                     {
@@ -2997,8 +2997,8 @@
                         "en": "(6) Four Arisings of Craving"
                       },
                       "span": {
-                        "start": 990552,
-                        "end": 990925
+                        "start": 982416,
+                        "end": 982781
                       }
                     },
                     {
@@ -3006,8 +3006,8 @@
                         "en": "(7) Four Ways of Going the Wrong Course"
                       },
                       "span": {
-                        "start": 990925,
-                        "end": 991324
+                        "start": 982781,
+                        "end": 983172
                       }
                     },
                     {
@@ -3015,8 +3015,8 @@
                         "en": "(8) Four Upside-Down Ways"
                       },
                       "span": {
-                        "start": 991324,
-                        "end": 991896
+                        "start": 983172,
+                        "end": 983736
                       }
                     },
                     {
@@ -3024,8 +3024,8 @@
                         "en": "(9) Four Ignoble Ways of Speech"
                       },
                       "span": {
-                        "start": 991896,
-                        "end": 992187
+                        "start": 983736,
+                        "end": 984019
                       }
                     },
                     {
@@ -3033,8 +3033,8 @@
                         "en": "(10) Another Four Ignoble Ways of Speech"
                       },
                       "span": {
-                        "start": 992187,
-                        "end": 992482
+                        "start": 984019,
+                        "end": 984306
                       }
                     },
                     {
@@ -3042,8 +3042,8 @@
                         "en": "(11) Four Kinds of Misconduct"
                       },
                       "span": {
-                        "start": 992482,
-                        "end": 992664
+                        "start": 984306,
+                        "end": 984480
                       }
                     },
                     {
@@ -3051,8 +3051,8 @@
                         "en": "(12) Another Four Kinds of Misconduct"
                       },
                       "span": {
-                        "start": 992664,
-                        "end": 992827
+                        "start": 984480,
+                        "end": 984635
                       }
                     },
                     {
@@ -3060,8 +3060,8 @@
                         "en": "(13) Four Fears"
                       },
                       "span": {
-                        "start": 992827,
-                        "end": 992962
+                        "start": 984635,
+                        "end": 984762
                       }
                     },
                     {
@@ -3069,8 +3069,8 @@
                         "en": "(14) Another Four Fears"
                       },
                       "span": {
-                        "start": 992962,
-                        "end": 993418
+                        "start": 984762,
+                        "end": 985194
                       }
                     },
                     {
@@ -3078,8 +3078,8 @@
                         "en": "(15) Four Views"
                       },
                       "span": {
-                        "start": 993418,
-                        "end": 993896
+                        "start": 985194,
+                        "end": 985664
                       }
                     }
                   ]
@@ -3089,8 +3089,8 @@
                     "en": "Exposition of the Fives"
                   },
                   "span": {
-                    "start": 993896,
-                    "end": 1000887
+                    "start": 985664,
+                    "end": 992535
                   },
                   "subsections": [
                     {
@@ -3098,8 +3098,8 @@
                         "en": "(1) Five Lower Fetters"
                       },
                       "span": {
-                        "start": 993896,
-                        "end": 994069
+                        "start": 985664,
+                        "end": 985829
                       }
                     },
                     {
@@ -3107,8 +3107,8 @@
                         "en": "(2) Five Higher Fetters"
                       },
                       "span": {
-                        "start": 994069,
-                        "end": 994257
+                        "start": 985829,
+                        "end": 986009
                       }
                     },
                     {
@@ -3116,8 +3116,8 @@
                         "en": "(3) Five Kinds of Stinginess"
                       },
                       "span": {
-                        "start": 994257,
-                        "end": 994490
+                        "start": 986009,
+                        "end": 986234
                       }
                     },
                     {
@@ -3125,8 +3125,8 @@
                         "en": "(4) Five Attachments"
                       },
                       "span": {
-                        "start": 994490,
-                        "end": 994709
+                        "start": 986234,
+                        "end": 986445
                       }
                     },
                     {
@@ -3134,8 +3134,8 @@
                         "en": "(5) Five Darts"
                       },
                       "span": {
-                        "start": 994709,
-                        "end": 994881
+                        "start": 986445,
+                        "end": 986609
                       }
                     },
                     {
@@ -3143,8 +3143,8 @@
                         "en": "(6) Five Kinds of Barrenness of Mind"
                       },
                       "span": {
-                        "start": 994881,
-                        "end": 995453
+                        "start": 986609,
+                        "end": 987173
                       }
                     },
                     {
@@ -3152,8 +3152,8 @@
                         "en": "(7) Five Bonds of the Mind"
                       },
                       "span": {
-                        "start": 995453,
-                        "end": 996138
+                        "start": 987173,
+                        "end": 987850
                       }
                     },
                     {
@@ -3161,8 +3161,8 @@
                         "en": "(8) Five Hindrances"
                       },
                       "span": {
-                        "start": 996138,
-                        "end": 996381
+                        "start": 987850,
+                        "end": 988085
                       }
                     },
                     {
@@ -3170,8 +3170,8 @@
                         "en": "(9) Five Actions with Immediate Result"
                       },
                       "span": {
-                        "start": 996381,
-                        "end": 996719
+                        "start": 988085,
+                        "end": 988415
                       }
                     },
                     {
@@ -3179,8 +3179,8 @@
                         "en": "(10) Five Views"
                       },
                       "span": {
-                        "start": 996719,
-                        "end": 997149
+                        "start": 988415,
+                        "end": 988837
                       }
                     },
                     {
@@ -3188,8 +3188,8 @@
                         "en": "(11) Five Hostilities"
                       },
                       "span": {
-                        "start": 997149,
-                        "end": 997373
+                        "start": 988837,
+                        "end": 989053
                       }
                     },
                     {
@@ -3197,8 +3197,8 @@
                         "en": "(12) Five Losses"
                       },
                       "span": {
-                        "start": 997373,
-                        "end": 997544
+                        "start": 989053,
+                        "end": 989216
                       }
                     },
                     {
@@ -3206,8 +3206,8 @@
                         "en": "(13) Five Dangers of Lack of Patience"
                       },
                       "span": {
-                        "start": 997544,
-                        "end": 997902
+                        "start": 989216,
+                        "end": 989566
                       }
                     },
                     {
@@ -3215,8 +3215,8 @@
                         "en": "(14) Five Fears"
                       },
                       "span": {
-                        "start": 997902,
-                        "end": 998090
+                        "start": 989566,
+                        "end": 989746
                       }
                     },
                     {
@@ -3224,8 +3224,8 @@
                         "en": "(15) Five Doctrines of Nibbāna in This Very Life"
                       },
                       "span": {
-                        "start": 998090,
-                        "end": 1000887
+                        "start": 989746,
+                        "end": 992535
                       }
                     }
                   ]
@@ -3235,8 +3235,8 @@
                     "en": "Exposition of the Sixes"
                   },
                   "span": {
-                    "start": 1000887,
-                    "end": 1007734
+                    "start": 992535,
+                    "end": 999270
                   },
                   "subsections": [
                     {
@@ -3244,8 +3244,8 @@
                         "en": "(1) Six Roots of Dispute"
                       },
                       "span": {
-                        "start": 1000887,
-                        "end": 1001070
+                        "start": 992535,
+                        "end": 992710
                       }
                     },
                     {
@@ -3253,8 +3253,8 @@
                         "en": "(2) Six Kinds of Desire and Lust"
                       },
                       "span": {
-                        "start": 1001070,
-                        "end": 1001560
+                        "start": 992710,
+                        "end": 993192
                       }
                     },
                     {
@@ -3262,8 +3262,8 @@
                         "en": "(3) Six Grounds of Opposition"
                       },
                       "span": {
-                        "start": 1001560,
-                        "end": 1002020
+                        "start": 993192,
+                        "end": 993644
                       }
                     },
                     {
@@ -3271,8 +3271,8 @@
                         "en": "(4) Six Groups of Craving"
                       },
                       "span": {
-                        "start": 1002020,
-                        "end": 1002250
+                        "start": 993644,
+                        "end": 993866
                       }
                     },
                     {
@@ -3280,8 +3280,8 @@
                         "en": "(5) Six Kinds of Disrespect"
                       },
                       "span": {
-                        "start": 1002250,
-                        "end": 1002760
+                        "start": 993866,
+                        "end": 994368
                       }
                     },
                     {
@@ -3289,8 +3289,8 @@
                         "en": "(6) Six States That Lead to Decline"
                       },
                       "span": {
-                        "start": 1002760,
-                        "end": 1002996
+                        "start": 994368,
+                        "end": 994596
                       }
                     },
                     {
@@ -3298,8 +3298,8 @@
                         "en": "(7) Another Six States That Lead to Decline"
                       },
                       "span": {
-                        "start": 1002996,
-                        "end": 1003232
+                        "start": 994596,
+                        "end": 994824
                       }
                     },
                     {
@@ -3307,8 +3307,8 @@
                         "en": "(8) Six Explorations with Joy"
                       },
                       "span": {
-                        "start": 1003232,
-                        "end": 1003670
+                        "start": 994824,
+                        "end": 995254
                       }
                     },
                     {
@@ -3316,8 +3316,8 @@
                         "en": "(9) Six Explorations with Displeasure"
                       },
                       "span": {
-                        "start": 1003670,
-                        "end": 1004140
+                        "start": 995254,
+                        "end": 995716
                       }
                     },
                     {
@@ -3325,8 +3325,8 @@
                         "en": "(10) Six Explorations with Equanimity"
                       },
                       "span": {
-                        "start": 1004140,
-                        "end": 1004606
+                        "start": 995716,
+                        "end": 996174
                       }
                     },
                     {
@@ -3334,8 +3334,8 @@
                         "en": "(11) Six Kinds of Joy Connected with the Household Life"
                       },
                       "span": {
-                        "start": 1004606,
-                        "end": 1005307
+                        "start": 996174,
+                        "end": 996867
                       }
                     },
                     {
@@ -3343,8 +3343,8 @@
                         "en": "(12) Six Kinds of Displeasure Connected with the Household Life"
                       },
                       "span": {
-                        "start": 1005307,
-                        "end": 1006042
+                        "start": 996867,
+                        "end": 997594
                       }
                     },
                     {
@@ -3352,8 +3352,8 @@
                         "en": "(13) Six Kinds of Equanimity Connected with the Household Life"
                       },
                       "span": {
-                        "start": 1006042,
-                        "end": 1006967
+                        "start": 997594,
+                        "end": 998511
                       }
                     },
                     {
@@ -3361,8 +3361,8 @@
                         "en": "(14) Six Views"
                       },
                       "span": {
-                        "start": 1006967,
-                        "end": 1007734
+                        "start": 998511,
+                        "end": 999270
                       }
                     }
                   ]
@@ -3372,8 +3372,8 @@
                     "en": "Exposition of the Sevens"
                   },
                   "span": {
-                    "start": 1007734,
-                    "end": 1013675
+                    "start": 999270,
+                    "end": 1005155
                   },
                   "subsections": [
                     {
@@ -3381,8 +3381,8 @@
                         "en": "(1) Seven Underlying Tendencies"
                       },
                       "span": {
-                        "start": 1007734,
-                        "end": 1008105
+                        "start": 999270,
+                        "end": 999633
                       }
                     },
                     {
@@ -3390,8 +3390,8 @@
                         "en": "(2) Seven Fetters"
                       },
                       "span": {
-                        "start": 1008105,
-                        "end": 1008357
+                        "start": 999633,
+                        "end": 999877
                       }
                     },
                     {
@@ -3399,8 +3399,8 @@
                         "en": "(3) Seven Obsessions"
                       },
                       "span": {
-                        "start": 1008357,
-                        "end": 1008636
+                        "start": 999877,
+                        "end": 1000148
                       }
                     },
                     {
@@ -3408,8 +3408,8 @@
                         "en": "(4) Seven Bad Qualities"
                       },
                       "span": {
-                        "start": 1008636,
-                        "end": 1008880
+                        "start": 1000148,
+                        "end": 1000384
                       }
                     },
                     {
@@ -3417,8 +3417,8 @@
                         "en": "(5) Seven Kinds of Misconduct"
                       },
                       "span": {
-                        "start": 1008880,
-                        "end": 1009108
+                        "start": 1000384,
+                        "end": 1000604
                       }
                     },
                     {
@@ -3426,8 +3426,8 @@
                         "en": "(6) Seven Conceits"
                       },
                       "span": {
-                        "start": 1009108,
-                        "end": 1009322
+                        "start": 1000604,
+                        "end": 1000810
                       }
                     },
                     {
@@ -3435,8 +3435,8 @@
                         "en": "(7) Seven Views"
                       },
                       "span": {
-                        "start": 1009322,
-                        "end": 1013675
+                        "start": 1000810,
+                        "end": 1005155
                       }
                     }
                   ]
@@ -3446,8 +3446,8 @@
                     "en": "Exposition of the Eights"
                   },
                   "span": {
-                    "start": 1013675,
-                    "end": 1022156
+                    "start": 1005155,
+                    "end": 1013572
                   },
                   "subsections": [
                     {
@@ -3455,8 +3455,8 @@
                         "en": "(1) Eight Bases of Defilement"
                       },
                       "span": {
-                        "start": 1013675,
-                        "end": 1013845
+                        "start": 1005155,
+                        "end": 1005317
                       }
                     },
                     {
@@ -3464,8 +3464,8 @@
                         "en": "(2) Eight Grounds of Laziness"
                       },
                       "span": {
-                        "start": 1013845,
-                        "end": 1016985
+                        "start": 1005317,
+                        "end": 1008449
                       }
                     },
                     {
@@ -3473,8 +3473,8 @@
                         "en": "(3) The Mind's Being Struck by the Eight Conditions of the World"
                       },
                       "span": {
-                        "start": 1016985,
-                        "end": 1017337
+                        "start": 1008449,
+                        "end": 1008793
                       }
                     },
                     {
@@ -3482,8 +3482,8 @@
                         "en": "(4) Eight Ignoble Ways of Speech"
                       },
                       "span": {
-                        "start": 1017337,
-                        "end": 1017816
+                        "start": 1008793,
+                        "end": 1009264
                       }
                     },
                     {
@@ -3491,8 +3491,8 @@
                         "en": "(5) Eight Kinds of Wrongness"
                       },
                       "span": {
-                        "start": 1017816,
-                        "end": 1018044
+                        "start": 1009264,
+                        "end": 1009484
                       }
                     },
                     {
@@ -3500,8 +3500,8 @@
                         "en": "(6) Eight Faults of a Person"
                       },
                       "span": {
-                        "start": 1018044,
-                        "end": 1020184
+                        "start": 1009484,
+                        "end": 1011616
                       }
                     },
                     {
@@ -3509,8 +3509,8 @@
                         "en": "(7) Eight Doctrines of a Non-Percipient Self"
                       },
                       "span": {
-                        "start": 1020184,
-                        "end": 1020945
+                        "start": 1011616,
+                        "end": 1012369
                       }
                     },
                     {
@@ -3518,8 +3518,8 @@
                         "en": "(8) Eight Doctrines of a Neither Percipient Nor Non-Percipient Self"
                       },
                       "span": {
-                        "start": 1020945,
-                        "end": 1022156
+                        "start": 1012369,
+                        "end": 1013572
                       }
                     }
                   ]
@@ -3529,8 +3529,8 @@
                     "en": "Exposition of the Nines"
                   },
                   "span": {
-                    "start": 1022156,
-                    "end": 1025119
+                    "start": 1013572,
+                    "end": 1016487
                   },
                   "subsections": [
                     {
@@ -3538,8 +3538,8 @@
                         "en": "(1) Nine Grounds of Annoyance"
                       },
                       "span": {
-                        "start": 1022156,
-                        "end": 1022714
+                        "start": 1013572,
+                        "end": 1014122
                       }
                     },
                     {
@@ -3547,8 +3547,8 @@
                         "en": "(2) Nine Stains of a Person"
                       },
                       "span": {
-                        "start": 1022714,
-                        "end": 1022913
+                        "start": 1014122,
+                        "end": 1014313
                       }
                     },
                     {
@@ -3556,8 +3556,8 @@
                         "en": "(3) Nine Kinds of Conceit"
                       },
                       "span": {
-                        "start": 1022913,
-                        "end": 1023443
+                        "start": 1014313,
+                        "end": 1014835
                       }
                     },
                     {
@@ -3565,8 +3565,8 @@
                         "en": "(4) Nine States Rooted in Craving"
                       },
                       "span": {
-                        "start": 1023443,
-                        "end": 1024057
+                        "start": 1014835,
+                        "end": 1015441
                       }
                     },
                     {
@@ -3574,8 +3574,8 @@
                         "en": "(5) Nine Stirrings"
                       },
                       "span": {
-                        "start": 1024057,
-                        "end": 1024529
+                        "start": 1015441,
+                        "end": 1015905
                       }
                     },
                     {
@@ -3583,8 +3583,8 @@
                         "en": "(6-9) Nine Imaginings and So On"
                       },
                       "span": {
-                        "start": 1024529,
-                        "end": 1025119
+                        "start": 1015905,
+                        "end": 1016487
                       }
                     }
                   ]
@@ -3594,8 +3594,8 @@
                     "en": "Exposition of the Tens"
                   },
                   "span": {
-                    "start": 1025119,
-                    "end": 1027905
+                    "start": 1016487,
+                    "end": 1019217
                   },
                   "subsections": [
                     {
@@ -3603,8 +3603,8 @@
                         "en": "(1) Ten Bases of Defilement"
                       },
                       "span": {
-                        "start": 1025119,
-                        "end": 1025327
+                        "start": 1016487,
+                        "end": 1016687
                       }
                     },
                     {
@@ -3612,8 +3612,8 @@
                         "en": "(2) Ten Grounds of Annoyance"
                       },
                       "span": {
-                        "start": 1025327,
-                        "end": 1025920
+                        "start": 1016687,
+                        "end": 1017272
                       }
                     },
                     {
@@ -3621,8 +3621,8 @@
                         "en": "(3) Ten Pathways of Unwholesome Action"
                       },
                       "span": {
-                        "start": 1025920,
-                        "end": 1026202
+                        "start": 1017272,
+                        "end": 1017546
                       }
                     },
                     {
@@ -3630,8 +3630,8 @@
                         "en": "(4) Ten Fetters"
                       },
                       "span": {
-                        "start": 1026202,
-                        "end": 1026547
+                        "start": 1017546,
+                        "end": 1017883
                       }
                     },
                     {
@@ -3639,8 +3639,8 @@
                         "en": "(5) Ten Kinds of Wrongness"
                       },
                       "span": {
-                        "start": 1026547,
-                        "end": 1026806
+                        "start": 1017883,
+                        "end": 1018134
                       }
                     },
                     {
@@ -3648,8 +3648,8 @@
                         "en": "(6) Wrong View with Ten Grounds"
                       },
                       "span": {
-                        "start": 1026806,
-                        "end": 1027345
+                        "start": 1018134,
+                        "end": 1018665
                       }
                     },
                     {
@@ -3657,8 +3657,8 @@
                         "en": "(7) View with Ten Grounds That Holds to an Extreme"
                       },
                       "span": {
-                        "start": 1027345,
-                        "end": 1027905
+                        "start": 1018665,
+                        "end": 1019217
                       }
                     }
                   ]
@@ -3668,8 +3668,8 @@
                     "en": "Exposition of the Courses of Craving"
                   },
                   "span": {
-                    "start": 1027905,
-                    "end": 1047466
+                    "start": 1019217,
+                    "end": 1038754
                   },
                   "subsections": [
                     {
@@ -3677,8 +3677,8 @@
                         "en": "(1) Concerning the Internal"
                       },
                       "span": {
-                        "start": 1027905,
-                        "end": 1037382
+                        "start": 1019217,
+                        "end": 1028686
                       }
                     },
                     {
@@ -3686,8 +3686,8 @@
                         "en": "(2) Concerning the External"
                       },
                       "span": {
-                        "start": 1037382,
-                        "end": 1047466
+                        "start": 1028686,
+                        "end": 1038754
                       }
                     }
                   ]
@@ -3699,8 +3699,8 @@
                 "en": "Analysis of the Heart of the Teaching"
               },
               "span": {
-                "start": 1047466,
-                "end": 1137293
+                "start": 1038754,
+                "end": 1128168
               },
               "subsections": [
                 {
@@ -3708,8 +3708,8 @@
                     "en": "Section Comprising Everything"
                   },
                   "span": {
-                    "start": 1047466,
-                    "end": 1052302
+                    "start": 1038754,
+                    "end": 1043485
                   }
                 },
                 {
@@ -3717,8 +3717,8 @@
                     "en": "Section on Arising and Non-Arising"
                   },
                   "span": {
-                    "start": 1052302,
-                    "end": 1065771
+                    "start": 1043485,
+                    "end": 1056646
                   },
                   "subsections": [
                     {
@@ -3726,8 +3726,8 @@
                         "en": "Sense World"
                       },
                       "span": {
-                        "start": 1052302,
-                        "end": 1056525
+                        "start": 1043485,
+                        "end": 1047624
                       }
                     },
                     {
@@ -3735,8 +3735,8 @@
                         "en": "Fine-Material World"
                       },
                       "span": {
-                        "start": 1056525,
-                        "end": 1060114
+                        "start": 1047624,
+                        "end": 1051129
                       }
                     },
                     {
@@ -3744,8 +3744,8 @@
                         "en": "Formless World"
                       },
                       "span": {
-                        "start": 1060114,
-                        "end": 1062469
+                        "start": 1051129,
+                        "end": 1053421
                       }
                     },
                     {
@@ -3753,8 +3753,8 @@
                         "en": "Not Included in the Spheres of Existence"
                       },
                       "span": {
-                        "start": 1062469,
-                        "end": 1065771
+                        "start": 1053421,
+                        "end": 1056646
                       }
                     }
                   ]
@@ -3764,8 +3764,8 @@
                     "en": "Section on What Is Included and Not Included"
                   },
                   "span": {
-                    "start": 1065771,
-                    "end": 1073464
+                    "start": 1056646,
+                    "end": 1064339
                   },
                   "subsections": [
                     {
@@ -3773,8 +3773,8 @@
                         "en": "Sense World"
                       },
                       "span": {
-                        "start": 1065771,
-                        "end": 1067601
+                        "start": 1056646,
+                        "end": 1058476
                       }
                     },
                     {
@@ -3782,8 +3782,8 @@
                         "en": "Fine-Material World"
                       },
                       "span": {
-                        "start": 1067601,
-                        "end": 1069613
+                        "start": 1058476,
+                        "end": 1060488
                       }
                     },
                     {
@@ -3791,8 +3791,8 @@
                         "en": "Formless World"
                       },
                       "span": {
-                        "start": 1069613,
-                        "end": 1071470
+                        "start": 1060488,
+                        "end": 1062345
                       }
                     },
                     {
@@ -3800,8 +3800,8 @@
                         "en": "Included and Not Included in the Spheres of Existence"
                       },
                       "span": {
-                        "start": 1071470,
-                        "end": 1073464
+                        "start": 1062345,
+                        "end": 1064339
                       }
                     }
                   ]
@@ -3811,8 +3811,8 @@
                     "en": "Section Showing States"
                   },
                   "span": {
-                    "start": 1073464,
-                    "end": 1094778
+                    "start": 1064339,
+                    "end": 1085653
                   },
                   "subsections": [
                     {
@@ -3820,8 +3820,8 @@
                         "en": "Sense World"
                       },
                       "span": {
-                        "start": 1073464,
-                        "end": 1088695
+                        "start": 1064339,
+                        "end": 1079570
                       }
                     },
                     {
@@ -3829,8 +3829,8 @@
                         "en": "Fine-Material World"
                       },
                       "span": {
-                        "start": 1088695,
-                        "end": 1091577
+                        "start": 1079570,
+                        "end": 1082452
                       }
                     },
                     {
@@ -3838,8 +3838,8 @@
                         "en": "Non-Percipient Beings"
                       },
                       "span": {
-                        "start": 1091577,
-                        "end": 1092243
+                        "start": 1082452,
+                        "end": 1083118
                       }
                     },
                     {
@@ -3847,8 +3847,8 @@
                         "en": "Formless World"
                       },
                       "span": {
-                        "start": 1092243,
-                        "end": 1094778
+                        "start": 1083118,
+                        "end": 1085653
                       }
                     }
                   ]
@@ -3858,8 +3858,8 @@
                     "en": "Section Showing the Different Planes"
                   },
                   "span": {
-                    "start": 1094778,
-                    "end": 1097496
+                    "start": 1085653,
+                    "end": 1088371
                   }
                 },
                 {
@@ -3867,8 +3867,8 @@
                     "en": "Section on Producing Action and Length of Life"
                   },
                   "span": {
-                    "start": 1097496,
-                    "end": 1105780
+                    "start": 1088371,
+                    "end": 1096655
                   },
                   "subsections": [
                     {
@@ -3876,8 +3876,8 @@
                         "en": "Producing Action"
                       },
                       "span": {
-                        "start": 1097496,
-                        "end": 1098514
+                        "start": 1088371,
+                        "end": 1089389
                       }
                     },
                     {
@@ -3885,8 +3885,8 @@
                         "en": "Length of Life"
                       },
                       "span": {
-                        "start": 1098514,
-                        "end": 1105780
+                        "start": 1089389,
+                        "end": 1096655
                       }
                     }
                   ]
@@ -3896,8 +3896,8 @@
                     "en": "Section on What Is to Be Directly Known and So On"
                   },
                   "span": {
-                    "start": 1105780,
-                    "end": 1110692
+                    "start": 1096655,
+                    "end": 1101567
                   }
                 },
                 {
@@ -3905,8 +3905,8 @@
                     "en": "Section on What Has and Does Not Have an Object"
                   },
                   "span": {
-                    "start": 1110692,
-                    "end": 1114135
+                    "start": 1101567,
+                    "end": 1105010
                   }
                 },
                 {
@@ -3914,8 +3914,8 @@
                     "en": "Section Showing the Seen and Heard and So On"
                   },
                   "span": {
-                    "start": 1114135,
-                    "end": 1115907
+                    "start": 1105010,
+                    "end": 1106782
                   }
                 },
                 {
@@ -3923,8 +3923,8 @@
                     "en": "Section Showing the Triads and So On"
                   },
                   "span": {
-                    "start": 1115907,
-                    "end": 1137293
+                    "start": 1106782,
+                    "end": 1128168
                   },
                   "subsections": [
                     {
@@ -3932,8 +3932,8 @@
                         "en": "Triad of the Wholesome"
                       },
                       "span": {
-                        "start": 1115907,
-                        "end": 1117630
+                        "start": 1106782,
+                        "end": 1108505
                       }
                     },
                     {
@@ -3941,8 +3941,8 @@
                         "en": "Triad of Feeling"
                       },
                       "span": {
-                        "start": 1117630,
-                        "end": 1123209
+                        "start": 1108505,
+                        "end": 1114084
                       }
                     },
                     {
@@ -3950,8 +3950,8 @@
                         "en": "Triad of Results"
                       },
                       "span": {
-                        "start": 1123209,
-                        "end": 1126037
+                        "start": 1114084,
+                        "end": 1116912
                       }
                     },
                     {
@@ -3959,8 +3959,8 @@
                         "en": "Triad of What Is Clung To"
                       },
                       "span": {
-                        "start": 1126037,
-                        "end": 1129491
+                        "start": 1116912,
+                        "end": 1120366
                       }
                     },
                     {
@@ -3968,8 +3968,8 @@
                         "en": "Triad of Thinking"
                       },
                       "span": {
-                        "start": 1129491,
-                        "end": 1134442
+                        "start": 1120366,
+                        "end": 1125317
                       }
                     },
                     {
@@ -3977,8 +3977,8 @@
                         "en": "(1) Pair of Material Form"
                       },
                       "span": {
-                        "start": 1134442,
-                        "end": 1135389
+                        "start": 1125317,
+                        "end": 1126264
                       }
                     },
                     {
@@ -3986,8 +3986,8 @@
                         "en": "(2) Pair of the Mundane"
                       },
                       "span": {
-                        "start": 1135389,
-                        "end": 1137293
+                        "start": 1126264,
+                        "end": 1128168
                       }
                     }
                   ]

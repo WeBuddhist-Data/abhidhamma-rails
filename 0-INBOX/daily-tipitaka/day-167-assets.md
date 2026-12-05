@@ -7,7 +7,7 @@ verses: "995–1005"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Uppattānuppattivāro
   - Pariyāpannāpariyāpannavāro
@@ -153,107 +153,71 @@ Pariyāpannāpariyāpannavāre pariyāpannāti bhavavasena okāsavasena ca paric
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1946]]
 [[1-SOURCES/Text/pi-2.md#^2-1006]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### The Immaterial Element ^2-18-2-3-0
+In the formless world, how many aggregates are there …pe… how many types of mind?
+In the formless world there are four aggregates, two sense bases, two elements, three truths, eleven faculties, eight roots, three nutriments, one contact, one feeling, one perception, one volition, and one type of mind. ^2-995
 
-![[1-SOURCES/Text/pi-2.md#^2-995]]
+Of these, what are the four aggregates in the formless world? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are called "the four aggregates in the formless world".
+Of these, what are the two sense bases in the formless world? The mind base and the mind-object base – these are called "the two sense bases in the formless world".
+Of these, what are the two elements in the formless world? The mind-consciousness element and the mind-object element – these are called "the two elements in the formless world".
+Of these, what are the three truths in the formless world? The truth of suffering, the truth of the origin, and the truth of the path – these are called "the three truths in the formless world".
+Of these, what are the eleven faculties in the formless world? The faculty of mind, the faculty of life, the faculty of joy, the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of final knowledge, and the faculty of one who has final knowledge – these are called "the eleven faculties in the formless world".
+Of these, what are the eight roots in the formless world? The three wholesome roots, the two unwholesome roots, and the three indeterminate roots …pe… these are called "the eight roots in the formless world".
+Of these, what are the three nutriments in the formless world? The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in the formless world".
+Of these, what is the one contact in the formless world? Mind-consciousness-element contact – this is called "the one contact in the formless world".
+Of these, what is the one feeling in the formless world …pe… the one perception …pe… the one volition …pe… the one type of mind? The mind-consciousness element – this is called "the one type of mind in the formless world". ^2-996
 
-In the immaterial element, how many aggregates are there… how many minds?
-In the immaterial element there are four aggregates, two sense-fields, two elements, three truths, eleven faculties, eight roots, three nutriments, one contact, one feeling, one perception, one intention, one mind. ^2-995
+In what is not included in the spheres of existence, how many aggregates are there …pe… how many types of mind?
+In what is not included in the spheres of existence there are four aggregates, two sense bases, two elements, two truths, twelve faculties, six roots, three nutriments, one contact, one feeling, one perception, one volition, and one type of mind. ^2-997
 
-![[1-SOURCES/Text/pi-2.md#^2-996]]
+Of these, what are the four aggregates in what is not included in the spheres of existence? The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness – these are called "the four aggregates in what is not included in the spheres of existence".
+Of these, what are the two sense bases in what is not included in the spheres of existence? The mind base and the mind-object base – these are called "the two sense bases in what is not included in the spheres of existence".
+Of these, what are the two elements in what is not included in the spheres of existence? The mind-consciousness element and the mind-object element – these are called "the two elements in what is not included in the spheres of existence".
+Of these, what are the two truths in what is not included in the spheres of existence? The truth of the path and the truth of cessation – these are called "the two truths in what is not included in the spheres of existence".
+Of these, what are the twelve faculties in what is not included in the spheres of existence? The faculty of mind, the faculty of life, the faculty of joy, the faculty of equanimity, the faculty of faith, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of coming to know what is not yet known, the faculty of final knowledge, and the faculty of one who has final knowledge – these are called "the twelve faculties in what is not included in the spheres of existence".
+Of these, what are the six roots in what is not included in the spheres of existence? The three wholesome roots and the three indeterminate roots.
+Of these, what are the three wholesome roots? Non-greed as a wholesome root, non-hatred as a wholesome root, and non-delusion as a wholesome root – these are the three wholesome roots.
+Of these, what are the three indeterminate roots? Non-greed, non-hatred, and non-delusion, as the result of wholesome states – these are the three indeterminate roots. These are called "the six roots in what is not included in the spheres of existence".
+Of these, what are the three nutriments in what is not included in the spheres of existence? The nutriment of contact, the nutriment of mental volition, and the nutriment of consciousness – these are called "the three nutriments in what is not included in the spheres of existence".
+Of these, what is the one contact in what is not included in the spheres of existence? Mind-consciousness-element contact – this is called "the one contact in what is not included in the spheres of existence".
+Of these, what is the one feeling in what is not included in the spheres of existence …pe… the one perception …pe… the one volition …pe… the one type of mind? The mind-consciousness element – this is called "the one type of mind in what is not included in the spheres of existence". ^2-998
 
-Therein, what are the four aggregates in the immaterial element? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these are called "the four aggregates in the immaterial element".
-Therein, what are the two sense-fields in the immaterial element? The mind sense-field, the mental-object sense-field — these are called "the two sense-fields in the immaterial element".
-Therein, what are the two elements in the immaterial element? The mind-consciousness element, the mental-object element — these are called "the two elements in the immaterial element".
-Therein, what are the three truths in the immaterial element? The truth of suffering, the truth of the origin, the truth of the path — these are called "the three truths in the immaterial element".
-Therein, what are the eleven faculties in the immaterial element? The mind faculty, the life faculty, the joy faculty, the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of final knowledge, the faculty of one who has fully known — these are called "the eleven faculties in the immaterial element".
-Therein, what are the eight roots in the immaterial element? Three wholesome roots, two unwholesome roots, three neutral roots… these are called "the eight roots in the immaterial element".
-Therein, what are the three nutriments in the immaterial element? The nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — these are called "the three nutriments in the immaterial element".
-Therein, what is the one contact in the immaterial element? Mind-consciousness-element contact — this is called "the one contact in the immaterial element".
-Therein, what is the one feeling in the immaterial element… the one perception… the one intention… the one mind? The mind-consciousness element — this is called "the one mind in the immaterial element". ^2-996
+Of the five aggregates, how many are included in the sense world, and how many are not included in the sense world …pe… of the seven types of mind, how many are included in the sense world, and how many are not included in the sense world? ^2-999
 
-##### The Not-Included ^2-18-2-4-0
+The aggregate of material form is included in the sense world; four aggregates are sometimes included in the sense world and sometimes not included in the sense world.
+Ten sense bases are included in the sense world; two sense bases are sometimes included in the sense world and sometimes not included in the sense world.
+Sixteen elements are included in the sense world; two elements are sometimes included in the sense world and sometimes not included in the sense world.
+The truth of the origin is included in the sense world; two truths are not included in the sense world; the truth of suffering is sometimes included in the sense world and sometimes not included in the sense world.
+Ten faculties are included in the sense world; three faculties are not included in the sense world; nine faculties are sometimes included in the sense world and sometimes not included in the sense world.
+Three unwholesome roots are included in the sense world; six roots are sometimes included in the sense world and sometimes not included in the sense world.
+The nutriment of edible food is included in the sense world; three nutriments are sometimes included in the sense world and sometimes not included in the sense world.
+Six contacts are included in the sense world; mind-consciousness-element contact is sometimes included in the sense world and sometimes not included in the sense world.
+Six feelings …pe… six perceptions … six volitions … six types of mind are included in the sense world; the mind-consciousness element is sometimes included in the sense world and sometimes not included in the sense world. ^2-1000
 
-![[1-SOURCES/Text/pi-2.md#^2-997]]
+Of the five aggregates, how many are included in the fine-material world, and how many are not included in the fine-material world …pe… of the seven types of mind, how many are included in the fine-material world, and how many are not included in the fine-material world? ^2-1001
 
-In what is not included in any sphere, how many aggregates are there… how many minds?
-In what is not included there are four aggregates, two sense-fields, two elements, two truths, twelve faculties, six roots, three nutriments, one contact, one feeling, one perception, one intention, one mind. ^2-997
+The aggregate of material form is not included in the fine-material world; four aggregates are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Ten sense bases are not included in the fine-material world; two sense bases are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Sixteen elements are not included in the fine-material world; two elements are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Three truths are not included in the fine-material world; the truth of suffering is sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Thirteen faculties are not included in the fine-material world; nine faculties are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Three unwholesome roots are not included in the fine-material world; six roots are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+The nutriment of edible food is not included in the fine-material world; three nutriments are sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Six contacts are not included in the fine-material world; mind-consciousness-element contact is sometimes included in the fine-material world and sometimes not included in the fine-material world.
+Six feelings …pe… six perceptions … six volitions … six types of mind are not included in the fine-material world; the mind-consciousness element is sometimes included in the fine-material world and sometimes not included in the fine-material world. ^2-1002
 
-![[1-SOURCES/Text/pi-2.md#^2-998]]
+Of the five aggregates, how many are included in the formless world, and how many are not included in the formless world …pe… of the seven types of mind, how many are included in the formless world, and how many are not included in the formless world? ^2-1003
 
-Therein, what are the four aggregates in what is not included? The aggregate of feeling, the aggregate of perception, the aggregate of mental formations, the aggregate of consciousness — these are called "the four aggregates in what is not included".
-Therein, what are the two sense-fields in what is not included? The mind sense-field, the mental-object sense-field — these are called "the two sense-fields in what is not included".
-Therein, what are the two elements in what is not included? The mind-consciousness element, the mental-object element — these are called "the two elements in what is not included".
-Therein, what are the two truths in what is not included? The truth of the path, the truth of cessation — these are called "the two truths in what is not included".
-Therein, what are the twelve faculties in what is not included? The mind faculty, the life faculty, the joy faculty, the equanimity faculty, the faculty of confidence, the faculty of energy, the faculty of mindfulness, the faculty of concentration, the faculty of wisdom, the faculty of "I shall know what is not yet known", the faculty of final knowledge, the faculty of one who has fully known — these are called "the twelve faculties in what is not included".
-Therein, what are the six roots in what is not included? Three wholesome roots, three neutral roots.
-Therein, what are the three wholesome roots? Non-greed is a wholesome root, non-hate is a wholesome root, non-delusion is a wholesome root — these are the three wholesome roots.
-Therein, what are the three neutral roots? Non-greed, non-hate, and non-delusion in the results of wholesome things — these are the three neutral roots. These are called "the six roots in what is not included".
-Therein, what are the three nutriments in what is not included? The nutriment of contact, the nutriment of mental intention, the nutriment of consciousness — these are called "the three nutriments in what is not included".
-Therein, what is the one contact in what is not included? Mind-consciousness-element contact — this is called "the one contact in what is not included".
-Therein, what is the one feeling in what is not included… the one perception… the one intention… the one mind? The mind-consciousness element — this is called "the one mind in what is not included". ^2-998
+The aggregate of material form is not included in the formless world; four aggregates are sometimes included in the formless world and sometimes not included in the formless world.
+Ten sense bases are not included in the formless world; two sense bases are sometimes included in the formless world and sometimes not included in the formless world.
+Sixteen elements are not included in the formless world; two elements are sometimes included in the formless world and sometimes not included in the formless world.
+Three truths are not included in the formless world.
+The truth of suffering is sometimes included in the formless world and sometimes not included in the formless world.
+Fourteen faculties are not included in the formless world; eight faculties are sometimes included in the formless world and sometimes not included in the formless world.
+Three unwholesome roots are not included in the formless world; six roots are sometimes included in the formless world and sometimes not included in the formless world.
+The nutriment of edible food is not included in the formless world; three nutriments are sometimes included in the formless world and sometimes not included in the formless world.
+Six contacts are not included in the formless world; mind-consciousness-element contact is sometimes included in the formless world and sometimes not included in the formless world.
+Six feelings …pe… six perceptions … six volitions … six types of mind are not included in the formless world; the mind-consciousness element is sometimes included in the formless world and sometimes not included in the formless world. ^2-1004
 
-#### The Section on Included and Not Included ^2-18-3-0
-
-##### The Sense-Pleasure Element ^2-18-3-1-0
-
-![[1-SOURCES/Text/pi-2.md#^2-999]]
-
-Of the five aggregates, how many are included in the sense-pleasure element, how many are not included in the sense-pleasure element… of the seven minds, how many are included in the sense-pleasure element, how many are not included in the sense-pleasure element? ^2-999
-
-![[1-SOURCES/Text/pi-2.md#^2-1000]]
-
-The aggregate of material form is included in the sense-pleasure element; four aggregates may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Ten sense-fields are included in the sense-pleasure element; two sense-fields may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Sixteen elements are included in the sense-pleasure element; two elements may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-The truth of the origin is included in the sense-pleasure element; two truths are not included in the sense-pleasure element; the truth of suffering may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Ten faculties are included in the sense-pleasure element; three faculties are not included in the sense-pleasure element; nine faculties may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Three unwholesome roots are included in the sense-pleasure element; six roots may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-The nutriment of solid food is included in the sense-pleasure element; three nutriments may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Six contacts are included in the sense-pleasure element; mind-consciousness-element contact may be included in the sense-pleasure element, or may be not included in the sense-pleasure element.
-Six feelings… six perceptions… six intentions… six minds are included in the sense-pleasure element; the mind-consciousness element may be included in the sense-pleasure element, or may be not included in the sense-pleasure element. ^2-1000
-
-##### The Material-Form Element ^2-18-3-2-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1001]]
-
-Of the five aggregates, how many are included in the material-form element, how many are not included in the material-form element… of the seven minds, how many are included in the material-form element, how many are not included in the material-form element? ^2-1001
-
-![[1-SOURCES/Text/pi-2.md#^2-1002]]
-
-The aggregate of material form is not included in the material-form element; four aggregates may be included in the material-form element, or may be not included in the material-form element.
-Ten sense-fields are not included in the material-form element; two sense-fields may be included in the material-form element, or may be not included in the material-form element.
-Sixteen elements are not included in the material-form element; two elements may be included in the material-form element, or may be not included in the material-form element.
-Three truths are not included in the material-form element; the truth of suffering may be included in the material-form element, or may be not included in the material-form element.
-Thirteen faculties are not included in the material-form element; nine faculties may be included in the material-form element, or may be not included in the material-form element.
-Three unwholesome roots are not included in the material-form element; six roots may be included in the material-form element, or may be not included in the material-form element.
-The nutriment of solid food is not included in the material-form element; three nutriments may be included in the material-form element, or may be not included in the material-form element.
-Six contacts are not included in the material-form element; mind-consciousness-element contact may be included in the material-form element, or may be not included in the material-form element.
-Six feelings… six perceptions… six intentions… six minds are not included in the material-form element; the mind-consciousness element may be included in the material-form element, or may be not included in the material-form element. ^2-1002
-
-##### The Immaterial Element ^2-18-3-3-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1003]]
-
-Of the five aggregates, how many are included in the immaterial element, how many are not included in the immaterial element… of the seven minds, how many are included in the immaterial element, how many are not included in the immaterial element? ^2-1003
-
-![[1-SOURCES/Text/pi-2.md#^2-1004]]
-
-The aggregate of material form is not included in the immaterial element; four aggregates may be included in the immaterial element, or may be not included in the immaterial element.
-Ten sense-fields are not included in the immaterial element; two sense-fields may be included in the immaterial element, or may be not included in the immaterial element.
-Sixteen elements are not included in the immaterial element; two elements may be included in the immaterial element, or may be not included in the immaterial element.
-Three truths are not included in the immaterial element.
-The truth of suffering may be included in the immaterial element, or may be not included in the immaterial element.
-Fourteen faculties are not included in the immaterial element; eight faculties may be included in the immaterial element, or may be not included in the immaterial element.
-Three unwholesome roots are not included in the immaterial element; six roots may be included in the immaterial element, or may be not included in the immaterial element.
-The nutriment of solid food is not included in the immaterial element; three nutriments may be included in the immaterial element, or may be not included in the immaterial element.
-Six contacts are not included in the immaterial element; mind-consciousness-element contact may be included in the immaterial element, or may be not included in the immaterial element.
-Six feelings… six perceptions… six intentions… six minds are not included in the immaterial element; the mind-consciousness element may be included in the immaterial element, or may be not included in the immaterial element. ^2-1004
-
-##### Included and Not Included ^2-18-3-4-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1005]]
-
-Of the five aggregates, how many are included, how many are not included… of the seven minds, how many are included, how many are not included? ^2-1005
+Of the five aggregates, how many are included in the spheres of existence, and how many are not included in the spheres of existence …pe… of the seven types of mind, how many are included in the spheres of existence, and how many are not included in the spheres of existence? ^2-1005

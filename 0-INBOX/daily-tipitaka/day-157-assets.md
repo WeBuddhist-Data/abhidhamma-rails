@@ -8,7 +8,7 @@ verses_extended: "914–924 + U1–U7"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Tikaniddeso (Khuddaka)
 status: assets-gathered
@@ -166,138 +166,66 @@ Tikaniddese rāgadosamohā satte anudahanaṭṭhena aggī, cittaṃ malinaṃ k
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1870]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1871]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-##### (6) The three mental taints ^2-17-4-6-0
+Therein, what are the three taints? The taint of sensual desire, the taint of becoming, and the taint of ignorance.
+(a) Of these, what is the taint of sensual desire? Whatever, regarding sensual pleasures, is sensual desire, sensual lust, sensual delight, sensual craving, sensual affection, sensual fever, sensual infatuation, holding fast to sensual pleasures – this is called "the taint of sensual desire".
+(b) Of these, what is the taint of becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the taint of becoming".
+(c) Of these, what is the taint of ignorance? Lack of knowledge of suffering …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "the taint of ignorance". These are the three taints. ^2-914
 
-![[1-SOURCES/Text/pi-2.md#^2-914]]
+Therein, what are the three fetters? Identity view, doubt, and misapprehension of rules and rituals.
+(a) Of these, what is identity view? Here, an uninstructed ordinary person, who does not see the noble ones and is unskilled and undisciplined in the teaching of the noble ones, who does not see good people and is unskilled and undisciplined in the teaching of good people – regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. Feeling …pe… perception …pe… formations …pe… they regard consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "identity view".
+(b) Of these, what is doubt? One is uncertain and in doubt about the Teacher, uncertain and in doubt about the teaching, uncertain and in doubt about the monastic community, uncertain and in doubt about the training, uncertain and in doubt about the past, uncertain and in doubt about the future, uncertain and in doubt about the past and the future, uncertain and in doubt about specific conditionality and dependently arisen states. Whatever uncertainty of this kind there is, being uncertain, the state of being uncertain, stiffness of mind, mental scratching – this is called "doubt".
+(c) Of these, what is misapprehension of rules and rituals? Among ascetics and brahmins outside this teaching there is the thought "Purification is through rules, purification is through rituals, purification is through rules and rituals" – whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "misapprehension of rules and rituals". These are the three fetters. ^2-915
 
-Therein, what are the three mental taints? The taint of sense pleasure, the taint of existence, the taint of ignorance.
-(a) Therein, what is the taint of sense pleasure? The desire for sense pleasures with regard to sense pleasures, the lust for sense pleasures, the delight in sense pleasures, the craving for sense pleasures, the affection for sense pleasures, the burning for sense pleasures, the infatuation with sense pleasures, the holding fast to sense pleasures — this is called "the taint of sense pleasure".
-(b) Therein, what is the taint of existence? The desire for existence with regard to states of existence… the holding fast to existence — this is called "the taint of existence".
-(c) Therein, what is the taint of ignorance? Not knowing suffering… the barrier of ignorance, delusion, the unwholesome root — this is called "the taint of ignorance". These are the three mental taints. ^2-914
+Therein, what are the three kinds of craving? Sensual craving, craving for becoming, and craving for non-becoming.
+Of these, what is craving for becoming? Lust accompanied by the view of becoming, passion, passion of mind – this is called "craving for becoming".
+Of these, what is craving for non-becoming? Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". The remaining craving is sensual craving.
+Of these, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving".
+( ) [(Of these, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming".
+( ) Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". These are the three kinds of craving. ^2-916
 
-##### (7) The three fetters ^2-17-4-7-0
+Therein, what are another three kinds of craving? Sensual craving, craving for the fine-material sphere, and craving for the formless sphere.
+(a) Of these, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving".
+(b) Of these, what is craving for the fine-material sphere? Lust connected with the fine-material world, passion, passion of mind – this is called "craving for the fine-material sphere".
+(c) Of these, what is craving for the formless sphere? Lust connected with the formless world, passion, passion of mind – this is called "craving for the formless sphere". These are the three kinds of craving. ^2-917
 
-![[1-SOURCES/Text/pi-2.md#^2-915]]
+Therein, what are another three kinds of craving? Craving for the fine-material sphere, craving for the formless sphere, and craving for cessation.
+(a) Of these, what is craving for the fine-material sphere? Lust connected with the fine-material world, passion, passion of mind – this is called "craving for the fine-material sphere".
+(b) Of these, what is craving for the formless sphere? Lust connected with the formless world, passion, passion of mind – this is called "craving for the formless sphere".
+(c) Of these, what is craving for cessation? Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for cessation". These are the three kinds of craving. ^2-918
 
-Therein, what are the three fetters? The view of a self in the body, doubt, wrong grasping of virtue and observances.
-(a) Therein, what is the view of a self in the body? Here an unlearned ordinary person — who has no regard for the noble ones, is unskilled in the teaching of the noble ones, untrained in the teaching of the noble ones; who has no regard for good people, is unskilled in the teaching of good people, untrained in the teaching of good people — regards material form as self, or self as possessing material form, or material form as in self, or self as in material form. He regards feeling… perception… formations… consciousness as self, or self as possessing consciousness, or consciousness as in self, or self as in consciousness. Whatever view of this kind there is, resort to views… the distorted grip — this is called "the view of a self in the body".
-(b) Therein, what is doubt? One doubts and is perplexed about the Teacher; one doubts and is perplexed about the teaching; one doubts and is perplexed about the Order; one doubts and is perplexed about the training; one doubts and is perplexed about the past; one doubts and is perplexed about the future; one doubts and is perplexed about the past and the future; one doubts and is perplexed about things that are dependently arisen through specific conditionality. Whatever doubt of this kind there is, doubting, state of doubting, rigidity of the mind, mental confusion — this is called "doubt".
-(c) Therein, what is wrong grasping of virtue and observances? "Purity comes through virtue, purity comes through observances, purity comes through virtue-and-observances of ascetics and brahmins outside this teaching" — whatever view of this kind there is, resort to views… the distorted grip — this is called "wrong grasping of virtue and observances". These are the three fetters. ^2-915
+Therein, what are the three quests? The quest for sensual pleasures, the quest for becoming, and the quest for a holy life.
+(a) Of these, what is the quest for sensual pleasures? Whatever, regarding sensual pleasures, is sensual desire …pe… holding fast to sensual pleasures – this is called "the quest for sensual pleasures".
+(b) Of these, what is the quest for becoming? Whatever, regarding becoming, is desire for becoming …pe… holding fast to becoming – this is called "the quest for becoming".
+(c) Of these, what is the quest for a holy life? "The world is eternal", or "the world is not eternal" – …pe… or "the Tathāgata neither exists nor does not exist after death"; whatever view of this kind there is, holding views …pe… upside-down grasping – this is called "the quest for a holy life".
+(a) Of these, what is the quest for sensual pleasures? Sensual lust and the unwholesome bodily action, verbal action, and mental action that occur together with it – this is called "the quest for sensual pleasures".
+(b) Of these, what is the quest for becoming? Lust for becoming and the unwholesome bodily action, verbal action, and mental action that occur together with it – this is called "the quest for becoming".
+(c) Of these, what is the quest for a holy life? The view that holds to an extreme and the unwholesome bodily action, verbal action, and mental action that occur together with it – this is called "the quest for a holy life". These are the three quests. ^2-919
 
-##### (8) The three cravings ^2-17-4-8-0
+Therein, what are the three modes of conceit? The mode of conceit "I am better", the mode of conceit "I am equal", and the mode of conceit "I am inferior" – these are the three modes of conceit. ^2-920
 
-![[1-SOURCES/Text/pi-2.md#^2-916]]
+Therein, what are the three fears? Fear of birth, fear of aging, and fear of death.
+(a) Of these, what is fear of birth? On account of birth, fear, fearfulness, trembling, hair standing on end, alarm of mind – this is called "fear of birth".
+(b) Of these, what is fear of aging? On account of aging, fear, fearfulness, trembling, hair standing on end, alarm of mind – this is called "fear of aging".
+(c) Of these, what is fear of death? On account of death, fear, fearfulness, trembling, hair standing on end, alarm of mind – this is called "fear of death". These are the three fears. ^2-921
 
-Therein, what are the three cravings? Craving for sense pleasures, craving for existence, craving for non-existence.
-Therein, what is craving for existence? The lust, passion, passion of the mind accompanied by the view of existence — this is called "craving for existence".
-Therein, what is craving for non-existence? The lust, passion, passion of the mind accompanied by the annihilationist view — this is called "craving for non-existence". The remaining craving is craving for sense pleasures.
-Therein, what is craving for sense pleasures? The lust, passion, passion of the mind connected with the element of sense pleasure — this is called "craving for sense pleasures".
-The lust, passion, passion of the mind connected with the element of material form and the element of the immaterial — this is called "craving for existence".
-The lust, passion, passion of the mind accompanied by the annihilationist view — this is called "craving for non-existence". These are the three cravings. ^2-916
+Therein, what are the three kinds of darkness? One is uncertain and in doubt concerning past time, is not resolved, and is not confident; one is uncertain and in doubt concerning future time, is not resolved, and is not confident; or now one is uncertain and in doubt concerning present time, is not resolved, and is not confident – these are the three kinds of darkness. ^2-922
 
-##### (9) Another three cravings ^2-17-4-9-0
+Therein, what are the three sectarian grounds? Here, some ascetic or brahmin says this and holds this view – "Whatever a person experiences, whether pleasant, painful, or neither painful nor pleasant, all of it is caused by what was done in the past"; here again, some ascetic or brahmin says this and holds this view – "Whatever a person experiences, whether pleasant, painful, or neither painful nor pleasant, all of it is caused by a creator god's creating"; here again, some ascetic or brahmin says this and holds this view – "Whatever a person experiences, whether pleasant, painful, or neither painful nor pleasant, all of it is without cause and without conditions" – these are the three sectarian grounds. ^2-923
 
-![[1-SOURCES/Text/pi-2.md#^2-917]]
+Therein, what are the three impediments? Lust is an impediment, hatred is an impediment, and delusion is an impediment – these are the three impediments. ^2-924
 
-Therein, what are another three cravings? Craving for sense pleasures, craving for material form, craving for the immaterial.
-(a) Therein, what is craving for sense pleasures? The lust, passion, passion of the mind connected with the element of sense pleasure — this is called "craving for sense pleasures".
-(b) Therein, what is craving for material form? The lust, passion, passion of the mind connected with the element of material form — this is called "craving for material form".
-(c) Therein, what is craving for the immaterial? The lust, passion, passion of the mind connected with the element of the immaterial — this is called "craving for the immaterial". These are the three cravings. ^2-917
+Therein, what are the three blemishes? Lust is a blemish, hatred is a blemish, and delusion is a blemish – these are the three blemishes. ^2-U1
 
-##### (10) Yet another three cravings ^2-17-4-10-0
+Therein, what are the three stains? Lust is a stain, hatred is a stain, and delusion is a stain – these are the three stains. ^2-U2
 
-![[1-SOURCES/Text/pi-2.md#^2-918]]
+Therein, what are the three kinds of unfairness? Lust is an unfairness, hatred is an unfairness, and delusion is an unfairness – these are the three kinds of unfairness. ^2-U3
 
-Therein, what are yet another three cravings? Craving for material form, craving for the immaterial, craving for cessation.
-(a) Therein, what is craving for material form? The lust, passion, passion of the mind connected with the element of material form — this is called "craving for material form".
-(b) Therein, what is craving for the immaterial? The lust, passion, passion of the mind connected with the element of the immaterial — this is called "craving for the immaterial".
-(c) Therein, what is craving for cessation? The lust, passion, passion of the mind accompanied by the annihilationist view — this is called "craving for cessation". These are the three cravings. ^2-918
+Therein, what are another three kinds of unfairness? Unfairness by body, unfairness by speech, and unfairness by mind – these are the three kinds of unfairness. ^2-U4
 
-##### (11) The three quests ^2-17-4-11-0
+Therein, what are the three fires? The fire of lust, the fire of hatred, and the fire of delusion – these are the three fires. ^2-U5
 
-![[1-SOURCES/Text/pi-2.md#^2-919]]
+Therein, what are the three impurities? The impurity of lust, the impurity of hatred, and the impurity of delusion – these are the three impurities. ^2-U6
 
-Therein, what are the three quests? The quest for sense pleasures, the quest for existence, the quest for a holy life.
-(a) Therein, what is the quest for sense pleasures? The desire for sense pleasures with regard to sense pleasures… the holding fast to sense pleasures — this is called "the quest for sense pleasures".
-(b) Therein, what is the quest for existence? The desire for existence with regard to states of existence… the holding fast to existence — this is called "the quest for existence".
-(c) Therein, what is the quest for a holy life? "The world is eternal", or "the world is not eternal"… or "a Tathāgata neither exists nor does not exist after death" — whatever view of this kind there is, resort to views… the distorted grip — this is called "the quest for a holy life".
-(a) Therein, what is the quest for sense pleasures? Lust for sense pleasures and the unwholesome bodily action, verbal action, and mental action that stand together with it — this is called "the quest for sense pleasures".
-(b) Therein, what is the quest for existence? Lust for existence and the unwholesome bodily action, verbal action, and mental action that stand together with it — this is called "the quest for existence".
-(c) Therein, what is the quest for a holy life? The extremist view and the unwholesome bodily action, verbal action, and mental action that stand together with it — this is called "the quest for a holy life". These are the three quests. ^2-919
-
-##### (12) The three modes of self-ranking ^2-17-4-12-0
-
-![[1-SOURCES/Text/pi-2.md#^2-920]]
-
-Therein, what are the three modes of self-ranking? The mode "I am better", the mode "I am equal", the mode "I am worse" — these are the three modes of self-ranking. ^2-920
-
-##### (13) The three fears ^2-17-4-13-0
-
-![[1-SOURCES/Text/pi-2.md#^2-921]]
-
-Therein, what are the three fears? The fear of birth, the fear of aging, the fear of death.
-(a) Therein, what is the fear of birth? On account of birth: the fear, fearfulness, terror, horripilation, alarm of mind — this is called "the fear of birth".
-(b) Therein, what is the fear of aging? On account of aging: the fear, fearfulness, terror, horripilation, alarm of mind — this is called "the fear of aging".
-(c) Therein, what is the fear of death? On account of death: the fear, fearfulness, terror, horripilation, alarm of mind — this is called "the fear of death". These are the three fears. ^2-921
-
-##### (14) The three darknesses ^2-17-4-14-0
-
-![[1-SOURCES/Text/pi-2.md#^2-922]]
-
-Therein, what are the three darknesses? Concerning the past one doubts, is perplexed, does not resolve, does not settle in confidence; concerning the future one doubts, is perplexed, does not resolve, does not settle in confidence; concerning the present one doubts, is perplexed, does not resolve, does not settle in confidence — these are the three darknesses. ^2-922
-
-##### (15) The three sectarian grounds ^2-17-4-15-0
-
-![[1-SOURCES/Text/pi-2.md#^2-923]]
-
-Therein, what are the three sectarian grounds? Here some ascetic or brahmin speaks thus and holds this view: "Whatever this person experiences, whether pleasant or painful or neither painful nor pleasant, all that is caused by what was done in the past." Here some ascetic or brahmin speaks thus and holds this view: "Whatever this person experiences, whether pleasant or painful or neither painful nor pleasant, all that is caused by a supreme being's creation." Here some ascetic or brahmin speaks thus and holds this view: "Whatever this person experiences, whether pleasant or painful or neither painful nor pleasant, all that is without cause and without condition." These are the three sectarian grounds. ^2-923
-
-##### (16) The three impediments ^2-17-4-16-0
-
-![[1-SOURCES/Text/pi-2.md#^2-924]]
-
-Therein, what are the three impediments? Lust is an impediment, hate is an impediment, delusion is an impediment — these are the three impediments. ^2-924
-
-##### (17) The three blemishes ^2-17-4-17-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U1]]
-
-Therein, what are the three blemishes? Lust is a blemish, hate is a blemish, delusion is a blemish — these are the three blemishes. ^2-U1
-
-##### (18) The three stains ^2-17-4-18-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U2]]
-
-Therein, what are the three stains? Lust is a stain, hate is a stain, delusion is a stain — these are the three stains. ^2-U2
-
-##### (19) The three unevennesses ^2-17-4-19-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U3]]
-
-Therein, what are the three unevennesses? Lust is unevenness, hate is unevenness, delusion is unevenness — these are the three unevennesses. ^2-U3
-
-##### (20) Another three unevennesses ^2-17-4-20-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U4]]
-
-Therein, what are another three unevennesses? Bodily unevenness, verbal unevenness, mental unevenness — these are the three unevennesses. ^2-U4
-
-##### (21) The three fires ^2-17-4-21-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U5]]
-
-Therein, what are the three fires? The fire of lust, the fire of hate, the fire of delusion — these are the three fires. ^2-U5
-
-##### (22) The three corruptions ^2-17-4-22-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U6]]
-
-Therein, what are the three corruptions? The corruption of lust, the corruption of hate, the corruption of delusion — these are the three corruptions. ^2-U6
-
-##### (23) Another three corruptions ^2-17-4-23-0
-
-![[1-SOURCES/Text/pi-2.md#^2-U7]]
-
-Therein, what are another three corruptions? Bodily corruption, verbal corruption, mental corruption — these are the three corruptions. ^2-U7
+Therein, what are another three impurities? Impurity of body, impurity of speech, and impurity of mind – these are the three impurities. ^2-U7

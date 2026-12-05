@@ -7,7 +7,7 @@ verses: "1028–1035"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Āyuppamāṇaṃ
   - Abhiññeyyādivāro
@@ -133,67 +133,47 @@ Abhiññeyyādivāre sabbe khandhādayo abhiññeyyā pariññeyyā vuttā; samu
 [[1-SOURCES/Text/pi-2.md#^2-1037]]
 [[1-SOURCES/Text/pi-2.md#^2-1038]]
 
-## English translation (from `pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-![[1-SOURCES/Text/pi-2.md#^2-1028]]
+What is the length of life of the gods who have reached the base of infinite space? Twenty thousand eons.
+What is the length of life of the gods who have reached the base of infinite consciousness? Forty thousand eons.
+What is the length of life of the gods who have reached the base of nothingness? Sixty thousand eons.
+What is the length of life of the gods who have reached the base of neither perception nor non-perception? Eighty-four thousand eons. ^2-1028
 
-What is the measure of life of the gods who have reached the field of infinite space? Twenty thousand eons.
-What is the measure of life of the gods who have reached the field of infinite consciousness? Forty thousand eons.
-What is the measure of life of the gods who have reached the field of nothingness? Sixty thousand eons.
-What is the measure of life of the gods who have reached the field of neither-perception-nor-non-perception? Eighty-four thousand eons. ^2-1028
+Lifted up by the power of merit, they have gone to destinations in the sense world and the fine-material world.
+Even when they have reached the highest point of becoming, they come back again to a bad destination.
+Beings as long-lived as that pass away when their lifespan is exhausted;
+no becoming of any kind is permanent: so it was said by the great sage.
+Therefore the wise, discerning and subtle thinkers about the goal,
+cultivate the highest path, for release from aging and death.
+Having cultivated the pure path, leading to the plunge into Nibbāna,
+and having fully understood all the taints, they attain final Nibbāna, free of taints. ^2-1029
 
-![[1-SOURCES/Text/pi-2.md#^2-1029]]
+Of the five aggregates, how many are to be directly known, how many are to be fully understood, how many are to be abandoned, how many are to be cultivated, how many are to be realized, and how many are to be neither abandoned, nor cultivated, nor realized …pe… of the seven types of mind, how many are to be directly known, how many are to be fully understood, how many are to be abandoned, how many are to be cultivated, how many are to be realized, and how many are to be neither abandoned, nor cultivated, nor realized? ^2-1030
 
-Lifted up by the power of merit, gone to a destination of sense pleasure or material form,
-Having reached even the peak of existence, they come back again to a bad destination.
-Beings of such long life still pass away when their life span is exhausted;
-No existence whatever is permanent — so said the Great Sage.
-Therefore the wise and careful ones, subtle thinkers of what is good,
-Develop the highest path for release from aging and death.
-Having developed the pure path that plunges into Nibbāna,
-Having fully understood all the mental taints, they attain final Nibbāna without taints. ^2-1029
+The aggregate of material form is to be directly known and fully understood; it is to be neither abandoned, nor cultivated, nor realized. Four aggregates are to be directly known and fully understood; they are sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+Ten sense bases are to be directly known and fully understood; they are to be neither abandoned, nor cultivated, nor realized. Two sense bases are to be directly known and fully understood; they are sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+Sixteen elements are to be directly known and fully understood; they are to be neither abandoned, nor cultivated, nor realized. Two elements are to be directly known and fully understood; they are sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+The truth of the origin is to be directly known, fully understood, and abandoned; it is to be neither cultivated nor realized. The truth of the path is to be directly known, fully understood, and cultivated; it is to be neither abandoned nor realized. The truth of cessation is to be directly known, fully understood, and realized; it is to be neither abandoned nor cultivated. The truth of suffering is to be directly known and fully understood; it is sometimes to be abandoned, is to be neither cultivated nor realized, and is sometimes not to be abandoned.
+Nine faculties are to be directly known and fully understood; they are to be neither abandoned, nor cultivated, nor realized. The faculty of displeasure is to be directly known, fully understood, and abandoned; it is to be neither cultivated nor realized. The faculty of coming to know what is not yet known is to be directly known, fully understood, and cultivated; it is to be neither abandoned nor realized. The faculty of final knowledge is to be directly known and fully understood; it is not to be abandoned, and is sometimes to be cultivated and sometimes to be realized. The faculty of one who has final knowledge is to be directly known, fully understood, and realized; it is to be neither abandoned nor cultivated. Three faculties are to be directly known and fully understood; they are not to be abandoned, and are sometimes to be cultivated, sometimes to be realized, and sometimes not to be cultivated but to be realized. Six faculties are to be directly known and fully understood; they are sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+Three unwholesome roots are to be directly known, fully understood, and abandoned; they are to be neither cultivated nor realized. Three wholesome roots are to be directly known and fully understood; they are not to be abandoned, are sometimes to be cultivated, are not to be realized, and are sometimes not to be cultivated. Three indeterminate roots are to be directly known and fully understood; they are to be neither abandoned nor cultivated, and are sometimes to be realized and sometimes not to be realized.
+The nutriment of edible food is to be directly known and fully understood; it is to be neither abandoned, nor cultivated, nor realized. Three nutriments are to be directly known and fully understood; they are sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+Six contacts are to be directly known and fully understood; they are to be neither abandoned, nor cultivated, nor realized. Mind-consciousness-element contact is to be directly known and fully understood; it is sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized.
+Six feelings …pe… six perceptions … six volitions … six types of mind are to be directly known and fully understood; they are to be neither abandoned, nor cultivated, nor realized. The mind-consciousness element is to be directly known and fully understood; it is sometimes to be abandoned, sometimes to be cultivated, sometimes to be realized, and sometimes to be neither abandoned, nor cultivated, nor realized. ^2-1031
 
-#### The Section on What Is to Be Directly Known and the Rest ^2-18-7-0
+Of the five aggregates, how many have an object, and how many are without an object …pe… of the seven types of mind, how many have an object, and how many are without an object? ^2-1032
 
-![[1-SOURCES/Text/pi-2.md#^2-1030]]
+The aggregate of material form is without an object. Four aggregates have an object.
+Ten sense bases are without an object. The mind base has an object. The mind-object base is sometimes with an object and sometimes without an object.
+Ten elements are without an object. Seven elements have an object. The mind-object element is sometimes with an object and sometimes without an object.
+Two truths have an object. The truth of cessation is without an object. The truth of suffering is sometimes with an object and sometimes without an object.
+Seven faculties are without an object. Fourteen faculties have an object. The faculty of life is sometimes with an object and sometimes without an object. Nine roots have an object. The nutriment of edible food is without an object. Three nutriments have an object. Seven contacts … seven feelings … seven perceptions … seven volitions … seven types of mind have an object. ^2-1033
 
-Of the five aggregates, how many are to be directly known, how many are to be fully understood, how many are to be abandoned, how many are to be developed, how many are to be realised, how many are neither to be abandoned, nor to be developed, nor to be realised… of the seven minds, how many are to be directly known, how many are to be fully understood, how many are to be abandoned, how many are to be developed, how many are to be realised, how many are neither to be abandoned, nor to be developed, nor to be realised? ^2-1030
+Of the five aggregates, how many have objects that have an object, and how many have objects that have no object …pe… of the seven types of mind, how many have objects that have an object, and how many have objects that have no object? ^2-1034
 
-![[1-SOURCES/Text/pi-2.md#^2-1031]]
-
-The aggregate of material form is to be directly known and fully understood; it is not to be abandoned, not to be developed, not to be realised. Four aggregates are to be directly known and fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-Ten sense-fields are to be directly known and fully understood; they are not to be abandoned, not to be developed, not to be realised. Two sense-fields are to be directly known and fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-Sixteen elements are to be directly known and fully understood; they are not to be abandoned, not to be developed, not to be realised. Two elements are to be directly known and fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-The truth of the origin is to be directly known, fully understood, and abandoned; it is not to be developed, not to be realised. The truth of the path is to be directly known and fully understood; it is not to be abandoned; it is to be developed; it is not to be realised. The truth of cessation is to be directly known and fully understood; it is not to be abandoned, not to be developed; it is to be realised. The truth of suffering is to be directly known and fully understood; it may be to be abandoned, it is not to be developed, not to be realised, or it may be not to be abandoned.
-Nine faculties are to be directly known and fully understood; they are not to be abandoned, not to be developed, not to be realised. The grief faculty is to be directly known, fully understood, and abandoned; it is not to be developed, not to be realised. The faculty of "I shall know what is not yet known" is to be directly known and fully understood; it is not to be abandoned; it is to be developed; it is not to be realised. The faculty of final knowledge is to be directly known and fully understood; it is not to be abandoned; it may be to be developed, or may be to be realised. The faculty of one who has fully known is to be directly known and fully understood; it is not to be abandoned, not to be developed; it is to be realised. Three faculties are to be directly known and fully understood; they are not to be abandoned; they may be to be developed, may be to be realised, or may be not to be developed but to be realised. Six faculties are to be directly known and fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-Three unwholesome roots are to be directly known, fully understood, and abandoned; they are not to be developed, not to be realised. Three wholesome roots are to be directly known and fully understood; they are not to be abandoned; they may be to be developed, are not to be realised, or may be not to be developed. Three neutral roots are to be directly known and fully understood; they are not to be abandoned, not to be developed; they may be to be realised, or may be not to be realised.
-The nutriment of solid food is to be directly known and fully understood; it is not to be abandoned, not to be developed, not to be realised. Three nutriments are to be directly known and fully understood; they may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-Six contacts are to be directly known and fully understood; they are not to be abandoned, not to be developed, not to be realised. Mind-consciousness-element contact is to be directly known and fully understood; it may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised.
-Six feelings… six perceptions… six intentions… six minds are to be directly known and fully understood; they are not to be abandoned, not to be developed, not to be realised. The mind-consciousness element is to be directly known and fully understood; it may be to be abandoned, may be to be developed, may be to be realised, or may be neither to be abandoned, nor to be developed, nor to be realised. ^2-1031
-
-#### The Section on Having Objects and Not Having Objects ^2-18-8-0
-
-![[1-SOURCES/Text/pi-2.md#^2-1032]]
-
-Of the five aggregates, how many have objects, how many are without objects… of the seven minds, how many have objects, how many are without objects? ^2-1032
-
-![[1-SOURCES/Text/pi-2.md#^2-1033]]
-
-The aggregate of material form is without an object. Four aggregates have objects.
-Ten sense-fields are without objects. The mind sense-field has an object. The mental-object sense-field may have an object, or may be without an object.
-Ten elements are without objects. Seven elements have objects. The mental-object element may have an object, or may be without an object.
-Two truths have objects. The truth of cessation is without an object. The truth of suffering may have an object, or may be without an object.
-Seven faculties are without objects. Fourteen faculties have objects. The life faculty may have an object, or may be without an object. Nine roots have objects. The nutriment of solid food is without an object. Three nutriments have objects. Seven contacts… seven feelings… seven perceptions… seven intentions… seven minds have objects. ^2-1033
-
-![[1-SOURCES/Text/pi-2.md#^2-1034]]
-
-Of the five aggregates, how many have things-with-objects as their objects, how many have things-without-objects as their objects… of the seven minds, how many have things-with-objects as their objects, how many have things-without-objects as their objects? ^2-1034
-
-![[1-SOURCES/Text/pi-2.md#^2-1035]]
-
-The aggregate of material form is without an object. Four aggregates may have things-with-objects as their objects, or may have things-without-objects as their objects.
-Ten sense-fields are without objects. The mind sense-field may have things-with-objects as its object, or may have things-without-objects as its object. The mental-object sense-field may have things-with-objects as its object, may have things-without-objects as its object, or may be without an object.
-Ten elements are without objects. Six elements have things-without-objects as their objects. The mind-consciousness element may have things-with-objects as its object, or may have things-without-objects as its object. The mental-object element may have things-with-objects as its object, may have things-without-objects as its object, or may be without an object.
-The truth of cessation is without an object. The truth of the path has things-without-objects as its object. The truth of the origin may have things-with-objects as its object, or may have things-without-objects as its object. The truth of suffering may have things-with-objects as its object, may have things-without-objects as its object, or may be without an object.
-Seven faculties are without objects. Five faculties have things-without-objects as their objects. Nine faculties may have things-with-objects as their objects, or may have things-without-objects as their objects. The life faculty may have things-with-objects as its object, may have things-without-objects as its object, or may be without an object.
-Nine roots may have things-with-objects as their objects, or may have things-without-objects as their objects. The nutriment of solid food is without an object. Three nutriments may have things-with-objects as their objects, or may have things-without-objects as their objects. Six contacts have things-without-objects as their objects. Mind-consciousness-element contact may have things-with-objects as its object, or may have things-without-objects as its object. Six feelings… six perceptions… six intentions… six minds have things-without-objects as their objects. The mind-consciousness element may have things-with-objects as its object, or may have things-without-objects as its object. ^2-1035
+The aggregate of material form is without an object. Four aggregates sometimes have objects that have an object and sometimes have objects that have no object.
+Ten sense bases are without an object. The mind base sometimes has objects that have an object and sometimes has objects that have no object. The mind-object base sometimes has objects that have an object, sometimes has objects that have no object, and is sometimes without an object.
+Ten elements are without an object. Six elements have objects that have no object. The mind-consciousness element sometimes has objects that have an object and sometimes has objects that have no object. The mind-object element sometimes has objects that have an object, sometimes has objects that have no object, and is sometimes without an object.
+The truth of cessation is without an object. The truth of the path has objects that have no object. The truth of the origin sometimes has objects that have an object and sometimes has objects that have no object. The truth of suffering sometimes has objects that have an object, sometimes has objects that have no object, and is sometimes without an object.
+Seven faculties are without an object. Five faculties have objects that have no object. Nine faculties sometimes have objects that have an object and sometimes have objects that have no object. The faculty of life sometimes has objects that have an object, sometimes has objects that have no object, and is sometimes without an object.
+Nine roots sometimes have objects that have an object and sometimes have objects that have no object. The nutriment of edible food is without an object. Three nutriments sometimes have objects that have an object and sometimes have objects that have no object. Six contacts have objects that have no object. Mind-consciousness-element contact sometimes has objects that have an object and sometimes has objects that have no object. Six feelings … six perceptions … six volitions … six types of mind have objects that have no object. The mind-consciousness element sometimes has objects that have an object and sometimes has objects that have no object. ^2-1035

@@ -114,74 +114,74 @@ Saññākkhandhādayo vedanākkhandhe vuttena upāyena veditabbā. Saññākkhan
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-141]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-142]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-vibhanga-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-135. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that associated with taints, and consciousness that dissociated from taints.
-As three categories: there is consciousness that accompanied by joy; consciousness that accompanied by pleasure; and consciousness that accompanied by equanimity. Thus, as ten categories, this is the aggregate of consciousness. ^2-135
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is associated with taints, and some is dissociated from taints.
+The aggregate of consciousness is classified in three ways – some is accompanied by rapture, some is accompanied by happiness, and some is accompanied by equanimity …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-135
 
-136. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that dissociated from taints yet still affected by them, and consciousness that dissociated from taints and unaffected by them.
-As three categories: there is consciousness that to be abandoned by seeing; consciousness that to be abandoned by development; and consciousness that to be abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of consciousness. ^2-136
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is dissociated from taints but subject to taints, and some is dissociated from taints and free of taints.
+The aggregate of consciousness is classified in three ways – some is to be abandoned by seeing, some is to be abandoned by development, and some is to be abandoned neither by seeing nor by development …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-136
 
-137. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that capable of being fettered, and consciousness that not capable of being fettered.
-As three categories: there is consciousness that having as root-cause what is abandoned by seeing; consciousness that having as root-cause what is abandoned by development; and consciousness that having as root-cause what is abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of consciousness. ^2-137
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is subject to fetters, and some is not subject to fetters.
+The aggregate of consciousness is classified in three ways – some has roots to be abandoned by seeing, some has roots to be abandoned by development, and some has no roots to be abandoned by seeing or by development …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-137
 
-138. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that associated with fetters, and consciousness that dissociated from fetters.
-As three categories: there is consciousness that leading to accumulation; consciousness that leading to dispersal; and consciousness that leading neither to accumulation nor to dispersal. Thus, as ten categories, this is the aggregate of consciousness. ^2-138
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is associated with fetters, and some is dissociated from fetters.
+The aggregate of consciousness is classified in three ways – some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-138
 
-139. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that dissociated from fetters yet still capable of being fettered, and consciousness that dissociated from fetters and not capable of being fettered.
-As three categories: there is consciousness that belonging to one still in training; consciousness that belonging to one beyond training; and consciousness that belonging to neither. Thus, as ten categories, this is the aggregate of consciousness. ^2-139
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is dissociated from fetters but subject to fetters, and some is dissociated from fetters and not subject to fetters.
+The aggregate of consciousness is classified in three ways – some is of a learner, some is of an adept, and some is of neither a learner nor an adept …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-139
 
-140. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that capable of being tied, and consciousness that not capable of being tied.
-As three categories: there is consciousness that limited; consciousness that exalted; and consciousness that measureless. Thus, as ten categories, this is the aggregate of consciousness. ^2-140
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is subject to knots, and some is not subject to knots.
+The aggregate of consciousness is classified in three ways – some is limited, some is exalted, and some is measureless …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-140
 
-141. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that associated with ties, and consciousness that dissociated from ties.
-As three categories: there is consciousness that having a limited object; consciousness that having an exalted object; and consciousness that having a measureless object. Thus, as ten categories, this is the aggregate of consciousness. ^2-141
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is associated with knots, and some is dissociated from knots.
+The aggregate of consciousness is classified in three ways – some has a limited object, some has an exalted object, and some has a measureless object …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-141
 
-142. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that dissociated from ties yet still capable of being tied, and consciousness that dissociated from ties and not capable of being tied.
-As three categories: there is consciousness that inferior; consciousness that middling; and consciousness that superior. Thus, as ten categories, this is the aggregate of consciousness. ^2-142
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is dissociated from knots but subject to knots, and some is dissociated from knots and not subject to knots.
+The aggregate of consciousness is classified in three ways – some is inferior, some is middling, and some is superior …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-142
 
-143. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that capable of flooding, and consciousness that not capable of flooding.
-As three categories: there is consciousness that fixed in wrongness; consciousness that fixed in rightness; and consciousness that undetermined. Thus, as ten categories, this is the aggregate of consciousness. ^2-143
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is subject to floods, and some is not subject to floods.
+The aggregate of consciousness is classified in three ways – some is fixed in wrongness, some is fixed in rightness, and some is not fixed …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-143
 
-144. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that associated with floods, and consciousness that dissociated from floods.
-As three categories: there is consciousness that having the path as object; consciousness that having the path as root-cause; and consciousness that having the path as ruling condition. Thus, as ten categories, this is the aggregate of consciousness. ^2-144
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is associated with floods, and some is dissociated from floods.
+The aggregate of consciousness is classified in three ways – some is with the path as its object, some is with the path as its root, and some is under the predominance of the path …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-144
 
-145. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that dissociated from floods yet still capable of flooding, and consciousness that dissociated from floods and not capable of flooding.
-As three categories: there is consciousness that arisen; consciousness that not yet arisen; and consciousness that bound to arise. Thus, as ten categories, this is the aggregate of consciousness. ^2-145
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is dissociated from floods but subject to floods, and some is dissociated from floods and not subject to floods.
+The aggregate of consciousness is classified in three ways – some is arisen, some is unarisen, and some is bound to arise …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-145
 
-146. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that capable of binding, and consciousness that not capable of binding.
-As three categories: there is consciousness that past; consciousness that future; and consciousness that present. Thus, as ten categories, this is the aggregate of consciousness. ^2-146
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is subject to yokes, and some is not subject to yokes.
+The aggregate of consciousness is classified in three ways – some is past, some is future, and some is present …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-146
 
-147. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that associated with bonds, and consciousness that dissociated from bonds.
-As three categories: there is consciousness that having a past object; consciousness that having a future object; and consciousness that having a present object. Thus, as ten categories, this is the aggregate of consciousness. ^2-147
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is associated with yokes, and some is dissociated from yokes.
+The aggregate of consciousness is classified in three ways – some has a past object, some has a future object, and some has a present object …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-147
 
-148. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that dissociated from bonds yet still capable of binding, and consciousness that dissociated from bonds and not capable of binding.
-As three categories: there is consciousness that internal; consciousness that external; and consciousness that both internal and external. Thus, as ten categories, this is the aggregate of consciousness. ^2-148
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is dissociated from yokes but subject to yokes, and some is dissociated from yokes and not subject to yokes.
+The aggregate of consciousness is classified in three ways – some is internal, some is external, and some is both internal and external …pe…. Thus the aggregate of consciousness is classified in ten ways. ^2-148
 
-149. As a single category: Consciousness is associated with contact.
-As two categories: there is consciousness that is a hindrance, and consciousness that is not a hindrance.
-As three categories: there is consciousness with an internal object, consciousness with an external object, and consciousness with both an internal and an external object. Thus, as ten categories, this is the aggregate of consciousness.
-(This covers both directions of expansion.)
-As seven categories: there is consciousness that is wholesome, consciousness that is unwholesome, consciousness that is indeterminate, consciousness belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and consciousness that is unincluded. Thus, as seven categories, this is the aggregate of consciousness.
-As a further seven categories: there is consciousness that is a result, consciousness that produces results, consciousness that is neither … up to … consciousness with an internal object, consciousness with an external object, consciousness with both, consciousness belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and consciousness that is unincluded. Thus, as seven categories, this is the aggregate of consciousness.
-As twenty-four categories: consciousness conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each wholesome, unwholesome, or indeterminate; consciousness born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of consciousness.
-As a further twenty-four categories: consciousness conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each a result, produces a result, or is neither, and has an internal object, an external object, or both; consciousness born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of consciousness.
-As thirty categories: consciousness conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; consciousness born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as thirty categories, this is the aggregate of consciousness.
-As many categories: consciousness conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is wholesome, unwholesome, or indeterminate, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; consciousness born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of consciousness.
-As a further many categories: consciousness conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is a result, produces a result, or is neither, has an internal object, an external object, or both, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; consciousness born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of consciousness.
+The aggregate of consciousness is classified in one way – it is associated with contact.
+The aggregate of consciousness is classified in two ways – some is subject to hindrances, and some is not subject to hindrances.
+The aggregate of consciousness is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of consciousness is classified in ten ways.
+Expanding on Both Sides.
+The aggregate of consciousness is classified in seven ways – some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of consciousness is classified in seven ways.
+The aggregate of consciousness is classified in another seven ways – some is associated with pleasant feeling, some is associated with painful feeling, some is associated with neither-painful-nor-pleasant feeling, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of consciousness is classified in seven ways.
+The aggregate of consciousness is classified in twenty-four ways – with eye-contact as condition there is the aggregate of consciousness, of which some is wholesome, some is unwholesome, and some is indeterminate; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of consciousness, of which some is wholesome, some is unwholesome, and some is indeterminate; and there is eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness. Thus the aggregate of consciousness is classified in twenty-four ways.
+The aggregate of consciousness is classified in another twenty-four ways – with eye-contact as condition there is the aggregate of consciousness, of which some is associated with pleasant feeling, some is associated with painful feeling, and some is associated with neither-painful-nor-pleasant feeling …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; there is eye-consciousness …pe… body-consciousness, and mind-consciousness; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of consciousness, of which some has an internal object, some has an external object, and some has an object that is both internal and external; and there is eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness. Thus the aggregate of consciousness is classified in twenty-four ways.
+The aggregate of consciousness is classified in thirty ways – with eye-contact as condition there is the aggregate of consciousness, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of consciousness, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness. Thus the aggregate of consciousness is classified in thirty ways.
+The aggregate of consciousness is classified in many ways – with eye-contact as condition there is the aggregate of consciousness, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; there is eye-consciousness …pe… mind-consciousness; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of consciousness, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is eye-consciousness …pe… mind-consciousness. Thus the aggregate of consciousness is classified in many ways.
+The aggregate of consciousness is classified in many other ways – with eye-contact as condition there is the aggregate of consciousness, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of consciousness, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is eye-consciousness, ear-consciousness, nose-consciousness, tongue-consciousness, body-consciousness, and mind-consciousness. Thus the aggregate of consciousness is classified in many ways.
 This is called the aggregate of consciousness.
-The Abhidhamma Method. ^2-149
+Classification by the Abhidhamma. ^2-149

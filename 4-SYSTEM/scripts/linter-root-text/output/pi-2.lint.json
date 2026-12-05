@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/pi-2.md",
-  "validated_at": "2026-12-02T06:05:18.237813+00:00",
+  "validated_at": "2026-12-04T22:25:47.058719+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -14,6 +14,7 @@
   ],
   "warnings": [
     "contributions: author/translator missing — ignored for now",
+    "segment 1003 (^2-832): footnote [^d74] lemma 'cetaso ca līnattaṃ' does not end at the marker — the durchen will span the syllable before it, 'līnattaṃ'",
     "alt_titles: missing — ignored for now"
   ],
   "text_input": {

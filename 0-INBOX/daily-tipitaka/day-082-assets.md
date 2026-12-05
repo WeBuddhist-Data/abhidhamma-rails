@@ -122,73 +122,73 @@ Abhidhammabhājanīye vedanākkhandho ekavidhena phassasampayuttato, duvidhena s
 
 ---
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-vibhanga-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-41. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that has a root-cause, and feeling that is without a root-cause.
-As three categories: there is feeling that a result; feeling that productive of a result; feeling that neither a result nor productive of a result; feeling that clung to and capable of being clung to; feeling that not clung to but capable of being clung to; feeling that neither clung to nor capable of being clung to; feeling that defiled and productive of defilement; feeling that undefiled but productive of defilement; feeling that neither defiled nor productive of defilement; feeling that with applied and sustained thought; feeling that without applied thought but with sustained thought only; feeling that without either applied or sustained thought; feeling that to be abandoned by seeing; feeling that to be abandoned by development; feeling that to be abandoned neither by seeing nor by development; feeling that having as root-cause what is abandoned by seeing; feeling that having as root-cause what is abandoned by development; feeling that having as root-cause what is abandoned neither by seeing nor by development; feeling that leading to accumulation; feeling that leading to dispersal; feeling that leading neither to accumulation nor to dispersal; feeling that belonging to one still in training; feeling that belonging to one beyond training; feeling that belonging to neither; feeling that limited; feeling that exalted; feeling that measureless; feeling that having a limited object; feeling that having an exalted object; feeling that having a measureless object; feeling that inferior; feeling that middling; feeling that superior; feeling that fixed in wrongness; feeling that fixed in rightness; feeling that undetermined; feeling that having the path as object; feeling that having the path as root-cause; feeling that having the path as ruling condition; feeling that arisen; feeling that not yet arisen; feeling that bound to arise; feeling that past; feeling that future; feeling that present; feeling that having a past object; feeling that having a future object; feeling that having a present object; feeling that internal; feeling that external; feeling that both internal and external; feeling that having an internal object; feeling that having an external object; and feeling that having both an internal and an external object. Thus, as ten categories, this is the aggregate of feeling. ^2-41
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is with roots, and some is without roots.
+The aggregate of feeling is classified in three ways – some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results. Some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging. Some is defiled and subject to defilement, some is undefiled but subject to defilement, and some is undefiled and not subject to defilement. Some is with thinking and holding the thought, some is without thinking and with only holding the thought, and some is without thinking and without holding the thought. Some is to be abandoned by seeing, some is to be abandoned by development, and some is to be abandoned neither by seeing nor by development. Some has roots to be abandoned by seeing, some has roots to be abandoned by development, and some has no roots to be abandoned by seeing or by development. Some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal. Some is of a learner, some is of an adept, and some is of neither a learner nor an adept. Some is limited, some is exalted, and some is measureless. Some has a limited object, some has an exalted object, and some has a measureless object. Some is inferior, some is middling, and some is superior. Some is fixed in wrongness, some is fixed in rightness, and some is not fixed. Some is with the path as its object, some is with the path as its root, and some is under the predominance of the path. Some is arisen, some is unarisen, and some is bound to arise. Some is past, some is future, and some is present. Some has a past object, some has a future object, and some has a present object. Some is internal, some is external, and some is both internal and external. Some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-41
 
-42. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that is associated with a root-cause, feeling that is dissociated from a root-cause … up to … feeling that is with strife, and feeling that is without strife.
-As three categories: there is feeling that having an internal object; feeling that having an external object; and feeling that having both an internal and an external object. Thus, as ten categories, this is the aggregate of feeling.
-[End of] the triad-rooted section. ^2-42
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is associated with roots, and some is dissociated from roots. Some is not a root but with roots, and some is not a root and without roots. Some is mundane, and some is supramundane. Some can be known in some ways, and some cannot be known in some ways. Some is subject to taints, and some is free of taints. Some is associated with taints, and some is dissociated from taints. Some is dissociated from taints but subject to taints, and some is dissociated from taints and free of taints. Some is subject to fetters, and some is not subject to fetters …pe… some is with conflict, and some is without conflict.
+The aggregate of feeling is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of feeling is classified in ten ways.
+Rooted in the Triads. ^2-42
 
-43. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that has a root-cause, and feeling that is without a root-cause.
-As three categories: there is feeling that wholesome; feeling that unwholesome; and feeling that indeterminate. Thus, as ten categories, this is the aggregate of feeling. ^2-43
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is with roots, and some is without roots.
+The aggregate of feeling is classified in three ways – some is wholesome, some is unwholesome, and some is indeterminate …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-43
 
-44. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that associated with a root-cause, and feeling that dissociated from a root-cause.
-As three categories: there is feeling that a result; feeling that productive of a result; and feeling that neither a result nor productive of a result. Thus, as ten categories, this is the aggregate of feeling. ^2-44
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is associated with roots, and some is dissociated from roots.
+The aggregate of feeling is classified in three ways – some is a result, some is a state that produces results, and some is a state that neither is a result nor produces results …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-44
 
-45. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that is not a root-cause but has one, and feeling that is not a root-cause and is without one.
-As three categories: there is feeling that clung to and capable of being clung to; feeling that not clung to but capable of being clung to; and feeling that neither clung to nor capable of being clung to. Thus, as ten categories, this is the aggregate of feeling. ^2-45
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is not a root but with roots, and some is not a root and without roots.
+The aggregate of feeling is classified in three ways – some is clung to and subject to clinging, some is not clung to but subject to clinging, and some is neither clung to nor subject to clinging …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-45
 
-46. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that mundane, and feeling that supramundane.
-As three categories: there is feeling that defiled and productive of defilement; feeling that undefiled but productive of defilement; and feeling that neither defiled nor productive of defilement. Thus, as ten categories, this is the aggregate of feeling. ^2-46
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is mundane, and some is supramundane.
+The aggregate of feeling is classified in three ways – some is defiled and subject to defilement, some is undefiled but subject to defilement, and some is undefiled and not subject to defilement …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-46
 
-47. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that cognizable by some [consciousness], and feeling that not cognizable by some [consciousness].
-As three categories: there is feeling that with applied and sustained thought; feeling that without applied thought but with sustained thought only; and feeling that without either applied or sustained thought. Thus, as ten categories, this is the aggregate of feeling. ^2-47
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some can be known in some ways, and some cannot be known in some ways.
+The aggregate of feeling is classified in three ways – some is with thinking and holding the thought, some is without thinking and with only holding the thought, and some is without thinking and without holding the thought …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-47
 
-48. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that affected by taints, and feeling that unaffected by taints.
-As three categories: there is feeling that to be abandoned by seeing; feeling that to be abandoned by development; and feeling that to be abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of feeling. ^2-48
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is subject to taints, and some is free of taints.
+The aggregate of feeling is classified in three ways – some is to be abandoned by seeing, some is to be abandoned by development, and some is to be abandoned neither by seeing nor by development …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-48
 
-49. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that associated with taints, and feeling that dissociated from taints.
-As three categories: there is feeling that having as root-cause what is abandoned by seeing; feeling that having as root-cause what is abandoned by development; and feeling that having as root-cause what is abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of feeling. ^2-49
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is associated with taints, and some is dissociated from taints.
+The aggregate of feeling is classified in three ways – some has roots to be abandoned by seeing, some has roots to be abandoned by development, and some has no roots to be abandoned by seeing or by development …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-49
 
-50. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that dissociated from taints yet still affected by them, and feeling that dissociated from taints and unaffected by them.
-As three categories: there is feeling that leading to accumulation; feeling that leading to dispersal; and feeling that leading neither to accumulation nor to dispersal. Thus, as ten categories, this is the aggregate of feeling. ^2-50
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is dissociated from taints but subject to taints, and some is dissociated from taints and free of taints.
+The aggregate of feeling is classified in three ways – some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-50
 
-51. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that capable of being fettered, and feeling that not capable of being fettered.
-As three categories: there is feeling that belonging to one still in training; feeling that belonging to one beyond training; and feeling that belonging to neither. Thus, as ten categories, this is the aggregate of feeling. ^2-51
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is subject to fetters, and some is not subject to fetters.
+The aggregate of feeling is classified in three ways – some is of a learner, some is of an adept, and some is of neither a learner nor an adept …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-51
 
-52. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that associated with fetters, and feeling that dissociated from fetters.
-As three categories: there is feeling that limited; feeling that exalted; and feeling that measureless. Thus, as ten categories, this is the aggregate of feeling. ^2-52
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is associated with fetters, and some is dissociated from fetters.
+The aggregate of feeling is classified in three ways – some is limited, some is exalted, and some is measureless …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-52
 
-53. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that dissociated from fetters yet still capable of being fettered, and feeling that dissociated from fetters and not capable of being fettered.
-As three categories: there is feeling that having a limited object; feeling that having an exalted object; and feeling that having a measureless object. Thus, as ten categories, this is the aggregate of feeling. ^2-53
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is dissociated from fetters but subject to fetters, and some is dissociated from fetters and not subject to fetters.
+The aggregate of feeling is classified in three ways – some has a limited object, some has an exalted object, and some has a measureless object …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-53
 
-54. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that capable of being tied, and feeling that not capable of being tied.
-As three categories: there is feeling that inferior; feeling that middling; and feeling that superior. Thus, as ten categories, this is the aggregate of feeling. ^2-54
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is subject to knots, and some is not subject to knots.
+The aggregate of feeling is classified in three ways – some is inferior, some is middling, and some is superior …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-54
 
-55. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that associated with ties, and feeling that dissociated from ties.
-As three categories: there is feeling that fixed in wrongness; feeling that fixed in rightness; and feeling that undetermined. Thus, as ten categories, this is the aggregate of feeling. ^2-55
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is associated with knots, and some is dissociated from knots.
+The aggregate of feeling is classified in three ways – some is fixed in wrongness, some is fixed in rightness, and some is not fixed …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-55
 
-56. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that dissociated from ties yet still capable of being tied, and feeling that dissociated from ties and not capable of being tied.
-As three categories: there is feeling that having the path as object; feeling that having the path as root-cause; and feeling that having the path as ruling condition. Thus, as ten categories, this is the aggregate of feeling. ^2-56
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is dissociated from knots but subject to knots, and some is dissociated from knots and not subject to knots.
+The aggregate of feeling is classified in three ways – some is with the path as its object, some is with the path as its root, and some is under the predominance of the path …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-56
 
-57. As a single category: Feeling is associated with contact.
-As two categories: there is feeling that capable of flooding, and feeling that not capable of flooding.
-As three categories: there is feeling that arisen; feeling that not yet arisen; and feeling that bound to arise. Thus, as ten categories, this is the aggregate of feeling. ^2-57
+The aggregate of feeling is classified in one way – it is associated with contact.
+The aggregate of feeling is classified in two ways – some is subject to floods, and some is not subject to floods.
+The aggregate of feeling is classified in three ways – some is arisen, some is unarisen, and some is bound to arise …pe…. Thus the aggregate of feeling is classified in ten ways. ^2-57

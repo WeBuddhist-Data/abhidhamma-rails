@@ -82,7 +82,7 @@ Adding a new language is a matter of creating a new `<tag>/days/` folder and cop
 
 The Reading for Meaning (Step 4) in each language is generated using the translation requirements that govern that target language — for English, see `../Translations/en-Contemporary-English-Abhidhamma/requirements.md`. As other-language translation requirements come online, they sit next to that one.
 
-**One track per language, across all three books.** Every English day draws §4 from `en-Contemporary-English-Abhidhamma/`, whichever book it falls in — `pi-1-english-plain.md` for Book I, `en-vibhanga-ai.md` for Book II, and so on. A day must never draw §4 from a different track than the days around it: the reader is on one continuous journey, and a mid-journey change of register or terminology would read as a break in voice. If a translation arrives labelled for a different audience, check it against this track's `requirements.md` before assuming it needs a track of its own.
+**One track per language, across all three books.** Every English day draws §4 from `en-Contemporary-English-Abhidhamma/`, whichever book it falls in — `pi-1-english-plain.md` for Book I, `pi-2-english-plain.md` for Book II, and so on. A day must never draw §4 from a different track than the days around it: the reader is on one continuous journey, and a mid-journey change of register or terminology would read as a break in voice. If a translation arrives labelled for a different audience, check it against this track's `requirements.md` before assuming it needs a track of its own.
 
 ## 6. The 200-Day Schedule — Plans of a Few Days Each
 

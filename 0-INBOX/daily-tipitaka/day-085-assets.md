@@ -109,69 +109,69 @@ Saññākkhandhādayo vedanākkhandhe vuttena upāyena veditabbā. Saññākkhan
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-141]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-142]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/en-vibhanga-ai.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-78. As a single category: Perception is associated with contact.
-As two categories: there is perception that dissociated from taints yet still affected by them, and perception that dissociated from taints and unaffected by them.
-As three categories: there is perception that to be abandoned by seeing; perception that to be abandoned by development; and perception that to be abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of perception. ^2-78
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is dissociated from taints but subject to taints, and some is dissociated from taints and free of taints.
+The aggregate of perception is classified in three ways – some is to be abandoned by seeing, some is to be abandoned by development, and some is to be abandoned neither by seeing nor by development …pe…. Thus the aggregate of perception is classified in ten ways. ^2-78
 
-79. As a single category: Perception is associated with contact.
-As two categories: there is perception that capable of being fettered, and perception that not capable of being fettered.
-As three categories: there is perception that having as root-cause what is abandoned by seeing; perception that having as root-cause what is abandoned by development; and perception that having as root-cause what is abandoned neither by seeing nor by development. Thus, as ten categories, this is the aggregate of perception. ^2-79
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is subject to fetters, and some is not subject to fetters.
+The aggregate of perception is classified in three ways – some has roots to be abandoned by seeing, some has roots to be abandoned by development, and some has no roots to be abandoned by seeing or by development …pe…. Thus the aggregate of perception is classified in ten ways. ^2-79
 
-80. As a single category: Perception is associated with contact.
-As two categories: there is perception that associated with fetters, and perception that dissociated from fetters.
-As three categories: there is perception that leading to accumulation; perception that leading to dispersal; and perception that leading neither to accumulation nor to dispersal. Thus, as ten categories, this is the aggregate of perception. ^2-80
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is associated with fetters, and some is dissociated from fetters.
+The aggregate of perception is classified in three ways – some leads to accumulation, some leads to dispersal, and some leads neither to accumulation nor to dispersal …pe…. Thus the aggregate of perception is classified in ten ways. ^2-80
 
-81. As a single category: Perception is associated with contact.
-As two categories: there is perception that dissociated from fetters yet still capable of being fettered, and perception that dissociated from fetters and not capable of being fettered.
-As three categories: there is perception that belonging to one still in training; perception that belonging to one beyond training; and perception that belonging to neither. Thus, as ten categories, this is the aggregate of perception. ^2-81
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is dissociated from fetters but subject to fetters, and some is dissociated from fetters and not subject to fetters.
+The aggregate of perception is classified in three ways – some is of a learner, some is of an adept, and some is of neither a learner nor an adept …pe…. Thus the aggregate of perception is classified in ten ways. ^2-81
 
-82. As a single category: Perception is associated with contact.
-As two categories: there is perception that capable of being tied, and perception that not capable of being tied.
-As three categories: there is perception that limited; perception that exalted; and perception that measureless. Thus, as ten categories, this is the aggregate of perception. ^2-82
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is subject to knots, and some is not subject to knots.
+The aggregate of perception is classified in three ways – some is limited, some is exalted, and some is measureless …pe…. Thus the aggregate of perception is classified in ten ways. ^2-82
 
-83. As a single category: Perception is associated with contact.
-As two categories: there is perception that associated with ties, and perception that dissociated from ties.
-As three categories: there is perception that having a limited object; perception that having an exalted object; and perception that having a measureless object. Thus, as ten categories, this is the aggregate of perception. ^2-83
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is associated with knots, and some is dissociated from knots.
+The aggregate of perception is classified in three ways – some has a limited object, some has an exalted object, and some has a measureless object …pe…. Thus the aggregate of perception is classified in ten ways. ^2-83
 
-84. As a single category: Perception is associated with contact.
-As two categories: there is perception that dissociated from ties yet still capable of being tied, and perception that dissociated from ties and not capable of being tied.
-As three categories: there is perception that inferior; perception that middling; and perception that superior. Thus, as ten categories, this is the aggregate of perception. ^2-84
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is dissociated from knots but subject to knots, and some is dissociated from knots and not subject to knots.
+The aggregate of perception is classified in three ways – some is inferior, some is middling, and some is superior …pe…. Thus the aggregate of perception is classified in ten ways. ^2-84
 
-85. As a single category: Perception is associated with contact.
-As two categories: there is perception that capable of flooding, and perception that not capable of flooding.
-As three categories: there is perception that fixed in wrongness; perception that fixed in rightness; and perception that undetermined. Thus, as ten categories, this is the aggregate of perception. ^2-85
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is subject to floods, and some is not subject to floods.
+The aggregate of perception is classified in three ways – some is fixed in wrongness, some is fixed in rightness, and some is not fixed …pe…. Thus the aggregate of perception is classified in ten ways. ^2-85
 
-86. As a single category: Perception is associated with contact.
-As two categories: there is perception that associated with floods, and perception that dissociated from floods.
-As three categories: there is perception that having the path as object; perception that having the path as root-cause; and perception that having the path as ruling condition. Thus, as ten categories, this is the aggregate of perception. ^2-86
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is associated with floods, and some is dissociated from floods.
+The aggregate of perception is classified in three ways – some is with the path as its object, some is with the path as its root, and some is under the predominance of the path …pe…. Thus the aggregate of perception is classified in ten ways. ^2-86
 
-87. As a single category: Perception is associated with contact.
-As two categories: there is perception that dissociated from floods yet still capable of flooding, and perception that dissociated from floods and not capable of flooding.
-As three categories: there is perception that arisen; perception that not yet arisen; and perception that bound to arise. Thus, as ten categories, this is the aggregate of perception. ^2-87
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is dissociated from floods but subject to floods, and some is dissociated from floods and not subject to floods.
+The aggregate of perception is classified in three ways – some is arisen, some is unarisen, and some is bound to arise …pe…. Thus the aggregate of perception is classified in ten ways. ^2-87
 
-88. As a single category: Perception is associated with contact.
-As two categories: there is perception that capable of binding, and perception that not capable of binding.
-As three categories: there is perception that past; perception that future; and perception that present. Thus, as ten categories, this is the aggregate of perception. ^2-88
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is subject to yokes, and some is not subject to yokes.
+The aggregate of perception is classified in three ways – some is past, some is future, and some is present …pe…. Thus the aggregate of perception is classified in ten ways. ^2-88
 
-89. As a single category: Perception is associated with contact.
-As two categories: there is perception that associated with bonds, and perception that dissociated from bonds.
-As three categories: there is perception that having a past object; perception that having a future object; and perception that having a present object. Thus, as ten categories, this is the aggregate of perception. ^2-89
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is associated with yokes, and some is dissociated from yokes.
+The aggregate of perception is classified in three ways – some has a past object, some has a future object, and some has a present object …pe…. Thus the aggregate of perception is classified in ten ways. ^2-89
 
-90. As a single category: Perception is associated with contact.
-As two categories: there is perception that dissociated from bonds yet still capable of binding, and perception that dissociated from bonds and not capable of binding.
-As three categories: there is perception that internal; perception that external; and perception that both internal and external. Thus, as ten categories, this is the aggregate of perception. ^2-90
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is dissociated from yokes but subject to yokes, and some is dissociated from yokes and not subject to yokes.
+The aggregate of perception is classified in three ways – some is internal, some is external, and some is both internal and external …pe…. Thus the aggregate of perception is classified in ten ways. ^2-90
 
-91. As a single category: Perception is associated with contact.
-As two categories: there is perception that is a hindrance, and perception that is not a hindrance.
-As three categories: there is perception with an internal object, perception with an external object, and perception with both an internal and an external object. Thus, as ten categories, this is the aggregate of perception.
-(This covers both directions of expansion.)
-As seven categories: there is perception that is wholesome, perception that is unwholesome, perception that is indeterminate, perception belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and perception that is unincluded. Thus, as seven categories, this is the aggregate of perception.
-As a further seven categories: there is perception that is a result, perception that produces results, perception that is neither … up to … perception with an internal object, perception with an external object, perception with both, perception belonging to the sense sphere, to the fine-material sphere, to the immaterial sphere, and perception that is unincluded. Thus, as seven categories, this is the aggregate of perception.
-As twenty-four categories: perception conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each wholesome, unwholesome, or indeterminate; perception born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of perception.
-As a further twenty-four categories: perception conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is each a result, produces a result, or is neither, and has an internal object, an external object, or both; perception born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as twenty-four categories, this is the aggregate of perception.
-As thirty categories: perception conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; perception born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, as thirty categories, this is the aggregate of perception.
-As many categories: perception conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is wholesome, unwholesome, or indeterminate, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; perception born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of perception.
-As a further many categories: perception conditioned by eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact is a result, produces a result, or is neither, has an internal object, an external object, or both, and belongs to the sense sphere, the fine-material sphere, the immaterial sphere, or is unincluded; perception born of eye-contact, ear-contact, nose-contact, tongue-contact, body-contact, and mind-contact. Thus, in this way, this is the aggregate of perception.
+The aggregate of perception is classified in one way – it is associated with contact.
+The aggregate of perception is classified in two ways – some is subject to hindrances, and some is not subject to hindrances.
+The aggregate of perception is classified in three ways – some has an internal object, some has an external object, and some has an object that is both internal and external …pe…. Thus the aggregate of perception is classified in ten ways.
+Expanding on Both Sides.
+The aggregate of perception is classified in seven ways – some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of perception is classified in seven ways.
+The aggregate of perception is classified in another seven ways – some is associated with pleasant feeling, some is associated with painful feeling, some is associated with neither-painful-nor-pleasant feeling, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence. Thus the aggregate of perception is classified in seven ways.
+The aggregate of perception is classified in twenty-four ways – with eye-contact as condition there is the aggregate of perception, of which some is wholesome, some is unwholesome, and some is indeterminate; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of perception, of which some is wholesome, some is unwholesome, and some is indeterminate; and there is perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, and perception born of mind-contact. Thus the aggregate of perception is classified in twenty-four ways.
+The aggregate of perception is classified in another twenty-four ways – with eye-contact as condition there is the aggregate of perception, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; and there is perception born of eye-contact …pe… perception born of mind-contact. With ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of perception, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, and some has an object that is both internal and external; and there is perception born of eye-contact …pe… perception born of mind-contact. Thus the aggregate of perception is classified in twenty-four ways.
+The aggregate of perception is classified in thirty ways – with eye-contact as condition there is the aggregate of perception, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of perception, of which some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is perception born of eye-contact …pe… perception born of mind-contact. Thus the aggregate of perception is classified in thirty ways.
+The aggregate of perception is classified in many ways – with eye-contact as condition there is the aggregate of perception, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of perception, of which some is wholesome, some is unwholesome, some is indeterminate, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is perception born of eye-contact …pe… perception born of mind-contact. Thus the aggregate of perception is classified in many ways.
+The aggregate of perception is classified in many other ways – with eye-contact as condition there is the aggregate of perception, of which some is associated with pleasant feeling …pe… some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; with ear-contact as condition …pe… with nose-contact as condition …pe… with tongue-contact as condition …pe… with body-contact as condition …pe… with mind-contact as condition there is the aggregate of perception, of which some has an internal object, some has an external object, some has an object that is both internal and external, some is of the sense sphere, some is of the fine-material sphere, some is of the formless sphere, and some is not included in the spheres of existence; and there is perception born of eye-contact, perception born of ear-contact, perception born of nose-contact, perception born of tongue-contact, perception born of body-contact, and perception born of mind-contact. Thus the aggregate of perception is classified in many ways.
 This is called the aggregate of perception. ^2-91

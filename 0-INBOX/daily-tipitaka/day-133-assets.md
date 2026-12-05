@@ -7,7 +7,7 @@ verses: "588–622"
 book_source: 1-SOURCES/Text/pi-2.md
 summary_rail: 2-RAILS/Sections/pi-2-summaries.md
 practice_rail: 2-RAILS/Sections/pi-2-practice.md
-translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md
+translation_source: 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md
 subsections:
   - Suttantabhājanīyaṃ (Jhāna)
 status: assets-gathered
@@ -133,153 +133,83 @@ Suttantabhājanīye jhānassa pubbabhāgo vitthārena dassito — sīlavisuddhi,
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1329]]
 [[1-SOURCES/Commentaries/pi-vibhanga-atthakatha.md#^2-1401]]
 
-## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain-zeroshot.md`)
+## English translation (from `3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-2-english-plain.md`)
 
-**Format note.** Track-folder copy of the one-shot pass (promoted 2026-09-01). It carries an `![[1-SOURCES/Text/pi-2.md#^2-N]]` transclusion line above each verse and does **not** print the verse number; the `**v. N.**` label in the day file's §4 is supplied by the composer.
+"Of which the noble ones declare". Therein, who are the noble ones? The Buddhas and the disciples of the Buddhas are called the noble ones. They declare this, teach it, describe it, establish it, disclose it, analyse it, make it plain, and proclaim it. Therefore it is said: "of which the noble ones declare". ^2-588
 
-"That of which the noble ones declare": therein, who are the noble ones? The Buddhas and the Buddhas' disciples are called the noble ones. They declare this, teach it, make it known, establish it, disclose it, analyse it, make it plain, proclaim it. Therefore it is said, "that of which the noble ones declare". ^2-588
+"One who is equanimous and mindful dwells in happiness". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – this is called "equanimity".
+Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness".
+Of these, what is happiness? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – this is called "happiness". Thus, possessing this equanimity, this mindfulness, and this happiness, one moves, goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. Therefore it is said: "one who is equanimous and mindful dwells in happiness". ^2-589
 
-![[1-SOURCES/Text/pi-2.md#^2-589]]
+"Third". It is third in the order of counting. One attains it third, and so it is third. ^2-590
 
-"Equanimous, mindful, one who dwells happily": therein, what is equanimity? The equanimity, being equanimous, watching over with equanimity, neutrality of the mind — this is called "equanimity".
-Therein, what is mindfulness? The mindfulness, recollection… right mindfulness — this is called "mindfulness".
-Therein, what is happiness? Mental comfort, mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact — this is called "happiness". So, furnished with this equanimity, this mindfulness, and this happiness, he moves, goes on, keeps going, maintains himself, carries on, conducts himself, dwells. Therefore it is said, "equanimous, mindful, one who dwells happily". ^2-589
+"Jhāna". Equanimity, mindfulness, clear awareness, happiness, and one-pointedness of mind. ^2-591
 
-![[1-SOURCES/Text/pi-2.md#^2-590]]
+"Enters". Whatever, for the third jhāna, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-592
 
-"Third": third in numerical order. It is third because one attains it third. ^2-590
+"Dwells" …pe… therefore it is said: "dwells". ^2-593
 
-![[1-SOURCES/Text/pi-2.md#^2-591]]
+"With the abandoning of pleasure and the abandoning of pain". There is pleasure, there is pain.
+Of these, what is pleasure? Whatever is bodily comfort, bodily pleasure, comfortable and pleasant experience born of body-contact, comfortable and pleasant feeling born of body-contact – this is called "pleasure".
+Of these, what is pain? Whatever is bodily discomfort, bodily pain, uncomfortable and painful experience born of body-contact, uncomfortable and painful feeling born of body-contact – this is called "pain". Thus this pleasure and this pain are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "with the abandoning of pleasure and the abandoning of pain". ^2-594
 
-"Meditative absorption": equanimity, mindfulness, clear comprehension, happiness, one-pointedness of mind. ^2-591
+"With the earlier disappearance of joy and displeasure". There is joy, there is displeasure.
+Of these, what is joy? Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – this is called "joy".
+Of these, what is displeasure? Whatever is mental discomfort, mental pain, uncomfortable and painful experience born of mind-contact, uncomfortable and painful feeling born of mind-contact – this is called "displeasure". Thus, earlier, this joy and this displeasure are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "with the earlier disappearance of joy and displeasure". ^2-595
 
-![[1-SOURCES/Text/pi-2.md#^2-592]]
+"Neither painful nor pleasant". Whatever is neither mental comfort nor mental discomfort, experience born of mind-contact that is neither painful nor pleasant, feeling born of mind-contact that is neither painful nor pleasant. Therefore it is said: "neither painful nor pleasant". ^2-596
 
-"Enters": the gaining of the third meditative absorption, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-592
+"Has mindfulness purified by equanimity". Therein, what is equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness – this is called "equanimity".
+Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness – this is called "mindfulness". This mindfulness is opened up, purified, and cleansed by this equanimity. Therefore it is said: "has mindfulness purified by equanimity". ^2-597
 
-![[1-SOURCES/Text/pi-2.md#^2-593]]
+"Fourth". It is fourth in the order of counting; one attains it fourth, and so it is fourth. ^2-598
 
-"Dwells"… therefore it is said, "dwells". ^2-593
+"Jhāna". Equanimity, mindfulness, and one-pointedness of mind. ^2-599
 
-![[1-SOURCES/Text/pi-2.md#^2-594]]
+"Enters". Whatever, for the fourth jhāna, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-600
 
-"With the abandoning of happiness and the abandoning of pain": there is happiness, there is pain.
-Therein, what is happiness? Bodily comfort, bodily happiness, the comfortable happy experience born of body-contact, the comfortable happy feeling born of body-contact — this is called "happiness".
-Therein, what is pain? Bodily discomfort, bodily pain, the uncomfortable painful experience born of body-contact, the uncomfortable painful feeling born of body-contact — this is called "pain". So this happiness and this pain are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "with the abandoning of happiness and the abandoning of pain". ^2-594
+"Dwells" …pe… therefore it is said: "dwells". ^2-601
 
-![[1-SOURCES/Text/pi-2.md#^2-595]]
+"Completely passing beyond perceptions of material form". Therein, what are perceptions of material form? Whatever, in one who has entered a meditative attainment of the fine-material sphere, or has been reborn there, or dwells happily in this life, is perception, perceiving, the state of having perceived – these are called "perceptions of material form". One has passed beyond these perceptions of material form, transcended them, and gone completely beyond them. Therefore it is said: "completely passing beyond perceptions of material form". ^2-602
 
-"With the earlier disappearance of joy and grief": there is joy, there is grief.
-Therein, what is joy? Mental comfort, mental happiness, the comfortable happy experience born of mind-contact, the comfortable happy feeling born of mind-contact — this is called "joy".
-Therein, what is grief? Mental discomfort, mental pain, the uncomfortable painful experience born of mind-contact, the uncomfortable painful feeling born of mind-contact — this is called "grief". So this joy and this grief are already earlier stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "with the earlier disappearance of joy and grief". ^2-595
+"With the disappearance of perceptions of impact". Therein, what are perceptions of impact? Perception of visible forms, perception of sounds …pe… perception of tangibles – these are called perceptions of impact. These perceptions of impact are made peaceful, calmed, stilled, ended, completely ended, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said: "with the disappearance of perceptions of impact". ^2-603
 
-![[1-SOURCES/Text/pi-2.md#^2-596]]
+"Not attending to perceptions of diversity". Therein, what are perceptions of diversity? Whatever, in one who has not entered a meditative attainment and possesses the mind element or possesses the mind-consciousness element, is perception, perceiving, the state of having perceived – these are called "perceptions of diversity". One does not attend to these perceptions of diversity. Therefore it is said: "not attending to perceptions of diversity". ^2-604
 
-"Neither painful nor pleasant": mental experience that is neither comfortable nor uncomfortable, the neither-painful-nor-pleasant experience born of mind-contact, the neither-painful-nor-pleasant feeling born of mind-contact. Therefore it is said, "neither painful nor pleasant". ^2-596
+"Space is infinite". Therein, what is space? Whatever is space, counts as space, is void, counts as void, is an opening, counts as an opening, untouched by the four great elements – this is called "space". In this space one places the mind, settles it, and pervades the space as infinite. Therefore it is said: "space is infinite". ^2-605
 
-![[1-SOURCES/Text/pi-2.md#^2-597]]
+"The base of infinite space". The mind and mental factors of one who has entered the base of infinite space, or has been reborn there, or dwells happily in this life. ^2-606
 
-"Purity of mindfulness through equanimity": therein, what is equanimity? The equanimity, being equanimous, watching over with equanimity, neutrality of the mind — this is called "equanimity".
-Therein, what is mindfulness? The mindfulness, recollection… right mindfulness — this is called "mindfulness". This mindfulness is opened up by this equanimity, purified, cleansed. Therefore it is said, "purity of mindfulness through equanimity". ^2-597
+"Enters". Whatever, for the base of infinite space, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-607
 
-![[1-SOURCES/Text/pi-2.md#^2-598]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-608
 
-"Fourth": fourth in numerical order. It is fourth because one attains it fourth. ^2-598
+"Having completely passed beyond the base of infinite space". One has passed beyond this base of infinite space, transcended it, and gone completely beyond it. Therefore it is said: "having completely passed beyond the base of infinite space". ^2-609
 
-![[1-SOURCES/Text/pi-2.md#^2-599]]
+"Consciousness is infinite". One attends to that same space touched by consciousness, and pervades it as infinite. Therefore it is said: "consciousness is infinite". ^2-610
 
-"Meditative absorption": equanimity, mindfulness, one-pointedness of mind. ^2-599
+"The base of infinite consciousness". The mind and mental factors of one who has entered the base of infinite consciousness, or has been reborn there, or dwells happily in this life. ^2-611
 
-![[1-SOURCES/Text/pi-2.md#^2-600]]
+"Enters". Whatever, for the base of infinite consciousness, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-612
 
-"Enters": the gaining of the fourth meditative absorption, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-600
+"Dwells" …pe… therefore it is said: "dwells". ^2-613
 
-![[1-SOURCES/Text/pi-2.md#^2-601]]
+"Having completely passed beyond the base of infinite consciousness". One has passed beyond this base of infinite consciousness, transcended it, and gone completely beyond it. Therefore it is said: "having completely passed beyond the base of infinite consciousness". ^2-614
 
-"Dwells"… therefore it is said, "dwells". ^2-601
+"There is nothing". One cultivates that same consciousness, makes it vanish, makes it disappear, and sees "There is nothing". Therefore it is said: "there is nothing". ^2-615
 
-![[1-SOURCES/Text/pi-2.md#^2-602]]
+"The base of nothingness". The mind and mental factors of one who has entered the base of nothingness, or has been reborn there, or dwells happily in this life. ^2-616
 
-"Completely passing beyond perceptions of material form": therein, what are perceptions of material form? The perception, perceiving, state of having perceived of one who has attained a fine-material-sphere attainment, or of one who has been reborn there, or of one dwelling happily in this very life — these are called "perceptions of material form". He has passed beyond these perceptions of material form, transcended them, gone completely beyond them. Therefore it is said, "completely passing beyond perceptions of material form". ^2-602
+"Enters". Whatever, for the base of nothingness, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-617
 
-![[1-SOURCES/Text/pi-2.md#^2-603]]
+"Dwells" …pe… therefore it is said: "dwells". ^2-618
 
-"With the disappearance of perceptions of resistance": therein, what are perceptions of resistance? Perception of sights, perception of sounds… perception of tangible things — these are called perceptions of resistance. These perceptions of resistance are stilled, calmed, quieted, gone to rest, completely gone to rest, extinguished, fully extinguished, dried up, completely dried up, brought to an end. Therefore it is said, "with the disappearance of perceptions of resistance". ^2-603
+"Having completely passed beyond the base of nothingness". One has passed beyond this base of nothingness, transcended it, and gone completely beyond it. Therefore it is said: "having completely passed beyond the base of nothingness".
+"Neither percipient nor non-percipient". One attends to that same base of nothingness as peaceful, and cultivates the meditative attainment with a residue of formations. Therefore it is said: "neither percipient nor non-percipient" [this reading is not in the matrix, but in the explanation it is seen in all the books]. ^2-619
 
-![[1-SOURCES/Text/pi-2.md#^2-604]]
+"The base of neither perception nor non-perception". The mind and mental factors of one who has entered the base of neither perception nor non-perception, or has been reborn there, or dwells happily in this life. ^2-620
 
-"Not attending to perceptions of diversity": therein, what are perceptions of diversity? The perception, perceiving, state of having perceived of one who has not attained, who possesses the mind element or possesses the mind-consciousness element — these are called "perceptions of diversity". He does not attend to these perceptions of diversity. Therefore it is said, "not attending to perceptions of diversity". ^2-604
+"Enters". Whatever, for the base of neither perception nor non-perception, is gaining, obtaining, attainment, full attainment, touching, realization, entering upon. ^2-621
 
-![[1-SOURCES/Text/pi-2.md#^2-605]]
-
-"Space is infinite": therein, what is space? The space, what belongs to space, the void, what belongs to the void, the gap, what belongs to the gap, untouched by the four great elements — this is called "space". He places his mind in that space, settles it there, pervades it as infinite. Therefore it is said, "space is infinite". ^2-605
-
-![[1-SOURCES/Text/pi-2.md#^2-606]]
-
-"The field of infinite space": the mind and mental factors of one who has attained the field of infinite space, or of one who has been reborn there, or of one dwelling happily in this very life. ^2-606
-
-![[1-SOURCES/Text/pi-2.md#^2-607]]
-
-"Enters": the gaining of the field of infinite space, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-607
-
-![[1-SOURCES/Text/pi-2.md#^2-608]]
-
-"Dwells"… therefore it is said, "dwells". ^2-608
-
-![[1-SOURCES/Text/pi-2.md#^2-609]]
-
-"Completely passing beyond the field of infinite space": he has passed beyond this field of infinite space, transcended it, gone completely beyond it. Therefore it is said, "completely passing beyond the field of infinite space". ^2-609
-
-![[1-SOURCES/Text/pi-2.md#^2-610]]
-
-"Consciousness is infinite": he attends to that same space as touched by consciousness, pervades it as infinite. Therefore it is said, "consciousness is infinite". ^2-610
-
-![[1-SOURCES/Text/pi-2.md#^2-611]]
-
-"The field of infinite consciousness": the mind and mental factors of one who has attained the field of infinite consciousness, or of one who has been reborn there, or of one dwelling happily in this very life. ^2-611
-
-![[1-SOURCES/Text/pi-2.md#^2-612]]
-
-"Enters": the gaining of the field of infinite consciousness, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-612
-
-![[1-SOURCES/Text/pi-2.md#^2-613]]
-
-"Dwells"… therefore it is said, "dwells". ^2-613
-
-![[1-SOURCES/Text/pi-2.md#^2-614]]
-
-"Completely passing beyond the field of infinite consciousness": he has passed beyond this field of infinite consciousness, transcended it, gone completely beyond it. Therefore it is said, "completely passing beyond the field of infinite consciousness". ^2-614
-
-![[1-SOURCES/Text/pi-2.md#^2-615]]
-
-"There is nothing": he makes that same consciousness disappear, makes it vanish, makes it disappear in between, and sees "there is nothing". Therefore it is said, "there is nothing". ^2-615
-
-![[1-SOURCES/Text/pi-2.md#^2-616]]
-
-"The field of nothingness": the mind and mental factors of one who has attained the field of nothingness, or of one who has been reborn there, or of one dwelling happily in this very life. ^2-616
-
-![[1-SOURCES/Text/pi-2.md#^2-617]]
-
-"Enters": the gaining of the field of nothingness, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-617
-
-![[1-SOURCES/Text/pi-2.md#^2-618]]
-
-"Dwells"… therefore it is said, "dwells". ^2-618
-
-![[1-SOURCES/Text/pi-2.md#^2-619]]
-
-"Completely passing beyond the field of nothingness": he has passed beyond this field of nothingness, transcended it, gone completely beyond it. Therefore it is said, "completely passing beyond the field of nothingness".
-"Neither percipient nor non-percipient": he attends to that same field of nothingness as peaceful and develops the attainment with a residue of formations. Therefore it is said, "neither percipient nor non-percipient". ^2-619
-
-![[1-SOURCES/Text/pi-2.md#^2-620]]
-
-"The field of neither-perception-nor-non-perception": the mind and mental factors of one who has attained the field of neither-perception-nor-non-perception, or of one who has been reborn there, or of one dwelling happily in this very life. ^2-620
-
-![[1-SOURCES/Text/pi-2.md#^2-621]]
-
-"Enters": the gaining of the field of neither-perception-nor-non-perception, its obtaining, attainment, full attainment, touching, realisation, achievement. ^2-621
-
-![[1-SOURCES/Text/pi-2.md#^2-622]]
-
-"Dwells": he moves, goes on, keeps going, maintains himself, carries on, conducts himself, dwells. Therefore it is said, "dwells".
-The Classification According to the Discourses is finished. ^2-622
+"Dwells". One moves, goes on, protects oneself, keeps alive, keeps going, conducts oneself, dwells. Therefore it is said: "dwells".
+Classification by the Discourses. ^2-622

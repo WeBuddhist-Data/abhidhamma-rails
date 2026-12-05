@@ -30,7 +30,7 @@ abhisaṅkhipitvā: {having condensed, summing up into one (absolutive): summed 
 hīnaṃ: {inferior, low (neuter sg.): inferior}
 sukhumaṃ: {subtle, fine (neuter sg.): subtle}
 paṇītaṃ: {superior, excellent (neuter sg.): superior}
-Tattha: {there, in that, opening an explanation (adverb): therein}
+Tattha: {of these, picking out one item of the list just given (adverb): of these; there, in that, opening an explanation with no list before it (adverb): therein}
 tadekajjhaṃ: {all that, taken together as one (adverb): together}
 Yaṃ kiñci: {any at all, opening the aggregate definition (neuter indefinite pronoun): whatever}
 Āyatana: {sense bases, the sense fields, as in Āyatanavibhaṅga (stem and compound member): sense bases; base of a formless attainment, as in ākāsānañcāyatana (compound final): base}
