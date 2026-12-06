@@ -27,6 +27,10 @@ chapters: preamble + Mātikā + Cittuppādakaṇḍa (5 files) + Rūpakaṇḍa 
 split_chapters: AI_translation/burmese/pi-1-burmese-plain-rails_split_chapters
 generated: 2026-11-17
 status: draft
+text_id: 1BZsCUjYSZCpzLAKsDHgR
+edition_id: PoSvKHzPDDeXa1AahU5PH
+toc_id: EJW5luOgeDJUdmvyz8zOM
+aligned_to_edition_id: VYail1lkMeu0V2IDqxRlm
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]

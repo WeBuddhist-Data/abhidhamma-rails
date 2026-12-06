@@ -26,6 +26,10 @@ chapters: preamble + 10 yamakas (Mūla, Khandha, Āyatana, Dhātu, Sacca, Saṅk
 split_chapters: AI_translation/vietnamese/pi-6-vietnamese-plain-rails_split_chapters
 generated: 2026-11-23
 status: draft
+text_id: on3hitZRUP8KvIYd89FD7
+edition_id: sROFBKaWJ9lEYW1MSjpTh
+toc_id: SMFNdiRErhWWqbUNS4RSD
+aligned_to_edition_id: vYtNelE9z5AWQ0jAv82cC
 ---
 
 ![[1-SOURCES/Text/pi-6.md#^T-1]]

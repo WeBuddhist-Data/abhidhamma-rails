@@ -26,6 +26,10 @@ chapters: preamble + Uddesa + 14 methods (Paṭhamanaya … Cuddasamanaya)
 split_chapters: AI_translation/vietnamese/pi-3-vietnamese-plain-rails_split_chapters
 generated: 2026-11-20
 status: draft
+text_id: rdivDAUq2zCuSJR7ronhZ
+edition_id: OaHFNL2wVy1AZTQomr2Vw
+toc_id: KFZZffCrmIciYIa0Bf5TZ
+aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
 ---
 
 ![[1-SOURCES/Text/pi-3.md#^T-1]]

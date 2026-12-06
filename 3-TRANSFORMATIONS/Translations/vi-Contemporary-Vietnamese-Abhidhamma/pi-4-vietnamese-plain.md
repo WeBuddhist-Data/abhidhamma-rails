@@ -26,6 +26,10 @@ chapters: preamble + Mātikā + 10 niddesas (Ekaka … Dasaka puggalapaññatti)
 split_chapters: AI_translation/vietnamese/pi-4-vietnamese-plain-rails_split_chapters
 generated: 2026-11-21
 status: draft
+text_id: dOlsrxTXd1Ikdhrt4rmQe
+edition_id: yEsNJL4vaB0HrChdMCNKh
+toc_id: IfRojZOzSVoZz3OXYg1IK
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 
 ![[1-SOURCES/Text/pi-4.md#^T-1]]

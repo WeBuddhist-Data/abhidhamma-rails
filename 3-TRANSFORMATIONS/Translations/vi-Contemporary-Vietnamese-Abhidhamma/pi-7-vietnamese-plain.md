@@ -26,6 +26,9 @@ chapters: preamble + 1-00-paccaya + 73 files (Tikapaṭṭhāna … Dhammapaccan
 split_chapters: AI_translation/vietnamese/pi-7-vietnamese-plain-rails_split_chapters
 generated: 2026-12-03
 status: draft
+text_id: v7f65Y4uoyc00j1w8Q9KJ
+edition_id: lI7D0whDxyxa8GjHZ0pJ5
+toc_id: 1x03KxayZ82hXsCOqjDKX
 ---
 
 ![[1-SOURCES/Text/pi-7.md#^T-1]]

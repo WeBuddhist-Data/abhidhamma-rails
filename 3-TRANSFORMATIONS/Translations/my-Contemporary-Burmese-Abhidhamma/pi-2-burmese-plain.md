@@ -27,6 +27,10 @@ chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅg
 split_chapters: AI_translation/burmese/pi-2-burmese-plain-rails_split_chapters
 generated: 2026-11-18
 status: draft
+text_id: 9D11JfCclIGnqvpkWjRTf
+edition_id: jOUMWxombEgNfFNj6Zyij
+toc_id: kBZ5ngllT8t6TLXyEXsXm
+aligned_to_edition_id: KAoqSlcxrqMtx3VRwmnPX
 ---
 
 ![[1-SOURCES/Text/pi-2.md#^T-1]]

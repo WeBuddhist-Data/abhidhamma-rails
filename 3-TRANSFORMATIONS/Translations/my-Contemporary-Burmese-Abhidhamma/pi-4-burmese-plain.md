@@ -27,6 +27,10 @@ chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
 split_chapters: AI_translation/burmese/pi-4-burmese-plain-rails_split_chapters
 generated: 2026-11-20
 status: draft
+text_id: EryDIny3ell2GojVvMcmU
+edition_id: CxTyUM6fdQlv0mNM9O8Md
+toc_id: wbRHzyHnZRdBA2zi0Vxm4
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 
 ![[1-SOURCES/Text/pi-4.md#^T-1]]

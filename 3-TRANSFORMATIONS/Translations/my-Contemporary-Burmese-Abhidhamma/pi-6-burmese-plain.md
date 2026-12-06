@@ -27,6 +27,10 @@ chapters: preamble + 10 yamakas in 44 files (Mūlayamaka … Indriyayamaka)
 split_chapters: AI_translation/burmese/pi-6-burmese-plain-rails_split_chapters
 generated: 2026-11-23
 status: draft
+text_id: Vv8AkIrZLJ8o4gpDVFvet
+edition_id: fDDG0krryJHqnYeqPNSrT
+toc_id: HYsIqmAdQ1j1yYemciA4S
+aligned_to_edition_id: vYtNelE9z5AWQ0jAv82cC
 ---
 
 ![[1-SOURCES/Text/pi-6.md#^T-1]]

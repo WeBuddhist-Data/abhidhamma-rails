@@ -26,6 +26,10 @@ chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅg
 split_chapters: AI_translation/vietnamese/pi-2-vietnamese-plain-rails_split_chapters
 generated: 2026-11-20
 status: draft
+text_id: HnxFFq8Hd6PkeF2vgtyI8
+edition_id: btPjWk2tRFlmJvxNtNDOt
+toc_id: Lt9xzzmTyMUAh1dVnpyaN
+aligned_to_edition_id: KAoqSlcxrqMtx3VRwmnPX
 ---
 
 ![[1-SOURCES/Text/pi-2.md#^T-1]]

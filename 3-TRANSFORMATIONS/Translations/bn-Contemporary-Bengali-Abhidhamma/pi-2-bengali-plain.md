@@ -21,6 +21,10 @@ approach: "Gemini API (gemini-4-carbon, thinking low), translated block by block
 segment_ids: "^T-1 … ^2-1044 (1543 blocks, matching the source)"
 generated: 2026-12-05
 status: draft
+text_id: r8KmxVuoKwSwMBLxnvqGV
+edition_id: MEE2k7l6F2od2lc9PDFkg
+toc_id: SLJg3LESoQcoCKBiJ3jZZ
+aligned_to_edition_id: KAoqSlcxrqMtx3VRwmnPX
 ---
 
 ![[1-SOURCES/Text/pi-2.md#^T-1]]

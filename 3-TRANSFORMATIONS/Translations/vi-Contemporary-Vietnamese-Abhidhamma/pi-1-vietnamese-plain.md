@@ -26,6 +26,10 @@ chapters: preamble + Mātikā + Cittuppādakaṇḍa (5 files) + Rūpakaṇḍa 
 split_chapters: AI_translation/vietnamese/pi-1-vietnamese-plain-rails_split_chapters
 generated: 2026-11-18
 status: draft
+text_id: vdSwRV9BRRI1r3ljCzIpB
+edition_id: 2uWtIs6WrIoXPJ7rFtTlz
+toc_id: dXmE3Tpeod7n3ndFSVbbk
+aligned_to_edition_id: VYail1lkMeu0V2IDqxRlm
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]

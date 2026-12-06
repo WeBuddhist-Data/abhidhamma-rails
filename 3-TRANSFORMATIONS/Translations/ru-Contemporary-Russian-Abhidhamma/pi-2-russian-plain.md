@@ -26,6 +26,10 @@ chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅg
 split_chapters: AI_translation/russian/pi-2-russian-plain-rails_split_chapters
 generated: 2026-11-17
 status: draft
+text_id: nsHkK0WPS2t5uvNiPFFQc
+edition_id: XnOmkfS2hMjQFOMoZKu2L
+toc_id: JXys7JfFNUstgzUTRonIN
+aligned_to_edition_id: KAoqSlcxrqMtx3VRwmnPX
 ---
 
 ![[1-SOURCES/Text/pi-2.md#^T-1]]

@@ -26,6 +26,10 @@ chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
 split_chapters: AI_translation/russian/pi-4-russian-plain-rails_split_chapters
 generated: 2026-11-07
 status: draft
+text_id: 2J6R9Js8KWQDQAthwvkT4
+edition_id: ficAU92xfHtIoXlx15HuZ
+toc_id: SDPNpgr95YJ10FiH6SGwO
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 
 ![[1-SOURCES/Text/pi-4.md#^T-1]]

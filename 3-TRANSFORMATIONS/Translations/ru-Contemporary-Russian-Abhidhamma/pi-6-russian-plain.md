@@ -26,6 +26,10 @@ chapters: preamble + 10 yamakas (Mūla, Khandha, Āyatana, Dhātu, Sacca, Saṅk
 split_chapters: AI_translation/russian/pi-6-russian-plain-rails_split_chapters
 generated: 2026-11-28
 status: draft
+text_id: A1eJfWteY7UieANwIqfJT
+edition_id: hGnZneytF7aMZtUrzy5Ey
+toc_id: 1VvjVEQidtUQNMYgs76lC
+aligned_to_edition_id: vYtNelE9z5AWQ0jAv82cC
 ---
 
 ![[1-SOURCES/Text/pi-6.md#^T-1]]

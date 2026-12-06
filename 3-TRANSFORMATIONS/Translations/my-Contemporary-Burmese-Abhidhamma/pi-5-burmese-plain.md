@@ -27,6 +27,10 @@ chapters: preamble + 31 sections (Puggalakathā … Tevīsatimavagga)
 split_chapters: AI_translation/burmese/pi-5-burmese-plain-rails_split_chapters
 generated: 2026-11-22
 status: draft
+text_id: hU4qVfesG8rItuTCMtDgF
+edition_id: CYWLdEL2vV8Fk5R2XJZUj
+toc_id: lXaugLOJ0H0k9UsvHLyvR
+aligned_to_edition_id: WjnE60LMIzQETFlXoh9Hd
 ---
 
 ![[1-SOURCES/Text/pi-5.md#^T-1]]

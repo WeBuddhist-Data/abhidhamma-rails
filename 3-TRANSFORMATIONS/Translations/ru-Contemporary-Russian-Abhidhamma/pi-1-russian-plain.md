@@ -26,6 +26,10 @@ chapters: preamble + Mātikā + Cittuppādakaṇḍa (5 files) + Rūpakaṇḍa 
 split_chapters: AI_translation/russian/pi-1-russian-plain-rails_split_chapters
 generated: 2026-11-14
 status: draft
+text_id: o3zvAscnLOQxXjjmxM9qN
+edition_id: VfqokJ2s124WfBnoABgsr
+toc_id: Uj0A4Fih3i2pK42LahKf0
+aligned_to_edition_id: VYail1lkMeu0V2IDqxRlm
 ---
 
 ![[1-SOURCES/Text/pi-1.md#^T-1]]

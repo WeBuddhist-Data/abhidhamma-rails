@@ -26,6 +26,10 @@ chapters: preamble + 31 sections (Puggalakathā … Tevīsatimavagga)
 split_chapters: AI_translation/vietnamese/pi-5-vietnamese-plain-rails_split_chapters
 generated: 2026-11-22
 status: draft
+text_id: SBHdlS4BWYVSIhFk2WP19
+edition_id: Btp8FQyH16PwLeDoS9TOj
+toc_id: lCLttHuc1xpe8wZ1pq1Kg
+aligned_to_edition_id: WjnE60LMIzQETFlXoh9Hd
 ---
 
 ![[1-SOURCES/Text/pi-5.md#^T-1]]

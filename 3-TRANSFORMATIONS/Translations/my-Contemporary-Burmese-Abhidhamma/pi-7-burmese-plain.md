@@ -27,6 +27,9 @@ chapters: preamble + 1-00-paccaya + 73 files (Tikapaṭṭhāna … Dhammapaccan
 split_chapters: AI_translation/burmese/pi-7-burmese-plain-rails_split_chapters
 generated: 2026-11-27
 status: draft
+text_id: wB4klnbXYtIomApzjqgPs
+edition_id: 6mnr71j9d4jUCbL1Jx4b4
+toc_id: kO8K1gTMwcwEjDf3GUafD
 ---
 
 ![[1-SOURCES/Text/pi-7.md#^T-1]]

@@ -27,6 +27,10 @@ chapters: preamble + 15 sections (Uddeso, Paṭhamanayo … Cuddasamanayo)
 split_chapters: AI_translation/burmese/pi-3-burmese-plain-rails_split_chapters
 generated: 2026-11-19
 status: draft
+text_id: Mgf5QPUT0wplQhmtiEQuh
+edition_id: FJF2ZI29A7lTpsuaEkRvh
+toc_id: HUWtGNDvxg6X9SonU9y2r
+aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
 ---
 
 ![[1-SOURCES/Text/pi-3.md#^T-1]]

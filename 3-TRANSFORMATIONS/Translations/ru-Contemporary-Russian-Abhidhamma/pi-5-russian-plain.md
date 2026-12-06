@@ -26,6 +26,10 @@ chapters: preamble + 31 sections (Puggalakathā … Tevīsatimavagga)
 split_chapters: AI_translation/russian/pi-5-russian-plain-rails_split_chapters
 generated: 2026-11-07
 status: draft
+text_id: QhB3SSKwQIlnrwTaOhpXb
+edition_id: Wvap8BU3AVprjkCROtQEu
+toc_id: Iv0INhJjSKeFWaHPlXhhi
+aligned_to_edition_id: WjnE60LMIzQETFlXoh9Hd
 ---
 
 ![[1-SOURCES/Text/pi-5.md#^T-1]]
