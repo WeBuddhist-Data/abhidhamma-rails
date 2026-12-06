@@ -1,0 +1,119 @@
+kind	rule	count	expected
+swap-family	Dhātukathā (D31)	3	3
+swap-family	naya (D34)	17	17
+swap-family	nayamukha (D34)	1	1
+swap-family	mātikā	4	4
+swap-family	dhammasaṅgaṇī	1	1
+swap-family	sammāsambuddha	1	1
+swap-family	bāhiramātikā titles (pi-1)	998	998
+swap-family	cakkhuviññāṇa	10	10
+swap-family	sotaviññāṇa	4	4
+swap-family	ghānaviññāṇa	4	4
+swap-family	jivhāviññāṇa	4	4
+swap-family	kāyaviññāṇa	4	4
+swap-family	manoviññāṇa	10	10
+swap-family	cakkhuindriya	28	28
+swap-family	sotaindriya	3	3
+swap-family	ghānaindriya	3	3
+swap-family	jivhāindriya	3	3
+swap-family	kāyaindriya	7	7
+swap-family	manindriya	9	9
+swap-family	cakkhu (organ)	42	42
+swap-family	sota (organ)	4	4
+swap-family	ghāna (organ)	4	4
+swap-family	jivhā (organ)	4	4
+swap-family	kāya (organ)	4	4
+swap-family	jīvitindriya	5	5
+swap-family	indriya (named)	133	133
+swap-family	aññindriya …	33	33
+swap-family	indriya	22	22
+swap-family	dhamma: mind-object	20	20
+swap-family	phoṭṭhabba	14	14
+swap-family	sadda	4	4
+swap-family	kammabhava	10	10
+swap-family	upapattibhava	2	2
+swap-family	kāmabhava	2	2
+swap-family	rūpabhava / arūpabhava	10	10
+swap-family	nevasaññānāsaññābhava	2	2
+swap-family	asaññābhava	3	3
+swap-family	saññābhava	1	1
+swap-family	vokāra (review #7)	16	16
+swap-family	paccaya (the chain)	63	63
+swap-family	saḷāyatana	4	4
+swap-family	paṭiccasamuppāda	8	8
+swap-family	nāmarūpa	6	6
+swap-family	rūpakkhandha	23	23
+swap-family	rūpa (matter)	4	4
+swap-family	āyatana	1194	1194
+swap-family	khandha	1178	1178
+swap-family	kamma	0	0
+swap-family	viññāṇa	17	17
+swap-family	cetanā	12	12
+swap-family	vedanā	32	32
+swap-family	saññā	43	43
+swap-family	saṅkhāra	17	17
+swap-family	phassa	14	14
+swap-family	manasikāra	13	13
+swap-family	vitakka	1	1
+swap-family	vicāra	1	1
+swap-family	pīti	0	0
+swap-family	upekkhā	1	1
+swap-family	domanassa	10	10
+swap-family	avijjā	10	10
+swap-family	upādāna	5	5
+swap-family	parideva	9	9
+swap-family	upāyāsa	10	10
+swap-family	jarā	10	10
+swap-family	citta	21	21
+swap-family	hetu	0	0
+swap-family	āsava	1	1
+swap-family	kilesa	0	0
+swap-family	saṃyojana	1	1
+swap-family	gantha	1	1
+swap-family	ogha	1	1
+swap-family	yoga	1	1
+swap-family	nīvaraṇa	1	1
+swap-family	parāmāsa	0	0
+swap-family	cetasika	0	0
+swap-family	ārammaṇa	2	2
+swap-family	upādā	3	3
+swap-family	sammappadhāna	11	11
+swap-family	satipaṭṭhāna	11	11
+swap-family	iddhipāda	9	9
+swap-family	appamaññā	11	11
+swap-family	jhāna	9	9
+swap-family	bojjhaṅga	11	11
+swap-family	bala	11	11
+swap-family	sati	0	0
+swap-family	vīriya	0	0
+swap-family	samādhi	0	0
+swap-family	somanassa	0	0
+swap-family	samudaya	14	14
+swap-family	maggasacca	13	13
+swap-family	nirodha	9	9
+swap-family	bhava	14	14
+swap-family	dhātu	1236	1236
+swap-family	dhamma	1762	1762
+swap-family	saṅgaha / asaṅgaha (noun)	5	5
+swap-family	sampayoga / vippayoga (noun)	5	5
+swap-family	saṅgahaṃ gatā (review #15)	2	2
+swap-family	saṅgahena (khandha-, āyatana-, dhātu-)	231	231
+swap-family	kehici (meaning fix 1)	212	212
+swap-family	sampayutta	259	259
+swap-family	vippayutta	505	505
+swap-family	asaṅgahita	781	781
+swap-family	saṅgahita	394	394
+rework-formula	D30: the counting formula in the locative («… एका स्कन्धात, अकरा आयतनांत, अकरा धातूंत संगृहीत / असंगृहीत»; «कोणत्याही स्कन्धात, कोणत्याही आयतनात किंवा कोणत्याही धातूत असंगृहीत नाहीत»; was «… यांत समाविष्ट / यांच्या बाहेर»)	608	608	3-6 3-7 3-8 3-9 3-10 3-11 3-12 3-13 3-14 3-15 3-16 3-17 3-18 3-19 3-20 3-21 3-22 3-23 3-24 3-25 3-26 3-27 3-28 3-29 3-30 3-31 3-32 3-33 3-34 3-35 3-36 3-37 3-38 3-39 3-40 3-41 3-42 3-43 3-44 3-45 3-46 3-47 3-48 3-49 3-50 3-51 3-52 3-53 3-54 3-55 3-56 3-57 3-58 3-59 3-60 3-61 3-62 3-63 3-64 3-65 3-66 3-67 3-68 3-69 3-70 3-71 3-72 3-73 3-74 3-75 3-76 3-77 3-78 3-79 3-80 3-81 3-82 3-83 3-84 3-85 3-86 3-87 3-88 3-89 3-90 3-91 3-92 3-93 3-94 3-95 3-96 3-97 3-98 3-99 3-100 3-101 3-102 3-103 3-104 3-105 3-106 3-107 3-108 3-109 3-110 3-111 3-112 3-113 3-114 3-115 3-116 3-117 3-118 3-119 3-120 3-121 3-122 3-123 3-124 3-125 3-126 3-127 3-128 3-129 3-130 3-131 3-132 3-133 3-134 3-135 3-136 3-137 3-138 3-139 3-140 3-141 3-142 3-143 3-144 3-145 3-146 3-147 3-148 3-149 3-150 3-151 3-152 3-153 3-154 3-155 3-156 3-157 3-158 3-159 3-160 3-161 3-162 3-163 3-164 3-165 3-166 3-167 3-168 3-169 3-170 3-171 3-172 3-173 3-174 3-175 3-176 3-177 3-178 3-179 3-180 3-181 3-182 3-183 3-184 3-185 3-186 3-187 3-188 3-189 3-190 3-191 3-192 3-193 3-194 3-195 3-196 3-197 3-198 3-199 3-200 3-201 3-202 3-203 3-204 3-205 3-206 3-207 3-208 3-209 3-210 3-211 3-212 3-213 3-214 3-215 3-216 3-217 3-218 3-219 3-220 3-221 3-222 3-223 3-224 3-225 3-226 3-227 3-417 3-418 3-419 3-420 3-421 3-422 3-423 3-424 3-425 3-426 3-427 3-428 3-429 3-430 3-431 3-432 3-433 3-434 3-435 3-436 3-437 3-438 3-439 3-440 3-441 3-442 3-443 3-444 3-445 3-446 3-447 3-456 3-457 3-458 3-459 3-460 3-461 3-462 3-463 3-464 3-465 3-466 3-467 3-468 3-469 3-470 3-471 3-472 3-473 3-474 3-475 3-476 3-477 3-478 3-479 3-480 3-481 3-482 3-483 3-484 3-485 3-486 3-487 3-488 3-489 3-490 3-491 3-492 3-493 3-494 3-495 3-496 3-497 3-498 3-499 3-500 3-501 3-502 3-503 3-504 3-505 3-506 3-507 3-508 3-509 3-510 3-511 3-512 3-513 3-514 3-515 3-516 3-517 3-518
+rework-formula	D30: a single count in the partial forms («तीन स्कन्धांच्या बाहेर आहेत, पण …», «कोणत्याही स्कन्धाच्या बाहेर नाहीत, पण …») in the locative: «तीन स्कन्धांत असंगृहीत», «कोणत्याही स्कन्धात असंगृहीत»	32	32	3-14 3-17 3-19 3-67 3-68 3-83 3-84 3-85 3-90 3-102 3-103 3-110 3-117 3-119 3-140 3-143 3-146 3-150 3-151 3-152 3-161 3-166 3-459 3-464 3-473 3-476 3-481 3-484 3-488 3-493 3-512 3-514
+rework-formula	D30: «किती गोष्टींच्या बाहेर» → «किती गोष्टींत असंगृहीत» (*katihi asaṅgahitā*)	259	259	3-6 3-7 3-8 3-9 3-10 3-11 3-12 3-13 3-14 3-15 3-16 3-17 3-18 3-19 3-20 3-21 3-22 3-23 3-24 3-25 3-26 3-27 3-28 3-29 3-30 3-31 3-32 3-33 3-34 3-35 3-36 3-37 3-38 3-39 3-40 3-41 3-42 3-43 3-44 3-45 3-46 3-47 3-48 3-49 3-50 3-51 3-52 3-53 3-54 3-55 3-56 3-57 3-58 3-59 3-60 3-61 3-62 3-63 3-64 3-65 3-66 3-67 3-68 3-69 3-70 3-71 3-72 3-73 3-74 3-75 3-76 3-77 3-78 3-79 3-80 3-81 3-82 3-83 3-84 3-85 3-86 3-87 3-88 3-89 3-90 3-91 3-92 3-93 3-94 3-95 3-96 3-97 3-98 3-99 3-100 3-101 3-102 3-103 3-104 3-105 3-106 3-107 3-108 3-109 3-110 3-111 3-112 3-113 3-114 3-115 3-116 3-117 3-118 3-119 3-120 3-121 3-122 3-123 3-124 3-125 3-126 3-127 3-128 3-129 3-130 3-131 3-132 3-133 3-134 3-135 3-136 3-137 3-138 3-139 3-140 3-141 3-142 3-143 3-144 3-145 3-146 3-147 3-148 3-149 3-150 3-151 3-152 3-153 3-154 3-155 3-156 3-157 3-158 3-159 3-160 3-161 3-162 3-163 3-164 3-165 3-166 3-167 3-168 3-169 3-170 3-417 3-418 3-419 3-420 3-421 3-422 3-423 3-424 3-425 3-426 3-427 3-428 3-429 3-430 3-431 3-432 3-433 3-434 3-435 3-436 3-437 3-438 3-439 3-440 3-441 3-442 3-443 3-444 3-445 3-446 3-447 3-456 3-457 3-458 3-459 3-460 3-461 3-462 3-463 3-464 3-465 3-466 3-467 3-468 3-469 3-470 3-471 3-472 3-473 3-474 3-475 3-476 3-477 3-478 3-479 3-480 3-481 3-482 3-483 3-484 3-485 3-486 3-487 3-488 3-489 3-490 3-491 3-492 3-493 3-494 3-495 3-496 3-497 3-498 3-499 3-500 3-501 3-502 3-503 3-504 3-505 3-506 3-507 3-508 3-509 3-510 3-511 3-512 3-513 3-514 3-515 3-516 3-517 3-518
+rework-agr	नामरूप and षडायतन are singular (Pāli *nāmarūpaṃ*, *saḷāyatanaṃ*, *saṅgahitaṃ*): ^3-64, ^3-65 «… संगृहीत आहेत / असंगृहीत आहेत» → «आहे»	6	6	3-64 3-65
+rework-agr	summary verses ^3-318, ^3-518 *iccete sattacattālīsa dhammā*: «अशा या सत्तेचाळीस घटना» (f) → «असे हे सत्तेचाळीस धम्म» (m)	2	2	3-318 3-518
+rework-term	summary verse ^3-190 *padāni paccayākāre* (summary.md #11, ākāre प्रत्ययाकार): «परस्परावलंबी उत्पत्तीच्या साखळीतील पदे» → «प्रत्ययाकारातील पदे»	1	1	3-190
+rework-meaning	summary verses ^3-352, ^3-447 *navamassa padassete niddese saṅgahaṃ gatā*: the ninth *pada* (the ninth item of the nayamātikā, this section), not the ninth method: «नवव्या पद्धतीच्या स्पष्टीकरणात» → «नवव्या पदाच्या स्पष्टीकरणात» (the Hindi «नौवें पद की व्याख्या में»)	2	2	3-352 3-447
+rework-term	^3-455 *upādānavippayuttehi anupādāniyehi*: pi-1's wording (nikkhepa ^1-1564 «उपादानापासून वेगळे, उपादानाचा विषय न होणारे», D30): «उपादानापासून विप्रयुक्त आणि तिचा विषय न होणाऱ्या» (तिचा: the plain's f आसक्ती) → «उपादानापासून विप्रयुक्त, उपादानाचा विषय न होणाऱ्या»	1	1	3-455
+rework-term	summary verses ^3-227, ^3-455 *samuṭṭhāna* (abbreviating *cittasamuṭṭhānā*): pi-1's title word «चित्तातून उद्भवलेले» (summary.md #9, samuṭṭhāna «उद्भवलेला»), as every title in the text; was «उद्भवणारे»	2	2	3-227 3-455
+rework-term	summary verse ^3-316 *upekkhakāya* (the *upekkhāsahagatā* title): pi-1's «उपेक्षेसह असलेले» (summary.md #9, sahagata «सह असलेला»); was «… असणारे»	1	1	3-316
+rework-term	*tika* / *duka* as pi-1's Marathi labels (term-list duka «दुहेरी गट», tika «तिहेरी गट»; summary.md #9): the headings «तीन-तीन / दोन-दोन गटांची वर्गीकरणे» → «तिहेरी / दुहेरी गट», the summary verses «… गटांच्या वर्गीकरणांत» → «तिहेरी / दुहेरी गटांत», *antare* «मधल्या गटांतील»	34	34	3-2-1-7-0 3-2-1-8-0 3-190 3-6-1-1-0 3-6-1-2-0 3-7-1-5-0 3-7-1-6-0 3-305 3-316 3-318 3-352 3-11-1-1-0 3-11-1-2-0 3-408 3-447 3-15-1-4-0 3-15-1-5-0 3-518
+rework-fix6	fix6 (Hindi minor 8): ^3-112 variant note *vibha. dukapañhāpucchake*: the book is the Vibhaṅga, «“विश्लेषण” ग्रंथाच्या दोन-दोन गटांच्या» → «“विभङ्ग” ग्रंथाच्या दुहेरी गटांच्या» (D16 spelling; pi-1's duka label)	1	1	3-112
+rework-fix6	fix6 (review6 minor 1): ^3-71 the elided counting items *jāti dvīhi khandhehi… jarā dvīhi khandhehi…* in the D30 locative: «जन्म दोन स्कन्ध… वार्धक्य दोन स्कन्ध…» → «… दोन स्कन्धांत…»	2	2	3-71
+rework-fix6	fix6 (review6 minor 2): *jīvitaṃ* in the six summary verses (^3-227, 305, 318, 408, 455, 518): «जीवनशक्ती» → «जीवन» (termbase *jīvitaṃ* / *jīvita* जीवन; *jīvitindriya* stays जीवितेन्द्रिय)	6	6	3-227 3-305 3-318 3-408 3-455 3-518

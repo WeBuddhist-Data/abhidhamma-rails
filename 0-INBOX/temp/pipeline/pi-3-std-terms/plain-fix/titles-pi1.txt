@@ -1,0 +1,43 @@
+D30 3-79 sukhāya vedanāya sampayuttā dhammā | सुखद वेदना से सम्प्रयुक्त धम्म
+D30 3-79 dukkhāya vedanāya sampayuttā dhammā | दुःखद वेदना से सम्प्रयुक्त धम्म
+D30 3-80 adukkhamasukhāya vedanāya sampayuttā dhammā | न दुःखद, न सुखद वेदना से सम्प्रयुक्त धम्म
+FOUND-IN-TEXT 3-84 upādinnupādāniyā dhammā | कम्म से उत्पन्न और उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-85 anupādinnupādāniyā dhammā | कम्म से उत्पन्न न होकर भी उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-86 anupādinnaanupādāniyā dhammā | न कम्म से उत्पन्न, न उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-111 hetū ceva sahetukā ca dhammā | हेतु रूपी भी और हेतु वाले भी धम्म
+FOUND-IN-TEXT D30 3-111 hetū ceva hetusampayuttā ca dhammā | हेतु रूपी भी और हेतुओं से सम्प्रयुक्त भी धम्म
+D30 3-112 hetuvippayuttā dhammā | हेतुओं से विप्रयुक्त धम्म
+FOUND-IN-TEXT 3-112 na hetū ahetukā dhammā | हेतु रूपी न होने वाले और हेतु से रहित धम्म
+D30 3-113 hetusampayuttā dhammā | हेतुओं से सम्प्रयुक्त धम्म
+FOUND-IN-TEXT 3-113 sahetukā ceva na ca hetū dhammā | हेतु वाले, पर स्वयं हेतु रूपी न होने वाले धम्म
+FOUND-IN-TEXT D30 3-113 hetusampayuttā ceva na ca hetū dhammā | हेतुओं से सम्प्रयुक्त, पर स्वयं हेतु रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-113 na hetū sahetukā dhammā | हेतु रूपी न होने वाले, पर हेतु वाले धम्म
+FOUND-IN-TEXT 3-125 āsavā ceva sāsavā ca dhammā | आस्रव रूपी भी और आस्रवों का विषय बनने वाले भी धम्म
+FOUND-IN-TEXT D30 3-125 āsavā ceva āsavasampayuttā ca dhammā | आस्रव रूपी भी और आस्रवों से सम्प्रयुक्त भी धम्म
+D30 3-126 āsavavippayuttā dhammā | आस्रवों से विप्रयुक्त धम्म
+FOUND-IN-TEXT 3-127 sāsavā ceva no ca āsavā dhammā | आस्रवों का विषय बनने वाले, पर स्वयं आस्रव रूपी न होने वाले धम्म
+FOUND-IN-TEXT D30 3-127 āsavavippayuttā sāsavā dhammā | आस्रवों से विप्रयुक्त, पर उनका विषय बनने वाले धम्म
+FOUND-IN-TEXT D30 3-128 āsavavippayuttā anāsavā dhammā | आस्रवों से विप्रयुक्त और उनका विषय न बनने वाले धम्म
+D30 3-129 āsavasampayuttā dhammā | आस्रवों से सम्प्रयुक्त धम्म
+FOUND-IN-TEXT D30 3-129 āsavasampayuttā ceva no ca āsavā dhammā | आस्रवों से सम्प्रयुक्त, पर स्वयं आस्रव रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-130 parāmāsā ceva parāmaṭṭhā ca dhammā | परामर्श रूपी भी और परामर्श का विषय बनने वाले भी धम्म
+D30 3-131 parāmāsavippayuttā dhammā | परामर्श से विप्रयुक्त धम्म
+FOUND-IN-TEXT 3-132 parāmaṭṭhā ceva no ca parāmāsā dhammā | परामर्श का विषय बनने वाले, पर स्वयं परामर्श रूपी न होने वाले धम्म
+FOUND-IN-TEXT D30 3-132 parāmāsavippayuttā parāmaṭṭhā dhammā | परामर्श से विप्रयुक्त, पर उसका विषय बनने वाले धम्म
+FOUND-IN-TEXT D30 3-133 parāmāsavippayuttā aparāmaṭṭhā dhammā | परामर्श से विप्रयुक्त और उसका विषय न बनने वाले धम्म
+D30 3-134 parāmāsasampayuttā dhammā | परामर्श से सम्प्रयुक्त धम्म
+D30 3-139 cittasampayuttā dhammā | चित्त से सम्प्रयुक्त धम्म
+D30 3-141 cittavippayuttā dhammā | चित्त से विप्रयुक्त धम्म
+FOUND-IN-TEXT 3-151 upādinnā dhammā | कम्म से उत्पन्न धम्म
+FOUND-IN-TEXT 3-152 anupādinnā dhammā | कम्म से उत्पन्न न होने वाले धम्म
+FOUND-IN-TEXT 3-153 kilesā ceva saṃkilesikā ca dhammā | क्लेश रूपी भी और क्लेशों का विषय बनने वाले भी धम्म
+FOUND-IN-TEXT 3-153 kilesā ceva saṃkiliṭṭhā ca dhammā | क्लेश रूपी भी और क्लेशों से मलिन भी धम्म
+FOUND-IN-TEXT D30 3-153 kilesā ceva kilesasampayuttā ca dhammā | क्लेश रूपी भी और क्लेशों से सम्प्रयुक्त भी धम्म
+D30 3-154 kilesavippayuttā dhammā | क्लेशों से विप्रयुक्त धम्म
+FOUND-IN-TEXT 3-155 saṃkilesikā ceva no ca kilesā dhammā | क्लेशों का विषय बनने वाले, पर स्वयं क्लेश रूपी न होने वाले धम्म
+FOUND-IN-TEXT D30 3-155 kilesavippayuttā saṃkilesikā dhammā | क्लेशों से विप्रयुक्त, पर क्लेशों का विषय बनने वाले धम्म
+FOUND-IN-TEXT D30 3-156 kilesavippayuttā asaṃkilesikā dhammā | क्लेशों से विप्रयुक्त और क्लेशों का विषय न बनने वाले धम्म
+D30 3-157 kilesasampayuttā dhammā | क्लेशों से सम्प्रयुक्त धम्म
+FOUND-IN-TEXT 3-157 saṃkiliṭṭhā ceva no ca kilesā dhammā | क्लेशों से मलिन, पर स्वयं क्लेश रूपी न होने वाले धम्म
+FOUND-IN-TEXT D30 3-157 kilesasampayuttā ceva no ca kilesā dhammā | क्लेशों से सम्प्रयुक्त, पर स्वयं क्लेश रूपी न होने वाले धम्म
+same 174 D30 only 25 diff 0 notfound 0

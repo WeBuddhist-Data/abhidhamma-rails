@@ -1,0 +1,9 @@
+FOUND-IN-PI1-TEXT 3-112 na hetū ahetukā dhammā | स्वतः हेतू नसलेले, हेतू नसलेले धम्म
+FOUND-IN-PI1-TEXT 3-113 na hetū sahetukā dhammā | स्वतः हेतू नसलेले, हेतूंसह असलेले धम्म
+FOUND-IN-PI1-TEXT 3-127 āsavavippayuttā sāsavā dhammā | आस्रवांपासून वेगळे, आस्रवांचा विषय होणारे धम्म
+FOUND-IN-PI1-TEXT 3-128 āsavavippayuttā anāsavā dhammā | आस्रवांपासून वेगळे, आस्रवांचा विषय न होणारे धम्म
+FOUND-IN-PI1-TEXT 3-132 parāmāsavippayuttā parāmaṭṭhā dhammā | परामर्शापासून वेगळे, परामर्शाचा विषय होणारे धम्म
+FOUND-IN-PI1-TEXT 3-133 parāmāsavippayuttā aparāmaṭṭhā dhammā | परामर्शापासून वेगळे, परामर्शाचा विषय न होणारे धम्म
+FOUND-IN-PI1-TEXT 3-155 kilesavippayuttā saṃkilesikā dhammā | क्लेशांपासून वेगळे, क्लेशांचा विषय होणारे धम्म
+FOUND-IN-PI1-TEXT 3-156 kilesavippayuttā asaṃkilesikā dhammā | क्लेशांपासून वेगळे, क्लेशांचा विषय न होणारे धम्म
+same 193 D30 only 0 pi-1 nikkhepa text 8 diff 0 notfound 0

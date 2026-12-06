@@ -1,0 +1,222 @@
+Dhātukathā: धातुकथा (धातूंवरील चर्चा)  →  तत्त्वांवरील चर्चा
+sampayuttaṃ: सम्प्रयुक्त  →  जोडलेले
+vippayuttaṃ: विप्रयुक्त  →  वेगळे
+vippayogo: विप्रयोग  →  वेगळे असणे
+asaṅgahitaṃ: असंगृहीत  →  असमाविष्ट
+asaṅgaho: असंग्रह  →  असमाविष्ट असणे
+saṅgaho: संग्रह  →  समाविष्ट असणे
+saṅgaho asaṅgaho: संग्रह आणि असंग्रह  →  समाविष्ट असणे आणि असमाविष्ट असणे
+naya: नय  →  पद्धत
+nayamukha: नयमुख  →  दृष्टिकोन
+aṭṭhaṅgiko: अष्टांगिक  →  आठ अंगांचा
+nayo: नय  →  पद्धत
+asaṅgaha: असंग्रह  →  असमाविष्ट असणे
+saṅgaha: संग्रह  →  समाविष्ट असणे
+saṅgahāsaṅgaha: संग्रह आणि असंग्रह  →  समाविष्ट असणे आणि असमाविष्ट असणे
+asaṅgahita: असंगृहीत  →  असमाविष्ट
+dhātukathāya: धातुकथा (धातूंवरील चर्चा)  →  तत्त्वांवरील चर्चा
+dhammasaṅgaṇī: धम्मसंगणी (धम्मांची गणना)  →  धम्मांची गणना
+asaṅgahito: असंगृहीत  →  असमाविष्ट
+vippayoga: विप्रयोग  →  वेगळे असणे
+sampayutta: सम्प्रयुक्त  →  जोडलेले
+vippayutta: विप्रयुक्त  →  वेगळे
+saṅkhāra saṅgahito: संस्कार … संगृहीत  →  संस्कार … समाविष्ट
+viññāṇa saṅgahito: विज्ञान … संगृहीत  →  विज्ञान … समाविष्ट
+asaṅgahitā: असंगृहीत  →  असमाविष्ट
+saṅkhāra saṅgahitā: संस्कार … संगृहीत  →  संस्कार … समाविष्ट
+viññāṇa saṅgahitā: विज्ञान … संगृहीत  →  विज्ञान … समाविष्ट
+khandhā saṅgahitā: स्कन्ध … संगृहीत  →  स्कन्ध … समाविष्ट
+āyatanaṃ saṅgahitaṃ: आयतन … संगृहीत  →  आयतन … समाविष्ट
+cakkhu: चक्षू  →  डोळा
+Cakkhāyatanaṃ: चक्षूचे आयतन  →  डोळ्याचे आयतन
+Cakkhāyatanaṃ saṅgahitaṃ: चक्षूचे आयतन … संगृहीत  →  डोळ्याचे आयतन … समाविष्ट
+kāya: काय  →  शरीर
+kāyāyatanaṃ: कायाचे आयतन  →  शरीराचे आयतन
+sota: श्रोत्र  →  कान
+Sotāyatanaṃ: श्रोत्राचे आयतन  →  कानाचे आयतन
+ghāna: घ्राण  →  नाक
+ghānāyatanaṃ: घ्राणाचे आयतन  →  नाकाचे आयतन
+sadda: ध्वनी  →  आवाज
+saddāyatanaṃ: ध्वनीचे आयतन  →  आवाजाचे आयतन
+jivhā: जिह्वा  →  जीभ
+jivhāyatanaṃ: जिह्वेचे आयतन  →  जिभेचे आयतन
+āyatanaṃ saṅgahitā: आयतन … संगृहीत  →  आयतन … समाविष्ट
+āyatanāni saṅgahitā: आयतन … संगृहीत  →  आयतन … समाविष्ट
+dhātu saṅgahitā: धातू … संगृहीत  →  धातू … समाविष्ट
+Cakkhudhātu: चक्षूचा धातू  →  डोळ्याचा धातू
+Cakkhudhātu saṅgahitā: चक्षूचा धातू … संगृहीत  →  डोळ्याचा धातू … समाविष्ट
+kāyadhātu: कायाचा धातू  →  शरीराचा धातू
+kāyaviññāṇa: कायविज्ञान  →  शरीराद्वारे होणारे विज्ञान
+kāyaviññāṇadhātu: कायविज्ञानाचा धातू  →  शरीराद्वारे होणाऱ्या विज्ञानाचा धातू
+Sotadhātu: श्रोत्राचा धातू  →  कानाचा धातू
+sotaviññāṇa: श्रोत्रविज्ञान  →  कानाद्वारे होणारे विज्ञान
+sotaviññāṇadhātu: श्रोत्रविज्ञानाचा धातू  →  कानाद्वारे होणाऱ्या विज्ञानाचा धातू
+cakkhuviññāṇa: चक्षुविज्ञान  →  डोळ्याद्वारे होणारे विज्ञान
+cakkhuviññāṇadhātu: चक्षुविज्ञानाचा धातू  →  डोळ्याद्वारे होणाऱ्या विज्ञानाचा धातू
+manoviññāṇa: मनोविज्ञान  →  मनाद्वारे होणारे विज्ञान
+manoviññāṇadhātu: मनोविज्ञानाचा धातू  →  मनाद्वारे होणाऱ्या विज्ञानाचा धातू
+ghānadhātu: घ्राणाचा धातू  →  नाकाचा धातू
+ghānaviññāṇa: घ्राणविज्ञान  →  नाकाद्वारे होणारे विज्ञान
+ghānaviññāṇadhātu: घ्राणविज्ञानाचा धातू  →  नाकाद्वारे होणाऱ्या विज्ञानाचा धातू
+saddadhātu: ध्वनीचा धातू  →  आवाजाचा धातू
+jivhādhātu: जिह्वेचा धातू  →  जिभेचा धातू
+jivhāviññāṇa: जिह्वाविज्ञान  →  जिभेद्वारे होणारे विज्ञान
+jivhāviññāṇadhātu: जिह्वाविज्ञानाचा धातू  →  जिभेद्वारे होणाऱ्या विज्ञानाचा धातू
+Aṭṭhārasa dhātuyo saṅgahitā: अठरा धातू … संगृहीत  →  अठरा धातू … समाविष्ट
+dhātuyo saṅgahitā: धातू … संगृहीत  →  धातू … समाविष्ट
+samudaya: समुदय  →  उत्पत्ती
+nirodha: निरोध  →  अंत
+asaṅgahitāni: असंगृहीत  →  असमाविष्ट
+Cakkhundriyaṃ: चक्षुरिन्द्रिय  →  डोळा-इन्द्रिय
+Cakkhundriyaṃ saṅgahitaṃ: चक्षुरिन्द्रिय … संगृहीत  →  डोळा-इन्द्रिय … समाविष्ट
+somanassa: सौमनस्य  →  आनंद
+domanassa: दौर्मनस्य  →  खिन्नता
+nāmarūpaṃ: नामरूप  →  नाम आणि रूप
+nāmarūpa: नामरूप  →  नाम आणि रूप
+vokāra: वोकार  →  समूह
+upapatti: पुनर्जन्म  →  नवा जन्म
+nāsaññā: संज्ञेचा अभाव  →  नैवसंज्ञानासंज्ञा
+upāyāso: उपायास  →  निराशा
+paridevo: परिदेव  →  विलाप
+domanassaṃ: दौर्मनस्य  →  खिन्नता
+dhammā saṅgahitā: धम्म … संगृहीत  →  धम्म … समाविष्ट
+akusalā dhammā saṅgahitā: अकुशल धम्म … संगृहीत  →  अकुशल धम्म … समाविष्ट
+sampayuttā: सम्प्रयुक्त  →  जोडलेले
+paṭighā saṅgahitā: आघात … संगृहीत  →  आघात … समाविष्ट
+vippayuttā: विप्रयुक्त  →  वेगळे
+vippayuttā dhammā: विप्रयुक्त धम्म  →  वेगळे धम्म
+Cittā saṅgahitā: चित्त … संगृहीत  →  चित्त … समाविष्ट
+citta saṅgahitā: चित्त … संगृहीत  →  चित्त … समाविष्ट
+Cakkhāyatanena: चक्षूचे आयतन  →  डोळ्याचे आयतन
+cakkhudhātuyā: चक्षूचा धातू  →  डोळ्याचा धातू
+dhammā asaṅgahitā: धम्म … असंगृहीत  →  धम्म … असमाविष्ट
+kāyaviññāṇadhātuyā: कायविज्ञानाचा धातू  →  शरीराद्वारे होणाऱ्या विज्ञानाचा धातू
+sotaviññāṇadhātuyā: श्रोत्रविज्ञानाचा धातू  →  कानाद्वारे होणाऱ्या विज्ञानाचा धातू
+Cakkhuviññāṇadhātuyā: चक्षुविज्ञानाचा धातू  →  डोळ्याद्वारे होणाऱ्या विज्ञानाचा धातू
+manoviññāṇadhātuyā: मनोविज्ञानाचा धातू  →  मनाद्वारे होणाऱ्या विज्ञानाचा धातू
+ghānaviññāṇadhātuyā: घ्राणविज्ञानाचा धातू  →  नाकाद्वारे होणाऱ्या विज्ञानाचा धातू
+jivhāviññāṇadhātuyā: जिह्वाविज्ञानाचा धातू  →  जिभेद्वारे होणाऱ्या विज्ञानाचा धातू
+Cakkhundriyena: चक्षुरिन्द्रिय  →  डोळा-इन्द्रिय
+Paridevena: परिदेव  →  विलाप
+dhammehi khandhasaṅgahena: धम्म … स्कन्धांच्या संग्रहाने  →  धम्म … स्कन्धांच्या दृष्टीने
+āyatanasaṅgahena saṅgahitā: आयतनांच्या संग्रहाने संगृहीत  →  आयतनांच्या दृष्टीने समाविष्ट
+indriyena khandhasaṅgahena: इन्द्रिय … स्कन्धांच्या संग्रहाने  →  इन्द्रिय … स्कन्धांच्या दृष्टीने
+sampayuttehi: सम्प्रयुक्त  →  जोडलेल्या
+upāyāsena: उपायास  →  निराशा
+aṭṭhaṅgikena: अष्टांगिक  →  आठ अंगांचा
+domanassena: दौर्मनस्य  →  खिन्नता
+nāmarūpena: नामरूप  →  नाम आणि रूप
+paccayā āyatanena: च्या प्रत्ययाने … षडायतन  →  च्या प्रत्ययाने … सहा आयतने
+vippayuttehi: विप्रयुक्त  →  वेगळ्या
+vippayuttehi dhammehi: विप्रयुक्त धम्म  →  वेगळ्या धम्म
+buddho: समजलेला  →  समजलेली
+sampayutto: सम्प्रयुक्त  →  जोडलेला
+vippayutto: विप्रयुक्त  →  वेगळा
+dhammā vippayuttā: धम्म … विप्रयुक्त  →  धम्म … वेगळे
+yuttā: सम्प्रयुक्त  →  जोडलेली
+saṅgahaṃ gatā: संगृहीत  →  समाविष्ट
+viññāṇena vippayuttā: विज्ञान … विप्रयुक्त  →  विज्ञान … वेगळे
+bhavena vippayuttā: भव … विप्रयुक्त  →  भव … वेगळे
+Adhimokkhena vippayuttā: निश्चय … विप्रयुक्त  →  निश्चय … वेगळे
+Kusalehi vippayuttā: कुशल … विप्रयुक्त  →  कुशल … वेगळे
+dhammehi vippayuttā: धम्म … विप्रयुक्त  →  धम्म … वेगळे
+
+entries 669; changed 122; renderings not found in the draft text 97 (of them found in the std text with the std rendering: 10)
+  NOT IN TEXT (std found) saṅgaho asaṅgaho | समाविष्ट असणे आणि असमाविष्ट असणे
+  NOT IN TEXT (std found) saṅgahāsaṅgaha | समाविष्ट असणे आणि असमाविष्ट असणे
+  NOT IN TEXT (std too) visabhāgo | भिन्न प्रकारचा
+  NOT IN TEXT (std found) dhammasaṅgaṇī | धम्मांची गणना
+  NOT IN TEXT (std too) ekādasahāyatanehi | अकरा आयतने
+  NOT IN TEXT (std too) khandhato | स्कन्धांची गणना
+  NOT IN TEXT (std found) kāyaviññāṇa | शरीराद्वारे होणारे विज्ञान
+  NOT IN TEXT (std found) sotaviññāṇa | कानाद्वारे होणारे विज्ञान
+  NOT IN TEXT (std found) cakkhuviññāṇa | डोळ्याद्वारे होणारे विज्ञान
+  NOT IN TEXT (std found) manoviññāṇa | मनाद्वारे होणारे विज्ञान
+  NOT IN TEXT (std found) ghānaviññāṇa | नाकाद्वारे होणारे विज्ञान
+  NOT IN TEXT (std found) jivhāviññāṇa | जिभेद्वारे होणारे विज्ञान
+  NOT IN TEXT (std too) aññāta | जाणलेला
+  NOT IN TEXT (std found) upapatti | नवा जन्म
+  NOT IN TEXT (std too) saṃkiliṭṭha | क्लेशांनी मलिन झालेला
+  NOT IN TEXT (std too) saṃkilesikā | क्लेशांचा विषय होणारा
+  NOT IN TEXT (std too) upādāniyā | उपादानाचा विषय होणारा
+  NOT IN TEXT (std too) upādinna | कम्मामुळे निर्माण झालेला
+  NOT IN TEXT (std too) asaṃkiliṭṭha | क्लेशांनी मलिन न झालेला
+  NOT IN TEXT (std too) sahagatā | सह असलेला
+  NOT IN TEXT (std too) pahātabbā | सोडला जाणारा
+  NOT IN TEXT (std too) bhāvanāya pahātabbā | मानसिक साधनेने सोडला जाणारा
+  NOT IN TEXT (std too) apacaya | संचय कमी करणे
+  NOT IN TEXT (std too) hetukā | हेतू असलेला
+  NOT IN TEXT (std too) hetukā | हेतूंसह असलेला
+  NOT IN TEXT (std too) hetukā | हेतू असलेला
+  NOT IN TEXT (std too) Dassanena | सत्याचे दर्शन
+  NOT IN TEXT (std too) niyatā | निश्चित झालेला
+  NOT IN TEXT (std too) uppannā | उत्पन्न झालेला
+  NOT IN TEXT (std too) Uppādino | उत्पन्न होणार असलेला
+  NOT IN TEXT (std too) sanidassana | दिसणारा
+  NOT IN TEXT (std too) anidassana | न दिसणारा
+  NOT IN TEXT (std too) Sanidassanā | दिसणारा
+  NOT IN TEXT (std too) Anidassanā | न दिसणारा
+  NOT IN TEXT (std too) viññeyyā | जाणता येणारा
+  NOT IN TEXT (std too) Anāsavā | आस्रवांचा विषय न होणारा
+  NOT IN TEXT (std too) parāmaṭṭhā | परामर्शाचा विषय होणारा
+  NOT IN TEXT (std too) saṃsaṭṭhā | मिसळलेला
+  NOT IN TEXT (std too) samuṭṭhānā | उद्भवलेला
+  NOT IN TEXT (std too) anuparivattino | अनुसरणारा
+  NOT IN TEXT (std too) cittānuparivattino | चित्ताला अनुसरणारा
+  NOT IN TEXT (std too) sahabhuno | सोबत अस्तित्वात असणारा
+  NOT IN TEXT (std too) citta anuparivattino | चित्ताला अनुसरणारा
+  NOT IN TEXT (std too) saṃsaṭṭha | मिसळलेला
+  NOT IN TEXT (std too) upādinnā | कम्मामुळे निर्माण झालेला
+  NOT IN TEXT (std too) Saṃkiliṭṭhā | क्लेशांनी मलिन झालेला
+  NOT IN TEXT (std too) asaṃkiliṭṭhā | क्लेशांनी मलिन न झालेला
+  NOT IN TEXT (std too) pariyāpannā | अस्तित्वाच्या लोकांमध्ये मोडणारा
+  NOT IN TEXT (std too) sauttarā | सर्वोच्च नसलेला
+  NOT IN TEXT (std too) Sanidassanehi | दिसणारा
+  NOT IN TEXT (std too) Anidassanaṃ | न दिसणारा
+  NOT IN TEXT (std too) parāmaṭṭhehi | परामर्शाचा विषय होणारा
+  NOT IN TEXT (std too) anuparivattīhi | अनुसरणारा
+  NOT IN TEXT (std too) cittasaṃsaṭṭhasamuṭṭhānānuparivattīhi | चित्ताशी मिसळलेला, चित्तातून उद्भवलेला व चित्ताला अनुसरणारा
+  NOT IN TEXT (std too) samuṭṭhānehi | उद्भवलेला
+  NOT IN TEXT (std too) sahabhūhi | सोबत अस्तित्वात असणारा
+  NOT IN TEXT (std too) saṃsaṭṭhehi | मिसळलेला
+  NOT IN TEXT (std too) cittānuparivattīhi | चित्ताला अनुसरणारा
+  NOT IN TEXT (std too) sahabhūmi | सोबत अस्तित्वात असणारा
+  NOT IN TEXT (std too) saṃkiliṭṭhehi | क्लेशांनी मलिन झालेला
+  NOT IN TEXT (std too) saṃkilesikehi | क्लेशांचा विषय होणारा
+  NOT IN TEXT (std too) antara | मधला
+  NOT IN TEXT (std too) tathā | तितकाच
+  NOT IN TEXT (std too) pahātabbehi | सोडला जाणारा
+  NOT IN TEXT (std too) bhāvanāya pahātabbehi | मानसिक साधनेने सोडला जाणारा
+  NOT IN TEXT (std too) sahagatehi | सह असलेला
+  NOT IN TEXT (std too) upādāniyehi | उपादानाचा विषय होणारा
+  NOT IN TEXT (std too) niyatehi | निश्चित झालेला
+  NOT IN TEXT (std too) hetukehi | हेतू असलेला
+  NOT IN TEXT (std too) hetukehi | हेतूंसह असलेला
+  NOT IN TEXT (std too) hetukehi | हेतू असलेला
+  NOT IN TEXT (std too) sahetukehi | हेतूंसह असलेला
+  NOT IN TEXT (std too) Anāsavehi | आस्रवांचा विषय न होणारा
+  NOT IN TEXT (std too) anuparivatti | अनुसरणारा
+  NOT IN TEXT (std too) samuṭṭhāna | उद्भवलेला
+  NOT IN TEXT (std too) pariyāpannehi | अस्तित्वाच्या लोकांमध्ये मोडणारा
+  NOT IN TEXT (std too) sahabhu | सोबत अस्तित्वात असणारा
+  NOT IN TEXT (std too) saṃsaṭṭhaṃ | मिसळलेला
+  NOT IN TEXT (std too) cittasaṃsaṭṭhasamuṭṭhānānuparivattino | चित्ताशी मिसळलेला, चित्तातून उद्भवलेला व चित्ताला अनुसरणारा
+  NOT IN TEXT (std too) pare | त्यानंतरचा
+  NOT IN TEXT (std too) labbhati | आढळणे
+  NOT IN TEXT (std too) antare | मधला
+  NOT IN TEXT (std too) antarā | मधला
+  NOT IN TEXT (std too) labbhare | आढळणे
+  NOT IN TEXT (std too) pītikehi | प्रीती असलेला
+  NOT IN TEXT (std too) uppannehi | उत्पन्न झालेला
+  NOT IN TEXT (std too) upādinnehi | कम्मामुळे निर्माण झालेला
+  NOT IN TEXT (std too) saṃyojaniyehi | संयोजनांचा विषय होणारा
+  NOT IN TEXT (std too) oghaniyehi | ओघांचा विषय होणारा
+  NOT IN TEXT (std too) nīvaraṇiyehi | नीवरणांचा विषय होणारा
+  NOT IN TEXT (std too) asaṃyojaniyehi dhammehi | संयोजनांचा विषय न होणारे धम्म
+  NOT IN TEXT (std too) ganthaniyehi | ग्रन्थांचा विषय होणारा
+  NOT IN TEXT (std too) yoganiyehi | योगांचा विषय होणारा
+  NOT IN TEXT (std too) asaṃkiliṭṭhehi | क्लेशांनी मलिन न झालेला
+  NOT IN TEXT (std too) uppādīhi | उत्पन्न होणार असलेला
+  NOT IN TEXT (std too) sauttarehi | सर्वोच्च नसलेला
+  NOT IN TEXT (std too) aññā / aññātāvī | पूर्ण ज्ञान … पूर्ण ज्ञान प्राप्त झालेला
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/0-INBOX/temp/pipeline/pi-3-std-terms/plain-fix-mr/tb-draft-mr.md

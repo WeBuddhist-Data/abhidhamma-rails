@@ -1,0 +1,30 @@
+FOUND-IN-TEXT 3-84 upādinnupādāniyā dhammā | कम्म से उत्पन्न और उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-85 anupādinnupādāniyā dhammā | कम्म से उत्पन्न न होकर भी उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-86 anupādinnaanupādāniyā dhammā | न कम्म से उत्पन्न, न उपादान का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-111 hetū ceva sahetukā ca dhammā | हेतु रूपी भी और हेतु वाले भी धम्म
+FOUND-IN-TEXT 3-111 hetū ceva hetusampayuttā ca dhammā | हेतु रूपी भी और हेतुओं से जुड़े भी धम्म
+FOUND-IN-TEXT 3-112 na hetū ahetukā dhammā | हेतु रूपी न होने वाले और हेतु से रहित धम्म
+FOUND-IN-TEXT 3-113 sahetukā ceva na ca hetū dhammā | हेतु वाले, पर स्वयं हेतु रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-113 hetusampayuttā ceva na ca hetū dhammā | हेतुओं से जुड़े, पर स्वयं हेतु रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-113 na hetū sahetukā dhammā | हेतु रूपी न होने वाले, पर हेतु वाले धम्म
+FOUND-IN-TEXT 3-125 āsavā ceva sāsavā ca dhammā | आस्रव रूपी भी और आस्रवों का विषय बनने वाले भी धम्म
+FOUND-IN-TEXT 3-125 āsavā ceva āsavasampayuttā ca dhammā | आस्रव रूपी भी और आस्रवों से जुड़े भी धम्म
+FOUND-IN-TEXT 3-127 sāsavā ceva no ca āsavā dhammā | आस्रवों का विषय बनने वाले, पर स्वयं आस्रव रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-127 āsavavippayuttā sāsavā dhammā | आस्रवों से अलग, पर उनका विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-128 āsavavippayuttā anāsavā dhammā | आस्रवों से अलग और उनका विषय न बनने वाले धम्म
+FOUND-IN-TEXT 3-129 āsavasampayuttā ceva no ca āsavā dhammā | आस्रवों से जुड़े, पर स्वयं आस्रव रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-130 parāmāsā ceva parāmaṭṭhā ca dhammā | परामर्श रूपी भी और परामर्श का विषय बनने वाले भी धम्म
+FOUND-IN-TEXT 3-132 parāmaṭṭhā ceva no ca parāmāsā dhammā | परामर्श का विषय बनने वाले, पर स्वयं परामर्श रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-132 parāmāsavippayuttā parāmaṭṭhā dhammā | परामर्श से अलग, पर उसका विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-133 parāmāsavippayuttā aparāmaṭṭhā dhammā | परामर्श से अलग और उसका विषय न बनने वाले धम्म
+FOUND-IN-TEXT 3-151 upādinnā dhammā | कम्म से उत्पन्न धम्म
+FOUND-IN-TEXT 3-152 anupādinnā dhammā | कम्म से उत्पन्न न होने वाले धम्म
+FOUND-IN-TEXT 3-153 kilesā ceva saṃkilesikā ca dhammā | क्लेश रूपी भी और क्लेशों का विषय बनने वाले भी धम्म
+FOUND-IN-TEXT 3-153 kilesā ceva saṃkiliṭṭhā ca dhammā | क्लेश रूपी भी और क्लेशों से मलिन भी धम्म
+FOUND-IN-TEXT 3-153 kilesā ceva kilesasampayuttā ca dhammā | क्लेश रूपी भी और क्लेशों से जुड़े भी धम्म
+FOUND-IN-TEXT 3-155 saṃkilesikā ceva no ca kilesā dhammā | क्लेशों का विषय बनने वाले, पर स्वयं क्लेश रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-155 kilesavippayuttā saṃkilesikā dhammā | क्लेशों से अलग, पर क्लेशों का विषय बनने वाले धम्म
+FOUND-IN-TEXT 3-156 kilesavippayuttā asaṃkilesikā dhammā | क्लेशों से अलग और क्लेशों का विषय न बनने वाले धम्म
+FOUND-IN-TEXT 3-157 saṃkiliṭṭhā ceva no ca kilesā dhammā | क्लेशों से मलिन, पर स्वयं क्लेश रूपी न होने वाले धम्म
+FOUND-IN-TEXT 3-157 kilesasampayuttā ceva no ca kilesā dhammā | क्लेशों से जुड़े, पर स्वयं क्लेश रूपी न होने वाले धम्म
+same 199 D30 only 0 diff 0 notfound 0

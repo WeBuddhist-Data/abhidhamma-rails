@@ -1,0 +1,9 @@
+NEW swap naya (D34): 1  (pāli 17)
+NEW swap nevasaññānāsaññābhava: 6  (pāli 6)
+NEW swap saññā: 35  (pāli 51)
+NEW swap bhava: 10  (pāli 60)
+NEW rework 36 pi-2 2026-12-06: «दुःखाच्या उत्पत्तीच्या / दुःखाच्या अंताच्या / दुःखाच्या अंताकडे नेणाऱ्या मार्गाच्य  ['3-41', '3-42', '3-43', '3-44', '3-45', '3-46']
+NEW rework 11 pi-1 2026-12-06: «अष्टांगिक मार्ग» → «आठ अंगांचा मार्ग», oblique «आठ अंगांच्या मार्गा-» (pi-1)  ['3-2', '3-75', '3-184', '3-192', '3-208', '3-252']
+NEW rework 5 pi-1 2026-12-06: ^3-146 «चित्ताशी मिसळलेले, चित्तातून उद्भवलेले व …ऱ्यांपैकी नसलेले धम्म» → «मिसळलेल  ['3-146']
+swap rules 89 rework 16 …पे०… 110 errors 0
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/0-INBOX/temp/pipeline/pi-3-std-terms/plain-fix-mr/out-pi1

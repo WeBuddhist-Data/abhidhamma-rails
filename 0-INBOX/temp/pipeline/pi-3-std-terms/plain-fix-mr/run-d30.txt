@@ -1,0 +1,16 @@
+NEW swap naya (D34): 1  (pāli 17)
+NEW swap nevasaññānāsaññābhava: 6  (pāli 6)
+NEW swap saññā: 35  (pāli 51)
+NEW swap bhava: 10  (pāli 60)
+NEW rework 36 pi-2 2026-12-06: «दुःखाच्या उत्पत्तीच्या / दुःखाच्या अंताच्या / दुःखाच्या अंताकडे नेणाऱ्या मार्गाच्य  ['3-41', '3-42', '3-43', '3-44', '3-45', '3-46']
+NEW rework 11 pi-1 2026-12-06: «अष्टांगिक मार्ग» → «आठ अंगांचा मार्ग», oblique «आठ अंगांच्या मार्गा-» (pi-1)  ['3-2', '3-75', '3-184', '3-192', '3-208', '3-252']
+NEW rework 5 pi-1 2026-12-06: ^3-146 «चित्ताशी मिसळलेले, चित्तातून उद्भवलेले व …ऱ्यांपैकी नसलेले धम्म» → «मिसळलेल  ['3-146']
+d30 saṅgahena: 231 in 73 blocks ; count differs from the Pāli in 1 blocks ['3-454:3/2']
+d30 saṅgaha noun: 5 in 4 blocks ; count differs from the Pāli in 3 blocks ['3-1:1/2', '3-2-1-0:1/2', '3-170:1/2']
+d30 sampayoga noun: 7 in 5 blocks ; count differs from the Pāli in 3 blocks ['3-1:1/2', '3-7-1-0:1/2', '3-305:2/3']
+d30 asaṅgahita: 781 in 329 blocks ; count differs from the Pāli in 32 blocks ['3-14:3/2', '3-17:3/2', '3-19:3/2', '3-67:3/2', '3-68:3/2', '3-83:3/2']
+d30 saṅgahita: 396 in 297 blocks ; count differs from the Pāli in 3 blocks ['3-42:2/1', '3-115:2/1', '3-189:4/3']
+d30 vippayutta: 671 in 248 blocks {'वेगळे': 595, 'वेगळ्या': 25, 'वेगळा': 42, 'वेगळी': 9}; count differs from the Pāli in 33 blocks ['3-245:3/2', '3-262:3/2', '3-263:3/2', '3-266:3/2', '3-270:3/2', '3-273:3/2']
+d30 sampayutta: 453 in 217 blocks {'जोडलेले': 337, 'जोडलेल्या': 86, 'जोडलेला': 23, 'जोडलेली': 7}; count differs from the Pāli in 1 blocks ['3-316:3/2']
+swap rules 89 rework 16 …पे०… 110 errors 0
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/0-INBOX/temp/pipeline/pi-3-std-terms/plain-fix-mr/out-pi1
