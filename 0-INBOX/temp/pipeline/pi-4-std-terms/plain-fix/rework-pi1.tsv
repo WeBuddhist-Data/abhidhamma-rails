@@ -1,0 +1,133 @@
+fate	kind	std_count	pi1_count	mark	description	reason
+dropped	formula	1			D35 ^4-M-1 *Cha paññattiyo*: प्रज्ञप्ति is f («प्रज्ञप्तियाँ छह प्रकार की हैं»)	paññatti stays विवरण (m)
+replaced	formula	1			D35 ^4-M-1 *indriyapaññatti*: «इन्द्रियों की प्रज्ञप्ति» (the std member indriya इन्द्रिय; review-terms §5: build it as the other five)	replaced below (विवरण)
+replaced	formula	1			^4-M-3 the twelve āyatanas with the std members (cakkhu चक्षु, sota श्रोत्र, ghāna घ्राण, jivhā जिह्वा, kāya काय; *dhammāyatana* «धम्मों का आयतन», the std 'dhamma' sense, as pi-2)	replaced below (pi-1 list)
+replaced	formula	1			^4-M-4 the eighteen dhātus: धातु f («अठारह धातुएँ आती हैं», as pi-2), the std members and the six viññāṇas (चक्षुविज्ञान … मनोविज्ञान, std), *dhammadhātu* «धम्मों की धातु»	replaced below (pi-1 list)
+replaced	formula	1			^4-M-6 the twenty-two indriyas: इन्द्रिय (std), no «क्षमता»; the std forms चक्षुरिन्द्रिय, मन-इन्द्रिय, स्त्रीत्व, पुरुषत्व, श्रोत्र, घ्राण, जिह्वा, काय, वीर्य; जीवितेन्द्रिय as pi-1 / pi-2	replaced below (pi-1 list)
+kept	name	7	7		D37 *arahā* अर्हत्: the gloss «(पूरी तरह मुक्त व्यक्ति)» the plain gave the paraphrase is dropped beside the name (as स्रोतापन्न …, which carry none)	
+kept	name	6	6		D37 the path-and-fruit formula: «सकृदागामी के फल / अनागामी के फल के साक्षात्कार के मार्ग पर चल रहा», as «स्रोतापत्ति के फल», «अर्हत्त्व के फल» (std *phalasacchikiriyāya* «फल का साक्षात्कार»)	
+kept	name	5	5		honorific तथागत without the gloss «(बुद्ध)» (4 of 5 *Tathāgata*; ^4-28 has none)	
+kept	term	5	5		review #17 *sambodhiparāyano* «सम्बोधि की ओर अग्रसर» (pi-1 सम्बोधि; the aṭṭhakathā «bujjhanakabhāvaparāyaṇo»); *asambodho* in the moha list keeps pi-2's «पूर्ण बोध का अभाव», *abhisambujjhati* «सत्यों का पूर्ण बोध»	
+dropped	meaning	4		choice	meaning #15 *cuto* च्युत (not «जीवन पूरा करके»): «… लोक से च्युत होकर … लोक में जाता है»	pi-1 «प्राणियों के मरने और जन्म लेने का ज्ञान» (= the plain); *cuto* stays «जीवन पूरा करके» (choice)
+dropped	formula	2		choice	the Pure Abodes in the pi-2 Pāli forms (D37): अतप्प (*atappa*)	no earlier Hindi book has them; the plain अतप / सुदर्श / सुदर्शी kept (choice)
+dropped	formula	2			the Pure Abodes: सुदस्सी (*sudassī*)	as above
+dropped	formula	2			the Pure Abodes: सुदस्स (*sudassa*, std «सुदस्स लोक»)	as above
+replaced	meaning	10			review #11 *aṭṭha vimokkhe kāyena phusitvā*: «काय से स्पर्श करके» (std kāyena काय; the aṭṭhakathā's nāmakāya, the कायसाक्षी note), not the physical body; the plain's gloss «(स्वयं अनुभव करके)» goes in step 6 (fix6 below)	replaced below (मुक्ति-अवस्था)
+replaced	term	1			third jhāna *sukhañca kāyena paṭisaṃvedeti*: «काय से सुख का अनुभव» (std kāyena काय; pi-2 «काया से»)	replaced below (pi-1 काया)
+kept	term	1	1		^4-9 *tesaṃ dhammānaṃ pahānāya*: «उन धम्मों को छोड़ने» (meaning #13)	
+kept	term	3	3		^4-10 *gotrabhū*: «जिन धम्मों के ठीक बाद आर्य धम्म में प्रवेश होता है, उन धम्मों से …» (*yesaṃ dhammānaṃ samanantarā ariyadhammassa avakkanti*; meaning #13)	
+kept	agr	13	19		धम्म is m: «बुरी और अकुशल धम्म(ों)» → «बुरे और अकुशल …» (the swap's gswap stops at «और»)	
+dropped	agr	6			धम्म m: «… जैसा बुरा और अकुशल धम्म मन में घुस सकते हैं» → «जैसे बुरे और अकुशल धम्म» (*pāpakā akusalā dhammā*)	0 here: domanassa stays उदासी (f), so the line reads «जैसी बुरी …»; replaced below
+kept	agr	8	8		*uppannā pāpakā akusalā dhammā* (^4-M-11, ^4-191): «उसके उत्पन्न हुए वे बुरे और अकुशल धम्म» (std uppannā उत्पन्न; धम्म m)	
+kept	agr	0	0		anottappa / ahirika: «बुरे और अकुशल धम्मों को अपनाने» (pi-1)	
+kept	term	16	16		*ananussutesu dhammesu*: «न सुने गए धम्मों» (the swap left «न सुनी गए»)	
+kept	term	3	3		*dhammavicayo* in the paññā list: «धम्मों की छानबीन» (pi-1 / pi-2; meaning #13)	
+kept	term	2	2		*amoho* «अमोह» in the paññā list (std; pi-1 / pi-2)	
+kept	term	1	1		*kosallaṃ* «कौशल» in the paññā list (std; pi-1 / pi-2)	
+dropped	term	1			*paññāpāsādo* «प्रज्ञा रूपी प्रासाद» (std pāsādo प्रासाद)	pi-1 «प्रज्ञा रूपी महल» = the plain
+kept	term	7	10		*paññindriyaṃ / saddhindriyaṃ / satindriyaṃ*: «प्रज्ञा-इन्द्रिय», «श्रद्धा-इन्द्रिय», «स्मृति-इन्द्रिय» (std indriyaṃ इन्द्रिय; pi-1 «प्रज्ञा-इन्द्रिय»), not «… की क्षमता»	
+replaced	term	18			the spelling इन्द्रिय (std; pi-1), not इंद्रिय	replaced below (count with kāma kept plain)
+kept	term	1	1		*sammāsati* «सम्यक स्मृति» (pi-1), the swap's sammā rule covered दृष्टि / ढंग / मार्ग only	
+kept	term	6	6		review #21 *niyāmaṃ okkamituṃ kusalesu dhammesu sammattaṃ*: «कुशल धम्मों में सम्यक्त्व के निश्चित मार्ग में प्रवेश» (std sammattaṃ सम्यक्त्व, niyāmaṃ «निश्चित मार्ग»)	
+kept	term	2	2		*anattamanatā cittassa* «चित्त की अप्रसन्नता» (pi-1; std cittassa चित्त)	
+kept	term	2	2		*kujjhitattaṃ* «क्रोध से भरा होना» (std; pi-1)	
+dropped	term	14			*paḷāso* «समानता की होड़», *paḷāsī* «… करने वाला» (std; was बराबरी)	pi-2 «बराबरी की होड़» = the plain
+dropped	term	2			*paḷāsāhāro* «होड़ की वृत्ति» (std āhāro वृत्ति; रवैया a loan)	follows paḷāsa (plain)
+kept	term	2	2		*vivādaṭṭhānaṃ* «विवाद का कारण» (std vivāda विवाद; pi-2)	
+dropped	term	2			*yugaggāho* «समानता पर अड़ना» (std)	follows paḷāsa (plain बराबरी)
+kept	formula	2	2		the five macchariyas as pi-1 / pi-2: «मात्सर्य पाँच प्रकार का होता है – निवास-स्थान का मात्सर्य, परिवार का मात्सर्य, लाभ का मात्सर्य, प्रशंसा का मात्सर्य, धम्म का मात्सर्य»	
+kept	term	2	2		*maccharāyitattaṃ* «मात्सर्ययुक्त होना» (std)	
+kept	term	2	2		*aggahitattaṃ cittassa* «चित्त का संकुचित होना» (pi-1; citta)	
+dropped	term	4		choice	*maccharī / maccharino* «मात्सर्ययुक्त» (std), not the loan-free but plain «कंजूस»	the person adjective: no earlier book has it; the plain कंजूस kept (choice)
+kept	term	6	6		*kāyena / vācāya / manasā duccaritaṃ caritvā* «… से दुराचरण करके» (pi-2; std duccaritaṃ दुराचरण)	
+dropped	term	2			*avivaraṇā* (*uttānī*): «स्पष्ट रूप से न बताना» (std स्पष्ट; साफ़ a loan)	a loan change only (साफ़-साफ़); the plain profile has no loans stage
+kept	term	2	2		*pāpakiriyā* «पाप करना» (std)	
+kept	term	3	3		*anottappaṃ* «अनपत्राप्य» (std; pi-1), not «बुराई के प्रति निडरता» (m: «इस अनपत्राप्य से युक्त»)	
+kept	term	10	10		*ottappaṃ* «अपत्राप्य» (std; pi-1)	
+kept	formula	1	1		D40 *Natthi* «नहीं» in the nihilist view (review major 1): each member «… नहीं है», as the rest of the line	
+kept	formula	1	1		the diṭṭhi list as pi-1: *diṭṭhigataṃ* «दृष्टियों में फँसना»	
+replaced	agr	3			the moha list (^4-60): ओघ, योग, अनुशय are m (pi-1 «अविद्या का ओघ, अविद्या का योग»)	replaced below (anusaya stays «सुप्त प्रवृत्ति», f)
+dropped	term	4			*asaraṇatā / saraṇatā* «स्मरण (न) रखना» (std; pi-2), *anussarati* «स्मरण करना» (std); याद a loan	pi-1 / pi-2 «याद रखना» in the sati list = the plain
+dropped	term	7			*sampajānakārī* «सम्प्रजन्य के साथ आचरण करना» (std)	काम no longer collides with *kāma* (इन्द्रिय-सुख); the plain verb kept
+kept	term	2	2		*vigatābhijjhena cetasā* «अभिध्या से रहित चित्त» (std)	
+kept	term	10	10		*cittaṃ parisodheti* «चित्त को शुद्ध करना» (std)	
+kept	term	2	2		*abyāpannacitto* «दुर्भावना रहित चित्त वाला» (std)	
+kept	term	2	2		*vigatathinamiddho viharati* «स्त्यान और मिद्ध से रहित होकर … रहता है» (std; review #4); the Pāli has no citta	
+kept	term	2	2		*vūpasantacitto* «शांत चित्त» (std)	
+kept	term	3	3		D48 *sabbapāṇabhūtahitānukampī* «… अनुकम्पा रखते हुए» (std anukampī; *karuṇā* करुणा kept apart)	
+kept	term	2	2		*nīvaraṇe … cetaso upakkilese*: «चित्त को मलिन करने वाले … इन पाँच नीवरणों» (std nīvaraṇe नीवरण m, upakkilese मलिनता, cetaso चित्त)	
+kept	term	5	5		the jhāna formula as pi-1: *vitakka* वितर्क, *vicāra* विचार (std)	
+kept	term	4	4		the jhāna formula: *pīti* प्रीति (std; pi-1)	
+kept	term	1	1		*cetaso ekodibhāvaṃ* «चित्त के एक बिंदु पर टिकने» (std ekodibhāva, cetaso चित्त)	
+replaced	term	4			*samāhite citte … vigatūpakkilese … kammaniye*: «जब उसका चित्त … मलिनता से रहित … कार्य-योग्य» (std; review #19)	replaced below (कार्य-योग्य → the plain «काम करने योग्य»)
+kept	term	4	4		*cittaṃ abhininnāmeti* «… की ओर अपना चित्त मोड़ता है» (std)	
+dropped	meaning	1			meaning #15 *cutūpapātañāṇāya* «प्राणियों की च्युति और जन्म लेने के ज्ञान» (std cuti च्युति, upapāta «जन्म लेना»)	pi-1 «मरने और जन्म लेने का ज्ञान» = the plain
+dropped	meaning	2			meaning #15 *cavamāne upapajjamāne* «च्युत होते हुए और जन्म लेते हुए» (std cuto च्युत; upapajjamāne «जन्म लेना» stays)	pi-1 मरना
+dropped	term	2		choice	*vusitaṃ brahmacariyaṃ* «ब्रह्मचर्य जी लिया गया» (std D43, vusitaṃ)	pi-1 / pi-2 «पवित्र जीवन» (choice)
+replaced	term	18			the sense-door formula with the std organs: *cakkhunā* चक्षु, *sotena* श्रोत्र, *ghānena* घ्राण, *jivhāya* जिह्वा, *kāyena* काय; *manasā dhammaṃ* «मन से धम्म» (std dhammaṃ, the mind-object)	replaced below (the organs plain, as pi-1)
+dropped	term	5		choice	*thero* «स्थविर» (std), not «वरिष्ठ»	no earlier book; the plain वरिष्ठ (choice)
+dropped	term	4		choice	*majjhimo* «मध्यम» (std), said of cloth and of a monk: «बीच की अवस्था का» → «मध्यम अवस्था का»	no earlier book; the plain «बीच की अवस्था» (choice)
+dropped	term	1		choice	*abbhokāso pabbajjā* «प्रव्रज्या खुला आकाश है» (std pabbajjā प्रव्रज्या; anagāriyaṃ «बेघर जीवन» stays)	no earlier book; the plain «बेघर जीवन» (choice)
+dropped	term	1		choice	*evaṃ pabbajito samāno* «इस प्रकार प्रव्रजित होकर» (std pabbajito प्रव्रजित)	no earlier book; the plain (choice)
+dropped	term	2		choice	*methunā / methunaṃ* «मैथुन» (std), not «संभोग»	no earlier book; the plain संभोग (choice)
+dropped	term	1			*abrahmacariyaṃ* «अब्रह्मचर्य» (std)	pi-1 / pi-2 «पवित्र जीवन»: the plain «अपवित्र जीवन»
+dropped	term	21		choice	*brahmacariya* «ब्रह्मचर्य» (std; «ब्रह्मचर्य को प्रकाशित करना», «ब्रह्मचर्य में सहायता के लिए»), not «पवित्र जीवन»	pi-1 / pi-2 «पवित्र जीवन» (choice)
+replaced	term	12			*kāmesu micchācāra* «कामों में मिथ्याचार» (std kāmesumicchācārī), not «दुराचार» (duccarita is दुराचरण)	replaced below (pi-2 «इन्द्रिय-सुखों में मिथ्याचार»)
+dropped	term	6		choice	*sallekhaṃ nissāya* «संलेख के कारण» (std), not «त्याग-वृत्ति»	no earlier book; the Hindi plain «त्याग-वृत्ति» is not the Marathi meaning error (choice)
+dropped	term	6			*dhammavinayaṃ* «धम्म और विनय», *vinayavādī* «विनय के अनुसार बोलने वाला» (std vinaya विनय), not «अनुशासन»	pi-2 «धम्म और अनुशासन» = the plain
+kept	term	5	5		*gūtha* «विष्ठा» (std; gūthakūpo «विष्ठा का गड्ढा»), not «मल» (*uccāra* «मल-मूत्र» in ^4-182 stays)	
+kept	term	1	1		*kaṃsakūṭa* «काँसे की धोखाधड़ी» (std kaṃsa काँसा)	
+dropped	term	6		choice	*upāyāsabahulo* «बहुत उपायास वाला» (std upāyāsa उपायास, bahulo बहुत), not «बहुत झुँझलाने वाला»	pi-1 upāyāsa निराशा, but *upāyāsabahulo* (an angry man) keeps the plain «बहुत झुँझलाने वाला» (choice)
+kept	term	12	12		*cetosamatha* «चित्त का शमथ» (std cetosamathassa)	
+kept	term	12	12		*adhipaññādhammavipassanā* «उच्च प्रज्ञा से धम्मों की विपश्यना» (std dhammavipassanāya «धम्मों की विपश्यना»)	
+dropped	term	7			review #19 *kammanto / parikammāni / dūteyya / vena* «कार्य» (std), not «काम» (काम is *kāma*)	काम no longer collides with *kāma* (इन्द्रिय-सुख)
+dropped	term	4		choice	*kukkuccāyati* «कौकृत्य करना» (std), not «पछताना» (that is *vippaṭisārī*, ^4-M-11, ^4-191)	pi-1 has only the noun कौकृत्य; the verb keeps the plain पछताना (choice)
+dropped	term	3		choice	D37 *akkodhano* «अक्रोधी» (std), not «क्रोध न करने वाला»	no earlier book; the plain «क्रोध न करने वाला» (choice)
+kept	term	1	1		*asamāhito vibbhantacitto* «असमाहित, भटकते चित्त वाला» (std asamāhito, vibbhanta, citta)	
+kept	term	1	1		*samāhito ekaggacitto* «समाहित, एकाग्र चित्त वाला» (std samāhito, ekagga)	
+kept	term	9	9		D37 *arukūpamacitto / vijjūpamacitto / vajirūpamacitto* «… जैसे चित्त वाला» (std citta चित्त)	
+replaced	term	2			*cittaṃ kāmāsavāpi vimuccati* «उसका चित्त … मुक्त हो जाता है» (std citta)	replaced below (pi-1's āsava names)
+kept	term	6	6		*vīriyaṃ kusalesu dhammesu* «कुशल धम्मों के विषय में वीर्य» (std), not «उत्साह»	
+dropped	term	8		choice	*duppaṭipadā / suppaṭipadā / micchā- / sammāpaṭipadā* «बुरी / अच्छी / मिथ्या / सम्यक प्रतिपदा» (std paṭipadā, duppaṭipadāya; प्रतिपदा f), not «साधना-मार्ग» / «मार्ग»	pi-1 paṭipadā «प्रगति का ढंग» only in set phrases; the plain «साधना-मार्ग» kept here (choice)
+kept	term	1	1		*aññatra anukampā* «सिवाय अनुकम्पा के» (std anukampā; anuddayā दया stays), not «करुणा» (that is *karuṇā*)	
+dropped	term	8			*kodho … anuseti* «क्रोध … मन में सोया रहता है» (std anuseti «सोया रहना»), not «बना रहना»	anusaya stays «सुप्त प्रवृत्ति» (pi-1 / pi-2); the plain «मन में बना रहता»
+kept	term	4	4		*lokuttaramaggaṃ vā phalaṃ vā* «लोकोत्तर मार्ग या फल» (std lokuttaramaggassa)	
+dropped	term	2			*tato cuto* «वहाँ से च्युत होकर» (std cuto च्युत)	pi-1 मरना; the plain «जीवन पूरा करके»
+kept	term	4	4		*byāpannacitto / abyāpannacitto* «दुर्भावना भरे / रहित चित्त वाला» (std abyāpannacitto)	
+dropped	agr	4			*abhijjhālu* said of a person (m): «अभिध्यालु होता है / नहीं होता», not «होती»	abhijjhālu stays लालची (see the agreement rule added below)
+kept	term	4	4		*cittaṃ paññañca bhāvetu* «चित्त और प्रज्ञा का विकास करें» (std cittaṃ paññaṃ)	
+kept	term	2	2		*ummādā cittavikkhepā* «पागलपन और चित्त की विक्षिप्तता के कारण» (std citta, vikkhepā)	
+dropped	term	4			*kāyakamma* «काय के … कम्म» (std kāya, compound member)	pi-2 «शरीर का दुराचरण» (kāya-): the plain «शरीर के … कम्म»
+kept	term	2	2		*anuddhato viharati* «अशांत न होकर … रहता है» (std uddhato अशांत), not «औद्धत्य से रहित»	
+replaced	agr	4			*tathāgatappaveditaṃ dhammavinayaṃ savaṇāya* «तथागत द्वारा बताए गए धम्म और विनय को» (oblique before को)	replaced below (अनुशासन)
+kept	agr	4	4		*tathārūpāya parisāya* «ऐसी सभा में» (सभा f; the swap's «ऐसी शिक्षा» → «ऐसे धम्म» rule caught it)	
+kept	agr	1	1		*saṃkhittena bhāsitassa* «संक्षेप में कही गई बात» (बात f; a swap slip)	
+kept	agr	5	5		*kaṇhasukkasappaṭibhāge / ekantakāḷakehi … dhammehi* «काले और उजले … धम्मों», «पूरी तरह काले, अकुशल धम्मों» (धम्म m; the swap left the f of «अवस्थाओं»)	
+kept	agr	1	1		*yatthassa te pāpakā akusalā dhammā* «जिसमें उसके वे बुरे और अकुशल धम्म» (धम्म m; dhscan2.py)	
+kept	term	1	1		*anupubbena āsavānaṃ khayaṃ pāpuṇanti* «धीरे-धीरे आस्रवों के क्षय तक पहुँच जाते हैं» (std khayaṃ क्षय)	
+kept	term	1	1		*parañca anabhijjhāya samādapeti* «दूसरे को भी अनभिध्या के लिए प्रेरित करता है» (std anabhijjhāya अनभिध्या)	
+kept	fix6	1	1		major: *Atthi dinnaṃ, atthi yiṭṭhaṃ, atthi hutaṃ* «दान है, यज्ञ है, आहुति है», the counterpart of D40's «दान नहीं है, यज्ञ नहीं है, आहुति नहीं है» (^4-62); the rest of ^4-82 already mirrors it («यह लोक है, परलोक है …»)	
+kept	fix6	2	2		minor 2: *tassa taṃ vīriyaṃ* «उसका वह वीर्य» (std vīriya; the same paragraph's «वीर्य (वीरिय) अच्छा है»)	
+kept	fix6	2	2		minor 3: *vimuttasmiṃ vimuttamiti ñāṇaṃ* (of *cittaṃ vimuccati*) «ज्ञान होता है कि चित्त मुक्त हो गया» (std citta; no *mano* in the Pāli)	
+kept	fix6	2	2		minor 3: *tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu* «दुविधा से रहित होकर रहता है» (no *citta* / *mano* in the Pāli)	
+dropped	fix6	2		choice	minor 4: *abrahmacārī brahmacāripaṭiñño* «ब्रह्मचर्य का पालन न करते हुए भी ब्रह्मचर्य-पालन का दावा करने वाला» (as ^4-177, ^4-188 «ब्रह्मचर्य का पालन करता है»)	पवित्र जीवन: the plain verb जीना fits (choice)
+dropped	fix6	1			minor 4: *brahmacārī hoti* «वह ब्रह्मचारी होता है»	as above
+dropped	fix6	2			minor 4: *vusitaṃ brahmacariyaṃ* «ब्रह्मचर्य पूरा हो चुका»	as above
+kept	fix6	2	2		minor 8: *cetayati* «बनाए रखने की बार-बार संचेतना» (संचेतना f)	
+replaced	fix6	10			minor 10: *aṭṭha vimokkhe kāyena phusitvā viharati*: the plain's gloss «(स्वयं अनुभव करके)» after «काय से स्पर्श करके» goes (not in the Pāli; the कायसाक्षी note says what the phrase means)	replaced below (मुक्ति-अवस्था, काय)
+added	formula		1		pi-1 ^4-M-1 *indriyapaññatti*: «इन्द्रियों का विवरण» (pi-1 इन्द्रिय; paññatti stays विवरण)	
+added	formula		1		pi-1 ^4-M-3 the twelve āyatanas as pi-1 / pi-3 plain (आँख, कान …; «धम्मों का आयतन»)	
+added	formula		1		pi-1 ^4-M-4 the eighteen dhātus as pi-3 plain («अठारह धातुएँ आती हैं», «आँख से होने वाले विज्ञान की धातु»)	
+added	formula		1		pi-1 ^4-M-6 the twenty-two indriyas as pi-3 plain («आँख-इन्द्रिय» …, प्रसन्नता- / उदासी-इन्द्रिय)	
+added	formula		3		pi-2 / pi-3 the truth names «उत्पत्ति / अंत / मार्ग का सत्य» (plain «दुःख की उत्पत्ति / दुःख के अंत (के मार्ग) का सत्य»)	
+added	meaning		10		review #11 *aṭṭha vimokkhe kāyena phusitvā*: «मुक्ति-अवस्थाओं को काय से छूकर» (kāyena = the aṭṭhakathā's nāmakāya, not the physical body; vimokkha pi-1 «मुक्ति-अवस्था»)	
+added	fix6		10		minor 10 (plain): the plain's gloss «(स्वयं अनुभव करके)» after «काय से छूकर» goes (not in the Pāli)	
+added	term		1		third jhāna *sukhañca kāyena paṭisaṃvedeti*: «काया से सुख का अनुभव» (pi-1 / pi-2)	
+added	term		4		*samāhite citte … vigatūpakkilese*: «जब उसका चित्त … मलिनता से रहित …» (citta pi-1; upakkilesa pi-2 मलिनता; *kammaniye* the plain «काम करने योग्य»)	
+added	term		3		the sense-door formula: *manasā dhammaṃ* «मन से धम्म जानकर» (pi-1 dhamma, the mind-object); the organs stay आँख / कान / नाक / जीभ / शरीर (pi-1)	
+added	term		12		*kāmesu micchācāra* «इन्द्रिय-सुखों में मिथ्याचार» (pi-2)	
+added	agr		2		the moha list (^4-60): ओघ, योग m (pi-1 «अविद्या का ओघ, अविद्या का योग»); «अविद्या की सुप्त प्रवृत्ति» f	
+added	agr		4		*tathāgatappaveditaṃ dhammavinayaṃ savaṇāya* «तथागत द्वारा बताए गए धम्म और अनुशासन को» (oblique)	
+added	term		43		the spelling इन्द्रिय (pi-1), not इंद्रिय (also in «इन्द्रिय-सुख», kāma, pi-1 / pi-2)	
+added	agr		6		*abhijjhādomanassā pāpakā akusalā dhammā*: «अभिध्या और उदासी जैसे बुरे और अकुशल धम्म» (धम्म m; उदासी pi-1)	
+added	term		6		*kāmāsavāpi / bhavāsavāpi / avijjāsavāpi cittaṃ vimuccati*: «उसका चित्त इन्द्रिय-सुखों के आस्रव से …, भव के आस्रव से …, अविद्या के आस्रव से …» (pi-1 «इन्द्रिय-सुखों का आस्रव, भव का आस्रव, … अविद्या का आस्रव»; citta चित्त)	

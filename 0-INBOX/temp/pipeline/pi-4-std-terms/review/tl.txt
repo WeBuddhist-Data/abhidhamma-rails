@@ -1,0 +1,98 @@
+1 | pi-1 | *kusala* | **कुशल** | **कुशल** | कुशल (कुसल) | – | dropped: known to these readers (standar
+2 | pi-1 | *akusala* | **अकुशल** | **अकुशल** | अकुशल (अकुसल) | – | dropped: known to these readers (standar
+3 | pi-1 | *dhamma (phenomena; also the mind-object, the Teaching, the title)* | **धम्म** | **धम्म** | – | H f→m / M f→m | dropped: the Pāli form धम्म carries no '
+4 | pi-1 | *citta* | **चित्त** | **चित्त** | – | – | none
+5 | pi-1 | *mano (and mana- in compounds)* | **मन** | **मन** | – | – | none
+6 | pi-1 | *khandha* | **स्कन्ध** | **स्कन्ध** | स्कन्ध (खन्ध) | – | dropped: known to these readers (standar
+7 | pi-1 | *rūpa (matter)* | **रूप** | **रूप** | – | – | dropped: known to these readers (standar
+8 | pi-1 | *vedanā* | **वेदना** | **वेदना** | – | – | dropped: known to these readers (standar
+9 | pi-1 | *saññā* | **संज्ञा** | **संज्ञा** | संज्ञा (सञ्ञा) | – | dropped: known to these readers (standar
+10 | pi-1 | *saṅkhāra* | **संस्कार** | **संस्कार** | संस्कार (सङ्खार) | H f→m / M f→m | dropped: known to these readers (standar
+11 | pi-1 | *viññāṇa* | **विज्ञान** | **विज्ञान** | विज्ञान (विञ्ञाण) | H f→m / M f→n | dropped: known to these readers (standar
+12 | pi-1 | *phassa* | **स्पर्श** | **स्पर्श** | स्पर्श (फस्स) | – | dropped: known in its Pāli form; the fir
+13 | pi-1 | *phoṭṭhabba* | **स्प्रष्टव्य** | **स्प्रष्टव्य** | स्प्रष्टव्य (फोट्ठब्ब) | – | dropped: known in its Pāli form; the fir
+14 | pi-1 | *cetanā* | **चेतना** | **चेतना** | – | H m→f / M m→f | dropped: known to these readers (standar
+15 | pi-1 | *vitakka* | **वितर्क** | **वितर्क** | वितर्क (वितक्क) | – | dropped: known to these readers (standar
+16 | pi-1 | *vicāra* | **विचार** | **विचार** | – | – | dropped: known to these readers (standar
+17 | pi-1 | *pīti* | **प्रीति** | **प्रीती** | प्रीति / प्रीती (पीति) | H m→f / M m→f | dropped: known in its Pāli form; the fir
+18 | pi-1 | *upekkhā* | **उपेक्षा** | **उपेक्षा** | उपेक्षा (उपेक्खा) | H m→f / M m→f | dropped: known to these readers (standar
+19 | pi-1 | *samādhi* | **समाधि** | **समाधी** | – | – | dropped: known to these readers (standar
+20 | pi-1 | *sati* | **स्मृति** | **स्मृती** | स्मृति / स्मृती (सति) | – | dropped: known to these readers (standar
+21 | pi-1 | *vīriya* | **वीर्य** | **वीर्य** | वीर्य (वीरिय) | M m→n | dropped: known to these readers (standar
+22 | pi-1 | *indriya (the 22 faculties)* | **इन्द्रिय** | **इन्द्रिय** | – | M f→n | dropped: known to these readers (standar
+23 | pi-1 | *X-indriya compounds (saddhindriya …); jīvitindriya* | **श्रद्धा-इन्द्रिय …; जीवितेन्द्रिय** | **श्रद्धा-इन्द्रिय …; जीवितेन्द्रिय** | जीवितेन्द्रिय (जीवितिन्द्रिय) | M f→n | none
+24 | pi-1 | *sampajañña* | **सम्प्रजन्य** | **सम्प्रजन्य** | सम्प्रजन्य (सम्पजञ्ञ) | H f→m / M f→n | dropped: known in its Pāli form; the fir
+25 | pi-1 | *hiri* | **लज्जा** | **लज्जा** | लज्जा (हिरि) | – | dropped: known in its Pāli form; the fir
+26 | pi-1 | *ottappa* | **अपत्राप्य** | **अपत्राप्य** | अपत्राप्य (ओत्तप्प) | M f→n | dropped: known in its Pāli form; the fir
+27 | pi-1 | *ahirika* | **निर्लज्जता** | **निर्लज्जपणा** | निर्लज्जता / निर्लज्जपणा (अहिरिक) | – | none
+28 | pi-1 | *anottappa* | **अनपत्राप्य** | **अनपत्राप्य** | अनपत्राप्य (अनोत्तप्प) | H f→m / M f→n | dropped: known in its Pāli form; the fir
+29 | pi-1 | *alobha / adosa / amoha* | **अलोभ / अद्वेष / अमोह** | **अलोभ / अद्वेष / अमोह** | अद्वेष (अदोस) | – | none
+30 | pi-1 | *abhijjhā / anabhijjhā* | **अभिध्या / अनभिध्या** | **अभिध्या / अनभिध्या** | अभिध्या (अभिज्झा) | H m→f / M m→f | dropped: known in its Pāli form; the fir
+31 | pi-1 | *byāpāda / abyāpāda* | **व्यापाद / अव्यापाद** | **व्यापाद / अव्यापाद** | व्यापाद (ब्यापाद) | H f→m / M f→m | dropped: known in its Pāli form; the fir
+32 | pi-1 | *samatha* | **शमथ** | **शमथ** | शमथ (समथ) | H f→m / M f→m | dropped: known in its Pāli form; the fir
+33 | pi-1 | *vipassanā* | **विपश्यना** | **विपश्यना** | विपश्यना (विपस्सना) | – | none
+34 | pi-1 | *vipāka* | **विपाक** | **विपाक** | – | – | dropped: known to these readers (standar
+35 | pi-1 | *rūpāvacara* | **रूपावचर** | **रूपावचर** | – | – | dropped: known to these readers (standar
+36 | pi-1 | *arūpāvacara* | **अरूपावचर** | **अरूपावचर** | – | – | dropped: known to these readers (standar
+37 | pi-1 | *lokuttara* | **लोकोत्तर** | **लोकोत्तर** | लोकोत्तर (लोकुत्तर) | – | dropped: known to these readers (standar
+38 | pi-1 | *jhāna* | **ध्यान** | **ध्यान** | ध्यान (झान) | – | dropped: known to these readers (standar
+39 | pi-1 | *bhava* | **भव** | **भव** | – | M n→m | dropped: known to these readers (standar
+40 | pi-1 | *āsava* | **आस्रव** | **आस्रव** | आस्रव (आसव) | – | dropped: known in its Pāli form; the fir
+41 | pi-1 | *saṃyojana* | **संयोजन** | **संयोजन** | – | – | dropped: known to these readers (standar
+42 | pi-1 | *nīvaraṇa* | **नीवरण** | **नीवरण** | – | H f→m / M m→n | dropped: known to these readers (standar
+43 | pi-1 | *parāmāsa* | **परामर्श** | **परामर्श** | परामर्श (परामास) | H f→m / M f→m | **kept**: the everyday 'advice, consulta
+44 | pi-1 | *kilesa* | **क्लेश** | **क्लेश** | क्लेश (किलेस) | – | dropped: known in its Pāli form; the fir
+45 | pi-1 | *avijjā* | **अविद्या** | **अविद्या** | अविद्या (अविज्जा) | H m→f / M n→f | none
+46 | pi-1 | *vicikicchā* | **विचिकित्सा** | **विचिकित्सा** | विचिकित्सा (विचिकिच्छा) | H m→f / M m→f | dropped: known in its Pāli form; the fir
+47 | pi-1 | *uddhacca* | **औद्धत्य** | **औद्धत्य** | औद्धत्य (उद्धच्च) | H f→m / M f→n | **kept**: the everyday 'insolence' sense
+48 | pi-1 | *kukkucca* | **कौकृत्य** | **कौकृत्य** | कौकृत्य (कुक्कुच्च) | M m→n | dropped: known in its Pāli form; the fir
+49 | pi-1 | *thīna (CS thina)* | **स्त्यान** | **स्त्यान** | स्त्यान (थिन) | M m→n | dropped: known in its Pāli form; the fir
+50 | pi-1 | *middha* | **मिद्ध** | **मिद्ध** | – | H f→m / M f→n | dropped: known to these readers (standar
+51 | pi-1 | *issā* | **ईर्ष्या** | **मत्सर** | ईर्ष्या / मत्सर (इस्सा) | – | none
+52 | pi-1 | *macchariya* | **मात्सर्य** | **मात्सर्य** | मात्सर्य (मच्छरिय) | H f→m / M m→n | **kept**: in everyday Hindi and Marathi 
+53 | pi-1 | *rāga* | **राग** | **आसक्ती** | MR आसक्ती (राग) | – | dropped: known to these readers (standar
+54 | pi-1 | *sīla; sīlabbataparāmāsa; sīlabbatupādāna; sīlena suddhi* | **शील (rules: नियम); शीलव्रतपरामर्श; शीलव्रतोपादान** | **शील (rules: नियम); शीलव्रतपरामर्श; शीलव्रतोपादान** | शीलव्रतपरामर्श (सीलब्बतपरामास) | H f→m / M m→n | **kept**: these readers know शील as mora
+55 | pi-1 | *āyatana* | **आयतन** | **आयतन** | – | – | dropped: known to these readers (standar
+56 | pi-1 | *dhātu* | **धातु** | **धातू** | – | H m→f / M n→m | dropped: known to these readers (standar
+57 | pi-1 | *nāma (nāmarūpa)* | **नाम** | **नाम** | – | M f→n | dropped: known to these readers (standar
+58 | pi-1 | *puggala* | **व्यक्ति** | **व्यक्ती** | – | – | dropped: no term change, so no footnote 
+59 | pi-1 | *puthujjana* | **पृथग्जन** | **पृथग्जन** | पृथग्जन (पुथुज्जन) | M f→m | dropped: known in its Pāli form; the fir
+60 | pi-1 | *sekkha / asekkha* | **शैक्ष / अशैक्ष** | **शैक्ष / अशैक्ष** | शैक्ष (सेक्ख) | – | **kept**: rare technical terms; in pi-1 
+61 | pi-1 | *passaddhi* | **प्रश्रब्धि** | **प्रश्रब्धी** | प्रश्रब्धि / प्रश्रब्धी (पस्सद्धि) | – | none: no footnote: known from passaddhi-
+62 | pi-1 | *micchā / sammā; micchatta / sammatta* | **मिथ्या / सम्यक; मिथ्यात्व / सम्यक्त्व** | **मिथ्या / सम्यक; मिथ्यात्व / सम्यक्त्व** | मिथ्या (मिच्छा) | – | none
+63 | pi-1 | *paccavekkhaṇā* | **प्रत्यवेक्षण करना** | **प्रत्यवेक्षण करणे** | प्रत्यवेक्षण (पच्चवेक्खणा) | – | none
+64 | pi-1 | *kusalatā, kosalla (skill)* | **कौशल** | **कौशल्य** | – | H f→m | none
+65 | pi-2 | *samudaya* | **समुदय** | **समुदय** | – | H f→m / M f→m | none
+66 | pi-2 | *nirodha* | **निरोध** | **निरोध** | – | – | none
+67 | pi-2 | *sammappadhāna; padhāna* | **सम्यक प्रधान; प्रधान** | **सम्यक प्रधान; प्रधान** | सम्यक प्रधान (सम्मप्पधान) | M m→n | none
+68 | pi-2 | *cetovimutti; vimutti* | **चेतोविमुक्ति; विमुक्ति** | **चेतोविमुक्ती; विमुक्ती** | विमुक्ति / विमुक्ती (विमुत्ति) | – | none
+69 | pi-2 | *vimokkha* | **विमोक्ष** | **विमोक्ष** | विमोक्ष (विमोक्ख) | H f→m / M f→m | none
+70 | pi-2 | *samāpatti* | **समापत्ति** | **समापत्ती** | MR समापत्ती (समापत्ति) | – | none
+71 | pi-2 | *māna; atimāna, mānātimāna, omāna, adhimāna, asmimāna* | **मान; अतिमान, मानातिमान, हीनमान, अधिमान, अस्मिमान** | **मान; अतिमान, मानातिमान, हीनमान, अधिमान, अस्मिमान** | – | – | none: no footnote: known as a fetter and
+72 | pi-2 | *vipariyāsa (vipallāsa)* | **विपर्यास** | **विपर्यास** | विपर्यास (विपरियास) | – | none
+73 | pi-2 | *vihiṃsā / avihiṃsā; nekkhamma* | **विहिंसा / अविहिंसा; नैष्क्रम्य** | **विहिंसा / अविहिंसा; नैष्क्रम्य** | नैष्क्रम्य (नेक्खम्म) | M m→n | none
+74 | pi-2 | *sotāpatti / sakadāgāmi / anāgāmi / arahatta* | **स्रोतापत्ति / सकृदागामी / अनागामी / अर्हत्त्व** | **स्रोतापत्ती / सकृदागामी / अनागामी / अर्हत्त्व** | स्रोतापत्ति / स्रोतापत्ती (सोतापत्ति) | – | none
+75 | pi-2 | *sasaṅkhārika (sasaṅkhāra / asaṅkhāra, prompted)* | **ससंस्कारिक / असंस्कारिक** | **ससंस्कारिक / असंस्कारिक** | ससंस्कारिक (ससङ्खारिक) | – | none
+76 | pi-2 | *paṭipadā* | **प्रतिपदा** | **प्रतिपदा** | प्रतिपदा (पटिपदा) | – | **kept**: kept: in Hindi and Marathi प्र
+77 | pi-2 | *abhiññā* | **अभिज्ञा** | **अभिज्ञा** | अभिज्ञा (अभिञ्ञा) | H m→f / M n→f | none
+78 | pi-2 | *cakkhu, sota, ghāna, jivhā, kāya (the sense faculties)* | **चक्षु, श्रोत्र, घ्राण, जिह्वा, काय** | **चक्षू, श्रोत्र, घ्राण, जिह्वा, काय** | चक्षु / चक्षू (चक्खु) | H f→m (आँख) / M m→n (डोळा, कान) | none
+79 | pi-2 | *chanda; kāmacchanda; kāmarāga; kāma* | **छन्द; कामच्छन्द; कामराग; काम** | **छन्द; कामच्छन्द; कामराग; काम** | – | H f→m / M f→m | **kept**: kept for काम only: everyday 'w
+80 | pi-2 | *somanassa / domanassa* | **सौमनस्य / दौर्मनस्य** | **सौमनस्य / दौर्मनस्य** | सौमनस्य (सोमनस्स) | H f→m / M m→n / f→n | none
+81 | pi-2 | *kodha* | **क्रोध** | **क्रोध** | – | – | none
+82 | pi-2 | *sato, satimā; sampajāno; samāhita / asamāhita; aṭṭhaṅgika* | **स्मृतिमान; सम्प्रजान; समाहित / असमाहित; अष्टांगिक** | **स्मृतिमान; सम्प्रजान; समाहित / असमाहित; अष्टांगिक** | अष्टांगिक (अट्ठङ्गिक) | – | none
+83 | pi-2 | *dhammavicaya (in the sambojjhaṅga)* | **धम्मविचय (-सम्बोध्यंग)** | **धम्मविचय (-सम्बोध्यंग)** | – | – | none
+84 | pi-2 | *Vibhaṅga (the title)* | **विभङ्ग (विस्तृत विश्लेषण)** | **विभङ्ग (विश्लेषण)** | – | – | none
+85 | pi-2 | *cuti, cavanatā, cuta* | **च्युति; च्युत** | **च्युती; च्युत** | च्युति / च्युती (चुति) | – | none
+86 | pi-2 | *micchācāra* | **मिथ्याचार** | **मिथ्याचार** | मिथ्याचार (मिच्छाचार) | – | none
+87 | new | *paññatti (the six paññattis of the mātikā)* | **प्रज्ञप्ति** | **प्रज्ञप्ती** | प्रज्ञप्ति / प्रज्ञप्ती (पञ्ञत्ति) | H n.a. (विवरण m) → f / M n → f | **kept**: kept: everyday प्रज्ञप्ति is a
+88 | new | *Puggalapaññatti (the title)* | **पुग्गलपञ्ञत्ति (व्यक्तियों की प्रज्ञप्ति)** | **पुग्गलपञ्ञत्ति (व्यक्तींची प्रज्ञप्ती)** | – | – | none
+89 | new | *sotāpanna / sakadāgāmī / anāgāmī (the persons)* | **स्रोतापन्न / सकृदागामी / अनागामी** | **स्रोतापन्न / सकृदागामी / अनागामी** | स्रोतापन्न (सोतापन्न) | – | none
+90 | new | *kāyasakkhī* | **कायसाक्षी** | **कायसाक्षी** | कायसाक्षी (कायसक्खी) | – | **kept**: kept: the plain's 'body' misle
+91 | new | *saddhānusārī / saddhāvimutta (with dhammānusārī, diṭṭhippatta, paññāvimutta, ubhatobhāgavimutta)* | **श्रद्धानुसारी / श्रद्धाविमुक्त** | **श्रद्धानुसारी / श्रद्धाविमुक्त** | श्रद्धानुसारी (सद्धानुसारी) | – | none
+92 | new | *paccekasambuddha* | **प्रत्येकबुद्ध** | **प्रत्येकबुद्ध** | प्रत्येकबुद्ध (पच्चेकबुद्ध) | – | none
+93 | new | *uddhaṃsota (akaniṭṭhagāmī)* | **ऊर्ध्वस्रोत** | **ऊर्ध्वस्रोत** | ऊर्ध्वस्रोत (उद्धंसोत) | – | none
+94 | new | *Pure Abodes (avihā, atappā, sudassā, sudassī, akaniṭṭhā)* | **अविह, अतप्प, सुदस्स, …, अकनिष्ठ लोक** | **अविह, अतप्प, सुदस्स, …, अकनिष्ठ लोक** | – | – | none
+95 | new | *thera* | **स्थविर** | **स्थविर** | स्थविर (थेर) | – | none
+96 | new | *methuna* | **मैथुन** | **मैथुन** | – | – | none
+97 | new | *pabbajjā (HI)* | **प्रव्रज्या** | **प्रव्रज्या** | प्रव्रज्या (पब्बज्जा) | – | none
+98 | new | *ekaka- … dasaka-puggalapaññatti (chapter and mātikā titles)* | **एकल / दो-दो … दस-दस प्रकार** | **एकेक / दोन-दोन … दहा-दहा प्रकार** | – | – | none

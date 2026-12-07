@@ -1,0 +1,118 @@
+chapter	kind	fix	count	expected	blocks
+^4-M-1	formula	D35 ^4-M-1 *Cha paññattiyo*: प्रज्ञप्ति is f («प्रज्ञप्तियाँ छह प्रकार की हैं»)	1	1	4-M-1
+^4-M-1	formula	D35 ^4-M-1 *indriyapaññatti*: «इन्द्रियों की प्रज्ञप्ति» (the std member indriya इन्द्रिय; review-terms §5: build it as the other five)	1	1	4-M-1
+^4-M-3	formula	^4-M-3 the twelve āyatanas with the std members (cakkhu चक्षु, sota श्रोत्र, ghāna घ्राण, jivhā जिह्वा, kāya काय; *dhammāyatana* «धम्मों का आयतन», the std 'dhamma' sense, as pi-2)	1	1	4-M-3
+^4-M-4	formula	^4-M-4 the eighteen dhātus: धातु f («अठारह धातुएँ आती हैं», as pi-2), the std members and the six viññāṇas (चक्षुविज्ञान … मनोविज्ञान, std), *dhammadhātu* «धम्मों की धातु»	1	1	4-M-4
+^4-M-6	formula	^4-M-6 the twenty-two indriyas: इन्द्रिय (std), no «क्षमता»; the std forms चक्षुरिन्द्रिय, मन-इन्द्रिय, स्त्रीत्व, पुरुषत्व, श्रोत्र, घ्राण, जिह्वा, काय, वीर्य; जीवितेन्द्रिय as pi-1 / pi-2	1	1	4-M-6
+all	name	D37 *arahā* अर्हत्: the gloss «(पूरी तरह मुक्त व्यक्ति)» the plain gave the paraphrase is dropped beside the name (as स्रोतापन्न …, which carry none)	7	7	4-M-7 4-11 4-90 4-112 4-202 4-207 4-209
+all	name	D37 the path-and-fruit formula: «सकृदागामी के फल / अनागामी के फल के साक्षात्कार के मार्ग पर चल रहा», as «स्रोतापत्ति के फल», «अर्हत्त्व के फल» (std *phalasacchikiriyāya* «फल का साक्षात्कार»)	6	6	4-M-7 4-42 4-43 4-207
+all	name	honorific तथागत without the gloss «(बुद्ध)» (4 of 5 *Tathāgata*; ^4-28 has none)	5	5	4-27 4-90 4-94 4-177 4-208
+all	term	review #17 *sambodhiparāyano* «सम्बोधि की ओर अग्रसर» (pi-1 सम्बोधि; the aṭṭhakathā «bujjhanakabhāvaparāyaṇo»); *asambodho* in the moha list keeps pi-2's «पूर्ण बोध का अभाव», *abhisambujjhati* «सत्यों का पूर्ण बोध»	5	5	4-31 4-32 4-33 4-190 4-203
+^4-40	meaning	meaning #15 *cuto* च्युत (not «जीवन पूरा करके»): «… लोक से च्युत होकर … लोक में जाता है»	4	4	4-40
+^4-40	formula	the Pure Abodes in the pi-2 Pāli forms (D37): अतप्प (*atappa*)	2	2	4-40
+^4-40	formula	the Pure Abodes: सुदस्सी (*sudassī*)	2	2	4-40
+^4-40	formula	the Pure Abodes: सुदस्स (*sudassa*, std «सुदस्स लोक»)	2	2	4-40
+all	meaning	review #11 *aṭṭha vimokkhe kāyena phusitvā*: «काय से स्पर्श करके» (std kāyena काय; the aṭṭhakathā's nāmakāya, the कायसाक्षी note), not the physical body; the plain's gloss «(स्वयं अनुभव करके)» goes in step 6 (fix6 below)	10	10	4-1 4-2 4-24 4-25 4-26 4-95 4-204 4-208
+^4-183 4-198	term	third jhāna *sukhañca kāyena paṭisaṃvedeti*: «काय से सुख का अनुभव» (std kāyena काय; pi-2 «काया से»)	1	1	4-183
+^4-9	term	^4-9 *tesaṃ dhammānaṃ pahānāya*: «उन धम्मों को छोड़ने» (meaning #13)	1	1	4-9
+^4-10	term	^4-10 *gotrabhū*: «जिन धम्मों के ठीक बाद आर्य धम्म में प्रवेश होता है, उन धम्मों से …» (*yesaṃ dhammānaṃ samanantarā ariyadhammassa avakkanti*; meaning #13)	3	3	4-10
+all	agr	धम्म is m: «बुरी और अकुशल धम्म(ों)» → «बुरे और अकुशल …» (the swap's gswap stops at «और»)	13	13	4-M-11 4-53 4-54 4-73 4-74 4-191
+all	agr	धम्म m: «… जैसा बुरा और अकुशल धम्म मन में घुस सकते हैं» → «जैसे बुरे और अकुशल धम्म» (*pāpakā akusalā dhammā*)	6	6	4-57 4-77 4-181
+all	agr	*uppannā pāpakā akusalā dhammā* (^4-M-11, ^4-191): «उसके उत्पन्न हुए वे बुरे और अकुशल धम्म» (std uppannā उत्पन्न; धम्म m)	8	8	4-M-11 4-191
+all	agr	anottappa / ahirika: «बुरे और अकुशल धम्मों को अपनाने» (pi-1)	0	0	
+all	term	*ananussutesu dhammesu*: «न सुने गए धम्मों» (the swap left «न सुनी गए»)	16	16	4-M-12 4-22 4-23 4-202 4-208
+all	term	*dhammavicayo* in the paññā list: «धम्मों की छानबीन» (pi-1 / pi-2; meaning #13)	3	3	4-80 4-82
+all	term	*amoho* «अमोह» in the paññā list (std; pi-1 / pi-2)	2	2	4-80 4-82
+all	term	*kosallaṃ* «कौशल» in the paññā list (std; pi-1 / pi-2)	1	1	4-80
+all	term	*paññāpāsādo* «प्रज्ञा रूपी प्रासाद» (std pāsādo प्रासाद)	1	1	4-80
+all	term	*paññindriyaṃ / saddhindriyaṃ / satindriyaṃ*: «प्रज्ञा-इन्द्रिय», «श्रद्धा-इन्द्रिय», «स्मृति-इन्द्रिय» (std indriyaṃ इन्द्रिय; pi-1 «प्रज्ञा-इन्द्रिय»), not «… की क्षमता»	7	7	4-29 4-30 4-79 4-80 4-206 4-208
+all	term	the spelling इन्द्रिय (std; pi-1), not इंद्रिय	18	18	4-M-8 4-57 4-77 4-118 4-119 4-181 4-182
+all	term	*sammāsati* «सम्यक स्मृति» (pi-1), the swap's sammā rule covered दृष्टि / ढंग / मार्ग only	1	1	4-79
+all	term	review #21 *niyāmaṃ okkamituṃ kusalesu dhammesu sammattaṃ*: «कुशल धम्मों में सम्यक्त्व के निश्चित मार्ग में प्रवेश» (std sammattaṃ सम्यक्त्व, niyāmaṃ «निश्चित मार्ग»)	6	6	4-12 4-13 4-94
+all	term	*anattamanatā cittassa* «चित्त की अप्रसन्नता» (pi-1; std cittassa चित्त)	2	2	4-45 4-65
+all	term	*kujjhitattaṃ* «क्रोध से भरा होना» (std; pi-1)	2	2	4-45 4-65
+all	term	*paḷāso* «समानता की होड़», *paḷāsī* «… करने वाला» (std; was बराबरी)	14	14	4-M-8 4-48 4-68
+all	term	*paḷāsāhāro* «होड़ की वृत्ति» (std āhāro वृत्ति; रवैया a loan)	2	2	4-48 4-68
+all	term	*vivādaṭṭhānaṃ* «विवाद का कारण» (std vivāda विवाद; pi-2)	2	2	4-48 4-68
+all	term	*yugaggāho* «समानता पर अड़ना» (std)	2	2	4-48 4-68
+all	formula	the five macchariyas as pi-1 / pi-2: «मात्सर्य पाँच प्रकार का होता है – निवास-स्थान का मात्सर्य, परिवार का मात्सर्य, लाभ का मात्सर्य, प्रशंसा का मात्सर्य, धम्म का मात्सर्य»	2	2	4-50 4-70
+all	term	*maccharāyitattaṃ* «मात्सर्ययुक्त होना» (std)	2	2	4-50 4-70
+all	term	*aggahitattaṃ cittassa* «चित्त का संकुचित होना» (pi-1; citta)	2	2	4-50 4-70
+all	term	*maccharī / maccharino* «मात्सर्ययुक्त» (std), not the loan-free but plain «कंजूस»	4	4	4-M-8 4-50 4-56
+all	term	*kāyena / vācāya / manasā duccaritaṃ caritvā* «… से दुराचरण करके» (pi-2; std duccaritaṃ दुराचरण)	6	6	4-52 4-72
+all	term	*avivaraṇā* (*uttānī*): «स्पष्ट रूप से न बताना» (std स्पष्ट; साफ़ a loan)	2	2	4-52 4-72
+all	term	*pāpakiriyā* «पाप करना» (std)	2	2	4-52 4-72
+all	term	*anottappaṃ* «अनपत्राप्य» (std; pi-1), not «बुराई के प्रति निडरता» (m: «इस अनपत्राप्य से युक्त»)	3	3	4-54
+all	term	*ottappaṃ* «अपत्राप्य» (std; pi-1)	10	10	4-74 4-203
+all	formula	D40 *Natthi* «नहीं» in the nihilist view (review major 1): each member «… नहीं है», as the rest of the line	1	1	4-62
+all	formula	the diṭṭhi list as pi-1: *diṭṭhigataṃ* «दृष्टियों में फँसना»	1	1	4-62
+all	agr	the moha list (^4-60): ओघ, योग, अनुशय are m (pi-1 «अविद्या का ओघ, अविद्या का योग»)	3	3	4-60
+all	term	*asaraṇatā / saraṇatā* «स्मरण (न) रखना» (std; pi-2), *anussarati* «स्मरण करना» (std); याद a loan	4	4	4-59 4-79 4-183
+all	term	*sampajānakārī* «सम्प्रजन्य के साथ आचरण करना» (std)	7	7	4-182
+all	term	*vigatābhijjhena cetasā* «अभिध्या से रहित चित्त» (std)	2	2	4-182 4-198
+all	term	*cittaṃ parisodheti* «चित्त को शुद्ध करना» (std)	10	10	4-182 4-198
+all	term	*abyāpannacitto* «दुर्भावना रहित चित्त वाला» (std)	2	2	4-182 4-198
+all	term	*vigatathinamiddho viharati* «स्त्यान और मिद्ध से रहित होकर … रहता है» (std; review #4); the Pāli has no citta	2	2	4-182 4-198
+all	term	*vūpasantacitto* «शांत चित्त» (std)	2	2	4-182 4-198
+all	term	D48 *sabbapāṇabhūtahitānukampī* «… अनुकम्पा रखते हुए» (std anukampī; *karuṇā* करुणा kept apart)	3	3	4-178 4-182 4-198
+all	term	*nīvaraṇe … cetaso upakkilese*: «चित्त को मलिन करने वाले … इन पाँच नीवरणों» (std nīvaraṇe नीवरण m, upakkilese मलिनता, cetaso चित्त)	2	2	4-183 4-198
+all	term	the jhāna formula as pi-1: *vitakka* वितर्क, *vicāra* विचार (std)	5	5	4-183 4-198
+all	term	the jhāna formula: *pīti* प्रीति (std; pi-1)	4	4	4-183 4-198
+all	term	*cetaso ekodibhāvaṃ* «चित्त के एक बिंदु पर टिकने» (std ekodibhāva, cetaso चित्त)	1	1	4-183
+all	term	*samāhite citte … vigatūpakkilese … kammaniye*: «जब उसका चित्त … मलिनता से रहित … कार्य-योग्य» (std; review #19)	4	4	4-183 4-184 4-185 4-198
+all	term	*cittaṃ abhininnāmeti* «… की ओर अपना चित्त मोड़ता है» (std)	4	4	4-183 4-184 4-185 4-198
+all	meaning	meaning #15 *cutūpapātañāṇāya* «प्राणियों की च्युति और जन्म लेने के ज्ञान» (std cuti च्युति, upapāta «जन्म लेना»)	1	1	4-184
+all	meaning	meaning #15 *cavamāne upapajjamāne* «च्युत होते हुए और जन्म लेते हुए» (std cuto च्युत; upapajjamāne «जन्म लेना» stays)	2	2	4-184
+all	term	*vusitaṃ brahmacariyaṃ* «ब्रह्मचर्य जी लिया गया» (std D43, vusitaṃ)	2	2	4-185 4-198
+all	term	the sense-door formula with the std organs: *cakkhunā* चक्षु, *sotena* श्रोत्र, *ghānena* घ्राण, *jivhāya* जिह्वा, *kāyena* काय; *manasā dhammaṃ* «मन से धम्म» (std dhammaṃ, the mind-object)	18	18	4-57 4-77 4-181
+^4-116 4-117	term	*thero* «स्थविर» (std), not «वरिष्ठ»	5	5	4-116 4-117
+^4-116 4-117	term	*majjhimo* «मध्यम» (std), said of cloth and of a monk: «बीच की अवस्था का» → «मध्यम अवस्था का»	4	4	4-116 4-117
+^4-177	term	*abbhokāso pabbajjā* «प्रव्रज्या खुला आकाश है» (std pabbajjā प्रव्रज्या; anagāriyaṃ «बेघर जीवन» stays)	1	1	4-177
+^4-178	term	*evaṃ pabbajito samāno* «इस प्रकार प्रव्रजित होकर» (std pabbajito प्रव्रजित)	1	1	4-178
+^4-178 4-197	term	*methunā / methunaṃ* «मैथुन» (std), not «संभोग»	2	2	4-178 4-197
+all	term	*abrahmacariyaṃ* «अब्रह्मचर्य» (std)	1	1	4-178
+all	term	*brahmacariya* «ब्रह्मचर्य» (std; «ब्रह्मचर्य को प्रकाशित करना», «ब्रह्मचर्य में सहायता के लिए»), not «पवित्र जीवन»	21	21	4-78 4-91 4-107 4-108 4-109 4-124 4-177 4-178 4-188 4-194 4-195 4-196
+all	term	*kāmesu micchācāra* «कामों में मिथ्याचार» (std kāmesumicchācārī), not «दुराचार» (duccarita is दुराचरण)	12	12	4-132 4-133 4-134 4-135 4-136 4-137 4-138 4-139
+^4-199 4-201	term	*sallekhaṃ nissāya* «संलेख के कारण» (std), not «त्याग-वृत्ति»	6	6	4-199 4-201
+all	term	*dhammavinayaṃ* «धम्म और विनय», *vinayavādī* «विनय के अनुसार बोलने वाला» (std vinaya विनय), not «अनुशासन»	6	6	4-94 4-117 4-178
+^4-M-9 4-98 4-124 4-125	term	*gūtha* «विष्ठा» (std; gūthakūpo «विष्ठा का गड्ढा»), not «मल» (*uccāra* «मल-मूत्र» in ^4-182 stays)	5	5	4-M-9 4-98 4-124 4-125
+^4-179	term	*kaṃsakūṭa* «काँसे की धोखाधड़ी» (std kaṃsa काँसा)	1	1	4-179
+^4-101 4-125	term	*upāyāsabahulo* «बहुत उपायास वाला» (std upāyāsa उपायास, bahulo बहुत), not «बहुत झुँझलाने वाला»	6	6	4-101 4-125
+^4-M-10 4-187	term	*cetosamatha* «चित्त का शमथ» (std cetosamathassa)	12	12	4-M-10 4-187
+^4-M-10 4-187	term	*adhipaññādhammavipassanā* «उच्च प्रज्ञा से धम्मों की विपश्यना» (std dhammavipassanāya «धम्मों की विपश्यना»)	12	12	4-M-10 4-187
+all	term	review #19 *kammanto / parikammāni / dūteyya / vena* «कार्य» (std), not «काम» (काम is *kāma*)	7	7	4-91 4-124 4-168 4-175 4-176 4-179
+^4-86 4-87	term	*kukkuccāyati* «कौकृत्य करना» (std), not «पछताना» (that is *vippaṭisārī*, ^4-M-11, ^4-191)	4	4	4-86 4-87
+^4-M-8 4-65	term	D37 *akkodhano* «अक्रोधी» (std), not «क्रोध न करने वाला»	3	3	4-M-8 4-65
+^4-118	term	*asamāhito vibbhantacitto* «असमाहित, भटकते चित्त वाला» (std asamāhito, vibbhanta, citta)	1	1	4-118
+^4-119	term	*samāhito ekaggacitto* «समाहित, एकाग्र चित्त वाला» (std samāhito, ekagga)	1	1	4-119
+^4-M-9 4-101 4-102 4-103	term	D37 *arukūpamacitto / vijjūpamacitto / vajirūpamacitto* «… जैसे चित्त वाला» (std citta चित्त)	9	9	4-M-9 4-101 4-102 4-103
+^4-185 4-198	term	*cittaṃ kāmāsavāpi vimuccati* «उसका चित्त … मुक्त हो जाता है» (std citta)	2	2	4-185 4-198
+^4-203	term	*vīriyaṃ kusalesu dhammesu* «कुशल धम्मों के विषय में वीर्य» (std), not «उत्साह»	6	6	4-203
+^4-164 4-165	term	*duppaṭipadā / suppaṭipadā / micchā- / sammāpaṭipadā* «बुरी / अच्छी / मिथ्या / सम्यक प्रतिपदा» (std paṭipadā, duppaṭipadāya; प्रतिपदा f), not «साधना-मार्ग» / «मार्ग»	8	8	4-164 4-165
+^4-121	term	*aññatra anukampā* «सिवाय अनुकम्पा के» (std anukampā; anuddayā दया stays), not «करुणा» (that is *karuṇā*)	1	1	4-121
+^4-113 4-114 4-163	term	*kodho … anuseti* «क्रोध … मन में सोया रहता है» (std anuseti «सोया रहना»), not «बना रहना»	8	8	4-113 4-114 4-163
+^4-187	term	*lokuttaramaggaṃ vā phalaṃ vā* «लोकोत्तर मार्ग या फल» (std lokuttaramaggassa)	4	4	4-187
+^4-183	term	*tato cuto* «वहाँ से च्युत होकर» (std cuto च्युत)	2	2	4-183
+^4-136 4-137 4-138 4-139	term	*byāpannacitto / abyāpannacitto* «दुर्भावना भरे / रहित चित्त वाला» (std abyāpannacitto)	4	4	4-136 4-137 4-138 4-139
+^4-136 4-137 4-138 4-139	agr	*abhijjhālu* said of a person (m): «अभिध्यालु होता है / नहीं होता», not «होती»	4	4	4-136 4-137 4-138 4-139
+^4-191	term	*cittaṃ paññañca bhāvetu* «चित्त और प्रज्ञा का विकास करें» (std cittaṃ paññaṃ)	4	4	4-191
+^4-199 4-201	term	*ummādā cittavikkhepā* «पागलपन और चित्त की विक्षिप्तता के कारण» (std citta, vikkhepā)	2	2	4-199 4-201
+^4-144 4-145 4-146 4-147	term	*kāyakamma* «काय के … कम्म» (std kāya, compound member)	4	4	4-144 4-145 4-146 4-147
+^4-182 4-198	term	*anuddhato viharati* «अशांत न होकर … रहता है» (std uddhato अशांत), not «औद्धत्य से रहित»	2	2	4-182 4-198
+^4-94	agr	*tathāgatappaveditaṃ dhammavinayaṃ savaṇāya* «तथागत द्वारा बताए गए धम्म और विनय को» (oblique before को)	4	4	4-94
+^4-156	agr	*tathārūpāya parisāya* «ऐसी सभा में» (सभा f; the swap's «ऐसी शिक्षा» → «ऐसे धम्म» rule caught it)	4	4	4-156
+all	agr	*saṃkhittena bhāsitassa* «संक्षेप में कही गई बात» (बात f; a swap slip)	1	1	4-149
+^4-104 4-105 4-106 4-192 4-203	agr	*kaṇhasukkasappaṭibhāge / ekantakāḷakehi … dhammehi* «काले और उजले … धम्मों», «पूरी तरह काले, अकुशल धम्मों» (धम्म m; the swap left the f of «अवस्थाओं»)	5	5	4-104 4-105 4-106 4-192 4-203
+^4-191	agr	*yatthassa te pāpakā akusalā dhammā* «जिसमें उसके वे बुरे और अकुशल धम्म» (धम्म m; dhscan2.py)	1	1	4-191
+^4-191	term	*anupubbena āsavānaṃ khayaṃ pāpuṇanti* «धीरे-धीरे आस्रवों के क्षय तक पहुँच जाते हैं» (std khayaṃ क्षय)	1	1	4-191
+^4-139	term	*parañca anabhijjhāya samādapeti* «दूसरे को भी अनभिध्या के लिए प्रेरित करता है» (std anabhijjhāya अनभिध्या)	1	1	4-139
+^4-82	fix6	major: *Atthi dinnaṃ, atthi yiṭṭhaṃ, atthi hutaṃ* «दान है, यज्ञ है, आहुति है», the counterpart of D40's «दान नहीं है, यज्ञ नहीं है, आहुति नहीं है» (^4-62); the rest of ^4-82 already mirrors it («यह लोक है, परलोक है …»)	1	1	4-82
+^4-203	fix6	minor 2: *tassa taṃ vīriyaṃ* «उसका वह वीर्य» (std vīriya; the same paragraph's «वीर्य (वीरिय) अच्छा है»)	2	2	4-203
+^4-185 4-198	fix6	minor 3: *vimuttasmiṃ vimuttamiti ñāṇaṃ* (of *cittaṃ vimuccati*) «ज्ञान होता है कि चित्त मुक्त हो गया» (std citta; no *mano* in the Pāli)	2	2	4-185 4-198
+^4-182 4-198	fix6	minor 3: *tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu* «दुविधा से रहित होकर रहता है» (no *citta* / *mano* in the Pāli)	2	2	4-182 4-198
+^4-91 4-124	fix6	minor 4: *abrahmacārī brahmacāripaṭiñño* «ब्रह्मचर्य का पालन न करते हुए भी ब्रह्मचर्य-पालन का दावा करने वाला» (as ^4-177, ^4-188 «ब्रह्मचर्य का पालन करता है»)	2	2	4-91 4-124
+^4-178	fix6	minor 4: *brahmacārī hoti* «वह ब्रह्मचारी होता है»	1	1	4-178
+^4-185 4-198	fix6	minor 4: *vusitaṃ brahmacariyaṃ* «ब्रह्मचर्य पूरा हो चुका»	2	2	4-185 4-198
+^4-7	fix6	minor 8: *cetayati* «बनाए रखने की बार-बार संचेतना» (संचेतना f)	2	2	4-7
+all	fix6	minor 10: *aṭṭha vimokkhe kāyena phusitvā viharati*: the plain's gloss «(स्वयं अनुभव करके)» after «काय से स्पर्श करके» goes (not in the Pāli; the कायसाक्षी note says what the phrase means)	10	10	4-1 4-2 4-24 4-25 4-26 4-95 4-204 4-208
+raw	fix6	fix6 minor 14: ^4-51 variant note «खुद्दक-विभंग» → «खुद्दक-विभङ्ग» (D16 spelling)	1	1	4-51

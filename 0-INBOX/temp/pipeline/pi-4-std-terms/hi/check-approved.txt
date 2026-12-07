@@ -1,0 +1,6 @@
+pi-4-pali-hindi-termbase-std.md: OK
+pi-4-pali-marathi-termbase-std.md: OK
+footnotes-hi.tsv: OK
+footnotes-mr.tsv: OK
+brackets.tsv: OK
+term-list.md: OK

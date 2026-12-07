@@ -1,0 +1,135 @@
+## अवस्था (1)
+    54 parihānadhammo: पाई हुई अवस्था से गिर सकने वाला
+## बंधन (1)
+    1620 bandhana: बंधन
+## प्रसन्नता (2)
+    247 anattamanatā: अप्रसन्नता
+    843 sammodati: प्रसन्नता से पेश आना
+## मुक्ति (8)
+    634 vimuttiṃ: विमुक्ति
+    635 paññāvimuttiṃ: प्रज्ञा द्वारा विमुक्ति
+    636 cetovimuttiṃ: चेतोविमुक्ति
+    640 cetovimuttiṃ paññāvimuttiṃ: चेतोविमुक्ति और प्रज्ञा द्वारा विमुक्ति
+    1348 vimuttisampanno: विमुक्ति से संपन्न
+    1352 vimuttisampadāya: विमुक्ति की संपन्नता
+    1358 vimutti: विमुक्ति
+    1361 vimuttiñāṇadassana: विमुक्ति का ज्ञान और दर्शन
+## मुक्त (14)
+    10 vimutto: विमुक्त
+    164 saddhāvimutto: श्रद्धाविमुक्त
+    634 vimuttiṃ: विमुक्ति
+    635 paññāvimuttiṃ: प्रज्ञा द्वारा विमुक्ति
+    636 cetovimuttiṃ: चेतोविमुक्ति
+    640 cetovimuttiṃ paññāvimuttiṃ: चेतोविमुक्ति और प्रज्ञा द्वारा विमुक्ति
+    653 vimuttassa: विमुक्त
+    1348 vimuttisampanno: विमुक्ति से संपन्न
+    1352 vimuttisampadāya: विमुक्ति की संपन्नता
+    1358 vimutti: विमुक्ति
+    1361 vimuttiñāṇadassana: विमुक्ति का ज्ञान और दर्शन
+    1545 nicchāto: तृष्णा से मुक्त
+    1592 athenena: चोरी से मुक्त
+    1832 vimuccati: मुक्त हो जाना
+## आलस्य (1)
+    1722 vigatathinamiddho viharati: आलस्य और मिद्ध से रहित होकर … रहता है
+## पहचान (2)
+    561 sallakkhaṇā: पहचानना
+    562 upalakkhaṇā: भली-भाँति पहचानना
+## दुर्भावना (7)
+    246 byāpajjanā: दुर्भावना रखना
+    253 byāpatti: दुर्भावना
+    254 byāpajjitattaṃ: दुर्भावना से भरा होना
+    726 byāpajjati: दुर्भावना से भर जाना
+    1049 byāpanna: दुर्भावना भरा
+    1055 abyāpanna: दुर्भावना रहित
+    1057 abyāpannacitto: दुर्भावना रहित चित्त वाला
+## शरीर (5)
+    429 maṇḍanāya: शरीर सुडौल बनाना
+    472 Kāyiko: शरीर
+    544 kāyassa: शरीर
+    1329 pāripūriṃ: शरीर की पूर्णता
+    1470 kāyaṃ: शरीर
+## मन (33)
+    184 mānuse: मनुष्य
+    193 mānusakaṃ: मनुष्य
+    262 aṭṭhapanā: मन में जमाए रखना
+    327 manasā: मन
+    397 manindriyaṃ: मन-इन्द्रिय
+    397 manindriyaṃ: मन-इन्द्रिय
+    404 domanassā: दौर्मनस्य
+    438 dhāraṇatā: मन में धारण करना
+    773 manasi: मन में
+    791 neva manasi karoti: न … मन में रखना
+    816 manasi karoti: मन में रखना
+    901 ādheyyaṃ: मन में सँजोकर रखा जाना
+    1065 mano: मन
+    1142 ālokitaṃ: सामने देखना
+    1150 pāsādikaṃ: मनोहर
+    1272 pāsādiko: मनोहर
+    1553 manussānaṃ: मनुष्य
+    1569 damma: दमन योग्य
+    1608 nidhānavatiṃ: मन में संजोने योग्य
+    1686 ālokite: सामने देखना
+    1714 parimukhaṃ: सामने
+    1777 somanassa: सौमनस्य
+    1794 domanassānaṃ: दौर्मनस्य
+    1819 mānusakena: मनुष्य
+    1855 domanassena: दौर्मनस्य
+    1916 evaṃ hoti: मन में ऐसा आना
+    1946 pāsādikā: मनोहर
+    2086 mana: मन
+    2087 manāyatanaṃ: मन का आयतन
+    2101 manodhātu: मन की धातु
+    2102 manoviññāṇa: मनोविज्ञान
+    2114 domanassa: दौर्मनस्य
+    2143 namo: नमन
+## जागृत (2)
+    130 sambuddho: जागृत बुद्ध
+    2140 sambuddha: जागृत बुद्ध
+## सही (1)
+    1061 samā: सही
+## लापरवाही (2)
+    36 pamādaṃ: लापरवाही
+    1005 pamāda: लापरवाही
+## पवित्र जीवन (5)
+    551 brahmacariya: पवित्र जीवन
+    630 brahmacārī: पवित्र जीवन जीने वाला
+    780 brahmacariyaṃ: पवित्र जीवन
+    797 brahmacariyaṃ pakāsenti: पवित्र जीवन को प्रकाशित करना
+    1612 abrahmacariyaṃ: अपवित्र जीवन
+## अनुशासन (4)
+    657 vinayaṃ: अनुशासन
+    658 paveditaṃ vinayaṃ: बताया गया … अनुशासन
+    684 dhammavinayaṃ: धम्म और अनुशासन
+    1584 vinaya: अनुशासन
+## गुरु (3)
+    988 satthā: गुरु
+    989 satthā paññapeti: गुरु … सिखाता है
+    990 satthāro: गुरु
+## पूर्ण समझ (5)
+    983 pariññaṃ: पूर्ण समझ
+    991 pariññaṃ paññapeti: पूर्ण समझ सिखाना
+    992 vedanānaṃ pariññaṃ: वेदनाओं की पूर्ण समझ
+    993 rūpānaṃ pariññaṃ: रूपों की पूर्ण समझ
+    994 kāmānaṃ pariññaṃ: कामों की पूर्ण समझ
+## नष्ट (3)
+    7 parikkhīṇā: पूरी तरह नष्ट
+    114 uḍḍayhana: जलकर नष्ट होना
+    726 byāpajjati: नष्ट हो जाना
+## मरण (5)
+    190 saṃsaritvā: जन्म-मरण के चक्र में घूमकर
+    441 paṭissati: पुनः स्मरण
+    442 anussati: बार-बार स्मरण
+    443 saraṇatā: स्मरण रखना
+    1793 anussarati: स्मरण करना
+## मृत्यु (2)
+    217 kālakiriyaṃ: मृत्यु
+    1263 maraṇā: मृत्यु
+## स्थिर (4)
+    46 kuppa: अस्थिर
+    120 ṭhita: स्थिर
+    1739 ṭhite: स्थिर
+    2125 ṭhitatto puggalo: स्थिर स्वभाव वाला व्यक्ति
+## एकाग्र (1)
+    930 ekagga: एकाग्र
+## ध्यान (1)
+    1751 jhānaṃ: ध्यान

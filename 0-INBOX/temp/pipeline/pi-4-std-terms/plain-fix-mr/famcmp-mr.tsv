@@ -1,0 +1,101 @@
+kind	key	rule / scope	source	count	choice	note
+family	sammāsambuddha	पूर्णपणे जागृत बुद्ध -> सम्यक्सम्बुद्ध	pi-1	12		
+family	kāyasakkhī (meaning #2)	शरीराने साक्षी असलेल(?:ा|ी|े|्या)(?![ऀ-ॣॱ-ॿ]) -> कायसाक्षी	meaning #2	11	choice	no bracket gloss; a NEW footnote explains (as Hindi)
+family	uddhaṃsota (meaning #3)	वरच्या प्रवाहात जाऊन सर्वोच्च अकनिष्ठ लोकापर्यंत पोहोचणार(ा|ी|े) -> ऊर्ध्वस्रोत, अकनिष्ठ लोकापर्यंत पोहोचणार\1	meaning #3	4	choice	«ऊर्ध्वस्रोत, अकनिष्ठ लोकापर्यंत पोहोचणारा» keeps the explanation in the text (as Hindi)
+family	sotāpatti (pi-2)	प्रवाहात प्रवेशाचे फळ -> स्रोतापत्तीचे फळ	pi-2	16		
+family	sotāpanna (pi-2 स्रोतापत्ती)	प्रवाहात प्रवेश केलेल(?:ा|ी|े|्या)(?![ऀ-ॣॱ-ॿ]) -> स्रोतापन्न	pi-2 स्रोतापत्ती	12	choice	pi-2 स्रोतापत्ती family; alternative: keep «प्रवाहात प्रवेश केलेला»
+family	puthujjana	सामान्य व्यक्ती -> पृथग्जन	pi-1	4		
+family	nevasekkhanāsekkha	अजून शिकत असलेल(ा|्या)ही (नाही|नसतात) आणि शिकणे पूर्ण झालेल(ा|्या)ही (नाही|नसतात) -> न शैक्ष, न अशैक्ष	pi-1	2		
+family	asekkha	शिकणे पूर्ण झालेल(?:ा|्या)(?![ऀ-ॣॱ-ॿ]) -> अशैक्ष	pi-1	2		
+family	sekkha	अजून शिकत असलेल(?:ा|्या)(?![ऀ-ॣॱ-ॿ]) -> शैक्ष	pi-1	4		
+family	cetovimutti (pi-2)	मनाची मुक्ती -> चेतोविमुक्ती	pi-2	13		
+family	āsava	मनाच्या मळांच -> आस्रवांच; मनाचे मळ(?![ऀ-ॣॱ-ॿ]) -> आस्रव; (?<![ऀ-ॣॱ-ॿ])मळरहित -> आस्रवरहित	pi-1	78		
+family	kilesa	मनाच्या क्लेशांच -> क्लेशांच	pi-1	2		
+family	parikkhaya	पूर्णपणे नष्ट झाल्यामुळे -> पूर्ण क्षयामुळे	pi-1	17		
+family	indriya: manindriya / cakkhundriya (pi-2)	(मना|डोळ्या)च्या इंद्रिया(च|वर) -> (function)	pi-2	12		
+family	vedanā	(?<![ऀ-ॣॱ-ॿ])अनुभूतींच -> वेदनांच	pi-1	6		
+family	saññā	ओळख ठेवत -> संज्ञा ठेवत	pi-1	2		
+family	phoṭṭhabba	स्पर्श अनुभवून -> स्प्रष्टव्य अनुभवून	pi-1	3		
+family	kusala	(?<![ऀ-ॣॱ-ॿ])हितकारक(?![ऀ-ॣॱ-ॿ]) -> कुशल	pi-1	42		
+family	akusala	(?<![ऀ-ॣॱ-ॿ])हानिकारक(?![ऀ-ॣॱ-ॿ]) -> अकुशल	pi-1	27		
+family	saṃyojana	(?<![ऀ-ॣॱ-ॿ])बंधने(?![ऀ-ॣॱ-ॿ]) -> संयोजने; (?<![ऀ-ॣॱ-ॿ])बंधन(?![ऀ-ॣॱ-ॿ]) -> संयोजन	pi-1	34		
+family	āvaraṇa: vipāka	कर्मफळाच्या अडथळ्या -> विपाकाच्या अडथळ्या	pi-1	2		
+family	kamma (the profile: कम्म, also inside a word)	(?<![ऀ-ॣॱ-ॿ])कर्म(?!ान्त) -> कम्म	the profile: कम्म, also inside a word	29		
+family	sīla	(?<![ऀ-ॣॱ-ॿ])सदाचारी(?![ऀ-ॣॱ-ॿ]) -> शीलवान; (?<![ऀ-ॣॱ-ॿ])सदाचार(?!ण) -> शील	pi-1	54		
+family	sati (noun; the adjective सजग stays as pi-1)	(?<![ऀ-ॣॱ-ॿ])सजगते -> स्मृती; (?<![ऀ-ॣॱ-ॿ])सजगता -> स्मृती	pi-1	28	choice	the adjective सजग stays (pi-1)
+family	samādhi	(?<![ऀ-ॣॱ-ॿ])एकाग्रते -> समाधी; (?<![ऀ-ॣॱ-ॿ])एकाग्रता -> समाधी	pi-1	28		
+family	micchā	(?<![ऀ-ॣॱ-ॿ])चुकीच्या दृष्टी -> मिथ्या दृष्टी; (?<![ऀ-ॣॱ-ॿ])चुकीची दृष्टी -> मिथ्या दृष्टी; (?<![ऀ-ॣॱ-ॿ])चुकीच्या रीतीने -> मिथ्या रीतीने	pi-1	18		
+family	sammā (diṭṭhi)	(?<![ऀ-ॣॱ-ॿ])योग्य(?= दृष्टी(?!पर्यंत)| रीतीने| मार्ग) -> सम्यक	pi-1	23		
+family	vipassanā	(?<![ऀ-ॣॱ-ॿ])अंतर्दृष्टी -> विपश्यना	pi-1	13		
+family	samatha	मनाची शांती(ही)? मिळवलेली -> चित्ताचा शमथ\1 मिळवलेली; मनाची शांती न -> चित्ताचा शमथ न	pi-1	12		
+family	cetanā	इराद्याने -> चेतनेने; वारंवार इरादा कर -> वारंवार संचेतना कर; इरादा कर -> चेतना कर	pi-1	5		
+family	abhijjhā (meaning #7)	(?<![ऀ-ॣॱ-ॿ])लोभी -> अभिध्यालू; (?<![ऀ-ॣॱ-ॿ])लोभरहित -> अभिध्यारहित; (?<![ऀ-ॣॱ-ॿ])लोभापासून -> अभिध्येपासून	meaning #7	18	choice	meaning #7: अभिध्या (pi-1); alternative लोभ
+family	byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	(?<![ऀ-ॣॱ-ॿ])दुर्भावनेने -> व्यापादाने; (?<![ऀ-ॣॱ-ॿ])दुर्भावनेस -> व्यापादास; (?<![ऀ-ॣॱ-ॿ])दुर्भावना(?![ऀ-ॣॱ-ॿ]) -> व्यापाद	pi-1	10	choice	दुर्भावनायुक्त / -रहित stay (as Hindi)
+family	avijjā	(?<![ऀ-ॣॱ-ॿ])अज्ञानाच -> अविद्येच; (?<![ऀ-ॣॱ-ॿ])अज्ञान(?![ऀ-ॣॱ-ॿ]) -> अविद्या	pi-1	10		
+family	thina	(?<![ऀ-ॣॱ-ॿ])आळस(?![ऀ-ॣॱ-ॿ]) -> स्त्यान	pi-1	6		
+family	middha	(?<![ऀ-ॣॱ-ॿ])सुस्ती(?![ऀ-ॣॱ-ॿ]) -> मिद्ध; (?<![ऀ-ॣॱ-ॿ])सुस्तीविना -> मिद्धाविना; (?<![ऀ-ॣॱ-ॿ])सुस्तीपासून -> मिद्धापासून	pi-1	6		
+family	kukkucca (noun; the verb stays, as Hindi)	(?<![ऀ-ॣॱ-ॿ])पश्चात्तापापासून -> कौकृत्यापासून; (?<![ऀ-ॣॱ-ॿ])पश्चात्ताप(?= सोडून) -> कौकृत्य	pi-1	4	choice	the verb पस्तावणे stays (as Hindi)
+family	uddhacca (noun)	(?<![ऀ-ॣॱ-ॿ])अस्वस्थता -> औद्धत्य	pi-1	6		
+family	vicikicchā	(?<![ऀ-ॣॱ-ॿ])संशयापासून -> विचिकित्सेपासून; (?<![ऀ-ॣॱ-ॿ])संशय(?= सोडून| पार) -> विचिकित्सा	pi-1	6		
+family	māna	(?<![ऀ-ॣॱ-ॿ])अहंकार -> मान	pi-1	6		
+family	upekkhā	(?<![ऀ-ॣॱ-ॿ])समभाव -> उपेक्षा	pi-1	5		
+family	parāmāsa	चुकीची धारणा -> परामर्श	pi-1	1		
+family	sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	स्पष्ट समजेच्या -> सम्प्रजन्याच्या; स्पष्ट समजेचा -> सम्प्रजन्याचा; स्पष्ट समजेने -> सम्प्रजन्याने	pi-1	25	choice	adjective «स्पष्ट जाणीव असलेला» as pi-1; the noun सम्प्रजन्य
+family	paccavekkhaṇā	पुन्हा विचार (न )?कर -> प्रत्यवेक्षण \1कर	pi-1	1		
+family	vīriya	(?<![ऀ-ॣॱ-ॿ])उत्साह(?![ऀ-ॣॱ-ॿ]) -> वीर्य	pi-1	8		
+family	vitakka	आरंभिक विचार -> वितर्क	pi-1	5		
+family	dhamma (states: घटना)	(उत्पन्न झालेल्या )?त्या (वाईट, अकुशल) घटना पूर्णपणे नाहीशा होतात -> (function); अशा (वाईट, अकुशल) घटना -> असे \1 धम्म; काळ्या आणि पांढऱ्या अशा एकमेकांच्या विरोधी घटना -> काळे आणि पांढरे असे एकमेकांच्या विरोधी धम्म	pi-1	94	choice	«अद्भुत घटनांचे वर्णन» (abbhutadhamma, a genre name) stays
+family	dhamma (the Teaching: शिकवण)	सांगितलेली शिकवण आणि शिस्त -> सांगितलेले धम्म आणि शिस्त; शिकवण आणि शिस्त -> धम्म आणि शिस्त; शिकवण सांगतात, जी (आरंभी कल्याणकारी, मध्यात कल्याणकारी, शेवटी कल्याणकारी) असते -> धम्म सांगतात, जो \1 असतो	pi-1	86	choice	dhammavinaya «धम्म आणि शिस्त» (pi-2 «धम्म व शिस्त»); 4-148 «शिकवण उच्चारली» stays (Hindi «बात कहे जाते ही»)
+family	citta	मनाची ती मुक्ती -> ती चेतोविमुक्ती; मन एकाग्र, -> चित्त समाहित,; ज्ञानाकडे मन वळवतो -> ज्ञानाकडे चित्त वळवतो	pi-1	62		
+family	bhava (pi-1 भव; «अस्तित्वात आहेत» = vijjanti stays)	(?<![ऀ-ॣॱ-ॿ])अस्तित्वाबद्दल -> भवाबद्दल; (?<![ऀ-ॣॱ-ॿ])अस्तित्वाच्या आस्रव -> भवाच्या आस्रव	pi-1 भव	11		
+family	pīti	(?<![ऀ-ॣॱ-ॿ])उल्हास(?![ऀ-ॣॱ-ॿ]) -> प्रीती	pi-1	4		
+rework	mātikā 4-M-0 rewritten from the pi-2 list	^4-M-0	list (pi-2)	1		
+rework	mātikā 4-M-1 rewritten from the pi-2 list	^4-M-1	list (pi-2)	1		
+rework	mātikā 4-M-2 rewritten from the pi-2 list	^4-M-2	list (pi-2)	1		
+rework	mātikā 4-M-3 rewritten from the pi-2 list	^4-M-3	list (pi-2)	1		
+rework	mātikā 4-M-4 rewritten from the pi-2 list	^4-M-4	list (pi-2)	1		
+rework	mātikā 4-M-5 rewritten from the pi-2 list	^4-M-5	list (pi-2)	1		
+rework	mātikā 4-M-6 rewritten from the pi-2 list	^4-M-6	list (pi-2)	1		
+rework	khandha समूह -> स्कन्ध (sīla- / samādhi- / paññā-khandha …)	all	term (pi-1)	5		
+rework	khandha समूह -> स्कन्ध	all	term (pi-1)	3		
+rework	indriya «X-ची क्षमता» -> «X-इन्द्रिय»	all	term (pi-2)	7		
+rework	इंद्रिय -> इन्द्रिय (also इंद्रियसुख)	all	spelling (pi-1)	61		
+rework	kāmesu micchācāra «इन्द्रियसुखांबाबत(च्या) गैरवर्तन» -> «कामांबाबत(च्या) मिथ्याचार»	all	term (pi-2)	12		
+rework	anottappa «वाईट कृत्याची भीती नसण्याच्या वृत्तीने» -> अनपत्राप्याने	all	term (pi-1)	1		
+rework	anottappa «… नसण्याची वृत्ती» -> अनपत्राप्य	all	term (pi-1)	2		
+rework	ottappa «वाईट कृत्याच्या भीतीने» -> अपत्राप्याने	all	term (pi-1)	1		
+rework	ottappa «तिची ती वाईट कृत्याची भीती» -> «तिचे ते अपत्राप्य»	all	term (pi-1)	2		
+rework	ottappa «वाईट कृत्याची भीती चांगली» -> «अपत्राप्य चांगले»	all	term (pi-1)	6		
+rework	ottappa «वाईट कृत्याची भीती म्हण…» -> «अपत्राप्य म्हण…»	all	term (pi-1)	2		
+rework	vedanā «जुनी / नवी अनुभूती» -> वेदना (the paccavekkhaṇā formula; Hindi पुरानी / नई वेदना)	all	term (pi-1)	2		
+rework	nīvaraṇa «पाच अडथळे» -> «पाच नीवरणे»	all	term (pi-1)	2		
+rework	vicāra «सततच(ा|्या) विचार» -> विचार	all	term (pi-1)	5		
+rework	ogha / yoga «अविद्येचा पूर, अविद्येचे जोखड» -> «अविद्येचा ओघ, अविद्येचा योग»	all	term (pi-1)	1		
+rework	lokuttara «जगाच्या पलीकडील» -> लोकोत्तर	all	term (pi-1)	4		
+rework	amoha «मोहाचा अभाव» -> अमोह	all	term (pi-1)	2		
+rework	macchariya «हा कंजूसपणा सोडलेला (नसतो|असतो)» -> «हे मात्सर्य सोडलेले (नसते|असते)»	all	term (pi-1)	2	choice	the verb «कंजूसी करणे» and the adjective कंजूस stay (pi-1 कंजुषी करणे / कंजूस)
+rework	macchariya «कंजूसपणा पाच प्रकारचा असतो» -> «मात्सर्य पाच प्रकारचे असते»	all	term (pi-1)	2		
+rework	macchariya «अशा प्रकारचा कंजूसपणा» -> «अशा प्रकारचे मात्सर्य»	all	term (pi-1)	2		
+rework	macchariya «कंजूसीचा भाव» -> «मात्सर्याचा भाव»; the verb «कंजूसी करणे» stays (pi-1 कंजुषी करणे)	all	term (pi-1)	2		
+rework	macchariya कंजूसपणा -> मात्सर्य (the adjective कंजूस stays, pi-1)	all	term (pi-1)	14		
+rework	pāpakiriyā «पापकर्म» -> «पाप करणे» (inside a word: the kamma family leaves it)	all	term	2		
+rework	manasā dhammaṃ «मनाचा विषय» -> धम्म	all	term (pi-1)	3		
+rework	vīriya n.: «तिचा तो वीर्य ना टिकतो ना वाढतो, कमीच होतो» -> «तिचे ते वीर्य … होते»	all	agreement	1		
+rework	vīriya n.: «तिचा तो वीर्य ना कमी होतो ना वाढतो, स्थिर राहतो» -> «तिचे ते वीर्य … राहते»	all	agreement	1		
+rework	vīriya n.: «वीर्य चांगला» -> «वीर्य चांगले»	all	agreement	6		
+rework	abhijjhā f.: «जगाविषयीचा अभिध्या» -> «जगाविषयीची अभिध्या»	all	agreement	2		
+rework	kāmarāga f. + byāpāda m.: «क्षीण झालेली असते» -> «क्षीण झालेले असतात»	all	agreement	1		
+rework	ekodibhāva «मनाची समाधी असलेले» -> «चित्ताची एकरूपता असलेले»	all	meaning #6	1		
+rework	ekabījī «एकच जन्म उरलेला» -> «एकच जन्म-बीज असलेला»	all	meaning #4	4		
+rework	bahulo «सहज क्षुब्ध» -> «पुष्कळ क्षुब्ध»	all	meaning #9	6		
+rework	sīsaṃ «रणभूमीचा» -> «आघाडीचा»	all	meaning #10	3		
+rework	kaṃsakūṭa «धातूतील फसवणूक» -> «काशातील फसवणूक»	all	meaning #11	1		
+rework	sucarita «चांगले आचरण» -> सदाचरण	all	meaning #19	12		
+rework	sallekha «वासना छाटण्यासाठी» -> «संलेखासाठी»	all	meaning #20	6	choice	meaning #20: संलेख; alternative त्यागवृत्ती
+rework	anukampā «करुणा» -> अनुकम्पा	all	meaning #8	4		
+rework	titthiya «इतर पंथांच्या गुरूंची» -> «… अनुयायांची»	all	meaning #5	2		
+rework	vimokkhe kāyena phusitvā «शरीराने स्पर्श करून» -> «कायाने स्पर्श करून»	all	review #11	10		
+kept	samāpatti ध्यान-प्राप्ती		pi-1 (= plain)	0		
+kept	sakadāgāmī «एकदा परतणारा», anāgāmī «पुन्हा न परतणारा»		pi-2 (= plain)	0	choice	Hindi सकृदागामी / अनागामी; Marathi pi-2 renders them with the plain words
+kept	paññatti वर्णन (title «व्यक्तींचे वर्णन»)		title in use	0	choice	a NEW footnote explains
+kept	cuto: the plain wording in use		plain	0	choice	as Hindi

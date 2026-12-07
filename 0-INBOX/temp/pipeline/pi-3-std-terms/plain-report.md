@@ -268,3 +268,69 @@ Nothing uploaded, no API calls (see 6 below), nothing committed.
 4. Termbase renderings not literally in the text: Hindi 101, Marathi 97, nearly all citation forms. 2 Hindi ones are found in
    the text, but split by the f1 marker.
 5. Not done: upload and commit. They are left for you.
+
+### Fix: Marathi ↩️ cuts at ^3-1, ^3-2, ^3-227 (2026-12-07)
+
+You approved this fix ("Yes, fix them"). Only the inbox copy in `plain-out/` was changed. Scripts and notes are in
+`plain-fix-mr/phaseB-fix/`.
+
+**What changed.** Only markers moved. The words are unchanged, and each block keeps the Pāli's marker count.
+
+| Block | Before | After |
+|---|---|---|
+| ^3-1 | cuts after items (4) (8) (11) | cuts inside items (5) (9) (12), after «त्याच्या आधारे», where the Pāli has «asaṅgahitena ↩️ …» |
+| ^3-2 | cut after item (6) | cut after item (7), the same way as (13) «पाच बळे; ↩️» |
+| ^3-227 | pieces 10–11 one clause off | cuts after the first and second «…असमाविष्ट आहेत,» clause and after «?»; the answer and the first verse line are now one piece, as in the Pāli |
+
+**Checks.** I ran these over the whole Marathi and Hindi tracks:
+
+- `itemcheck.py` and `align_check_strict.py`: these are new checks. They compare which list item each cut follows, not
+  only the counts.
+- verify.py, align_check and midcheck.
+
+| Check | Marathi | Hindi |
+|---|---|---|
+| verify.py | roundtrip true, 904 markers, 0 wrong | roundtrip true, 904 markers, 0 wrong |
+| align_check | 0 flagged | 0 flagged |
+| align_check_strict | 0 flagged | 0 flagged |
+| itemcheck | 0 | 0 |
+| midcheck | 0 | 0 |
+
+- **What the checks can't see:** ^3-227 has no item or «?» anchors these checks can compare. It was fixed by reading it
+  against the Pāli.
+- **Hindi, reported but not changed:** at ^3-2 the Hindi cut sits right after the item number, «(7) ↩️ चार
+  स्मृतिप्रस्थान». It passes the item checks.
+
+**Rebuilt in `plain-out/`:**
+
+| Output | Result | sha1 |
+|---|---|---|
+| Marathi track | `verify_transclusions` ALL OK | ce216192 |
+| subtitle copy | 1423 pieces; frontmatter kept | b2981ac3 |
+| Marathi linter and parser | run offline; OK, with the same two warnings as before; 519 / 1423 alignments, 57 footnotes, 4 durchens | |
+
+- The subtitle copy was rebuilt with `make_subtitle_copy.py`. Run on the old track, the same script gives the old copy
+  byte for byte.
+- The offline run made 0 network attempts. `languages.py` is unchanged, and nothing was written into `4-SYSTEM/`.
+
+### Fix: Hindi ^3-2 cut on the bare item number (2026-12-07)
+
+- **The fix:** `plain-fix-mr/phaseB-fix/fix2.py` moved the marker from «(7) ↩️ चार स्मृतिप्रस्थान[^f8]» to after the whole
+  item, «(7) चार स्मृतिप्रस्थान[^f8] ↩️ (8)». Hindi (13) and Marathi already cut this way.
+  - Only the marker moved. The words and the 2 markers in the segment are unchanged.
+- **Checks on the Hindi track:** all clean.
+  - verify: round trip true, 904 markers, 0 wrong.
+  - align_check and align_check_strict: 0 flagged.
+  - itemcheck: 0.
+  - midcheck: 0.
+  - verify_transclusions: ALL OK.
+- **New check:** `phaseB-fix/barecheck.py` looks for a cut right after a bare item number or label, such as «(N) ↩️».
+  - Run on the pi-3 and pi-4 tracks in Hindi and Marathi, and on the Pāli, it found only this case. After the fix it finds 0.
+- **Rebuilt in `plain-out/`:**
+
+  | file | sha1 |
+  |---|---|
+  | Hindi track | 032c2446 (was 67294a7a) |
+  | Hindi subtitle copy (1423 pieces, frontmatter kept) | 26209ddd (was 65f6554e) |
+
+  - The Hindi linter and parser were run offline. Both are OK, with the same two warnings as before. 0 network attempts.

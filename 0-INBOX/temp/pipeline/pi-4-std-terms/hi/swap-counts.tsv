@@ -1,0 +1,100 @@
+kind	rule	changes	expected	pali_count_in_changed_blocks
+family	Puggalapaññatti (D35 title)	3	3	3
+family	X-puggalapaññatti (D38 chapter headings)	10	10	10
+family	uddeso (D38)	10	10	10
+family	sammāsambuddha	12	12	12
+family	paccekasambuddha	8	8	8
+family	paññatti (D35)	19	19	19
+family	samayavimutta (D37)	3	3	3
+family	asamayavimutta (D37)	4	4	4
+family	gotrabhū (D37, review #7)	3	3	3
+family	ubhatobhāgavimutta (D37)	9	9	9
+family	paññāvimutta (D37)	8	8	8
+family	saddhāvimutta (D37)	14	14	14
+family	kāyasakkhī (D37)	11	11	11
+family	diṭṭhippatta (D37)	16	16	16
+family	dhammānusārī (D37)	10	10	10
+family	saddhānusārī (D37)	12	12	12
+family	sotāpanna (D37)	12	12	12
+family	sotāpatti	16	16	16
+family	sakadāgāmī (D37)	16	16	16
+family	anāgāmī (D37)	14	14	14
+family	arahatta	3	3	3
+family	uddhaṃsota (D37)	4	4	4
+family	puthujjana	4	4	4
+family	nevasekkhanāsekkha	2	2	2
+family	asekkha	2	2	2
+family	sekkha	4	4	4
+family	niyata (D47)	9	9	9
+family	aniyata (D47)	2	2	2
+family	bhabba (D39)	10	10	14
+family	vimokkha	13	13	13
+family	cetovimutti	22	22	22
+family	paññāvimutti (review #8)	22	22	22
+family	samāpatti	20	20	24
+family	āsava	78	78	80
+family	kilesa	2	2	8
+family	āvaraṇa: vipāka	2	2	2
+family	khaya	15	15	33
+family	parikkhaya	17	17	17
+family	indriyasaṃvara: manindriya	9	9	10
+family	cakkhundriya	9	9	10
+family	dukkhanirodhagāminī paṭipadā	27	27	27
+family	khandha	17	17	21
+family	āyatana	16	16	19
+family	dhātu	22	22	25
+family	rūpakkhandha	1	1	1
+family	viññāṇa	7	7	7
+family	vedanā	9	9	9
+family	saññā	3	3	3
+family	saṅkhāra	1	1	1
+family	phoṭṭhabba	5	5	5
+family	kusala	42	42	50
+family	akusala	27	27	27
+family	samudaya	16	16	16
+family	nirodha	17	17	43
+family	saṃyojana	34	34	34
+family	kamma	31	31	41
+family	sīla	54	54	65
+family	sati	33	33	85
+family	samādhi	27	27	27
+family	samāhita	5	5	6
+family	kāma	37	37	38
+family	micchatta	1	1	1
+family	micchāpatha (review #13)	1	1	1
+family	micchā	18	18	32
+family	sammā (diṭṭhi)	23	23	36
+family	abhiññā	20	20	20
+family	vipassanā	13	13	13
+family	samatha	12	12	12
+family	anusañcetanā	2	2	2
+family	cetanā	3	3	3
+family	pamāda (D44)	10	10	10
+family	bhava	12	12	26
+family	abhijjhā	18	18	16
+family	byāpāda	10	10	10
+family	avijjā	10	10	10
+family	thina	6	6	7
+family	middha	6	6	6
+family	kukkucca	8	8	12
+family	uddhacca	8	8	6
+family	vicikicchā	6	6	6
+family	macchariya	25	25	29
+family	māna	6	6	18
+family	domanassa	9	9	9
+family	somanassa	2	2	2
+family	upekkhā	5	5	9
+family	vimutti	17	17	60
+family	ogha	1	1	2
+family	yoga	1	1	1
+family	anusaya	1	1	1
+family	parāmāsa	1	1	1
+family	diṭṭhisaṃyojana	0	0	1
+family	titthāyatana (pi-1 form)	1	1	1
+family	sampajāna	12	12	21
+family	sampajañña	16	16	9
+family	paccavekkhaṇā	1	1	1
+family	vītarāga	12	12	12
+family	satthā	25	25	28
+family	dhamma (Teaching)	80	80	310
+family	dhamma (states)	77	77	310

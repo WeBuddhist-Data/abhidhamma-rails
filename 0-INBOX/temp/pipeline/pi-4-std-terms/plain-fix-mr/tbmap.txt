@@ -1,0 +1,308 @@
+## uddeso (D38)  [uddeso]  keys 0
+## sammāsambuddha  [sammāsambuddh]  keys 2
+  sammāsambuddho: पूर्णपणे जागृत बुद्ध  =>  सम्यक्सम्बुद्ध
+  sammāsambuddhassa: पूर्णपणे जागृत बुद्ध  =>  सम्यक्सम्बुद्ध
+## kāyasakkhī (D37)  [kāyasakkh]  keys 1
+  kāyasakkhī: शरीराने साक्षी असलेला  =>  कायसाक्षी
+## sotāpanna (D37)  [sotāpann]  keys 2
+  sotāpanno: प्रवाहात प्रवेश केलेला  =>  स्रोतापन्न
+  sotāpanna: प्रवाहात प्रवेश केलेला  =>  स्रोतापन्न
+## sotāpatti  [sotāpatti]  keys 2
+  sotāpattiphala: प्रवाहात प्रवेशाचे फळ  =>  स्रोतापत्तीचे फळ
+  sotāpatti: प्रवाहात प्रवेश  =>  स्रोतापत्ती
+## sakadāgāmī (D37)  [sakadāgām]  keys 4
+  sakadāgāmī: एकदा परतणारा  =>  सकृदागामी
+  sakadāgāmi: एकदा परतणे  =>  सकृदागामी
+  sakadāgāmino: एकदा परतणारा  =>  सकृदागामी
+  sakadāgāmissa: एकदा परतणारा  =>  सकृदागामी
+## anāgāmī (D37)  [anāgām]  keys 2
+  anāgāmī: पुन्हा न परतणारा  =>  अनागामी
+  anāgāmi: पुन्हा न परतणे  =>  अनागामी
+## uddhaṃsota (D37)  [uddhaṃsot]  keys 2
+  uddhaṃsoto: वरचा प्रवाह  =>  ऊर्ध्वस्रोत
+  uddhaṃsotassa: वरचा प्रवाह  =>  ऊर्ध्वस्रोत
+## puthujjana  [puthujjan]  keys 1
+  puthujjano: सामान्य व्यक्ती  =>  पृथग्जन
+## nevasekkhanāsekkha  [nevasekkhanāsekkh]  keys 0
+## asekkha  [(?<![a-zāīūṃñṅṇṭḍḷ])asekkh]  keys 1
+  asekkho: शिकणे पूर्ण झालेला  =>  अशैक्ष
+## sekkha  [(?<![a-zāīūṃñṅṇṭḍḷ])sekkh]  keys 2
+  sekkhā: अजून शिकत असलेला  =>  शैक्ष
+  sekkho: अजून शिकत असलेला  =>  शैक्ष
+## bhabba (D39)  [bhabb]  keys 0
+## cetovimutti  [cetovimutt]  keys 2
+  cetovimuttiṃ: मनाची मुक्ती  =>  चेतोविमुक्ती
+  cetovimuttiṃ paññāvimuttiṃ: मनाची मुक्ती आणि प्रज्ञेद्वारे होणारी मुक्ती  =>  चेतोविमुक्ती आणि प्रज्ञाविमुक्ती
+## samāpatti  [samāpatt]  keys 3
+  lābhī samāpattīnaṃ: ध्यान-प्राप्ती मिळवणारा  =>  समापत्ती मिळवणारा
+  samāpattīnaṃ: ध्यान-प्राप्ती  =>  समापत्ती
+  samāpattiyā: आचरण; ध्यान-प्राप्ती  =>  आचरण; समापत्ती
+## āsava  [āsav]  keys 6
+  āsavā: मनाचे मळ  =>  आस्रव
+  āsava: मनाचे मळ  =>  आस्रव
+  puggalānaṃ āsavā: व्यक्तींचे मनाचे मळ  =>  व्यक्तींचे आस्रव
+  anāsavaṃ: मळरहित  =>  आस्रवरहित
+  āsavānaṃ: मनाचे मळ  =>  आस्रव
+  ārambhajā āsavā: नियमभंगातून जन्मलेले मनाचे मळ  =>  नियमभंगातून जन्मलेले आस्रव
+## kilesa  [kiles]  keys 2
+  kilesa: मनाचे क्लेश  =>  क्लेश
+  upakkilese: मलिन करणारा  =>  मनाचा कलंक
+## āvaraṇa: vipāka  [vipākāvaraṇ]  keys 0
+## khaya  [khay]  keys 4
+  parikkhayā: पूर्णपणे नष्ट होणे  =>  पूर्ण क्षय
+  khayā: नष्ट होणे  =>  क्षय
+  khaya: नष्ट करणे  =>  क्षय
+  khayaṃ: अंत  =>  क्षय
+## parikkhaya  [parikkhay]  keys 1
+  parikkhayā: पूर्णपणे नष्ट होणे  =>  पूर्ण क्षय
+## indriyasaṃvara: manindriya  [manindriy]  keys 1
+  manindriyaṃ: मनाचे इंद्रिय; मनाची क्षमता  =>  मन-इन्द्रिय; मन-इन्द्रिय
+## cakkhundriya  [cakkhundriy]  keys 1
+  cakkhundriyaṃ: डोळ्याचे इंद्रिय; डोळ्याची क्षमता  =>  चक्षुरिन्द्रिय; चक्षुरिन्द्रिय
+## dukkhanirodhagāminī paṭipadā  [nirodhagāmin]  keys 0
+## khandha  [khandh]  keys 7
+  ariyena sīlakkhandhena: सदाचाराचा … आर्य समूह  =>  शीलाचा … आर्य स्कन्ध
+  khandhena: समूह  =>  स्कन्ध
+  khandha: समूह  =>  स्कन्ध
+  khandho: समूह  =>  स्कन्ध
+  khandhānaṃ: समूह  =>  स्कन्ध
+  Kittāvatā khandhānaṃ: समूह … काय काय  =>  स्कन्धांच्या प्रज्ञप्तीत काय काय येते
+  ettāvatā khandhānaṃ: समूह … इतकेच  =>  स्कन्धांच्या प्रज्ञप्तीत इतकेच येते
+## āyatana  [āyatan]  keys 5
+  āyatana: इंद्रिय-क्षेत्र  =>  आयतन
+  āyatanānaṃ: इंद्रिय-क्षेत्र  =>  आयतन
+  Kittāvatā āyatanānaṃ: इंद्रिय-क्षेत्र … काय काय  =>  आयतनांच्या प्रज्ञप्तीत काय काय येते
+  ettāvatā āyatanānaṃ: इंद्रिय-क्षेत्र … इतकेच  =>  आयतनांच्या प्रज्ञप्तीत इतकेच येते
+  manāyatanaṃ: मनाचे इंद्रिय-क्षेत्र  =>  मनाचे आयतन
+## dhātu  [dhāt]  keys 5
+  dhātu: तत्त्व  =>  धातू
+  dhātūnaṃ: तत्त्व  =>  धातू
+  Kittāvatā dhātūnaṃ: तत्त्व … काय काय  =>  धातूंच्या प्रज्ञप्तीत काय काय येते
+  ettāvatā dhātūnaṃ: तत्त्व … इतकेच  =>  धातूंच्या प्रज्ञप्तीत इतकेच येते
+  manodhātu: मनाचे तत्त्व  =>  मनाचा धातू
+## rūpakkhandha  [rūpakkhandh]  keys 0
+## viññāṇa  [viññāṇ]  keys 7
+  viññāṇa: चेतना  =>  विज्ञान
+  kāyaviññāṇa: शरीराची चेतना  =>  कायविज्ञान
+  sotaviññāṇa: कानाची चेतना  =>  श्रोत्रविज्ञान
+  cakkhuviññāṇa: डोळ्याची चेतना  =>  चक्षुविज्ञान
+  manoviññāṇa: मनाची चेतना  =>  मनोविज्ञान
+  ghānaviññāṇa: नाकाची चेतना  =>  घ्राणविज्ञान
+  jivhāviññāṇa: जिभेची चेतना  =>  जिह्वाविज्ञान
+## vedanā  [vedan]  keys 4
+  vedanaṃ: अनुभूती  =>  वेदना
+  vedanānaṃ: अनुभूती  =>  वेदना
+  vedanānaṃ pariññaṃ: अनुभूतींचे पूर्ण आकलन  =>  वेदनांचे पूर्ण आकलन
+  vedanā: अनुभूती  =>  वेदना
+## saññā  [saññ]  keys 2
+  saññī: ओळख  =>  संज्ञा असलेला
+  saññā: ओळख  =>  संज्ञा
+## saṅkhāra  [saṅkhārakkhandh]  keys 0
+## phoṭṭhabba  [phoṭṭhabb]  keys 2
+  phoṭṭhabbaṃ: स्पर्श  =>  स्प्रष्टव्य
+  phoṭṭhabba: स्पर्श  =>  स्प्रष्टव्य
+## kusala  [kusal]  keys 17
+  kusalesu: हितकारक  =>  कुशल
+  kusalesu dhammesu: हितकारक घटना  =>  कुशल धम्म
+  akusalānaṃ: हानिकारक  =>  अकुशल
+  akusalānaṃ dhammānaṃ: हानिकारक घटना  =>  अकुशल धम्म
+  akusalā: हानिकारक  =>  अकुशल
+  akusalā dhammā: हानिकारक घटना  =>  अकुशल धम्म
+  akusala: हानिकारक  =>  अकुशल
+  akusale: हानिकारक  =>  अकुशल
+  akusale dhamme: हानिकारक घटना  =>  अकुशल धम्म
+  kusala: हितकारक  =>  कुशल
+  akusalehi: हानिकारक  =>  अकुशल
+  akusalehi dhammehi: हानिकारक घटना  =>  अकुशल धम्म
+  hirī kusalesu: हितकारक घटनांच्या बाबतीत लज्जा  =>  कुशल धम्मांच्या बाबतीत लज्जा
+  vīriyaṃ kusalesu: हितकारक घटनांच्या बाबतीत उत्साह  =>  कुशल धम्मांच्या बाबतीत वीर्य
+## akusala  [(?<![a-zāīūṃñṅṇṭḍḷ])akusal|kusalākusal]  keys 9
+  akusalānaṃ: हानिकारक  =>  अकुशल
+  akusalānaṃ dhammānaṃ: हानिकारक घटना  =>  अकुशल धम्म
+  akusalā: हानिकारक  =>  अकुशल
+  akusalā dhammā: हानिकारक घटना  =>  अकुशल धम्म
+  akusala: हानिकारक  =>  अकुशल
+  akusale: हानिकारक  =>  अकुशल
+  akusale dhamme: हानिकारक घटना  =>  अकुशल धम्म
+  akusalehi: हानिकारक  =>  अकुशल
+  akusalehi dhammehi: हानिकारक घटना  =>  अकुशल धम्म
+## saṃyojana  [saṃyojan]  keys 8
+  saṃyojanāni: बंधन  =>  संयोजन
+  saṃyojanānaṃ: बंधन  =>  संयोजन
+  orambhāgiyānaṃ saṃyojanānaṃ: खालच्या लोकांशी बांधणारे बंधन  =>  खालच्या लोकांशी बांधणारे संयोजन
+  upariṭṭhimānaṃ saṃyojanānaṃ: वरचे बंधन  =>  वरचे संयोजन
+  saṃyojanaṃ: बंधन  =>  संयोजन
+  saṃyojano: बंधने असलेला  =>  संयोजने असलेला
+  orambhāgiyāni saṃyojanāni: खालच्या लोकांशी बांधणारे बंधन  =>  खालच्या लोकांशी बांधणारे संयोजन
+  uddhambhāgiyāni saṃyojanāni: वरच्या लोकांशी बांधणारे बंधन  =>  वरच्या लोकांशी बांधणारे संयोजन
+## kamma  [kamm]  keys 7
+  kamma: कर्म  =>  कम्म
+  kammaṃ: करणे; कर्म  =>  करणे; कम्म
+  kammānaṃ: कर्म  =>  कम्म
+  kammena: कर्म  =>  कम्म
+  kammantā: काम  =>  कार्य
+  parikammāni: काम  =>  कार्य
+  kammakarā: मजूर  =>  कामगार
+## sīla  [sīl]  keys 16
+  sīlavanto: सदाचारी  =>  शीलवान
+  vuccati sīlavipatti: सदाचारातील अपयश म्हणतात  =>  शीलातील अपयश म्हणतात
+  sīlavipatti: सदाचारातील अपयश  =>  शीलातील अपयश
+  sīla: सदाचार  =>  शील
+  sīlasampanno: सदाचाराने संपन्न  =>  शीलाने संपन्न
+  sīlasampadā: सदाचारातील संपन्नता  =>  शीलातील संपन्नता
+  vuccati sīlasampadā: सदाचारातील संपन्नता म्हणतात  =>  शीलातील संपन्नता म्हणतात
+  sīlavā: सदाचारी  =>  शीलवान
+  sīlena: सदाचार  =>  शील
+  sīlesu paripūrakārī: सदाचार पूर्णपणे पाळणारा  =>  शील पूर्णपणे पाळणारा
+  sīlesu: सदाचार  =>  शील
+  puggalo sīlesu paripūrakārī: व्यक्ती … सदाचार पूर्णपणे पाळणारा  =>  व्यक्ती … शील पूर्णपणे पाळणारा
+  sīlavatī: सदाचारी  =>  शीलवान
+  sīlaṃ: सदाचार  =>  शील
+## sati  [\bsat(?:i|o|imā|indriy)\b|sati|muṭṭhassat|assat]  keys 12
+  dovacassatā: सल्ला न ऐकण्याची वृत्ती  =>  उपदेश न ऐकण्याची वृत्ती
+  muṭṭhassati: सजगता हरवलेला  =>  स्मृती हरवलेला
+  assati: सजगतेचा अभाव  =>  स्मृतीचा अभाव
+  sati: सजगता  =>  स्मृती
+  sovacassatā: सल्ला ऐकण्याची वृत्ती  =>  उपदेश ऐकण्याची वृत्ती
+  satisammosā: सजगता हरवणे  =>  स्मृती हरवणे
+  sassatavādo: आत्मा शाश्वत मानणारा  =>  शाश्वतवादी
+  dhammakathiko bhāsati: शिकवणीचा उपदेश करणारी … बोलते  =>  धम्माचा उपदेश करणारी … बोलते
+  puggalo titthiyānaṃ vaṇṇaṃ bhāsati: व्यक्ती … इतर पंथांचे गुरू … प्रशंसा करते  =>  व्यक्ती … इतर पंथांचे अनुयायी … प्रशंसा करते
+  sato: सजग  =>  स्मृतिमान
+  satimā: सजग  =>  स्मृतिमान
+  satiṃ: सजगता  =>  स्मृती
+## samādhi  [samādh]  keys 8
+  samādhinā: एकाग्रता  =>  समाधी
+  samādhinā paññāya: एकाग्रता आणि प्रज्ञा  =>  समाधी आणि प्रज्ञा
+  samādhismiṃ: एकाग्रता  =>  समाधी
+  samādhismiṃ paññāya: एकाग्रता … प्रज्ञा  =>  समाधी … प्रज्ञा
+  samādhiṃ: एकाग्रता  =>  समाधी
+  samādhisampanno: एकाग्रतेने संपन्न  =>  समाधीने संपन्न
+  samādhisampadāya: एकाग्रतेची संपन्नता  =>  समाधीची संपन्नता
+  samādhi: एकाग्रता  =>  समाधी
+## samāhita  [samāhit]  keys 4
+  asamāhito: एकाग्र नसलेला  =>  असमाहित
+  samāhito: स्थिर चित्ताचा  =>  समाहित
+  samāhite: एकाग्र  =>  समाहित
+  samāhite citte: मन … एकाग्र  =>  चित्त … समाहित
+## micchatta  [micchatt]  keys 1
+  micchattaṃ: चुकीचेपणा  =>  मिथ्यात्व
+## micchāpatha (review #13)  [micchāpath]  keys 0
+## micchā  [micch]  keys 10
+  micchā: चुकीचा  =>  मिथ्या
+  micchādiṭṭhikā: चुकीची दृष्टी असलेला  =>  मिथ्या दृष्टी असलेला
+  micchādiṭṭhi: चुकीची दृष्टी  =>  मिथ्या दृष्टी
+  micchattaṃ: चुकीचेपणा  =>  मिथ्यात्व
+  micchācārī: गैरवर्तन करणे  =>  मिथ्याचार करणे
+  kāmesumicchācārī: इंद्रियसुखांबाबत गैरवर्तन करणे  =>  कामांबाबत मिथ्याचार करणे
+  micchācārā: गैरवर्तन  =>  मिथ्याचार
+  kāmesumicchācārā paṭivirato: इंद्रियसुखांबाबतच्या गैरवर्तनापासून दूर राहणे  =>  कामांबाबतच्या मिथ्याचारापासून दूर राहणे
+  kāmesumicchācārā: इंद्रियसुखांबाबत गैरवर्तन  =>  कामांबाबत मिथ्याचार
+  micchāpaṭipannānaṃ: चुकीच्या रीतीने आचरण करणारा  =>  मिथ्या रीतीने आचरण करणारा
+## sammā (diṭṭhi)  [sammā|sammagg|\bsamā\b|\bsamādiṭṭh]  keys 6
+  sammā: पूर्णपणे; योग्य  =>  सम्यक्; सम्यक
+  sammāsambuddho: पूर्णपणे जागृत बुद्ध  =>  सम्यक्सम्बुद्ध
+  sammāpaṭipannā: योग्य रीतीने आचरण करणारा  =>  सम्यक रीतीने आचरण करणारा
+  samā: योग्य  =>  सम्यक
+  sammāpaṭipannānaṃ: योग्य रीतीने आचरण करणारा  =>  सम्यक रीतीने आचरण करणारा
+  sammāsambuddhassa: पूर्णपणे जागृत बुद्ध  =>  सम्यक्सम्बुद्ध
+## vipassanā  [vipassan]  keys 4
+  vipassanā: अंतर्दृष्टी  =>  विपश्यना
+  vipassanāya: अंतर्दृष्टी  =>  विपश्यना
+  dhammavipassanāya: घटनांची अंतर्दृष्टी  =>  धम्मांची विपश्यना
+  puggalo lābhī vipassanāya: व्यक्ती … अंतर्दृष्टी लाभलेली  =>  व्यक्ती … विपश्यना लाभलेली
+## samatha  [samath]  keys 2
+  samathassa: शांती  =>  शमथ
+  cetosamathassa: मनाची शांती  =>  चित्ताचा शमथ
+## anusañcetanā  [anusañcet]  keys 1
+  anusañceteti: वारंवार इरादा करणे  =>  वारंवार संचेतना करणे
+## cetanā  [cetan]  keys 1
+  cetanā: इरादा  =>  चेतना
+## bhava  [bhav]  keys 2
+  bhavesu: अस्तित्व  =>  भव
+  bhava: अस्तित्व  =>  भव
+## abhijjhā  [abhijjh]  keys 5
+  abhijjhā: लोभ  =>  अभिध्या
+  abhijjhālu: लोभी  =>  अभिध्यालू
+  abhijjhāya: लोभ  =>  अभिध्या
+  anabhijjhāya: लोभ न करणे  =>  अनभिध्या
+  abhijjhaṃ: लोभ  =>  अभिध्या
+## byāpāda  [byāpād]  keys 2
+  byāpādānaṃ: दुर्भावना  =>  व्यापाद
+  byāpāda: दुर्भावना  =>  व्यापाद
+## avijjā  [avijj]  keys 2
+  avijjāya: अज्ञान  =>  अविद्या
+  avijjā: अज्ञान  =>  अविद्या
+## thina  [thin]  keys 2
+  thina: आळस  =>  स्त्यान
+  vigatathinamiddho viharati: आळस आणि सुस्तीविना … राहतो  =>  स्त्यान आणि मिद्धाविना … राहतो
+## middha  [middh]  keys 2
+  middhaṃ: सुस्ती  =>  मिद्ध
+  vigatathinamiddho viharati: आळस आणि सुस्तीविना … राहतो  =>  स्त्यान आणि मिद्धाविना … राहतो
+## kukkucca  [kukkucc]  keys 3
+  kukkuccāyitabbaṃ: पश्चात्ताप करण्याजोगे  =>  कौकृत्य करण्याजोगे
+  kukkuccāyati: पश्चात्ताप करणे  =>  कौकृत्य करणे
+  kukkuccaṃ: पश्चात्ताप  =>  कौकृत्य
+## uddhacca  [uddhacc]  keys 1
+  uddhacca: अस्वस्थता  =>  औद्धत्य
+## vicikicchā  [vicikicch]  keys 1
+  vicikicchaṃ: संशय  =>  विचिकित्सा
+## macchariya  [macchar]  keys 6
+  maccharāyitattaṃ: कंजूसीचा भाव  =>  मात्सर्याचा भाव
+  macchariyaṃ: कंजूसपणा  =>  मात्सर्य
+  maccharī: कंजूस  =>  मात्सर्ययुक्त
+  maccharino: कंजूस  =>  मात्सर्ययुक्त
+  amaccharī: कंजूस नसलेला  =>  मात्सर्य नसलेला
+  maccharāyanā: कंजूसी करणे  =>  मात्सर्य करणे
+## māna  [\bmān|\bsamāno\b]  keys 3
+  māna: अहंकार  =>  मान
+  mānana: मान  =>  आदर
+  māno: अहंकार  =>  मान
+## upekkhā  [upekkh]  keys 2
+  upekkhako: समभाव असलेला  =>  उपेक्षा असलेला
+  upekkhā: समभाव  =>  उपेक्षा
+## ogha  [ogh]  keys 1
+  ogho: पूर  =>  ओघ
+## yoga  [(?<![a-zāīūṃñṅṇṭḍḷ])yog|avijjāyog|kāmayog|bhavayog|diṭṭhiyog]  keys 1
+  yogo: जोखड  =>  योग
+## parāmāsa  [parāmās]  keys 1
+  parāmāso: चुकीची धारणा  =>  परामर्श
+## diṭṭhisaṃyojana  [diṭṭhisaṃyojan]  keys 0
+## titthāyatana (pi-1 form)  [titthāyatan]  keys 0
+## sampajañña  [sampajañ]  keys 3
+  vuccati asampajaññaṃ: स्पष्ट समजेचा अभाव म्हणतात  =>  सम्प्रजन्याचा अभाव म्हणतात
+  asampajaññaṃ: स्पष्ट समजेचा अभाव  =>  सम्प्रजन्याचा अभाव
+  vuccati sampajaññaṃ: स्पष्ट समज म्हणतात  =>  सम्प्रजन्य म्हणतात
+## paccavekkhaṇā  [paccavekkh]  keys 1
+  paccavekkhaṇā: पुन्हा विचार करणे  =>  प्रत्यवेक्षण करणे
+## satthā  [satth]  keys 0
+## dhamma (Teaching)  [dhamm]  keys 26
+  kusalesu dhammesu: हितकारक घटना  =>  कुशल धम्म
+  dhammesu: शिकवण  =>  धम्म
+  ananussutesu dhammesu: कधीही न ऐकलेली शिकवण  =>  कधीही न ऐकलेले धम्म
+  dhammā: शिकवण  =>  धम्म
+  paveditā dhammā: सांगितलेली शिकवण  =>  सांगितलेले धम्म
+  dhamma: शिकवण; घटना; स्वभाव; मनाचे विषय  =>  धम्म; धम्म; स्वभाव; धम्म
+  akusalānaṃ dhammānaṃ: हानिकारक घटना  =>  अकुशल धम्म
+  dhammike: शिकवण  =>  धम्म
+  dhammaṃ: शिकवण; मनाचा विषय  =>  धम्म; धम्म
+  akusalā dhammā: हानिकारक घटना  =>  अकुशल धम्म
+  dhamma savaṇāya: शिकवण … ऐकणे  =>  धम्म … ऐकणे
+  dhammavinayaṃ: शिकवण आणि शिस्त  =>  धम्म आणि विनय
+  anavajje dhamme: निर्दोष घटना  =>  निर्दोष धम्म
+  sukka dhamme: पांढऱ्या … घटना  =>  पांढरे … धम्म
+## dhamma (states)  [dhamm]  keys 26
+  kusalesu dhammesu: हितकारक घटना  =>  कुशल धम्म
+  dhammesu: शिकवण  =>  धम्म
+  ananussutesu dhammesu: कधीही न ऐकलेली शिकवण  =>  कधीही न ऐकलेले धम्म
+  dhammā: शिकवण  =>  धम्म
+  paveditā dhammā: सांगितलेली शिकवण  =>  सांगितलेले धम्म
+  dhamma: शिकवण; घटना; स्वभाव; मनाचे विषय  =>  धम्म; धम्म; स्वभाव; धम्म
+  akusalānaṃ dhammānaṃ: हानिकारक घटना  =>  अकुशल धम्म
+  dhammike: शिकवण  =>  धम्म
+  dhammaṃ: शिकवण; मनाचा विषय  =>  धम्म; धम्म
+  akusalā dhammā: हानिकारक घटना  =>  अकुशल धम्म
+  dhamma savaṇāya: शिकवण … ऐकणे  =>  धम्म … ऐकणे
+  dhammavinayaṃ: शिकवण आणि शिस्त  =>  धम्म आणि विनय
+  anavajje dhamme: निर्दोष घटना  =>  निर्दोष धम्म
+  sukka dhamme: पांढऱ्या … घटना  =>  पांढरे … धम्म

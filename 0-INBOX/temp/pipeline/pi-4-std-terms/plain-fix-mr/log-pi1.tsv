@@ -1,0 +1,97 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	12	12	12
+family	kāyasakkhī (meaning #2)	11	11	11
+family	uddhaṃsota (meaning #3)	4	4	4
+family	sotāpatti (pi-2)	16	16	16
+family	sotāpanna (pi-2 स्रोतापत्ती)	12	12	12
+family	puthujjana	4	4	4
+family	nevasekkhanāsekkha	2	2	2
+family	asekkha	2	2	2
+family	sekkha	4	4	4
+family	cetovimutti (pi-2)	13	13	22
+family	āsava	78	78	80
+family	kilesa	2	2	8
+family	parikkhaya	17	17	17
+family	indriya: manindriya / cakkhundriya (pi-2)	12	12	24
+family	vedanā	6	6	9
+family	saññā	2	2	3
+family	phoṭṭhabba	3	3	5
+family	kusala	42	42	46
+family	akusala	27	27	27
+family	saṃyojana	34	34	34
+family	āvaraṇa: vipāka	2	2	2
+family	kamma (the profile: कम्म, also inside a word)	29	29	41
+family	sīla	54	54	65
+family	sati (noun; the adjective सजग stays as pi-1)	28	28	81
+family	samādhi	28	28	27
+family	micchā	18	18	32
+family	sammā (diṭṭhi)	23	23	36
+family	vipassanā	13	13	13
+family	samatha	12	12	12
+family	cetanā	5	5	3
+family	abhijjhā (meaning #7)	18	18	16
+family	byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	10	10	10
+family	avijjā	10	10	10
+family	thina	6	6	7
+family	middha	6	6	6
+family	kukkucca (noun; the verb stays, as Hindi)	4	4	12
+family	uddhacca (noun)	6	6	6
+family	vicikicchā	6	6	6
+family	māna	6	6	18
+family	upekkhā	5	5	9
+family	parāmāsa	1	1	1
+family	sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	25	25	30
+family	paccavekkhaṇā	1	1	1
+family	vīriya	8	8	9
+family	vitakka	5	5	5
+family	dhamma (states: घटना)	94	94	310
+family	dhamma (the Teaching: शिकवण)	86	86	310
+family	citta	62	62	92
+family	bhava (pi-1 भव; «अस्तित्वात आहेत» = vijjanti stays)	11	11	12
+family	pīti	4	4	12
+rework-list (pi-2)	mātikā 4-M-0 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-1 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-2 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-3 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-4 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-5 rewritten from the pi-2 list	1	1	
+rework-list (pi-2)	mātikā 4-M-6 rewritten from the pi-2 list	1	1	
+rework-term (pi-1)	khandha समूह -> स्कन्ध (sīla- / samādhi- / paññā-khandha …)	5	5	
+rework-term (pi-1)	khandha समूह -> स्कन्ध	3	3	
+rework-term (pi-2)	indriya «X-ची क्षमता» -> «X-इन्द्रिय»	7	7	
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (also इंद्रियसुख)	61	61	
+rework-term (pi-2)	kāmesu micchācāra «इन्द्रियसुखांबाबत(च्या) गैरवर्तन» -> «कामांबाबत(च्या) मिथ्याचार»	12	12	
+rework-term (pi-1)	anottappa «वाईट कृत्याची भीती नसण्याच्या वृत्तीने» -> अनपत्राप्याने	1	1	
+rework-term (pi-1)	anottappa «… नसण्याची वृत्ती» -> अनपत्राप्य	2	2	
+rework-term (pi-1)	ottappa «वाईट कृत्याच्या भीतीने» -> अपत्राप्याने	1	1	
+rework-term (pi-1)	ottappa «तिची ती वाईट कृत्याची भीती» -> «तिचे ते अपत्राप्य»	2	2	
+rework-term (pi-1)	ottappa «वाईट कृत्याची भीती चांगली» -> «अपत्राप्य चांगले»	6	6	
+rework-term (pi-1)	ottappa «वाईट कृत्याची भीती म्हण…» -> «अपत्राप्य म्हण…»	2	2	
+rework-term (pi-1)	vedanā «जुनी / नवी अनुभूती» -> वेदना (the paccavekkhaṇā formula; Hindi पुरानी / नई वेदना)	2	2	
+rework-term (pi-1)	nīvaraṇa «पाच अडथळे» -> «पाच नीवरणे»	2	2	
+rework-term (pi-1)	vicāra «सततच(ा|्या) विचार» -> विचार	5	5	
+rework-term (pi-1)	ogha / yoga «अविद्येचा पूर, अविद्येचे जोखड» -> «अविद्येचा ओघ, अविद्येचा योग»	1	1	
+rework-term (pi-1)	lokuttara «जगाच्या पलीकडील» -> लोकोत्तर	4	4	
+rework-term (pi-1)	amoha «मोहाचा अभाव» -> अमोह	2	2	
+rework-term (pi-1)	macchariya «हा कंजूसपणा सोडलेला (नसतो|असतो)» -> «हे मात्सर्य सोडलेले (नसते|असते)»	2	2	
+rework-term (pi-1)	macchariya «कंजूसपणा पाच प्रकारचा असतो» -> «मात्सर्य पाच प्रकारचे असते»	2	2	
+rework-term (pi-1)	macchariya «अशा प्रकारचा कंजूसपणा» -> «अशा प्रकारचे मात्सर्य»	2	2	
+rework-term (pi-1)	macchariya «कंजूसीचा भाव» -> «मात्सर्याचा भाव»; the verb «कंजूसी करणे» stays (pi-1 कंजुषी करणे)	2	2	
+rework-term (pi-1)	macchariya कंजूसपणा -> मात्सर्य (the adjective कंजूस stays, pi-1)	14	14	
+rework-term	pāpakiriyā «पापकर्म» -> «पाप करणे» (inside a word: the kamma family leaves it)	2	2	
+rework-term (pi-1)	manasā dhammaṃ «मनाचा विषय» -> धम्म	3	3	
+rework-agreement	vīriya n.: «तिचा तो वीर्य ना टिकतो ना वाढतो, कमीच होतो» -> «तिचे ते वीर्य … होते»	1	1	
+rework-agreement	vīriya n.: «तिचा तो वीर्य ना कमी होतो ना वाढतो, स्थिर राहतो» -> «तिचे ते वीर्य … राहते»	1	1	
+rework-agreement	vīriya n.: «वीर्य चांगला» -> «वीर्य चांगले»	6	6	
+rework-agreement	abhijjhā f.: «जगाविषयीचा अभिध्या» -> «जगाविषयीची अभिध्या»	2	2	
+rework-agreement	kāmarāga f. + byāpāda m.: «क्षीण झालेली असते» -> «क्षीण झालेले असतात»	1	1	
+rework-meaning #6	ekodibhāva «मनाची समाधी असलेले» -> «चित्ताची एकरूपता असलेले»	1	1	
+rework-meaning #4	ekabījī «एकच जन्म उरलेला» -> «एकच जन्म-बीज असलेला»	4	4	
+rework-meaning #9	bahulo «सहज क्षुब्ध» -> «पुष्कळ क्षुब्ध»	6	6	
+rework-meaning #10	sīsaṃ «रणभूमीचा» -> «आघाडीचा»	3	3	
+rework-meaning #11	kaṃsakūṭa «धातूतील फसवणूक» -> «काशातील फसवणूक»	1	1	
+rework-meaning #19	sucarita «चांगले आचरण» -> सदाचरण	12	12	
+rework-meaning #20	sallekha «वासना छाटण्यासाठी» -> «संलेखासाठी»	6	6	
+rework-meaning #8	anukampā «करुणा» -> अनुकम्पा	4	4	
+rework-meaning #5	titthiya «इतर पंथांच्या गुरूंची» -> «… अनुयायांची»	2	2	
+rework-review #11	vimokkhe kāyena phusitvā «शरीराने स्पर्श करून» -> «कायाने स्पर्श करून»	10	10	

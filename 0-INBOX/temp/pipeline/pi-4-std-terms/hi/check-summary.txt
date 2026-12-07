@@ -1,0 +1,20 @@
+chk-fn markers 25 definitions 25 brackets 0 …पे०… folded 51
+chk-fn-nobr markers 25 definitions 25 brackets 252 …पे०… folded 51
+merge:  pi-4-hindi-plain.md: FAIL; 250 segments; dashes 233; double-blank False
+merge-fn: book.md: OK; 250 segments; dashes 233; double-blank False
+verify chapters OK: 12/12; book: pi4-hi-body.md segments 250 OK 
+chapter ids: 0 other than OK/trailing; fn copies OK 12/12
+align: repeated Pāli sentences: 2; with differing Marathi: 2; lines compared whole: 261
+align nobr: repeated Pāli sentences: 2; with differing Marathi: 0; lines compared whole: 261
+align hidden: uneven lines 261 | unmatched repeated sentences: 0
+adherence: checked 5807; misses 144
+agrscan: total 96 unique 64
+dhscan2: total 9 unique 1
+approved: 6/6 OK
+backup-hi-text: 13/13 OK
+backup-hi-plain: backup-hi-plain/pi-4-pali-hindi-termbase-plain.md: OK
+fn_convert: VALID
+scans: total findings 0; footnotes: 25 markers, 25 definitions, paired and in order: True
+titles: same 65, different 0
+1-SOURCES / 4-SYSTEM files changed since the brief: 0
+track termbase = approved std: yes

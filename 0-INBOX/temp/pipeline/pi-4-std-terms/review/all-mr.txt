@@ -1,0 +1,2144 @@
+1	abhidhamma	the higher teaching, first member of the Piṭaka na: अभिधम्म
+2	Abhidhammapiṭake	the Abhidhamma basket of the canon (locative, in t: अभिधम्म पिटक
+3	paññatti	designation or descriptive account, in book and ch: प्रज्ञप्ती
+4	puggalapaññatti	title of the fourth Abhidhamma book: पुग्गलपञ्ञत्ति (व्यक्तींची प्रज्ञप्ती)
+5	puggala	individuals, as stem in the title compound: व्यक्ती
+6	kāyena	by one's own physical person (instrumental): काय
+7	parikkhīṇā	completely worn out, said of the taints (nominativ: पूर्णपणे नष्ट झालेला
+8	Katamo	interrogative 'which?' opening each definition: कोणता
+9	Katamo puggalo	'which individual?', the definitional question: कोणती व्यक्ती
+10	vimutto	freed, as in samayavimutto (nominative sg. partici: विमुक्त
+11	vimokkhe	the eight deliverances (accusative pl.): विमोक्ष
+12	viharati	dwells, abides (3rd sg. present): राहणे
+13	samayena	at certain times only (instrumental): प्रसंगाप्रसंगाने
+14	puggalo	an individual, subject of each definition (nominat: व्यक्ती
+15	vuccati puggalo	closing formula 'this individual is termed': व्यक्ती … म्हणतात
+16	āsavā	the mental cankers (nominative pl.): आस्रव
+17	samaya	occasion, as compound member in samayavimutto: वेळ
+18	phusitvā	having personally experienced the liberations with: स्पर्श करून | having contacted or experienced through the body s: स्पर्श अनुभवून
+19	paññāya	by discernment (instrumental): प्रज्ञा
+20	niddeso	detailed explanation, section heading (nominative): स्पष्टीकरण
+21	ekaka	the group of ones, heading of the first chapter: एकेक प्रकार
+22	duka	the group of twos (chapter heading): दोन-दोन प्रकार
+23	tika	the group of threes (chapter heading): तीन-तीन प्रकार
+24	catukka	the group of fours (chapter heading): चार-चार प्रकार
+25	pañcaka	the group of fives (chapter heading): पाच-पाच प्रकार
+26	chakka	the group of sixes (chapter heading): सहा-सहा प्रकार
+27	sattaka	the group of sevens (chapter heading): सात-सात प्रकार
+28	aṭṭhaka	the group of eights (chapter heading): आठ-आठ प्रकार
+29	navaka	the group of nines (chapter heading): नऊ-नऊ प्रकार
+30	dasaka	the group of tens (chapter heading): दहा-दहा प्रकार
+31	ariya	holy, belonging to the noble ones (compound member: आर्य
+32	ariyapuggalā	the eight holy individuals (nominative pl.): आर्य व्यक्ती
+33	puggalā	individuals (nominative pl.): व्यक्ती
+34	dhammo	the attained states, in kuppa-/akuppadhammo: प्राप्ती | moral nature, in pāpa-/kalyāṇadhammo: स्वभाव
+35	na	negative particle: नाही
+36	pamādaṃ	heedlessness (accusative): निष्काळजीपणा
+37	sahagatānaṃ	accompanied by, compound final (genitive pl.): निगडित
+38	rūpasahagatānaṃ	belonging to the fine-material sphere (genitive pl: सूक्ष्म भौतिक लोकाशी निगडित
+39	kasira	with toil, in akasiralābhī and kasiravuttika: त्रास
+40	samāpajjati	attains, goes into an attainment (3rd sg.): प्रवेश करणे
+41	rūpa	the fine-material sphere, in rūpasahagata and rūpa: सूक्ष्म भौतिक लोक | outward looks or colour of a body (where the text : रंगरूप | the visible object as a sense base (rūpāyatana, rū: दृश्य रूप | matter, as in the aggregate of material form: रूप
+42	arūpa	the immaterial sphere (compound member): अभौतिक लोक
+43	lābhī samāpattīnaṃ	one who obtains the attainments (phrase): समापत्ती मिळवणारा
+44	samāpattīnaṃ	the meditative absorptions attained (genitive pl.): समापत्ती
+45	puggalo lābhī	the individual is an obtainer (phrase): व्यक्ती … मिळवणारी
+46	kuppa	shakable, in kuppadhammo: अस्थिर
+47	kiccha	with effort, in akicchalābhī: अडचण
+48	yatthicchakaṃ	at whatever place one wishes (adverb): हवे तिथे
+49	yadicchakaṃ	whatever one wishes (adverb): हवी ती
+50	icchakaṃ	as desired, in yāvaticchakaṃ: हवा तितका वेळ
+51	akuppa	unshakable, in akuppadhammo (rendered by negation): अढळ
+52	Aṭṭhānaṃ	there is no possibility (opening formula): अशक्य
+53	parihāna	decline, in parihānadhammo: घसरणे
+54	parihānadhammo	subject to decline (nominative sg.): मिळवलेल्या अवस्थेतून घसरू शकणारा
+55	parihāyati	declines (3rd sg.): घसरणे
+56	anusañceteti	resolves to maintain (3rd sg.): वारंवार संचेतना करणे
+57	cetanā	volition, in cetanābhabbo: चेतना
+58	anurakkhati	protects, keeps up (3rd sg.): राखण करणे
+59	anurakkhaṇā	preservation, in anurakkhaṇābhabbo: राखण
+60	pahānāya	for the giving up (dative): सोडणे
+61	pahīnāni	given up (neuter pl. participle): सोडलेला
+62	saṃyojanāni	the bonds binding to existence (nominative pl.): संयोजन
+63	puthu	many, common, in puthujjana: सामान्य | broad, in puthupañño: विशाल
+64	puthujjano	a worldling, an unawakened individual (nominative : पृथग्जन
+65	paṭipanno	proceeding on the path toward a fruit (participle): मार्गावर असलेला | engaged in acting for one's own or others' welfare: आचरण करणारा
+66	avakkanti	descent, entry (noun in compound): प्रवेश
+67	bhū	becoming, final member of gotrabhū: प्रवेश करणारा
+68	samanantarā	right after (adverb): नंतर लगेच
+69	gotra	clan, in gotrabhū: कूळ
+70	samannāgato	endowed with (nominative sg. participle): युक्त
+71	Arahā	the perfected one (nominative sg.): अर्हत
+72	bhaya	dread, in bhayūparato: भीती
+73	sekkhā	those still in training (nominative pl.): शैक्ष
+74	janā	folk, human beings (nominative pl.): व्यक्ती
+75	uparatā	desisting (nominative pl. participle): दूर राहणारा
+76	uparato	desisting, in bhayūparato (nominative sg.): दूर राहणारा
+77	sīlavanto	possessed of virtue (nominative pl.): शीलवान
+78	kamma	deeds, as compound member: कम्म
+79	niyāmaṃ	the certainty of destiny (accusative): निश्चित मार्ग
+80	kilesa	mental corruptions (compound member): क्लेश
+81	eḷā	dumb, slow-witted, in eḷamūgā: मंदबुद्धी
+82	okkamituṃ	to step into (infinitive): प्रवेश करणे
+83	saddhā	confidence, faith (noun, stem or nominative): श्रद्धा | having faith, said of persons (adjective pl.): श्रद्धाळू
+84	āvaraṇena	by an obstruction (instrumental): अडथळा
+85	duppaññā	of poor understanding (nominative pl.): प्रज्ञाहीन
+86	vuccanti puggalā	closing formula 'these individuals are termed': व्यक्ती … म्हणतात
+87	āgamano	going forward (nominative): पुढे जाणे
+88	sammattaṃ	correctness, in sammattaniyāmaṃ (accusative): सम्यक्त्व
+89	abhabba	incapable (compound member): असमर्थ
+90	kusalesu	skilful (locative pl.): कुशल
+91	kusalesu dhammesu	skilful mental qualities (locative pl. phrase): कुशल धम्म
+92	paññā	discernment (nominative or stem): प्रज्ञा
+93	chandikā	having the desire to act (nominative pl.): उत्सुक
+94	bhabba	capable (compound member): समर्थ
+95	paññavanto	possessed of understanding (nominative pl.): प्रज्ञावान
+96	niyato	certain of destiny (nominative sg.): निश्चित
+97	ānantarikā	deeds bearing result without interval (nominative : पुढच्याच जन्मात निश्चित फळ देणारे कम्म केलेला
+98	Avasesā	the rest (nominative pl.): उरलेला
+99	Avasesā puggalā	the other individuals (phrase): उरलेल्या व्यक्ती
+100	diṭṭhikā	holding an opinion, compound final (nominative pl.: दृष्टी असलेला
+101	micchā	incorrect, falsely (adjective and adverb): मिथ्या
+102	micchādiṭṭhikā	holders of false views (nominative pl.): मिथ्या दृष्टी असलेला
+103	ṭhitā	standing firm, settled (nominative pl. participle): स्थिर झालेला
+104	phala	fruit, as result of a path or of effort, or litera: फळ
+105	magga	the supramundane way (compound member): मार्ग
+106	samaṅgino puggalā	individuals endowed with a path (phrase): युक्त … व्यक्ती
+107	samaṅgino	endowed with (nominative pl.): युक्त
+108	sīsī	one whose ends coincide, in samasīsī: अंत
+109	hoti	comes to be, is (3rd sg.): असणे | occurs to one's mind, in tassa evaṃ hoti (3rd sg.): विचार येणे
+110	jīvita	vital span, compound member: जीवन | vitality as a faculty, in jīvitindriya: जीवन
+111	sama	simultaneous, in samasīsī: एकाच वेळी | evenly, in samapekkhaṇā: समतोलपणे
+112	āsava	canker (compound member): आस्रव
+113	kappī	lasting a world-cycle, in ṭhitakappī: कल्प
+114	uḍḍayhana	the burning up of the world-cycle (compound member: जळून जाणे
+115	sotāpattiphala	result of entering the stream (compound): स्रोतापत्तीचे फळ
+116	sacchikiriyāya paṭipanno	proceeding toward the realization (phrase): प्रत्यक्ष अनुभवण्याच्या मार्गावर असलेला
+117	sacchikiriyāya	for the direct experiencing (dative): प्रत्यक्ष अनुभवणे
+118	phalasacchikiriyāya	for experiencing the fruit (dative compound): फळ प्रत्यक्ष अनुभवणे
+119	sacchikaroti	experiences directly (3rd sg.): प्रत्यक्ष अनुभवणे
+120	ṭhita	holding the aeon in place, in ṭhitakappī: थांबवून ठेवणारा | steady, firm, in ṭhitatto: स्थिर
+121	sotāpatti	entering the stream (compound member): स्रोतापत्ती
+122	ariyo	a holy one (nominative sg.): आर्य
+123	asekkho	one past training (nominative sg.): अशैक्ष
+124	sekkho	one in higher training (nominative sg.): शैक्ष
+125	vijjo	possessing the three knowledges, in tevijjo: विद्या
+126	samannāgato puggalo	individual endowed with (phrase): युक्त असलेली व्यक्ती
+127	abhiñño	having the direct knowledges, in chaḷabhiñño: अभिज्ञा
+128	sabbaññutaṃ	omniscience (accusative): सर्वज्ञता
+129	pāpuṇāti	reaches (3rd sg.): प्राप्त करणे
+130	sambuddho	self-awakened one (nominative sg.): जागृत बुद्ध
+131	abhisambujjhati	fully understands by himself (3rd sg.): पूर्ण आकलन करणे
+132	sammā	perfectly, in sammāsambuddha: सम्यक् | correct, correctly (adjective and adverb): सम्यक
+133	sammāsambuddho	the perfectly self-awakened one (nominative sg.): सम्यक्सम्बुद्ध
+134	anussutesu	in what has been handed down, in ananussutesu (loc: ऐकलेला
+135	vasībhāvaṃ	state of control (accusative): प्रभुत्व
+136	balesu	strengths (locative pl.): बळ
+137	dhammesu	doctrines (locative pl.): धम्म
+138	ananussutesu dhammesu	doctrines not previously handed down (locative pl.: कधीही न ऐकलेले धम्म
+139	sāmaṃ	by oneself (adverb): स्वतः
+140	saccāni	the noble realities (accusative pl.): सत्य
+141	pacceka	individual, private, in paccekabuddha: एकट्याने
+142	paccekasambuddho	one awakened privately, who does not found a dispe: प्रत्येकबुद्ध
+143	puggalo viharati	the individual dwells (phrase): व्यक्ती … राहते
+144	bhāga	side, part, in ubhatobhāga: प्रकार
+145	kāyasakkhī	one who has witnessed with the body (nominative sg: कायसाक्षी
+146	patto	having reached (nominative sg. participle): पोहोचलेला
+147	nirodho	ending (nominative sg.): निरोध
+148	dukkhanirodho	the third noble truth (nominative sg.): दुःखाचा निरोध
+149	vodiṭṭhā	well seen through (nominative pl. participle): स्पष्टपणे पाहिलेला
+150	vocaritā	thoroughly traversed (nominative pl. participle): नीट तपासलेला
+151	samudayo	arising (nominative sg.): समुदय
+152	dukkhasamudayo	the second noble truth (nominative sg.): दुःखाचा समुदय
+153	paṭipadā	way of practice (nominative sg.): प्रतिपदा
+154	gāminī paṭipadā	the way going to cessation (phrase): नेणारी प्रतिपदा
+155	puggalo pajānāti	the individual knows (phrase): व्यक्ती … जाणते
+156	paveditā	made known (nominative pl. participle): सांगितलेला
+157	yathābhūtaṃ	as it actually is (adverb): यथार्थपणे
+158	dukkha	suffering, as the noble truth and as painful feeli: दुःख
+159	dhammā	doctrines (nominative pl.): धम्म
+160	paveditā dhammā	doctrines made known (phrase): सांगितलेले धम्म
+161	pajānāti	knows (3rd sg.): जाणणे
+162	diṭṭhi	outlook, opinion (stem or nominative): दृष्टी
+163	pattassa	of one who has reached (genitive sg.): पोहोचलेला
+164	saddhāvimutto	freed through confidence (nominative sg.): श्रद्धाविमुक्त
+165	vāhiṃ	borne along by, in paññāvāhiṃ (accusative): चालणारा
+166	bhāveti	cultivates (3rd sg.): विकसित करणे
+167	ṭhito	standing firm, abiding (nominative sg. participle): स्थिर झालेला
+168	indriyaṃ	controlling faculty, one of the twenty-two (nomina: इन्द्रिय | sense faculty, in indriyaṃ asaṃvutaṃ (accusative s: इन्द्रिय
+169	anusārī	one who goes along after (nominative sg.): अनुसरण करणारा
+170	ariyamaggaṃ	the supramundane holy way (accusative): आर्य मार्ग
+171	maggaṃ	the way (accusative): मार्ग
+172	puggalassa paṭipannassa	of an individual who is proceeding (genitive phras: मार्गावर असलेली व्यक्ती
+173	paṭipannassa	of one proceeding (genitive sg.): मार्गावर असलेला
+174	sacchikiriyāya paṭipannassa	of one proceeding toward realization (genitive phr: प्रत्यक्ष अनुभवण्याच्या मार्गावर असलेला
+175	adhimattaṃ	excessive, dominant (nominative sg.): प्रबळ
+176	dhamma	the Buddha's teaching, also in dhammābhisamaya (co: धम्म | phenomena, things, as in dhammavicaya and dhammavi: धम्म | moral nature, in pāpa-/kalyāṇadhamma: स्वभाव | mind-objects as a sense base, in dhammāyatana and : धम्म
+177	saddhānusārī	one who follows through confidence (nominative sg.: श्रद्धानुसारी
+178	sambodhi	full enlightenment, in sambodhiparāyano: पूर्ण जागृती
+179	parikkhayā	through the total ending (ablative): पूर्ण क्षय
+180	dukkhassantaṃ	the end of dukkha (accusative): दुःखाचा अंत
+181	saṃyojanānaṃ	of the bonds (genitive pl.): संयोजन
+182	deve	deities (accusative pl.): देव
+183	parāyano	destined for (nominative sg.): जाणारा
+184	mānuse	human beings (accusative pl.): माणूस
+185	vinipātadhammo	subject to downfall into lower realms (nominative : दुर्गतीत पडणारा
+186	sandhāvitvā	having transmigrated (absolutive): जन्मांच्या फेऱ्या करून
+187	sotāpanno	one who has entered the stream (nominative sg.): स्रोतापन्न
+188	dukkhassa	of suffering or bodily pain, as the noble truth an: दुःख
+189	khattuṃ	so many times (adverb), in sattakkhattuṃ: वेळा
+190	saṃsaritvā	having circled on (absolutive): भटकून
+191	kulāni	households (accusative pl.): कूळ
+192	kola	family to family, in kolaṃkolo: कूळ
+193	bhavaṃ	becoming, rebirth (accusative): जन्म
+194	mānusakaṃ	pertaining to humans (accusative): मानवी
+195	nibbattetvā	having generated (absolutive): जन्म घेऊन
+196	bījī	having one germ, in ekabījī: जन्म-बीज
+197	eka	one, in ekabījī: एक
+198	āgantvā	having returned (absolutive): परत येऊन
+199	mohānaṃ	of bewilderment (genitive pl.): मोह
+200	dosa	aversion (compound member): द्वेष
+201	rāga	passion (compound member): आसक्ती
+202	sakiṃ	one time (adverb): एकदा
+203	sakadāgāmī	one who returns one more time (nominative sg.): सकृदागामी
+204	tanuttā	through thinness (ablative): क्षीण होणे
+205	parinibbāyī	one who attains complete extinction (nominative sg: पूर्ण निर्वाण पावणारा
+206	āvattidhammo	subject to coming back (nominative sg.): परत येणारा
+207	orambhāgiyānaṃ saṃyojanānaṃ	of the bonds of the lower side (genitive pl.): खालच्या लोकांशी बांधणारे संयोजन
+208	anāgāmī	one who does not come back (nominative sg.): अनागामी
+209	opapātiko	arising without parents (nominative sg.): आई-वडिलांशिवाय थेट जन्म घेणारा
+210	āvatti	coming back (compound member): परत येणे
+211	sañjaneti	produces (3rd sg.): उत्पन्न करणे
+212	upariṭṭhimānaṃ saṃyojanānaṃ	of the upper bonds (genitive pl.): वरचे संयोजन
+213	antarā	in between, in antarāparinibbāyī: अर्ध्या आयुष्याआधीच
+214	āyuppamāṇaṃ	measure of life (accusative): आयुष्य
+215	vemajjhaṃ	the midpoint (accusative): मध्य
+216	pattaṃ	having reached (accusative participle): पोहोचणे
+217	upahacca	on approaching, in upahaccaparinibbāyī: अर्धे आयुष्य ओलांडल्यानंतर
+218	kālakiriyaṃ	the act of dying (accusative): मृत्यू
+219	atikkamitvā	having gone beyond (absolutive): ओलांडून
+220	saṅkhāra	exertion, in sa-/asaṅkhāraparinibbāyī: प्रयास | volitional constructions, in saṅkhārakkhandha: संस्कार
+221	atappaṃ	the Atappa Pure Abode (accusative): अतप्प लोक
+222	avihā	the Aviha Pure Abode: अविह लोक
+223	cuto	having deceased (participle): च्युत
+224	gāmī	one who reaches, as in akaniṭṭhagāmī (compound fin: पोहोचणारा | one who goes along, as in anusotagāmī and paṭisota: जाणारा
+225	akaniṭṭha	the Akaniṭṭha Pure Abode, topmost of the heavens: अकनिष्ठ लोक
+226	sudassaṃ	the Sudassa Pure Abode (accusative): सुदस्स लोक
+227	uddhaṃsoto	one whose stream goes upward (nominative sg.): ऊर्ध्वस्रोत
+228	paṭipanno puggalo	individual on the way (phrase): मार्गावर असलेली व्यक्ती
+229	byāpādānaṃ	of malevolence (genitive pl.): व्यापाद
+230	sakadāgāmi	the once-return stage (compound stem): सकृदागामी
+231	kāma	sensuality (compound member): काम
+232	tanubhāvāya	for the thinning (dative): क्षीण करणे
+233	tanubhūtā	thinned out (nominative pl. participle): क्षीण
+234	pahīnā	given up (nominative pl. participle): सोडलेला
+235	anāgāmi	the non-return stage (compound stem): अनागामी
+236	avasesa	what is left over (compound member): शेष
+237	arahatta	the state of the perfected one (compound member): अर्हत्त्व
+238	māna	pride (compound member): मान
+239	avijjāya	of not-knowing (genitive/ablative): अविद्या
+240	uddhacca	agitation (compound member): औद्धत्य
+241	pahīno	given up (nominative sg. participle): सोडलेला
+242	asuropo	harsh, abusive state (nominative): उद्धट बोलणे
+243	kodho	wrath (nominative sg.): क्रोध
+244	kujjhitattaṃ	state of being enraged (nominative): रागावलेली स्थिती
+245	kodhano	wrathful one (nominative sg.): क्रोधी
+246	paṭivirodho	opposition (nominative): उलट विरोध
+247	byāpajjanā	malevolent bearing (nominative): दुर्भावना बाळगणे
+248	anattamanatā	being unpleased (nominative): अप्रसन्नता
+249	caṇḍikkaṃ	ferocity (nominative): उग्रपणा
+250	dussitattaṃ	state of being hostile (nominative): द्वेषाने भरलेपण
+251	dussanā	act of loathing (nominative): द्वेष करणे
+252	doso	aversion (nominative sg.): द्वेष
+253	virodho	opposition (nominative): विरोध
+254	byāpatti	malevolence (nominative): दुर्भावना
+255	byāpajjitattaṃ	state of malevolence (nominative): दुर्भावनेने भरलेपण
+256	cittassa	of consciousness (genitive sg.): चित्त
+257	upanayhanā	act of harbouring a grudge (nominative): वैर बाळगणे
+258	upanāhī	one who harbours resentment (nominative sg.): मनात वैर धरून ठेवणारा
+259	saṇṭhapanā	setting firm (nominative): घट्ट ठेवून देणे
+260	upanāho	resentment (nominative sg.): वैर
+261	anusaṃsandanā	connecting up (nominative): सतत जोडत राहणे
+262	ṭhapanā	holding on to (nominative): ठेवून देणे
+263	aṭṭhapanā	not dropping, holding fast (nominative): मनात रुजवून ठेवणे
+264	anuppabandhanā	continuing (nominative): सतत चालू ठेवणे
+265	daḷhīkammaṃ	making firm (nominative): पक्के करणे
+266	kammaṃ	action-noun final '-making, -doing' in synonym lis: करणे | morally significant deeds (accusative): कम्म
+267	makkhī	one who disparages (nominative sg.): दुसऱ्यांचे गुण कमी लेखणारा
+268	makkho	disparagement (nominative sg.): दुसऱ्यांचे गुण कमी लेखणे
+269	niṭṭhuriya	harshness, as compound member: निष्ठुर
+270	niṭṭhuriyaṃ	harshness (nominative): निष्ठुरपणा
+271	ṭhānaṃ	ground or occasion (nominative): कारण
+272	vivāda	quarrel (compound member): वाद
+273	paḷāso	presumption, rivalry (nominative sg.): समानतेची चढाओढ
+274	paḷāsī	one who is presumptuous (nominative sg.): बरोबरीची चढाओढ करणारा
+275	āhāro	mode, way, in paḷāsāhāro: वृत्ती | nutriment, sustenance: आहार
+276	appaṭinissaggo	not giving up (nominative): आपली बाजू न सोडणे
+277	yugaggāho	taking up a competing yoke (nominative): समानतेचा हट्ट धरणे
+278	issukī	one who is jealous (nominative sg.): मत्सरी
+279	issāyitattaṃ	state of being envious (nominative): मत्सराचा भाव
+280	issā	grudging others' gains (nominative): मत्सर
+281	issāyanā	act of resenting others' gains (nominative): मत्सर करणे
+282	mānana	esteeming (compound member): आदर
+283	vandana	salutation (compound member): वंदन
+284	sakkāra	honouring treatment (compound member): सत्कार
+285	usūyanā	act of jealousy (nominative): असूया करणे
+286	usūyitattaṃ	state of being jealous (nominative): असूयेचा भाव
+287	usūyā	resentful envy (nominative): असूया
+288	para	other people (compound member): दुसरा
+289	garukāra	treating as weighty (compound member): गौरव
+290	pūjanāsu	in acts of worship (locative pl.): पूजा
+291	pahīnaṃ	given up (neuter sg. participle): सोडलेला
+292	āvāsa	residence, in āvāsamacchariya (compound member): राहण्याची जागा
+293	kula	supporting households, in kulamacchariya: कुटुंब | the king's household, in rājakula: दरबार
+294	aggahitattaṃ	grasping tightly (nominative): आखडलेली मूठ
+295	vevicchaṃ	avarice (nominative): हावरेपणा
+296	kadariyaṃ	niggardliness (nominative): कद्रूपणा
+297	maccharāyitattaṃ	state of being stingy (nominative): मात्सर्याचा भाव
+298	vaṇṇa	commendation, as in vaṇṇamacchariya and vaṇṇaṃ bhā: प्रशंसा | skin colour, beauty of complexion: रूप
+299	macchariyaṃ	avarice (nominative): मात्सर्य
+300	maccharī	an avaricious one (nominative sg.): मात्सर्ययुक्त
+301	kaṭukañcukatā	being tightly closed (nominative): चिक्कूपणा
+302	sāṭheyyaṃ	deceptiveness (nominative): धूर्तपणा
+303	saṭho	deceptive person (nominative sg.): धूर्त
+304	niddese	in the detailed explanation (locative): स्पष्टीकरण
+305	pārikkhattiyaṃ	trickery (nominative): लबाडीचे वर्तन
+306	evaṃ	in this way, thus (adverb): अशा प्रकारे
+307	kakkaratā	being tricky (nominative): कुटिलपणा
+308	kakkariyaṃ	trickiness (nominative): कुटिल वागणूक
+309	ekacco	a certain one (nominative sg.): एखादी व्यक्ती
+310	pari	all round, intensive prefix: पूर्णपणे
+311	parikkhattattā	being artful (nominative): लबाडी
+312	parakkamati	exerts himself (3rd sg.): प्रयत्न करणे
+313	vocchādanā	concealing (nominative): नीट झाकून ठेवणे
+314	chādanā	veiling (nominative): झाकणे
+315	accāsarā	overreaching (nominative): फसवेगिरी
+316	māyā	illusion, deception (nominative): कपट
+317	māyāvī	one who deceives (nominative sg.): कपटी
+318	māyāvitā	being deceptive (nominative): कपटीपणा
+319	caritvā	having conducted oneself (absolutive): करून
+320	vikiraṇā	scattering, dodging (nominative): गोष्ट फिरवणे
+321	pāpikaṃ	wicked (accusative fem.): वाईट
+322	paṇidahati	directs, sets (3rd sg.): धरणे
+323	nikati	dishonesty (nominative): लबाडी
+324	paṭicchādana	concealment (compound member): लपवणे
+325	gūhanā	concealing (nominative): लपवणे
+326	jaññā	may find out (optative): कळणे
+327	āvi	openly, in anāvikammaṃ: प्रकट
+328	manasā	by the mind (instrumental): मन
+329	hetu	for the purpose of, on account of (compound final): साठी
+330	uttānī	open, in anuttānīkammaṃ: उघड
+331	pariharaṇā	avoiding (nominative): टाळाटाळ
+332	bhāsati	utters (3rd sg.): बोलणे
+333	vācāya	by speech (instrumental): वाणी
+334	vañcanā	cheating (nominative): ठकवणे
+335	icchaṃ	desire (accusative): इच्छा
+336	duccaritaṃ	misconduct (accusative): वाईट आचरण
+337	pāpakiriyā	doing evil (nominative): पाप करणे
+338	pāpakānaṃ	of evil (genitive pl.): वाईट
+339	vuccati ahirikaṃ	formula 'is termed shamelessness': निर्लज्जपणा म्हणतात
+340	hiriko	having moral shame, in ahiriko (nominative sg.): लज्जा
+341	samāpattiyā	falling into, engaging in bad states (dative): आचरण | meditative attainment (genitive/locative): समापत्ती
+342	hirīyati	is ashamed (3rd sg.): लाज वाटणे
+343	ahirikaṃ	shamelessness (nominative): निर्लज्जपणा
+344	akusalānaṃ	unskilful (genitive pl.): अकुशल
+345	akusalānaṃ dhammānaṃ	of unskilful mental qualities (genitive pl. phrase: अकुशल धम्म
+346	vuccati anottappaṃ	formula 'is termed moral fearlessness': अनपत्राप्य म्हणतात
+347	ottappī	one who has moral dread (nominative sg.): वाईट कृत्याची भीती बाळगणारा
+348	ottappati	feels moral dread (3rd sg.): भीती वाटणे
+349	anottappaṃ	absence of moral dread (nominative): अनपत्राप्य
+350	saha	together with, in sahadhammika: धरून
+351	vippaṭikula	adverse (compound member): उलटा
+352	vaco	admonition, in dubbaca and suvaca: उपदेश
+353	vuccamāne	being spoken to (locative participle): सांगितले जाणे
+354	patissavatā	compliance (nominative): लक्ष देणे
+355	sātatā	taking pleasure in (nominative): रस घेणे
+356	dovacassāyaṃ	difficulty of admonition (abstract noun): उपदेश न ऐकणे
+357	anādariyaṃ	non-regard (nominative): अनादर
+358	dubbaco	one difficult to admonish (nominative sg.): उपदेश न ऐकणारा
+359	anādariyatā	state of non-regard (nominative): अनादराचा भाव
+360	vipaccanīka	hostile (compound member): विरोध
+361	ādariyatā	respectfulness, in anādariyatā (nominative): आदराचा भाव
+362	gāravatā	respectfulness, weightiness (nominative): गौरव
+363	gāhitā	grasping, in vipaccanīkagāhitā: घेणे
+364	dhammike	lawful, in accordance with dhamma (locative): धम्म
+365	dovacassatā	difficulty of admonition (nominative): उपदेश न ऐकण्याची वृत्ती
+366	sevanā	association (nominative): संगत
+367	sambhatti	close devotion (nominative): पूर्ण निष्ठा
+368	pāpa	evil, wicked (compound member): वाईट
+369	pāpamitto	one with evil companions (nominative sg.): वाईट मित्र असलेला
+370	bhatti	loyal affection (nominative): निष्ठा
+371	nisevanā	frequent association (nominative): जवळची संगत
+372	mitto	companion, compound final (nominative sg.): मित्र
+373	bhajanā	resorting to (nominative): जवळीक
+374	saṃsevanā	close association (nominative): सततची संगत
+375	sampavaṅkatā	inclination toward (nominative): पूर्णपणे झुकलेले असणे
+376	sutā	what has been heard (compound member): श्रुत
+377	sīlā	virtue, compound member: दुराचारी
+378	maccharino	the avaricious (nominative pl.): मात्सर्ययुक्त
+379	nimitta	the general sign of an object (compound member): एकूण स्वरूप
+380	pāpakā	evil (nominative pl.): वाईट
+381	dvāro	door of the senses, in aguttadvāro: द्वार
+382	sotena	by the auditory organ (instrumental): श्रोत्र
+383	cakkhunā	by the visual organ (instrumental): चक्षू | by the divine eye as power of vision, in dibbena c: दृष्टी
+384	cakkhundriyaṃ	the eye as sense faculty to be guarded (accusative: चक्षुरिन्द्रिय | the eye as one of the twenty-two faculties (nomina: चक्षुरिन्द्रिय
+385	indriyānaṃ	of the sense faculties, in indriyesu guttadvāratā : इन्द्रिय | of the twenty-two controlling faculties (genitive : इन्द्रिय
+386	indriyaṃ asaṃvutaṃ	the sense faculty left unguarded (phrase): इन्द्रिय … असंयमित
+387	aguttadvāratāya	by unguardedness of the doors (instrumental): इन्द्रियांच्या द्वारांचे रक्षण न करण्याची वृत्ती
+388	anvāssaveyyuṃ	might flow in (optative pl.): मनात शिरणे
+389	rūpaṃ	visible object (accusative): दृश्य रूप
+390	gāhī	one who grasps (nominative sg.): पकडणे
+391	gutta	guarded (compound member): रक्षण करणारा
+392	guttadvāro	one whose sense doors are guarded (nominative sg.): द्वारांचे रक्षण करणारा
+393	sutvā	having heard (absolutive): ऐकून
+394	viññāya	having cognized (absolutive): जाणून
+395	viharantaṃ	dwelling (accusative participle): राहणे
+396	abhijjhā	covetousness (nominative): अभिध्या
+397	dhammaṃ	the teaching, the doctrine (accusative): धम्म | mind-object of the mind faculty (accusative): धम्म
+398	manindriyaṃ	the mind as sense faculty to be guarded (accusativ: मन-इन्द्रिय | the mind as one of the twenty-two faculties (nomin: मन-इन्द्रिय
+399	ghānena	by the olfactory organ (instrumental): घ्राण
+400	paṭipajjati	sets out, proceeds (3rd sg.): आचरण करणे
+401	gopanā	protection (nominative): सांभाळ
+402	saṃvarāya	for control (dative): संयम
+403	saṃvaro	control of the senses (nominative): संयम
+404	saṃvaraṃ	control of the senses (accusative): संयम
+405	domanassā	mental displeasure (nominative pl.): दौर्मनस्य
+406	disvā	having seen (absolutive): पाहून
+407	indriyesu	at the sense faculties (locative pl.): इन्द्रिय
+408	gandhaṃ	odour (accusative): वास
+409	ghāyitvā	having smelled (absolutive): वास घेऊन
+410	saddaṃ	audible object (accusative): ध्वनी
+411	rasaṃ	flavour (accusative): चव
+412	sāyitvā	having tasted (absolutive): चव घेऊन
+413	jivhāya	by the gustatory organ (instrumental): जिह्वा
+414	phoṭṭhabbaṃ	tangible object (accusative): स्प्रष्टव्य
+415	āpajjati	enters upon (3rd sg.): ठेवणे
+416	asaṃvutaṃ	unguarded (accusative participle): असंयमित
+417	akusalā	unskilful (nominative pl.): अकुशल
+418	akusalā dhammā	unskilful mental qualities (nominative pl. phrase): अकुशल धम्म
+419	ārakkho	protection (nominative): राखण
+420	vibhūsanāya	for adornment (dative): सौंदर्य वाढवणे
+421	santuṭṭhitā	satisfaction, in asantuṭṭhitā (nominative): समाधान
+422	bhojane	in food (locative): जेवण
+423	āhāraṃ	nutriment (accusative): आहार
+424	davāya	for play (dative): क्रीडा
+425	madāya	for intoxication (dative): मद
+426	ññū	knower, compound final -ññū: जाणणारा
+427	ññutā	awareness of, final member -ññutā: जाणणे
+428	mattaññutā	sense of the right measure (nominative): प्रमाण जाणणे
+429	asantuṭṭhitā	discontent (nominative): असमाधान
+430	maṇḍanāya	for ornamentation (dative): अंग भरदार करणे
+431	matta	measure, in mattaññū: प्रमाण
+432	bhojane mattaññū	knowing the measure in food (phrase): जेवणात प्रमाण जाणणारा
+433	paṭisaṅkhā	considering wisely (absolutive): नीट विचार करणे
+434	āhāreti	consumes (3rd sg.): खाणे
+435	ayoniso	without proper attention (adverb): अयोग्य रीतीने
+436	muṭṭhassati	one of lapsed mindfulness (nominative sg.): स्मृती हरवलेला
+437	muṭṭhassaccaṃ	lapse of mindfulness (nominative): स्मृती हरवण्याची स्थिती
+438	sammusanatā	being confused in memory (nominative): विसरणे
+439	dhāraṇatā	retention (nominative): धरून ठेवणे
+440	assati	non-mindfulness (nominative): स्मृतीचा अभाव
+441	sati	present-moment awareness (nominative): स्मृती
+442	paṭissati	calling back to mind (nominative): पुन्हा स्मरण करणे
+443	anussati	calling to mind (nominative): सतत स्मरण ठेवणे
+444	saraṇatā	state of bearing in mind (nominative): आठवण ठेवणे
+445	pilāpanatā	superficiality (nominative): वरवर तरंगणे
+446	sambodho	full understanding, in asambodho: पूर्ण बोध
+447	sampajāno	one with clear comprehension (nominative sg.): सम्प्रजान
+448	laṅgī	bar, bolt (nominative): अडसर
+449	yogo	yoke (nominative): योग
+450	vuccati asampajaññaṃ	formula 'is termed non-comprehension': सम्प्रजन्याचा अभाव म्हणतात
+451	saṅgāhaṇā	grasping together (nominative): नीट पकडणे
+452	pekkhaṇā	looking at, in samapekkhaṇā: पाहणे
+453	pamoho	bewilderment (nominative): गाढ मोह
+454	moho	bewilderment (nominative): मोह
+455	paccakkha	before one's eyes, in paccakkhakamma: प्रत्यक्ष
+456	dummejjhaṃ	stupidity (nominative): दुर्बुद्धी
+457	pariyogāhaṇā	plunging into (nominative): खोलात शिरणे
+458	ogho	torrent (nominative): ओघ
+459	bālyaṃ	childishness (nominative): मूर्खपणा
+460	abhisamayo	penetrative realization (nominative): आकलन
+461	avijjā	not-knowing (nominative): अविद्या
+462	ñāṇaṃ	knowledge, in aññāṇaṃ (nominative): ज्ञान
+463	asampajaññaṃ	non-comprehension (nominative): सम्प्रजन्याचा अभाव
+464	pariyuṭṭhānaṃ	seizing of the mind (nominative): पगडा
+465	paṭivedho	piercing through (nominative): खोलवर भेदणे
+466	paccavekkhaṇā	reflective review (nominative): प्रत्यवेक्षण करणे
+467	mūlaṃ	source or basis, in akusalamūlaṃ: मूळ | base of a tree, in rukkhamūlaṃ: तळ
+468	dassanaṃ	vision, in adassanaṃ (nominative): पाहणे
+469	anusayo	latent disposition (nominative): अनुशय
+470	anubodho	comprehension (nominative): बोध
+471	akusala	unskilful (compound member): अकुशल
+472	sammoho	total bewilderment (nominative): घोर मोह
+473	Kāyiko	pertaining to the body (nominative sg.): शारीरिक
+474	vuccati sīlavipatti	formula 'is termed failure of virtue': शीलातील अपयश म्हणतात
+475	vipanno	one who has fallen away (nominative sg.): अपयशी
+476	vipatti	failing, misfortune (nominative): अपयश
+477	sīlavipatti	failure of virtue (nominative): शीलातील अपयश
+478	dussilyaṃ	immorality (nominative): दुराचार
+479	sīla	virtue, ethical conduct (compound member): शील
+480	vācasiko	pertaining to speech (nominative sg.): वाचिक
+481	vītikkamo	overstepping (nominative): उल्लंघन
+482	kammānaṃ	of deeds (genitive pl.): कम्म
+483	abhiniveso	dogmatic insistence (nominative): आग्रह
+484	samaṇa	renunciant (compound member): श्रमण
+485	dukkaṭānaṃ	of badly done deeds (genitive pl.): वाईट
+486	sattā	living creatures (nominative pl.): प्राणी
+487	brāhmaṇā	priests of the brahmin class (nominative pl.): ब्राह्मण
+488	āyatanaṃ	source or abode, in titthāyatanaṃ: अड्डा
+489	vuccati diṭṭhivipatti	formula 'is termed failure of view': दृष्टीतील अपयश म्हणतात
+490	parāmāso	misapprehension (nominative): परामर्श
+491	cintetabbā	what should be thought over (gerundive): विचारात घ्यावे
+492	siddhi	success, being well-founded (nominative): रूप
+493	abhiññā	by direct knowing (absolutive/instrumental): अभिज्ञा
+494	visūkāyikaṃ	contortion (nominative): वाकडेपणा
+495	tittha	ford, i.e. a sectarian creed (compound member): मतवादी
+496	sabbattha	everywhere, in an edition note (adverb): सर्वत्र
+497	diṭṭhivipatti	failure of view (nominative): दृष्टीतील अपयश
+498	pitā	male parent (nominative): वडील
+499	saṃyojanaṃ	bond (nominative): संयोजन
+500	phalaṃ	result of deeds or practice (nominative/accusative: फळ
+501	gatā	having arrived at (nominative pl. participle): गेलेला
+502	gāho	seizing (nominative): पकड
+503	pavedenti	make known (3rd pl.): सांगणे
+504	mātā	female parent (nominative): आई
+505	Natthi	there is not (verb): व्यर्थ
+506	patho	way (nominative): रस्ता
+507	paṭipannā	proceeding (nominative pl. participle): आचरण करणारा
+508	sammāpaṭipannā	correctly proceeding (nominative pl.): सम्यक रीतीने आचरण करणारा
+509	sacchikatvā	having experienced directly (absolutive): प्रत्यक्ष अनुभवून
+510	opapātikā	beings of spontaneous birth (nominative pl.): आई-वडिलांशिवाय थेट जन्म घेणारा
+511	gataṃ	having gone to a place (participle): गेलेला | recourse, falling into, in diṭṭhigataṃ: अडकणे
+512	maggo	way, in kummaggo (nominative): मार्ग
+513	hutaṃ	offered in sacrifice (participle): आहुती
+514	paṭiggāho	taking hold (nominative): घट्ट पकड
+515	gahanaṃ	jungle (nominative): दाट जंगल
+516	vipariyāsa	inversion (compound member): विपर्यास
+517	vipphanditaṃ	vacillation (nominative): तडफड
+518	kantāro	desert (nominative): ओसाड रान
+519	pada	term, word (compound member): शब्द
+520	ku	bad, pejorative prefix in kummaggo: आड
+521	micchādiṭṭhi	false view (nominative): मिथ्या दृष्टी
+522	micchattaṃ	falseness (nominative): मिथ्यात्व
+523	saṃyojano	bond, compound final (nominative): संयोजने असलेला
+524	ajjhatta	internal (compound member): आतील
+525	orambhāgiyāni saṃyojanāni	bonds of the lower side (nominative pl.): खालच्या लोकांशी बांधणारे संयोजन
+526	uddhambhāgiyāni saṃyojanāni	bonds of the upper side (nominative pl.): वरच्या लोकांशी बांधणारे संयोजन
+527	bahiddhā	external (adverb/compound member): बाहेरील
+528	kujjhanā	becoming enraged (nominative): रागावणे
+529	akkodhano	one without wrath (nominative sg.): अक्रोधी
+530	anissukī	one without jealousy (nominative sg.): मत्सरी नसलेला
+531	amaccharī	one without avarice (nominative sg.): मात्सर्य नसलेला
+532	Katamo pugalo	variant spelling of katamo puggalo, the definition: कोणती व्यक्ती
+533	pugalo	variant spelling of puggalo, an individual: व्यक्ती
+534	maccharāyanā	acting avariciously (nominative): मात्सर्य करणे
+535	parikkhattatā	being artful (nominative): लबाडी
+536	hirimā	one having moral shame (nominative sg.): लज्जा बाळगणारा
+537	sovacassatā	ease of admonition (nominative): उपदेश ऐकण्याची वृत्ती
+538	suvaco	one easy to admonish (nominative sg.): उपदेश ऐकणारा
+539	ādariyaṃ	regard (nominative): आदर
+540	sovacassāyaṃ	ease of admonition (abstract noun): उपदेश ऐकणे
+541	cāgavanto	possessed of liberality (nominative pl.): त्यागी
+542	kalyāṇamitto	one with lovely companions (nominative sg.): चांगले मित्र असलेला
+543	rakkhati	protects (3rd sg.): रक्षण करणे
+544	anavajjatā	faultlessness (nominative): निर्दोषपणा
+545	kāyassa	of the physical body (genitive): शरीर
+546	vuccati mattaññutā	formula 'is termed sense of measure': प्रमाण जाणण्याची वृत्ती म्हणतात
+547	vihiṃsā	harm, affliction (nominative): भुकेचा त्रास
+548	phāsu	comfort (compound member): सुखकर
+549	vedanaṃ	sensation (accusative): वेदना
+550	yātrā	maintenance, carrying on (nominative): जीवननिर्वाह
+551	brahma	pure, holy, in brahmacariya and brahmacārī (compou: पवित्र | supreme, excellent, in brahmabhūta: श्रेष्ठ
+552	brahmacariya	the celibate religious life (compound member): पवित्र जीवन
+553	cariya	way of living (compound member): जीवन
+554	purāṇaṃ	former (accusative): जुना
+555	yāpanāya	for keeping going (dative): निर्वाह
+556	yoniso	thoroughly, properly (adverb/compound member): योग्य रीतीने
+557	upaṭṭhita	set up, present (participle in compounds): टिकवून ठेवणारा
+558	balaṃ	strength (nominative): बळ
+559	bhūrī	extensiveness (nominative): व्यापक बुद्धी
+560	vuccati sampajaññaṃ	formula 'is termed clear comprehension': सम्प्रजन्य म्हणतात
+561	vebhabyā	lucidity (nominative): विवेक
+562	sallakkhaṇā	close marking (nominative): ओळखणे
+563	upalakkhaṇā	noting features (nominative): नीट ओळखणे
+564	upaparikkhā	scrutiny (nominative): परीक्षण
+565	patodo	prod, spur (nominative): अंकुश
+566	pariṇāyikā	leader, directing (nominative): मार्गदर्शक बुद्धी
+567	vipassanā	clear seeing (nominative): विपश्यना
+568	medhā	sagacity (nominative): मेधा
+569	vicayo	search (nominative): शोध
+570	ratanaṃ	gem (nominative): रत्न
+571	pajjoto	light-source, illumination (nominative): दीप
+572	paṇḍiccaṃ	erudition (nominative): पांडित्य
+573	āloko	illumination (nominative): प्रकाश
+574	amoho	absence of bewilderment (nominative): अमोह
+575	obhāso	shining, radiance (nominative): प्रभा | seeming, outward look, in gambhīrobhāso etc.: दिसणारा
+576	cintā	thinking (nominative): चिंतन
+577	kosallaṃ	proficiency (nominative): कौशल्य
+578	nepuññaṃ	finesse (nominative): निपुणता
+579	satthaṃ	blade, weapon (nominative): शस्त्र
+580	pāsādo	terrace, palace (nominative): प्रासाद
+581	pajānanā	act of knowing (nominative): जाणणे
+582	sampanno	endowed, perfected (nominative sg.): संपन्न
+583	sīlasampanno	perfect in virtue (nominative sg.): शीलाने संपन्न
+584	sampadā	perfection (nominative): संपन्नता
+585	sīlasampadā	perfection of virtue (nominative): शीलातील संपन्नता
+586	vuccati sīlasampadā	formula 'is termed perfection of virtue': शीलातील संपन्नता म्हणतात
+587	diṭṭhisampadā	perfection of view (nominative): दृष्टीतील संपन्नता
+588	vuccati diṭṭhisampadā	formula 'is termed perfection of view': दृष्टीतील संपन्नता म्हणतात
+589	vedī	one who recognizes, in katavedī: जाण ठेवणारा
+590	kata	what has been done for one, in kataññū/katavedī: केलेला
+591	kataññū	one who knows what was done for him (nominative sg: केलेले उपकार जाणणारा
+592	puggalā dullabhā	individuals hard to find (phrase): व्यक्ती … दुर्लभ
+593	dullabhā	hard to obtain (nominative pl.): दुर्लभ
+594	nikkhipati	sets aside, stores (3rd sg.): बाजूला ठेवून देणे
+595	vissajjeti	gives away (3rd sg.): देऊन टाकणे
+596	duttappayā	difficult to satisfy (nominative pl.): संतुष्ट करण्यास कठीण
+597	laddhaṃ	what is obtained (accusative): मिळालेले
+598	tappayā	to be satisfied, in du-/sutappayā: संतुष्ट करणे
+599	laddhaṃ laddhaṃ	each thing obtained (repeated accusative): मिळालेले प्रत्येक वेळी
+600	sutappayā	easily satisfied (nominative pl.): संतुष्ट करण्यास सोप्या
+601	kukkuccāyitabbaṃ	what should be scrupled over (gerundive): कौकृत्य करण्याजोगे
+602	kukkuccāyati	has scruples (3rd sg.): पश्चात्ताप करणे
+603	vaḍḍhanti	increase (3rd pl.): वाढणे
+604	puggalānaṃ	of individuals (genitive pl.): व्यक्ती
+605	puggalānaṃ āsavā	cankers of individuals (phrase): व्यक्तींचे आस्रव
+606	sevati	consorts with (3rd sg.): संगत धरणे
+607	payirupāsati	waits upon (3rd sg.): सहवासात राहणे
+608	pāpadhammo	one of evil nature (nominative sg.): वाईट स्वभावाचा
+609	dussīlo	unvirtuous (nominative sg.): दुराचारी
+610	adhimutto	intent upon, disposed toward (nominative sg.): कल असलेला
+611	bhajati	associates with a person (3rd sg.): जवळीक ठेवणे | betakes oneself to a place (3rd sg.): आश्रय घेणे
+612	puggalo dussīlo	the individual is unvirtuous (phrase): व्यक्ती … दुराचारी
+613	paṇīta	superior, refined (compound member): उत्तम
+614	kalyāṇadhammo	one of lovely nature (nominative sg.): चांगल्या स्वभावाचा
+615	sīlavā	virtuous one (nominative sg.): शीलवान
+616	arahanto	the perfected ones (nominative pl.): अर्हत
+617	sambuddhā	self-awakened ones (nominative pl.): जागृत झालेले बुद्ध
+618	sāvakā	hearers, followers (nominative pl.): शिष्य
+619	titto	contented, sated (nominative sg.): तृप्त झालेला
+620	tappetā	one who contents others (agent noun): दुसऱ्यांना तृप्त करणारा
+621	kammanto	work, conduct (nominative sg.): कृत्य
+622	samaṇo	renunciant (nominative sg.): श्रमण
+623	paṭiñño	professing to be, in samaṇapaṭiñño: दावा करणारा
+624	samācāro	behaviour (nominative sg.): वर्तन
+625	khayā	through the ending (ablative): क्षय
+626	upasampajja	having attained (absolutive): प्राप्त करून
+627	kasambu	refuse, rubbish (compound member): कचरा
+628	anāsavaṃ	canker-free (accusative): आस्रवरहित
+629	suṇāti	learns by report (3rd sg.): ऐकणे
+630	sayaṃ	by oneself (adverb): स्वतः
+631	brahmacārī	one who lives the celibate life (nominative sg.): पवित्र जीवन जगणारा
+632	āso	expectation, compound final (nominative): आशा
+633	asuci	unclean (compound member): अशुद्ध
+634	anto	within, in antopūti (adverb): आतून
+635	vimuttiṃ	release (accusative): विमुक्ती
+636	paññāvimuttiṃ	release through understanding (accusative): प्रज्ञेद्वारे होणारी विमुक्ती
+637	cetovimuttiṃ	release of the heart (accusative): चेतोविमुक्ती
+638	cārī	one who engages in a conduct, in kāmesu micchācārī: मिथ्याचार करणे | one who lives a way of life, in brahmacārī (agent : जगणारा
+639	viharissāmi	I shall dwell (1st sg. future): राहीन
+640	ceto	heart, mind (compound member): चित्त
+641	cetovimuttiṃ paññāvimuttiṃ	release of heart and release through understanding: चेतोविमुक्ती आणि प्रज्ञेद्वारे होणारी विमुक्ती
+642	bhikkhu	ordained mendicant (nominative sg.): भिक्षू
+643	nāmo	by name, in itthannāmo: नाव
+644	avassuto	leaking, festering (nominative sg.): वासनांनी ओथंबलेला
+645	pūti	putrid (compound member): सडलेला
+646	paṭicchanna	hidden, concealed (compound member): लपवणारा
+647	kira	reportedly, hearsay particle: म्हणे
+648	itthaṃ	such, in itthannāmo: अमुक
+649	saṅkassara	doubtful, in saṅkassarasamācāro: संशयास्पद
+650	āsavānaṃ	of the cankers (genitive pl.): आस्रव
+651	āsaṃso	one who has expectation (nominative sg.): आशा बाळगणारा
+652	paṭippassaddhā	calmed, subsided (nominative fem. participle): शांत झालेला
+653	vigata	free of, removed, in the -less compounds such as v: रहित | gone away, in vigatāso whose hope is gone (compoun: नाहीसा झालेला
+654	vimuttassa	of one released (genitive sg.): विमुक्त
+655	kissa hetu	for what reason (interrogative phrase): का
+656	anuññātaṃ	permitted (participle): परवानगी देणे
+657	bhagavatā	by the Exalted One (instrumental): भगवान
+658	vinayaṃ	monastic code (accusative): शिस्त
+659	paveditaṃ vinayaṃ	the monastic code made known (phrase): सांगितलेली … शिस्त
+660	okkamati	steps into (3rd sg.): प्रवेश करणे
+661	evameva	just so (adverb): असेच
+662	bhojanāni	meals (accusative pl.): आहार
+663	saṃvijjamānā	existing, actually present (participle): खरोखर आढळणे
+664	savaṇāya	for listening (dative): ऐकणे
+665	dhamma savaṇāya	for listening to the doctrine (phrase): धम्म … ऐकणे
+666	ābādhā	affliction (ablative): आजार
+667	upamā	simile, likeness (compound final): सारखा
+668	bhesajjāni	remedies (accusative pl.): औषध
+669	upaṭṭhākaṃ	attendant (accusative): सेवक
+670	upaṭṭhātabbā	to be waited on (gerundive): सेवा केली पाहिजे
+671	upaṭṭhāko	attendant (nominative): सेवक
+672	aññesaṃ	of other people (genitive pl.): इतर
+673	puggalo okkamati	the individual steps into (phrase): व्यक्ती … प्रवेश करते
+674	gilāno vuṭṭhāti	the ill one rises from illness (phrase): आजारी माणूस … बरा होतो
+675	paveditaṃ	made known (participle): सांगितलेला
+676	patirūpaṃ	suitable (accusative): योग्य
+677	patirūpaṃ upaṭṭhākaṃ	a suitable attendant (accusative phrase): योग्य सेवक
+678	vuṭṭhāti	rises from illness (3rd sg.): बरा होणे
+679	gilāna	ill (compound member): आजारी माणूस
+680	gilāno	an ill one (nominative sg.): आजारी माणूस
+681	sappāyāni	beneficial (accusative pl.): योग्य
+682	sappāyāni bhojanāni	beneficial meals (phrase): योग्य आहार
+683	sappāyāni bhesajjāni	beneficial remedies (phrase): योग्य औषध
+684	desetabbo	to be taught (gerundive): सांगितली पाहिजे
+685	dhammavinayaṃ	doctrine and monastic code (accusative): धम्म आणि शिस्त
+686	parisa	gathering (compound member): मंडळी
+687	bho	vocative particle 'sir', left in Pāli: रे
+688	sampajāna	knowingly, intentionally, in sampajānamusā: जाणूनबुजून | clear comprehension, in sampajānakārī: सम्प्रजन्य
+689	gūtha	excrement (compound member): विष्ठा
+690	ehi	imperative 'come!': ये
+691	pūga	corporation (compound member): व्यापारी संघ
+692	jānāsi	you know (2nd sg.): माहीत असणे
+693	jānaṃ	while knowing (present participle): माहीत असताना
+694	musāvādī	one who speaks falsehood (nominative sg.): खोटे बोलणारा
+695	musā	falsely (adverb/compound member): खोटे
+696	purisa	a male person (vocative or compound member): पुरुष | maleness, in purisindriya: पुरुषत्व
+697	āmisa	material gain, carnal things (compound member): लाभ
+698	puṭṭho	asked (nominative participle): विचारले जाणे
+699	ñāti	kinsfolk (compound member): नातेवाईक
+700	rāja	king's (compound member): राज
+701	passaṃ	while seeing (present participle): पाहिलेले असताना
+702	bhāṇī	one who speaks, compound final: बोलणारा
+703	abhinīto	brought forward (nominative participle): आणून
+704	vadehi	say! (imperative): सांग
+705	sakkhi	eyewitness (compound member): साक्षीदार
+706	puppha	blossom (compound member): फूल
+707	musāvādaṃ	false speech (accusative): खोटे बोलणे
+708	paṭivirato	abstaining (nominative participle): दूर राहणे
+709	pemaniyā	endearing (nominative fem.): प्रेमळ
+710	porī	urbane (nominative fem.): सभ्य
+711	kaṇṇa	the auditory organ (compound member): कान
+712	nelā	faultless, soft (nominative fem.): निर्दोष
+713	gamā	reaching, in hadayaṅgamā: भिडणारा
+714	hadaya	the seat of feeling (compound member): हृदय
+715	madhu	sweet nectar (compound member): मध
+716	manāpā	agreeable (nominative pl.): रुचणारा
+717	kantā	pleasing, dear (nominative pl.): आवडणारा
+718	puggalo bhāsitā	the individual is a speaker (phrase): व्यक्ती … बोलते
+719	sukhā	pleasant, in kaṇṇasukhā (nominative fem.): सुखद
+720	bhāsitā	speaker (agent noun): बोलणारा
+721	vācā	utterance (nominative): वाणी
+722	aṭṭhakathā	the commentarial exegesis, cited in notes: अट्ठकथा
+723	āsavaṃ deti	oozes fluid (verb phrase): पू वाहणे
+724	appaccayaṃ	discontent (accusative): असंतोष
+725	bahulo	much given to (nominative): पुष्कळ
+726	dosaṃ	aversion (accusative): द्वेष
+727	byāpajjati	becomes malevolent (3rd sg.): दुर्भावना धरणे | is struck down in battle (3rd sg.): घायाळ होणे
+728	duṭṭha	corrupted, festering (compound member): चिघळलेला
+729	kuppati	is provoked (3rd sg.): संतापणे
+730	kopaṃ	agitated anger (accusative): संताप
+731	upama	resembling (compound member): सारखा
+732	abhisajjati	becomes resentful (3rd sg.): चिडणे
+733	citto	of mind, compound final (nominative sg.): चित्त
+734	puggalo kodhano	the individual is wrathful (phrase): व्यक्ती … क्रोधी
+735	puggalo citto	individual whose mind is so, compound phrase: व्यक्ती … चित्त असलेला
+736	kaṭhalāya	with a shard (instrumental): खापरी
+737	aruka	wound (compound member): जखम
+738	kaṭṭhena	with a piece of wood (instrumental): काठी
+739	ghaṭṭito	hit (nominative participle): ठोकलेला
+740	patitthīyati	becomes obstinate (3rd sg.): हटून बसणे
+741	upāyāsa	turmoil (compound member): उपायास
+742	andhakāra	gloom (compound member): अंधार
+743	cakkhumā	one with sight (nominative): डोळस
+744	antarikāya	in the interval, in vijjantarikāya (locative): लखलखाट
+745	vijju	electric flash in the sky (compound member): वीज
+746	ratta	the dark hours (compound member): रात्र
+747	timisāya	in darkness, in andhakāratimisāya (locative): दाट काळोख
+748	rūpāni	visible things (accusative pl.): दृश्य रूप
+749	abhejjaṃ	unbreakable (accusative): फोडू शकणार नाही
+750	vajira	thunderbolt-stone (compound member): वज्र
+751	maṇi	precious stone (nominative): रत्न
+752	natthi kiñci	there is not anything (phrase): काहीही नसते
+753	pāsāṇo	rock (nominative): दगड
+754	anavajje	faultless (accusative pl.): निर्दोष
+755	anavajje dhamme	faultless mental qualities (accusative pl. phrase): निर्दोष धम्म
+756	sāvajja	faulty (compound member): दोषपूर्ण
+757	andho	sightless one (nominative): आंधळा
+758	sukka	white, pure (compound member): पांढरा
+759	sukka dhamme	white, pure qualities (accusative pl. phrase): पांढरे … धम्म
+760	kaṇha	black, impure (compound member): काळा
+761	paṇīte	refined, superior (accusative pl.): उत्तम
+762	paṇīte dhamme	refined qualities (accusative pl. phrase): उत्तम धम्म
+763	cakkhu	organ of sight (stem/compound member): चक्षू
+764	adhigataṃ	acquired (accusative participle): मिळालेला
+765	tathārūpaṃ cakkhu	sight of such a sort (phrase): असा डोळा
+766	jāneyya	might know (optative): जाणणे
+767	paṭibhāge	corresponding contrasting qualities (accusative pl: एकमेकांच्या विरोधी
+768	akusale	unskilful (accusative pl.): अकुशल
+769	akusale dhamme	unskilful qualities (accusative pl. phrase): अकुशल धम्म
+770	bhogaṃ	possessions (accusative): संपत्ती
+771	kusala	skilful (compound member): कुशल
+772	ekacakkhu	having one eye (nominative): एक डोळा असलेला
+773	dvicakkhu	having two eyes (nominative): दोन डोळे असलेला
+774	manasi	in the mind, in manasi karoti: लक्ष
+775	ādi	start (compound member): आरंभ
+776	paripuṇṇaṃ	fulfilled, entire (accusative): परिपूर्ण
+777	paripuṇṇaṃ parisuddhaṃ	entire and purified (accusative pair): परिपूर्ण आणि शुद्ध
+778	kevala	wholly (compound member): सर्वथा
+779	gato	gone into, in sabhaggato and gūthagato (nominative: लोळलेला
+780	gantā	one who goes (agent noun): जाणारा
+781	dhammassavaṇāya	for listening to the doctrine (dative): धम्म ऐकणे
+782	brahmacariyaṃ	the celibate religious life (accusative): पवित्र जीवन
+783	cariyaṃ	way of living, compound final (accusative): जीवन
+784	atthaṃ	sense, purport (accusative): अर्थ
+785	majjhe	in the middle, among (locative): मध्य
+786	majjhekalyāṇaṃ	lovely in the middle (accusative): मध्यात कल्याणकारी
+787	ārāmaṃ	monastic park (accusative): विहार
+788	ārāmaṃ savaṇāya	to the monastic park for listening (phrase): ऐकणे … विहार
+789	bhikkhūnaṃ	of the mendicants (genitive pl.): भिक्षू
+790	bhikkhū desenti	the mendicants teach (phrase): भिक्षू … सांगतात
+791	abhikkhaṇaṃ	frequently (adverb): वारंवार
+792	neva manasi karoti	does not attend in mind (verb phrase): ना … लक्ष देते
+793	puggalo pañño	individual whose understanding is so (phrase): व्यक्ती … प्रज्ञा असलेला
+794	kumbho	jar (nominative): घडा
+795	āsittaṃ	sprinkled in (participle): ओतलेला
+796	parisuddhaṃ	purified (accusative): शुद्ध
+797	pakāsenti	make manifest (3rd pl.): प्रकाशित करणे
+798	brahmacariyaṃ pakāsenti	make manifest the celibate life (phrase): पवित्र जीवन प्रकाशित करणे
+799	vivaṭṭati	rolls off (3rd sg.): वाहून जाणे
+800	āsane	on a sitting place (locative): आसन
+801	nisinno	seated (participle): बसलेला
+802	saṇṭhāti	remains settled (3rd sg.): टिकणे
+803	kathāya	of the discourse (dative/genitive): प्रवचन
+804	desenti	expound (3rd pl.): सांगणे
+805	nikkujjo	overturned, upside-down (nominative): पालथा घातलेला
+806	avakujja	face-down (compound member): पालथा घडा
+807	udakaṃ	the poured fluid (accusative): पाणी
+808	pañño	having understanding, compound final (nominative): प्रज्ञा
+809	byañjanaṃ	letter, phrasing (accusative): शब्द
+810	satisammosā	through lapse of mindfulness (ablative): स्मृती हरवणे
+811	khajjakāni	hard foods, snacks (nominative pl.): खाद्यपदार्थ
+812	badarā	jujube berries (nominative pl.): बोर
+813	vuṭṭhahanto	rising up (present participle): उठताना
+814	taṇḍulā	husked rice grains (nominative pl.): तांदूळ
+815	ucchaṅga	the hip-fold of a garment (compound member): मांडी
+816	purisassa	of a male person (genitive sg.): पुरुष
+817	manasi karoti	attends in mind (verb phrase): लक्ष देणे
+818	ākiṇṇāni	strewn (nominative pl. participle): पसरलेला
+819	tilā	sesame grains (nominative pl.): तीळ
+820	pakireyya	would scatter (optative): सांडून टाकणे
+821	modakā	sweetmeats (nominative pl.): लाडू
+822	nānā	diverse (adverb/compound member): निरनिराळा
+823	ukkujjo	right side up (nominative): सुलटा ठेवलेला
+824	bhavesu	in states of being (locative pl.): भव
+825	vītarāgo	one whose passion is gone (nominative sg.): आसक्तीरहित
+826	sakadāgāmino	those who return once more (nominative pl.): सकृदागामी
+827	rāgo	sensual craving (nominative sg.): आसक्ती
+828	kāmesu	in sense pleasures, in kāmesu vītarāgo and kāmesu : काम
+829	sotāpanna	those who have entered the stream (stem, plural se: स्रोतापन्न
+830	kujjhati	becomes enraged (3rd sg.): रागावणे
+831	lujjati	breaks up, wears away (3rd sg.): पुसले जाणे
+832	ṭhitikā	enduring, in ciraṭṭhitikā: टिकणे
+833	upamo	resembling, compound final (nominative sg.): सारखा
+834	ciraṃ dīgharattaṃ	for a long long while (adverbial phrase): फार काळ आणि दीर्घकाळ
+835	abhiṇhaṃ	repeatedly (adverb): वारंवार
+836	khippaṃ	fast, of a line soon wiped out (^4-113 to ^4-115) : लवकर | at once, in khippaññeva adhimuccitā (^4-192) (adve: लगेच
+837	pāsāṇa	stone (compound member): दगड
+838	anuseti	lies latent, persists (3rd sg.): सुप्त राहणे
+839	assa	his, of him (genitive pronoun): तिचा | horse (compound member): घोडा
+840	udakena	by liquid (instrumental): पाणी
+841	vātena	by the air in motion (instrumental): वारा
+842	pathavi	ground, soil (compound member): जमीन
+843	lekhā	line, scratch (nominative): रेषा
+844	sammodati	is on good terms (3rd sg.): प्रसन्नतेने वागणे
+845	pharusena	roughly (instrumental adverb): कटू
+846	sandhiyati	is reconciled (3rd sg.): जुळवून घेणे
+847	vuccamāno	being addressed (participle): बोलले जाणे
+848	saṃsandati	fits together (3rd sg.): मिळूनमिसळून राहणे
+849	amanāpena	disagreeably (instrumental): अप्रिय
+850	udaka	liquid, aquatic (compound member): पाणी
+851	paṭiggaṇhāti	takes, receives (3rd sg.): स्वीकारणे
+852	piṇḍapāta	food put in the alms bowl (compound member): भिक्षेचे अन्न | the alms-gathering round, in piṇḍapātapaṭikkanta: भिक्षाटन
+853	kupito	enraged (participle): चिडून
+854	sevanti	consort with (3rd pl.): संगत धरणे
+855	payirupāsanti	wait upon (3rd pl.): सहवासात राहणे
+856	chaḍḍenti	discard (3rd pl.): फेकून देणे
+857	ānisaṃsaṃ	advantage (accusative): लाभ
+858	potthaka	sackcloth (compound member): गोणपाट
+859	potthakā	coarse sackcloth (nominative pl.): गोणपाट
+860	anattamano	dissatisfied in mind (nominative sg.): अप्रसन्न
+861	thero	senior monk (nominative sg.): स्थविर
+862	anugatiṃ	following after (accusative): अनुकरण
+863	bālassa	of a childish fool (genitive sg.): मूर्ख
+864	Majjhimo	middle, of medium age or standing, said of cloth a: मध्यम
+865	ahitāya	to disadvantage (dative): अहित
+866	kūṭe	on a pile (locative): उकिरडा
+867	abyattassa	of one unskilled (genitive): अजाण
+868	bhajanti	keep company with (3rd pl.): जवळीक ठेवणे
+869	tathārūpiṃ	of such a sort (accusative fem.): असा
+870	senāsana	bed and seat, i.e. dwelling (compound member): निवासस्थान
+871	dīgharattaṃ	for a long night, i.e. long period (adverb): दीर्घकाळ
+872	bhesajja	remedies (compound member): औषध
+873	bhikkhūsu	among the mendicants (locative pl.): भिक्षू
+874	Navo	new, recently ordained (nominative): नवा
+875	jiṇṇo	worn out, aged (nominative): जुना
+876	ukkhali	cooking pot (compound member): भांडी
+877	cīvara	monastic garments (compound member): वस्त्र
+878	dukkhasamphassatāya	by unpleasant contact (instrumental): खरखरीतपण
+879	saṅkāra	refuse (compound member): उकिरडा
+880	saṅgha	monastic community (compound member): संघ
+881	parimajjanaṃ	wiping, in ukkhaliparimajjanaṃ (accusative): घासणे
+882	bhaṇati	says (3rd sg.): बोलणे
+883	dukkhāya	to misery (dative): दुःख
+884	parikkhāraṃ	requisites (accusative): साहित्य
+885	ukkhipati	throws out, expels (3rd sg.): बाहेर काढणे
+886	samphasso	contact with the skin, in dukkhasamphasso (nominat: खरखरीत
+887	dubbaṇṇatāya	by bad colour (instrumental): कुरूपपण
+888	dubbaṇṇo	ill-coloured, unsightly (nominative): कुरूप
+889	nicchāreti	emits (3rd sg.): उच्चारणे
+890	vācaṃ	utterance (accusative): शब्द
+891	sameti	coincides (3rd sg.): जुळणे
+892	vaṇṇavantaṃ	having fine colour (accusative): सुंदर रंगाचा
+893	suvaṇṇatāya	by fine colour (instrumental): सुंदरपण
+894	karaṇḍake	in a casket (locative): पेटी
+895	vattha	fabric (compound member): वस्त्र
+896	kāsika	from Kāsi (compound member): काशी
+897	kāsikavattha	fabric from Kāsi (compound): काशीचे वस्त्र
+898	majjhimaṃ	of medium age (accusative): मध्यम
+899	sukhāya	for well-being (dative): सुख
+900	ādheyyaṃ	worth keeping close (accusative): लक्षात ठेवण्याजोगे
+901	ratana	gems (compound member): रत्न
+902	nikkhipanti	deposit (3rd pl.): ठेवणे
+903	jiṇṇaṃ	worn out (accusative): जुना
+904	pana	connective particle 'but, now', left in Pāli: पण
+905	gandha	fragrances used as cosmetics (compound member): सुगंध | odour as a sense object, in gandhāyatana: वास
+906	sukha	well-being, pleasure, as faculty and as ease of li: सुख
+907	sukhasamphassatāya	by agreeable contact (instrumental): स्पर्शाचा मऊपणा
+908	appasaddā	with little noise (nominative pl.): शांत
+909	ṭīkāya	in the sub-commentary (locative, in a note): टीका
+910	samphassaṃ	contact with the skin (accusative): स्पर्शाला मऊ
+911	āyasmanto	honorific for monks (nominative pl.): आयुष्मान
+912	hitāya	for benefit (dative): हित
+913	vacanaṃ	saying (accusative): वचन
+914	paliveṭhanaṃ	wrapping cloth (accusative): गुंडाळणे
+915	suppameyyo	easily measured (nominative): सहज जोखता येणारा
+916	capalo	unsteady (nominative): चंचल
+917	vikiṇṇa	scattered, in vikiṇṇavāco (compound member): असंबद्ध
+918	pameyyo	measurable (nominative): जोखणे
+919	unnaḷo	conceited, inflated (nominative): गर्विष्ठ
+920	uddhato	agitated (nominative): अस्वस्थ
+921	indriyo	having faculties, compound final (nominative): इन्द्रिय
+922	vāco	of speech, compound final (nominative): बोलणारा
+923	mukharo	garrulous (nominative): बडबडा
+924	asamāhito	not composed (nominative): असमाहित
+925	pākaṭa	exposed, unguarded (compound member): संयम नसलेला
+926	vibbhanta	roaming, strayed (compound member): भरकटलेला
+927	samāhito	composed (nominative): समाहित
+928	duppameyyo	difficult to measure (nominative): जोखण्यास कठीण असलेला
+929	saṃvuta	guarded (compound member): संयम असलेला
+930	ekagga	one-pointed (compound member): एकाग्र
+931	appameyyo	immeasurable (nominative): जोखता न येणारा
+932	sevitabbo	to be consorted with (gerundive): संगत धरावी
+933	payirupāsitabbo	to be waited upon (gerundive): सहवासात राहावे
+934	anukampā	sympathy (ablative): अनुकंपा
+935	samādhinā	by mental composure (instrumental): समाधी
+936	samādhinā paññāya	by composure and understanding (instrumental pair): समाधी आणि प्रज्ञा
+937	aññatra	apart from (adverb): मात्र … वेगळे
+938	hīno	lower (nominative): हीन
+939	bhajitabbo	to be kept company with (gerundive): जवळीक ठेवावी
+940	anuddayā	through sympathy (ablative): दया
+941	sīlena	by virtue (instrumental): शील
+942	sadiso	alike (nominative): समान
+943	pavattinī	proceeding (nominative fem.): पुढे चालू राहणे
+944	kathā	discussion (nominative): चर्चा
+945	paripūressāmi	I shall fulfil (1st sg. future): पूर्ण करीन
+946	sakkatvā	having honoured (absolutive): सत्कार करून
+947	Aparipūraṃ	unfulfilled (accusative): अपूर्ण असलेला
+948	garuṃ katvā	having treated as weighty (absolutive phrase): गौरव करून
+949	adhiko	surpassing (nominative): श्रेष्ठ
+950	ḍaṃsati	stings with fangs (3rd sg.): दंश करणे
+951	sahāyo	comrades (nominative): सोबती
+952	jigucchitabbo	to be loathed (gerundive): तिटकारा करावा
+953	purisapuggalo	a man, a human individual (nominative): पुरुष
+954	sampavaṅko	inclined toward (nominative): झुकलेला
+955	kittisaddo	sound of fame (nominative): लौकिक
+956	makkheti	besmears (3rd sg.): माखवणे
+957	ahi	serpent (nominative): साप
+958	abbhuggacchati	goes abroad, rises up (3rd sg.): पसरणे
+959	paribhāseyya	might revile (optative): निंदा करणे
+960	alātaṃ	firebrand (nominative): कोलीत
+961	gūthakūpo	pit of excrement (nominative): विष्ठेचा खड्डा
+962	ciṭiciṭāyati	sizzles (3rd sg.): चटचट आवाज करणे
+963	ajjhupekkhitabbo	to be looked on with equanimity (gerundive): तटस्थ राहावे
+964	anatthaṃ	what is unbeneficial (accusative): अहित
+965	cicciṭāyati	makes a hissing noise (3rd sg.): तडतडणे
+966	Akkoseyya	might scold (optative): शिवीगाळ करणे
+967	duggandho	foul-smelling (nominative): दुर्गंधी
+968	aruko	wound (nominative): जखम
+969	tinduka	tinduka-tree wood, left in Pāli: तेंदू
+970	bhiyyoso	even more (adverb): आणखी जास्त
+971	samādhismiṃ	in composure (locative): समाधी
+972	samādhismiṃ paññāya	in composure and understanding (phrase): समाधी … प्रज्ञा
+973	paripūrakārino	those who carry out fully (nominative pl.): पूर्णपणे पाळणारा
+974	paripūrakārī	one who carries out fully (nominative sg.): पूर्णपणे पाळणारा
+975	sīlesu paripūrakārī	one who carries out the virtues fully (phrase): शील पूर्णपणे पाळणारा
+976	sīlesu	in the virtues (locative pl.): शील
+977	puggalo paripūrakārī	the individual carries out fully (phrase): व्यक्ती … पूर्णपणे पाळणारा
+978	puggalo sīlesu paripūrakārī	the individual carries out the virtues fully (phra: व्यक्ती … शील पूर्णपणे पाळणारा
+979	kārino	doers, compound final (nominative pl.): साधणारा
+980	kārī	one who does, compound final (nominative sg.): साधणारा
+981	vedanānaṃ	of sensations (genitive pl.): वेदना
+982	rūpānaṃ	of material things (genitive pl.): रूप
+983	pariññaṃ	comprehension (accusative): पूर्ण आकलन
+984	lābhī	obtainer (nominative sg.): मिळवलेला
+985	kāmānaṃ	of sense-objects (genitive pl.): काम
+986	avacara	realm, in kāmāvacara: लोक
+987	paññapeti	makes known, sets forth (3rd sg.): मांडणे
+988	satthā	spiritual master (nominative sg.): गुरू
+989	satthā paññapeti	the master makes known (phrase): गुरू … मांडतो
+990	satthāro	spiritual masters (nominative pl.): गुरू
+991	pariññaṃ paññapeti	makes known the comprehension (phrase): पूर्ण आकलन मांडणे
+992	vedanānaṃ pariññaṃ	comprehension of sensations (phrase): वेदनांचे पूर्ण आकलन
+993	rūpānaṃ pariññaṃ	comprehension of material things (phrase): रूपांचे पूर्ण आकलन
+994	kāmānaṃ pariññaṃ	comprehension of sense-objects (phrase): कामांचे पूर्ण आकलन
+995	ucchedavādo	doctrine of cutting off at death (nominative): उच्छेदवादी
+996	sassatavādo	doctrine of permanence (nominative): शाश्वतवादी
+997	thetato	as stable (ablative adverb): स्थिरपणे
+998	dhamme	state, in diṭṭheva dhamme 'here and now' (locative: जीवन
+999	diṭṭhe dhamme	in the visible state, here and now (locative phras: याच जीवनात
+1000	saccato thetato	as true and stable (adverbial pair): खरोखर आणि स्थिरपणे
+1001	attānaṃ	the soul or ātman (accusative): आत्मा
+1002	surā	distilled liquor (compound member): सुरा
+1003	asappuriso	an ignoble man (nominative): दुर्जन
+1004	pāṇa	breathing creatures (compound member): जीव
+1005	pamāda	heedlessness (compound member): निष्काळजीपणा
+1006	meraya	fermented liquor (compound member): मद्य
+1007	ṭhāyī	one who stands in, i.e. indulges, compound final: सेवन करणे
+1008	majja	intoxicant (compound member): मादक पदार्थ
+1009	atipātī	one who strikes down, compound final: हत्या करणे
+1010	pāṇātipātī	one who destroys life (nominative sg.): जीवहत्या करणे
+1011	micchācārī	one who conducts himself wrongly (nominative sg.): मिथ्याचार करणे
+1012	puggalo pāṇātipātī	the individual destroys life (phrase): व्यक्ती … जीवहत्या करते
+1013	kāmesumicchācārī	one of wrong conduct in sensual matters (nominativ: कामांबाबत मिथ्याचार करणे
+1014	ādāyī	one who takes, compound final in adinnādāyī: घेणे
+1015	vādī	one who speaks, compound final in musāvādī: बोलणारा
+1016	asappurisena	than an ignoble man (instrumental): दुर्जन
+1017	samādapeti	incites, urges (3rd sg.): प्रवृत्त करणे
+1018	cāre	in conduct, in micchācāre (locative): मिथ्याचार
+1019	ṭhāne	in standing, in pamādaṭṭhāne (locative): सेवन
+1020	atipāte	in striking down (locative): हत्या
+1021	pāṇātipāte	in destroying life (locative): जीवहत्या
+1022	paraṃ	another person (accusative): दुसरा
+1023	vāde	in speaking, in musāvāde (locative): बोलणे
+1024	attanā	by oneself (instrumental): स्वतः
+1025	asappurisataro	more ignoble (comparative): अधिक दुर्जन
+1026	sappuriso	a true man, a worthy individual (nominative): सज्जन
+1027	atipātā	from striking down (ablative): हत्या
+1028	pāṇātipātā	from destroying life (ablative): जीवहत्या
+1029	micchācārā	from wrong conduct (ablative): मिथ्याचार
+1030	puggalo paṭivirato	the individual abstains (phrase): व्यक्ती … दूर राहते
+1031	pāṇātipātā paṭivirato	abstaining from destroying life (phrase): जीवहत्येपासून दूर राहणे
+1032	kāmesumicchācārā paṭivirato	abstaining from wrong conduct in sensual matters (: कामांबाबतच्या मिथ्याचारापासून दूर राहणे
+1033	adinnādānā paṭivirato	abstaining from taking the not-given (phrase): न दिलेले घेण्यापासून दूर राहणे
+1034	musāvādā paṭivirato	abstaining from false speech (phrase): खोटे बोलण्यापासून दूर राहणे
+1035	kāmesumicchācārā	from wrong conduct in sensual matters (ablative): कामांबाबत मिथ्याचार
+1036	ādānā	from seizing (ablative): घेणे
+1037	vādā	from speaking (ablative): बोलणे
+1038	musāvādā	from false speech (ablative): खोटे बोलणे
+1039	sappurisena	than a worthy man (instrumental): सज्जन
+1040	veramaṇiyā	in abstention (locative/dative): दूर राहणे
+1041	pāṇātipātā veramaṇiyā	in abstention from destroying life (phrase): जीवहत्येपासून दूर राहणे
+1042	adinnādānā veramaṇiyā	in abstention from taking the not-given (phrase): न दिलेले घेण्यापासून दूर राहणे
+1043	musāvādā veramaṇiyā	in abstention from false speech (phrase): खोटे बोलण्यापासून दूर राहणे
+1044	palāpī	one who prattles, in samphappalāpī: बडबड करणे
+1045	abhijjhālu	greedy for others' goods (nominative): अभिध्यालू
+1046	pisuṇa	slanderous, in pisuṇavācā (compound member): चहाडी
+1047	pharusa	rough, in pharusavācā (compound member): कठोर
+1048	sampha	frivolous, in samphappalāpa (compound member): निरर्थक
+1049	byāpanna	malevolent, in byāpannacitto (compound member): दुर्भावनायुक्त
+1050	pāpo	an evil one (nominative): वाईट
+1051	abhijjhāya	in greed (locative/dative): अभिध्या
+1052	pāpataro	more evil (comparative): अधिक वाईट
+1053	palāpā	from prattle (ablative): बडबड
+1054	pisuṇāya	from slanderous speech (ablative fem.): चहाडी
+1055	abyāpanna	not malevolent (compound member): दुर्भावनारहित
+1056	pharusāya	from rough speech (ablative fem.): कठोर
+1057	abyāpannacitto	one with a mind not malevolent (nominative sg.): दुर्भावनारहित चित्ताचा
+1058	anabhijjhāya	in non-greed (locative/dative): अनभिध्या
+1059	pāpadhammena	than one of evil nature (instrumental): वाईट स्वभावाची व्यक्ती
+1060	pāpadhammataro	of more evil nature (comparative): अधिक वाईट स्वभावाचा
+1061	samā	correct, variant spelling of sammā: योग्य
+1062	kammena	by deed (instrumental): कम्म
+1063	sāvajjo	faulty one (nominative): दोषी
+1064	kāya	the physical body (compound member): काय
+1065	mano	the thinking faculty (compound member): मन
+1066	vacī	vocal utterance (compound member): वाणी
+1067	vajja	fault (compound member): दोष
+1068	anavajjena	by the faultless (instrumental): निर्दोष
+1069	sāvajjena	by the faulty (instrumental): दोषपूर्ण
+1070	bahulaṃ	frequently, for the most part (adverb): बहुतांश
+1071	vajjo	what is faulty or censurable (nominative): दोष
+1072	anavajjo	free from fault (nominative adjective): निर्दोष
+1073	ugghaṭita	one who understands from a brief statement (compou: खूण
+1074	velāya	at the time, at that instant (locative): क्षण
+1075	puggalassa abhisamayo	the person's penetration of the teaching (genitive: व्यक्ती … आकलन
+1076	udāhaṭa	uttered, stated (participle in compound): उच्चारणे
+1077	saṃkhittena	in short form (instrumental): थोडक्यात
+1078	vitthārena	at length, in full (instrumental): विस्ताराने
+1079	vibhajiyamāne	being analysed in detail (locative participle): उलगडून सांगणे
+1080	vipañcita	one who understands after elaboration (compound me: विस्ताराने सांगितलेला
+1081	atthe	sense or import (locative): अर्थ
+1082	paripucchato	by inquiring (genitive present participle): प्रश्न विचारणे
+1083	sevato	keeping company with (genitive participle): संगत धरणे
+1084	payirupāsato	honouring by attendance (genitive participle): सहवासात राहणे
+1085	mitte	companions (accusative pl.): मित्र
+1086	kalyāṇamitte	admirable spiritual companions (accusative pl.): चांगला मित्र
+1087	anupubbena	step by step, in due course (instrumental adverb): क्रमाक्रमाने
+1088	neyyo	one who must be led to understanding (nominative): ज्याला मार्गदर्शन करून न्यावे लागते
+1089	bhajato	cultivating companionship (genitive participle): जवळीक ठेवणे
+1090	uddesato	by reciting or studying (genitive participle): पाठ करणे
+1091	karoto	doing, as in giving attention (genitive participle: करणे
+1092	suṇato	listening (genitive participle): ऐकणे
+1093	jātiyā	in that birth, within this life (instrumental): जन्म
+1094	dhārayato	retaining in memory (genitive participle): लक्षात ठेवणे
+1095	vācayato	making others recite, instructing (genitive partic: शिकवणे
+1096	vadati	speaks in response (3rd sg. present): बोलणे
+1097	yutta	fitting, to the point (compound member): मुद्देसूद
+1098	yuttaṃ	fittingly (adverbial accusative): मुद्देसूद
+1099	mutta	released, free-flowing, of speech (compound member: अस्खलित | free from, discarding, in muttācāro (compound memb: सोडणे
+1100	pañhaṃ	a query put to someone (accusative): प्रश्न
+1101	sīghaṃ	fast, promptly (adverb): भराभर
+1102	paṭibhāno	readiness of response, ready wit (compound end): उत्तर
+1103	parisā	an assembly of listeners (nominative): श्रोते
+1104	sahita	connected, consistent (compound member): सुसंगत
+1105	sahitaṃ	in a connected way (adverbial): सुसंगत
+1106	asahitassa	of what is unconnected (genitive): असंगत
+1107	asahitaṃ	in an unconnected way (adverbial): असंगत
+1108	dhammakathikā puggalā	Dhamma speakers as types of person (nominative pl.: धम्माचा उपदेश करणाऱ्या व्यक्ती
+1109	saṅkhaṃ gacchati	comes to be counted as (verbal idiom): ओळखले जाणे
+1110	eva	restrictive or emphatic particle, only, just (encl: च
+1111	kusalā	competent, expert (nominative pl.): कुशल
+1112	kathikā	speakers, expounders (nominative pl.): उपदेश करणारा
+1113	dhammakathikā	expounders of the Dhamma (nominative pl.): धम्माचा उपदेश करणारा
+1114	kathiko	one who speaks on the Dhamma (nominative sg.): उपदेश करणारा
+1115	dhammakathiko bhāsati	a Dhamma speaker speaks (phrase): धम्माचा उपदेश करणारी … बोलते
+1116	valāhako	rain cloud in the simile (nominative sg.): ढग
+1117	valāhaka	rain-bearing clouds as a simile (stem in compound): ढग
+1118	kattā	one who acts rather than talks (agent noun): करणारा | one who makes a burrow, with gādhaṃ (agent noun): खणणारा
+1119	puggalo vassitā	person who is like a cloud that pours (phrase): व्यक्ती बरसणारी
+1120	puggalo gajjitā	person who is like a cloud that roars (phrase): व्यक्ती गडगडणारी
+1121	vassitā	one that pours down water (agent noun): बरसणारा
+1122	gajjitā	one that roars in the sky (agent noun): गडगडणारा
+1123	abbhutadhammaṃ	the wonders limb of the scriptures (accusative): अद्भुत धम्म
+1124	jātakaṃ	former-life narratives, a limb of the scriptures (: पूर्वजन्मांची कथा
+1125	gādhaṃ kattā	one who makes a burrow (phrase): बीळ खणणारा
+1126	suttaṃ	the discourse limb of the scriptures (accusative): प्रवचन
+1127	veyyākaraṇaṃ	expository limb of the scriptures (accusative): स्पष्टीकरण
+1128	gādhaṃ	burrow, pit (accusative): बीळ
+1129	udānaṃ	inspired utterances, a limb of the scriptures (acc: प्रेरित उद्गार
+1130	pariyāpuṇāti	masters by study (3rd sg. present): अभ्यास करणे
+1131	dhammaṃ pariyāpuṇāti	masters the Dhamma by study (phrase): धम्माचा अभ्यास करणे
+1132	vasitā	one who dwells in it (agent noun): राहणारा
+1133	abbhuta	wonders, extraordinary things (compound member): अद्भुत
+1134	mūsika	small rodents in the simile (stem in compound): उंदीर
+1135	geyyaṃ	mixed prose-and-verse limb of the scriptures (accu: गद्य-पद्य मिश्रित प्रवचन
+1136	mūsikā	small rodent (nominative sg.): उंदीर
+1137	puggalo kattā	person who is like a burrowing rodent (phrase): व्यक्ती … खणणारी
+1138	puggalo pariyāpuṇāti	a person masters by study (phrase): व्यक्ती … अभ्यास करते
+1139	puggalo vasitā	person who is like a rodent that dwells (phrase): व्यक्ती … राहणारी
+1140	vedallaṃ	catechetical limb of the scriptures (accusative): प्रश्नोत्तर
+1141	gāthaṃ	the stanza limb of the scriptures (accusative): गाथा
+1142	ālokitaṃ	looking forward (neuter participle as noun): समोर पाहणे
+1143	samiñjitaṃ	flexing the limbs (neuter participle as noun): अवयव आखडणे
+1144	samiñjitaṃ pasāritaṃ	flexing and extending the limbs (pair): अवयव आखडणे आणि पसरणे
+1145	patta	the alms vessel (stem in compound): भिक्षापात्र | feathers of a bird, in pattabhāro (stem in compoun: पंख
+1146	patta dhāraṇaṃ	bearing the alms vessel (compound pair): भिक्षापात्र … धारण करणे
+1147	dhāraṇaṃ	bearing a bowl or robe (action noun): धारण करणे
+1148	paṭikkantaṃ	returning movement (neuter participle as noun): मागे फिरणे
+1149	abhikkantaṃ	moving forward (neuter participle as noun): पुढे जाणे
+1150	pāsādikaṃ	pleasing, inspiring confidence (adverbial): आकर्षक
+1151	vaṇṇī	having the appearance of (compound end): दिसणारा
+1152	vaṇṇi	has the appearance of (compound member): दिसणारा
+1153	ambaṃ	the fruit of the mango tree (nominative sg.): आंबा
+1154	amba	mango fruits as a simile (stem in compound): आंबा
+1155	saṅghāṭi	the double outer cloak of a monk (compound member): वरचे वस्त्र
+1156	puggalo pakko	person who is mature in conduct (phrase): व्यक्ती पिकलेली
+1157	puggalo āmo	person who is immature in conduct (phrase): व्यक्ती कच्ची
+1158	pakka	mature, of fruit (adjective in compound): पिकलेला
+1159	pasāritaṃ	extending the limbs (neuter participle as noun): पसरणे
+1160	āmaṃ	immature, of fruit (adjective): कच्चा
+1161	saṅghāṭi dhāraṇaṃ	bearing the outer cloak (compound pair): वरचे वस्त्र … धारण करणे
+1162	cīvaradhāraṇaṃ	bearing the monastic garments (compound): वस्त्र धारण करणे
+1163	nirodha	ending, the third noble truth (stem in compound): निरोध
+1164	dukkhanirodha	the ending of dukkha, third truth (compound): दुःखाचा निरोध
+1165	pihito	closed with a lid (nominative participle): झाकलेला
+1166	tuccho	hollow, not filled (nominative adjective): रिकामा
+1167	puggalo tuccho	a person like a hollow pot (phrase): व्यक्ती रिकामी
+1168	puggalo pūro	a person like a filled pot (phrase): व्यक्ती भरलेली
+1169	kumbha	water jars in the simile (stem in compound): घडा
+1170	vivaṭo	open, without a lid (nominative participle): उघडा
+1171	gambhīra	of great depth (compound member): खोल
+1172	udakarahado	pool of water (nominative sg.): पाण्याचा डोह
+1173	udakarahada	pools of water as a simile (stem in compound): पाण्याचा डोह
+1174	puggalo gambhīro	a person profound like a deep pool (phrase): व्यक्ती खोल
+1175	puggalo uttāno	a person superficial like a shallow pool (phrase): व्यक्ती उथळ
+1176	uttāno	not deep, superficial (nominative adjective): उथळ
+1177	balībaddo	ox, draught animal (nominative sg.): बैल
+1178	balībadda	oxen as a simile (stem in compound): बैल
+1179	parisaṃ	group, company (accusative): लोक
+1180	caṇḍo	violent, aggressive (nominative adjective): उग्र
+1181	gava	cattle, kine as a group (stem in compound): कळप
+1182	ubbejitā	one who frightens others (agent noun): धाक दाखवणारा
+1183	puggalo caṇḍo	an aggressive person like the ox (phrase): व्यक्ती … उग्र
+1184	puggalo ubbejitā	a person who frightens others (phrase): व्यक्ती … धाक दाखवणारी
+1185	āgata	fast-acting, of venom (compound member): पटकन … सोडणारा
+1186	ghora	dreadful, lethal (compound member): जहाल
+1187	neva	negative particle, not at all (retained as Pāli): ना
+1188	āsīviso	poisonous serpent (nominative sg.): विषारी साप
+1189	āsīvisa	poisonous serpents as a simile (stem in compound): विषारी साप
+1190	viso	poison (nominative, compound end): विष
+1191	āgataviso	whose poison takes effect fast (compound): पटकन विष सोडणारा
+1192	āsīvisā	poisonous, of serpents (nominative pl.): विषारी साप
+1193	duppaṭipadāya	wrong way of practice (dative or genitive): वाईट प्रतिपदा
+1194	duppaṭipannānaṃ	those practising wrongly (genitive pl.): वाईट रीतीने आचरण करणारा
+1195	avaṇṇa	dispraise, discredit (compound member): निंदा
+1196	avaṇṇaṃ bhāsitā	one who speaks dispraise (phrase): निंदा करणे
+1197	buddhānaṃ	the Awakened Ones (genitive pl.): बुद्ध
+1198	avaṇṇaṃ bhāsati	speaks dispraise of (phrase): निंदा करणे
+1199	arahassa	of one who merits (genitive, compound end): पात्र असलेला
+1200	avaṇṇārahassa	of one meriting dispraise (genitive): निंदेस पात्र असलेला
+1201	vaṇṇārahassa	of one meriting commendation (genitive): प्रशंसेस पात्र असलेला
+1202	janeti	gives rise to, of trust or distrust in a path (^4-: लागणे | comes to be, in pasādaṃ janeti of the measure-take: होणे
+1203	pasādaṃ janeti	gives rise to confidence in a path (^4-164, ^4-165: विश्वास ठेवू लागणे | becomes pleased, taking looks, voice, austerity or: प्रसन्न होणे
+1204	sāvakānaṃ	the hearers, pupils (genitive pl.): शिष्य
+1205	appasādaṃ	lack of confidence (accusative): अविश्वास
+1206	anuvicca	after investigating (absolutive): नीट तपासून
+1207	pariyogāhetvā	having fathomed, probed (absolutive): खोलात जाऊन
+1208	puggalo avaṇṇaṃ bhāsati	a person speaks dispraise (phrase): व्यक्ती … निंदा करते
+1209	puggalo janeti	a person gives rise to (phrase): व्यक्ती … लागते
+1210	puggalo appasādaṃ janeti	a person gives rise to lack of confidence (phrase): व्यक्ती … अविश्वास बाळगू लागते
+1211	puggalo pasādaṃ janeti	a person gives rise to confidence (phrase): व्यक्ती … विश्वास ठेवू लागते
+1212	puggalo vaṇṇaṃ bhāsati	a person speaks commendation (phrase): व्यक्ती … प्रशंसा करते
+1213	puggalo titthiyānaṃ vaṇṇaṃ bhāsati	a person commends other sectarians (phrase): व्यक्ती … इतर पंथांचे अनुयायी … प्रशंसा करते
+1214	paṭipadāya	way of practice (dative or genitive): प्रतिपदा
+1215	paṭipannānaṃ	those who are following the path (genitive pl.): आचरण करणारा
+1216	micchāpaṭipannānaṃ	those on the wrong path (genitive pl.): मिथ्या रीतीने आचरण करणारा
+1217	vaṇṇaṃ bhāsitā	one who speaks commendation (phrase): प्रशंसा करणे
+1218	vaṇṇaṃ bhāsati	speaks commendation of (phrase): प्रशंसा करणे
+1219	titthiyānaṃ	other religious schools (genitive pl.): इतर पंथांचे अनुयायी
+1220	pasādaṃ upadaṃsitā	one who displays confidence (phrase): विश्वास दाखवणे
+1221	upadaṃsitā	one who displays (agent noun): दाखवणे
+1222	pasādanīye ṭhāne pasādaṃ	confidence in what merits confidence (phrase): विश्वास ठेवण्यास योग्य गोष्टीवर विश्वास
+1223	sammāpaṭipannānaṃ	those on the right path (genitive pl.): सम्यक रीतीने आचरण करणारा
+1224	tacchaṃ	in accordance with fact (adverbial): यथार्थ
+1225	veyyākaraṇāya	for the explanation or reply (dative): उत्तर देणे
+1226	upekkhako	one who is even-minded (nominative): उपेक्षा असलेला
+1227	sato	aware, attentive (nominative participle): स्मृतिमान
+1228	puggalo avaṇṇaṃ bhāsitā	a person who speaks dispraise (phrase): व्यक्ती … निंदा … करते
+1229	puggalo vaṇṇaṃ bhāsitā	a person who speaks commendation (phrase): व्यक्ती … प्रशंसा … करते
+1230	pañhassa	of the query (genitive): प्रश्न
+1231	bhūtaṃ	in accordance with what is so (adverbial): खरा
+1232	Yo	relative pronoun, whoever (nominative sg.): जी
+1233	Nerayikā	denizens of the infernal realm (nominative pl.): नरकातील प्राणी
+1234	abhinibbattati	is born, arises (3rd sg. present): चालणे
+1235	nimmita	fashioned, magically produced (participle in compo: निर्माण केलेला
+1236	uṭṭhāna	exertion, initiative (compound member): परिश्रम
+1237	vāyamato	by one who strives (genitive participle): प्रयत्न करणे
+1238	uṭṭhahato	by one who rises to work (genitive participle): परिश्रम करणे
+1239	devā	celestial beings (nominative pl.): देव
+1240	upajīvino	those subsisting on (nominative pl.): जगणारा
+1241	ājīvo	means of subsistence (nominative): उपजीविका
+1242	upajīvī	subsisting on (compound end): जगणारा
+1243	puñña	meritorious deeds (compound member): पुण्य
+1244	paranimmitavasavattideve	the gods wielding power over others' creations (ac: दुसऱ्यांनी निर्माण केलेल्या भोगांवर सत्ता गाजवणारा देव
+1245	puggalassa ājīvo	a person's means of subsistence (phrase): व्यक्तीची उपजीविका
+1246	vasa	control, mastery (compound member): सत्ता
+1247	ghaṭato	by one who exerts himself (genitive participle): झटणे
+1248	upari	higher, above (adverb): वरचा
+1249	vattī	exercising control (compound end): सत्ता गाजवणारा
+1250	duggatiṃ	unhappy destination (accusative): दुर्गती
+1251	vena	basket-weaver caste (compound member): बांबूकाम करणारा
+1252	seyyā	place to lie down (compound member): अंथरूण
+1253	carati	conducts oneself, follows a way of life (3rd sg. p: करणे
+1254	duccaritaṃ carati	practises misconduct (phrase): वाईट आचरण करणे
+1255	kāṇo	one-eyed or sightless (nominative): काणा
+1256	brāhmaṇa	priestly caste (compound member): ब्राह्मण
+1257	bhedā	on the dissolution (ablative): नष्ट होणे
+1258	rathakāra	chariot-maker caste (compound member): रथ बनवणारा
+1259	acchādo	covering for the body (compound end): वस्त्र
+1260	vaṇṇapokkharatāya	beauty of skin colour (instrumental): सुंदर वर्ण
+1261	kuṇī	deformed in limb (nominative): हाताने अपंग
+1262	tamo	state of obscurity, low birth (nominative): अंधार
+1263	maraṇā	after dying (ablative): मृत्यू
+1264	gatiṃ	destiny after dying (accusative): गती
+1265	pāna	beverages (compound member): पेय
+1266	āvasatha	lodging, shelter (compound member): निवारा
+1267	kule	in a clan or household (locative): कूळ
+1268	paramāya	supreme, excellent (feminine instrumental): अत्युत्तम
+1269	anna	nourishment, rice (compound member): अन्न
+1270	mālā	flower wreaths (compound member): माळ
+1271	dassanīyo	pleasing to see (nominative): देखणा
+1272	pāsādiko	pleasing, inspiring (nominative): आकर्षक
+1273	abhirūpo	of fine form (nominative): रूपवान
+1274	kasirena	with difficulty (instrumental): त्रास
+1275	saggaṃ	the celestial world (accusative): स्वर्ग
+1276	nirayaṃ	the infernal realm (accusative): नरक
+1277	gahapati	head of household, lay landowner (compound member): गृहस्थ
+1278	nesāda	trapper caste (compound member): शिकारी
+1279	khañjo	limping (nominative): लंगडा
+1280	padīpeyyassa	lighting materials (genitive): दिवा
+1281	joti	brightness, high status (stem): प्रकाश
+1282	vuttike	having a livelihood (locative, compound end): जगणे
+1283	khattiya	warrior-ruler caste (compound member): क्षत्रिय
+1284	bahu	many times, frequently (adverbial): अनेक
+1285	vilepanassa	unguents for the body (genitive): लेप
+1286	caṇḍāla	lowest caste (compound member): चांडाळ
+1287	pakkhahato	struck down on one side (nominative): लकवाग्रस्त
+1288	puggalo tamo	a person of dark origin (phrase): व्यक्ती अंधारात
+1289	puggalo joti	a person of bright origin (phrase): व्यक्ती प्रकाशात
+1290	puggalo paccājāto	a person is born again (phrase): व्यक्ती … जन्म घेते
+1291	pahūta	abundant (compound member): भरपूर
+1292	dalidde	destitute (locative): दरिद्री
+1293	bhoge	wealth, goods (accusative pl.): भोगसाधन
+1294	upakaraṇe	means, equipment (locative): साधनसामग्री
+1295	paccājāto	born again into a family (participle): जन्म घेणे
+1296	pukkusa	sweeper caste (compound member): कचरा उचलणारा
+1297	aḍḍhe	wealthy (locative): संपन्न
+1298	vinipātaṃ	downfall, lower world (accusative): अधोगती
+1299	ābādho	afflicted with illness (compound end): आजार
+1300	pakkha	one half of the body (compound member): लकवा
+1301	rajate	the white precious metal (locative): चांदी
+1302	okoṭimako	dwarfish (nominative): ठेंगणा
+1303	duddasiko	ugly to look at (nominative): दिसायला अप्रिय
+1304	yānassa	conveyances (genitive): वाहन
+1305	dhane	riches (locative): धनवान
+1306	mahāsāla	greatly propertied (compound member): श्रीमंत
+1307	puggalo uṇṇatoṇato	a person risen and raised (phrase): व्यक्ती वर असून खाली जाणारी
+1308	puggalo oṇatoṇato	a person sunk and sinking (phrase): व्यक्ती खाली असून खालीच जाणारी
+1309	oṇato	sunk down, lowly (participle): खाली
+1310	kalyāṇadhammā	of good nature (nominative): चांगल्या स्वभावाचा
+1311	sīlavatī	virtuous (feminine nominative): शीलवान
+1312	sāra	the hard core of a tree (compound member): गाभा असलेला
+1313	sāraparivāro	encircled by core-wood trees (compound): गाभा असलेल्यांनी वेढलेला
+1314	sāro	tree of hard core (nominative): गाभा असलेला
+1315	sāro parivāro	hard-core tree with a retinue (phrase): गाभा असलेला … वेढलेला
+1316	puggalo sāro	a person of solid core (phrase): व्यक्ती गाभा असलेली
+1317	puggalo sāro parivāro	a solid person with a solid retinue (phrase): व्यक्ती गाभा असलेली … वेढलेली
+1318	puggalo pheggu	a person of weak core (phrase): व्यक्ती गाभा नसलेली
+1319	puggalo pheggu parivāro	a weak-cored person with a retinue (phrase): व्यक्ती गाभा नसलेली … वेढलेली
+1320	pheggu	sapwood, weak timber (stem): गाभा नसलेला
+1321	pheggu parivāro	sapwood tree with a retinue (phrase): गाभा नसलेला … वेढलेला
+1322	parivāro	encircled by a retinue (nominative): वेढलेला
+1323	phegguparivāro	encircled by sapwood trees (compound): गाभा नसलेल्यांनी वेढलेला
+1324	rukkho	woody plant (nominative sg.): झाड
+1325	rukkha	woody plant (stem in compound): झाड
+1326	pasaṃsanāya	praising (dative or instrumental): प्रशंसा
+1327	pariṇāhaṃ	girth, circumference (accusative): घेर
+1328	vaṇṇahārikāya	spreading of praise (dative or instrumental): गौरव
+1329	pāripūriṃ	completeness (accusative): परिपूर्णता
+1330	ārohaṃ	stature (accusative): उंची
+1331	pamāṇo	taking as measure (compound end): प्रमाण मानणारा
+1332	vaṇṇanāya	describing favourably (dative or instrumental): गुणवर्णन
+1333	passitvā	having seen (absolutive): पाहून
+1334	saṇṭhānaṃ	form, configuration (accusative): बांधा
+1335	pamāṇaṃ	measure, criterion (accusative): प्रमाण
+1336	gahetvā	having taken (absolutive): मानून
+1337	thomanāya	eulogy (dative or instrumental): स्तुती
+1338	ghosa	sound of speech (compound member): घोष
+1339	pasanno	gaining confidence (nominative participle): प्रसन्न होणारा
+1340	samādhiṃ	mental collectedness (accusative): समाधी
+1341	dukkara	difficult to do (compound member): कठोर
+1342	sīlaṃ	virtue, ethical conduct (accusative): शील
+1343	lūkha	coarseness, austerity (compound member): साधेपणा
+1344	kārikaṃ	ascetic performances (accusative): तपश्चर्या
+1345	vividhaṃ	of many kinds (accusative): विविध
+1346	paññaṃ	understanding (accusative): प्रज्ञा
+1347	samādhisampanno	endowed with collectedness (compound): समाधीने संपन्न
+1348	vimuttisampanno	endowed with release (compound): विमुक्तीने संपन्न
+1349	paññāsampanno	endowed with understanding (compound): प्रज्ञेने संपन्न
+1350	sampadāya	achievement, attainment (dative or genitive): संपन्नता
+1351	samādhisampadāya	attainment of collectedness (compound): समाधीची संपन्नता
+1352	vimuttisampadāya	attainment of release (compound): विमुक्तीची संपन्नता
+1353	sīlasampadāya	attainment of virtue (compound): शीलाची संपन्नता
+1354	paññāsampadāya	attainment of understanding (compound): प्रज्ञेची संपन्नता
+1355	samādhi	mental collectedness (stem): समाधी
+1356	ñāṇa	understanding, cognition (compound member): ज्ञान
+1357	ñāṇadassana	knowing and seeing (compound): ज्ञान-दर्शन
+1358	vimutti	release (compound member): विमुक्ती
+1359	puggalo paṭipanno	a person who is practising (phrase): व्यक्ती … आचरण करते
+1360	dassana	seeing (compound member): दर्शन
+1361	vimuttiñāṇadassana	knowing and seeing of release (compound): विमुक्तीचे ज्ञान-दर्शन
+1362	sādiyati	consents to, receives (3rd sg. present): स्वीकारणे
+1363	antaraṃ	between, over (accusative of place): पलीकडे
+1364	vāḷa	beast of prey (compound member): घोड्याच्या शेपटीचे केस
+1365	ajinaṃ	antelope skin (accusative): हरणाचे कातडे
+1366	tirīṭāni	tree-bark garments (nominative pl.): झाडाच्या सालीचे वस्त्र
+1367	orohana	descending into water (compound member): उतरणे
+1368	massu	facial hair (compound member): दाढी
+1369	apassayiko	lying on, using as a bed (compound end): पडून राहणारा
+1370	kambalaṃ	woollen cloak (accusative): घोंगडी
+1371	kaḷopi	a basket or dish (compound member): टोपली
+1372	kaṇa	rice husk powder (compound member): तांदळाची कणी
+1373	abhihaṭaṃ	fetched to one (accusative participle): आणून दिलेले अन्न
+1374	sāṇāni	hempen garments (accusative pl.): तागाचे वस्त्र
+1375	saṅkittīsu	communal food collections (locative pl.): दुष्काळात गोळा केलेले अन्न
+1376	ācāro	customary behaviour (compound end): शिष्टाचार
+1377	chava	dead bodies (compound member): मृतदेह
+1378	go	cow, in gomaya where the compound means cow dung: शेण | bovine animal, cow (compound member): गाय
+1379	anuyutto	applied to, given to (nominative participle): गुंतलेला
+1380	sā	canine (compound member): कुत्रा
+1381	pivati	takes liquid (3rd sg. present): पिणे
+1382	maya	excrement, as in gomaya (compound end): शेण
+1383	bhuñjamānānaṃ	while taking food (genitive pl. participle): जेवणे
+1384	sāya	late in the day (compound member): संध्याकाळ
+1385	pavatta	dropped of itself (compound member): आपोआप गळून पडलेला
+1386	thusodakaṃ	sour husk-water (accusative): कोंड्याचे आंबवलेले पाणी
+1387	vāka	plant strands for cloth (compound member): साल
+1388	macchaṃ	aquatic creature as food (accusative): मासा
+1389	pariyāya	set turn, regular interval (compound member): ठराविक अंतर
+1390	makkhikā	insects that swarm (nominative pl.): माशी
+1391	piññāka	oilcake from sesame (compound member): पेंड
+1392	vana	wild wooded country (compound member): रान
+1393	yāpeti	keeps oneself going, subsists (3rd sg. present): गुजराण करणे
+1394	tiṇa	herbage (compound member): गवत
+1395	sāka	leafy vegetables (compound member): भाजीपाला
+1396	kesa	hair of the head (compound member): केस
+1397	hattha	the palms (compound member): हात
+1398	kūlāni	rubbish heaps (accusative pl.): चिंधी
+1399	dattiyā	one serving of food (instrumental): पळी
+1400	dattīhi	servings of food (instrumental pl.): पळी
+1401	daddula	leather scraps (compound member): चामड्याचा तुकडा
+1402	āgāriko	going to dwellings for alms (compound end): घर
+1403	nimantanaṃ	an invited meal (accusative): निमंत्रण
+1404	kusa	a sacred grass (compound member, kept as Pāli): कुश गवत
+1405	apalekhano	wiping clean with the tongue (compound end): चाटून खाणे
+1406	suraṃ	distilled spirits (accusative): सुरा
+1407	maṃsaṃ	animal flesh (accusative): मांस
+1408	sāmāka	a kind of grain (compound member): सावा
+1409	masāṇāni	garments of mixed fibre (accusative pl.): तागमिश्रित जाडे वस्त्र
+1410	haṭa	aquatic plant (compound member): शेवाळ
+1411	mukhā	opening of a vessel, in kumbhimukhā (ablative): तोंड | human face, in assumukhā (compound end): चेहरा
+1412	ālopiko	living on morsels (compound end): घासावर राहणारा
+1413	acelako	unclothed ascetic (nominative): नग्न
+1414	pāyamānāya	suckling a child (feminine dative or genitive): स्तनपान करणारी स्त्री
+1415	ekāhikaṃ	at one-day intervals (adverbial): दिवसातून एकदा
+1416	ulūka	night birds (compound member): घुबड
+1417	puggalo attantapo	a person who afflicts himself (phrase): व्यक्ती स्वतःला छळते
+1418	musala	pounding club (compound member): मुसळ
+1419	kumbhi	cooking vessel (compound member): भांडे
+1420	anuyoga	devotion, pursuit (compound end): सराव
+1421	paritāpanānuyoga	pursuit of self-affliction (compound): छळण्याचा सराव
+1422	gabbhiniyā	an expectant woman (feminine genitive): गर्भवती स्त्री
+1423	kataṃ	made or done (past participle): केलेला
+1424	locako	plucking out hair (compound end): उपटणारा
+1425	locana	plucking out (compound member): उपटणे
+1426	paṃsukūlāni	robes from rubbish heaps (accusative pl.): फेकून दिलेल्या चिंध्यांपासून बनवलेले वस्त्र
+1427	paṭikkhitto	declining, rejecting (nominative participle): नाकारणे
+1428	nīvāra	wild grain (compound member): रानतांदूळ
+1429	mūla	base of a tree trunk, as a dwelling place (compoun: खाली | underground plant part, eaten as food (compound me: कंदमूळ
+1430	paṃsu	dust, refuse (compound member): फेकून दिलेला
+1431	ācāma	rice-water froth (compound member): पेज
+1432	phalaka	wooden boards (compound member): लाकडी फळी
+1433	dussāni	cloth from the dead (accusative pl.): वस्त्र
+1434	āsana	seat (compound member): बसणे
+1435	uddissa	designated for (absolutive): खास
+1436	ukkuṭiko	crouching on the heels (nominative): उकिडवा बसणारा
+1437	ukkuṭika	crouching posture (compound member): उकिडवे बसणे
+1438	ubbhaṭṭhako	remaining upright (nominative): उभा राहणारा
+1439	daṇḍa	a staff or rod (compound member): काठी | penalty, chastisement, in daṇḍatajjitā (compound m: दंड
+1440	tiṭṭha	halting (compound member): थांबा
+1441	khipaṃ	pieces, slices (accusative): पट्टी
+1442	padhāna	exertion (compound member): प्रधान
+1443	saṇḍasaṇḍacārinī	moving in swarms (feminine adjective): थवे घोंगावणे
+1444	atta	oneself (reflexive compound member): स्वतः
+1445	kaṇṭaka	sharp spikes (compound member): काटा
+1446	eḷaka	doorsill, in eḷakamantaraṃ (compound member): उंबरठा | small livestock, in ajeḷaka (compound member): मेंढी
+1447	tatiyakaṃ	every third (adverbial): तीन वेळा
+1448	tapo	one who afflicts (compound end): छळणे
+1449	paritāpana	affliction (compound member): छळणे
+1450	upaṭṭhito	attending, ready (nominative participle): जवळ उभा असणे
+1451	vihitaṃ	manifold, varied, in anekavihitaṃ (accusative): प्रकार
+1452	dhāreti	puts on (3rd sg. present): परिधान करणे
+1453	merayaṃ	fermented drink (accusative): मद्य
+1454	pakkhaṃ	feathers, pinions (accusative): पीस
+1455	sākuṇiko	fowler (nominative): पक्षी पकडणारा
+1456	orabbhiko	slaughterer of sheep (nominative): मेंढ्या मारणारा
+1457	kurūra	brutal (compound member): क्रूर
+1458	māgaviko	hunter of deer (nominative): हरणे पकडणारा
+1459	ghātako	one who kills, executes (nominative): मारणारा
+1460	macchaghātako	one who kills fish (nominative): मासे मारणारा
+1461	luddo	huntsman (nominative): शिकारी
+1462	bandhanāgāriko	prison keeper (nominative): तुरुंगाचा रखवालदार
+1463	kammantā	line of work (nominative pl.): कार्य
+1464	puggalo parantapo	a person who afflicts others (phrase): व्यक्ती दुसऱ्यांना छळते
+1465	sūkariko	pig-butcher (nominative): डुकरे मारणारा
+1466	coro	robber (nominative): चोर
+1467	cora	robbers (compound member): चोर
+1468	anantarahitāya	uncovered, with nothing between (feminine locative: उघडा
+1469	massuṃ	facial hair (accusative): दाढी
+1470	kāyaṃ	the physical frame (accusative): शरीर
+1471	brāhmaṇo	member of the priestly caste, or the ideal holy on: ब्राह्मण
+1472	brāhmaṇena purohitena	by the brahmin chaplain (instrumental phrase): ब्राह्मण पुरोहित
+1473	kārāpetvā	having had constructed (causative absolutive): बांधून
+1474	vacchatarā	young steers (nominative pl.): गोऱ्हा
+1475	usabhā	male cattle (nominative pl.): बैल
+1476	vacchāya	young of a cow (dative or genitive): वासरू
+1477	narassa	town, settlement, fragment of nagarassa (genitive): नगर
+1478	gāviyā	female bovine (genitive): गाय
+1479	miga	wild game animals (compound member): हरीण
+1480	tajjitā	menaced, frightened (participle): घाबरलेला
+1481	puratthimena	to the eastern side (instrumental): पूर्व
+1482	pavisati	goes into (3rd sg. present): प्रवेश करणे
+1483	aggiṃ	sacrificial flame (accusative): अग्नी
+1484	sappi	clarified butter (stem): तूप
+1485	ajā	she-goats (nominative pl.): बकरा
+1486	dabbhā	sacrificial grass (nominative pl.): दर्भ
+1487	harita	fresh, verdant (compound member): हिरवे गवत
+1488	bhūmiyā	the earth's surface (locative): भूमी
+1489	āgāraṃ	building, house (accusative): गृह
+1490	muddhāvasitto	consecrated by anointing (nominative): राज्याभिषेक झालेला
+1491	vacchatariyo	young cows (nominative pl.): कालवड
+1492	purohito yāpeti	the chaplain subsists (phrase): पुरोहित गुजराण करतो
+1493	visāṇena	a beast's horn (instrumental): शिंग
+1494	assā	steeds (nominative pl.): घोडा
+1495	kandaraka	name of the interlocutor of the sutta (proper name: कन्दरक
+1496	kandarakasutte	in the sutta named after Kandaraka (locative title: कन्दरक सुत्त
+1497	rājā	monarch (nominative): राजा
+1498	avasesena	with what remains (instrumental): उरलेला
+1499	seyyaṃ kappeti	makes one's bed (phrase): झोपणे
+1500	majjhima	middle-length collection (title member, kept as Pā: मज्झिम
+1501	majjhimanikāye	in the collection of middle-length discourses (loc: मज्झिम निकाय
+1502	potthake	in a written copy (locative): पोथी
+1503	khīraṃ	cow's milk (nominative or accusative): दूध
+1504	khattiyo	member of the warrior-ruler caste (nominative): क्षत्रिय
+1505	yūpa	sacrificial pillars (compound member): यज्ञस्तंभ
+1506	purohitena	by the royal chaplain (instrumental): पुरोहित
+1507	mahesiyā	chief consort (instrumental): पट्टराणी
+1508	urabbhā	male sheep (nominative pl.): मेंढा
+1509	khara	harsh, coarse (compound member): खरखरीत
+1510	yañña	ritual offering (compound member): यज्ञ
+1511	sandha	fragment of a sacrificial term (compound member): सभा
+1512	kaṇḍuvamāno	rubbing an itch (participle): खाजवणे
+1513	pessā	messengers, menials (nominative pl.): नोकर
+1514	ohāretvā	having removed hair (absolutive): काढून
+1515	sīhaḷa	Sri Lankan edition (manuscript siglum): सिंहली
+1516	haññantu	let them be killed (imperative passive): मारले जाणे
+1517	dāsā	bondmen (nominative pl.): दास
+1518	abbhañjitvā	having anointed (absolutive): मालिश करून
+1519	barihisa	sacrificial grass to be spread (compound member): अंथरणे
+1520	upalittāya	covered over (feminine participle): सारवलेला
+1521	sutte	a discourse (locative): सुत्त | in sleep (locative participle): झोपणे
+1522	parikammāni	preparatory work (nominative pl.): कार्य
+1523	assu	weeping drops (compound member): अश्रू
+1524	thane	udder (locative): आचळ
+1525	saddhiṃ	along with (indeclinable): सोबत
+1526	rukkhā	woody plants (nominative pl.): झाड
+1527	mahāsālo	of great property (nominative): श्रीमंत
+1528	rudamānā	crying (participle pl.): रडणे
+1529	kammakarā	labourers (nominative pl.): कामगार
+1530	abbhokāso	the open (nominative): मोकळे आकाश
+1531	arahaṃ	epithet of the Buddha, one fully deserving (nomina: अर्हत
+1532	uppajjati	comes into being (3rd sg. present): उत्पन्न होणे
+1533	bhagavā	the Lord, epithet of the Buddha (nominative): भगवान
+1534	brāhmaṇiṃ	of the priestly caste (feminine accusative adjecti: ब्राह्मण
+1535	parivaṭṭaṃ	circle of relatives (accusative): वर्तुळ
+1536	caraṇa	good behaviour (compound member): आचरण
+1537	sītībhūto	become cool, calmed (nominative): शीतल
+1538	sambādho	confined, crowded (nominative): बंदिस्त
+1539	raja	fine particles (compound member): धूळ
+1540	sukaraṃ	not difficult (nominative neuter): सोपा
+1541	paṭisaṃvedī	feeling, undergoing (compound end): अनुभव घेणे
+1542	saddhaṃ	confidence in the teaching (accusative): श्रद्धा
+1543	pabbajjā	going forth into homelessness (nominative): प्रव्रज्या
+1544	bhogakkhandhaṃ	mass of wealth (accusative): संपत्ती
+1545	nicchāto	without craving, unhungry (nominative): तृष्णामुक्त
+1546	pajaṃ	offspring, population (accusative): प्रजा
+1547	pahāya	having given up (absolutive): सोडून
+1548	deva	celestial beings (compound member): देव
+1549	sārathi	charioteer, trainer (compound member): सारथी
+1550	agāraṃ	the household life (accusative): घर
+1551	anagāriyaṃ	homeless state (accusative): बेघर
+1552	ghara	home (compound member): घर
+1553	manussānaṃ	human beings (genitive pl.): माणूस
+1554	chāto	hungry, craving (compound end): तृष्णा
+1555	vidū	one who knows (compound end): जाणणारा
+1556	vijjā	true knowledge (compound member): विद्या
+1557	pavedeti	makes known, proclaims (3rd sg. present): सांगणे
+1558	ajjhāvasatā	by one dwelling in (instrumental participle): राहणे
+1559	kāsāyāni	saffron-dyed (accusative pl.): भगवा
+1560	nibbuto	quenched, extinguished (nominative): शांत
+1561	likhitaṃ	burnished (participle): घासलेला
+1562	paṭisañcikkhati	considers (3rd sg. present): विचार करणे
+1563	pakāseti	makes manifest (3rd sg. present): प्रकट करणे
+1564	āpatho	open way (nominative): मार्ग
+1565	vatthāni	garments (accusative pl.): वस्त्र
+1566	saṅkha	conch (compound member): शंख
+1567	putto	male child (nominative): मुलगा
+1568	deseti	expounds (3rd sg. present): देणे
+1569	damma	to be tamed (compound member): दमन करण्याजोगा
+1570	anuttaro	unexcelled (nominative): अनुपम
+1571	ekanta	wholly, completely (compound member): पूर्णपणे
+1572	sugato	epithet of the Buddha, fortunately gone (nominativ: सुगत
+1573	pemanīyā	endearing (feminine adjective): प्रेमळ
+1574	ārā	far from (indeclinable): दूर
+1575	nihita	put down (participle): खाली ठेवणे
+1576	attha	benefit, what is good, in atthavādī (compound memb: अर्थपूर्ण | sense, import, in atthamaññāya (compound member): अर्थ
+1577	palāpaṃ	idle prattle (accusative): बडबड
+1578	anukampī	sympathetic (compound end): अनुकंपा बाळगणे
+1579	lajjī	having moral shame (nominative): लज्जाशील
+1580	karaṇiṃ	producing, making (feminine accusative): घडवणारा
+1581	visaṃvādako	one who misleads (nominative): फसवणूक करणारा
+1582	pariyantavatiṃ	having limits (feminine accusative): मर्यादित
+1583	ārāmo	taking pleasure (compound end): आनंद मानणारा
+1584	vinaya	code of training (compound member): शिस्त
+1585	bhedāya	for causing division (dative): फूट पाडणे
+1586	bhinnānaṃ	of those split apart (genitive pl.): दुरावलेला
+1587	pisuṇaṃ	slanderous (accusative): चहाडी
+1588	pāṭikaṅkhī	awaiting (compound end): अपेक्षा ठेवणे
+1589	pabbajito	one who has gone forth (nominative): प्रव्रज्या घेणे
+1590	samagga	concord (compound member): एकोपा
+1591	pharusaṃ	rough (accusative): कठोर
+1592	athenena	without stealing (instrumental): चोरी न करता
+1593	methunā	sexual union (ablative): मैथुन
+1594	atipātaṃ	striking down (accusative): हत्या
+1595	pāṇātipātaṃ	destroying life (accusative): जीवहत्या
+1596	dayāpanno	full of sympathy (nominative): दयाळू
+1597	ājīva	way of living (compound member): जीवननियम
+1598	rato	delighting in (participle): रमणारा
+1599	sucibhūtena	by one who has become clean (instrumental): शुद्ध
+1600	sāpadesaṃ	with reasons given (accusative): कारणांसह
+1601	nandī	delighting (compound end): प्रसन्न होणारा
+1602	paccayiko	dependable (nominative): भरवशाचा
+1603	akkhātā	one who reports (agent noun): सांगणे
+1604	sandhātā	one who reconciles (agent noun): जोडणारा
+1605	daṇḍo	rod laid aside (nominative): दंड
+1606	ādānaṃ	appropriation (accusative): घेणे
+1607	sikkhā	discipline, course of training (stem): प्रशिक्षण
+1608	nidhānavatiṃ	worth storing up (feminine accusative): मनात जपून ठेवण्याजोगा
+1609	bhūta	living creatures, in pāṇabhūta (compound member): प्राणी | factual, in bhūtavādī (compound member): खरा | vegetation, in bhūtagāma (compound member): वनस्पती
+1610	theto	reliable, firm (nominative): विश्वासार्ह
+1611	sacca	what is real, factual (compound member): सत्य
+1612	abrahmacariyaṃ	non-celibate conduct (accusative): अपवित्र जीवन
+1613	gāma	settlement, group (compound member): ग्राम्य
+1614	sattho	knife, blade (nominative): शस्त्र
+1615	hita	benefit (compound member): हित
+1616	paṭiggahaṇā	receiving (ablative): स्वीकारणे
+1617	maṇḍana	decorating oneself (compound member): नटणे
+1618	vibhūsana	embellishing (compound member): सजणे
+1619	sayanā	couches (ablative): शय्या
+1620	bandhana	tying up, imprisoning (compound member): बंधन
+1621	ukkoṭana	corrupt payment (compound member): लाचखोरी
+1622	gamana	going on errands (compound member): ये-जा करणे
+1623	kūṭa	fraud, falsified (compound member): फसवणूक
+1624	kukkuṭa	fowl (compound member): कोंबडी
+1625	sāci	devious (compound member): कुटिल
+1626	samārambhā	injuring (ablative): इजा करणे
+1627	nacca	dance performance (compound member): नाच
+1628	yogā	engagement (ablative): डावपेच
+1629	vañcana	cheating (compound member): ठकवणूक
+1630	bhojanā	taking food (ablative): जेवणे
+1631	hatthi	tuskers (compound member): हत्ती
+1632	dūteyya	messenger work (compound member): दूत
+1633	dāsi	slave woman (compound member): दासी
+1634	khetta	cultivated land (compound member): शेत
+1635	kumārikā	young unmarried women (compound member): कुमारिका
+1636	aja	she-goats or he-goats (compound member): शेळी
+1637	viparāmosa	waylaying (compound member): वाटमारी
+1638	vadha	slaying (compound member): वध
+1639	vatthu	sites, property (compound member): भूमी
+1640	mahā	great, grand (compound member): आलिशान
+1641	dāsa	bondsman (compound member): दास
+1642	vaḷava	female horses (compound member): घोडी
+1643	bhattiko	one who eats a meal (compound end): जेवणे
+1644	maṃsa	flesh (compound member): मांस
+1645	pahiṇa	sending (compound member): निरोप
+1646	kaṃsa	bronze (compound member): कासे
+1647	vādita	instrumental playing (compound member): वाद्यवादन
+1648	ratti	night-time (compound member): रात्र
+1649	vilepana	unguents (compound member): लेप
+1650	sūkara	swine (compound member): डुक्कर
+1651	ālopa	pillage (compound member): लूट
+1652	āmaka	uncooked (compound member): कच्चा
+1653	paṭiggahaṇā paṭivirato	abstains from receiving (phrase): स्वीकारण्यापासून दूर राहणे
+1654	virato	abstaining (participle): दूर राहणे
+1655	bīja	plants that grow from a germ or grain (compound me: बी
+1656	visūka	public entertainments (compound member): तमाशा
+1657	rajata	the white precious metal, coin (compound member): चांदी
+1658	gīta	song (compound member): गाणे
+1659	sahasākārā	acts of force (ablative): हिंसा
+1660	dassanā	seeing, attending (ablative): पाहणे
+1661	dhāraṇa	putting on garlands (compound member): धारण करणे
+1662	tulā	scales (compound member): तुला
+1663	itthi	female persons, in itthikumārika (compound member): स्त्री | the faculty of being female, in itthindriya (compo: स्त्रीत्व
+1664	chedana	cutting, maiming (compound member): अवयव कापणे
+1665	vikāla	improper time (compound member): अवेळी
+1666	piṇḍapātena	food received on almsround (instrumental): भिक्षान्न
+1667	kucchi	stomach (compound member): पोट
+1668	sakuṇo	winged creature (nominative): पक्षी
+1669	anavajja	faultless (compound member): निर्दोष
+1670	bhāro	load (compound end): भार
+1671	santuṭṭho	satisfied (nominative): संतुष्ट
+1672	paṭisaṃvedeti	feels, undergoes (3rd sg. present): अनुभव घेणे
+1673	ḍeti	takes wing (3rd sg. present): उडणे
+1674	sukhaṃ	pleasure, well-being (noun or adjective): सुख
+1675	ariyena	of the noble ones, excellent (instrumental): आर्य
+1676	ariyena sīlakkhandhena	with the noble aggregate of virtue (instrumental p: शीलाचा … आर्य स्कन्ध
+1677	iminā ariyena samannāgato	endowed with this noble (phrase): या आर्य … युक्त
+1678	parihārikena	maintaining (instrumental): पुरता
+1679	cīvarena	monastic garments (instrumental): वस्त्र
+1680	samādāya	taking along (absolutive): सोबत घेऊन
+1681	ajjhattaṃ	internally, within oneself (adverbial): आतून
+1682	yena yeneva	to whatever place (relative phrase): जिथे जिथे
+1683	indriya	the senses to be guarded, in indriyasaṃvara and ma: इन्द्रिय | controlling faculty as a listed category, in indri: इन्द्रिय
+1684	abyāseka	unmixed, unsullied (compound member): निर्मळ
+1685	sampajānakārī	acting with full awareness (compound): सम्प्रजन्याने वागणे
+1686	ālokite	looking forward (locative): समोर पाहणे
+1687	abbhokāsaṃ	the open (accusative): उघडे मैदान
+1688	attantapa	self-tormentor (kept as Pāli): अत्तन्तप
+1689	samiñjite	flexing the limbs (locative): अवयव आखडणे
+1690	samiñjite pasārite	flexing and extending (locative pair): अवयव आखडणे आणि पसरणे
+1691	tiṇṇa	crossed over, overcome (participle): पार करणे
+1692	khandhena	mass, aggregate (instrumental): स्कन्ध
+1693	patta dhāraṇe	bearing the alms vessel (locative pair): भिक्षापात्र … धारण करणे
+1694	vūpasanta	stilled (participle): शांत
+1695	dhāraṇe	bearing a bowl or robe (locative): धारण करणे
+1696	guhaṃ	mountain cavern (accusative): गुहा
+1697	susānaṃ	burial or cremation ground (accusative): स्मशान
+1698	khāyite	masticating (locative): चावणे
+1699	parisodheti	purifies (3rd sg. present): शुद्ध करणे
+1700	cittaṃ parisodheti	purifies the mind (phrase): चित्त शुद्ध करणे
+1701	paṭikkante	returning (locative): मागे फिरणे
+1702	santuṭṭhiyā	satisfaction (instrumental): समाधान
+1703	pallaṅkaṃ	cross-legged posture (accusative): मांडी
+1704	uccāra	excreting (compound member): मल
+1705	vicikicchaṃ	sceptical wavering (accusative): विचिकित्सा
+1706	pīte	when imbibing (locative): पिणे
+1707	middhaṃ	torpor (accusative): मिद्ध
+1708	thina	sloth (compound member): स्त्यान
+1709	senāsanaṃ	lodging (accusative): निवासस्थान
+1710	asite	when consuming food (locative): खाणे
+1711	upaṭṭhapetvā	having set up (absolutive): उपस्थित ठेवून
+1712	ābhujitvā	having crossed the legs (absolutive): घालून
+1713	araññaṃ	wilderness (accusative): जंगल
+1714	parimukhaṃ	before the face (adverb): समोर
+1715	abhikkante	moving forward (locative): पुढे जाणे
+1716	padosaṃ	malice (accusative): द्वेष
+1717	puñjaṃ	pile (accusative): ढीग
+1718	giri	mountain (compound member): डोंगर
+1719	byāpāda	malevolence (compound member): व्यापाद
+1720	bhāve	state, in tuṇhībhāve (locative): असणे
+1721	āloka	brightness (compound member): प्रकाश
+1722	vigatathinamiddho viharati	dwells rid of sloth and torpor (phrase): आळस आणि मिद्धाविना … राहतो
+1723	abhijjhaṃ	covetousness (accusative): अभिध्या
+1724	bhattaṃ	cooked food (accusative): जेवण
+1725	cetasā	with the heart (instrumental): चित्त
+1726	vūpasantacitto	with stilled mind (compound): शांत चित्त
+1727	vigatābhijjhena cetasā	with a mind rid of covetousness (phrase): लोभरहित चित्त
+1728	pabbataṃ	hill, rock (accusative): डोंगर
+1729	saññī	aware of (compound end): संज्ञा
+1730	kandaraṃ	gorge (accusative): दरी
+1731	kukkuccaṃ	worry, regret (accusative): कौकृत्य
+1732	saṃvarena	guarding (instrumental): संयम
+1733	paṭikkanto	come back (participle): परतणे
+1734	vivittaṃ	solitary (accusative): एकांत
+1735	tuṇhī	quiet (indeclinable): गप्प
+1736	nisīdati	takes a seat (3rd sg. present): बसणे
+1737	nisinne	when seated (locative): बसणे
+1738	bhāsite	when talking (locative): बोलणे
+1739	ṭhite	stable, unshaken, of the mind (locative): स्थिर | in the upright bodily posture (locative): उभे राहणे
+1740	palāla	threshed stalks (compound member): पेंढा
+1741	pasārite	extending (locative): पसरणे
+1742	sāyite	when savouring (locative): चाखणे
+1743	patthaṃ	dense wood (accusative): घनदाट
+1744	kathaṃkathī	perplexity (compound end): दुविधा
+1745	ujuṃ	erect (accusative): ताठ
+1746	passāva	passing urine (compound member): मूत्र
+1747	jāgarite	when awake (locative): जागे असणे
+1748	gate	going on foot, a bodily posture (locative): चालणे | gone to a state, in sugate duggate (locative or ac: गती
+1749	saṅghāṭi dhāraṇe	bearing the outer cloak (locative pair): वरचे वस्त्र … धारण करणे
+1750	cīvaradhāraṇe	bearing the monastic garments (locative compound): वस्त्र धारण करणे
+1751	jhānaṃ	jhāna, a state of deep meditative unification (acc: ध्यान
+1752	kappe	world cycles (accusative pl.): कल्प
+1753	vaṇṇo	complexion, looks (nominative): वर्ण
+1754	udapādiṃ	I came into being (aorist 1st sg.): जन्मणे
+1755	virāgā	through dispassion (ablative): ओसरणे
+1756	jātiṃ	one existence (accusative): जन्म
+1757	jātiyo	existences (accusative pl.): जन्म
+1758	jaṃ	produced from (compound end): जन्मलेला
+1759	gotto	lineage name (nominative): गोत्र
+1760	pariyodāte	made bright (locative): उजळ
+1761	samāhite	collected (locative): समाहित
+1762	sampasādanaṃ	inner clarity, serenity (accusative): प्रसन्नता
+1763	saṃvaṭṭa	world contraction (compound member): संकोच
+1764	ācikkhanti	they tell (3rd pl. present): म्हणणे
+1765	upakkilese	corruptions (accusative pl.): मनाचा कलंक
+1766	pīti	rapture (compound member): प्रीती
+1767	abhininnāmeti	inclines (3rd sg. present): वळवणे
+1768	atthaṅgamā	through passing away (ablative): नाहीसे होणे
+1769	amutra	there, in that place (adverb): अमुक ठिकाणी
+1770	vicāraṃ	sustained thought (accusative): विचार
+1771	vivaṭṭa	world expansion (compound member): विस्तार
+1772	paññāsaṃ	the number 50 (cardinal): पन्नास
+1773	cattālīsaṃ	the number 40 (cardinal): चाळीस
+1774	pahānā	through abandoning (ablative): सोडणे
+1775	nīvaraṇe	obstructions (accusative pl.): नीवरण
+1776	sataṃ	the number 100 (cardinal): शंभर
+1777	somanassa	mental gladness (compound member): सौमनस्य
+1778	ñāṇāya	for understanding (dative): ज्ञान
+1779	āyu	lifespan (compound member): आयुष्य
+1780	vihārī	dwelling (compound end): राहणारा
+1781	cetaso	of the heart (genitive): चित्त
+1782	samāhite citte	when the mind is collected (locative absolute): चित्त … समाहित
+1783	satimā	possessed of awareness (nominative): स्मृतिमान
+1784	ariyā	the noble ones (nominative pl.): आर्य
+1785	uddesaṃ	details, specifications (accusative): वैशिष्ट्य
+1786	pubbenivāsa	former abodes (compound member): पूर्वजन्म
+1787	sukhassa	of bodily ease (genitive): सुख
+1788	kāmehi	objects of sense desire (instrumental pl.): काम
+1789	mudubhūte	become soft (locative): मृदू
+1790	parisuddhe	pure (locative): शुद्ध
+1791	pārisuddhiṃ	cleanness (accusative): पूर्णपणे शुद्ध
+1792	upapanno	possessed of, with an instrumental (participle): आत्मसात केलेला | reappeared in a new existence (participle): जन्मणे
+1793	anussarati	remembers (3rd sg. present): आठवणे
+1794	domanassānaṃ	mental distress (genitive pl.): दौर्मनस्य
+1795	vivicca	apart from (absolutive): अलग होऊन
+1796	viveka	detachment (compound member): एकांत
+1797	vūpasamā	through subsiding (ablative): शांत होणे
+1798	dasa	the number 10 (cardinal): दहा
+1799	vitakkaṃ	applied thought (accusative): वितर्क
+1800	tiṃsaṃ	the number 30 (cardinal): तीस
+1801	sahassaṃ	the number 1000 (cardinal): सहस्र
+1802	vīsaṃ	the number 20 (cardinal): वीस
+1803	anaṅgaṇe	without blemish (locative): निर्दोष
+1804	ekodibhāvaṃ	one-pointedness (accusative): एकरूपता
+1805	āneñja	imperturbable (compound member): अचल
+1806	akusalehi	unskilful (instrumental pl.): अकुशल
+1807	akusalehi dhammehi	from unskilful phenomena (instrumental phrase): अकुशल धम्म
+1808	dubbalīkaraṇe	making feeble (accusative pl.): दुर्बल करणारा
+1809	kammaniye	fit for work (locative): कार्यक्षम
+1810	cuti	decease (compound member): च्युती
+1811	duggate	in unhappy states (locative): दुर्गती
+1812	suvaṇṇe	of fine colour (accusative pl.): सुंदर
+1813	sattānaṃ	living creatures (genitive pl.): प्राणी
+1814	atikkanta	surpassing (participle): पलीकडील
+1815	caritena	behaviour (instrumental): आचरण
+1816	dibbena	heavenly (instrumental): दिव्य
+1817	samannāgatā	possessed of, endowed with (nominative pl.): युक्त
+1818	upage	going according to (accusative pl.): जाणे
+1819	mānusakena	of humans (instrumental): माणूस
+1820	hīne	low (accusative pl.): हीन
+1821	citte	when the heart (locative): चित्त
+1822	ariyānaṃ	of the noble ones (genitive pl.): आर्य
+1823	upapāta	reappearance (compound member): जन्म
+1824	upapajjamāne	reappearing (participle): जन्मणे
+1825	upavādakā	revilers (nominative pl.): निंदा करणारा
+1826	samādānā	through undertaking (ablative): करणारा
+1827	dubbaṇṇe	of poor colour (accusative pl.): कुरूप
+1828	jāti	being born (compound member): जन्म
+1829	khaya	ending (compound member): क्षय
+1830	bhava	becoming (compound member): भव
+1831	jānato	for one who knows (genitive participle): जाणणे
+1832	vimuccati	is released (3rd sg. passive): मुक्त होणे
+1833	vusitaṃ	fulfilled, lived out (participle): जगून झालेला
+1834	nāparaṃ	no more beyond this (adverb): आणखी काही उरले नाही
+1835	māno	pride (nominative): मान
+1836	samathassa	of tranquillity (genitive): शमथ
+1837	cetosamathassa	of tranquillity of the heart (genitive): चित्ताचा शमथ
+1838	phalassa	of the fruition of the path (genitive): फळ
+1839	adhipaññā	superior understanding (compound member): उच्च प्रज्ञा
+1840	vipassanāya	clear seeing (genitive): विपश्यना
+1841	dhammavipassanāya	clear seeing into phenomena (genitive): धम्मांची विपश्यना
+1842	maggassa	of the way (genitive): मार्ग
+1843	puggalo lābhī vipassanāya	a person who has obtained clear seeing (phrase): व्यक्ती … विपश्यना लाभलेली
+1844	adhipaññādhamma	phenomena seen by superior understanding (compound: उच्च प्रज्ञेने धम्म
+1845	lokuttara	supramundane (compound member): लोकोत्तर
+1846	lokuttaramaggassa	of the supramundane path (genitive): लोकोत्तर मार्ग
+1847	pāpaṃ	evil deeds (accusative): वाईट
+1848	tiṇṇo	having gone over (participle): पार होऊन
+1849	thale	on firm ground (locative): कोरडी जमीन
+1850	mukhena	with countenance (instrumental): चेहरा
+1851	paṭisevati	indulges in, pursues (3rd sg. present): सेवन करणे
+1852	dukkhena	with bodily pain (instrumental): दुःख
+1853	puggalo paṭisevati	a person indulges in (phrase): व्यक्ती … सेवन करते
+1854	kāme	objects of sense desire (accusative pl.): काम
+1855	domanassena	with mental distress (instrumental): दौर्मनस्य
+1856	pāraṅgato	reached the far side (participle): पैलतीराला पोहोचलेला
+1857	sota	organ of hearing (compound member): श्रोत्र | current of a river (compound member): प्रवाह
+1858	rudamāno	crying (participle): रडणे
+1859	sutena upapanno	possessed of learning (phrase): शिकलेले आत्मसात केलेला
+1860	aññāya	having understood (absolutive): जाणून
+1861	suto	heard, studied (participle): शिकलेला
+1862	sutena	with what is heard (instrumental): शिकलेले
+1863	puggalassa sutaṃ	what a person has heard (phrase): व्यक्ती … ऐकलेले
+1864	samaṇesu	among recluses (locative pl.): श्रमण
+1865	sakid	a single time (adverb in compound): एकदा
+1866	padumo	red water-lily (nominative): लाल कमळ
+1867	sukhumālo	delicate (nominative): सुकुमार
+1868	acalo	immovable (nominative): अढळ
+1869	puṇḍarīko	white water-lily (nominative): पांढरे कमळ
+1870	ovadiyamānā	being exhorted (participle): उपदेश मिळणे
+1871	uppannā	come into being (participle pl.): उत्पन्न झालेला
+1872	jā	produced from (compound end): जन्मलेला
+1873	vippaṭisārajā	produced by regret (compound): पस्ताव्यातून जन्मलेला
+1874	ārambhajā	produced by transgression (compound): नियमभंगातून जन्मलेला
+1875	nirujjhanti	come to an end (3rd pl. passive): नाहीसे होणे
+1876	khayaṃ	ending (accusative): क्षय
+1877	bhāvetu	may he cultivate (imperative): विकसित करणे
+1878	paṭivinodetvā	having driven out (absolutive): दूर करून
+1879	samasamo	exactly alike (nominative): बरोबरीचा
+1880	pañcamena	the ordinal 5th (instrumental): पाचवा
+1881	saṃvijjanti	exist, are present (3rd pl. passive): अस्तित्वात असणे
+1882	pavaḍḍhanti	increase (3rd pl. present): वाढणे
+1883	anusāsiyamānā	being taught (participle): मार्गदर्शन मिळणे
+1884	cittaṃ paññaṃ	heart and understanding (pair): चित्त आणि प्रज्ञा
+1885	pāpuṇanti	arrive at (3rd pl. present): गाठणे
+1886	parisesā	what is left (ablative): पूर्णपणे
+1887	vippaṭisārī	regretful (nominative): पस्तावणे
+1888	ārambhajā āsavā	cankers produced by transgression (phrase): नियमभंगातून जन्मलेले आस्रव
+1889	āyasmato	of the respected one (genitive): आयुष्मान
+1890	ārabhati	transgresses (3rd sg. present): नियमभंग करणे
+1891	ārambha	transgression (compound member): नियमभंग
+1892	pemo	fondness (compound end): प्रेम
+1893	adhimuccitā	one who is resolved on, credulous (agent noun): विश्वास ठेवणे
+1894	ādheyyamukho	credulous, quick to accept (compound): ऐकलेले लगेच खरे मानणारा
+1895	momūho	deluded (nominative): मूढ
+1896	avaṇṇe	in dispraise (locative): निंदा
+1897	bhattī	loyalty (compound end): भक्ती
+1898	mando	slow-witted (nominative): मंद
+1899	parassa	of another (genitive): दुसरा
+1900	saddho	confident, believing (nominative): श्रद्धाळू
+1901	lolo	unsteady (nominative): चंचल
+1902	deti	hands over (3rd sg. present): देणे
+1903	hīna	low (compound member): हीन
+1904	jānāti	understands (3rd sg. present): जाणणे
+1905	saṃvasati	dwells together with (3rd sg. present): राहणे
+1906	saṃvāsena	by cohabiting (instrumental): सहवास
+1907	avajānāti	despises (3rd sg. present): तुच्छ लेखणे
+1908	puggalo mando	a slow-witted person (phrase): व्यक्ती मंद
+1909	puggalo lolo	an unsteady person (phrase): व्यक्ती चंचल
+1910	puggalo datvā	a person, having handed over (phrase): व्यक्ती देऊन
+1911	puggalo deti	a person hands over (phrase): व्यक्ती … देते
+1912	puggalo deti cīvara	a person hands over robes (phrase): व्यक्ती … वस्त्र … देते
+1913	puggalo saṃvasati	a person dwells with (phrase): व्यक्ती … राहते
+1914	vaṇṇe	in praise (locative): प्रशंसा
+1915	ittara	brief, fleeting (compound member): अल्पकाळ टिकणारा
+1916	evaṃ hoti	it occurs to him thus (idiom): मनात असे येणे
+1917	Puna	furthermore (adverb): आणखी
+1918	dhaja	flags, standards (compound member): ध्वज
+1919	saṅgāmaṃ	war, fighting (accusative): युद्ध
+1920	ussāraṇaṃ	war-shout (accusative): रणकल्लोळ
+1921	sahati	endures (3rd sg. present): सहन करणे
+1922	sahati ussāraṇaṃ	endures the war-shout (phrase): रणकल्लोळ सहन करणे
+1923	sahati sampahāraṃ	endures the fighting (phrase): प्रत्यक्ष लढाई सहन करणे
+1924	sahati rajaggaṃ	endures the dust cloud (phrase): धुळीचा लोट सहन करणे
+1925	sahati dhajaggaṃ	endures the banner tips (phrase): ध्वजाचे टोक सहन करणे
+1926	sampahāre	combat (locative): प्रत्यक्ष लढाई
+1927	aggaṃ	tip or top, of a dust cloud or a banner (compound : टोक
+1928	rajaggaṃ	rising dust of an army (accusative): धुळीचा लोट
+1929	visīdati	sinks down, wavers (3rd sg. present): हताश होणे
+1930	pañcamo	the ordinal 5th (nominative): पाचवा
+1931	saṃvijjamāno	existing, to be met with (participle): खरोखर आढळणे
+1932	sīsaṃ	head, vanguard (accusative): आघाडी
+1933	saṃsīdati	sinks down in spirit (3rd sg. present): खचणे
+1934	ajjhāvasati	occupies (3rd sg. present): ताबा घेऊन राहणे
+1935	santhambhati	holds steady (3rd sg. present): धीर धरणे
+1936	haññati	is killed or hit (3rd sg. passive): मारला जाणे
+1937	vijitasaṅgāmo	having won the battle (compound): युद्धात विजयी
+1938	yodhājīvo	one who lives by fighting (nominative): योद्धा
+1939	yodhājīvo sahati	a soldier endures (phrase): योद्धा … सहन करतो
+1940	yodhājīva	soldiers by profession (stem): योद्धा
+1941	abhivijinitvā	having conquered (absolutive): जिंकून
+1942	abhirūpā	fair of form (feminine nominative): सुंदर
+1943	āvikatvā	having disclosed (absolutive): उघड करून
+1944	dubbalyaṃ āvikatvā	having disclosed feebleness (phrase): दुर्बलता उघड करून
+1945	kumārī	young maiden (nominative): कुमारी
+1946	pāsādikā	pleasing (feminine nominative): मनोहर
+1947	sandhāretuṃ	to sustain (infinitive): टिकवून ठेवणे
+1948	dassanīyā	pleasing to see (feminine nominative): देखणा
+1949	hīnāya	to the low state, lay life (dative): हीन गृहस्थ जीवन
+1950	āvattati	turns back (3rd sg. present): परत जाणे
+1951	asukasmiṃ	in a certain (locative): अमुक
+1952	nigame	market settlement (locative): शहर
+1953	sikkhaṃ āvattati	turns back from the training (phrase): प्रशिक्षण … परत जाणे
+1954	gāme	in a hamlet (locative): गाव
+1955	dubbalyaṃ	feebleness (accusative): दुर्बलता
+1956	itthī	female person (nominative): स्त्री
+1957	bhikkhu sahati	a monk endures (phrase): भिक्षू … सहन करतो
+1958	ullapati	talks flirtatiously (3rd sg. present): गप्पा मारणे
+1959	ullapiyamāno	being talked to flirtatiously (participle): गप्पा मारणे
+1960	upasaṅkamitvā	having approached (absolutive): येऊन
+1961	āgāra	house (compound member): जागा
+1962	suñña	vacant (compound member): रिकामा
+1963	arañña	wilderness (compound member): जंगल
+1964	ujjagghiyamāno	being mocked with laughter (participle): खिदळणे
+1965	ujjagghati	mocks with laughter (3rd sg. present): खिदळणे
+1966	ūhasiyamāno	being grinned at (participle): हसणे
+1967	ūhasati	grins (3rd sg. present): हसणे
+1968	uppaṇḍiyamāno	being mocked (participle): चेष्टा करणे
+1969	uppaṇḍeti	mocks (3rd sg. present): चेष्टा करणे
+1970	mātugāmo	womankind, a female (nominative): स्त्री
+1971	catuttho puggalo	the person ranked 4th (phrase): चौथी व्यक्ती
+1972	paccakkhāya	having renounced (absolutive): त्याग करणे
+1973	methunaṃ	sexual union (accusative): मैथुन
+1974	abhinipajjati	lies down beside (3rd sg. present): जवळ झोपणे
+1975	abhinisīdati	sits down beside (3rd sg. present): जवळ बसणे
+1976	ajjhottharati	overpowers, flings herself on (3rd sg. present): कवटाळणे
+1977	sikkhaṃ	the course of discipline (accusative): प्रशिक्षण
+1978	sampahāraṃ	combat (accusative): प्रत्यक्ष लढाई
+1979	viniveṭhetvā	having untangled (absolutive): सोडवून
+1980	vinimocetvā	having released (absolutive): मुक्त करून
+1981	satiṃ	awareness (accusative): स्मृती
+1982	dukkhaṃ	unsatisfactoriness (accusative): दुःख
+1983	vijayasmiṃ	in winning (locative): विजय
+1984	yena	to which place (relative): तिकडे
+1985	kāmaṃ	as desired (adverbial): हवे
+1986	piṇḍa	almsfood lump (compound member): भिक्षा
+1987	piṇḍapātikā	almsround-eaters (nominative pl.): फक्त भिक्षेवर जगणारा
+1988	eva piṇḍapātiko	almsround-eater only for this reason (phrase): केवळ … फक्त भिक्षेवर जगणारा
+1989	sallekhaṃ	austerity, effacement (accusative): वासना छाटणे
+1990	seṭṭho	supreme (nominative): श्रेष्ठ
+1991	buddhehi	by the Awakened Ones (instrumental pl.): बुद्ध
+1992	navanītaṃ	freshly churned butter (nominative): लोणी
+1993	momūhattā	from delusion (ablative): मूढपणा
+1994	santuṭṭhiṃ	satisfaction (accusative): समाधान
+1995	gavā	from a bovine (ablative): गाय
+1996	maṇḍo	top of ghee, best part (nominative): उत्तम अर्क
+1997	dadhi	soured milk (nominative): दही
+1998	icchā	wanting (compound member): इच्छा
+1999	sāvakehi	by hearers, pupils (instrumental pl.): शिष्य
+2000	vikkhepā	from distraction (ablative): विचलित होणे
+2001	pakato	overcome (participle): आहारी जाणे
+2002	mandattā	from stupidity (ablative): मंदपणा
+2003	appa	little (compound member): अल्प
+2004	pavaro	most excellent (nominative): सर्वोत्कृष्ट
+2005	aggo	chief, first (nominative): अग्रगण्य
+2006	uttamo	supreme (nominative): उत्तम
+2007	ummādā	from derangement (ablative): वेडेपणा
+2008	citta	the heart, mental state (compound member): चित्त
+2009	mokkho	release, variant reading (kept as Pāli): प्रमुख
+2010	vaṇṇitaṃ	extolled (participle): प्रशंसा केलेला
+2011	nissāya	on account of (absolutive): मुळे
+2012	santuṭṭhiṃ nissāya	on account of satisfaction (phrase): समाधानामुळे
+2013	sallekhaṃ nissāya	on account of effacement (phrase): वासना छाटण्यासाठी
+2014	iccho	wanting (compound end): इच्छा
+2015	abbhokāsikā	open-air dwellers (nominative pl.): उघड्या आकाशाखाली राहणारा
+2016	bhattikā	eaters of food, as in later-food refusers (compoun: पुन्हा अन्न न घेणारा
+2017	mūlikā	tree-root dwellers (compound end): झाडाखाली राहणारा
+2018	āraññikā	wilderness dwellers (nominative pl.): जंगलात राहणारा
+2019	nesajjikā	sitters who never recline (nominative pl.): कधीही आडवे न होणारा
+2020	santhatikā	users of any assigned seat (compound end): जी झोपण्याची जागा मिळेल ती स्वीकारणारा
+2021	paṃsukūlikā	wearers of dust-heap robes (nominative pl.): फेकून दिलेल्या चिंध्यांपासून बनवलेली वस्त्रे वापरणारा
+2022	khalu	refusing further food (compound member): जेवण झाल्यावर
+2023	cīvarikā	wearers of the three robes (compound end): फक्त तीन वस्त्रे ठेवणारा
+2024	āsanikā	one-session eaters (compound end): एकाच बैठकीत जेवणारा
+2025	yathā	as it comes, in yathāsanthatika (compound member): जी … ती
+2026	sosānikā	cemetery dwellers (nominative pl.): स्मशानात राहणारा
+2027	eva sosāniko	cemetery dweller only for this reason (phrase): केवळ … स्मशानात राहणारा
+2028	sosāniko	cemetery dweller (nominative sg.): स्मशानात राहणारा
+2029	arahantā	the fully liberated ones (nominative pl.): अर्हत
+2030	āgantā	one who will come back (agent noun): परत येणारा
+2031	sāvaka	hearer, pupil (compound member): शिष्य
+2032	dukkhassanta	the termination of dukkha (compound): दुःखाचा अंत
+2033	karo	maker (compound end): करणारा
+2034	pāramiṃ	completion, the far point (accusative): परिपूर्णता
+2035	daṭṭhabbo	is to be regarded (gerundive): समजावे
+2036	patarati	crosses by swimming (3rd sg. present): पोहत पुढे जाणे
+2037	kāḷakehi	dark (instrumental pl.): काळा
+2038	ummujjati	emerges (3rd sg. present): वर येणे
+2039	hirī	moral shame (nominative): लज्जा
+2040	hirī kusalesu	moral shame in good states (phrase): कुशल धम्मांच्या बाबतीत लज्जा
+2041	hāyati	decreases (3rd sg. present): कमी होणे
+2042	hāyati no vaḍḍhati	decreases and does not increase (phrase): ना कमी होणे ना वाढणे
+2043	vīriyaṃ kusalesu	effort in good states (phrase): कुशल धम्मांच्या बाबतीत वीर्य
+2044	saddhā kusalesu	confidence in good states (phrase): कुशल धम्मांच्या बाबतीत श्रद्धा
+2045	ottappaṃ	moral dread (nominative): अपत्राप्य
+2046	ottappaṃ kusalesu	moral dread in good states (phrase): कुशल धम्मांच्या बाबतीत अपत्राप्य
+2047	patigādha	firm ground for the feet (compound member): पाय टेकण्याइतके ठिकाण
+2048	vaḍḍhati	increases (3rd sg. present): वाढणे
+2049	viloketi	surveys (3rd sg. present): चहूकडे नजर टाकणे
+2050	puggalo samannāgato	a person endowed with (phrase): व्यक्ती … युक्त
+2051	puggalo nimuggo	a submerged person (phrase): व्यक्ती … बुडालेली
+2052	ṭhānesu	in matters, grounds (locative pl.): ठिकाण
+2053	nimuggo	submerged (participle): बुडालेला
+2054	tiṭṭhati	stands upright, on dry land (3rd sg. present), the: उभा राहणे
+2055	sāhu dhammesu	it is good in states, variant reading (phrase): चांगला … धम्म
+2056	tiṭṭhati no vaḍḍhati	remains and does not increase (phrase): ना टिकणे ना वाढणे
+2057	tassa	of him, his (genitive pronoun): तिचा
+2058	paññā kusalesu	understanding in good states (phrase): कुशल धम्मांच्या बाबतीत प्रज्ञा
+2059	parinibbāyissa	of one attaining final extinction (genitive): पूर्ण निर्वाण पावणारा
+2060	niṭṭhitaṃ	finished (participle): समाप्त
+2061	Ettāvatā	to this degree (adverb): इतकेच
+2062	niṭṭhā	conclusion, aim (compound member): अंतिम ध्येय
+2063	gāmino	going to (compound end): पोहोचणारा
+2064	vihāya	having left behind (absolutive): इथून गेल्यानंतर
+2065	sakadāgāmissa	of the one who comes back once (genitive): सकृदागामी
+2066	bījissa	of the one with a single germ of rebirth, in ekabī: जन्म-बीज
+2067	pakaraṇaṃ	the book, the work (nominative): ग्रंथ
+2068	uddhaṃsotassa	of one whose stream goes upward (genitive): ऊर्ध्वस्रोत
+2069	Mātikā	matrix, list of topics (heading): मूळ यादी
+2070	khandha	groups of existence (compound member): स्कन्ध
+2071	āyatana	sense spheres (compound member): आयतन
+2072	paññattiyo	designations (nominative pl.): प्रज्ञप्ती
+2073	dhātu	the elements, as stem or compound member: धातू
+2074	khandho	group of existence (nominative): स्कन्ध
+2075	khandhānaṃ	of the groups of existence (genitive pl.): स्कन्ध
+2076	Kittāvatā khandhānaṃ	how far the designation of the aggregates extends : स्कन्धांच्या प्रज्ञप्तीत काय काय येते
+2077	ettāvatā khandhānaṃ	so far the designation of the aggregates extends (: स्कन्धांच्या प्रज्ञप्तीत इतकेच येते
+2078	viññāṇa	cognizance (compound member): विज्ञान
+2079	Kittāvatā	how far, to what extent (interrogative adverb): काय काय
+2080	Yāvatā	as far as (relative adverb): त्यात
+2081	vedanā	hedonic tone (stem): वेदना
+2082	saññā	recognition, noting (stem): संज्ञा
+2083	āyatanānaṃ	of the sense spheres (genitive pl.): आयतन
+2084	Kittāvatā āyatanānaṃ	how far the sense-sphere designation extends (ques: आयतनांच्या प्रज्ञप्तीत काय काय येते
+2085	ettāvatā āyatanānaṃ	so far the sense-sphere designation extends (answe: आयतनांच्या प्रज्ञप्तीत इतकेच येते
+2086	mana	mental faculty (compound member): मन
+2087	manāyatanaṃ	the mind sphere (nominative): मनाचे आयतन
+2088	ghāna	organ of smell (compound member): घ्राण
+2089	sadda	audible object (compound member): ध्वनी
+2090	rasa	flavour object (compound member): चव
+2091	jivhā	organ of taste (compound member): जिह्वा
+2092	phoṭṭhabba	tangible object (compound member): स्प्रष्टव्य
+2093	dvādasa	the number 12 (cardinal): बारा
+2094	kāyaviññāṇa	cognition through the body (compound): कायविज्ञान
+2095	sotaviññāṇa	cognition through hearing (compound): श्रोत्रविज्ञान
+2096	aṭṭhārasa	the number 18 (cardinal): अठरा
+2097	dhātūnaṃ	of the elements (genitive pl.): धातू
+2098	Kittāvatā dhātūnaṃ	how far the element designation extends (question : धातूंच्या प्रज्ञप्तीत काय काय येते
+2099	ettāvatā dhātūnaṃ	so far the element designation extends (answer phr: धातूंच्या प्रज्ञप्तीत इतकेच येते
+2100	cakkhuviññāṇa	cognition through seeing (compound): चक्षुविज्ञान
+2101	manodhātu	mental element, bare adverting cognition (compound: मनाचा धातू
+2102	manoviññāṇa	cognition through the mind (compound): मनोविज्ञान
+2103	ghānaviññāṇa	cognition through smelling (compound): घ्राणविज्ञान
+2104	jivhāviññāṇa	cognition through tasting (compound): जिह्वाविज्ञान
+2105	samudaya	arising, the second noble truth (compound member): समुदय
+2106	saccaṃ	a noble truth (nominative): सत्य
+2107	saccānaṃ	of the noble truths (genitive pl.): सत्य
+2108	Kittāvatā saccānaṃ	how far the truth designation extends (question ph: सत्यांच्या प्रज्ञप्तीत काय काय येते
+2109	ettāvatā saccānaṃ	so far the truth designation extends (answer phras: सत्यांच्या प्रज्ञप्तीत इतकेच येते
+2110	upekkhā	neutral feeling, even-mindedness (compound member): उपेक्षा
+2111	ñassāmi	I shall come to know, in anaññātaññassāmītindriya : जाणीन
+2112	aññā	final knowledge (compound member): पूर्ण ज्ञान
+2113	aññāta	fully understood (compound member): जाणलेला
+2114	domanassa	mental distress (compound member): दौर्मनस्य
+2115	bāvīsati	the number 22 (cardinal): बावीस
+2116	jano	an individual, people (nominative): व्यक्ती
+2117	Kittāvatā puggalānaṃ	how far the designation of persons extends (questi: व्यक्तींच्या प्रज्ञप्तीत काय काय येते
+2118	Ekakaṃ	the section of ones (heading): एकेक प्रकार
+2119	Dukaṃ	the dyads section (heading): दोन-दोन प्रकार
+2120	citto puggalo	a person with such a mind (compound end phrase): चित्त असलेली व्यक्ती
+2121	pañño puggalo	a person with such understanding (compound end phr: प्रज्ञा असलेली व्यक्ती
+2122	Tikaṃ	the triads section (heading): तीन-तीन प्रकार
+2123	Catukkaṃ	the tetrads section (heading): चार-चार प्रकार
+2124	puriso	a man, individual (nominative): पुरुष
+2125	ṭhitatto puggalo	a person of steady self (phrase): स्थिर स्वभावाची व्यक्ती
+2126	Pañcakaṃ	the pentads section (heading): पाच-पाच प्रकार
+2127	Datvā	having given (absolutive): देऊन
+2128	dukkhassantakaro	one who makes an end of dukkha (compound): दुःखाचा अंत करणारा
+2129	āgāmī	one who comes back (compound end): परत येणारा
+2130	Chakkaṃ	the hexads section (heading): सहा-सहा प्रकार
+2131	ummujjitvā	having emerged (absolutive): वर येऊन
+2132	paṭigādha	firm ground for the feet (compound member): पाय टेकण्याइतके ठिकाण
+2133	Sattakaṃ	the heptads section (heading): सात-सात प्रकार
+2134	Aṭṭhakaṃ	the octads section (heading): आठ-आठ प्रकार
+2135	Navakaṃ	the enneads section (heading): नऊ-नऊ प्रकार
+2136	niṭṭhitā	finished (feminine participle): समाप्त
+2137	Dasa puggalā	the ten kinds of individual (heading phrase): दहा प्रकारच्या व्यक्ती
+2138	Dasakaṃ	the decads section (heading): दहा-दहा प्रकार
+2139	uddeso	summary listing of topics (heading): रूपरेषा
+2140	sambuddha	perfectly enlightened one (compound member): जागृत बुद्ध
+2141	bhagavato	of the Lord (genitive): भगवान
+2142	sammāsambuddhassa	of the perfectly self-enlightened one (genitive): सम्यक्सम्बुद्ध
+2143	namo	veneration, salutation (indeclinable): नमन
+2144	arahato	of the one deserving offerings (genitive): अर्हत

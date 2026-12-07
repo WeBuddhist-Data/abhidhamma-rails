@@ -1,0 +1,30 @@
+---
+title: व्यक्तींचे वर्णन - सोपी मराठी
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Puggalapaññattipāḷi
+root_text: 1-SOURCES/Text/pi-4.md
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
+source_split: AI_translation/pali/pi-4_split_chapters
+source_text_id: leKc1Ei0OBaZN2FNMqlpL
+source_edition_id: 4bCOP5KnJqlcTxSBZXYA3
+translation_of: leKc1Ei0OBaZN2FNMqlpL
+language: Marathi
+lang_tag: mr
+file_type: translation
+audience_profile: AI_translation/audience_profile/plain.md
+termbase: AI_translation/marathi/pi-4-pali-marathi-termbase-plain.md
+termbase_approved: 2026-12-06
+pipeline: "zeroshot-translator -> keyword-equivalence-mapper (Pāli keywords from AI_translation/pali/pi-4-keywords-by-reference-pali-plain.md; keyword extraction skipped) -> word-sense-grouper -> termbase-builder -> rails-verse-translator"
+approach: "rails-verse-translator (AI_translation/skills/rails-verse-translator.md); translated fresh from the Pāli with the termbase locked; user reviewed a sample at each step, remaining chapters run in parallel at the user's request; independent bilingual review, fixes approved by the user; no dashes unless the Pāli has one (user rule)"
+zeroshot_split: AI_translation/marathi/pi-4-marathi-plain-zeroshot_split_chapters
+keyword_map: AI_translation/marathi/pi-4-keywords-by-reference-pali-marathi-plain.md
+senses: AI_translation/marathi/pi-4-pali-word-marathi-senses-plain.md
+segment_ids: "^T-1 … ^4-209 (250 blocks, matching the source)"
+chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
+split_chapters: AI_translation/marathi/pi-4-marathi-plain-rails_split_chapters
+generated: 2026-11-10
+revised: "2026-12-06: in line with pi-1, pi-2 and pi-3 (plain profile; the standard-terms version of 2026-12-05 was not used): re-run from the plain text with pi-1's renderings (pi-2's, then pi-3's where pi-1 lacks the term), counted against the Pāli; the meaning fixes of the review; the mātikā lists and titles as pi-2 / pi-3; termbase in line with the text (2144 entries); 54 footnotes for first-time readers, once in the book at the first use, labelled [^fN], definitions at the end; 15 reading variants stay पाठभेद, 78 become लेखनभेद; references in Marathi; scripts and logs in 0-INBOX/temp/pipeline/pi-4-std-terms/plain-fix-mr/"
+status: draft
+---

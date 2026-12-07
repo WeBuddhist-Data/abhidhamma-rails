@@ -1,0 +1,32 @@
+गोत्रभू {'narendradev-hi': 2, 'rahul-hi': 1}
+दृष्टिप्राप्त {}
+धम्मानुसारी {}
+धर्मानुसारी {'rahul-hi': 2}
+प्रज्ञाविमुक्त {'narendradev-hi': 1}
+उभतोभागविमुक्त {}
+कायसाक्षी {}
+प्रत्येकबुद्ध {'narendradev-hi': 11, 'rahul-hi': 14}
+प्रत्येकसम्बुद्ध {}
+प्रत्येकसंबुद्ध {}
+विनय {'narendradev-hi': 102, 'rahul-hi': 96, 'ketkar-mr': 67, 'kosambi-mr': 9}
+शास्ता {'narendradev-hi': 30, 'rahul-hi': 164, 'ketkar-mr': 4, 'kosambi-mr': 3}
+परिज्ञा {'narendradev-hi': 21, 'rahul-hi': 7}
+प्रतिपन्न {'narendradev-hi': 36, 'rahul-hi': 11}
+अर्हत् {'narendradev-hi': 2, 'rahul-hi': 7}
+अर्हत {'narendradev-hi': 4, 'rahul-hi': 10}
+अरहन्त {'kosambi-mr': 1}
+प्रव्रजित {}
+गृहत्यागी {}
+शैक्ष {'narendradev-hi': 8, 'rahul-hi': 8, 'ketkar-mr': 1}
+परिनिर्वायी {}
+परिनिर्वाण {'narendradev-hi': 27, 'rahul-hi': 21, 'kosambi-mr': 3}
+ऊर्ध्वस्रोत {}
+एकोदिभाव {'narendradev-hi': 3}
+स्त्यान {'narendradev-hi': 17, 'rahul-hi': 7}
+स्त्यानमिद्ध {'narendradev-hi': 1}
+प्रमाद {'narendradev-hi': 15, 'rahul-hi': 15, 'ketkar-mr': 2}
+अनुकम्पा {'narendradev-hi': 2, 'rahul-hi': 4}
+अनुकंपा {}
+सहानुभूति {'narendradev-hi': 1, 'rahul-hi': 1, 'ketkar-mr': 8}
+ब्रह्मचर्य {'narendradev-hi': 8, 'rahul-hi': 21, 'ketkar-mr': 1, 'kosambi-mr': 1}
+सम्यक्त्व {'narendradev-hi': 5}

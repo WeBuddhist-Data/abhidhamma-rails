@@ -1,0 +1,319 @@
+Hindi: entries 2144, changed 443
+  CARRY (pi-2 kept the plain rendering): 260
+  CARRY (approved pi-2 rendering): 83
+  CARRY (approved pi-3 rendering): 32
+  CARRY (pi-3 kept the plain rendering): 27
+  CARRY (pi-1 kept the plain rendering): 23
+  pi-4 dhamma (states, teachings): 19
+  sīla: 14
+  dhamma: 12
+  citta: 10
+  pi-4 D35 kittāvatā X-ānaṃ: 9
+  kusala: 8
+  akusala: 7
+  LOAN उपदेश: 7
+  vimutti: 7
+  D21 kāma: 7
+  samādhi: 7
+  review #7 D37 members: 6
+  saṃyojana: 6
+  review #19 kamma 'work': 6
+  viññāṇa: 6
+  D15b sense names: 5
+  GLOBAL कम्म: 4
+  pi-4 paṭipadā (D15a): 4
+  pi-4 khaya (pi-2): 4
+  D43 brahmacariya: 4
+  LOAN वस्तु: 4
+  D41 vinaya: 4
+  khandha: 4
+  pi-4 samāpatti (pi-2): 3
+  review #3 puthujjana members: 3
+  pi-4 sekkha (pi-1): 3
+  LOAN शेष: 3
+  GLOBAL मिथ्या: 3
+  D42 sambuddha: 3
+  pi-4 D37 sakadāgāmī: 3
+  pi-4 macchariya (pi-1): 3
+  sati: 3
+  vedanā: 3
+  āsava: 3
+  LOAN पुरुष: 3
+  pi-4 satthā (pi-2): 3
+  LOAN स्वयं: 3
+  ceto: 3
+  vipassanā: 3
+  pi-4 D35 paññatti: 2
+  pi-4 vimutta (participle): 2
+  D44 pamāda: 2
+  pi-4 sotāpatti (pi-2): 2
+  pi-4 D37 sotāpanna: 2
+  pi-4 D37 Pure Abodes (as pi-2 MR): 2
+  pi-4 cuti (pi-2): 2
+  pi-4 D37 uddhaṃsota: 2
+  byāpāda: 2
+  CARRY (approved pi-1 rendering): 2
+  GLOBAL इन्द्रिय: 2
+  sampajañña: 2
+  KEYRX ^sammā|sammāsaṅkapp|: 2
+  review #8 paññāvimutti: 2
+  D20 cetovimutti: 2
+  review #14 micchācāra members: 2
+  LOAN औषधियाँ: 2
+  pi-4 gūtha (keep apart from mala): 2
+  pi-4 majjhima (pi-1): 2
+  pi-4 samāhita (pi-2): 2
+  pi-4 D48 anukampā: 2
+  rūpa: 2
+  pi-4 abhijjhā (pi-1): 2
+  pi-4 yāpeti (pi-2): 2
+  LOAN चोर: 2
+  LOAN भूमि: 2
+  pi-4 pabbajjā (new; D46 pabbajito): 2
+  pi-4 methuna (new): 2
+  D28 samāhita: 2
+  samatha: 2
+  pi-4 lokuttara (pi-1): 2
+  LOAN दुर्बलता: 2
+  review #24 D49 sallekha: 2
+  āyatana: 2
+  dhātu: 2
+  pi-4 D35 title: 1
+  D15b bare sense organs: 1
+  PI4_FIX kāyena: 1
+  pi-4 vimokkha (pi-2): 1
+  pi-4 sañcetanā (pi-1): 1
+  pi-4 D45 sammatta: 1
+  pi-4 bhabba (as MR): 1
+  pi-4 D47 niyata: 1
+  D15a abhiññā: 1
+  pi-4 D37 paccekasambuddha: 1
+  pi-4 D37 kāyasakkhī: 1
+  nirodha: 1
+  pi-4 D37 saddhāvimutta: 1
+  pi-4 D37 saddhānusārī: 1
+  review #17 sambodhi: 1
+  pi-4 D37 anāgāmī: 1
+  saṅkhāra: 1
+  pi-4 kujjhitatta (pi-2): 1
+  pi-4 vivāda (pi-2): 1
+  LESSON समानता: 1
+  LOAN वृत्ति: 1
+  LOAN धूर्तता: 1
+  LOAN स्पष्ट: 1
+  pi-4 duccarita (pi-1): 1
+  pi-4 kiriyā (pi-2; pi-1 review #24): 1
+  anottappa: 1
+  pi-4 sīla (compound member): 1
+  LOAN क्रीड़ा: 1
+  pi-4 sampajāna (pi-2): 1
+  pi-4 ñāṇa (pi-1): 1
+  KEYRX paccavekkhaṇ: 1
+  pi-4 parāmāsa (pi-1): 1
+  review #1 D40 Natthi: 1
+  vipariyāsa: 1
+  KEYRX micchatt: 1
+  review #25 akkodhano: 1
+  macchariya: 1
+  LOAN मात्सर्य \1: 1
+  KEYRX kusalatā|kosall: 1
+  kukkucca: 1
+  review #18 kukkuccāyati: 1
+  LOAN साक्षी: 1
+  pi-4 upāyāsa (pi-2, pi-3): 1
+  pi-4 sati (satisammosa): 1
+  bhava: 1
+  pi-4 vītarāga (pi-2): 1
+  pi-4 anuseti (pi-2): 1
+  pi-4 thera (new): 1
+  LESSON औषधि: 1
+  LOAN आवश्यक सामग्री: 1
+  LOAN अशांत: 1
+  LOAN समान: 1
+  LOAN अधिक: 1
+  review #19 micchācāra: 1
+  abhijjhā: 1
+  review #20 samā: 1
+  upekkhā: 1
+  LOAN घोष: 1
+  LESSON सुरा: 1
+  LOAN शव-वस्त्र: 1
+  pi-3 padhāna: 1
+  LOAN देहली: 1
+  LOAN कारागार-रक्षक: 1
+  LOAN श्रमिक: 1
+  LOAN विश्वसनीय: 1
+  LOAN घूस: 1
+  LOAN हानि: 1
+  pi-4 kaṃsa (meaning: not dhātu): 1
+  LOAN तुला: 1
+  indriya: 1
+  D28 sampajānakārī: 1
+  middha: 1
+  review #4 thina in the phrase: 1
+  saññā: 1
+  review #15 saññī: 1
+  pi-4 upakkilesa (pi-2): 1
+  nīvaraṇa: 1
+  D28 sato, satimā: 1
+  LOAN स्मरण \1\2: 1
+  vitakka: 1
+  pi-4 ekodibhāva (pi-1): 1
+  PI4_FIX caritena: 1
+  māna: 1
+  pi-4 uppannā (pi-1, pi-3): 1
+  pi-4 saddha (adjective): 1
+  vīriya: 1
+  pi-4 ottappa (pi-1): 1
+  LOAN देखना: 1
+  pi-4 puriso (pi-2): 1
+  review #6 uddeso: 1
+Marathi: entries 2144, changed 411
+  CARRY (pi-2 kept the plain rendering): 234
+  CARRY (approved pi-2 rendering): 82
+  CARRY (approved pi-3 rendering): 37
+  CARRY (pi-3 kept the plain rendering): 27
+  dhamma: 23
+  CARRY (pi-1 kept the plain rendering): 16
+  sīla: 14
+  citta: 10
+  pi-4 D35 kittāvatā X-ānaṃ: 9
+  kusala: 8
+  D21 kāma: 7
+  samādhi: 7
+  review #7 D37 members: 6
+  saṃyojana: 6
+  akusala: 6
+  pi-4 sampajañña (pi-2): 6
+  viññāṇa: 6
+  pi-4 macchariya (pi-1): 5
+  GLOBAL इन्द्रिय: 5
+  pi-4 abhijjhā (pi-1): 5
+  pi-4 dhamma (states): 5
+  D15b sense names: 5
+  GLOBAL कम्म: 4
+  pi-4 paṭipadā (D15a): 4
+  pi-4 khaya (pi-2): 4
+  LOAN उपदेश: 4
+  D43 brahmacariya: 4
+  vimutti: 4
+  D41 vinaya: 4
+  ceto: 4
+  review #3 puthujjana members: 3
+  KEYRX micch|diṭṭhigat|diṭṭ: 3
+  D42 sambuddha: 3
+  pi-4 dhamma agreement: 3
+  pi-4 D37 sakadāgāmī: 3
+  pi-4 kodha (D27): 3
+  LESSON उपदेश: 3
+  sati: 3
+  vedanā: 3
+  āsava: 3
+  LOAN पुरुष: 3
+  D28 samāhita: 3
+  review #19 micchācāra: 3
+  pi-4 vimutti (pi-2): 3
+  vipassanā: 3
+  pi-4 D35 paññatti: 2
+  pi-4 vimutta (participle): 2
+  D44 pamāda: 2
+  pi-4 bala (pi-1): 2
+  pi-4 D37 sotāpanna: 2
+  pi-4 D37 ekabījī (meaning): 2
+  pi-4 cuti (pi-2): 2
+  pi-4 D37 uddhaṃsota: 2
+  byāpāda: 2
+  CARRY (approved pi-1 rendering): 2
+  pi-4 anattamana (pi-1): 2
+  pi-4 garukāra (pi-1, pi-2): 2
+  indriya: 2
+  pi-4 kāyika / vācasika (pi-1): 2
+  KEYRX ^sammā|sammāsaṅkapp|: 2
+  review #8 paññāvimutti: 2
+  D20 cetovimutti: 2
+  LOAN मिथ्याचार: 2
+  pi-4 D48 anukampā: 2
+  rūpa: 2
+  pi-4 ucchedavāda / sassatavāda (HI): 2
+  pi-4 titthiya (meaning): 2
+  LESSON कार्य\1: 2
+  LOAN भूमी: 2
+  khandha: 2
+  samatha: 2
+  review #24 D49 sallekha: 2
+  pi-4 D35 title: 1
+  D15b bare sense organs: 1
+  PI4_FIX kāyena: 1
+  pi-4 vimokkha (pi-2): 1
+  samāpatti: 1
+  pi-4 sañcetanā (pi-1): 1
+  kilesa: 1
+  KEYRX sammatt: 1
+  pi-4 D47 niyata: 1
+  pi-4 sotāpatti (pi-2): 1
+  D15a abhiññā: 1
+  pi-4 D37 paccekasambuddha: 1
+  pi-4 D37 kāyasakkhī: 1
+  nirodha: 1
+  pi-4 D37 saddhāvimutta: 1
+  pi-4 D37 saddhānusārī: 1
+  review #17 sambodhi: 1
+  pi-4 D37 anāgāmī: 1
+  saṅkhāra: 1
+  pi-4 kujjhitatta (pi-2): 1
+  pi-4 mānana (pi-2): 1
+  pi-4 kiriyā (pi-2; pi-1 review #24): 1
+  anottappa: 1
+  pi-4 dhamma (mind-object): 1
+  LOAN क्रीडा: 1
+  pi-4 ñāṇa (pi-1): 1
+  pi-4 paccavekkhaṇā (pi-1): 1
+  review #1 D40 Natthi: 1
+  review #13 patho: 1
+  vipariyāsa: 1
+  pi-4 micchatta (pi-1): 1
+  pi-4 cāga (pi-1): 1
+  pi-4 pajjota (pi-1): 1
+  LOAN जाण ठेवणारा: 1
+  kukkucca: 1
+  review #18 kukkuccāyati: 1
+  pi-4 anāsava (pi-2): 1
+  LOAN असंतोष: 1
+  pi-4 bahula (meaning): 1
+  pi-4 upāyāsa (pi-2, pi-3): 1
+  pi-4 sati (satisammosa): 1
+  bhava: 1
+  pi-4 vītarāga (pi-2): 1
+  pi-4 anuseti (pi-2): 1
+  pi-4 thera (new): 1
+  pi-4 samāhita (pi-2): 1
+  LOAN समान: 1
+  review #20 samā: 1
+  pi-4 abbhutadhamma: 1
+  upekkhā: 1
+  LOAN घोष: 1
+  LESSON सुरा: 1
+  LOAN कामगार: 1
+  review #23 pabbajito (pi-2 approved MR): 1
+  pi-4 kaṃsa (meaning: not dhātu): 1
+  LOAN तुला: 1
+  middha: 1
+  review #4 thina in the phrase: 1
+  review #5 abhijjhā in the phrase: 1
+  saññā: 1
+  review #15 saññī: 1
+  pi-4 upakkilesa (pi-2): 1
+  nīvaraṇa: 1
+  D28 sato, satimā: 1
+  vitakka: 1
+  pi-4 ekodibhāva (pi-1): 1
+  PI4_FIX caritena: 1
+  māna: 1
+  lokuttara: 1
+  pi-4 sīsa (meaning): 1
+  pi-4 methuna (new): 1
+  vīriya: 1
+  pi-4 ottappa (pi-1): 1
+  LOAN पाहणे: 1
+  pi-4 puriso (pi-2): 1
+leftovers (entries whose key has the term and whose rendering still has a plain word): hi 0, mr 0

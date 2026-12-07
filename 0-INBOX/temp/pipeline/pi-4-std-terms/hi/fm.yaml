@@ -1,0 +1,30 @@
+---
+title: व्यक्तियों का विवरण - सरल हिंदी
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Puggalapaññattipāḷi
+root_text: 1-SOURCES/Text/pi-4.md
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
+source_split: AI_translation/pali/pi-4_split_chapters
+source_text_id: leKc1Ei0OBaZN2FNMqlpL
+source_edition_id: 4bCOP5KnJqlcTxSBZXYA3
+translation_of: leKc1Ei0OBaZN2FNMqlpL
+language: Hindi
+lang_tag: hi
+file_type: translation
+audience_profile: AI_translation/audience_profile/tipitaka-practitioner.md
+termbase: AI_translation/hindi/pi-4-pali-hindi-termbase-plain.md
+termbase_approved: 2026-12-03
+pipeline: "zeroshot-translator -> keyword-equivalence-mapper (Pāli keywords from AI_translation/pali/pi-4-keywords-by-reference-pali-plain.md; keyword extraction skipped) -> word-sense-grouper -> termbase-builder -> rails-verse-translator"
+approach: "rails-verse-translator (AI_translation/skills/rails-verse-translator.md); translated fresh from the Pāli with the termbase locked; user reviewed a chapter-1 sample at each step, remaining chapters run in parallel at the user's request; independent bilingual review, fixes approved by the user; dashes only where the Pāli has them (user rule)"
+zeroshot_split: AI_translation/hindi/pi-4-hindi-plain-zeroshot_split_chapters
+keyword_map: AI_translation/hindi/pi-4-keywords-by-reference-pali-hindi-plain.md
+senses: AI_translation/hindi/pi-4-pali-word-hindi-senses-plain.md
+segment_ids: "^T-1 … ^4-209 (250 blocks, matching the source)"
+chapters: preamble + 11 sections (Mātikā, Ekaka … Dasaka)
+split_chapters: AI_translation/hindi/pi-4-hindi-plain-rails_split_chapters
+generated: 2026-11-09
+revised: "2026-12-03: standard Buddhist terms (approved termbase 0-INBOX/temp/pipeline/pi-4-std-terms/pi-4-pali-hindi-termbase-std.md, 2026-12-03; D35 प्रज्ञप्ति and the heading and colophon पुग्गलपञ्ञत्ति (व्यक्तियों की प्रज्ञप्ति), frontmatter title unchanged; D37 person names; D38 chapter and mātikā titles; D40 Natthi नहीं), Pāli-anchored counted swap (99 families, 1,369 changes), 117 counted rework rules (485 changes: formulas and lists as pi-1 / pi-3, agreement, meaning fixes of the approved summary and review), 35 loan rules (235 changes, no nuqta left), first-use Pāli brackets per chapter (252), footnotes from the 8 approved (25, numbered through the book), …pe… marked …पे०… (51); 2026-12-04: the step-6 review corrections as counted rules (FIX6: Atthi «दान है, यज्ञ है, आहुति है» as the counterpart of D40, the theto member restored, वीर्य, चित्त, the ब्रह्मचर्य idiom, «उकड़ूँ बैठने के प्रयास», संचेतना f, the loans मौजूद / मेहनत / बदरंग, the gloss «(स्वयं अनुभव करके)» removed, the homage line without brackets, one सकृदागामी bracket per chapter, the missing first-use brackets, विभङ्ग); rules, counts and report in 0-INBOX/temp/pipeline/pi-4-std-terms/hi/"
+status: draft
+---

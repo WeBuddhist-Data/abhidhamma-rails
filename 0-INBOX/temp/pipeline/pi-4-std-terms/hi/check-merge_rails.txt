@@ -1,0 +1,3 @@
+line-count differs: ['4-1-0', '4-1-2-0', '4-1-3-0', '4-1-4-0', '4-1-5-0', '4-1-6-0', '4-1-8-0', '4-1-10-0']
+trailing lines after last ID
+AI_translation/hindi/pi-4-hindi-plain.md: FAIL; 250 segments; dashes 233; double-blank False

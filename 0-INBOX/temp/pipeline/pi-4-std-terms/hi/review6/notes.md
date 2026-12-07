@@ -1,0 +1,44 @@
+# review6 notes (started Thu Dec  3 21:49:57 IST 2026)
+- Read: brief, profile, decisions D35-D49, footnotes-hi.tsv, pi-3 review6, pi-2 review6 head, summary head.
+- blk.py: load(k) k in pi/bk/hi -> (file,id,text). 250 blocks total incl headings; ids and line counts identical in all 3.
+- Plan: wdiff bk->hi per block (wd.py), scans (names, agreement, footnotes, brackets, pe), then read ch5/ch6 closely.
+- Seen ^4-1: "(स्वयं अनुभव करके)" parenthetical after काय से स्पर्श करके -- check if in backup / added gloss.
+- wd.py -> wd-rows.tsv, wd-distinct.txt (496 distinct changes, 1994 total). To check: 4-178 भरोसेमंद dropped; 4-205 pe/names; 4-180 (अरिय) placement; 4-M-6 anaññātaññ; 4-62 अड्डा/फँसना; 4-M-2 भौतिक dropped; 4-168 कुरूप->बदरंग; 4-174 प्रयास->प्रधान; 4-12/13 मन के, सही और dropped; 4-191 बिलकुल->ठीक; 4-9 पृथग्जन bracket?; 4-1 "(स्वयं अनुभव करके)"; 4-183/198 सतत dropped; 4-51 चालाकी भरा व्यवहार.
+- fn.py: footnotes all at first occurrence per chapter; numbering global 1-25, defs in own file. मात्सर्ययुक्त precedes noun w/ marker in 4-M-8, 4-50 (ok, same block).
+- cnt.py pairs1.tsv: person names counts match Pali in every block (diffs explained: variants, brackets).
+- FINDING minor: T-1 preamble adds brackets (अरहन्त),(सम्मासम्बुद्ध); pi-1/2/3 approved T-1 has none.
+- FINDING minor: 4-M-7 (50) "सकृदागामी (सकदागामि)" second bracket in same chapter (already at (40)).
+- matika 4-M-1..7 read: ok. 4-M-6 anaññāta.. comma differs from pi-2 (trivial). pi-2 file still has आँख-इन्द्रिय (pi-2 issue, not ours).
+- matika fully read (4-M-1..16, headings): fine apart from T-1, (50) bracket.
+- FINDING minor: "(स्वयं अनुभव करके)" gloss after काय से स्पर्श करके, 10x (ch2 5, ch4 1, ch8 1, ch10 3); in backup too; not in Pali; reads like a bracket; footnote now covers.
+- FINDING minor: ^4-7 "बनाए रखने का बार-बार संचेतना करता है" (2x) -> की (संचेतना f; backup इरादा m).
+- read 4-1..4-12: ok otherwise.
+- read 4-13..4-34: ok. नियत (निश्चित गति वाला) consistent.
+- br.py bracket scan. FINDINGS minor: dup sakadagami bracket ch1 (4-M-7 (40)/(50)) & ch2 (4-34/4-42) because brackets.tsv has 2 rows (सकदागामी/सकदागामि); dosa bracket missing ch1 4-M-10 sadoso, ch2 4-34, ch8 4-203 (rāgadosamoha); byāpāda missing ch2 4-42; saddhā ch2 at 4-30 though 4-13 has bare saddhā (श्रद्धावान); akusala ch4 4-104 missing.
+- FINDING minor: 4-174 ukkuṭikappadhāna "उकड़ूँ बैठने के प्रधान में लगा रहता है" — mechanical padhāna swap; ascetic practice, प्रधान reads 'chief'. backup प्रयास.
+- byāpanna दुर्भावना kept by termbase (1049) -> 4-137 mixes दुर्भावना भरे चित्त / व्यापाद in one sentence: human note.
+- agreement scans (धम्म, persons, प्रतिपदा/प्रज्ञप्ति/च्युति/विमोक्ष/समापत्ति): 0 errors. …पे०… 51/51 (pe false positives samādapeti, kappe).
+- (resumed 12-04) loans scan: no Perso-Arabic nukta. FINDING minor: 4-191 "मौजूद" (4x, loan) -> विद्यमान.
+- FINDING minor: 4-156 "पहचानने में कुशल (कुसल)" — kusala = skilled (parisā kusalā yuttāyuttassa); bracket put on everyday sense; move bracket to first doctrinal कुशल of ch5.
+- 4-131 glosses "शाश्वतवादी (आत्मा को नित्य मानने वाला)", "उच्छेदवादी (मृत्यु के साथ ...)" in backup too: pre-existing gloss (minor/human).
+- 4-130/131 गुरु, समापत्ति, वेदना, काम ok. 4-51 variant note "खुद्दक-विभंग" spelling (D16 विभङ्ग) check.
+- ch3 diffs read (4-45..4-90). FINDING MAJOR: 4-82 right view "दान देना व्यर्थ नहीं है, यज्ञ व्यर्थ नहीं है, आहुति व्यर्थ नहीं है" vs 4-62 wrong view (D40) "दान नहीं है..." — pair no longer mirrors (pi-2 major repeated). Fix 4-82: "दान है, यज्ञ है, आहुति है".
+- FINDING minor: 4-62 "सम्यक (सम्मा) मार्ग (मग्ग) पर पहुँचे हुए" — sammaggatā = sammā+gatā, no magga; bracket (मग्ग) wrong; Pāli magga first in ch3? (kummaggo).
+- ch5 diffs read 4-132..4-190. To read: similes 4-157..163,170; 4-168,175,176,179 कार्य; 4-183 सतत; 4-180; 4-178; 4-182; 4-185; 4-187.
+- FINDING minor: 4-168 dubbaṇṇo कुरूप->बदरंग (2x): Persian loan introduced by termbase line 889 (carried); 1827 dubbaṇṇe still कुरूप. Suggest कुरूप/विवर्ण; human note.
+- read 4-156..4-158 similes (fine), 4-182/4-183 sense-restraint/jhāna/pubbenivāsa: fine. FINDING minor: 4-182 & 4-198 "दुविधा से रहित मन के साथ" (akathaṃkathī; no mano in Pali; other clauses चित्त) -> "दुविधा से रहित होकर" (check bk). byāpādapadosa bracket (दोस) on padosa (minor-ish, human).
+- FINDING minor(high): 4-178 saccavādī saccasandho theto paccayiko avisaṃvādako (5) -> Hindi 4 members; loan fix dropped भरोसेमंद (theto) instead of replacing. Fix: "…, सत्य से जुड़ा रहने वाला, दृढ़ (स्थिर), विश्वसनीय और …".
+- 4-180 ok; anukampā 4-121/178/182/198 ok.
+- FINDING minor: "ब्रह्मचर्य जी(ना/ते/ने/ लिया गया)" 7x (4-91 x2, 4-124 x2, 4-178 brahmacārī, 4-185, 4-198) — swap kept verb of पवित्र जीवन जीना; elsewhere "ब्रह्मचर्य का पालन करना" (4-177, 4-188). 
+- FINDING minor: 4-185, 4-198 "ज्ञान होता है कि मन मुक्त हो गया" -> चित्त (cittaṃ vimuccati; citta/मन).
+- 4-187 ok (magga bracket right; 4-177 मार्ग is rajāpatha). ch5 मन-in-idiom (मन में) fine.
+- ch6: 4-191 ok (मौजूद), 4-193/194 yodhājīva rajaggaṃ धूल का बादल (termbase 1928) fine; images everyday.
+- read 4-199..4-201 dhutaṅga, 4-49/4-50 issā/macchariya: fine.
+- read 4-202, 4-204..4-207, 4-209: ok; dup sakadāgāmi brackets in ch1, ch2, ch9 (4-207). Colophon 'ग्रंथ पूरा हुआ' = pi-1 (pi-2/3 समाप्त) human note. सारिपुत्र/मोग्गल्लान mixed forms (human).
+- FINDING minor(high): 4-203 vīriya: 'वीर्य अच्छा है' but 'उसका वह उत्साह न टिकता…' (taṃ vīriyaṃ) 2x left unswapped -> वीर्य.
+- loans left: मौजूद 4 (4-191), मेहनत 2 (4-167), बदरंग 2 new (4-168) + 7 old (4-116); naturalized हिम्मत 12, आसान 7, दावा 4, कसाई 3 (human).
+- 4-94 dhammavinaya धम्म और विनय, औषधि ok. cnt pairs3: काय से स्पर्श करके 10/10, सदाचरण 15/15, दुराचरण 21/21, समाधि 27/27, संलेख 6/6, प्रमाद 10/10.
+- ident.py: 72 repeated Pali sentences, no real variant (only normalisation artefacts). 22-indriya comma matches pi-3.
+- read 4-170 trees, 4-188, 4-190 fine. dussīla = दुराचारी (human note: near दुराचरण; pair शीलवान).
+- 16:37 writing review6-hi.md: 1 major (4-82), 14 minor.
+- DONE: review6-hi.md written (1 major, 14 minor).

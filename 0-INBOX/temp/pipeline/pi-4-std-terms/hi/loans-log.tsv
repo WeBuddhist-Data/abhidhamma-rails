@@ -1,0 +1,36 @@
+kind	rule	count	expected	blocks
+loan	चीज़ / चीज़ें / चीज़ों (Pers.) → वस्तु / वस्तुएँ / वस्तुओं (f, as चीज़; pi-2; std «बिना दी गई वस्तु», «खाने की वस्तु», «नशीली वस्तु»)	31	31	4-84 4-85 4-108 4-132 4-133 4-134 4-135 4-136 4-137 4-138 4-139 4-140 4-141 4-142 4-178
+loan	*yāpeti*: «गुज़ारा करता / करती है» (Pers.) → «जीवन चलाता / चलाती है» (std)	8	8	4-174 4-176
+loan	*dubbalyaṃ*: कमज़ोरी (Pers.) → दुर्बलता (std; f, as कमज़ोरी)	7	7	4-194 4-195 4-196 4-197
+loan	*ghosa*: आवाज़ (Pers.) → घोष (std)	6	6	4-M-10 4-171
+loan	*parikkhāra*: «ज़रूरी सामान» (Ar.-Pers.) → «आवश्यक सामग्री» (std)	5	5	4-116 4-117 4-192
+loan	*idamatthitā*: ज़रूरत (Ar.) → आवश्यकता («बस इतने की ही आवश्यकता के भाव»)	6	6	4-199 4-201
+loan	*bhiyyoso mattāya*: «और भी ज़्यादा» (Pers.) → «और भी अधिक» (std)	4	4	4-101 4-125
+loan	review #16 *viloketi*: «चारों ओर नज़र डालता है» (Ar.) → «चारों ओर देखता है» (std)	3	3	4-M-13 4-203
+loan	*pārikkhattiyaṃ*: चालबाज़ी (Pers.) → «चालाकी भरा व्यवहार» (pi-2 approved, the same sāṭheyya list)	2	2	4-51 4-71
+loan	*bhūmi / vatthu*: ज़मीन (Pers.) → भूमि (std)	2	2	4-176 4-179
+loan	*eḷakamanta*: दहलीज़ (Pers.) → देहली (std)	1	1	4-174
+loan	*chavadussa*: «मुर्दों के कफ़न» (Ar.) → शव-वस्त्र (std)	1	1	4-174
+loan	*kammakarā*: मज़दूर (Pers.) → श्रमिक (std)	1	1	4-176
+loan	*tulākūṭa*: तराज़ू (Pers.) → तुला (std)	1	1	4-179
+loan	*sahassa*: हज़ार (Pers.) → सहस्र (std; pi-2)	1	1	4-183
+loan	*avasesā*: बाकी (Ar.) → शेष (std)	5	5	4-14 4-18 4-19 4-176 4-202
+loan	*dovacassatā / sovacassatā*: सलाह (Ar.) → उपदेश (std; pi-1, pi-2; f → m: «उपदेश न मानना» has no agreement to change)	18	18	4-M-8 4-55 4-75
+loan	*bhesajja*: दवा / दवाइयाँ (Pers.) → औषधि / औषधियाँ (std; pi-2)	10	10	4-94 4-116 4-117 4-192
+loan	*purisa*: आदमी (Ar.) → पुरुष (std, only for *purisa*)	8	8	4-98 4-99 4-102 4-108 4-124 4-126 4-174
+loan	*sakkhi*: गवाह (Pers.) → साक्षी (std)	2	2	4-98 4-99
+loan	*uddhato*: बेचैन (Pers.) → अशांत (std)	2	2	4-118 4-119
+loan	*attā / attanā / sāmaṃ*: खुद (Pers.) → स्वयं (std)	80	80	4-M-10 4-133 4-135 4-137 4-139 4-141 4-143 4-173 4-174 4-176 4-177 4-178 4-185
+loan	*cora*: डाकू / डाकुओं → चोर / चोरों (std)	1	1	4-175
+loan	*cora*: डाकुओं → चोरों (std)	1	1	4-175
+loan	*bandhanāgāriko*: जेलर (Eng.) → कारागार-रक्षक (std)	1	1	4-175
+loan	step 6 (review6 minor 1) *theto paccayiko*: «भरोसेमंद, विश्वसनीय» (Pers. भरोसेमंद) → «दृढ़, विश्वसनीय»: the loan is replaced, not deleted, so the five members of *saccavādī saccasandho theto paccayiko avisaṃvādako* stay five (std theto विश्वसनीय → proposal दृढ़)	1	1	4-178
+loan	*ukkoṭana*: रिश्वत (Ar.) → घूस (std)	1	1	4-179
+loan	*samārambha*: नुकसान (Ar.) → हानि (std «हानि पहुँचाना»)	1	1	4-179
+loan	*surā*: शराब (Ar.) → सुरा (std; pi-2)	7	7	4-132 4-133 4-134 4-135 4-174
+loan	*davāya*: मौज (Ar.) → क्रीड़ा (std; pi-2)	2	2	4-58 4-78
+loan	*khippaṃ*: जल्दी → शीघ्र (std; pi-2); *āgatavisa* «जल्दी विष छोड़ने वाला» is the approved std phrase and stays	4	4	4-113 4-114 4-115 4-192
+loan	*samasamo*: «बिलकुल समान» (Ar.) → «ठीक समान» (std samasamo समान)	4	4	4-191
+loan	*anavakāso*: «इसकी कोई गुंजाइश नहीं» (Pers.) → «इसका कोई अवसर नहीं»	2	2	4-4 4-6
+loan	step 6 (review6 minor 9) *saṃvijjanti* (^4-191): «आस्रव मौजूद (नहीं) हैं» (Ar. मौजूद) → «विद्यमान» (std saṃvijjanti मौजूद → proposal विद्यमान)	4	4	4-191
+loan	step 6 (review6 minor 9) *uṭṭhahato* (^4-167): «उठकर मेहनत करने» (Pers. मेहनत) → «उठकर श्रम करने» (std uṭṭhahato «उठकर मेहनत करना» → proposal «उठकर श्रम करना»)	2	2	4-167

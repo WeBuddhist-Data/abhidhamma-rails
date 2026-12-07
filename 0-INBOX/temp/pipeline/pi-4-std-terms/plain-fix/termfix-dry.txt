@@ -1,0 +1,288 @@
+per sense: {'std': 166, 'plain': 128, 'map': 11, 'none': 12, 'both-std': 86, 'both-plain': 27, 'same': 1750, 'both-longer': 9, 'manual': 2, 'none-plain': 11}
+CHG paññatti: प्रज्ञप्ति  →  विवरण
+CHG puggalapaññatti: पुग्गलपञ्ञत्ति (व्यक्तियों की प्रज्ञप्ति)  →  व्यक्तियों का विवरण
+CHG vimokkhe: विमोक्ष  →  मुक्ति-अवस्था
+CHG pamādaṃ: प्रमाद  →  लापरवाही
+CHG rūpa: रूप ; रूप-रंग ; दृश्य रूप ; रूप  →  रूप ; रूप-रंग ; दृश्य रूप ; भौतिक रूप
+CHG lābhī samāpattīnaṃ: समापत्तियाँ प्राप्त करना  →  ध्यान-अवस्थाएँ प्राप्त करना
+CHG samāpattīnaṃ: समापत्ति  →  ध्यान-अवस्था
+CHG bhū: गोत्रभू  →  प्रवेश करने वाला
+CHG gotra: गोत्रभू  →  गोत्र
+CHG niyato: नियत (निश्चित गति वाला)  →  निश्चित नियति वाला
+CHG Avasesā: शेष  →  बाकी
+CHG Avasesā puggalā: शेष व्यक्ति  →  बाकी व्यक्ति
+CHG abhiñño: अभिज्ञा  →  उच्च ज्ञान
+CHG paccekasambuddho: प्रत्येकबुद्ध  →  एकाकी बुद्ध
+CHG bhāga: भाग  →  प्रकार
+CHG patto: प्राप्त  →  पहुँचा हुआ
+CHG nirodho: निरोध  →  अंत
+CHG dukkhanirodho: दुःख का निरोध  →  दुःख का अंत
+CHG samudayo: समुदय  →  उत्पत्ति
+CHG dukkhasamudayo: दुःख का समुदय  →  दुःख की उत्पत्ति
+CHG paṭipadā: प्रतिपदा  →  मार्ग
+CHG gāminī paṭipadā: ओर ले जाने वाली प्रतिपदा  →  ओर ले जाने वाला प्रगति का ढंग
+CHG pattassa: प्राप्त  →  पहुँचा हुआ
+CHG saddhāvimutto: श्रद्धाविमुक्त  →  श्रद्धा द्वारा मुक्त
+CHG anusārī: अनुसारी  →  अनुसरण करने वाला
+CHG saddhānusārī: श्रद्धानुसारी  →  श्रद्धा का अनुसरण करने वाला
+CHG atappaṃ: अतप्प लोक  →  अतप लोक
+CHG cuto: च्युत  →  जीवन पूरा करके
+CHG sudassaṃ: सुदस्स लोक  →  सुदर्श लोक
+CHG arahatta: अर्हत्त्व  →  अर्हत्-पद
+CHG paḷāso: समानता की होड़  →  बराबरी की होड़
+CHG paḷāsī: समानता की होड़ करने वाला  →  बराबरी की होड़ करने वाला
+CHG āhāro: वृत्ति ; भोजन  →  रवैया ; भोजन
+CHG yugaggāho: समानता पर अड़ना  →  बराबरी पर अड़ना
+CHG maccharī: मात्सर्ययुक्त  →  कंजूस
+CHG pārikkhattiyaṃ: धूर्तता  →  चालबाज़ी
+CHG uttānī: स्पष्ट  →  साफ़
+CHG samāpattiyā: अपनाना ; समापत्ति  →  अपनाना ; ध्यान-अवस्था
+CHG vaco: उपदेश मानने वाला  →  सलाह मानने वाला
+CHG dovacassāyaṃ: उपदेश न मानना  →  सलाह न मानना
+CHG dubbaco: उपदेश न मानने वाला  →  सलाह न मानने वाला
+CHG dovacassatā: उपदेश न मानने की प्रवृत्ति  →  सलाह न मानने की प्रवृत्ति
+CHG sutā: श्रुत  →  सुना-सीखा
+CHG maccharino: मात्सर्ययुक्त  →  कंजूस
+CHG sotena: श्रोत्र  →  कान
+CHG cakkhunā: चक्षु ; दृष्टि  →  आँख ; दृष्टि
+CHG cakkhundriyaṃ: चक्षुरिन्द्रिय ; चक्षुरिन्द्रिय  →  आँख-इन्द्रिय ; आँख-इन्द्रिय
+CHG ghānena: घ्राण  →  नाक
+CHG domanassā: दौर्मनस्य  →  उदासी
+CHG jivhāya: जिह्वा  →  जीभ
+CHG davāya: क्रीड़ा  →  मौज
+CHG saraṇatā: स्मरण रखना  →  याद रखना
+CHG sampajāno: सम्प्रजान  →  स्पष्ट समझ रखने वाला
+CHG anusayo: अनुशय  →  सुप्त प्रवृत्ति
+CHG abhiññā: अभिज्ञा  →  उच्च ज्ञान
+CHG vipariyāsa: विपर्यास  →  उलटा
+CHG akkodhano: अक्रोधी  →  क्रोध न करने वाला
+CHG sovacassatā: उपदेश मानने की प्रवृत्ति  →  सलाह मानने की प्रवृत्ति
+CHG suvaco: उपदेश मानने वाला  →  सलाह मानने वाला
+CHG sovacassāyaṃ: उपदेश मानना  →  सलाह मानना
+CHG brahmacariya: ब्रह्मचर्य  →  पवित्र जीवन
+CHG pāsādo: प्रासाद  →  महल
+CHG laddhaṃ laddhaṃ: मिली हुई हर वस्तु  →  मिली हुई हर चीज़
+CHG kammanto: कार्य  →  काम
+CHG paññāvimuttiṃ: प्रज्ञाविमुक्ति  →  प्रज्ञा द्वारा मुक्ति
+CHG cetovimuttiṃ paññāvimuttiṃ: चेतोविमुक्ति और प्रज्ञाविमुक्ति  →  चेतोविमुक्ति और प्रज्ञा द्वारा मुक्ति
+CHG vinayaṃ: विनय  →  अनुशासन
+CHG paveditaṃ vinayaṃ: बताया गया … विनय  →  बताया गया … अनुशासन
+CHG bhesajjāni: औषधियाँ  →  दवाइयाँ
+CHG sappāyāni bhesajjāni: उचित औषधियाँ  →  उचित दवाइयाँ
+CHG dhammavinayaṃ: धम्म और विनय  →  धम्म और अनुशासन
+CHG sampajāna: जान-बूझकर ; सम्प्रजान  →  जान-बूझकर ; स्पष्ट समझ
+CHG purisa: पुरुष ; पुरुषत्व  →  आदमी ; पुरुषत्व
+CHG sakkhi: साक्षी  →  गवाह
+CHG upāyāsa: उपायास  →  झुँझलाना
+CHG cakkhu: चक्षु  →  आँख
+CHG brahmacariyaṃ: ब्रह्मचर्य  →  पवित्र जीवन
+CHG brahmacariyaṃ pakāsenti: ब्रह्मचर्य को प्रकाशित करना  →  पवित्र जीवन को प्रकाशित करना
+CHG khajjakāni: खाने की वस्तु  →  खाने की चीज़
+CHG purisassa: पुरुष  →  आदमी
+CHG vītarāgo: राग से रहित  →  राग से मुक्त
+CHG khippaṃ: शीघ्र  →  जल्दी
+CHG anuseti: सोया रहना  →  मन में बना रहना
+CHG thero: स्थविर  →  वरिष्ठ
+CHG Majjhimo: मध्यम  →  बीच की अवस्था का
+CHG bhesajja: औषधि  →  दवा
+CHG parikkhāraṃ: आवश्यक सामग्री  →  ज़रूरी सामान
+CHG majjhimaṃ: मध्यम  →  बीच की अवस्था का
+CHG uddhato: अशांत  →  बेचैन
+CHG sadiso: समान  →  बराबर
+CHG purisapuggalo: पुरुष  →  आदमी
+CHG bhiyyoso: और भी अधिक  →  और भी ज़्यादा
+CHG rūpānaṃ: रूप  →  भौतिक रूप
+CHG rūpānaṃ pariññaṃ: रूपों की पूर्ण समझ  →  भौतिक रूपों की पूर्ण समझ
+CHG kāmānaṃ pariññaṃ: कामों की पूर्ण समझ  →  इन्द्रिय-सुखों की पूर्ण समझ
+CHG surā: सुरा  →  शराब
+CHG pamāda: प्रमाद  →  लापरवाही
+CHG majja: नशीली वस्तु  →  नशीली चीज़
+CHG kāmesumicchācārī: कामों में मिथ्याचार करना  →  इन्द्रिय-सुखों में मिथ्याचार करना
+CHG attanā: स्वयं  →  खुद
+CHG kāmesumicchācārā paṭivirato: कामों में मिथ्याचार से विरत  →  इन्द्रिय-सुखों में मिथ्याचार से विरत
+CHG adinnādānā paṭivirato: बिना दी गई वस्तु लेने से विरत  →  बिना दी गई चीज़ लेने से विरत
+CHG kāmesumicchācārā: कामों में मिथ्याचार  →  इन्द्रिय-सुखों में मिथ्याचार
+CHG adinnādānā veramaṇiyā: बिना दी गई वस्तु लेने से विरत रहना  →  बिना दी गई चीज़ लेने से विरत रहना
+CHG abhijjhālu: अभिध्यालु  →  लालची
+CHG kāya: काय  →  शरीर
+CHG abbhutadhammaṃ: अद्भुत धम्म  →  अद्भुत घटनाओं के वर्णन
+CHG nirodha: निरोध  →  अंत
+CHG dukkhanirodha: दुःख का निरोध  →  दुःख का अंत
+CHG duppaṭipadāya: बुरी प्रतिपदा  →  बुरा साधना-मार्ग
+CHG paṭipadāya: प्रतिपदा  →  मार्ग
+CHG sato: स्मृतिमान  →  सजग
+CHG vena: बाँस का कार्य करने वाला  →  बाँस का काम करने वाला
+CHG ghosa: घोष  →  आवाज़
+CHG vimuttisampanno: विमुक्ति से संपन्न  →  मुक्ति से संपन्न
+CHG vimuttisampadāya: विमुक्ति की संपन्नता  →  मुक्ति की संपन्नता
+CHG vimuttiñāṇadassana: विमुक्ति का ज्ञान और दर्शन  →  मुक्ति का ज्ञान और दर्शन
+CHG yāpeti: जीवन चलाना  →  गुज़ारा करना
+CHG suraṃ: सुरा  →  शराब
+CHG puggalo attantapo: व्यक्ति … स्वयं को सताता है  →  व्यक्ति … खुद को सताता है
+CHG dussāni: शव-वस्त्र  →  कफ़न
+CHG padhāna: प्रधान  →  प्रयास
+CHG atta: स्वयं  →  खुद
+CHG eḷaka: देहली ; भेड़  →  दहलीज़ ; भेड़
+CHG bandhanāgāriko: कारागार-रक्षक  →  जेलर
+CHG kammantā: कार्य  →  काम
+CHG coro: चोर  →  डाकू
+CHG cora: चोर  →  डाकू
+CHG bhūmiyā: भूमि  →  ज़मीन
+CHG purohito yāpeti: पुरोहित जीवन चलाता है  →  पुरोहित गुज़ारा करता है
+CHG avasesena: शेष  →  बाकी
+CHG parikammāni: कार्य  →  काम
+CHG kammakarā: श्रमिक  →  मज़दूर
+CHG pabbajjā: प्रव्रज्या  →  बेघर जीवन
+CHG vinaya: विनय  →  अनुशासन
+CHG pabbajito: प्रव्रजित  →  बेघर जीवन में प्रवेश करना
+CHG methunā: मैथुन  →  संभोग
+CHG theto: विश्वसनीय  →  भरोसेमंद
+CHG abrahmacariyaṃ: अब्रह्मचर्य  →  अपवित्र जीवन
+CHG ukkoṭana: घूस  →  रिश्वत
+CHG dūteyya: दूत का कार्य  →  दूत का काम
+CHG vatthu: भूमि  →  ज़मीन
+CHG kaṃsa: काँसा  →  धातु
+CHG tulā: तुला  →  तराज़ू
+CHG sampajānakārī: सम्प्रजन्य के साथ आचरण करना  →  सम्प्रजन्य के साथ काम करना
+CHG saññī: संज्ञा रखने वाला  →  पहचान
+CHG somanassa: सौमनस्य  →  प्रसन्नता
+CHG satimā: स्मृतिमान  →  सजग
+CHG anussarati: स्मरण करना  →  याद करना
+CHG domanassānaṃ: दौर्मनस्य  →  उदासी
+CHG sahassaṃ: सहस्र  →  हज़ार
+CHG kammaniye: कार्य-योग्य  →  काम करने योग्य
+CHG cuti: च्युति  →  मरना
+CHG domanassena: दौर्मनस्य  →  उदासी
+CHG sota: श्रोत्र ; धारा  →  कान ; धारा
+CHG dubbalyaṃ āvikatvā: दुर्बलता प्रकट करके  →  कमज़ोरी प्रकट करके
+CHG dubbalyaṃ: दुर्बलता  →  कमज़ोरी
+CHG methunaṃ: मैथुन  →  संभोग
+CHG sallekhaṃ: संलेख  →  त्याग-वृत्ति
+CHG sallekhaṃ nissāya: संलेख के कारण  →  त्याग-वृत्ति के कारण
+CHG viloketi: चारों ओर देखना  →  चारों ओर नज़र डालना
+CHG paññattiyo: प्रज्ञप्ति  →  विवरण
+CHG Kittāvatā khandhānaṃ: स्कन्धों की प्रज्ञप्ति में क्या-क्या आता है  →  स्कन्धों के विवरण में क्या-क्या आता है
+CHG ettāvatā khandhānaṃ: स्कन्धों की प्रज्ञप्ति में इतना ही आता है  →  स्कन्धों के विवरण में इतना ही आता है
+CHG Kittāvatā āyatanānaṃ: आयतनों की प्रज्ञप्ति में क्या-क्या आता है  →  आयतनों के विवरण में क्या-क्या आता है
+CHG ettāvatā āyatanānaṃ: आयतनों की प्रज्ञप्ति में इतना ही आता है  →  आयतनों के विवरण में इतना ही आता है
+CHG ghāna: घ्राण  →  नाक
+CHG jivhā: जिह्वा  →  जीभ
+CHG kāyaviññāṇa: कायविज्ञान  →  शरीर की चेतना
+CHG sotaviññāṇa: श्रोत्रविज्ञान  →  कान की चेतना
+CHG Kittāvatā dhātūnaṃ: धातुओं की प्रज्ञप्ति में क्या-क्या आता है  →  धातुओं के विवरण में क्या-क्या आता है
+CHG ettāvatā dhātūnaṃ: धातुओं की प्रज्ञप्ति में इतना ही आता है  →  धातुओं के विवरण में इतना ही आता है
+CHG cakkhuviññāṇa: चक्षुविज्ञान  →  आँख की चेतना
+CHG manoviññāṇa: मनोविज्ञान  →  मन की चेतना
+CHG ghānaviññāṇa: घ्राणविज्ञान  →  नाक की चेतना
+CHG jivhāviññāṇa: जिह्वाविज्ञान  →  जीभ की चेतना
+CHG samudaya: समुदय  →  उत्पत्ति
+CHG Kittāvatā saccānaṃ: सत्यों की प्रज्ञप्ति में क्या-क्या आता है  →  सत्यों के विवरण में क्या-क्या आता है
+CHG ettāvatā saccānaṃ: सत्यों की प्रज्ञप्ति में इतना ही आता है  →  सत्यों के विवरण में इतना ही आता है
+CHG domanassa: दौर्मनस्य  →  उदासी
+CHG Kittāvatā puggalānaṃ: व्यक्तियों की प्रज्ञप्ति में क्या-क्या आता है  →  व्यक्तियों के विवरण में क्या-क्या आता है
+
+entries 2144; changed from std 181; renderings not found in the draft text 17
+  NOT IN TEXT ānantarikā | अगले ही जन्म में निश्चित फल देने वाले कम्म करने वाला | plain: अगले ही जन्म में निश्चित फल देने वाले कर्म करने वाला
+  NOT IN TEXT micchādiṭṭhikā | मिथ्या दृष्टि वाला | plain: ग़लत दृष्टि वाला
+  NOT IN TEXT sotāpattiphala | स्रोतापत्ति का फल | plain: धारा-प्रवेश का फल
+  NOT IN TEXT orambhāgiyānaṃ saṃyojanānaṃ | नीचे के लोकों से बाँधने वाले संयोजन | plain: नीचे के लोकों से बाँधने वाले बंधन
+  NOT IN TEXT sammāpaṭipannā | सम्यक ढंग से साधना करने वाला | plain: सही ढंग से साधना करने वाला
+  NOT IN TEXT orambhāgiyāni saṃyojanāni | नीचे के लोकों से बाँधने वाले संयोजन | plain: नीचे के लोकों से बाँधने वाले बंधन
+  NOT IN TEXT uddhambhāgiyāni saṃyojanāni | ऊपर के लोकों से बाँधने वाले संयोजन | plain: ऊपर के लोकों से बाँधने वाले बंधन
+  NOT IN TEXT paveditaṃ vinayaṃ | बताया गया … अनुशासन | plain: (plain, family dropped)
+  NOT IN TEXT upāyāsa | झुँझलाना | plain: (plain, family dropped)
+  NOT IN TEXT micchāpaṭipannānaṃ | मिथ्या ढंग से साधना करने वाला | plain: ग़लत ढंग से साधना करने वाला
+  NOT IN TEXT sammāpaṭipannānaṃ | सम्यक ढंग से साधना करने वाला | plain: सही ढंग से साधना करने वाला
+  NOT IN TEXT vena | बाँस का काम करने वाला | plain: (plain, family dropped)
+  NOT IN TEXT vimuttiñāṇadassana | मुक्ति का ज्ञान और दर्शन | plain: (plain, family dropped)
+  NOT IN TEXT ariyena sīlakkhandhena | शील का आर्य स्कन्ध | plain: सदाचार का आर्य समूह
+  NOT IN TEXT cittaṃ parisodheti | चित्त को शुद्ध करना | plain: मन को शुद्ध करना
+  NOT IN TEXT cuti | मरना | plain: (plain, family dropped)
+  NOT IN TEXT puggalo lābhī vipassanāya | व्यक्ति … विपश्यना प्राप्त है | plain: व्यक्ति … अंतर्दृष्टि प्राप्त है
+  BOTH (std taken) kāyena | काय | plain: शरीर [blocks 15: std 10 / plain 6]
+  BOTH (std taken) saṃyojanāni | संयोजन | plain: बंधन [blocks 4: std 4 / plain 0]
+  BOTH (std taken) puthu | पृथग्जन | plain: साधारण [blocks 5: std 3 / plain 0]
+  BOTH (std taken) puthujjano | पृथग्जन | plain: साधारण व्यक्ति [blocks 2: std 2 / plain 0]
+  BOTH (std taken) janā | पृथग्जन | plain: व्यक्ति
+  BOTH (std taken) sammattaṃ | सम्यक्त्व | plain: सही [blocks 3: std 3 / plain 0]
+  BOTH (std taken) kusalesu | कुशल | plain: हितकर [blocks 6: std 6 / plain 0]
+  BOTH (std taken) sammā | सम्यक | plain: सही [blocks 20: std 20 / plain 3]
+  BOTH (std taken) dhammesu | धम्म | plain: शिक्षा [blocks 11: std 11 / plain 0]
+  BOTH (std taken) dhammā | धम्म | plain: शिक्षा [blocks 27: std 27 / plain 0]
+  BOTH (std taken) dhamma | धम्म | plain: शिक्षा [blocks 21: std 19 / plain 0]
+  BOTH (std taken) sambodhi | सम्बोधि | plain: पूर्ण बोध [blocks 5: std 5 / plain 0]
+  BOTH (std taken) parikkhayā | पूर्ण क्षय | plain: पूरी तरह नष्ट होना [blocks 13: std 13 / plain 0]
+  BOTH (std taken) saṃyojanānaṃ | संयोजन | plain: बंधन [blocks 14: std 14 / plain 0]
+  BOTH (std taken) sakadāgāmī | सकृदागामी | plain: एक बार लौटने वाला [blocks 6: std 6 / plain 0]
+  BOTH (std taken) uddhaṃsoto | ऊर्ध्वस्रोत | plain: ऊपर की धारा [blocks 2: std 2 / plain 0]
+  BOTH (std taken) byāpādānaṃ | व्यापाद | plain: दुर्भावना
+  BOTH (std taken) sakadāgāmi | सकृदागामी | plain: एक बार लौटना [blocks 4: std 4 / plain 0]
+  BOTH (std taken) anāgāmi | अनागामी | plain: फिर न लौटना [blocks 3: std 3 / plain 0]
+  BOTH (std taken) cittassa | चित्त | plain: मन [blocks 4: std 4 / plain 0]
+  BOTH (std taken) maccharāyitattaṃ | मात्सर्ययुक्त होना | plain: कंजूस होना [blocks 2: std 2 / plain 0]
+  BOTH (std taken) akusalānaṃ | अकुशल | plain: हानिकर [blocks 4: std 4 / plain 0]
+  BOTH (std taken) dhammike | धम्म | plain: शिक्षा
+  BOTH (std taken) abhijjhā | अभिध्या | plain: लालच [blocks 7: std 6 / plain 2]
+  BOTH (std taken) dhammaṃ | धम्म | plain: शिक्षा [blocks 9: std 8 / plain 0]
+  BOTH (std taken) dhammaṃ | धम्म | plain: मन का विषय [blocks 9: std 8 / plain 0]
+  BOTH (std taken) akusalā | अकुशल | plain: हानिकर [blocks 9: std 9 / plain 0]
+  BOTH (std taken) sati | स्मृति | plain: सजगता [blocks 6: std 6 / plain 0]
+  BOTH (std taken) yogo | योग | plain: जकड़न
+  BOTH (std taken) ogho | ओघ | plain: बाढ़
+  BOTH (std taken) ñāṇaṃ | ज्ञान | plain: जानना [blocks 2: std 2 / plain 0]
+  BOTH (std taken) akusala | अकुशल | plain: हानिकर [blocks 1: std 1 / plain 0]
+  BOTH (std taken) saṃyojanaṃ | संयोजन | plain: बंधन
+  BOTH (std taken) vipassanā | विपश्यना | plain: अंतर्दृष्टि [blocks 1: std 1 / plain 0]
+  BOTH (std taken) khayā | क्षय | plain: नष्ट होना [blocks 8: std 8 / plain 0]
+  BOTH (std taken) cārī | मिथ्याचार करना | plain: दुराचार करना
+  BOTH (std taken) ceto | चित्त | plain: मन [blocks 12: std 4 / plain 3]
+  BOTH (std taken) dhamma savaṇāya | धम्म … सुनना | plain: शिक्षा … सुनना
+  BOTH (std taken) gūtha | विष्ठा | plain: मल [blocks 4: std 4 / plain 0]
+  BOTH (std taken) citto | चित्त | plain: मन
+  BOTH (std taken) akusale | अकुशल | plain: हानिकर [blocks 3: std 3 / plain 0]
+  BOTH (std taken) kusala | कुशल | plain: हितकर
+  BOTH (std taken) dhammassavaṇāya | धम्म सुनना | plain: शिक्षा सुनना
+  BOTH (std taken) bhavesu | भव | plain: अस्तित्व [blocks 4: std 4 / plain 0]
+  BOTH (std taken) sakadāgāmino | सकृदागामी | plain: एक बार लौटने वाला
+  BOTH (std taken) asamāhito | असमाहित | plain: अस्थिर [blocks 1: std 1 / plain 0]
+  BOTH (std taken) samāhito | समाहित | plain: स्थिर [blocks 1: std 1 / plain 0]
+  BOTH (std taken) micchācārī | मिथ्याचार करना | plain: दुराचार करना
+  BOTH (std taken) cāre | मिथ्याचार | plain: दुराचार
+  BOTH (std taken) micchācārā | मिथ्याचार | plain: दुराचार
+  BOTH (std taken) abhijjhāya | अभिध्या | plain: लालच [blocks 3: std 3 / plain 1]
+  BOTH (std taken) samā | सम्यक | plain: सही [blocks 44: std 5 / plain 1]
+  BOTH (std taken) samārambhā | हानि पहुँचाना | plain: नुकसान पहुँचाना
+  BOTH (std taken) khandhena | स्कन्ध | plain: समूह
+  BOTH (std taken) byāpāda | व्यापाद | plain: दुर्भावना
+  BOTH (std taken) abhijjhaṃ | अभिध्या | plain: लालच [blocks 2: std 2 / plain 0]
+  BOTH (std taken) cetasā | चित्त | plain: मन
+  BOTH (std taken) kukkuccaṃ | कौकृत्य | plain: पछतावा
+  BOTH (std taken) samāhite | समाहित | plain: एकाग्र [blocks 4: std 4 / plain 0]
+  BOTH (std taken) upakkilese | मलिनता | plain: मैल [blocks 2: std 2 / plain 0]
+  BOTH (std taken) pīti | प्रीति | plain: उल्लास [blocks 2: std 2 / plain 0]
+  BOTH (std taken) nīvaraṇe | नीवरण | plain: बाधा [blocks 2: std 2 / plain 0]
+  BOTH (std taken) cetaso | चित्त | plain: मन [blocks 2: std 2 / plain 1]
+  BOTH (std taken) samāhite citte | चित्त … समाहित | plain: मन … एकाग्र [blocks 4: std 4 / plain 0]
+  BOTH (std taken) akusalehi | अकुशल | plain: हानिकर [blocks 3: std 3 / plain 0]
+  BOTH (std taken) citte | चित्त | plain: मन [blocks 4: std 4 / plain 2]
+  BOTH (std taken) bhava | भव | plain: अस्तित्व [blocks 1: std 1 / plain 0]
+  BOTH (std taken) samathassa | शमथ | plain: शांति
+  BOTH (std taken) cetosamathassa | चित्त का शमथ | plain: मन की शांति [blocks 2: std 2 / plain 0]
+  BOTH (std taken) vipassanāya | विपश्यना | plain: अंतर्दृष्टि
+  BOTH (std taken) adhipaññādhamma | उच्च प्रज्ञा … धम्म | plain: उच्च प्रज्ञा … चीज़ें [blocks 2: std 2 / plain 0]
+  BOTH (std taken) lokuttara | लोकोत्तर | plain: संसार से परे [blocks 1: std 1 / plain 0]
+  BOTH (std taken) khayaṃ | क्षय | plain: नष्ट होना [blocks 1: std 1 / plain 0]
+  BOTH (std taken) satiṃ | स्मृति | plain: सजगता [blocks 2: std 2 / plain 0]
+  BOTH (std taken) citta | चित्त | plain: मन [blocks 12: std 12 / plain 3]
+  BOTH (std taken) sāhu dhammesu | अच्छा … धम्म | plain: अच्छा … अवस्थाएँ
+  BOTH (std taken) sakadāgāmissa | सकृदागामी | plain: एक बार लौटने वाला [blocks 1: std 1 / plain 0]
+  BOTH (std taken) uddhaṃsotassa | ऊर्ध्वस्रोत | plain: ऊपर की धारा [blocks 1: std 1 / plain 0]
+  BOTH (std taken) khandha | स्कन्ध | plain: समूह [blocks 2: std 2 / plain 0]
+  BOTH (std taken) khandho | स्कन्ध | plain: समूह
+  BOTH (std taken) khandhānaṃ | स्कन्ध | plain: समूह [blocks 1: std 1 / plain 0]
+  BOTH (std taken) viññāṇa | विज्ञान | plain: चेतना [blocks 1: std 1 / plain 0]
+  BOTH (std taken) saññā | संज्ञा | plain: पहचान [blocks 1: std 1 / plain 0]
+  BOTH (std taken) jano | पृथग्जन | plain: व्यक्ति
+  BOTH (std taken) puriso | पुरुष | plain: जन
+  BOTH (std taken) uddeso | रूपरेखा | plain: सूची
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/0-INBOX/temp/pipeline/pi-4-std-terms/plain-fix/tb-draft-hi.md

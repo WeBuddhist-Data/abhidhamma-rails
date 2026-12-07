@@ -1,0 +1,12 @@
+1-matika.md: OK (27 segments)
+10-navakapuggalapannatti.md: OK (2 segments)
+11-dasakapuggalapannatti.md: 54 trailing lines after last ID
+2-ekakapuggalapannatti.md: OK (46 segments)
+3-dukapuggalapannatti.md: OK (47 segments)
+4-tikapuggalapannatti.md: OK (42 segments)
+5-catukkapuggalapannatti.md: OK (60 segments)
+6-pancakapuggalapannatti.md: OK (12 segments)
+7-chakkapuggalapannatti.md: OK (2 segments)
+8-sattakapuggalapannatti.md: OK (5 segments)
+9-atthakapuggalapannatti.md: OK (2 segments)
+preamble.md: OK (3 segments)

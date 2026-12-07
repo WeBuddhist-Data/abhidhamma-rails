@@ -1,0 +1,12 @@
+1-matika.md: 5 trailing lines after last ID
+10-navakapuggalapannatti.md: 2 trailing lines after last ID
+11-dasakapuggalapannatti.md: 1 trailing lines after last ID
+2-ekakapuggalapannatti.md: 5 trailing lines after last ID
+3-dukapuggalapannatti.md: 2 trailing lines after last ID
+4-tikapuggalapannatti.md: 3 trailing lines after last ID
+5-catukkapuggalapannatti.md: 3 trailing lines after last ID
+6-pancakapuggalapannatti.md: 3 trailing lines after last ID
+7-chakkapuggalapannatti.md: OK (2 segments)
+8-sattakapuggalapannatti.md: 1 trailing lines after last ID
+9-atthakapuggalapannatti.md: OK (2 segments)
+preamble.md: OK (3 segments)

@@ -1,0 +1,354 @@
+per sense: {'both-plain': 1738, 'plain': 113, 'both-std': 36, 'map': 147, 'none': 109, 'std': 46, 'manual': 17}
+CHG kāyena: शरीर  →  काय
+CHG āsavā: मनाचे मळ  →  आस्रव
+CHG rūpa: सूक्ष्म भौतिक लोक ; रंगरूप ; दृश्य रूप ; भौतिक रूप  →  सूक्ष्म भौतिक लोक ; रंगरूप ; दृश्य रूप ; रूप
+CHG anusañceteti: वारंवार इरादा करणे  →  वारंवार संचेतना करणे
+CHG cetanā: इरादा  →  चेतना
+CHG saṃyojanāni: बंधन  →  संयोजन
+CHG puthu: सामान्य ; विशाल  →  पृथग्जन ; विशाल
+CHG puthujjano: सामान्य व्यक्ती  →  पृथग्जन
+CHG sekkhā: अजून शिकत असलेला  →  शैक्ष
+CHG sīlavanto: सदाचारी  →  शीलवान
+CHG kamma: कर्म  →  कम्म
+CHG kilesa: मनाचे क्लेश  →  क्लेश
+CHG kusalesu: हितकारक  →  कुशल
+CHG kusalesu dhammesu: हितकारक घटना  →  कुशल धम्म
+CHG ānantarikā: पुढच्याच जन्मात निश्चित फळ देणारे कर्म केलेला  →  पुढच्याच जन्मात निश्चित फळ देणारे कम्म केलेला
+CHG micchā: चुकीचा  →  मिथ्या
+CHG micchādiṭṭhikā: चुकीची दृष्टी असलेला  →  मिथ्या दृष्टी असलेला
+CHG jīvita: जीवन ; जीवनशक्ती  →  जीवन ; जीवन
+CHG āsava: मनाचे मळ  →  आस्रव
+CHG sotāpattiphala: प्रवाहात प्रवेशाचे फळ  →  स्रोतापत्तीचे फळ
+CHG sotāpatti: प्रवाहात प्रवेश  →  स्रोतापत्ती
+CHG asekkho: शिकणे पूर्ण झालेला  →  अशैक्ष
+CHG sekkho: अजून शिकत असलेला  →  शैक्ष
+CHG sambuddho: जागृत बुद्ध  →  सम्बुद्ध
+CHG sammā: पूर्णपणे ; योग्य  →  सम्यक् ; सम्यक
+CHG sammāsambuddho: पूर्णपणे जागृत बुद्ध  →  सम्यक्सम्बुद्ध
+CHG dhammesu: शिकवण  →  धम्म
+CHG ananussutesu dhammesu: कधीही न ऐकलेली शिकवण  →  कधीही न ऐकलेले धम्म
+CHG kāyasakkhī: शरीराने साक्षी असलेला  →  कायसाक्षी
+CHG dhammā: शिकवण  →  धम्म
+CHG paveditā dhammā: सांगितलेली शिकवण  →  सांगितलेले धम्म
+CHG indriyaṃ: क्षमता ; इंद्रिय  →  इन्द्रिय ; इन्द्रिय
+CHG dhamma: शिकवण ; घटना ; स्वभाव ; मनाचे विषय  →  धम्म ; धम्म ; स्वभाव ; धम्म
+CHG parikkhayā: पूर्णपणे नष्ट होणे  →  पूर्ण क्षय
+CHG saṃyojanānaṃ: बंधन  →  संयोजन
+CHG sotāpanno: प्रवाहात प्रवेश केलेला  →  स्रोतापन्न
+CHG orambhāgiyānaṃ saṃyojanānaṃ: खालच्या लोकांशी बांधणारे बंधन  →  खालच्या लोकांशी बांधणारे संयोजन
+CHG upariṭṭhimānaṃ saṃyojanānaṃ: वरचे बंधन  →  वरचे संयोजन
+CHG saṅkhāra: प्रयास ; मानसिक रचना  →  प्रयास ; संस्कार
+CHG uddhaṃsoto: वरचा प्रवाह  →  ऊर्ध्वस्रोत
+CHG byāpādānaṃ: दुर्भावना  →  व्यापाद
+CHG kāma: इंद्रियसुख  →  इन्द्रियसुख
+CHG māna: अहंकार  →  मान
+CHG avijjāya: अज्ञान  →  अविद्या
+CHG uddhacca: अस्वस्थता  →  औद्धत्य
+CHG cittassa: मन  →  चित्त
+CHG kammaṃ: करणे ; कर्म  →  करणे ; कम्म
+CHG maccharāyitattaṃ: कंजूसीचा भाव  →  मात्सर्याचा भाव
+CHG macchariyaṃ: कंजूसपणा  →  मात्सर्य
+CHG pāpakiriyā: पापकर्म  →  पाप करणे
+CHG akusalānaṃ: हानिकारक  →  अकुशल
+CHG akusalānaṃ dhammānaṃ: हानिकारक घटना  →  अकुशल धम्म
+CHG vuccati anottappaṃ: वाईट कृत्याची भीती नसण्याची वृत्ती म्हणतात  →  अनपत्राप्य म्हणतात
+CHG anottappaṃ: वाईट कृत्याची भीती नसण्याची वृत्ती  →  अनपत्राप्य
+CHG dhammike: शिकवण  →  धम्माला धरून
+CHG cakkhundriyaṃ: डोळ्याचे इंद्रिय ; डोळ्याची क्षमता  →  डोळा-इन्द्रिय ; डोळा-इन्द्रिय
+CHG indriyānaṃ: इंद्रिय ; क्षमता  →  इन्द्रिय ; इन्द्रिय
+CHG indriyaṃ asaṃvutaṃ: इंद्रिय … असंयमित  →  इन्द्रिय … असंयमित
+CHG aguttadvāratāya: इंद्रियांच्या द्वारांचे रक्षण न करण्याची वृत्ती  →  इन्द्रियांच्या द्वारांचे रक्षण न करण्याची वृत्ती
+CHG abhijjhā: लोभ  →  अभिध्या
+CHG dhammaṃ: शिकवण ; मनाचा विषय  →  धम्म ; धम्म
+CHG manindriyaṃ: मनाचे इंद्रिय ; मनाची क्षमता  →  मन-इन्द्रिय ; मन-इन्द्रिय
+CHG indriyesu: इंद्रिय  →  इन्द्रिय
+CHG phoṭṭhabbaṃ: स्पर्श  →  स्प्रष्टव्य
+CHG akusalā: हानिकारक  →  अकुशल
+CHG akusalā dhammā: हानिकारक घटना  →  अकुशल धम्म
+CHG muṭṭhassati: सजगता हरवलेला  →  स्मृती हरवलेला
+CHG muṭṭhassaccaṃ: सजगता हरवण्याची स्थिती  →  स्मृती हरवण्याची स्थिती
+CHG assati: सजगतेचा अभाव  →  स्मृतीचा अभाव
+CHG sati: सजगता  →  स्मृती
+CHG sampajāno: स्पष्ट समज असलेला  →  स्पष्ट जाणीव असलेला
+CHG vuccati asampajaññaṃ: स्पष्ट समजेचा अभाव म्हणतात  →  सम्प्रजन्याचा अभाव म्हणतात
+CHG avijjā: अज्ञान  →  अविद्या
+CHG asampajaññaṃ: स्पष्ट समजेचा अभाव  →  सम्प्रजन्याचा अभाव
+CHG paccavekkhaṇā: पुन्हा विचार करणे  →  प्रत्यवेक्षण करणे
+CHG akusala: हानिकारक  →  अकुशल
+CHG vuccati sīlavipatti: सदाचारातील अपयश म्हणतात  →  शीलातील अपयश म्हणतात
+CHG sīlavipatti: सदाचारातील अपयश  →  शीलातील अपयश
+CHG sīla: सदाचार  →  शील
+CHG kammānaṃ: कर्म  →  कम्म
+CHG parāmāso: चुकीची धारणा  →  परामर्श
+CHG saṃyojanaṃ: बंधन  →  संयोजन
+CHG sammāpaṭipannā: योग्य रीतीने आचरण करणारा  →  सम्यक रीतीने आचरण करणारा
+CHG micchādiṭṭhi: चुकीची दृष्टी  →  मिथ्या दृष्टी
+CHG saṃyojano: बंधने असलेला  →  संयोजने असलेला
+CHG orambhāgiyāni saṃyojanāni: खालच्या लोकांशी बांधणारे बंधन  →  खालच्या लोकांशी बांधणारे संयोजन
+CHG uddhambhāgiyāni saṃyojanāni: वरच्या लोकांशी बांधणारे बंधन  →  वरच्या लोकांशी बांधणारे संयोजन
+CHG vedanaṃ: अनुभूती  →  वेदना
+CHG vuccati sampajaññaṃ: स्पष्ट समज म्हणतात  →  सम्प्रजन्य म्हणतात
+CHG vipassanā: अंतर्दृष्टी  →  विपश्यना
+CHG amoho: मोहाचा अभाव  →  अमोह
+CHG sīlasampanno: सदाचाराने संपन्न  →  शीलाने संपन्न
+CHG sīlasampadā: सदाचारातील संपन्नता  →  शीलातील संपन्नता
+CHG vuccati sīlasampadā: सदाचारातील संपन्नता म्हणतात  →  शीलातील संपन्नता म्हणतात
+CHG puggalānaṃ āsavā: व्यक्तींचे मनाचे मळ  →  व्यक्तींचे आस्रव
+CHG sīlavā: सदाचारी  →  शीलवान
+CHG anāsavaṃ: मळरहित  →  आस्रवरहित
+CHG cetovimuttiṃ: मनाची मुक्ती  →  चेतोविमुक्ती
+CHG cārī: गैरवर्तन करणे ; जगणारा  →  मिथ्याचार करणे ; जगणारा
+CHG ceto: मन  →  चित्त
+CHG cetovimuttiṃ paññāvimuttiṃ: मनाची मुक्ती आणि प्रज्ञेद्वारे होणारी मुक्ती  →  चेतोविमुक्ती आणि प्रज्ञेद्वारे होणारी मुक्ती
+CHG āsavānaṃ: मनाचे मळ  →  आस्रव
+CHG dhamma savaṇāya: शिकवण … ऐकणे  →  धम्म … ऐकणे
+CHG dhammavinayaṃ: शिकवण आणि शिस्त  →  धम्म आणि शिस्त
+CHG sampajāna: जाणूनबुजून ; स्पष्ट समज  →  जाणूनबुजून ; सम्प्रजन्य
+CHG puggalo citto: व्यक्ती … मन असलेला  →  व्यक्ती … चित्त असलेला
+CHG anavajje dhamme: निर्दोष घटना  →  निर्दोष धम्म
+CHG sukka dhamme: पांढऱ्या … घटना  →  पांढऱ्या … धम्म
+CHG paṇīte dhamme: उत्तम घटना  →  उत्तम धम्म
+CHG akusale: हानिकारक  →  अकुशल
+CHG akusale dhamme: हानिकारक घटना  →  अकुशल धम्म
+CHG kusala: हितकारक  →  कुशल
+CHG dhammassavaṇāya: शिकवण ऐकणे  →  धम्म ऐकणे
+CHG satisammosā: सजगता हरवणे  →  स्मृती हरवणे
+CHG bhavesu: अस्तित्व  →  भव
+CHG kāmesu: इंद्रियसुख  →  इन्द्रियसुख
+CHG sotāpanna: प्रवाहात प्रवेश केलेला  →  स्रोतापन्न
+CHG indriyo: इंद्रिय  →  इन्द्रिय
+CHG anukampā: करुणा  →  अनुकम्पा
+CHG samādhinā: एकाग्रता  →  समाधी
+CHG samādhinā paññāya: एकाग्रता आणि प्रज्ञा  →  समाधी आणि प्रज्ञा
+CHG sīlena: सदाचार  →  शील
+CHG samādhismiṃ: एकाग्रता  →  समाधी
+CHG samādhismiṃ paññāya: एकाग्रता … प्रज्ञा  →  समाधी … प्रज्ञा
+CHG sīlesu paripūrakārī: सदाचार पूर्णपणे पाळणारा  →  शील पूर्णपणे पाळणारा
+CHG sīlesu: सदाचार  →  शील
+CHG puggalo sīlesu paripūrakārī: व्यक्ती … सदाचार पूर्णपणे पाळणारा  →  व्यक्ती … शील पूर्णपणे पाळणारा
+CHG vedanānaṃ: अनुभूती  →  वेदना
+CHG kāmānaṃ: इंद्रियसुख  →  इन्द्रियसुख
+CHG vedanānaṃ pariññaṃ: अनुभूतींचे पूर्ण आकलन  →  वेदनांचे पूर्ण आकलन
+CHG kāmānaṃ pariññaṃ: इंद्रियसुखांचे पूर्ण आकलन  →  इन्द्रियसुखांचे पूर्ण आकलन
+CHG micchācārī: गैरवर्तन करणे  →  मिथ्याचार करणे
+CHG kāmesumicchācārī: इंद्रियसुखांबाबत गैरवर्तन करणे  →  कामांबाबत मिथ्याचार करणे
+CHG cāre: गैरवर्तन  →  मिथ्याचार
+CHG micchācārā: गैरवर्तन  →  मिथ्याचार
+CHG kāmesumicchācārā paṭivirato: इंद्रियसुखांबाबतच्या गैरवर्तनापासून दूर राहणे  →  कामांबाबतच्या मिथ्याचारापासून दूर राहणे
+CHG kāmesumicchācārā: इंद्रियसुखांबाबत गैरवर्तन  →  कामांबाबत मिथ्याचार
+CHG abhijjhālu: लोभी  →  अभिध्यालू
+CHG abhijjhāya: लोभ  →  अभिध्या
+CHG abyāpannacitto: दुर्भावनारहित मनाचा  →  दुर्भावनारहित चित्ताचा
+CHG anabhijjhāya: लोभ न करणे  →  अभिध्या न करणे
+CHG samā: योग्य  →  सम्यक
+CHG kammena: कर्म  →  कम्म
+CHG kāya: शरीर  →  काय
+CHG dhammakathikā puggalā: शिकवणीचा उपदेश करणाऱ्या व्यक्ती  →  धम्माचा उपदेश करणाऱ्या व्यक्ती
+CHG dhammakathikā: शिकवणीचा उपदेश करणारा  →  धम्माचा उपदेश करणारा
+CHG dhammakathiko bhāsati: शिकवणीचा उपदेश करणारी … बोलते  →  धम्माचा उपदेश करणारी … बोलते
+CHG dhammaṃ pariyāpuṇāti: शिकवणीचा अभ्यास करणे  →  धम्माचा अभ्यास करणे
+CHG micchāpaṭipannānaṃ: चुकीच्या रीतीने आचरण करणारा  →  मिथ्या रीतीने आचरण करणारा
+CHG titthiyānaṃ: इतर पंथांचे गुरू  →  इतर पंथांचे अनुयायी
+CHG sammāpaṭipannānaṃ: योग्य रीतीने आचरण करणारा  →  सम्यक रीतीने आचरण करणारा
+CHG upekkhako: समभाव असलेला  →  उपेक्षा असलेला
+CHG sīlavatī: सदाचारी  →  शीलवान
+CHG samādhiṃ: एकाग्रता  →  समाधी
+CHG sīlaṃ: सदाचार  →  शील
+CHG samādhisampanno: एकाग्रतेने संपन्न  →  समाधीने संपन्न
+CHG samādhisampadāya: एकाग्रतेची संपन्नता  →  समाधीची संपन्नता
+CHG sīlasampadāya: सदाचाराची संपन्नता  →  शीलाची संपन्नता
+CHG samādhi: एकाग्रता  →  समाधी
+CHG anukampī: करुणा बाळगणे  →  अनुकम्पा बाळगणे
+CHG ariyena sīlakkhandhena: सदाचाराचा … आर्य समूह  →  शीलाचा … आर्य स्कन्ध
+CHG indriya: इंद्रिय ; क्षमता  →  इन्द्रिय ; इन्द्रिय
+CHG sampajānakārī: स्पष्ट समजेने वागणे  →  सम्प्रजन्याने वागणे
+CHG khandhena: समूह  →  स्कन्ध
+CHG cittaṃ parisodheti: मन शुद्ध करणे  →  चित्त शुद्ध करणे
+CHG vicikicchaṃ: संशय  →  विचिकित्सा
+CHG middhaṃ: सुस्ती  →  मिद्ध
+CHG thina: आळस  →  स्त्यान
+CHG byāpāda: दुर्भावना  →  व्यापाद
+CHG vigatathinamiddho viharati: आळस आणि सुस्तीविना … राहतो  →  स्त्यान आणि मिद्धाविना … राहतो
+CHG abhijjhaṃ: लोभ  →  अभिध्या
+CHG cetasā: मन  →  चित्त
+CHG vūpasantacitto: शांत मन  →  शांत चित्त
+CHG vigatābhijjhena cetasā: लोभरहित मन  →  अभिध्यारहित चित्त
+CHG saññī: ओळख  →  संज्ञा
+CHG samāhite: एकाग्र  →  समाहित
+CHG pīti: उल्हास  →  प्रीती
+CHG vicāraṃ: सततचा विचार  →  विचार
+CHG nīvaraṇe: अडथळा  →  नीवरण
+CHG cetaso: मन  →  चित्त
+CHG samāhite citte: मन … एकाग्र  →  चित्त … समाहित
+CHG kāmehi: इंद्रियसुख  →  इन्द्रियसुख
+CHG vitakkaṃ: आरंभिक विचार  →  वितर्क
+CHG ekodibhāvaṃ: एकाग्रता  →  एकरूपता
+CHG akusalehi: हानिकारक  →  अकुशल
+CHG akusalehi dhammehi: हानिकारक घटना  →  अकुशल धम्म
+CHG citte: मन  →  चित्त
+CHG bhava: अस्तित्व  →  भव
+CHG māno: अहंकार  →  मान
+CHG cetosamathassa: मनाची शांती  →  चित्ताचा शमथ
+CHG vipassanāya: अंतर्दृष्टी  →  विपश्यना
+CHG dhammavipassanāya: घटनांची अंतर्दृष्टी  →  धम्मांची विपश्यना
+CHG puggalo lābhī vipassanāya: व्यक्ती … अंतर्दृष्टी लाभलेली  →  व्यक्ती … विपश्यना लाभलेली
+CHG adhipaññādhamma: उच्च प्रज्ञेने घटना  →  उच्च प्रज्ञेने धम्म
+CHG lokuttara: जगाच्या पलीकडील  →  लोकोत्तर
+CHG lokuttaramaggassa: जगाच्या पलीकडील मार्ग  →  लोकोत्तर मार्ग
+CHG kāme: इंद्रियसुख  →  इन्द्रियसुख
+CHG cittaṃ paññaṃ: मन आणि प्रज्ञा  →  चित्त आणि प्रज्ञा
+CHG ārambhajā āsavā: नियमभंगातून जन्मलेले मनाचे मळ  →  नियमभंगातून जन्मलेले आस्रव
+CHG sīsaṃ: रणभूमी  →  आघाडी
+CHG satiṃ: सजगता  →  स्मृती
+CHG sallekhaṃ: वासना छाटणे  →  संलेख
+CHG citta: मन  →  चित्त
+CHG sallekhaṃ nissāya: वासना छाटण्यासाठी  →  संलेखासाठी
+CHG hirī kusalesu: हितकारक घटनांच्या बाबतीत लज्जा  →  कुशल धम्मांच्या बाबतीत लज्जा
+CHG vīriyaṃ kusalesu: हितकारक घटनांच्या बाबतीत उत्साह  →  कुशल धम्मांच्या बाबतीत वीर्य
+CHG saddhā kusalesu: हितकारक घटनांच्या बाबतीत श्रद्धा  →  कुशल धम्मांच्या बाबतीत श्रद्धा
+CHG ottappaṃ: वाईट कृत्याची भीती  →  अपत्राप्य
+CHG ottappaṃ kusalesu: हितकारक घटनांच्या बाबतीत वाईट कृत्याची भीती  →  कुशल धम्मांच्या बाबतीत अपत्राप्य
+CHG sāhu dhammesu: चांगला … घटना  →  चांगला … धम्म
+CHG paññā kusalesu: हितकारक घटनांच्या बाबतीत प्रज्ञा  →  कुशल धम्मांच्या बाबतीत प्रज्ञा
+CHG uddhaṃsotassa: वरचा प्रवाह  →  ऊर्ध्वस्रोत
+CHG khandha: समूह  →  स्कन्ध
+CHG āyatana: इंद्रिय-क्षेत्र  →  आयतन
+CHG dhātu: तत्त्व  →  धातू
+CHG khandho: समूह  →  स्कन्ध
+CHG khandhānaṃ: समूह  →  स्कन्ध
+CHG Kittāvatā khandhānaṃ: समूह … काय काय  →  स्कन्ध … काय काय
+CHG ettāvatā khandhānaṃ: समूह … इतकेच  →  स्कन्ध … इतकेच
+CHG viññāṇa: चेतना  →  विज्ञान
+CHG vedanā: अनुभूती  →  वेदना
+CHG saññā: ओळख  →  संज्ञा
+CHG āyatanānaṃ: इंद्रिय-क्षेत्र  →  आयतन
+CHG Kittāvatā āyatanānaṃ: इंद्रिय-क्षेत्र … काय काय  →  आयतन … काय काय
+CHG ettāvatā āyatanānaṃ: इंद्रिय-क्षेत्र … इतकेच  →  आयतन … इतकेच
+CHG manāyatanaṃ: मनाचे इंद्रिय-क्षेत्र  →  मनाचे आयतन
+CHG phoṭṭhabba: स्पर्श  →  स्प्रष्टव्य
+CHG kāyaviññāṇa: शरीराची चेतना  →  शरीराद्वारे होणारे विज्ञान
+CHG sotaviññāṇa: कानाची चेतना  →  कानाद्वारे होणारे विज्ञान
+CHG dhātūnaṃ: तत्त्व  →  धातू
+CHG Kittāvatā dhātūnaṃ: तत्त्व … काय काय  →  धातू … काय काय
+CHG ettāvatā dhātūnaṃ: तत्त्व … इतकेच  →  धातू … इतकेच
+CHG cakkhuviññāṇa: डोळ्याची चेतना  →  डोळ्याद्वारे होणारे विज्ञान
+CHG manodhātu: मनाचे तत्त्व  →  मनाचा धातू
+CHG manoviññāṇa: मनाची चेतना  →  मनाद्वारे होणारे विज्ञान
+CHG ghānaviññāṇa: नाकाची चेतना  →  नाकाद्वारे होणारे विज्ञान
+CHG jivhāviññāṇa: जिभेची चेतना  →  जिभेद्वारे होणारे विज्ञान
+CHG upekkhā: समभाव  →  उपेक्षा
+CHG citto puggalo: मन असलेली व्यक्ती  →  चित्त असलेली व्यक्ती
+CHG sambuddha: जागृत बुद्ध  →  सम्बुद्ध
+CHG sammāsambuddhassa: पूर्णपणे जागृत बुद्ध  →  सम्यक्सम्बुद्ध
+
+entries 2144; changed from plain 241; not found in the text 109
+  NOT IN TEXT phusitvā | स्पर्श अनुभवून | std: स्पर्श अनुभवून
+  NOT IN TEXT gotra | कूळ | std: गोत्रभू
+  NOT IN TEXT vinipātadhammo | दुर्गतीत पडणारा | std: दुर्गतीत पडणारा
+  NOT IN TEXT kulāni | कूळ | std: कूळ
+  NOT IN TEXT kola | कूळ | std: कूळ
+  NOT IN TEXT orambhāgiyānaṃ saṃyojanānaṃ | खालच्या लोकांशी बांधणारे संयोजन | std: खालच्या लोकांशी बांधणारे संयोजन
+  NOT IN TEXT jaññā | कळणे | std: कळणे
+  NOT IN TEXT sabbattha | सर्वत्र | std: सर्वत्र
+  NOT IN TEXT orambhāgiyāni saṃyojanāni | खालच्या लोकांशी बांधणारे संयोजन | std: खालच्या लोकांशी बांधणारे संयोजन
+  NOT IN TEXT uddhambhāgiyāni saṃyojanāni | वरच्या लोकांशी बांधणारे संयोजन | std: वरच्या लोकांशी बांधणारे संयोजन
+  NOT IN TEXT vedī | कदर करणारा | std: जाण ठेवणारा
+  NOT IN TEXT kataññū | केलेले उपकार जाणणारा | std: केलेले उपकार जाणणारा
+  NOT IN TEXT laddhaṃ laddhaṃ | मिळालेले प्रत्येक वेळी | std: मिळालेले प्रत्येक वेळी
+  NOT IN TEXT vaḍḍhanti | वाढणे | std: वाढणे
+  NOT IN TEXT vigata | नाहीसा झालेला | std: नाहीसा झालेला
+  NOT IN TEXT paveditaṃ vinayaṃ | सांगितलेली … शिस्त | std: सांगितलेला … विनय
+  NOT IN TEXT ñāti | नातेवाईक | std: नातेवाईक
+  NOT IN TEXT puppha | फूल | std: फूल
+  NOT IN TEXT kuppati | संतापणे | std: संतापणे
+  NOT IN TEXT abhisajjati | चिडणे | std: चिडणे
+  NOT IN TEXT vijju | वीज | std: वीज
+  NOT IN TEXT nicchāreti | उच्चारणे | std: उच्चारणे
+  NOT IN TEXT sameti | जुळणे | std: जुळणे
+  NOT IN TEXT paliveṭhanaṃ | गुंडाळणे | std: गुंडाळणे
+  NOT IN TEXT makkheti | माखवणे | std: माखवणे
+  NOT IN TEXT alātaṃ | कोलीत | std: कोलीत
+  NOT IN TEXT cicciṭāyati | तडतडणे | std: तडतडणे
+  NOT IN TEXT paññapeti | मांडणे | std: मांडणे
+  NOT IN TEXT udāhaṭa | उच्चारणे | std: उच्चारणे
+  NOT IN TEXT vipañcita | विस्ताराने सांगितलेला | std: विस्ताराने सांगितलेला
+  NOT IN TEXT puggalo vassitā | व्यक्ती बरसणारी | std: व्यक्ती बरसणारी
+  NOT IN TEXT puggalo gajjitā | व्यक्ती गडगडणारी | std: व्यक्ती गडगडणारी
+  NOT IN TEXT samiñjitaṃ pasāritaṃ | अवयव आखडणे आणि पसरणे | std: अवयव आखडणे आणि पसरणे
+  NOT IN TEXT puggalo pakko | व्यक्ती पिकलेली | std: व्यक्ती पिकलेली
+  NOT IN TEXT puggalo āmo | व्यक्ती कच्ची | std: व्यक्ती कच्ची
+  NOT IN TEXT puggalo tuccho | व्यक्ती रिकामी | std: व्यक्ती रिकामी
+  NOT IN TEXT puggalo pūro | व्यक्ती भरलेली | std: व्यक्ती भरलेली
+  NOT IN TEXT puggalo gambhīro | व्यक्ती खोल | std: व्यक्ती खोल
+  NOT IN TEXT puggalo uttāno | व्यक्ती उथळ | std: व्यक्ती उथळ
+  NOT IN TEXT puggalo titthiyānaṃ vaṇṇaṃ bhāsati | व्यक्ती … इतर पंथांचे गुरू … प्रशंसा करते | std: व्यक्ती … इतर पंथांचे अनुयायी … प्रशंसा करते
+  NOT IN TEXT paranimmitavasavattideve | दुसऱ्यांनी निर्माण केलेल्या भोगांवर सत्ता गाजवणारा देव | std: दुसऱ्यांनी निर्माण केलेल्या भोगांवर सत्ता गाजवणारा देव
+  NOT IN TEXT ghaṭato | झटणे | std: झटणे
+  NOT IN TEXT vattī | सत्ता गाजवणारा | std: सत्ता गाजवणारा
+  NOT IN TEXT vena | बांबूकाम करणारा | std: बांबूकाम करणारा
+  NOT IN TEXT rathakāra | रथ बनवणारा | std: रथ बनवणारा
+  NOT IN TEXT kule | कूळ | std: कूळ
+  NOT IN TEXT puggalo tamo | व्यक्ती अंधारात | std: व्यक्ती अंधारात
+  NOT IN TEXT puggalo joti | व्यक्ती प्रकाशात | std: व्यक्ती प्रकाशात
+  NOT IN TEXT pukkusa | कचरा उचलणारा | std: कचरा उचलणारा
+  NOT IN TEXT puggalo uṇṇatoṇato | व्यक्ती वर असून खाली जाणारी | std: व्यक्ती वर असून खाली जाणारी
+  NOT IN TEXT puggalo oṇatoṇato | व्यक्ती खाली असून खालीच जाणारी | std: व्यक्ती खाली असून खालीच जाणारी
+  NOT IN TEXT puggalo sāro | व्यक्ती गाभा असलेली | std: व्यक्ती गाभा असलेली
+  NOT IN TEXT puggalo sāro parivāro | व्यक्ती गाभा असलेली … वेढलेली | std: व्यक्ती गाभा असलेली … वेढलेली
+  NOT IN TEXT puggalo pheggu | व्यक्ती गाभा नसलेली | std: व्यक्ती गाभा नसलेली
+  NOT IN TEXT puggalo pheggu parivāro | व्यक्ती गाभा नसलेली … वेढलेली | std: व्यक्ती गाभा नसलेली … वेढलेली
+  NOT IN TEXT go | गाय | std: गाय
+  NOT IN TEXT pivati | पिणे | std: पिणे
+  NOT IN TEXT mukhā | चेहरा | std: चेहरा
+  NOT IN TEXT pāyamānāya | स्तनपान करणारी स्त्री | std: स्तनपान करणारी स्त्री
+  NOT IN TEXT puggalo attantapo | व्यक्ती स्वतःला छळते | std: व्यक्ती स्वतःला छळते
+  NOT IN TEXT mūla | कंदमूळ | std: कंदमूळ
+  NOT IN TEXT pakkhaṃ | पीस | std: पीस
+  NOT IN TEXT puggalo parantapo | व्यक्ती दुसऱ्यांना छळते | std: व्यक्ती दुसऱ्यांना छळते
+  NOT IN TEXT gāviyā | गाय | std: गाय
+  NOT IN TEXT miga | हरीण | std: हरीण
+  NOT IN TEXT kaṇḍuvamāno | खाजवणे | std: खाजवणे
+  NOT IN TEXT rudamānā | रडणे | std: रडणे
+  NOT IN TEXT raja | धूळ | std: धूळ
+  NOT IN TEXT visaṃvādako | फसवणूक करणारा | std: फसवणूक करणारा
+  NOT IN TEXT sūkara | डुक्कर | std: डुक्कर
+  NOT IN TEXT ḍeti | उडणे | std: उडणे
+  NOT IN TEXT parihārikena | पुरता | std: पुरता
+  NOT IN TEXT samiñjite pasārite | अवयव आखडणे आणि पसरणे | std: अवयव आखडणे आणि पसरणे
+  NOT IN TEXT khāyite | चावणे | std: चावणे
+  NOT IN TEXT pīte | पिणे | std: पिणे
+  NOT IN TEXT sāyite | चाखणे | std: चाखणे
+  NOT IN TEXT virāgā | ओसरणे | std: ओसरणे
+  NOT IN TEXT ācikkhanti | म्हणणे | std: म्हणणे
+  NOT IN TEXT abhininnāmeti | वळवणे | std: वळवणे
+  NOT IN TEXT vusitaṃ | जगून झालेला | std: जगून झालेला
+  NOT IN TEXT puggalo lābhī vipassanāya | व्यक्ती … विपश्यना लाभलेली | std: व्यक्ती … विपश्यना लाभलेली
+  NOT IN TEXT thale | कोरडी जमीन | std: कोरडी जमीन
+  NOT IN TEXT mukhena | चेहरा | std: चेहरा
+  NOT IN TEXT rudamāno | रडणे | std: रडणे
+  NOT IN TEXT puṇḍarīko | पांढरे कमळ | std: पांढरे कमळ
+  NOT IN TEXT pavaḍḍhanti | वाढणे | std: वाढणे
+  NOT IN TEXT vippaṭisārī | पस्तावणे | std: पस्तावणे
+  NOT IN TEXT ādheyyamukho | ऐकलेले लगेच खरे मानणारा | std: ऐकलेले लगेच खरे मानणारा
+  NOT IN TEXT saṃsīdati | खचणे | std: खचणे
+  NOT IN TEXT ujjagghiyamāno | खिदळणे | std: खिदळणे
+  NOT IN TEXT ujjagghati | खिदळणे | std: खिदळणे
+  NOT IN TEXT ūhasiyamāno | हसणे | std: हसणे
+  NOT IN TEXT ūhasati | हसणे | std: हसणे
+  NOT IN TEXT ajjhottharati | कवटाळणे | std: कवटाळणे
+  NOT IN TEXT gavā | गाय | std: गाय
+  NOT IN TEXT vaṇṇitaṃ | प्रशंसा केलेला | std: प्रशंसा केलेला
+  NOT IN TEXT abbhokāsikā | उघड्या आकाशाखाली राहणारा | std: उघड्या आकाशाखाली राहणारा
+  NOT IN TEXT bhattikā | पुन्हा अन्न न घेणारा | std: पुन्हा अन्न न घेणारा
+  NOT IN TEXT mūlikā | झाडाखाली राहणारा | std: झाडाखाली राहणारा
+  NOT IN TEXT āraññikā | जंगलात राहणारा | std: जंगलात राहणारा
+  NOT IN TEXT nesajjikā | कधीही आडवे न होणारा | std: कधीही आडवे न होणारा
+  NOT IN TEXT santhatikā | जी झोपण्याची जागा मिळेल ती स्वीकारणारा | std: जी झोपण्याची जागा मिळेल ती स्वीकारणारा
+  NOT IN TEXT paṃsukūlikā | फेकून दिलेल्या चिंध्यांपासून बनवलेली वस्त्रे वापरणारा | std: फेकून दिलेल्या चिंध्यांपासून बनवलेली वस्त्रे वापरणारा
+  NOT IN TEXT cīvarikā | फक्त तीन वस्त्रे ठेवणारा | std: फक्त तीन वस्त्रे ठेवणारा
+  NOT IN TEXT āsanikā | एकाच बैठकीत जेवणारा | std: एकाच बैठकीत जेवणारा
+  NOT IN TEXT hāyati no vaḍḍhati | ना कमी होणे ना वाढणे | std: ना कमी होणे ना वाढणे
+  NOT IN TEXT vaḍḍhati | वाढणे | std: वाढणे
+  NOT IN TEXT tiṭṭhati no vaḍḍhati | ना टिकणे ना वाढणे | std: ना टिकणे ना वाढणे
+  NOT IN TEXT dukkhassantakaro | दुःखाचा अंत करणारा | std: दुःखाचा अंत करणारा
+written /Users/lobsangtseten/Desktop/Abhidhamma-rails/abhidhamma-rails/0-INBOX/temp/pipeline/pi-4-std-terms/plain-fix-mr/tb-draft-mr.md

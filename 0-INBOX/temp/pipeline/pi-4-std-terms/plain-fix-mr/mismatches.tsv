@@ -1,0 +1,290 @@
+family	block	pali	marathi	status	reason
+cetovimutti (pi-2)	4-M-11	5	0	ok	no plain form in the block
+cetovimutti (pi-2)	4-191	4	0	ok	no plain form in the block
+āsava	4-101	1	0	ok	no plain form in the block
+āsava	4-125	1	0	ok	no plain form in the block
+kilesa	4-183	2	0	ok	no plain form in the block
+kilesa	4-184	1	0	ok	no plain form in the block
+kilesa	4-185	1	0	ok	no plain form in the block
+kilesa	4-198	2	0	ok	no plain form in the block
+indriya: manindriya / cakkhundriya (pi-2)	4-M-6	6	0	ok	no plain form in the block
+indriya: manindriya / cakkhundriya (pi-2)	4-57	6	4	apply	read: the eye and mind doors spelt out, the others …pe…
+indriya: manindriya / cakkhundriya (pi-2)	4-77	6	4	apply	read: the eye and mind doors spelt out, the others …pe…
+indriya: manindriya / cakkhundriya (pi-2)	4-181	6	4	apply	read: the eye and mind doors spelt out, the others …pe…
+vedanā	4-M-2	1	0	ok	no plain form in the block
+vedanā	4-78	2	0	ok	no plain form in the block
+saññā	4-M-2	1	0	ok	no plain form in the block
+phoṭṭhabba	4-M-3	1	0	ok	no plain form in the block
+phoṭṭhabba	4-M-4	1	0	ok	no plain form in the block
+kusala	4-156	4	0	ok	no plain form in the block
+saṃyojana	4-179	0	1	skip	the plain word renders another Pāli word here: left
+kamma (the profile: कम्म, also inside a word)	4-14	0	1	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-46	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-47	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-52	2	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-60	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-66	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-67	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-72	2	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-91	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-124	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-145	3	6	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-146	3	6	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-175	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-176	2	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-182	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-183	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-184	5	4	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-185	1	0	apply	profile: every कर्म is कम्म
+kamma (the profile: कम्म, also inside a word)	4-198	1	0	apply	profile: every कर्म is कम्म
+sīla	4-56	1	0	ok	no plain form in the block
+sīla	4-88	2	0	ok	no plain form in the block
+sīla	4-91	1	0	ok	no plain form in the block
+sīla	4-116	2	0	ok	no plain form in the block
+sīla	4-124	1	0	ok	no plain form in the block
+sīla	4-170	8	4	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-M-6	2	1	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-M-13	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-52	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-55	4	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-59	6	7	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-72	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-75	4	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-78	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-79	13	11	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-88	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-89	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-116	2	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-117	2	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-122	8	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-124	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-131	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-156	4	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-164	2	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-165	2	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-176	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-183	3	1	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-184	2	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-185	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-192	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-193	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-195	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-196	1	0	ok	no plain form in the block
+sati (noun; the adjective सजग stays as pi-1)	4-198	4	1	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+sati (noun; the adjective सजग stays as pi-1)	4-203	2	0	ok	no plain form in the block
+samādhi	4-183	1	2	apply	read: samādhija and cetaso ekodibhāvaṃ (the latter to «चित्ताची एकरूपता» in rework_mr.py, meaning #6)
+micchā	4-62	3	1	apply	read: kāmesumicchācāra in rework_mr.py; the rest is right
+micchā	4-132	1	0	ok	no plain form in the block
+micchā	4-133	2	0	ok	no plain form in the block
+micchā	4-134	1	0	ok	no plain form in the block
+micchā	4-135	2	0	ok	no plain form in the block
+micchā	4-136	2	1	apply	read: kāmesumicchācāra in rework_mr.py; the rest is right
+micchā	4-137	4	2	apply	read: kāmesumicchācāra in rework_mr.py; the rest is right
+micchā	4-138	1	0	ok	no plain form in the block
+micchā	4-139	2	0	ok	no plain form in the block
+sammā (diṭṭhi)	T-1	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-M-7	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-M-15	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-22	2	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-78	0	1	skip	the plain word renders another Pāli word here: left
+sammā (diṭṭhi)	4-79	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-90	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-130	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-131	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-150	0	1	skip	the plain word renders another Pāli word here: left
+sammā (diṭṭhi)	4-177	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-202	1	0	ok	no plain form in the block
+sammā (diṭṭhi)	4-208	2	0	ok	no plain form in the block
+cetanā	4-7	2	4	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+abhijjhā (meaning #7)	4-182	2	3	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+abhijjhā (meaning #7)	4-198	2	3	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	4-45	0	3	skip	the plain word renders another Pāli word here: left
+byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	4-65	0	3	skip	the plain word renders another Pāli word here: left
+byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	4-101	0	2	skip	the plain word renders another Pāli word here: left
+byāpāda (noun; दुर्भावनायुक्त / -रहित stay, as Hindi)	4-125	0	4	skip	the plain word renders another Pāli word here: left
+thina	4-M-6	1	0	ok	no plain form in the block
+kukkucca (noun; the verb stays, as Hindi)	4-86	4	0	ok	no plain form in the block
+kukkucca (noun; the verb stays, as Hindi)	4-87	4	0	ok	no plain form in the block
+māna	4-31	1	0	ok	no plain form in the block
+māna	4-33	1	0	ok	no plain form in the block
+māna	4-44	1	2	apply	read: every plain form here renders the term (the Pāli repeats or abbreviates it)
+māna	4-101	2	0	ok	no plain form in the block
+māna	4-125	4	0	ok	no plain form in the block
+māna	4-152	1	0	ok	no plain form in the block
+māna	4-153	1	0	ok	no plain form in the block
+māna	4-154	1	0	ok	no plain form in the block
+māna	4-155	1	0	ok	no plain form in the block
+māna	4-178	1	0	ok	no plain form in the block
+upekkhā	4-M-9	1	0	ok	no plain form in the block
+upekkhā	4-125	3	0	ok	no plain form in the block
+sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	4-98	1	0	ok	no plain form in the block
+sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	4-99	1	0	ok	no plain form in the block
+sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	4-118	1	0	ok	no plain form in the block
+sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	4-119	1	0	ok	no plain form in the block
+sampajañña (noun; adjective as pi-1 «स्पष्ट जाणीव असलेला»)	4-166	1	0	ok	no plain form in the block
+vīriya	4-M-6	1	0	ok	no plain form in the block
+dhamma (states: घटना)	0	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-3	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-4	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-7	5	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-10	14	4	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-M-12	10	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-13	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-M-15	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-3	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-4	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-5	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-6	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-10	3	2	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-22	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-23	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-27	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-28	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-29	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-31	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-32	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-33	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-35	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-36	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-37	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-38	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-39	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-40	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-50	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-55	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-57	3	2	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-70	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-75	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-77	3	2	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-88	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-89	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-91	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-92	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-93	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-94	12	4	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-96	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-97	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-103	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-107	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-108	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-109	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-116	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-117	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-120	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-124	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-126	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-131	6	0	ok	no plain form in the block
+dhamma (states: घटना)	4-140	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-141	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-142	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-143	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-148	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-149	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-150	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-151	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-156	14	0	ok	no plain form in the block
+dhamma (states: घटना)	4-158	8	0	ok	no plain form in the block
+dhamma (states: घटना)	4-170	8	0	ok	no plain form in the block
+dhamma (states: घटना)	4-172	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-177	4	0	ok	no plain form in the block
+dhamma (states: घटना)	4-178	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-181	3	2	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-185	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-188	2	0	ok	no plain form in the block
+dhamma (states: घटना)	4-189	16	0	ok	no plain form in the block
+dhamma (states: घटना)	4-190	3	0	ok	no plain form in the block
+dhamma (states: घटना)	4-197	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-202	10	0	ok	no plain form in the block
+dhamma (states: घटना)	4-203	34	31	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (states: घटना)	4-205	1	0	ok	no plain form in the block
+dhamma (states: घटना)	4-208	7	0	ok	no plain form in the block
+dhamma (states: घटना)	4-209	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	0	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-M-3	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-M-4	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-M-7	5	1	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-M-10	14	1	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-M-11	5	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-M-12	10	6	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-3	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-4	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-5	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-6	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-9	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-10	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-12	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-13	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-31	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-32	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-33	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-35	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-36	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-37	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-38	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-39	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-40	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-53	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-54	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-57	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-73	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-74	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-77	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-80	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-82	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-88	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-89	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-91	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-92	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-93	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-94	12	6	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-103	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-104	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-105	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-106	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-116	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-117	3	1	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-120	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-124	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-126	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-131	6	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-140	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-141	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-142	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-143	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-156	14	10	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-158	8	4	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-170	8	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-172	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-177	4	3	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-178	2	1	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-181	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-182	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-183	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-185	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-187	8	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-188	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-189	16	8	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-190	3	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-191	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-192	4	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-197	1	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-198	2	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-202	10	6	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+dhamma (the Teaching: शिकवण)	4-203	34	0	ok	no plain form in the block
+dhamma (the Teaching: शिकवण)	4-209	1	0	ok	no plain form in the block
+citta	4-M-10	4	0	ok	no plain form in the block
+citta	4-91	2	0	ok	no plain form in the block
+citta	4-92	2	0	ok	no plain form in the block
+citta	4-93	3	0	ok	no plain form in the block
+citta	4-103	4	2	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+citta	4-120	1	0	ok	no plain form in the block
+citta	4-183	4	3	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+citta	4-185	5	3	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+citta	4-187	8	0	ok	no plain form in the block
+citta	4-188	1	0	ok	no plain form in the block
+citta	4-190	1	0	ok	no plain form in the block
+citta	4-198	14	12	apply	no more plain forms than the Pāli has the term (other renderings take the rest)
+citta	4-203	1	0	ok	no plain form in the block
+bhava (pi-1 भव; «अस्तित्वात आहेत» = vijjanti stays)	4-33	1	0	ok	no plain form in the block
+pīti	4-164	4	0	ok	no plain form in the block
+pīti	4-165	4	0	ok	no plain form in the block

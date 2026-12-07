@@ -1,0 +1,1 @@
+total findings 0; footnotes: 25 markers, 25 definitions, paired and in order: True
