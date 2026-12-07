@@ -1,0 +1,42 @@
+== 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 148 | only in note 148 | only live 148
+   note> {"span": {"end": 667657, "start": 67}, "title": {"ru": "В корзине Абхидхаммы"}}
+   note> {"span": {"end": 667657, "start": 67}, "title": {"ru": "Перечисление явлений"}}
+   note> {"span": {"end": 14105, "start": 67}, "title": {"ru": "Матрица"}}
+   note> {"span": {"end": 2770, "start": 67}, "title": {"ru": "Матрица троек"}}
+   note> {"span": {"end": 14105, "start": 2770}, "title": {"ru": "Матрица пар"}}
+   note> {"span": {"end": 3284, "start": 2770}, "title": {"ru": "Группа корней"}}
+   note> {"span": {"end": 3745, "start": 3284}, "title": {"ru": "Малые промежуточные пары"}}
+   note> {"span": {"end": 4339, "start": 3745}, "title": {"ru": "Группа влечений"}}
+   live> {"span": {"end": 670729, "start": 67}, "title": {"ru": "В корзине Абхидхаммы"}}
+   live> {"span": {"end": 670729, "start": 67}, "title": {"ru": "Перечисление явлений"}}
+   live> {"span": {"end": 14576, "start": 67}, "title": {"ru": "Матрица"}}
+   live> {"span": {"end": 3116, "start": 67}, "title": {"ru": "Матрица троек"}}
+   live> {"span": {"end": 14576, "start": 3116}, "title": {"ru": "Матрица пар"}}
+   live> {"span": {"end": 3630, "start": 3116}, "title": {"ru": "Группа корней"}}
+   live> {"span": {"end": 4091, "start": 3630}, "title": {"ru": "Малые промежуточные пары"}}
+   live> {"span": {"end": 4685, "start": 4091}, "title": {"ru": "Группа влечений"}}
+   parents with a different child order: 1
+     note ('{"ru": "В корзине Абхидхаммы"}', 67, 667657) | live ('{"ru": "В корзине Абхидхаммы"}', 67, 670729)
+== 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain-subtitle.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 148 | only in note 148 | only live 148
+   note> {"span": {"end": 665181, "start": 67}, "title": {"ru": "В корзине Абхидхаммы"}}
+   note> {"span": {"end": 665181, "start": 67}, "title": {"ru": "Перечисление явлений"}}
+   note> {"span": {"end": 14105, "start": 67}, "title": {"ru": "Матрица"}}
+   note> {"span": {"end": 2770, "start": 67}, "title": {"ru": "Матрица троек"}}
+   note> {"span": {"end": 14105, "start": 2770}, "title": {"ru": "Матрица пар"}}
+   note> {"span": {"end": 3284, "start": 2770}, "title": {"ru": "Группа корней"}}
+   note> {"span": {"end": 3745, "start": 3284}, "title": {"ru": "Малые промежуточные пары"}}
+   note> {"span": {"end": 4339, "start": 3745}, "title": {"ru": "Группа влечений"}}
+   live> {"span": {"end": 668253, "start": 67}, "title": {"ru": "В корзине Абхидхаммы"}}
+   live> {"span": {"end": 668253, "start": 67}, "title": {"ru": "Перечисление явлений"}}
+   live> {"span": {"end": 14576, "start": 67}, "title": {"ru": "Матрица"}}
+   live> {"span": {"end": 3116, "start": 67}, "title": {"ru": "Матрица троек"}}
+   live> {"span": {"end": 14576, "start": 3116}, "title": {"ru": "Матрица пар"}}
+   live> {"span": {"end": 3630, "start": 3116}, "title": {"ru": "Группа корней"}}
+   live> {"span": {"end": 4091, "start": 3630}, "title": {"ru": "Малые промежуточные пары"}}
+   live> {"span": {"end": 4685, "start": 4091}, "title": {"ru": "Группа влечений"}}
+   parents with a different child order: 1
+     note ('{"ru": "В корзине Абхидхаммы"}', 67, 665181) | live ('{"ru": "В корзине Абхидхаммы"}', 67, 668253)

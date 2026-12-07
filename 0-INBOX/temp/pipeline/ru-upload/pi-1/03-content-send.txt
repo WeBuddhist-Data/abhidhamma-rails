@@ -1,0 +1,8 @@
+send   pi-1-russian-plain
+         PATCH /v2/editions/VfqokJ2s124WfBnoABgsr/content × 68  (in place)
+           68 edit(s) applied; content and spans read back equal
+send   pi-1-russian-plain-subtitle
+         PATCH /v2/editions/tX8jPqaXa6DBoDEd9bELX/content × 121  (in place)
+           121 edit(s) applied; content and spans read back equal
+
+translation update on testing: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked

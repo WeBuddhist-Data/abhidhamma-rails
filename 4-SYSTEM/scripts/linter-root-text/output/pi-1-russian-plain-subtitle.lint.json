@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain-subtitle.md",
-  "validated_at": "2026-12-04T08:49:54.670806+00:00",
+  "validated_at": "2026-12-07T20:33:19.953996+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,6 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-1-subtitle.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 8 from 8 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 148 headers found"
   ],
   "warnings": [

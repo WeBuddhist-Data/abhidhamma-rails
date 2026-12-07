@@ -1,0 +1,6 @@
+plan   pi-1-russian-plain
+         sync toc on VfqokJ2s124WfBnoABgsr  (delete what differs, post what is missing)
+plan   pi-1-russian-plain-subtitle
+         sync toc on tX8jPqaXa6DBoDEd9bELX  (delete what differs, post what is missing)
+
+translation update on testing: 2 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,11 @@
+
+2 notes on prod:
+  durchens-missing          2   -> push --only durchens
+  toc-differs               2   -> update --only toc
+
+toc-differs, durchens-missing            pi-1-russian-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 8 in the note, none on the environment
+toc-differs, durchens-missing            pi-1-russian-plain-subtitle
+                                          toc-differs: not the note's
+                                          durchens-missing: 8 in the note, none on the environment

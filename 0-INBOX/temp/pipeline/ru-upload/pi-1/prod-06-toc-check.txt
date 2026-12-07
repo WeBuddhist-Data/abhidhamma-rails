@@ -1,0 +1,14 @@
+== 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 148 | only in note 1 | only live 1
+   note> {"span": {"end": 127828, "start": 126033}, "title": {"ru": "Четыре медитативных погружения мира без форм в шестнадцатикратном разборе"}}
+   live> {"span": {"end": 127828, "start": 126033}, "title": {"ru": "Четыре медитативных погружения мира без форм [вариант написания (Sī., Syā.): arūpajjhānāni] в шестнадцатикратном разборе"}}
+   parents with a different child order: 1
+     note ('{"ru": "Четыре медитативных погружения мира без форм в шестн', 126033, 127828) | live ('{"ru": "Четыре медитативных погружения мира без форм [вариан', 126033, 127828)
+== 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-1-russian-plain-subtitle.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 148 | only in note 1 | only live 1
+   note> {"span": {"end": 127341, "start": 125554}, "title": {"ru": "Четыре медитативных погружения мира без форм в шестнадцатикратном разборе"}}
+   live> {"span": {"end": 127341, "start": 125554}, "title": {"ru": "Четыре медитативных погружения мира без форм [вариант написания (Sī., Syā.): arūpajjhānāni] в шестнадцатикратном разборе"}}
+   parents with a different child order: 1
+     note ('{"ru": "Четыре медитативных погружения мира без форм в шестн', 125554, 127341) | live ('{"ru": "Четыре медитативных погружения мира без форм [вариан', 125554, 127341)

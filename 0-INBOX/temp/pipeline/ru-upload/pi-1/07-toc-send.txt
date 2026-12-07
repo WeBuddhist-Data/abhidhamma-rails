@@ -1,0 +1,8 @@
+send   pi-1-russian-plain
+         sync toc on VfqokJ2s124WfBnoABgsr  (delete what differs, post what is missing)
+           toc nXjXwS9vrQ1zX52VJZJ1B (old one(s) deleted)
+send   pi-1-russian-plain-subtitle
+         sync toc on tX8jPqaXa6DBoDEd9bELX  (delete what differs, post what is missing)
+           toc 8I2UREoype6oCxUtwyGf0 (old one(s) deleted)
+
+translation update on testing: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked

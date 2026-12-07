@@ -1,0 +1,8 @@
+
+2 notes on testing:
+  content-patchable         2   -> update --only content
+
+content-patchable                        pi-1-russian-plain
+                                          content-patchable: 68 edit(s) in place, every segment boundary kept
+content-patchable                        pi-1-russian-plain-subtitle
+                                          content-patchable: 121 edit(s) in place, every segment boundary kept

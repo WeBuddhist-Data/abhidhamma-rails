@@ -1,0 +1,8 @@
+send   pi-1-russian-plain
+         POST /v2/editions/<edition>/durchens  (8)
+           8 durchens read back
+send   pi-1-russian-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (8)
+           8 durchens read back
+
+translation push on prod: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked

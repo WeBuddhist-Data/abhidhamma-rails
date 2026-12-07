@@ -1,0 +1,70 @@
+K	block	pali_lemma	sigla	pali_variant	ru_lemma	ru_other	same_in_ru	reason
+1	1-M1-4	upādiṇṇupādāniyā	syā.	upādinnupādāniyā	охваченные цеплянием и служащие его объектом	охваченные цеплянием и служащие его объектом	yes	spelling only
+2	1-M1-4	anupādiṇṇaanupādāniyā	syā.	anupādinnānupādāniyā	не охваченные цеплянием и не служащие его объектом	не охваченные цеплянием и не служащие его объектом	yes	spelling only
+3	1-M1-5	asaṃkiliṭṭhaasaṃkilesikā	syā.	asaṃkiliṭṭhāsaṃkilesikā	неомрачённые и не подверженные омрачению	неомрачённые и не подверженные омрачению	yes	spelling only
+4	1-M1-6	avitakkaavicārā	syā.	avitakkāvicārā	без направленной мысли и без удержания мысли	без направленной мысли и без удержания мысли	yes	spelling only
+5	1-M1-10	nevācayagāmināpacayagāmino	syā.	nevācayagāmino nāpacayagāmino	не ведущие ни к накоплению, ни к убыванию	не ведущие ни к накоплению, ни к убыванию	yes	compound written apart or together
+6	1-M1-11	nevasekkhanāsekkhā	sī. | syā.	nevasekkhānāsekkhā	не относящиеся ни к обучающимся, ни к завершившим обучение	не относящиеся ни к обучающимся, ни к завершившим обучение	yes	spelling only
+7	1-M1-22	anidassanaappaṭighā	syā.	anidassanāppaṭighā	Невидимые и не способные к соударению явления	Невидимые и не способные к соударению явления	yes	spelling only
+8	1-M2-68	upādiṇṇā	sī. | syā.	upādinnā	охваченные цеплянием	охваченные цеплянием	yes	spelling only
+9	1-M2-126	paṭisanthāro ca	ka.	paṭisandhāro ca	Радушие	Радушие	yes	spelling only
+10	1-M2-142	Suttantikadukamātikā	syā.	suttantamātikā	Матрица пар из наставлений	Матрица наставлений	no	"another title: ""of the discourses"", not ""of the pairs from the discourses"""
+11	1-1	vīriyindriyaṃ	sī. | syā.	viriyindriyaṃ	способность усердия	способность усердия	yes	spelling only
+12	1-1	vīriyabalaṃ	sī. | syā.	viriyabalaṃ	сила усердия	сила усердия	yes	spelling only
+13	1-1	kāyapassaddhi	syā.	kāyappassaddhi	безмятежность умственного тела	безмятежность умственного тела	yes	spelling only
+14	1-1	cittapassaddhi	syā.	cittappassaddhi	безмятежность ума	безмятежность ума	yes	spelling only
+15	1-1	kāyujukatā	sī. | ka.	kāyujjukatā	прямота умственного тела	прямота умственного тела	yes	spelling only
+16	1-1	cittujukatā	sī. | ka.	cittujjukatā	прямота ума	прямота ума	yes	spelling only
+17	1-5	cetayitattaṃ	syā.	sañcetayitattaṃ	состояние намеренности	состояние намеренности	yes	the prefix sañ- does not show in Russian
+18	1-13	vīriyārambho	sī. | syā.	viriyārambho	приложение усердия	приложение усердия	yes	spelling only
+19	1-13	ussoḷhī	sī.	ussoḷhi	упорство	упорство	yes	spelling only
+20	1-19	iriyanā	sī.	irīyanā	движение	движение	yes	spelling only
+21	1-33	adussanā adussitattaṃ	syā.	adūsanā adūsitattaṃ	отсутствие проявления злобы, отсутствие состояния злобы	отсутствие проявления злобы, отсутствие состояния злобы	yes	spelling only
+22	1-40	paṭipassaddhi	sī. | syā.	paṭippassaddhi	полная безмятежность	полная безмятежность	yes	spelling only
+23	1-40	paṭipassambhanā	sī. | syā.	paṭippassambhanā	полное утихание	полное утихание	yes	spelling only
+24	1-40	paṭipassambhitattaṃ	sī. | syā.	paṭippassambhitattaṃ	состояние полного утихания	состояние полного утихания	yes	spelling only
+25	1-62	ṭhapetvā	ka.	thapetvā	кроме	кроме	yes	spelling only
+26	1-160	paṭhamaṃ jhānaṃ	sī.	paṭhamajjhānaṃ	первое медитативное погружение	первое медитативное погружение	yes	compound written apart or together
+27	1-161	dutiyaṃ jhānaṃ	sī.	dutiyajjhānaṃ	второе медитативное погружение	второе медитативное погружение	yes	compound written apart or together
+28	1-163	tatiyaṃ jhānaṃ	sī.	tatiyajjhānaṃ	третье медитативное погружение	третье медитативное погружение	yes	compound written apart or together
+29	1-165	catutthaṃ jhānaṃ	sī.	catutthajjhānaṃ	четвёртое медитативное погружение	четвёртое медитативное погружение	yes	compound written apart or together
+30	1-174	pañcamaṃ jhānaṃ	sī.	pañcamajjhānaṃ	пятое медитативное погружение	пятое медитативное погружение	yes	compound written apart or together
+31	1-176	dukkhapaṭipadaṃ	bahūsu	dukkhāpaṭipadaṃ	с трудным способом практики	с трудным способом практики	yes	spelling only
+32	1-178	sukhapaṭipadaṃ	bahūsu	sukhāpaṭipadaṃ	с лёгким способом практики	с лёгким способом практики	yes	spelling only
+33	1-262	brahmavihārajhānāni	sī. | syā.	brahmavihārajjhānāni	медитативных погружения божественных обителей	медитативных погружения божественных обителей	yes	spelling only
+34	1-264	puḷavakasaññāsahagataṃ	ka.	puḷuvakasaññāsahagataṃ	кишащего червями трупа	кишащего червями трупа	yes	spelling only
+35	1-264	Asubhajhānaṃ	sī. | syā.	asubhajjhānaṃ	Медитативное погружение на основе непривлекательного	Медитативное погружение на основе непривлекательного	yes	spelling only
+	1-1-3-1-0		sī. | syā.	arūpajjhānāni	Четыре медитативных погружения мира без форм	=	yes	heading: spelling only; the bracket is taken out, no durchen
+36	1-381	patiṭṭhāho	sī. | syā.	paṭiggāho	закрепление	захват	no	"another word: paṭiggāho ""seizing"", not patiṭṭhāho ""fixing"""
+37	1-381	vipariyāsaggāho	ka.	vipariyesagāho	превратная хватка	превратная хватка	yes	spelling only
+38	1-584	rūpaṃ	sī.	rūpiyaṃ	является материальной	имеет материальную природу	no	"another word: rūpiyaṃ ""of material nature"", not rūpaṃ ""material"""
+39	1-593	anidassanaappaṭighaṃ	sī. | syā.	anidassanaṃ appaṭighaṃ	невидимой и не способной к соударению	невидимой и не способной к соударению	yes	compound written apart or together
+40	1-596	cakkhu	sī. | syā.	cakkhuṃ	Глаз	Глаз	yes	spelling only
+41	1-616	mañjiṭṭhakaṃ	sī. | syā.	mañjeṭṭhakaṃ	малиновое	малиновое	yes	spelling only
+42	1-616	caturaṃsaṃ	sī. | ka.	caturassaṃ	четырёхугольное	четырёхугольное	yes	spelling only
+43	1-616	sūriyamaṇḍalassa	sī. | syā.	suriyamaṇḍalassa	солнечного диска	солнечного диска	yes	spelling only
+44	1-628	lambilaṃ	sī.	lapilakaṃ	кисловатый	лапилака	no	another taste word: lapilaka
+45	1-632	itthattaṃ itthibhāvo	syā.	itthittaṃ itthībhāvo	женственность, женское свойство	женственность, женское свойство	yes	spelling only
+46	1-967	kharagataṃ	ka.	kharigataṃ	жёстким	жёстким	yes	spelling only
+47	1-1007	diṭṭhivisūkāyikaṃ	sī.	diṭṭhivisūkāyitaṃ	извращённость воззрений	извращённость воззрений	yes	spelling only
+48	1-1024	Upariṭṭhimaṃ	syā.	uparimaṃ	Высший	Высший	yes	"upariṭṭhima / uparima: both ""highest"" here (FLAG)"
+49	1-1041	rūpaṃ	bahūsu	rūpā	материальная форма	материальные формы	yes	singular / plural: the same aggregate, named in the plural (FLAG; English drops it too)
+50	1-1065	nandīrāgo	sī.	nandirāgo	страсть к наслаждению	страсть к наслаждению	yes	spelling only
+51	1-1065	sibbinī	sī.	sibbanī	сшивающая сила	сшивающая сила	yes	spelling only
+52	1-1065	āyūhinī	sī. | syā.	āyūhanī	побуждающая сила	побуждающая сила	yes	spelling only
+53	1-1065	āsisanā āsisitattaṃ	sī. | syā.	āsiṃsanā āsiṃsitattaṃ	упование, состояние упования	упование, состояние упования	yes	spelling only
+54	1-1065	pucchañjikatā	syā. ; sī.	puñcikatā ; pucchikatā	угодливость	угодливость ; угодливость	yes	spelling only
+55	1-1104	bhavachando	sī. | syā.	bhavacchando	желание существования	желание существования	yes	spelling only
+56	1-1121	unnati unnamo	syā.	uṇṇati uṇṇāmo	превознесение, надменность	превознесение, надменность	yes	spelling only
+57	1-1126	usūyā usūyanā usūyitattaṃ	ka.	ussuyā ussuyanā ussuyitattaṃ	ревность, проявление ревности, состояние ревности	ревность, проявление ревности, состояние ревности	yes	spelling only
+58	1-1158	nīvaraṇā	syā.	nīvaraṇāni	помех	помех	yes	masculine / neuter plural: not marked in Russian
+59	1-1219	kāmupādānaṃ, diṭṭhupādānaṃ, sīlabbatupādānaṃ, attavādupādānaṃ	sī.	kāmūpādānaṃ diṭṭhūpādānaṃ sīlabbatūpādānaṃ attavādūpādānaṃ	цепляние за чувственные удовольствия, цепляние за воззрения, цепляние за обряды и обеты, цепляние за учение о самости	цепляние за чувственные удовольствия, цепляние за воззрения, цепляние за обряды и обеты, цепляние за учение о самости	yes	spelling only
+60	1-1221	sammaggatā	ka.	samaggatā	идущих верным путём	живущих в согласии	no	"another word: samaggatā ""united"", not sammaggatā ""gone rightly"""
+61	1-1287	paranimmitavasavattī deve	sī. | ka.	paranimmitavasavattideve	богов, властвующих над творениями других	богов, властвующих над творениями других	yes	compound written apart or together
+62	1-1289	akaniṭṭhe deve	sī. | ka.	akaniṭṭhadeve	богов Аканиттха	богов Аканиттха	yes	compound written apart or together
+63	1-1289	diṭṭhadhammasukhavihārissa	ka.	diṭṭhadhammasukhavihārassa	того, кто пребывает в счастье в этой жизни	пребывания в счастье в этой жизни	no	"""of dwelling happily"", not ""of one who dwells happily"""
+64	1-1344	uppādāya	sī. | ka.	upādāya	для возникновения	на основе	no	"another word: upādāya ""based on"", not uppādāya ""for the arising"""
+65	1-1376	Saṃvejaniyaṃ	sī.	saṃvejanīyaṃ	«Обстоятельство, которое должно потрясать»	«Обстоятельство, которое должно потрясать»	yes	spelling only
+66	1-1381	cittassa	sī. | syā.	cittassa ca	освобождённость ума	и освобождённость ума	no	"adds ""and"": ""both the liberation of mind and nibbāna"""
+67	1-1401	dutiye jhāne	sī.	dutiyajjhāne	втором медитативном погружении	втором медитативном погружении	yes	compound written apart or together
+68	1-1464	Sabbe	syā.	sabbeva	Все	Все	yes	an emphatic particle (-eva) that the Russian does not show (FLAG)
