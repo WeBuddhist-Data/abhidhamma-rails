@@ -1,0 +1,107 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	27		26
+family	sotāpatti (pi-4)	232		232
+family	sotāpanna (pi-4)	162		162
+family	sakadāgāmī (pi-4)	316		316
+family	anāgāmī (pi-4)	356		356
+family	uddhaṃsota (pi-4)	15		16
+family	puthujjana	127		138
+family	sakkāyadiṭṭhi (pi-1)	76		76
+family	sīlabbataparāmāsa (pi-1)	35		38
+family	sīlabbata (pi-1)	6		41
+family	paṭiccasamuppāda (pi-1)	19		19
+family	paṭiccasamuppanna (pi-1)	47		47
+family	jarāmaraṇa (pi-2)	46		46
+family	saḷāyatana (pi-2)	15		15
+family	nāmarūpa (pi-2)	8		8
+family	satipaṭṭhāna (pi-2)	59		60
+family	bojjhaṅga (pi-1)	92		114
+family	abyākata (pi-1)	150		154
+family	alobha / adosa / amoha (pi-1)	39		39
+family	muditā (pi-1)	4		4
+family	cetasika (pi-1)	77		81
+family	vitakka (pi-1)	98		104
+family	vicāra (pi-1)	71		70
+family	anottappa (pi-1)	110		110
+family	viññatti (pi-1)	12		12
+family	brahmacariya (pi-1 / pi-2; pi-4 approved)	123		123
+family	vipāka (pi-1)	358		360
+family	āsava (pi-1)	172		172
+family	kilesa (pi-1)	113		150
+family	khandha (pi-1)	343		342
+family	āyatana (pi-1)	454		569
+family	dhātu (pi-1)	281		319
+family	kāmadhātu (pi-2)	7		39
+family	rūpa: the fine-material sphere (pi-2, pi-3)	127		149
+family	arūpa: the immaterial sphere (pi-2, pi-3)	128		127
+family	ākāsānañcāyatana (pi-2)	37		37
+family	viññāṇañcāyatana (pi-1)	16		43
+family	ākiñcaññāyatana (pi-2)	18		18
+family	nevasaññānāsaññāyatana (pi-2)	44		44
+family	saṃyojana (pi-1)	168		152
+family	gantha (pi-1)	10		10
+family	nīvaraṇa (pi-1; nīvuta «नीवरणों से घिरा»)	62		55
+family	vedayita: saññāvedayitanirodha (pi-2)	54		109
+family	vedayita (pi-1)	4		4
+family	phoṭṭhabba (pi-1)	125		123
+family	viññāṇa (pi-1)	648		663
+family	vedanā (pi-1)	415		439
+family	saññā (pi-1)	493		666
+family	saṅkhāra: abhisaṅkhāra and the three saṅkhāras (pi-2)	26		26
+family	saṅkhāra (pi-1)	287		331
+family	phassa (pi-1)	234		235
+family	kusala (pi-1)	336		443
+family	akusala (pi-1)	304		304
+family	sīla (pi-1)	115		159
+family	sati (pi-1)	121		132
+family	samādhi (pi-1)	149		148
+family	avijjā (pi-1)	151		151
+family	indriya (pi-1)	374		430
+family	upekkhā (pi-1)	19		19
+family	cetanā (pi-1; sañcetanā too, as pi-1's manosañcetanā)	119		124
+family	manasikāra (pi-1)	99		153
+family	pīti (pi-1)	24		41
+family	passaddhi (pi-1)	1		3
+family	vicikicchā (pi-1)	140		139
+family	thina (pi-1)	14		17
+family	uddhacca (pi-1)	22		22
+family	kukkucca (pi-1)	7		7
+family	ogha (pi-1)	37		40
+family	yoga (pi-1)	34		34
+family	paṭigha (pi-1)	35		35
+family	upādāna (pi-1)	17		17
+family	hetu (pi-1)	78		103
+family	paccaya (pi-1)	68		235
+family	ārammaṇa (pi-1)	501		534
+family	rūpa: matter (pi-1)	704		1308
+family	micchā (pi-1; the debate frame's «… ग़लत» stays)	43		43
+family	diṭṭhi (pi-1; after micchā)	76		182
+family	sammā (pi-1)	210		210
+family	kamma (the profile: कम्म, also inside a word)	556		568
+family	bhava (pi-1)	250		283
+family	citta (pi-1)	778		849
+family	dhamma: the mind-object (pi-1)	121		1035
+family	dhamma (pi-1)	422		1035
+family	dhamma: the Teaching (pi-1, as pi-4)	129		1026
+family	byāpāda (pi-1, as pi-4)	106		106
+family	kāyasakkhī (pi-4 approved)	2		2
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रिय-सुख)	379	379	
+rework-agreement	after saṅkhāra f2m (the PRE swap stops at और): «पीड़ा देने वाली भी और पीड़ा न देने वाला भी» -> «… वाला भी …»	4	4	
+rework-chain-pl	pañca viññāṇā (m pl, was «पाँचों इंद्रिय-चेतनाएँ» f pl; Phase B scan): the participles after it in the sentence	9	9	
+rework-chain-sg	viññāṇa (m, was चेतना f): the participles after it in the sentence	47	47	
+rework-chain-pl	saṅkhāra (m pl, was रचनाएँ f): the participles after it in the sentence	1	1	
+rework-chain-pl	dhamma (m pl, was परिघटनाएँ f): a relative clause «धम्म, जो …» / «धम्म (ऐसे) (नहीं) हैं जो …»	27	27	
+rework-chain-sg	dhamma (sg): «लोकोत्तर धम्म (न) … का आधार बनने वाला, (न) … वाली» -> वाला	9	9	
+rework-chain-sg	dhamma (sg): «आस्रवों से रहित धम्म उठाई और दबाई जा सकने वाली …» -> masc.	1	1	
+rework-agreement	vicikicchā (f, was संशय m): «विचिकित्सा (…) छोड़ दिया (गई) है» -> «छोड़ दी (गई) है»	20	20	
+rework-agreement	thina / uddhacca / byāpāda (m, were सुस्ती / बेचैनी / दुर्भावना f): «छोड़ दी (गया) है» -> «छोड़ दिया (गया) है»	24	24	
+rework-agreement	dhamma (m): «पहले न सुनी गए धम्मों» -> «पहले न सुने गए धम्मों»	5	5	
+rework-agreement	dhamma (m): «दूसरी धम्म» -> «दूसरे धम्म»	1	1	
+rework-agreement	dhamma (m sg): «धम्म दूसरों को दी जा सकता» -> «दिया जा सकता»	2	2	
+rework-agreement	dhamma (m pl): «भीतर घुसी हुई हैं» -> «भीतर घुसे हुए हैं»	1	1	
+rework-agreement	dhamma (m sg): «… न बदल जाने वाली है» -> वाला	1	1	
+rework-agreement	pañca viññāṇā (m pl; Phase B scan): «… आलम्बन वाले हैं, वे … अनुभव नहीं करतीं» -> करते	3	3	
+rework-agreement	cetanā (f, was इरादा m): «समेटा गई» -> «समेटी गई»	1	1	
+rework-agreement	bojjhaṅga: the head is रत्न (m): «बोध्यंग का रत्न प्रकट होती» -> होता	2	2	
+rework-agreement	dhātu (f, was तत्व m): «पृथ्वी धातु के दिखाई देने वाला होने» -> वाली	2	2	
+rework-…pe…	the Pāli has two …pe… (micchāsaṅkappo…pe…, bhāvito…pe…), the plain three «…»: «विकास… किए जाने पर वह… प्रेतों» -> «विकास किए जाने पर… वह प्रेतों»	1	1	

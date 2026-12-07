@@ -1,0 +1,27 @@
+1:213  PĀLI: Sveva manusso so mahiṃsoti?
+      known: काय अगदी तोच माणूस तोच रेडा आहे?
+1:380  PĀLI: Saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭīti?
+      known: काय, निर्मित आणि अनिर्मित वगळून वेगळा तिसरा प्रकार अस्तित्वात आहे?
+10:230  PĀLI: Ye keci dukkhanti vācaṃ bhāsanti, sabbe te maggaṃ bhāventīti?
+      known: काय, जे कोणी ‘दुःख’ असा शब्द बोलतात, ते सर्व मार्ग विकसित करतात?
+10:238  PĀLI: Te dhammā cittena lahuparivattāti?
+      known: काय, ते धम्म चित्तापेक्षा लवकर बदलणारे आहेत?
+10:239  PĀLI: Te dhammā cittena lahuparivattāti?
+      known: काय, ते धम्म चित्तापेक्षा लवकर बदलणारे आहेत?
+11:24  PĀLI: Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti?
+      known: काय, आस्रवांच्या क्षयाचे यथार्थ ज्ञान हे तथागताचे बळ शिष्यांसोबत सामायिक नसलेले आहे?
+11:31  PĀLI: Ṭhānāṭhānañca manasi karoti, suññatañca manasi karotīti?
+      known: काय तो शक्य आणि अशक्य यांच्याकडेही लक्ष देतो आणि शून्यतेकडेही लक्ष देतो?
+11:56  PĀLI: Sattānaṃ cutūpapāte yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ ariyaṃ appaṇihitārammaṇanti?
+      known: काय, प्राण्यांच्या मृत्यूचे आणि पुनर्जन्माचे यथार्थ ज्ञान हे तथागताचे बळ आर्य असून इच्छांचा अभाव हा आलम्बन असल
+11:165  PĀLI: Yathākammūpagatañca manasi karoti, dibbena cakkhunā rūpaṃ passatīti?
+      known: काय तो कम्मानुसार होणाऱ्या गतीकडेही लक्ष देतो आणि दिव्य दृष्टीने दृश्य रूप पाहतो?
+12:121  PĀLI: Bodhisatto kassapassa bhagavato sāvakoti?
+      known: काय बोधिसत्त्व कस्सप भगवानांचा शिष्य होता?
+13:75  PĀLI: Taṃ ñāṇaṃ tassa ñāṇassa ārammaṇanti?
+      known: काय ते ज्ञान त्या ज्ञानाचे आलम्बन असते?
+14:66  PĀLI: Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇanti?
+      known: काय, डोळ्यावर आणि आकाशावर अवलंबून डोळ्याद्वारे होणारे विज्ञान उत्पन्न होते?
+20:62  PĀLI: Diṭṭhisampanno puggalo satthari agāravoti?
+      known: काय, योग्य दृष्टी प्राप्त झालेली व्यक्ती गुरूविषयी आदर नसलेली असते?
+uneven lines 237 | unmatched repeated sentences: 13

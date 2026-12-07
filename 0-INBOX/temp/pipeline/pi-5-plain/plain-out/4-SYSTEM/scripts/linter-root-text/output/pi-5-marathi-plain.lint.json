@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "source": "0-INBOX/temp/pipeline/pi-5-plain/plain-out/3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-5-marathi-plain.md",
+  "validated_at": "2026-12-07T12:59:40.881440+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-5.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 83 from 83 durchen definition(s); footnotes: 72 from 72 footnote definition(s), placed by position",
+    "toc: 481 headers found"
+  ],
+  "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "mr": "चर्चेचे विषय - सोपी मराठी"
+    },
+    "alt_titles": null,
+    "language": "mr",
+    "commentary_of": null,
+    "translation_of": "HE6FGm4AAqwlDOTnCT0Yd",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

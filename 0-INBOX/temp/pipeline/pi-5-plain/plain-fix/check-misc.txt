@@ -1,0 +1,5 @@
+footnotes: markers 73 definitions 73 | markers in order 1..N: True | definitions in order: True | definitions only in the last file: True
+markers in headings: 0
+Pāli / Latin in round brackets outside the notes: 0 []
+धर्म: 0 | कर्म (not कर्मान्त): 0 | कर्मान्त: 0 | in the notes too: 0
+…पे०…: 4108

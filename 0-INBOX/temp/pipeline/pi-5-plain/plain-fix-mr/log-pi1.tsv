@@ -1,0 +1,93 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	27		26
+family	sotāpatti (pi-2, pi-4)	232		232
+family	sotāpanna (pi-2, pi-4)	162		162
+family	uddhaṃsota (pi-4)	15		16
+family	puthujjana (pi-1)	128		138
+family	kāyasakkhī (pi-4 approved)	2		2
+family	sakkāyadiṭṭhi (pi-1)	76		76
+family	sīlabbataparāmāsa (pi-1)	6		38
+family	sīlabbataparāmāsa (pi-1; «… चिकटून राहणे»)	32		38
+family	sīlabbata (pi-1)	3		41
+family	paṭiccasamuppanna (pi-1)	47		47
+family	paṭiccasamuppāda (pi-1)	19		19
+family	jarāmaraṇa (pi-2)	40		46
+family	satipaṭṭhāna (pi-2)	57		60
+family	bojjhaṅga (pi-1)	114		114
+family	abyākata (pi-1)	150		154
+family	alobha / adosa / amoha (pi-1)	39		39
+family	muditā (pi-1)	4		4
+family	lokuttara (pi-1)	110		110
+family	lokiya (pi-1)	147		147
+family	mahābhūta (pi-1; all plural here)	14		14
+family	paṭigha (pi-1)	35		35
+family	passaddhi (pi-1)	1		1
+family	nāmarūpa (pi-2)	8		8
+family	paccaya (pi-1 / pi-2; «आधार»)	53		235
+family	paccaya (pi-1 / pi-2; «कारण» in the āsevana debate)	15		235
+family	kiriya (pi-1 «क्रिया अव्याकृत»)	20		189
+family	cetasika (pi-1 / pi-2: चेतसिक धम्म)	77		81
+family	vitakka (pi-1)	87		104
+family	vicāra (pi-1)	70		70
+family	anottappa (pi-1)	100		110
+family	viññatti (pi-1)	12		12
+family	vipāka (pi-1)	362		360
+family	āsava (pi-1)	170		172
+family	kilesa (pi-1)	137		150
+family	ākāsānañcāyatana (pi-2)	37		37
+family	viññāṇañcāyatana (pi-1)	16		43
+family	ākiñcaññāyatana (pi-2)	18		18
+family	nevasaññānāsaññāyatana (pi-1)	44		44
+family	vedayita: saññāvedayitanirodha (pi-2)	49		109
+family	khandha (pi-1)	342		342
+family	āyatana (pi-1)	469		584
+family	dhātu (pi-1)	281		319
+family	saṃyojana (pi-1)	155		152
+family	gantha (pi-1)	10		10
+family	nīvaraṇa (pi-1)	62		55
+family	phoṭṭhabba (pi-1)	125		123
+family	viññāṇa (pi-1; cakkhuviññāṇa … as pi-2)	646		663
+family	vedayita (pi-1)	4		4
+family	vedanā (pi-1)	416		439
+family	saññā (pi-1)	438		666
+family	saṅkhāra (pi-1)	289		331
+family	phassa (pi-1)	234		235
+family	kusala (pi-1)	335		443
+family	akusala (pi-1)	304		304
+family	sīla (pi-1)	115		159
+family	sati (pi-1)	121		132
+family	samādhi (pi-1)	149		148
+family	avijjā (pi-1)	151		151
+family	jīvitindriya (pi-1)	43		44
+family	indriya (pi-1)	332		430
+family	upekkhā (pi-1)	19		19
+family	cetanā (pi-1; after viññāṇa)	119		124
+family	manasikāra (pi-1)	87		153
+family	pīti (pi-1)	24		41
+family	vicikicchā (pi-1)	140		139
+family	thina (pi-1)	14		17
+family	uddhacca (pi-1)	22		22
+family	kukkucca (pi-1)	7		7
+family	ogha (pi-1)	4		5
+family	yoga (pi-1)	32		34
+family	upādāna (pi-1; upādāniya as pi-2 «उपादानाचा विषय होणारा»)	17		17
+family	hetu (pi-1)	64		103
+family	dhamma: the mind-object (pi-1)	132		1035
+family	ārammaṇa (pi-1)	496		534
+family	rūpa: matter (pi-1)	693		1308
+family	micchā (pi-1)	43		43
+family	diṭṭhi (pi-1; after micchā)	53		182
+family	sammā (pi-1)	211		210
+family	kamma (the profile: कम्म, also inside a word)	601		568
+family	bhava (pi-1)	252		287
+family	citta (pi-1)	777		849
+family	dhamma (pi-1)	444		1035
+family	dhamma: the Teaching (pi-1, as pi-4)	145		1035
+family	byāpāda (pi-1, as pi-4)	116		106
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रियसुख)	443	443	
+rework-agreement	nīvaraṇa (n, was अडथळा m): «नीवरणाने वेढलेले नीवरण» -> «वेढलेला» (nivuto, the person)	6	6	
+rework-agreement	bhava (m, was अस्तित्व n): «काय, ते पाच समूह असलेला भव» -> «तो …» (the vokāra bhava)	16	16	
+rework-agreement	dhamma (m, was घटना f): «… धम्म फळ देतील असे धरून त्या अस्तित्वात» -> «ते» (the resumptive pronoun)	4	4	
+rework-agreement	dhamma (m pl): «धम्मांमध्ये पसरलेले, आत शिरलेल्या असतात» -> «शिरलेले»	1	1	
+rework-agreement	mahābhūta (n pl, was घटक m): «महाभूते … विषय (न) होणारे … असतात?» -> «होणारी» (2 sentences)	2	2	
+rework-typo	a doubled ellipsis «……» -> «…» (the Pāli has one «…pe…» there; the Hindi has one «…»)	3	3	
