@@ -2,7 +2,7 @@ abhidhammapiṭake: {the Abhidhamma basket of the canon (locative, in the title 
 yamakapāḷi: {title of this whole book: အတွဲလိုက် မေးဖြေခြင်း}
 mūlayamakaṃ: {title of the chapter on roots: အမြစ်များကို အတွဲလိုက် မေးဖြေခြင်း}
 kusalamūlā: {the wholesome roots (nominative pl.): ကုသိုလ်၏ အမြစ်}
-kusalā dhammā: {wholesome phenomena, said of all wholesome states (nominative pl.): ကုသိုလ် သဘောတရား}
+kusalā dhammā: {wholesome phenomena, said of all wholesome states (nominative pl.): ကုသိုလ် တရား}
 kusalā: {wholesome, said of phenomena (nominative pl.): ကုသိုလ်}
 uddeso: {the summary statement, opening list (heading): အကျဉ်း ဖော်ပြချက်}
 ekamūlā: {having one root in common with a given root (nominative pl.): တူညီသော အမြစ် ရှိသော}
@@ -18,9 +18,9 @@ mūlakanayo: {the method dealing with what stems from a root: အမြစ်က
 kusalamūlakā: {based on a root that is skilful (nominative pl.): ကုသိုလ်၏ အမြစ်ကို အခြေခံသော}
 mūlamūlakanayo: {the method dealing with what stems from a root-of-roots: အမြစ်၏ အမြစ်ကို အခြေခံခြင်း ခွဲနည်း}
 ekamūlakā: {based on one root in common with a given root (nominative pl.): တူညီသော အမြစ်ကို အခြေခံသော}
-akusalā dhammā: {unwholesome phenomena (nominative pl.): အကုသိုလ် သဘောတရား}
+akusalā dhammā: {unwholesome phenomena (nominative pl.): အကုသိုလ် တရား}
 aññamaññamūlakā: {each stemming from the other as a root: အချင်းချင်း အမြစ်ကို အခြေခံသော}
-abyākatā dhammā: {phenomena neither wholesome nor unwholesome (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော သဘောတရား}
+abyākatā dhammā: {phenomena neither wholesome nor unwholesome (nominative pl.): အဗျာကတ တရား}
 kusalamūlamūlakā: {based on the root of a root that is skilful (nominative pl.): ကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 nāmā: {mentality, the mental side, in the root chapter (nominative pl.): စိတ်ပိုင်း}
 ekamūlamūlakā: {based on one root of a root in common (nominative pl.): တူညီသော အမြစ်၏ အမြစ်ကို အခြေခံသော}
@@ -33,17 +33,17 @@ akusalamūlena: {a root that is unskilful: အကုသိုလ်၏ အမြ
 akusalamūlamūlā: {the root of a root that is unskilful (nominative pl.): အကုသိုလ်၏ အမြစ်၏ အမြစ်}
 akusalamūlakā: {based on a root that is unskilful (nominative pl.): အကုသိုလ်၏ အမြစ်ကို အခြေခံသော}
 akusalamūlamūlakā: {based on the root of a root that is unskilful (nominative pl.): အကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
-abyākatamūlā: {a root that is neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်}
-abyākatā: {neither wholesome nor unwholesome (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော}
-abyākatamūlena: {a root that is neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်}
-abyākatamūlamūlā: {the root of a root that is neither skilful nor unskilful (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်}
-abyākatamūlakā: {based on a root that is neither skilful nor unskilful (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်ကို အခြေခံသော}
-abyākatamūlamūlakā: {based on the root of a root that is neither skilful nor unskilful (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်ကို အခြေခံသော}
-nāmamūlā: {a root belonging to the mental side: စိတ်ပိုင်း၏ အမြစ်}
-nāmamūlena: {a root belonging to the mental side: စိတ်ပိုင်း၏ အမြစ်}
-nāmamūlamūlā: {the root of a root belonging to the mental side (nominative pl.): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်}
-nāmamūlakā: {based on a root belonging to the mental side (nominative pl.): စိတ်ပိုင်း၏ အမြစ်ကို အခြေခံသော}
-nāmamūlamūlakā: {based on the root of a root belonging to the mental side (nominative pl.): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+abyākatamūlā: {a root that is neither skilful nor unskilful: အဗျာကတ အမြစ်}
+abyākatā: {neither wholesome nor unwholesome (nominative pl.): အဗျာကတ}
+abyākatamūlena: {a root that is neither skilful nor unskilful: အဗျာကတ အမြစ်}
+abyākatamūlamūlā: {the root of a root that is neither skilful nor unskilful (nominative pl.): အဗျာကတ အမြစ်၏ အမြစ်}
+abyākatamūlakā: {based on a root that is neither skilful nor unskilful (nominative pl.): အဗျာကတ အမြစ်ကို အခြေခံသော}
+abyākatamūlamūlakā: {based on the root of a root that is neither skilful nor unskilful (nominative pl.): အဗျာကတ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlā: {a root belonging to the mental side: နာမ်၏ အမြစ်}
+nāmamūlena: {a root belonging to the mental side: နာမ်၏ အမြစ်}
+nāmamūlamūlā: {the root of a root belonging to the mental side (nominative pl.): နာမ်၏ အမြစ်၏ အမြစ်}
+nāmamūlakā: {based on a root belonging to the mental side (nominative pl.): နာမ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlamūlakā: {based on the root of a root belonging to the mental side (nominative pl.): နာမ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 mūlavārauddeso: {the summary part of a section: အမြစ်အလိုက် ဖော်ပြချက်၏ အကျဉ်း ဖော်ပြချက်}
 kusalappabhavā: {the fifth of ten synonyms for a root: ကုသိုလ်၏ ပေါ်ထွက်ရာ}
 pabhavena: {the fifth of ten synonyms for a root: ပေါ်ထွက်ရာ}
@@ -79,7 +79,7 @@ aññamaññamūlāti: {each serving as root for the other: အချင်း�
 aññamaññamūlāni: {each serving as root for the other: အချင်းချင်း အမြစ်}
 mūlāni: {roots, the wholesome and unwholesome root conditions (nominative pl.): အမြစ်}
 ekamūlāni: {having one root in common (neuter pl.): တူညီသော အမြစ် ရှိသော}
-kusalamūlasahajātā dhammā: {states arisen together with a root that is skilful (nominative pl.): ကုသိုလ်၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော သဘောတရား}
+kusalamūlasahajātā dhammā: {states arisen together with a root that is skilful (nominative pl.): ကုသိုလ်၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော တရား}
 kusalamūlamūlāti: {the root of a root that is skilful (nominative pl., quoted with iti): ကုသိုလ်၏ အမြစ်၏ အမြစ်}
 kusalamūlamūlāni: {the root of a root that is skilful (neuter pl.): ကုသိုလ်၏ အမြစ်၏ အမြစ်}
 ekamūlamūlāti: {having one root of a root in common (nominative pl., quoted with iti): တူညီသော အမြစ်၏ အမြစ် ရှိသော}
@@ -109,12 +109,12 @@ ekamūlamūlakāni: {based on one root of a root in common (neuter pl.): တူ�
 akusalamūlāti: {a root that is unskilful: အကုသိုလ်၏ အမြစ်}
 akusalamūlāni: {the unwholesome roots (nominative pl.): အကုသိုလ်၏ အမြစ်}
 akusalāti: {states that are unskilful: အကုသိုလ်}
-ahetukaṃ: {without roots, of a state or a mind (neuter sg.): အမြစ် မရှိသော}
-sahetukaṃ: {accompanied by roots, of a state or a mind (neuter sg.): အမြစ် ရှိသော}
+ahetukaṃ: {without roots, of a state or a mind (neuter sg.): ဟိတ် မရှိသော}
+sahetukaṃ: {accompanied by roots, of a state or a mind (neuter sg.): ဟိတ် ရှိသော}
 akusalasamuṭṭhānaṃ: {material form that arises from a stated state: အကုသိုလ်မှ ဖြစ်ပေါ်လာသော}
 akusalaṃ: {unwholesome, often standing for the unwholesome mind (neuter sg.): အကုသိုလ်}
 akusalañca: {states that are unskilful: အကုသိုလ်}
-akusalamūlasahajātā dhammā: {states arisen together with a root that is unskilful (nominative pl.): အကုသိုလ်၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော သဘောတရား}
+akusalamūlasahajātā dhammā: {states arisen together with a root that is unskilful (nominative pl.): အကုသိုလ်၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော တရား}
 akusalamūlamūlāti: {the root of a root that is unskilful (nominative pl., quoted with iti): အကုသိုလ်၏ အမြစ်၏ အမြစ်}
 akusalamūlamūlāni: {the root of a root that is unskilful (neuter pl.): အကုသိုလ်၏ အမြစ်၏ အမြစ်}
 akusalamūlakāti: {based on a root that is unskilful (nominative pl., quoted with iti): အကုသိုလ်၏ အမြစ်ကို အခြေခံသော}
@@ -123,68 +123,68 @@ akusalamūlakañceva: {based on a root that is unskilful (neuter sg., with ceva)
 akusalamūlamūlakāti: {based on the root of a root that is unskilful (nominative pl., quoted with iti): အကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 akusalamūlamūlakaṃ: {based on the root of a root that is unskilful (neuter sg.): အကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 akusalamūlamūlakañceva: {based on the root of a root that is unskilful (neuter sg., with ceva): အကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
-abyākatamūlāti: {a root that is neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်}
-abyākatamūlāni: {a root that is neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်}
-abyākatāti: {states that are neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော}
-abyākataṃ: {neither wholesome nor unwholesome (neuter sg.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော}
-abyākatamūlasahajātā dhammā: {states arisen together with a root that is neither skilful nor unskilful (nominative pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်နှင့်အတူ ပေါ်ပေါက်သော သဘောတရား}
-abyākatamūlamūlāti: {the root of a root that is neither skilful nor unskilful (nominative pl., quoted with iti): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်}
-abyākatamūlamūlāni: {the root of a root that is neither skilful nor unskilful (neuter pl.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်}
-abyākatamūlakāti: {based on a root that is neither skilful nor unskilful (nominative pl., quoted with iti): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်ကို အခြေခံသော}
-abyākatamūlakaṃ: {based on a root that is neither skilful nor unskilful (neuter sg.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်ကို အခြေခံသော}
-abyākatamūlamūlakāti: {based on the root of a root that is neither skilful nor unskilful (nominative pl., quoted with iti): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်ကို အခြေခံသော}
-abyākatamūlamūlakaṃ: {based on the root of a root that is neither skilful nor unskilful (neuter sg.): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော အမြစ်၏ အမြစ်ကို အခြေခံသော}
-nāmamūlāti: {a root belonging to the mental side: စိတ်ပိုင်း၏ အမြစ်}
-nāmamūlāni: {a root belonging to the mental side: စိတ်ပိုင်း၏ အမြစ်}
+abyākatamūlāti: {a root that is neither skilful nor unskilful: အဗျာကတ အမြစ်}
+abyākatamūlāni: {a root that is neither skilful nor unskilful: အဗျာကတ အမြစ်}
+abyākatāti: {states that are neither skilful nor unskilful: အဗျာကတ}
+abyākataṃ: {neither wholesome nor unwholesome (neuter sg.): အဗျာကတ}
+abyākatamūlasahajātā dhammā: {states arisen together with a root that is neither skilful nor unskilful (nominative pl.): အဗျာကတ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော တရား}
+abyākatamūlamūlāti: {the root of a root that is neither skilful nor unskilful (nominative pl., quoted with iti): အဗျာကတ အမြစ်၏ အမြစ်}
+abyākatamūlamūlāni: {the root of a root that is neither skilful nor unskilful (neuter pl.): အဗျာကတ အမြစ်၏ အမြစ်}
+abyākatamūlakāti: {based on a root that is neither skilful nor unskilful (nominative pl., quoted with iti): အဗျာကတ အမြစ်ကို အခြေခံသော}
+abyākatamūlakaṃ: {based on a root that is neither skilful nor unskilful (neuter sg.): အဗျာကတ အမြစ်ကို အခြေခံသော}
+abyākatamūlamūlakāti: {based on the root of a root that is neither skilful nor unskilful (nominative pl., quoted with iti): အဗျာကတ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+abyākatamūlamūlakaṃ: {based on the root of a root that is neither skilful nor unskilful (neuter sg.): အဗျာကတ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlāti: {a root belonging to the mental side: နာမ်၏ အမြစ်}
+nāmamūlāni: {a root belonging to the mental side: နာမ်၏ အမြစ်}
 nāmāti: {states on the mental side of existence: စိတ်ပိုင်း}
-nāmasamuṭṭhānaṃ: {material form that arises from a stated state: စိတ်ပိုင်းမှ ဖြစ်ပေါ်လာသော}
-nāmaṃ: {mentality, the mental side, the four immaterial aggregates and the unconditioned (nominative sg.): စိတ်ပိုင်း}
-nāmañca: {mentality, the mental side of name-and-form (nominative sg.): စိတ်ပိုင်း}
-nāmamūlasahajātā: {arisen together with a root belonging to the mental side (nominative pl.): စိတ်ပိုင်း၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော}
-nāmamūlamūlāti: {the root of a root belonging to the mental side (nominative pl., quoted with iti): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်}
-nāmamūlamūlāni: {the root of a root belonging to the mental side (neuter pl.): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်}
-nāmamūlakāti: {based on a root belonging to the mental side (nominative pl., quoted with iti): စိတ်ပိုင်း၏ အမြစ်ကို အခြေခံသော}
-nāmamūlakaṃ: {based on a root belonging to the mental side (neuter sg.): စိတ်ပိုင်း၏ အမြစ်ကို အခြေခံသော}
-nāmamūlakañceva: {based on a root belonging to the mental side (neuter sg., with ceva): စိတ်ပိုင်း၏ အမြစ်ကို အခြေခံသော}
-nāmamūlamūlakāti: {based on the root of a root belonging to the mental side (nominative pl., quoted with iti): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
-nāmamūlamūlakaṃ: {based on the root of a root belonging to the mental side (neuter sg.): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
-nāmamūlamūlakañceva: {based on the root of a root belonging to the mental side (neuter sg., with ceva): စိတ်ပိုင်း၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+nāmasamuṭṭhānaṃ: {material form that arises from a stated state: နာမ်မှ ဖြစ်ပေါ်လာသော}
+nāmaṃ: {mentality, the mental side, the four immaterial aggregates and the unconditioned (nominative sg.): နာမ်}
+nāmañca: {mentality, the mental side of name-and-form (nominative sg.): နာမ်}
+nāmamūlasahajātā: {arisen together with a root belonging to the mental side (nominative pl.): နာမ်၏ အမြစ်နှင့်အတူ ပေါ်ပေါက်သော}
+nāmamūlamūlāti: {the root of a root belonging to the mental side (nominative pl., quoted with iti): နာမ်၏ အမြစ်၏ အမြစ်}
+nāmamūlamūlāni: {the root of a root belonging to the mental side (neuter pl.): နာမ်၏ အမြစ်၏ အမြစ်}
+nāmamūlakāti: {based on a root belonging to the mental side (nominative pl., quoted with iti): နာမ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlakaṃ: {based on a root belonging to the mental side (neuter sg.): နာမ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlakañceva: {based on a root belonging to the mental side (neuter sg., with ceva): နာမ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlamūlakāti: {based on the root of a root belonging to the mental side (nominative pl., quoted with iti): နာမ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlamūlakaṃ: {based on the root of a root belonging to the mental side (neuter sg.): နာမ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
+nāmamūlamūlakañceva: {based on the root of a root belonging to the mental side (neuter sg., with ceva): နာမ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 mūlavāraniddeso: {the detailed part of a section: အမြစ်အလိုက် ဖော်ပြချက်၏ အကျယ် ဖော်ပြချက်}
 kusalahetūti: {the wholesome roots, here 'having the skilful as cause', the second of ten synonyms for a root (nominative pl., quoted with iti): ကုသိုလ်၏ အကြောင်း}
-nāmappabhavā: {the fifth of ten synonyms for a root: စိတ်ပိုင်း၏ ပေါ်ထွက်ရာ}
+nāmappabhavā: {the fifth of ten synonyms for a root: နာမ်၏ ပေါ်ထွက်ရာ}
 bhagavato: {of the Blessed One, the Lord (genitive sg.): မြတ်စွာဘုရား}
-nāmahetū: {the second of ten synonyms for a root: စိတ်ပိုင်း၏ အကြောင်း}
-nāmapaccayā: {conditioned by mentality (ablative), here the predicate 'having mentality as support', the ninth of the ten synonyms for a root in the hetuvāra (nominative pl.): စိတ်ပိုင်း၏ အထောက်အပံ့}
+nāmahetū: {the second of ten synonyms for a root: နာမ်၏ အကြောင်း}
+nāmapaccayā: {conditioned by mentality (ablative), here the predicate 'having mentality as support', the ninth of the ten synonyms for a root in the hetuvāra (nominative pl.): နာမ်၏ အထောက်အပံ့}
 niddesavāro: {the detailed part of a section: အကျယ် ဖော်ပြချက်}
 sammāsambuddhassa: {of the perfectly self-awakened Buddha (genitive sg.): အမှန်ကို ကိုယ်တိုင် အပြည့်အဝ သိမြင်တော်မူသော ဘုရားရှင်}
-nāmasambhavā: {the fourth of ten synonyms for a root: စိတ်ပိုင်း၏ ဖြစ်တည်ရာ}
+nāmasambhavā: {the fourth of ten synonyms for a root: နာမ်၏ ဖြစ်တည်ရာ}
 namo: {homage, reverence (nominative sg.): ရှိခိုးသည်}
 nāmāhārā: {the seventh of ten synonyms for a root: စိတ်ပိုင်း၏ အာဟာရ}
 nāmārammaṇā: {the eighth of ten synonyms for a root: စိတ်ပိုင်း၏ အာရုံ}
-nāmasamudayā: {the tenth of ten synonyms for a root: စိတ်ပိုင်း၏ ဖြစ်ပေါ်ခြင်း}
+nāmasamudayā: {the tenth of ten synonyms for a root: နာမ်၏ ဖြစ်ပေါ်ခြင်း}
 mūlayamakapāḷi: {title of the chapter on roots: အမြစ်များကို အတွဲလိုက် မေးဖြေခြင်း}
-nāmasamuṭṭhānā: {the sixth of ten synonyms for a root: စိတ်ပိုင်း၏ ဖြစ်ပေါ်လာရာ}
-nāmanidānā: {the third of ten synonyms for a root: စိတ်ပိုင်း၏ ဇာစ်မြစ်}
+nāmasamuṭṭhānā: {the sixth of ten synonyms for a root: နာမ်၏ ဖြစ်ပေါ်လာရာ}
+nāmanidānā: {the third of ten synonyms for a root: နာမ်၏ ဇာစ်မြစ်}
 arahato: {of the worthy one, the arahant (genitive sg.): ရဟန္တာ}
-khandhayamakaṃ: {title of the chapter of pairs on the aggregates: အစုအဝေးများကို အတွဲလိုက် မေးဖြေခြင်း}
-viññāṇakkhandho: {the aggregate of consciousness (nominative sg.): သိစိတ် အစုအဝေး}
-vedanākkhandho: {the aggregate of feeling (nominative sg.): ခံစားမှု အစုအဝေး}
-rūpakkhandho: {the aggregate of material form (nominative sg.): ရုပ် အစုအဝေး}
-saṅkhārakkhandho: {the aggregate of mental formations (nominative sg.): ပြုပြင်ဖန်တီးမှု အစုအဝေး}
-saññākkhandho: {the aggregate of perception (nominative sg.): မှတ်သိမှု အစုအဝေး}
-pañcakkhandhā: {the five groups of existence as a category: အစုအဝေး ငါးပါး}
+khandhayamakaṃ: {title of the chapter of pairs on the aggregates: ခန္ဓာများကို အတွဲလိုက် မေးဖြေခြင်း}
+viññāṇakkhandho: {the aggregate of consciousness (nominative sg.): ဝိညာဏက္ခန္ဓာ}
+vedanākkhandho: {the aggregate of feeling (nominative sg.): ဝေဒနာက္ခန္ဓာ}
+rūpakkhandho: {the aggregate of material form (nominative sg.): ရူပက္ခန္ဓာ}
+saṅkhārakkhandho: {the aggregate of mental formations (nominative sg.): သင်္ခါရက္ခန္ဓာ}
+saññākkhandho: {the aggregate of perception (nominative sg.): သညာက္ခန္ဓာ}
+pañcakkhandhā: {the five groups of existence as a category: ခန္ဓာ ငါးပါး}
 paṇṇattivāro: {the part of a chapter dealing with terms: သတ်မှတ်ချက်အလိုက် ဖော်ပြချက်}
-viññāṇaṃ: {consciousness, knowing (nominative sg.): သိစိတ်}
-vedanā: {feeling, the affective tone of experience (nominative sg.): ခံစားမှု}
-saṅkhārā: {mental formations, volitional activities (nominative pl.): ပြုပြင်ဖန်တီးမှု}
-saññā: {perception, recognition (nominative sg.): မှတ်သိမှု}
+viññāṇaṃ: {consciousness, knowing (nominative sg.): ဝိညာဏ်}
+vedanā: {feeling, the affective tone of experience (nominative sg.): ဝေဒနာ}
+saṅkhārā: {mental formations, volitional activities (nominative pl.): သင်္ခါရ}
+saññā: {perception, recognition (nominative sg.): သညာ}
 padasodhanavāro: {heading for the section that examines each term: စကားလုံးကို စိစစ်ခြင်း ဖော်ပြချက်}
 anulomaṃ: {the affirmative form of the paired questions, in the headings of each section (heading member): အဟုတ်ပြ ပုံစံ}
 paccanīkaṃ: {the negated form of the paired questions, in the headings of each section (heading member): အငြင်းပြ ပုံစံ}
 padasodhanamūlacakkavāro: {heading for the cycle that examines each term: စကားလုံးကို စိစစ်ခြင်းကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
-khandhā: {aggregates, groups of phenomena (nominative pl.): အစုအဝေး}
-suddhakhandhavāro: {heading: the section on the aggregates alone: ရိုးရိုး အစုအဝေး ဖော်ပြချက်}
-suddhakhandhamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး အစုအဝေးကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
+khandhā: {aggregates, groups of phenomena (nominative pl.): ခန္ဓာ}
+suddhakhandhavāro: {heading: the section on the aggregates alone: ရိုးရိုး ခန္ဓာ ဖော်ပြချက်}
+suddhakhandhamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး ခန္ဓာကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
 paṇṇattivāraniddesa: {the part of a chapter dealing with terms: သတ်မှတ်ချက်အလိုက် ဖော်ပြချက်၏ အကျယ် ဖော်ပြချက်}
 uppādavāro: {the process or section of coming into being: ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်}
 pavattivāro: {the going-on of existence, as a section heading: ဖြစ်ပျက်ခြင်းအလိုက် ဖော်ပြချက်}
@@ -194,40 +194,40 @@ anulomapuggalokāsā: {questions about both an individual and a plane: ပုဂ
 paccanīkapuggalo: {subheading: negated questions about persons: ပုဂ္ဂိုလ်အလိုက် အငြင်းပြ ပုံစံ}
 paccanīkaokāso: {subheading: negated questions about places: နေရာအလိုက် အငြင်းပြ ပုံစံ}
 paccanīkapuggalokāsā: {questions about both an individual and a plane: ပုဂ္ဂိုလ်နှင့် နေရာအလိုက် အငြင်းပြ ပုံစံ}
-khandho: {aggregate, group of phenomena (nominative sg.): အစုအဝေး}
+khandho: {aggregate, group of phenomena (nominative sg.): ခန္ဓာ}
 atītānāgatavāro: {the section combining past and future: အတိတ်နှင့် အနာဂတ်အလိုက် ဖော်ပြချက်}
 nirodhavāro: {stopping, as a topic or section heading: ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်}
 pavatti: {the going-on of existence, as a section heading: ဖြစ်ပျက်ခြင်း}
 paṇṇattiuddesavāro: {the part of a chapter dealing with terms: သတ်မှတ်ချက်အလိုက် ဖော်ပြချက်၏ အကျဉ်း ဖော်ပြချက်}
 uppādanirodhavāro: {heading: the section on arising and ceasing: ဖြစ်ပေါ်ခြင်းနှင့် ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်}
-viññāṇakkhandhoti: {the consciousness group among the five: သိစိတ် အစုအဝေး}
-vedanākkhandhoti: {the feeling group among the five: ခံစားမှု အစုအဝေး}
-rūpakkhandhoti: {the physical group among the five: ရုပ် အစုအဝေး}
-saṅkhārakkhandhoti: {the volitional group among the five: ပြုပြင်ဖန်တီးမှု အစုအဝေး}
-saṅkhārakkhandhaṃ: {the volitional group among the five: ပြုပြင်ဖန်တီးမှု အစုအဝေး}
-saññākkhandhoti: {the perception group among the five: မှတ်သိမှု အစုအဝေး}
+viññāṇakkhandhoti: {the consciousness group among the five: ဝိညာဏက္ခန္ဓာ}
+vedanākkhandhoti: {the feeling group among the five: ဝေဒနာက္ခန္ဓာ}
+rūpakkhandhoti: {the physical group among the five: ရူပက္ခန္ဓာ}
+saṅkhārakkhandhoti: {the volitional group among the five: သင်္ခါရက္ခန္ဓာ}
+saṅkhārakkhandhaṃ: {the volitional group among the five: သင်္ခါရက္ခန္ဓာ}
+saññākkhandhoti: {the perception group among the five: သညာက္ခန္ဓာ}
 ṭhapetvā: {leaving aside, excepting (absolutive): ချန်ထား၍}
-viññāṇanti: {mind as the knowing of an object: သိစိတ်}
-vedanāti: {the experience of pleasant, painful or neutral tone: ခံစားမှု}
+viññāṇanti: {mind as the knowing of an object: ဝိညာဏ်}
+vedanāti: {the experience of pleasant, painful or neutral tone: ဝေဒနာ}
 rūpañceva: {the physical aspect of existence: ရုပ်}
 rūpanti: {the physical aspect of existence: ရုပ်}
-saṅkhārāti: {the volitional group or conditioned things generally: ပြုပြင်ဖန်တီးမှု}
-diṭṭhisaññā: {perception in the sense of a view, a view or opinion taken as a perception (ch. 2): အယူ ဖြစ်သော မှတ်သိမှု}
-saññāti: {recognizing and labelling an object: မှတ်သိမှု}
-rūpakkhandhañca: {the physical group among the five: ရုပ် အစုအဝေး}
-saṅkhārakkhandhañca: {the volitional group among the five: ပြုပြင်ဖန်တီးမှု အစုအဝေး}
-saññākkhandhañca: {the perception group among the five: မှတ်သိမှု အစုအဝေး}
+saṅkhārāti: {the volitional group or conditioned things generally: သင်္ခါရ}
+diṭṭhisaññā: {perception in the sense of a view, a view or opinion taken as a perception (ch. 2): ဒိဋ္ဌိ ဖြစ်သော သညာ}
+saññāti: {recognizing and labelling an object: သညာ}
+rūpakkhandhañca: {the physical group among the five: ရူပက္ခန္ဓာ}
+saṅkhārakkhandhañca: {the volitional group among the five: သင်္ခါရက္ခန္ဓာ}
+saññākkhandhañca: {the perception group among the five: သညာက္ခန္ဓာ}
 rūpañca: {matter, material form (nominative sg.): ရုပ်}
-saṅkhāre: {mental formations, volitional activities (accusative pl.): ပြုပြင်ဖန်တီးမှု}
-saññañca: {recognizing and labelling an object: မှတ်သိမှု}
-avasesā khandhā: {the other aggregates after one is set aside: ကြွင်းကျန်သော အစုအဝေး}
+saṅkhāre: {mental formations, volitional activities (accusative pl.): သင်္ခါရ}
+saññañca: {recognizing and labelling an object: သညာ}
+avasesā khandhā: {the other aggregates after one is set aside: ကြွင်းကျန်သော ခန္ဓာ}
 pariññāvāro: {the section on knowing thoroughly: ပိုင်းခြား သိခြင်းအလိုက် ဖော်ပြချက်}
-khandhoti: {the five groups of existence as a category: အစုအဝေး}
-khandhe: {the groups (accusative pl. or locative): အစုအဝေး}
-viññāṇañca: {consciousness, knowing, viññāṇaṃ with ca (nominative sg.): သိစိတ်}
-vedanaṃ: {feeling, the affective tone of experience (accusative sg.): ခံစားမှု}
-vedanañca: {the experience of pleasant, painful or neutral tone: ခံစားမှု}
-saññaṃ: {perception, recognition (accusative sg.): မှတ်သိမှု}
+khandhoti: {the five groups of existence as a category: ခန္ဓာ}
+khandhe: {the groups (accusative pl. or locative): ခန္ဓာ}
+viññāṇañca: {consciousness, knowing, viññāṇaṃ with ca (nominative sg.): ဝိညာဏ်}
+vedanaṃ: {feeling, the affective tone of experience (accusative sg.): ဝေဒနာ}
+vedanañca: {the experience of pleasant, painful or neutral tone: ဝေဒနာ}
+saññaṃ: {perception, recognition (accusative sg.): သညာ}
 paṇṇattiniddesavāro: {the part of a chapter dealing with terms: သတ်မှတ်ချက်အလိုက် ဖော်ပြချက်၏ အကျယ် ဖော်ပြချက်}
 uppajjati: {arises, comes into being (3rd sg. present): ဖြစ်ပေါ်သည်}
 uppajjatīti: {coming into being (verb, present or future): ဖြစ်ပေါ်သည်}
@@ -272,17 +272,17 @@ nirujjhissati: {coming to an end (verb, present or future): ချုပ်င�
 nirujjhissatīti: {coming to an end (verb, present or future): ချုပ်ငြိမ်းလိမ့်မည်}
 yattha: {where, in which places (relative adverb): အကြင်နေရာ}
 yatthakaṃ: {a named division of a chapter: အကြင်နေရာ၌ အပိုင်း}
-vadanākkhandho: {the feeling group among the five: ခံစားမှု အစုအဝေး}
+vadanākkhandho: {the feeling group among the five: ခံစားမှု ခန္ဓာ}
 uppādavāre: {the process or section of coming into being: ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်}
-vedanākkhandhaṃ: {the aggregate of feeling (accusative sg.): ခံစားမှု အစုအဝေး}
-rūpakkhandhaṃ: {the physical group among the five: ရုပ် အစုအဝေး}
+vedanākkhandhaṃ: {the aggregate of feeling (accusative sg.): ဝေဒနာက္ခန္ဓာ}
+rūpakkhandhaṃ: {the physical group among the five: ရူပက္ခန္ဓာ}
 parijānāti: {comprehends fully (3rd sg. present): ပိုင်းခြား သိသည်}
 parijānātīti: {knowing a thing thoroughly (verb, present or future): ပိုင်းခြား သိသည်}
 parijānittha: {having known a thing thoroughly: ပိုင်းခြား သိခဲ့သည်}
 parijānitthāti: {having known a thing thoroughly: ပိုင်းခြား သိခဲ့သည်}
 parijānissati: {knowing a thing thoroughly (verb, present or future): ပိုင်းခြား သိလိမ့်မည်}
 parijānissatīti: {knowing a thing thoroughly (verb, present or future): ပိုင်းခြား သိလိမ့်မည်}
-vedanākkhandhañca: {the feeling group among the five: ခံစားမှု အစုအဝေး}
+vedanākkhandhañca: {the feeling group among the five: ဝေဒနာက္ခန္ဓာ}
 arahā: {the perfected one (nominative sg.): ရဟန္တာ}
 arahantañca: {one who has completed the path, free of all defilements: ရဟန္တာ}
 parijānanti: {knowing a thing thoroughly (verb, present or future): ပိုင်းခြား သိသည်}
@@ -293,20 +293,20 @@ maggaṃ paṭilabhissanti: {going to reach the noble path: မဂ်ကို �
 paṭilabhissanti: {going to reach the noble path: ရရှိမည့်}
 parijānissanti: {knowing a thing thoroughly (verb, present or future): ပိုင်းခြား သိလိမ့်မည်}
 puthujjanā: {unenlightened people as a group: ပုထုဇဉ်}
-khandhayamakapāḷi: {title of the chapter of pairs on the aggregates (colophon): အစုအဝေးများကို အတွဲလိုက် မေးဖြေခြင်း}
-āyatanayamakaṃ: {title of the chapter on sense bases: အာရုံခံ နယ်ပယ်များကို အတွဲလိုက် မေးဖြေခြင်း}
-kāyāyatanaṃ: {the body sense base (nominative sg.): ကိုယ် အာရုံခံ နယ်ပယ်}
-sotāyatanaṃ: {the ear sense base (nominative sg.): နား အာရုံခံ နယ်ပယ်}
-cakkhāyatanaṃ: {the eye sense base (nominative sg.): မျက်စိ အာရုံခံ နယ်ပယ်}
-dhammāyatanaṃ: {the sense base of mind-objects (nominative sg.): သဘောတရား အာရုံခံ နယ်ပယ်}
-manāyatanaṃ: {the mind sense base (nominative sg.): မနော အာရုံခံ နယ်ပယ်}
-ghānāyatanaṃ: {the nose sense base (nominative sg.): နှာခေါင်း အာရုံခံ နယ်ပယ်}
-gandhāyatanaṃ: {the smell sense base (nominative sg.): အနံ့ အာရုံခံ နယ်ပယ်}
-saddāyatanaṃ: {the sound sense base (nominative sg.): အသံ အာရုံခံ နယ်ပယ်}
-rasāyatanaṃ: {the taste sense base (nominative sg.): အရသာ အာရုံခံ နယ်ပယ်}
-jivhāyatanaṃ: {the tongue sense base (nominative sg.): လျှာ အာရုံခံ နယ်ပယ်}
-phoṭṭhabbāyatanaṃ: {the tangible sense base, base of the touchable (nominative sg.): အထိအတွေ့ အာရုံခံ နယ်ပယ်}
-rūpāyatanaṃ: {the visible-form sense base, the object of the eye (nominative sg.): အဆင်းအရောင် အာရုံခံ နယ်ပယ်}
+khandhayamakapāḷi: {title of the chapter of pairs on the aggregates (colophon): ခန္ဓာများကို အတွဲလိုက် မေးဖြေခြင်း}
+āyatanayamakaṃ: {title of the chapter on sense bases: အာယတနများကို အတွဲလိုက် မေးဖြေခြင်း}
+kāyāyatanaṃ: {the body sense base (nominative sg.): ကာယာယတန}
+sotāyatanaṃ: {the ear sense base (nominative sg.): သောတာယတန}
+cakkhāyatanaṃ: {the eye sense base (nominative sg.): စက္ခာယတန}
+dhammāyatanaṃ: {the sense base of mind-objects (nominative sg.): ဓမ္မာယတန}
+manāyatanaṃ: {the mind sense base (nominative sg.): မနာယတန}
+ghānāyatanaṃ: {the nose sense base (nominative sg.): ဃာနာယတန}
+gandhāyatanaṃ: {the smell sense base (nominative sg.): ဂန္ဓာယတန}
+saddāyatanaṃ: {the sound sense base (nominative sg.): သဒ္ဒါယတန}
+rasāyatanaṃ: {the taste sense base (nominative sg.): ရသာယတန}
+jivhāyatanaṃ: {the tongue sense base (nominative sg.): ဇိဝှါယတန}
+phoṭṭhabbāyatanaṃ: {the tangible sense base, base of the touchable (nominative sg.): ဖောဋ္ဌဗ္ဗာယတန}
+rūpāyatanaṃ: {the visible-form sense base, the object of the eye (nominative sg.): ရူပါယတန}
 kāyo: {the physical body, or bodily (nominative sg.): ကိုယ်}
 sotaṃ: {the ear, the hearing organ (accusative sg.): နား}
 cakkhu: {the eye, the seeing organ (stem and nominative): မျက်စိ}
@@ -318,81 +318,81 @@ raso: {taste, flavour as object (nominative sg.): အရသာ}
 jivhā: {the tongue, the tasting organ (stem and nominative): လျှာ}
 phoṭṭhabbo: {tangible object, what is touched (nominative sg.): အထိအတွေ့}
 cakkaṃ: {the cycle, the round of questions repeated with each term (heading member): လှည့်ပတ်ခြင်း}
-āyatanā: {sense bases, the sense fields (nominative pl.): အာရုံခံ နယ်ပယ်}
-suddhāyatanavāro: {a named division of a chapter: ရိုးရိုး အာရုံခံ နယ်ပယ် ဖော်ပြချက်}
-nāyatanā: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ် … မဟုတ်သော}
-suddhāyatanamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး အာရုံခံ နယ်ပယ်ကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
-āyatanaṃ: {sense base, the sense field (nominative/accusative sg.): အာရုံခံ နယ်ပယ်}
-nāyatanaṃ: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ် မဟုတ်}
+āyatanā: {sense bases, the sense fields (nominative pl.): အာယတန}
+suddhāyatanavāro: {a named division of a chapter: ရိုးရိုး အာယတန ဖော်ပြချက်}
+nāyatanā: {the twelve sense bases as a category: အာယတန … မဟုတ်သော}
+suddhāyatanamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး အာယတနကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
+āyatanaṃ: {sense base, the sense field (nominative/accusative sg.): အာယတန}
+nāyatanaṃ: {the twelve sense bases as a category: အာယတန မဟုတ်}
 kāyoti: {the physical body or a collection called body: ကိုယ်}
-kāyāyatananti: {sense base of bodily contact: ကိုယ် အာရုံခံ နယ်ပယ်}
-kāyāyatanañca: {sense base of bodily contact: ကိုယ် အာရုံခံ နယ်ပယ်}
+kāyāyatananti: {sense base of bodily contact: ကာယာယတန}
+kāyāyatanañca: {sense base of bodily contact: ကာယာယတန}
 samādhigandho: {the fragrance of concentration (figurative): သမာဓိ၏ အနံ့}
-taṇhāsotaṃ: {craving seen as a flowing current: တပ်မက်မှု ရေစီး}
+taṇhāsotaṃ: {craving seen as a flowing current: တဏှာ ရေစီး}
 dibbasotaṃ: {the heavenly ear, supernormal hearing (accusative sg.): နတ်နား}
-dibbacakkhu: {the heavenly eye, clairvoyance: နတ်မျက်စိ}
+dibbacakkhu: {the heavenly eye, clairvoyance: ဒိဗ္ဗစက္ခု}
 sotañceva: {the organ of hearing: နား}
 sotanti: {the organ of hearing: နား}
-sotāyatananti: {sense base of hearing: နား အာရုံခံ နယ်ပယ်}
-sotāyatanañca: {sense base of hearing: နား အာရုံခံ နယ်ပယ်}
-cakkhāyatananti: {sense base of sight: မျက်စိ အာရုံခံ နယ်ပယ်}
-cakkhāyatanañca: {sense base of sight: မျက်စိ အာရုံခံ နယ်ပယ်}
+sotāyatananti: {sense base of hearing: သောတာယတန}
+sotāyatanañca: {sense base of hearing: သောတာယတန}
+cakkhāyatananti: {sense base of sight: စက္ခာယတန}
+cakkhāyatanañca: {sense base of sight: စက္ခာယတန}
 paññācakkhu: {sight in the figurative sense of understanding: ပညာမျက်စိ}
 cakkhūti: {the organ of sight: မျက်စိ}
-dhammāyatananti: {sense base of objects of thought: သဘောတရား အာရုံခံ နယ်ပယ်}
-dhammāyatanañca: {sense base of objects of thought: သဘောတရား အာရုံခံ နယ်ပယ်}
+dhammāyatananti: {sense base of objects of thought: ဓမ္မာယတန}
+dhammāyatanañca: {sense base of objects of thought: ဓမ္မာယတန}
 manoti: {the knowing faculty in general: မနော}
-manāyatananti: {sense base of thought: မနော အာရုံခံ နယ်ပယ်}
+manāyatananti: {sense base of thought: မနာယတန}
 ghānanti: {the organ of smell: နှာခေါင်း}
-ghānāyatananti: {sense base of smell: နှာခေါင်း အာရုံခံ နယ်ပယ်}
-gandhāyatananti: {sense base of smell objects: အနံ့ အာရုံခံ နယ်ပယ်}
-gandhāyatanañca: {sense base of smell objects: အနံ့ အာရုံခံ နယ်ပယ်}
+ghānāyatananti: {sense base of smell: ဃာနာယတန}
+gandhāyatananti: {sense base of smell objects: ဂန္ဓာယတန}
+gandhāyatanañca: {sense base of smell objects: ဂန္ဓာယတန}
 sīlagandho: {the fragrance of virtue (figurative): သီလ၏ အနံ့}
 paññāgandho: {the fragrance of wisdom (figurative): ပညာ၏ အနံ့}
 gandhoti: {odour, or figuratively a fragrance of virtue: အနံ့}
 saddoti: {audible noise as an object: အသံ}
-saddāyatananti: {sense base of sound objects: အသံ အာရုံခံ နယ်ပယ်}
-rasāyatananti: {sense base of flavour objects: အရသာ အာရုံခံ နယ်ပယ်}
-rasāyatanañca: {sense base of flavour objects: အရသာ အာရုံခံ နယ်ပယ်}
+saddāyatananti: {sense base of sound objects: သဒ္ဒါယတန}
+rasāyatananti: {sense base of flavour objects: ရသာယတန}
+rasāyatanañca: {sense base of flavour objects: ရသာယတန}
 attharaso: {the taste of meaning (figurative): အနက်၏ အရသာ}
 dhammaraso: {the taste of the teaching (figurative): တရား၏ အရသာ}
 vimuttiraso: {the taste of liberation (figurative): လွတ်မြောက်မှု၏ အရသာ}
 rasoti: {flavour, or figuratively the flavour of meaning: အရသာ}
 jivhāti: {the organ of taste: လျှာ}
-jivhāyatananti: {sense base of taste: လျှာ အာရုံခံ နယ်ပယ်}
+jivhāyatananti: {sense base of taste: ဇိဝှါယတန}
 phoṭṭhabboti: {tangible contact as an object: အထိအတွေ့}
-phoṭṭhabbāyatananti: {sense base of tangible objects: အထိအတွေ့ အာရုံခံ နယ်ပယ်}
-rūpāyatananti: {sense base of sights: အဆင်းအရောင် အာရုံခံ နယ်ပယ်}
-rūpāyatanañca: {sense base of sights: အဆင်းအရောင် အာရုံခံ နယ်ပယ်}
+phoṭṭhabbāyatananti: {sense base of tangible objects: ဖောဋ္ဌဗ္ဗာယတန}
+rūpāyatananti: {sense base of sights: ရူပါယတန}
+rūpāyatanañca: {sense base of sights: ရူပါယတန}
 kāyañca: {the physical body or a collection called body: ကိုယ်}
 sotañca: {the organ of hearing: နား}
 cakkhuñca: {the organ of sight: မျက်စိ}
 gandhañca: {odour, or figuratively a fragrance of virtue: အနံ့}
 rasañca: {flavour, or figuratively the flavour of meaning: အရသာ}
-manāyatanañca: {sense base of thought: မနော အာရုံခံ နယ်ပယ်}
+manāyatanañca: {sense base of thought: မနာယတန}
 avaseso: {the remaining, the rest (masculine sg.): ကြွင်းကျန်သော}
-āyatanañceva: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ်}
+āyatanañceva: {the twelve sense bases as a category: အာယတန}
 sotāyananti: {sense base of hearing: နား အာရုံခံ နယ်ပယ်}
-āyatananti: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ်}
+āyatananti: {the twelve sense bases as a category: အာယတန}
 cakkhuṃ: {the eye, the seeing organ (accusative sg.): မျက်စိ}
 manaṃ: {the mind (accusative): မနော}
 manañca: {the knowing faculty in general: မနော}
 gandhaṃ: {smell, odour as object (accusative sg.): အနံ့}
-nāyatananti: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ် မဟုတ်}
-āyatanañca: {the twelve sense bases as a category: အာရုံခံ နယ်ပယ်}
+nāyatananti: {the twelve sense bases as a category: အာယတန မဟုတ်}
+āyatanañca: {the twelve sense bases as a category: အာယတန}
 saddaṃ: {sound as object, what is heard (accusative sg.): အသံ}
 rasaṃ: {taste, flavour as object (accusative sg.): အရသာ}
 jivhaṃ: {the tongue, the tasting organ (accusative sg.): လျှာ}
 phoṭṭhabbaṃ: {tangible object, what is touched (accusative sg.): အထိအတွေ့}
 asotakānaṃ: {of those lacking the ear (genitive pl.): နား မရှိသော}
 sasotakānaṃ: {of those having the ear (genitive pl.): နား ရှိသော}
-cakkhāyatanamūlakaṃ: {based on the eye base, a cycle tag (neuter sg.): မျက်စိ အာရုံခံ နယ်ပယ်ကို အခြေခံသော}
+cakkhāyatanamūlakaṃ: {based on the eye base, a cycle tag (neuter sg.): စက္ခာယတနကို အခြေခံသော}
 sacakkhukānaṃ: {of those having the eye (genitive pl.): မျက်စိ ရှိသော}
 acakkhukānaṃ: {of those lacking the eye (genitive pl.): မျက်စိ မရှိသော}
-ghānāyatanañca: {sense base of smell: နှာခေါင်း အာရုံခံ နယ်ပယ်}
-ghānāyatanamūlakaṃ: {based on the nose base, a cycle tag (neuter sg.): နှာခေါင်း အာရုံခံ နယ်ပယ်ကို အခြေခံသော}
-rūpāyatanamūlakaṃ: {based on the visible-form base, a cycle tag (neuter sg.): အဆင်းအရောင် အာရုံခံ နယ်ပယ်ကို အခြေခံသော}
-manāyatanamūlakaṃ: {based on the mind base, a cycle tag (neuter sg.): မနော အာရုံခံ နယ်ပယ်ကို အခြေခံသော}
+ghānāyatanañca: {sense base of smell: ဃာနာယတန}
+ghānāyatanamūlakaṃ: {based on the nose base, a cycle tag (neuter sg.): ဃာနာယတနကို အခြေခံသော}
+rūpāyatanamūlakaṃ: {based on the visible-form base, a cycle tag (neuter sg.): ရူပါယတနကို အခြေခံသော}
+manāyatanamūlakaṃ: {based on the mind base, a cycle tag (neuter sg.): မနာယတနကို အခြေခံသော}
 rūpāvacare: {belonging to the fine-material sphere (locative), here the fine-material plane itself, 'in the fine-material plane': သိမ်မွေ့သော ရုပ်ဘုံ}
 kāmāvacare: {belonging to the sense sphere (locative), here the sense-sphere plane itself, 'in the sense-sphere plane': ကာမဘုံ}
 arūpāvacare: {belonging to the immaterial sphere (locative), here the immaterial plane itself, 'in the immaterial plane': ရုပ်မရှိသော ဘုံ}
@@ -405,9 +405,9 @@ atītepi: {also in the past-tense section (locative, with pi): အတိတ်}
 paccuppannātītepi: {also in the present-and-past section (locative, with pi): ပစ္စုပ္ပန်နှင့် အတိတ်}
 atītānāgatepi: {also in the past-and-future section (locative, with pi): အတိတ်နှင့် အနာဂတ်}
 rūpāvacarānaṃ: {of beings in the fine-material plane (genitive pl.): သိမ်မွေ့သော ရုပ်ဘုံ၌ ရှိသူ}
-kāmāvacarānaṃ: {of those belonging to the sense sphere (genitive pl.), here the adjective of pacchimacitta, 'the last mind of the sense sphere': ကာမဘုံနှင့် ဆိုင်သော; the beings of the sense-sphere plane, those who live there (genitive pl.): ကာမဘုံ၌ ရှိသူ}
+kāmāvacarānaṃ: {of those belonging to the sense sphere (genitive pl.), here the adjective of pacchimacitta, 'the last mind of the sense sphere': ကာမာဝစရ; the beings of the sense-sphere plane, those who live there (genitive pl.): ကာမဘုံ၌ ရှိသူ}
 arūpāvacarānaṃ: {of beings in the immaterial plane (genitive pl.): ရုပ်မရှိသော ဘုံ၌ ရှိသူ}
-uppajjittharūpāyatanañca: {'has arisen' run together with 'and the visible-form base' (joined words in the source): အဆင်းအရောင် အာရုံခံ နယ်ပယ် … ဖြစ်ပေါ်ခဲ့သည်}
+uppajjittharūpāyatanañca: {'has arisen' run together with 'and the visible-form base' (joined words in the source): ရူပါယတန … ဖြစ်ပေါ်ခဲ့သည်}
 rūpāvacaraṃ: {belonging to the fine-material sphere (neuter sg.), here the fine-material plane itself, accusative of the goal, 'reborn in the fine-material plane': သိမ်မွေ့သော ရုပ်ဘုံ}
 arūpāvacaraṃ: {belonging to the immaterial sphere (neuter sg.), here the immaterial plane itself, accusative of the goal, 'reborn in the immaterial plane': ရုပ်မရှိသော ဘုံ}
 kāmāvacaraṃ: {belonging to the sense sphere (neuter sg.), here the sense-sphere plane itself, accusative of the goal, 'reborn in the sense-sphere plane': ကာမဘုံ}
@@ -428,7 +428,7 @@ pucchā: {a query put in the debate: အမေး}
 uppādavārepi: {also in the section on arising (locative, with pi): ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်}
 yassa yatthake: {questions about both an individual and a plane: အကြင်သူအား အကြင်နေရာ၌ အပိုင်း}
 parinibbāntānaṃ: {reaching complete liberation at death: ပရိနိဗ္ဗာန် ပြုဆဲသူ}
-manāyatana: {sense base of thought: မနော အာရုံခံ နယ်ပယ်}
+manāyatana: {sense base of thought: မနာယတန}
 yatthakānaṃ: {a named division of a chapter: အကြင်နေရာ၌ အပိုင်း}
 vāresu: {a named division of a chapter: ဖော်ပြချက်}
 yassayatthakampi: {a named division of a chapter: အကြင်သူအား အကြင်နေရာ၌ အပိုင်း}
@@ -437,128 +437,128 @@ upapajjissati: {will come into being (3rd sg. future), misspelt in the source fo
 nirodhavāre: {stopping, as a topic or section heading: ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်}
 yatthakampi: {a named division of a chapter: အကြင်နေရာ၌ အပိုင်း}
 dhātuyamakaṃ: {title of the chapter on elements: ဓာတ်များကို အတွဲလိုက် မေးဖြေခြင်း}
-kāyadhātu: {the body element (nominative sg.): ကိုယ် ဓာတ်}
-kāyaviññāṇadhātu: {the body-consciousness element (nominative sg.): ကိုယ် သိစိတ် ဓာတ်}
-sotadhātu: {the ear element (nominative sg.): နား ဓာတ်}
-sotaviññāṇadhātu: {the ear-consciousness element (nominative sg.): နား သိစိတ် ဓာတ်}
+kāyadhātu: {the body element (nominative sg.): ကာယဓာတ်}
+kāyaviññāṇadhātu: {the body-consciousness element (nominative sg.): ကာယဝိညာဏဓာတ်}
+sotadhātu: {the ear element (nominative sg.): သောတဓာတ်}
+sotaviññāṇadhātu: {the ear-consciousness element (nominative sg.): သောတဝိညာဏဓာတ်}
 dhātuyo: {elements, constituents (nominative pl.): ဓာတ်}
-jivhādhātu: {the tongue element (nominative sg.): လျှာ ဓာတ်}
-saddadhātu: {the sound element (nominative sg.): အသံ ဓာတ်}
-phoṭṭhabbadhātu: {the tangible element, element of the touchable (nominative sg.): အထိအတွေ့ ဓာတ်}
-cakkhudhātu: {the eye element (nominative sg.): မျက်စိ ဓာတ်}
-cakkhuviññāṇadhātu: {the eye-consciousness element (nominative sg.): မျက်စိ သိစိတ် ဓာတ်}
-dhammadhātu: {the element of mind-objects (nominative sg.): သဘောတရား ဓာတ်}
-manodhātu: {the mind element (heading and nominative): မနော ဓာတ်}
-manoviññāṇadhātu: {the element of mind-consciousness (nominative and heading): မနော သိစိတ် ဓာတ်}
-ghānadhātu: {the nose element (nominative sg.): နှာခေါင်း ဓာတ်}
-ghānaviññāṇadhātu: {the nose-consciousness element (nominative sg.): နှာခေါင်း သိစိတ် ဓာတ်}
-gandhadhātu: {the smell element (nominative sg.): အနံ့ ဓာတ်}
-rasadhātu: {the taste element (nominative sg.): အရသာ ဓာတ်}
-jivhāviññāṇadhātu: {the tongue-consciousness element (nominative sg.): လျှာ သိစိတ် ဓာတ်}
-rūpadhātu: {the visible-form element, the object of the eye (nominative sg.): အဆင်းအရောင် ဓာတ်}
-cakkhuviññāṇaṃ: {consciousness through the eye, eye-consciousness (nominative sg.): မျက်စိ သိစိတ်}
-manoviññāṇaṃ: {consciousness at the mind door, mind-consciousness (nominative sg.): မနော သိစိတ်}
+jivhādhātu: {the tongue element (nominative sg.): ဇိဝှါဓာတ်}
+saddadhātu: {the sound element (nominative sg.): သဒ္ဒဓာတ်}
+phoṭṭhabbadhātu: {the tangible element, element of the touchable (nominative sg.): ဖောဋ္ဌဗ္ဗဓာတ်}
+cakkhudhātu: {the eye element (nominative sg.): စက္ခုဓာတ်}
+cakkhuviññāṇadhātu: {the eye-consciousness element (nominative sg.): စက္ခုဝိညာဏဓာတ်}
+dhammadhātu: {the element of mind-objects (nominative sg.): ဓမ္မဓာတ်}
+manodhātu: {the mind element (heading and nominative): မနောဓာတ်}
+manoviññāṇadhātu: {the element of mind-consciousness (nominative and heading): မနောဝိညာဏဓာတ်}
+ghānadhātu: {the nose element (nominative sg.): ဃာနဓာတ်}
+ghānaviññāṇadhātu: {the nose-consciousness element (nominative sg.): ဃာနဝိညာဏဓာတ်}
+gandhadhātu: {the smell element (nominative sg.): ဂန္ဓဓာတ်}
+rasadhātu: {the taste element (nominative sg.): ရသဓာတ်}
+jivhāviññāṇadhātu: {the tongue-consciousness element (nominative sg.): ဇိဝှါဝိညာဏဓာတ်}
+rūpadhātu: {the visible-form element, the object of the eye (nominative sg.): ရူပဓာတ်}
+cakkhuviññāṇaṃ: {consciousness through the eye, eye-consciousness (nominative sg.): စက္ခုဝိညာဏ်}
+manoviññāṇaṃ: {consciousness at the mind door, mind-consciousness (nominative sg.): မနောဝိညာဏ်}
 dhātū: {elements, the eighteen elements of the chapter on elements (nominative pl.): ဓာတ်}
-āyatanayamake: {title of the chapter on sense bases: အာရုံခံ နယ်ပယ်များကို အတွဲလိုက် မေးဖြေခြင်း}
+āyatanayamake: {title of the chapter on sense bases: အာယတနများကို အတွဲလိုက် မေးဖြေခြင်း}
 suddhadhātuvāro: {heading: the section on the elements alone: ရိုးရိုး ဓာတ် ဖော်ပြချက်}
 suddhadhātumūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး ဓာတ်ကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
-kāyaviññāṇaṃ: {consciousness through the body, body-consciousness (nominative sg.): ကိုယ် သိစိတ်}
-sotaviññāṇaṃ: {consciousness through the ear, ear-consciousness (nominative sg.): နား သိစိတ်}
+kāyaviññāṇaṃ: {consciousness through the body, body-consciousness (nominative sg.): ကာယဝိညာဏ်}
+sotaviññāṇaṃ: {consciousness through the ear, ear-consciousness (nominative sg.): သောတဝိညာဏ်}
 dhātu: {element, irreducible constituent (stem and compound final): ဓာတ်}
-ghānaviññāṇaṃ: {consciousness through the nose, nose-consciousness (nominative sg.): နှာခေါင်း သိစိတ်}
-jivhāviññāṇaṃ: {consciousness through the tongue, tongue-consciousness (nominative sg.): လျှာ သိစိတ်}
-kāyadhātūti: {element of bodily contact: ကိုယ် ဓာတ်}
-kāyadhātuṃ: {element of bodily contact: ကိုယ် ဓာတ်}
-sotadhātūti: {element of hearing: နား ဓာတ်}
-cakkhudhātūti: {element of sight: မျက်စိ ဓာတ်}
-cakkhuviññāṇanti: {consciousness arising from sight: မျက်စိ သိစိတ်}
-cakkhuviññāṇadhātūti: {element of consciousness arising from sight: မျက်စိ သိစိတ် ဓာတ်}
-dhammadhātūti: {element of objects of thought: သဘောတရား ဓာတ်}
-dhammadhātuṃ: {the mind-object element (accusative): သဘောတရား ဓာတ်}
-manodhātūti: {element of mental processing: မနော ဓာတ်}
-manodhātuṃ: {element of mental processing: မနော ဓာတ်}
-manoviññāṇanti: {consciousness at the mind door: မနော သိစိတ်}
-manoviññāṇadhātūti: {element of consciousness at the mind door: မနော သိစိတ် ဓာတ်}
+ghānaviññāṇaṃ: {consciousness through the nose, nose-consciousness (nominative sg.): ဃာနဝိညာဏ်}
+jivhāviññāṇaṃ: {consciousness through the tongue, tongue-consciousness (nominative sg.): ဇိဝှါဝိညာဏ်}
+kāyadhātūti: {element of bodily contact: ကာယဓာတ်}
+kāyadhātuṃ: {element of bodily contact: ကာယဓာတ်}
+sotadhātūti: {element of hearing: သောတဓာတ်}
+cakkhudhātūti: {element of sight: စက္ခုဓာတ်}
+cakkhuviññāṇanti: {consciousness arising from sight: စက္ခုဝိညာဏ်}
+cakkhuviññāṇadhātūti: {element of consciousness arising from sight: စက္ခုဝိညာဏဓာတ်}
+dhammadhātūti: {element of objects of thought: ဓမ္မဓာတ်}
+dhammadhātuṃ: {the mind-object element (accusative): ဓမ္မဓာတ်}
+manodhātūti: {element of mental processing: မနောဓာတ်}
+manodhātuṃ: {element of mental processing: မနောဓာတ်}
+manoviññāṇanti: {consciousness at the mind door: မနောဝိညာဏ်}
+manoviññāṇadhātūti: {element of consciousness at the mind door: မနောဝိညာဏဓာတ်}
 ghānasadiso: {like the nose, in an abbreviation note: နှာခေါင်းနှင့် တူညီသည်}
-ghānadhātūti: {element of smell: နှာခေါင်း ဓာတ်}
-ghānadhātusadisā: {like the nose element, in an abbreviation note: နှာခေါင်း ဓာတ်နှင့် တူညီသည်}
-gandhadhātūti: {element of smell objects: အနံ့ ဓာတ်}
-rasadhātūti: {element of flavour objects: အရသာ ဓာတ်}
+ghānadhātūti: {element of smell: ဃာနဓာတ်}
+ghānadhātusadisā: {like the nose element, in an abbreviation note: ဃာနဓာတ်နှင့် တူညီသည်}
+gandhadhātūti: {element of smell objects: ဂန္ဓဓာတ်}
+rasadhātūti: {element of flavour objects: ရသဓာတ်}
 jivhāpi: {the organ of taste: လျှာ}
-rūpadhātūti: {element of sights: အဆင်းအရောင် ဓာတ်}
-rūpadhātuṃ: {the fine-material element or plane (accusative, also heading), here the fine-material plane of the questions on the planes (ch. 7): သိမ်မွေ့သော ရုပ်ဘုံ; the visible-form element, the object of the eye, one of the eighteen elements of ch. 4 (accusative sg.): အဆင်းအရောင် ဓာတ်}
-kāyadhātuñca: {element of bodily contact: ကိုယ် ဓာတ်}
-sotadhātuñca: {element of hearing: နား ဓာတ်}
-cakkhudhātuñca: {element of sight: မျက်စိ ဓာတ်}
-dhammadhātuñca: {element of objects of thought: သဘောတရား ဓာတ်}
-manodhātuñca: {element of mental processing: မနော ဓာတ်}
-gandhadhātuñca: {element of smell objects: အနံ့ ဓာတ်}
-rasadhātuñca: {element of flavour objects: အရသာ ဓာတ်}
-rūpadhātuñca: {element of sights: အဆင်းအရောင် ဓာတ်}
+rūpadhātūti: {element of sights: ရူပဓာတ်}
+rūpadhātuṃ: {the fine-material element or plane (accusative, also heading), here the fine-material plane of the questions on the planes (ch. 7): သိမ်မွေ့သော ရုပ်ဘုံ; the visible-form element, the object of the eye, one of the eighteen elements of ch. 4 (accusative sg.): ရူပဓာတ်}
+kāyadhātuñca: {element of bodily contact: ကာယဓာတ်}
+sotadhātuñca: {element of hearing: သောတဓာတ်}
+cakkhudhātuñca: {element of sight: စက္ခုဓာတ်}
+dhammadhātuñca: {element of objects of thought: ဓမ္မဓာတ်}
+manodhātuñca: {element of mental processing: မနောဓာတ်}
+gandhadhātuñca: {element of smell objects: ဂန္ဓဓာတ်}
+rasadhātuñca: {element of flavour objects: ရသဓာတ်}
+rūpadhātuñca: {element of sights: ရူပဓာတ်}
 dhātuyamakepi: {title of the chapter on elements: ဓာတ်များကို အတွဲလိုက် မေးဖြေခြင်း}
 paṇṇatti: {the part of a chapter dealing with terms: သတ်မှတ်ချက်}
 dhātūti: {the eighteen components of experience as a category: ဓာတ်}
 dhātuñca: {the eighteen components of experience as a category: ဓာတ်}
 jivha: {the organ of taste: လျှာ}
 dhātuyamakassa: {title of the chapter on elements: ဓာတ်များကို အတွဲလိုက် မေးဖြေခြင်း}
-āyatanayamakassa: {title of the chapter on sense bases: အာရုံခံ နယ်ပယ်များကို အတွဲလိုက် မေးဖြေခြင်း}
+āyatanayamakassa: {title of the chapter on sense bases: အာယတနများကို အတွဲလိုက် မေးဖြေခြင်း}
 dhātuyamakampi: {title of the chapter on elements: ဓာတ်များကို အတွဲလိုက် မေးဖြေခြင်း}
-sotadhātuṃ: {element of hearing: နား ဓာတ်}
-cakkhudhātuṃ: {the sight element (accusative): မျက်စိ ဓာတ်}
+sotadhātuṃ: {element of hearing: သောတဓာတ်}
+cakkhudhātuṃ: {the sight element (accusative): စက္ခုဓာတ်}
 saccayamakaṃ: {title of the chapter of pairs on the truths: သစ္စာများကို အတွဲလိုက် မေးဖြေခြင်း}
-samudayasaccaṃ: {second noble truth: ဖြစ်ပေါ်ခြင်း သစ္စာ}
-maggasaccaṃ: {fourth noble truth: မဂ် သစ္စာ}
-nirodhasaccaṃ: {the truth of ending (nominative sg.): ချုပ်ငြိမ်းခြင်း သစ္စာ}
-dukkhasaccaṃ: {the noble truth of suffering, the first truth (nominative sg.): ဒုက္ခ သစ္စာ}
+samudayasaccaṃ: {second noble truth: သမုဒယသစ္စာ}
+maggasaccaṃ: {fourth noble truth: မဂ္ဂသစ္စာ}
+nirodhasaccaṃ: {the truth of ending (nominative sg.): နိရောဓသစ္စာ}
+dukkhasaccaṃ: {the noble truth of suffering, the first truth (nominative sg.): ဒုက္ခသစ္စာ}
 saccāni: {truths, the noble realities (nominative/accusative pl.): သစ္စာ}
 nirodho: {ending (nominative sg.): ချုပ်ငြိမ်းခြင်း}
 samudayo: {arising, origin (nominative sg.): ဖြစ်ပေါ်ခြင်း}
 maggo: {the path, as a set of factors (nominative sg.): မဂ်}
-dukkhaṃ: {pain, suffering (nominative/accusative sg.), here painful feeling, also attributive in dukkhaṃ vedanaṃ: နာကျင်မှု}
+dukkhaṃ: {pain, suffering (nominative/accusative sg.), here painful feeling, also attributive in dukkhaṃ vedanaṃ: ဒုက္ခ}
 saccā: {truths, the noble truths (nominative pl.): သစ္စာ}
 suddhasaccavāro: {a named division of a chapter: ရိုးရိုး သစ္စာ ဖော်ပြချက်}
 suddhasaccamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး သစ္စာကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
 saccaṃ: {truth, a noble truth (accusative sg.): သစ္စာ}
 paṇṇattivāra: {the part of a chapter dealing with terms: သတ်မှတ်ချက်အလိုက် ဖော်ပြချက်}
-kāyikaṃ dukkhaṃ: {physical pain as a kind of suffering: ကိုယ်ပိုင်းဆိုင်ရာ နာကျင်မှု}
+kāyikaṃ dukkhaṃ: {physical pain as a kind of suffering: ကိုယ်ပိုင်းဆိုင်ရာ ဒုက္ခ}
 nirodhoti: {stopping, as a topic or section heading: ချုပ်ငြိမ်းခြင်း}
-cetasikaṃ dukkhaṃ: {mental pain, pain of the mind (neuter sg.): စိတ်ပိုင်းဆိုင်ရာ နာကျင်မှု}
-samudayasaccanti: {second noble truth: ဖြစ်ပေါ်ခြင်း သစ္စာ}
-samudayasaccañca: {second noble truth: ဖြစ်ပေါ်ခြင်း သစ္စာ}
+cetasikaṃ dukkhaṃ: {mental pain, pain of the mind (neuter sg.): စိတ်ပိုင်းဆိုင်ရာ ဒုက္ခ}
+samudayasaccanti: {second noble truth: သမုဒယသစ္စာ}
+samudayasaccañca: {second noble truth: သမုဒယသစ္စာ}
 samudayoti: {the arising or cause of suffering: ဖြစ်ပေါ်ခြင်း}
-maggasaccanti: {fourth noble truth: မဂ် သစ္စာ}
-maggasaccañca: {fourth noble truth: မဂ် သစ္စာ}
+maggasaccanti: {fourth noble truth: မဂ္ဂသစ္စာ}
+maggasaccañca: {fourth noble truth: မဂ္ဂသစ္စာ}
 maggoti: {the way of practice to liberation: မဂ်}
 avasesaṃ: {the remaining, the rest (neuter sg.): ကြွင်းကျန်သော}
-dukkhanti: {suffering as the first truth, also bodily pain as a faculty, quoted with iti: နာကျင်မှု}
-dukkhañceva: {unsatisfactoriness as a topic of the truths: နာကျင်မှု}
-nirodhasaccanti: {third noble truth: ချုပ်ငြိမ်းခြင်း သစ္စာ}
-nirodhasaccañca: {third noble truth: ချုပ်ငြိမ်းခြင်း သစ္စာ}
-dukkhasaccanti: {first noble truth: ဒုက္ခ သစ္စာ}
-dukkhasaccañca: {first noble truth: ဒုက္ခ သစ္စာ}
+dukkhanti: {suffering as the first truth, also bodily pain as a faculty, quoted with iti: ဒုက္ခ}
+dukkhañceva: {unsatisfactoriness as a topic of the truths: ဒုက္ခ}
+nirodhasaccanti: {third noble truth: နိရောဓသစ္စာ}
+nirodhasaccañca: {third noble truth: နိရောဓသစ္စာ}
+dukkhasaccanti: {first noble truth: ဒုက္ခသစ္စာ}
+dukkhasaccañca: {first noble truth: ဒုက္ခသစ္စာ}
 nirodhañca: {stopping, as a topic or section heading: ချုပ်ငြိမ်းခြင်း}
 samudayañca: {the arising or cause of suffering: ဖြစ်ပေါ်ခြင်း}
 maggañca: {the way of practice to liberation: မဂ်}
-dukkhañca: {suffering as the first truth, also bodily pain as a faculty (with ca): နာကျင်မှု}
+dukkhañca: {suffering as the first truth, also bodily pain as a faculty (with ca): ဒုက္ခ}
 saccañceva: {the four noble truths as a category: သစ္စာ}
 saccanti: {the four noble truths as a category: သစ္စာ}
 nirodhaṃ: {cessation, ending (accusative sg.): ချုပ်ငြိမ်းခြင်း}
 samudayaṃ: {origin, arising, the second truth (accusative sg.): ဖြစ်ပေါ်ခြင်း}
 maggaṃ: {the supramundane path, as a set of factors (accusative sg.): မဂ်}
 saccañca: {the four noble truths as a category: သစ္စာ}
-taṇhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+taṇhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: တဏှာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 maggavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: မဂ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-taṇhāya uppādakkhaṇe: {the instant when craving comes into being: တပ်မက်မှု၏ ဖြစ်ခြင်း ခဏ}
+taṇhāya uppādakkhaṇe: {the instant when craving comes into being: တဏှာ၏ ဖြစ်ခြင်း ခဏ}
 pavatte: {in the course of existence, between birth and death: ဘဝ တည်နေစဉ်}
 maggassa: {of the way (genitive): မဂ်}
 apāye: {the planes of unhappy rebirth: အပါယ်}
 avasese: {in what is left over (locative): ကြွင်းကျန်သော}
 cittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
 phalassa: {of the fruition of the path (genitive): ဖိုလ်}
-taṇhāvippayuttamaggavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: တပ်မက်မှုနှင့် ကင်းကွာ၍ မဂ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+taṇhāvippayuttamaggavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: တဏှာနှင့် ကင်းကွာ၍ မဂ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 nirodhasamāpannānaṃ: {of those who have entered the attainment of cessation (genitive pl.): ချုပ်ငြိမ်းခြင်း သမာပတ်ကို ဝင်စားနေသူ}
-maggavippayuttataṇhāvippayuttacittassa: {of a mind dissociated from the path and from craving (genitive): မဂ်နှင့် ကင်းကွာ၍ တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်}
-maggavippayuttataṇhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: မဂ်နှင့် ကင်းကွာ၍ တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+maggavippayuttataṇhāvippayuttacittassa: {of a mind dissociated from the path and from craving (genitive): မဂ်နှင့် ကင်းကွာ၍ တဏှာနှင့် ကင်းကွာသော စိတ်}
+maggavippayuttataṇhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: မဂ်နှင့် ကင်းကွာ၍ တဏှာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 anabhisametāvīnaṃ: {of those who have not yet seen the truths directly (genitive pl.): ထင်ထင်ရှားရှား မသိမြင်ရသေးသူ}
 abhisametāvīnaṃ: {of those who have seen the truths directly (genitive pl.): ထင်ထင်ရှားရှား သိမြင်ပြီးသူ}
 yatthakasadisaṃ: {like the 'where' section, in an abbreviation note: အကြင်နေရာ၌ အပိုင်းနှင့် တူညီသည်}
@@ -574,8 +574,8 @@ arahantānaṃ: {of the fully liberated ones (genitive pl.): ရဟန္တာ}
 āpāyikānaṃ: {of beings in the states of loss, the planes of unhappy rebirth (genitive pl.): အပါယ်၌ ရှိသူ}
 pacchimacittasamaṅgīnaṃ: {of those possessed of the last mind before death (genitive pl.): နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
 cittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: စိတ်၏ ဖြစ်ခြင်း ခဏ}
-taṇhāvippayuttacitte: {in a mind dissociated from craving (locative): တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်}
-taṇhāya bhaṅgakkhaṇe: {the instant when craving breaks up: တပ်မက်မှု၏ ပြိုပျက်ခြင်း ခဏ}
+taṇhāvippayuttacitte: {in a mind dissociated from craving (locative): တဏှာနှင့် ကင်းကွာသော စိတ်}
+taṇhāya bhaṅgakkhaṇe: {the instant when craving breaks up: တဏှာ၏ ပြိုပျက်ခြင်း ခဏ}
 yatthakā: {a named division of a chapter: အကြင်နေရာ၌ အပိုင်း}
 upapatticittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ပြန်လည် ဖြစ်ပေါ်ခြင်း စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upapatticittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ပြန်လည် ဖြစ်ပေါ်ခြင်း စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
@@ -583,10 +583,10 @@ aggamaggassa: {the final path to full awakening: အမြတ်ဆုံး မ
 yassayatthakasadisaṃ: {like the 'of whom, where' section, in an abbreviation note: အကြင်သူအား အကြင်နေရာ၌ အပိုင်းနှင့် တူညီသည်}
 aggamaggaṃ paṭilabhissānti: {going to reach the supreme path: အမြတ်ဆုံး မဂ်ကို ရရှိမည့်}
 asaññattā: {non-percipient beings and their plane (misspelt for asaññasattā): အသညသတ် ဘုံ}
-taṇhāvippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+taṇhāvippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: တဏှာနှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
 maggavippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: မဂ်နှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-taṇhāvippayuttamaggavippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: တပ်မက်မှုနှင့် ကင်းကွာ၍ မဂ်နှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-maggavippayuttataṇhāvippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: မဂ်နှင့် ကင်းကွာ၍ တပ်မက်မှုနှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+taṇhāvippayuttamaggavippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: တဏှာနှင့် ကင်းကွာ၍ မဂ်နှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+maggavippayuttataṇhāvippayuttacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: မဂ်နှင့် ကင်းကွာ၍ တဏှာနှင့် ကင်းကွာသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
 nirodhasamāpannānanti: {of those who have entered the attainment of cessation (genitive pl., quoted with iti): ချုပ်ငြိမ်းခြင်း သမာပတ်ကို ဝင်စားနေသူ}
 yassayatthakepi: {a named division of a chapter: အကြင်သူအား အကြင်နေရာ၌ အပိုင်း}
 uppādakkhaṇe: {the first phase of an instant of consciousness: ဖြစ်ခြင်း ခဏ}
@@ -606,82 +606,82 @@ nappajahittha: {has not given up, of a tendency (past): မပယ်ခဲ့}
 pajahissati: {giving up a defilement or tendency (verb): ပယ်လိမ့်မည်}
 nappajahissanti: {will not give up (negated, 3rd pl. future): မပယ်လိမ့်မည်}
 nappajahissati: {will not give up (negated, 3rd sg. future): မပယ်လိမ့်မည်}
-saṅkhārayamakaṃ: {title of the chapter of pairs on the formations: ပြုပြင်ဖန်တီးမှုများကို အတွဲလိုက် မေးဖြေခြင်း}
-kāyasaṅkhāro: {the bodily formation, bodily volition (nominative sg.): ကိုယ်၏ ပြုပြင်ဖန်တီးမှု}
+saṅkhārayamakaṃ: {title of the chapter of pairs on the formations: သင်္ခါရများကို အတွဲလိုက် မေးဖြေခြင်း}
+kāyasaṅkhāro: {the bodily formation, bodily volition (nominative sg.): ကိုယ်၏ သင်္ခါရ}
 cittasampayuttakā: {associated with the mind (adjective, pl.): စိတ်နှင့် ယှဉ်တွဲသော}
-cittasaṅkhāroti: {the formation consisting of perception and feeling: စိတ်၏ ပြုပြင်ဖန်တီးမှု}
-cittasaṅkhāro: {mental activity, perception and feeling (nominative sg.): စိတ်၏ ပြုပြင်ဖန်တီးမှု}
+cittasaṅkhāroti: {the formation consisting of perception and feeling: စိတ်၏ သင်္ခါရ}
+cittasaṅkhāro: {mental activity, perception and feeling (nominative sg.): စိတ်၏ သင်္ခါရ}
 assāsapassāsā: {in-breaths and out-breaths (nominative pl.): ဝင်လေ ထွက်လေ}
-vitakkavicārā: {applied and sustained thought (nominative pl. compound): စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု}
-vitakkavicāre: {initial and sustained thought (accusative pl.): စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု}
-vacīsaṅkhāro: {verbal activity, thought and reflection (nominative sg.): နှုတ်၏ ပြုပြင်ဖန်တီးမှု}
+vitakkavicārā: {applied and sustained thought (nominative pl. compound): ဝိတက်နှင့် ဝိစာရ}
+vitakkavicāre: {initial and sustained thought (accusative pl.): ဝိတက်နှင့် ဝိစာရ}
+vacīsaṅkhāro: {verbal activity, thought and reflection (nominative sg.): နှုတ်၏ သင်္ခါရ}
 cittaṃ: {mind, a state or type of mind (nominative/accusative sg.): စိတ်}
 vacī: {speech, verbal, as in vacīduccarita and vacīkamma (compound member): နှုတ်}
-suddhasaṅkhāravāro: {heading: the section on the formations alone: ရိုးရိုး ပြုပြင်ဖန်တီးမှု ဖော်ပြချက်}
-kāyasaṅkhāroti: {the formation consisting of breathing: ကိုယ်၏ ပြုပြင်ဖန်တီးမှု}
+suddhasaṅkhāravāro: {heading: the section on the formations alone: ရိုးရိုး သင်္ခါရ ဖော်ပြချက်}
+kāyasaṅkhāroti: {the formation consisting of breathing: ကိုယ်၏ သင်္ခါရ}
 cittanti: {mind as the knowing of an object: စိတ်}
 vacīti: {speaking, the verbal side of action: နှုတ်}
-vacīsaṅkhāroti: {the formation consisting of thinking before speech: နှုတ်၏ ပြုပြင်ဖန်တီးမှု}
-kāyasaṅkhārañca: {the formation consisting of breathing: ကိုယ်၏ ပြုပြင်ဖန်တီးမှု}
+vacīsaṅkhāroti: {the formation consisting of thinking before speech: နှုတ်၏ သင်္ခါရ}
+kāyasaṅkhārañca: {the formation consisting of breathing: ကိုယ်၏ သင်္ခါရ}
 cittañca: {and the mind, in lists of phenomena (nominative sg.): စိတ်}
-cittasaṅkhārañca: {the formation consisting of perception and feeling: စိတ်၏ ပြုပြင်ဖန်တီးမှု}
+cittasaṅkhārañca: {the formation consisting of perception and feeling: စိတ်၏ သင်္ခါရ}
 vaciñca: {speaking, the verbal side of action: နှုတ်}
-vacīsaṅkhārañca: {the formation consisting of thinking before speech: နှုတ်၏ ပြုပြင်ဖန်တီးမှု}
-saṅkhāro: {a formation, a volitional formation in dependent origination (nominative sg.), the same value also naming the formation of striving, in padhānasaṅkhāro: ပြုပြင်ဖန်တီးမှု}
+vacīsaṅkhārañca: {the formation consisting of thinking before speech: နှုတ်၏ သင်္ခါရ}
+saṅkhāro: {a formation, a volitional formation in dependent origination (nominative sg.), the same value also naming the formation of striving, in padhānasaṅkhāro: သင်္ခါရ}
 paccanīkaokāsā: {subheading: negated questions about places (variant form): နေရာအလိုက် အငြင်းပြ ပုံစံ}
 samāpannānaṃ: {entering a meditative absorption: ဝင်စားနေသူ}
 assāsapassāsānaṃ: {in-breath and out-breath: ဝင်လေ ထွက်လေ}
 assāsapassāsehi: {in-breath and out-breath: ဝင်လေ ထွက်လေ}
-vitakkavicārehi: {applied and sustained thinking: စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု}
-vitakkavicārānaṃ: {of thought and examination, applied and sustained thought (genitive pl.): စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု}
+vitakkavicārehi: {applied and sustained thinking: ဝိတက်နှင့် ဝိစာရ}
+vitakkavicārānaṃ: {of thought and examination, applied and sustained thought (genitive pl.): ဝိတက်နှင့် ဝိစာရ}
 catutthajjhāne: {the fourth meditative absorption: စတုတ္ထ ဈာန်}
-avitakkaavicāracittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+avitakkaavicāracittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 yassayatthake: {a named division of a chapter: အကြင်သူအား အကြင်နေရာ၌ အပိုင်း}
 paccuppannavārādi: {a named division of a chapter: ပစ္စုပ္ပန်အလိုက် ဖော်ပြချက် စသည်}
 catutthajjhānaṃ: {the fourth meditative absorption: စတုတ္ထ ဈာန်}
 pacchimacittaṃ: {the last consciousness before death: နောက်ဆုံး စိတ်}
-avitakkaavicāraṃ: {without applied and without sustained thinking (neuter sg.): စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော}
+avitakkaavicāraṃ: {without applied and without sustained thinking (neuter sg.): ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော}
 tesaṃyeva: {a pronoun pointing back to those same individuals: ထိုသူ}
-savitakkasavicārapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု ရှိသော နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
-savitakkasavicārapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု ရှိသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-avitakkaavicārapacchimacittasamaṅgīnaṃ: {of those possessed of a last mind without applied and sustained thinking (genitive pl.): စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
-savitakkasavicārabhūmiyaṃ: {in the level with applied and sustained thinking (locative): စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု ရှိရာ အဆင့်}
-avitakkaavicārabhūmiyaṃ: {in the level without applied and sustained thinking (locative): စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိရာ အဆင့်}
-avitakkaavicāracittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-avitakkaavicārapacchimacittassa: {of the last mind without applied and sustained thinking (genitive): စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော နောက်ဆုံး စိတ်}
-savitakkasavicārapacchimacittassa: {of the last mind with applied and sustained thinking (genitive): စတင်ကြံစည်မှုနှင့် ဆက်လက်သုံးသပ်မှု ရှိသော နောက်ဆုံး စိတ်}
+savitakkasavicārapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝိတက်နှင့် ဝိစာရ ရှိသော နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
+savitakkasavicārapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ဝိတက်နှင့် ဝိစာရ ရှိသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+avitakkaavicārapacchimacittasamaṅgīnaṃ: {of those possessed of a last mind without applied and sustained thinking (genitive pl.): ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
+savitakkasavicārabhūmiyaṃ: {in the level with applied and sustained thinking (locative): ဝိတက်နှင့် ဝိစာရ ရှိရာ အဆင့်}
+avitakkaavicārabhūmiyaṃ: {in the level without applied and sustained thinking (locative): ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိရာ အဆင့်}
+avitakkaavicāracittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+avitakkaavicārapacchimacittassa: {of the last mind without applied and sustained thinking (genitive): ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော နောက်ဆုံး စိတ်}
+savitakkasavicārapacchimacittassa: {of the last mind with applied and sustained thinking (genitive): ဝိတက်နှင့် ဝိစာရ ရှိသော နောက်ဆုံး စိတ်}
 pacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-avitakkaavicārapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: စတင်ကြံစည်မှုလည်း မရှိ ဆက်လက်သုံးသပ်မှုလည်း မရှိသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+avitakkaavicārapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ဝိတက်လည်း မရှိ ဝိစာရလည်း မရှိသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
 uppādavāranirodhavārepi: {also in the sections on arising and on ceasing (locative, with pi): ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်နှင့် ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်}
 nirodhavārena: {stopping, as a topic or section heading: ချုပ်ငြိမ်းခြင်းအလိုက် ဖော်ပြချက်}
-khandhayamake: {in the chapter of pairs on the aggregates (locative): အစုအဝေးများကို အတွဲလိုက် မေးဖြေခြင်း}
-kāyasaṅkhāraṃ: {the bodily formation, the in-and-out breathing of the chapter on formations (accusative sg.): ကိုယ်၏ ပြုပြင်ဖန်တီးမှု}
-saṅkhārayamakepi: {in the chapter of pairs on the formations too (locative, with pi): ပြုပြင်ဖန်တီးမှုများကို အတွဲလိုက် မေးဖြေခြင်း}
+khandhayamake: {in the chapter of pairs on the aggregates (locative): ခန္ဓာများကို အတွဲလိုက် မေးဖြေခြင်း}
+kāyasaṅkhāraṃ: {the bodily formation, the in-and-out breathing of the chapter on formations (accusative sg.): ကိုယ်၏ သင်္ခါရ}
+saṅkhārayamakepi: {in the chapter of pairs on the formations too (locative, with pi): သင်္ခါရများကို အတွဲလိုက် မေးဖြေခြင်း}
 pariññāvāraṃ: {the section on knowing thoroughly: ပိုင်းခြား သိခြင်းအလိုက် ဖော်ပြချက်}
-vacīsaṅkhāraṃ: {the verbal formation, applied and sustained thinking of the chapter on formations (accusative sg.): နှုတ်၏ ပြုပြင်ဖန်တီးမှု}
-anusayayamakaṃ: {title of the chapter of pairs on the tendencies: ကိန်းအောင်းခြင်းများကို အတွဲလိုက် မေးဖြေခြင်း}
+vacīsaṅkhāraṃ: {the verbal formation, applied and sustained thinking of the chapter on formations (accusative sg.): နှုတ်၏ သင်္ခါရ}
+anusayayamakaṃ: {title of the chapter of pairs on the tendencies: အနုသယများကို အတွဲလိုက် မေးဖြေခြင်း}
 bhavarāgānusayo: {latent lust for becoming (nominative): ဘဝရာဂ ကိန်းအောင်းခြင်း}
 kāmarāgānusayo: {latent disposition to sensual lust (nominative sg.): ကာမရာဂ ကိန်းအောင်းခြင်း}
 sattānusayā: {the seven dormant defilements as a category: ကိန်းအောင်းခြင်း ခုနစ်ပါး}
-paṭighānusayo: {the underlying tendency to aversion (nominative sg.): မုန်းတီးမှု ကိန်းအောင်းခြင်း}
+paṭighānusayo: {the underlying tendency to aversion (nominative sg.): ပဋိဃ ကိန်းအောင်းခြင်း}
 mānānusayo: {latent disposition to conceit (nominative sg.): မာန ကိန်းအောင်းခြင်း}
-diṭṭhānusayo: {latent disposition to views (nominative sg.): အယူ ကိန်းအောင်းခြင်း}
-vicikicchānusayo: {latent disposition to doubt (nominative sg.): ယုံမှားမှု ကိန်းအောင်းခြင်း}
-avijjānusayo: {latent disposition to ignorance (nominative sg.): အမှန်ကို မသိမှု ကိန်းအောင်းခြင်း}
+diṭṭhānusayo: {latent disposition to views (nominative sg.): ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
+vicikicchānusayo: {latent disposition to doubt (nominative sg.): ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
+avijjānusayo: {latent disposition to ignorance (nominative sg.): အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
 uppattiṭṭhānavāro: {heading: the section on the place of arising: ဖြစ်ပေါ်ရာ နေရာအလိုက် ဖော်ပြချက်}
 rūpadhātuyā: {in the fine-material realm (locative): သိမ်မွေ့သော ရုပ်ဘုံ}
-arūpadhātuyā: {in the immaterial realm (locative): ရုပ်မရှိသော ဘုံ}
-dvīsu vedanāsu: {two or three of the tones of feeling as a place: ခံစားမှု နှစ်ပါး}
+arūpadhātuyā: {in the immaterial realm (locative): အရူပဓာတ်}
+dvīsu vedanāsu: {two or three of the tones of feeling as a place: ဝေဒနာ နှစ်ပါး}
 anuseti: {lies latent, underlies (3rd sg. present): ကိန်းအောင်းသည်}
-dukkhāya vedanāya: {with painful feeling (genitive sg.): နာကျင်သော ခံစားမှု}
-kāmadhātuyā: {in the sense-sphere realm (locative): ကာမဘုံ}
+dukkhāya vedanāya: {with painful feeling (genitive sg.): ဒုက္ခဝေဒနာ}
+kāmadhātuyā: {in the sense-sphere realm (locative): ကာမဓာတ်}
 mahāvāro: {a named division of a chapter: ဖော်ပြချက်ကြီး}
-anusayavāro: {heading: the section on the tendencies: ကိန်းအောင်းခြင်းအလိုက် ဖော်ပြချက်}
+anusayavāro: {heading: the section on the tendencies: အနုသယအလိုက် ဖော်ပြချက်}
 puggalānaṃ: {of individuals, persons, in parapuggalānaṃ (genitive pl.): ပုဂ္ဂိုလ်}
 anusetīti: {remaining dormant in the mind (verb): ကိန်းအောင်းသည်}
 anāgāmissa: {of the non-returner (genitive): အနာဂါမ်}
 puthujjanassa: {of the worldling (genitive): ပုထုဇဉ်}
-anusayavāra: {heading: the section on the tendencies (stem): ကိန်းအောင်းခြင်းအလိုက် ဖော်ပြချက်}
+anusayavāra: {heading: the section on the tendencies (stem): အနုသယအလိုက် ဖော်ပြချက်}
 paṭilomapuggalo: {subheading: reverse (negated) questions about persons: ပုဂ္ဂိုလ်အလိုက် အငြင်းပြ ပုံစံ}
 paṭilomaokāso: {subheading: reverse (negated) questions about places: နေရာအလိုက် အငြင်းပြ ပုံစံ}
 paṭilomapuggalokāsā: {questions about both an individual and a plane: ပုဂ္ဂိုလ်နှင့် နေရာအလိုက် အငြင်းပြ ပုံစံ}
@@ -697,10 +697,10 @@ pahīnavāra: {the section on what has been given up (stem): ပယ်ပြီ�
 uppajjanavāro: {a named division of a chapter: ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်}
 dhātupucchāvāro: {heading: the section of questions on the spheres: ဘုံများအကြောင်း အမေး ဖော်ပြချက်}
 dhātuvisajjanāvāro: {heading: the section of answers on the planes: ဘုံများအကြောင်း အဖြေ ဖော်ပြချက်}
-tīsu vedanāsu: {two or three of the tones of feeling as a place: ခံစားမှု သုံးပါး}
+tīsu vedanāsu: {two or three of the tones of feeling as a place: ဝေဒနာ သုံးပါး}
 kāmārāgānusayo: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
 puggalassa: {of the individual (genitive): ပုဂ္ဂိုလ်}
-anusayavāre: {in the section on the tendencies (locative): ကိန်းအောင်းခြင်းအလိုက် ဖော်ပြချက်}
+anusayavāre: {in the section on the tendencies (locative): အနုသယအလိုက် ဖော်ပြချက်}
 nānuseti: {does not lie dormant (negated, 3rd sg. present): မကိန်းအောင်း}
 nānusetīti: {does not lie dormant (negated, present, quoted with iti): မကိန်းအောင်း}
 nānusenti: {do not lie dormant (negated, 3rd pl. present): မကိန်းအောင်း}
@@ -709,34 +709,34 @@ paṭilomaṃ: {the part of a section with negated questions: အငြင်း
 bhavarāgānusayena: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
 anāgāmī: {one who does not come back (nominative sg.): အနာဂါမ်}
 puthujjano: {a worldling, an unawakened individual (nominative sg.): ပုထုဇဉ်}
-paṭighānusayena: {dormant ill will: မုန်းတီးမှု ကိန်းအောင်းခြင်း}
+paṭighānusayena: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
 mānānusayena: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-vicikicchānusayena: {dormant uncertainty: ယုံမှားမှု ကိန်းအောင်းခြင်း}
-avijjānusayena: {dormant not-knowing: အမှန်ကို မသိမှု ကိန်းအောင်းခြင်း}
+vicikicchānusayena: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
+avijjānusayena: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
 kāmarāgānusayena: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-diṭṭhānusayena: {dormant distorted views: အယူ ကိန်းအောင်းခြင်း}
+diṭṭhānusayena: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
 sānusayo: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
 sānusayoti: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
 sānusayā: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
 puggalo: {an individual, person (nominative sg.): ပုဂ္ဂိုလ်}
 sānusayavāre: {in the section on those who have a tendency (locative): ကိန်းအောင်းခြင်း ရှိသူအလိုက် ဖော်ပြချက်}
-niranusayo: {being without a stated tendency: ကိန်းအောင်းခြင်း မရှိသူ}
-niranusayoti: {being without a stated tendency: ကိန်းအောင်းခြင်း မရှိသူ}
-niranusayā: {being without a stated tendency: ကိန်းအောင်းခြင်း မရှိသူ}
+niranusayo: {being without a stated tendency: အနုသယ မရှိသူ}
+niranusayoti: {being without a stated tendency: အနုသယ မရှိသူ}
+niranusayā: {being without a stated tendency: အနုသယ မရှိသူ}
 bhavarāgānusayaṃ: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
-paṭighānusayaṃ: {dormant ill will: မုန်းတီးမှု ကိန်းအောင်းခြင်း}
+paṭighānusayaṃ: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
 mānānusayaṃ: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-vicikicchānusayaṃ: {dormant uncertainty: ယုံမှားမှု ကိန်းအောင်းခြင်း}
-avijjānusayaṃ: {dormant not-knowing: အမှန်ကို မသိမှု ကိန်းအောင်းခြင်း}
+vicikicchānusayaṃ: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
+avijjānusayaṃ: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
 kāmarāgānusayaṃ: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-diṭṭhānusayaṃ: {dormant distorted views: အယူ ကိန်းအောင်းခြင်း}
+diṭṭhānusayaṃ: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
 kāmarāgānusayañca: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-paṭighānusayañca: {dormant ill will: မုန်းတီးမှု ကိန်းအောင်းခြင်း}
+paṭighānusayañca: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
 mānānusayañca: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-diṭṭhānusayañca: {dormant distorted views: အယူ ကိန်းအောင်းခြင်း}
-vicikicchānusayañca: {dormant uncertainty: ယုံမှားမှု ကိန်းအောင်းခြင်း}
+diṭṭhānusayañca: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
+vicikicchānusayañca: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
 bhavarāgānusayañca: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
-avijjānusayañca: {dormant not-knowing: အမှန်ကို မသိမှု ကိန်းအောင်းခြင်း}
+avijjānusayañca: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
 aṭṭhamako: {the person on the first path to awakening: အဋ္ဌမ}
 pajahanavāre: {the section about giving up: ပယ်ခြင်းအလိုက် ဖော်ပြချက်}
 nappajahati: {does not give up (negated, 3rd sg. present): မပယ်}
@@ -760,23 +760,23 @@ pahīnavāre: {in the section on what has been given up (locative): ပယ်ပ
 appahīnoti: {not yet given up, of a tendency, quoted with iti: မပယ်ရသေးသော}
 appahīnāti: {not yet given up, of tendencies, quoted with iti: မပယ်ရသေးသော}
 bhaṅgā: {tendencies that have broken up: ပြိုပျက်သော}
-arūpadhātuṃ: {the immaterial element or plane (accusative, also heading): ရုပ်မရှိသော ဘုံ}
+arūpadhātuṃ: {the immaterial element or plane (accusative, also heading): အရူပဓာတ်}
 upapajjantassa: {entering a new existence (verb or participle): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
-kāmadhātuṃ: {the sensual element or plane (accusative): ကာမဘုံ}
-kāmadhātumūlakaṃ: {based on the sense-sphere plane, a cycle tag (neuter sg.): ကာမဘုံကို အခြေခံသော}
-anusayā: {underlying tendencies, latent dispositions (nominative pl.): ကိန်းအောင်းခြင်း}
+kāmadhātuṃ: {the sensual element or plane (accusative): ကာမဓာတ်}
+kāmadhātumūlakaṃ: {based on the sense-sphere plane, a cycle tag (neuter sg.): ကာမဓာတ်ကို အခြေခံသော}
+anusayā: {underlying tendencies, latent dispositions (nominative pl.): အနုသယ}
 rūpadhātumūlakaṃ: {based on the fine-material plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံကို အခြေခံသော}
-arūpadhātumūlakaṃ: {based on the immaterial plane, a cycle tag (neuter sg.): ရုပ်မရှိသော ဘုံကို အခြေခံသော}
-nakāmadhātumūlakaṃ: {based on what is not the sense-sphere plane, a cycle tag (neuter sg.): ကာမဘုံ မဟုတ်သော ဘုံကို အခြေခံသော}
+arūpadhātumūlakaṃ: {based on the immaterial plane, a cycle tag (neuter sg.): အရူပဓာတ်ကို အခြေခံသော}
+nakāmadhātumūlakaṃ: {based on what is not the sense-sphere plane, a cycle tag (neuter sg.): ကာမဓာတ် မဟုတ်သော ဘုံကို အခြေခံသော}
 narūpadhātumūlakaṃ: {based on what is not the fine-material plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံ မဟုတ်သော ဘုံကို အခြေခံသော}
-naarūpadhātumūlakaṃ: {based on what is not the immaterial plane, a cycle tag (neuter sg.): ရုပ်မရှိသော ဘုံ မဟုတ်သော ဘုံကို အခြေခံသော}
-nakāmanaarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the immaterial plane, a cycle tag (neuter sg.): ကာမဘုံလည်း မဟုတ် ရုပ်မရှိသော ဘုံလည်း မဟုတ်သော ဘုံကို အခြေခံသော}
-narūpanaarūpadhātumūlakaṃ: {based on what is neither the fine-material nor the immaterial plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ် ရုပ်မရှိသော ဘုံလည်း မဟုတ်သော ဘုံကို အခြေခံသော}
+naarūpadhātumūlakaṃ: {based on what is not the immaterial plane, a cycle tag (neuter sg.): အရူပဓာတ် မဟုတ်သော ဘုံကို အခြေခံသော}
+nakāmanaarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the immaterial plane, a cycle tag (neuter sg.): ကာမဘုံလည်း မဟုတ် အရူပဓာတ်လည်း မဟုတ်သော ဘုံကို အခြေခံသော}
+narūpanaarūpadhātumūlakaṃ: {based on what is neither the fine-material nor the immaterial plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ် အရူပဓာတ်လည်း မဟုတ်သော ဘုံကို အခြေခံသော}
 nakāmanarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the fine-material plane, a cycle tag (neuter sg.): ကာမဘုံလည်း မဟုတ် သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ်သော ဘုံကို အခြေခံသော}
 upapatti: {rebirth, being reborn (compound member): ပြန်လည် ဖြစ်ပေါ်ခြင်း}
 upapajjamāno: {entering a new existence (verb or participle): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
 upapajjati: {is reborn, arises (3rd sg. present): ပြန်လည် ဖြစ်ပေါ်သည်}
-kāmadhātuṃyeva: {the sensual sphere as a place of tendencies: ကာမဘုံ}
+kāmadhātuṃyeva: {the sensual sphere as a place of tendencies: ကာမဓာတ်}
 upapattināma: {being born in a new existence, as a noun: ပြန်လည် ဖြစ်ပေါ်ခြင်း}
 dhātuvisajjavāro: {a named division of a chapter: ဘုံများအကြောင်း အဖြေ ဖော်ပြချက်}
 cittayamakaṃ: {title of the chapter on consciousness: စိတ်ကို အတွဲလိုက် မေးဖြေခြင်း}
@@ -793,9 +793,9 @@ nirujjhamānuppannavāro: {heading: the section on what is ceasing and the arise
 uppannuppādavāro: {heading: the section on the arisen and arising: ဖြစ်ပေါ်ပြီးသော အရာနှင့် ဖြစ်ပေါ်ခြင်း ဖော်ပြချက်}
 uppannuppajjamānavāro: {heading: the section on the arisen and what is arising: ဖြစ်ပေါ်ပြီးသော အရာနှင့် ဖြစ်ပေါ်ဆဲ အရာ ဖော်ပြချက်}
 niruddhanirujjhamānavāro: {heading: the section on the ceased and what is ceasing: ချုပ်ငြိမ်းပြီးသော အရာနှင့် ချုပ်ငြိမ်းဆဲ အရာ ဖော်ပြချက်}
-dhammavāro: {the section on phenomena (heading): သဘောတရားအလိုက် ဖော်ပြချက်}
+dhammavāro: {the section on phenomena (heading): တရားအလိုက် ဖော်ပြချက်}
 suddhacittasāmañña: {mind in general, the plain mind (stem, in the heading): ရိုးရိုး စိတ် အထွေထွေ}
-puggaladhammavāro: {the part of a chapter dealing with individuals: ပုဂ္ဂိုလ်နှင့် သဘောတရားအလိုက် ဖော်ပြချက်}
+puggaladhammavāro: {the part of a chapter dealing with individuals: ပုဂ္ဂိုလ်နှင့် တရားအလိုက် ဖော်ပြချက်}
 suttantacittamissakaviseso: {heading: the special part mixed with the mind types of the suttas: သုတ္တန်လာ စိတ်များကို ရောစပ်သော ထူးခြားချက်}
 abhidhammacittamissakaviseso: {heading: the special part mixed with the mind types of the Abhidhamma: အဘိဓမ္မာလာ စိတ်များကို ရောစပ်သော ထူးခြားချက်}
 uppajjamānananirodhavāro: {heading: the section on what is arising and not ceasing: ဖြစ်ပေါ်ဆဲ အရာနှင့် မချုပ်ငြိမ်းခြင်း ဖော်ပြချက်}
@@ -807,21 +807,21 @@ samāhitaṃ: {concentrated, collected, of the mind (neuter sg. participle): တ
 sarāgaṃ: {with lust, lustful (neuter sg. adjective): ရာဂ ရှိသော}
 saṃkhittaṃ: {contracted, shrunken, of a sluggish mind (neuter sg. participle): တွန့်ဆုတ်နေသော}
 samohaṃ: {with delusion, deluded (neuter sg. adjective): မောဟ ရှိသော}
-mahaggataṃ: {grown great, exalted, of the higher spheres (neuter sg.): ကြီးမြတ်သော}
+mahaggataṃ: {grown great, exalted, of the higher spheres (neuter sg.): မဟဂ္ဂုတ်}
 sadosaṃ: {with hatred, hating (neuter sg. adjective): ဒေါသ ရှိသော}
 vimuttaṃ: {freed, released, of the mind (neuter sg. participle): လွတ်မြောက်သော}
 vītarāgaṃ: {rid of lust (accusative sg.): ရာဂ ကင်းသော}
 vikkhittaṃ: {distracted, scattered, of the mind (neuter sg. participle): ပျံ့လွင့်နေသော}
 sauttaraṃ: {surpassable, having something higher (neuter sg.): ထိုထက် သာလွန်သည် ရှိသေးသော}
 asamāhitaṃ: {unconcentrated, not collected (neuter sg. participle): မတည်ကြည်သော}
-amahaggataṃ: {not exalted, not grown great (neuter sg.): မကြီးမြတ်သော}
+amahaggataṃ: {not exalted, not grown great (neuter sg.): မမဟဂ္ဂုတ်}
 avimuttaṃ: {not freed, unreleased (neuter sg. participle): မလွတ်မြောက်သော}
 anuttaraṃ: {unsurpassable, having nothing higher (neuter sg.): ထိုထက် သာလွန်သည် မရှိသော}
 sampayuttaṃ: {conjoined with, compound final (neuter sg. participle): ယှဉ်တွဲသော}
 saraṇaaraṇā: {a mind with or without mental strife: ပဋိပက္ခ ရှိသော ပဋိပက္ခ မရှိသော}
 araṇaṃ: {a mind with or without mental strife: ပဋိပက္ခ မရှိသော}
-vedanāya: {of feeling, the affective tone of experience (genitive sg.): ခံစားမှု}
-abyākataṃ cittaṃ: {a mind that is neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော စိတ်}
+vedanāya: {of feeling, the affective tone of experience (genitive sg.): ဝေဒနာ}
+abyākataṃ cittaṃ: {a mind that is neither skilful nor unskilful: အဗျာကတ စိတ်}
 akusalaṃ cittaṃ: {an unwholesome mind (nominative sg.): အကုသိုလ်စိတ်}
 kusalaṃ cittaṃ: {a wholesome mind (nominative sg.): ကုသိုလ်စိတ်}
 pacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
@@ -850,27 +850,27 @@ sarāgapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of cons
 sarāgacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ရာဂ ရှိသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 pacchimakusalacittassa: {of the last wholesome mind (genitive): နောက်ဆုံး ကုသိုလ်စိတ်}
 kusalacittassa: {of a wholesome mind (genitive sg.): ကုသိုလ်စိတ်}
-dhammayamakanti: {name for a yamaka, paired questions: သဘောတရားများကို အတွဲလိုက် မေးဖြေခြင်း}
+dhammayamakanti: {name for a yamaka, paired questions: တရားများကို အတွဲလိုက် မေးဖြေခြင်း}
 yamakāni: {name for a yamaka, paired questions: အတွဲလိုက် မေးဖြေခြင်း}
-dhammayamakaṃ: {name for a yamaka, paired questions: သဘောတရားများကို အတွဲလိုက် မေးဖြေခြင်း}
-suddhadhammavāro: {a named division of a chapter: ရိုးရိုး သဘောတရား ဖော်ပြချက်}
-suddhadhammamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး သဘောတရားကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
-abyākatā dhammāti: {states that are neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော သဘောတရား}
-akusalā dhammāti: {states that are unskilful: အကုသိုလ် သဘောတရား}
-kusalā dhammāti: {states that are skilful: ကုသိုလ် သဘောတရား}
-abyākatañca dhamme: {states that are neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော … သဘောတရား}
-akusalañca dhamme: {states that are unskilful: အကုသိုလ်နှင့် သဘောတရား}
-kusalañca dhamme: {states that are skilful: ကုသိုလ်နှင့် သဘောတရား}
-abyākatañca: {neither skilful nor unskilful (adjective): ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော}
-bhāvanāvāro: {a named division of a chapter: ဘာဝနာ ပွားများခြင်းအလိုက် ဖော်ပြချက်}
+dhammayamakaṃ: {name for a yamaka, paired questions: တရားများကို အတွဲလိုက် မေးဖြေခြင်း}
+suddhadhammavāro: {a named division of a chapter: ရိုးရိုး တရား ဖော်ပြချက်}
+suddhadhammamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး တရားကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
+abyākatā dhammāti: {states that are neither skilful nor unskilful: အဗျာကတ တရား}
+akusalā dhammāti: {states that are unskilful: အကုသိုလ် တရား}
+kusalā dhammāti: {states that are skilful: ကုသိုလ် တရား}
+abyākatañca dhamme: {states that are neither skilful nor unskilful: အဗျာကတ … တရား}
+akusalañca dhamme: {states that are unskilful: အကုသိုလ်နှင့် တရား}
+kusalañca dhamme: {states that are skilful: ကုသိုလ်နှင့် တရား}
+abyākatañca: {neither skilful nor unskilful (adjective): အဗျာကတ}
+bhāvanāvāro: {a named division of a chapter: ဘာဝနာအလိုက် ဖော်ပြချက်}
 uppajjantīti: {coming into being (verb, present or future): ဖြစ်ပေါ်သည်}
 kusalavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ကုသိုလ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 kusalānaṃ uppādakkhaṇe: {the instant when skilful states come into being: ကုသိုလ် … ဖြစ်ခြင်း ခဏ}
-abyākatā ca dhammā: {states that are neither skilful nor unskilful: ကုသိုလ်လည်း မဟုတ် အကုသိုလ်လည်း မဟုတ်သော သဘောတရား}
-kusalā ca dhammā: {states that are skilful: ကုသိုလ် သဘောတရား}
+abyākatā ca dhammā: {states that are neither skilful nor unskilful: အဗျာကတ တရား}
+kusalā ca dhammā: {states that are skilful: ကုသိုလ် တရား}
 akusalavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: အကုသိုလ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 akusalānaṃ uppādakkhaṇe: {the instant when unskilful states come into being: အကုသိုလ် … ဖြစ်ခြင်း ခဏ}
-akusalā ca dhammā: {states that are unskilful: အကုသိုလ် သဘောတရား}
+akusalā ca dhammā: {states that are unskilful: အကုသိုလ် တရား}
 kusalavippayuttaakusalavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ကုသိုလ်နှင့် ကင်းကွာ၍ အကုသိုလ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 akusalavippayuttakusalavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: အကုသိုလ်နှင့် ကင်းကွာ၍ ကုသိုလ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 uppajjissanti: {coming into being (verb, present or future): ဖြစ်ပေါ်လိမ့်မည်}
@@ -888,129 +888,129 @@ nirujjhissantīti: {coming to an end (verb, present or future): ချုပ်�
 kusalākusalānaṃ: {of wholesome and unwholesome (genitive pl.): ကုသိုလ်နှင့် အကုသိုလ်}
 bhāveti: {develops, cultivates by practice (3rd sg. present): ပွားများသည်}
 bhāvetīti: {cultivating a quality (verb, present or future): ပွားများသည်}
-akusalaṃ dhammaṃ: {states that are unskilful: အကုသိုလ် သဘောတရား}
-kusalaṃ dhammaṃ: {states that are skilful: ကုသိုလ် သဘောတရား}
-indriyayamakaṃ: {title of the chapter of pairs on the faculties: စွမ်းရည်များကို အတွဲလိုက် မေးဖြေခြင်း}
-kāyindriyaṃ: {the controlling faculty of the body (nominative sg.): ကိုယ်၏ စွမ်းရည်}
-samādhindriyaṃ: {the controlling faculty of concentration (nominative sg.): သမာဓိ၏ စွမ်းရည်}
-domanassindriyaṃ: {the controlling faculty of grief, mental pain (nominative sg.): စိတ်ဆင်းရဲမှု၏ စွမ်းရည်}
-sotindriyaṃ: {the controlling faculty of the ear (nominative sg.): နား၏ စွမ်းရည်}
-vīriyindriyaṃ: {the controlling faculty of energy (nominative sg.): ဝီရိယ၏ စွမ်းရည်}
-upekkhindriyaṃ: {the controlling faculty of equanimity (nominative sg.): ဥပေက္ခာ၏ စွမ်းရည်}
-cakkhundriyaṃ: {the eye faculty, as one of the twenty-two controlling faculties and as the sense faculty to be guarded (nominative/accusative sg.): မျက်စိ၏ စွမ်းရည်}
-anaññātaññassāmītindriyaṃ: {the faculty 'I shall know the not yet known' (nominative sg.): မသိရသေးသည်ကို သိရတော့မည်ဟူသော စွမ်းရည်}
-aññindriyaṃ: {the controlling faculty of final knowledge (nominative sg.): အပြည့်အဝ သိမြင်ခြင်း၏ စွမ်းရည်}
-aññātāvindriyaṃ: {the controlling faculty of one who has fully known (nominative sg.): အပြည့်အဝ သိမြင်ပြီးသူ၏ စွမ်းရည်}
-saddhindriyaṃ: {the controlling faculty of faith (nominative sg.): ယုံကြည်မှု၏ စွမ်းရည်}
-itthindriyaṃ: {the controlling faculty of femininity (nominative sg.): မိန်းမ၏ စွမ်းရည်}
-somanassindriyaṃ: {the controlling faculty of joy (nominative sg.): ဝမ်းမြောက်မှု၏ စွမ်းရည်}
-jīvitindriyaṃ: {the life faculty (nominative sg.): အသက်၏ စွမ်းရည်}
-purisindriyaṃ: {the controlling faculty of masculinity (nominative sg.): ယောက်ျား၏ စွမ်းရည်}
-manindriyaṃ: {the controlling faculty of mind, one of the twenty-two, the same word also naming the mind as a sense faculty to be guarded in the restraint passage (nominative sg.): မနော၏ စွမ်းရည်}
-satindriyaṃ: {the controlling faculty of mindfulness (nominative sg.): သတိ၏ စွမ်းရည်}
-ghānindriyaṃ: {the controlling faculty of the nose (nominative sg.): နှာခေါင်း၏ စွမ်းရည်}
-dukkhindriyaṃ: {the controlling faculty of pain (nominative sg.): နာကျင်မှု၏ စွမ်းရည်}
-sukhindriyaṃ: {the controlling faculty of pleasure (nominative sg.): သာယာမှု၏ စွမ်းရည်}
-jivhindriyaṃ: {the controlling faculty of the tongue (nominative sg.): လျှာ၏ စွမ်းရည်}
-paññindriyaṃ: {the controlling faculty of wisdom (nominative sg.): ပညာ၏ စွမ်းရည်}
+akusalaṃ dhammaṃ: {states that are unskilful: အကုသိုလ် တရား}
+kusalaṃ dhammaṃ: {states that are skilful: ကုသိုလ် တရား}
+indriyayamakaṃ: {title of the chapter of pairs on the faculties: ဣန္ဒြေများကို အတွဲလိုက် မေးဖြေခြင်း}
+kāyindriyaṃ: {the controlling faculty of the body (nominative sg.): ကာယိန္ဒြေ}
+samādhindriyaṃ: {the controlling faculty of concentration (nominative sg.): သမာဓိန္ဒြေ}
+domanassindriyaṃ: {the controlling faculty of grief, mental pain (nominative sg.): ဒေါမနဿိန္ဒြေ}
+sotindriyaṃ: {the controlling faculty of the ear (nominative sg.): သောတိန္ဒြေ}
+vīriyindriyaṃ: {the controlling faculty of energy (nominative sg.): ဝီရိယိန္ဒြေ}
+upekkhindriyaṃ: {the controlling faculty of equanimity (nominative sg.): ဥပေက္ခိန္ဒြေ}
+cakkhundriyaṃ: {the eye faculty, as one of the twenty-two controlling faculties and as the sense faculty to be guarded (nominative/accusative sg.): စက္ခုန္ဒြေ}
+anaññātaññassāmītindriyaṃ: {the faculty 'I shall know the not yet known' (nominative sg.): အနညာတညဿာမီတိန္ဒြေ}
+aññindriyaṃ: {the controlling faculty of final knowledge (nominative sg.): အညိန္ဒြေ}
+aññātāvindriyaṃ: {the controlling faculty of one who has fully known (nominative sg.): အညာတာဝိန္ဒြေ}
+saddhindriyaṃ: {the controlling faculty of faith (nominative sg.): သဒ္ဓိန္ဒြေ}
+itthindriyaṃ: {the controlling faculty of femininity (nominative sg.): ဣတ္ထိန္ဒြေ}
+somanassindriyaṃ: {the controlling faculty of joy (nominative sg.): သောမနဿိန္ဒြေ}
+jīvitindriyaṃ: {the life faculty (nominative sg.): ဇီဝိတိန္ဒြေ}
+purisindriyaṃ: {the controlling faculty of masculinity (nominative sg.): ပုရိသိန္ဒြေ}
+manindriyaṃ: {the controlling faculty of mind, one of the twenty-two, the same word also naming the mind as a sense faculty to be guarded in the restraint passage (nominative sg.): မနိန္ဒြေ}
+satindriyaṃ: {the controlling faculty of mindfulness (nominative sg.): သတိန္ဒြေ}
+ghānindriyaṃ: {the controlling faculty of the nose (nominative sg.): ဃာနိန္ဒြေ}
+dukkhindriyaṃ: {the controlling faculty of pain (nominative sg.): ဒုက္ခိန္ဒြေ}
+sukhindriyaṃ: {the controlling faculty of pleasure (nominative sg.): သုခိန္ဒြေ}
+jivhindriyaṃ: {the controlling faculty of the tongue (nominative sg.): ဇိဝှိန္ဒြေ}
+paññindriyaṃ: {the controlling faculty of wisdom (nominative sg.): ပညိန္ဒြေ}
 samādhi: {concentration, mental composure (stem and nominative): သမာဓိ}
-domanassaṃ: {sadness, mental displeasure (nominative sg.): စိတ်ဆင်းရဲမှု}
+domanassaṃ: {sadness, mental displeasure (nominative sg.): ဒေါမနဿ}
 upekkhā: {equanimity, neutral feeling (nominative and stem): ဥပေက္ခာ}
-saddhā: {faith, confidence (nominative sg.), also as an adjective, having faith (of persons, in the good-friendship definition): ယုံကြည်မှု}
+saddhā: {faith, confidence (nominative sg.), also as an adjective, having faith (of persons, in the good-friendship definition): သဒ္ဓါ}
 aññaṃ: {final knowledge, the full understanding of aññindriya (nominative/accusative sg.): အပြည့်အဝ သိမြင်ခြင်း}
 aññātāvī: {one who has fully known, in aññātāvindriya (compound member): အပြည့်အဝ သိမြင်ပြီးသူ}
-somanassaṃ: {gladness, mental pleasure (nominative/accusative sg.): ဝမ်းမြောက်မှု}
+somanassaṃ: {gladness, mental pleasure (nominative/accusative sg.): သောမနဿ}
 jīvitaṃ: {life, vitality (nominative sg.): အသက်}
 puriso: {a man, male person (nominative sg.): ယောက်ျား}
 sati: {mindfulness, alert presence of mind (nominative sg.): သတိ}
-sukhaṃ: {pleasure, happiness, or pleasant (neuter sg.): သာယာမှု}
+sukhaṃ: {pleasure, happiness, or pleasant (neuter sg.): သုခ}
 anaññātaññassāmīti: {the phrase naming the first-path faculty: မသိရသေးသည်ကို သိရတော့မည်ဟူသော}
 paññā: {wisdom, discernment (nominative sg.): ပညာ}
 itthī: {a woman (nominative sg.): မိန်းမ}
 anaññātaññāssāmīti: {the phrase naming the first-path faculty: မသိရသေးသည်ကို သိရတော့မည်ဟူသော}
-indriyā: {controlling faculties (nominative pl.): စွမ်းရည်}
-suddhindriyavāro: {a named division of a chapter: ရိုးရိုး စွမ်းရည် ဖော်ပြချက်}
-suddhindriyamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး စွမ်းရည်ကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
-indriyaṃ: {controlling faculty, one of the twenty-two (nominative sg.), the same value also naming the sense faculty to be guarded in the restraint passage (cakkhundriya): စွမ်းရည်}
-kāyindriyanti: {faculty of bodily contact: ကိုယ်၏ စွမ်းရည်}
-kāyindriyañca: {faculty of bodily contact: ကိုယ်၏ စွမ်းရည်}
+indriyā: {controlling faculties (nominative pl.): ဣန္ဒြေ}
+suddhindriyavāro: {a named division of a chapter: ရိုးရိုး ဣန္ဒြေ ဖော်ပြချက်}
+suddhindriyamūlacakkavāro: {heading for a cycle built on one term: ရိုးရိုး ဣန္ဒြေကို အခြေခံ၍ လှည့်ပတ်ခြင်း ဖော်ပြချက်}
+indriyaṃ: {controlling faculty, one of the twenty-two (nominative sg.), the same value also naming the sense faculty to be guarded in the restraint passage (cakkhundriya): ဣန္ဒြေ}
+kāyindriyanti: {faculty of bodily contact: ကာယိန္ဒြေ}
+kāyindriyañca: {faculty of bodily contact: ကာယိန္ဒြေ}
 samādhīti: {mental unification as a quality: သမာဓိ}
-samādhindriyanti: {faculty of mental unification: သမာဓိ၏ စွမ်းရည်}
-domanassanti: {unhappy mental feeling: စိတ်ဆင်းရဲမှု}
-domanassindriyanti: {faculty of unhappy mental feeling: စိတ်ဆင်းရဲမှု၏ စွမ်းရည်}
-sotindriyanti: {faculty of hearing: နား၏ စွမ်းရည်}
-sotindriyañca: {faculty of hearing: နား၏ စွမ်းရည်}
-vīriyindriyanti: {steady energy as a quality of mind: ဝီရိယ၏ စွမ်းရည်}
+samādhindriyanti: {faculty of mental unification: သမာဓိန္ဒြေ}
+domanassanti: {unhappy mental feeling: ဒေါမနဿ}
+domanassindriyanti: {faculty of unhappy mental feeling: ဒေါမနဿိန္ဒြေ}
+sotindriyanti: {faculty of hearing: သောတိန္ဒြေ}
+sotindriyañca: {faculty of hearing: သောတိန္ဒြေ}
+vīriyindriyanti: {steady energy as a quality of mind: ဝီရိယိန္ဒြေ}
 upekkhāti: {neutral feeling or a balanced mind: ဥပေက္ခာ}
-upekkhindriyanti: {faculty of neutral feeling: ဥပေက္ခာ၏ စွမ်းရည်}
-upekkhindriyañca: {faculty of neutral feeling: ဥပေက္ခာ၏ စွမ်းရည်}
-cakkhundriyanti: {faculty of sight: မျက်စိ၏ စွမ်းရည်}
-cakkhundriyañca: {faculty of sight: မျက်စိ၏ စွမ်းရည်}
-anaññātaññassāmītindriyanti: {faculty belonging to the first path: မသိရသေးသည်ကို သိရတော့မည်ဟူသော စွမ်းရည်}
-aññindriyanti: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ခြင်း၏ စွမ်းရည်}
-aññātāvindriyanti: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ပြီးသူ၏ စွမ်းရည်}
-saddhāti: {trust as a quality of mind: ယုံကြည်မှု}
-saddhindriyanti: {faculty of trust: ယုံကြည်မှု၏ စွမ်းရည်}
-itthindriyanti: {faculty of femaleness: မိန်းမ၏ စွမ်းရည်}
+upekkhindriyanti: {faculty of neutral feeling: ဥပေက္ခိန္ဒြေ}
+upekkhindriyañca: {faculty of neutral feeling: ဥပေက္ခိန္ဒြေ}
+cakkhundriyanti: {faculty of sight: စက္ခုန္ဒြေ}
+cakkhundriyañca: {faculty of sight: စက္ခုန္ဒြေ}
+anaññātaññassāmītindriyanti: {faculty belonging to the first path: အနညာတညဿာမီတိန္ဒြေ}
+aññindriyanti: {faculty belonging to the higher paths and final fruit: အညိန္ဒြေ}
+aññātāvindriyanti: {faculty belonging to the higher paths and final fruit: အညာတာဝိန္ဒြေ}
+saddhāti: {trust as a quality of mind: သဒ္ဓါ}
+saddhindriyanti: {faculty of trust: သဒ္ဓိန္ဒြေ}
+itthindriyanti: {faculty of femaleness: ဣတ္ထိန္ဒြေ}
 aññanti: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ခြင်း}
 aññātāvīti: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ပြီးသူ}
-somanassanti: {glad mental feeling: ဝမ်းမြောက်မှု}
-somanassindriyanti: {faculty of glad mental feeling: ဝမ်းမြောက်မှု၏ စွမ်းရည်}
+somanassanti: {glad mental feeling: သောမနဿ}
+somanassindriyanti: {faculty of glad mental feeling: သောမနဿိန္ဒြေ}
 jīvitanti: {being alive, or the course of a life: အသက်}
-jīvitindriyanti: {faculty that keeps living things alive: အသက်၏ စွမ်းရည်}
+jīvitindriyanti: {faculty that keeps living things alive: ဇီဝိတိန္ဒြေ}
 purisoti: {a male person: ယောက်ျား}
-purisindriyanti: {faculty of maleness: ယောက်ျား၏ စွမ်းရည်}
-manindriyanti: {faculty of thought: မနော၏ စွမ်းရည်}
-satindriyanti: {faculty of steady awareness: သတိ၏ စွမ်းရည်}
-ghānindriyanti: {faculty of smell: နှာခေါင်း၏ စွမ်းရည်}
-dukkhindriyanti: {faculty of bodily pain: နာကျင်မှု၏ စွမ်းရည်}
-sukhanti: {bodily pleasant feeling as a faculty topic: သာယာမှု}
-sukhindriyanti: {faculty of bodily pleasure: သာယာမှု၏ စွမ်းရည်}
-jivhindriyanti: {faculty of taste: လျှာ၏ စွမ်းရည်}
+purisindriyanti: {faculty of maleness: ပုရိသိန္ဒြေ}
+manindriyanti: {faculty of thought: မနိန္ဒြေ}
+satindriyanti: {faculty of steady awareness: သတိန္ဒြေ}
+ghānindriyanti: {faculty of smell: ဃာနိန္ဒြေ}
+dukkhindriyanti: {faculty of bodily pain: ဒုက္ခိန္ဒြေ}
+sukhanti: {bodily pleasant feeling as a faculty topic: သုခ}
+sukhindriyanti: {faculty of bodily pleasure: သုခိန္ဒြေ}
+jivhindriyanti: {faculty of taste: ဇိဝှိန္ဒြေ}
 paññāti: {seeing things as they are: ပညာ}
-paññindriyanti: {faculty of seeing things as they are: ပညာ၏ စွမ်းရည်}
+paññindriyanti: {faculty of seeing things as they are: ပညိန္ဒြေ}
 itthīti: {a female person: မိန်းမ}
 upekkhañca: {neutral feeling or a balanced mind: ဥပေက္ခာ}
-itthindriyañca: {faculty of femaleness: မိန်းမ၏ စွမ်းရည်}
+itthindriyañca: {faculty of femaleness: ဣတ္ထိန္ဒြေ}
 purisañca: {a male person: ယောက်ျား}
-purisindriyañca: {faculty of maleness: ယောက်ျား၏ စွမ်းရည်}
+purisindriyañca: {faculty of maleness: ပုရိသိန္ဒြေ}
 itthiñca: {a female person: မိန်းမ}
-samādhindriyañca: {faculty of mental unification: သမာဓိ၏ စွမ်းရည်}
-domanassindriyañca: {faculty of unhappy mental feeling: စိတ်ဆင်းရဲမှု၏ စွမ်းရည်}
-vīriyindriyañca: {steady energy as a quality of mind: ဝီရိယ၏ စွမ်းရည်}
-indriyañceva: {the twenty-two controlling powers as a category: စွမ်းရည်}
-anaññātaññassāmītindriyañca: {faculty belonging to the first path: မသိရသေးသည်ကို သိရတော့မည်ဟူသော စွမ်းရည်}
-aññindriyañca: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ခြင်း၏ စွမ်းရည်}
-aññātāvindriyañca: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ပြီးသူ၏ စွမ်းရည်}
-saddhindriyañca: {faculty of trust: ယုံကြည်မှု၏ စွမ်းရည်}
-somanassindriyañca: {faculty of glad mental feeling: ဝမ်းမြောက်မှု၏ စွမ်းရည်}
-jīvitindriyañca: {faculty that keeps living things alive: အသက်၏ စွမ်းရည်}
-manindriyañca: {faculty of thought: မနော၏ စွမ်းရည်}
-satindriyañca: {faculty of steady awareness: သတိ၏ စွမ်းရည်}
-ghānindriyañca: {faculty of smell: နှာခေါင်း၏ စွမ်းရည်}
-dukkhindriyañca: {faculty of bodily pain: နာကျင်မှု၏ စွမ်းရည်}
-sukhindriyañca: {faculty of bodily pleasure: သာယာမှု၏ စွမ်းရည်}
-jivhindriyañca: {faculty of taste: လျှာ၏ စွမ်းရည်}
-paññindriyañca: {faculty of seeing things as they are: ပညာ၏ စွမ်းရည်}
-indriyanti: {the twenty-two controlling powers as a category: စွမ်းရည်}
-indriyañca: {the twenty-two controlling powers as a category: စွမ်းရည်}
+samādhindriyañca: {faculty of mental unification: သမာဓိန္ဒြေ}
+domanassindriyañca: {faculty of unhappy mental feeling: ဒေါမနဿိန္ဒြေ}
+vīriyindriyañca: {steady energy as a quality of mind: ဝီရိယိန္ဒြေ}
+indriyañceva: {the twenty-two controlling powers as a category: ဣန္ဒြေ}
+anaññātaññassāmītindriyañca: {faculty belonging to the first path: အနညာတညဿာမီတိန္ဒြေ}
+aññindriyañca: {faculty belonging to the higher paths and final fruit: အညိန္ဒြေ}
+aññātāvindriyañca: {faculty belonging to the higher paths and final fruit: အညာတာဝိန္ဒြေ}
+saddhindriyañca: {faculty of trust: သဒ္ဓိန္ဒြေ}
+somanassindriyañca: {faculty of glad mental feeling: သောမနဿိန္ဒြေ}
+jīvitindriyañca: {faculty that keeps living things alive: ဇီဝိတိန္ဒြေ}
+manindriyañca: {faculty of thought: မနိန္ဒြေ}
+satindriyañca: {faculty of steady awareness: သတိန္ဒြေ}
+ghānindriyañca: {faculty of smell: ဃာနိန္ဒြေ}
+dukkhindriyañca: {faculty of bodily pain: ဒုက္ခိန္ဒြေ}
+sukhindriyañca: {faculty of bodily pleasure: သုခိန္ဒြေ}
+jivhindriyañca: {faculty of taste: ဇိဝှိန္ဒြေ}
+paññindriyañca: {faculty of seeing things as they are: ပညိန္ဒြေ}
+indriyanti: {the twenty-two controlling powers as a category: ဣန္ဒြေ}
+indriyañca: {the twenty-two controlling powers as a category: ဣန္ဒြေ}
 samādhiṃ: {concentration (accusative sg.): သမာဓိ}
 samādhiñca: {mental unification as a quality: သမာဓိ}
-domanassañca: {unhappy mental feeling: စိတ်ဆင်းရဲမှု}
+domanassañca: {unhappy mental feeling: ဒေါမနဿ}
 upekkhaṃ: {equanimity, neutral feeling (accusative sg.): ဥပေက္ခာ}
-indriye: {faculties, the controlling faculties of beings (accusative pl.): စွမ်းရည်}
-saddhaṃ: {confidence in the teaching (accusative): ယုံကြည်မှု}
-saddhañca: {trust as a quality of mind: ယုံကြည်မှု}
+indriye: {faculties, the controlling faculties of beings (accusative pl.): ဣန္ဒြေ}
+saddhaṃ: {confidence in the teaching (accusative): သဒ္ဓါ}
+saddhañca: {trust as a quality of mind: သဒ္ဓါ}
 aññañca: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ခြင်း}
 aññātāviṃ: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ပြီးသူ}
 aññātāviñca: {faculty belonging to the higher paths and final fruit: အပြည့်အဝ သိမြင်ပြီးသူ}
-somanassañca: {glad mental feeling: ဝမ်းမြောက်မှု}
+somanassañca: {glad mental feeling: သောမနဿ}
 jīvitañca: {being alive, or the course of a life: အသက်}
 purisaṃ: {a male person: ယောက်ျား}
 satiṃ: {mindfulness, as a path factor (accusative sg.): သတိ}
 satiñca: {steady awareness as a quality of mind: သတိ}
 ghānañca: {the organ of smell: နှာခေါင်း}
-sukhañca: {and pleasure, happiness (accusative sg.): သာယာမှု}
+sukhañca: {and pleasure, happiness (accusative sg.): သုခ}
 jivhañca: {the organ of taste: လျှာ}
 anaññātaññassāmītiṃ: {the phrase naming the first-path faculty: မသိရသေးသည်ကို သိရတော့မည်ဟူသော}
 anaññātaññassāmītiñca: {the phrase naming the first-path faculty: မသိရသေးသည်ကို သိရတော့မည်ဟူသော}
@@ -1018,95 +1018,95 @@ paññaṃ: {understanding (accusative): ပညာ}
 paññañca: {seeing things as they are: ပညာ}
 itthiṃ: {a female person: မိန်းမ}
 upekkhāya: {of even-mindedness (genitive): ဥပေက္ခာ}
-cakkhundriyamūlakaṃ: {based on the eye faculty, a cycle tag (neuter sg.): မျက်စိ၏ စွမ်းရည်ကို အခြေခံသော}
-somanassena: {glad mental feeling: ဝမ်းမြောက်မှု}
+cakkhundriyamūlakaṃ: {based on the eye faculty, a cycle tag (neuter sg.): စက္ခုန္ဒြေကို အခြေခံသော}
+somanassena: {glad mental feeling: သောမနဿ}
 ñāṇavippayuttānaṃ: {not accompanied by knowledge (genitive pl.): ဉာဏ်နှင့် ကင်းကွာသော}
 ñāṇasampayuttānaṃ: {of those endowed with knowledge, of persons reborn with knowledge (genitive pl.): ဉာဏ်နှင့် ယှဉ်တွဲသော}
 purisānaṃ: {of persons, men, in sappurisānaṃ (genitive pl.): ယောက်ျား}
 upapajjantīnaṃ: {entering a new existence (verb or participle): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
 itthīnaṃ: {a female person: မိန်းမ}
-ghānindriyamūlakaṃ: {based on the nose faculty, a cycle tag (neuter sg.): နှာခေါင်း၏ စွမ်းရည်ကို အခြေခံသော}
-itthindriyamūlakaṃ: {based on the faculty of femaleness, a cycle tag (neuter sg.): မိန်းမ၏ စွမ်းရည်ကို အခြေခံသော}
-purisindriyamūlakaṃ: {based on the faculty of maleness, a cycle tag (neuter sg.): ယောက်ျား၏ စွမ်းရည်ကို အခြေခံသော}
-somanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ghānindriyamūlakaṃ: {based on the nose faculty, a cycle tag (neuter sg.): ဃာနိန္ဒြေကို အခြေခံသော}
+itthindriyamūlakaṃ: {based on the faculty of femaleness, a cycle tag (neuter sg.): ဣတ္ထိန္ဒြေကို အခြေခံသော}
+purisindriyamūlakaṃ: {based on the faculty of maleness, a cycle tag (neuter sg.): ပုရိသိန္ဒြေကို အခြေခံသော}
+somanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 acittakānaṃ: {of beings without mind (genitive pl.): စိတ် မရှိသော}
 sacittakānaṃ: {of beings with mind (genitive pl.): စိတ် ရှိသော}
-jīvitindriyamūlakaṃ: {based on the life faculty, a cycle tag (neuter sg.): အသက်၏ စွမ်းရည်ကို အခြေခံသော}
-somanassasampayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲ၍ ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassasampayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲ၍ ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassasampayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassasampayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇasampayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇasampayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassindriyamūlakaṃ: {based on the faculty of glad mental feeling, a cycle tag (neuter sg.): ဝမ်းမြောက်မှု၏ စွမ်းရည်ကို အခြေခံသော}
-upekkhāsampayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-upekkhāsampayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+jīvitindriyamūlakaṃ: {based on the life faculty, a cycle tag (neuter sg.): ဇီဝိတိန္ဒြေကို အခြေခံသော}
+somanassasampayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲ၍ သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassasampayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲ၍ သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ သောမနဿနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassasampayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassasampayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇasampayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇasampayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ သောမနဿနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassindriyamūlakaṃ: {based on the faculty of glad mental feeling, a cycle tag (neuter sg.): သောမနဿိန္ဒြေကို အခြေခံသော}
+upekkhāsampayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+upekkhāsampayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāsampayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāsampayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇasampayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇasampayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ယှဉ်တွဲ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-upekkhindriyamūlakaṃ: {based on the faculty of neutral feeling, a cycle tag (neuter sg.): ဥပေက္ခာ၏ စွမ်းရည်ကို အခြေခံသော}
-saddhāsampayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāsampayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhindriyamūlakaṃ: {based on the faculty of trust, a cycle tag (neuter sg.): ယုံကြည်မှု၏ စွမ်းရည်ကို အခြေခံသော}
-paññindriyamūlakaṃ: {based on the faculty of wisdom, a cycle tag (neuter sg.): ပညာ၏ စွမ်းရည်ကို အခြေခံသော}
+upekkhindriyamūlakaṃ: {based on the faculty of neutral feeling, a cycle tag (neuter sg.): ဥပေက္ခိန္ဒြေကို အခြေခံသော}
+saddhāsampayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāsampayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ယှဉ်တွဲ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhindriyamūlakaṃ: {based on the faculty of trust, a cycle tag (neuter sg.): သဒ္ဓိန္ဒြေကို အခြေခံသော}
+paññindriyamūlakaṃ: {based on the faculty of wisdom, a cycle tag (neuter sg.): ပညိန္ဒြေကို အခြေခံသော}
 uppajjantīnaṃ: {being reborn, variant spelling of upapajjantīnaṃ (genitive pl. f.): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
-somanassavippayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-upekkhāvippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassavippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassavippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāvippayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ကင်းကွာ၍ ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāvippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ကင်းကွာ၍ ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassavippayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassavippayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇavippayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇavippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ဝမ်းမြောက်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-upekkhāvippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-upekkhāvippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāvippayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-saddhāvippayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ယုံကြည်မှုနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassavippayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+upekkhāvippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassavippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassavippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāvippayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ကင်းကွာ၍ သောမနဿနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāvippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ကင်းကွာ၍ သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassavippayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassavippayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇavippayuttasomanassasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ သောမနဿနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇavippayuttasomanassavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ သောမနဿနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+upekkhāvippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+upekkhāvippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāvippayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+saddhāvippayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သဒ္ဓါနှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāvippayuttañāṇasampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāvippayuttañāṇavippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ကင်းကွာ၍ ဉာဏ်နှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇavippayuttaupekkhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 ñāṇavippayuttaupekkhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ဥပေက္ခာနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇavippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
-ñāṇavippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ ယုံကြည်မှုနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇavippayuttasaddhāsampayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ယှဉ်တွဲသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
+ñāṇavippayuttasaddhāvippayuttacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဉာဏ်နှင့် ကင်းကွာ၍ သဒ္ဓါနှင့် ကင်းကွာသော စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upapatticittassa: {the first consciousness of a new life: ပြန်လည် ဖြစ်ပေါ်ခြင်း စိတ်}
 sacakkhukā: {those having the eye (nominative pl.): မျက်စိ ရှိသော}
 purisā: {a male person: ယောက်ျား}
 itthiyo: {a female person: မိန်းမ}
 upekkhāsampayuttapacchimacittaṃ: {a last mind accompanied by neutral feeling (nominative sg.): ဥပေက္ခာနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်}
-somanassasampayuttapacchimacittaṃ: {a last mind accompanied by glad mental feeling (nominative sg.): ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်}
+somanassasampayuttapacchimacittaṃ: {a last mind accompanied by glad mental feeling (nominative sg.): သောမနဿနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်}
 pacchimacittasamaṅgīna: {of those possessed of the last mind before death (genitive pl., misspelt for pacchimacittasamaṅgīnaṃ): နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
-ghānandriyamūlakaṃ: {based on the nose faculty, a cycle tag (misspelt for ghānindriyamūlakaṃ): နှာခေါင်း၏ စွမ်းရည်ကို အခြေခံသော}
+ghānandriyamūlakaṃ: {based on the nose faculty, a cycle tag (misspelt for ghānindriyamūlakaṃ): နှာခေါင်း၏ ဣန္ဒြေကို အခြေခံသော}
 cavantāna: {dying, leaving a state of existence: စုတေဆဲသူ}
 itarāsaṃ: {those not yet mentioned in a passage: အခြား}
-somanassasampayuttapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
+somanassasampayuttapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: သောမနဿနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
 upekkhāsampayuttapacchimacittassa uppādakkhaṇe: {the instant when a stated kind of consciousness comes into being: ဥပေက္ခာနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ဖြစ်ခြင်း ခဏ}
-somanassasampayuttapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
+somanassasampayuttapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: သောမနဿနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
 upekkhāsampayuttapacchimacittasamaṅgīnaṃ: {of those possessed of a last mind accompanied by neutral feeling (genitive pl.): ဥပေက္ခာနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
 upekkhāsampayuttapacchimacittassa bhaṅgakkhaṇe: {the instant when a stated kind of consciousness breaks up: ဥပေက္ခာနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်၏ ပြိုပျက်ခြင်း ခဏ}
-somanassasampayuttapacchimacittasamaṅgīnaṃ: {of those possessed of a last mind accompanied by glad mental feeling (genitive pl.): ဝမ်းမြောက်မှုနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
+somanassasampayuttapacchimacittasamaṅgīnaṃ: {of those possessed of a last mind accompanied by glad mental feeling (genitive pl.): သောမနဿနှင့် ယှဉ်တွဲသော နောက်ဆုံး စိတ်နှင့် ပြည့်စုံသူ}
 cavantīnaṃ: {dying, leaving a state of existence: စုတေဆဲသူ}
 uppajjantānaṃ: {being reborn, variant spelling of upapajjantānaṃ (genitive pl.): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
 bhāventi: {develop, cultivate (3rd pl. present): ပွားများသည်}
 sacchikarotīti: {making directly evident (verb, present): မျက်မှောက်ပြုသည်}
 sacchikaroti: {experiences directly (3rd sg.): မျက်မှောက်ပြုသည်}
 pajahanti: {give up (3rd pl. present): ပယ်သည်}
-domanassindriyamūlakaṃ: {based on the faculty of unhappy mental feeling, a cycle tag (neuter sg.): စိတ်ဆင်းရဲမှု၏ စွမ်းရည်ကို အခြေခံသော}
-anaññātaññassāmītindriyamūlakaṃ: {based on the faculty 'I shall know the not yet known', a cycle tag (neuter sg.): မသိရသေးသည်ကို သိရတော့မည်ဟူသော စွမ်းရည်ကို အခြေခံသော}
-aññindriyamūlakaṃ: {based on the faculty of final knowledge, a cycle tag (neuter sg.): အပြည့်အဝ သိမြင်ခြင်း၏ စွမ်းရည်ကို အခြေခံသော}
+domanassindriyamūlakaṃ: {based on the faculty of unhappy mental feeling, a cycle tag (neuter sg.): ဒေါမနဿိန္ဒြေကို အခြေခံသော}
+anaññātaññassāmītindriyamūlakaṃ: {based on the faculty 'I shall know the not yet known', a cycle tag (neuter sg.): အနညာတညဿာမီတိန္ဒြေကို အခြေခံသော}
+aññindriyamūlakaṃ: {based on the faculty of final knowledge, a cycle tag (neuter sg.): အညိန္ဒြေကို အခြေခံသော}
 aggaphalaṃ: {the fruit of the final path, full awakening: အမြတ်ဆုံး ဖိုလ်}
 maggasamaṅgino: {someone endowed with a stated path: မဂ်နှင့် ပြည့်စုံသူ}
 sacchikaronti: {experience directly (3rd pl. present): မျက်မှောက်ပြုသည်}

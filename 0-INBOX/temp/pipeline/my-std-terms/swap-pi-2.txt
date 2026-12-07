@@ -1,0 +1,223 @@
+AI_translation/burmese/pi-2-burmese-plain.md	lines changed 2524	replacements 28352	unaligned blocks 1	unknown ids 0 []
+3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md	lines changed 2524	replacements 28352	unaligned blocks 1	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\1-khandhavibhango.md	lines changed 511	replacements 7890	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\10-bojjhangavibhango.md	lines changed 42	replacements 475	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\11-maggangavibhango.md	lines changed 45	replacements 372	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\12-jhanavibhango.md	lines changed 143	replacements 883	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\13-appamannavibhango.md	lines changed 48	replacements 289	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\14-sikkhapadavibhango.md	lines changed 27	replacements 217	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\15-patisambhidavibhango.md	lines changed 69	replacements 901	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\16-nanavibhango.md	lines changed 245	replacements 1218	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\17-khuddakavatthuvibhango.md	lines changed 288	replacements 1166	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\18-dhammahadayavibhango.md	lines changed 265	replacements 2960	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\2-ayatanavibhango.md	lines changed 54	replacements 1801	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\3-dhatuvibhango.md	lines changed 78	replacements 1603	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\4-saccavibhango.md	lines changed 112	replacements 1153	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\5-indriyavibhango.md	lines changed 68	replacements 1333	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\6-paticcasamuppadavibhango.md	lines changed 383	replacements 4817	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\7-satipatthanavibhango.md	lines changed 46	replacements 631	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\8-sammappadhanavibhango.md	lines changed 35	replacements 287	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\9-iddhipadavibhango.md	lines changed 65	replacements 356	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-2-burmese-plain-rails_split_chapters\preamble.md	lines changed 0	replacements 0	unaligned blocks 1	unknown ids 0 []
+
+rule	book	track	chapters
+dhamma	2675	2675	2675
+vedanā	1821	1821	1821
+viññāṇa	1648	1648	1648
+khandha	1477	1477	1477
+saṅkhāra	1220	1220	1220
+saññā	1218	1218	1218
+phassa	1139	1139	1139
+indriya	974	974	974
+āyatana	964	964	964
+hetu	945	945	945
+āsava	646	646	646
+upādāna	635	635	635
+feelings	501	501	501
+nāma	448	448	448
+saṃyojana	425	425	425
+vitakka	424	424	424
+diṭṭhi	420	420	420
+vicāra	354	354	354
+nīvaraṇa	354	354	354
+taṇhā	342	342	342
+paṭisambhidā	309	309	309
+L2:saṅkhārakkhandh	276	276	276
+abyākata	273	273	273
+parāmāsa	261	261	261
+L2:vedanākkhandh	255	255	255
+sukha	255	255	255
+avijjā	254	254	254
+L2:saññākkhandh	252	252	252
+vipāka	228	228	228
+L2:viññāṇakkhandh	221	221	221
+nāmarūpa	210	210	210
+jāti	209	209	209
+cetanā	207	207	207
+L2:manoviññāṇadhāt	205	205	205
+bhāvanā	189	189	189
+kāmāvacara	152	152	152
+jarā	150	150	150
+maraṇa	146	146	146
+L2:rūpakkhandh	139	139	139
+lokuttara	126	126	126
+domanassa	124	124	124
+L2:kāmadhāt	124	124	124
+rūpāvacara	119	119	119
+L2:sammādiṭṭh	115	115	115
+L2:manāyatan	112	112	112
+somanassa	111	111	111
+arūpāvacara	107	107	107
+L2:diṭṭhigat	107	107	107
+adhipati	104	104	104
+ogha	99	99	99
+L2:manindriy	98	98	98
+L2:dukkhasacc	96	96	96
+yoga	95	95	95
+appamāṇa	89	89	89
+amoha	88	88	88
+maggaṅga	88	88	88
+paritta	87	87	87
+L2:kāyasamphass	87	87	87
+L2:manodhāt	82	82	82
+mahaggata	81	81	81
+L2:cakkhusamphass	78	78	78
+L2:arūpadhāt	77	77	77
+L2:dhammāyatan	73	73	73
+L2:dhammadhāt	65	65	65
+vicikicchā	64	64	64
+sekkha	64	64	64
+L2:satisambojjhaṅg	64	64	64
+dukkha	64	64	64
+L2:sotasamphass	63	63	63
+L2:jīvitindriy	62	62	62
+L2:jivhāsamphass	62	62	62
+L2:ghānasamphass	62	62	62
+asekkha	61	61	61
+L2:samudayasacc	61	61	61
+L2:cakkhuviññāṇ	60	60	60
+byāpāda	59	59	59
+L2:manosamphass	57	57	57
+lokiya	56	56	56
+L2:kāyaviññāṇ	56	56	56
+L2:nirodhasacc	49	49	49
+L2:upekkhāsambojjhaṅg	48	48	48
+mahābhūta	47	47	47
+uddhacca	46	46	46
+L2:domanassindriy	45	45	45
+saddhā	42	42	42
+upādārūpa	41	41	41
+chanda	41	41	41
+kiriyā	41	41	41
+L2:sotaviññāṇ	41	41	41
+L2:ghānaviññāṇ	40	40	40
+L2:jivhāviññāṇ	40	40	40
+L2:vīriyasambojjhaṅg	38	38	38
+L2:upekkhindriy	36	36	36
+cetasika	35	35	35
+L2:dhammavicayasambojjhaṅg	35	35	35
+bala	35	35	35
+manasikāra	33	33	33
+L2:cakkhāyatan	30	30	30
+thina	29	29	29
+anusaya	29	29	29
+L2:samādhisambojjhaṅg	29	29	29
+L2:cakkhundriy	29	29	29
+macchariya	29	29	29
+nimitta	29	29	29
+L2:kāyāyatan	29	29	29
+adosa	28	28	28
+L2:jivhāyatan	28	28	28
+L2:kāmacchand	28	28	28
+L2:sotāyatan	28	28	28
+L2:ghānāyatan	28	28	28
+alobha	28	28	28
+L2:kabaḷīkār	27	27	27
+L2:pītisambojjhaṅg	25	25	25
+middha	24	24	24
+L2:maggasacc	24	24	24
+L2:somanassindriy	23	23	23
+sammappadhāna	22	22	22
+L2:samādhindriy	22	22	22
+paññatti	21	21	21
+kukkucca	21	21	21
+L2:micchādiṭṭh	20	20	20
+L2:kāyindriy	20	20	20
+L2:vīriyindriy	20	20	20
+L2:itthindriy	20	20	20
+L2:rūpāyatan	20	20	20
+L2:manoviññāṇ	19	19	19
+L2:passaddhisambojjhaṅg	19	19	19
+L2:satindriy	19	19	19
+paṭigha	19	19	19
+L2:rūpadhāt	19	19	19
+L2:micchāsaṅkapp	18	18	18
+L2:saddhindriy	18	18	18
+L2:phoṭṭhabbāyatan	17	17	17
+L2:purisindriy	17	17	17
+L2:kāyaviññāṇadhāt	16	16	16
+L2:saṅkhat	16	16	16
+L2:sotindriy	16	16	16
+L2:saddāyatan	15	15	15
+L2:paññindriy	15	15	15
+L2:rasāyatan	15	15	15
+L2:ghānindriy	15	15	15
+L2:anaññātaññassāmītindriy	15	15	15
+L2:thinamiddh	15	15	15
+pathavīdhātu	15	15	15
+L2:gandhāyatan	15	15	15
+vāyodhātu	14	14	14
+L2:bhavataṇh	14	14	14
+L2:phoṭṭhabbadhāt	14	14	14
+L2:rasadhāt	14	14	14
+L2:gandhadhāt	14	14	14
+L2:saddadhāt	14	14	14
+tejodhātu	14	14	14
+L2:jivhindriy	14	14	14
+L2:cakkhuviññāṇadhāt	13	13	13
+L2:aññindriy	13	13	13
+āpodhātu	13	13	13
+L2:sukhindriy	12	12	12
+L2:ākāsadhāt	12	12	12
+L2:dukkhindriy	12	12	12
+pasāda	12	12	12
+L2:kāyadhāt	12	12	12
+L2:sotadhāt	12	12	12
+L2:kāmataṇh	11	11	11
+L2:ghānadhāt	11	11	11
+L2:jivhādhāt	11	11	11
+L2:sotaviññāṇadhāt	11	11	11
+L2:aññātāvindriy	11	11	11
+L2:cakkhudhāt	11	11	11
+L2:jivhāviññāṇadhāt	10	10	10
+L2:asaṅkhat	10	10	10
+ahirika	10	10	10
+anottappa	10	10	10
+L2:ghānaviññāṇadhāt	10	10	10
+issā	8	8	8
+cuti	7	7	7
+L2:vibhavataṇh	7	7	7
+L2:rūpataṇh	6	6	6
+L2:sakkāyadiṭṭh	5	5	5
+samatha	4	4	4
+L2:samādhibal	4	4	4
+paṭiccasamuppāda	4	4	4
+L2:viññāṇadhāt	3	3	3
+L2:micchāsamādh	3	3	3
+L2:cittuppād	3	3	3
+L2:micchāvāyām	3	3	3
+L2:vīriyabal	2	2	2
+L2:satibal	2	2	2
+viññatti	2	2	2
+L2:arūparāg	1	1	1
+vipassanā	1	1	1
+L2:rūparāg	1	1	1
+_unaligned_blocks	1	1	1
+L2:saddhābal	1	1	1
+L2:paññābal	1	1	1
+L2:dibbacakkh	1	1	1
+vijjā	0	0	0
+hiri	0	0	0
+bhūta-member	0	0	0
+vatthu	0	0	0
+ottappa	0	0	0

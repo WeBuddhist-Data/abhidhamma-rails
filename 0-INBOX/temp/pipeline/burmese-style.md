@@ -9,6 +9,7 @@ Status: approved by the user with the pi-1 sample (2026-11-16); binding.
 - Do NOT use, look up or copy any existing Burmese translation or nissaya of the Abhidhamma: not the Religious Affairs (သာသနာရေးဦးစီးဌာန) translation, not Wikisource, not dhammadownload.com, not archive.org nissaya collections, not any web source. No web searches for Burmese renderings.
 - Cross-check of MEANING only (never wording): the English zero-shot (AI_translation/english/pi-N-english-plain-zeroshot_split_chapters/) and the finished Marathi / Hindi tracks of the same book.
 - The only free Burmese reference is the public-domain palm-leaf Mātikā nissaya in 0-INBOX/temp/language-priority/burmese-nissaya-pilot/. It is not transcribed; do not try to read it.
+- **Exception (user, 2026-12-07): standard Buddhist terms.** The Religious Affairs translation of pi-1, pi-2, pi-4 and pi-5 (0-INBOX/temp/language-priority/downloads/my/, reference only, never uploaded) is the source for standard Buddhist terms: the Pāli-derived words it uses on their own in its Burmese text (ဝေဒနာ, သညာ, ဝိတက်, ဣန္ဒြေ, ခန္ဓာ, အာယတန, ဟိတ်, အာသဝ, သံယောဇဉ်, ဝိပါက် …) and named compounds (ဝေဒနာက္ခန္ဓာ, စက္ခာယတန, ဇီဝိတိန္ဒြေ, သမ္မာဒိဋ္ဌိ …). All other words keep our termbase; never copy its sentences. The list and rules are in 0-INBOX/temp/pipeline/my-std-terms/standard-terms.md; they replace the older wording for these terms below (e.g. vedanā ခံစားမှု, cetasika စိတ်၏ အဖော်, the cluster names hetu အမြစ်, āsava စိတ်အစွန်းအထင်း …).
 
 ## Language and vocabulary
 - Modern written (literary) Burmese, plain and simple: statements end in သည် / ၏ forms; possessive ၏, locative ၌ / တွင်; avoid archaic nissaya style (no ၎င်း-chains, no word-by-word gloss order).
@@ -42,7 +43,7 @@ Status: approved by the user with the pi-1 sample (2026-11-16); binding.
 
 ## Cross-book core terms
 Approved by the user on 2026-11-16: the full list is 0-INBOX/temp/pipeline/pi-1-my/my-zeroshot-terms.md (book frame, Mātikā triads and dyads, cluster names, headings) and the code is pi-1-my/my_formulas.py. The main ones:
-- dhamma (phenomenon) = သဘောတရား (plural သဘောတရားများ); not bare တရား.
+- dhamma (phenomenon) = တရား (plural တရားများ), changed by the user 2026-12-07 (was သဘောတရား). The book title Dhammasaṅgaṇī keeps သဘောတရားများကို စုစည်းရေတွက်ခြင်း.
 - kusala / akusala = ကုသိုလ် / အကုသိုလ်; abyākata = ကုသိုလ်လည်း မဟုတ်၊ အကုသိုလ်လည်း မဟုတ်သော.
 - Dhammasaṅgaṇī = သဘောတရားများကို စုစည်းရေတွက်ခြင်း; Abhidhammapiṭake = အဘိဓမ္မာပိဋကတွင်; Mātikā = ခေါင်းစဉ်စာရင်း.
 - vedanā = ခံစားမှု; sukha / dukkha (feeling) = သာယာ / နာကျင်; vitakka / vicāra = စတင်ကြံစည်မှု / ဆက်လက်သုံးသပ်မှု.
@@ -79,6 +80,11 @@ All must print OK (equal lines, dashes, ellipses, no «।», no «:-», no doub
 
 ## pi-6 termbase (locked 2026-11-22)
 - `AI_translation/burmese/pi-6-pali-burmese-termbase-plain.md`; see `0-INBOX/temp/pipeline/pi-6-my/termbase/APPROVED.md` (sha256 847e49cdef8bc8c3f90d2de9f92fd0c6479f60e17a04c8243286b12602a86453). Beings / persons genitives «…၌ ရှိသူ / …သူ»; yattha «အကြင်နေရာ»; uppajjamāna «ဖြစ်ပေါ်ဆဲ» vs uppanna «ဖြစ်ပေါ်ပြီးသော»; kāyasaṅkhāra «ကိုယ်၏ ပြုပြင်ဖန်တီးမှု»; anuloma / paccanīka «အဟုတ်ပြ / အငြင်းပြ ပုံစံ».
+
+## Standard Buddhist terms in all termbases (2026-12-07)
+- All seven termbases (AI_translation/burmese and the track folder) updated with the standard terms, dhamma = တရား included: 4,609 entries; keys and English glosses unchanged. The sha256 values in the pi-N-my/termbase/APPROVED.md files below are from before this change. Backup: 0-INBOX/temp/pipeline/my-std-terms/before/.
+- Kept: Mātikā headings, Kathāvatthu speaker labels, adjectives and other senses (see standard-terms.md).
+- The Burmese translations pi-1..7 were made with the older terms and are not regenerated yet.
 
 ## pi-7 termbase (locked 2026-11-26)
 - `AI_translation/burmese/pi-7-pali-burmese-termbase-plain.md`; see `0-INBOX/temp/pipeline/pi-7-my/termbase/APPROVED.md` (sha256 ceb0842a98d4a219466e1fc494f071773710cb9963554bd1dc8dd6e61fecff74; review change 2026-11-26: hetuka headings «… အမြစ် ရှိခြင်း …», bhindati «သင်းခွဲသည်»). The 24 conditions «Nဟူသော အကြောင်း» (frame forms N / «…ကြောင့်» / «…ကြောင့် မဟုတ်»); paccaya «အကြောင်း»; paṭicca / nissāya «မှီ၍»; samanantara «ကောင်းစွာ ချက်ချင်း နောက်»; nānākaraṇa «ကွဲပြားမှု»; avasesa «ကြွင်းကျန်သော».

@@ -1,0 +1,157 @@
+AI_translation/burmese/pi-6-burmese-plain.md	lines changed 12292	replacements 68690	unaligned blocks 1	unknown ids 0 []
+3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-6-burmese-plain.md	lines changed 12292	replacements 68690	unaligned blocks 1	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\1-mulayamaka.md	lines changed 251	replacements 598	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-01-indriyayamaka.md	lines changed 1063	replacements 3192	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-02-indriyayamaka.md	lines changed 498	replacements 2471	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-03-indriyayamaka.md	lines changed 326	replacements 2245	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-04-indriyayamaka.md	lines changed 220	replacements 1481	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-05-indriyayamaka.md	lines changed 384	replacements 2420	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-06-indriyayamaka.md	lines changed 314	replacements 2038	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-07-indriyayamaka.md	lines changed 98	replacements 662	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-08-indriyayamaka.md	lines changed 280	replacements 1942	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-09-indriyayamaka.md	lines changed 246	replacements 1762	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-10-indriyayamaka.md	lines changed 126	replacements 906	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-11-indriyayamaka.md	lines changed 124	replacements 903	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-12-indriyayamaka.md	lines changed 331	replacements 2246	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\10-13-indriyayamaka.md	lines changed 367	replacements 2269	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\2-01-khandhayamaka.md	lines changed 706	replacements 3638	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\2-02-khandhayamaka.md	lines changed 287	replacements 2098	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-01-ayatanayamaka.md	lines changed 551	replacements 2279	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-02-ayatanayamaka.md	lines changed 213	replacements 1380	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-03-ayatanayamaka.md	lines changed 275	replacements 1930	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-04-ayatanayamaka.md	lines changed 278	replacements 1676	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-05-ayatanayamaka.md	lines changed 300	replacements 1985	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\3-06-ayatanayamaka.md	lines changed 273	replacements 1625	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\4-dhatuyamaka.md	lines changed 191	replacements 494	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\5-01-saccayamaka.md	lines changed 412	replacements 1055	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\5-02-saccayamaka.md	lines changed 238	replacements 727	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\5-03-saccayamaka.md	lines changed 76	replacements 240	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\6-01-sankharayamaka.md	lines changed 373	replacements 1079	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\6-02-sankharayamaka.md	lines changed 264	replacements 904	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-01-anusayayamaka.md	lines changed 248	replacements 2099	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-02-anusayayamaka.md	lines changed 223	replacements 1829	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-03-anusayayamaka.md	lines changed 213	replacements 1807	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-04-anusayayamaka.md	lines changed 226	replacements 1916	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-05-anusayayamaka.md	lines changed 187	replacements 1255	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-06-anusayayamaka.md	lines changed 246	replacements 2288	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-07-anusayayamaka.md	lines changed 335	replacements 2285	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-08-anusayayamaka.md	lines changed 100	replacements 1268	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-09-anusayayamaka.md	lines changed 263	replacements 2076	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-10-anusayayamaka.md	lines changed 190	replacements 1858	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\7-11-anusayayamaka.md	lines changed 28	replacements 441	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\8-cittayamaka.md	lines changed 8	replacements 11	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\9-01-dhammayamaka.md	lines changed 441	replacements 1401	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\9-02-dhammayamaka.md	lines changed 348	replacements 1304	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\9-03-dhammayamaka.md	lines changed 171	replacements 607	unaligned blocks 0	unknown ids 0 []
+AI_translation\burmese\pi-6-burmese-plain-rails_split_chapters\preamble.md	lines changed 0	replacements 0	unaligned blocks 1	unknown ids 0 []
+
+rule	book	track	chapters
+indriya	11600	11600	11600
+anusaya	10938	10938	10938
+āyatana	4942	4942	4942
+dhamma	3697	3697	3697
+khandha	3087	3087	3087
+paṭigha	2072	2072	2072
+saṅkhāra	1807	1807	1807
+vedanā	1691	1691	1691
+L2:cakkhundriy	1557	1557	1557
+vicikicchā	1548	1548	1548
+somanassa	1217	1217	1217
+avijjā	1188	1188	1188
+L2:cakkhāyatan	1149	1149	1149
+L2:manindriy	992	992	992
+L2:purisindriy	929	929	929
+L2:upekkhindriy	915	915	915
+L2:ghānindriy	911	911	911
+L2:dhammāyatan	896	896	896
+abyākata	890	890	890
+L2:somanassindriy	873	873	873
+L2:jīvitindriy	815	815	815
+diṭṭhi	811	811	811
+L2:rūpāyatan	803	803	803
+L2:ghānāyatan	757	757	757
+L2:itthindriy	750	750	750
+L2:vedanākkhandh	737	737	737
+L2:manāyatan	732	732	732
+L2:arūpadhāt	656	656	656
+L2:kāmadhāt	653	653	653
+saddhā	628	628	628
+L2:dukkhasacc	569	569	569
+L2:rūpakkhandh	565	565	565
+L2:samudayasacc	563	563	563
+L2:maggasacc	554	554	554
+L2:paññindriy	523	523	523
+L2:saddhindriy	518	518	518
+saññā	394	394	394
+L2:aññātāvindriy	389	389	389
+feelings	382	382	382
+L2:sotāyatan	308	308	308
+L2:saññākkhandh	300	300	300
+domanassa	282	282	282
+L2:aññindriy	247	247	247
+L2:domanassindriy	243	243	243
+L2:anaññātaññassāmītindriy	243	243	243
+viññāṇa	240	240	240
+nāma	184	184	184
+vitakka	171	171	171
+vicāra	171	171	171
+L2:sotindriy	162	162	162
+hetu	151	151	151
+taṇhā	150	150	150
+dukkha	143	143	143
+L2:saṅkhārakkhandh	102	102	102
+L2:viññāṇakkhandh	78	78	78
+sukha	71	71	71
+L2:cakkhudhāt	62	62	62
+L2:nirodhasacc	51	51	51
+L2:kāyindriy	48	48	48
+L2:dhammadhāt	40	40	40
+L2:sotadhāt	35	35	35
+L2:jivhindriy	32	32	32
+L2:dukkhindriy	31	31	31
+L2:sukhindriy	31	31	31
+L2:dibbacakkh	31	31	31
+L2:samādhindriy	31	31	31
+L2:vīriyindriy	31	31	31
+L2:satindriy	31	31	31
+paññatti	28	28	28
+L2:manodhāt	21	21	21
+L2:manoviññāṇadhāt	19	19	19
+L2:kāyāyatan	18	18	18
+L2:rūpadhāt	17	17	17
+L2:ghānadhāt	17	17	17
+_hetu_clash_lines	16	16	16
+L2:manoviññāṇ	16	16	16
+L2:gandhāyatan	15	15	15
+L2:rasāyatan	15	15	15
+L2:kāyadhāt	14	14	14
+L2:cakkhuviññāṇ	14	14	14
+L2:cakkhuviññāṇadhāt	13	13	13
+L2:gandhadhāt	11	11	11
+L2:rasadhāt	11	11	11
+L2:jivhāyatan	11	11	11
+L2:phoṭṭhabbāyatan	10	10	10
+L2:saddāyatan	9	9	9
+L2:kāyaviññāṇ	6	6	6
+L2:sotaviññāṇ	6	6	6
+L2:ghānaviññāṇ	5	5	5
+L2:jivhāviññāṇ	5	5	5
+bhāvanā	2	2	2
+mahaggata	2	2	2
+L2:jivhādhāt	1	1	1
+L2:phoṭṭhabbadhāt	1	1	1
+L2:jivhāviññāṇadhāt	1	1	1
+L2:kāyaviññāṇadhāt	1	1	1
+L2:saddadhāt	1	1	1
+_unaligned_blocks	1	1	1
+L2:ghānaviññāṇadhāt	1	1	1
+L2:sotaviññāṇadhāt	1	1	1
+kāmāvacara	0	0	0
+cetasika	0	0	0
+issā	0	0	0
+amoha	0	0	0
+rūpāvacara	0	0	0
+arūpāvacara	0	0	0
+adosa	0	0	0
+vijjā	0	0	0
+thina	0	0	0
