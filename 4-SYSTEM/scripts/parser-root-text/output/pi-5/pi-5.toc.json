@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 46,
-        "end": 699948
+        "end": 694933
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 46,
-            "end": 699948
+            "end": 694933
           },
           "subsections": [
             {
@@ -24,7 +24,7 @@
               },
               "span": {
                 "start": 46,
-                "end": 97218
+                "end": 96691
               },
               "subsections": [
                 {
@@ -33,7 +33,7 @@
                   },
                   "span": {
                     "start": 46,
-                    "end": 5007
+                    "end": 4905
                   },
                   "subsections": [
                     {
@@ -42,7 +42,7 @@
                       },
                       "span": {
                         "start": 46,
-                        "end": 5007
+                        "end": 4905
                       }
                     }
                   ]
@@ -52,8 +52,8 @@
                     "pi": "Suddhasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 5007,
-                    "end": 9859
+                    "start": 4905,
+                    "end": 9757
                   },
                   "subsections": [
                     {
@@ -61,8 +61,8 @@
                         "pi": "Paccanīkānulomaṃ"
                       },
                       "span": {
-                        "start": 5007,
-                        "end": 9859
+                        "start": 4905,
+                        "end": 9757
                       }
                     }
                   ]
@@ -72,8 +72,8 @@
                     "pi": "(Ka) okāsasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 9859,
-                    "end": 10647
+                    "start": 9757,
+                    "end": 10545
                   },
                   "subsections": [
                     {
@@ -81,8 +81,8 @@
                         "pi": "Anulomapaccanīkaṃ"
                       },
                       "span": {
-                        "start": 9859,
-                        "end": 10647
+                        "start": 9757,
+                        "end": 10545
                       }
                     }
                   ]
@@ -92,8 +92,8 @@
                     "pi": "(Ka) kālasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 10647,
-                    "end": 11427
+                    "start": 10545,
+                    "end": 11325
                   },
                   "subsections": [
                     {
@@ -101,8 +101,8 @@
                         "pi": "Anulomapaccanīkaṃ"
                       },
                       "span": {
-                        "start": 10647,
-                        "end": 11427
+                        "start": 10545,
+                        "end": 11325
                       }
                     }
                   ]
@@ -112,8 +112,8 @@
                     "pi": "(Ka) avayavasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 11427,
-                    "end": 12206
+                    "start": 11325,
+                    "end": 12104
                   },
                   "subsections": [
                     {
@@ -121,8 +121,8 @@
                         "pi": "Anulomapaccanīkaṃ"
                       },
                       "span": {
-                        "start": 11427,
-                        "end": 12206
+                        "start": 11325,
+                        "end": 12104
                       }
                     }
                   ]
@@ -132,8 +132,8 @@
                     "pi": "(Kha) okāsasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 12206,
-                    "end": 13005
+                    "start": 12104,
+                    "end": 12903
                   },
                   "subsections": [
                     {
@@ -141,8 +141,8 @@
                         "pi": "Paccanīkānulomaṃ"
                       },
                       "span": {
-                        "start": 12206,
-                        "end": 13005
+                        "start": 12104,
+                        "end": 12903
                       }
                     }
                   ]
@@ -152,8 +152,8 @@
                     "pi": "(Kha) kālasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 13005,
-                    "end": 13794
+                    "start": 12903,
+                    "end": 13692
                   },
                   "subsections": [
                     {
@@ -161,8 +161,8 @@
                         "pi": "Paccanīkānulomaṃ"
                       },
                       "span": {
-                        "start": 13005,
-                        "end": 13794
+                        "start": 12903,
+                        "end": 13692
                       }
                     }
                   ]
@@ -172,8 +172,8 @@
                     "pi": "(Kha) avayavasaccikaṭṭho"
                   },
                   "span": {
-                    "start": 13794,
-                    "end": 14582
+                    "start": 13692,
+                    "end": 14480
                   },
                   "subsections": [
                     {
@@ -181,8 +181,8 @@
                         "pi": "Paccanīkānulomaṃ"
                       },
                       "span": {
-                        "start": 13794,
-                        "end": 14582
+                        "start": 13692,
+                        "end": 14480
                       }
                     }
                   ]
@@ -192,8 +192,8 @@
                     "pi": "Suddhikasaṃsandanaṃ"
                   },
                   "span": {
-                    "start": 14582,
-                    "end": 22857
+                    "start": 14480,
+                    "end": 22717
                   }
                 },
                 {
@@ -201,8 +201,8 @@
                     "pi": "Opammasaṃsandanaṃ"
                   },
                   "span": {
-                    "start": 22857,
-                    "end": 35295
+                    "start": 22717,
+                    "end": 35155
                   }
                 },
                 {
@@ -210,8 +210,8 @@
                     "pi": "Catukkanayasaṃsandanaṃ"
                   },
                   "span": {
-                    "start": 35295,
-                    "end": 42066
+                    "start": 35155,
+                    "end": 41926
                   }
                 },
                 {
@@ -219,8 +219,8 @@
                     "pi": "Lakkhaṇayuttikathā"
                   },
                   "span": {
-                    "start": 42066,
-                    "end": 42633
+                    "start": 41926,
+                    "end": 42493
                   }
                 },
                 {
@@ -228,8 +228,8 @@
                     "pi": "Vacanasodhanaṃ"
                   },
                   "span": {
-                    "start": 42633,
-                    "end": 43665
+                    "start": 42493,
+                    "end": 43525
                   }
                 },
                 {
@@ -237,8 +237,8 @@
                     "pi": "Paññattānuyogo"
                   },
                   "span": {
-                    "start": 43665,
-                    "end": 47278
+                    "start": 43525,
+                    "end": 47138
                   }
                 },
                 {
@@ -246,8 +246,8 @@
                     "pi": "Gatianuyogo"
                   },
                   "span": {
-                    "start": 47278,
-                    "end": 54396
+                    "start": 47138,
+                    "end": 54198
                   }
                 },
                 {
@@ -255,8 +255,8 @@
                     "pi": "Upādāpaññattānuyogo"
                   },
                   "span": {
-                    "start": 54396,
-                    "end": 67189
+                    "start": 54198,
+                    "end": 66958
                   }
                 },
                 {
@@ -264,8 +264,8 @@
                     "pi": "Purisakārānuyogo"
                   },
                   "span": {
-                    "start": 67189,
-                    "end": 79887
+                    "start": 66958,
+                    "end": 79656
                   }
                 },
                 {
@@ -273,8 +273,8 @@
                     "pi": "Abhiññānuyogo"
                   },
                   "span": {
-                    "start": 79887,
-                    "end": 80945
+                    "start": 79656,
+                    "end": 80714
                   }
                 },
                 {
@@ -282,8 +282,8 @@
                     "pi": "15-18. Ñātakānuyogādi"
                   },
                   "span": {
-                    "start": 80945,
-                    "end": 82437
+                    "start": 80714,
+                    "end": 82206
                   }
                 },
                 {
@@ -291,8 +291,8 @@
                     "pi": "Paṭivedhānuyogo"
                   },
                   "span": {
-                    "start": 82437,
-                    "end": 83928
+                    "start": 82206,
+                    "end": 83697
                   }
                 },
                 {
@@ -300,8 +300,8 @@
                     "pi": "Saṅghānuyogo"
                   },
                   "span": {
-                    "start": 83928,
-                    "end": 84600
+                    "start": 83697,
+                    "end": 84369
                   }
                 },
                 {
@@ -309,8 +309,8 @@
                     "pi": "Saccikaṭṭhasabhāgānuyogo"
                   },
                   "span": {
-                    "start": 84600,
-                    "end": 97218
+                    "start": 84369,
+                    "end": 96691
                   }
                 }
               ]
@@ -320,8 +320,8 @@
                 "pi": "Parihānikathā"
               },
               "span": {
-                "start": 97218,
-                "end": 125825
+                "start": 96691,
+                "end": 125230
               },
               "subsections": [
                 {
@@ -329,8 +329,8 @@
                     "pi": "Vādayuttiparihāni"
                   },
                   "span": {
-                    "start": 97218,
-                    "end": 98287
+                    "start": 96691,
+                    "end": 97760
                   }
                 },
                 {
@@ -338,8 +338,8 @@
                     "pi": "Ariyapuggalasaṃsandanaparihāni"
                   },
                   "span": {
-                    "start": 98287,
-                    "end": 121633
+                    "start": 97760,
+                    "end": 121106
                   }
                 },
                 {
@@ -347,8 +347,8 @@
                     "pi": "Suttasādhanaparihāni"
                   },
                   "span": {
-                    "start": 121633,
-                    "end": 125825
+                    "start": 121106,
+                    "end": 125230
                   }
                 }
               ]
@@ -358,8 +358,8 @@
                 "pi": "Brahmacariyakathā"
               },
               "span": {
-                "start": 125825,
-                "end": 145832
+                "start": 125230,
+                "end": 145150
               },
               "subsections": [
                 {
@@ -367,8 +367,8 @@
                     "pi": "Suddhabrahmacariyakathā"
                   },
                   "span": {
-                    "start": 125825,
-                    "end": 135046
+                    "start": 125230,
+                    "end": 134437
                   }
                 },
                 {
@@ -376,8 +376,8 @@
                     "pi": "Saṃsandanabrahmacariyakathā"
                   },
                   "span": {
-                    "start": 135046,
-                    "end": 138209
+                    "start": 134437,
+                    "end": 137600
                   }
                 },
                 {
@@ -385,8 +385,8 @@
                     "pi": "Odhisokathā"
                   },
                   "span": {
-                    "start": 138209,
-                    "end": 145832
+                    "start": 137600,
+                    "end": 145150
                   }
                 }
               ]
@@ -396,8 +396,8 @@
                 "pi": "Jahatikathā"
               },
               "span": {
-                "start": 145832,
-                "end": 152344
+                "start": 145150,
+                "end": 151634
               },
               "subsections": [
                 {
@@ -405,8 +405,8 @@
                     "pi": "Nasuttāharaṇakathā"
                   },
                   "span": {
-                    "start": 145832,
-                    "end": 150004
+                    "start": 145150,
+                    "end": 149322
                   }
                 },
                 {
@@ -414,8 +414,8 @@
                     "pi": "Suttāharaṇakathā"
                   },
                   "span": {
-                    "start": 150004,
-                    "end": 152344
+                    "start": 149322,
+                    "end": 151634
                   }
                 }
               ]
@@ -425,8 +425,8 @@
                 "pi": "Sabbamatthītikathā"
               },
               "span": {
-                "start": 152344,
-                "end": 185954
+                "start": 151634,
+                "end": 185145
               },
               "subsections": [
                 {
@@ -434,8 +434,8 @@
                     "pi": "Vādayutti"
                   },
                   "span": {
-                    "start": 152344,
-                    "end": 152919
+                    "start": 151634,
+                    "end": 152209
                   }
                 },
                 {
@@ -443,8 +443,8 @@
                     "pi": "Kālasaṃsandanā"
                   },
                   "span": {
-                    "start": 152919,
-                    "end": 162877
+                    "start": 152209,
+                    "end": 162167
                   }
                 },
                 {
@@ -452,8 +452,8 @@
                     "pi": "Vacanasodhanā"
                   },
                   "span": {
-                    "start": 162877,
-                    "end": 164039
+                    "start": 162167,
+                    "end": 163329
                   }
                 },
                 {
@@ -461,8 +461,8 @@
                     "pi": "Atītacakkhurūpādikathā"
                   },
                   "span": {
-                    "start": 164039,
-                    "end": 167989
+                    "start": 163329,
+                    "end": 167279
                   }
                 },
                 {
@@ -470,8 +470,8 @@
                     "pi": "Atītañāṇādikathā"
                   },
                   "span": {
-                    "start": 167989,
-                    "end": 170182
+                    "start": 167279,
+                    "end": 169472
                   }
                 },
                 {
@@ -479,8 +479,8 @@
                     "pi": "Arahantādikathā"
                   },
                   "span": {
-                    "start": 170182,
-                    "end": 175339
+                    "start": 169472,
+                    "end": 174629
                   }
                 },
                 {
@@ -488,8 +488,8 @@
                     "pi": "Atītahatthādikathā"
                   },
                   "span": {
-                    "start": 175339,
-                    "end": 176507
+                    "start": 174629,
+                    "end": 175797
                   }
                 },
                 {
@@ -497,8 +497,8 @@
                     "pi": "Atītakkhandhādisamodhānakathā"
                   },
                   "span": {
-                    "start": 176507,
-                    "end": 178043
+                    "start": 175797,
+                    "end": 177333
                   }
                 },
                 {
@@ -506,8 +506,8 @@
                     "pi": "Padasodhanakathā"
                   },
                   "span": {
-                    "start": 178043,
-                    "end": 180677
+                    "start": 177333,
+                    "end": 179967
                   }
                 },
                 {
@@ -515,8 +515,8 @@
                     "pi": "Suttasādhanaṃ"
                   },
                   "span": {
-                    "start": 180677,
-                    "end": 185954
+                    "start": 179967,
+                    "end": 185145
                   }
                 }
               ]
@@ -526,8 +526,8 @@
                 "pi": "Atītakkhandhādikathā"
               },
               "span": {
-                "start": 185954,
-                "end": 192923
+                "start": 185145,
+                "end": 192114
               },
               "subsections": [
                 {
@@ -535,8 +535,8 @@
                     "pi": "Nasuttasādhanaṃ"
                   },
                   "span": {
-                    "start": 185954,
-                    "end": 192131
+                    "start": 185145,
+                    "end": 191322
                   }
                 },
                 {
@@ -544,8 +544,8 @@
                     "pi": "Suttasādhanaṃ"
                   },
                   "span": {
-                    "start": 192131,
-                    "end": 192923
+                    "start": 191322,
+                    "end": 192114
                   }
                 }
               ]
@@ -555,8 +555,8 @@
                 "pi": "Ekaccaṃ atthītikathā"
               },
               "span": {
-                "start": 192923,
-                "end": 197406
+                "start": 192114,
+                "end": 196597
               },
               "subsections": [
                 {
@@ -564,8 +564,8 @@
                     "pi": "Atītādiekaccakathā"
                   },
                   "span": {
-                    "start": 192923,
-                    "end": 195620
+                    "start": 192114,
+                    "end": 194811
                   }
                 },
                 {
@@ -573,8 +573,8 @@
                     "pi": "Anāgatādiekaccakathā"
                   },
                   "span": {
-                    "start": 195620,
-                    "end": 197406
+                    "start": 194811,
+                    "end": 196597
                   }
                 }
               ]
@@ -584,8 +584,8 @@
                 "pi": "Satipaṭṭhānakathā"
               },
               "span": {
-                "start": 197406,
-                "end": 202089
+                "start": 196597,
+                "end": 201201
               }
             },
             {
@@ -593,8 +593,8 @@
                 "pi": "Hevatthikathā"
               },
               "span": {
-                "start": 202089,
-                "end": 206532
+                "start": 201201,
+                "end": 205644
               }
             },
             {
@@ -602,8 +602,8 @@
                 "pi": "Dutiyavaggo"
               },
               "span": {
-                "start": 206532,
-                "end": 282591
+                "start": 205644,
+                "end": 280701
               },
               "subsections": [
                 {
@@ -611,8 +611,8 @@
                     "pi": "(10) 1. Parūpahārakathā"
                   },
                   "span": {
-                    "start": 206532,
-                    "end": 218078
+                    "start": 205644,
+                    "end": 217134
                   }
                 },
                 {
@@ -620,8 +620,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 218078,
-                    "end": 227740
+                    "start": 217134,
+                    "end": 226693
                   },
                   "subsections": [
                     {
@@ -629,8 +629,8 @@
                         "pi": "(11) 2. Aññāṇakathā"
                       },
                       "span": {
-                        "start": 218078,
-                        "end": 227740
+                        "start": 217134,
+                        "end": 226693
                       }
                     }
                   ]
@@ -640,8 +640,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 227740,
-                    "end": 227740
+                    "start": 226693,
+                    "end": 226693
                   }
                 },
                 {
@@ -649,8 +649,8 @@
                     "pi": "(12) 3. Kaṅkhākathā"
                   },
                   "span": {
-                    "start": 227740,
-                    "end": 235213
+                    "start": 226693,
+                    "end": 234112
                   }
                 },
                 {
@@ -658,8 +658,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 235213,
-                    "end": 242857
+                    "start": 234112,
+                    "end": 241690
                   },
                   "subsections": [
                     {
@@ -667,8 +667,8 @@
                         "pi": "(13) 4. Paravitāraṇakathā"
                       },
                       "span": {
-                        "start": 235213,
-                        "end": 242857
+                        "start": 234112,
+                        "end": 241690
                       }
                     }
                   ]
@@ -678,8 +678,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 242857,
-                    "end": 252868
+                    "start": 241690,
+                    "end": 251449
                   },
                   "subsections": [
                     {
@@ -687,8 +687,8 @@
                         "pi": "(14) 5. Vacībhedakathā"
                       },
                       "span": {
-                        "start": 242857,
-                        "end": 252868
+                        "start": 241690,
+                        "end": 251449
                       }
                     }
                   ]
@@ -698,8 +698,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 252868,
-                    "end": 253339
+                    "start": 251449,
+                    "end": 251920
                   },
                   "subsections": [
                     {
@@ -707,8 +707,8 @@
                         "pi": "(15) 6. Dukkhāhārakathā"
                       },
                       "span": {
-                        "start": 252868,
-                        "end": 253339
+                        "start": 251449,
+                        "end": 251920
                       }
                     }
                   ]
@@ -718,8 +718,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 253339,
-                    "end": 259300
+                    "start": 251920,
+                    "end": 257851
                   },
                   "subsections": [
                     {
@@ -727,8 +727,8 @@
                         "pi": "(16) 7. Cittaṭṭhitikathā"
                       },
                       "span": {
-                        "start": 253339,
-                        "end": 259300
+                        "start": 251920,
+                        "end": 257851
                       }
                     }
                   ]
@@ -738,8 +738,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 259300,
-                    "end": 264847
+                    "start": 257851,
+                    "end": 263228
                   },
                   "subsections": [
                     {
@@ -747,8 +747,8 @@
                         "pi": "(17) 8. Kukkuḷakathā"
                       },
                       "span": {
-                        "start": 259300,
-                        "end": 264847
+                        "start": 257851,
+                        "end": 263228
                       }
                     }
                   ]
@@ -758,8 +758,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 264847,
-                    "end": 275441
+                    "start": 263228,
+                    "end": 273551
                   },
                   "subsections": [
                     {
@@ -767,8 +767,8 @@
                         "pi": "(18) 9. Anupubbābhisamayakathā"
                       },
                       "span": {
-                        "start": 264847,
-                        "end": 275441
+                        "start": 263228,
+                        "end": 273551
                       }
                     }
                   ]
@@ -778,8 +778,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 275441,
-                    "end": 280910
+                    "start": 273551,
+                    "end": 279020
                   },
                   "subsections": [
                     {
@@ -787,8 +787,8 @@
                         "pi": "(19) 10. Vohārakathā"
                       },
                       "span": {
-                        "start": 275441,
-                        "end": 280910
+                        "start": 273551,
+                        "end": 279020
                       }
                     }
                   ]
@@ -798,8 +798,8 @@
                     "pi": "Dutiyavaggo"
                   },
                   "span": {
-                    "start": 280910,
-                    "end": 282591
+                    "start": 279020,
+                    "end": 280701
                   },
                   "subsections": [
                     {
@@ -807,8 +807,8 @@
                         "pi": "(20) 11. Nirodhakathā"
                       },
                       "span": {
-                        "start": 280910,
-                        "end": 282591
+                        "start": 279020,
+                        "end": 280701
                       }
                     }
                   ]
@@ -820,8 +820,8 @@
                 "pi": "Tatiyavaggo"
               },
               "span": {
-                "start": 282591,
-                "end": 325046
+                "start": 280701,
+                "end": 322983
               },
               "subsections": [
                 {
@@ -829,8 +829,8 @@
                     "pi": "(21) 1. Balakathā"
                   },
                   "span": {
-                    "start": 282591,
-                    "end": 287571
+                    "start": 280701,
+                    "end": 285614
                   }
                 },
                 {
@@ -838,8 +838,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 287571,
-                    "end": 293626
+                    "start": 285614,
+                    "end": 291669
                   },
                   "subsections": [
                     {
@@ -847,8 +847,8 @@
                         "pi": "(22) 2. Ariyantikathā"
                       },
                       "span": {
-                        "start": 287571,
-                        "end": 293626
+                        "start": 285614,
+                        "end": 291669
                       }
                     }
                   ]
@@ -858,8 +858,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 293626,
-                    "end": 296645
+                    "start": 291669,
+                    "end": 294688
                   },
                   "subsections": [
                     {
@@ -867,8 +867,8 @@
                         "pi": "(23) 3. Vimuttikathā"
                       },
                       "span": {
-                        "start": 293626,
-                        "end": 296645
+                        "start": 291669,
+                        "end": 294688
                       }
                     }
                   ]
@@ -878,8 +878,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 296645,
-                    "end": 299416
+                    "start": 294688,
+                    "end": 297437
                   },
                   "subsections": [
                     {
@@ -887,8 +887,8 @@
                         "pi": "(24) 4. Vimuccamānakathā"
                       },
                       "span": {
-                        "start": 296645,
-                        "end": 299416
+                        "start": 294688,
+                        "end": 297437
                       }
                     }
                   ]
@@ -898,8 +898,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 299416,
-                    "end": 303431
+                    "start": 297437,
+                    "end": 301452
                   },
                   "subsections": [
                     {
@@ -907,8 +907,8 @@
                         "pi": "(25) 5. Aṭṭhamakakathā"
                       },
                       "span": {
-                        "start": 299416,
-                        "end": 303431
+                        "start": 297437,
+                        "end": 301452
                       }
                     }
                   ]
@@ -918,8 +918,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 303431,
-                    "end": 308609
+                    "start": 301452,
+                    "end": 306613
                   },
                   "subsections": [
                     {
@@ -927,8 +927,8 @@
                         "pi": "(26) 6. Aṭṭhamakassaindriyakathā"
                       },
                       "span": {
-                        "start": 303431,
-                        "end": 308609
+                        "start": 301452,
+                        "end": 306613
                       }
                     }
                   ]
@@ -938,8 +938,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 308609,
-                    "end": 310976
+                    "start": 306613,
+                    "end": 308957
                   },
                   "subsections": [
                     {
@@ -947,8 +947,8 @@
                         "pi": "(27) 7. Dibbacakkhukathā"
                       },
                       "span": {
-                        "start": 308609,
-                        "end": 310976
+                        "start": 306613,
+                        "end": 308957
                       }
                     }
                   ]
@@ -958,8 +958,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 310976,
-                    "end": 312461
+                    "start": 308957,
+                    "end": 310442
                   },
                   "subsections": [
                     {
@@ -967,8 +967,8 @@
                         "pi": "(28) 8. Dibbasotakathā"
                       },
                       "span": {
-                        "start": 310976,
-                        "end": 312461
+                        "start": 308957,
+                        "end": 310442
                       }
                     }
                   ]
@@ -978,8 +978,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 312461,
-                    "end": 314975
+                    "start": 310442,
+                    "end": 312927
                   },
                   "subsections": [
                     {
@@ -987,8 +987,8 @@
                         "pi": "(29) 9. Yathākammūpagatañāṇakathā"
                       },
                       "span": {
-                        "start": 312461,
-                        "end": 314975
+                        "start": 310442,
+                        "end": 312927
                       }
                     }
                   ]
@@ -998,8 +998,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 314975,
-                    "end": 317580
+                    "start": 312927,
+                    "end": 315532
                   },
                   "subsections": [
                     {
@@ -1007,8 +1007,8 @@
                         "pi": "(30) 10. Saṃvarakathā"
                       },
                       "span": {
-                        "start": 314975,
-                        "end": 317580
+                        "start": 312927,
+                        "end": 315532
                       }
                     }
                   ]
@@ -1018,8 +1018,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 317580,
-                    "end": 320502
+                    "start": 315532,
+                    "end": 318439
                   },
                   "subsections": [
                     {
@@ -1027,8 +1027,8 @@
                         "pi": "(31) 11. Asaññakathā"
                       },
                       "span": {
-                        "start": 317580,
-                        "end": 320502
+                        "start": 315532,
+                        "end": 318439
                       }
                     }
                   ]
@@ -1038,8 +1038,8 @@
                     "pi": "Tatiyavaggo"
                   },
                   "span": {
-                    "start": 320502,
-                    "end": 325046
+                    "start": 318439,
+                    "end": 322983
                   },
                   "subsections": [
                     {
@@ -1047,8 +1047,8 @@
                         "pi": "(32) 12. Nevasaññānāsaññāyatanakathā"
                       },
                       "span": {
-                        "start": 320502,
-                        "end": 325046
+                        "start": 318439,
+                        "end": 322983
                       }
                     }
                   ]
@@ -1060,8 +1060,8 @@
                 "pi": "Catutthavaggo"
               },
               "span": {
-                "start": 325046,
-                "end": 362805
+                "start": 322983,
+                "end": 360526
               },
               "subsections": [
                 {
@@ -1069,8 +1069,8 @@
                     "pi": "(33) 1. Gihissa arahātikathā"
                   },
                   "span": {
-                    "start": 325046,
-                    "end": 326869
+                    "start": 322983,
+                    "end": 324790
                   }
                 },
                 {
@@ -1078,8 +1078,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 326869,
-                    "end": 329361
+                    "start": 324790,
+                    "end": 327282
                   },
                   "subsections": [
                     {
@@ -1087,8 +1087,8 @@
                         "pi": "(34) 2. Upapattikathā"
                       },
                       "span": {
-                        "start": 326869,
-                        "end": 329361
+                        "start": 324790,
+                        "end": 327282
                       }
                     }
                   ]
@@ -1098,8 +1098,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 329361,
-                    "end": 332794
+                    "start": 327282,
+                    "end": 330715
                   },
                   "subsections": [
                     {
@@ -1107,8 +1107,8 @@
                         "pi": "(35) 3. Anāsavakathā"
                       },
                       "span": {
-                        "start": 329361,
-                        "end": 332794
+                        "start": 327282,
+                        "end": 330715
                       }
                     }
                   ]
@@ -1118,8 +1118,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 332794,
-                    "end": 338907
+                    "start": 330715,
+                    "end": 336828
                   },
                   "subsections": [
                     {
@@ -1127,8 +1127,8 @@
                         "pi": "(36) 4. Samannāgatakathā"
                       },
                       "span": {
-                        "start": 332794,
-                        "end": 338907
+                        "start": 330715,
+                        "end": 336828
                       }
                     }
                   ]
@@ -1138,8 +1138,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 338907,
-                    "end": 339818
+                    "start": 336828,
+                    "end": 337739
                   },
                   "subsections": [
                     {
@@ -1147,8 +1147,8 @@
                         "pi": "(37) 5. Upekkhāsamannāgatakathā"
                       },
                       "span": {
-                        "start": 338907,
-                        "end": 339818
+                        "start": 336828,
+                        "end": 337739
                       }
                     }
                   ]
@@ -1158,8 +1158,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 339818,
-                    "end": 342616
+                    "start": 337739,
+                    "end": 340537
                   },
                   "subsections": [
                     {
@@ -1167,8 +1167,8 @@
                         "pi": "(38) 6. Bodhiyā buddhotikathā"
                       },
                       "span": {
-                        "start": 339818,
-                        "end": 342616
+                        "start": 337739,
+                        "end": 340537
                       }
                     }
                   ]
@@ -1178,8 +1178,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 342616,
-                    "end": 346223
+                    "start": 340537,
+                    "end": 344074
                   },
                   "subsections": [
                     {
@@ -1187,8 +1187,8 @@
                         "pi": "(39) 7. Lakkhaṇakathā"
                       },
                       "span": {
-                        "start": 342616,
-                        "end": 346223
+                        "start": 340537,
+                        "end": 344074
                       }
                     }
                   ]
@@ -1198,8 +1198,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 346223,
-                    "end": 351059
+                    "start": 344074,
+                    "end": 348780
                   },
                   "subsections": [
                     {
@@ -1207,8 +1207,8 @@
                         "pi": "(40) 8. Niyāmokkantikathā"
                       },
                       "span": {
-                        "start": 346223,
-                        "end": 351059
+                        "start": 344074,
+                        "end": 348780
                       }
                     }
                   ]
@@ -1218,8 +1218,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 351059,
-                    "end": 360478
+                    "start": 348780,
+                    "end": 358199
                   },
                   "subsections": [
                     {
@@ -1227,8 +1227,8 @@
                         "pi": "(41) 9. Aparāpi samannāgatakathā"
                       },
                       "span": {
-                        "start": 351059,
-                        "end": 360478
+                        "start": 348780,
+                        "end": 358199
                       }
                     }
                   ]
@@ -1238,8 +1238,8 @@
                     "pi": "Catutthavaggo"
                   },
                   "span": {
-                    "start": 360478,
-                    "end": 362805
+                    "start": 358199,
+                    "end": 360526
                   },
                   "subsections": [
                     {
@@ -1247,8 +1247,8 @@
                         "pi": "(42) 10. Sabbasaṃyojanappahānakathā"
                       },
                       "span": {
-                        "start": 360478,
-                        "end": 362805
+                        "start": 358199,
+                        "end": 360526
                       }
                     }
                   ]
@@ -1260,8 +1260,8 @@
                 "pi": "Pañcamavaggo"
               },
               "span": {
-                "start": 362805,
-                "end": 379956
+                "start": 360526,
+                "end": 377639
               },
               "subsections": [
                 {
@@ -1269,8 +1269,8 @@
                     "pi": "(43) 1. Vimuttikathā"
                   },
                   "span": {
-                    "start": 362805,
-                    "end": 365463
+                    "start": 360526,
+                    "end": 363184
                   }
                 },
                 {
@@ -1278,8 +1278,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 365463,
-                    "end": 367367
+                    "start": 363184,
+                    "end": 365088
                   },
                   "subsections": [
                     {
@@ -1287,8 +1287,8 @@
                         "pi": "(44) 2. Asekhañāṇakathā"
                       },
                       "span": {
-                        "start": 365463,
-                        "end": 367367
+                        "start": 363184,
+                        "end": 365088
                       }
                     }
                   ]
@@ -1298,8 +1298,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 367367,
-                    "end": 369994
+                    "start": 365088,
+                    "end": 367715
                   },
                   "subsections": [
                     {
@@ -1307,8 +1307,8 @@
                         "pi": "(45) 3. Viparītakathā"
                       },
                       "span": {
-                        "start": 367367,
-                        "end": 369994
+                        "start": 365088,
+                        "end": 367715
                       }
                     }
                   ]
@@ -1318,8 +1318,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 369994,
-                    "end": 372003
+                    "start": 367715,
+                    "end": 369724
                   },
                   "subsections": [
                     {
@@ -1327,8 +1327,8 @@
                         "pi": "(46) 4. Niyāmakathā"
                       },
                       "span": {
-                        "start": 369994,
-                        "end": 372003
+                        "start": 367715,
+                        "end": 369724
                       }
                     }
                   ]
@@ -1338,8 +1338,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 372003,
-                    "end": 373254
+                    "start": 369724,
+                    "end": 370975
                   },
                   "subsections": [
                     {
@@ -1347,8 +1347,8 @@
                         "pi": "(47) 5. Paṭisambhidākathā"
                       },
                       "span": {
-                        "start": 372003,
-                        "end": 373254
+                        "start": 369724,
+                        "end": 370975
                       }
                     }
                   ]
@@ -1358,8 +1358,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 373254,
-                    "end": 374219
+                    "start": 370975,
+                    "end": 371940
                   },
                   "subsections": [
                     {
@@ -1367,8 +1367,8 @@
                         "pi": "(48) 6. Sammutiñāṇakathā"
                       },
                       "span": {
-                        "start": 373254,
-                        "end": 374219
+                        "start": 370975,
+                        "end": 371940
                       }
                     }
                   ]
@@ -1378,8 +1378,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 374219,
-                    "end": 376165
+                    "start": 371940,
+                    "end": 373886
                   },
                   "subsections": [
                     {
@@ -1387,8 +1387,8 @@
                         "pi": "(49) 7. Cittārammaṇakathā"
                       },
                       "span": {
-                        "start": 374219,
-                        "end": 376165
+                        "start": 371940,
+                        "end": 373886
                       }
                     }
                   ]
@@ -1398,8 +1398,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 376165,
-                    "end": 377226
+                    "start": 373886,
+                    "end": 374909
                   },
                   "subsections": [
                     {
@@ -1407,8 +1407,8 @@
                         "pi": "(50) 8. Anāgatañāṇakathā"
                       },
                       "span": {
-                        "start": 376165,
-                        "end": 377226
+                        "start": 373886,
+                        "end": 374909
                       }
                     }
                   ]
@@ -1418,8 +1418,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 377226,
-                    "end": 378693
+                    "start": 374909,
+                    "end": 376376
                   },
                   "subsections": [
                     {
@@ -1427,8 +1427,8 @@
                         "pi": "(51) 9. Paṭuppannakathā"
                       },
                       "span": {
-                        "start": 377226,
-                        "end": 378693
+                        "start": 374909,
+                        "end": 376376
                       }
                     }
                   ]
@@ -1438,8 +1438,8 @@
                     "pi": "Pañcamavaggo"
                   },
                   "span": {
-                    "start": 378693,
-                    "end": 379956
+                    "start": 376376,
+                    "end": 377639
                   },
                   "subsections": [
                     {
@@ -1447,8 +1447,8 @@
                         "pi": "(52) 10. Phalañāṇakathā"
                       },
                       "span": {
-                        "start": 378693,
-                        "end": 379956
+                        "start": 376376,
+                        "end": 377639
                       }
                     }
                   ]
@@ -1460,8 +1460,8 @@
                 "pi": "Chaṭṭhavaggo"
               },
               "span": {
-                "start": 379956,
-                "end": 397311
+                "start": 377639,
+                "end": 394922
               },
               "subsections": [
                 {
@@ -1469,8 +1469,8 @@
                     "pi": "(53) 1. Niyāmakathā"
                   },
                   "span": {
-                    "start": 379956,
-                    "end": 381943
+                    "start": 377639,
+                    "end": 379626
                   }
                 },
                 {
@@ -1478,8 +1478,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 381943,
-                    "end": 385191
+                    "start": 379626,
+                    "end": 382858
                   },
                   "subsections": [
                     {
@@ -1487,8 +1487,8 @@
                         "pi": "(54) 2. Paṭiccasamuppādakathā"
                       },
                       "span": {
-                        "start": 381943,
-                        "end": 385191
+                        "start": 379626,
+                        "end": 382858
                       }
                     }
                   ]
@@ -1498,8 +1498,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 385191,
-                    "end": 387937
+                    "start": 382858,
+                    "end": 385586
                   },
                   "subsections": [
                     {
@@ -1507,8 +1507,8 @@
                         "pi": "(55) 3. Saccakathā"
                       },
                       "span": {
-                        "start": 385191,
-                        "end": 387937
+                        "start": 382858,
+                        "end": 385586
                       }
                     }
                   ]
@@ -1518,8 +1518,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 387937,
-                    "end": 389289
+                    "start": 385586,
+                    "end": 386938
                   },
                   "subsections": [
                     {
@@ -1527,8 +1527,8 @@
                         "pi": "(56) 4. Āruppakathā"
                       },
                       "span": {
-                        "start": 387937,
-                        "end": 389289
+                        "start": 385586,
+                        "end": 386938
                       }
                     }
                   ]
@@ -1538,8 +1538,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 389289,
-                    "end": 391074
+                    "start": 386938,
+                    "end": 388723
                   },
                   "subsections": [
                     {
@@ -1547,8 +1547,8 @@
                         "pi": "(57) 5. Nirodhasamāpattikathā"
                       },
                       "span": {
-                        "start": 389289,
-                        "end": 391074
+                        "start": 386938,
+                        "end": 388723
                       }
                     }
                   ]
@@ -1558,8 +1558,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 391074,
-                    "end": 392552
+                    "start": 388723,
+                    "end": 390201
                   },
                   "subsections": [
                     {
@@ -1567,8 +1567,8 @@
                         "pi": "(58) 6. Ākāsakathā"
                       },
                       "span": {
-                        "start": 391074,
-                        "end": 392552
+                        "start": 388723,
+                        "end": 390201
                       }
                     }
                   ]
@@ -1578,8 +1578,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 392552,
-                    "end": 393608
+                    "start": 390201,
+                    "end": 391219
                   },
                   "subsections": [
                     {
@@ -1587,8 +1587,8 @@
                         "pi": "(59) 7. Ākāso sanidassanotikathā"
                       },
                       "span": {
-                        "start": 392552,
-                        "end": 393608
+                        "start": 390201,
+                        "end": 391219
                       }
                     }
                   ]
@@ -1598,8 +1598,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 393608,
-                    "end": 395097
+                    "start": 391219,
+                    "end": 392708
                   },
                   "subsections": [
                     {
@@ -1607,8 +1607,8 @@
                         "pi": "(60) 8. Pathavīdhātu sanidassanātiādikathā"
                       },
                       "span": {
-                        "start": 393608,
-                        "end": 395097
+                        "start": 391219,
+                        "end": 392708
                       }
                     }
                   ]
@@ -1618,8 +1618,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 395097,
-                    "end": 396028
+                    "start": 392708,
+                    "end": 393639
                   },
                   "subsections": [
                     {
@@ -1627,8 +1627,8 @@
                         "pi": "(61) 9. Cakkhundriyaṃ sanidassanantiādikathā"
                       },
                       "span": {
-                        "start": 395097,
-                        "end": 396028
+                        "start": 392708,
+                        "end": 393639
                       }
                     }
                   ]
@@ -1638,8 +1638,8 @@
                     "pi": "Chaṭṭhavaggo"
                   },
                   "span": {
-                    "start": 396028,
-                    "end": 397311
+                    "start": 393639,
+                    "end": 394922
                   },
                   "subsections": [
                     {
@@ -1647,8 +1647,8 @@
                         "pi": "(62) 10. Kāyakammaṃ sanidassanantikathā"
                       },
                       "span": {
-                        "start": 396028,
-                        "end": 397311
+                        "start": 393639,
+                        "end": 394922
                       }
                     }
                   ]
@@ -1660,8 +1660,8 @@
                 "pi": "Sattamavaggo"
               },
               "span": {
-                "start": 397311,
-                "end": 423907
+                "start": 394922,
+                "end": 421153
               },
               "subsections": [
                 {
@@ -1669,8 +1669,8 @@
                     "pi": "(63) 1. Saṅgahitakathā"
                   },
                   "span": {
-                    "start": 397311,
-                    "end": 400197
+                    "start": 394922,
+                    "end": 397724
                   }
                 },
                 {
@@ -1678,8 +1678,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 400197,
-                    "end": 401352
+                    "start": 397724,
+                    "end": 398879
                   },
                   "subsections": [
                     {
@@ -1687,8 +1687,8 @@
                         "pi": "(64) 2. Sampayuttakathā"
                       },
                       "span": {
-                        "start": 400197,
-                        "end": 401352
+                        "start": 397724,
+                        "end": 398879
                       }
                     }
                   ]
@@ -1698,8 +1698,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 401352,
-                    "end": 402880
+                    "start": 398879,
+                    "end": 400391
                   },
                   "subsections": [
                     {
@@ -1707,8 +1707,8 @@
                         "pi": "(65) 3. Cetasikakathā"
                       },
                       "span": {
-                        "start": 401352,
-                        "end": 402880
+                        "start": 398879,
+                        "end": 400391
                       }
                     }
                   ]
@@ -1718,8 +1718,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 402880,
-                    "end": 406941
+                    "start": 400391,
+                    "end": 404319
                   },
                   "subsections": [
                     {
@@ -1727,8 +1727,8 @@
                         "pi": "(66) 4. Dānakathā"
                       },
                       "span": {
-                        "start": 402880,
-                        "end": 406941
+                        "start": 400391,
+                        "end": 404319
                       }
                     }
                   ]
@@ -1738,8 +1738,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 406941,
-                    "end": 411652
+                    "start": 404319,
+                    "end": 408986
                   },
                   "subsections": [
                     {
@@ -1747,8 +1747,8 @@
                         "pi": "(67) 5. Paribhogamayapuññakathā"
                       },
                       "span": {
-                        "start": 406941,
-                        "end": 411652
+                        "start": 404319,
+                        "end": 408986
                       }
                     }
                   ]
@@ -1758,8 +1758,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 411652,
-                    "end": 413921
+                    "start": 408986,
+                    "end": 411214
                   },
                   "subsections": [
                     {
@@ -1767,8 +1767,8 @@
                         "pi": "(68) 6. Itodinnakathā"
                       },
                       "span": {
-                        "start": 411652,
-                        "end": 413921
+                        "start": 408986,
+                        "end": 411214
                       }
                     }
                   ]
@@ -1778,8 +1778,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 413921,
-                    "end": 417626
+                    "start": 411214,
+                    "end": 414872
                   },
                   "subsections": [
                     {
@@ -1787,8 +1787,8 @@
                         "pi": "(69) 7. Pathavī kammavipākotikathā"
                       },
                       "span": {
-                        "start": 413921,
-                        "end": 417626
+                        "start": 411214,
+                        "end": 414872
                       }
                     }
                   ]
@@ -1798,8 +1798,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 417626,
-                    "end": 420178
+                    "start": 414872,
+                    "end": 417424
                   },
                   "subsections": [
                     {
@@ -1807,8 +1807,8 @@
                         "pi": "(70) 8. Jarāmaraṇaṃ vipākotikathā"
                       },
                       "span": {
-                        "start": 417626,
-                        "end": 420178
+                        "start": 414872,
+                        "end": 417424
                       }
                     }
                   ]
@@ -1818,8 +1818,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 420178,
-                    "end": 422459
+                    "start": 417424,
+                    "end": 419705
                   },
                   "subsections": [
                     {
@@ -1827,8 +1827,8 @@
                         "pi": "(71) 9. Ariyadhammavipākakathā"
                       },
                       "span": {
-                        "start": 420178,
-                        "end": 422459
+                        "start": 417424,
+                        "end": 419705
                       }
                     }
                   ]
@@ -1838,8 +1838,8 @@
                     "pi": "Sattamavaggo"
                   },
                   "span": {
-                    "start": 422459,
-                    "end": 423907
+                    "start": 419705,
+                    "end": 421153
                   },
                   "subsections": [
                     {
@@ -1847,8 +1847,8 @@
                         "pi": "(72) 10. Vipāko vipākadhammadhammotikathā"
                       },
                       "span": {
-                        "start": 422459,
-                        "end": 423907
+                        "start": 419705,
+                        "end": 421153
                       }
                     }
                   ]
@@ -1860,8 +1860,8 @@
                 "pi": "Aṭṭhamavaggo"
               },
               "span": {
-                "start": 423907,
-                "end": 467191
+                "start": 421153,
+                "end": 464166
               },
               "subsections": [
                 {
@@ -1869,8 +1869,8 @@
                     "pi": "(73) 1. Chagatikathā"
                   },
                   "span": {
-                    "start": 423907,
-                    "end": 425057
+                    "start": 421153,
+                    "end": 422287
                   }
                 },
                 {
@@ -1878,8 +1878,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 425057,
-                    "end": 430671
+                    "start": 422287,
+                    "end": 427901
                   },
                   "subsections": [
                     {
@@ -1887,8 +1887,8 @@
                         "pi": "(74) 2. Antarābhavakathā"
                       },
                       "span": {
-                        "start": 425057,
-                        "end": 430671
+                        "start": 422287,
+                        "end": 427901
                       }
                     }
                   ]
@@ -1898,8 +1898,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 430671,
-                    "end": 433704
+                    "start": 427901,
+                    "end": 430905
                   },
                   "subsections": [
                     {
@@ -1907,8 +1907,8 @@
                         "pi": "(75) 3. Kāmaguṇakathā"
                       },
                       "span": {
-                        "start": 430671,
-                        "end": 433704
+                        "start": 427901,
+                        "end": 430905
                       }
                     }
                   ]
@@ -1918,8 +1918,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 433704,
-                    "end": 435103
+                    "start": 430905,
+                    "end": 432274
                   },
                   "subsections": [
                     {
@@ -1927,8 +1927,8 @@
                         "pi": "(76) 4. Kāmakathā"
                       },
                       "span": {
-                        "start": 433704,
-                        "end": 435103
+                        "start": 430905,
+                        "end": 432274
                       }
                     }
                   ]
@@ -1938,8 +1938,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 435103,
-                    "end": 436493
+                    "start": 432274,
+                    "end": 433664
                   },
                   "subsections": [
                     {
@@ -1947,8 +1947,8 @@
                         "pi": "(77) 5. Rūpadhātukathā"
                       },
                       "span": {
-                        "start": 435103,
-                        "end": 436493
+                        "start": 432274,
+                        "end": 433664
                       }
                     }
                   ]
@@ -1958,8 +1958,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 436493,
-                    "end": 438310
+                    "start": 433664,
+                    "end": 435481
                   },
                   "subsections": [
                     {
@@ -1967,8 +1967,8 @@
                         "pi": "(78) 6. Arūpadhātukathā"
                       },
                       "span": {
-                        "start": 436493,
-                        "end": 438310
+                        "start": 433664,
+                        "end": 435481
                       }
                     }
                   ]
@@ -1978,8 +1978,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 438310,
-                    "end": 443003
+                    "start": 435481,
+                    "end": 440174
                   },
                   "subsections": [
                     {
@@ -1987,8 +1987,8 @@
                         "pi": "(79) 7. Rūpadhātuyāāyatanakathā"
                       },
                       "span": {
-                        "start": 438310,
-                        "end": 443003
+                        "start": 435481,
+                        "end": 440174
                       }
                     }
                   ]
@@ -1998,8 +1998,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 443003,
-                    "end": 444946
+                    "start": 440174,
+                    "end": 442035
                   },
                   "subsections": [
                     {
@@ -2007,8 +2007,8 @@
                         "pi": "(80) 8. Arūpe rūpakathā"
                       },
                       "span": {
-                        "start": 443003,
-                        "end": 444946
+                        "start": 440174,
+                        "end": 442035
                       }
                     }
                   ]
@@ -2018,8 +2018,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 444946,
-                    "end": 462090
+                    "start": 442035,
+                    "end": 459065
                   },
                   "subsections": [
                     {
@@ -2027,8 +2027,8 @@
                         "pi": "(81) 9. Rūpaṃ kammantikathā"
                       },
                       "span": {
-                        "start": 444946,
-                        "end": 462090
+                        "start": 442035,
+                        "end": 459065
                       }
                     }
                   ]
@@ -2038,8 +2038,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 462090,
-                    "end": 465749
+                    "start": 459065,
+                    "end": 462724
                   },
                   "subsections": [
                     {
@@ -2047,8 +2047,8 @@
                         "pi": "(82) 10. Jīvitindriyakathā"
                       },
                       "span": {
-                        "start": 462090,
-                        "end": 465749
+                        "start": 459065,
+                        "end": 462724
                       }
                     }
                   ]
@@ -2058,8 +2058,8 @@
                     "pi": "Aṭṭhamavaggo"
                   },
                   "span": {
-                    "start": 465749,
-                    "end": 467191
+                    "start": 462724,
+                    "end": 464166
                   },
                   "subsections": [
                     {
@@ -2067,8 +2067,8 @@
                         "pi": "(83) 11. Kammahetukathā"
                       },
                       "span": {
-                        "start": 465749,
-                        "end": 467191
+                        "start": 462724,
+                        "end": 464166
                       }
                     }
                   ]
@@ -2080,8 +2080,8 @@
                 "pi": "Navamavaggo"
               },
               "span": {
-                "start": 467191,
-                "end": 488385
+                "start": 464166,
+                "end": 485311
               },
               "subsections": [
                 {
@@ -2089,8 +2089,8 @@
                     "pi": "(84) 1. Ānisaṃsadassāvīkathā"
                   },
                   "span": {
-                    "start": 467191,
-                    "end": 468800
+                    "start": 464166,
+                    "end": 465761
                   }
                 },
                 {
@@ -2098,8 +2098,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 468800,
-                    "end": 472408
+                    "start": 465761,
+                    "end": 469355
                   },
                   "subsections": [
                     {
@@ -2107,8 +2107,8 @@
                         "pi": "(85) 2. Amatārammaṇakathā"
                       },
                       "span": {
-                        "start": 468800,
-                        "end": 472408
+                        "start": 465761,
+                        "end": 469355
                       }
                     }
                   ]
@@ -2118,8 +2118,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 472408,
-                    "end": 473635
+                    "start": 469355,
+                    "end": 470582
                   },
                   "subsections": [
                     {
@@ -2127,8 +2127,8 @@
                         "pi": "(86) 3. Rūpaṃ sārammaṇantikathā"
                       },
                       "span": {
-                        "start": 472408,
-                        "end": 473635
+                        "start": 469355,
+                        "end": 470582
                       }
                     }
                   ]
@@ -2138,8 +2138,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 473635,
-                    "end": 476603
+                    "start": 470582,
+                    "end": 473550
                   },
                   "subsections": [
                     {
@@ -2147,8 +2147,8 @@
                         "pi": "(87) 4. Anusayā anārammaṇakathā"
                       },
                       "span": {
-                        "start": 473635,
-                        "end": 476603
+                        "start": 470582,
+                        "end": 473550
                       }
                     }
                   ]
@@ -2158,8 +2158,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 476603,
-                    "end": 478199
+                    "start": 473550,
+                    "end": 475146
                   },
                   "subsections": [
                     {
@@ -2167,8 +2167,8 @@
                         "pi": "(88) 5. Ñāṇaṃ anārammaṇantikathā"
                       },
                       "span": {
-                        "start": 476603,
-                        "end": 478199
+                        "start": 473550,
+                        "end": 475146
                       }
                     }
                   ]
@@ -2178,8 +2178,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 478199,
-                    "end": 480299
+                    "start": 475146,
+                    "end": 477246
                   },
                   "subsections": [
                     {
@@ -2187,8 +2187,8 @@
                         "pi": "(89) 6. Atītānāgatārammaṇakathā"
                       },
                       "span": {
-                        "start": 478199,
-                        "end": 480299
+                        "start": 475146,
+                        "end": 477246
                       }
                     }
                   ]
@@ -2198,8 +2198,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 480299,
-                    "end": 481412
+                    "start": 477246,
+                    "end": 478338
                   },
                   "subsections": [
                     {
@@ -2207,8 +2207,8 @@
                         "pi": "(90) 7. Vitakkānupatitakathā"
                       },
                       "span": {
-                        "start": 480299,
-                        "end": 481412
+                        "start": 477246,
+                        "end": 478338
                       }
                     }
                   ]
@@ -2218,8 +2218,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 481412,
-                    "end": 482263
+                    "start": 478338,
+                    "end": 479189
                   },
                   "subsections": [
                     {
@@ -2227,8 +2227,8 @@
                         "pi": "(91) 8. Vitakkavipphārasaddakathā"
                       },
                       "span": {
-                        "start": 481412,
-                        "end": 482263
+                        "start": 478338,
+                        "end": 479189
                       }
                     }
                   ]
@@ -2238,8 +2238,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 482263,
-                    "end": 483957
+                    "start": 479189,
+                    "end": 480883
                   },
                   "subsections": [
                     {
@@ -2247,8 +2247,8 @@
                         "pi": "(92) 9. Na yathācittassa vācātikathā"
                       },
                       "span": {
-                        "start": 482263,
-                        "end": 483957
+                        "start": 479189,
+                        "end": 480883
                       }
                     }
                   ]
@@ -2258,8 +2258,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 483957,
-                    "end": 485705
+                    "start": 480883,
+                    "end": 482631
                   },
                   "subsections": [
                     {
@@ -2267,8 +2267,8 @@
                         "pi": "(93) 10. Na yathācittassa kāyakammantikathā"
                       },
                       "span": {
-                        "start": 483957,
-                        "end": 485705
+                        "start": 480883,
+                        "end": 482631
                       }
                     }
                   ]
@@ -2278,8 +2278,8 @@
                     "pi": "Navamavaggo"
                   },
                   "span": {
-                    "start": 485705,
-                    "end": 488385
+                    "start": 482631,
+                    "end": 485311
                   },
                   "subsections": [
                     {
@@ -2287,8 +2287,8 @@
                         "pi": "(94) 11. Atītānāgatasamannāgatakathā"
                       },
                       "span": {
-                        "start": 485705,
-                        "end": 488385
+                        "start": 482631,
+                        "end": 485311
                       }
                     }
                   ]
@@ -2300,8 +2300,8 @@
                 "pi": "Dasamavaggo"
               },
               "span": {
-                "start": 488385,
-                "end": 511288
+                "start": 485311,
+                "end": 508185
               },
               "subsections": [
                 {
@@ -2309,8 +2309,8 @@
                     "pi": "(95) 1. Nirodhakathā"
                   },
                   "span": {
-                    "start": 488385,
-                    "end": 489573
+                    "start": 485311,
+                    "end": 486499
                   }
                 },
                 {
@@ -2318,8 +2318,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 489573,
-                    "end": 492091
+                    "start": 486499,
+                    "end": 489017
                   },
                   "subsections": [
                     {
@@ -2327,8 +2327,8 @@
                         "pi": "(96) 2. Rūpaṃ maggotikathā"
                       },
                       "span": {
-                        "start": 489573,
-                        "end": 492091
+                        "start": 486499,
+                        "end": 489017
                       }
                     }
                   ]
@@ -2338,8 +2338,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 492091,
-                    "end": 495038
+                    "start": 489017,
+                    "end": 491935
                   },
                   "subsections": [
                     {
@@ -2347,8 +2347,8 @@
                         "pi": "(97) 3. Pañcaviññāṇasamaṅgissa maggakathā"
                       },
                       "span": {
-                        "start": 492091,
-                        "end": 495038
+                        "start": 489017,
+                        "end": 491935
                       }
                     }
                   ]
@@ -2358,8 +2358,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 495038,
-                    "end": 497756
+                    "start": 491935,
+                    "end": 494653
                   },
                   "subsections": [
                     {
@@ -2367,8 +2367,8 @@
                         "pi": "(98) 4. Pañcaviññāṇā kusalāpi akusalāpītikathā"
                       },
                       "span": {
-                        "start": 495038,
-                        "end": 497756
+                        "start": 491935,
+                        "end": 494653
                       }
                     }
                   ]
@@ -2378,8 +2378,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 497756,
-                    "end": 500181
+                    "start": 494653,
+                    "end": 497078
                   },
                   "subsections": [
                     {
@@ -2387,8 +2387,8 @@
                         "pi": "(99) 5. Sābhogātikathā"
                       },
                       "span": {
-                        "start": 497756,
-                        "end": 500181
+                        "start": 494653,
+                        "end": 497078
                       }
                     }
                   ]
@@ -2398,8 +2398,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 500181,
-                    "end": 502672
+                    "start": 497078,
+                    "end": 499569
                   },
                   "subsections": [
                     {
@@ -2407,8 +2407,8 @@
                         "pi": "(100) 6. Dvīhisīlehikathā"
                       },
                       "span": {
-                        "start": 500181,
-                        "end": 502672
+                        "start": 497078,
+                        "end": 499569
                       }
                     }
                   ]
@@ -2418,8 +2418,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 502672,
-                    "end": 505540
+                    "start": 499569,
+                    "end": 502437
                   },
                   "subsections": [
                     {
@@ -2427,8 +2427,8 @@
                         "pi": "(101) 7. Sīlaṃ acetasikantikathā"
                       },
                       "span": {
-                        "start": 502672,
-                        "end": 505540
+                        "start": 499569,
+                        "end": 502437
                       }
                     }
                   ]
@@ -2438,8 +2438,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 505540,
-                    "end": 507261
+                    "start": 502437,
+                    "end": 504158
                   },
                   "subsections": [
                     {
@@ -2447,8 +2447,8 @@
                         "pi": "(102) 8. Sīlaṃ na cittānuparivattītikathā"
                       },
                       "span": {
-                        "start": 505540,
-                        "end": 507261
+                        "start": 502437,
+                        "end": 504158
                       }
                     }
                   ]
@@ -2458,8 +2458,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 507261,
-                    "end": 508823
+                    "start": 504158,
+                    "end": 505720
                   },
                   "subsections": [
                     {
@@ -2467,8 +2467,8 @@
                         "pi": "(103) 9. Samādānahetukathā"
                       },
                       "span": {
-                        "start": 507261,
-                        "end": 508823
+                        "start": 504158,
+                        "end": 505720
                       }
                     }
                   ]
@@ -2478,8 +2478,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 508823,
-                    "end": 509547
+                    "start": 505720,
+                    "end": 506444
                   },
                   "subsections": [
                     {
@@ -2487,8 +2487,8 @@
                         "pi": "(104) 10. Viññatti sīlantikathā"
                       },
                       "span": {
-                        "start": 508823,
-                        "end": 509547
+                        "start": 505720,
+                        "end": 506444
                       }
                     }
                   ]
@@ -2498,8 +2498,8 @@
                     "pi": "Dasamavaggo"
                   },
                   "span": {
-                    "start": 509547,
-                    "end": 511288
+                    "start": 506444,
+                    "end": 508185
                   },
                   "subsections": [
                     {
@@ -2507,8 +2507,8 @@
                         "pi": "(105) 11. Aviññatti dussilyantikathā"
                       },
                       "span": {
-                        "start": 509547,
-                        "end": 511288
+                        "start": 506444,
+                        "end": 508185
                       }
                     }
                   ]
@@ -2520,8 +2520,8 @@
                 "pi": "Ekādasamavaggo"
               },
               "span": {
-                "start": 511288,
-                "end": 529667
+                "start": 508185,
+                "end": 526462
               },
               "subsections": [
                 {
@@ -2529,8 +2529,8 @@
                     "pi": "(106-108) 1-3. Tissopi anusayakathā"
                   },
                   "span": {
-                    "start": 511288,
-                    "end": 517716
+                    "start": 508185,
+                    "end": 514613
                   }
                 },
                 {
@@ -2538,8 +2538,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 517716,
-                    "end": 518513
+                    "start": 514613,
+                    "end": 515410
                   },
                   "subsections": [
                     {
@@ -2547,8 +2547,8 @@
                         "pi": "(109) 4. Ñāṇakathā"
                       },
                       "span": {
-                        "start": 517716,
-                        "end": 518513
+                        "start": 514613,
+                        "end": 515410
                       }
                     }
                   ]
@@ -2558,8 +2558,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 518513,
-                    "end": 520238
+                    "start": 515410,
+                    "end": 517105
                   },
                   "subsections": [
                     {
@@ -2567,8 +2567,8 @@
                         "pi": "(110) 5. Ñāṇaṃ cittavippayuttantikathā"
                       },
                       "span": {
-                        "start": 518513,
-                        "end": 520238
+                        "start": 515410,
+                        "end": 517105
                       }
                     }
                   ]
@@ -2578,8 +2578,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 520238,
-                    "end": 522796
+                    "start": 517105,
+                    "end": 519663
                   },
                   "subsections": [
                     {
@@ -2587,8 +2587,8 @@
                         "pi": "(111) 6. Idaṃ dukkhantikathā"
                       },
                       "span": {
-                        "start": 520238,
-                        "end": 522796
+                        "start": 517105,
+                        "end": 519663
                       }
                     }
                   ]
@@ -2598,8 +2598,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 522796,
-                    "end": 525752
+                    "start": 519663,
+                    "end": 522563
                   },
                   "subsections": [
                     {
@@ -2607,8 +2607,8 @@
                         "pi": "(112) 7. Iddhibalakathā"
                       },
                       "span": {
-                        "start": 522796,
-                        "end": 525752
+                        "start": 519663,
+                        "end": 522563
                       }
                     }
                   ]
@@ -2618,8 +2618,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 525752,
-                    "end": 526950
+                    "start": 522563,
+                    "end": 523745
                   },
                   "subsections": [
                     {
@@ -2627,8 +2627,8 @@
                         "pi": "(113) 8. Samādhikathā"
                       },
                       "span": {
-                        "start": 525752,
-                        "end": 526950
+                        "start": 522563,
+                        "end": 523745
                       }
                     }
                   ]
@@ -2638,8 +2638,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 526950,
-                    "end": 527778
+                    "start": 523745,
+                    "end": 524573
                   },
                   "subsections": [
                     {
@@ -2647,8 +2647,8 @@
                         "pi": "(114) 9. Dhammaṭṭhitatākathā"
                       },
                       "span": {
-                        "start": 526950,
-                        "end": 527778
+                        "start": 523745,
+                        "end": 524573
                       }
                     }
                   ]
@@ -2658,8 +2658,8 @@
                     "pi": "Ekādasamavaggo"
                   },
                   "span": {
-                    "start": 527778,
-                    "end": 529667
+                    "start": 524573,
+                    "end": 526462
                   },
                   "subsections": [
                     {
@@ -2667,8 +2667,8 @@
                         "pi": "(115) 10. Aniccatākathā"
                       },
                       "span": {
-                        "start": 527778,
-                        "end": 529667
+                        "start": 524573,
+                        "end": 526462
                       }
                     }
                   ]
@@ -2680,8 +2680,8 @@
                 "pi": "Dvādasamavaggo"
               },
               "span": {
-                "start": 529667,
-                "end": 543223
+                "start": 526462,
+                "end": 539802
               },
               "subsections": [
                 {
@@ -2689,8 +2689,8 @@
                     "pi": "(116) 1. Saṃvaro kammantikathā"
                   },
                   "span": {
-                    "start": 529667,
-                    "end": 531562
+                    "start": 526462,
+                    "end": 528357
                   }
                 },
                 {
@@ -2698,8 +2698,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 531562,
-                    "end": 533201
+                    "start": 528357,
+                    "end": 529980
                   },
                   "subsections": [
                     {
@@ -2707,8 +2707,8 @@
                         "pi": "(117) 2. Kammakathā"
                       },
                       "span": {
-                        "start": 531562,
-                        "end": 533201
+                        "start": 528357,
+                        "end": 529980
                       }
                     }
                   ]
@@ -2718,8 +2718,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 533201,
-                    "end": 534492
+                    "start": 529980,
+                    "end": 531257
                   },
                   "subsections": [
                     {
@@ -2727,8 +2727,8 @@
                         "pi": "(118) 3. Saddo vipākotikathā"
                       },
                       "span": {
-                        "start": 533201,
-                        "end": 534492
+                        "start": 529980,
+                        "end": 531257
                       }
                     }
                   ]
@@ -2738,8 +2738,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 534492,
-                    "end": 536334
+                    "start": 531257,
+                    "end": 533099
                   },
                   "subsections": [
                     {
@@ -2747,8 +2747,8 @@
                         "pi": "(119) 4. Saḷāyatanakathā"
                       },
                       "span": {
-                        "start": 534492,
-                        "end": 536334
+                        "start": 531257,
+                        "end": 533099
                       }
                     }
                   ]
@@ -2758,8 +2758,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 536334,
-                    "end": 538456
+                    "start": 533099,
+                    "end": 535221
                   },
                   "subsections": [
                     {
@@ -2767,8 +2767,8 @@
                         "pi": "(120) 5. Sattakkhattuparamakathā"
                       },
                       "span": {
-                        "start": 536334,
-                        "end": 538456
+                        "start": 533099,
+                        "end": 535221
                       }
                     }
                   ]
@@ -2778,8 +2778,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 538456,
-                    "end": 538657
+                    "start": 535221,
+                    "end": 535422
                   },
                   "subsections": [
                     {
@@ -2787,8 +2787,8 @@
                         "pi": "(121) 6. Kolaṅkolakathā"
                       },
                       "span": {
-                        "start": 538456,
-                        "end": 538657
+                        "start": 535221,
+                        "end": 535422
                       }
                     }
                   ]
@@ -2798,8 +2798,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 538657,
-                    "end": 538844
+                    "start": 535422,
+                    "end": 535609
                   },
                   "subsections": [
                     {
@@ -2807,8 +2807,8 @@
                         "pi": "(122) 7. Ekabījīkathā"
                       },
                       "span": {
-                        "start": 538657,
-                        "end": 538844
+                        "start": 535422,
+                        "end": 535609
                       }
                     }
                   ]
@@ -2818,8 +2818,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 538844,
-                    "end": 540341
+                    "start": 535609,
+                    "end": 537070
                   },
                   "subsections": [
                     {
@@ -2827,8 +2827,8 @@
                         "pi": "(123) 8. Jīvitā voropanakathā"
                       },
                       "span": {
-                        "start": 538844,
-                        "end": 540341
+                        "start": 535609,
+                        "end": 537070
                       }
                     }
                   ]
@@ -2838,8 +2838,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 540341,
-                    "end": 542579
+                    "start": 537070,
+                    "end": 539158
                   },
                   "subsections": [
                     {
@@ -2847,8 +2847,8 @@
                         "pi": "(124) 9. Duggatikathā"
                       },
                       "span": {
-                        "start": 540341,
-                        "end": 542579
+                        "start": 537070,
+                        "end": 539158
                       }
                     }
                   ]
@@ -2858,8 +2858,8 @@
                     "pi": "Dvādasamavaggo"
                   },
                   "span": {
-                    "start": 542579,
-                    "end": 543223
+                    "start": 539158,
+                    "end": 539802
                   },
                   "subsections": [
                     {
@@ -2867,8 +2867,8 @@
                         "pi": "(125) 10. Sattamabhavikakathā"
                       },
                       "span": {
-                        "start": 542579,
-                        "end": 543223
+                        "start": 539158,
+                        "end": 539802
                       }
                     }
                   ]
@@ -2880,8 +2880,8 @@
                 "pi": "Terasamavaggo"
               },
               "span": {
-                "start": 543223,
-                "end": 558009
+                "start": 539802,
+                "end": 554286
               },
               "subsections": [
                 {
@@ -2889,8 +2889,8 @@
                     "pi": "(126) 1. Kappaṭṭhakathā"
                   },
                   "span": {
-                    "start": 543223,
-                    "end": 544902
+                    "start": 539802,
+                    "end": 541256
                   }
                 },
                 {
@@ -2898,8 +2898,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 544902,
-                    "end": 545791
+                    "start": 541256,
+                    "end": 542145
                   },
                   "subsections": [
                     {
@@ -2907,8 +2907,8 @@
                         "pi": "(127) 2. Kusalapaṭilābhakathā"
                       },
                       "span": {
-                        "start": 544902,
-                        "end": 545791
+                        "start": 541256,
+                        "end": 542145
                       }
                     }
                   ]
@@ -2918,8 +2918,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 545791,
-                    "end": 547396
+                    "start": 542145,
+                    "end": 543750
                   },
                   "subsections": [
                     {
@@ -2927,8 +2927,8 @@
                         "pi": "(128) 3. Anantarāpayuttakathā"
                       },
                       "span": {
-                        "start": 545791,
-                        "end": 547396
+                        "start": 542145,
+                        "end": 543750
                       }
                     }
                   ]
@@ -2938,8 +2938,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 547396,
-                    "end": 548176
+                    "start": 543750,
+                    "end": 544530
                   },
                   "subsections": [
                     {
@@ -2947,8 +2947,8 @@
                         "pi": "(129) 4. Niyatassa niyāmakathā"
                       },
                       "span": {
-                        "start": 547396,
-                        "end": 548176
+                        "start": 543750,
+                        "end": 544530
                       }
                     }
                   ]
@@ -2958,8 +2958,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 548176,
-                    "end": 549673
+                    "start": 544530,
+                    "end": 546027
                   },
                   "subsections": [
                     {
@@ -2967,8 +2967,8 @@
                         "pi": "(130) 5. Nivutakathā"
                       },
                       "span": {
-                        "start": 548176,
-                        "end": 549673
+                        "start": 544530,
+                        "end": 546027
                       }
                     }
                   ]
@@ -2978,8 +2978,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 549673,
-                    "end": 551079
+                    "start": 546027,
+                    "end": 547433
                   },
                   "subsections": [
                     {
@@ -2987,8 +2987,8 @@
                         "pi": "(131) 6. Sammukhībhūtakathā"
                       },
                       "span": {
-                        "start": 549673,
-                        "end": 551079
+                        "start": 546027,
+                        "end": 547433
                       }
                     }
                   ]
@@ -2998,8 +2998,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 551079,
-                    "end": 552925
+                    "start": 547433,
+                    "end": 549264
                   },
                   "subsections": [
                     {
@@ -3007,8 +3007,8 @@
                         "pi": "(132) 7. Samāpanno assādetikathā"
                       },
                       "span": {
-                        "start": 551079,
-                        "end": 552925
+                        "start": 547433,
+                        "end": 549264
                       }
                     }
                   ]
@@ -3018,8 +3018,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 552925,
-                    "end": 554092
+                    "start": 549264,
+                    "end": 550397
                   },
                   "subsections": [
                     {
@@ -3027,8 +3027,8 @@
                         "pi": "(133) 8. Asātarāgakathā"
                       },
                       "span": {
-                        "start": 552925,
-                        "end": 554092
+                        "start": 549264,
+                        "end": 550397
                       }
                     }
                   ]
@@ -3038,8 +3038,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 554092,
-                    "end": 555827
+                    "start": 550397,
+                    "end": 552104
                   },
                   "subsections": [
                     {
@@ -3047,8 +3047,8 @@
                         "pi": "(134) 9. Dhammataṇhā abyākatātikathā"
                       },
                       "span": {
-                        "start": 554092,
-                        "end": 555827
+                        "start": 550397,
+                        "end": 552104
                       }
                     }
                   ]
@@ -3058,8 +3058,8 @@
                     "pi": "Terasamavaggo"
                   },
                   "span": {
-                    "start": 555827,
-                    "end": 558009
+                    "start": 552104,
+                    "end": 554286
                   },
                   "subsections": [
                     {
@@ -3067,8 +3067,8 @@
                         "pi": "(135) 10. Dhammataṇhā na dukkhasamudayotikathā"
                       },
                       "span": {
-                        "start": 555827,
-                        "end": 558009
+                        "start": 552104,
+                        "end": 554286
                       }
                     }
                   ]
@@ -3080,8 +3080,8 @@
                 "pi": "Cuddasamavaggo"
               },
               "span": {
-                "start": 558009,
-                "end": 576657
+                "start": 554286,
+                "end": 572782
               },
               "subsections": [
                 {
@@ -3089,8 +3089,8 @@
                     "pi": "(136) 1. Kusalākusalapaṭisandahanakathā"
                   },
                   "span": {
-                    "start": 558009,
-                    "end": 561189
+                    "start": 554286,
+                    "end": 557466
                   }
                 },
                 {
@@ -3098,8 +3098,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 561189,
-                    "end": 562735
+                    "start": 557466,
+                    "end": 558995
                   },
                   "subsections": [
                     {
@@ -3107,8 +3107,8 @@
                         "pi": "(137) 2. Saḷāyatanuppattikathā"
                       },
                       "span": {
-                        "start": 561189,
-                        "end": 562735
+                        "start": 557466,
+                        "end": 558995
                       }
                     }
                   ]
@@ -3118,8 +3118,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 562735,
-                    "end": 566607
+                    "start": 558995,
+                    "end": 562867
                   },
                   "subsections": [
                     {
@@ -3127,8 +3127,8 @@
                         "pi": "(138) 3. Anantarapaccayakathā"
                       },
                       "span": {
-                        "start": 562735,
-                        "end": 566607
+                        "start": 558995,
+                        "end": 562867
                       }
                     }
                   ]
@@ -3138,8 +3138,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 566607,
-                    "end": 567464
+                    "start": 562867,
+                    "end": 563694
                   },
                   "subsections": [
                     {
@@ -3147,8 +3147,8 @@
                         "pi": "(139) 4. Ariyarūpakathā"
                       },
                       "span": {
-                        "start": 566607,
-                        "end": 567464
+                        "start": 562867,
+                        "end": 563694
                       }
                     }
                   ]
@@ -3158,8 +3158,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 567464,
-                    "end": 569584
+                    "start": 563694,
+                    "end": 565814
                   },
                   "subsections": [
                     {
@@ -3167,8 +3167,8 @@
                         "pi": "(140) 5. Añño anusayotikathā"
                       },
                       "span": {
-                        "start": 567464,
-                        "end": 569584
+                        "start": 563694,
+                        "end": 565814
                       }
                     }
                   ]
@@ -3178,8 +3178,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 569584,
-                    "end": 570173
+                    "start": 565814,
+                    "end": 566403
                   },
                   "subsections": [
                     {
@@ -3187,8 +3187,8 @@
                         "pi": "(141) 6. Pariyuṭṭhānaṃ cittavippayuttantikathā"
                       },
                       "span": {
-                        "start": 569584,
-                        "end": 570173
+                        "start": 565814,
+                        "end": 566403
                       }
                     }
                   ]
@@ -3198,8 +3198,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 570173,
-                    "end": 573289
+                    "start": 566403,
+                    "end": 569519
                   },
                   "subsections": [
                     {
@@ -3207,8 +3207,8 @@
                         "pi": "(142) 7. Pariyāpannakathā"
                       },
                       "span": {
-                        "start": 570173,
-                        "end": 573289
+                        "start": 566403,
+                        "end": 569519
                       }
                     }
                   ]
@@ -3218,8 +3218,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 573289,
-                    "end": 575853
+                    "start": 569519,
+                    "end": 571978
                   },
                   "subsections": [
                     {
@@ -3227,8 +3227,8 @@
                         "pi": "(143) 8. Abyākatakathā"
                       },
                       "span": {
-                        "start": 573289,
-                        "end": 575853
+                        "start": 569519,
+                        "end": 571978
                       }
                     }
                   ]
@@ -3238,8 +3238,8 @@
                     "pi": "Cuddasamavaggo"
                   },
                   "span": {
-                    "start": 575853,
-                    "end": 576657
+                    "start": 571978,
+                    "end": 572782
                   },
                   "subsections": [
                     {
@@ -3247,8 +3247,8 @@
                         "pi": "(144) 9. Apariyāpannakathā"
                       },
                       "span": {
-                        "start": 575853,
-                        "end": 576657
+                        "start": 571978,
+                        "end": 572782
                       }
                     }
                   ]
@@ -3260,8 +3260,8 @@
                 "pi": "Pannarasamavaggo"
               },
               "span": {
-                "start": 576657,
-                "end": 594011
+                "start": 572782,
+                "end": 590054
               },
               "subsections": [
                 {
@@ -3269,8 +3269,8 @@
                     "pi": "(145) 1. Paccayatākathā"
                   },
                   "span": {
-                    "start": 576657,
-                    "end": 580472
+                    "start": 572782,
+                    "end": 576597
                   }
                 },
                 {
@@ -3278,8 +3278,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 580472,
-                    "end": 581444
+                    "start": 576597,
+                    "end": 577531
                   },
                   "subsections": [
                     {
@@ -3287,8 +3287,8 @@
                         "pi": "(146) 2. Aññamaññapaccayakathā"
                       },
                       "span": {
-                        "start": 580472,
-                        "end": 581444
+                        "start": 576597,
+                        "end": 577531
                       }
                     }
                   ]
@@ -3298,8 +3298,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 581444,
-                    "end": 583608
+                    "start": 577531,
+                    "end": 579666
                   },
                   "subsections": [
                     {
@@ -3307,8 +3307,8 @@
                         "pi": "(147) 3. Addhākathā"
                       },
                       "span": {
-                        "start": 581444,
-                        "end": 583608
+                        "start": 577531,
+                        "end": 579666
                       }
                     }
                   ]
@@ -3318,8 +3318,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 583608,
-                    "end": 584331
+                    "start": 579666,
+                    "end": 580389
                   },
                   "subsections": [
                     {
@@ -3327,8 +3327,8 @@
                         "pi": "(148) 4. Khaṇalayamuhuttakathā"
                       },
                       "span": {
-                        "start": 583608,
-                        "end": 584331
+                        "start": 579666,
+                        "end": 580389
                       }
                     }
                   ]
@@ -3338,8 +3338,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 584331,
-                    "end": 584632
+                    "start": 580389,
+                    "end": 580690
                   },
                   "subsections": [
                     {
@@ -3347,8 +3347,8 @@
                         "pi": "(149) 5. Āsavakathā"
                       },
                       "span": {
-                        "start": 584331,
-                        "end": 584632
+                        "start": 580389,
+                        "end": 580690
                       }
                     }
                   ]
@@ -3358,8 +3358,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 584632,
-                    "end": 585536
+                    "start": 580690,
+                    "end": 581594
                   },
                   "subsections": [
                     {
@@ -3367,8 +3367,8 @@
                         "pi": "(150) 6. Jarāmaraṇakathā"
                       },
                       "span": {
-                        "start": 584632,
-                        "end": 585536
+                        "start": 580690,
+                        "end": 581594
                       }
                     }
                   ]
@@ -3378,8 +3378,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 585536,
-                    "end": 585824
+                    "start": 581594,
+                    "end": 581882
                   },
                   "subsections": [
                     {
@@ -3387,8 +3387,8 @@
                         "pi": "(151) 7. Saññāvedayitakathā"
                       },
                       "span": {
-                        "start": 585536,
-                        "end": 585824
+                        "start": 581594,
+                        "end": 581882
                       }
                     }
                   ]
@@ -3398,8 +3398,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 585824,
-                    "end": 586218
+                    "start": 581882,
+                    "end": 582276
                   },
                   "subsections": [
                     {
@@ -3407,8 +3407,8 @@
                         "pi": "(152) 8. Dutiyasaññāvedayitakathā"
                       },
                       "span": {
-                        "start": 585824,
-                        "end": 586218
+                        "start": 581882,
+                        "end": 582276
                       }
                     }
                   ]
@@ -3418,8 +3418,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 586218,
-                    "end": 588673
+                    "start": 582276,
+                    "end": 584731
                   },
                   "subsections": [
                     {
@@ -3427,8 +3427,8 @@
                         "pi": "(153) 9. Tatiyasaññāvedayitakathā"
                       },
                       "span": {
-                        "start": 586218,
-                        "end": 588673
+                        "start": 582276,
+                        "end": 584731
                       }
                     }
                   ]
@@ -3438,8 +3438,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 588673,
-                    "end": 590151
+                    "start": 584731,
+                    "end": 586209
                   },
                   "subsections": [
                     {
@@ -3447,8 +3447,8 @@
                         "pi": "(154) 10. Asaññasattupikakathā"
                       },
                       "span": {
-                        "start": 588673,
-                        "end": 590151
+                        "start": 584731,
+                        "end": 586209
                       }
                     }
                   ]
@@ -3458,8 +3458,8 @@
                     "pi": "Pannarasamavaggo"
                   },
                   "span": {
-                    "start": 590151,
-                    "end": 594011
+                    "start": 586209,
+                    "end": 590054
                   },
                   "subsections": [
                     {
@@ -3467,8 +3467,8 @@
                         "pi": "(155) 11. Kammūpacayakathā"
                       },
                       "span": {
-                        "start": 590151,
-                        "end": 594011
+                        "start": 586209,
+                        "end": 590054
                       }
                     }
                   ]
@@ -3480,8 +3480,8 @@
                 "pi": "Soḷasamavaggo"
               },
               "span": {
-                "start": 594011,
-                "end": 612951
+                "start": 590054,
+                "end": 608931
               },
               "subsections": [
                 {
@@ -3489,8 +3489,8 @@
                     "pi": "(156) 1. Niggahakathā"
                   },
                   "span": {
-                    "start": 594011,
-                    "end": 595632
+                    "start": 590054,
+                    "end": 591660
                   }
                 },
                 {
@@ -3498,8 +3498,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 595632,
-                    "end": 597251
+                    "start": 591660,
+                    "end": 593279
                   },
                   "subsections": [
                     {
@@ -3507,8 +3507,8 @@
                         "pi": "(157) 2. Paggahakathā"
                       },
                       "span": {
-                        "start": 595632,
-                        "end": 597251
+                        "start": 591660,
+                        "end": 593279
                       }
                     }
                   ]
@@ -3518,8 +3518,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 597251,
-                    "end": 598389
+                    "start": 593279,
+                    "end": 594388
                   },
                   "subsections": [
                     {
@@ -3527,8 +3527,8 @@
                         "pi": "(158) 3. Sukhānuppadānakathā"
                       },
                       "span": {
-                        "start": 597251,
-                        "end": 598389
+                        "start": 593279,
+                        "end": 594388
                       }
                     }
                   ]
@@ -3538,8 +3538,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 598389,
-                    "end": 602066
+                    "start": 594388,
+                    "end": 598046
                   },
                   "subsections": [
                     {
@@ -3547,8 +3547,8 @@
                         "pi": "(159) 4. Adhigayhamanasikārakathā"
                       },
                       "span": {
-                        "start": 598389,
-                        "end": 602066
+                        "start": 594388,
+                        "end": 598046
                       }
                     }
                   ]
@@ -3558,8 +3558,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 602066,
-                    "end": 603351
+                    "start": 598046,
+                    "end": 599331
                   },
                   "subsections": [
                     {
@@ -3567,8 +3567,8 @@
                         "pi": "(160) 5. Rūpaṃ hetūtikathā"
                       },
                       "span": {
-                        "start": 602066,
-                        "end": 603351
+                        "start": 598046,
+                        "end": 599331
                       }
                     }
                   ]
@@ -3578,8 +3578,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 603351,
-                    "end": 604764
+                    "start": 599331,
+                    "end": 600744
                   },
                   "subsections": [
                     {
@@ -3587,8 +3587,8 @@
                         "pi": "(161) 6. Rūpaṃ sahetukantikathā"
                       },
                       "span": {
-                        "start": 603351,
-                        "end": 604764
+                        "start": 599331,
+                        "end": 600744
                       }
                     }
                   ]
@@ -3598,8 +3598,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 604764,
-                    "end": 606912
+                    "start": 600744,
+                    "end": 602892
                   },
                   "subsections": [
                     {
@@ -3607,8 +3607,8 @@
                         "pi": "(162) 7. Rūpaṃ kusalākusalantikathā"
                       },
                       "span": {
-                        "start": 604764,
-                        "end": 606912
+                        "start": 600744,
+                        "end": 602892
                       }
                     }
                   ]
@@ -3618,8 +3618,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 606912,
-                    "end": 608207
+                    "start": 602892,
+                    "end": 604187
                   },
                   "subsections": [
                     {
@@ -3627,8 +3627,8 @@
                         "pi": "(163) 8. Rūpaṃ vipākotikathā"
                       },
                       "span": {
-                        "start": 606912,
-                        "end": 608207
+                        "start": 602892,
+                        "end": 604187
                       }
                     }
                   ]
@@ -3638,8 +3638,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 608207,
-                    "end": 609812
+                    "start": 604187,
+                    "end": 605792
                   },
                   "subsections": [
                     {
@@ -3647,8 +3647,8 @@
                         "pi": "(164) 9. Rūpaṃ rūpāvacarārūpāvacarantikathā"
                       },
                       "span": {
-                        "start": 608207,
-                        "end": 609812
+                        "start": 604187,
+                        "end": 605792
                       }
                     }
                   ]
@@ -3658,8 +3658,8 @@
                     "pi": "Soḷasamavaggo"
                   },
                   "span": {
-                    "start": 609812,
-                    "end": 612951
+                    "start": 605792,
+                    "end": 608931
                   },
                   "subsections": [
                     {
@@ -3667,8 +3667,8 @@
                         "pi": "(165) 10. Rūpārūpadhātupariyāpannakathā"
                       },
                       "span": {
-                        "start": 609812,
-                        "end": 612951
+                        "start": 605792,
+                        "end": 608931
                       }
                     }
                   ]
@@ -3680,8 +3680,8 @@
                 "pi": "Sattarasamavaggo"
               },
               "span": {
-                "start": 612951,
-                "end": 629490
+                "start": 608931,
+                "end": 625186
               },
               "subsections": [
                 {
@@ -3689,8 +3689,8 @@
                     "pi": "(166) 1. Arahato puññūpacayakathā"
                   },
                   "span": {
-                    "start": 612951,
-                    "end": 614860
+                    "start": 608931,
+                    "end": 610840
                   }
                 },
                 {
@@ -3698,8 +3698,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 614860,
-                    "end": 616199
+                    "start": 610840,
+                    "end": 612179
                   },
                   "subsections": [
                     {
@@ -3707,8 +3707,8 @@
                         "pi": "(167) 2. Natthi arahato akālamaccūtikathā"
                       },
                       "span": {
-                        "start": 614860,
-                        "end": 616199
+                        "start": 610840,
+                        "end": 612179
                       }
                     }
                   ]
@@ -3718,8 +3718,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 616199,
-                    "end": 617646
+                    "start": 612179,
+                    "end": 613597
                   },
                   "subsections": [
                     {
@@ -3727,8 +3727,8 @@
                         "pi": "(168) 3. Sabbamidaṃ kammatotikathā"
                       },
                       "span": {
-                        "start": 616199,
-                        "end": 617646
+                        "start": 612179,
+                        "end": 613597
                       }
                     }
                   ]
@@ -3738,8 +3738,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 617646,
-                    "end": 619401
+                    "start": 613597,
+                    "end": 615198
                   },
                   "subsections": [
                     {
@@ -3747,8 +3747,8 @@
                         "pi": "(169) 4. Indriyabaddhakathā"
                       },
                       "span": {
-                        "start": 617646,
-                        "end": 619401
+                        "start": 613597,
+                        "end": 615198
                       }
                     }
                   ]
@@ -3758,8 +3758,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 619401,
-                    "end": 620528
+                    "start": 615198,
+                    "end": 616325
                   },
                   "subsections": [
                     {
@@ -3767,8 +3767,8 @@
                         "pi": "(170) 5. Ṭhapetvā ariyamaggantikathā"
                       },
                       "span": {
-                        "start": 619401,
-                        "end": 620528
+                        "start": 615198,
+                        "end": 616325
                       }
                     }
                   ]
@@ -3778,8 +3778,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 620528,
-                    "end": 622002
+                    "start": 616325,
+                    "end": 617799
                   },
                   "subsections": [
                     {
@@ -3787,8 +3787,8 @@
                         "pi": "(171) 6. Na vattabbaṃ saṅgho dakkhiṇaṃ paṭiggaṇhātikathā"
                       },
                       "span": {
-                        "start": 620528,
-                        "end": 622002
+                        "start": 616325,
+                        "end": 617799
                       }
                     }
                   ]
@@ -3798,8 +3798,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 622002,
-                    "end": 623254
+                    "start": 617799,
+                    "end": 619051
                   },
                   "subsections": [
                     {
@@ -3807,8 +3807,8 @@
                         "pi": "(172) 7. Na vattabbaṃ saṅgho dakkhiṇaṃ visodhetītikathā"
                       },
                       "span": {
-                        "start": 622002,
-                        "end": 623254
+                        "start": 617799,
+                        "end": 619051
                       }
                     }
                   ]
@@ -3818,8 +3818,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 623254,
-                    "end": 624514
+                    "start": 619051,
+                    "end": 620311
                   },
                   "subsections": [
                     {
@@ -3827,8 +3827,8 @@
                         "pi": "(173) 8. Na vattabbaṃ saṅgho bhuñjatītikathā"
                       },
                       "span": {
-                        "start": 623254,
-                        "end": 624514
+                        "start": 619051,
+                        "end": 620311
                       }
                     }
                   ]
@@ -3838,8 +3838,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 624514,
-                    "end": 626238
+                    "start": 620311,
+                    "end": 621965
                   },
                   "subsections": [
                     {
@@ -3847,8 +3847,8 @@
                         "pi": "(174) 9. Na vattabbaṃ saṅghassadinnaṃ mahapphalantikathā"
                       },
                       "span": {
-                        "start": 624514,
-                        "end": 626238
+                        "start": 620311,
+                        "end": 621965
                       }
                     }
                   ]
@@ -3858,8 +3858,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 626238,
-                    "end": 627286
+                    "start": 621965,
+                    "end": 622998
                   },
                   "subsections": [
                     {
@@ -3867,8 +3867,8 @@
                         "pi": "(175) 10. Na vattabbaṃ buddhassadinnaṃ mahapphalantikathā"
                       },
                       "span": {
-                        "start": 626238,
-                        "end": 627286
+                        "start": 621965,
+                        "end": 622998
                       }
                     }
                   ]
@@ -3878,8 +3878,8 @@
                     "pi": "Sattarasamavaggo"
                   },
                   "span": {
-                    "start": 627286,
-                    "end": 629490
+                    "start": 622998,
+                    "end": 625186
                   },
                   "subsections": [
                     {
@@ -3887,8 +3887,8 @@
                         "pi": "(176) 11. Dakkhiṇāvisuddhikathā"
                       },
                       "span": {
-                        "start": 627286,
-                        "end": 629490
+                        "start": 622998,
+                        "end": 625186
                       }
                     }
                   ]
@@ -3900,8 +3900,8 @@
                 "pi": "Aṭṭhārasamavaggo"
               },
               "span": {
-                "start": 629490,
-                "end": 646891
+                "start": 625186,
+                "end": 642374
               },
               "subsections": [
                 {
@@ -3909,8 +3909,8 @@
                     "pi": "(177) 1. Manussalokakathā"
                   },
                   "span": {
-                    "start": 629490,
-                    "end": 631147
+                    "start": 625186,
+                    "end": 626769
                   }
                 },
                 {
@@ -3918,8 +3918,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 631147,
-                    "end": 632744
+                    "start": 626769,
+                    "end": 628322
                   },
                   "subsections": [
                     {
@@ -3927,8 +3927,8 @@
                         "pi": "(178) 2. Dhammadesanākathā"
                       },
                       "span": {
-                        "start": 631147,
-                        "end": 632744
+                        "start": 626769,
+                        "end": 628322
                       }
                     }
                   ]
@@ -3938,8 +3938,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 632744,
-                    "end": 633817
+                    "start": 628322,
+                    "end": 629395
                   },
                   "subsections": [
                     {
@@ -3947,8 +3947,8 @@
                         "pi": "(179) 3. Karuṇākathā"
                       },
                       "span": {
-                        "start": 632744,
-                        "end": 633817
+                        "start": 628322,
+                        "end": 629395
                       }
                     }
                   ]
@@ -3958,8 +3958,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 633817,
-                    "end": 634437
+                    "start": 629395,
+                    "end": 630015
                   },
                   "subsections": [
                     {
@@ -3967,8 +3967,8 @@
                         "pi": "(180) 4. Gandhajātikathā"
                       },
                       "span": {
-                        "start": 633817,
-                        "end": 634437
+                        "start": 629395,
+                        "end": 630015
                       }
                     }
                   ]
@@ -3978,8 +3978,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 634437,
-                    "end": 636582
+                    "start": 630015,
+                    "end": 632160
                   },
                   "subsections": [
                     {
@@ -3987,8 +3987,8 @@
                         "pi": "(181) 5. Ekamaggakathā"
                       },
                       "span": {
-                        "start": 634437,
-                        "end": 636582
+                        "start": 630015,
+                        "end": 632160
                       }
                     }
                   ]
@@ -3998,8 +3998,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 636582,
-                    "end": 640352
+                    "start": 632160,
+                    "end": 635909
                   },
                   "subsections": [
                     {
@@ -4007,8 +4007,8 @@
                         "pi": "(182) 6. Jhānasaṅkantikathā"
                       },
                       "span": {
-                        "start": 636582,
-                        "end": 640352
+                        "start": 632160,
+                        "end": 635909
                       }
                     }
                   ]
@@ -4018,8 +4018,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 640352,
-                    "end": 643319
+                    "start": 635909,
+                    "end": 638855
                   },
                   "subsections": [
                     {
@@ -4027,8 +4027,8 @@
                         "pi": "(183) 7. Jhānantarikakathā"
                       },
                       "span": {
-                        "start": 640352,
-                        "end": 643319
+                        "start": 635909,
+                        "end": 638855
                       }
                     }
                   ]
@@ -4038,8 +4038,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 643319,
-                    "end": 645054
+                    "start": 638855,
+                    "end": 640590
                   },
                   "subsections": [
                     {
@@ -4047,8 +4047,8 @@
                         "pi": "(184) 8. Saddaṃ suṇātītikathā"
                       },
                       "span": {
-                        "start": 643319,
-                        "end": 645054
+                        "start": 638855,
+                        "end": 640590
                       }
                     }
                   ]
@@ -4058,8 +4058,8 @@
                     "pi": "Aṭṭhārasamavaggo"
                   },
                   "span": {
-                    "start": 645054,
-                    "end": 646891
+                    "start": 640590,
+                    "end": 642374
                   },
                   "subsections": [
                     {
@@ -4067,8 +4067,8 @@
                         "pi": "(185) 9. Cakkhunā rūpaṃ passatītikathā"
                       },
                       "span": {
-                        "start": 645054,
-                        "end": 646891
+                        "start": 640590,
+                        "end": 642374
                       }
                     }
                   ]
@@ -4080,8 +4080,8 @@
                 "pi": "Ekūnavīsatimavaggo"
               },
               "span": {
-                "start": 646891,
-                "end": 663101
+                "start": 642374,
+                "end": 658441
               },
               "subsections": [
                 {
@@ -4089,8 +4089,8 @@
                     "pi": "(186) 1. Kilesajahanakathā"
                   },
                   "span": {
-                    "start": 646891,
-                    "end": 648927
+                    "start": 642374,
+                    "end": 644410
                   }
                 },
                 {
@@ -4098,8 +4098,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 648927,
-                    "end": 650906
+                    "start": 644410,
+                    "end": 646360
                   },
                   "subsections": [
                     {
@@ -4107,8 +4107,8 @@
                         "pi": "(187) 2. Suññatākathā"
                       },
                       "span": {
-                        "start": 648927,
-                        "end": 650906
+                        "start": 644410,
+                        "end": 646360
                       }
                     }
                   ]
@@ -4118,8 +4118,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 650906,
-                    "end": 652021
+                    "start": 646360,
+                    "end": 647475
                   },
                   "subsections": [
                     {
@@ -4127,8 +4127,8 @@
                         "pi": "(188) 3 Sāmaññaphalakathā"
                       },
                       "span": {
-                        "start": 650906,
-                        "end": 652021
+                        "start": 646360,
+                        "end": 647475
                       }
                     }
                   ]
@@ -4138,8 +4138,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 652021,
-                    "end": 654256
+                    "start": 647475,
+                    "end": 649710
                   },
                   "subsections": [
                     {
@@ -4147,8 +4147,8 @@
                         "pi": "(189) 4. Pattikathā"
                       },
                       "span": {
-                        "start": 652021,
-                        "end": 654256
+                        "start": 647475,
+                        "end": 649710
                       }
                     }
                   ]
@@ -4158,8 +4158,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 654256,
-                    "end": 655476
+                    "start": 649710,
+                    "end": 650930
                   },
                   "subsections": [
                     {
@@ -4167,8 +4167,8 @@
                         "pi": "(190) 5. Tathatākathā"
                       },
                       "span": {
-                        "start": 654256,
-                        "end": 655476
+                        "start": 649710,
+                        "end": 650930
                       }
                     }
                   ]
@@ -4178,8 +4178,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 655476,
-                    "end": 656692
+                    "start": 650930,
+                    "end": 652146
                   },
                   "subsections": [
                     {
@@ -4187,8 +4187,8 @@
                         "pi": "(191) 6. Kusalakathā"
                       },
                       "span": {
-                        "start": 655476,
-                        "end": 656692
+                        "start": 650930,
+                        "end": 652146
                       }
                     }
                   ]
@@ -4198,8 +4198,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 656692,
-                    "end": 660105
+                    "start": 652146,
+                    "end": 655517
                   },
                   "subsections": [
                     {
@@ -4207,8 +4207,8 @@
                         "pi": "(192) 7. Accantaniyāmakathā"
                       },
                       "span": {
-                        "start": 656692,
-                        "end": 660105
+                        "start": 652146,
+                        "end": 655517
                       }
                     }
                   ]
@@ -4218,8 +4218,8 @@
                     "pi": "Ekūnavīsatimavaggo"
                   },
                   "span": {
-                    "start": 660105,
-                    "end": 663101
+                    "start": 655517,
+                    "end": 658441
                   },
                   "subsections": [
                     {
@@ -4227,8 +4227,8 @@
                         "pi": "(193) 8. Indriyakathā"
                       },
                       "span": {
-                        "start": 660105,
-                        "end": 663101
+                        "start": 655517,
+                        "end": 658441
                       }
                     }
                   ]
@@ -4240,8 +4240,8 @@
                 "pi": "Vīsatimavaggo"
               },
               "span": {
-                "start": 663101,
-                "end": 674132
+                "start": 658441,
+                "end": 669259
               },
               "subsections": [
                 {
@@ -4249,8 +4249,8 @@
                     "pi": "(194) 1. Asañciccakathā"
                   },
                   "span": {
-                    "start": 663101,
-                    "end": 665609
+                    "start": 658441,
+                    "end": 660910
                   }
                 },
                 {
@@ -4258,8 +4258,8 @@
                     "pi": "Vīsatimavaggo"
                   },
                   "span": {
-                    "start": 665609,
-                    "end": 666781
+                    "start": 660910,
+                    "end": 662082
                   },
                   "subsections": [
                     {
@@ -4267,8 +4267,8 @@
                         "pi": "(195) 2. Ñāṇakathā"
                       },
                       "span": {
-                        "start": 665609,
-                        "end": 666781
+                        "start": 660910,
+                        "end": 662082
                       }
                     }
                   ]
@@ -4278,8 +4278,8 @@
                     "pi": "Vīsatimavaggo"
                   },
                   "span": {
-                    "start": 666781,
-                    "end": 669211
+                    "start": 662082,
+                    "end": 664442
                   },
                   "subsections": [
                     {
@@ -4287,8 +4287,8 @@
                         "pi": "(196) 3. Nirayapālakathā"
                       },
                       "span": {
-                        "start": 666781,
-                        "end": 669211
+                        "start": 662082,
+                        "end": 664442
                       }
                     }
                   ]
@@ -4298,8 +4298,8 @@
                     "pi": "Vīsatimavaggo"
                   },
                   "span": {
-                    "start": 669211,
-                    "end": 669970
+                    "start": 664442,
+                    "end": 665201
                   },
                   "subsections": [
                     {
@@ -4307,8 +4307,8 @@
                         "pi": "(197) 4. Tiracchānakathā"
                       },
                       "span": {
-                        "start": 669211,
-                        "end": 669970
+                        "start": 664442,
+                        "end": 665201
                       }
                     }
                   ]
@@ -4318,8 +4318,8 @@
                     "pi": "Vīsatimavaggo"
                   },
                   "span": {
-                    "start": 669970,
-                    "end": 672278
+                    "start": 665201,
+                    "end": 667451
                   },
                   "subsections": [
                     {
@@ -4327,8 +4327,8 @@
                         "pi": "(198) 5. Maggakathā"
                       },
                       "span": {
-                        "start": 669970,
-                        "end": 672278
+                        "start": 665201,
+                        "end": 667451
                       }
                     }
                   ]
@@ -4338,8 +4338,8 @@
                     "pi": "Vīsatimavaggo"
                   },
                   "span": {
-                    "start": 672278,
-                    "end": 674132
+                    "start": 667451,
+                    "end": 669259
                   },
                   "subsections": [
                     {
@@ -4347,8 +4347,8 @@
                         "pi": "(199) 6. Ñāṇakathā"
                       },
                       "span": {
-                        "start": 672278,
-                        "end": 674132
+                        "start": 667451,
+                        "end": 669259
                       }
                     }
                   ]
@@ -4360,8 +4360,8 @@
                 "pi": "Ekavīsatimavaggo"
               },
               "span": {
-                "start": 674132,
-                "end": 683173
+                "start": 669259,
+                "end": 678250
               },
               "subsections": [
                 {
@@ -4369,8 +4369,8 @@
                     "pi": "(200) 1. Sāsanakathā"
                   },
                   "span": {
-                    "start": 674132,
-                    "end": 675377
+                    "start": 669259,
+                    "end": 670504
                   }
                 },
                 {
@@ -4378,8 +4378,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 675377,
-                    "end": 676267
+                    "start": 670504,
+                    "end": 671394
                   },
                   "subsections": [
                     {
@@ -4387,8 +4387,8 @@
                         "pi": "(201) 2. Avivittakathā"
                       },
                       "span": {
-                        "start": 675377,
-                        "end": 676267
+                        "start": 670504,
+                        "end": 671394
                       }
                     }
                   ]
@@ -4398,8 +4398,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 676267,
-                    "end": 677097
+                    "start": 671394,
+                    "end": 672224
                   },
                   "subsections": [
                     {
@@ -4407,8 +4407,8 @@
                         "pi": "(202) 3. Saṃyojanakathā"
                       },
                       "span": {
-                        "start": 676267,
-                        "end": 677097
+                        "start": 671394,
+                        "end": 672224
                       }
                     }
                   ]
@@ -4418,8 +4418,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 677097,
-                    "end": 678781
+                    "start": 672224,
+                    "end": 673883
                   },
                   "subsections": [
                     {
@@ -4427,8 +4427,8 @@
                         "pi": "(203) 4. Iddhikathā"
                       },
                       "span": {
-                        "start": 677097,
-                        "end": 678781
+                        "start": 672224,
+                        "end": 673883
                       }
                     }
                   ]
@@ -4438,8 +4438,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 678781,
-                    "end": 679022
+                    "start": 673883,
+                    "end": 674124
                   },
                   "subsections": [
                     {
@@ -4447,8 +4447,8 @@
                         "pi": "(204) 5. Buddhakathā"
                       },
                       "span": {
-                        "start": 678781,
-                        "end": 679022
+                        "start": 673883,
+                        "end": 674124
                       }
                     }
                   ]
@@ -4458,8 +4458,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 679022,
-                    "end": 680004
+                    "start": 674124,
+                    "end": 675106
                   },
                   "subsections": [
                     {
@@ -4467,8 +4467,8 @@
                         "pi": "(205) 6. Sabbadisākathā"
                       },
                       "span": {
-                        "start": 679022,
-                        "end": 680004
+                        "start": 674124,
+                        "end": 675106
                       }
                     }
                   ]
@@ -4478,8 +4478,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 680004,
-                    "end": 681272
+                    "start": 675106,
+                    "end": 676349
                   },
                   "subsections": [
                     {
@@ -4487,8 +4487,8 @@
                         "pi": "(206) 7. Dhammakathā"
                       },
                       "span": {
-                        "start": 680004,
-                        "end": 681272
+                        "start": 675106,
+                        "end": 676349
                       }
                     }
                   ]
@@ -4498,8 +4498,8 @@
                     "pi": "Ekavīsatimavaggo"
                   },
                   "span": {
-                    "start": 681272,
-                    "end": 683173
+                    "start": 676349,
+                    "end": 678250
                   },
                   "subsections": [
                     {
@@ -4507,8 +4507,8 @@
                         "pi": "(207) 8. Kammakathā"
                       },
                       "span": {
-                        "start": 681272,
-                        "end": 683173
+                        "start": 676349,
+                        "end": 678250
                       }
                     }
                   ]
@@ -4520,8 +4520,8 @@
                 "pi": "Bāvīsatimavaggo"
               },
               "span": {
-                "start": 683173,
-                "end": 693429
+                "start": 678250,
+                "end": 688430
               },
               "subsections": [
                 {
@@ -4529,8 +4529,8 @@
                     "pi": "(208) 1. Parinibbānakathā"
                   },
                   "span": {
-                    "start": 683173,
-                    "end": 683795
+                    "start": 678250,
+                    "end": 678872
                   }
                 },
                 {
@@ -4538,8 +4538,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 683795,
-                    "end": 685174
+                    "start": 678872,
+                    "end": 680251
                   },
                   "subsections": [
                     {
@@ -4547,8 +4547,8 @@
                         "pi": "(209) 2. Kusalacittakathā"
                       },
                       "span": {
-                        "start": 683795,
-                        "end": 685174
+                        "start": 678872,
+                        "end": 680251
                       }
                     }
                   ]
@@ -4558,8 +4558,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 685174,
-                    "end": 686228
+                    "start": 680251,
+                    "end": 681289
                   },
                   "subsections": [
                     {
@@ -4567,8 +4567,8 @@
                         "pi": "(210) 3. Āneñjakathā"
                       },
                       "span": {
-                        "start": 685174,
-                        "end": 686228
+                        "start": 680251,
+                        "end": 681289
                       }
                     }
                   ]
@@ -4578,8 +4578,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 686228,
-                    "end": 687188
+                    "start": 681289,
+                    "end": 682249
                   },
                   "subsections": [
                     {
@@ -4587,8 +4587,8 @@
                         "pi": "(211) 4. Dhammābhisamayakathā"
                       },
                       "span": {
-                        "start": 686228,
-                        "end": 687188
+                        "start": 681289,
+                        "end": 682249
                       }
                     }
                   ]
@@ -4598,8 +4598,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 687188,
-                    "end": 687617
+                    "start": 682249,
+                    "end": 682678
                   },
                   "subsections": [
                     {
@@ -4607,8 +4607,8 @@
                         "pi": "(212-4) 5-7. Tissopikathā"
                       },
                       "span": {
-                        "start": 687188,
-                        "end": 687617
+                        "start": 682249,
+                        "end": 682678
                       }
                     }
                   ]
@@ -4618,8 +4618,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 687617,
-                    "end": 688824
+                    "start": 682678,
+                    "end": 683885
                   },
                   "subsections": [
                     {
@@ -4627,8 +4627,8 @@
                         "pi": "(215) 8. Abyākatakathā"
                       },
                       "span": {
-                        "start": 687617,
-                        "end": 688824
+                        "start": 682678,
+                        "end": 683885
                       }
                     }
                   ]
@@ -4638,8 +4638,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 688824,
-                    "end": 691136
+                    "start": 683885,
+                    "end": 686169
                   },
                   "subsections": [
                     {
@@ -4647,8 +4647,8 @@
                         "pi": "(216) 9. Āsevanapaccayakathā"
                       },
                       "span": {
-                        "start": 688824,
-                        "end": 691136
+                        "start": 683885,
+                        "end": 686169
                       }
                     }
                   ]
@@ -4658,8 +4658,8 @@
                     "pi": "Bāvīsatimavaggo"
                   },
                   "span": {
-                    "start": 691136,
-                    "end": 693429
+                    "start": 686169,
+                    "end": 688430
                   },
                   "subsections": [
                     {
@@ -4667,8 +4667,8 @@
                         "pi": "(217) 10. Khaṇikakathā"
                       },
                       "span": {
-                        "start": 691136,
-                        "end": 693429
+                        "start": 686169,
+                        "end": 688430
                       }
                     }
                   ]
@@ -4680,8 +4680,8 @@
                 "pi": "Tevīsatimavaggo"
               },
               "span": {
-                "start": 693429,
-                "end": 699948
+                "start": 688430,
+                "end": 694933
               },
               "subsections": [
                 {
@@ -4689,8 +4689,8 @@
                     "pi": "(218) 1. Ekādhippāyakathā"
                   },
                   "span": {
-                    "start": 693429,
-                    "end": 693986
+                    "start": 688430,
+                    "end": 688987
                   }
                 },
                 {
@@ -4698,8 +4698,8 @@
                     "pi": "Tevīsatimavaggo"
                   },
                   "span": {
-                    "start": 693986,
-                    "end": 694392
+                    "start": 688987,
+                    "end": 689393
                   },
                   "subsections": [
                     {
@@ -4707,8 +4707,8 @@
                         "pi": "(219) 2. Arahantavaṇṇakathā"
                       },
                       "span": {
-                        "start": 693986,
-                        "end": 694392
+                        "start": 688987,
+                        "end": 689393
                       }
                     }
                   ]
@@ -4718,8 +4718,8 @@
                     "pi": "Tevīsatimavaggo"
                   },
                   "span": {
-                    "start": 694392,
-                    "end": 697144
+                    "start": 689393,
+                    "end": 692145
                   },
                   "subsections": [
                     {
@@ -4727,8 +4727,8 @@
                         "pi": "(220-4) 3-7. Issariyakāmakārikādikathā"
                       },
                       "span": {
-                        "start": 694392,
-                        "end": 697144
+                        "start": 689393,
+                        "end": 692145
                       }
                     }
                   ]
@@ -4738,8 +4738,8 @@
                     "pi": "Tevīsatimavaggo"
                   },
                   "span": {
-                    "start": 697144,
-                    "end": 697764
+                    "start": 692145,
+                    "end": 692765
                   },
                   "subsections": [
                     {
@@ -4747,8 +4747,8 @@
                         "pi": "(225) 8. Patirūpakathā"
                       },
                       "span": {
-                        "start": 697144,
-                        "end": 697764
+                        "start": 692145,
+                        "end": 692765
                       }
                     }
                   ]
@@ -4758,8 +4758,8 @@
                     "pi": "Tevīsatimavaggo"
                   },
                   "span": {
-                    "start": 697764,
-                    "end": 699948
+                    "start": 692765,
+                    "end": 694933
                   },
                   "subsections": [
                     {
@@ -4767,8 +4767,8 @@
                         "pi": "(226) 9. Aparinipphannakathā"
                       },
                       "span": {
-                        "start": 697764,
-                        "end": 699948
+                        "start": 692765,
+                        "end": 694933
                       }
                     }
                   ]

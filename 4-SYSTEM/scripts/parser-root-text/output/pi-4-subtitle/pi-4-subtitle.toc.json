@@ -1,0 +1,228 @@
+{
+  "sections": [
+    {
+      "title": {
+        "pi": "Abhidhammapiṭake"
+      },
+      "span": {
+        "start": 46,
+        "end": 127687
+      },
+      "subsections": [
+        {
+          "title": {
+            "pi": "Puggalapaññattipāḷi"
+          },
+          "span": {
+            "start": 46,
+            "end": 127687
+          },
+          "subsections": [
+            {
+              "title": {
+                "pi": "Mātikā"
+              },
+              "span": {
+                "start": 46,
+                "end": 11705
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "pi": "Ekakauddeso"
+                  },
+                  "span": {
+                    "start": 46,
+                    "end": 2581
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Dukauddeso"
+                  },
+                  "span": {
+                    "start": 2581,
+                    "end": 3474
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Tikauddeso"
+                  },
+                  "span": {
+                    "start": 3474,
+                    "end": 4904
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Catukkauddeso"
+                  },
+                  "span": {
+                    "start": 4904,
+                    "end": 8824
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Pañcakauddeso"
+                  },
+                  "span": {
+                    "start": 8824,
+                    "end": 10085
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Chakkauddeso"
+                  },
+                  "span": {
+                    "start": 10085,
+                    "end": 10978
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Sattakauddeso"
+                  },
+                  "span": {
+                    "start": 10978,
+                    "end": 11352
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Aṭṭhakauddeso"
+                  },
+                  "span": {
+                    "start": 11352,
+                    "end": 11435
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Navakauddeso"
+                  },
+                  "span": {
+                    "start": 11435,
+                    "end": 11596
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Dasakauddeso"
+                  },
+                  "span": {
+                    "start": 11596,
+                    "end": 11705
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "pi": "Niddeso"
+              },
+              "span": {
+                "start": 11705,
+                "end": 127687
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "pi": "Ekakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 11705,
+                    "end": 22392
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Dukapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 22392,
+                    "end": 36410
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Tikapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 36410,
+                    "end": 60075
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Catukkapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 60075,
+                    "end": 108417
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Pañcakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 108417,
+                    "end": 120277
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Chakkapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 120277,
+                    "end": 121349
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Sattakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 121349,
+                    "end": 124741
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Aṭṭhakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 124741,
+                    "end": 125084
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Navakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 125084,
+                    "end": 127248
+                  }
+                },
+                {
+                  "title": {
+                    "pi": "Dasakapuggalapaññatti"
+                  },
+                  "span": {
+                    "start": 127248,
+                    "end": 127687
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

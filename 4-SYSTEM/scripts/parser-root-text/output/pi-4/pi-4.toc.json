@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 46,
-        "end": 128642
+        "end": 128555
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 46,
-            "end": 128642
+            "end": 128555
           },
           "subsections": [
             {
@@ -125,7 +125,7 @@
               },
               "span": {
                 "start": 11758,
-                "end": 128642
+                "end": 128555
               },
               "subsections": [
                 {
@@ -161,7 +161,7 @@
                   },
                   "span": {
                     "start": 60456,
-                    "end": 109231
+                    "end": 109144
                   }
                 },
                 {
@@ -169,8 +169,8 @@
                     "pi": "Pañcakapuggalapaññatti"
                   },
                   "span": {
-                    "start": 109231,
-                    "end": 121177
+                    "start": 109144,
+                    "end": 121090
                   }
                 },
                 {
@@ -178,8 +178,8 @@
                     "pi": "Chakkapuggalapaññatti"
                   },
                   "span": {
-                    "start": 121177,
-                    "end": 122255
+                    "start": 121090,
+                    "end": 122168
                   }
                 },
                 {
@@ -187,8 +187,8 @@
                     "pi": "Sattakapuggalapaññatti"
                   },
                   "span": {
-                    "start": 122255,
-                    "end": 125673
+                    "start": 122168,
+                    "end": 125586
                   }
                 },
                 {
@@ -196,8 +196,8 @@
                     "pi": "Aṭṭhakapuggalapaññatti"
                   },
                   "span": {
-                    "start": 125673,
-                    "end": 126018
+                    "start": 125586,
+                    "end": 125931
                   }
                 },
                 {
@@ -205,8 +205,8 @@
                     "pi": "Navakapuggalapaññatti"
                   },
                   "span": {
-                    "start": 126018,
-                    "end": 128200
+                    "start": 125931,
+                    "end": 128113
                   }
                 },
                 {
@@ -214,8 +214,8 @@
                     "pi": "Dasakapuggalapaññatti"
                   },
                   "span": {
-                    "start": 128200,
-                    "end": 128642
+                    "start": 128113,
+                    "end": 128555
                   }
                 }
               ]

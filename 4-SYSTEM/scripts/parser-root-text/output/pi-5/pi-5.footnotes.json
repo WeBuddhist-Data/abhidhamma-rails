@@ -1,0 +1,928 @@
+{
+  "footnotes": [
+    {
+      "position": 53,
+      "text": "iminā lakkhaṇena sakavādīpucchā dassitā"
+    },
+    {
+      "position": 963,
+      "text": "iminā lakkhaṇena paravādīpucchā dassitā"
+    },
+    {
+      "position": 2078,
+      "text": "ṭīkā oloketabbā"
+    },
+    {
+      "position": 2121,
+      "text": "ṭīkā oloketabbā"
+    },
+    {
+      "position": 19003,
+      "text": "pu. pa. mātikā 4.24; a. ni. 4.95-96"
+    },
+    {
+      "position": 48316,
+      "text": "saṃ. ni. 2.133; itivu. 24 itivuttakepi"
+    },
+    {
+      "position": 48669,
+      "text": "saṃ. ni. 2.124"
+    },
+    {
+      "position": 61207,
+      "text": "evaṃ anantaravārattayepi"
+    },
+    {
+      "position": 65773,
+      "text": "ma. ni. 1.213 thokaṃ visadisaṃ"
+    },
+    {
+      "position": 84889,
+      "text": "ma. ni. 1.125, ālapanamattameva nānaṃ"
+    },
+    {
+      "position": 85830,
+      "text": "katamāni tīṇi (a. ni. 3.47)"
+    },
+    {
+      "position": 85898,
+      "text": "a. ni. 3.47"
+    },
+    {
+      "position": 86329,
+      "text": "a. ni. 3.48"
+    },
+    {
+      "position": 90078,
+      "text": "su. ni. 1125; cūḷani. 88 mogharājamāṇavapucchāniddesa"
+    },
+    {
+      "position": 91272,
+      "text": "a. ni. 1.162-169"
+    },
+    {
+      "position": 91543,
+      "text": "ma. ni. 1.356; dha. pa. 279 dhammapade"
+    },
+    {
+      "position": 91854,
+      "text": "dukkhaṃ (saṃ. ni. 2.15)"
+    },
+    {
+      "position": 91991,
+      "text": "saṃ. ni. 2.15"
+    },
+    {
+      "position": 92485,
+      "text": "saṃ. ni. 1.171"
+    },
+    {
+      "position": 93545,
+      "text": "saṃ. ni. 4.85"
+    },
+    {
+      "position": 94015,
+      "text": "anupalabbhamāne (ma. ni. 1.244)"
+    },
+    {
+      "position": 94024,
+      "text": "yampitaṃ (ma. ni. 1.244)"
+    },
+    {
+      "position": 94267,
+      "text": "ma. ni. 1.244"
+    },
+    {
+      "position": 95644,
+      "text": "pu. pa. 131 puggalapaññattiyaṃ, atthato ekaṃ"
+    },
+    {
+      "position": 115107,
+      "text": "evamuparipi"
+    },
+    {
+      "position": 120594,
+      "text": "mahākaccāno (ma. ni. 1.202 ādayo)"
+    },
+    {
+      "position": 121187,
+      "text": "paṭipādā (aṭṭha.)"
+    },
+    {
+      "position": 121256,
+      "text": "su. ni. 719 suttanipāte"
+    },
+    {
+      "position": 122070,
+      "text": "mahāva. 244; a. ni. 6.55"
+    },
+    {
+      "position": 122501,
+      "text": "a. ni. 5.149"
+    },
+    {
+      "position": 132927,
+      "text": "a. ni. 9.21"
+    },
+    {
+      "position": 144320,
+      "text": "dha. pa. 239 dhammapade"
+    },
+    {
+      "position": 144642,
+      "text": "khu. pā. 6.10; su. ni. 233"
+    },
+    {
+      "position": 145046,
+      "text": "aṅguttaranikāye"
+    },
+    {
+      "position": 150319,
+      "text": "ahiṃsakā (a. ni. 6.54)"
+    },
+    {
+      "position": 150569,
+      "text": "a. ni. 6.54"
+    },
+    {
+      "position": 151522,
+      "text": "a. ni. 7.66"
+    },
+    {
+      "position": 158110,
+      "text": "aṭṭhakathā oloketabbā"
+    },
+    {
+      "position": 158160,
+      "text": "aṭṭhakathā oloketabbā"
+    },
+    {
+      "position": 158242,
+      "text": "aṭṭhakathā oloketabbā"
+    },
+    {
+      "position": 158292,
+      "text": "aṭṭhakathā oloketabbā"
+    },
+    {
+      "position": 159465,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 159527,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 159621,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 159683,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 160105,
+      "text": "purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "position": 160221,
+      "text": "purimañhehi saṃsandetabbaṃ"
+    },
+    {
+      "position": 161179,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 161247,
+      "text": "anulomapañhoyeva"
+    },
+    {
+      "position": 161704,
+      "text": "purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "position": 161826,
+      "text": "purimapañhehi saṃsandetabbaṃ"
+    },
+    {
+      "position": 180433,
+      "text": "saṃ. ni. 3.48"
+    },
+    {
+      "position": 182322,
+      "text": "saṃyuttanikāye"
+    },
+    {
+      "position": 183201,
+      "text": "saṃ. ni. 4.83"
+    },
+    {
+      "position": 183483,
+      "text": "aṅguttaranikāye"
+    },
+    {
+      "position": 184096,
+      "text": "sadaraṃ (saṃ. ni. 2.64) tadeva yuttataraṃ"
+    },
+    {
+      "position": 184272,
+      "text": "saṃ. ni. 2.64"
+    },
+    {
+      "position": 185045,
+      "text": "saṃ. ni. 2.64"
+    },
+    {
+      "position": 199461,
+      "text": "a. ni. 1.600"
+    },
+    {
+      "position": 199852,
+      "text": "dī. ni. 2.373; ma. ni. 1.106; saṃ. ni. 5.367"
+    },
+    {
+      "position": 200900,
+      "text": "saṃ. ni. 5.223"
+    },
+    {
+      "position": 216475,
+      "text": "mahāva. 353 atthato samānaṃ; a. ni. 5.210 passitabbaṃ"
+    },
+    {
+      "position": 224375,
+      "text": "saṃ. ni. 3.101; itivu. 102; saṃ. ni. 5.1095"
+    },
+    {
+      "position": 224976,
+      "text": "saṃ. ni. 5.1095"
+    },
+    {
+      "position": 225287,
+      "text": "saṃ. ni. 4.26; itivu. 7 itivuttakepi"
+    },
+    {
+      "position": 233102,
+      "text": "mahāva. 3; udā. 3"
+    },
+    {
+      "position": 233171,
+      "text": "ye jhāyino (udāne)"
+    },
+    {
+      "position": 233222,
+      "text": "udā. 47 udānepi"
+    },
+    {
+      "position": 233445,
+      "text": "dī. ni. 2.354"
+    },
+    {
+      "position": 240913,
+      "text": "su. ni. 1070 suttanipāte; cūḷani. 33 dhotakamāṇavapucchāniddesa"
+    },
+    {
+      "position": 247507,
+      "text": "evamuparipi"
+    },
+    {
+      "position": 248989,
+      "text": "saṃ. ni. 4.259, 263"
+    },
+    {
+      "position": 249207,
+      "text": "saṃ. ni. 4.259, 263"
+    },
+    {
+      "position": 249322,
+      "text": "saṃ. ni. 4.259, 263"
+    },
+    {
+      "position": 249446,
+      "text": "saṃ. ni. 4.259, 263"
+    },
+    {
+      "position": 249945,
+      "text": "saṃ. ni. 4.259, 263; a. ni. 9.31; dī. ni. 3.344"
+    },
+    {
+      "position": 250118,
+      "text": "a. ni. 10.72"
+    },
+    {
+      "position": 250136,
+      "text": "a. ni. 10.72 kaṇṭakasuttaṃ nissāya pucchati"
+    },
+    {
+      "position": 250518,
+      "text": "a. ni. 10.72"
+    },
+    {
+      "position": 250902,
+      "text": "a. ni. 10.72"
+    },
+    {
+      "position": 251357,
+      "text": "a. ni. 1 tikanipāte; saṃ. ni. 1.285"
+    },
+    {
+      "position": 251799,
+      "text": "aññaṭṭhānesu pana ruhiruppādakotveva dissati"
+    },
+    {
+      "position": 253786,
+      "text": "a. ni. 1.48"
+    },
+    {
+      "position": 254214,
+      "text": "saṃ. ni. 2.61"
+    },
+    {
+      "position": 258880,
+      "text": "yampidaṃ (saṃ. ni. 4.28)"
+    },
+    {
+      "position": 259579,
+      "text": "mahāva. 54; saṃ. ni. 4.28"
+    },
+    {
+      "position": 260037,
+      "text": "ma. ni. 1.166; saṃ. ni. 4.268"
+    },
+    {
+      "position": 260783,
+      "text": "saṃ. ni. 4.135"
+    },
+    {
+      "position": 261508,
+      "text": "saṃ. ni. 4.135"
+    },
+    {
+      "position": 261695,
+      "text": "saṃ. ni. 3.15"
+    },
+    {
+      "position": 261741,
+      "text": "dha. pa. 277; ma. ni. 1.356"
+    },
+    {
+      "position": 263015,
+      "text": "mahāva. 5; udā. 11 udāne ca"
+    },
+    {
+      "position": 269989,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 270359,
+      "text": "paravādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 270475,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 270603,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 270739,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 270876,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 271007,
+      "text": "sakavādīpucchālakkhaṇaṃ"
+    },
+    {
+      "position": 271850,
+      "text": "cūḷava. 385; a. ni. 8.20; udā. 45 udāne ca"
+    },
+    {
+      "position": 272068,
+      "text": "dha. pa. 239 dhammapade"
+    },
+    {
+      "position": 272748,
+      "text": "saṃ. ni. 5.1100"
+    },
+    {
+      "position": 285068,
+      "text": "ayamettha sādhāraṇapakkhaṃ sandhāya paṭikkhepo (ṭīkā oloketabbā)"
+    },
+    {
+      "position": 296576,
+      "text": "dī. ni. 1.248 ādayo"
+    },
+    {
+      "position": 306421,
+      "text": "saṃ. ni. 5.488"
+    },
+    {
+      "position": 308860,
+      "text": "itivu. 61 itivuttake"
+    },
+    {
+      "position": 312799,
+      "text": "theragā. 996 theragāthāyaṃ"
+    },
+    {
+      "position": 317756,
+      "text": "dī. ni. 1.68"
+    },
+    {
+      "position": 323571,
+      "text": "ma. ni. 2.186"
+    },
+    {
+      "position": 341331,
+      "text": "dī. ni. 2.27; ma. ni. 3.205 vuttaṃ dissāya pucchati"
+    },
+    {
+      "position": 343980,
+      "text": "dī. ni. 3.200"
+    },
+    {
+      "position": 344149,
+      "text": "ma. ni. 2.282 ghaṭikārasuttaṃ nissāya pucchati"
+    },
+    {
+      "position": 345157,
+      "text": "amaraṃ tapaṃ (saṃ. ni. 1.137)"
+    },
+    {
+      "position": 347455,
+      "text": "mahāva. 11; ma. ni. 1.285; 2.341"
+    },
+    {
+      "position": 348622,
+      "text": "mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30"
+    },
+    {
+      "position": 374823,
+      "text": "mahāva. 286; dī. ni. 2.152; udā. 76"
+    },
+    {
+      "position": 381812,
+      "text": "saṃ. ni. 2.20"
+    },
+    {
+      "position": 385498,
+      "text": "saṃ. ni. 5.1090"
+    },
+    {
+      "position": 390691,
+      "text": "ma. ni. 1.400; 3.421; saṃ. ni. 4.60"
+    },
+    {
+      "position": 392057,
+      "text": "evamuparipi"
+    },
+    {
+      "position": 397521,
+      "text": "sakavādivacanaṃ (aṭṭhakathā passitabbā)"
+    },
+    {
+      "position": 397699,
+      "text": "sakavādivacanaṃ (aṭṭhakathā passitabbā)"
+    },
+    {
+      "position": 399609,
+      "text": "phassikāti (aṭṭha.)"
+    },
+    {
+      "position": 400306,
+      "text": "dī. ni. 1.485"
+    },
+    {
+      "position": 401156,
+      "text": "upari vuccamānāya paravādīpucchāya sadisā, aṭṭhakathā oloketabbā"
+    },
+    {
+      "position": 401705,
+      "text": "a. ni. 8.32"
+    },
+    {
+      "position": 403354,
+      "text": "a. ni. 8.39"
+    },
+    {
+      "position": 403636,
+      "text": "saṃ. ni. 3.362-391 thokaṃ visadisaṃ"
+    },
+    {
+      "position": 406684,
+      "text": "a. ni. 4.47"
+    },
+    {
+      "position": 407093,
+      "text": "saṃ. ni. 1.47"
+    },
+    {
+      "position": 408154,
+      "text": "a. ni. 4.51"
+    },
+    {
+      "position": 410168,
+      "text": "khu. pā. 7.6; pe. va. 19"
+    },
+    {
+      "position": 411124,
+      "text": "a. ni. 5.31"
+    },
+    {
+      "position": 413640,
+      "text": "khu. pā. 8.9 khuddakapāṭhe, thokaṃ visadisaṃ"
+    },
+    {
+      "position": 421263,
+      "text": "ma. ni. 1.153"
+    },
+    {
+      "position": 428815,
+      "text": "su. ni. 173; saṃ. ni. 1.30"
+    },
+    {
+      "position": 432180,
+      "text": "a. ni. 6.63 nibbedhikasutte"
+    },
+    {
+      "position": 441654,
+      "text": "itivu. 72; a. ni. 5.200; dī. ni. 3.321"
+    },
+    {
+      "position": 441714,
+      "text": "itivu. 72; a. ni. 5.200; dī. ni. 3.321"
+    },
+    {
+      "position": 457354,
+      "text": "a. ni. 6.63 nibbedhikasutte"
+    },
+    {
+      "position": 457488,
+      "text": "hānanda (saṃ. ni. 2.25)"
+    },
+    {
+      "position": 457564,
+      "text": "hānanda (saṃ. ni. 2.25)"
+    },
+    {
+      "position": 457638,
+      "text": "hānanda (saṃ. ni. 2.25)"
+    },
+    {
+      "position": 457698,
+      "text": "saṃ. ni. 2.25; a. ni. 4.171"
+    },
+    {
+      "position": 458307,
+      "text": "a. ni. 10.217 thokaṃ pana visadisaṃ"
+    },
+    {
+      "position": 458478,
+      "text": "potaliputtassa (ma. ni. 3.300)"
+    },
+    {
+      "position": 458966,
+      "text": "ma. ni. 3.300"
+    },
+    {
+      "position": 463505,
+      "text": "tathā pitughātaarahantaghātakammassātipadesu"
+    },
+    {
+      "position": 465651,
+      "text": "a. ni. 7.19"
+    },
+    {
+      "position": 469263,
+      "text": "ma. ni. 1.6"
+    },
+    {
+      "position": 478117,
+      "text": "dī. ni. 3.305, 353"
+    },
+    {
+      "position": 479590,
+      "text": "kathā. 484 passitabbaṃ"
+    },
+    {
+      "position": 491811,
+      "text": "ma. ni. 1.349; a. ni. 4.37"
+    },
+    {
+      "position": 516972,
+      "text": "sakavādīpucchā viya dissati"
+    },
+    {
+      "position": 521595,
+      "text": "dī. ni. 2.166; saṃ. ni. 5.822; udā. 51"
+    },
+    {
+      "position": 522441,
+      "text": "a. ni. 4.182"
+    },
+    {
+      "position": 523662,
+      "text": "ma. ni. 1.180"
+    },
+    {
+      "position": 529872,
+      "text": "upapajjaṃ (a. ni. 10.17)"
+    },
+    {
+      "position": 529896,
+      "text": "a. ni. 10.217"
+    },
+    {
+      "position": 531175,
+      "text": "dīghanikāye"
+    },
+    {
+      "position": 536928,
+      "text": "cūḷava. 385; a. ni. 8.20; udā. 45"
+    },
+    {
+      "position": 538889,
+      "text": "aṭṭhakathānulomaṃ paravādīpucchālakkhaṇaṃ. tathāpāyaṃ pucchā sakavādissa, purimāyo ca imissaṃ duggatikathāyaṃ paravādissāti gahetabbā viya dissanti"
+    },
+    {
+      "position": 540716,
+      "text": "vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. 621-623 navamapantiyaṃ viya"
+    },
+    {
+      "position": 540743,
+      "text": "vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. 621-623 navamapantiyaṃ viya"
+    },
+    {
+      "position": 541166,
+      "text": "cūḷava. 354; a. ni. 10.39; itivu. 18"
+    },
+    {
+      "position": 549145,
+      "text": "a. ni. 4.123"
+    },
+    {
+      "position": 550317,
+      "text": "ma. ni. 3.409 mahātaṇhāsaṅkhaye"
+    },
+    {
+      "position": 551838,
+      "text": "mahāva. 14; dī. ni. 2.400"
+    },
+    {
+      "position": 558717,
+      "text": "nibbattatī (saṃ. ni. 1.235)"
+    },
+    {
+      "position": 558861,
+      "text": "saṃ. ni. 1.235"
+    },
+    {
+      "position": 563598,
+      "text": "ma. ni. 1.347; a. ni. 11.15"
+    },
+    {
+      "position": 570341,
+      "text": "aṅguttaranikāye"
+    },
+    {
+      "position": 570567,
+      "text": "akusalaṃ (ma. ni. 2.194)"
+    },
+    {
+      "position": 570587,
+      "text": "kusalaṃ (ma. ni. 2.104)"
+    },
+    {
+      "position": 570590,
+      "text": "ma. ni. 2.194"
+    },
+    {
+      "position": 570833,
+      "text": "ma. ni. 2.79"
+    },
+    {
+      "position": 571482,
+      "text": "saṃ. ni. 4.416, thokaṃ pana visadisaṃ"
+    },
+    {
+      "position": 571876,
+      "text": "a. ni. 1.306"
+    },
+    {
+      "position": 577359,
+      "text": "dī. ni. 2.58, thokaṃ pana visadisaṃ"
+    },
+    {
+      "position": 579586,
+      "text": "a. ni. 3.68; dī. ni. 3.305"
+    },
+    {
+      "position": 588772,
+      "text": "ma. ni. 2.81 passitabbaṃ"
+    },
+    {
+      "position": 589505,
+      "text": "ma. ni. 2.81"
+    },
+    {
+      "position": 591342,
+      "text": "dha. pa. 165"
+    },
+    {
+      "position": 594288,
+      "text": "ma. ni. 2.148 laṭukikopame"
+    },
+    {
+      "position": 597949,
+      "text": "dha. pa. 277-279"
+    },
+    {
+      "position": 613300,
+      "text": "vattati (ma. ni. 2.460)"
+    },
+    {
+      "position": 613322,
+      "text": "vattati (ma. ni. 2.460)"
+    },
+    {
+      "position": 613370,
+      "text": "ma. ni. 2.460; su. ni. 659"
+    },
+    {
+      "position": 614393,
+      "text": "idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ"
+    },
+    {
+      "position": 614476,
+      "text": "idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ"
+    },
+    {
+      "position": 614565,
+      "text": "saṃ. ni. 3.15"
+    },
+    {
+      "position": 614651,
+      "text": "saṃ. ni. 3.15"
+    },
+    {
+      "position": 619854,
+      "text": "mahāva. 300 pana passitabbaṃ"
+    },
+    {
+      "position": 621015,
+      "text": "ma. ni. 3.376"
+    },
+    {
+      "position": 621474,
+      "text": "saṃ. ni. 1.262; vi. va. 642, 751"
+    },
+    {
+      "position": 621839,
+      "text": "vi. va. 645, 754"
+    },
+    {
+      "position": 622872,
+      "text": "vi. va. 1047"
+    },
+    {
+      "position": 624721,
+      "text": "ma. ni. 3.381"
+    },
+    {
+      "position": 626037,
+      "text": "dī. ni. 2.91"
+    },
+    {
+      "position": 626129,
+      "text": "a. ni. 4.21"
+    },
+    {
+      "position": 626208,
+      "text": "dī. ni. 2.180"
+    },
+    {
+      "position": 626377,
+      "text": "dī. ni. 3.11"
+    },
+    {
+      "position": 626583,
+      "text": "a. ni. 4.36"
+    },
+    {
+      "position": 627482,
+      "text": "a. ni. 3.33 sāriputtasutte"
+    },
+    {
+      "position": 628222,
+      "text": "a. ni. 3.126"
+    },
+    {
+      "position": 635818,
+      "text": "a. ni. 2.13; 4.163"
+    },
+    {
+      "position": 638679,
+      "text": "dī. ni. 3.305, 353"
+    },
+    {
+      "position": 641859,
+      "text": "ma. ni. 1.349; a. ni. 4.37 (aṭṭhakathā passitabbā)"
+    },
+    {
+      "position": 646262,
+      "text": "ma. ni. 3.69 āneñjasappāye"
+    },
+    {
+      "position": 654540,
+      "text": "evaṃ kho bhikkhave puggalo (a. ni. 7.15)"
+    },
+    {
+      "position": 654572,
+      "text": "a. ni. 7.15"
+    },
+    {
+      "position": 654932,
+      "text": "a. ni. 7.15"
+    },
+    {
+      "position": 655391,
+      "text": "a. ni. 7.15"
+    },
+    {
+      "position": 658045,
+      "text": "ma. ni. 1.283 tattha \"dvākāre duviññāpaye\" iccādīnipi padāni dissanti"
+    },
+    {
+      "position": 660822,
+      "text": "cūḷava. 354; a. ni. 10.39; itivu. 18"
+    },
+    {
+      "position": 662902,
+      "text": "karonti (ma. ni. 3.250; a. ni. 3.36)"
+    },
+    {
+      "position": 663192,
+      "text": "ma. ni. 3.250; a. ni. 3.36"
+    },
+    {
+      "position": 664352,
+      "text": "ma. ni. 3.250; a. ni. 3.36; pe. va. 71"
+    },
+    {
+      "position": 665603,
+      "text": "dha. pa. 273 dhammapade"
+    },
+    {
+      "position": 666676,
+      "text": "ma. ni. 3.431"
+    },
+    {
+      "position": 667374,
+      "text": "dī. ni. 2.214"
+    },
+    {
+      "position": 668789,
+      "text": "mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30"
+    },
+    {
+      "position": 673657,
+      "text": "pārā. 621; mahāva. 271"
+    },
+    {
+      "position": 675494,
+      "text": "dha. sa. tikamātikā 15"
+    },
+    {
+      "position": 681130,
+      "text": "dī. ni. 2.219"
+    },
+    {
+      "position": 684151,
+      "text": "a. ni. 8.40"
+    },
+    {
+      "position": 685070,
+      "text": "a. ni. 8.40"
+    },
+    {
+      "position": 687092,
+      "text": "ma. ni. 1.306"
+    },
+    {
+      "position": 687755,
+      "text": "ma. ni. 1.306"
+    },
+    {
+      "position": 691585,
+      "text": "amaraṃ tapaṃ (saṃ. ni. 1.137)"
+    },
+    {
+      "position": 693262,
+      "text": "saṃ. ni. 3.15"
+    }
+  ]
+}

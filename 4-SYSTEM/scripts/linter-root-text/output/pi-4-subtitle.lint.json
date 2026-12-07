@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Text/pi-4-subtitle.md",
+  "validated_at": "2026-12-07T09:45:00.269999+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "translation_of: not set (optional)",
+    "source: source = 'https://tipitaka.org/romn/cscd/abh03m2.mul.xml'",
+    "durchens: 91 from 91 durchen definition(s); footnotes: 40 from 40 footnote definition(s), placed by position",
+    "toc: 24 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "[^dN] markers are not numbered 1, 2, 3… in text order: marker 84 is [^d85], expected [^d84]",
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "pi": "Puggalapaññattipāḷi (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "pi",
+    "commentary_of": null,
+    "translation_of": null,
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "cc0",
+    "contributions": null,
+    "tag_ids": [
+      "296WZOr8MXWteSqBBI7pl",
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

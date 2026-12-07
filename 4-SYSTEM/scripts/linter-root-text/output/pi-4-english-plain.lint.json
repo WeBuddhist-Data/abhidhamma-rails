@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain.md",
-  "validated_at": "2026-12-04T20:31:14.727309+00:00",
+  "validated_at": "2026-12-07T11:21:45.538651+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,10 +10,11 @@
     "root_text: '1-SOURCES/Text/pi-4.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
-    "durchens: 11 from 11 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "durchens: 11 from 11 durchen definition(s); footnotes: 3 from 3 footnote definition(s), placed by position",
     "toc: 24 headers found"
   ],
   "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
     "alt_titles: missing — ignored for now"
   ],
   "text_input": {
