@@ -1228,7 +1228,7 @@ Wholesome Mind of the Fine-Material Sphere. ^1-264
 
 #### Wholesome Mind of the Formless Sphere ^1-1-3-0
 
-##### Four Formless Jhānas [variant: Formless Jhānas (Sī., Syā.)] in Sixteenfold Analysis ^1-1-3-1-0
+##### Four Formless Jhānas in Sixteenfold Analysis ^1-1-3-1-0
 
 What are wholesome states? At a time when one cultivates the path to rebirth in the formless sphere and, completely passing beyond perceptions of material form, ↩️ with the disappearance of perceptions of impact, not attending to perceptions of diversity, with the abandoning of pleasure …pe… ↩️ enters and dwells in the fourth jhāna, accompanied by the perception of the base of infinite space and by equanimity, at that time there is contact …pe… there is non-distraction …pe… these are wholesome states. ^1-265
 

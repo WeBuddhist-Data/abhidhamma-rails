@@ -3771,7 +3771,7 @@ Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… rig
 ![[1-SOURCES/Text/pi-2.md#^2-619]]
 
 "Having completely passed beyond the base of nothingness". One has passed beyond this base of nothingness, transcended it, and gone completely beyond it. ↩️ Therefore it is said: "having completely passed beyond the base of nothingness". ↩️
-"Neither percipient nor non-percipient". One attends to that same base of nothingness as peaceful, and cultivates the meditative attainment with a residue of formations. ↩️ Therefore it is said: "neither percipient nor non-percipient" [this reading is not in the matrix, but in the explanation it is seen in all the books]. ^2-619
+"Neither percipient nor non-percipient". One attends to that same base of nothingness as peaceful, and cultivates the meditative attainment with a residue of formations. ↩️ Therefore it is said: "neither percipient nor non-percipient"[^f1]. ^2-619
 
 ![[1-SOURCES/Text/pi-2.md#^2-620]]
 
@@ -4345,7 +4345,7 @@ The four analytical knowledges – the analytical knowledge of meaning, the anal
 ![[1-SOURCES/Text/pi-2.md#^2-724]]
 
 The four analytical knowledges – the analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ↩️ and the analytical knowledge of ready understanding.
-Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f1] – ↩️ the discourses, the passages mixing prose and verse, the explanations, the verses, the inspired sayings, the "thus it was said" passages, the birth stories, the accounts of marvels, and the question-and-answer teachings. This is called "the analytical knowledge of states". ↩️ They know the meaning of particular spoken words – "This is the meaning of these spoken words, this is the meaning of these spoken words." ↩️ This is called "the analytical knowledge of meaning". In this regard, knowledge of the utterance of the language for states is the analytical knowledge of language. ↩️ Knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the section on scripture.
+Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f2] – ↩️ the discourses, the passages mixing prose and verse, the explanations, the verses, the inspired sayings, the "thus it was said" passages, the birth stories, the accounts of marvels, and the question-and-answer teachings. This is called "the analytical knowledge of states". ↩️ They know the meaning of particular spoken words – "This is the meaning of these spoken words, this is the meaning of these spoken words." ↩️ This is called "the analytical knowledge of meaning". In this regard, knowledge of the utterance of the language for states is the analytical knowledge of language. ↩️ Knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the section on scripture.
 Classification by the Discourses. ^2-724
 
 #### Classification by the Abhidhamma ^2-15-2-0
@@ -4667,7 +4667,7 @@ The basis of knowledge is classified in four ways –
 (1) Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, the knowledge of one who possesses the fruit ↩️
 (2) Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering ↩️
 (3) Wisdom of the sense sphere, wisdom of the fine-material sphere, wisdom of the formless sphere, wisdom not included in the spheres of existence
-(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d4], conventional knowledge ↩️
+(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d4][^f3], conventional knowledge ↩️
 (5) There is wisdom for accumulation and not for dispersal; there is wisdom for dispersal and not for accumulation; there is wisdom both for accumulation and for dispersal; ↩️ there is wisdom neither for accumulation nor for dispersal
 (6) There is wisdom for disenchantment and not for penetration; there is wisdom for penetration and not for disenchantment; ↩️ there is wisdom both for disenchantment and for penetration; there is wisdom neither for disenchantment nor for penetration
 (7) Wisdom that leads to decline, wisdom that leads to stability, ↩️ wisdom that leads to distinction, wisdom that leads to breaking through
@@ -5583,7 +5583,7 @@ Ones. ^2-890
 ![[1-SOURCES/Text/pi-2.md#^2-893]]
 
 (a) Therein, what is envy? Whatever, regarding the gain, honour, respect, reverence, salutation, and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – ↩️ this is called "envy".
-(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, ↩️ being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d6] of mind – this is called "stinginess". ^2-893
+(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, ↩️ being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d6][^f4] of mind – this is called "stinginess". ^2-893
 
 ##### (4) Deceit and Craftiness ^2-17-3-4-0
 
@@ -5766,7 +5766,7 @@ Therein, what are the three kinds of craving? Sensual craving, craving for becom
 Of these, what is craving for becoming? ↩️ Lust accompanied by the view of becoming, passion, passion of mind – this is called "craving for becoming".
 Of these, what is craving for non-becoming? ↩️ Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". The remaining craving is sensual craving. ↩️
 Of these, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving". ↩️
-( ) [(Of these, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ↩️
+( )[^f5] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ↩️
 ( )[^d8] Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". These are the three kinds of craving. ^2-916
 
 ##### (9) Another Three Kinds of Craving ^2-17-4-9-0
@@ -7223,14 +7223,18 @@ results and the clung to, thinking, material form, and the mundane.
 The analysis of the heart of the teaching is complete.
 The Book of Analysis is complete. ^2-1044
 
-[^f1]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f1]: This reading is not in the matrix, but in the explanation it is seen in all the books.
+[^f2]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f3]: See the Long Discourses.
+[^f4]: Dha. Sa. 1127
+[^f5]: (Of these, what is craving for becoming?)
 
 [^d1]: salty ༼Sri Lankan edition༽ lapilaka ༼Cambodian edition | Sri Lankan edition༽ lampika
 [^d2]: the fire of straw ༼all editions༽ the fire of wood chips
 [^d3]: The analysis of dependent origination ༼Sri Lankan edition | Thai edition༽ The analysis of the modes of conditions
-[^d4]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds (see the Long Discourses)
+[^d4]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds
 [^d5]: what is reckoned as the use of requisites ༼Sri Lankan edition༽ what is reckoned as the refusal of requisites
-[^d6]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip (Dha. Sa. 1127)
+[^d6]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip
 [^d7]: scheming, schemingness ༼Thai edition༽ hardness, toughness
 [^d8]: ( ) ༼editor's suggestion༽ (Of these, what is craving for non-becoming?)
 [^d9]: who have gone rightly ༼Cambodian edition༽ who are united

@@ -297,7 +297,7 @@ Leaving the unconditioned out of the aggregate count, states that are invisible 
 
 States that are roots… states that are roots and also have roots… states that are roots and also associated with roots are included in one aggregate, one base and one element. ↩️ In how many are they excluded? They are excluded from four aggregates, eleven sense bases and seventeen elements. ^3-111
 
-States that are not roots… states without roots… states dissociated from roots… states that are not roots and are without roots[^d3]: ↩️ leaving the unconditioned out of the aggregate count, these are included in five aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are not excluded from any aggregate, any base or any element. ^3-112
+States that are not roots… states without roots… states dissociated from roots… states that are not roots and are without roots[^d3][^f1]: ↩️ leaving the unconditioned out of the aggregate count, these are included in five aggregates, twelve sense bases and eighteen elements. ↩️ In how many are they excluded? They are not excluded from any aggregate, any base or any element. ^3-112
 
 States with roots… states associated with roots… states that have roots but are not roots… states that are associated with roots but are not roots… ↩️ states that are not roots but have roots are included in four aggregates, two bases and two elements. ↩️ In how many are they excluded? They are excluded from one aggregate, ten sense bases and sixteen elements. ^3-113
 
@@ -1271,9 +1271,11 @@ are not found in this analysis, since the question is empty. ↩️
 The fourteenth: the Explanation of the Term "What Is Included and Excluded by What Is Dissociated".
 The book Discussion of Elements is finished. ^3-518
 
+[^f1]: Likewise in the question section on pairs in the Vibhaṅga.
+
 [^d1]: becoming through action ༼Sri Lankan edition | Thai edition༽ becoming through action with clinging as condition
 [^d2]: States with a limited object ༼editor's suggestion༽ States with a limited object
-[^d3]: states that are not roots and are without roots ༼Thai edition | Cambodian edition༽ states that are not roots and are without roots (likewise in the question section on pairs in the Vibhaṅga)
+[^d3]: states that are not roots and are without roots ༼Thai edition | Cambodian edition༽ states that are not roots and are without roots
 [^d4]: again ༼Pali Text Society edition༽ again
 [^d5]: from becoming through action ༼Thai edition༽ from becoming through action with clinging as condition
 [^d6]: the shorter intermediate section ༼Sri Lankan edition༽ the shorter intermediate section

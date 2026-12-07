@@ -211,9 +211,9 @@ Cattāro puggalā –
 (3) Pāpadhammo, pāpadhammena pāpadhammataro, ^4-M-10b
 
 kalyāṇadhammo, kalyāṇadhammena kalyāṇadhammataro.
-(4) Sāvajjo, vajjabahulo, appavajjo[^d7], anavajjo. ^4-M-10c
+(4) Sāvajjo, vajjabahulo, appavajjo[^d7][^f1], anavajjo. ^4-M-10c
 
-(5) Ugghaṭitaññū, vipañcitaññū[^d8], neyyo, padaparamo.
+(5) Ugghaṭitaññū, vipañcitaññū[^d8][^f2], neyyo, padaparamo.
 (6) Yuttappaṭibhāno, no muttappaṭibhāno, muttappaṭibhāno, ^4-M-10d
 
 no yuttappaṭibhāno, yuttappaṭibhāno ca muttappaṭibhāno ca, neva yuttappaṭibhāno no muttappaṭibhāno. ^4-M-10e
@@ -347,7 +347,7 @@ sāmaṃ saccāni anabhisambujjhati, diṭṭheva dhamme dukkhassantakaro hoti, 
 
 Atthekacco puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni anabhisambujjhati, na ca diṭṭheva dhamme dukkhassantakaro hoti, ^4-M-12f
 
-anāgāmī hoti anāgantā[^d14] itthattaṃ. Atthekacco puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni anabhisambujjhati, ^4-M-12g
+anāgāmī hoti anāgantā[^d14][^f3] itthattaṃ. Atthekacco puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni anabhisambujjhati, ^4-M-12g
 
 na ca diṭṭheva dhamme dukkhassantakaro hoti, āgāmī[^d15] hoti āgantā itthattaṃ.
 Chakkaṃ. ^4-M-12h
@@ -610,7 +610,7 @@ ayaṃ vuccati kodho. Yassa puggalassa ayaṃ kodho appahīno – ayaṃ vuccati
 
 Katamo ca puggalo upanāhī? Tattha katamo upanāho? Pubbakālaṃ kodho aparakālaṃ upanāho. ^4-46a
 
-Yo evarūpo upanāho upanayhanā upanayhitattaṃ aṭṭhapanā[^d21] ṭhapanā saṇṭhapanā anusaṃsandanā anuppabandhanā daḷhīkammaṃ kodhassa – ^4-46b
+Yo evarūpo upanāho upanayhanā upanayhitattaṃ aṭṭhapanā[^d21][^f4] ṭhapanā saṇṭhapanā anusaṃsandanā anuppabandhanā daḷhīkammaṃ kodhassa – ^4-46b
 
 ayaṃ vuccati upanāho. Yassa puggalassa ayaṃ upanāho appahīno – ayaṃ vuccati puggalo "upanāhī". ^4-46c
 
@@ -624,7 +624,7 @@ ayaṃ vuccati paḷāso. Yassa puggalassa ayaṃ paḷāso appahīno – ayaṃ
 
 Katamo ca puggalo issukī? Tattha katamā issā? Yā paralābhasakkāragarukāramānanavandanapūjanāsu issā issāyanā issāyitattaṃ usūyā ^4-49a
 
-usūyanā[^d23] usūyitattaṃ – ayaṃ vuccati issā. Yassa puggalassa ayaṃ issā appahīnā – ayaṃ vuccati puggalo "issukī". ^4-49b
+usūyanā[^d23][^f5] usūyitattaṃ – ayaṃ vuccati issā. Yassa puggalassa ayaṃ issā appahīnā – ayaṃ vuccati puggalo "issukī". ^4-49b
 
 Katamo ca puggalo maccharī? Tattha katamaṃ macchariyaṃ? Pañca macchariyāni – ^4-50a
 
@@ -636,7 +636,7 @@ idaṃ vuccati macchariyaṃ. Yassa puggalassa idaṃ macchariyaṃ appahīnaṃ
 
 Katamo ca puggalo saṭho? Tattha katamaṃ sāṭheyyaṃ? Idhekacco saṭho hoti parisaṭho. ^4-51a
 
-Yaṃ tattha saṭhaṃ saṭhatā sāṭheyyaṃ kakkaratā kakkariyaṃ[^d24] parikkhattattā pārikkhattiyaṃ – ^4-51b
+Yaṃ tattha saṭhaṃ saṭhatā sāṭheyyaṃ kakkaratā kakkariyaṃ[^d24][^f6] parikkhattattā pārikkhattiyaṃ – ^4-51b
 
 idaṃ vuccati sāṭheyyaṃ. Yassa puggalassa idaṃ sāṭheyyaṃ appahīnaṃ – ayaṃ vuccati puggalo "saṭho". ^4-51c
 
@@ -720,7 +720,7 @@ natthi loke samaṇabrāhmaṇā sammaggatā[^d27] sammāpaṭipannā ye imañca
 
 Yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ diṭṭhivipphanditaṃ diṭṭhisaṃyojanaṃ gāho paṭiggāho ^4-62d
 
-abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho[^d28], ayaṃ vuccati diṭṭhivipatti. ^4-62e
+abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho[^d28][^f7], ayaṃ vuccati diṭṭhivipatti. ^4-62e
 
 Sabbāpi micchādiṭṭhi diṭṭhivipatti. Imāya diṭṭhivipattiyā samannāgato puggalo "diṭṭhivipanno". ^4-62f
 
@@ -974,7 +974,7 @@ no ca kho yathādiṭṭhippattassa – ayaṃ vuccati puggalo "saddhāvimutto".
 
 Katamo ca puggalo gūthabhāṇī? Idhekacco puggalo musāvādī hoti sabhaggato vā parisaggato vā ñātimajjhagato vā pūgamajjhagato vā ^4-98a
 
-rājakulamajjhagato vā abhinīto sakkhipuṭṭho – "ehambho[^d32], purisa, yaṃ jānāsi taṃ vadehī"ti, so ajānaṃ vā āha – ^4-98b
+rājakulamajjhagato vā abhinīto sakkhipuṭṭho – "ehambho[^d32][^f8], purisa, yaṃ jānāsi taṃ vadehī"ti, so ajānaṃ vā āha – ^4-98b
 
 "jānāmī"ti, jānaṃ vā āha – "na jānāmī"ti, apassaṃ vā āha – "passāmī"ti, passaṃ vā āha – "na passāmī"ti. ^4-98c
 
@@ -994,9 +994,9 @@ tathārūpiṃ vācaṃ bhāsitā hoti – ayaṃ vuccati puggalo "madhubhāṇ�
 
 Katamo ca puggalo arukūpamacitto? Idhekacco puggalo kodhano hoti upāyāsabahulo, ^4-101a
 
-appampi vutto samāno abhisajjati kuppati byāpajjati patitthīyati[^d33], kopañca dosañca appaccayañca pātukaroti. ^4-101b
+appampi vutto samāno abhisajjati kuppati byāpajjati patitthīyati[^d33][^f9], kopañca dosañca appaccayañca pātukaroti. ^4-101b
 
-Seyyathāpi nāma duṭṭhāruko kaṭṭhena vā kaṭhalāya[^d34] vā ghaṭṭito bhiyyoso mattāya āsavaṃ deti[^d35], ^4-101c
+Seyyathāpi nāma duṭṭhāruko kaṭṭhena vā kaṭhalāya[^d34][^f10] vā ghaṭṭito bhiyyoso mattāya āsavaṃ deti[^d35], ^4-101c
 
 evamevaṃ idhekacco puggalo kodhano hoti upāyāsabahulo, appampi vutto samāno abhisajjati kuppati byāpajjati patitthīyati, ^4-101d
 
@@ -1048,7 +1048,7 @@ brahmacariyaṃ pakāsenti. So tasmiṃ āsane nisinno tassā kathāya neva ādi
 
 na pariyosānaṃ manasi karoti. Vuṭṭhitopi tamhā āsanā tassā kathāya neva ādiṃ manasi karoti, na majjhaṃ manasi karoti, ^4-107d
 
-na pariyosānaṃ manasi karoti. Seyyathāpi nāma kumbho nikkujjo[^d38] tatra udakaṃ āsittaṃ vivaṭṭati, no saṇṭhāti; ^4-107e
+na pariyosānaṃ manasi karoti. Seyyathāpi nāma kumbho nikkujjo[^d38][^f11] tatra udakaṃ āsittaṃ vivaṭṭati, no saṇṭhāti; ^4-107e
 
 evamevaṃ idhekacco puggalo ārāmaṃ gantā hoti abhikkhaṇaṃ bhikkhūnaṃ santike dhammassavaṇāya. ^4-107f
 
@@ -1070,7 +1070,7 @@ majjhampi manasi karoti, pariyosānampi manasi karoti. Vuṭṭhito ca kho tamh�
 
 na majjhaṃ manasi karoti, na pariyosānaṃ manasi karoti. Seyyathāpi nāma purisassa ucchaṅge nānākhajjakāni ākiṇṇāni – ^4-108e
 
-tilā taṇḍulā[^d39] modakā badarā. So tamhā āsanā vuṭṭhahanto satisammosā pakireyya. ^4-108f
+tilā taṇḍulā[^d39][^f12] modakā badarā. So tamhā āsanā vuṭṭhahanto satisammosā pakireyya. ^4-108f
 
 Evamevaṃ idhekacco puggalo ārāmaṃ gantā hoti abhikkhaṇaṃ bhikkhūnaṃ santike dhammassavaṇāya. ^4-108g
 
@@ -1122,7 +1122,7 @@ So ca khvassa kodho na ciraṃ dīgharattaṃ anuseti – ayaṃ vuccati puggalo
 
 Katamo ca puggalo udakalekhūpamo? Idhekacco puggalo āgāḷhenapi vuccamāno pharusenapi vuccamāno amanāpenapi vuccamāno ^4-115a
 
-saṃsandatimeva[^d41] sandhiyatimeva[^d42] sammodatimeva[^d43]. Seyyathāpi nāma udake lekhā khippaṃ lujjati, na ciraṭṭhitikā hoti; ^4-115b
+saṃsandatimeva[^d41][^f13] sandhiyatimeva[^d42][^f14] sammodatimeva[^d43][^f15]. Seyyathāpi nāma udake lekhā khippaṃ lujjati, na ciraṭṭhitikā hoti; ^4-115b
 
 evamevaṃ idhekacco puggalo āgāḷhenapi vuccamāno pharusenapi vuccamāno amanāpenapi vuccamāno ^4-115c
 
@@ -1177,7 +1177,7 @@ Ye kho panassa sevanti bhajanti payirupāsanti diṭṭhānugatiṃ āpajjanti, 
 
 Idamassa sukhasamphassatāya. Seyyathāpi taṃ kāsikavatthaṃ sukhasamphassaṃ, tathūpamo ayaṃ puggalo. ^4-117g
 
-Yesaṃ kho pana so[^d44] paṭiggaṇhāti[^d45] cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ, tesaṃ taṃ mahapphalaṃ hoti mahānisaṃsaṃ. ^4-117h
+Yesaṃ kho pana so[^d44][^f16] paṭiggaṇhāti[^d45][^f17] cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ, tesaṃ taṃ mahapphalaṃ hoti mahānisaṃsaṃ. ^4-117h
 
 Idamassa mahagghatāya. Seyyathāpi taṃ kāsikavatthaṃ mahagghaṃ, tathūpamo ayaṃ puggalo.
 Majjhimo cepi bhikkhu…pe… ^4-117i
@@ -1220,7 +1220,7 @@ Evarūpo puggalo sevitabbo bhajitabbo payirupāsitabbo. Taṃ kissa hetu? "Sīla
 
 sā ca no phāsu bhavissati, sā ca no pavattinī bhavissati; samādhisāmaññagatānaṃ sataṃ samādhikathā ca no bhavissati, ^4-122c
 
-sā ca no phāsu bhavissati, sā ca no pavattinī[^d46] bhavissati; paññāsāmaññagatānaṃ sataṃ paññākathā ca no bhavissati, ^4-122d
+sā ca no phāsu bhavissati, sā ca no pavattinī[^d46][^f18] bhavissati; paññāsāmaññagatānaṃ sataṃ paññākathā ca no bhavissati, ^4-122d
 
 sā ca no phāsu bhavissati, sā ca no pavattinī bhavissatī"ti. Tasmā evarūpo puggalo sevitabbo bhajitabbo payirupāsitabbo. ^4-122e
 
@@ -1359,7 +1359,7 @@ parañca surāmerayamajjapamādaṭṭhānā veramaṇiyā samādapeti – aya�
 
 Katamo ca puggalo pāpo? Idhekacco puggalo pāṇātipātī hoti, adinnādāyī hoti, kāmesumicchācārī hoti, ^4-136a
 
-musāvādī hoti, pisuṇavāco [pisuṇāvāco] hoti, pharusavāco[^d48] hoti, samphappalāpī hoti, ^4-136b
+musāvādī hoti, pisuṇavāco[^f19] hoti, pharusavāco[^d48][^f20] hoti, samphappalāpī hoti, ^4-136b
 
 abhijjhālu hoti, byāpannacitto hoti, micchādiṭṭhi[^d49] hoti – ayaṃ vuccati puggalo "pāpo". ^4-136c
 
@@ -1451,7 +1451,7 @@ Katamo ca puggalo padaparamo? Yassa puggalassa bahumpi suṇato bahumpi bhaṇat
 
 bahumpi vācayato na tāya jātiyā dhammābhisamayo hoti – ayaṃ vuccati puggalo "padaparamo". ^4-151b
 
-Katamo ca puggalo yuttappaṭibhāno[^d51] no muttappaṭibhāno? Idhekacco puggalo pañhaṃ puṭṭho samāno yuttaṃ vadati no sīghaṃ – ^4-152a
+Katamo ca puggalo yuttappaṭibhāno[^d51][^f21] no muttappaṭibhāno? Idhekacco puggalo pañhaṃ puṭṭho samāno yuttaṃ vadati no sīghaṃ – ^4-152a
 
 ayaṃ vuccati puggalo "yuttappaṭibhāno no muttappaṭibhāno". ^4-152b
 
@@ -1551,7 +1551,7 @@ suttaṃ geyyaṃ veyyākaraṇaṃ gāthaṃ udānaṃ itivuttakaṃ jātakaṃ
 Seyyathāpi sā mūsikā neva gādhaṃ kattā no vasitā, tathūpamo ayaṃ puggalo.
 Ime cattāro mūsikūpamā puggalā santo saṃvijjamānā lokasmiṃ. ^4-158u
 
-Tattha katame cattāro ambūpamā puggalā? Cattāri ambāni – āmaṃ pakkavaṇṇi [pakkavaṇṇī], pakkaṃ āmavaṇṇi[^d52], ^4-159a
+Tattha katame cattāro ambūpamā puggalā? Cattāri ambāni – āmaṃ pakkavaṇṇi[^f22], pakkaṃ āmavaṇṇi[^d52][^f23], ^4-159a
 
 āmaṃ āmavaṇṇi, pakkaṃ pakkavaṇṇi. Evamevaṃ cattārome ambūpamā puggalā santo saṃvijjamānā lokasmiṃ. Katame cattāro? ^4-159b
 
@@ -1664,7 +1664,7 @@ Evaṃ puggalo gambhīro hoti gambhīrobhāso. Seyyathāpi so udakarahado gambh�
 
 tathūpamo ayaṃ puggalo. Ime cattāro udakarahadūpamā puggalā santo saṃvijjamānā lokasmiṃ. ^4-161r
 
-Tattha katame cattāro balībaddūpamā puggalā? Cattāro balībaddā[^d54] – sakagavacaṇḍo[^d55] no paragavacaṇḍo, ^4-162a
+Tattha katame cattāro balībaddūpamā puggalā? Cattāro balībaddā[^d54] – sakagavacaṇḍo[^d55][^f24] no paragavacaṇḍo, ^4-162a
 
 paragavacaṇḍo no sakagavacaṇḍo, sakagavacaṇḍo ca paragavacaṇḍo ca, neva sakagavacaṇḍo no paragavacaṇḍo. ^4-162b
 
@@ -1703,7 +1703,7 @@ So ca khvassa kodho na ciraṃ dīgharattaṃ anuseti. Evaṃ puggalo āgataviso
 Seyyathāpi so āsīviso āgataviso no ghoraviso, tathūpamo ayaṃ puggalo.
 Kathañca puggalo ghoraviso hoti no āgataviso? ^4-163f
 
-Idhekacco puggalo naheva kho[^d57] abhiṇhaṃ kujjhati. So ca khvassa kodho ciraṃ dīgharattaṃ anuseti. ^4-163g
+Idhekacco puggalo naheva kho[^d57][^f25] abhiṇhaṃ kujjhati. So ca khvassa kodho ciraṃ dīgharattaṃ anuseti. ^4-163g
 
 Evaṃ puggalo ghoraviso hoti, no āgataviso. Seyyathāpi so āsīviso ghoraviso no āgataviso, tathūpamo ayaṃ puggalo. ^4-163h
 
@@ -1812,7 +1812,7 @@ Katamo ca puggalo neva uṭṭhānaphalūpajīvī no puññaphalūpajīvī? Nera
 
 Kathañca puggalo tamo hoti tamaparāyano? Idhekacco puggalo nīce kule paccājāto hoti – ^4-168a
 
-caṇḍālakule vā nesādakule vā venakule[^d59] vā rathakārakule vā pukkusakule vā dalidde[^d60] appannapānabhojane kasiravuttike, ^4-168b
+caṇḍālakule vā nesādakule vā venakule[^d59] vā rathakārakule vā pukkusakule vā dalidde[^d60][^f26] appannapānabhojane kasiravuttike, ^4-168b
 
 yattha kasirena ghāsacchādo labbhati. So ca hoti dubbaṇṇo duddasiko okoṭimako bahvābādho kāṇo vā kuṇī vā khañjo vā pakkhahato vā, ^4-168c
 
@@ -1949,7 +1949,7 @@ Kathañca puggalo attantapo hoti attaparitāpanānuyogamanuyutto? Idhekacco pugg
 
 naehibhaddantiko natiṭṭhabhaddantiko nābhihaṭaṃ na uddissakataṃ na nimantanaṃ sādiyati, ^4-174b
 
-so na kumbhimukhā paṭiggaṇhāti na kaḷopimukhā[^d63] paṭiggaṇhāti, na eḷakamantaraṃ na daṇḍamantaraṃ ^4-174c
+so na kumbhimukhā paṭiggaṇhāti na kaḷopimukhā[^d63][^f27] paṭiggaṇhāti, na eḷakamantaraṃ na daṇḍamantaraṃ ^4-174c
 
 na musalamantaraṃ na dvinnaṃ bhuñjamānānaṃ na gabbhiniyā na pāyamānāya na purisantaragatāya, ^4-174d
 
@@ -1973,7 +1973,7 @@ ulūkapakkhampi[^d65] dhāreti, kesamassulocakopi hoti kesamassulocanānuyogaman
 
 ukkuṭikopi hoti ukkuṭikappadhānamanuyutto, kaṇṭakāpassayikopi hoti kaṇṭakāpassaye seyyaṃ kappeti, ^4-174n
 
-sāyatatiyakampi[^d66] udakorohanānuyogamanuyutto viharati. Iti evarūpaṃ anekavihitaṃ kāyassa ^4-174o
+sāyatatiyakampi[^d66][^f28] udakorohanānuyogamanuyutto viharati. Iti evarūpaṃ anekavihitaṃ kāyassa ^4-174o
 
 ātāpanaparitāpanānuyogamanuyutto viharati. Evaṃ puggalo attantapo hoti attaparitāpanānuyogamanuyutto. ^4-174p
 
@@ -1999,7 +1999,7 @@ avasesena vacchako yāpeti. So evamāha – "ettakā usabhā haññantu yaññat
 
 ettakā vacchatariyo haññantu yaññatthāya, ettakā ajā haññantu yaññatthāya, ettakā urabbhā haññantu yaññatthāya, ^4-176h
 
-(ettakā assā haññantu yaññatthāya)[^d71] ettakā rukkhā chijjantu yūpatthāya, ettakā dabbhā lūyantu barihisatthāyā"ti[^d72]. ^4-176i
+(ettakā assā haññantu yaññatthāya)[^d71] ettakā rukkhā chijjantu yūpatthāya, ettakā dabbhā lūyantu barihisatthāyā"ti[^d72][^f29]. ^4-176i
 
 Yepissa te honti dāsāti vā pessāti vā kammakarāti vā, tepi daṇḍatajjitā bhayatajjitā assumukhā rudamānā parikammāni karonti. ^4-176j
 
@@ -2097,9 +2097,9 @@ uccārapassāvakamme sampajānakārī hoti, gate ṭhite nisinne sutte jāgarite
 
 So iminā ca ariyena sīlakkhandhena samannāgato iminā ca ariyena indriyasaṃvarena samannāgato iminā ca ^4-182d
 
-ariyena satisampajaññena samannāgato imāya ca ariyāya santuṭṭhiyā samannāgato [passa ma. ni. 2 kandarakasutte; a. ni. 1 attantapasutte ^4-182e
+ariyena satisampajaññena samannāgato imāya ca ariyāya santuṭṭhiyā samannāgato[^f30] ^4-182e
 
-ca] vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. ^4-182f
+vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. ^4-182f
 
 So pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā. ^4-182g
 
@@ -2275,7 +2275,7 @@ Catukkaniddeso. ^4-190h
 
 Tatra yvāyaṃ puggalo ārabhati ca vippaṭisārī ca hoti, tañca cetovimuttiṃ paññāvimuttiṃ yathābhūtaṃ nappajānāti, ^4-191a
 
-yatthassa te uppannā pāpakā akusalā dhammā aparisesā nirujjhanti, so evamassa vacanīyo – "āyasmato kho ārambhajā[^d77] āsavā saṃvijjanti, ^4-191b
+yatthassa te uppannā pāpakā akusalā dhammā aparisesā nirujjhanti, so evamassa vacanīyo – "āyasmato kho ārambhajā[^d77][^f31] āsavā saṃvijjanti, ^4-191b
 
 vippaṭisārajā āsavā pavaḍḍhanti. Sādhu vatāyasmā ārambhaje āsave pahāya vippaṭisāraje āsave paṭivinodetvā cittaṃ paññañca bhāvetu. ^4-191c
 
@@ -2307,7 +2307,7 @@ Ime cattāro puggalā amunā pañcamena puggalena evaṃ ovadiyamānā evaṃ an
 
 Kathañca puggalo datvā avajānāti? Idhekacco puggalo yassa puggalassa deti ^4-192a
 
-cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ, tassa evaṃ hoti – "ahaṃ dammi, ayaṃ[^d78] paṭiggaṇhātī"ti, ^4-192b
+cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ, tassa evaṃ hoti – "ahaṃ dammi, ayaṃ[^d78][^f32] paṭiggaṇhātī"ti, ^4-192b
 
 tamenaṃ datvā avajānāti. Evaṃ puggalo datvā avajānāti.
 Kathañca puggalo saṃvāsena avajānāti? ^4-192c
@@ -2326,7 +2326,7 @@ sāvajjānavajje dhamme na jānāti, hīnappaṇīte dhamme na jānāti, kaṇha
 
 Tattha katame pañca yodhājīvūpamā puggalā? Pañca yodhājīvā – idhekacco yodhājīvo rajaggaññeva disvā ^4-193a
 
-saṃsīdati visīdati na santhambhati[^d79] na sakkoti saṅgāmaṃ otarituṃ. Evarūpopi idhekacco yodhājīvo hoti. ^4-193b
+saṃsīdati visīdati na santhambhati[^d79][^f33] na sakkoti saṅgāmaṃ otarituṃ. Evarūpopi idhekacco yodhājīvo hoti. ^4-193b
 
 Ayaṃ paṭhamo yodhājīvo santo saṃvijjamāno lokasmiṃ.
 Puna caparaṃ idhekacco yodhājīvo sahati rajaggaṃ, ^4-193c
@@ -2336,7 +2336,7 @@ api ca kho dhajaggaññeva disvā saṃsīdati visīdati na santhambhati na sakk
 Ayaṃ dutiyo yodhājīvo santo saṃvijjamāno lokasmiṃ.
 Puna caparaṃ idhekacco yodhājīvo sahati rajaggaṃ sahati dhajaggaṃ, ^4-193e
 
-api ca kho ussāraṇaññeva[^d80] sutvā saṃsīdati visīdati na santhambhati na sakkoti saṅgāmaṃ otarituṃ. Evarūpopi idhekacco yodhājīvo hoti. ^4-193f
+api ca kho ussāraṇaññeva[^d80][^f34] sutvā saṃsīdati visīdati na santhambhati na sakkoti saṅgāmaṃ otarituṃ. Evarūpopi idhekacco yodhājīvo hoti. ^4-193f
 
 Ayaṃ tatiyo yodhājīvo santo saṃvijjamāno lokasmiṃ.
 Puna caparaṃ idhekacco yodhājīvo sahati rajaggaṃ sahati dhajaggaṃ sahati ussāraṇaṃ, ^4-193g
@@ -2351,7 +2351,7 @@ Ayaṃ pañcamo yodhājīvo santo saṃvijjamāno lokasmiṃ. Ime pañca yodhāj
 
 Evamevaṃ pañcime yodhājīvūpamā puggalā santo saṃvijjamānā bhikkhūsu. Katame pañca? ^4-194a
 
-Idhekacco bhikkhu rajaggaññeva disvā saṃsīdati visīdati na santhambhati na sakkoti brahmacariyaṃ sandhāretuṃ[^d81], ^4-194b
+Idhekacco bhikkhu rajaggaññeva disvā saṃsīdati visīdati na santhambhati na sakkoti brahmacariyaṃ sandhāretuṃ[^d81][^f35], ^4-194b
 
 sikkhādubbalyaṃ āvikatvā[^d82] sikkhaṃ paccakkhāya hīnāyāvattati. Kimassa rajaggasmiṃ? Idha bhikkhu suṇāti – ^4-194c
 
@@ -2386,7 +2386,7 @@ Puna caparaṃ idhekacco bhikkhu sahati rajaggaṃ sahati dhajaggaṃ, api ca kh
 
 sakkoti brahmacariyaṃ sandhāretuṃ, sikkhādubbalyaṃ āvikatvā sikkhaṃ paccakkhāya hīnāyāvattati. Kimassa ussāraṇāya? ^4-196b
 
-Idha bhikkhuṃ araññagataṃ vā rukkhamūlagataṃ vā suññāgāragataṃ vā mātugāmo upasaṅkamitvā ūhasati[^d84] ullapati ujjagghati uppaṇḍeti. ^4-196c
+Idha bhikkhuṃ araññagataṃ vā rukkhamūlagataṃ vā suññāgāragataṃ vā mātugāmo upasaṅkamitvā ūhasati[^f36] ullapati ujjagghati uppaṇḍeti. ^4-196c
 
 So mātugāmena ūhasiyamāno ullapiyamāno ujjagghiyamāno uppaṇḍiyamāno saṃsīdati visīdati na santhambhati ^4-196d
 
@@ -2463,7 +2463,7 @@ Tattha katame pañca piṇḍapātikā? Mandattā momūhattā piṇḍapātiko h
 
 ummādā cittavikkhepā piṇḍapātiko hoti, "vaṇṇitaṃ buddhehi buddhasāvakehī"ti piṇḍapātiko hoti, ^4-199b
 
-api ca appicchataṃyeva[^d85] nissāya santuṭṭhiṃyeva nissāya sallekhaṃyeva nissāya idamatthitaṃyeva[^d86] nissāya piṇḍapātiko hoti. ^4-199c
+api ca appicchataṃyeva[^d85][^f37] nissāya santuṭṭhiṃyeva nissāya sallekhaṃyeva nissāya idamatthitaṃyeva[^d86] nissāya piṇḍapātiko hoti. ^4-199c
 
 Tatra yvāyaṃ piṇḍapātiko appicchataṃyeva nissāya santuṭṭhiṃyeva nissāya sallekhaṃyeva nissāya idamatthitaṃyeva nissāya piṇḍapātiko, ^4-199d
 
@@ -2509,7 +2509,7 @@ na ca tattha sabbaññutaṃ pāpuṇāti na ca balesu vasībhāvaṃ, paccekasa
 
 Tatra yvāyaṃ puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni anabhisambujjhati, ^4-202d
 
-diṭṭheva dhamme dukkhassantakaro hoti[^d89], sāvakapāramiñca pāpuṇāti, sāriputtamoggallānā tena daṭṭhabbā. ^4-202e
+diṭṭheva dhamme dukkhassantakaro hoti[^d89][^f38], sāvakapāramiñca pāpuṇāti, sāriputtamoggallānā tena daṭṭhabbā. ^4-202e
 
 Tatra yvāyaṃ puggalo pubbe ananussutesu dhammesu sāmaṃ saccāni anabhisambujjhati, ^4-202f
 
@@ -2531,7 +2531,7 @@ Kathañca puggalo sakiṃ nimuggo nimuggova hoti? Idhekacco puggalo samannāgato
 Evaṃ puggalo sakiṃ nimuggo nimuggova hoti.
 Kathañca puggalo ummujjitvā nimujjati? ^4-203b
 
-Idhekacco puggalo ummujjati "sāhu saddhā kusalesu dhammesu, sādhu[^d90] hirī kusalesu dhammesu, ^4-203c
+Idhekacco puggalo ummujjati "sāhu saddhā kusalesu dhammesu, sādhu[^d90][^f39] hirī kusalesu dhammesu, ^4-203c
 
 sādhu ottappaṃ kusalesu dhammesu, sādhu vīriyaṃ[^d91] kusalesu dhammesu, sādhu paññā kusalesu dhammesū"ti. ^4-203d
 
@@ -2601,7 +2601,7 @@ Tattha katame cattāro maggasamaṅgino, cattāro phalasamaṅgino puggalā? Sot
 
 sakadāgāmī, sakadāgāmiphalasacchikiriyāya paṭipanno; anāgāmī, anāgāmiphalasacchikiriyāya paṭipanno; ^4-207b
 
-arahā, arahattaphalasacchikiriyāya[^d92] paṭipanno; ime cattāro maggasamaṅgino, ime cattāro phalasamaṅgino puggalā.
+arahā, arahattaphalasacchikiriyāya[^d92][^f40] paṭipanno; ime cattāro maggasamaṅgino, ime cattāro phalasamaṅgino puggalā.
 Aṭṭhakaniddeso. ^4-207c
 
 #### Navakapuggalapaññatti ^4-1-9-0
@@ -2668,95 +2668,135 @@ Ettāvatā puggalānaṃ puggalapaññattīti.
 Dasakaniddeso.
 Puggalapaññattipakaraṇaṃ niṭṭhitaṃ. ^4-209d
 
+[^f1]: a. ni. 4.135
+[^f2]: a. ni. 4.133
+[^f3]: a. ni. 4.171
+[^f4]: vibha. 891
+[^f5]: vibha. 893
+[^f6]: evaṃ khuddakavibhaṅgadukaniddesepi
+[^f7]: padasiddhi cintetabbā
+[^f8]: ma. ni. 1.440; a. ni. 3.28
+[^f9]: a. ni. 3.25
+[^f10]: kathalena (aṭṭhakathā) a. ni. 3.25
+[^f11]: a. ni. 3.30
+[^f12]: a. ni. 3.30
+[^f13]: a. ni. 3.133
+[^f14]: a. ni. 3.133
+[^f15]: a. ni. 3.133
+[^f16]: a. ni. 3.100
+[^f17]: rūpasiddhiṭīkāya pana sameti
+[^f18]: a. ni. 3.26
+[^f19]: pisuṇāvāco
+[^f20]: dī. ni. 3.115
+[^f21]: a. ni. 4.132
+[^f22]: pakkavaṇṇī
+[^f23]: a. ni. 4.105
+[^f24]: a. ni. 4.108
+[^f25]: a. ni. 4.110
+[^f26]: passa aṅguttaranikāye
+[^f27]: ma. ni. 2.7
+[^f28]: ma. ni. 2.7
+[^f29]: ma. ni. 2.9
+[^f30]: passa ma. ni. 2 kandarakasutte; a. ni. 1 attantapasutte ca
+[^f31]: a. ni. 5.142
+[^f32]: a. ni. 5.141
+[^f33]: a. ni. 5.141
+[^f34]: a. ni. 5.141
+[^f35]: a. ni. 5.75
+[^f36]: uhasati (aṭṭhakathā) a. ni. 5.75
+[^f37]: a. ni. 5.181
+[^f38]: evamuparipi
+[^f39]: evaṃ tīsu ṭhānesupi
+[^f40]: a. ni. 8.59
+
 [^d1]: Paccekasambuddho ༼sī.༽ paccekabuddho
 [^d2]: Arahattaphalasacchikiriyāya ༼sī.༽ arahattāya
 [^d3]: paḷāsī ༼syā. | ka.༽ palāsī
 [^d4]: ucchaṅgapañño ༼syā.༽ uccaṅgupañño
 [^d5]: garuṃ katvā ༼sī.༽ garukatvā
 [^d6]: paripūrakārī ༼syā.༽ paripūrīkārī
-[^d7]: appavajjo ༼syā. | ka.༽ appasāvajjo a. ni. 4.135
-[^d8]: vipañcitaññū ༼sī.༽ vipacitaññū a. ni. 4.133
+[^d7]: appavajjo ༼syā. | ka.༽ appasāvajjo
+[^d8]: vipañcitaññū ༼sī.༽ vipacitaññū
 [^d9]: balībaddūpamā ༼sī.༽ balibaddūpamā
 [^d10]: sītībhūto ༼sī. | ka.༽ sītibhūto
 [^d11]: pāraṅgato ༼sī. | syā.༽ pāragato
 [^d12]: ārabhati ༼sī. | syā.༽ ārambhati
 [^d13]: balesu ༼pī.༽ phalesu
-[^d14]: anāgantā ༼syā. | ka.༽ anāgantvā a. ni. 4.171
+[^d14]: anāgantā ༼syā. | ka.༽ anāgantvā
 [^d15]: āgāmī ༼syā. | ka.༽ sotāpannasakadāgāmī
 [^d16]: phusitvā ༼sī. | pī.༽ phassitvā
 [^d17]: paññavanto ༼sī.༽ paññavantā
 [^d18]: sambodhiparāyano ༼sī. | ka.༽ sambodhiparāyaṇo
 [^d19]: kālakiriyaṃ ༼ka.༽ kālaṃ kiriyaṃ
 [^d20]: dussanā dussitattaṃ ༼syā.༽ dūsanā dūsitattaṃ
-[^d21]: aṭṭhapanā ༼ka.༽ āṭhapanā vibha. 891
+[^d21]: aṭṭhapanā ༼ka.༽ āṭhapanā
 [^d22]: makkhāyanā makkhāyitattaṃ ༼sī.༽ makkhīyanā makkhīyitattaṃ ༼ka.༽ makkhiyanā makkhiyitattaṃ
-[^d23]: usūyā usūyanā ༼ka.༽ ussuyā ussuyanā vibha. 893
-[^d24]: kakkaratā kakkariyaṃ ༼syā.༽ kakkhaḷatā kakkhaḷiyaṃ evaṃ khuddakavibhaṅgadukaniddesepi
+[^d23]: usūyā usūyanā ༼ka.༽ ussuyā ussuyanā
+[^d24]: kakkaratā kakkariyaṃ ༼syā.༽ kakkhaḷatā kakkhaḷiyaṃ
 [^d25]: asaṅgāhaṇā apariyogāhaṇā ༼sī. | syā. | ka.༽ asaṃgāhanā apariyogāhanā
 [^d26]: sukatadukkaṭānaṃ ༼sī.༽ sukaṭadukkaṭānaṃ
 [^d27]: sammaggatā ༼ka.༽ samaggatā
-[^d28]: vipariyāsaggāho ༼sabbattha༽ vipariyesaggāho padasiddhi cintetabbā
+[^d28]: vipariyāsaggāho ༼sabbattha༽ vipariyesaggāho
 [^d29]: Paccekasambuddhā ༼sī.༽ paccekabuddho
 [^d30]: tappetā ca ༼sī.༽ tappetā ca, ayaṃ vuccati puggalo titto
 [^d31]: Evamevaṃ ༼sī.༽ evameva
-[^d32]: ehambho ༼syā. | ka.༽ ehi bho ma. ni. 1.440; a. ni. 3.28
-[^d33]: patitthīyati ༼syā. | ka.༽ patiṭṭhīyati a. ni. 3.25
-[^d34]: kaṭhalāya ༼ka.༽ kathalāya ༼aṭṭhakathā༽ kathalena a. ni. 3.25
+[^d32]: ehambho ༼syā. | ka.༽ ehi bho
+[^d33]: patitthīyati ༼syā. | ka.༽ patiṭṭhīyati
+[^d34]: kaṭhalāya ༼ka.༽ kathalāya
 [^d35]: āsavaṃ deti ༼sī.༽ assavanoti
 [^d36]: gantā ༼sī.༽ gato ༼syā.༽ gantvā
 [^d37]: dhammassavaṇāya ༼syā.༽ dhammassavanāya
-[^d38]: nikkujjo ༼syā.༽ nikujjo a. ni. 3.30
-[^d39]: tilā taṇḍulā ༼ka.༽ tilataṇḍulā a. ni. 3.30
+[^d38]: nikkujjo ༼syā.༽ nikujjo
+[^d39]: tilā taṇḍulā ༼ka.༽ tilataṇḍulā
 [^d40]: pathaviyā ༼sī. | syā.༽ paṭhaviyā
-[^d41]: saṃsandatimeva ༼syā.༽ … ceva a. ni. 3.133
-[^d42]: sandhiyatimeva ༼syā.༽ … ceva a. ni. 3.133
-[^d43]: sammodatimeva ༼syā.༽ … ceva a. ni. 3.133
-[^d44]: Yesaṃ kho pana so ༼sabbattha༽ yesaṃ kho pana a. ni. 3.100
-[^d45]: paṭiggaṇhāti ༼sī.༽ patigaṇhāti rūpasiddhiṭīkāya pana sameti
-[^d46]: pavattinī ༼sī.༽ pavattanī a. ni. 3.26
+[^d41]: saṃsandatimeva ༼syā.༽ … ceva
+[^d42]: sandhiyatimeva ༼syā.༽ … ceva
+[^d43]: sammodatimeva ༼syā.༽ … ceva
+[^d44]: Yesaṃ kho pana so ༼sabbattha༽ yesaṃ kho pana
+[^d45]: paṭiggaṇhāti ༼sī.༽ patigaṇhāti
+[^d46]: pavattinī ༼sī.༽ pavattanī
 [^d47]: paññapeti ༼sī. | syā.༽ paññāpeti
-[^d48]: pharusavāco ༼sī.༽ pharusāvāco dī. ni. 3.115
+[^d48]: pharusavāco ༼sī.༽ pharusāvāco
 [^d49]: micchādiṭṭhi ༼ka.༽ micchādiṭṭhī
 [^d50]: sammādiṭṭhi ༼ka.༽ sammādiṭṭhī
-[^d51]: yuttappaṭibhāno ༼syā.༽ yuttapaṭibhāṇo a. ni. 4.132
-[^d52]: āmavaṇṇi ༼syā. | ka.༽ āmavaṇṇī a. ni. 4.105
+[^d51]: yuttappaṭibhāno ༼syā.༽ yuttapaṭibhāṇo
+[^d52]: āmavaṇṇi ༼syā. | ka.༽ āmavaṇṇī
 [^d53]: samiñjitaṃ ༼sī. | syā.༽ sammiñjitaṃ
 [^d54]: balībaddā ༼syā.༽ balibaddhā
-[^d55]: sakagavacaṇḍo ༼ka. | sī.༽ sagavacaṇḍo a. ni. 4.108
+[^d55]: sakagavacaṇḍo ༼ka. | sī.༽ sagavacaṇḍo
 [^d56]: āsīvisā ༼syā.༽ āsivisā
-[^d57]: naheva kho ༼sī.༽ neva kho a. ni. 4.110
+[^d57]: naheva kho ༼sī.༽ neva kho
 [^d58]: Paranimmitavasavattī deve ༼sī. | syā.༽ paranimmitavasavattideve
 [^d59]: venakule ༼sī. | syā.༽ veṇakule
-[^d60]: dalidde ༼sī.༽ daḷidde passa aṅguttaranikāye
+[^d60]: dalidde ༼sī.༽ daḷidde
 [^d61]: paravaṇṇahārikāya ༼sī.༽ paravaṇṇahāriyā
 [^d62]: hatthāpalekhano ༼syā.༽ hatthāvalekhano
-[^d63]: kaḷopimukhā ༼sī. | syā.༽ kalopimukhā ma. ni. 2.7
+[^d63]: kaḷopimukhā ༼sī. | syā.༽ kalopimukhā
 [^d64]: dvīhikampi ༼sī.༽ dvāhikampi
 [^d65]: ulūkapakkhampi ༼sī. | syā.༽ ulukapakkhampi
-[^d66]: sāyatatiyakampi ༼syā. | ka.༽ sāyaṃtatiyakampi ma. ni. 2.7
+[^d66]: sāyatatiyakampi ༼syā. | ka.༽ sāyaṃtatiyakampi
 [^d67]: muddhāvasitto ༼syā. | ka.༽ muddhābhisitto
 [^d68]: sandhāgāraṃ ༼syā.༽ santāgāraṃ ༼sī.༽ yaññāgāraṃ
 [^d69]: kharājinaṃ ༼syā. | ka.༽ khurājinaṃ
 [^d70]: kaṇḍuvamāno ༼sī.༽ kaṇḍūyamāno
 [^d71]: (ettakā assā haññantu yaññatthāya) ༼sī.༽ ( )
-[^d72]: barihisatthāyā"ti ༼sī. | syā. | ka.༽ parihiṃsatthāyāti ma. ni. 2.9
+[^d72]: barihisatthāyā"ti ༼sī. | syā. | ka.༽ parihiṃsatthāyāti
 [^d73]: ārācārī ༼ka.༽ anācārī
 [^d74]: ukkoṭanavañcananikatisāciyogā ༼syā. | ka.༽ … sāviyogā
 [^d75]: thinamiddhaṃ ༼sī. | syā.༽ thīnamiddhaṃ
 [^d76]: dhammamaññāya dhammānudhammappaṭipanno ༼syā.༽ na dhammamaññāya na dhammānudhammapaṭipanno ༼ka.༽ na dhammamaññāya dhammānudhammappaṭipanno
-[^d77]: ārambhajā ༼ka.༽ ārabbhajā a. ni. 5.142
-[^d78]: ayaṃ ༼syā. | ka.༽ ayaṃ pana a. ni. 5.141
-[^d79]: santhambhati ༼sī.༽ satthambhati a. ni. 5.141
-[^d80]: ussāraṇaññeva ༼sī.༽ ussādanaṃyeva ༼syā. | ka.༽ ussādanaññeva a. ni. 5.141
-[^d81]: sandhāretuṃ ༼sī. | syā.༽ santānetuṃ a. ni. 5.75
+[^d77]: ārambhajā ༼ka.༽ ārabbhajā
+[^d78]: ayaṃ ༼syā. | ka.༽ ayaṃ pana
+[^d79]: santhambhati ༼sī.༽ satthambhati
+[^d80]: ussāraṇaññeva ༼sī.༽ ussādanaṃyeva ༼syā. | ka.༽ ussādanaññeva
+[^d81]: sandhāretuṃ ༼sī. | syā.༽ santānetuṃ
 [^d82]: āvikatvā ༼sī.༽ āvīkatvā
 [^d83]: sāmaṃ ༼sī.༽ sāmaṃyeva
-[^d84]: ūhasati ༼aṭṭhakathā༽ uhasati a. ni. 5.75
-[^d85]: appicchataṃyeva ༼syā.༽ appicchaṃyeva a. ni. 5.181
+[^d85]: appicchataṃyeva ༼syā.༽ appicchaṃyeva
 [^d86]: idamatthitaṃyeva ༼sī.༽ idamaṭṭhitaṃyeva
 [^d87]: pāmokkho ༼sī.༽ mokkho
 [^d88]: navanītaṃ ༼sī.༽ nonītaṃ
-[^d89]: dukkhassantakaro hoti ༼sī.༽ dukkhassantaṃ karoti evamuparipi
-[^d90]: sādhu ༼sī. | syā.༽ sāhu evaṃ tīsu ṭhānesupi
+[^d89]: dukkhassantakaro hoti ༼sī.༽ dukkhassantaṃ karoti
+[^d90]: sādhu ༼sī. | syā.༽ sāhu
 [^d91]: vīriyaṃ ༼sī. | syā.༽ viriyaṃ
-[^d92]: arahattaphalasacchikiriyāya ༼syā. | ka.༽ arahattāya a. ni. 8.59
+[^d92]: arahattaphalasacchikiriyāya ༼syā. | ka.༽ arahattāya

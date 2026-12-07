@@ -742,7 +742,7 @@ Classification by the Discourses. ^2-154
 
 The twelve sense bases – the eye base, the ear base, the nose base, the tongue base, the body base, the mind base, ↩️ the visible-form base, the sound base, the smell base, the taste base, the tangible base, and the mind-object base. ^2-155
 
-Of these, what is the eye base? The eye[^d3] that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the eye, ↩️ invisible and with impact, with which one has seen, sees, will see, or would see a visible form that is visible and with impact; ↩️ this is the eye, this is the eye base, this is the eye element, this is the eye faculty, this is the world, this is a door, this is an ocean, this is purity, ↩️ this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village. This is called "the eye base". ^2-156
+Of these, what is the eye base? The eye[^d3][^f1] that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the eye, ↩️ invisible and with impact, with which one has seen, sees, will see, or would see a visible form that is visible and with impact; ↩️ this is the eye, this is the eye base, this is the eye element, this is the eye faculty, this is the world, this is a door, this is an ocean, this is purity, ↩️ this is a field, this is a basis, this is a guide, this is a leader, this is the near shore, this is an empty village. This is called "the eye base". ^2-156
 
 Of these, what is the ear base? The ear that is sensitivity derived from the four great elements, included in one's person, invisible and with impact; the ear, ↩️ invisible and with impact, with which one has heard, hears, will hear, or would hear a sound that is invisible and with impact; ↩️ this is the ear, this is the ear base, this is the ear element, this is the ear faculty, this is the world, this is a door, ↩️ this is an ocean, this is purity, this is a field, this is a basis, this is the near shore, this is an empty village. This is called "the ear base". ^2-157
 
@@ -820,7 +820,7 @@ The analysis of the sense bases is complete. ^2-171
 
 #### Classification by the Discourses ^2-3-1-0
 
-The six elements – the earth element[^d9], the water element, the fire element, the air element, the space element, and the consciousness element. ^2-172
+The six elements – the earth element[^d9][^f2], the water element, the fire element, the air element, the space element, and the consciousness element. ^2-172
 
 Of these, what is the earth element? The earth element is twofold – some is internal, and some is external. Of these, what is the internal earth element? ↩️ Whatever is internal and personal and is hard, counts as harsh, is hardness, is a hard condition, internal and clung to, namely – ↩️ head hair, body hair, nails, teeth, skin, flesh, sinews[^d10], bones, bone marrow[^d11], kidneys, heart, liver, membranes, spleen, lungs, intestines, mesentery, contents of the stomach, ↩️ excrement, or whatever else there is that is internal and personal and is hard, counts as harsh, is hardness, is a hard condition, internal and clung to – ↩️ this is called "the internal earth element".
 Of these, what is the external earth element? ↩️ Whatever is external and is hard, counts as harsh, is hardness, is a hard condition, external and not clung to, namely – iron, copper, tin, lead, silver[^d12], pearls, gems, ↩️ beryl, conch shell, stone, coral, silver coins, gold, ruby[^d13], cat's-eye, grass, wood, gravel, potsherds[^d14], earth, rock, mountains, or whatever else there is that is external and is hard, ↩️ counts as harsh, is hardness, is a hard condition, external and not clung to – this is called "the external earth element". ↩️ The internal earth element and the external earth element, both of them gathered together and summed up as one – this is called "the earth element". ^2-173
@@ -1021,7 +1021,7 @@ Of these, what is the cessation of suffering? The abandoning of craving – this
 Of these, what is the practice leading to the cessation of suffering? ↩️ Here, at a time when a monk cultivates supramundane jhāna that leads out and leads to dispersal, for the abandoning of wrong views and for reaching the first stage, and, ↩️ quite secluded from sensual pleasures …pe… enters and dwells in the first jhāna, with painful progress and slow direct knowledge, ↩️ at that time there is an eight-factored path: right view …pe… right concentration.
 Of these, what is right view? Whatever is wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – this is called "right view". ↩️
 Of these, what is right intention? Whatever is reasoning, thinking …pe… right intention, a path factor, included in the path – this is called "right intention". ↩️
-Of these, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence[^d23], not doing it, not performing it, not committing it, not overstepping the boundary, ↩️ destroying the bridge to it, right speech, a path factor, included in the path – this is called "right speech".
+Of these, what is right speech? Whatever is avoidance of the four kinds of verbal misconduct, abstaining, refraining, abstinence[^d23][^f3], not doing it, not performing it, not committing it, not overstepping the boundary, ↩️ destroying the bridge to it, right speech, a path factor, included in the path – this is called "right speech".
 Of these, what is right action? ↩️ Whatever is avoidance of the three kinds of bodily misconduct, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, destroying the bridge to it, ↩️ right action, a path factor, included in the path – this is called "right action".
 Of these, what is right livelihood? ↩️ Whatever is avoidance of wrong livelihood, abstaining, refraining, abstinence, not doing it, not performing it, not committing it, not overstepping the boundary, destroying the bridge to it, right livelihood, a path factor, ↩️ included in the path – this is called "right livelihood".
 Of these, what is right effort? Whatever is mental arousing of energy[^d24] …pe… ↩️ right effort, the awakening factor of energy, a path factor, included in the path – this is called "right effort".
@@ -1868,7 +1868,7 @@ The four right strivings – here, a monk generates the wish to act, makes an ef
 
 And how does a monk generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of bad, ↩️ unwholesome states that have not arisen? Therein, what are bad, unwholesome states that have not arisen? The three unwholesome roots – greed, hatred, and delusion. ↩️ The defilements that occur together with them. The aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness associated with them, ↩️ and the bodily action, verbal action, and mental action arising from them – these are called "bad, unwholesome states that have not arisen". ↩️ Thus they generate the wish to act, make an effort, arouse energy, exert the mind, and strive for the non-arising of these bad, unwholesome states that have not arisen. ^2-391
 
-"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing[^d39], wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ↩️ One generates this wish to act, brings it forth, raises it, rouses it[^d40], produces it, fully produces it. Therefore it is said: "generates the wish to act". ^2-392
+"Generates the wish to act". Therein, what is the wish to act? Whatever is the wish to act, wishing[^d39], wanting to do, the genuine, wholesome wish to act – this is called "the wish to act". ↩️ One generates this wish to act, brings it forth, raises it, rouses it[^d40][^f4], produces it, fully produces it. Therefore it is said: "generates the wish to act". ^2-392
 
 "Makes an effort". Therein, what is effort? Whatever is mental arousing of energy …pe… right effort – this is called "effort". ↩️ One is provided with this effort, fully provided with it, has come to it, has fully come to it, is supplied with it, is accomplished in it, and possesses it. Therefore it is said: "makes an effort". ^2-393
 
@@ -2132,7 +2132,7 @@ Therein, what are the seven factors of awakening? Here, at a time when a monk cu
 Of these, what is the awakening factor of mindfulness? Whatever is mindfulness, recollection …pe… right mindfulness, the awakening factor of mindfulness, a path factor, included in the path – ↩️ this is called "the awakening factor of mindfulness".
 Of these, what is the awakening factor of investigation of states? Whatever is wisdom, understanding …pe… ↩️ non-delusion, investigation of states, right view, the awakening factor of investigation of states, a path factor, included in the path – ↩️ this is called "the awakening factor of investigation of states".
 Of these, what is the awakening factor of energy? Whatever is mental arousing of energy …pe… ↩️ right effort, the awakening factor of energy, a path factor, included in the path – this is called "the awakening factor of energy".
-Of these, what is the awakening factor of rapture? ↩️ Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation[^d45], contentment of mind, the awakening factor of rapture – this is called "the awakening factor of rapture". ↩️
+Of these, what is the awakening factor of rapture? ↩️ Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation[^d45][^f5], contentment of mind, the awakening factor of rapture – this is called "the awakening factor of rapture". ↩️
 Of these, what is the awakening factor of tranquillity? Whatever, in the aggregate of feeling, the aggregate of perception, the aggregate of formations, and the aggregate of consciousness, ↩️ is tranquillity, full tranquillity, calming, full calming, a fully calmed state, the awakening factor of tranquillity – ↩️ this is called "the awakening factor of tranquillity".
 Of these, what is the awakening factor of concentration? Whatever is stability of mind …pe… ↩️ right concentration, the awakening factor of concentration, a path factor, included in the path – this is called "the awakening factor of concentration". ↩️
 Of these, what is the awakening factor of equanimity? Whatever is equanimity, being equanimous, looking on with equanimity, even-mindedness, the awakening factor of equanimity – ↩️ this is called "the awakening factor of equanimity". These are called the seven factors of awakening. The remaining states are associated with the seven factors of awakening. ^2-474
@@ -2414,7 +2414,7 @@ Of these, what is holding the thought? Whatever is exploring, holding the though
 Of these, what is rapture? ↩️ Whatever is rapture, gladness, delight, rejoicing, mirth, merriment, satisfaction, elation, contentment of mind – this is called "rapture".
 Of these, what is happiness? ↩️ Whatever is mental comfort, mental happiness, comfortable and pleasant experience born of mind-contact, comfortable and pleasant feeling born of mind-contact – this is called "happiness". ↩️ This happiness is accompanied by this rapture, arisen together with it, joined with it, and associated with it. Therefore it is said: "rapture and happiness". ^2-567
 
-"First". It is first in the order of counting[^d55]. One attains it first, and so it is first. ^2-568
+"First". It is first in the order of counting[^d55][^f6]. One attains it first, and so it is first. ^2-568
 
 "Jhāna". Thinking, holding the thought, rapture, happiness, and one-pointedness of mind. ^2-569
 
@@ -2532,7 +2532,7 @@ Therein, what is mindfulness? Whatever is mindfulness, recollection …pe… rig
 "Dwells" …pe… therefore it is said: "dwells". ^2-618
 
 "Having completely passed beyond the base of nothingness". One has passed beyond this base of nothingness, transcended it, and gone completely beyond it. ↩️ Therefore it is said: "having completely passed beyond the base of nothingness". ↩️
-"Neither percipient nor non-percipient". One attends to that same base of nothingness as peaceful, and cultivates the meditative attainment with a residue of formations. ↩️ Therefore it is said: "neither percipient nor non-percipient" [this reading is not in the matrix, but in the explanation it is seen in all the books]. ^2-619
+"Neither percipient nor non-percipient". One attends to that same base of nothingness as peaceful, and cultivates the meditative attainment with a residue of formations. ↩️ Therefore it is said: "neither percipient nor non-percipient"[^f7]. ^2-619
 
 "The base of neither perception nor non-perception". The mind and mental factors of one who has entered the base of neither perception nor non-perception, ↩️ or has been reborn there, or dwells happily in this life. ^2-620
 
@@ -2873,7 +2873,7 @@ The analysis of the training rules is complete. ^2-717
 
 ##### Summary Section ^2-15-1-1-0
 
-The four analytical knowledges – the analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ↩️ and the analytical knowledge of ready understanding[^d60]. Knowledge of meaning is the analytical knowledge of meaning; knowledge of states is the analytical knowledge of states; ↩️ in this regard, knowledge of the utterance of the language for states is the analytical knowledge of language; and knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the summary section. ^2-718
+The four analytical knowledges – the analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ↩️ and the analytical knowledge of ready understanding[^d60][^f8]. Knowledge of meaning is the analytical knowledge of meaning; knowledge of states is the analytical knowledge of states; ↩️ in this regard, knowledge of the utterance of the language for states is the analytical knowledge of language; and knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the summary section. ^2-718
 
 ##### Section on the Truths ^2-15-1-2-0
 
@@ -2896,7 +2896,7 @@ The four analytical knowledges – the analytical knowledge of meaning, the anal
 ##### Section on Scripture ^2-15-1-6-0
 
 The four analytical knowledges – the analytical knowledge of meaning, the analytical knowledge of states, the analytical knowledge of language, ↩️ and the analytical knowledge of ready understanding.
-Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f1] – ↩️ the discourses, the passages mixing prose and verse, the explanations, the verses, the inspired sayings, the "thus it was said" passages, the birth stories, the accounts of marvels, and the question-and-answer teachings. This is called "the analytical knowledge of states". ↩️ They know the meaning of particular spoken words – "This is the meaning of these spoken words, this is the meaning of these spoken words." ↩️ This is called "the analytical knowledge of meaning". In this regard, knowledge of the utterance of the language for states is the analytical knowledge of language. ↩️ Knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the section on scripture.
+Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f9] – ↩️ the discourses, the passages mixing prose and verse, the explanations, the verses, the inspired sayings, the "thus it was said" passages, the birth stories, the accounts of marvels, and the question-and-answer teachings. This is called "the analytical knowledge of states". ↩️ They know the meaning of particular spoken words – "This is the meaning of these spoken words, this is the meaning of these spoken words." ↩️ This is called "the analytical knowledge of meaning". In this regard, knowledge of the utterance of the language for states is the analytical knowledge of language. ↩️ Knowledge of the kinds of knowledge is the analytical knowledge of ready understanding. This is the section on scripture.
 Classification by the Discourses. ^2-724
 
 #### Classification by the Abhidhamma ^2-15-2-0
@@ -2993,7 +2993,7 @@ Three analytical knowledges are sometimes arisen and sometimes unarisen; they ca
 
 They are roots, have roots, are associated with roots, are roots and also with roots, and are roots and also associated with roots; they cannot be counted either as "not roots but with roots" or as "not roots and without roots". ↩️
 They have conditions, are conditioned, are invisible, are without impact, and are immaterial; three analytical knowledges are mundane; the analytical knowledge of meaning is sometimes mundane and sometimes supramundane. ↩️ The analytical knowledges can be known in some ways and cannot be known in some ways.
-They are not taints. Three analytical knowledges are subject to taints; the analytical knowledge of meaning is sometimes subject to taints and sometimes free of taints. ↩️ The analytical knowledges are dissociated from taints. Three analytical knowledges cannot be counted as "taints and also subject to taints"; they are subject to taints but not taints; ↩️ the analytical knowledge of meaning cannot be counted as "a taint[^d61] and also subject to taints"; it is sometimes subject to taints but not a taint[^d62], and sometimes cannot be counted as "subject to taints but not a taint". ↩️ The analytical knowledges cannot be counted either as "taints and also associated with taints" or as "associated with taints but not taints". ↩️ Three analytical knowledges are dissociated from taints but subject to taints; the analytical knowledge of meaning is sometimes dissociated from taints but subject to taints and sometimes dissociated from taints and free of taints. ↩️
+They are not taints. Three analytical knowledges are subject to taints; the analytical knowledge of meaning is sometimes subject to taints and sometimes free of taints. ↩️ The analytical knowledges are dissociated from taints. Three analytical knowledges cannot be counted as "taints and also subject to taints"; they are subject to taints but not taints; ↩️ the analytical knowledge of meaning cannot be counted as "a taint[^d61][^f10] and also subject to taints"; it is sometimes subject to taints but not a taint[^d62][^f11], and sometimes cannot be counted as "subject to taints but not a taint". ↩️ The analytical knowledges cannot be counted either as "taints and also associated with taints" or as "associated with taints but not taints". ↩️ Three analytical knowledges are dissociated from taints but subject to taints; the analytical knowledge of meaning is sometimes dissociated from taints but subject to taints and sometimes dissociated from taints and free of taints. ↩️
 The analytical knowledges are not fetters …pe… not knots …pe… not floods …pe… not yokes …pe… not hindrances …pe… not misapprehensions …pe… they have an object. ↩️ They are not mind, are mental factors, are associated with mind, are joined with mind, arise from mind, exist together with mind, and accompany mind. ↩️ They are joined with and arising from mind; they are joined with, arising from, and existing together with mind; they are joined with, arising from, and accompanying mind; they are external, not derived, ↩️ and not clung to.
 They are not kinds of clinging …pe… not defilements …pe… not to be abandoned by seeing. They are not to be abandoned by development. They have no roots to be abandoned by seeing. ↩️ They have no roots to be abandoned by development. Three analytical knowledges are with thinking; the analytical knowledge of meaning is sometimes with thinking and sometimes without thinking. ↩️ Three analytical knowledges are with holding the thought; the analytical knowledge of meaning is sometimes with holding the thought and sometimes without holding the thought. The analytical knowledges are sometimes with rapture and sometimes without rapture. ↩️ They are sometimes accompanied by rapture and sometimes not accompanied by rapture. They are sometimes accompanied by happiness and sometimes not accompanied by happiness. They are sometimes accompanied by equanimity and sometimes not accompanied by equanimity. ↩️ Three analytical knowledges are of the sense sphere; the analytical knowledge of meaning is sometimes of the sense sphere and sometimes not of the sense sphere. The analytical knowledges are not of the fine-material sphere. ↩️ They are not of the formless sphere. Three analytical knowledges are included in the spheres of existence; the analytical knowledge of meaning is sometimes included in the spheres of existence and sometimes not included in the spheres of existence. ↩️ Three analytical knowledges do not lead out; the analytical knowledge of meaning sometimes leads out and sometimes does not lead out. ↩️ Three analytical knowledges are not fixed; the analytical knowledge of meaning is sometimes fixed and sometimes not fixed. Three analytical knowledges are surpassable; ↩️ the analytical knowledge of meaning is sometimes surpassable and sometimes unsurpassable. The analytical knowledges are without conflict.
 Section of Questions.
@@ -3158,7 +3158,7 @@ The basis of knowledge is classified in four ways –
 (1) Knowledge of the ownership of action, knowledge in conformity with the truths, the knowledge of one who possesses the path, the knowledge of one who possesses the fruit ↩️
 (2) Knowledge of suffering, knowledge of the origin of suffering, knowledge of the cessation of suffering, knowledge of the practice leading to the cessation of suffering ↩️
 (3) Wisdom of the sense sphere, wisdom of the fine-material sphere, wisdom of the formless sphere, wisdom not included in the spheres of existence
-(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d64], conventional knowledge[^d65] ↩️
+(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d64][^f12], conventional knowledge[^d65][^f13] ↩️
 (5) There is wisdom for accumulation and not for dispersal; there is wisdom for dispersal and not for accumulation; there is wisdom both for accumulation and for dispersal; ↩️ there is wisdom neither for accumulation nor for dispersal
 (6) There is wisdom for disenchantment and not for penetration; there is wisdom for penetration and not for disenchantment; ↩️ there is wisdom both for disenchantment and for penetration; there is wisdom neither for disenchantment nor for penetration
 (7) Wisdom that leads to decline, wisdom that leads to stability, ↩️ wisdom that leads to distinction, wisdom that leads to breaking through
@@ -3204,7 +3204,7 @@ The basis of knowledge is classified in ten ways – the Tathāgata's ten powers
 (1) Here, ↩️ the Tathāgata understands, as it really is, the possible as possible and the impossible as impossible. The fact that the Tathāgata understands, as it really is, the possible as possible and the impossible as impossible is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
 (2) Again, the Tathāgata understands, as it really is, the result, according to circumstance and according to cause, of past, future, and present undertakings of action. ↩️ The fact that the Tathāgata understands, as it really is, the result, according to circumstance and according to cause, of past, future, ↩️ and present undertakings of action is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, ↩️ and sets rolling the supreme wheel.
 (3) Again, the Tathāgata understands, as it really is, the practice leading everywhere. ↩️ The fact that the Tathāgata understands, as it really is, the practice leading everywhere is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
-(4) Again, the Tathāgata understands, as it really is, the world with its many elements and its different elements[^d66]. ↩️ The fact that the Tathāgata understands, as it really is, the world with its many elements and its different elements is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
+(4) Again, the Tathāgata understands, as it really is, the world with its many elements and its different elements[^d66][^f14]. ↩️ The fact that the Tathāgata understands, as it really is, the world with its many elements and its different elements is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
 (5) Again, the Tathāgata understands, as they really are, the different inclinations of beings. ↩️ The fact that the Tathāgata understands, as they really are, the different inclinations of beings is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
 (6) Again, the Tathāgata understands, as they really are, the higher and lower faculties of other beings and other persons. ↩️ The fact that the Tathāgata understands, as they really are, the higher and lower faculties of other beings and other persons is also one of the Tathāgata's powers as a Tathāgata; ↩️ relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, and sets rolling the supreme wheel. ↩️
 (7) Again, the Tathāgata understands, as they really are, the defilement, the cleansing, and the emergence of the jhānas, liberations, concentrations, and meditative attainments. ↩️ The fact that the Tathāgata understands, as they really are, the defilement, the cleansing, and the emergence of the jhānas, liberations, concentrations, ↩️ and meditative attainments is also one of the Tathāgata's powers as a Tathāgata; relying on this power, the Tathāgata claims the bull's position, roars the lion's roar in the assemblies, ↩️ and sets rolling the supreme wheel.
@@ -3386,7 +3386,7 @@ Triads. ^2-792
 (3) Wisdom in the wholesome and indeterminate states of the sense sphere is wisdom of the sense sphere; wisdom in the wholesome and indeterminate states of the fine-material sphere is wisdom of the fine-material sphere; ↩️ wisdom in the wholesome and indeterminate states of the formless sphere is wisdom of the formless sphere; wisdom in the four paths and the four fruits is wisdom not included in the spheres of existence. ^2-795
 
 (4. a) Therein, what is knowledge of states? Wisdom in the four paths and the four fruits is knowledge of states. ↩️
-(b) By means of this state that has been known, seen, reached, discovered, and fathomed, one draws a conclusion about the past and the future. ↩️ "Whatever ascetics or brahmins in the past directly knew[^d68] suffering, directly knew the origin of suffering, directly knew the cessation of suffering, ↩️ and directly knew the practice leading to the cessation of suffering: it was this very suffering that they directly knew, it was this very origin of suffering that they directly knew, ↩️ it was this very cessation of suffering that they directly knew, and it was this very practice leading to the cessation of suffering that they directly knew. ↩️ Whatever ascetics or brahmins in the future will directly know suffering, will directly know the origin of suffering, will directly know the cessation of suffering, ↩️ and will directly know the practice leading to the cessation of suffering: it is this very suffering that they will directly know, ↩️ it is this very origin of suffering that they will directly know, ↩️ it is this very cessation of suffering that they will directly know, and it is this very practice leading to the cessation of suffering that they will directly know" – whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – ↩️ this is called "inferential knowledge".
+(b) By means of this state that has been known, seen, reached, discovered, and fathomed, one draws a conclusion about the past and the future. ↩️ "Whatever ascetics or brahmins in the past directly knew[^d68][^f15] suffering, directly knew the origin of suffering, directly knew the cessation of suffering, ↩️ and directly knew the practice leading to the cessation of suffering: it was this very suffering that they directly knew, it was this very origin of suffering that they directly knew, ↩️ it was this very cessation of suffering that they directly knew, and it was this very practice leading to the cessation of suffering that they directly knew. ↩️ Whatever ascetics or brahmins in the future will directly know suffering, will directly know the origin of suffering, will directly know the cessation of suffering, ↩️ and will directly know the practice leading to the cessation of suffering: it is this very suffering that they will directly know, ↩️ it is this very origin of suffering that they will directly know, ↩️ it is this very cessation of suffering that they will directly know, and it is this very practice leading to the cessation of suffering that they will directly know" – whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – ↩️ this is called "inferential knowledge".
 (c) Therein, what is knowledge of others' minds? Here, a monk, having encompassed with the mind the minds of other beings and other persons, understands them. ↩️ They understand a mind with lust as "a mind with lust"; understand a mind without lust as "a mind without lust"; ↩️ understand a mind with hatred as "a mind with hatred"; understand a mind without hatred as "a mind without hatred"; understand a mind with delusion as "a mind with delusion"; ↩️ understand a mind without delusion as "a mind without delusion"; understand a contracted mind as "a contracted mind"; ↩️ understand a distracted mind as "a distracted mind"; understand an exalted mind as "an exalted mind"; ↩️ understand an unexalted mind as "an unexalted mind"; understand a surpassable mind as "a surpassable mind"; ↩️ understand an unsurpassable mind as "an unsurpassable mind"; understand a concentrated mind as "a concentrated mind"; ↩️ understand an unconcentrated mind as "an unconcentrated mind"; understand a liberated mind as "a liberated mind"; ↩️ and understand an unliberated mind as "an unliberated mind" – whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – ↩️ this is called "knowledge of others' minds".
 (d) Except for knowledge of states, inferential knowledge, and knowledge of others' minds, the remaining wisdom is conventional knowledge. ^2-796
 
@@ -3469,7 +3469,7 @@ The Tathāgata understands: "It is impossible, it cannot happen, that one who po
 "There are some good undertakings of action that, blocked by an unfavourable condition of destination, do not ripen. ↩️ There are some good undertakings of action that, blocked by an unfavourable condition of bodily form, do not ripen. ↩️ There are some good undertakings of action that, blocked by an unfavourable condition of time, do not ripen. ↩️ There are some good undertakings of action that, blocked by an unfavourable condition of effort, do not ripen.
 "There are some good undertakings of action that ripen relying on a favourable condition of destination. ↩️ There are some good undertakings of action that ripen relying on a favourable condition of bodily form. ↩️ There are some good undertakings of action that ripen relying on a favourable condition of time. There are some good undertakings of action that ripen relying on a favourable condition of effort." ↩️ Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – ↩️ this is the Tathāgata's knowledge, as it really is, of the result, according to circumstance and according to cause, of past, future, and present undertakings of action. ^2-810
 
-(3) Therein, what is the Tathāgata's knowledge, as it really is, of the practice leading everywhere? ↩️ Here, the Tathāgata understands "This path, this practice, leads to hell[^d70]", understands "This path, this practice, leads to birth as an animal[^d71]", understands "This path, this practice, ↩️ leads to the realm of ghosts", understands "This path, this practice, leads to the human world", understands "This path, ↩️ this practice, leads to the world of the gods", and understands "This path, this practice, leads to Nibbāna". ↩️ Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the practice leading everywhere. ^2-811
+(3) Therein, what is the Tathāgata's knowledge, as it really is, of the practice leading everywhere? ↩️ Here, the Tathāgata understands "This path, this practice, leads to hell[^d70]", understands "This path, this practice, leads to birth as an animal[^d71][^f16]", understands "This path, this practice, ↩️ leads to the realm of ghosts", understands "This path, this practice, leads to the human world", understands "This path, ↩️ this practice, leads to the world of the gods", and understands "This path, this practice, leads to Nibbāna". ↩️ Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the practice leading everywhere. ^2-811
 
 (4) Therein, what is the Tathāgata's knowledge, as it really is, of the world with its many elements and its different elements? Here, the Tathāgata understands the diversity of the aggregates, ↩️ understands the diversity of the sense bases, understands the diversity of the elements, and understands the diversity of the world with its many elements and its different elements. ↩️ Whatever wisdom there is in this, understanding …pe… non-delusion, investigation of states, right view – this is the Tathāgata's knowledge, as it really is, of the world with its many elements and its different elements. ^2-812
 
@@ -3590,7 +3590,7 @@ Matrix. ^2-842
 
 ##### (1) Intoxication with Birth ^2-17-2-1-0
 
-Therein, what is intoxication with birth? On account of birth, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ↩️ loftiness, haughtiness[^d79], flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "intoxication with birth". ^2-843
+Therein, what is intoxication with birth? On account of birth, intoxication, being intoxicated, the state of intoxication, conceit, being conceited, the state of being conceited, ↩️ loftiness, haughtiness[^d79][^f17], flag-raising, self-exaltation, the mind's wish to fly its banner – this is called "intoxication with birth". ^2-843
 
 ##### (2-27) Intoxication with Clan and So On ^2-17-2-2-0
 
@@ -3796,7 +3796,7 @@ Ones. ^2-890
 ##### (3) Envy and Stinginess ^2-17-3-3-0
 
 (a) Therein, what is envy? Whatever, regarding the gain, honour, respect, reverence, salutation, and veneration of others, is envy, envying, the state of envying, jealousy, being jealous, the state of being jealous – ↩️ this is called "envy".
-(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, ↩️ being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d85] of mind – this is called "stinginess". ^2-893
+(b) Therein, what is stinginess? The five kinds of stinginess – stinginess about dwellings, stinginess about families, ↩️ stinginess about gain, stinginess about praise, and stinginess about the teaching. Whatever stinginess of this kind there is, ↩️ being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d85][^f18] of mind – this is called "stinginess". ^2-893
 
 ##### (4) Deceit and Craftiness ^2-17-3-4-0
 
@@ -3878,7 +3878,7 @@ Pairs. ^2-908
 ##### (1) Three Unwholesome Roots ^2-17-4-1-0
 
 Therein, what are the three unwholesome roots? Greed, hatred, and delusion.
-(a) Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, ↩️ passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the current, spreading[^d89], the accumulator[^d90], ↩️ the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy[^d91], affection, concern, kinship, hope, hoping, the state of hoping[^d92], hope for visible forms, hope for sounds, hope for smells, hope for tastes, ↩️ hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, extreme hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, ↩️ liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, ↩️ craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for sounds, craving for visible forms, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, ↩️ the hindrance, covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's domain, ↩️ the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called "greed". ↩️
+(a) Of these, what is greed? Whatever is lust, passion, attraction, fondness, delight, lustful delight, ↩️ passion of mind, wanting, infatuation, holding fast, greediness, intense greediness, attachment, the mire, agitation, deceit, the begetter, the producer, the seamstress, the net-maker, the stream, the entangler, the current, spreading[^d89][^f19], the accumulator[^d90], ↩️ the companion, aspiration, the conduit to becoming, the forest, the undergrowth, intimacy[^d91], affection, concern, kinship, hope, hoping, the state of hoping[^d92], hope for visible forms, hope for sounds, hope for smells, hope for tastes, ↩️ hope for tangibles, hope for gain, hope for wealth, hope for children, hope for life, hankering, extreme hankering, the act of hankering, the state of hankering, voracity, being voracious, the state of being voracious, fawning, the wish for fine things, unrighteous lust, lawless greed, ↩️ liking, desiring, longing, yearning, earnest longing, sensual craving, craving for becoming, craving for non-becoming, ↩️ craving for the fine-material sphere, craving for the formless sphere, craving for cessation, craving for sounds, craving for visible forms, craving for smells, craving for tastes, craving for tangibles, craving for mind-objects, the flood, the yoke, the knot, clinging, obstruction, ↩️ the hindrance, covering, the bond, corruption, the underlying tendency, obsession, the creeper, wanting all kinds of things, the root of suffering, the source of suffering, the origin of suffering, Māra's snare, Māra's hook, Māra's domain, ↩️ the river of craving, the net of craving, the leash of craving, the ocean of craving, covetousness, greed, the unwholesome root – this is called "greed". ↩️
 (b) Of these, what is hatred? Annoyance arises at the thought "They have done me harm"; annoyance arises at the thought "They are doing me harm"; ↩️ annoyance arises at the thought "They will do me harm"; annoyance arises at the thought "They have done harm to someone dear and pleasing to me" …pe… "They are doing harm" …pe… ↩️ "They will do harm"; annoyance arises at the thought "They have done good to someone not dear and not pleasing to me" …pe… "They are doing good" …pe… ↩️ "They will do good"; or annoyance arises without reason. Whatever annoyance of mind of this kind there is, resentment, aversion, antagonism, irritation, exasperation, ↩️ fury, hatred, hatefulness, intense hatefulness, malice of mind, mental hatefulness, anger, being angry, the state of being angry, hatred, hating, the state of hating, malice, ↩️ being malicious, the state of being malicious, hostility, antagonism, fierceness, abusiveness, discontent of mind – this is called "hatred".
 (c) Of these, what is delusion? ↩️ Lack of knowledge of suffering, lack of knowledge of the origin of suffering, lack of knowledge of the cessation of suffering, lack of knowledge of the practice leading to the cessation of suffering, ↩️ lack of knowledge of the past, lack of knowledge of the future, lack of knowledge of the past and the future, lack of knowledge of specific conditionality and dependently arisen states; ↩️ whatever lack of knowledge of this kind there is, not seeing …pe… the barrier of ignorance, delusion, the unwholesome root – this is called "delusion". These are the three unwholesome roots. ^2-909
 
@@ -3933,7 +3933,7 @@ Therein, what are the three kinds of craving? Sensual craving, craving for becom
 Of these, what is craving for becoming? ↩️ Lust accompanied by the view of becoming, passion, passion of mind – this is called "craving for becoming".
 Of these, what is craving for non-becoming? ↩️ Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". The remaining craving is sensual craving. ↩️
 Of these, what is sensual craving? Lust connected with the sense world, passion, passion of mind – this is called "sensual craving". ↩️
-( ) [(Of these, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ↩️
+( )[^f20] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ↩️
 ( )[^d93] Lust accompanied by the annihilationist view, passion, passion of mind – this is called "craving for non-becoming". These are the three kinds of craving. ^2-916
 
 ##### (9) Another Three Kinds of Craving ^2-17-4-9-0
@@ -3981,7 +3981,7 @@ Therein, what are the three sectarian grounds? Here, some ascetic or brahmin say
 
 ##### (16) Three Impediments ^2-17-4-16-0
 
-Therein, what are the three impediments[^d94]? Lust is an impediment, hatred is an impediment, and delusion is an impediment – these are the three impediments. ^2-924
+Therein, what are the three impediments[^d94][^f21]? Lust is an impediment, hatred is an impediment, and delusion is an impediment – these are the three impediments. ^2-924
 
 ##### (17) Three Blemishes ^2-17-4-17-0
 
@@ -4233,7 +4233,7 @@ Therein, what are the four fears? Fear of birth, fear of aging, fear of sickness
 ##### (14) Another Four Fears ^2-17-5-19-0
 
 Therein, what are another four fears? Fear of kings, fear of thieves, fear of fire, and fear of water – these are the four fears. ↩️
-Therein, what are another four fears? Fear of waves, fear of crocodiles[^d96], fear of whirlpools, and fear of sharks – these are the four fears. ↩️
+Therein, what are another four fears? Fear of waves, fear of crocodiles[^d96][^f22], fear of whirlpools, and fear of sharks – these are the four fears. ↩️
 Therein, what are another four fears? Fear of self-reproach, fear of others' reproach, fear of punishment, and fear of a bad destination – these are the four fears. ^2-U47
 
 ##### (15) Four Views ^2-17-5-20-0
@@ -4421,7 +4421,7 @@ Therein, what are the eight grounds of laziness?
 (e) Again, a monk, walking for alms in a village or a town, does not obtain as much coarse or fine food as they need, their fill. ↩️ It occurs to them – "Walking for alms in a village or a town, I did not get as much coarse or fine food as I need, my fill. ↩️ My body is tired and unworkable. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, ↩️ for attaining the unattained, for realizing the unrealized. This is the fifth ground of laziness. ↩️
 (f) Again, a monk, walking for alms in a village or a town, obtains as much coarse or fine food as they need, their fill. ↩️ It occurs to them – "Walking for alms in a village or a town, I got as much coarse or fine food as I need, my fill. ↩️ My body is tired and unworkable, like a load of soaked beans. Well then, let me lie down." They lie down; ↩️ they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. ↩️ This is the sixth ground of laziness.
 (g) Again, a slight illness has arisen in a monk. It occurs to them – ↩️ "This slight illness has arisen in me. It is fitting to lie down. Well then, let me lie down." They lie down; ↩️ they do not arouse energy for reaching the unreached, for attaining the unattained, for realizing the unrealized. This is the seventh ground of laziness. ↩️
-(h) Again, a monk has recovered from illness[^d99] and has not long recovered from sickness. It occurs to them – "I have recovered from illness and have not long recovered from sickness. ↩️ My body is weak and unworkable. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, ↩️ for attaining the unattained, for realizing the unrealized. This is the eighth ground of laziness. These are the eight grounds of laziness. ^2-953
+(h) Again, a monk has recovered from illness[^f23] and has not long recovered from sickness. It occurs to them – "I have recovered from illness and have not long recovered from sickness. ↩️ My body is weak and unworkable. Well then, let me lie down." They lie down; they do not arouse energy for reaching the unreached, ↩️ for attaining the unattained, for realizing the unrealized. This is the eighth ground of laziness. These are the eight grounds of laziness. ^2-953
 
 ##### (3) The Mind's Being Struck by the Eight Conditions of the World ^2-17-9-3-0
 
@@ -4437,12 +4437,12 @@ Therein, what are the eight kinds of wrongness? Wrong view, wrong intention, wro
 
 ##### (6) Eight Faults of a Person ^2-17-9-6-0
 
-Therein, what are the eight faults of a person? (a) Here, monks accuse a monk of an offence. ↩️ That monk, accused[^d100] of an offence by the monks, gets out of it simply by pleading forgetfulness, saying, "I do not remember, I do not remember". ↩️ This is the first fault of a person.
+Therein, what are the eight faults of a person? (a) Here, monks accuse a monk of an offence. ↩️ That monk, accused[^d100][^f24] of an offence by the monks, gets out of it simply by pleading forgetfulness, saying, "I do not remember, I do not remember". ↩️ This is the first fault of a person.
 (b) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, snaps back at the very accuser – "What use is talk from you, a fool, an incompetent! ↩️ Do even you think you have something to say to me!" This is the second fault of a person.
-(c) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, accuses the very accuser[^d101] in return – "You too have committed such-and-such an offence. ↩️ You make amends first." This is the third fault of a person.
+(c) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, accuses the very accuser[^d101][^f25] in return – "You too have committed such-and-such an offence. ↩️ You make amends first." This is the third fault of a person.
 (d) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, answers one thing with another, leads the talk aside, ↩️ and displays irritation, ill temper, and displeasure. This is the fourth fault of a person.
 (e) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, speaks in the midst of the monastic community while waving the arms. This is the fifth fault of a person. ↩️
-(f) Again, monks accuse a monk of an offence. That monk, accused of an offence by the monks, disregarding the monastic community and disregarding the accuser, ↩️ goes off wherever they like while still bearing the offence[^d102]. This is the sixth fault of a person.
+(f) Again, monks accuse a monk of an offence. That monk, accused of an offence by the monks, disregarding the monastic community and disregarding the accuser, ↩️ goes off wherever they like while still bearing the offence[^d102][^f26]. This is the sixth fault of a person.
 (g) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, saying, "I have not committed an offence, nor have I not committed an offence", remains silent and vexes the monastic community. ↩️ This is the seventh fault of a person.
 (h) Again, monks accuse a monk of an offence. ↩️ That monk, accused of an offence by the monks, says this – "Why are you so extremely busy with me, venerable ones? ↩️ Now I shall renounce the training and return to the lower life." Having renounced the training and returned to the lower life, they say this – ↩️ "Now be pleased, venerable ones." This is the eighth fault of a person. These are the eight faults of a person. ^2-957
 
@@ -4831,9 +4831,9 @@ Where are those reborn who have given gifts, undertaken moral discipline, and ke
 
 ##### Length of Life ^2-18-6-2-0
 
-What is the length of life of humans? A hundred years, or a little more[^d112]. ^2-1022
+What is the length of life of humans? A hundred years, or a little more[^d112][^f27]. ^2-1022
 
-What is the length of life of the gods of the Four Great Kings? Fifty human years are one day and night[^d113] for the gods of the Four Great Kings. ↩️ Thirty such nights make a month. Twelve such months make a year. ↩️ Five hundred such divine years are the length of life of the gods of the Four Great Kings. ↩️ How much is that in human reckoning? Nine million years.
+What is the length of life of the gods of the Four Great Kings? Fifty human years are one day and night[^d113][^f28] for the gods of the Four Great Kings. ↩️ Thirty such nights make a month. Twelve such months make a year. ↩️ Five hundred such divine years are the length of life of the gods of the Four Great Kings. ↩️ How much is that in human reckoning? Nine million years.
 What is the length of life of the Thirty-three gods? ↩️ A hundred human years are one day and night for the Thirty-three gods. Thirty such nights make a month. ↩️ Twelve such months make a year. A thousand such divine years are the length of life of the Thirty-three gods. ↩️ How much is that in human reckoning? Thirty-six million years.
 What is the length of life of the Yāma gods? ↩️ Two hundred human years are one day and night for the Yāma gods. Thirty such nights make a month. ↩️ Twelve such months make a year. Two thousand such divine years are the length of life of the Yāma gods. ↩️ How much is that in human reckoning? One hundred and forty-four million years. ↩️
 What is the length of life of the Tusita gods? Four hundred human years are one day and night for the Tusita gods. ↩️ Thirty such nights make a month. Twelve such months make a year. ↩️ Four thousand such divine years are the length of life of the Tusita gods. How much is that in human reckoning? ↩️ Five hundred and seventy-six million years.
@@ -4990,17 +4990,44 @@ results and the clung to, thinking, material form, and the mundane.
 The analysis of the heart of the teaching is complete.
 The Book of Analysis is complete. ^2-1044
 
-[^f1]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f1]: Dha. Sa. 596-599
+[^f2]: Likewise further on.
+[^f3]: Likewise further on.
+[^f4]: Likewise further on.
+[^f5]: Dha. Sa. 9
+[^f6]: Likewise further on.
+[^f7]: This reading is not in the matrix, but in the explanation it is seen in all the books.
+[^f8]: Likewise further on.
+[^f9]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f10]: But in the Analysis of the Elements there is no difference in reading.
+[^f11]: But in the Analysis of the Elements there is no difference in reading.
+[^f12]: See the Long Discourses.
+[^f13]: See the Long Discourses.
+[^f14]: Ma. Ni. 1.148
+[^f15]: Likewise further on.
+[^f16]: Likewise further on; the commentary should be consulted.
+[^f17]: Dha. Sa. 1121
+[^f18]: Dha. Sa. 1127
+[^f19]: Dha. Sa. 1141
+[^f20]: (Of these, what is craving for becoming?)
+[^f21]: Dī. Ni. 3.305
+[^f22]: kumbha + īra + a = bhaya
+[^f23]: has recovered from illness (Saddanīti); see the subcommentary on the text of A. Ni. 6.16.
+[^f24]: A. Ni. 8.14
+[^f25]: A. Ni. 8.14
+[^f26]: A. Ni. 8.14
+[^f27]: Dī. Ni. 2.7
+[^f28]: A. Ni. 3.71
 
 [^d1]: edible ༼Sri Lankan edition | Thai edition༽ edible
 [^d2]: not derived ༼Sri Lankan edition | Cambodian edition༽ not derived
-[^d3]: eye ༼Sri Lankan edition | Thai edition | Cambodian edition༽ eye (Dha. Sa. 596-599)
+[^d3]: eye ༼Sri Lankan edition | Thai edition | Cambodian edition༽ eye
 [^d4]: yellow, red ༼Sri Lankan edition༽ yellow, red
 [^d5]: crimson ༼Sri Lankan edition | Thai edition༽ crimson
 [^d6]: the disc of the sun ༼Sri Lankan edition | Thai edition | Cambodian edition༽ the disc of the sun
 [^d7]: the sound of tabors ༼Sri Lankan edition༽ the sound of tabors
 [^d8]: salty ༼Sri Lankan edition༽ lapilaka ༼Cambodian edition | Sri Lankan edition༽ lampika
-[^d9]: the earth element ༼Sri Lankan edition | Thai edition༽ the earth element (likewise further on)
+[^d9]: the earth element ༼Sri Lankan edition | Thai edition༽ the earth element
 [^d10]: sinews ༼Sri Lankan edition༽ sinews
 [^d11]: bone marrow ༼Sri Lankan edition༽ bone marrow
 [^d12]: silver ༼Thai edition༽ silver
@@ -5014,7 +5041,7 @@ The Book of Analysis is complete. ^2-1044
 [^d20]: the cessation of suffering ༼Thai edition༽ the cessation of suffering
 [^d21]: wailing, the act of wailing, the state of wailing ༼Thai edition༽ wailing, the act of wailing, the state of wailing
 [^d22]: leads to renewed becoming ༼Thai edition | Cambodian edition༽ leads to renewed becoming
-[^d23]: abstinence ༼Cambodian edition༽ abstinence (likewise further on)
+[^d23]: abstinence ༼Cambodian edition༽ abstinence
 [^d24]: mental arousing of energy ༼Sri Lankan edition | Thai edition༽ mental arousing of energy
 [^d25]: the faculty of energy ༼Sri Lankan edition | Thai edition༽ the faculty of energy
 [^d26]: completing one's time ༼Cambodian edition༽ completing one's time
@@ -5031,12 +5058,12 @@ The Book of Analysis is complete. ^2-1044
 [^d37]: sloth and torpor ༼Sri Lankan edition | Thai edition༽ sloth and torpor
 [^d38]: the awakening factor of energy ༼Sri Lankan edition | Thai edition༽ the awakening factor of energy
 [^d39]: wishing ༼Thai edition༽ wishing
-[^d40]: raises it, rouses it ༼Thai edition༽ raises it, rouses it (likewise further on)
+[^d40]: raises it, rouses it ༼Thai edition༽ raises it, rouses it
 [^d41]: one-pointedness of mind ༼Sri Lankan edition | Thai edition༽ one-pointedness of mind
 [^d42]: is reckoned ༼Sri Lankan edition༽ is reckoned
 [^d43]: tranquillity of the mental body ༼Thai edition | Cambodian edition༽ tranquillity of the mental body
 [^d44]: tranquillity of mind ༼Thai edition | Cambodian edition༽ tranquillity of mind
-[^d45]: elation ༼Sri Lankan edition༽ elation (Dha. Sa. 9)
+[^d45]: elation ༼Sri Lankan edition༽ elation
 [^d46]: bending ༼Sri Lankan edition | Thai edition༽ bending
 [^d47]: fit for privacy from people ༼Sri Lankan edition | Thai edition༽ fit for privacy from people
 [^d48]: half-truthful talk ༼Sri Lankan edition༽ half-truthful talk
@@ -5046,23 +5073,23 @@ The Book of Analysis is complete. ^2-1044
 [^d52]: hating, the state of hating ༼Thai edition༽ hating, the state of hating
 [^d53]: sloth ༼Sri Lankan edition | Thai edition༽ sloth
 [^d54]: being slothful, a slothful state ༼Sri Lankan edition | Thai edition༽ being slothful, a slothful state
-[^d55]: in the order of counting ༼Thai edition༽ in the order of counting (likewise further on)
+[^d55]: in the order of counting ༼Thai edition༽ in the order of counting
 [^d56]: describe it ༼Sri Lankan edition | Thai edition༽ describe it
 [^d57]: the fourth ༼Sri Lankan edition༽ the fourth
 [^d58]: without malice ༼Sri Lankan edition | Thai edition༽ without malice
 [^d59]: without malice ༼Sri Lankan edition | Thai edition༽ without malice
-[^d60]: the analytical knowledge of ready understanding ༼Thai edition༽ the analytical knowledge of ready understanding (likewise further on)
-[^d61]: a taint ༼Sri Lankan edition༽ a taint (but in the Analysis of the Elements there is no difference in reading)
-[^d62]: a taint ༼Sri Lankan edition༽ a taint (but in the Analysis of the Elements there is no difference in reading)
+[^d60]: the analytical knowledge of ready understanding ༼Thai edition༽ the analytical knowledge of ready understanding
+[^d61]: a taint ༼Sri Lankan edition༽ a taint
+[^d62]: a taint ༼Sri Lankan edition༽ a taint
 [^d63]: any ༼Sri Lankan edition | Cambodian edition༽ any
-[^d64]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds (see the Long Discourses)
-[^d65]: conventional knowledge ༼Thai edition༽ conventional knowledge (see the Long Discourses)
-[^d66]: the world with its many elements and its different elements ༼Thai edition༽ the world with its many elements and its different elements (Ma. Ni. 1.148)
+[^d64]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds
+[^d65]: conventional knowledge ༼Thai edition༽ conventional knowledge
+[^d66]: the world with its many elements and its different elements ༼Thai edition༽ the world with its many elements and its different elements
 [^d67]: highest ༼Thai edition༽ highest ༼Cambodian edition༽ highest
-[^d68]: directly knew ༼Thai edition༽ directly knew (likewise further on)
+[^d68]: directly knew ༼Thai edition༽ directly knew
 [^d69]: wheel-turning ༼Sri Lankan edition | Thai edition༽ wheel-turning
 [^d70]: leads to hell ༼Thai edition༽ leads to hell
-[^d71]: leads to birth as an animal ༼Thai edition༽ leads to birth as an animal (likewise further on; the commentary should be consulted)
+[^d71]: leads to birth as an animal ༼Thai edition༽ leads to birth as an animal
 [^d72]: success ༼Cambodian edition༽ success
 [^d73]: failure ༼Cambodian edition༽ failure
 [^d74]: sluggishness of mind ༼Thai edition༽ sluggishness of mind
@@ -5070,30 +5097,29 @@ The Book of Analysis is complete. ^2-1044
 [^d76]: domineering ༼Sri Lankan edition | Thai edition༽ domineering
 [^d77]: upside-down ways ༼Sri Lankan edition | Thai edition | Cambodian edition༽ upside-down ways
 [^d78]: bonds of the mind ༼Cambodian edition༽ bonds of the mind
-[^d79]: loftiness, haughtiness ༼Thai edition | Cambodian edition༽ loftiness, haughtiness (Dha. Sa. 1121)
+[^d79]: loftiness, haughtiness ༼Thai edition | Cambodian edition༽ loftiness, haughtiness
 [^d80]: what is reckoned as the use of requisites ༼Sri Lankan edition༽ what is reckoned as the refusal of requisites
 [^d81]: setting up ༼Cambodian edition༽ setting up
 [^d82]: a branch of science ༼Thai edition༽ a branch of science
 [^d83]: acting belittlingly, the state of belittling ༼Sri Lankan edition | Cambodian edition༽ acting belittlingly, the state of belittling
 [^d84]: acting domineeringly ༼Thai edition༽ acting domineeringly
-[^d85]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip (Dha. Sa. 1127)
+[^d85]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip
 [^d86]: scheming, schemingness ༼Thai edition༽ hardness, toughness
 [^d87]: rigidity ༼Thai edition | Cambodian edition༽ rigidity
 [^d88]: lack of hospitality ༼Cambodian edition༽ lack of hospitality
-[^d89]: spreading ༼Sri Lankan edition | Cambodian edition༽ spreading (Dha. Sa. 1141)
+[^d89]: spreading ༼Sri Lankan edition | Cambodian edition༽ spreading
 [^d90]: the accumulator ༼Cambodian edition༽ the accumulator
 [^d91]: intimacy ༼Cambodian edition༽ intimacy
 [^d92]: hoping, the state of hoping ༼Sri Lankan edition | Thai edition༽ hoping, the state of hoping
 [^d93]: ( ) ༼editor's suggestion༽ (Of these, what is craving for non-becoming?)
-[^d94]: what are the three impediments ༼editor's suggestion༽ what are the three impediments (Dī. Ni. 3.305)
+[^d94]: what are the three impediments ༼editor's suggestion༽ what are the three impediments
 [^d95]: lack of regard, absence of regard, the state of having no regard ༼Thai edition༽ lack of regard, absence of regard, the state of having no regard
 [^d96]: fear of crocodiles ༼editor's suggestion༽ fear of crocodiles
 [^d97]: holds this view ༼Thai edition༽ holds this view
 [^d98]: made of the four great elements ༼Sri Lankan edition | Thai edition༽ made of the four great elements
-[^d99]: has recovered from illness ༼Saddanībhi༽ has recovered from illness (see the subcommentary on the text of A. Ni. 6.16)
-[^d100]: accused ༼Sri Lankan edition | Thai edition༽ accused (A. Ni. 8.14)
-[^d101]: the very accuser ༼Thai edition༽ the very accuser (A. Ni. 8.14)
-[^d102]: while still bearing the offence ༼Cambodian edition༽ while still bearing the offence (A. Ni. 8.14)
+[^d100]: accused ༼Sri Lankan edition | Thai edition༽ accused
+[^d101]: the very accuser ༼Thai edition༽ the very accuser
+[^d102]: while still bearing the offence ༼Cambodian edition༽ while still bearing the offence
 [^d103]: who have gone rightly ༼Cambodian edition༽ who are united
 [^d104]: Without separating out ༼Sri Lankan edition | Cambodian edition༽ Without separating out
 [^d105]: another person ༼Thai edition༽ another person
@@ -5103,8 +5129,8 @@ The Book of Analysis is complete. ^2-1044
 [^d109]: The remaining beings ༼editor's suggestion༽ The remaining beings
 [^d110]: gods by convention ༼Thai edition༽ gods by convention
 [^d111]: the gods of the Four Great Kings ༼Sri Lankan edition | Thai edition༽ the gods of the Four Great Kings
-[^d112]: a little more ༼Thai edition | Cambodian edition༽ a little more (Dī. Ni. 2.7)
-[^d113]: day and night ༼Cambodian edition༽ day and night (A. Ni. 3.71)
+[^d112]: a little more ༼Thai edition | Cambodian edition༽ a little more
+[^d113]: day and night ༼Cambodian edition༽ day and night
 [^d114]: These six ༼Thai edition༽ These six
 [^d115]: An eon ༼Thai edition༽ An eon
 [^d116]: the highest point of becoming ༼Thai edition༽ the highest point of becoming

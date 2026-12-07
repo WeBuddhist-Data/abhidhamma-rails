@@ -17415,7 +17415,7 @@ Therefore it is said: "having completely passed beyond the base of nothingness".
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-619d]]
 
-Therefore it is said: "neither percipient nor non-percipient" [this reading is not in the matrix, but in the explanation it is seen in all the books]. ^2-619d
+Therefore it is said: "neither percipient nor non-percipient"[^f1]. ^2-619d
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-620a]]
 
@@ -19589,7 +19589,7 @@ The four analytical knowledges – the analytical knowledge of meaning, the anal
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-724b]]
 
 and the analytical knowledge of ready understanding.
-Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f1] – ^2-724b
+Of these, what is the analytical knowledge of states? Here, a monk knows the teaching[^f2] – ^2-724b
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-724c]]
 
@@ -20900,7 +20900,7 @@ The basis of knowledge is classified in four ways –
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-754c]]
 
 (3) Wisdom of the sense sphere, wisdom of the fine-material sphere, wisdom of the formless sphere, wisdom not included in the spheres of existence
-(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d4], conventional knowledge ^2-754c
+(4) Knowledge of states, inferential knowledge, knowledge of others' minds[^d4][^f3], conventional knowledge ^2-754c
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-754d]]
 
@@ -23819,7 +23819,7 @@ stinginess about gain, stinginess about praise, and stinginess about the teachin
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-893d]]
 
-being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d6] of mind – this is called "stinginess". ^2-893d
+being stingy, the state of being stingy, meanness, miserliness, tight-fistedness, tightness[^d6][^f4] of mind – this is called "stinginess". ^2-893d
 
 ##### (4) Deceit and Craftiness ^2-17-3-4-0
 
@@ -24352,7 +24352,7 @@ Of these, what is sensual craving? Lust connected with the sense world, passion,
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916e]]
 
-( ) [(Of these, what is craving for becoming?)] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ^2-916e
+( )[^f5] Lust connected with the fine-material world and the formless world, passion, passion of mind – this is called "craving for becoming". ^2-916e
 
 ![[1-SOURCES/Text/pi-2-subtitle.md#^2-916f]]
 
@@ -29125,14 +29125,18 @@ results and the clung to, thinking, material form, and the mundane.
 The analysis of the heart of the teaching is complete.
 The Book of Analysis is complete. ^2-1044k
 
-[^f1]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f1]: This reading is not in the matrix, but in the explanation it is seen in all the books.
+[^f2]: "The teaching" and the "states" of "the analytical knowledge of states" translate the same Pāli word, *dhamma*.
+[^f3]: See the Long Discourses.
+[^f4]: Dha. Sa. 1127
+[^f5]: (Of these, what is craving for becoming?)
 
 [^d1]: salty ༼Sri Lankan edition༽ lapilaka ༼Cambodian edition | Sri Lankan edition༽ lampika
 [^d2]: the fire of straw ༼all editions༽ the fire of wood chips
 [^d3]: The analysis of dependent origination ༼Sri Lankan edition | Thai edition༽ The analysis of the modes of conditions
-[^d4]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds (see the Long Discourses)
+[^d4]: knowledge of others' minds ༼all editions༽ knowledge that encompasses others' minds
 [^d5]: what is reckoned as the use of requisites ༼Sri Lankan edition༽ what is reckoned as the refusal of requisites
-[^d6]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip (Dha. Sa. 1127)
+[^d6]: tightness ༼Sri Lankan edition | Cambodian edition༽ a firm grip
 [^d7]: scheming, schemingness ༼Thai edition༽ hardness, toughness
 [^d8]: ( ) ༼editor's suggestion༽ (Of these, what is craving for non-becoming?)
 [^d9]: who have gone rightly ༼Cambodian edition༽ who are united

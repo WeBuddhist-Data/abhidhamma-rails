@@ -775,7 +775,7 @@ Saṅkhārakkhandhaṃ ṭhapetvā avasesā na saṅkhārakkhandho, saṅkhārā
 Piyarūpaṃ sātarūpaṃ rūpaṃ, na rūpakkhandho. Rūpakkhandho rūpañceva rūpakkhandho ca. ↩️
 (Kha) khandhā vedanākkhandhoti?
 Vedanākkhandho khandho ceva vedanākkhandho ca.
-Avasesā khandhā[^d3] na vedanākkhandho. ↩️
+Avasesā khandhā[^d3][^f1] na vedanākkhandho. ↩️
 (Ka) rūpaṃ rūpakkhandhoti?
 Piyarūpaṃ sātarūpaṃ rūpaṃ, na rūpakkhandho. Rūpakkhandho rūpañceva rūpakkhandho ca. ↩️
 (Kha) khandhā saññākkhandhoti?
@@ -4522,7 +4522,7 @@ Aṭṭhārasa dhātuyo – cakkhudhātu, sotadhātu, ghānadhātu, jivhādhātu
 ##### (Ka) anulomaṃ ^6-4-3-1-0
 
 (Ka) cakkhu cakkhudhātu?
-(Kha) dhātū[^d13] sotadhātu?…Pe…
+(Kha) dhātū[^d13][^f2] sotadhātu?…Pe…
 (Ka) cakkhu cakkhudhātu? ↩️
 (Kha) dhātū dhammadhātu?
 (Yathā āyatanayamake cakkaṃ bandhitaṃ evamidha cakkaṃ bandhitabbaṃ.) ^6-4-4
@@ -4956,7 +4956,7 @@ Paṇṇattiuddesavāro. ^6-5-9
 
 (Ka) dukkhaṃ dukkhasaccanti? Āmantā.
 (Kha) dukkhasaccaṃ dukkhanti?
-Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ ṭhapetvā avasesaṃ dukkhasaccaṃ[^d18], ↩️ na dukkhaṃ. Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ dukkhañceva dukkhasaccañca.
+Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ ṭhapetvā avasesaṃ dukkhasaccaṃ[^d18][^f3], ↩️ na dukkhaṃ. Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ dukkhañceva dukkhasaccañca.
 (Ka) samudayo samudayasaccanti? ↩️
 Samudayasaccaṃ ṭhapetvā avaseso samudayo, na samudayasaccaṃ. Samudayasaccaṃ samudayo ceva samudayasaccañca. ↩️
 (Kha) samudayasaccaṃ samudayoti? Āmantā.
@@ -4970,7 +4970,7 @@ Maggasaccaṃ ṭhapetvā avaseso maggo, na maggasaccaṃ. Maggasaccaṃ maggo c
 ##### (Kha) paccanīkaṃ ^6-5-7-2-0
 
 (Ka) na dukkhaṃ na dukkhasaccanti?
-Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ ṭhapetvā avasesaṃ na dukkhaṃ[^d19] dukkhasaccaṃ. ↩️ Dukkhañca dukkhasaccañca ṭhapetvā avasesaṃ na ceva dukkhaṃ na ca dukkhasaccaṃ.
+Kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ ṭhapetvā avasesaṃ na dukkhaṃ[^d19][^f4] dukkhasaccaṃ. ↩️ Dukkhañca dukkhasaccañca ṭhapetvā avasesaṃ na ceva dukkhaṃ na ca dukkhasaccaṃ.
 (Kha) na dukkhasaccaṃ na dukkhanti? Āmantā. ↩️
 (Ka) na samudayo na samudayasaccanti? Āmantā.
 (Kha) na samudayasaccaṃ na samudayoti?
@@ -5142,7 +5142,7 @@ Sabbesaṃ upapajjantānaṃ pavatte maggavippayuttacittassa uppādakkhaṇe tes
 (Ka) yassa samudayasaccaṃ nuppajjati tassa maggasaccaṃ nuppajjatīti?
 Maggassa uppādakkhaṇe tesaṃ samudayasaccaṃ nuppajjati, ↩️ no ca tesaṃ maggasaccaṃ nuppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe taṇhāvippayuttamaggavippayuttacittassa ↩️ uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ samudayasaccañca nuppajjati maggasaccañca nuppajjati. ↩️
 (Kha) yassa vā pana maggasaccaṃ nuppajjati tassa samudayasaccaṃ nuppajjatīti?
-Taṇhāya uppādakkhaṇe tesaṃ maggasaccaṃ nuppajjati, ↩️ no ca tesaṃ samudayasaccaṃ nuppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe maggavippayuttataṇhāvippayuttacittassa[^d21] ↩️ uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccañca nuppajjati samudayasaccañca nuppajjati. ^6-5-33
+Taṇhāya uppādakkhaṇe tesaṃ maggasaccaṃ nuppajjati, ↩️ no ca tesaṃ samudayasaccaṃ nuppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe maggavippayuttataṇhāvippayuttacittassa[^d21][^f5] ↩️ uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccañca nuppajjati samudayasaccañca nuppajjati. ^6-5-33
 
 ##### (Ṅa) paccanīkaokāso ^6-5-12-5-0
 
@@ -5382,7 +5382,7 @@ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa ↩️ cittassa bh
 (Ka) yassa samudayasaccaṃ uppajjati tassa maggasaccaṃ uppajjissatīti?
 Ye puthujjanā maggaṃ na paṭilabhissanti ↩️ tesaṃ taṇhāya uppādakkhaṇe tesaṃ samudayasaccaṃ uppajjati, no ca tesaṃ maggasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ samudayasaccañca uppajjati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana maggasaccaṃ uppajjissati tassa samudayasaccaṃ uppajjatīti? ↩️
-Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye[^d23] caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte ↩️ vattamāne nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccaṃ uppajjissati, no ca tesaṃ samudayasaccaṃ uppajjati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ maggasaccañca uppajjissati samudayasaccañca uppajjati. ^6-5-69
+Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye[^d23][^f6] caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte ↩️ vattamāne nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ maggasaccaṃ uppajjissati, no ca tesaṃ samudayasaccaṃ uppajjati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ maggasaccañca uppajjissati samudayasaccañca uppajjati. ^6-5-69
 
 ##### (Kha) anulomaokāso ^6-5-16-2-0
 
@@ -5565,7 +5565,7 @@ Yassa dukkhasaccaṃ nirujjhittha tassa samudayasaccaṃ nirujjhitthāti? Āmant
 ##### (Ka) anulomapuggalo ^6-5-21-1-0
 
 (Ka) yassa dukkhasaccaṃ nirujjhissati tassa samudayasaccaṃ nirujjhissatīti? ↩️
-Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti[^d25] tesaṃ dukkhasaccaṃ nirujjhissati, ↩️ no ca tesaṃ samudayasaccaṃ nirujjhissati. Itaresaṃ tesaṃ dukkhasaccañca nirujjhissati samudayasaccañca nirujjhissati. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti[^d25][^f7] tesaṃ dukkhasaccaṃ nirujjhissati, ↩️ no ca tesaṃ samudayasaccaṃ nirujjhissati. Itaresaṃ tesaṃ dukkhasaccañca nirujjhissati samudayasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana…pe…? Āmantā.
 (Ka) yassa dukkhasaccaṃ nirujjhissati tassa maggasaccaṃ nirujjhissatīti? ↩️
 Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ dukkhasaccaṃ nirujjhissati, ↩️ no ca tesaṃ maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ dukkhasaccañca nirujjhissati maggasaccañca nirujjhissati.
@@ -9367,7 +9367,7 @@ Yassa vā pana avijjānusayo pahīno tassa vicikicchānusayo pahīnoti? Āmantā
 (Ka) yassa bhavarāgānusayo pahīno tassa avijjānusayo pahīnoti? Āmantā. ↩️
 (Kha) yassa vā pana avijjānusayo pahīno tassa bhavarāgānusayo pahīnoti? Āmantā. (Ekamūlakaṃ) ^6-7-269
 
-(Ka) yassa kāmarāgānusayo ca paṭighānusayo ca pahīnā[^d32] tassa mānānusayo pahīnoti?
+(Ka) yassa kāmarāgānusayo ca paṭighānusayo ca pahīnā[^d32][^f8] tassa mānānusayo pahīnoti?
 Anāgāmissa kāmarāgānusayo ca paṭighānusayo ca pahīnā, ↩️ no ca tassa mānānusayo pahīno. Arahato kāmarāgānusayo ca paṭighānusayo ca pahīnā mānānusayo ca pahīno. ↩️
 (Kha) yassa vā pana mānānusayo pahīno tassa kāmarāgānusayo ca paṭighānusayo ca pahīnāti? Āmantā. ↩️
 Yassa kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa diṭṭhānusayo…pe… vicikicchānusayo pahīnoti? ↩️ Āmantā.
@@ -17363,9 +17363,18 @@ Pariññāvāro.
 Indriyayamakaṃ niṭṭhitaṃ.
 Yamakapakaraṇaṃ niṭṭhitaṃ. ^6-10-482
 
+[^f1]: evamuparipi
+[^f2]: aññehi yamakehi saṃsanditabbaṃ
+[^f3]: evamuparipi
+[^f4]: evaṃ avasesesu tīsu saccesu
+[^f5]: evaṃ puggalokāsepi nirodhavārepi
+[^f6]: puggalokāsavārepi
+[^f7]: uppādavāre pana pāṭhantaraṃ natthi
+[^f8]: anusayavārena pana na sameti
+
 [^d1]: Samuṭṭhānāhārārammaṇā ༼ka.༽ samuṭṭhānāhārārammaṇaṃ
 [^d2]: avasesā saṅkhārā ༼syā.༽ avasesā saṅkhārā saṅkhārā
-[^d3]: Avasesā khandhā ༼syā.༽ avasesā khandhā khandhā evamuparipi
+[^d3]: Avasesā khandhā ༼syā.༽ avasesā khandhā khandhā
 [^d4]: Pacchimabhavikānaṃ upapajjantānaṃ ༼sī. | syā.༽ pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ
 [^d5]: avasesaṃ ༼syā. | pī.༽ avasesā
 [^d6]: avasesaṃ ༼syā.༽ avaseso
@@ -17375,26 +17384,26 @@ Yamakapakaraṇaṃ niṭṭhitaṃ. ^6-10-482
 [^d10]: paccanīkampi ༼sī. | syā. | ka.༽ paccaniyampi
 [^d11]: vibhajitabbā ༼sī | syā. | ka.༽ vibhajitabbaṃ
 [^d12]: atītānāgatā ༼syā.༽ atītenānāgatā
-[^d13]: dhātū ༼sī. | ka.༽ dhātu aññehi yamakehi saṃsanditabbaṃ
+[^d13]: dhātū ༼sī. | ka.༽ dhātu
 [^d14]: avaseso kāyo ༼syā.༽ avaseso kāyo kāyo
 [^d15]: saṃkhittaṃ ༼syā.༽ yaṃ saṃkhittaṃ
 [^d16]: avaseso ༼syā.༽ avaseso kāyo
 [^d17]: Avasesā dhātū ༼syā.༽ avasesā dhātū dhātū
-[^d18]: avasesaṃ dukkhasaccaṃ ༼syā.༽ avasesaṃ dukkhasaccaṃ dukkhasaccaṃ evamuparipi
-[^d19]: avasesaṃ na dukkhaṃ ༼sī. | syā. | ka.༽ avasesaṃ dukkhasaccaṃ na dukkhaṃ evaṃ avasesesu tīsu saccesu
+[^d18]: avasesaṃ dukkhasaccaṃ ༼syā.༽ avasesaṃ dukkhasaccaṃ dukkhasaccaṃ
+[^d19]: avasesaṃ na dukkhaṃ ༼sī. | syā. | ka.༽ avasesaṃ dukkhasaccaṃ na dukkhaṃ
 [^d20]: Avasesā saccā ༼syā.༽ avasesā saccā saccā
-[^d21]: maggavippayuttataṇhāvippayuttacittassa ༼sī.༽ taṇhāvippayuttamaggavippayuttacittassa evaṃ puggalokāsepi nirodhavārepi
+[^d21]: maggavippayuttataṇhāvippayuttacittassa ༼sī.༽ taṇhāvippayuttamaggavippayuttacittassa
 [^d22]: upapatticittassa ༼syā.༽ uppatticittassa
-[^d23]: paṭilabhissanti ye ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe ye puggalokāsavārepi
+[^d23]: paṭilabhissanti ye ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe ye
 [^d24]: Yassakampi ༼sī. | syā.༽ yassakampi yatthakampi
-[^d25]: paṭilabhissanti ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe uppādavāre pana pāṭhantaraṃ natthi
+[^d25]: paṭilabhissanti ༼sī. | syā.༽ paṭilabhissanti tassa cittassa uppādakkhaṇe
 [^d26]: vattamāne ༼sī. | syā.༽ vattamāne, nirodhasamāpannānaṃ asaññasattānaṃ
 [^d27]: Paccuppannaatītā ༼syā.༽ paccuppannenātītā
 [^d28]: asaññasattā ༼syā.༽ apāyā asaññasattā
 [^d29]: asaññasattaṃ ༼syā.༽ apāyaṃ asaññasattaṃ
 [^d30]: atītānāgatā ༼syā.༽ atītenānāgatā
 [^d31]: Avasesā saṅkhārā ༼sī. | syā. | kaṃ.༽ avasesā saṅkhārā saṅkhārā
-[^d32]: pahīnā ༼sī. | ka.༽ pahīno anusayavārena pana na sameti
+[^d32]: pahīnā ༼sī. | ka.༽ pahīno
 [^d33]: vīriyindriyaṃ ༼sī. | syā.༽ viriyindiyaṃ
 [^d34]: avaseso kāyo ༼sī. | syā. | ka.༽ avasesā kāyo
 [^d35]: Tayo maggasamaṅgino ༼pī.༽ tayo puggalā

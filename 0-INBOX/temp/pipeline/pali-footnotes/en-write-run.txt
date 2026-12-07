@@ -1,0 +1,157 @@
+## pi-1
+AI_translation: 1 changes
+  heading bracket removed
+track: 0 changes
+  
+track drops: 0
+  
+## pi-2
+AI_translation: 27 changes
+  d3: Dha. Sa. 596-599
+  d9: Likewise further on.
+  d23: Likewise further on.
+  d40: Likewise further on.
+  d45: Dha. Sa. 9
+  d55: Likewise further on.
+  d60: Likewise further on.
+  d61: But in the Analysis of the Elements there is no difference in reading.
+  d62: But in the Analysis of the Elements there is no difference in reading.
+  d64: See the Long Discourses.
+  d65: See the Long Discourses.
+  d66: Ma. Ni. 1.148
+  d68: Likewise further on.
+  d71: Likewise further on; the commentary should be consulted.
+  d79: Dha. Sa. 1121
+  d85: Dha. Sa. 1127
+  d89: Dha. Sa. 1141
+  d94: Dī. Ni. 3.305
+  d96: kumbha + īra + a = bhaya
+  d100: A. Ni. 8.14
+  d101: A. Ni. 8.14
+  d102: A. Ni. 8.14
+  d112: Dī. Ni. 2.7
+  d113: A. Ni. 3.71
+  d99 removed -> has recovered from illness (Saddanīti); see the subcommentary on the text of A. Ni. 6.16.
+  inline: This reading is not in the matrix, but in the explanation it is seen in all the books.
+  inline: (Of these, what is craving for becoming?)
+track: 4 changes
+  d64: See the Long Discourses.
+  d85: Dha. Sa. 1127
+  inline: This reading is not in the matrix, but in the explanation it is seen in all the books.
+  inline: (Of these, what is craving for becoming?)
+track drops: 23
+  d3 (its durchen is not in this file)
+  d9 (its durchen is not in this file)
+  d23 (its durchen is not in this file)
+  d40 (its durchen is not in this file)
+  d45 (its durchen is not in this file)
+  d55 (its durchen is not in this file)
+  d60 (its durchen is not in this file)
+  d61 (its durchen is not in this file)
+  d62 (its durchen is not in this file)
+  d65 (its durchen is not in this file)
+  d66 (its durchen is not in this file)
+  d68 (its durchen is not in this file)
+  d71 (its durchen is not in this file)
+  d79 (its durchen is not in this file)
+  d89 (its durchen is not in this file)
+  d94 (its durchen is not in this file)
+  d96 (its durchen is not in this file)
+  d100 (its durchen is not in this file)
+  d101 (its durchen is not in this file)
+  d102 (its durchen is not in this file)
+  d112 (its durchen is not in this file)
+  d113 (its durchen is not in this file)
+  d99 -> footnote (not in this file: same in English)
+## pi-3
+AI_translation: 1 changes
+  d3: Likewise in the question section on pairs in the Vibhaṅga.
+track: 0 changes
+  
+track drops: 1
+  d3 (its durchen is not in this file)
+## pi-4
+AI_translation: 40 changes
+  d7: A. Ni. 4.135
+  d8: A. Ni. 4.133
+  d14: A. Ni. 4.171
+  d21: Vibha. 891
+  d23: Vibha. 893
+  d24: Likewise in the exposition of the pairs in the Analysis of Minor Matters.
+  d28: The correct form of the word needs consideration.
+  d32: Ma. Ni. 1.440; A. Ni. 3.28
+  d33: A. Ni. 3.25
+  d34: a potsherd (commentary) A. Ni. 3.25
+  d38: A. Ni. 3.30
+  d39: A. Ni. 3.30
+  d41: A. Ni. 3.133
+  d42: A. Ni. 3.133
+  d43: A. Ni. 3.133
+  d44: A. Ni. 3.100
+  d45: But it agrees with the Rūpasiddhi subcommentary.
+  d46: A. Ni. 3.26
+  d48: Dī. Ni. 3.115
+  d51: A. Ni. 4.132
+  d52: A. Ni. 4.105
+  d55: A. Ni. 4.108
+  d57: A. Ni. 4.110
+  d60: See the Aṅguttara Nikāya.
+  d63: Ma. Ni. 2.7
+  d66: Ma. Ni. 2.7
+  d72: Ma. Ni. 2.9
+  d77: A. Ni. 5.142
+  d78: A. Ni. 5.141
+  d79: A. Ni. 5.141
+  d80: A. Ni. 5.141
+  d81: A. Ni. 5.75
+  d85: A. Ni. 5.181
+  d89: Likewise further on.
+  d90: Likewise in all three places.
+  d92: A. Ni. 8.59
+  d84 removed -> smiles (commentary) A. Ni. 5.75
+  inline: speaks divisively
+  inline: unripe but looking ripe
+  inline: See Ma. Ni. 2 Kandaraka Sutta; and A. Ni. 1 Attantapa Sutta.
+track: 3 changes
+  d24: Likewise in the exposition of the pairs in the Analysis of Minor Matters.
+  d92: A. Ni. 8.59
+  inline: See Ma. Ni. 2 Kandaraka Sutta; and A. Ni. 1 Attantapa Sutta.
+track drops: 37
+  d7 (its durchen is not in this file)
+  d8 (its durchen is not in this file)
+  d14 (its durchen is not in this file)
+  d21 (its durchen is not in this file)
+  d23 (its durchen is not in this file)
+  d28 (its durchen is not in this file)
+  d32 (its durchen is not in this file)
+  d33 (its durchen is not in this file)
+  d34 (its durchen is not in this file)
+  d38 (its durchen is not in this file)
+  d39 (its durchen is not in this file)
+  d41 (its durchen is not in this file)
+  d42 (its durchen is not in this file)
+  d43 (its durchen is not in this file)
+  d44 (its durchen is not in this file)
+  d45 (its durchen is not in this file)
+  d46 (its durchen is not in this file)
+  d48 (its durchen is not in this file)
+  d51 (its durchen is not in this file)
+  d52 (its durchen is not in this file)
+  d55 (its durchen is not in this file)
+  d57 (its durchen is not in this file)
+  d60 (its durchen is not in this file)
+  d63 (its durchen is not in this file)
+  d66 (its durchen is not in this file)
+  d72 (its durchen is not in this file)
+  d77 (its durchen is not in this file)
+  d78 (its durchen is not in this file)
+  d79 (its durchen is not in this file)
+  d80 (its durchen is not in this file)
+  d81 (its durchen is not in this file)
+  d85 (its durchen is not in this file)
+  d89 (its durchen is not in this file)
+  d90 (its durchen is not in this file)
+  d84 -> footnote (not in this file: same in English)
+  inline «speaks divisively» (not in this file)
+  inline «unripe but looking ripe» (not in this file)
+written

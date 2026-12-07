@@ -1,0 +1,18 @@
+# Footnotes whose note stands IN FRONT of the segment in the edition (before its first word).
+# A marker at a segment's very start (or at a line start inside a several-line block, which the parser
+# makes one span per line) falls on the boundary with the previous segment or line, and the parser
+# strips a leading space, so for now the marker goes after the first word (or on the quoted words, see note).
+# When the library/front end can attach a footnote to the start of a segment, move these back to the front.
+# User, 2026-12-06.
+book	block	line	case	placed_now	true_position	note
+pi-5	^5-1	35	11	Puggalo[^fN]	before "Puggalo"	[iminā lakkhaṇena sakavādīpucchā dassitā]
+pi-5	^5-2	40	11	Puggalo[^fN]	before "Puggalo"	[iminā lakkhaṇena paravādīpucchā dassitā]
+pi-5	^5-22	160	9	"atthi puggalo attahitāya paṭipanno,"[^fN]	before "Puggalo"	[pu. pa. mātikā 4.24; a. ni. 4.95-96]; placed on the quote it cites (case 9 decision)
+pi-5	^5-652	3511	11	Na[^fN]	before "Na"	[aṭṭhakathānulomaṃ paravādīpucchālakkhaṇaṃ. tathāpāyaṃ pucchā sakavādissa, purimāyo ca imissaṃ duggatikathāyaṃ paravādissāti gahetabbā viya dissanti]
+pi-5	^5-344	1625	12	Sotāpattiphalasacchikiriyāya[^fN]	before "Sotāpattiphalasacchikiriyāya" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1627	12	Dukkhe[^fN]	before "Dukkhe" (segment start)	[paravādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1628	12	Rūpakkhandhe[^fN]	before "Rūpakkhandhe" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1629	12	Cakkhāyatane[^fN]	before "Cakkhāyatane" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1630	12	Cakkhudhātuyā[^fN]	before "Cakkhudhātuyā" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1631	12	Cakkhundriye[^fN]	before "Cakkhundriye" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]
+pi-5	^5-345	1632	12	Catūhi[^fN]	before "Catūhi" (line start inside the segment)	[sakavādīpucchālakkhaṇaṃ]

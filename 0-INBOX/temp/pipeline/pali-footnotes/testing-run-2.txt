@@ -1,0 +1,36 @@
+send   pi-1-subtitle
+         POST /v2/editions/<edition>/durchens  (68)
+           68 durchens read back
+send   pi-2-subtitle
+         POST /v2/editions/<edition>/durchens  (116)
+           116 durchens read back
+send   pi-3-subtitle
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+send   pi-4-subtitle
+         POST /v2/editions/<edition>/durchens  (91)
+           91 durchens read back
+
+text push on testing: 4 note(s) sent, 4 done, 0 failed, 0 not possible, 0 blocked
+durchens exit 0
+send   pi-2-subtitle
+         POST /v2/editions/<edition>/footnotes  (27)
+           27 footnotes read back
+send   pi-3-subtitle
+         POST /v2/editions/<edition>/footnotes  (1)
+           1 footnotes read back
+send   pi-4-subtitle
+         POST /v2/editions/<edition>/footnotes  (40)
+           40 footnotes read back
+
+text push on testing: 3 note(s) sent, 3 done, 0 failed, 0 not possible, 0 blocked
+footnotes exit 0
+send   pi-6
+         sync toc on vYtNelE9z5AWQ0jAv82cC  (delete what differs, post what is missing)
+           toc 1ddtdLP7z9a16R7b4Jqgf (old one(s) deleted)
+send   pi-7
+         sync toc on 03TkdCHL1y2qqnI0aVBNG  (delete what differs, post what is missing)
+           FAILED: network error for POST /v2/editions/03TkdCHL1y2qqnI0aVBNG/table-of-contents on testing: The read operation timed out
+
+text update on testing: 2 note(s) sent, 1 done, 1 failed, 0 not possible, 0 blocked
+toc exit 1

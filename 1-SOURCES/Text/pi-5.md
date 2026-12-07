@@ -32,17 +32,17 @@ Namo tassa bhagavato arahato sammāsambuddhassa ^T-1
 
 ##### Anulomapaccanīkaṃ ^5-1-1-1-0
 
-[iminā lakkhaṇena sakavādīpucchā dassitā] Puggalo upalabbhati saccikaṭṭhaparamatthenāti[^d1]? Āmantā. ↩️ Yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe. ↩️
+Puggalo[^f1] upalabbhati saccikaṭṭhaparamatthenāti[^d1]? Āmantā. ↩️ Yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe. ↩️
 Ājānāhi niggahaṃ. Hañci puggalo upalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe – ↩️ "yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. Yaṃ tattha vadesi – ↩️ "vattabbe kho – ‘puggalo upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ‘yo saccikaṭṭho paramattho, ↩️ tato so puggalo upalabbhati saccikaṭṭhaparamatthenā"’ti micchā.
 No ce pana vattabbe – "yo saccikaṭṭho paramattho, ↩️ tato so puggalo upalabbhati saccikaṭṭhaparamatthenā"ti, no ca vata re[^d2] vattabbe – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ↩️ Yaṃ tattha vadesi – "vattabbe kho – ‘puggalo upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘yo saccikaṭṭho paramattho, tato so puggalo upalabbhati saccikaṭṭhaparamatthenā"’ti micchā.
 Anulomapañcakaṃ. ^5-1
 
-[iminā lakkhaṇena paravādīpucchā dassitā] Puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe. ↩️
+Puggalo[^f2] nupalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Na hevaṃ vattabbe. ↩️
 Ājānāhi paṭikammaṃ. Hañci puggalo nupalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe – ↩️ "yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti. Yaṃ tattha vadesi – ↩️ "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ‘yo saccikaṭṭho paramattho, ↩️ tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"’ti micchā.
 No ce pana vattabbe – "yo saccikaṭṭho paramattho, ↩️ tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti, no ca vata re vattabbe – "puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti. ↩️ Yaṃ tattha vadesi – "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"’ti micchā.
 Paṭikammacatukkaṃ. ^5-2
 
-Tvaṃ ce pana maññasi – "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’ti, ↩️ tena tava[^d3] tattha hetāya paṭiññāya hevaṃ paṭijānantaṃ [ṭīkā oloketabbā] hevaṃ niggahetabbe. Atha taṃ niggaṇhāma. ↩️ Suniggahito ca[^d4] hosi.
+Tvaṃ ce pana maññasi – "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā’ti, ↩️ tena tava[^d3][^f3] tattha hetāya paṭiññāya hevaṃ paṭijānantaṃ[^f4] hevaṃ niggahetabbe. Atha taṃ niggaṇhāma. ↩️ Suniggahito ca[^d4] hosi.
 Hañci puggalo nupalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe – ↩️ "yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti. Yaṃ tattha vadesi – ↩️ "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ‘yo saccikaṭṭho paramattho, ↩️ tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"’ti micchā.
 No ce pana vattabbe – "yo saccikaṭṭho paramattho, ↩️ tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti, no ca vata re vattabbe – "puggalo nupalabbhati saccikaṭṭhaparamatthenā"ti. ↩️ Yaṃ tattha vadesi – "vattabbe kho – ‘puggalo nupalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘yo saccikaṭṭho paramattho, tato so puggalo nupalabbhati saccikaṭṭhaparamatthenā"’ti idaṃ te micchā.
 Niggahacatukkaṃ. ^5-3
@@ -157,7 +157,7 @@ Cakkhundriyañca upalabbhati saccikaṭṭhaparamatthena…pe… sotindriyañca 
 Ājānāhi niggahaṃ. Hañci puggalo upalabbhati saccikaṭṭhaparamatthena, aññātāvindriyañca upalabbhati saccikaṭṭhaparamatthena, ↩️ tena vata re vattabbe – "aññaṃ aññātāvindriyaṃ añño puggalo"ti. Yaṃ tattha vadesi – "vattabbe kho – ↩️ ‘puggalo upalabbhati saccikaṭṭhaparamatthena, aññātāvindriyañca upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘aññaṃ aññātāvindriyaṃ añño puggalo"’ti micchā.
 No ce pana vattabbe – "aññaṃ aññātāvindriyaṃ añño puggalo"ti, no ca vata re vattabbe – ↩️ "puggalo upalabbhati saccikaṭṭhaparamatthena, aññātāvindriyañca upalabbhati saccikaṭṭhaparamatthenā"ti. ↩️ Yaṃ tattha vadesi – "vattabbe kho – ‘puggalo upalabbhati saccikaṭṭhaparamatthena, ↩️ aññātāvindriyañca upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ‘aññaṃ aññātāvindriyaṃ añño puggalo"’ti micchā…pe…. ^5-21
 
-[pu. pa. mātikā 4.24; a. ni. 4.95-96] Puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Vuttaṃ bhagavatā – "atthi puggalo attahitāya paṭipanno," rūpañca upalabbhati saccikaṭṭhaparamatthenāti? ↩️ Āmantā. Aññaṃ rūpaṃ añño puggaloti? Na hevaṃ vattabbe.
+Puggalo nupalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Vuttaṃ bhagavatā – "atthi puggalo attahitāya paṭipanno,"[^f5] rūpañca upalabbhati saccikaṭṭhaparamatthenāti? ↩️ Āmantā. Aññaṃ rūpaṃ añño puggaloti? Na hevaṃ vattabbe.
 Ājānāhi paṭikammaṃ. Hañci vuttaṃ bhagavatā – ↩️ "atthi puggalo attahitāya paṭipanno," rūpañca upalabbhati saccikaṭṭhaparamatthena, tena vata re vattabbe – ↩️ "aññaṃ rūpaṃ añño puggalo"ti. Yaṃ tattha vadesi – "vattabbe kho – ‘vuttaṃ bhagavatā – ↩️ atthi puggalo attahitāya paṭipanno, rūpañca upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ↩️ ‘aññaṃ rūpaṃ añño puggalo"’ti micchā.
 No ce pana vattabbe – "aññaṃ rūpaṃ añño puggalo"ti, no ca vata re vattabbe – ↩️ "vuttaṃ bhagavatā – ‘atthi puggalo attahitāya paṭipanno,’ rūpañca upalabbhati saccikaṭṭhaparamatthenā"ti. ↩️ Yaṃ tattha vadesi – "vattabbe kho – ‘vuttaṃ bhagavatā – atthi puggalo attahitāya paṭipanno, ↩️ rūpañca upalabbhati saccikaṭṭhaparamatthena,’ no ca vattabbe – ‘aññaṃ rūpaṃ añño puggalo"’ti micchā…pe…. ^5-22
 
@@ -328,10 +328,10 @@ Puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti? 
 
 Na vattabbaṃ – "puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ loka"nti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️
 "Sa sattakkhattuparamaṃ, sandhāvitvāna puggalo;
-Dukkhassantakaro hoti, sabbasaṃyojanakkhayā"ti [saṃ. ni. 2.133; itivu. ↩️ 24 itivuttakepi].
+Dukkhassantakaro hoti, sabbasaṃyojanakkhayā"ti[^f6]. ↩️
 Attheva suttantoti? Āmantā. Tena hi puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti. ^5-74
 
-Na vattabbaṃ – "puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ loka"nti? Āmantā. Nanu vuttaṃ bhagavatā – "anamataggoyaṃ[^d8], ↩️ bhikkhave, saṃsāro. Pubbakoṭi na paññāyati, avijjānīvaraṇānaṃ sattānaṃ taṇhāsaṃyojanānaṃ sandhāvataṃ saṃsarata"nti [saṃ. ni. 2.124]! ↩️ Attheva suttantoti? Āmantā. Tena hi puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti. ^5-75
+Na vattabbaṃ – "puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ loka"nti? Āmantā. Nanu vuttaṃ bhagavatā – "anamataggoyaṃ[^d8], ↩️ bhikkhave, saṃsāro. Pubbakoṭi na paññāyati, avijjānīvaraṇānaṃ sattānaṃ taṇhāsaṃyojanānaṃ sandhāvataṃ saṃsarata"nti[^f7]! ↩️ Attheva suttantoti? Āmantā. Tena hi puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti. ^5-75
 
 Puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti? Āmantā. ↩️ Sveva puggalo sandhāvati asmā lokā paraṃ lokaṃ, parasmā lokā imaṃ lokanti? Na hevaṃ vattabbe…pe…. ^5-76
 
@@ -419,7 +419,7 @@ Cakkhundriyaṃ upādāya, sotindriyaṃ upādāya puggalassa paññattīti? Ām
 
 Ekavokārabhavaṃ upādāya ekassa puggalassa paññattīti? Āmantā. Catuvokārabhavaṃ upādāya catunnaṃ puggalānaṃ paññattīti? ↩️ Na hevaṃ vattabbe…pe… ekavokārabhavaṃ upādāya ekassa puggalassa paññattīti? Āmantā. ↩️ Pañcavokārabhavaṃ upādāya pañcannaṃ puggalānaṃ paññattīti? Na hevaṃ vattabbe…pe… ↩️ ekavokārabhave ekova puggaloti? Āmantā. Catuvokārabhave cattārova[^d11] puggalāti? Na hevaṃ vattabbe…pe… ↩️ ekavokārabhave ekova puggaloti? Āmantā. Pañcavokārabhave pañceva puggalāti? Na hevaṃ vattabbe…pe…. ^5-111
 
-Yathā rukkhaṃ upādāya chāyāya paññatti, evamevaṃ rūpaṃ upādāya puggalassa paññattīti? ( )[^d12] Yathā rukkhaṃ upādāya chāyāya paññatti, ↩️ rukkhopi anicco chāyāpi aniccā, evamevaṃ rūpaṃ upādāya puggalassa paññatti, rūpampi aniccaṃ puggalopi aniccoti? ↩️ Na hevaṃ vattabbe…pe… yathā rukkhaṃ upādāya chāyāya paññatti, añño rukkho aññā chāyā, ↩️ evamevaṃ rūpaṃ upādāya puggalassa paññatti, aññaṃ rūpaṃ añño puggaloti? Na hevaṃ vattabbe…pe…. ^5-112
+Yathā rukkhaṃ upādāya chāyāya paññatti, evamevaṃ rūpaṃ upādāya puggalassa paññattīti? ( )[^d12][^f8] Yathā rukkhaṃ upādāya chāyāya paññatti, ↩️ rukkhopi anicco chāyāpi aniccā, evamevaṃ rūpaṃ upādāya puggalassa paññatti, rūpampi aniccaṃ puggalopi aniccoti? ↩️ Na hevaṃ vattabbe…pe… yathā rukkhaṃ upādāya chāyāya paññatti, añño rukkho aññā chāyā, ↩️ evamevaṃ rūpaṃ upādāya puggalassa paññatti, aññaṃ rūpaṃ añño puggaloti? Na hevaṃ vattabbe…pe…. ^5-112
 
 Yathā gāmaṃ upādāya gāmikassa paññatti, evamevaṃ rūpaṃ upādāya puggalassa paññattīti? Yathā gāmaṃ upādāya gāmikassa paññatti, ↩️ añño gāmo añño gāmiko, evamevaṃ rūpaṃ upādāya puggalassa paññatti, aññaṃ rūpaṃ añño puggaloti? Na hevaṃ vattabbe…pe…. ^5-113
 
@@ -442,7 +442,7 @@ Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmant�
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu yo na passati yaṃ na passati yena na passati, ↩️ so na passati taṃ na passati tena na passatīti? Āmantā. Hañci yo na passati yaṃ na passati yena na passati, ↩️ so na passati taṃ na passati tena na passati; no ca vata re vattabbe – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ↩️
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu yo na suṇāti…pe… yo na ghāyati… yo na sāyati… ↩️ yo na phusati… yo na vijānāti yaṃ na vijānāti yena na vijānāti, so na vijānāti taṃ na vijānāti tena na vijānātīti? ↩️ Āmantā. Hañci yo na vijānāti yaṃ na vijānāti yena na vijānāti, so na vijānāti taṃ na vijānāti tena na vijānāti; ↩️ no ca vata re vattabbe – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-120
 
-Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "passāmahaṃ, bhikkhave, dibbena cakkhunā visuddhena atikkantamānusakena satte cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, ↩️ sugate duggate yathākammūpage satte pajānāmī"ti [ma. ni. 1.213 thokaṃ visadisaṃ]! ↩️ Attheva suttantoti? Āmantā. Tena hi puggalo upalabbhati saccikaṭṭhaparamatthenāti. ^5-121
+Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "passāmahaṃ, bhikkhave, dibbena cakkhunā visuddhena atikkantamānusakena satte cavamāne upapajjamāne hīne paṇīte suvaṇṇe dubbaṇṇe, ↩️ sugate duggate yathākammūpage satte pajānāmī"ti[^f9]! ↩️ Attheva suttantoti? Āmantā. Tena hi puggalo upalabbhati saccikaṭṭhaparamatthenāti. ^5-121
 
 Vuttaṃ bhagavatā – "passāmahaṃ, bhikkhave, dibbena cakkhunā visuddhena atikkantamānusakena satte cavamāne upapajjamāne hīne paṇīte ↩️ suvaṇṇe dubbaṇṇe, sugate duggate yathākammūpage satte pajānāmī"ti katvā teneva kāraṇena puggalo upalabbhati ↩️ saccikaṭṭhaparamatthenāti? Āmantā. Bhagavā dibbena cakkhunā visuddhena atikkantamānusakena rūpaṃ passati puggalaṃ passatīti? ↩️ Rūpaṃ passati. Rūpaṃ puggalo, rūpaṃ cavati, rūpaṃ upapajjati, rūpaṃ yathākammūpaganti? Na hevaṃ vattabbe. ↩️
 Bhagavā dibbena cakkhunā visuddhena atikkantamānusakena rūpaṃ passati puggalaṃ passatīti? Puggalaṃ passati. Puggalo rūpaṃ rūpāyatanaṃ ↩️ rūpadhātu nīlaṃ pītakaṃ lohitakaṃ odātaṃ cakkhuviññeyyaṃ cakkhusmiṃ paṭihaññati, cakkhussa āpāthaṃ āgacchatīti? Na hevaṃ vattabbe. ↩️
@@ -645,7 +645,7 @@ Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Puggalo saṅkhato
 
 Puggalo neva saṅkhato nāsaṅkhatoti? Āmantā. Saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭīti? Na hevaṃ vattabbe…pe…. ^5-209
 
-Saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭīti? Āmantā. Nanu vuttaṃ bhagavatā – "dvemā, bhikkhave, dhātuyo. Katamā dve? ↩️ Saṅkhatā ca dhātu asaṅkhatā ca dhātu. Imā kho, bhikkhave, dve dhātuyo"ti [ma. ni. 1.125, ālapanamattameva nānaṃ]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭī"ti. ^5-210
+Saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭīti? Āmantā. Nanu vuttaṃ bhagavatā – "dvemā, bhikkhave, dhātuyo. Katamā dve? ↩️ Saṅkhatā ca dhātu asaṅkhatā ca dhātu. Imā kho, bhikkhave, dve dhātuyo"ti[^f10]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "saṅkhatañca asaṅkhatañca ṭhapetvā atthaññā tatiyā koṭī"ti. ^5-210
 
 Puggalo neva saṅkhato nāsaṅkhatoti? Āmantā. Aññaṃ saṅkhataṃ, aññaṃ asaṅkhataṃ, añño puggaloti? Na hevaṃ vattabbe…pe…. ^5-211
 
@@ -653,9 +653,9 @@ Khandhā saṅkhatā, nibbānaṃ asaṅkhataṃ, puggalo neva saṅkhato nāsa�
 
 Rūpaṃ saṅkhataṃ, nibbānaṃ asaṅkhataṃ, puggalo neva saṅkhato nāsaṅkhatoti? Āmantā. Aññaṃ rūpaṃ, aññaṃ nibbānaṃ, añño puggaloti? ↩️ Na hevaṃ vattabbe. Vedanā… saññā… saṅkhārā… viññāṇaṃ saṅkhataṃ, nibbānaṃ asaṅkhataṃ, puggalo neva saṅkhato nāsaṅkhatoti? ↩️ Āmantā. Aññaṃ viññāṇaṃ, aññaṃ nibbānaṃ, añño puggaloti? Na hevaṃ vattabbe…pe…. ^5-213
 
-Puggalassa uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyatīti? Āmantā. Puggalo saṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, saṅkhatassa saṅkhatalakkhaṇāni. ↩️ Saṅkhatānaṃ, bhikkhave, dhammānaṃ[^d14] uppādo paññāyati, vayo paññāyati, ṭhitānaṃ aññathattaṃ paññāyatī"ti [a. ni. 3.47]. ↩️ Puggalassa uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyati; tena hi puggalo saṅkhatoti. ^5-214
+Puggalassa uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyatīti? Āmantā. Puggalo saṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, saṅkhatassa saṅkhatalakkhaṇāni. ↩️ Saṅkhatānaṃ, bhikkhave, dhammānaṃ[^f11] uppādo paññāyati, vayo paññāyati, ṭhitānaṃ aññathattaṃ paññāyatī"ti[^f12]. ↩️ Puggalassa uppādo paññāyati, vayo paññāyati, ṭhitassa aññathattaṃ paññāyati; tena hi puggalo saṅkhatoti. ^5-214
 
-Puggalassa na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṃ paññāyatīti? Āmantā. Puggalo asaṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, asaṅkhatassa asaṅkhatalakkhaṇāni. ↩️ Asaṅkhatānaṃ, bhikkhave, dhammānaṃ na uppādo paññāyati, na vayo paññāyati, na ṭhitānaṃ aññathattaṃ paññāyatī"ti [a. ni. 3.48]. ↩️ Puggalassa na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṃ paññāyati; tena hi puggalo asaṅkhatoti. ^5-215
+Puggalassa na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṃ paññāyatīti? Āmantā. Puggalo asaṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, asaṅkhatassa asaṅkhatalakkhaṇāni. ↩️ Asaṅkhatānaṃ, bhikkhave, dhammānaṃ na uppādo paññāyati, na vayo paññāyati, na ṭhitānaṃ aññathattaṃ paññāyatī"ti[^f13]. ↩️ Puggalassa na uppādo paññāyati, na vayo paññāyati, na ṭhitassa aññathattaṃ paññāyati; tena hi puggalo asaṅkhatoti. ^5-215
 
 Parinibbuto puggalo atthatthamhi, natthatthamhīti? Atthatthamhīti. Parinibbuto puggalo sassatoti? ↩️ Na hevaṃ vattabbe…pe… natthatthamhīti. Parinibbuto puggalo ucchinnoti? Na hevaṃ vattabbe…pe…. ^5-216
 
@@ -682,7 +682,7 @@ Atthi koci kāye kāyānupassī viharatīti katvā tena ca kāraṇena puggalo u
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️
 "Suññato lokaṃ avekkhassu, mogharāja sadā sato;
 Attānudiṭṭhiṃ ūhacca[^d15], evaṃ maccutaro siyā; ↩️
-Evaṃ lokaṃ avekkhantaṃ, maccurājā na passatī"ti [su. ni. 1125; cūḷani. 88 mogharājamāṇavapucchāniddesa]. ↩️
+Evaṃ lokaṃ avekkhantaṃ, maccurājā na passatī"ti[^f14]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-226
 
 Puggalo avekkhatīti? Āmantā. Saha rūpena avekkhati, vinā rūpena avekkhatīti? Saha rūpena avekkhatīti. ↩️ Taṃ jīvaṃ taṃ sarīranti? Na hevaṃ vattabbe…pe… vinā rūpena avekkhatīti, aññaṃ jīvaṃ aññaṃ sarīranti? Na hevaṃ vattabbe…pe…. ^5-227
@@ -691,11 +691,11 @@ Puggalo avekkhatīti? Āmantā. Abbhantaragato avekkhati, bahiddhā nikkhamitvā
 
 Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmantā. ↩️ Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – ↩️ "atthi puggalo attahitāya paṭipanno"ti. Attheva suttantoti? Āmantā. Tena hi puggalo upalabbhati saccikaṭṭhaparamatthenāti. ^5-229
 
-Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmantā. ↩️ Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "ekapuggalo, bhikkhave, ↩️ loke uppajjamāno uppajjati bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussāna"nti [a. ↩️ ni. 1.162-169]. Attheva suttantoti? Āmantā. Tena hi puggalo upalabbhati saccikaṭṭhaparamatthenāti. ^5-230
+Na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti? Āmantā. ↩️ Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "ekapuggalo, bhikkhave, ↩️ loke uppajjamāno uppajjati bahujanahitāya bahujanasukhāya lokānukampāya atthāya hitāya sukhāya devamanussāna"nti[^f15]. ↩️ Attheva suttantoti? Āmantā. Tena hi puggalo upalabbhati saccikaṭṭhaparamatthenāti. ^5-230
 
-Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī ↩️ avitathavādī anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "sabbe dhammā anattā"ti [ma. ni. 1.356; dha. pa. ↩️ 279 dhammapade]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-231
+Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī ↩️ avitathavādī anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "sabbe dhammā anattā"ti[^f16]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-231
 
-Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī anaññathavādīti? Āmantā. ↩️ Vuttaṃ bhagavatā – "dukkhameva uppajjamānaṃ uppajjati, dukkhameva[^d16] nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati, ↩️ aparappaccayaññāṇamevassa ettha hoti. Ettāvatā kho, kaccāna, sammādiṭṭhi hotī"ti [saṃ. ni. 2.15]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-232
+Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. ↩️ Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī anaññathavādīti? Āmantā. ↩️ Vuttaṃ bhagavatā – "dukkhameva uppajjamānaṃ uppajjati, dukkhameva[^f17] nirujjhamānaṃ nirujjhatīti na kaṅkhati na vicikicchati, ↩️ aparappaccayaññāṇamevassa ettha hoti. Ettāvatā kho, kaccāna, sammādiṭṭhi hotī"ti[^f18]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-232
 
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu vajirā bhikkhunī māraṃ pāpimantaṃ etadavoca – ↩️
 "Kinnu sattoti paccesi, māra diṭṭhigataṃ nu te;
@@ -703,19 +703,19 @@ Suddhasaṅkhārapuñjoyaṃ, nayidha sattupalabbhati. ↩️
 "Yathā hi[^d17] aṅgasambhārā, hoti saddo ratho iti;
 Evaṃ khandhesu santesu, hoti sattoti sammuti[^d18]. ↩️
 "Dukkhameva hi sambhoti, dukkhaṃ tiṭṭhati veti ca;
-Nāññatra dukkhā sambhoti, nāññaṃ dukkhā nirujjhatī"ti [saṃ. ni. ↩️ 1.171].
+Nāññatra dukkhā sambhoti, nāññaṃ dukkhā nirujjhatī"ti[^f19]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-233
 
-Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu āyasmā ānando bhagavantaṃ etadavoca – ↩️ "‘suñño loko suñño loko’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘suñño loko’ti vuccatī"ti? ↩️ "Yasmā kho, ānanda, suññaṃ attena vā attaniyena vā, tasmā ‘suñño loko’ti vuccati. Kiñcānanda, suññaṃ attena vā attaniyena vā? ↩️ Cakkhuṃ kho, ānanda, suññaṃ attena vā attaniyena vā, rūpā suññā…pe… cakkhuviññāṇaṃ suññaṃ… cakkhusamphasso suñño… ↩️ yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi suññaṃ attena vā attaniyena vā, ↩️ sotaṃ suññaṃ…pe… saddā suññā… ghānaṃ suññaṃ… gandhā suññā… jivhā suññā… rasā suññā… kāyo suñño… phoṭṭhabbā suññā… mano suñño… dhammā suññā… ↩️ manoviññāṇaṃ suññaṃ… manosamphasso suñño… yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, ↩️ tampi suññaṃ attena vā attaniyena vā. Yasmā kho, ānanda, suññaṃ attena vā attaniyena vā, tasmā ‘suñño loko’ti vuccatī"ti [saṃ. ni. ↩️ 4.85]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-234
+Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu āyasmā ānando bhagavantaṃ etadavoca – ↩️ "‘suñño loko suñño loko’ti, bhante, vuccati. Kittāvatā nu kho, bhante, ‘suñño loko’ti vuccatī"ti? ↩️ "Yasmā kho, ānanda, suññaṃ attena vā attaniyena vā, tasmā ‘suñño loko’ti vuccati. Kiñcānanda, suññaṃ attena vā attaniyena vā? ↩️ Cakkhuṃ kho, ānanda, suññaṃ attena vā attaniyena vā, rūpā suññā…pe… cakkhuviññāṇaṃ suññaṃ… cakkhusamphasso suñño… ↩️ yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi suññaṃ attena vā attaniyena vā, ↩️ sotaṃ suññaṃ…pe… saddā suññā… ghānaṃ suññaṃ… gandhā suññā… jivhā suññā… rasā suññā… kāyo suñño… phoṭṭhabbā suññā… mano suñño… dhammā suññā… ↩️ manoviññāṇaṃ suññaṃ… manosamphasso suñño… yampidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, ↩️ tampi suññaṃ attena vā attaniyena vā. Yasmā kho, ānanda, suññaṃ attena vā attaniyena vā, tasmā ‘suñño loko’ti vuccatī"ti[^f20]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-234
 
-Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī ↩️ anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "attani vā, bhikkhave, sati ‘attaniyaṃ me’ti assā"ti? "Evaṃ, bhante". ↩️ "Attaniye vā, bhikkhave, sati ‘attā me’ti assā"ti? "Evaṃ, bhante". "Attani ca, bhikkhave, attaniye ca saccato thetato anupalabbhiyamāne[^d19] ↩️ yampidaṃ[^d20] diṭṭhiṭṭhānaṃ so loko so attā so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo, sassatisamaṃ tatheva ṭhassāmīti – ↩️ ‘nanvāyaṃ, bhikkhave, kevalo paripūro bāladhammo"’ti? "Kiñhi no siyā, bhante, kevalo hi, bhante, paripūro bāladhammo"ti [ma. ni. ↩️ 1.244]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-235
+Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī ↩️ anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "attani vā, bhikkhave, sati ‘attaniyaṃ me’ti assā"ti? "Evaṃ, bhante". ↩️ "Attaniye vā, bhikkhave, sati ‘attā me’ti assā"ti? "Evaṃ, bhante". "Attani ca, bhikkhave, attaniye ca saccato thetato anupalabbhiyamāne[^f21] ↩️ yampidaṃ[^d20][^f22] diṭṭhiṭṭhānaṃ so loko so attā so pecca bhavissāmi nicco dhuvo sassato avipariṇāmadhammo, sassatisamaṃ tatheva ṭhassāmīti – ↩️ ‘nanvāyaṃ, bhikkhave, kevalo paripūro bāladhammo"’ti? "Kiñhi no siyā, bhante, kevalo hi, bhante, paripūro bāladhammo"ti[^f23]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-235
 
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī ↩️ anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "tayo me, seniya, satthāro santo saṃvijjamānā lokasmiṃ. Katame tayo? ↩️ Idha, seniya, ekacco satthā diṭṭheva dhamme attānaṃ saccato thetato paññāpeti, abhisamparāyañca attānaṃ saccato thetato paññāpeti. ↩️
 "Idha pana, seniya, ekacco satthā diṭṭheva hi kho dhamme attānaṃ saccato thetato paññāpeti, ↩️ no ca kho abhisamparāyaṃ attānaṃ saccato thetato paññāpeti.
 "Idha pana, seniya, ↩️ ekacco satthā diṭṭhe ceva dhamme attānaṃ saccato thetato na paññāpeti, abhisamparāyañca attānaṃ saccato thetato na paññāpeti. ↩️
 "Tatra, seniya, yvāyaṃ satthā diṭṭhe ceva dhamme attānaṃ saccato thetato paññāpeti, abhisamparāyañca attānaṃ saccato thetato paññāpeti – ↩️ ayaṃ vuccati, seniya, satthā sassatavādo.
 "Tatra, seniya, yvāyaṃ satthā diṭṭheva hi kho dhamme attānaṃ saccato thetato paññāpeti, ↩️ no ca kho abhisamparāyaṃ attānaṃ saccato thetato paññāpeti – ayaṃ vuccati, seniya, satthā ucchedavādo. ↩️
-"Tatra, seniya, yvāyaṃ satthā diṭṭhe ceva dhamme attānaṃ saccato thetato na paññāpeti, ↩️ abhisamparāyañca attānaṃ saccato thetato na paññāpeti – ayaṃ vuccati, seniya, satthā sammāsambuddho. ↩️ Ime kho, seniya, tayo satthāro santo saṃvijjamānā lokasmi"nti [pu. pa. 131 puggalapaññattiyaṃ, atthato ekaṃ]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-236
+"Tatra, seniya, yvāyaṃ satthā diṭṭhe ceva dhamme attānaṃ saccato thetato na paññāpeti, ↩️ abhisamparāyañca attānaṃ saccato thetato na paññāpeti – ayaṃ vuccati, seniya, satthā sammāsambuddho. ↩️ Ime kho, seniya, tayo satthāro santo saṃvijjamānā lokasmi"nti[^f24]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-236
 
 Puggalo upalabbhati saccikaṭṭhaparamatthenāti? Āmantā. Nanu bhagavā saccavādī kālavādī bhūtavādī tathavādī avitathavādī ↩️ anaññathavādīti? Āmantā. Vuttaṃ bhagavatā – "sappikumbho"ti? Āmantā. Atthi koci sappissa kumbhaṃ karotīti? ↩️ Na hevaṃ vattabbe…pe… tena hi na vattabbaṃ – "puggalo upalabbhati saccikaṭṭhaparamatthenā"ti. ^5-237
 
@@ -841,7 +841,7 @@ Sakadāgāmissa vicikicchā pahīnā…pe… oḷāriko byāpādo pahīno, na pa
 Sotāpannassa sakkāyadiṭṭhi pahīnā, na parihāyati sotāpanno sotāpattiphalāti? Āmantā. ↩️ Sakadāgāmissa sakkāyadiṭṭhi pahīnā…pe… oḷāriko byāpādo pahīno, na parihāyati sakadāgāmī sakadāgāmiphalāti? Na hevaṃ vattabbe. ↩️
 Sotāpannassa vicikicchā pahīnā…pe… apāyagamanīyo moho pahīno, na parihāyati sotāpanno sotāpattiphalāti? Āmantā. ↩️ Sakadāgāmissa sakkāyadiṭṭhi pahīnā…pe… oḷāriko byāpādo pahīno, na parihāyati sakadāgāmī sakadāgāmiphalāti? Na hevaṃ vattabbe. ^5-259
 
-Parihāyati arahā arahattāti? Āmantā. Nanu arahato rāgo pahīno ucchinnamūlo tālāvatthukato anabhāvaṅkato[^d22] āyatiṃ anuppādadhammoti? ↩️ Āmantā. Hañci arahato rāgo pahīno ucchinnamūlo tālāvatthukato anabhāvaṅkato āyatiṃ anuppādadhammo, no ca vata re[^d23] vattabbe – ↩️ "parihāyati arahā arahattā"ti.
+Parihāyati arahā arahattāti? Āmantā. Nanu arahato rāgo pahīno ucchinnamūlo tālāvatthukato anabhāvaṅkato[^d22] āyatiṃ anuppādadhammoti? ↩️ Āmantā. Hañci arahato rāgo pahīno ucchinnamūlo tālāvatthukato anabhāvaṅkato āyatiṃ anuppādadhammo, no ca vata re[^d23][^f25] vattabbe – ↩️ "parihāyati arahā arahattā"ti.
 Parihāyati arahā arahattāti? Āmantā. Nanu arahato doso pahīno…pe… moho pahīno… ↩️ māno pahīno… diṭṭhi pahīnā… vicikicchā pahīnā… thinaṃ pahīnaṃ… uddhaccaṃ pahīnaṃ… ahirikaṃ pahīnaṃ… ↩️ anottappaṃ pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammanti? Āmantā. ↩️ Hañci arahato anottappaṃ pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammaṃ, no ca vata re vattabbe – ↩️ "parihāyati arahā arahattā"ti.
 Parihāyati arahā arahattāti? Āmantā. Nanu arahato rāgappahānāya maggo bhāvitoti? Āmantā. ↩️ Hañci arahato rāgappahānāya maggo bhāvito, no ca vata re vattabbe – "parihāyati arahā arahattā"ti.
 Parihāyati arahā arahattāti? Āmantā. ↩️ Nanu arahato rāgappahānāya satipaṭṭhānā bhāvitā…pe… sammappadhānā bhāvitā… iddhipādā bhāvitā… indriyā bhāvitā… balā bhāvitā… ↩️ bojjhaṅgā bhāvitāti? Āmantā. Hañci arahato rāgappahānāya bojjhaṅgā bhāvitā, no ca vata re vattabbe – "parihāyati arahā arahattā"ti. ↩️
@@ -864,7 +864,7 @@ Asamayavimuttassa arahato rāgappahānāya maggo bhāvito…pe… bojjhaṅgā b
 Asamayavimuttassa arahato dosappahānāya…pe… ↩️ anottappapahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā, na parihāyati asamayavimutto arahā arahattāti? Āmantā. ↩️ Samayavimuttassa arahato anottappapahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā, na parihāyati samayavimutto arahā arahattāti? ↩️ Na hevaṃ vattabbe.
 Asamayavimutto arahā vītarāgo vītadoso vītamoho…pe… sacchikātabbaṃ sacchikataṃ, ↩️ na parihāyati asamayavimutto arahā arahattāti? Āmantā. Samayavimutto arahā vītarāgo vītadoso vītamoho…pe… ↩️ sacchikātabbaṃ sacchikataṃ, na parihāyati samayavimutto arahā arahattāti? Na hevaṃ vattabbe…pe…. ^5-263
 
-Parihāyati arahā arahattāti? Āmantā. Sāriputto thero parihāyittha arahattāti? Na hevaṃ vattabbe. ↩️ Mahāmoggallāno[^d26] thero… mahākassapo thero… mahākaccāyano[^d27] thero… mahākoṭṭhiko[^d28] thero… mahāpanthako thero parihāyittha arahattāti? ↩️ Na hevaṃ vattabbe.
+Parihāyati arahā arahattāti? Āmantā. Sāriputto thero parihāyittha arahattāti? Na hevaṃ vattabbe. ↩️ Mahāmoggallāno[^d26] thero… mahākassapo thero… mahākaccāyano[^f26] thero… mahākoṭṭhiko[^d28] thero… mahāpanthako thero parihāyittha arahattāti? ↩️ Na hevaṃ vattabbe.
 Sāriputto thero na parihāyittha arahattāti? Āmantā. Hañci sāriputto thero na parihāyittha arahattā, ↩️ no ca vata re vattabbe – "parihāyati arahā arahattā"ti.
 Mahāmoggallāno thero… mahākassapo thero… ↩️ mahākaccāyano thero… mahākoṭṭhiko thero… mahāpanthako thero na parihāyittha arahattāti? Āmantā. ↩️ Hañci mahāpanthako thero na parihāyittha arahattā, no ca vata re vattabbe – "parihāyati arahā arahattā"ti.
 Ariyapuggalasaṃsandanaṃ. ^5-264
@@ -872,8 +872,8 @@ Ariyapuggalasaṃsandanaṃ. ^5-264
 #### Suttasādhanaparihāni ^5-2-3-0
 
 Parihāyati arahā arahattāti? Āmantā. Nanu vuttaṃ bhagavatā –
-"Uccāvacā hi paṭipadā[^d29], samaṇena pakāsitā; ↩️
-Na pāraṃ diguṇaṃ yanti, nayidaṃ ekaguṇaṃ muta"nti [su. ni. 719 suttanipāte].
+"Uccāvacā hi paṭipadā[^f27], samaṇena pakāsitā; ↩️
+Na pāraṃ diguṇaṃ yanti, nayidaṃ ekaguṇaṃ muta"nti[^f28].
 Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "parihāyati arahā arahattā"ti.
 Parihāyati arahā arahattāti? Āmantā. Atthi chinnassa chediyanti? Na hevaṃ vattabbe. ↩️
 Atthi chinnassa chediyanti? Āmantā. Nanu vuttaṃ bhagavatā –
@@ -888,10 +888,10 @@ Katassa paticayo natthi, karaṇīyaṃ na vijjati. ↩️
 "Selo yathā ekagghano, vātena na samīrati;
 Evaṃ rūpā rasā saddā, gandhā phassā ca kevalā. ↩️
 "Iṭṭhā dhammā aniṭṭhā ca, nappavedhenti tādino;
-Ṭhitaṃ cittaṃ vippamuttaṃ, vayaṃ cassānupassatī"ti [mahāva. ↩️ 244; a. ni. 6.55].
+Ṭhitaṃ cittaṃ vippamuttaṃ, vayaṃ cassānupassatī"ti[^f29]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi katassa paticayo"ti. ^5-266
 
-Na vattabbaṃ – "parihāyati arahā arahattā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "pañcime, bhikkhave, dhammā samayavimuttassa bhikkhuno parihānāya saṃvattanti. Katame pañca? ↩️ Kammārāmatā, bhassārāmatā, niddārāmatā, saṅgaṇikārāmatā, yathāvimuttaṃ cittaṃ na paccavekkhati. ↩️ Ime kho, bhikkhave, pañca dhammā samayavimuttassa bhikkhuno parihānāya saṃvattantī"ti [a. ni. 5.149]. Attheva suttantoti? Āmantā. ↩️ Tena hi parihāyati arahā arahattāti.
+Na vattabbaṃ – "parihāyati arahā arahattā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "pañcime, bhikkhave, dhammā samayavimuttassa bhikkhuno parihānāya saṃvattanti. Katame pañca? ↩️ Kammārāmatā, bhassārāmatā, niddārāmatā, saṅgaṇikārāmatā, yathāvimuttaṃ cittaṃ na paccavekkhati. ↩️ Ime kho, bhikkhave, pañca dhammā samayavimuttassa bhikkhuno parihānāya saṃvattantī"ti[^f30]. Attheva suttantoti? Āmantā. ↩️ Tena hi parihāyati arahā arahattāti.
 Atthi arahato kammārāmatāti? Na hevaṃ vattabbe.
 Atthi arahato kammārāmatāti? Āmantā. ↩️ Atthi arahato rāgo kāmarāgo kāmarāgapariyuṭṭhānaṃ kāmarāgasaṃyojanaṃ kāmogho kāmayogo kāmacchandanīvaraṇanti? ↩️ Na hevaṃ vattabbe.
 Atthi arahato bhassārāmatā, atthi arahato niddārāmatā, ↩️ atthi arahato saṅgaṇikārāmatāti? Na hevaṃ vattabbe.
@@ -936,7 +936,7 @@ Saññasattesu devesu atthi brahmacariyavāsoti? Āmantā. Asaññasattesu deves
 Atthi manussesu brahmacariyavāsoti? Atthi yattha atthi, atthi yattha natthīti. Paccantimesu janapadesu atthi yattha atthi, ↩️ atthi yattha natthi brahmacariyavāso milakkhesu aviññātāresu yattha natthi gati bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānaṃ, ↩️ majjhimesu janapadesu atthi yattha atthi, atthi yattha natthi brahmacariyavāsoti? Na hevaṃ vattabbe. ↩️
 Manussesu atthi yattha atthi, atthi yattha natthi brahmacariyavāsoti? Āmantā. Kattha atthi, kattha natthīti? ↩️ Paccantimesu janapadesu natthi brahmacariyavāso milakkhesu aviññātāresu yattha natthi gati bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ ↩️ upāsikānaṃ, majjhimesu janapadesu atthi brahmacariyavāsoti. Paccantimesu janapadesu natthi brahmacariyavāso ↩️ milakkhesu aviññātāresu yattha natthi gati bhikkhūnaṃ bhikkhunīnaṃ upāsakānaṃ upāsikānanti? Āmantā. ↩️ Majjhimesu janapadesu natthi brahmacariyavāsoti? Na hevaṃ vattabbe.
 Majjhimesu janapadesu atthi brahmacariyavāsoti? Āmantā. ↩️ Paccantimesu janapadesu atthi brahmacariyavāso milakkhesu aviññātāresu yattha natthi gati bhikkhūnaṃ ↩️ bhikkhunīnaṃ upāsakānaṃ upāsikānanti? Na hevaṃ vattabbe.
-Atthi devesu brahmacariyavāsoti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse adhiggaṇhanti deve ca tāvatiṃse! ↩️ Katamehi tīhi? Sūrā, satimanto, idha brahmacariyavāso"ti [a. ni. 9.21]. Attheva suttantoti? Āmantā. ↩️ Tena hi natthi devesu brahmacariyavāsoti.
+Atthi devesu brahmacariyavāsoti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "tīhi, bhikkhave, ṭhānehi jambudīpakā manussā uttarakuruke ca manusse adhiggaṇhanti deve ca tāvatiṃse! ↩️ Katamehi tīhi? Sūrā, satimanto, idha brahmacariyavāso"ti[^f31]. Attheva suttantoti? Āmantā. ↩️ Tena hi natthi devesu brahmacariyavāsoti.
 Sāvatthiyaṃ vuttaṃ bhagavatā – "idha brahmacariyavāso"ti? ↩️ Āmantā. Sāvatthiyaṃyeva brahmacariyavāso, natthi aññatra brahmacariyavāsoti? Na hevaṃ vattabbe. ^5-271
 
 Anāgāmissa puggalassa pañcorambhāgiyāni saṃyojanāni pahīnāni, pañcuddhambhāgiyāni saṃyojanāni appahīnāni, ↩️ ito cutassa tattha upapannassa kuhiṃ phaluppattīti? Tattheva. Hañci anāgāmissa puggalassa pañcorambhāgiyāni saṃyojanāni pahīnāni, ↩️ pañcuddhambhāgiyāni saṃyojanāni appahīnāni, ito cutassa tattha upapannassa tahiṃ phaluppatti; ↩️ no ca vata re vattabbe – "natthi devesu brahmacariyavāso"ti.
@@ -987,7 +987,7 @@ Maggadassanena kiṃ jahatīti? Uddhaccaṃ avijjaṃ tadekaṭṭhe ca kilese j
 
 Na vattabbaṃ – "odhisodhiso kilese jahatī"ti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Anupubbena medhāvī, thokaṃ thokaṃ khaṇe khaṇe; ↩️
-Kammāro rajatasseva, niddhame malamattano"ti [dha. pa. 239 dhammapade].
+Kammāro rajatasseva, niddhame malamattano"ti[^f32].
 Attheva suttantoti? ↩️ Āmantā. Tena hi na vattabbaṃ – "odhisodhiso kilese jahatī"ti.
 Odhisodhiso kilese jahatīti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā –
 "Sahāvassa dassanasampadāya,
@@ -995,9 +995,9 @@ Tayassu dhammā jahitā bhavanti;
 Sakkāyadiṭṭhī vicikicchitañca, ↩️
 Sīlabbataṃ vāpi yadatthi kiñci;
 Catūhapāyehi ca vippamutto,
-Chaccābhiṭhānāni abhabba[^d42] kātu"nti [khu. pā. 6.10; su. ni. 233]. ↩️
+Chaccābhiṭhānāni abhabba[^d42] kātu"nti[^f33]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "odhisodhiso kilese jahatī"ti.
-Odhisodhiso kilese jahatīti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "yasmiṃ, bhikkhave, samaye ariyasāvakassa virajaṃ vītamalaṃ dhammacakkhuṃ udapādi – ↩️ ‘yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhamma’nti, saha dassanuppādā, bhikkhave, ↩️ ariyasāvakassa tīṇi saṃyojanāni pahīyanti – sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso"ti [aṅguttaranikāye]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "odhisodhiso kilese jahatī"ti.
+Odhisodhiso kilese jahatīti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "yasmiṃ, bhikkhave, samaye ariyasāvakassa virajaṃ vītamalaṃ dhammacakkhuṃ udapādi – ↩️ ‘yaṃ kiñci samudayadhammaṃ, sabbaṃ taṃ nirodhadhamma’nti, saha dassanuppādā, bhikkhave, ↩️ ariyasāvakassa tīṇi saṃyojanāni pahīyanti – sakkāyadiṭṭhi vicikicchā sīlabbataparāmāso"ti[^f34]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "odhisodhiso kilese jahatī"ti.
 Odhisokathā niṭṭhitā. ^5-278
 
 ### Jahatikathā ^5-4-0
@@ -1027,18 +1027,18 @@ Anāgāmimaggena sakkāyadiṭṭhiṃ vicikicchaṃ sīlabbataparāmāsaṃ jah
 Anāgāmimaggena oḷārikaṃ kāmarāgaṃ oḷārikaṃ byāpādaṃ jahatīti? ↩️ Āmantā. Nanu kāmarāgabyāpādānaṃ tanubhāvā sakadāgāmiphalaṃ vuttaṃ bhagavatāti? Āmantā. ↩️ Hañci kāmarāgabyāpādānaṃ tanubhāvā sakadāgāmiphalaṃ vuttaṃ bhagavatā, no ca vata re vattabbe – "anāgāmimaggena oḷārikaṃ kāmarāgaṃ ↩️ oḷārikaṃ byāpādaṃ jahatī"ti.
 Puthujjano kāmesu vītarāgo saha dhammābhisamayā anāgāmiphale saṇṭhātīti? Āmantā. ↩️ Ye keci dhammaṃ abhisamenti, sabbe te saha dhammābhisamayā anāgāmiphale saṇṭhahantīti? Na hevaṃ vattabbe…pe…. ↩️
 Na vattabbaṃ – "jahati puthujjano kāmarāgabyāpāda"nti? Āmantā. Nanu vuttaṃ bhagavatā –
-"Ahesuṃ te[^d43] atītaṃse, cha satthāro yasassino; ↩️
+"Ahesuṃ te[^f35] atītaṃse, cha satthāro yasassino; ↩️
 Nirāmagandhā karuṇedhimuttā[^d44], kāmasaṃyojanātigā.
 "Kāmarāgaṃ virājetvā, brahmalokūpagā ahu;
 Ahesuṃ sāvakā tesaṃ, anekāni satānipi. ↩️
 "Nirāmagandhā karuṇedhimuttā, kāmasaṃyojanātigā;
-Kāmarāgaṃ virājetvā, brahmalokūpagā ahū"ti [a. ni. 6.54].
+Kāmarāgaṃ virājetvā, brahmalokūpagā ahū"ti[^f36].
 Attheva suttantoti? ↩️ Āmantā. Tena hi jahati puthujjano kāmarāgabyāpādanti.
 Jahati puthujjano kāmarāgabyāpādanti? Āmantā. Nanu vuttaṃ bhagavatā – "so hi nāma, ↩️ bhikkhave, sunetto satthā evaṃ dīghāyuko samāno evaṃ ciraṭṭhitiko aparimutto ahosi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi ↩️ domanassehi upāyāsehi aparimutto dukkhasmāti vadāmi. Taṃ kissa hetu? Catunnaṃ dhammānaṃ ananubodhā appaṭivedhā. Katamesaṃ catunnaṃ? ↩️ Ariyassa sīlassa ananubodhā appaṭivedhā, ariyassa samādhissa, ariyāya paññāya, ariyāya vimuttiyā ananubodhā appaṭivedhā. ↩️ Tayidaṃ, bhikkhave, ariyaṃ sīlaṃ anubuddhaṃ paṭividdhaṃ, ariyo samādhi anubuddho paṭividdho, ariyā paññā anubuddhā paṭividdhā, ↩️ ariyā vimutti anubuddhā paṭividdhā, ucchinnā bhavataṇhā, khīṇā bhavanetti, natthi dāni punabbhavoti. ↩️
 "Sīlaṃ samādhi paññā ca, vimutti ca anuttarā;
 Anubuddhā ime dhammā, gotamena yasassinā. ↩️
 "Iti buddho abhiññāya, dhammamakkhāsi bhikkhunaṃ;
-Dukkhassantakaro satthā, cakkhumā parinibbuto"ti [a. ni. 7.66]. ↩️
+Dukkhassantakaro satthā, cakkhumā parinibbuto"ti[^f37]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "jahati puthujjano kāmarāgabyāpāda"nti.
 Jahatikathā niṭṭhitā. ^5-281
 
@@ -1076,23 +1076,23 @@ Paccuppannaṃ viññāṇaṃ atthi paccuppannaṃ viññāṇaṃ ajātaṃ…
 Rūpaṃ rūpabhāvaṃ na jahatīti? Āmantā. Rūpaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe. ↩️ Nanu rūpaṃ rūpabhāvaṃ na jahatīti rūpaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Hañci rūpaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammaṃ, no ca vata re vattabbe – "rūpaṃ rūpabhāvaṃ na jahatī"ti. ↩️
 Nibbānaṃ nibbānabhāvaṃ na jahatīti nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? ↩️ Āmantā. Rūpaṃ rūpabhāvaṃ na jahatīti[^d45] rūpaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? ↩️ Na hevaṃ vattabbe…pe… rūpaṃ rūpabhāvaṃ na jahati rūpaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Nibbānaṃ nibbānabhāvaṃ na jahati nibbānaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ atthi atītaṃ atītabhāvaṃ na jahatīti? Āmantā. Anāgataṃ atthi anāgataṃ anāgatabhāvaṃ na jahatīti? Na hevaṃ vattabbe. ↩️ Atītaṃ atthi atītaṃ atītabhāvaṃ na jahatīti? Āmantā. Paccuppannaṃ atthi paccuppannaṃ paccuppannabhāvaṃ na jahatīti? ↩️ Na hevaṃ vattabbe…pe….
-Anāgataṃ atthi anāgataṃ anāgatabhāvaṃ jahatīti[^d46]? Āmantā. Atītaṃ atthi atītaṃ atītabhāvaṃ jahatīti[^d47]? ↩️ Na hevaṃ vattabbe…pe….
-Paccuppannaṃ atthi paccuppannaṃ paccuppannabhāvaṃ jahatīti[^d48]? Āmantā. ↩️ Atītaṃ atthi atītaṃ atītabhāvaṃ jahatīti[^d49]? Na hevaṃ vattabbe.
+Anāgataṃ atthi anāgataṃ anāgatabhāvaṃ jahatīti[^d46][^f38]? Āmantā. Atītaṃ atthi atītaṃ atītabhāvaṃ jahatīti[^d47][^f39]? ↩️ Na hevaṃ vattabbe…pe….
+Paccuppannaṃ atthi paccuppannaṃ paccuppannabhāvaṃ jahatīti[^d48][^f40]? Āmantā. ↩️ Atītaṃ atthi atītaṃ atītabhāvaṃ jahatīti[^d49][^f41]? Na hevaṃ vattabbe.
 Atītaṃ atthi atītaṃ atītabhāvaṃ na jahatīti? Āmantā. ↩️ Atītaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe… nanu atītaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? ↩️ Āmantā. Hañci atītaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammaṃ, no ca vata re vattabbe – "atītaṃ atthi atītaṃ atītabhāvaṃ na jahatī"ti. ↩️
 Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahatīti nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Āmantā. ↩️ Atītaṃ atthi atītaṃ atītabhāvaṃ na jahatīti atītaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ atthi atītaṃ atītabhāvaṃ na jahati atītaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati nibbānaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ^5-286
 
 Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahatīti? Āmantā. Anāgataṃ rūpaṃ atthi anāgataṃ rūpaṃ anāgatabhāvaṃ na jahatīti? ↩️ Na hevaṃ vattabbe…pe… atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahatīti? Āmantā. ↩️ Paccuppannaṃ rūpaṃ atthi paccuppannaṃ rūpaṃ paccuppannabhāvaṃ na jahatīti? Na hevaṃ vattabbe…pe…. ↩️
-Anāgataṃ rūpaṃ atthi anāgataṃ rūpaṃ anāgatabhāvaṃ jahatīti[^d50]? Āmantā. Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ jahatīti[^d51]? ↩️ Na hevaṃ vattabbe…pe….
-Paccuppannaṃ rūpaṃ atthi paccuppannaṃ rūpaṃ paccuppannabhāvaṃ jahatīti[^d52]? ↩️ Āmantā. Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ jahatīti[^d53]? Na hevaṃ vattabbe…pe…. ↩️
+Anāgataṃ rūpaṃ atthi anāgataṃ rūpaṃ anāgatabhāvaṃ jahatīti[^d50][^f42]? Āmantā. Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ jahatīti[^d51][^f43]? ↩️ Na hevaṃ vattabbe…pe….
+Paccuppannaṃ rūpaṃ atthi paccuppannaṃ rūpaṃ paccuppannabhāvaṃ jahatīti[^d52][^f44]? ↩️ Āmantā. Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ jahatīti[^d53][^f45]? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahatīti? Āmantā. Atītaṃ rūpaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? ↩️ Na hevaṃ vattabbe…pe… nanu atītaṃ rūpaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Hañci atītaṃ rūpaṃ aniccaṃ…pe… vipariṇāmadhammaṃ, no ca vata re vattabbe – "atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahatī"ti. ↩️
-Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati[^d54] nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Āmantā. ↩️ Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahati[^d55] atītaṃ rūpaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
+Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati[^d54][^f46] nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Āmantā. ↩️ Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahati[^d55][^f47] atītaṃ rūpaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ rūpaṃ atthi atītaṃ rūpaṃ atītabhāvaṃ na jahati atītaṃ rūpaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati nibbānaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
 Atītā vedanā atthi… atītā saññā atthi… atītā saṅkhārā atthi… atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ na jahatīti? ↩️ Āmantā. Anāgataṃ viññāṇaṃ atthi anāgataṃ viññāṇaṃ anāgatabhāvaṃ na jahatīti? ↩️ Na hevaṃ vattabbe…pe… atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ na jahatīti? Āmantā. ↩️ Paccuppannaṃ viññāṇaṃ atthi paccuppannaṃ viññāṇaṃ paccuppannabhāvaṃ na jahatīti? Na hevaṃ vattabbe…pe…. ↩️
 Anāgataṃ viññāṇaṃ atthi anāgataṃ viññāṇaṃ anāgatabhāvaṃ jahatīti? Āmantā. Atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ jahatīti? ↩️ Na hevaṃ vattabbe…pe….
-Paccuppannaṃ viññāṇaṃ atthi paccuppannaṃ viññāṇaṃ paccuppannabhāvaṃ jahatīti[^d56]? ↩️ Āmantā. Atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ jahatīti[^d57]? Na hevaṃ vattabbe…pe…. ↩️
+Paccuppannaṃ viññāṇaṃ atthi paccuppannaṃ viññāṇaṃ paccuppannabhāvaṃ jahatīti[^d56][^f48]? ↩️ Āmantā. Atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ jahatīti[^d57][^f49]? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ na jahatīti? Āmantā. Atītaṃ viññāṇaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? ↩️ Na hevaṃ vattabbe…pe… nanu atītaṃ viññāṇaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? ↩️ Āmantā. Hañci atītaṃ viññāṇaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammaṃ, ↩️ no ca vata re vattabbe – "atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ na jahatī"ti. ↩️
-Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati[^d58] nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Āmantā. Atītaṃ viññāṇaṃ atthi ↩️ atītaṃ viññāṇaṃ atītabhāvaṃ na jahati[^d59] atītaṃ viññāṇaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
+Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati[^d58][^f50] nibbānaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Āmantā. Atītaṃ viññāṇaṃ atthi ↩️ atītaṃ viññāṇaṃ atītabhāvaṃ na jahati[^d59][^f51] atītaṃ viññāṇaṃ niccaṃ dhuvaṃ sassataṃ avipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ↩️
 Atītaṃ viññāṇaṃ atthi atītaṃ viññāṇaṃ atītabhāvaṃ na jahati atītaṃ viññāṇaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Āmantā. ↩️ Nibbānaṃ atthi nibbānaṃ nibbānabhāvaṃ na jahati nibbānaṃ aniccaṃ adhuvaṃ asassataṃ vipariṇāmadhammanti? Na hevaṃ vattabbe…pe…. ^5-287
 
 #### Vacanasodhanā ^5-5-3-0
@@ -1167,18 +1167,18 @@ No ce pana nibbānaṃ no nibbānaṃ, no nibbānaṃ nibbānanti, no ca vata re
 
 #### Suttasādhanaṃ ^5-5-10-0
 
-Na vattabbaṃ – "atītaṃ atthi, anāgataṃ atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "yaṃ kiñci, bhikkhave, ↩️ rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā – ↩️ ayaṃ vuccati rūpakkhandho. Yā kāci vedanā… yā kāci saññā… ye keci saṅkhārā… yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā ↩️ bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā – ayaṃ vuccati viññāṇakkhandho"ti [saṃ. ni. ↩️ 3.48]. Attheva suttantoti? Āmantā. Tena hi atītaṃ atthi, anāgataṃ atthīti.
+Na vattabbaṃ – "atītaṃ atthi, anāgataṃ atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "yaṃ kiñci, bhikkhave, ↩️ rūpaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā – ↩️ ayaṃ vuccati rūpakkhandho. Yā kāci vedanā… yā kāci saññā… ye keci saṅkhārā… yaṃ kiñci viññāṇaṃ atītānāgatapaccuppannaṃ ajjhattaṃ vā ↩️ bahiddhā vā oḷārikaṃ vā sukhumaṃ vā hīnaṃ vā paṇītaṃ vā yaṃ dūre santike vā – ayaṃ vuccati viññāṇakkhandho"ti[^f52]. ↩️ Attheva suttantoti? Āmantā. Tena hi atītaṃ atthi, anāgataṃ atthīti.
 Atītaṃ atthi, anāgataṃ atthīti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "tayome, bhikkhave, niruttipathā adhivacanapathā paññattipathā asaṅkiṇṇā ↩️ asaṅkiṇṇapubbā na saṅkiyanti na saṅkiyissanti appaṭikuṭṭhā samaṇehi brāhmaṇehi viññūhi. Katame tayo? ↩️ Yaṃ, bhikkhave, rūpaṃ atītaṃ niruddhaṃ vigataṃ vipariṇataṃ ‘ahosī’ti tassa saṅkhā, ‘ahosī’ti tassa samaññā, ‘ahosī’ti tassa paññatti; ↩️ na tassa saṅkhā ‘atthī’ti, na tassa saṅkhā ‘bhavissatī’ti. Yā vedanā…pe… yā saññā… ye saṅkhārā… ↩️ yaṃ viññāṇaṃ atītaṃ niruddhaṃ vigataṃ vipariṇataṃ ‘ahosī’ti tassa saṅkhā, ‘ahosī’ti tassa samaññā, ‘ahosī’ti tassa paññatti; ↩️ na tassa saṅkhā ‘atthī’ti, na tassa saṅkhā ‘bhavissatī’ti.
 "Yaṃ, bhikkhave, rūpaṃ ajātaṃ apātubhūtaṃ ‘bhavissatī’ti tassa saṅkhā, ↩️ ‘bhavissatī’ti tassa samaññā, ‘bhavissatī’ti tassa paññatti; na tassa saṅkhā ‘atthī’ti, na tassa saṅkhā ‘ahosī’ti. ↩️ Yā vedanā…pe… yā saññā… ye saṅkhārā… yaṃ viññāṇaṃ ajātaṃ apātubhūtaṃ ‘bhavissatī’ti tassa saṅkhā, ↩️ ‘bhavissatī’ti tassa samaññā, ‘bhavissatī’ti tassa paññatti; na tassa saṅkhā ‘atthī’ti, na tassa saṅkhā ‘ahosī’ti. ↩️
 "Yaṃ, bhikkhave, rūpaṃ jātaṃ pātubhūtaṃ ‘atthī’ti tassa saṅkhā, ‘atthī’ti tassa samaññā, ‘atthī’ti tassa paññatti; ↩️ na tassa saṅkhā ‘ahosī’ti, na tassa saṅkhā ‘bhavissatī’ti. Yā vedanā…pe… yā saññā… ye saṅkhārā… ↩️ yaṃ viññāṇaṃ jātaṃ pātubhūtaṃ ‘atthī’ti tassa saṅkhā, ‘atthī’ti tassa samaññā, ‘atthī’ti tassa paññatti; ↩️ na tassa saṅkhā ‘ahosī’ti, na tassa saṅkhā ‘bhavissatī’ti. Ime kho, bhikkhave, tayo niruttipathā adhivacanapathā ↩️ paññattipathā asaṅkiṇṇā asaṅkiṇṇapubbā na saṅkiyanti na saṅkiyissanti appaṭikuṭṭhā samaṇehi brāhmaṇehi viññūhi. ↩️
-"Yepi te, bhikkhave, ahesuṃ ukkalā vassabhaññā ahetukavādā akiriyavādā natthikavādā, ↩️ tepime tayo niruttipathe adhivacanapathe paññattipathe na garahitabbaṃ na paṭikkositabbaṃ amaññiṃsu. Taṃ kissa hetu? ↩️ Nindābyārosaupārambhabhayā"ti [saṃyuttanikāye]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthi, anāgataṃ atthī"ti. ↩️
+"Yepi te, bhikkhave, ahesuṃ ukkalā vassabhaññā ahetukavādā akiriyavādā natthikavādā, ↩️ tepime tayo niruttipathe adhivacanapathe paññattipathe na garahitabbaṃ na paṭikkositabbaṃ amaññiṃsu. Taṃ kissa hetu? ↩️ Nindābyārosaupārambhabhayā"ti[^f53]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthi, anāgataṃ atthī"ti. ↩️
 Atītaṃ atthīti? Āmantā. Nanu āyasmā phagguno bhagavantaṃ etadavoca – "atthi nu kho taṃ, bhante, cakkhuṃ yena cakkhunā atīte buddhe ↩️ parinibbute chinnapapañce chinnavaṭume pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyyāti. ↩️ Atthi nu kho sā, bhante, jivhā…pe… atthi nu kho so, bhante, mano yena manena atīte buddhe parinibbute chinnapapañce chinnavaṭume ↩️ pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyyā"ti.
-"Natthi kho taṃ, phagguna, cakkhuṃ yena cakkhunā atīte buddhe ↩️ parinibbute chinnapapañce chinnavaṭume pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyya. ↩️ Natthi kho sā, phagguna, jivhā…pe… natthi nu kho so, phagguna, mano yena manena atīte buddhe parinibbute ↩️ chinnapapañce chinnavaṭume pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyyā"ti [saṃ. ↩️ ni. 4.83]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthī"ti.
-Atītaṃ atthīti? Āmantā. ↩️ Nanu āyasmā nandako etadavoca – "ahu pubbe lobho tadahu akusalaṃ, so etarahi natthi, iccetaṃ kusalaṃ. ↩️ Ahu pubbe doso… ahu pubbe moho, tadahu akusalaṃ, so etarahi natthi, iccetaṃ kusala"nti [aṅguttaranikāye]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthī"ti.
-Na vattabbaṃ – "anāgataṃ atthī"ti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "kabaḷīkāre ce, bhikkhave, āhāre atthi rāgo, atthi nandī, atthi taṇhā; ↩️ patiṭṭhitaṃ tattha viññāṇaṃ virūḷhaṃ. Yattha patiṭṭhitaṃ viññāṇaṃ virūḷhaṃ, atthi tattha nāmarūpassa avakkanti. ↩️ Yattha atthi nāmarūpassa avakkanti, atthi tattha saṅkhārānaṃ vuddhi. Yattha atthi saṅkhārānaṃ vuddhi, ↩️ atthi tattha āyatiṃ punabbhavābhinibbatti. Yattha atthi āyatiṃ punabbhavābhinibbatti, atthi tattha āyatiṃ jātijarāmaraṇaṃ. ↩️ Yattha atthi āyatiṃ jātijarāmaraṇaṃ, sasokaṃ taṃ, bhikkhave, sarajaṃ[^d60] saupāyāsanti vadāmi. ↩️
-"Phasse ce, bhikkhave, āhāre… manosañcetanāya ce, bhikkhave, āhāre… viññāṇe ce, bhikkhave, āhāre atthi rāgo, atthi nandī…pe… ↩️ sarajaṃ saupāyāsanti vadāmī"ti [saṃ. ni. 2.64]. Attheva suttantoti? Āmantā. Tena hi anāgataṃ atthīti.
+"Natthi kho taṃ, phagguna, cakkhuṃ yena cakkhunā atīte buddhe ↩️ parinibbute chinnapapañce chinnavaṭume pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyya. ↩️ Natthi kho sā, phagguna, jivhā…pe… natthi nu kho so, phagguna, mano yena manena atīte buddhe parinibbute ↩️ chinnapapañce chinnavaṭume pariyādinnavaṭṭe sabbadukkhavītivatte paññāpayamāno paññāpeyyā"ti[^f54]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthī"ti.
+Atītaṃ atthīti? Āmantā. ↩️ Nanu āyasmā nandako etadavoca – "ahu pubbe lobho tadahu akusalaṃ, so etarahi natthi, iccetaṃ kusalaṃ. ↩️ Ahu pubbe doso… ahu pubbe moho, tadahu akusalaṃ, so etarahi natthi, iccetaṃ kusala"nti[^f55]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atītaṃ atthī"ti.
+Na vattabbaṃ – "anāgataṃ atthī"ti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "kabaḷīkāre ce, bhikkhave, āhāre atthi rāgo, atthi nandī, atthi taṇhā; ↩️ patiṭṭhitaṃ tattha viññāṇaṃ virūḷhaṃ. Yattha patiṭṭhitaṃ viññāṇaṃ virūḷhaṃ, atthi tattha nāmarūpassa avakkanti. ↩️ Yattha atthi nāmarūpassa avakkanti, atthi tattha saṅkhārānaṃ vuddhi. Yattha atthi saṅkhārānaṃ vuddhi, ↩️ atthi tattha āyatiṃ punabbhavābhinibbatti. Yattha atthi āyatiṃ punabbhavābhinibbatti, atthi tattha āyatiṃ jātijarāmaraṇaṃ. ↩️ Yattha atthi āyatiṃ jātijarāmaraṇaṃ, sasokaṃ taṃ, bhikkhave, sarajaṃ[^f56] saupāyāsanti vadāmi. ↩️
+"Phasse ce, bhikkhave, āhāre… manosañcetanāya ce, bhikkhave, āhāre… viññāṇe ce, bhikkhave, āhāre atthi rāgo, atthi nandī…pe… ↩️ sarajaṃ saupāyāsanti vadāmī"ti[^f57]. Attheva suttantoti? Āmantā. Tena hi anāgataṃ atthīti.
 Anāgataṃ atthīti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "kabaḷīkāre ce, bhikkhave, āhāre natthi rāgo, natthi nandī, natthi taṇhā; ↩️ appatiṭṭhitaṃ tattha viññāṇaṃ avirūḷhaṃ. Yattha viññāṇaṃ appatiṭṭhitaṃ avirūḷhaṃ, natthi tattha nāmarūpassa avakkanti. ↩️ Yattha natthi nāmarūpassa avakkanti, natthi tattha saṅkhārānaṃ vuddhi. Yattha natthi saṅkhārānaṃ vuddhi, ↩️ natthi tattha āyatiṃ punabbhavābhinibbatti. Yattha natthi āyatiṃ punabbhavābhinibbatti, natthi tattha āyatiṃ jātijarāmaraṇaṃ. ↩️ Yattha natthi āyatiṃ jātijarāmaraṇaṃ, asokaṃ taṃ, bhikkhave, arajaṃ anupāyāsanti vadāmi.
-"Phasse ce, bhikkhave, āhāre… ↩️ manosañcetanāya ce, bhikkhave, āhāre… viññāṇe ce, bhikkhave, āhāre natthi rāgo, natthi nandī…pe… arajaṃ anupāyāsanti vadāmī"ti [saṃ. ni. ↩️ 2.64]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "anāgataṃ atthī"ti.
+"Phasse ce, bhikkhave, āhāre… ↩️ manosañcetanāya ce, bhikkhave, āhāre… viññāṇe ce, bhikkhave, āhāre natthi rāgo, natthi nandī…pe… arajaṃ anupāyāsanti vadāmī"ti[^f58]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "anāgataṃ atthī"ti.
 Sabbamatthītikathā niṭṭhitā. ^5-296
 
 ### Atītakkhandhādikathā ^5-6-0
@@ -1249,10 +1249,10 @@ Sabbaṃ dhammaṃ ārabbha sati santiṭṭhatīti sabbe dhammā satipaṭṭh�
 Sabbaṃ dhammaṃ ārabbha sati santiṭṭhatīti sabbe dhammā satipaṭṭhānāti? ↩️ Āmantā. Sabbaṃ dhammaṃ ārabbha vedanā santiṭṭhati… saññā santiṭṭhati… cetanā santiṭṭhati… ↩️ cittaṃ santiṭṭhatīti sabbe dhammā cittapaṭṭhānāti? Na hevaṃ vattabbe…pe….
 Sabbe dhammā satipaṭṭhānāti? Āmantā. ↩️ Sabbe sattā upaṭṭhitasatino satiyā samannāgatā satiyā samohitā; sabbesaṃ sattānaṃ sati paccupaṭṭhitāti? Na hevaṃ vattabbe…pe…. ^5-302
 
-Sabbe dhammā satipaṭṭhānāti? Āmantā. Nanu vuttaṃ bhagavatā – "amataṃ te, bhikkhave, na paribhuñjanti ye kāyagatāsatiṃ na paribhuñjanti. ↩️ Amataṃ te, bhikkhave, paribhuñjanti ye kāyagatāsatiṃ paribhuñjantī"ti [a. ni. 1.600]. Attheva suttantoti? ↩️ Āmantā. Sabbe sattā kāyagatāsatiṃ paribhuñjanti paṭilabhanti āsevanti bhāventi bahulīkarontīti? ↩️ Na hevaṃ vattabbe…pe….
-Sabbe dhammā satipaṭṭhānāti? Āmantā. Nanu vuttaṃ bhagavatā – "ekāyano ayaṃ, bhikkhave, ↩️ maggo sattānaṃ visuddhiyā sokaparidevānaṃ samatikkamāya dukkhadomanassānaṃ atthaṅgamāya ñāyassa adhigamāya ↩️ nibbānassa sacchikiriyāya yadidaṃ cattāro satipaṭṭhānā"ti [dī. ni. 2.373; ma. ni. 1.106; saṃ. ni. 5.367]! ↩️ Attheva suttantoti? Āmantā? Sabbe dhammā ekāyanamaggoti? Na hevaṃ vattabbe…pe….
+Sabbe dhammā satipaṭṭhānāti? Āmantā. Nanu vuttaṃ bhagavatā – "amataṃ te, bhikkhave, na paribhuñjanti ye kāyagatāsatiṃ na paribhuñjanti. ↩️ Amataṃ te, bhikkhave, paribhuñjanti ye kāyagatāsatiṃ paribhuñjantī"ti[^f59]. Attheva suttantoti? ↩️ Āmantā. Sabbe sattā kāyagatāsatiṃ paribhuñjanti paṭilabhanti āsevanti bhāventi bahulīkarontīti? ↩️ Na hevaṃ vattabbe…pe….
+Sabbe dhammā satipaṭṭhānāti? Āmantā. Nanu vuttaṃ bhagavatā – "ekāyano ayaṃ, bhikkhave, ↩️ maggo sattānaṃ visuddhiyā sokaparidevānaṃ samatikkamāya dukkhadomanassānaṃ atthaṅgamāya ñāyassa adhigamāya ↩️ nibbānassa sacchikiriyāya yadidaṃ cattāro satipaṭṭhānā"ti[^f60]! ↩️ Attheva suttantoti? Āmantā? Sabbe dhammā ekāyanamaggoti? Na hevaṃ vattabbe…pe….
 Sabbe dhammā satipaṭṭhānāti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "rañño, bhikkhave, cakkavattissa pātubhāvā sattannaṃ ratanānaṃ pātubhāvo hoti. Katamesaṃ sattannaṃ? ↩️ Cakkaratanassa pātubhāvo hoti, hatthiratanassa pātubhāvo hoti, assaratanassa… maṇiratanassa… itthiratanassa … gahapatiratanassa… ↩️ pariṇāyakaratanassa pātubhāvo hoti. Rañño, bhikkhave, cakkavattissa pātubhāvā imesaṃ sattannaṃ ratanānaṃ pātubhāvo hoti. ↩️
-"Tathāgatassa, bhikkhave, pātubhāvā arahato sammāsambuddhassa sattannaṃ bojjhaṅgaratanānaṃ pātubhāvo hoti. ↩️ Katamesaṃ sattannaṃ? Satisambojjhaṅgaratanassa pātubhāvo hoti, dhammavicayasambojjhaṅgaratanassa pātubhāvo hoti, ↩️ vīriyasambojjhaṅgaratanassa pātubhāvo hoti, pītisambojjhaṅgaratanassa pātubhāvo hoti, passaddhisambojjhaṅgaratanassa ↩️ pātubhāvo hoti, samādhisambojjhaṅgaratanassa pātubhāvo hoti, upekkhāsambojjhaṅgaratanassa pātubhāvo hoti. ↩️ Tathāgatassa, bhikkhave, pātubhāvā arahato sammāsambuddhassa imesaṃ sattannaṃ bojjhaṅgaratanānaṃ pātubhāvo hotī"ti [saṃ. ni. 5.223]. ↩️ Attheva suttantoti? Āmantā. Tathāgatassa pātubhāvā arahato sammāsambuddhassa sabbe dhammā satisambojjhaṅgaratanāva hontīti? ↩️ Na hevaṃ vattabbe…pe… sabbe dhammā satipaṭṭhānāti? Āmantā. Sabbe dhammā sammappadhānā… ↩️ iddhipādā… indriyā… balā… bojjhaṅgāti? Na hevaṃ vattabbe…pe….
+"Tathāgatassa, bhikkhave, pātubhāvā arahato sammāsambuddhassa sattannaṃ bojjhaṅgaratanānaṃ pātubhāvo hoti. ↩️ Katamesaṃ sattannaṃ? Satisambojjhaṅgaratanassa pātubhāvo hoti, dhammavicayasambojjhaṅgaratanassa pātubhāvo hoti, ↩️ vīriyasambojjhaṅgaratanassa pātubhāvo hoti, pītisambojjhaṅgaratanassa pātubhāvo hoti, passaddhisambojjhaṅgaratanassa ↩️ pātubhāvo hoti, samādhisambojjhaṅgaratanassa pātubhāvo hoti, upekkhāsambojjhaṅgaratanassa pātubhāvo hoti. ↩️ Tathāgatassa, bhikkhave, pātubhāvā arahato sammāsambuddhassa imesaṃ sattannaṃ bojjhaṅgaratanānaṃ pātubhāvo hotī"ti[^f61]. ↩️ Attheva suttantoti? Āmantā. Tathāgatassa pātubhāvā arahato sammāsambuddhassa sabbe dhammā satisambojjhaṅgaratanāva hontīti? ↩️ Na hevaṃ vattabbe…pe… sabbe dhammā satipaṭṭhānāti? Āmantā. Sabbe dhammā sammappadhānā… ↩️ iddhipādā… indriyā… balā… bojjhaṅgāti? Na hevaṃ vattabbe…pe….
 Satipaṭṭhānakathā niṭṭhitā. ^5-303
 
 ### Hevatthikathā ^5-9-0
@@ -1331,7 +1331,7 @@ Paradhammakusalassa arahato doso pahīno…pe… moho pahīno…pe… anottappa�
 Paradhammakusalassa arahato rāgappahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā…pe… dosappahānāya…pe… mohappahānāya…pe… ↩️ anottappapahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā, natthi tassa asuci sukkavissaṭṭhīti? Āmantā. ↩️ Sadhammakusalassa arahato anottappapahānāya bojjhaṅgā bhāvitā, natthi tassa asuci sukkavissaṭṭhīti? ↩️ Na hevaṃ vattabbe…pe….
 Paradhammakusalo arahā vītarāgo vītadoso vītamoho…pe… sacchikātabbaṃ sacchikataṃ, ↩️ natthi tassa asuci sukkavissaṭṭhīti? Āmantā. Sadhammakusalo arahā vītarāgo vītadoso vītamoho…pe… ↩️ sacchikātabbaṃ sacchikataṃ, natthi tassa asuci sukkavissaṭṭhīti? Na hevaṃ vattabbe…pe…. ^5-312
 
-Atthi arahato asuci sukkavissaṭṭhīti? Āmantā. Nanu vuttaṃ bhagavatā – "ye te[^d71], bhikkhave, ↩️ bhikkhū puthujjanā sīlasampannā satā sampajānā niddaṃ okkamanti, tesaṃ asuci na muccati. ↩️ Yepi te, bhikkhave, bāhirakā isayo kāmesu vītarāgā, tesampi asuci na muccati. Aṭṭhānametaṃ, bhikkhave, ↩️ anavakāso yaṃ arahato asuci mucceyyā"ti [mahāva. 353 atthato samānaṃ; a. ni. 5.210 passitabbaṃ]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "atthi arahato asuci sukkavissaṭṭhī"ti.
+Atthi arahato asuci sukkavissaṭṭhīti? Āmantā. Nanu vuttaṃ bhagavatā – "ye te[^d71], bhikkhave, ↩️ bhikkhū puthujjanā sīlasampannā satā sampajānā niddaṃ okkamanti, tesaṃ asuci na muccati. ↩️ Yepi te, bhikkhave, bāhirakā isayo kāmesu vītarāgā, tesampi asuci na muccati. Aṭṭhānametaṃ, bhikkhave, ↩️ anavakāso yaṃ arahato asuci mucceyyā"ti[^f62]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "atthi arahato asuci sukkavissaṭṭhī"ti.
 Na vattabbaṃ – "atthi arahato parūpahāro"ti? Āmantā. ↩️ Nanu arahato cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ pare upasaṃhareyyunti? Āmantā. ↩️ Hañci arahato cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ pare upasaṃhareyyuṃ, tena vata re vattabbe – ↩️ "atthi arahato parūpahāro"ti.
 Arahato cīvarapiṇḍapātasenāsanagilānapaccayabhesajjaparikkhāraṃ pare upasaṃhareyyunti, ↩️ atthi arahato parūpahāroti? Āmantā. Arahato sotāpattiphalaṃ vā sakadāgāmiphalaṃ vā anāgāmiphalaṃ vā ↩️ arahattaṃ vā pare upasaṃhareyyunti? Na hevaṃ vattabbe…pe….
 Parūpahārakathā niṭṭhitā. ^5-313
@@ -1369,9 +1369,9 @@ Paradhammakusalassa arahato doso pahīno…pe… moho pahīno…pe… anottappa�
 Paradhammakusalassa arahato rāgappahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā…pe… dosappahānāya mohappahānāya…pe… ↩️ anottappapahānāya maggo bhāvito…pe… bojjhaṅgā bhāvitā, natthi tassa aññāṇanti? Āmantā. ↩️ Sadhammakusalassa arahato anottappapahānāya bojjhaṅgā bhāvitā, natthi tassa aññāṇanti? Na hevaṃ vattabbe…pe…. ↩️
 Paradhammakusalo arahā vītarāgo vītadoso vītamoho…pe… sacchikātabbaṃ sacchikataṃ, natthi tassa aññāṇanti? Āmantā. ↩️ Sadhammakusalo arahā vītarāgo vītadoso vītamoho …pe… sacchikātabbaṃ sacchikataṃ, natthi tassa aññāṇanti? Na hevaṃ vattabbe…pe…. ^5-316
 
-Atthi arahato aññāṇanti? Āmantā. Nanu vuttaṃ bhagavatā – "jānatohaṃ[^d72], bhikkhave, passato āsavānaṃ khayaṃ vadāmi, no ajānato no apassato. ↩️ Kiñca, bhikkhave, jānato kiṃ passato āsavānaṃ khayo hoti? ‘Iti rūpaṃ, iti rūpassa samudayo, iti rūpassa atthaṅgamo, iti vedanā…pe… ↩️ iti saññā… iti saṅkhārā… iti viññāṇaṃ, iti viññāṇassa samudayo, iti viññāṇassa atthaṅgamo’ti – ↩️ evaṃ kho, bhikkhave, jānato evaṃ passato āsavānaṃ khayo hotī"ti [saṃ. ni. 3.101; itivu. 102; saṃ. ni. 5.1095]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti.
-Atthi arahato aññāṇanti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "jānatohaṃ, bhikkhave, passato āsavānaṃ khayaṃ vadāmi, no ajānato no apassato. Kiñca, bhikkhave, jānato kiṃ passato āsavānaṃ khayo hoti? ↩️ ‘Idaṃ dukkha’nti – bhikkhave, jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhasamudayo’ti – ↩️ jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhanirodho’ti – jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti – ↩️ jānato passato āsavānaṃ khayo hoti. Evaṃ kho, bhikkhave, jānato evaṃ passato āsavānaṃ khayo hotī"ti [saṃ. ni. 5.1095]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti.
-Atthi arahato aññāṇanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "sabbaṃ, bhikkhave, anabhijānaṃ aparijānaṃ avirājayaṃ appajahaṃ abhabbo dukkhakkhayāya, ↩️ sabbañca kho, bhikkhave, abhijānaṃ parijānaṃ virājayaṃ pajahaṃ bhabbo dukkhakkhayāyā"ti [saṃ. ni. ↩️ 4.26; itivu. 7 itivuttakepi]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti. ↩️
+Atthi arahato aññāṇanti? Āmantā. Nanu vuttaṃ bhagavatā – "jānatohaṃ[^d72], bhikkhave, passato āsavānaṃ khayaṃ vadāmi, no ajānato no apassato. ↩️ Kiñca, bhikkhave, jānato kiṃ passato āsavānaṃ khayo hoti? ‘Iti rūpaṃ, iti rūpassa samudayo, iti rūpassa atthaṅgamo, iti vedanā…pe… ↩️ iti saññā… iti saṅkhārā… iti viññāṇaṃ, iti viññāṇassa samudayo, iti viññāṇassa atthaṅgamo’ti – ↩️ evaṃ kho, bhikkhave, jānato evaṃ passato āsavānaṃ khayo hotī"ti[^f63]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti.
+Atthi arahato aññāṇanti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "jānatohaṃ, bhikkhave, passato āsavānaṃ khayaṃ vadāmi, no ajānato no apassato. Kiñca, bhikkhave, jānato kiṃ passato āsavānaṃ khayo hoti? ↩️ ‘Idaṃ dukkha’nti – bhikkhave, jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhasamudayo’ti – ↩️ jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhanirodho’ti – jānato passato āsavānaṃ khayo hoti, ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti – ↩️ jānato passato āsavānaṃ khayo hoti. Evaṃ kho, bhikkhave, jānato evaṃ passato āsavānaṃ khayo hotī"ti[^f64]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti.
+Atthi arahato aññāṇanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "sabbaṃ, bhikkhave, anabhijānaṃ aparijānaṃ avirājayaṃ appajahaṃ abhabbo dukkhakkhayāya, ↩️ sabbañca kho, bhikkhave, abhijānaṃ parijānaṃ virājayaṃ pajahaṃ bhabbo dukkhakkhayāyā"ti[^f65]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato aññāṇa"nti. ↩️
 Atthi arahato aññāṇanti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Sahāvassa dassanasampadāya,
 Tayassu dhammā jahitā bhavanti; ↩️
@@ -1424,17 +1424,17 @@ Yato khayaṃ paccayānaṃ avedīti.
 "Yadā have pātubhavanti dhammā,
 Ātāpino jhāyato brāhmaṇassa; ↩️
 Vidhūpayaṃ tiṭṭhati mārasenaṃ,
-Sūriyova[^d73] obhāsayamantalikkhanti [mahāva. 3; udā. 3].
+Sūriyova[^d73] obhāsayamantalikkhanti[^f66].
 "Yā kāci kaṅkhā idha vā huraṃ vā, ↩️
 Sakavediyā vā paravediyā vā;
-Jhāyino[^d74] tā pajahanti sabbā,
-Ātāpino brahmacariyaṃ carantāti [udā. 47 udānepi]. ↩️
+Jhāyino[^f67] tā pajahanti sabbā,
+Ātāpino brahmacariyaṃ carantāti[^f68]. ↩️
 "Ye kaṅkhāsamatikkantā, kaṅkhābhūtesu pāṇisu;
 Asaṃsayā visaṃyuttā, tesu dinnaṃ mahapphalanti.
 "Etādisī dhammapakāsanettha, ↩️
 Na tattha kiṃ kaṅkhati koci sāvako;
 Nitthiṇṇaoghaṃ[^d75] vicikicchachinnaṃ,
-Buddhaṃ namassāma jinaṃ janindā"ti [dī. ni. 2.354]. ↩️
+Buddhaṃ namassāma jinaṃ janindā"ti[^f69]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato kaṅkhā"ti.
 Na vattabbaṃ – "atthi arahato kaṅkhā"ti? Āmantā. ↩️ Nanu arahā itthipurisānaṃ nāmagotte kaṅkheyya, maggāmagge kaṅkheyya, tiṇakaṭṭhavanappatīnaṃ nāme kaṅkheyyā"ti? Āmantā. ↩️ Hañci arahā itthipurisānaṃ nāmagotte kaṅkheyya, maggāmagge kaṅkheyya, tiṇakaṭṭhavanappatīnaṃ nāme kaṅkheyya; ↩️ tena vata re vattabbe – "atthi arahato kaṅkhā"ti.
 Arahā itthipurisānaṃ nāmagotte kaṅkheyya, ↩️ maggāmagge kaṅkheyya, tiṇakaṭṭhavanappatīnaṃ nāme kaṅkheyyāti, atthi arahato kaṅkhāti? Āmantā. ↩️ Arahā sotāpattiphale vā sakadāgāmiphale vā anāgāmiphale vā arahatte vā kaṅkheyyāti? Na hevaṃ vattabbe…pe….
@@ -1472,7 +1472,7 @@ Atthi arahato paravitāraṇāti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Nāhaṃ sahissāmi[^d76] pamocanāya,
 Kathaṅkathiṃ dhotaka kañci[^d77] loke; ↩️
 Dhammañca seṭṭhaṃ abhijānamāno,
-Evaṃ tuvaṃ oghamimaṃ taresī"ti [su. ni. 1070 suttanipāte; cūḷani. 33 dhotakamāṇavapucchāniddesa]. ↩️
+Evaṃ tuvaṃ oghamimaṃ taresī"ti[^f70]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "atthi arahato paravitāraṇā"ti.
 Na vattabbaṃ – "atthi arahato paravitāraṇā"ti? Āmantā. ↩️ Nanu arahato itthipurisānaṃ nāmagottaṃ pare vitāreyyuṃ, maggāmaggaṃ pare vitāreyyuṃ, tiṇakaṭṭhavanappatīnaṃ nāmaṃ pare vitāreyyunti? ↩️ Āmantā. Hañci arahato itthipurisānaṃ nāmagottaṃ pare vitāreyyuṃ, maggāmaggaṃ pare vitāreyyuṃ, ↩️ tiṇakaṭṭhavanappatīnaṃ nāmaṃ pare vitāreyyuṃ, tena vata re vattabbe – "atthi arahato paravitāraṇā"ti. ↩️
 Arahato itthipurisānaṃ nāmagottaṃ pare vitāreyyuṃ, maggāmaggaṃ pare vitāreyyuṃ, tiṇakaṭṭhavanappatīnaṃ nāmaṃ pare vitāreyyunti, ↩️ atthi arahato paravitāraṇāti? Āmantā. Arahato sotāpattiphalaṃ vā sakadāgāmiphalaṃ vā ↩️ anāgāmiphalaṃ vā arahattaṃ vā pare vitāreyyunti? Na hevaṃ vattabbe…pe….
@@ -1524,22 +1524,22 @@ Lokuttaraṃ dutiyaṃ jhānaṃ samāpannassa natthi vacībhedoti? Āmantā. Lo
 Lokuttaraṃ dutiyaṃ jhānaṃ… tatiyaṃ jhānaṃ… catutthaṃ jhānaṃ samāpannassa natthi vacībhedoti? ↩️ Āmantā. Lokuttaraṃ paṭhamaṃ jhānaṃ samāpannassa natthi vacībhedoti? Na hevaṃ vattabbe…pe…. ^5-331
 
 Na vattabbaṃ – "samāpannassa atthi vacībhedo"ti? Āmantā. Nanu vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – ↩️ "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti? Āmantā. Hañci vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – ↩️ "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā," tena vata re vattabbe – "samāpannassa atthi vacībhedo"ti. ↩️
-Vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti[^d78], atthi tassa vacībhedoti? Āmantā. ↩️ Pathavīkasiṇaṃ paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā, atthi tassa vacībhedoti? Na hevaṃ vattabbe…pe…. ↩️
+Vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti[^d78][^f71], atthi tassa vacībhedoti? Āmantā. ↩️ Pathavīkasiṇaṃ paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā, atthi tassa vacībhedoti? Na hevaṃ vattabbe…pe…. ↩️
 Vitakkavicārā vacīsaṅkhārā vuttā bhagavatā – "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti, atthi tassa vacībhedoti? ↩️ Āmantā. Āpokasiṇaṃ… tejokasiṇaṃ… vāyokasiṇaṃ… nīlakasiṇaṃ… pītakasiṇaṃ… lohitakasiṇaṃ… ↩️ odātakasiṇaṃ paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā, atthi tassa vacībhedoti? Na hevaṃ vattabbe…pe…. ↩️
 Na vattabbaṃ – "samāpannassa atthi vacībhedo"ti? Āmantā. Nanu vitakkasamuṭṭhānā vācā vuttā bhagavatā – ↩️ "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti? Āmantā. Hañci vitakkasamuṭṭhānā vācā vuttā bhagavatā – ↩️ "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā," tena vata re vattabbe – "samāpannassa atthi vacībhedo"ti. ↩️
 Vitakkasamuṭṭhānā vācā vuttā bhagavatā – "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti, atthi tassa vacībhedoti? Āmantā. ↩️ Saññāsamuṭṭhānā vācā vuttā bhagavatā – "dutiyaṃ jhānaṃ samāpannassa atthi saññā, atthi tassa vitakkavicārā"ti? Na hevaṃ vattabbe…pe…. ↩️
 Vitakkasamuṭṭhānā vācā vuttā bhagavatā – "paṭhamaṃ jhānaṃ samāpannassa atthi vitakkavicārā"ti, atthi tassa vacībhedoti? ↩️ Āmantā. Saññāsamuṭṭhānā vācā vuttā bhagavatā – tatiyaṃ jhānaṃ…pe… catutthaṃ jhānaṃ… ākāsānañcāyatanaṃ… ↩️ viññāṇañcāyatanaṃ… ākiñcaññāyatanaṃ samāpannassa atthi saññā, atthi tassa vitakkavicārāti? Na hevaṃ vattabbe…pe…. ^5-332
 
-Samāpannassa atthi vacībhedoti? Āmantā. Nanu "paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti [saṃ. ni. 4.259, 263]! ↩️ Attheva suttantoti? Āmantā. Hañci "paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti, attheva suttantoti, no ca vata re vattabbe – ↩️ "samāpannassa atthi vacībhedo"ti.
-"Paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti [saṃ. ni. ↩️ 4.259, 263], attheva suttantoti, atthi tassa vacībhedoti? Āmantā. "Dutiyaṃ jhānaṃ samāpannassa vitakkavicārā niruddhā hontī"ti [saṃ. ↩️ ni. 4.259, 263], attheva suttantoti, atthi tassa vitakkavicārāti? Na hevaṃ vattabbe…pe…. ↩️
-"Paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti [saṃ. ni. 4.259, 263], attheva suttantoti, atthi tassa vacībhedoti? Āmantā. ↩️ "Tatiyaṃ jhānaṃ samāpannassa pīti niruddhā hoti, catutthaṃ jhānaṃ samāpannassa assāsapassāsā niruddhā honti, ↩️ ākāsānañcāyatanaṃ samāpannassa rūpasaññā niruddhā hoti, viññāṇañcāyatanaṃ samāpannassa ākāsānañcāyatanasaññā niruddhā hoti, ↩️ ākiñcaññāyatanaṃ samāpannassa viññāṇañcāyatanasaññā niruddhā hoti, nevasaññānāsaññāyatanaṃ samāpannassa ↩️ ākiñcaññāyatanasaññā niruddhā hoti, saññāvedayitanirodhaṃ samāpannassa saññā ca vedanā ca niruddhā hontī"ti [saṃ. ni. ↩️ 4.259, 263; a. ni. 9.31; dī. ni. 3.344], attheva suttantoti, atthi tassa saññā ca vedanā cāti? Na hevaṃ vattabbe…pe…. ↩️
-Na vattabbaṃ – "samāpannassa atthi vacībhedo"ti? Āmantā. Nanu paṭhamassa jhānassa saddo kaṇḍako[^d79] vutto bhagavatāti [a. ni. ↩️ 10.72 kaṇṭakasuttaṃ nissāya pucchati]? Āmantā. Hañci paṭhamassa jhānassa saddo kaṇṭako vutto bhagavatā, tena vata re vattabbe – ↩️ "samāpannassa atthi vacībhedo"ti.
-Paṭhamassa jhānassa saddo kaṇṭako vutto bhagavatāti, ↩️ samāpannassa atthi vacībhedoti? Āmantā. Dutiyassa jhānassa vitakkavicārā kaṇṭako vutto bhagavatā… ↩️ tatiyassa jhānassa pīti kaṇṭako vutto bhagavatā… catutthassa jhānassa assāsapassāsā kaṇṭako vutto bhagavatā [a. ni. ↩️ 10.72] … ākāsānañcāyatanaṃ samāpannassa rūpasaññā kaṇṭako vutto bhagavatā… viññāṇañcāyatanaṃ samāpannassa ākāsānañcāyatanasaññā ↩️ kaṇṭako vutto bhagavatā… ākiñcaññāyatanaṃ samāpannassa viññāṇañcāyatanasaññā kaṇṭako vutto bhagavatā… ↩️ nevasaññānāsaññāyatanaṃ samāpannassa ākiñcaññāyatanasaññā kaṇṭako vutto bhagavatā… ↩️ saññāvedayitanirodhaṃ samāpannassa saññā ca vedanā ca kaṇṭako vutto bhagavatā [a. ni. 10.72], atthi tassa saññā ca vedanā cāti? ↩️ Na hevaṃ vattabbe…pe….
+Samāpannassa atthi vacībhedoti? Āmantā. Nanu "paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti[^f72]! ↩️ Attheva suttantoti? Āmantā. Hañci "paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti, attheva suttantoti, no ca vata re vattabbe – ↩️ "samāpannassa atthi vacībhedo"ti.
+"Paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti[^f73], ↩️ attheva suttantoti, atthi tassa vacībhedoti? Āmantā. "Dutiyaṃ jhānaṃ samāpannassa vitakkavicārā niruddhā hontī"ti[^f74], ↩️ attheva suttantoti, atthi tassa vitakkavicārāti? Na hevaṃ vattabbe…pe…. ↩️
+"Paṭhamaṃ jhānaṃ samāpannassa vācā niruddhā hotī"ti[^f75], attheva suttantoti, atthi tassa vacībhedoti? Āmantā. ↩️ "Tatiyaṃ jhānaṃ samāpannassa pīti niruddhā hoti, catutthaṃ jhānaṃ samāpannassa assāsapassāsā niruddhā honti, ↩️ ākāsānañcāyatanaṃ samāpannassa rūpasaññā niruddhā hoti, viññāṇañcāyatanaṃ samāpannassa ākāsānañcāyatanasaññā niruddhā hoti, ↩️ ākiñcaññāyatanaṃ samāpannassa viññāṇañcāyatanasaññā niruddhā hoti, nevasaññānāsaññāyatanaṃ samāpannassa ↩️ ākiñcaññāyatanasaññā niruddhā hoti, saññāvedayitanirodhaṃ samāpannassa saññā ca vedanā ca niruddhā hontī"ti[^f76], ↩️ attheva suttantoti, atthi tassa saññā ca vedanā cāti? Na hevaṃ vattabbe…pe…. ↩️
+Na vattabbaṃ – "samāpannassa atthi vacībhedo"ti? Āmantā. Nanu paṭhamassa jhānassa saddo kaṇḍako[^d79][^f77] vutto bhagavatāti[^f78]? ↩️ Āmantā. Hañci paṭhamassa jhānassa saddo kaṇṭako vutto bhagavatā, tena vata re vattabbe – ↩️ "samāpannassa atthi vacībhedo"ti.
+Paṭhamassa jhānassa saddo kaṇṭako vutto bhagavatāti, ↩️ samāpannassa atthi vacībhedoti? Āmantā. Dutiyassa jhānassa vitakkavicārā kaṇṭako vutto bhagavatā… ↩️ tatiyassa jhānassa pīti kaṇṭako vutto bhagavatā… catutthassa jhānassa assāsapassāsā kaṇṭako vutto bhagavatā[^f79] ↩️ … ākāsānañcāyatanaṃ samāpannassa rūpasaññā kaṇṭako vutto bhagavatā… viññāṇañcāyatanaṃ samāpannassa ākāsānañcāyatanasaññā ↩️ kaṇṭako vutto bhagavatā… ākiñcaññāyatanaṃ samāpannassa viññāṇañcāyatanasaññā kaṇṭako vutto bhagavatā… ↩️ nevasaññānāsaññāyatanaṃ samāpannassa ākiñcaññāyatanasaññā kaṇṭako vutto bhagavatā… ↩️ saññāvedayitanirodhaṃ samāpannassa saññā ca vedanā ca kaṇṭako vutto bhagavatā[^f80], atthi tassa saññā ca vedanā cāti? ↩️ Na hevaṃ vattabbe…pe….
 Na vattabbaṃ – "samāpannassa atthi vacībhedo"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "sikhissa, ānanda, bhagavato arahato sammāsambuddhassa abhibhū nāma sāvako brahmaloke ṭhito dasasahassilokadhātuṃ sarena viññāpesi – ↩️
 ‘Ārabbhatha nikkamatha, yuñjatha buddhasāsane;
 Dhunātha maccuno senaṃ, naḷāgāraṃva kuñjaro. ↩️
 ‘Yo imasmiṃ dhammavinaye, appamatto vihassati[^d80];
-Pahāya jātisaṃsāraṃ, dukkhassantaṃ karissatī"’ti [a. ni. 1 tikanipāte; saṃ. ni. ↩️ 1.285].
+Pahāya jātisaṃsāraṃ, dukkhassantaṃ karissatī"’ti[^f81]. ↩️
 Attheva suttantoti? Āmantā. Tena hi samāpannassa atthi vacībhedoti.
 Vacībhedakathā niṭṭhitā. ^5-333
 
@@ -1548,7 +1548,7 @@ Vacībhedakathā niṭṭhitā. ^5-333
 ##### (15) 6. Dukkhāhārakathā ^5-10-7-1-0
 
 Dukkhāhāro maggaṅgaṃ maggapariyāpannanti? Āmantā. Ye keci dukkhanti vācaṃ bhāsanti, sabbe te maggaṃ bhāventīti? Na hevaṃ vattabbe. ↩️
-Ye keci dukkhanti vācaṃ bhāsanti, sabbe te maggaṃ bhāventīti? Āmantā. Bālaputhujjanā dukkhanti vācaṃ bhāsanti, ↩️ bālaputhujjanā maggaṃ bhāventīti? Na hevaṃ vattabbe. Mātughātako… pitughātako… arahantaghātako… ruhiruppādako[^d81] … ↩️ saṅghabhedako dukkhanti vācaṃ bhāsati, saṅghabhedako maggaṃ bhāvetīti? Na hevaṃ vattabbe…pe….
+Ye keci dukkhanti vācaṃ bhāsanti, sabbe te maggaṃ bhāventīti? Āmantā. Bālaputhujjanā dukkhanti vācaṃ bhāsanti, ↩️ bālaputhujjanā maggaṃ bhāventīti? Na hevaṃ vattabbe. Mātughātako… pitughātako… arahantaghātako… ruhiruppādako[^d81][^f82] … ↩️ saṅghabhedako dukkhanti vācaṃ bhāsati, saṅghabhedako maggaṃ bhāvetīti? Na hevaṃ vattabbe…pe….
 Dukkhāhārakathā niṭṭhitā. ^5-334
 
 #### Dutiyavaggo ^5-10-8-0
@@ -1559,8 +1559,8 @@ Ekaṃ cittaṃ divasaṃ tiṭṭhatīti? Āmantā. Upaḍḍhadivaso uppādakk
 Ekaṃ cittaṃ dve divase tiṭṭhatīti? Āmantā. Divaso uppādakkhaṇo, divaso vayakkhaṇoti? Na hevaṃ vattabbe. ↩️
 Ekaṃ cittaṃ cattāro divase tiṭṭhati… aṭṭha divase tiṭṭhati… dasa divase tiṭṭhati… vīsati divase tiṭṭhati… māsaṃ tiṭṭhati… ↩️ dve māse tiṭṭhati… cattāro māse tiṭṭhati… aṭṭha māse tiṭṭhati… dasa māse tiṭṭhati… saṃvaccharaṃ tiṭṭhati… dve vassāni tiṭṭhati… ↩️ cattāri vassāni tiṭṭhati… aṭṭha vassāni tiṭṭhati… dasa vassāni tiṭṭhati… vīsati vassāni tiṭṭhati… tiṃsa vassāni tiṭṭhati… ↩️ cattārīsa vassāni tiṭṭhati… paññāsa vassāni tiṭṭhati… vassasataṃ tiṭṭhati… dve vassasatāni tiṭṭhati… cattāri vassasatāni tiṭṭhati… ↩️ pañca vassasatāni tiṭṭhati… vassasahassaṃ tiṭṭhati… dve vassasahassāni tiṭṭhati… cattāri vassasahassāni tiṭṭhati… ↩️ aṭṭha vassasahassāni tiṭṭhati… soḷasa vassasahassāni tiṭṭhati… kappaṃ tiṭṭhati… dve kappe tiṭṭhati… cattāro kappe tiṭṭhati… ↩️ aṭṭha kappe tiṭṭhati… soḷasa kappe tiṭṭhati… bāttiṃsa kappe tiṭṭhati… catusaṭṭhi kappe tiṭṭhati… pañca kappasatāni tiṭṭhati… ↩️ kappasahassāni tiṭṭhati… dve kappasahassāni tiṭṭhati… cattāri kappasahassāni tiṭṭhati… aṭṭha kappasahassāni tiṭṭhati… ↩️ soḷasa kappasahassāni tiṭṭhati… vīsati kappasahassāni tiṭṭhati… cattārīsa kappasahassāni tiṭṭhati… saṭṭhi kappasahassāni tiṭṭhati… ↩️ caturāsīti kappasahassāni tiṭṭhatīti? Āmantā. Dvecattārīsa kappasahassāni uppādakkhaṇo, dvecattārīsa kappasahassāni vayakkhaṇoti? ↩️ Na hevaṃ vattabbe.
 Ekaṃ cittaṃ divasaṃ tiṭṭhatīti? Āmantā. Atthaññe dhammā ekāhaṃ bahumpi uppajjitvā nirujjhantīti? ↩️ Āmantā. Te dhammā cittena lahuparivattāti? Na hevaṃ vattabbe.
-Te dhammā cittena lahuparivattāti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi evaṃ lahuparivattaṃ yathayidaṃ cittaṃ. ↩️ Yāvañcidaṃ, bhikkhave, upamāpi na sukarā yāva lahuparivattaṃ citta"nti [a. ni. 1.48]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – ↩️ "te dhammā cittena lahuparivattā"ti.
-Te dhammā cittena lahuparivattāti? Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, ↩️ makkaṭo araññe pavane caramāno sākhaṃ gaṇhati, taṃ muñcitvā aññaṃ gaṇhati, taṃ muñcitvā aññaṃ gaṇhati; evameva kho, bhikkhave, ↩️ yamidaṃ[^d82] vuccati cittaṃ itipi mano itipi viññāṇaṃ itipi taṃ rattiyā ca divasassa ca aññadeva uppajjati aññaṃ nirujjhatī"ti [saṃ. ↩️ ni. 2.61]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "te dhammā cittena lahuparivattā"ti. ^5-335
+Te dhammā cittena lahuparivattāti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi evaṃ lahuparivattaṃ yathayidaṃ cittaṃ. ↩️ Yāvañcidaṃ, bhikkhave, upamāpi na sukarā yāva lahuparivattaṃ citta"nti[^f83]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – ↩️ "te dhammā cittena lahuparivattā"ti.
+Te dhammā cittena lahuparivattāti? Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, ↩️ makkaṭo araññe pavane caramāno sākhaṃ gaṇhati, taṃ muñcitvā aññaṃ gaṇhati, taṃ muñcitvā aññaṃ gaṇhati; evameva kho, bhikkhave, ↩️ yamidaṃ[^d82] vuccati cittaṃ itipi mano itipi viññāṇaṃ itipi taṃ rattiyā ca divasassa ca aññadeva uppajjati aññaṃ nirujjhatī"ti[^f84]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "te dhammā cittena lahuparivattā"ti. ^5-335
 
 Ekaṃ cittaṃ divasaṃ tiṭṭhatīti? Āmantā. Cakkhuviññāṇaṃ divasaṃ tiṭṭhatīti? Na hevaṃ vattabbe. Sotaviññāṇaṃ…pe… ghānaviññāṇaṃ… ↩️ jivhāviññāṇaṃ… kāyaviññāṇaṃ… akusalaṃ cittaṃ… rāgasahagataṃ… dosasahagataṃ… mohasahagataṃ… mānasahagataṃ… diṭṭhisahagataṃ… ↩️ vicikicchāsahagataṃ… thinasahagataṃ… uddhaccasahagataṃ… ahirikasahagataṃ… anottappasahagataṃ cittaṃ divasaṃ tiṭṭhatīti? ↩️ Na hevaṃ vattabbe…pe….
 Ekaṃ cittaṃ divasaṃ tiṭṭhatīti? Āmantā. Yeneva cittena cakkhunā rūpaṃ passati, ↩️ teneva cittena sotena saddaṃ suṇāti…pe… ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati… kāyena phoṭṭhabbaṃ phusati… ↩️ manasā dhammaṃ vijānāti…pe… yeneva cittena manasā dhammaṃ vijānāti, teneva cittena cakkhunā rūpaṃ passati…pe… sotena saddaṃ suṇāti… ↩️ ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati…pe… kāyena phoṭṭhabbaṃ phusatīti? Na hevaṃ vattabbe…pe….
@@ -1580,11 +1580,11 @@ Cittaṭṭhitikathā niṭṭhitā. ^5-337
 
 Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu atthi sukhā vedanā, kāyikaṃ sukhaṃ, cetasikaṃ sukhaṃ, dibbaṃ sukhaṃ, ↩️ mānusakaṃ sukhaṃ, lābhasukhaṃ, sakkārasukhaṃ, yānasukhaṃ, sayanasukhaṃ, issariyasukhaṃ, ādhipaccasukhaṃ, gihisukhaṃ, ↩️ sāmaññasukhaṃ, sāsavaṃ sukhaṃ, anāsavaṃ sukhaṃ, upadhisukhaṃ, nirūpadhisukhaṃ, sāmisaṃ sukhaṃ, nirāmisaṃ sukhaṃ, ↩️ sappītikaṃ sukhaṃ, nippītikaṃ sukhaṃ, jhānasukhaṃ, vimuttisukhaṃ, kāmasukhaṃ, nekkhammasukhaṃ, vivekasukhaṃ, ↩️ upasamasukhaṃ, sambodhasukhanti? Āmantā. Hañci atthi sukhā vedanā…pe… sambodhasukhaṃ, no ca vata re vattabbe – ↩️ "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
 Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. ↩️ Sabbe saṅkhārā dukkhā vedanā kāyikaṃ dukkhaṃ cetasikaṃ dukkhaṃ sokaparidevadukkhadomanassaupāyāsāti? Na hevaṃ vattabbe. ↩️
-Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "sabbaṃ, bhikkhave, ādittaṃ! ↩️ Kiñca, bhikkhave, sabbaṃ ādittaṃ? Cakkhuṃ, bhikkhave, ādittaṃ, rūpā ādittā, cakkhuviññāṇaṃ ādittaṃ, cakkhusamphasso āditto; ↩️ yamidaṃ[^d83] cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi ādittaṃ. Kena ādittaṃ? ↩️ ‘Rāgagginā dosagginā mohagginā ādittaṃ, jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi āditta’nti vadāmi. ↩️ Sotaṃ ādittaṃ, saddā ādittā…pe… ghānaṃ ādittaṃ, gandhā ādittā…pe… jivhā ādittā, rasā ādittā…pe… kāyo āditto, phoṭṭhabbā ādittā…pe… ↩️ mano āditto, dhammā ādittā, manoviññāṇaṃ ādittaṃ, manosamphasso āditto; yamidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā ↩️ dukkhaṃ vā adukkhamasukhaṃ vā, tampi ādittaṃ. Kena ādittaṃ? ‘Rāgagginā dosagginā mohagginā ādittaṃ, ↩️ jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi āditta’nti vadāmī"ti [mahāva. ↩️ 54; saṃ. ni. 4.28]. Attheva suttantoti? Āmantā. Tena hi vattabbaṃ[^d84] – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
-Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcime, bhikkhave, kāmaguṇā! ↩️ Katame pañca? Cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā, sotaviññeyyā saddā…pe… ↩️ ghānaviññeyyā gandhā… jivhāviññeyyā rasā… kāyaviññeyyā phoṭṭhabbā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā. ↩️ Ime kho, bhikkhave, pañca kāmaguṇā"ti [ma. ni. 1.166; saṃ. ni. 4.268]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
-Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "lābhā vo, bhikkhave, suladdhaṃ vo, bhikkhave, khaṇo vo paṭiladdho[^d85] brahmacariyavāsāya! ↩️ Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma nirayā. Tattha yaṃ kiñci cakkhunā rūpaṃ passati, ↩️ aniṭṭharūpaññeva passati no iṭṭharūpaṃ, akantarūpaññeva passati no kantarūpaṃ, amanāparūpaññeva passati no manāparūpaṃ. ↩️ Yaṃ kiñci sotena saddaṃ suṇāti…pe… ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati… kāyena phoṭṭhabbaṃ phusati… manasā dhammaṃ vijānāti, ↩️ aniṭṭharūpaññeva vijānāti no iṭṭharūpaṃ, akantarūpaññeva vijānāti no kantarūpaṃ, amanāparūpaññeva vijānāti no manāparūpa"nti [saṃ. ↩️ ni. 4.135]. Attheva suttantoti? Āmantā. Tena hi vattabbaṃ[^d86] – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
-Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu vuttaṃ bhagavatā – "lābhā vo, bhikkhave, suladdhaṃ vo, bhikkhave, ↩️ khaṇo vo paṭiladdho brahmacariyavāsāya! Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma saggā. Tattha yaṃ kiñci cakkhunā rūpaṃ passati, ↩️ iṭṭharūpaññeva passati no aniṭṭharūpaṃ, kantarūpaññeva passati no akantarūpaṃ, manāparūpaññeva passati no amanāparūpaṃ. ↩️ Yaṃ kiñci sotena saddaṃ suṇāti…pe… ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati… kāyena phoṭṭhabbaṃ phusati… manasā dhammaṃ vijānāti, ↩️ iṭṭharūpaññeva vijānāti no aniṭṭharūpaṃ, kantarūpaññeva vijānāti no akantarūpaṃ, manāparūpaññeva vijānāti no amanāparūpa"nti [saṃ. ↩️ ni. 4.135]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
-Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. Nanu "yadaniccaṃ taṃ dukkhaṃ [saṃ. ↩️ ni. 3.15]," vuttaṃ bhagavatā, "sabbe saṅkhārā aniccā"ti [dha. pa. 277; ma. ni. 1.356]? Āmantā. ↩️ Hañci "yadaniccaṃ taṃ dukkhaṃ," vuttaṃ bhagavatā, "sabbe saṅkhārā aniccā," tena vata re vattabbe – ↩️ "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
+Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "sabbaṃ, bhikkhave, ādittaṃ! ↩️ Kiñca, bhikkhave, sabbaṃ ādittaṃ? Cakkhuṃ, bhikkhave, ādittaṃ, rūpā ādittā, cakkhuviññāṇaṃ ādittaṃ, cakkhusamphasso āditto; ↩️ yamidaṃ[^f85] cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi ādittaṃ. Kena ādittaṃ? ↩️ ‘Rāgagginā dosagginā mohagginā ādittaṃ, jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi āditta’nti vadāmi. ↩️ Sotaṃ ādittaṃ, saddā ādittā…pe… ghānaṃ ādittaṃ, gandhā ādittā…pe… jivhā ādittā, rasā ādittā…pe… kāyo āditto, phoṭṭhabbā ādittā…pe… ↩️ mano āditto, dhammā ādittā, manoviññāṇaṃ ādittaṃ, manosamphasso āditto; yamidaṃ manosamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā ↩️ dukkhaṃ vā adukkhamasukhaṃ vā, tampi ādittaṃ. Kena ādittaṃ? ‘Rāgagginā dosagginā mohagginā ādittaṃ, ↩️ jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi āditta’nti vadāmī"ti[^f86]. ↩️ Attheva suttantoti? Āmantā. Tena hi vattabbaṃ[^d84] – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
+Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcime, bhikkhave, kāmaguṇā! ↩️ Katame pañca? Cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā, sotaviññeyyā saddā…pe… ↩️ ghānaviññeyyā gandhā… jivhāviññeyyā rasā… kāyaviññeyyā phoṭṭhabbā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā. ↩️ Ime kho, bhikkhave, pañca kāmaguṇā"ti[^f87]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
+Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "lābhā vo, bhikkhave, suladdhaṃ vo, bhikkhave, khaṇo vo paṭiladdho[^d85] brahmacariyavāsāya! ↩️ Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma nirayā. Tattha yaṃ kiñci cakkhunā rūpaṃ passati, ↩️ aniṭṭharūpaññeva passati no iṭṭharūpaṃ, akantarūpaññeva passati no kantarūpaṃ, amanāparūpaññeva passati no manāparūpaṃ. ↩️ Yaṃ kiñci sotena saddaṃ suṇāti…pe… ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati… kāyena phoṭṭhabbaṃ phusati… manasā dhammaṃ vijānāti, ↩️ aniṭṭharūpaññeva vijānāti no iṭṭharūpaṃ, akantarūpaññeva vijānāti no kantarūpaṃ, amanāparūpaññeva vijānāti no manāparūpa"nti[^f88]. ↩️ Attheva suttantoti? Āmantā. Tena hi vattabbaṃ[^d86] – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
+Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu vuttaṃ bhagavatā – "lābhā vo, bhikkhave, suladdhaṃ vo, bhikkhave, ↩️ khaṇo vo paṭiladdho brahmacariyavāsāya! Diṭṭhā mayā, bhikkhave, cha phassāyatanikā nāma saggā. Tattha yaṃ kiñci cakkhunā rūpaṃ passati, ↩️ iṭṭharūpaññeva passati no aniṭṭharūpaṃ, kantarūpaññeva passati no akantarūpaṃ, manāparūpaññeva passati no amanāparūpaṃ. ↩️ Yaṃ kiñci sotena saddaṃ suṇāti…pe… ghānena gandhaṃ ghāyati… jivhāya rasaṃ sāyati… kāyena phoṭṭhabbaṃ phusati… manasā dhammaṃ vijānāti, ↩️ iṭṭharūpaññeva vijānāti no aniṭṭharūpaṃ, kantarūpaññeva vijānāti no akantarūpaṃ, manāparūpaññeva vijānāti no amanāparūpa"nti[^f89]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti. ↩️
+Na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti? Āmantā. Nanu "yadaniccaṃ taṃ dukkhaṃ[^f90]," ↩️ vuttaṃ bhagavatā, "sabbe saṅkhārā aniccā"ti[^f91]? Āmantā. ↩️ Hañci "yadaniccaṃ taṃ dukkhaṃ," vuttaṃ bhagavatā, "sabbe saṅkhārā aniccā," tena vata re vattabbe – ↩️ "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
 Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. ↩️ Dānaṃ aniṭṭhaphalaṃ akantaphalaṃ amanuññaphalaṃ secanakaphalaṃ dukkhudrayaṃ dukkhavipākanti? Na hevaṃ vattabbe.
 Sīlaṃ…pe… ↩️ uposatho…pe… bhāvanā…pe… brahmacariyaṃ aniṭṭhaphalaṃ akantaphalaṃ amanuññaphalaṃ secanakaphalaṃ dukkhudrayaṃ dukkhavipākanti? ↩️ Na hevaṃ vattabbe.
 Nanu dānaṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākanti? ↩️ Āmantā. Hañci dānaṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākaṃ, ↩️ no ca vata re vattabbe – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
@@ -1593,7 +1593,7 @@ Sabbe saṅkhārā anodhiṃ katvā kukkuḷāti? Āmantā. Nanu vuttaṃ bhagav
 "Sukho viveko tuṭṭhassa, sutadhammassa passato;
 Abyāpajjaṃ sukhaṃ loke, pāṇabhūtesu saṃyamo. ↩️
 "Sukhā virāgatā loke, kāmānaṃ samatikkamo;
-Asmimānassa yo vinayo, etaṃ ve paramaṃ sukhaṃ [mahāva. 5; udā. ↩️ 11 udāne ca].
+Asmimānassa yo vinayo, etaṃ ve paramaṃ sukhaṃ[^f92]. ↩️
 "Taṃ sukhena sukhaṃ pattaṃ, accantasukhameva taṃ;
 Tisso vijjā anuppattā, etaṃ ve paramaṃ sukha"nti. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "sabbe saṅkhārā anodhiṃ katvā kukkuḷā"ti.
@@ -1622,21 +1622,21 @@ Samudayadassanena … nirodhadassanena… maggadassanena kiṃ jahatīti? ↩️
 Sotāpattiphalasacchikiriyāya paṭipanno puggalo dukkhaṃ dakkhanto paṭipannakoti vattabboti? ↩️ Āmantā. Dukkhe diṭṭhe phale ṭhitoti vattabboti? Na hevaṃ vattabbe. Samudayaṃ dakkhanto…pe… ↩️ nirodhaṃ dakkhanto paṭipannakoti vattabboti? Āmantā. Nirodhe diṭṭhe phale ṭhitoti vattabboti? Na hevaṃ vattabbe. ↩️
 Sotāpattiphalasacchikiriyāya paṭipanno puggalo maggaṃ dakkhanto paṭipannakoti vattabbo, magge diṭṭhe phale ṭhitoti vattabboti? ↩️ Āmantā. Dukkhaṃ dakkhanto paṭipannakoti vattabbo, dukkhe diṭṭhe phale ṭhitoti vattabboti? ↩️ Na hevaṃ vattabbe…pe… maggaṃ dakkhanto paṭipannakoti vattabbo, magge diṭṭhe phale ṭhitoti vattabboti? Āmantā. ↩️ Samudayaṃ dakkhanto…pe… nirodhaṃ dakkhanto paṭipannakoti vattabbo, nirodhe diṭṭhe phale ṭhitoti vattabboti? ↩️ Na hevaṃ vattabbe…pe….
 Sotāpattiphalasacchikiriyāya paṭipanno puggalo dukkhaṃ dakkhanto paṭipannakoti vattabbo, ↩️ dukkhe diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Āmantā. Maggaṃ dakkhanto paṭipannakoti vattabbo, ↩️ magge diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Na hevaṃ vattabbe…pe… samudayaṃ dakkhanto… ↩️ nirodhaṃ dakkhanto paṭipannakoti vattabbo, nirodhe diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Āmantā. ↩️ Maggaṃ dakkhanto "paṭipannako"ti vattabbo, magge diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Na hevaṃ vattabbe…pe…. ↩️
-[sakavādīpucchālakkhaṇaṃ] Sotāpattiphalasacchikiriyāya paṭipanno puggalo dukkhaṃ dakkhanto paṭipannakoti vattabbo, ↩️ dukkhe diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Āmantā. Niratthiyaṃ dukkhadassananti? ↩️ Na hevaṃ vattabbe…pe… samudayaṃ dakkhanto…pe… nirodhaṃ dakkhanto paṭipannakoti vattabbo, nirodhe diṭṭhe na vattabbaṃ – ↩️ "phale ṭhitoti vattabbo"ti? Āmantā. Niratthiyaṃ nirodhadassananti? Na hevaṃ vattabbe…pe…. ^5-344
+Sotāpattiphalasacchikiriyāya[^f93] paṭipanno puggalo dukkhaṃ dakkhanto paṭipannakoti vattabbo, ↩️ dukkhe diṭṭhe na vattabbaṃ – "phale ṭhitoti vattabbo"ti? Āmantā. Niratthiyaṃ dukkhadassananti? ↩️ Na hevaṃ vattabbe…pe… samudayaṃ dakkhanto…pe… nirodhaṃ dakkhanto paṭipannakoti vattabbo, nirodhe diṭṭhe na vattabbaṃ – ↩️ "phale ṭhitoti vattabbo"ti? Āmantā. Niratthiyaṃ nirodhadassananti? Na hevaṃ vattabbe…pe…. ^5-344
 
-[paravādīpucchālakkhaṇaṃ] Dukkhe diṭṭhe cattāri saccāni diṭṭhāni hontīti? Āmantā. Dukkhasaccaṃ cattāri saccānīti? ↩️ Na hevaṃ vattabbe…pe….
-[sakavādīpucchālakkhaṇaṃ] Rūpakkhandhe aniccato diṭṭhe pañcakkhandhā aniccato diṭṭhā hontīti? Āmantā. ↩️ Rūpakkhandho pañcakkhandhāti? Na hevaṃ vattabbe…pe….
-[sakavādīpucchālakkhaṇaṃ] Cakkhāyatane aniccato diṭṭhe ↩️ dvādasāyatanāni aniccato diṭṭhāni hontīti? Āmantā. Cakkhāyatanaṃ dvādasāyatanānīti? Na hevaṃ vattabbe…pe…. ↩️
-[sakavādīpucchālakkhaṇaṃ] Cakkhudhātuyā aniccato diṭṭhāya aṭṭhārasa dhātuyo aniccato diṭṭhā hontīti? Āmantā. ↩️ Cakkhudhātu aṭṭhārasa dhātuyoti? Na hevaṃ vattabbe…pe….
-[sakavādīpucchālakkhaṇaṃ] Cakkhundriye aniccato diṭṭhe ↩️ bāvīsatindriyāni aniccato diṭṭhāni hontīti? Āmantā. Cakkhundriyaṃ bāvīsatindriyānīti? Na hevaṃ vattabbe…pe…. ↩️
-[sakavādīpucchālakkhaṇaṃ] Catūhi ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Cattāri sotāpattiphalānīti? ↩️ Na hevaṃ vattabbe…pe… aṭṭhahi ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Aṭṭha sotāpattiphalānīti? ↩️ Na hevaṃ vattabbe…pe… dvādasahi ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Dvādasa sotāpattiphalānīti? Na hevaṃ vattabbe…pe… ↩️ catucattārīsāya ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Catucattārīsaṃ sotāpattiphalānīti? Na hevaṃ vattabbe…pe… ↩️ sattasattatiyā ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Sattasattati sotāpattiphalānīti? Na hevaṃ vattabbe…pe…. ^5-345
+Dukkhe[^f94] diṭṭhe cattāri saccāni diṭṭhāni hontīti? Āmantā. Dukkhasaccaṃ cattāri saccānīti? ↩️ Na hevaṃ vattabbe…pe….
+Rūpakkhandhe[^f95] aniccato diṭṭhe pañcakkhandhā aniccato diṭṭhā hontīti? Āmantā. ↩️ Rūpakkhandho pañcakkhandhāti? Na hevaṃ vattabbe…pe….
+Cakkhāyatane[^f96] aniccato diṭṭhe ↩️ dvādasāyatanāni aniccato diṭṭhāni hontīti? Āmantā. Cakkhāyatanaṃ dvādasāyatanānīti? Na hevaṃ vattabbe…pe…. ↩️
+Cakkhudhātuyā[^f97] aniccato diṭṭhāya aṭṭhārasa dhātuyo aniccato diṭṭhā hontīti? Āmantā. ↩️ Cakkhudhātu aṭṭhārasa dhātuyoti? Na hevaṃ vattabbe…pe….
+Cakkhundriye[^f98] aniccato diṭṭhe ↩️ bāvīsatindriyāni aniccato diṭṭhāni hontīti? Āmantā. Cakkhundriyaṃ bāvīsatindriyānīti? Na hevaṃ vattabbe…pe…. ↩️
+Catūhi[^f99] ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Cattāri sotāpattiphalānīti? ↩️ Na hevaṃ vattabbe…pe… aṭṭhahi ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Aṭṭha sotāpattiphalānīti? ↩️ Na hevaṃ vattabbe…pe… dvādasahi ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Dvādasa sotāpattiphalānīti? Na hevaṃ vattabbe…pe… ↩️ catucattārīsāya ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Catucattārīsaṃ sotāpattiphalānīti? Na hevaṃ vattabbe…pe… ↩️ sattasattatiyā ñāṇehi sotāpattiphalaṃ sacchikarotīti? Āmantā. Sattasattati sotāpattiphalānīti? Na hevaṃ vattabbe…pe…. ^5-345
 
-Na vattabbaṃ – "anupubbābhisamayo"ti? Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, ↩️ mahāsamuddo anupubbaninno anupubbapoṇo anupubbapabbhāro, na āyatakeneva papāto; evameva kho, bhikkhave, ↩️ imasmiṃ dhammavinaye anupubbasikkhā anupubbakiriyā anupubbapaṭipadā, na āyatakeneva aññāpaṭivedho"ti [cūḷava. 385; a. ni. 8.20; udā. ↩️ 45 udāne ca]. Attheva suttantoti? Āmantā. Tena hi anupubbābhisamayoti.
+Na vattabbaṃ – "anupubbābhisamayo"ti? Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, ↩️ mahāsamuddo anupubbaninno anupubbapoṇo anupubbapabbhāro, na āyatakeneva papāto; evameva kho, bhikkhave, ↩️ imasmiṃ dhammavinaye anupubbasikkhā anupubbakiriyā anupubbapaṭipadā, na āyatakeneva aññāpaṭivedho"ti[^f100]. ↩️ Attheva suttantoti? Āmantā. Tena hi anupubbābhisamayoti.
 Na vattabbaṃ – "anupubbābhisamayo"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā –
 "Anupubbena medhāvī, thokaṃ thokaṃ khaṇe khaṇe;
-Kammāro rajatasseva, niddhame malamattano"ti [dha. pa. ↩️ 239 dhammapade].
+Kammāro rajatasseva, niddhame malamattano"ti[^f101]. ↩️
 Attheva suttantoti? Āmantā. Tena hi anupubbābhisamayoti.
-Anupubbābhisamayoti? Āmantā. ↩️ Nanvāyasmā gavampati thero bhikkhū etadavoca – "sammukhā metaṃ, āvuso, bhagavato sutaṃ sammukhā paṭiggahitaṃ – ↩️ ‘yo, bhikkhave, dukkhaṃ passati dukkhasamudayampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhasamudayaṃ passati dukkhampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhanirodhaṃ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhanirodhagāminiṃ paṭipadaṃ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhampi passatī"’ti [saṃ. ni. ↩️ 5.1100]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "anupubbābhisamayo"ti.
+Anupubbābhisamayoti? Āmantā. ↩️ Nanvāyasmā gavampati thero bhikkhū etadavoca – "sammukhā metaṃ, āvuso, bhagavato sutaṃ sammukhā paṭiggahitaṃ – ↩️ ‘yo, bhikkhave, dukkhaṃ passati dukkhasamudayampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhasamudayaṃ passati dukkhampi so passati, dukkhanirodhampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhanirodhaṃ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhagāminiṃ paṭipadampi passati; ↩️ yo dukkhanirodhagāminiṃ paṭipadaṃ passati dukkhampi so passati, dukkhasamudayampi passati, dukkhanirodhampi passatī"’ti[^f102]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "anupubbābhisamayo"ti.
 Anupubbābhisamayoti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā –
 "Sahāvassa dassanasampadāya,
 Tayassu dhammā jahitā bhavanti;
@@ -1723,7 +1723,7 @@ Nanu tathāgatassāpi āsavā khīṇā sāvakassāpi āsavā khīṇāti? Āman
 Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? ↩️ Āmantā. Sattānaṃ cutūpapāte yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? ↩️ Na hevaṃ vattabbe…pe….
 Ṭhānāṭhāne yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? Āmantā. ↩️ Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? Na hevaṃ vattabbe…pe…. ↩️
 Sattānaṃ cutūpapāte yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? Āmantā. ↩️ Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? Na hevaṃ vattabbe…pe…. ↩️
-Indriyaparopariyattaṃ yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Āmantā. Ṭhānāṭhāne yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Na hevaṃ vattabbe [ayamettha sādhāraṇapakkhaṃ sandhāya paṭikkhepo (ṭīkā oloketabbā)] …pe…. ↩️
+Indriyaparopariyattaṃ yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Āmantā. Ṭhānāṭhāne yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Na hevaṃ vattabbe[^f103] …pe…. ↩️
 Indriyaparopariyattaṃ yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Āmantā…pe…. Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakaasādhāraṇanti? ↩️ Na hevaṃ vattabbe…pe….
 Ṭhānāṭhāne yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? ↩️ Āmantā. Indriyaparopariyattaṃ yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? ↩️ Na hevaṃ vattabbe…pe….
 Āsavānaṃ khaye yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? Āmantā. ↩️ Indriyaparopariyattaṃ yathābhūtaṃ ñāṇaṃ tathāgatabalaṃ sāvakasādhāraṇanti? Na hevaṃ vattabbe…pe….
@@ -1805,7 +1805,7 @@ Ekadesaṃ vimuttaṃ, ekadesaṃ avimuttanti? Āmantā. ↩️ Ekadesaṃ anāg
 Ekadesaṃ vimuttaṃ, ekadesaṃ avimuttanti? Āmantā. ↩️ Ekadesaṃ arahā ekadesaṃ na arahā, ekadesaṃ arahattappatto paṭiladdho adhigato sacchikato upasampajja viharati, ↩️ kāyena phusitvā viharati, ekadesaṃ na kāyena phusitvā viharati, ekadesaṃ vītarāgo vītadoso vītamoho…pe… ↩️ ekadesaṃ sacchikātabbaṃ sacchikataṃ, ekadesaṃ sacchikātabbaṃ na sacchikatanti? Na hevaṃ vattabbe…pe…. ↩️
 Vimuttaṃ vimuccamānanti? Āmantā. Uppādakkhaṇe vimuttaṃ, bhaṅgakkhaṇe vimuccamānanti? Na hevaṃ vattabbe…pe…. ^5-366
 
-Na vattabbaṃ – "vimuttaṃ vimuccamāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – "tassa evaṃ jānato evaṃ passato kāmāsavāpi cittaṃ vimuccati, ↩️ bhavāsavāpi cittaṃ vimuccati, avijjāsavāpi cittaṃ vimuccatī"ti [dī. ni. 1.248 ādayo]! Attheva suttantoti? Āmantā. ↩️ Tena hi vattabbaṃ[^d89] – "vimuttaṃ vimuccamāna"nti.
+Na vattabbaṃ – "vimuttaṃ vimuccamāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – "tassa evaṃ jānato evaṃ passato kāmāsavāpi cittaṃ vimuccati, ↩️ bhavāsavāpi cittaṃ vimuccati, avijjāsavāpi cittaṃ vimuccatī"ti[^f104]! Attheva suttantoti? Āmantā. ↩️ Tena hi vattabbaṃ[^d89] – "vimuttaṃ vimuccamāna"nti.
 Vimuttaṃ vimuccamānanti? Āmantā. Nanu vuttaṃ bhagavatā – "so evaṃ samāhite citte ↩️ parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte āsavānaṃ khayañāṇāya cittaṃ abhininnāmetī"ti! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "vimuttaṃ vimuccamāna"nti.
 Atthi cittaṃ vimuccamānanti? Āmantā. ↩️ Atthi cittaṃ rajjamānaṃ dussamānaṃ muyhamānaṃ kilissamānanti? Na hevaṃ vattabbe…pe… nanu rattañceva arattañca, ↩️ duṭṭhañceva aduṭṭhañca, mūḷhañceva amūḷhañca, chinnañceva achinnañca, bhinnañceva abhinnañca, katañceva akatañcāti? Āmantā. ↩️ Hañci rattañceva arattañca, duṭṭhañceva aduṭṭhañca, mūḷhañceva amūḷhañca, chinnañceva achinnañca, bhinnañceva abhinnañca, ↩️ katañceva akatañca, no ca vata re vattabbe – "atthi cittaṃ vimuccamāna"nti.
 Vimuccamānakathā niṭṭhitā. ^5-367
@@ -1851,7 +1851,7 @@ Sakadāgāmiphalasacchikiriyāya paṭipannassa puggalassa atthi saddhā, atthi 
 Anāgāmiphalasacchikiriyāya paṭipannassa puggalassa… arahattasacchikiriyāya paṭipannassa puggalassa atthi saddhā, ↩️ atthi saddhindriyaṃ…pe… atthi paññā, atthi paññindriyanti? Āmantā. Aṭṭhamakassa puggalassa atthi paññā, atthi paññindriyanti? ↩️ Na hevaṃ vattabbe…pe….
 Aṭṭhamakassa puggalassa atthi saddhā, natthi saddhindriyanti? Āmantā. ↩️ Sakadāgāmiphalasacchikiriyāya paṭipannassa puggalassa atthi saddhā, natthi saddhindriyanti? ↩️ Na hevaṃ vattabbe…pe… aṭṭhamakassa puggalassa atthi paññā, natthi paññindriyanti? Āmantā. ↩️ Sakadāgāmiphalasacchikiriyāya paṭipannassa puggalassa atthi paññā, natthi paññindriyanti? ↩️ Na hevaṃ vattabbe…pe….
 Aṭṭhamakassa puggalassa atthi saddhā, natthi saddhindriyanti…pe… ↩️ atthi paññā, natthi paññindriyanti? Āmantā. Anāgāmiphalasacchikiriyāya paṭipannassa puggalassa… ↩️ arahattasacchikiriyāya paṭipannassa puggalassa atthi paññā, natthi paññindriyanti? Na hevaṃ vattabbe…pe…. ↩️
-Aṭṭhamakassa puggalassa natthi pañcindriyānīti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcimāni, bhikkhave, indriyāni! Katamāni pañca? ↩️ Saddhindriyaṃ, vīriyindriyaṃ, satindriyaṃ, samādhindriyaṃ, paññindriyaṃ – imāni kho, bhikkhave, pañcindriyāni. ↩️ Imesaṃ kho, bhikkhave, pañcannaṃ indriyānaṃ samattā paripūrattā arahā hoti. Tato mudutarehi arahattasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi anāgāmī hoti, tato mudutarehi anāgāmiphalasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi sakadāgāmī hoti, tato mudutarehi sakadāgāmiphalasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi sotāpanno hoti, tato mudutarehi sotāpattiphalasacchikiriyāya paṭipanno hoti. Yassa kho, bhikkhave, ↩️ imāni pañcindriyāni sabbena sabbaṃ sabbathā sabbaṃ natthi, tamahaṃ ‘bāhiro puthujjanapakkhe ṭhito’ti vadāmī"ti [saṃ. ↩️ ni. 5.488]. Attheva suttantoti? Āmantā. Aṭṭhamako puggalo bāhiro puthujjanapakkhe ṭhitoti? ↩️ Na hevaṃ vattabbe…pe… tena hi aṭṭhamakassa puggalassa atthi pañcindriyānīti.
+Aṭṭhamakassa puggalassa natthi pañcindriyānīti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcimāni, bhikkhave, indriyāni! Katamāni pañca? ↩️ Saddhindriyaṃ, vīriyindriyaṃ, satindriyaṃ, samādhindriyaṃ, paññindriyaṃ – imāni kho, bhikkhave, pañcindriyāni. ↩️ Imesaṃ kho, bhikkhave, pañcannaṃ indriyānaṃ samattā paripūrattā arahā hoti. Tato mudutarehi arahattasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi anāgāmī hoti, tato mudutarehi anāgāmiphalasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi sakadāgāmī hoti, tato mudutarehi sakadāgāmiphalasacchikiriyāya paṭipanno hoti, ↩️ tato mudutarehi sotāpanno hoti, tato mudutarehi sotāpattiphalasacchikiriyāya paṭipanno hoti. Yassa kho, bhikkhave, ↩️ imāni pañcindriyāni sabbena sabbaṃ sabbathā sabbaṃ natthi, tamahaṃ ‘bāhiro puthujjanapakkhe ṭhito’ti vadāmī"ti[^f105]. ↩️ Attheva suttantoti? Āmantā. Aṭṭhamako puggalo bāhiro puthujjanapakkhe ṭhitoti? ↩️ Na hevaṃ vattabbe…pe… tena hi aṭṭhamakassa puggalassa atthi pañcindriyānīti.
 Aṭṭhamakassa indriyakathā niṭṭhitā. ^5-372
 
 #### Tatiyavaggo ^5-11-7-0
@@ -1876,7 +1876,7 @@ Dveva cakkhūnīti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "tīṇimāni,
 Etāni tīṇi cakkhūni, akkhāsi purisuttamo.
 "Maṃsacakkhussa uppādo, ↩️ maggo dibbassa cakkhuno;
 Yadā ca ñāṇaṃ udapādi, paññācakkhuṃ anuttaraṃ;
-Tassa cakkhussa paṭilābhā, sabbadukkhā pamuccatī"ti [itivu. ↩️ 61 itivuttake].
+Tassa cakkhussa paṭilābhā, sabbadukkhā pamuccatī"ti[^f106]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "dveva cakkhūnī"ti.
 Dibbacakkhukathā niṭṭhitā. ^5-374
 
@@ -1913,7 +1913,7 @@ Yathākammūpagataṃ ñāṇaṃ dibbacakkhunti? Āmantā. ↩️ Āyasmā sār
 Atthāyasmato sāriputtassa dibbacakkhunti? Āmantā. Nanu āyasmā sāriputto etadavoca –
 "Neva pubbenivāsāya, napi dibbassa cakkhuno; ↩️
 Cetopariyāya iddhiyā, sotadhātuvisuddhiyā;
-Cutiyā upapattiyā, paṇidhi me na vijjatī"ti [theragā. 996 theragāthāyaṃ]. ↩️
+Cutiyā upapattiyā, paṇidhi me na vijjatī"ti[^f107]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "yathākammūpagataṃ ñāṇaṃ dibbacakkhu"nti.
 Yathākammūpagatañāṇakathā niṭṭhitā. ^5-378
 
@@ -1957,7 +1957,7 @@ Asaññasattesu saññā atthi, so ca asaññabhavo asaññagati asaññasattāv
 Asaññasattesu saññā atthi, so ca ekavokārabhavo gati sattāvāso saṃsāro yoni attabhāvapaṭilābhoti? ↩️ Āmantā. Manussesu saññā atthi, so ca ekavokārabhavo gati…pe… attabhāvapaṭilābhoti? ↩️ Na hevaṃ vattabbe…pe….
 Asaññasattesu saññā atthi, na ca tāya saññāya saññākaraṇīyaṃ karotīti? ↩️ Āmantā. Manussesu saññā atthi, na ca tāya saññāya saññākaraṇīyaṃ karotīti? Na hevaṃ vattabbe…pe…. ^5-382
 
-Na vattabbaṃ – "asaññasattesu saññā atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "santi, bhikkhave, asaññasattā nāma devā; ↩️ saññuppādā ca pana te devā tamhā kāyā cavantī"ti [dī. ni. 1.68]! Attheva suttantoti? Āmantā. Tena hi asaññasattesu saññā atthīti. ↩️
+Na vattabbaṃ – "asaññasattesu saññā atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "santi, bhikkhave, asaññasattā nāma devā; ↩️ saññuppādā ca pana te devā tamhā kāyā cavantī"ti[^f108]! Attheva suttantoti? Āmantā. Tena hi asaññasattesu saññā atthīti. ↩️
 Asaññasattesu saññā atthīti? Kiñci[^d92] kāle atthi, kiñci kāle natthīti. Kiñci kāle saññasattā kiñci kāle asaññasattā, ↩️ kiñci kāle saññabhavo kiñci kāle asaññabhavo, kiñci kāle pañcavokārabhavo kiñci kāle ekavokārabhavoti? ↩️ Na hevaṃ vattabbe…pe….
 Asaññasattesu saññā kiñci kāle atthi, kiñci kāle natthīti? Āmantā. ↩️ Kaṃ kālaṃ atthi, kaṃ kālaṃ natthīti? Cutikāle upapattikāle atthi, ṭhitikāle natthīti. ↩️ Cutikāle upapattikāle saññasattā, ṭhitikāle asaññasattā; cutikāle upapattikāle saññabhavo, ṭhitikāle asaññabhavo; ↩️ cutikāle upapattikāle pañcavokārabhavo, ṭhitikāle ekavokārabhavoti? Na hevaṃ vattabbe…pe….
 Asaññakathā niṭṭhitā. ^5-383
@@ -2003,7 +2003,7 @@ Devesu saṃvaro asañña-sattesu saññā evameva bhavagganti. ^5-386
 
 Gihissa arahāti? Āmantā. Atthi arahato gihisaṃyojananti? Na hevaṃ vattabbe…pe… natthi arahato gihisaṃyojananti? Āmantā. ↩️ Hañci natthi arahato gihisaṃyojanaṃ, no ca vata re vattabbe – "gihissa arahā"ti.
 Gihissa arahāti? Āmantā. ↩️ Nanu arahato gihisaṃyojanaṃ pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammanti? Āmantā. ↩️ Hañci arahato gihisaṃyojanaṃ pahīnaṃ ucchinnamūlaṃ tālāvatthukataṃ anabhāvaṅkataṃ āyatiṃ anuppādadhammaṃ, no ca vata re vattabbe – ↩️ "gihissa arahā"ti.
-Gihissa arahāti? Āmantā. Atthi koci gihī gihisaṃyojanaṃ appahāya diṭṭheva dhamme dukkhassantakaroti [ma. ni. 2.186]? ↩️ Natthi. Hañci natthi koci gihī gihisaṃyojanaṃ appahāya diṭṭheva dhamme dukkhassantakaro, no ca vata re vattabbe – ↩️ "gihissa arahā"ti.
+Gihissa arahāti? Āmantā. Atthi koci gihī gihisaṃyojanaṃ appahāya diṭṭheva dhamme dukkhassantakaroti[^f109]? ↩️ Natthi. Hañci natthi koci gihī gihisaṃyojanaṃ appahāya diṭṭheva dhamme dukkhassantakaro, no ca vata re vattabbe – ↩️ "gihissa arahā"ti.
 Gihissa arahāti? Āmantā. Nanu vacchagotto paribbājako bhagavantaṃ etadavoca – ↩️ "atthi nu kho, bho gotama, koci gihī gihisaṃyojanaṃ appahāya kāyassa bhedā dukkhassantakaro"ti? ↩️ "Natthi kho, vaccha, koci gihī gihisaṃyojanaṃ appahāya kāyassa bhedā dukkhassantakaro"ti. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "gihissa arahā"ti.
 Gihissa arahāti? Āmantā. ↩️ Arahā methunaṃ dhammaṃ paṭiseveyya, methunaṃ uppādeyya, puttasambādhasayanaṃ ajjhāvaseyya, kāsikacandanaṃ paccanubhaveyya, ↩️ mālāgandhavilepanaṃ dhāreyya, jātarūparajataṃ sādiyeyya, ajeḷakaṃ paṭiggaṇheyya, kukkuṭasūkaraṃ paṭiggaṇheyya, ↩️ hatthigavassavaḷavaṃ paṭiggaṇheyya, tittiravaṭṭakamorakapiñjaraṃ[^d95] paṭiggaṇheyya, cittavaṇḍavālamoḷiṃ[^d96] dhāreyya, ↩️ odātāni vatthāni dīghadasāni dhāreyya, yāvajīvaṃ agāriyabhūto assāti? Na hevaṃ vattabbe…pe….
 Na vattabbaṃ – "gihissa arahā"ti? Āmantā. ↩️ Nanu yaso kulaputto, uttiyo gahapati, setu māṇavo, gihibyañjanena arahattaṃ pattoti? Āmantā. Hañci yaso kulaputto, uttiyo gahapati, ↩️ setu māṇavo, gihibyañjanena arahattaṃ patto, tena vata re vattabbe – "gihissa arahā"ti.
@@ -2134,7 +2134,7 @@ Lakkhaṇasamannāgato bodhisattoti? Āmantā. Upaḍḍhalakkhaṇehi samannāg
 Lakkhaṇasamannāgato bodhisattoti? Āmantā. Cakkavattisatto lakkhaṇasamannāgato, cakkavattisatto bodhisattoti? ↩️ Na hevaṃ vattabbe…pe….
 Cakkavattisatto lakkhaṇasamannāgato, cakkavattisatto bodhisattoti? ↩️ Āmantā. Yādiso bodhisattassa pubbayogo pubbacariyā dhammakkhānaṃ dhammadesanā, ↩️ tādiso cakkavattisattassa pubbayogo pubbacariyā dhammakkhānaṃ dhammadesanāti? Na hevaṃ vattabbe…pe…. ^5-400
 
-Yathā bodhisattassa jāyamānassa devā paṭhamaṃ paṭiggaṇhanti pacchā manussā [dī. ni. 2.27; ma. ni. ↩️ 3.205 vuttaṃ dissāya pucchati], evamevaṃ cakkavattisattassa jāyamānassa devā paṭhamaṃ paṭiggaṇhanti pacchā manussāti? ↩️ Na hevaṃ vattabbe…pe….
+Yathā bodhisattassa jāyamānassa devā paṭhamaṃ paṭiggaṇhanti pacchā manussā[^f110], ↩️ evamevaṃ cakkavattisattassa jāyamānassa devā paṭhamaṃ paṭiggaṇhanti pacchā manussāti? ↩️ Na hevaṃ vattabbe…pe….
 Yathā bodhisattassa jāyamānassa cattāro naṃ devaputtā paṭiggahetvā mātu purato ṭhapenti – "attamanā, devi, hohi! ↩️ Mahesakkho te putto uppanno"ti, evamevaṃ cakkavattisattassa jāyamānassa cattāro naṃ devaputtā paṭiggahetvā mātu purato ṭhapenti – ↩️ "attamanā, devi, hohi! Mahesakkho te putto uppanno"ti? Na hevaṃ vattabbe…pe…. ↩️
 Yathā bodhisattassa jāyamānassa dve udakassa dhārā antalikkhā pātubhavanti – ekā sītassa, ekā uṇhassa – ↩️ yena bodhisattassa udakakiccaṃ karonti mātu ca, evamevaṃ cakkavattisattassa jāyamānassa dve udakassa dhārā antalikkhā pātubhavanti – ↩️ ekā sītassa, ekā uṇhassa – yena cakkavattisattassa udakakiccaṃ karonti mātu cāti? Na hevaṃ vattabbe…pe…. ↩️
 Yathā sampatijāto bodhisatto samehi pādehi patiṭṭhahitvā uttarena abhimukho sattapadavītihārena gacchati setamhi chatte ↩️ anudhāriyamāne, sabbā ca disā viloketi, āsabhiñca vācaṃ bhāsati – "aggohamasmi lokassa, jeṭṭhohamasmi lokassa, seṭṭhohamasmi lokassa, ↩️ ayamantimā jāti, natthi dāni punabbhavo"ti, evamevaṃ sampatijāto cakkavattisatto samehi pādehi patiṭṭhahitvā uttarena abhimukho ↩️ sattapadavītihārena gacchati setamhi chatte anudhāriyamāne, sabbā ca disā viloketi, āsabhiñca vācaṃ bhāsati – ↩️ "aggohamasmi lokassa, jeṭṭhohamasmi lokassa, seṭṭhohamasmi lokassa, ayamantimā jāti, natthi dāni punabbhavo"ti? ↩️ Na hevaṃ vattabbe…pe….
@@ -2142,14 +2142,14 @@ Yathā bodhisattassa jāyamānassa mahato ālokassa mahato obhāsassa mahato bh�
 Yathā bodhisattassa pakatikāyo samantā byāmaṃ obhāsati, evamevaṃ cakkavattisattassa pakatikāyo samantā byāmaṃ obhāsatīti? ↩️ Na hevaṃ vattabbe…pe….
 Yathā bodhisatto mahāsupinaṃ passati, evamevaṃ cakkavattisatto mahāsupinaṃ passatīti? Na hevaṃ vattabbe…pe…. ^5-401
 
-Na vattabbaṃ – "lakkhaṇasamannāgato bodhisatto"ti? Āmantā. Nanu vuttaṃ bhagavatā – "dvattiṃsimāni, bhikkhave, ↩️ mahāpurisassa mahāpurisalakkhaṇāni, yehi samannāgatassa mahāpurisassa dveva gatiyo bhavanti anaññā[^d98]! Sace agāraṃ ajjhāvasati, ↩️ rājā hoti cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato. ↩️ Tassimāni satta ratanāni bhavanti, seyyathidaṃ – cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, ↩️ gahapatiratanaṃ, pariṇāyakaratanameva sattamaṃ. Parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā. ↩️ So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasati. ↩️ Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado"ti [dī. ni. ↩️ 3.200]. Attheva suttantoti? Āmantā. Tena hi lakkhaṇasamannāgato bodhisattoti.
+Na vattabbaṃ – "lakkhaṇasamannāgato bodhisatto"ti? Āmantā. Nanu vuttaṃ bhagavatā – "dvattiṃsimāni, bhikkhave, ↩️ mahāpurisassa mahāpurisalakkhaṇāni, yehi samannāgatassa mahāpurisassa dveva gatiyo bhavanti anaññā[^d98]! Sace agāraṃ ajjhāvasati, ↩️ rājā hoti cakkavattī dhammiko dhammarājā cāturanto vijitāvī janapadatthāvariyappatto sattaratanasamannāgato. ↩️ Tassimāni satta ratanāni bhavanti, seyyathidaṃ – cakkaratanaṃ, hatthiratanaṃ, assaratanaṃ, maṇiratanaṃ, itthiratanaṃ, ↩️ gahapatiratanaṃ, pariṇāyakaratanameva sattamaṃ. Parosahassaṃ kho panassa puttā bhavanti sūrā vīraṅgarūpā parasenappamaddanā. ↩️ So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena asatthena dhammena abhivijiya ajjhāvasati. ↩️ Sace kho pana agārasmā anagāriyaṃ pabbajati, arahaṃ hoti sammāsambuddho loke vivaṭṭacchado"ti[^f111]. ↩️ Attheva suttantoti? Āmantā. Tena hi lakkhaṇasamannāgato bodhisattoti.
 Lakkhaṇakathā niṭṭhitā. ^5-402
 
 #### Catutthavaggo ^5-12-8-0
 
 ##### (40) 8. Niyāmokkantikathā ^5-12-8-1-0
 
-Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti [ma. ni. 2.282 ghaṭikārasuttaṃ nissāya pucchati]? ↩️ Āmantā. Bodhisatto kassapassa bhagavato sāvakoti? Na hevaṃ vattabbe…pe….
+Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti[^f112]? ↩️ Āmantā. Bodhisatto kassapassa bhagavato sāvakoti? Na hevaṃ vattabbe…pe….
 Bodhisatto kassapassa bhagavato sāvakoti? ↩️ Āmantā. Sāvako hutvā buddho hotīti? Na hevaṃ vattabbe…pe….
 Sāvako hutvā buddho hotīti? Āmantā. Anussaviyoti? ↩️ Na hevaṃ vattabbe…pe….
 Anussaviyoti? Āmantā. Nanu bhagavā sayambhūti? Āmantā. Hañci bhagavā sayambhū, no ca vata re vattabbe – ↩️ "anussaviyo"ti.
@@ -2157,7 +2157,7 @@ Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti? �
 Nanu bhagavatā bodhiyā mūle cattāri sāmaññaphalāni abhisambuddhānīti? Āmantā. ↩️ Hañci bhagavatā bodhiyā mūle cattāri sāmaññaphalāni abhisambuddhāni, no ca vata re vattabbe – ↩️ "bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo"ti. ^5-403
 
 Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti? Āmantā. ↩️ Bodhisatto dukkarakāriyaṃ akāsīti? Āmantā. Dassanasampanno puggalo dukkarakāriyaṃ kareyyāti? Na hevaṃ vattabbe…pe…. ↩️
-Bodhisatto aparantapaṃ[^d99] akāsi, aññaṃ satthāraṃ uddisīti? Āmantā. Dassanasampanno puggalo aññaṃ satthāraṃ uddiseyyāti? ↩️ Na hevaṃ vattabbe…pe….
+Bodhisatto aparantapaṃ[^f113] akāsi, aññaṃ satthāraṃ uddisīti? Āmantā. Dassanasampanno puggalo aññaṃ satthāraṃ uddiseyyāti? ↩️ Na hevaṃ vattabbe…pe….
 Āyasmā ānando bhagavato pāvacane okkantaniyāmo caritabrahmacariyo, āyasmā ānando bhagavato sāvakoti? Āmantā. ↩️ Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo, bodhisatto kassapassa bhagavato sāvakoti? ↩️ Na hevaṃ vattabbe…pe….
 Citto gahapati hatthako āḷavako bhagavato pāvacane okkantaniyāmo caritabrahmacariyo, ↩️ citto gahapati hatthako āḷavako bhagavato sāvakoti? Āmantā. Bodhisatto kassapassa bhagavato pāvacane ↩️ okkantaniyāmo caritabrahmacariyo, bodhisatto kassapassa bhagavato sāvakoti? Na hevaṃ vattabbe…pe…. ↩️
 Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo, na ca kassapassa bhagavato sāvakoti? Āmantā. ↩️ Āyasmā ānando bhagavato pāvacane okkantaniyāmo caritabrahmacariyo, na ca bhagavato sāvakoti? Na hevaṃ vattabbe…pe…. ↩️
@@ -2178,9 +2178,9 @@ Ekomhi sammāsambuddho, sītibhūtosmi nibbuto.
 Andhībhūtasmiṃ[^d100] lokasmiṃ, āhañchaṃ[^d101] amatadundubhi"nti[^d102].
 "Yathā kho tvaṃ, āvuso, paṭijānāsi, arahasi anantajino"ti? ↩️
 "Mādisā ve jinā honti, ye pattā āsavakkhayaṃ;
-Jitā me pāpakā dhammā, tasmāhaṃ upaka jino"ti [mahāva. 11; ma. ni. 1.285; 2.341]. ↩️
+Jitā me pāpakā dhammā, tasmāhaṃ upaka jino"ti[^f114]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo"ti. ↩️
-Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "‘idaṃ dukkhaṃ ariyasacca’nti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, ↩️ āloko udapādi. ‘Taṃ kho panidaṃ dukkhaṃ ariyasaccaṃ pariññeyya’nti me, bhikkhave…pe… pariññātanti me, bhikkhave, ↩️ pubbe ananussutesu dhammesu cakkhuṃ udapādi…pe… āloko udapādi. ‘Idaṃ dukkhasamudayaṃ ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhasamudayaṃ[^d103] ariyasaccaṃ pahātabba’nti me, bhikkhave…pe… pahīnanti me, bhikkhave…pe… ↩️ ‘idaṃ dukkhanirodhaṃ[^d104] ariyasacca’nti me, bhikkhave…pe… ‘taṃ kho panidaṃ dukkhanirodhaṃ ariyasaccaṃ sacchikātabba’nti me, ↩️ bhikkhave…pe… sacchikatanti me, bhikkhave…pe… ‘idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ bhāvetabba’nti me, bhikkhave…pe… ↩️ bhāvitanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, ↩️ vijjā udapādi, āloko udapādī"ti [mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo"ti.
+Bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyoti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "‘idaṃ dukkhaṃ ariyasacca’nti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, ↩️ āloko udapādi. ‘Taṃ kho panidaṃ dukkhaṃ ariyasaccaṃ pariññeyya’nti me, bhikkhave…pe… pariññātanti me, bhikkhave, ↩️ pubbe ananussutesu dhammesu cakkhuṃ udapādi…pe… āloko udapādi. ‘Idaṃ dukkhasamudayaṃ ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhasamudayaṃ[^d103] ariyasaccaṃ pahātabba’nti me, bhikkhave…pe… pahīnanti me, bhikkhave…pe… ↩️ ‘idaṃ dukkhanirodhaṃ[^d104] ariyasacca’nti me, bhikkhave…pe… ‘taṃ kho panidaṃ dukkhanirodhaṃ ariyasaccaṃ sacchikātabba’nti me, ↩️ bhikkhave…pe… sacchikatanti me, bhikkhave…pe… ‘idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ bhāvetabba’nti me, bhikkhave…pe… ↩️ bhāvitanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, ↩️ vijjā udapādi, āloko udapādī"ti[^f115]. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "bodhisatto kassapassa bhagavato pāvacane okkantaniyāmo caritabrahmacariyo"ti.
 Niyāmokkantikathā niṭṭhitā. ^5-405
 
 #### Catutthavaggo ^5-12-9-0
@@ -2358,7 +2358,7 @@ Anāgate ñāṇaṃ atthīti? Āmantā. Anāgataṃ hetupaccayataṃ jānāti, 
 Anāgate ñāṇaṃ atthīti? Āmantā. Gotrabhuno puggalassa sotāpattimagge ñāṇaṃ atthīti? Na hevaṃ vattabbe…pe…. ↩️ Sotāpattiphalasacchikiriyāya paṭipannassa puggalassa sotāpattiphale ñāṇaṃ atthīti? Na hevaṃ vattabbe…pe…. ↩️
 Sakadāgāmi…pe… anāgāmi …pe… arahattasacchikiriyāya paṭipannassa puggalassa arahatte ñāṇaṃ atthīti? Na hevaṃ vattabbe…pe…. ^5-439
 
-Na vattabbaṃ – "anāgate ñāṇaṃ atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "pāṭaliputtassa kho, ānanda, ↩️ tayo antarāyā bhavissanti – aggito vā udakato vā mithubhedā vā"ti [mahāva. 286; dī. ni. 2.152; udā. ↩️ 76]! Attheva suttantoti? Āmantā. Tena hi anāgate ñāṇaṃ atthīti.
+Na vattabbaṃ – "anāgate ñāṇaṃ atthī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "pāṭaliputtassa kho, ānanda, ↩️ tayo antarāyā bhavissanti – aggito vā udakato vā mithubhedā vā"ti[^f116]! ↩️ Attheva suttantoti? Āmantā. Tena hi anāgate ñāṇaṃ atthīti.
 Anāgatañāṇakathā niṭṭhitā. ^5-440
 
 #### Pañcamavaggo ^5-13-9-0
@@ -2419,7 +2419,7 @@ Paṭiccasamuppādo asaṅkhatoti? Āmantā. Nibbānaṃ tāṇaṃ leṇaṃ sa
 
 Paṭiccasamuppādo asaṅkhatoti? Āmantā. Avijjā asaṅkhatāti? Na hevaṃ vattabbe…pe… avijjā saṅkhatāti? ↩️ Āmantā. Paṭiccasamuppādo saṅkhatoti? Na hevaṃ vattabbe…pe… paṭiccasamuppādo asaṅkhatoti? Āmantā. ↩️ Avijjāpaccayā saṅkhārā asaṅkhatāti? Na hevaṃ vattabbe…pe… avijjāpaccayā saṅkhārā saṅkhatāti? Āmantā. Paṭiccasamuppādo saṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… paṭiccasamuppādo asaṅkhatoti? Āmantā. Saṅkhārapaccayā viññāṇaṃ asaṅkhatanti? ↩️ Na hevaṃ vattabbe…pe… saṅkhārapaccayā viññāṇaṃ saṅkhatanti? Āmantā. Paṭiccasamuppādo saṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… paṭiccasamuppādo asaṅkhatoti? Āmantā. Viññāṇapaccayā nāmarūpaṃ asaṅkhatanti? ↩️ Na hevaṃ vattabbe…pe… viññāṇapaccayā nāmarūpaṃ saṅkhatanti? Āmantā. Paṭiccasamuppādo saṅkhatoti? ↩️ Na hevaṃ vattabbe…pe… paṭiccasamuppādo asaṅkhatoti? Āmantā. Jātipaccayā jarāmaraṇaṃ asaṅkhatanti? ↩️ Na hevaṃ vattabbe…pe… jātipaccayā jarāmaraṇaṃ saṅkhatanti? Āmantā. Paṭiccasamuppādo saṅkhatoti? Na hevaṃ vattabbe…pe…. ^5-449
 
-Na vattabbaṃ – "paṭiccasamuppādo asaṅkhato"ti? Āmantā. Nanu vuttaṃ bhagavatā – "jātipaccayā, bhikkhave, jarāmaraṇaṃ. ↩️ Uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. Taṃ tathāgato ↩️ abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttāniṃ karoti. ↩️ ‘Passathā’ti cāha – jātipaccayā, bhikkhave, jarāmaraṇaṃ. Bhavapaccayā, bhikkhave, jāti…pe… avijjāpaccayā, bhikkhave, saṅkhārā. ↩️ Uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu…pe… ‘passathā’ti cāha – avijjāpaccayā, bhikkhave, saṅkhārā. ↩️ Iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā – ayaṃ vuccati, bhikkhave, ↩️ paṭiccasamuppādo"ti [saṃ. ni. 2.20]. Attheva suttantoti? Āmantā. Tena hi paṭiccasamuppādo asaṅkhatoti. ^5-450
+Na vattabbaṃ – "paṭiccasamuppādo asaṅkhato"ti? Āmantā. Nanu vuttaṃ bhagavatā – "jātipaccayā, bhikkhave, jarāmaraṇaṃ. ↩️ Uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu dhammaṭṭhitatā dhammaniyāmatā idappaccayatā. Taṃ tathāgato ↩️ abhisambujjhati abhisameti. Abhisambujjhitvā abhisametvā ācikkhati deseti paññāpeti paṭṭhapeti vivarati vibhajati uttāniṃ karoti. ↩️ ‘Passathā’ti cāha – jātipaccayā, bhikkhave, jarāmaraṇaṃ. Bhavapaccayā, bhikkhave, jāti…pe… avijjāpaccayā, bhikkhave, saṅkhārā. ↩️ Uppādā vā tathāgatānaṃ anuppādā vā tathāgatānaṃ ṭhitāva sā dhātu…pe… ‘passathā’ti cāha – avijjāpaccayā, bhikkhave, saṅkhārā. ↩️ Iti kho, bhikkhave, yā tatra tathatā avitathatā anaññathatā idappaccayatā – ayaṃ vuccati, bhikkhave, ↩️ paṭiccasamuppādo"ti[^f117]. Attheva suttantoti? Āmantā. Tena hi paṭiccasamuppādo asaṅkhatoti. ^5-450
 
 Avijjāpaccayā saṅkhārāti yā tattha dhammaṭṭhitatā dhammaniyāmatā asaṅkhatā, nibbānaṃ asaṅkhatanti? ↩️ Āmantā. Dve asaṅkhatānīti? Na hevaṃ vattabbe…pe… dve asaṅkhatānīti? Āmantā. Dve tāṇāni…pe… antarikā vāti? ↩️ Na hevaṃ vattabbe…pe….
 Avijjāpaccayā saṅkhārāti yā tattha dhammaṭṭhitatā dhammaniyāmatā asaṅkhatā, ↩️ saṅkhārapaccayā viññāṇanti yā tattha dhammaṭṭhitatā dhammaniyāmatā asaṅkhatā, nibbānaṃ asaṅkhatanti? Āmantā. ↩️ Tīṇi asaṅkhatānīti? Na hevaṃ vattabbe…pe…. Tīṇi asaṅkhatānīti? Āmantā. Tīṇi tāṇāni…pe… antarikā vāti? ↩️ Na hevaṃ vattabbe…pe….
@@ -2437,7 +2437,7 @@ Dukkhaṃ saṅkhatanti? Āmantā. Dukkhasaccaṃ saṅkhatanti? ↩️ Na heva�
 Nirodhasaccaṃ asaṅkhataṃ, nirodho asaṅkhatoti? Āmantā. Dukkhasaccaṃ asaṅkhataṃ, dukkhaṃ asaṅkhatanti? ↩️ Na hevaṃ vattabbe…pe… nirodhasaccaṃ asaṅkhataṃ, nirodho asaṅkhatoti? Āmantā. Samudayasaccaṃ asaṅkhataṃ, ↩️ samudayo asaṅkhatoti? Na hevaṃ vattabbe…pe… nirodhasaccaṃ asaṅkhataṃ, nirodho asaṅkhatoti? Āmantā. ↩️ Maggasaccaṃ asaṅkhataṃ, maggo asaṅkhatoti? Na hevaṃ vattabbe…pe….
 Dukkhasaccaṃ asaṅkhataṃ, dukkhaṃ saṅkhatanti? Āmantā. ↩️ Nirodhasaccaṃ asaṅkhataṃ, nirodho saṅkhatoti? Na hevaṃ vattabbe…pe… samudayasaccaṃ asaṅkhataṃ, samudayo saṅkhatoti? ↩️ Āmantā. Nirodhasaccaṃ asaṅkhataṃ, nirodho saṅkhatoti? Na hevaṃ vattabbe…pe… maggasaccaṃ asaṅkhataṃ, ↩️ maggo saṅkhatoti? Āmantā. Nirodhasaccaṃ asaṅkhataṃ, nirodho saṅkhatoti? Na hevaṃ vattabbe…pe…. ^5-453
 
-Na vattabbaṃ – "cattāri saccāni asaṅkhatānī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "cattārimāni, bhikkhave, tathāni avitathāni anaññathāni! Katamāni cattāri? ↩️ ‘Idaṃ dukkha’nti, bhikkhave, tathametaṃ avitathametaṃ anaññathametaṃ…pe… ‘ayaṃ dukkhasamudayo’ti…pe… ↩️ ‘ayaṃ dukkhanirodho’ti…pe… ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti tathametaṃ avitathametaṃ anaññathametaṃ. ↩️ Imāni kho, bhikkhave, cattāri tathāni avitathāni anaññathānī"ti [saṃ. ni. 5.1090]. ↩️ Attheva suttantoti? Āmantā. Tena hi cattāri saccāni asaṅkhatānīti.
+Na vattabbaṃ – "cattāri saccāni asaṅkhatānī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "cattārimāni, bhikkhave, tathāni avitathāni anaññathāni! Katamāni cattāri? ↩️ ‘Idaṃ dukkha’nti, bhikkhave, tathametaṃ avitathametaṃ anaññathametaṃ…pe… ‘ayaṃ dukkhasamudayo’ti…pe… ↩️ ‘ayaṃ dukkhanirodho’ti…pe… ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti tathametaṃ avitathametaṃ anaññathametaṃ. ↩️ Imāni kho, bhikkhave, cattāri tathāni avitathāni anaññathānī"ti[^f118]. ↩️ Attheva suttantoti? Āmantā. Tena hi cattāri saccāni asaṅkhatānīti.
 Saccakathā niṭṭhitā. ^5-454
 
 #### Chaṭṭhavaggo ^5-14-4-0
@@ -2487,7 +2487,7 @@ Na vattabbaṃ – "ākāso asaṅkhato"ti? Āmantā. Ākāso saṅkhatoti? Na h
 
 Ākāso sanidassanoti? Āmantā. Rūpaṃ rūpāyatanaṃ rūpadhātu nīlaṃ pītakaṃ lohitakaṃ odātaṃ cakkhuviññeyyaṃ ↩️ cakkhusmiṃ paṭihaññati cakkhussa āpāthaṃ āgacchatīti? Na hevaṃ vattabbe…pe….
 Ākāso sanidassanoti? Āmantā. ↩️ Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇanti? Na hevaṃ vattabbe …pe….
-Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇanti? ↩️ Āmantā. "Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇa"nti – attheva[^d109] suttantoti? ↩️ Natthi. "Cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇa"nti [ma. ni. 1.400; 3.421; saṃ. ni. ↩️ 4.60] – attheva suttantoti? Āmantā. Hañci "cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇa"nti – ↩️ attheva suttanto, no ca vata re vattabbe – "cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇa"nti. ^5-463
+Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇanti? ↩️ Āmantā. "Cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇa"nti – attheva[^d109] suttantoti? ↩️ Natthi. "Cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇa"nti[^f119] ↩️ – attheva suttantoti? Āmantā. Hañci "cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇa"nti – ↩️ attheva suttanto, no ca vata re vattabbe – "cakkhuñca paṭicca ākāsañca uppajjati cakkhuviññāṇa"nti. ^5-463
 
 Na vattabbaṃ – "ākāso sanidassano"ti? Āmantā. Nanu passati dvinnaṃ rukkhānaṃ antaraṃ, dvinnaṃ thambhānaṃ antaraṃ, ↩️ tāḷacchiddaṃ vātapānacchiddanti? Āmantā. Hañci passati dvinnaṃ rukkhānaṃ antaraṃ, dvinnaṃ thambhānaṃ antaraṃ, ↩️ tāḷacchiddaṃ vātapānacchiddaṃ, tena vata re vattabbe – "ākāso sanidassano"ti.
 Ākāso sanidassanotikathā niṭṭhitā. ^5-464
@@ -2500,7 +2500,7 @@ Pathavīdhātu sanidassanāti? Āmantā. Rūpaṃ rūpāyatanaṃ rūpadhātu n�
 Pathavīdhātu sanidassanāti? Āmantā. Cakkhuñca paṭicca pathavīdhātuñca uppajjati cakkhuviññāṇanti? ↩️ Na hevaṃ vattabbe…pe….
 Cakkhuñca paṭicca pathavīdhātuñca uppajjati cakkhuviññāṇanti? Āmantā. ↩️ "Cakkhuñca paṭicca pathavīdhātuñca uppajjati cakkhuviññāṇa"nti – attheva suttantoti? Natthi. "Cakkhuñca paṭicca rūpe ca ↩️ uppajjati cakkhuviññāṇa"nti – attheva suttantoti? Āmantā. Hañci "cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇa"nti – ↩️ attheva suttanto, no ca vata re vattabbe – "cakkhuñca paṭicca pathavīdhātuñca uppajjati cakkhuviññāṇa"nti. ^5-465
 
-Na vattabbaṃ – "pathavīdhātu sanidassanā"ti? Āmantā. Nanu passati bhūmiṃ pāsāṇaṃ pabbatanti? Āmantā. ↩️ Hañci passati[^d110] bhūmiṃ pāsāṇaṃ pabbataṃ, tena vata re vattabbe – "pathavīdhātu sanidassanā"ti…pe…. ↩️
+Na vattabbaṃ – "pathavīdhātu sanidassanā"ti? Āmantā. Nanu passati bhūmiṃ pāsāṇaṃ pabbatanti? Āmantā. ↩️ Hañci passati[^d110][^f120] bhūmiṃ pāsāṇaṃ pabbataṃ, tena vata re vattabbe – "pathavīdhātu sanidassanā"ti…pe…. ↩️
 Na vattabbaṃ – "āpodhātu sanidassanā"ti? Āmantā. Nanu passati udakanti? Āmantā. Hañci passati udakaṃ, tena vata re vattabbe – ↩️ "āpodhātu sanidassanāti…pe….
 Na vattabbaṃ – tejodhātu sanidassanāti? Āmantā. Nanu passati aggiṃ jalantanti? Āmantā. ↩️ Hañci passati aggiṃ jalantaṃ, tena vata re vattabbe – "tejodhātu sanidassanā"ti…pe….
 Na vattabbaṃ – "vāyodhātu sanidassanā"ti? ↩️ Āmantā. Nanu passati vātena rukkhe sañcāliyamāneti? Āmantā. Hañci passati vātena rukkhe sañcāliyamāne, ↩️ tena vata re vattabbe – "vāyodhātu sanidassanā"ti…pe….
@@ -2543,7 +2543,7 @@ Cakkhusamphassajā saññā katamakkhandhagaṇanaṃ gacchatīti? ↩️ Saññ
 Cakkhusamphassajā cetanā…pe… manosamphassajā cetanā katamakkhandhagaṇanaṃ gacchatīti? ↩️ Saṅkhārakkhandhagaṇanaṃ gacchatīti. Hañci manosamphassajā cetanā saṅkhārakkhandhagaṇanaṃ gacchati, ↩️ tena vata re vattabbe – "manosamphassajā cetanā saṅkhārakkhandhena saṅgahitā"ti. ↩️
 Cakkhuviññāṇaṃ …pe… manoviññāṇaṃ katamakkhandhagaṇanaṃ gacchatīti? Viññāṇakkhandhagaṇanaṃ gacchatīti. ↩️ Hañci manoviññāṇaṃ viññāṇakkhandhagaṇanaṃ gacchati, tena vata re vattabbe – "manoviññāṇaṃ viññāṇakkhandhena saṅgahita"nti. ^5-471
 
-Yathā dāmena vā yottena vā dve balibaddā saṅgahitā, sikkāya piṇḍapāto saṅgahito, sā gaddulena saṅgahito; ↩️ evameva te dhammā tehi dhammehi saṅgahitāti [sakavādivacanaṃ (aṭṭhakathā passitabbā)]? ↩️ Hañci dāmena vā yottena vā dve balībaddā saṅgahitā, sikkāya piṇḍapāto saṅgahito, sā gaddulena saṅgahito, tena vata re vattabbe – ↩️ "atthi keci dhammā kehici dhammehi saṅgahitā"ti [sakavādivacanaṃ (aṭṭhakathā passitabbā)].
+Yathā dāmena vā yottena vā dve balibaddā saṅgahitā, sikkāya piṇḍapāto saṅgahito, sā gaddulena saṅgahito; ↩️ evameva te dhammā tehi dhammehi saṅgahitāti[^f121]? ↩️ Hañci dāmena vā yottena vā dve balībaddā saṅgahitā, sikkāya piṇḍapāto saṅgahito, sā gaddulena saṅgahito, tena vata re vattabbe – ↩️ "atthi keci dhammā kehici dhammehi saṅgahitā"ti[^f122].
 Saṅgahitakathā niṭṭhitā. ^5-472
 
 #### Sattamavaggo ^5-15-2-0
@@ -2565,7 +2565,7 @@ Sampayuttakathā niṭṭhitā. ^5-474
 Natthi cetasiko dhammoti? Āmantā. Nanu atthi keci dhammā cittena sahagatā sahajātā saṃsaṭṭhā sampayuttā ekuppādā ↩️ ekanirodhā ekavatthukā ekārammaṇāti? Āmantā. Hañci atthi keci dhammā cittena sahagatā sahajātā saṃsaṭṭhā ↩️ sampayuttā ekuppādā ekanirodhā ekavatthukā ekārammaṇā, no ca vata re vattabbe – "natthi cetasiko dhammo"ti. ↩️
 Phasso cittena sahajātoti? Āmantā. Hañci phasso cittena sahajāto, tena vata re vattabbe – "phasso cetasiko"ti. ↩️ Vedanā…pe… saññā… cetanā… saddhā… vīriyaṃ… sati… samādhi… paññā… rāgo… doso… moho…pe… anottappaṃ cittena sahajātanti? ↩️ Āmantā. Hañci anottappaṃ cittena sahajātaṃ, tena vata re vattabbe – "anottappaṃ cetasika"nti. ^5-475
 
-Cittena sahajātāti katvā cetasikāti? Āmantā. Phassena sahajātāti katvā phassasikāti[^d113]? Āmantā. ↩️ Cittena sahajātāti katvā cetasikāti? Āmantā. Vedanāya… saññāya… cetanāya… saddhāya… vīriyena… satiyā… ↩️ samādhinā… paññāya… rāgena… dosena… mohena…pe… anottappena sahajātāti katvā anottappāsikāti[^d114]? Āmantā. ^5-476
+Cittena sahajātāti katvā cetasikāti? Āmantā. Phassena sahajātāti katvā phassasikāti[^d113][^f123]? Āmantā. ↩️ Cittena sahajātāti katvā cetasikāti? Āmantā. Vedanāya… saññāya… cetanāya… saddhāya… vīriyena… satiyā… ↩️ samādhinā… paññāya… rāgena… dosena… mohena…pe… anottappena sahajātāti katvā anottappāsikāti[^d114]? Āmantā. ^5-476
 
 Natthi cetasiko dhammoti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Cittañhidaṃ cetasikā ca dhammā,
@@ -2573,7 +2573,7 @@ Anattato saṃviditassa honti; ↩️
 Hīnappaṇītaṃ tadubhaye viditvā,
 Sammaddaso vedi palokadhamma"nti.
 Attheva suttantoti? Āmantā. Tena hi atthi cetasiko dhammoti. ↩️
-Natthi cetasiko dhammoti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, kevaṭṭa, bhikkhu parasattānaṃ parapuggalānaṃ cittampi ādisati ↩️ cetasikampi ādisati vitakkitampi ādisati vicāritampi ādisati – ‘evampi te mano, itthampi te mano, itipi te citta"’nti [dī. ↩️ ni. 1.485]. Attheva suttantoti? Āmantā. Tena hi atthi cetasiko dhammoti.
+Natthi cetasiko dhammoti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, kevaṭṭa, bhikkhu parasattānaṃ parapuggalānaṃ cittampi ādisati ↩️ cetasikampi ādisati vitakkitampi ādisati vicāritampi ādisati – ‘evampi te mano, itthampi te mano, itipi te citta"’nti[^f124]. ↩️ Attheva suttantoti? Āmantā. Tena hi atthi cetasiko dhammoti.
 Cetasikakathā niṭṭhitā. ^5-477
 
 #### Sattamavaggo ^5-15-4-0
@@ -2583,17 +2583,17 @@ Cetasikakathā niṭṭhitā. ^5-477
 Cetasiko dhammo dānanti? Āmantā. Labbhā cetasiko dhammo paresaṃ dātunti? Na hevaṃ vattabbe …pe… ↩️ labbhā cetasiko dhammo paresaṃ dātunti? Āmantā. Labbhā phasso paresaṃ dātunti? Na hevaṃ vattabbe …pe… ↩️ labbhā vedanā…pe… saññā… cetanā… saddhā… vīriyaṃ… sati… samādhi… paññā paresaṃ dātunti? Na hevaṃ vattabbe…pe…. ^5-478
 
 Na vattabbaṃ – cetasiko dhammo dānanti? Āmantā. Dānaṃ aniṭṭhaphalaṃ akantaphalaṃ amanuññaphalaṃ secanakaphalaṃ dukkhudrayaṃ ↩️ dukkhavipākanti? Na hevaṃ vattabbe…pe… nanu dānaṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākanti? ↩️ Āmantā. Hañci dānaṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākaṃ, tena vata re vattabbe – ↩️ "cetasiko dhammo dāna"nti.
-Dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, cīvaraṃ dānanti [upari vuccamānāya paravādīpucchāya sadisā, ↩️ aṭṭhakathā oloketabbā]? Āmantā. Cīvaraṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākanti? ↩️ Na hevaṃ vattabbe…pe… dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, piṇḍapāto senāsanaṃ gilānapaccayabhesajjaparikkhāro dānanti? ↩️ Āmantā. Gilānapaccayabhesajjaparikkhāro iṭṭhaphalo kantaphalo manuññaphalo ↩️ asecanakaphalo sukhudrayo sukhavipākoti? Na hevaṃ vattabbe…pe…. ^5-479
+Dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, cīvaraṃ dānanti[^f125]? ↩️ Āmantā. Cīvaraṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākanti? ↩️ Na hevaṃ vattabbe…pe… dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, piṇḍapāto senāsanaṃ gilānapaccayabhesajjaparikkhāro dānanti? ↩️ Āmantā. Gilānapaccayabhesajjaparikkhāro iṭṭhaphalo kantaphalo manuññaphalo ↩️ asecanakaphalo sukhudrayo sukhavipākoti? Na hevaṃ vattabbe…pe…. ^5-479
 
 Na vattabbaṃ – "cetasiko dhammo dāna"nti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Saddhā hiriyaṃ kusalañca dānaṃ,
 Dhammā ete sappurisānuyātā; ↩️
 Etañhi maggaṃ diviyaṃ vadanti,
-Etena hi gacchati devaloka"nti [a. ni. 8.32].
+Etena hi gacchati devaloka"nti[^f126].
 Attheva suttantoti? Āmantā. ↩️ Tena hi cetasiko dhammo dānanti.
-Na vattabbaṃ – "cetasiko dhammo dāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "pañcimāni, bhikkhave, dānāni mahādānāni aggaññāni rattaññāni vaṃsaññāni porāṇāni asaṅkiṇṇāni asaṅkiṇṇapubbāni, ↩️ na saṅkiyanti na saṅkiyissanti, appaṭikuṭṭhāni samaṇehi brāhmaṇehi viññūhi! Katamāni pañca? ↩️ Idha, bhikkhave, ariyasāvako pāṇātipātaṃ pahāya pāṇātipātā paṭivirato hoti. Pāṇātipātā paṭivirato, ↩️ bhikkhave, ariyasāvako aparimāṇānaṃ sattānaṃ abhayaṃ deti averaṃ deti abyābajjhaṃ[^d115] deti. ↩️ Aparimāṇānaṃ sattānaṃ abhayaṃ datvā averaṃ datvā abyābajjhaṃ datvā aparimāṇassa abhayassa averassa abyābajjhassa bhāgī hoti. Idaṃ, ↩️ bhikkhave, paṭhamaṃ dānaṃ mahādānaṃ aggaññaṃ rattaññaṃ vaṃsaññaṃ porāṇaṃ asaṅkiṇṇaṃ asaṅkiṇṇapubbaṃ, na saṅkiyati na saṅkiyissati, ↩️ appaṭikuṭṭhaṃ samaṇehi brāhmaṇehi viññūhi. Puna caparaṃ, bhikkhave, ariyasāvako adinnādānaṃ pahāya…pe… kāmesumicchācāraṃ pahāya…pe… ↩️ musāvādaṃ pahāya…pe… surāmerayamajjapamādaṭṭhānaṃ pahāya surāmerayamajjapamādaṭṭhānā paṭivirato hoti. ↩️ Surāmerayamajjapamādaṭṭhānā paṭivirato, bhikkhave, ariyasāvako aparimāṇānaṃ sattānaṃ abhayaṃ deti averaṃ deti abyābajjhaṃ deti. ↩️ Aparimāṇānaṃ sattānaṃ abhayaṃ datvā averaṃ datvā abyābajjhaṃ datvā aparimāṇassa abhayassa averassa abyābajjhassa bhāgī hoti. ↩️ Idaṃ, bhikkhave, pañcamaṃ dānaṃ mahādānaṃ aggaññaṃ rattaññaṃ vaṃsaññaṃ porāṇaṃ asaṅkiṇṇaṃ asaṅkiṇṇapubbaṃ, ↩️ na saṅkiyati na saṅkiyissati, appaṭikuṭṭhaṃ samaṇehi brāhmaṇehi viññūhi. Imāni kho, bhikkhave, ↩️ pañca dānāni mahādānāni aggaññāni rattaññāni vaṃsaññāni porāṇāni asaṅkiṇṇāni asaṅkiṇṇapubbāni, na saṅkiyanti na saṅkiyissanti, ↩️ appaṭikuṭṭhāni samaṇehi brāhmaṇehi viññūhī"ti [a. ni. 8.39]. Attheva suttantoti? Āmantā. Tena hi cetasiko dhammo dānanti. ^5-480
+Na vattabbaṃ – "cetasiko dhammo dāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "pañcimāni, bhikkhave, dānāni mahādānāni aggaññāni rattaññāni vaṃsaññāni porāṇāni asaṅkiṇṇāni asaṅkiṇṇapubbāni, ↩️ na saṅkiyanti na saṅkiyissanti, appaṭikuṭṭhāni samaṇehi brāhmaṇehi viññūhi! Katamāni pañca? ↩️ Idha, bhikkhave, ariyasāvako pāṇātipātaṃ pahāya pāṇātipātā paṭivirato hoti. Pāṇātipātā paṭivirato, ↩️ bhikkhave, ariyasāvako aparimāṇānaṃ sattānaṃ abhayaṃ deti averaṃ deti abyābajjhaṃ[^d115] deti. ↩️ Aparimāṇānaṃ sattānaṃ abhayaṃ datvā averaṃ datvā abyābajjhaṃ datvā aparimāṇassa abhayassa averassa abyābajjhassa bhāgī hoti. Idaṃ, ↩️ bhikkhave, paṭhamaṃ dānaṃ mahādānaṃ aggaññaṃ rattaññaṃ vaṃsaññaṃ porāṇaṃ asaṅkiṇṇaṃ asaṅkiṇṇapubbaṃ, na saṅkiyati na saṅkiyissati, ↩️ appaṭikuṭṭhaṃ samaṇehi brāhmaṇehi viññūhi. Puna caparaṃ, bhikkhave, ariyasāvako adinnādānaṃ pahāya…pe… kāmesumicchācāraṃ pahāya…pe… ↩️ musāvādaṃ pahāya…pe… surāmerayamajjapamādaṭṭhānaṃ pahāya surāmerayamajjapamādaṭṭhānā paṭivirato hoti. ↩️ Surāmerayamajjapamādaṭṭhānā paṭivirato, bhikkhave, ariyasāvako aparimāṇānaṃ sattānaṃ abhayaṃ deti averaṃ deti abyābajjhaṃ deti. ↩️ Aparimāṇānaṃ sattānaṃ abhayaṃ datvā averaṃ datvā abyābajjhaṃ datvā aparimāṇassa abhayassa averassa abyābajjhassa bhāgī hoti. ↩️ Idaṃ, bhikkhave, pañcamaṃ dānaṃ mahādānaṃ aggaññaṃ rattaññaṃ vaṃsaññaṃ porāṇaṃ asaṅkiṇṇaṃ asaṅkiṇṇapubbaṃ, ↩️ na saṅkiyati na saṅkiyissati, appaṭikuṭṭhaṃ samaṇehi brāhmaṇehi viññūhi. Imāni kho, bhikkhave, ↩️ pañca dānāni mahādānāni aggaññāni rattaññāni vaṃsaññāni porāṇāni asaṅkiṇṇāni asaṅkiṇṇapubbāni, na saṅkiyanti na saṅkiyissanti, ↩️ appaṭikuṭṭhāni samaṇehi brāhmaṇehi viññūhī"ti[^f127]. Attheva suttantoti? Āmantā. Tena hi cetasiko dhammo dānanti. ^5-480
 
-Na vattabbaṃ – "deyyadhammo dāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – "idhekacco annaṃ deti, pānaṃ deti, vatthaṃ deti, ↩️ yānaṃ deti, mālaṃ deti, gandhaṃ deti, vilepanaṃ deti, seyyaṃ deti, āvasathaṃ deti, padīpeyyaṃ detī"ti [saṃ. ↩️ ni. 3.362-391 thokaṃ visadisaṃ]! Attheva suttantoti? Āmantā. Tena hi deyyadhammo dānanti. ^5-481
+Na vattabbaṃ – "deyyadhammo dāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – "idhekacco annaṃ deti, pānaṃ deti, vatthaṃ deti, ↩️ yānaṃ deti, mālaṃ deti, gandhaṃ deti, vilepanaṃ deti, seyyaṃ deti, āvasathaṃ deti, padīpeyyaṃ detī"ti[^f128]! ↩️ Attheva suttantoti? Āmantā. Tena hi deyyadhammo dānanti. ^5-481
 
 Deyyadhammo dānanti? Āmantā. Deyyadhammo iṭṭhaphalo kantaphalo manuññaphalo asecanakaphalo sukhudrayo sukhavipākoti? ↩️ Na hevaṃ vattabbe…pe… dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, cīvaraṃ dānanti? Āmantā. ↩️ Cīvaraṃ iṭṭhaphalaṃ kantaphalaṃ manuññaphalaṃ asecanakaphalaṃ sukhudrayaṃ sukhavipākanti? ↩️ Na hevaṃ vattabbe…pe… dānaṃ iṭṭhaphalaṃ vuttaṃ bhagavatā, piṇḍapāto dānaṃ… senāsanaṃ dānaṃ… gilānapaccayabhesajjaparikkhāro dānanti? ↩️ Āmantā. Gilānapaccayabhesajjaparikkhāro iṭṭhaphalo kantaphalo manuññaphalo asecanakaphalo sukhudrayo sukhavipākoti? ↩️ Na hevaṃ vattabbe…pe… tena hi na vattabbaṃ – "deyyadhammo dāna"nti.
 Dānakathā niṭṭhitā. ^5-482
@@ -2617,16 +2617,16 @@ Satañca dhammaṃ asatañca dhammaṃ;
 Abyāyiko hoti sataṃ samāgamo,
 Yāvampi tiṭṭheyya tatheva hoti. ↩️
 "Khippañhi veti[^d117] asataṃ samāgamo;
-Tasmā sataṃ dhammo asabbhi ārakā"ti [a. ni. 4.47].
+Tasmā sataṃ dhammo asabbhi ārakā"ti[^f129].
 Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "kusalākusalā sāvajjānavajjā hīnapaṇītā kaṇhasukkasappaṭibhāgā dhammā sammukhībhāvaṃ āgacchantī"ti. ^5-485
 
 Na vattabbaṃ – "paribhogamayaṃ puññaṃ vaḍḍhatī"ti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Ārāmaropā vanaropā, ye janā setukārakā; ↩️
 Papañca udapānañca, ye dadanti upassayaṃ.
 "Tesaṃ divā ca ratto ca, sadā puññaṃ pavaḍḍhati; ↩️
-Dhammaṭṭhā sīlasampannā, te janā saggagāmino"ti [saṃ. ni. 1.47].
+Dhammaṭṭhā sīlasampannā, te janā saggagāmino"ti[^f130].
 Attheva suttantoti? Āmantā. Tena hi paribhogamayaṃ puññaṃ vaḍḍhatīti. ↩️
-Na vattabbaṃ – "paribhogamayaṃ puññaṃ vaḍḍhatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "cattārome, bhikkhave, puññābhisandā kusalābhisandā ↩️ sukhassāhārā sovaggikā sukhavipākā saggasaṃvattanikā iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattanti! Katame cattāro? ↩️ Yassa, bhikkhave, bhikkhu cīvaraṃ paribhuñjamāno appamāṇaṃ cetosamādhiṃ upasampajja viharati, appamāṇo tassa puññābhisando ↩️ kusalābhisando sukhassāhāro sovaggiko sukhavipāko saggasaṃvattaniko iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattati. ↩️ Yassa, bhikkhave, bhikkhu piṇḍapātaṃ paribhuñjamāno…pe… senāsanaṃ paribhuñjamāno…pe… ↩️ gilānapaccayabhesajjaparikkhāraṃ paribhuñjamāno appamāṇaṃ cetosamādhiṃ upasampajja viharati, appamāṇo tassa puññābhisando ↩️ kusalābhisando sukhassāhāro sovaggiko sukhavipāko saggasaṃvattaniko iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattati. ↩️ Ime kho, bhikkhave, cattāro puññābhisandā kusalābhisandā sukhassāhārā sovaggikā sukhavipākā saggasaṃvattanikā iṭṭhāya kantāya ↩️ manāpāya hitāya sukhāya saṃvattantī"ti [a. ni. 4.51]. Attheva suttantoti? Āmantā. Tena hi paribhogamayaṃ puññaṃ vaḍḍhatīti. ^5-486
+Na vattabbaṃ – "paribhogamayaṃ puññaṃ vaḍḍhatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "cattārome, bhikkhave, puññābhisandā kusalābhisandā ↩️ sukhassāhārā sovaggikā sukhavipākā saggasaṃvattanikā iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattanti! Katame cattāro? ↩️ Yassa, bhikkhave, bhikkhu cīvaraṃ paribhuñjamāno appamāṇaṃ cetosamādhiṃ upasampajja viharati, appamāṇo tassa puññābhisando ↩️ kusalābhisando sukhassāhāro sovaggiko sukhavipāko saggasaṃvattaniko iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattati. ↩️ Yassa, bhikkhave, bhikkhu piṇḍapātaṃ paribhuñjamāno…pe… senāsanaṃ paribhuñjamāno…pe… ↩️ gilānapaccayabhesajjaparikkhāraṃ paribhuñjamāno appamāṇaṃ cetosamādhiṃ upasampajja viharati, appamāṇo tassa puññābhisando ↩️ kusalābhisando sukhassāhāro sovaggiko sukhavipāko saggasaṃvattaniko iṭṭhāya kantāya manāpāya hitāya sukhāya saṃvattati. ↩️ Ime kho, bhikkhave, cattāro puññābhisandā kusalābhisandā sukhassāhārā sovaggikā sukhavipākā saggasaṃvattanikā iṭṭhāya kantāya ↩️ manāpāya hitāya sukhāya saṃvattantī"ti[^f131]. Attheva suttantoti? Āmantā. Tena hi paribhogamayaṃ puññaṃ vaḍḍhatīti. ^5-486
 
 Paribhogamayaṃ puññaṃ vaḍḍhatīti? Āmantā. Dāyako dānaṃ deti, paṭiggāhako paṭiggahetvā na paribhuñjati chaḍḍeti vissajjeti, ↩️ hoti puññanti? Āmantā. Hañci dāyako dānaṃ deti, paṭiggāhako paṭiggahetvā na paribhuñjati chaḍḍeti vissajjeti, hoti puññaṃ; ↩️ no ca vata re vattabbe – "paribhogamayaṃ puññaṃ vaḍḍhatī"ti.
 Paribhogamayaṃ puññaṃ vaḍḍhatīti? Āmantā. Dāyako dānaṃ deti, ↩️ paṭiggāhake paṭiggahite rājāno vā haranti, corā vā haranti, aggi vā dahati, udakaṃ vā vahati, appiyā vā dāyādā haranti, hoti puññanti? ↩️ Āmantā. Hañci dāyako dānaṃ deti, paṭiggāhake paṭiggahite rājāno vā haranti, corā vā haranti, aggi vā dahati, udakaṃ vā vahati, ↩️ appiyā vā dāyādā haranti, hoti puññaṃ; no ca vata re vattabbe – "paribhogamayaṃ puññaṃ vaḍḍhatī"ti.
@@ -2648,7 +2648,7 @@ Evameva ito dinnaṃ, petānaṃ upakappati.
 Evameva ito dinnaṃ, petānaṃ upakappati. ↩️
 "Na hi tattha kasī atthi, gorakkhettha na vijjati;
 Vaṇijjā tādisī natthi, hiraññena kayākayaṃ[^d118]; ↩️
-Ito dinnena yāpenti, petā kālaṅkatā tahi"nti [khu. pā. 7.6; pe. va. 19].
+Ito dinnena yāpenti, petā kālaṅkatā tahi"nti[^f132].
 Attheva suttantoti? Āmantā. Tena hi ito dinnena tattha yāpentīti. ^5-490
 
 Na vattabbaṃ – "ito dinnena tattha yāpentī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcimāni, bhikkhave, ↩️ ṭhānāni sampassantā mātāpitaro puttaṃ icchanti kule jāyamānaṃ! Katamāni pañca? Bhaṭo vā no bharissati, kiccaṃ vā no karissati, ↩️ kulavaṃso ciraṃ ṭhassati, dāyajjaṃ paṭipajjissati, atha vā pana petānaṃ kālaṅkatānaṃ dakkhiṇaṃ anuppadassati – ↩️ imāni kho, bhikkhave, pañca ṭhānāni sampassantā mātāpitaro puttaṃ icchanti kule jāyamāna"nti. ↩️
@@ -2661,7 +2661,7 @@ Tasmā santo sappurisā, kataññū katavedino. ↩️
 "Bharanti mātāpitaro, pubbe katamanussaraṃ;
 Karonti tesaṃ kiccāni, yathā taṃ pubbakārinaṃ. ↩️
 "Ovādakārī bhaṭaposī, kulavaṃsaṃ ahāpayaṃ;
-Saddho sīlena sampanno, putto hoti pasaṃsiyo"ti [a. ni. ↩️ 5.31].
+Saddho sīlena sampanno, putto hoti pasaṃsiyo"ti[^f133]. ↩️
 Attheva suttantoti? Āmantā. Tena hi ito dinnena tattha yāpentīti.
 Ito dinnakathā niṭṭhitā. ^5-491
 
@@ -2677,7 +2677,7 @@ Labbhā pathavī ketuṃ vikketuṃ āṭhapetuṃ ocinituṃ vicinitunti? Āman
 Pathavī paresaṃ sādhāraṇāti? Āmantā. Kammavipāko paresaṃ sādhāraṇoti? Na hevaṃ vattabbe…pe…. ↩️
 Kammavipāko paresaṃ sādhāraṇoti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Asādhāraṇamaññesaṃ, acoraharaṇo nidhi; ↩️
-Kayirātha macco puññāni, sace sucaritaṃ care"ti [khu. pā. 8.9 khuddakapāṭhe, thokaṃ visadisaṃ].
+Kayirātha macco puññāni, sace sucaritaṃ care"ti[^f134].
 Attheva suttantoti? ↩️ Āmantā. Tena hi na vattabbaṃ – "kammavipāko paresaṃ sādhāraṇo"ti.
 Pathavī kammavipākoti? Āmantā. ↩️ Paṭhamaṃ pathavī saṇṭhāti, pacchā sattā uppajjantīti? Āmantā. Paṭhamaṃ vipāko uppajjati, pacchā vipākapaṭilābhāya kammaṃ karontīti? ↩️ Na hevaṃ vattabbe…pe….
 Pathavī sabbasattānaṃ kammavipākoti? Āmantā. Sabbe sattā pathaviṃ paribhuñjantīti? ↩️ Na hevaṃ vattabbe…pe… sabbe sattā pathaviṃ paribhuñjantīti? Āmantā. Atthi keci pathaviṃ aparibhuñjitvā parinibbāyantīti? Āmantā. ↩️ Atthi keci kammavipākaṃ akhepetvā parinibbāyantīti? Na hevaṃ vattabbe…pe….
@@ -2741,7 +2741,7 @@ Saṅgaho, sampayutto, ↩️ cetasiko dhammo, cetasikaṃ dānaṃ, paribhogama
 
 #### (73) 1. Chagatikathā ^5-16-1-0
 
-Cha gatiyoti? Āmantā. Nanu pañca gatiyo vuttā bhagavatā – nirayo, tiracchānayoni, pettivisayo, ↩️ manussā, devāti [ma. ni. 1.153]? Āmantā. Hañci pañca gatiyo vuttā bhagavatā – nirayo, tiracchānayoni, ↩️ pettivisayo, manussā, devā; no ca vata re vattabbe – "cha gatiyo"ti.
+Cha gatiyoti? Āmantā. Nanu pañca gatiyo vuttā bhagavatā – nirayo, tiracchānayoni, pettivisayo, ↩️ manussā, devāti[^f135]? Āmantā. Hañci pañca gatiyo vuttā bhagavatā – nirayo, tiracchānayoni, ↩️ pettivisayo, manussā, devā; no ca vata re vattabbe – "cha gatiyo"ti.
 Cha gatiyoti? Āmantā. ↩️ Nanu kālakañcikā[^d120] surā petānaṃ samānavaṇṇā samānabhogā samānāhārā samānāyukā petehi saha āvāhavivāhaṃ gacchantīti? ↩️ Āmantā. Hañci kālakañcikā asurā petānaṃ samānavaṇṇā samānabhogā samānāhārā samānāyukā petehi ↩️ saha āvāhavivāhaṃ gacchanti, no ca vata re vattabbe – "cha gatiyo"ti.
 Cha gatiyoti? Āmantā. ↩️ Nanu vepacittiparisā devānaṃ samānavaṇṇā samānabhogā samānāhārā samānāyukā devehi saha āvāhavivāhaṃ gacchantīti? Āmantā. ↩️ Hañci vepacittiparisā devānaṃ samānavaṇṇā samānabhogā samānāhārā samānāyukā devehi saha āvāhavivāhaṃ gacchanti, ↩️ no ca vata re vattabbe – "cha gatiyo"ti.
 Cha gatiyoti? Āmantā. Nanu vepacittiparisā pubbadevāti? ↩️ Āmantā. Hañci vepacittiparisā pubbadevā, no ca vata re vattabbe – "cha gatiyo"ti. ^5-503
@@ -2779,7 +2779,7 @@ Pañceva kāmaguṇā kāmadhātūti? Āmantā. Nanu atthi tappaṭisaññutto c
 Pañceva kāmaguṇā kāmadhātūti? ↩️ Āmantā. Manussānaṃ cakkhu na kāmadhātūti? Na hevaṃ vattabbe…pe… manussānaṃ sotaṃ…pe… manussānaṃ ghānaṃ…pe… manussānaṃ jivhā…pe… ↩️ manussānaṃ kāyo…pe… manussānaṃ mano na kāmadhātūti? Na hevaṃ vattabbe…pe….
 Manussānaṃ mano na kāmadhātūti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā –
 "Pañca kāmaguṇā loke, manocchaṭṭhā paveditā;
-Ettha chandaṃ virājetvā, evaṃ dukkhā pamuccatī"ti [su. ni. ↩️ 173; saṃ. ni. 1.30].
+Ettha chandaṃ virājetvā, evaṃ dukkhā pamuccatī"ti[^f136]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "manussānaṃ mano na kāmadhātū"ti. ^5-510
 
 Pañceva kāmaguṇā kāmadhātūti? Āmantā. Kāmaguṇā bhavo gati sattāvāso saṃsāro yoni viññāṇaṭṭhiti attabhāvapaṭilābhoti? ↩️ Na hevaṃ vattabbe…pe… atthi kāmaguṇūpagaṃ kammanti? Na hevaṃ vattabbe…pe… atthi kāmaguṇūpagā sattāti? ↩️ Na hevaṃ vattabbe…pe… kāmaguṇe sattā jāyanti jīyanti mīyanti cavanti upapajjantīti? Na hevaṃ vattabbe…pe… ↩️ kāmaguṇe atthi rūpaṃ vedanā saññā saṅkhārā viññāṇanti? Na hevaṃ vattabbe…pe… kāmaguṇā pañcavokārabhavoti? ↩️ Na hevaṃ vattabbe…pe… kāmaguṇe sammāsambuddhā uppajjanti, paccekasambuddhā uppajjanti, sāvakayugaṃ uppajjatīti? ↩️ Na hevaṃ vattabbe…pe….
@@ -2801,7 +2801,7 @@ Pañcevāyatanā kāmāti? Āmantā. Nanu vuttaṃ bhagavatā – "pañcime, bhi
 Na te kāmā yāni citrāni loke;
 Saṅkapparāgo purisassa kāmo,
 Tiṭṭhanti citrāni tatheva loke;
-Athettha dhīrā vinayanti chanda"nti [a. ni. ↩️ 6.63 nibbedhikasutte].
+Athettha dhīrā vinayanti chanda"nti[^f137]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "pañcevāyatanā kāmā"ti.
 Kāmakathā niṭṭhitā. ^5-514
 
@@ -2859,7 +2859,7 @@ Atthi rūpaṃ arūpesūti? Āmantā. ↩️ Pañcavokārabhavo gati sattāvāso
 
 Atthi rūpaṃ rūpadhātuyā, so ca rūpabhavo rūpagati rūpasattāvāso rūpasaṃsāro rūpayoni rūpattabhāvapaṭilābhoti? ↩️ Āmantā. Atthi rūpaṃ arūpesu, so ca rūpabhavo rūpagati…pe… rūpattabhāvapaṭilābhoti? ↩️ Na hevaṃ vattabbe…pe… atthi rūpaṃ rūpadhātuyā, so ca pañcavokārabhavo gati…pe… attabhāvapaṭilābhoti? ↩️ Āmantā. Atthi rūpaṃ arūpesu, so ca pañcavokārabhavo gati…pe… attabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe…. ↩️ Atthi rūpaṃ arūpesu, so ca arūpabhavo arūpagati arūpasattāvāso arūpasaṃsāro arūpayoni arūpattabhāvapaṭilābhoti? ↩️ Āmantā. Atthi rūpaṃ rūpadhātuyā[^d122], so ca arūpabhavo arūpagati…pe… arūpattabhāvapaṭilābhoti? ↩️ Na hevaṃ vattabbe…pe… atthi rūpaṃ arūpesu, so ca catuvokārabhavo gati…pe… attabhāvapaṭilābhoti? Āmantā. ↩️ Atthi rūpaṃ rūpadhātuyā[^d123], so ca catuvokārabhavo gati…pe… attabhāvapaṭilābhoti? Na hevaṃ vattabbe…pe…. ^5-525
 
-Atthi rūpaṃ arūpesūti? Āmantā. Nanu rūpānaṃ nissaraṇaṃ arūpaṃ [itivu. 72; a. ni. 5.200; dī. ni. 3.321] vuttaṃ bhagavatāti? Āmantā. ↩️ Hañci rūpānaṃ nissaraṇaṃ arūpaṃ [itivu. 72; a. ni. 5.200; dī. ni. 3.321] vuttaṃ bhagavatā, no ca vata re vattabbe – "atthi rūpaṃ arūpesū"ti. ↩️
+Atthi rūpaṃ arūpesūti? Āmantā. Nanu rūpānaṃ nissaraṇaṃ arūpaṃ[^f138] vuttaṃ bhagavatāti? Āmantā. ↩️ Hañci rūpānaṃ nissaraṇaṃ arūpaṃ[^f139] vuttaṃ bhagavatā, no ca vata re vattabbe – "atthi rūpaṃ arūpesū"ti. ↩️
 Rūpānaṃ nissaraṇaṃ arūpaṃ vuttaṃ bhagavatā, atthi rūpaṃ arūpesūti? Āmantā. Kāmānaṃ nissaraṇaṃ nekkhammaṃ vuttaṃ bhagavatā, ↩️ atthi nekkhammesu kāmā, atthi anāsavesu āsavā, atthi apariyāpannesu pariyāpannāti? Na hevaṃ vattabbe…pe….
 Arūpe rūpakathā niṭṭhitā. ^5-526
 
@@ -2915,10 +2915,10 @@ Rūpaṃ kusalampi akusalampīti? ↩️ Āmantā. Cakkhāyatanaṃ kusalampi ak
 Kāyo rūpaṃ, kāyakammaṃ rūpanti? Āmantā. Mano rūpaṃ, manokammaṃ rūpanti? ↩️ Na hevaṃ vattabbe …pe… mano arūpaṃ, manokammaṃ arūpanti? Āmantā. Kāyo arūpaṃ, kāyakammaṃ arūpanti? ↩️ Na hevaṃ vattabbe…pe….
 Kāyo rūpanti, kāyakammaṃ rūpanti? Āmantā. Cakkhāyatanaṃ rūpanti, cakkhuviññāṇaṃ rūpanti? ↩️ Na hevaṃ vattabbe…pe… kāyo rūpanti, kāyakammaṃ rūpanti? Āmantā. Sotāyatanaṃ rūpanti, sotaviññāṇaṃ rūpanti? ↩️ Na hevaṃ vattabbe…pe… kāyo rūpanti, kāyakammaṃ rūpanti? Āmantā. Ghānāyatanaṃ rūpanti, ghānaviññāṇaṃ rūpanti? ↩️ Na hevaṃ vattabbe…pe… kāyo rūpanti, kāyakammaṃ rūpanti? Āmantā. Jivhāyatanaṃ rūpanti, jivhāviññāṇaṃ rūpanti? ↩️ Na hevaṃ vattabbe…pe… kāyo rūpanti, kāyakammaṃ rūpanti? Āmantā. Kāyāyatanaṃ rūpanti, kāyaviññāṇaṃ rūpanti? Na hevaṃ vattabbe…pe…. ^5-538
 
-Rūpaṃ kammanti? Āmantā. Nanu vuttaṃ bhagavatā – "cetanāhaṃ, bhikkhave, kammaṃ vadāmi; cetayitvā kammaṃ karoti kāyena vācāya manasā"ti [a. ↩️ ni. 6.63 nibbedhikasutte]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
-Rūpaṃ kammanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "kāye vā, ānanda[^d124], sati kāyasañcetanāhetu uppajjati ajjhattaṃ sukhadukkhaṃ; ↩️ vācāya vā, ānanda[^d125], sati vacīsañcetanāhetu uppajjati ajjhattaṃ sukhadukkhaṃ; ↩️ mane vā, ānanda[^d126], sati manosañcetanāhetu uppajjati ajjhattaṃ sukhadukkha"nti [saṃ. ni. 2.25; a. ni. ↩️ 4.171]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
-Rūpaṃ kammanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "tividhā, bhikkhave, kāyasañcetanā akusalaṃ kāyakammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ catubbidhā, bhikkhave, vacīsañcetanā akusalaṃ vacīkammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ tividhā, bhikkhave, manosañcetanā akusalaṃ manokammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ tividhā, bhikkhave, kāyasañcetanā kusalaṃ kāyakammaṃ sukhudrayaṃ sukhavipākaṃ; ↩️ catubbidhā, bhikkhave, vacīsañcetanā kusalaṃ vacīkammaṃ sukhudrayaṃ sukhavipākaṃ; ↩️ tividhā, bhikkhave, manosañcetanā kusalaṃ manokammaṃ sukhudrayaṃ sukhavipāka"nti [a. ni. 10.217 thokaṃ pana visadisaṃ]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
-Rūpaṃ kammanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "sacāyaṃ, ānanda, samiddhi moghapuriso pāṭaliputtassa[^d127] paribbājakassa evaṃ puṭṭho evaṃ byākareyya – ↩️ ‘sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā sukhavedaniyaṃ sukhaṃ so vedayati; ↩️ sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā dukkhavedaniyaṃ dukkhaṃ so vedayati; ↩️ sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā adukkhamasukhavedaniyaṃ adukkhamasukhaṃ so vedayatī’ti, ↩️ evaṃ byākaramāno kho, ānanda, samiddhi moghapuriso pāṭaliputtassa paribbājakassa sammā byākaramāno byākareyyā"ti [ma. ni. ↩️ 3.300]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
+Rūpaṃ kammanti? Āmantā. Nanu vuttaṃ bhagavatā – "cetanāhaṃ, bhikkhave, kammaṃ vadāmi; cetayitvā kammaṃ karoti kāyena vācāya manasā"ti[^f140]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
+Rūpaṃ kammanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "kāye vā, ānanda[^f141], sati kāyasañcetanāhetu uppajjati ajjhattaṃ sukhadukkhaṃ; ↩️ vācāya vā, ānanda[^f142], sati vacīsañcetanāhetu uppajjati ajjhattaṃ sukhadukkhaṃ; ↩️ mane vā, ānanda[^f143], sati manosañcetanāhetu uppajjati ajjhattaṃ sukhadukkha"nti[^f144]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
+Rūpaṃ kammanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "tividhā, bhikkhave, kāyasañcetanā akusalaṃ kāyakammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ catubbidhā, bhikkhave, vacīsañcetanā akusalaṃ vacīkammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ tividhā, bhikkhave, manosañcetanā akusalaṃ manokammaṃ dukkhudrayaṃ dukkhavipākaṃ; ↩️ tividhā, bhikkhave, kāyasañcetanā kusalaṃ kāyakammaṃ sukhudrayaṃ sukhavipākaṃ; ↩️ catubbidhā, bhikkhave, vacīsañcetanā kusalaṃ vacīkammaṃ sukhudrayaṃ sukhavipākaṃ; ↩️ tividhā, bhikkhave, manosañcetanā kusalaṃ manokammaṃ sukhudrayaṃ sukhavipāka"nti[^f145]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
+Rūpaṃ kammanti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "sacāyaṃ, ānanda, samiddhi moghapuriso pāṭaliputtassa[^f146] paribbājakassa evaṃ puṭṭho evaṃ byākareyya – ↩️ ‘sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā sukhavedaniyaṃ sukhaṃ so vedayati; ↩️ sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā dukkhavedaniyaṃ dukkhaṃ so vedayati; ↩️ sañcetaniyaṃ, āvuso pāṭaliputta, kammaṃ katvā kāyena vācāya manasā adukkhamasukhavedaniyaṃ adukkhamasukhaṃ so vedayatī’ti, ↩️ evaṃ byākaramāno kho, ānanda, samiddhi moghapuriso pāṭaliputtassa paribbājakassa sammā byākaramāno byākareyyā"ti[^f147]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "rūpaṃ kamma"nti.
 Rūpaṃ kammantikathā niṭṭhitā. ^5-539
 
 #### Aṭṭhamavaggo ^5-16-10-0
@@ -2956,7 +2956,7 @@ Jīvitindriyakathā niṭṭhitā. ^5-545
 
 Kammahetu arahā arahattā parihāyatīti? Āmantā. Kammahetu sotāpanno sotāpattiphalā parihāyatīti? ↩️ Na hevaṃ vattabbe…pe… kammahetu arahā arahattā parihāyatīti? Āmantā. Kammahetu sakadāgāmī…pe… anāgāmī anāgāmiphalā parihāyatīti? ↩️ Na hevaṃ vattabbe…pe….
 Kammahetu sotāpanno sotāpattiphalā na parihāyatīti? Āmantā. Kammahetu arahā arahattā na parihāyatīti? ↩️ Na hevaṃ vattabbe …pe… kammahetu sakadāgāmī…pe… anāgāmī anāgāmiphalā na parihāyatīti? Āmantā. Kammahetu arahā arahattā na parihāyatīti? ↩️ Na hevaṃ vattabbe…pe….
-Kammahetu arahā arahattā parihāyatīti? Āmantā. Pāṇātipātakammassa hetūti? ↩️ Na hevaṃ vattabbe…pe… adinnādānakammassa hetu…pe… kāmesumicchācārakammassa hetu… musāvādakammassa hetu… ↩️ pisuṇavācākammassa hetu… pharusavācākammassa hetu… samphappalāpakammassa hetu… mātughātakammassa[^d129] hetu… ↩️ pitughātakammassa hetu… arahantaghātakammassa hetu… ruhiruppādakammassa hetu…pe… saṅghabhedakammassa hetūti? ↩️ Na hevaṃ vattabbe…pe….
+Kammahetu arahā arahattā parihāyatīti? Āmantā. Pāṇātipātakammassa hetūti? ↩️ Na hevaṃ vattabbe…pe… adinnādānakammassa hetu…pe… kāmesumicchācārakammassa hetu… musāvādakammassa hetu… ↩️ pisuṇavācākammassa hetu… pharusavācākammassa hetu… samphappalāpakammassa hetu… mātughātakammassa[^d129][^f148] hetu… ↩️ pitughātakammassa hetu… arahantaghātakammassa hetu… ruhiruppādakammassa hetu…pe… saṅghabhedakammassa hetūti? ↩️ Na hevaṃ vattabbe…pe….
 Katamassa kammassa hetūti? Handa hi arahantānaṃ abbhācikkhatīti. ↩️ Arahantānaṃ abbhācikkhanakammassa hetu arahā arahattā parihāyatīti? Āmantā. Ye keci arahantānaṃ abbhācikkhanti, ↩️ sabbe te arahattaṃ sacchikarontīti? Na hevaṃ vattabbe…pe….
 Kammahetukathā niṭṭhitā.
 Aṭṭhamavaggo.
@@ -2971,7 +2971,7 @@ Cha gatiyo, antarābhavo, pañceva kāmaguṇā kāmadhātu, pañceva āyatanā 
 Nanu saṅkhāre dukkhato…pe… rogato… gaṇḍato… sallato… aghato… ābādhato… parato… palokato… ītito… upaddavato… ↩️ bhayato… upasaggato… calato… pabhaṅguto… addhuvato… atāṇato… aleṇato… asaraṇato… asaraṇībhūtato… rittato… ↩️ tucchato… suññato… anattato… ādīnavato…pe… vipariṇāmadhammato manasikaroto saṃyojanā pahīyantīti? ↩️ Āmantā. Hañci saṅkhāre vipariṇāmadhammato manasikaroto saṃyojanā pahīyanti, no ca vata re vattabbe – ↩️ "ānisaṃsadassāvissa saṃyojanānaṃ pahāna"nti.
 Saṅkhāre ca aniccato manasi karoti nibbāne ca ānisaṃsadassāvī hotīti? ↩️ Na hevaṃ vattabbe…pe… saṅkhāre ca aniccato manasi karoti nibbāne ca ānisaṃsadassāvī hotīti? ↩️ Āmantā. Dvinnaṃ phassānaṃ…pe… dvinnaṃ cittānaṃ samodhānaṃ hotīti? Na hevaṃ vattabbe…pe… ↩️ saṅkhāre ca dukkhato…pe… vipariṇāmadhammato manasi karoti nibbāne ca ānisaṃsadassāvī hotīti? ↩️ Na hevaṃ vattabbe…pe… saṅkhāre ca vipariṇāmadhammato manasi karoti nibbāne ca ānisaṃsadassāvī hotīti? ↩️ Āmantā. Dvinnaṃ phassānaṃ…pe… dvinnaṃ cittānaṃ samodhānaṃ hotīti? Na hevaṃ vattabbe…pe…. ^5-547
 
-Na vattabbaṃ – "ānisaṃsadassāvissa saṃyojanānaṃ pahāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu nibbāne sukhānupassī viharati sukhasaññī sukhapaṭisaṃvedī, ↩️ satataṃ samitaṃ abbokiṇṇaṃ cetasā adhimuccamāno paññāya pariyogāhamāno"ti [a. ni. 7.19]! Attheva suttantoti? ↩️ Āmantā. Tena hi ānisaṃsadassāvissa saṃyojanānaṃ pahānanti.
+Na vattabbaṃ – "ānisaṃsadassāvissa saṃyojanānaṃ pahāna"nti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu nibbāne sukhānupassī viharati sukhasaññī sukhapaṭisaṃvedī, ↩️ satataṃ samitaṃ abbokiṇṇaṃ cetasā adhimuccamāno paññāya pariyogāhamāno"ti[^f149]! Attheva suttantoti? ↩️ Āmantā. Tena hi ānisaṃsadassāvissa saṃyojanānaṃ pahānanti.
 Ānisaṃsadassāvīkathā niṭṭhitā. ^5-548
 
 #### Navamavaggo ^5-17-2-0
@@ -2992,7 +2992,7 @@ Amataṃ ārabbha rāgo uppajjati, amataṃ na rāgaṭṭhāniyaṃ na rajaniya
 Amataṃ ārabbha doso uppajjati, amataṃ na dosaṭṭhāniyaṃ na kopaṭṭhāniyaṃ na paṭighaṭṭhāniyanti? Āmantā. ↩️ Rūpaṃ ārabbha doso uppajjati, rūpaṃ na dosaṭṭhāniyaṃ na kopaṭṭhāniyaṃ na paṭighaṭṭhāniyanti? Na hevaṃ vattabbe…pe…. ↩️
 Amataṃ ārabbha moho uppajjati, amataṃ na mohaṭṭhāniyaṃ na aññāṇakaraṇaṃ…pe… nibbānasaṃvattaniyanti? Āmantā. ↩️ Rūpaṃ ārabbha moho uppajjati, rūpaṃ na mohaṭṭhāniyaṃ na aññāṇakaraṇaṃ…pe… nibbānasaṃvattaniyanti? Na hevaṃ vattabbe…pe…. ^5-550
 
-Na vattabbaṃ – "amatārammaṇaṃ saṃyojana"nti? Āmantā. Nanu vuttaṃ bhagavatā – "nibbānaṃ nibbānato sañjānāti, ↩️ nibbānaṃ nibbānato sañjānitvā nibbānaṃ maññati, nibbānasmiṃ maññati, nibbānato maññati, nibbānaṃ meti maññati, ↩️ nibbānaṃ abhinandatī"ti [ma. ni. 1.6]! Attheva suttantoti? Āmantā. Tena hi amatārammaṇaṃ saṃyojananti.
+Na vattabbaṃ – "amatārammaṇaṃ saṃyojana"nti? Āmantā. Nanu vuttaṃ bhagavatā – "nibbānaṃ nibbānato sañjānāti, ↩️ nibbānaṃ nibbānato sañjānitvā nibbānaṃ maññati, nibbānasmiṃ maññati, nibbānato maññati, nibbānaṃ meti maññati, ↩️ nibbānaṃ abhinandatī"ti[^f150]! Attheva suttantoti? Āmantā. Tena hi amatārammaṇaṃ saṃyojananti.
 Amatārammaṇakathā niṭṭhitā. ^5-551
 
 #### Navamavaggo ^5-17-3-0
@@ -3059,7 +3059,7 @@ Atītānāgatārammaṇakathā niṭṭhitā. ^5-561
 
 Sabbaṃ cittaṃ vitakkānupatitanti? Āmantā. Sabbaṃ cittaṃ vicārānupatitaṃ pītānupatitaṃ sukhānupatitaṃ dukkhānupatitaṃ ↩️ somanassānupatitaṃ domanassānupatitaṃ upekkhānupatitaṃ saddhānupatitaṃ vīriyānupatitaṃ satānupatitaṃ samādhānupatitaṃ ↩️ paññānupatitaṃ rāgānupatitaṃ dosānupatitaṃ…pe… anottappānupatitanti? Na hevaṃ vattabbe…pe….
 Sabbaṃ cittaṃ vitakkānupatitanti? ↩️ Āmantā. Nanu atthi avitakko vicāramatto samādhīti? Āmantā. Hañci atthi avitakko vicāramatto samādhi, no ca vata re vattabbe – ↩️ "sabbaṃ cittaṃ vitakkānupatita"nti.
-Sabbaṃ cittaṃ vitakkānupatitanti? Āmantā. Nanu atthi avitakko avicāro samādhīti? Āmantā. ↩️ Hañci atthi avitakko avicāro samādhi, no ca vata re vattabbe – "sabbaṃ cittaṃ vitakkānupatita"nti. Sabbaṃ cittaṃ vitakkānupatitanti? ↩️ Āmantā. Nanu tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, avitakko vicāramatto samādhi, avitakko avicāro samādhīti [dī. ni. ↩️ 3.305, 353]? Āmantā. Hañci tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, avitakko vicāramatto samādhi, ↩️ avitakko avicāro samādhi, no ca vata re vattabbe – "sabbaṃ cittaṃ vitakkānupatita"nti.
+Sabbaṃ cittaṃ vitakkānupatitanti? Āmantā. Nanu atthi avitakko avicāro samādhīti? Āmantā. ↩️ Hañci atthi avitakko avicāro samādhi, no ca vata re vattabbe – "sabbaṃ cittaṃ vitakkānupatita"nti. Sabbaṃ cittaṃ vitakkānupatitanti? ↩️ Āmantā. Nanu tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, avitakko vicāramatto samādhi, avitakko avicāro samādhīti[^f151]? ↩️ Āmantā. Hañci tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, avitakko vicāramatto samādhi, ↩️ avitakko avicāro samādhi, no ca vata re vattabbe – "sabbaṃ cittaṃ vitakkānupatita"nti.
 Vitakkānupatitakathā niṭṭhitā. ^5-562
 
 #### Navamavaggo ^5-17-8-0
@@ -3075,7 +3075,7 @@ Vitakkavipphārasaddakathā niṭṭhitā. ^5-563
 ##### (92) 9. Na yathācittassa vācātikathā ^5-17-9-1-0
 
 Na yathācittassa vācāti? Āmantā. Aphassakassa vācā avedanakassa vācā asaññakassa vācā acetanakassa vācā acittakassa vācāti? ↩️ Na hevaṃ vattabbe…pe… nanu saphassakassa vācā savedanakassa vācā sasaññakassa vācā sacetanakassa vācā sacittakassa vācāti? ↩️ Āmantā. Hañci saphassakassa vācā…pe… sacittakassa vācā, no ca vata re vattabbe – "na yathācittassa vācā"ti. ↩️
-Na yathācittassa vācāti? Āmantā. Anāvaṭṭentassa[^d130] vācā…pe… anābhogassa vācā…pe… appaṇidahantassa vācāti? ↩️ Na hevaṃ vattabbe…pe… nanu āvaṭṭentassa vācā ābhogassa vācā…pe… paṇidahantassa vācāti? Āmantā. ↩️ Hañci āvaṭṭentassa vācā ābhogassa vācā paṇidahantassa vācā, no ca vata re vattabbe – "na yathācittassa vācā"ti. ↩️
+Na yathācittassa vācāti? Āmantā. Anāvaṭṭentassa[^d130][^f152] vācā…pe… anābhogassa vācā…pe… appaṇidahantassa vācāti? ↩️ Na hevaṃ vattabbe…pe… nanu āvaṭṭentassa vācā ābhogassa vācā…pe… paṇidahantassa vācāti? Āmantā. ↩️ Hañci āvaṭṭentassa vācā ābhogassa vācā paṇidahantassa vācā, no ca vata re vattabbe – "na yathācittassa vācā"ti. ↩️
 Na yathācittassa vācāti? Āmantā. Nanu vācā cittasamuṭṭhānā cittena sahajātā cittena saha ekuppādāti? Āmantā. ↩️ Hañci vācā cittasamuṭṭhānā cittena sahajātā cittena saha ekuppādā, no ca vata re vattabbe – "na yathācittassa vācā"ti. ↩️
 Na yathācittassa vācāti? Āmantā. Na bhaṇitukāmo bhaṇati, na kathetukāmo katheti, na ālapitukāmo ālapati, ↩️ na voharitukāmo voharatīti? Na hevaṃ vattabbe…pe… nanu bhaṇitukāmo bhaṇati, kathetukāmo katheti, ↩️ ālapitukāmo ālapati, voharitukāmo voharatīti? Āmantā. Hañci bhaṇitukāmo bhaṇati, kathetukāmo katheti, ↩️ ālapitukāmo ālapati, voharitukāmo voharati, no ca vata re vattabbe – "na yathācittassa vācā"ti. ^5-564
 
@@ -3151,7 +3151,7 @@ Cakkhuviññāṇasamaṅgissa atthi maggabhāvanāti? Āmantā. Cakkhuviññā�
 Cakkhuviññāṇasamaṅgissa atthi maggabhāvanāti? Āmantā. Cakkhuviññāṇaṃ atītānāgataṃ ārabbha uppajjatīti? Na hevaṃ vattabbe…pe… ↩️ cakkhuviññāṇasamaṅgissa atthi maggabhāvanāti? Āmantā. Cakkhuviññāṇaṃ phassaṃ ārabbha…pe… vedanaṃ ārabbha… saññaṃ ārabbha … ↩️ cetanaṃ ārabbha… cittaṃ ārabbha… cakkhuṃ ārabbha… kāyaṃ ārabbha…pe… saddaṃ ārabbha…pe… phoṭṭhabbaṃ ārabbha uppajjatīti? ↩️ Na hevaṃ vattabbe…pe….
 Manoviññāṇasamaṅgissa atthi maggabhāvanā, manoviññāṇaṃ suññataṃ ārabbha uppajjatīti? ↩️ Āmantā. Cakkhuviññāṇasamaṅgissa atthi maggabhāvanā, cakkhuviññāṇaṃ suññataṃ ārabbha uppajjatīti? ↩️ Na hevaṃ vattabbe…pe… manoviññāṇasamaṅgissa atthi maggabhāvanā, manoviññāṇaṃ atītānāgataṃ ārabbha uppajjatīti? ↩️ Āmantā. Cakkhuviññāṇasamaṅgissa atthi maggabhāvanā, cakkhuviññāṇaṃ atītānāgataṃ ārabbha uppajjatīti? ↩️ Na hevaṃ vattabbe…pe… manoviññāṇasamaṅgissa atthi maggabhāvanā, manoviññāṇaṃ phassaṃ ārabbha… ↩️ vedanaṃ ārabbha…pe… phoṭṭhabbaṃ ārabbha uppajjatīti? Āmantā. Cakkhuviññāṇasamaṅgissa atthi maggabhāvanā, ↩️ cakkhuviññāṇaṃ phassaṃ ārabbha… vedanaṃ ārabbha…pe… phoṭṭhabbaṃ ārabbha uppajjatīti? Na hevaṃ vattabbe…pe…. ^5-578
 
-Na vattabbaṃ – "pañcaviññāṇasamaṅgissa atthi maggabhāvanā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ bhikkhu cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañjanaggāhī…pe… sotena saddaṃ sutvā…pe… ghānena gandhaṃ ghāyitvā…pe… ↩️ jivhāya rasaṃ sāyitvā…pe… kāyena phoṭṭhabbaṃ phusitvā na nimittaggāhī hoti nānubyañjanaggāhī"ti! [ma. ni. 1.349; a. ni. ↩️ 4.37] Attheva suttantoti? Āmantā. Tena hi pañcaviññāṇasamaṅgissa atthi maggabhāvanāti.
+Na vattabbaṃ – "pañcaviññāṇasamaṅgissa atthi maggabhāvanā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ bhikkhu cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañjanaggāhī…pe… sotena saddaṃ sutvā…pe… ghānena gandhaṃ ghāyitvā…pe… ↩️ jivhāya rasaṃ sāyitvā…pe… kāyena phoṭṭhabbaṃ phusitvā na nimittaggāhī hoti nānubyañjanaggāhī"ti![^f153] ↩️ Attheva suttantoti? Āmantā. Tena hi pañcaviññāṇasamaṅgissa atthi maggabhāvanāti.
 Pañcaviññāṇasamaṅgissa maggakathā niṭṭhitā. ^5-579
 
 #### Dasamavaggo ^5-18-4-0
@@ -3327,7 +3327,7 @@ Aññāṇe vigate ñāṇavippayutte citte vattamāne vattabbaṃ – "ñāṇ�
 Ñāṇaṃ cittavippayuttanti? Āmantā. ↩️ Katamakkhandhapariyāpannanti? Saṅkhārakkhandhapariyāpannanti. Saṅkhārakkhandho cittavippayuttoti? ↩️ Na hevaṃ vattabbe…pe… saṅkhārakkhandho cittavippayuttoti? Āmantā. Vedanākkhandho saññākkhandho cittavippayuttoti? ↩️ Na hevaṃ vattabbe…pe… ñāṇaṃ saṅkhārakkhandhapariyāpannaṃ cittavippayuttanti? Āmantā. ↩️ Paññā saṅkhārakkhandhapariyāpannā cittavippayuttāti? Na hevaṃ vattabbe…pe… paññā saṅkhārakkhandhapariyāpannā cittasampayuttāti? ↩️ Āmantā. Ñāṇaṃ saṅkhārakkhandhapariyāpannaṃ cittasampayuttanti? Na hevaṃ vattabbe…pe… ↩️ ñāṇaṃ saṅkhārakkhandhapariyāpannaṃ cittavippayuttaṃ, paññā saṅkhārakkhandhapariyāpannā cittasampayuttāti? ↩️ Āmantā. Saṅkhārakkhandho ekadeso cittasampayutto ekadeso cittavippayuttoti? ↩️ Na hevaṃ vattabbe…pe… saṅkhārakkhandho ekadeso cittasampayutto ekadeso cittavippayuttoti? Āmantā. ↩️ Vedanākkhandho saññākkhandho ekadeso cittasampayutto ekadeso cittavippayuttoti? Na hevaṃ vattabbe…pe…. ^5-616
 
 Na vattabbaṃ – "ñāṇaṃ cittavippayutta"nti? Āmantā. Arahā cakkhuviññāṇasamaṅgī "ñāṇī"ti vattabboti? ↩️ Āmantā. Ñāṇaṃ tena cittena sampayuttanti? Na hevaṃ vattabbe. Tena hi ñāṇaṃ cittavippayuttanti. ↩️
-Arahā cakkhuviññāṇasamaṅgī "paññavā"ti vattabboti [sakavādīpucchā viya dissati]? Āmantā. Paññā tena cittena sampayuttāti? ↩️ Na hevaṃ vattabbe. Tena hi paññā cittavippayuttāti.
+Arahā cakkhuviññāṇasamaṅgī "paññavā"ti vattabboti[^f154]? Āmantā. Paññā tena cittena sampayuttāti? ↩️ Na hevaṃ vattabbe. Tena hi paññā cittavippayuttāti.
 Ñāṇaṃ cittavippayuttantikathā niṭṭhitā. ^5-617
 
 #### Ekādasamavaggo ^5-19-4-0
@@ -3356,9 +3356,9 @@ Iddhibalena samannāgato kappaṃ tiṭṭheyyāti? Āmantā. Uppanno phasso mā
 Iddhibalena samannāgato kappaṃ tiṭṭheyyāti? Āmantā. Rūpaṃ niccaṃ hotūti labbhā iddhiyā paggahetunti? ↩️ Na hevaṃ vattabbe…pe… vedanā…pe… saññā… saṅkhārā… viññāṇaṃ niccaṃ hotūti labbhā iddhiyā paggahetunti? Na hevaṃ vattabbe…pe…. ↩️
 Iddhibalena samannāgato kappaṃ tiṭṭheyyāti? Āmantā. Jātidhammā sattā mā jāyiṃsūti labbhā iddhiyā paggahetunti? ↩️ Na hevaṃ vattabbe…pe… jarādhammā sattā mā jīriṃsūti…pe… byādhidhammā sattā mā byādhiyiṃsūti…pe… ↩️ maraṇadhammā sattā mā mīyiṃsūti labbhā iddhiyā paggahetunti? Na hevaṃ vattabbe…pe…. ^5-622
 
-Na vattabbaṃ – "iddhibalena samannāgato kappaṃ tiṭṭheyyā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "yassa kassaci, ānanda, cattāro iddhipādā bhāvitā bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā, ↩️ so ākaṅkhamāno kappaṃ vā tiṭṭheyya kappāvasesaṃ vā"ti [dī. ni. 2.166; saṃ. ni. 5.822; udā. ↩️ 51]! Attheva suttantoti? Āmantā. Tena hi iddhibalena samannāgato kappaṃ tiṭṭheyyāti. ^5-623
+Na vattabbaṃ – "iddhibalena samannāgato kappaṃ tiṭṭheyyā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "yassa kassaci, ānanda, cattāro iddhipādā bhāvitā bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā, ↩️ so ākaṅkhamāno kappaṃ vā tiṭṭheyya kappāvasesaṃ vā"ti[^f155]! ↩️ Attheva suttantoti? Āmantā. Tena hi iddhibalena samannāgato kappaṃ tiṭṭheyyāti. ^5-623
 
-Iddhibalena samannāgato kappaṃ tiṭṭheyyāti? Āmantā. Nanu vuttaṃ bhagavatā – "catunnaṃ, bhikkhave, ↩️ dhammānaṃ natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṃ! ↩️ Katamesaṃ catunnaṃ? Jarādhammo "mā jīrī"ti natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā ↩️ māro vā brahmā vā koci vā lokasmiṃ. Byādhidhammo "mā byādhiyī"ti…pe… maraṇadhammo "mā mīyī"ti…pe… ↩️ yāni kho pana tāni pubbe katāni pāpakāni kammāni saṃkilesikāni ponobbhavikāni[^d134] sadarāni[^d135] dukkhavipākāni āyatiṃ jātijarāmaraṇiyāni tesaṃ ↩️ vipāko "mā nibbattī"ti natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṃ. ↩️ Imesaṃ kho, bhikkhave, catunnaṃ dhammānaṃ natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmi"nti [a. ni. ↩️ 4.182]. Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "iddhibalena samannāgato kappaṃ tiṭṭheyyā"ti.
+Iddhibalena samannāgato kappaṃ tiṭṭheyyāti? Āmantā. Nanu vuttaṃ bhagavatā – "catunnaṃ, bhikkhave, ↩️ dhammānaṃ natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṃ! ↩️ Katamesaṃ catunnaṃ? Jarādhammo "mā jīrī"ti natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā ↩️ māro vā brahmā vā koci vā lokasmiṃ. Byādhidhammo "mā byādhiyī"ti…pe… maraṇadhammo "mā mīyī"ti…pe… ↩️ yāni kho pana tāni pubbe katāni pāpakāni kammāni saṃkilesikāni ponobbhavikāni[^d134] sadarāni[^d135] dukkhavipākāni āyatiṃ jātijarāmaraṇiyāni tesaṃ ↩️ vipāko "mā nibbattī"ti natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmiṃ. ↩️ Imesaṃ kho, bhikkhave, catunnaṃ dhammānaṃ natthi koci pāṭibhogo samaṇo vā brāhmaṇo vā devo vā māro vā brahmā vā koci vā lokasmi"nti[^f156]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "iddhibalena samannāgato kappaṃ tiṭṭheyyā"ti.
 Iddhibalakathā niṭṭhitā. ^5-624
 
 #### Ekādasamavaggo ^5-19-6-0
@@ -3369,7 +3369,7 @@ Cittasantati samādhīti? Āmantā. Atītā cittasantati samādhīti? Na hevaṃ
 
 Ekacittakkhaṇiko samādhīti? Āmantā. Cakkhuviññāṇasamaṅgī samāpannoti? Na hevaṃ vattabbe…pe… sotaviññāṇasamaṅgī…pe… ↩️ ghānaviññāṇasamaṅgī… jivhāviññāṇasamaṅgī… kāyaviññāṇasamaṅgī…pe… akusalacittasamaṅgī …pe… rāgasahagatacittasamaṅgī…pe… ↩️ dosasahagatacittasamaṅgī…pe… mohasahagatacittasamaṅgī…pe… anottappasahagatacittasamaṅgī samāpannoti? ↩️ Na hevaṃ vattabbe…pe….
 Cittasantati samādhīti? Āmantā. Akusalacittasantati samādhīti? ↩️ Na hevaṃ vattabbe…pe… rāgasahagatā…pe… dosasahagatā…pe… mohasahagatā…pe… anottappasahagatā cittasantati samādhīti? ↩️ Na hevaṃ vattabbe…pe….
-Na vattabbaṃ – "cittasantati samādhī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "ahaṃ kho, āvuso nigaṇṭhā, pahomi aniñjamāno kāyena, abhāsamāno vācaṃ, satta rattindivāni[^d136] ekantasukhaṃ paṭisaṃvedī viharitu"nti [ma. ↩️ ni. 1.180]! Attheva suttantoti? Āmantā. Tena hi cittasantati samādhīti.
+Na vattabbaṃ – "cittasantati samādhī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "ahaṃ kho, āvuso nigaṇṭhā, pahomi aniñjamāno kāyena, abhāsamāno vācaṃ, satta rattindivāni[^d136] ekantasukhaṃ paṭisaṃvedī viharitu"nti[^f157]! ↩️ Attheva suttantoti? Āmantā. Tena hi cittasantati samādhīti.
 Samādhikathā niṭṭhitā. ^5-626
 
 #### Ekādasamavaggo ^5-19-7-0
@@ -3426,7 +3426,7 @@ Kiriyābyākatā cetanā avipākāti? Āmantā. Hañci kiriyābyākatā cetanā 
 Kāmāvacarā rūpāvacarā arūpāvacarā apariyāpannā vipākābyākatā cetanā avipākāti? ↩️ Āmantā. Hañci apariyāpannā vipākābyākatā cetanā avipākā, no ca vata re vattabbe – ↩️ "sabbā cetanā savipākā"ti.
 Kāmāvacarā rūpāvacarā arūpāvacarā kiriyābyākatā cetanā avipākāti? Āmantā. ↩️ Hañci arūpāvacarā kiriyābyākatā cetanā avipākā, no ca vata re vattabbe – "sabbā cetanā savipākā"ti. ^5-634
 
-Na vattabbaṃ – "sabbaṃ kammaṃ savipāka"nti? Āmantā. Nanu vuttaṃ bhagavatā – "nāhaṃ, bhikkhave, ↩️ sañcetanikānaṃ kammānaṃ katānaṃ upacitānaṃ appaṭisaṃviditvā byantibhāvaṃ vadāmi, tañca kho diṭṭheva dhamme upapajje[^d138] vā apare vā ↩️ pariyāye"ti [a. ni. 10.217]! Attheva suttantoti? Āmantā. Tena hi sabbaṃ kammaṃ savipākanti.
+Na vattabbaṃ – "sabbaṃ kammaṃ savipāka"nti? Āmantā. Nanu vuttaṃ bhagavatā – "nāhaṃ, bhikkhave, ↩️ sañcetanikānaṃ kammānaṃ katānaṃ upacitānaṃ appaṭisaṃviditvā byantibhāvaṃ vadāmi, tañca kho diṭṭheva dhamme upapajje[^f158] vā apare vā ↩️ pariyāye"ti[^f159]! Attheva suttantoti? Āmantā. Tena hi sabbaṃ kammaṃ savipākanti.
 Kammakathā niṭṭhitā. ^5-635
 
 #### Dvādasamavaggo ^5-20-3-0
@@ -3437,7 +3437,7 @@ Saddo vipākoti? Āmantā. Sukhavedaniyo dukkhavedaniyo adukkhamasukhavedaniyo, 
 Phasso vipāko, phasso sukhavedaniyo…pe… sārammaṇo, atthi tassa āvaṭṭanā…pe… paṇidhīti? Āmantā. ↩️ Saddo vipāko, saddo sukhavedaniyo…pe… sārammaṇo, atthi tassa āvaṭṭanā…pe… paṇidhīti? Na hevaṃ vattabbe…pe…. ↩️
 Saddo vipāko, saddo na sukhavedaniyo…pe… anārammaṇo, natthi tassa āvaṭṭanā…pe… paṇidhīti? Āmantā. ↩️ Phasso vipāko, phasso na sukhavedaniyo, na dukkhavedaniyo…pe… anārammaṇo, natthi tassa āvaṭṭanā…pe… paṇidhīti? Na hevaṃ vattabbe…pe…. ^5-636
 
-Na vattabbaṃ – "saddo vipāko"ti? Āmantā. Nanu vuttaṃ bhagavatā – "so tassa kammassa katattā upacitattā ussannattā vipulattā brahmassaro ↩️ hoti karavikabhāṇī"ti [dīghanikāye]! Attheva suttantoti? Āmantā. Tena hi saddo vipākoti.
+Na vattabbaṃ – "saddo vipāko"ti? Āmantā. Nanu vuttaṃ bhagavatā – "so tassa kammassa katattā upacitattā ussannattā vipulattā brahmassaro ↩️ hoti karavikabhāṇī"ti[^f160]! Attheva suttantoti? Āmantā. Tena hi saddo vipākoti.
 Saddo vipākotikathā niṭṭhitā. ^5-637
 
 #### Dvādasamavaggo ^5-20-4-0
@@ -3495,7 +3495,7 @@ Diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyāti? Āmantā.
 Nanu diṭṭhisampanno puggalo satthari sagāravoti? Āmantā. ↩️ Hañci diṭṭhisampanno puggalo satthari sagāravo, no ca vata re vattabbe – "diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyā"ti. ↩️ Nanu diṭṭhisampanno puggalo dhamme…pe… saṅghe…pe… sikkhāya sagāravoti? Āmantā. ↩️ Hañci diṭṭhisampanno puggalo sikkhāya sagāravo, no ca vata re vattabbe – "diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyā"ti. ^5-648
 
 Diṭṭhisampanno puggalo satthari agāravoti? Āmantā. Diṭṭhisampanno puggalo buddhathūpe ohadeyya omutteyya niṭṭhubheyya buddhathūpe ↩️ apabyāmato[^d139] kareyyāti? Na hevaṃ vattabbe…pe….
-Diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyāti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, mahāsamuddo ṭhitadhammo velaṃ nātivattati; ↩️ evameva kho, bhikkhave, yaṃ mayā sāvakānaṃ sikkhāpadaṃ paññattaṃ taṃ mama sāvakā jīvitahetupi nātikkamantī"ti [cūḷava. ↩️ 385; a. ni. 8.20; udā. 45]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – ↩️ "diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyā"ti.
+Diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyāti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "seyyathāpi, bhikkhave, mahāsamuddo ṭhitadhammo velaṃ nātivattati; ↩️ evameva kho, bhikkhave, yaṃ mayā sāvakānaṃ sikkhāpadaṃ paññattaṃ taṃ mama sāvakā jīvitahetupi nātikkamantī"ti[^f161]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – ↩️ "diṭṭhisampanno puggalo sañcicca pāṇaṃ jīvitā voropeyyā"ti.
 Jīvitā voropanakathā niṭṭhitā. ^5-649
 
 #### Dvādasamavaggo ^5-20-9-0
@@ -3508,7 +3508,7 @@ Diṭṭhisampannassa puggalassa pahīnā duggatīti? Āmantā. Diṭṭhisampan
 Diṭṭhisampannassa puggalassa pahīnā duggati, diṭṭhisampanno puggalo āpāyike rūpe rajjeyyāti? Āmantā. ↩️ Arahato pahīnā duggati, arahā āpāyike rūpe rajjeyyāti? Na hevaṃ vattabbe…pe… diṭṭhisampannassa puggalassa pahīnā duggati, ↩️ diṭṭhisampanno puggalo āpāyike sadde… gandhe… rase… phoṭṭhabbe…pe… tittiravaṭṭakamorakapiñjaraṃ paṭiggaṇheyyāti? Āmantā. ↩️ Arahato pahīnā duggati, arahā tittiravaṭṭakamorakapiñjaraṃ paṭiggaṇheyyāti? Na hevaṃ vattabbe…pe…. ↩️
 Arahato pahīnā duggati, na ca arahā āpāyike rūpe rajjeyyāti? Āmantā. Diṭṭhisampannassa puggalassa pahīnā duggati, ↩️ na ca diṭṭhisampanno puggalo āpāyike rūpe rajjeyyāti? Na hevaṃ vattabbe…pe… arahato pahīnā duggati, na ca arahā āpāyike sadde…pe… ↩️ gandhe…pe… rase…pe… phoṭṭhabbe…pe… amanussitthiyā tiracchānagatitthiyā nāgakaññāya methunaṃ dhammaṃ paṭiseveyya, ↩️ ajeḷakaṃ paṭiggaṇheyya, kukkuṭasūkaraṃ paṭiggaṇheyya, hatthigavassavaḷavaṃ paṭiggaṇheyya…pe… ↩️ tittiravaṭṭakamorakapiñjaraṃ paṭiggaṇheyyāti? Āmantā. Diṭṭhisampannassa puggalassa pahīnā duggati, ↩️ na ca diṭṭhisampanno puggalo tittiravaṭṭakamorakapiñjaraṃ paṭiggaṇheyyāti? Na hevaṃ vattabbe…pe…. ^5-651
 
-[aṭṭhakathānulomaṃ paravādīpucchālakkhaṇaṃ. tathāpāyaṃ pucchā sakavādissa, purimāyo ca ↩️ imissaṃ duggatikathāyaṃ paravādissāti gahetabbā viya dissanti] Na vattabbaṃ – "diṭṭhisampannassa puggalassa pahīnā duggatī"ti? ↩️ Āmantā. Diṭṭhisampanno puggalo nirayaṃ upapajjeyya…pe… tiracchānayoniṃ upapajjeyya… pettivisayaṃ upapajjeyyāti? ↩️ Na hevaṃ vattabbe. Tena hi diṭṭhisampannassa puggalassa pahīnā duggatīti.
+Na[^f162] vattabbaṃ – "diṭṭhisampannassa puggalassa pahīnā duggatī"ti? ↩️ Āmantā. Diṭṭhisampanno puggalo nirayaṃ upapajjeyya…pe… tiracchānayoniṃ upapajjeyya… pettivisayaṃ upapajjeyyāti? ↩️ Na hevaṃ vattabbe. Tena hi diṭṭhisampannassa puggalassa pahīnā duggatīti.
 Duggatikathā niṭṭhitā. ^5-652
 
 #### Dvādasamavaggo ^5-20-10-0
@@ -3529,12 +3529,12 @@ Kappaṭṭho kappaṃ tiṭṭheyyāti? Āmantā. Kappo ca saṇṭhāti buddho
 
 Kappaṭṭho kappaṃ tiṭṭheyyāti? Āmantā. Atītaṃ kappaṃ tiṭṭheyya, anāgataṃ kappaṃ tiṭṭheyyāti? Na hevaṃ vattabbe…pe… ↩️ kappaṭṭho kappaṃ tiṭṭheyyāti? Āmantā. Dve kappe tiṭṭheyya… tayo kappe tiṭṭheyya… cattāro kappe tiṭṭheyyāti? Na hevaṃ vattabbe…pe…. ^5-655
 
-Kappaṭṭho kappaṃ tiṭṭheyyāti? Āmantā. Kappaṭṭho kappe ḍayhante kattha gacchatīti? Aññaṃ lokadhātuṃ gacchatīti. ↩️ Mato gacchati, vehāsaṃ gacchatīti? Mato gacchatīti. Kappaṭṭhiyaṃ kammaṃ aparāpariyavepakkanti? ↩️ Na hevaṃ vattabbe…pe… [vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. ↩️ 621-623 navamapantiyaṃ viya] vehāsaṃ gacchatīti? Āmantā [vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. ↩️ 621-623 navamapantiyaṃ viya]. Kappaṭṭho iddhimāti? Na hevaṃ vattabbe…pe… kappaṭṭho iddhimāti? Āmantā. ↩️ Kappaṭṭhena chandiddhipādo bhāvito vīriyiddhipādo bhāvito cittiddhipādo bhāvito vīmaṃsiddhipādo bhāvitoti? Na hevaṃ vattabbe…pe…. ^5-656
+Kappaṭṭho kappaṃ tiṭṭheyyāti? Āmantā. Kappaṭṭho kappe ḍayhante kattha gacchatīti? Aññaṃ lokadhātuṃ gacchatīti. ↩️ Mato gacchati, vehāsaṃ gacchatīti? Mato gacchatīti. Kappaṭṭhiyaṃ kammaṃ aparāpariyavepakkanti? ↩️ Na hevaṃ vattabbe…pe…[^f163] ↩️ vehāsaṃ gacchatīti? Āmantā[^f164]. ↩️ Kappaṭṭho iddhimāti? Na hevaṃ vattabbe…pe… kappaṭṭho iddhimāti? Āmantā. ↩️ Kappaṭṭhena chandiddhipādo bhāvito vīriyiddhipādo bhāvito cittiddhipādo bhāvito vīmaṃsiddhipādo bhāvitoti? Na hevaṃ vattabbe…pe…. ^5-656
 
 Na vattabbaṃ – "kappaṭṭho kappaṃ tiṭṭheyyā"ti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Āpāyiko nerayiko, kappaṭṭho saṅghabhedako; ↩️
 Vaggarato adhammaṭṭho, yogakkhemā padhaṃsati;
-Saṅghaṃ samaggaṃ bhetvāna[^d141], kappaṃ nirayamhi paccatī"ti [cūḷava. 354; a. ni. ↩️ 10.39; itivu. 18].
+Saṅghaṃ samaggaṃ bhetvāna[^d141], kappaṃ nirayamhi paccatī"ti[^f165]. ↩️
 Attheva suttantoti? Āmantā. Tena hi kappaṭṭho kappaṃ tiṭṭheyyāti.
 Kappaṭṭhakathā niṭṭhitā. ^5-657
 
@@ -3608,7 +3608,7 @@ Jhānanikanti akusalaṃ, jhānaṃ kusalanti? Āmantā. ↩️ Kusalākusalā s
 
 Kusalākusalā sāvajjānavajjā hīnapaṇītā kaṇhasukkasappaṭibhāgā dhammā sammukhībhāvaṃ āgacchantīti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "cattārimāni, bhikkhave, suvidūravidūrāni! Katamāni cattāri? ↩️ Nabhañca, bhikkhave, pathavī ca – idaṃ paṭhamaṃ suvidūravidūraṃ…pe… tasmā sataṃ dhammo asabbhi ārakā"ti. Attheva suttantoti? Āmantā. ↩️ Tena hi na vattabbaṃ – "kusalākusalā sāvajjānavajjā hīnapaṇītā kaṇhasukkasappaṭibhāgā dhammā sammukhībhāvaṃ āgacchantī"ti. ^5-672
 
-Na vattabbaṃ – "samāpanno assādeti, jhānanikanti jhānārammaṇā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi paṭhamaṃ jhānaṃ upasampajja viharati, ↩️ so taṃ assādeti taṃ nikāmeti tena ca vittiṃ āpajjati; vitakkavicārānaṃ vūpasamā…pe… dutiyaṃ jhānaṃ…pe… tatiyaṃ jhānaṃ…pe… ↩️ catutthaṃ jhānaṃ upasampajja viharati, so taṃ assādeti taṃ nikāmeti tena ca vittiṃ āpajjatī"ti [a. ni. 4.123]! ↩️ Attheva suttantoti? Āmantā. Tena hi samāpanno assādeti, jhānanikanti jhānārammaṇāti.
+Na vattabbaṃ – "samāpanno assādeti, jhānanikanti jhānārammaṇā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi paṭhamaṃ jhānaṃ upasampajja viharati, ↩️ so taṃ assādeti taṃ nikāmeti tena ca vittiṃ āpajjati; vitakkavicārānaṃ vūpasamā…pe… dutiyaṃ jhānaṃ…pe… tatiyaṃ jhānaṃ…pe… ↩️ catutthaṃ jhānaṃ upasampajja viharati, so taṃ assādeti taṃ nikāmeti tena ca vittiṃ āpajjatī"ti[^f166]! ↩️ Attheva suttantoti? Āmantā. Tena hi samāpanno assādeti, jhānanikanti jhānārammaṇāti.
 Samāpanno assādetikathā niṭṭhitā. ^5-673
 
 #### Terasamavaggo ^5-21-8-0
@@ -3618,7 +3618,7 @@ Samāpanno assādetikathā niṭṭhitā. ^5-673
 Atthi asātarāgoti? Āmantā. Dukkhābhinandino sattā, atthi keci dukkhaṃ patthenti pihenti esanti gavesanti pariyesanti, ↩️ dukkhaṃ ajjhosāya tiṭṭhantīti? Na hevaṃ vattabbe…pe… nanu sukhābhinandino sattā, ↩️ atthi keci sukhaṃ patthenti pihenti esanti gavesanti pariyesanti, sukhaṃ ajjhosāya tiṭṭhantīti? Āmantā. Hañci sukhābhinandino sattā, ↩️ atthi keci sukhaṃ patthenti pihenti esanti gavesanti pariyesanti, sukhaṃ ajjhosāya tiṭṭhanti, no ca vata re vattabbe – ↩️ "atthi asātarāgo"ti.
 Atthi asātarāgoti? Āmantā. Dukkhāya vedanāya rāgānusayo anuseti, sukhāya vedanāya paṭighānusayo anusetīti? ↩️ Na hevaṃ vattabbe…pe… nanu sukhāya vedanāya rāgānusayo anuseti, dukkhāya vedanāya paṭighānusayo anusetīti? Āmantā. ↩️ Hañci sukhāya vedanāya rāgānusayo anuseti, dukkhāya vedanāya paṭighānusayo anuseti, no ca vata re vattabbe – "atthi asātarāgo"ti. ^5-674
 
-Na vattabbaṃ – "atthi asātarāgo"ti? Āmantā. Nanu vuttaṃ bhagavatā – "so evaṃ anurodhavirodhaṃ samāpanno yaṃ kiñci vedanaṃ vedayati ↩️ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, so taṃ vedanaṃ abhinandati abhivadati ajjhosāya tiṭṭhatī"ti [ma. ni. ↩️ 3.409 mahātaṇhāsaṅkhaye]! Attheva suttantoti? Āmantā. Tena hi atthi asātarāgoti.
+Na vattabbaṃ – "atthi asātarāgo"ti? Āmantā. Nanu vuttaṃ bhagavatā – "so evaṃ anurodhavirodhaṃ samāpanno yaṃ kiñci vedanaṃ vedayati ↩️ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, so taṃ vedanaṃ abhinandati abhivadati ajjhosāya tiṭṭhatī"ti[^f167]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi asātarāgoti.
 Asātarāgakathā niṭṭhitā. ^5-675
 
 #### Terasamavaggo ^5-21-9-0
@@ -3635,7 +3635,7 @@ Dhammataṇhā abyākatāti? Āmantā. Nanu lobho akusalo vutto bhagavatā, dham
 Dhammataṇhā lobho abyākatoti? Āmantā. Rūpataṇhā lobho abyākatoti? Na hevaṃ vattabbe…pe… dhammataṇhā lobho abyākatoti? ↩️ Āmantā. Saddataṇhā…pe… phoṭṭhabbataṇhā lobho abyākatoti? Na hevaṃ vattabbe…pe…. ↩️
 Rūpataṇhā lobho akusaloti? Āmantā. Dhammataṇhā lobho akusaloti? Na hevaṃ vattabbe…pe… saddataṇhā…pe… ↩️ phoṭṭhabbataṇhā lobho akusaloti? Āmantā. Dhammataṇhā lobho akusaloti? Na hevaṃ vattabbe…pe…. ^5-678
 
-Dhammataṇhā abyākatāti? Āmantā. Nanu vuttaṃ bhagavatā – "yāyaṃ taṇhā ponobbhavikā nandīrāgasahagatā tatratatrābhinandinī, ↩️ seyyathidaṃ – kāmataṇhā, bhavataṇhā, vibhavataṇhā"ti [mahāva. 14; dī. ni. 2.400]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "dhammataṇhā abyākatā"ti. ^5-679
+Dhammataṇhā abyākatāti? Āmantā. Nanu vuttaṃ bhagavatā – "yāyaṃ taṇhā ponobbhavikā nandīrāgasahagatā tatratatrābhinandinī, ↩️ seyyathidaṃ – kāmataṇhā, bhavataṇhā, vibhavataṇhā"ti[^f168]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "dhammataṇhā abyākatā"ti. ^5-679
 
 Na vattabbaṃ – "dhammataṇhā abyākatā"ti? Āmantā. Nanu sā dhammataṇhāti? Āmantā. ↩️ Hañci sā dhammataṇhā, tena vata re vattabbe – "dhammataṇhā abyākatā"ti.
 Dhammataṇhā abyākatātikathā niṭṭhitā. ^5-680
@@ -3691,10 +3691,10 @@ Mātukucchigatassa pacchā cakkhāyatanaṃ uppajjatīti? Āmantā. Mātukucchis
 Mātukucchigatassa pacchā kesā lomā nakhā dantā aṭṭhī uppajjantīti? Āmantā. Mātukucchismiṃ aṭṭhipaṭilābhāya kammaṃ karotīti? ↩️ Na hevaṃ vattabbe…pe….
 Na vattabbaṃ – "mātukucchigatassa pacchā kesā lomā nakhā dantā aṭṭhī uppajjantī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️
 "Paṭhamaṃ kalalaṃ hoti, kalalā hoti abbudaṃ;
-Abbudā jāyate pesi[^d145], pesi nibbattate[^d146] ghano;
+Abbudā jāyate pesi[^d145], pesi nibbattate[^d146][^f169] ghano;
 Ghanā pasākhā jāyanti, kesā lomā nakhāpi ca. ↩️
 "Yañcassa bhuñjati mātā, annaṃ pānañca bhojanaṃ;
-Tena so tattha yāpeti, mātukucchigato naro"ti [saṃ. ni. 1.235].
+Tena so tattha yāpeti, mātukucchigato naro"ti[^f170].
 Attheva suttantoti? ↩️ Āmantā. Tena hi mātukucchigatassa pacchā kesā lomā nakhā dantā aṭṭhī uppajjantīti.
 Saḷāyatanuppattikathā niṭṭhitā. ^5-692
 
@@ -3728,7 +3728,7 @@ Anantarapaccayakathā niṭṭhitā. ^5-697
 
 Ariyarūpaṃ mahābhūtānaṃ upādāyāti? Āmantā. Ariyarūpaṃ kusalanti? Āmantā. Mahābhūtā kusalāti? Na hevaṃ vattabbe …pe… ↩️ mahābhūtā abyākatāti? Āmantā. Ariyarūpaṃ abyākatanti? Na hevaṃ vattabbe…pe… ariyarūpaṃ mahābhūtānaṃ upādāyāti? Āmantā. ↩️ Ariyarūpaṃ anāsavaṃ asaṃyojaniyaṃ aganthaniyaṃ anoghaniyaṃ ayoganiyaṃ anīvaraṇiyaṃ aparāmaṭṭhaṃ anupādāniyaṃ asaṃkilesiyanti? ↩️ Āmantā. Mahābhūtā anāsavā…pe… asaṃkilesiyāti? Na hevaṃ vattabbe…pe… mahābhūtā sāsavā saṃyojaniyā…pe… saṃkilesiyāti? ↩️ Āmantā. Ariyarūpaṃ sāsavaṃ saṃyojaniyaṃ…pe… saṃkilesiyanti? Na hevaṃ vattabbe…pe…. ^5-698
 
-Na vattabbaṃ – "ariyarūpaṃ mahābhūtānaṃ upādāyā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "yaṃ kiñci, bhikkhave, ↩️ rūpaṃ cattāri mahābhūtāni catunnañca mahābhūtānaṃ upādāyarūpa"nti [ma. ni. 1.347; a. ni. 11.15]! ↩️ Attheva suttantoti? Āmantā. Tena hi ariyarūpaṃ mahābhūtānaṃ upādāyāti.
+Na vattabbaṃ – "ariyarūpaṃ mahābhūtānaṃ upādāyā"ti? Āmantā. Nanu vuttaṃ bhagavatā – "yaṃ kiñci, bhikkhave, ↩️ rūpaṃ cattāri mahābhūtāni catunnañca mahābhūtānaṃ upādāyarūpa"nti[^f171]! ↩️ Attheva suttantoti? Āmantā. Tena hi ariyarūpaṃ mahābhūtānaṃ upādāyāti.
 Ariyarūpakathā niṭṭhitā. ^5-699
 
 #### Cuddasamavaggo ^5-22-5-0
@@ -3776,12 +3776,12 @@ Diṭṭhigataṃ abyākatanti? Āmantā. Vipākābyākataṃ kiriyābyākataṃ
 Diṭṭhigatasampayutto phasso akusaloti? Āmantā. Diṭṭhigataṃ akusalanti? Na hevaṃ vattabbe…pe… ↩️ diṭṭhigatasampayuttā vedanā saññā cetanā cittaṃ akusalanti? Āmantā. Diṭṭhigataṃ akusalanti? Na hevaṃ vattabbe…pe…. ^5-706
 
 Diṭṭhigataṃ abyākatanti? Āmantā. Aphalaṃ avipākanti? Na hevaṃ vattabbe…pe… nanu saphalaṃ savipākanti? Āmantā. ↩️ Hañci saphalaṃ savipākaṃ, no ca vata re vattabbe – "diṭṭhigataṃ abyākata"nti.
-Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu micchādiṭṭhiparamāni vajjāni [aṅguttaranikāye] vuttāni bhagavatāti? Āmantā. ↩️ Hañci micchādiṭṭhiparamāni vajjāni vuttāni bhagavatā, no ca vata re vattabbe – "diṭṭhigataṃ abyākata"nti.
-Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhi kho, vaccha, akusalā[^d147], sammādiṭṭhi kusalā[^d148]" ti [ma. ni. 2.194]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti.
-Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhissa kho ahaṃ, puṇṇa, dvinnaṃ gatīnaṃ aññataraṃ gatiṃ vadāmi – ↩️ nirayaṃ vā tiracchānayoniṃ vā"ti [ma. ni. 2.79]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti. ^5-707
+Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu micchādiṭṭhiparamāni vajjāni[^f172] vuttāni bhagavatāti? Āmantā. ↩️ Hañci micchādiṭṭhiparamāni vajjāni vuttāni bhagavatā, no ca vata re vattabbe – "diṭṭhigataṃ abyākata"nti.
+Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhi kho, vaccha, akusalā[^f173], sammādiṭṭhi kusalā[^f174]"ti[^f175]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti.
+Diṭṭhigataṃ abyākatanti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhissa kho ahaṃ, puṇṇa, dvinnaṃ gatīnaṃ aññataraṃ gatiṃ vadāmi – ↩️ nirayaṃ vā tiracchānayoniṃ vā"ti[^f176]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti. ^5-707
 
-Na vattabbaṃ – "diṭṭhigataṃ abyākata"nti? Āmantā. Nanu vuttaṃ bhagavatā – "‘sassato loko’ti kho, vaccha, abyākatametaṃ, ↩️ ‘asassato loko’ti kho, vaccha, abyākatametaṃ, ‘antavā loko’ti kho, vaccha, abyākatametaṃ, ‘anantavā loko’ti kho, vaccha…pe… ↩️ ‘taṃ jīvaṃ taṃ sarīra’nti kho, vaccha…pe… ‘aññaṃ jīvaṃ aññaṃ sarīra’nti kho, vaccha…pe… ‘hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ↩️ ‘na hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ↩️ ‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti kho, vaccha, abyākatameta"nti [saṃ. ni. 4.416, thokaṃ pana visadisaṃ]! Attheva suttantoti? ↩️ Āmantā. Tena hi diṭṭhigataṃ abyākatanti.
-Diṭṭhigataṃ abyākatanti? Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhikassa, bhikkhave, ↩️ purisapuggalassa yañceva kāyakammaṃ yathādiṭṭhisamattaṃ samādinnaṃ, yañca vacīkammaṃ…pe… yañca manokammaṃ, yā ca cetanā, ↩️ yā ca patthanā, yo ca paṇidhi, ye ca saṅkhārā, sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṃvattantī"ti [a. ni. 1.306]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti.
+Na vattabbaṃ – "diṭṭhigataṃ abyākata"nti? Āmantā. Nanu vuttaṃ bhagavatā – "‘sassato loko’ti kho, vaccha, abyākatametaṃ, ↩️ ‘asassato loko’ti kho, vaccha, abyākatametaṃ, ‘antavā loko’ti kho, vaccha, abyākatametaṃ, ‘anantavā loko’ti kho, vaccha…pe… ↩️ ‘taṃ jīvaṃ taṃ sarīra’nti kho, vaccha…pe… ‘aññaṃ jīvaṃ aññaṃ sarīra’nti kho, vaccha…pe… ‘hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ↩️ ‘na hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ‘hoti ca na ca hoti tathāgato paraṃ maraṇā’ti kho, vaccha…pe… ↩️ ‘neva hoti na na hoti tathāgato paraṃ maraṇā’ti kho, vaccha, abyākatameta"nti[^f177]! Attheva suttantoti? ↩️ Āmantā. Tena hi diṭṭhigataṃ abyākatanti.
+Diṭṭhigataṃ abyākatanti? Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhikassa, bhikkhave, ↩️ purisapuggalassa yañceva kāyakammaṃ yathādiṭṭhisamattaṃ samādinnaṃ, yañca vacīkammaṃ…pe… yañca manokammaṃ, yā ca cetanā, ↩️ yā ca patthanā, yo ca paṇidhi, ye ca saṅkhārā, sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṃvattantī"ti[^f178]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "diṭṭhigataṃ abyākata"nti.
 Abyākatakathā niṭṭhitā. ^5-708
 
 #### Cuddasamavaggo ^5-22-9-0
@@ -3832,7 +3832,7 @@ Avijjāpaccayāva saṅkhārā, na vattabbaṃ – "saṅkhārapaccayāpi avijj�
 Taṇhāpaccayāva upādānaṃ, na vattabbaṃ – "upādānapaccayāpi taṇhā"ti? Āmantā. Nanu taṇhā upādānena sahajātāti? Āmantā. ↩️ Hañci taṇhā upādānena sahajātā, tena vata re vattabbe – "taṇhāpaccayāpi upādānaṃ, upādānapaccayāpi taṇhā"ti. ^5-718
 
 "Jarāmaraṇapaccayā, bhikkhave, jāti, jātipaccayā bhavo"ti – attheva suttantoti? Natthi. ↩️ Tena hi avijjāpaccayāva saṅkhārā, na vattabbaṃ – "saṅkhārapaccayāpi avijjā"ti. Taṇhāpaccayāva upādānaṃ, na vattabbaṃ – ↩️ "upādānapaccayāpi taṇhā"ti.
-"Viññāṇapaccayā, bhikkhave, nāmarūpaṃ, nāmarūpapaccayāpi viññāṇa"nti [dī. ni. ↩️ 2.58, thokaṃ pana visadisaṃ] – attheva suttantoti? Āmantā. Tena hi avijjāpaccayāpi saṅkhārā, saṅkhārapaccayāpi avijjā; ↩️ taṇhāpaccayāpi upādānaṃ, upādānapaccayāpi taṇhāti.
+"Viññāṇapaccayā, bhikkhave, nāmarūpaṃ, nāmarūpapaccayāpi viññāṇa"nti[^f179] ↩️ – attheva suttantoti? Āmantā. Tena hi avijjāpaccayāpi saṅkhārā, saṅkhārapaccayāpi avijjā; ↩️ taṇhāpaccayāpi upādānaṃ, upādānapaccayāpi taṇhāti.
 Aññamaññapaccayakathā niṭṭhitā. ^5-719
 
 #### Pannarasamavaggo ^5-23-3-0
@@ -3846,7 +3846,7 @@ Atītāni dvādasāyatanāni atīto addhā, anāgatāni dvādasāyatanāni anāg
 Atītā aṭṭhārasa dhātuyo atīto addhā, anāgatā aṭṭhārasa dhātuyo anāgato addhā, paccuppannā aṭṭhārasa dhātuyo paccuppanno addhāti? ↩️ Āmantā. Catupaññāsa addhāti? Na hevaṃ vattabbe…pe….
 Atītāni bāvīsatindriyāni atīto addhā, anāgatāni bāvīsatindriyāni anāgato addhā, ↩️ paccuppannāni bāvīsatindriyāni paccuppanno addhāti? Āmantā. Chasaṭṭhi addhāti? Na hevaṃ vattabbe…pe…. ^5-720
 
-Na vattabbaṃ – "addhā parinipphannoti? Āmantā. Nanu vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, kathāvatthūni! ↩️ Katamāni tīṇi? Atītaṃ vā, bhikkhave, addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ ahosi atītamaddhāna’nti; ↩️ anāgataṃ vā, bhikkhave, addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ bhavissati anāgatamaddhāna’nti; etarahi vā, bhikkhave, ↩️ paccuppannaṃ addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ hoti etarahi paccuppanna’nti. Imāni kho, bhikkhave, tīṇi kathāvatthūnī"ti [a. ↩️ ni. 3.68; dī. ni. 3.305]. Attheva suttantoti? Āmantā. Tena hi addhā parinipphannoti.
+Na vattabbaṃ – "addhā parinipphannoti? Āmantā. Nanu vuttaṃ bhagavatā – "tīṇimāni, bhikkhave, kathāvatthūni! ↩️ Katamāni tīṇi? Atītaṃ vā, bhikkhave, addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ ahosi atītamaddhāna’nti; ↩️ anāgataṃ vā, bhikkhave, addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ bhavissati anāgatamaddhāna’nti; etarahi vā, bhikkhave, ↩️ paccuppannaṃ addhānaṃ ārabbha kathaṃ katheyya – ‘evaṃ hoti etarahi paccuppanna’nti. Imāni kho, bhikkhave, tīṇi kathāvatthūnī"ti[^f180]. ↩️ Attheva suttantoti? Āmantā. Tena hi addhā parinipphannoti.
 Addhākathā niṭṭhitā. ^5-721
 
 #### Pannarasamavaggo ^5-23-4-0
@@ -3940,7 +3940,7 @@ Kammamhi kammūpacayoti? Āmantā. Taññeva kammaṃ so kammūpacayoti? Na heva
 Kammamhi kammūpacayo, kammūpacayato vipāko nibbattatīti? Āmantā. Taññeva kammaṃ, so kammūpacayo, so kammavipākoti? ↩️ Na hevaṃ vattabbe…pe….
 Kammamhi kammūpacayo, kammūpacayato vipāko nibbattati, vipāko sārammaṇoti? Āmantā. ↩️ Kammūpacayo sārammaṇoti? Na hevaṃ vattabbe…pe… kammūpacayo anārammaṇoti? Āmantā. Vipāko anārammaṇoti? Na hevaṃ vattabbe…pe…. ^5-741
 
-Aññaṃ kammaṃ añño kammūpacayoti, āmantā. Nanu vuttaṃ bhagavatā – "idha, puṇṇa, ↩️ ekacco sabyābajjhampi abyābajjhampi[^d149] kāyasaṅkhāraṃ abhisaṅkharoti, sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ…pe… ↩️ manosaṅkhāraṃ abhisaṅkharoti, so sabyābajjhampi abyābajjhampi kāyasaṅkhāraṃ abhisaṅkharitvā, ↩️ sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ…pe… manosaṅkhāraṃ abhisaṅkharitvā sabyābajjhampi abyābajjhampi lokaṃ upapajjati. ↩️ Tamenaṃ sabyābajjhampi abyābajjhampi lokaṃ upapannaṃ samānaṃ sabyābajjhāpi abyābajjhāpi phassā phusanti. ↩️ So sabyābajjhehipi abyābajjhehipi phassehi phuṭṭho samāno sabyābajjhampi abyābajjhampi vedanaṃ vedeti vokiṇṇasukhadukkhaṃ, ↩️ seyyathāpi manussā ekacce ca devā ekacce ca vinipātikā. Iti kho, puṇṇa, bhūtā bhūtassa upapatti hoti, ↩️ yaṃ karoti tena upapajjati, upapannametaṃ phassā phusanti. Evampāhaṃ, puṇṇa, ‘kammadāyādā sattā’ti vadāmī"ti [ma. ni. 2.81]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "aññaṃ kammaṃ, añño kammūpacayo"ti.
+Aññaṃ kammaṃ añño kammūpacayoti, āmantā. Nanu vuttaṃ bhagavatā – "idha, puṇṇa, ↩️ ekacco sabyābajjhampi abyābajjhampi[^d149][^f181] kāyasaṅkhāraṃ abhisaṅkharoti, sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ…pe… ↩️ manosaṅkhāraṃ abhisaṅkharoti, so sabyābajjhampi abyābajjhampi kāyasaṅkhāraṃ abhisaṅkharitvā, ↩️ sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ…pe… manosaṅkhāraṃ abhisaṅkharitvā sabyābajjhampi abyābajjhampi lokaṃ upapajjati. ↩️ Tamenaṃ sabyābajjhampi abyābajjhampi lokaṃ upapannaṃ samānaṃ sabyābajjhāpi abyābajjhāpi phassā phusanti. ↩️ So sabyābajjhehipi abyābajjhehipi phassehi phuṭṭho samāno sabyābajjhampi abyābajjhampi vedanaṃ vedeti vokiṇṇasukhadukkhaṃ, ↩️ seyyathāpi manussā ekacce ca devā ekacce ca vinipātikā. Iti kho, puṇṇa, bhūtā bhūtassa upapatti hoti, ↩️ yaṃ karoti tena upapajjati, upapannametaṃ phassā phusanti. Evampāhaṃ, puṇṇa, ‘kammadāyādā sattā’ti vadāmī"ti[^f182]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "aññaṃ kammaṃ, añño kammūpacayo"ti.
 Kammūpacayakathā niṭṭhitā. ↩️
 Pannarasamavaggo.
 Tassuddānaṃ –
@@ -3961,7 +3961,7 @@ Paro parassa cittaṃ niggaṇhātīti? Āmantā. Añño aññassa kārako, para
 Paro parassa cittaṃ niggaṇhātīti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Attanāva kataṃ pāpaṃ, attanā saṃkilissati; ↩️
 Attanā akataṃ pāpaṃ, attanāva visujjhati;
-Suddhi asuddhi paccattaṃ, nāñño aññaṃ visodhaye"ti [dha. ↩️ pa. 165].
+Suddhi asuddhi paccattaṃ, nāñño aññaṃ visodhaye"ti[^f183]. ↩️
 Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "paro parassa cittaṃ niggaṇhātī"ti. ^5-743
 
 Na vattabbaṃ – "paro parassa cittaṃ niggaṇhātī"ti? Āmantā. Nanu atthi balappattā, atthi vasībhūtāti? Āmantā. ↩️ Hañci atthi balappattā, atthi vasībhūtā, tena vata re vattabbe – "paro parassa cittaṃ niggaṇhātī"ti.
@@ -3988,7 +3988,7 @@ Paggahakathā niṭṭhitā. ^5-746
 Paro parassa sukhaṃ anuppadetīti? Āmantā. Paro parassa dukkhaṃ anuppadetīti? Na hevaṃ vattabbe…pe… paro parassa dukkhaṃ na anuppadetīti? ↩️ Āmantā. Paro parassa sukhaṃ na anuppadetīti? Na hevaṃ vattabbe…pe… paro parassa sukhaṃ anuppadetīti? ↩️ Āmantā. Paro parassa attano sukhaṃ anuppadeti, aññesaṃ sukhaṃ anuppadeti, tassa sukhaṃ anuppadetīti? ↩️ Na hevaṃ vattabbe…pe… paro parassa nevattano, na aññesaṃ, na tassa sukhaṃ anuppadetīti? Āmantā. Hañci paro parassa nevattano, na aññesaṃ, ↩️ na tassa sukhaṃ anuppadeti, no ca vata re vattabbe – "paro parassa sukhaṃ anuppadetī"ti.
 Paro parassa sukhaṃ anuppadetīti? Āmantā. ↩️ Añño aññassa kārako, paraṅkataṃ sukhaṃ dukkhaṃ añño karoti añño paṭisaṃvedetīti? Na hevaṃ vattabbe…pe…. ^5-747
 
-Na vattabbaṃ – "paro parassa sukhaṃ anuppadetī"ti? Āmantā. Nanu āyasmā udāyī etadavoca – ↩️ "bahūnaṃ vata no bhagavā dukkhadhammānaṃ apahattā, bahūnaṃ vata no bhagavā sukhadhammānaṃ upahattā, ↩️ bahūnaṃ vata no bhagavā akusalānaṃ dhammānaṃ apahattā, bahūnaṃ vata no bhagavā kusalānaṃ dhammānaṃ upahattā"ti [ma. ni. ↩️ 2.148 laṭukikopame]! Attheva suttantoti? Āmantā. Tena hi paro parassa sukhaṃ anuppadetīti.
+Na vattabbaṃ – "paro parassa sukhaṃ anuppadetī"ti? Āmantā. Nanu āyasmā udāyī etadavoca – ↩️ "bahūnaṃ vata no bhagavā dukkhadhammānaṃ apahattā, bahūnaṃ vata no bhagavā sukhadhammānaṃ upahattā, ↩️ bahūnaṃ vata no bhagavā akusalānaṃ dhammānaṃ apahattā, bahūnaṃ vata no bhagavā kusalānaṃ dhammānaṃ upahattā"ti[^f184]! ↩️ Attheva suttantoti? Āmantā. Tena hi paro parassa sukhaṃ anuppadetīti.
 Sukhānuppadānakathā niṭṭhitā. ^5-748
 
 #### Soḷasamavaggo ^5-24-4-0
@@ -4016,7 +4016,7 @@ Atha nibbindati dukkhe, esa maggo visuddhiyā.
 "Sabbe saṅkhārā dukkhāti, yadā paññāya passati;
 Atha nibbindati dukkhe, ↩️ esa maggo visuddhiyā.
 "Sabbe dhammā anattāti, yadā paññāya passati;
-Atha nibbindati dukkhe, esa maggo visuddhiyā"ti [dha. pa. ↩️ 277-279].
+Atha nibbindati dukkhe, esa maggo visuddhiyā"ti[^f185]. ↩️
 Attheva suttantoti? Āmantā. Tena hi adhigayha manasi karotīti.
 Adhigayhamanasikārakathā niṭṭhitā. ^5-753
 
@@ -4146,8 +4146,8 @@ Sabbamidaṃ kammavipākatoti? Āmantā. Kammavipākena pāṇaṃ haneyyāti? �
 Kammavipākena adinnaṃ ādiyeyya…pe… musā bhaṇeyya… pisuṇaṃ bhaṇeyya… pharusaṃ bhaṇeyya… samphaṃ palapeyya… sandhiṃ chindeyya… ↩️ nillopaṃ hareyya… ekāgārikaṃ kareyya… paripanthe tiṭṭheyya… paradāraṃ gaccheyya… gāmaghātakaṃ kareyya… nigamaghātakaṃ kareyya… ↩️ kammavipākena dānaṃ dadeyya… cīvaraṃ dadeyya … piṇḍapātaṃ dadeyya… senāsanaṃ dadeyya… gilānapaccayabhesajjaparikkhāraṃ dadeyyāti? ↩️ Āmantā. Gilānapaccayabhesajjaparikkhāro saphaloti? Āmantā. Kammavipāko saphaloti? ↩️ Na hevaṃ vattabbe…pe… kammavipāko aphaloti? Āmantā. Gilānapaccayabhesajjaparikkhāro aphaloti? Na hevaṃ vattabbe…pe…. ^5-784
 
 Na vattabbaṃ – "sabbamidaṃ kammato"ti? Āmantā. Nanu vuttaṃ bhagavatā –
-"Kammunā vattatī[^d153] loko, kammunā vattatī[^d154] pajā; ↩️
-Kammanibandhanā sattā, rathassāṇīva yāyato [ma. ni. 2.460; su. ni. 659].
+"Kammunā vattatī[^d153][^f186] loko, kammunā vattatī[^d154][^f187] pajā; ↩️
+Kammanibandhanā sattā, rathassāṇīva yāyato[^f188].
 "Kammena kittiṃ labhate pasaṃsaṃ, ↩️
 Kammena jāniñca vadhañca bandhaṃ;
 Taṃ kammaṃ nānākaraṇaṃ viditvā,
@@ -4161,9 +4161,9 @@ Sabbamidaṃ kammatotikathā niṭṭhitā. ^5-785
 
 Indriyabaddhaññeva dukkhanti? Āmantā. Indriyabaddhaññeva aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ ↩️ virāgadhammaṃ nirodhadhammaṃ vipariṇāmadhammanti? Na hevaṃ vattabbe…pe… nanu anindriyabaddhaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ ↩️ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ vipariṇāmadhammanti? Āmantā. Hañci anindriyabaddhaṃ aniccaṃ saṅkhataṃ ↩️ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ vipariṇāmadhammaṃ, no ca vata re vattabbe – ↩️ "indriyabaddhaññeva dukkha"nti.
 Anindriyabaddhaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ…pe… vipariṇāmadhammaṃ, tañca na dukkhanti? ↩️ Āmantā. Indriyabaddhaṃ aniccaṃ saṅkhataṃ…pe… vipariṇāmadhammaṃ, tañca na dukkhanti? ↩️ Na hevaṃ vattabbe…pe….
-Indriyabaddhaṃ aniccaṃ saṅkhataṃ…pe… vipariṇāmadhammaṃ, ↩️ tañca dukkhanti [idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ]? Āmantā. Anindriyabaddhaṃ aniccaṃ saṅkhataṃ…pe… ↩️ vipariṇāmadhammaṃ, tañca dukkhanti [idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ]? Na hevaṃ vattabbe…pe…. ^5-786
+Indriyabaddhaṃ aniccaṃ saṅkhataṃ…pe… vipariṇāmadhammaṃ, ↩️ tañca dukkhanti[^f189]? Āmantā. Anindriyabaddhaṃ aniccaṃ saṅkhataṃ…pe… ↩️ vipariṇāmadhammaṃ, tañca dukkhanti[^f190]? Na hevaṃ vattabbe…pe…. ^5-786
 
-Indriyabaddhaññeva dukkhanti? Āmantā. Nanu yadaniccaṃ taṃ dukkhaṃ [saṃ. ni. 3.15] vuttaṃ bhagavatā – ↩️ "anindriyabaddhaṃ anicca"nti? Āmantā. Hañci yadaniccaṃ taṃ dukkhaṃ [saṃ. ni. 3.15] vuttaṃ bhagavatā – ↩️ anindriyabaddhaṃ aniccaṃ, no ca vata re vattabbe – "indriyabaddhaññeva dukkha"nti. ^5-787
+Indriyabaddhaññeva dukkhanti? Āmantā. Nanu yadaniccaṃ taṃ dukkhaṃ[^f191] vuttaṃ bhagavatā – ↩️ "anindriyabaddhaṃ anicca"nti? Āmantā. Hañci yadaniccaṃ taṃ dukkhaṃ[^f192] vuttaṃ bhagavatā – ↩️ anindriyabaddhaṃ aniccaṃ, no ca vata re vattabbe – "indriyabaddhaññeva dukkha"nti. ^5-787
 
 Na vattabbaṃ – "indriyabaddhaññeva dukkha"nti? Āmantā. Yathā indriyabaddhassa dukkhassa pariññāya bhagavati brahmacariyaṃ vussati, ↩️ evamevaṃ anindriyabaddhassa dukkhassa pariññāya bhagavati brahmacariyaṃ vussatīti? Na hevaṃ vattabbe…pe… ↩️ yathā indriyabaddhaṃ dukkhaṃ pariññātaṃ na puna uppajjati, evamevaṃ anindriyabaddhaṃ dukkhaṃ pariññātaṃ na puna uppajjatīti? ↩️ Na hevaṃ vattabbe. Tena hi indriyabaddhaññeva dukkhanti.
 Indriyabaddhakathā niṭṭhitā. ^5-788
@@ -4212,7 +4212,7 @@ Na vattabbaṃ saṅgho dakkhiṇaṃ visodhetītikathā niṭṭhitā. ^5-794
 
 Na vattabbaṃ – "saṅgho bhuñjati pivati khādati sāyatī"ti? Āmantā. Nanu atthi keci saṅghabhattāni karonti, uddesabhattāni karonti, ↩️ yāgupānāni karontīti? Āmantā. Hañci atthi keci saṅghabhattāni karonti, uddesabhattāni karonti, yāgupānāni karonti, ↩️ tena vata re vattabbe – "saṅgho bhuñjati pivati khādati sāyatī"ti.
 Na vattabbaṃ – "saṅgho bhuñjati pivati khādati sāyatī"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "gaṇabhojanaṃ paramparabhojanaṃ atirittabhojanaṃ anatirittabhojana"nti? Āmantā. ↩️ Hañci vuttaṃ bhagavatā – "gaṇabhojanaṃ paramparabhojanaṃ atirittabhojanaṃ anatirittabhojanaṃ", tena vata re vattabbe – ↩️ "saṅgho bhuñjati pivati khādati sāyatī"ti.
-Na vattabbaṃ – "saṅgho bhuñjati pivati khādati sāyatī"ti? Āmantā. ↩️ Nanu aṭṭha pānāni vuttāni bhagavatā – ambapānaṃ, jambupānaṃ, cocapānaṃ, mocapānaṃ, madhukapānaṃ[^d155], muddikapānaṃ, sālukapānaṃ, ↩️ phārusakapānanti? Āmantā. Hañci aṭṭha pānāni vuttāni bhagavatā – ambapānaṃ, jambupānaṃ, cocapānaṃ, mocapānaṃ, madhukapānaṃ, ↩️ muddikapānaṃ, sālukapānaṃ, phārusakapānaṃ, tena vata re vattabbe – "saṅgho bhuñjati pivati khādati sāyatī"ti. ^5-795
+Na vattabbaṃ – "saṅgho bhuñjati pivati khādati sāyatī"ti? Āmantā. ↩️ Nanu aṭṭha pānāni vuttāni bhagavatā – ambapānaṃ, jambupānaṃ, cocapānaṃ, mocapānaṃ, madhukapānaṃ[^d155][^f193], muddikapānaṃ, sālukapānaṃ, ↩️ phārusakapānanti? Āmantā. Hañci aṭṭha pānāni vuttāni bhagavatā – ambapānaṃ, jambupānaṃ, cocapānaṃ, mocapānaṃ, madhukapānaṃ, ↩️ muddikapānaṃ, sālukapānaṃ, phārusakapānaṃ, tena vata re vattabbe – "saṅgho bhuñjati pivati khādati sāyatī"ti. ^5-795
 
 Saṅgho bhuñjati pivati khādati sāyatīti? Āmantā. Maggo bhuñjati pivati khādati sāyati, ↩️ phalaṃ bhuñjati pivati khādati sāyatīti? Na hevaṃ vattabbe…pe….
 Na vattabbaṃ saṅgho bhuñjatītikathā niṭṭhitā. ^5-796
@@ -4224,14 +4224,14 @@ Na vattabbaṃ saṅgho bhuñjatītikathā niṭṭhitā. ^5-796
 Na vattabbaṃ – "saṅghassa dinnaṃ mahapphala"nti? Āmantā. ↩️ Nanu saṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo anuttaraṃ puññakkhettaṃ lokassāti? Āmantā. ↩️ Hañci saṅgho āhuneyyo…pe… anuttaraṃ puññakkhettaṃ lokassa, tena vata re vattabbe – "saṅghassa dinnaṃ mahapphala"nti.
 Na vattabbaṃ – ↩️ "saṅghassa dinnaṃ mahapphala"nti? Āmantā. Nanu cattāro purisayugā aṭṭha purisapuggalā dakkhiṇeyyā vuttā bhagavatāti? Āmantā. ↩️ Hañci cattāro purisayugā aṭṭha purisapuggalā dakkhiṇeyyā vuttā bhagavatā, tena vata re vattabbe – "saṅghassa dinnaṃ mahapphala"nti. ^5-797
 
-Na vattabbaṃ – "saṅghassa dinnaṃ mahapphala"nti? Āmantā. Nanu vuttaṃ bhagavatā – "saṅghe, gotami, dehi, ↩️ saṅghe te dinne ahañceva pūjito bhavissāmi saṅgho cā"ti [ma. ni. 3.376]. Attheva suttantoti? Āmantā. ↩️ Tena hi saṅghassa dinnaṃ mahapphalanti.
+Na vattabbaṃ – "saṅghassa dinnaṃ mahapphala"nti? Āmantā. Nanu vuttaṃ bhagavatā – "saṅghe, gotami, dehi, ↩️ saṅghe te dinne ahañceva pūjito bhavissāmi saṅgho cā"ti[^f194]. Attheva suttantoti? Āmantā. ↩️ Tena hi saṅghassa dinnaṃ mahapphalanti.
 Na vattabbaṃ – "saṅghassa dinnaṃ mahapphala"nti? Āmantā. ↩️ Nanu sakko devānamindo bhagavantaṃ etadavoca –
 "Yajamānānaṃ manussānaṃ, puññapekkhāna pāṇinaṃ;
 Karotaṃ opadhikaṃ puññaṃ, ↩️ kattha dinnaṃ mahapphalanti.
 "Cattāro ca paṭipannā, cattāro ca phale ṭhitā;
 Esa saṅgho ujubhūto, paññāsīlasamāhito. ↩️
 "Yajamānānaṃ manussānaṃ, puññapekkhāna pāṇinaṃ;
-Karotaṃ opadhikaṃ puññaṃ, saṅghe dinnaṃ mahapphala"nti [saṃ. ni. 1.262; vi. va. ↩️ 642, 751].
+Karotaṃ opadhikaṃ puññaṃ, saṅghe dinnaṃ mahapphala"nti[^f195]. ↩️
 "Eso hi saṅgho vipulo mahaggato,
 Esappameyyo udadhīva sāgaro;
 Ete hi seṭṭhā naravīrasāvakā[^d156],
@@ -4243,7 +4243,7 @@ Mahapphalā lokavidūna vaṇṇitā. ↩️
 "Etādisaṃ yaññamanussarantā,
 Ye vedajātā vicaranti[^d157] loke;
 Vineyya maccheramalaṃ samūlaṃ,
-Aninditā saggamupenti ṭhāna"nti [vi. va. 645, ↩️ 754].
+Aninditā saggamupenti ṭhāna"nti[^f196]. ↩️
 Attheva suttantoti? Āmantā. Tena hi saṅghassa dinnaṃ mahapphalanti.
 Na vattabbaṃ saṅghassa dinnaṃ mahapphalantikathā niṭṭhitā. ^5-798
 
@@ -4257,7 +4257,7 @@ Na vattabbaṃ – "buddhassa dinnaṃ mahapphala"nti? Āmantā. Nanu vuttaṃ b
 "Nayimasmiṃ vā loke parasmiṃ vā pana, ↩️
 Buddhena seṭṭho ca samo ca vijjati;
 Yamāhuneyyānaṃ aggataṃ gato,
-Puññatthikānaṃ vipulapphalesina"nti [vi. va. 1047]. ↩️
+Puññatthikānaṃ vipulapphalesina"nti[^f197]. ↩️
 Attheva suttantoti? Āmantā. Tena hi buddhassa dinnaṃ mahapphalanti.
 Na vattabbaṃ buddhassa dinnaṃ mahapphalantikathā niṭṭhitā. ^5-799
 
@@ -4271,7 +4271,7 @@ Dāyakatova dānaṃ visujjhati, no paṭiggāhakatoti? ↩️ Āmantā. Nanu at
 Nanu atthi keci sakadāgāmissa…pe… anāgāmissa…pe… arahato dānaṃ datvā dakkhiṇaṃ ārādhentīti? Āmantā. ↩️ Hañci atthi keci arahato dānaṃ datvā dakkhiṇaṃ ārādhenti, no ca vata re vattabbe – "dāyakatova dānaṃ visujjhati, no paṭiggāhakato"ti. ^5-800
 
 Paṭiggāhakato dānaṃ visujjhatīti? Āmantā. Añño aññassa kārako, parakataṃ sukhadukkhaṃ, añño karoti añño paṭisaṃvedetīti? ↩️ Na hevaṃ vattabbe…pe….
-Dāyakatova dānaṃ visujjhati, no paṭiggāhakatoti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "catasso kho imā, ānanda, dakkhiṇā visuddhiyo! Katamā catasso? Atthānanda, dakkhiṇā dāyakato visujjhati, no paṭiggāhakato; ↩️ atthānanda, dakkhiṇā paṭiggāhakato visujjhati, no dāyakato; atthānanda, dakkhiṇā dāyakato ceva visujjhati paṭiggāhakato ca; ↩️ atthānanda, dakkhiṇā neva dāyakato visujjhati, no paṭiggāhakato. Imā kho, ānanda, catasso dakkhiṇā visuddhiyo"ti [ma. ni. 3.381]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "dāyakatova dānaṃ visujjhati, no paṭiggāhakato"ti.
+Dāyakatova dānaṃ visujjhati, no paṭiggāhakatoti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "catasso kho imā, ānanda, dakkhiṇā visuddhiyo! Katamā catasso? Atthānanda, dakkhiṇā dāyakato visujjhati, no paṭiggāhakato; ↩️ atthānanda, dakkhiṇā paṭiggāhakato visujjhati, no dāyakato; atthānanda, dakkhiṇā dāyakato ceva visujjhati paṭiggāhakato ca; ↩️ atthānanda, dakkhiṇā neva dāyakato visujjhati, no paṭiggāhakato. Imā kho, ānanda, catasso dakkhiṇā visuddhiyo"ti[^f198]. ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "dāyakatova dānaṃ visujjhati, no paṭiggāhakato"ti.
 Dakkhiṇāvisuddhikathā niṭṭhitā. ↩️
 Sattarasamavaggo.
 Tassuddānaṃ –
@@ -4283,9 +4283,9 @@ Atthi arahato puññūpacayo, natthi arahato akālamaccu, sabbamidaṃ kammato, 
 
 Na vattabbaṃ – "buddho bhagavā manussaloke aṭṭhāsī"ti? Āmantā. ↩️ Nanu atthi buddhavutthāni cetiyāni ārāmavihāragāmanigamanagarāni raṭṭhāni janapadānīti? Āmantā. ↩️ Hañci atthi buddhavutthāni cetiyāni ārāmavihāragāmanigamanagarāni raṭṭhāni janapadāni, tena vata re vattabbe – ↩️ "buddho bhagavā manussaloke aṭṭhāsī"ti.
 Na vattabbaṃ – "buddho bhagavā manussaloke aṭṭhāsī"ti? Āmantā. Nanu bhagavā lumbiniyā jāto, ↩️ bodhiyā mūle abhisambuddho, bārāṇasiyaṃ bhagavatā dhammacakkaṃ pavattitaṃ, cāpāle cetiye āyusaṅkhāro ossaṭṭho, ↩️ kusinārāyaṃ bhagavā parinibbutoti? Āmantā. Hañci bhagavā lumbiniyā jāto…pe… kusinārāyaṃ bhagavā parinibbuto, tena vata re vattabbe – ↩️ "buddho bhagavā manussaloke aṭṭhāsī"ti.
-Na vattabbaṃ – "buddho bhagavā manussaloke aṭṭhāsī"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "ekamidāhaṃ, bhikkhave, samayaṃ ukkaṭṭhāyaṃ viharāmi subhagavane sālarājamūle"ti [dī. ni. ↩️ 2.91]; "ekamidāhaṃ, bhikkhave, samayaṃ uruvelāyaṃ viharāmi ajapālanigrodhe paṭhamābhisambuddho"ti [a. ↩️ ni. 4.21]; "ekamidāhaṃ, bhikkhave, samayaṃ rājagahe viharāmi veḷuvane kaḷandakanivāpe"ti [dī. ni. ↩️ 2.180]; "ekamidāhaṃ, bhikkhave, samayaṃ sāvatthiyaṃ viharāmi jetavane anāthapiṇḍikassa ārāme"ti; ↩️ "ekamidāhaṃ, bhikkhave, samayaṃ vesāliyaṃ viharāmi mahāvane kūṭāgārasālāya"nti [dī. ↩️ ni. 3.11]! Attheva suttantoti? Āmantā. Tena hi buddho bhagavā manussaloke aṭṭhāsīti. ^5-802
+Na vattabbaṃ – "buddho bhagavā manussaloke aṭṭhāsī"ti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā – "ekamidāhaṃ, bhikkhave, samayaṃ ukkaṭṭhāyaṃ viharāmi subhagavane sālarājamūle"ti[^f199]; ↩️ "ekamidāhaṃ, bhikkhave, samayaṃ uruvelāyaṃ viharāmi ajapālanigrodhe paṭhamābhisambuddho"ti[^f200]; ↩️ "ekamidāhaṃ, bhikkhave, samayaṃ rājagahe viharāmi veḷuvane kaḷandakanivāpe"ti[^f201]; ↩️ "ekamidāhaṃ, bhikkhave, samayaṃ sāvatthiyaṃ viharāmi jetavane anāthapiṇḍikassa ārāme"ti; ↩️ "ekamidāhaṃ, bhikkhave, samayaṃ vesāliyaṃ viharāmi mahāvane kūṭāgārasālāya"nti[^f202]! ↩️ Attheva suttantoti? Āmantā. Tena hi buddho bhagavā manussaloke aṭṭhāsīti. ^5-802
 
-Buddho bhagavā manussaloke aṭṭhāsīti? Āmantā. Nanu bhagavā loke jāto, loke saṃvaḍḍho, lokaṃ abhibhuyya viharati anupalitto lokenāti [a. ↩️ ni. 4.36]? Āmantā. Hañci bhagavā loke jāto, loke saṃvaḍḍho, lokaṃ abhibhuyya viharati anupalitto lokena, ↩️ no ca vata re vattabbe – "buddho bhagavā manussaloke aṭṭhāsī"ti.
+Buddho bhagavā manussaloke aṭṭhāsīti? Āmantā. Nanu bhagavā loke jāto, loke saṃvaḍḍho, lokaṃ abhibhuyya viharati anupalitto lokenāti[^f203]? ↩️ Āmantā. Hañci bhagavā loke jāto, loke saṃvaḍḍho, lokaṃ abhibhuyya viharati anupalitto lokena, ↩️ no ca vata re vattabbe – "buddho bhagavā manussaloke aṭṭhāsī"ti.
 Manussalokakathā niṭṭhitā. ^5-803
 
 #### Aṭṭhārasamavaggo ^5-26-2-0
@@ -4295,9 +4295,9 @@ Manussalokakathā niṭṭhitā. ^5-803
 Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Kena desitoti? Abhinimmitena desitoti. ↩️ Abhinimmito jino satthā sammāsambuddho sabbaññū sabbadassāvī dhammassāmī dhammappaṭisaraṇoti? Na hevaṃ vattabbe…pe…. ↩️
 Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Kena desitoti? Āyasmatā ānandena desitoti. ↩️ Āyasmā ānando jino satthā sammāsambuddho sabbaññū sabbadassāvī dhammassāmī dhammappaṭisaraṇoti? Na hevaṃ vattabbe…pe…. ^5-804
 
-Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Nanu vuttaṃ bhagavatā – "saṃkhittenapi kho ahaṃ, sāriputta, ↩️ dhammaṃ deseyyaṃ; vitthārenapi kho ahaṃ, sāriputta, dhammaṃ deseyyaṃ; saṃkhittavitthārenapi kho ahaṃ, sāriputta, dhammaṃ deseyyaṃ; ↩️ aññātāro ca dullabhā"ti [a. ni. 3.33 sāriputtasutte]! Attheva suttantoti? Āmantā. Tena hi buddhena bhagavatā dhammo desitoti. ^5-805
+Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Nanu vuttaṃ bhagavatā – "saṃkhittenapi kho ahaṃ, sāriputta, ↩️ dhammaṃ deseyyaṃ; vitthārenapi kho ahaṃ, sāriputta, dhammaṃ deseyyaṃ; saṃkhittavitthārenapi kho ahaṃ, sāriputta, dhammaṃ deseyyaṃ; ↩️ aññātāro ca dullabhā"ti[^f204]! Attheva suttantoti? Āmantā. Tena hi buddhena bhagavatā dhammo desitoti. ^5-805
 
-Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Nanu vuttaṃ bhagavatā – "‘abhiññāyāhaṃ, bhikkhave, dhammaṃ desemi, ↩️ no anabhiññāya; sanidānāhaṃ, bhikkhave, dhammaṃ desemi, no anidānaṃ; sappāṭihāriyāhaṃ, bhikkhave, dhammaṃ desemi, no appāṭihāriyaṃ; ↩️ tassa[^d159] mayhaṃ, bhikkhave, abhiññāya dhammaṃ desayato no anabhiññāya, sanidānaṃ dhammaṃ desayato no anidānaṃ, ↩️ sappāṭihāriyaṃ dhammaṃ desayato no appāṭihāriyaṃ karaṇīyo ovādo karaṇīyā anusāsanī; alañca pana vo, bhikkhave, ↩️ tuṭṭhiyā alaṃ attamanatāya alaṃ somanassāya – sammāsambuddho bhagavā, svākkhāto dhammo, suppaṭipanno saṅgho’ti. ↩️ Imasmiñca pana veyyākaraṇasmiṃ bhaññamāne dasasahassilokadhātu akampitthā"ti [a. ni. 3.126]! ↩️ Attheva suttantoti? Āmantā. Tena hi buddhena bhagavatā dhammo desitoti.
+Na vattabbaṃ – "buddhena bhagavatā dhammo desito"ti? Āmantā. Nanu vuttaṃ bhagavatā – "‘abhiññāyāhaṃ, bhikkhave, dhammaṃ desemi, ↩️ no anabhiññāya; sanidānāhaṃ, bhikkhave, dhammaṃ desemi, no anidānaṃ; sappāṭihāriyāhaṃ, bhikkhave, dhammaṃ desemi, no appāṭihāriyaṃ; ↩️ tassa[^d159] mayhaṃ, bhikkhave, abhiññāya dhammaṃ desayato no anabhiññāya, sanidānaṃ dhammaṃ desayato no anidānaṃ, ↩️ sappāṭihāriyaṃ dhammaṃ desayato no appāṭihāriyaṃ karaṇīyo ovādo karaṇīyā anusāsanī; alañca pana vo, bhikkhave, ↩️ tuṭṭhiyā alaṃ attamanatāya alaṃ somanassāya – sammāsambuddho bhagavā, svākkhāto dhammo, suppaṭipanno saṅgho’ti. ↩️ Imasmiñca pana veyyākaraṇasmiṃ bhaññamāne dasasahassilokadhātu akampitthā"ti[^f205]! ↩️ Attheva suttantoti? Āmantā. Tena hi buddhena bhagavatā dhammo desitoti.
 Dhammadesanākathā niṭṭhitā. ^5-806
 
 #### Aṭṭhārasamavaggo ^5-26-3-0
@@ -4354,7 +4354,7 @@ Tatiyā jhānā catutthaṃ jhānaṃ saṅkamati, ↩️ na vattabbaṃ – "y�
 Tatiyā jhānā catutthaṃ jhānaṃ saṅkamatīti? Āmantā. ↩️ Tatiyaṃ jhānaṃ pītiṃ ādīnavato manasikaroto uppajjatīti? Āmantā. Catutthaṃ jhānaṃ pītiṃ ādīnavato manasikaroto uppajjatīti? ↩️ Na hevaṃ vattabbe…pe….
 Tatiyaṃ jhānaṃ sukhasahagatanti? Āmantā. Catutthaṃ jhānaṃ sukhasahagatanti? Na hevaṃ vattabbe…pe… ↩️ tatiyā jhānā catutthaṃ jhānaṃ saṅkamatīti? Āmantā. Taññeva tatiyaṃ jhānaṃ taṃ catutthaṃ jhānanti? Na hevaṃ vattabbe…pe…. ^5-815
 
-Na vattabbaṃ – "jhānā jhānaṃ saṅkamatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ bhikkhu vivicceva kāmehi…pe… catutthaṃ jhānaṃ upasampajja viharatī"ti [a. ni. 2.13; 4.163]! ↩️ Attheva suttantoti? Āmantā. Tena hi jhānā jhānaṃ saṅkamatīti.
+Na vattabbaṃ – "jhānā jhānaṃ saṅkamatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ bhikkhu vivicceva kāmehi…pe… catutthaṃ jhānaṃ upasampajja viharatī"ti[^f206]! ↩️ Attheva suttantoti? Āmantā. Tena hi jhānā jhānaṃ saṅkamatīti.
 Jhānasaṅkantikathā niṭṭhitā. ^5-816
 
 #### Aṭṭhārasamavaggo ^5-26-7-0
@@ -4381,7 +4381,7 @@ Dvinnaṃ jhānānaṃ paṭuppannānamantare avitakko vicāramatto samādhīti?
 
 Avitakko vicāramatto samādhi na jhānantarikāti? Āmantā. Avitakko vicāramatto samādhi paṭhamaṃ jhānaṃ…pe… dutiyaṃ jhānaṃ…pe… ↩️ tatiyaṃ jhānaṃ…pe… catutthaṃ jhānanti? Na hevaṃ vattabbe. Tena hi avitakko vicāramatto samādhi jhānantarikāti. ^5-821
 
-Avitakko vicāramatto samādhi jhānantarikāti? Āmantā. Nanu tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, ↩️ avitakko vicāramatto samādhi, avitakko avicāro samādhīti [dī. ni. 3.305, 353]? Āmantā. Hañci tayo samādhī vuttā bhagavatā – ↩️ savitakko…pe… avicāro samādhi, no ca vata re vattabbe – "avitakko vicāramatto samādhi jhānantarikā"ti.
+Avitakko vicāramatto samādhi jhānantarikāti? Āmantā. Nanu tayo samādhī vuttā bhagavatā – savitakko savicāro samādhi, ↩️ avitakko vicāramatto samādhi, avitakko avicāro samādhīti[^f207]? Āmantā. Hañci tayo samādhī vuttā bhagavatā – ↩️ savitakko…pe… avicāro samādhi, no ca vata re vattabbe – "avitakko vicāramatto samādhi jhānantarikā"ti.
 Jhānantarikakathā niṭṭhitā. ^5-822
 
 #### Aṭṭhārasamavaggo ^5-26-8-0
@@ -4406,7 +4406,7 @@ Cakkhunā rūpaṃ passatīti? Āmantā. Rūpena rūpaṃ passatīti? Na hevaṃ
 Sotena saddaṃ suṇātīti…pe… ghānena gandhaṃ ghāyatīti…pe… jivhāya rasaṃ sāyatīti…pe… kāyena phoṭṭhabbaṃ phusatīti? Āmantā. ↩️ Rūpena rūpaṃ phusatīti? Na hevaṃ vattabbe…pe….
 Rūpena rūpaṃ phusatīti? Āmantā. Rūpena rūpaṃ paṭivijānātīti? ↩️ Na hevaṃ vattabbe…pe… rūpena rūpaṃ paṭivijānātīti? Āmantā. Rūpaṃ manoviññāṇanti? Na hevaṃ vattabbe …pe… kāyena phoṭṭhabbaṃ phusatīti? ↩️ Āmantā. Atthi kāyassa āvaṭṭanā…pe… paṇidhīti? Na hevaṃ vattabbe…pe… nanu natthi kāyassa āvaṭṭanā…pe… paṇidhīti? Āmantā. ↩️ Hañci natthi kāyassa āvaṭṭanā…pe… paṇidhi, no ca vata re vattabbe – "kāyena phoṭṭhabbaṃ phusatī"ti…pe…. ^5-826
 
-Na vattabbaṃ – "cakkhunā rūpaṃ passatī"ti…pe… "kāyena phoṭṭhabbaṃ phusatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu cakkhunā rūpaṃ passati…pe… kāyena phoṭṭhabbaṃ phusatī"ti [ma. ni. 1.349; a. ↩️ ni. 4.37 (aṭṭhakathā passitabbā)]! Attheva suttantoti? Āmantā. Tena hi cakkhunā rūpaṃ passati…pe… ↩️ kāyena phoṭṭhabbaṃ phusatīti.
+Na vattabbaṃ – "cakkhunā rūpaṃ passatī"ti…pe… "kāyena phoṭṭhabbaṃ phusatī"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, bhikkhu cakkhunā rūpaṃ passati…pe… kāyena phoṭṭhabbaṃ phusatī"ti[^f208]! ↩️ Attheva suttantoti? Āmantā. Tena hi cakkhunā rūpaṃ passati…pe… ↩️ kāyena phoṭṭhabbaṃ phusatīti.
 Cakkhunā rūpaṃ passatītikathā niṭṭhitā.
 Aṭṭhārasamavaggo.
 Tassuddānaṃ – ↩️
@@ -4438,7 +4438,7 @@ Suññatā saṅkhārakkhandhapariyāpannāti? Āmantā. Saṅkhārakkhandho na 
 Rūpakkhandhassa suññatā saṅkhārakkhandhapariyāpannāti? Āmantā. Saṅkhārakkhandhassa suññatā rūpakkhandhapariyāpannāti? ↩️ Na hevaṃ vattabbe…pe… vedanākkhandhassa…pe… saññākkhandhassa… viññāṇakkhandhassa suññatā saṅkhārakkhandhapariyāpannāti? ↩️ Āmantā. Saṅkhārakkhandhassa suññatā viññāṇakkhandhapariyāpannāti? Na hevaṃ vattabbe…pe…. ↩️
 Saṅkhārakkhandhassa suññatā na vattabbā – "rūpakkhandhapariyāpannā"ti? Āmantā. Rūpakkhandhassa suññatā na vattabbā – ↩️ "saṅkhārakkhandhapariyāpannā"ti? Na hevaṃ vattabbe…pe… saṅkhārakkhandhassa suññatā na vattabbā – ↩️ "vedanākkhandhapariyāpannā…pe… saññākkhandhapariyāpannā… viññāṇakkhandhapariyāpannā"ti? Āmantā. ↩️ Viññāṇakkhandhassa suññatā na vattabbā – "saṅkhārakkhandhapariyāpannā"ti? Na hevaṃ vattabbe…pe…. ^5-833
 
-Na vattabbaṃ – suññatā saṅkhārakkhandhapariyāpannā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "suññamidaṃ, bhikkhave, saṅkhārā attena vā attaniyena vā"ti [ma. ni. 3.69 āneñjasappāye]! ↩️ Attheva suttantoti? Āmantā. Tena hi suññatā saṅkhārakkhandhapariyāpannāti.
+Na vattabbaṃ – suññatā saṅkhārakkhandhapariyāpannā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "suññamidaṃ, bhikkhave, saṅkhārā attena vā attaniyena vā"ti[^f209]! ↩️ Attheva suttantoti? Āmantā. Tena hi suññatā saṅkhārakkhandhapariyāpannāti.
 Suññatākathā niṭṭhitā. ^5-834
 
 #### Ekūnavīsatimavaggo ^5-27-3-0
@@ -4511,10 +4511,10 @@ Ucchedadiṭṭhiyā niyatassa puggalassa sassatadiṭṭhi uppajjeyyāti? Āman
 Ucchedadiṭṭhiyā niyatassa puggalassa sassatadiṭṭhi nuppajjeyyāti? Āmantā. Pahīnāti? Na hevaṃ vattabbe…pe… pahīnāti? Āmantā. ↩️ Sotāpattimaggenāti? Na hevaṃ vattabbe …pe… sakadāgāmimaggena…pe… anāgāmimaggena…pe… arahattamaggenāti? ↩️ Na hevaṃ vattabbe…pe….
 Katamena maggenāti? Akusalena maggenāti. Akusalo maggo…pe… no ca vata re vattabbe – ↩️ "ucchedadiṭṭhiyā niyatassa puggalassa sassatadiṭṭhi akusalena maggena pahīnā"ti. ^5-850
 
-Na vattabbaṃ – "atthi puthujjanassa accantaniyāmatā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, so[^d161] sakiṃ nimuggo nimuggova hotī"ti [a. ↩️ ni. 7.15]! Attheva suttantoti? Āmantā. Tena hi atthi puthujjanassa accantaniyāmatāti. ^5-851
+Na vattabbaṃ – "atthi puthujjanassa accantaniyāmatā"ti? Āmantā. Nanu vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, so[^f210] sakiṃ nimuggo nimuggova hotī"ti[^f211]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi puthujjanassa accantaniyāmatāti. ^5-851
 
-Vuttaṃ bhagavatā – "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, ↩️ so sakiṃ nimuggo nimuggova hotī"ti katvā tena ca kāraṇena atthi puthujjanassa accantaniyāmatāti? ↩️ Āmantā. Vuttaṃ bhagavatā – "idha, bhikkhave, ekacco puggalo ummujjitvā nimujjatī"ti [a. ni. 7.15]! ↩️ Attheva suttantoti? Āmantā. Sabbakālaṃ ummujjitvā nimujjatīti? Na hevaṃ vattabbe…pe….
-Vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, so sakiṃ nimuggo nimuggova hotī"ti – ↩️ katvā tena ca kāraṇena atthi puthujjanassa accantaniyāmatāti? Āmantā. Vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ ekacco puggalo ummujjitvā ṭhito hoti, ummujjitvā vipassati viloketi, ummujjitvā patarati, ummujjitvā patigādhappatto hotī"ti [a. ni. ↩️ 7.15]! Attheva suttantoti? Āmantā. Sabbakālaṃ ummujjitvā patigādhappatto hotīti? Na hevaṃ vattabbe…pe….
+Vuttaṃ bhagavatā – "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, ↩️ so sakiṃ nimuggo nimuggova hotī"ti katvā tena ca kāraṇena atthi puthujjanassa accantaniyāmatāti? ↩️ Āmantā. Vuttaṃ bhagavatā – "idha, bhikkhave, ekacco puggalo ummujjitvā nimujjatī"ti[^f212]! ↩️ Attheva suttantoti? Āmantā. Sabbakālaṃ ummujjitvā nimujjatīti? Na hevaṃ vattabbe…pe….
+Vuttaṃ bhagavatā – ↩️ "idha, bhikkhave, ekacco puggalo samannāgato hoti ekantakāḷakehi akusalehi dhammehi, so sakiṃ nimuggo nimuggova hotī"ti – ↩️ katvā tena ca kāraṇena atthi puthujjanassa accantaniyāmatāti? Āmantā. Vuttaṃ bhagavatā – "idha, bhikkhave, ↩️ ekacco puggalo ummujjitvā ṭhito hoti, ummujjitvā vipassati viloketi, ummujjitvā patarati, ummujjitvā patigādhappatto hotī"ti[^f213]! ↩️ Attheva suttantoti? Āmantā. Sabbakālaṃ ummujjitvā patigādhappatto hotīti? Na hevaṃ vattabbe…pe….
 Accantaniyāmakathā niṭṭhitā. ^5-852
 
 #### Ekūnavīsatimavaggo ^5-27-8-0
@@ -4532,7 +4532,7 @@ Atthi lokiyā saddhā, natthi lokiyaṃ saddhindriyanti? Āmantā. Atthi lokiya�
 Atthi lokuttarā saddhā, atthi lokuttaraṃ saddhindriyanti? Āmantā. Atthi lokiyā saddhā, atthi lokiyaṃ saddhindriyanti? ↩️ Na hevaṃ vattabbe…pe… atthi lokuttaraṃ vīriyaṃ…pe… atthi lokuttarā paññā, atthi lokuttaraṃ paññindriyanti? Āmantā. ↩️ Atthi lokiyā paññā, atthi lokiyaṃ paññindriyanti? Na hevaṃ vattabbe…pe….
 Atthi lokiyā saddhā, natthi lokiyaṃ saddhindriyanti? Āmantā. ↩️ Atthi lokuttarā saddhā, natthi lokuttaraṃ saddhindriyanti? Na hevaṃ vattabbe…pe… atthi lokiyaṃ vīriyaṃ…pe… atthi lokiyā paññā, ↩️ natthi lokiyaṃ paññindriyanti? Āmantā. Atthi lokuttarā paññā, natthi lokuttaraṃ paññindriyanti? Na hevaṃ vattabbe…pe…. ^5-855
 
-Natthi lokiyāni pañcindriyānīti? Āmantā. Nanu vuttaṃ bhagavatā – "addasaṃ kho ahaṃ, bhikkhave, ↩️ buddhacakkhunā lokaṃ volokento satte apparajakkhe mahārajakkhe, tikkhindriye mudindriye, svākāre, suviññāpaye, ↩️ appekacce paralokavajjabhayadassāvino viharante"ti [ma. ni. 1.283 tattha "dvākāre duviññāpaye" iccādīnipi padāni dissanti]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi lokiyāni pañcindriyānīti.
+Natthi lokiyāni pañcindriyānīti? Āmantā. Nanu vuttaṃ bhagavatā – "addasaṃ kho ahaṃ, bhikkhave, ↩️ buddhacakkhunā lokaṃ volokento satte apparajakkhe mahārajakkhe, tikkhindriye mudindriye, svākāre, suviññāpaye, ↩️ appekacce paralokavajjabhayadassāvino viharante"ti[^f214]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi lokiyāni pañcindriyānīti.
 Indriyakathā niṭṭhitā. ↩️
 Ekūnavīsatimavaggo.
 Tassuddānaṃ –
@@ -4559,7 +4559,7 @@ Dhammasaññī saṅghabhedako ānantarikoti? Āmantā. Nanu vuttaṃ bhagavatā
 Na vattabbaṃ – "dhammasaññī saṅghabhedako ānantariko"ti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Āpāyiko nerayiko, kappaṭṭho saṅghabhedako; ↩️
 Vaggarato adhammaṭṭho, yogakkhemā padhaṃsati;
-Saṅghaṃ samaggaṃ bhetvāna, kappaṃ nirayamhi paccatī"ti [cūḷava. 354; a. ni. ↩️ 10.39; itivu. 18].
+Saṅghaṃ samaggaṃ bhetvāna, kappaṃ nirayamhi paccatī"ti[^f215]. ↩️
 Attheva suttantoti? Āmantā. Tena hi saṅghabhedako ānantarikoti.
 Asañciccakathā niṭṭhitā. ^5-862
 
@@ -4588,12 +4588,12 @@ Somo yamo vessavaṇo ca rājā; ↩️
 Sakāni kammāni hananti tattha, ito paṇunnaṃ[^d162] paralokapatta"nti.
 Attheva suttantoti? Āmantā. Tena hi natthi nirayesu nirayapālāti. ^5-867
 
-Natthi nirayesu nirayapālāti? Āmantā. Nanu vuttaṃ bhagavatā – "tamenaṃ, bhikkhave, ↩️ nirayapālā pañcavidhabandhanaṃ nāma kāraṇaṃ kārenti[^d163] – tattaṃ ayokhīlaṃ hatthe gamenti, tattaṃ ayokhīlaṃ dutiye hatthe gamenti, ↩️ tattaṃ ayokhīlaṃ pāde gamenti, tattaṃ ayokhīlaṃ dutiye pāde gamenti, tattaṃ ayokhīlaṃ majjheurasmiṃ gamenti; ↩️ so tattha dukkhā tibbā kaṭukā vedanā vedeti; na ca tāva kālaṃ karoti yāva na taṃ pāpakammaṃ byantīhotī"ti [ma. ni. 3.250; a. ni. ↩️ 3.36]! Attheva suttantoti? Āmantā. Tena hi atthi nirayesu nirayapālāti.
+Natthi nirayesu nirayapālāti? Āmantā. Nanu vuttaṃ bhagavatā – "tamenaṃ, bhikkhave, ↩️ nirayapālā pañcavidhabandhanaṃ nāma kāraṇaṃ kārenti[^f216] – tattaṃ ayokhīlaṃ hatthe gamenti, tattaṃ ayokhīlaṃ dutiye hatthe gamenti, ↩️ tattaṃ ayokhīlaṃ pāde gamenti, tattaṃ ayokhīlaṃ dutiye pāde gamenti, tattaṃ ayokhīlaṃ majjheurasmiṃ gamenti; ↩️ so tattha dukkhā tibbā kaṭukā vedanā vedeti; na ca tāva kālaṃ karoti yāva na taṃ pāpakammaṃ byantīhotī"ti[^f217]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi nirayesu nirayapālāti.
 Natthi nirayesu nirayapālāti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "tamenaṃ, bhikkhave, nirayapālā saṃvesetvā kuṭhārīhi[^d164] tacchanti…pe… ↩️ tamenaṃ, bhikkhave, nirayapālā uddhampādaṃ adhosiraṃ ṭhapetvā vāsīhi tacchanti…pe… tamenaṃ, bhikkhave, ↩️ nirayapālā rathe yojetvā ādittāya pathaviyā sampajjalitāya sajotibhūtāya[^d165] sārentipi paccāsārentipi…pe… ↩️ tamenaṃ, bhikkhave, nirayapālā mahantaṃ aṅgārapabbataṃ ādittaṃ sampajjalitaṃ sajotibhūtaṃ āropentipi oropentipi…pe… tamenaṃ, ↩️ bhikkhave, nirayapālā uddhampādaṃ adhosiraṃ gahetvā tattāya lohakumbhiyā pakkhipanti ādittāya sampajjalitāya sajotibhūtāya. ↩️ So tattha pheṇuddehakaṃ paccati, so tattha pheṇuddehakaṃ paccamāno sakimpi uddhaṃ gacchati, sakimpi adho gacchati, ↩️ sakimpi tiriyaṃ gacchati. So tattha dukkhā tibbā kaṭukā vedanā vedayati, na ca tāva kālaṃ karoti yāva na taṃ pāpakammaṃ byantīhoti. ↩️ Tamenaṃ, bhikkhave, nirayapālā mahāniraye pakkhipanti! So kho pana, bhikkhave, mahānirayo – ↩️
 "Catukkaṇṇo catudvāro, vibhatto bhāgaso mito;
 Ayopākārapariyanto, ayasā paṭikujjito. ↩️
 "Tassa ayomayā bhūmi, jalitā tejasā yutā;
-Samantā yojanasataṃ, pharitvā tiṭṭhati sabbadā"ti [ma. ni. 3.250; a. ni. ↩️ 3.36; pe. va. 71].
+Samantā yojanasataṃ, pharitvā tiṭṭhati sabbadā"ti[^f218]. ↩️
 Attheva suttantoti? Āmantā. Tena hi atthi nirayesu nirayapālāti.
 Nirayapālakathā niṭṭhitā. ^5-868
 
@@ -4615,7 +4615,7 @@ Tiracchānakathā niṭṭhitā. ^5-871
 Pañcaṅgiko maggoti? Āmantā. Nanu aṭṭhaṅgiko maggo vutto bhagavatā, seyyathidaṃ – sammādiṭṭhi…pe… sammāsamādhīti? Āmantā. ↩️ Hañci aṭṭhaṅgiko maggo vutto bhagavatā, seyyathidaṃ – sammādiṭṭhi …pe… sammāsamādhi, no ca vata re vattabbe – "pañcaṅgiko maggo"ti. ↩️
 Pañcaṅgiko maggoti? Āmantā. Nanu vuttaṃ bhagavatā –
 "Maggānaṃ aṭṭhaṅgiko seṭṭho, saccānaṃ caturo padā; ↩️
-Virāgo seṭṭho dhammānaṃ, dvipadānañca cakkhumā"ti [dha. pa. 273 dhammapade].
+Virāgo seṭṭho dhammānaṃ, dvipadānañca cakkhumā"ti[^f219].
 Attheva suttantoti? Āmantā. Tena hi aṭṭhaṅgiko maggoti. ^5-872
 
 Sammāvācā maggaṅgaṃ, sā ca na maggoti? Āmantā. Sammādiṭṭhi maggaṅgaṃ, sā ca na maggoti? Na hevaṃ vattabbe…pe… sammāvācā maggaṅgaṃ, ↩️ sā ca na maggoti? Āmantā. Sammāsaṅkappo…pe… sammāvāyāmo…pe… sammāsati…pe… sammāsamādhi maggaṅgaṃ, so ca na maggoti? ↩️ Na hevaṃ vattabbe…pe….
@@ -4623,9 +4623,9 @@ Sammākammanto…pe… sammāājīvo maggaṅgaṃ, so ca na maggoti? Āmantā. 
 Sammādiṭṭhi maggaṅgaṃ, sā ca maggoti? Āmantā. Sammāvācā maggaṅgaṃ, sā ca maggoti? ↩️ Na hevaṃ vattabbe…pe… sammādiṭṭhi maggaṅgaṃ, sā ca maggoti? Āmantā. Sammākammanto…pe… sammāājīvo maggaṅgaṃ, so ca maggoti? ↩️ Na hevaṃ vattabbe…pe….
 Sammāsaṅkappo…pe… sammāvāyāmo…pe… sammāsati…pe… sammāsamādhi maggaṅgaṃ, so ca maggoti? ↩️ Āmantā. Sammāvācā…pe… sammākammanto…pe… sammāājīvo maggaṅgaṃ, so ca maggoti? Na hevaṃ vattabbe…pe…. ^5-873
 
-Ariyo aṭṭhaṅgiko maggoti? Āmantā. Nanu vuttaṃ bhagavatā – "pubbeva kho panassa kāyakammaṃ vacīkammaṃ ājīvo suparisuddho hoti; ↩️ evamassāyaṃ ariyo aṭṭhaṅgiko maggo bhāvanāpāripūriṃ gacchatī"ti [ma. ↩️ ni. 3.431]! Attheva suttantoti? Āmantā. Tena hi pañcaṅgiko maggoti. ^5-874
+Ariyo aṭṭhaṅgiko maggoti? Āmantā. Nanu vuttaṃ bhagavatā – "pubbeva kho panassa kāyakammaṃ vacīkammaṃ ājīvo suparisuddho hoti; ↩️ evamassāyaṃ ariyo aṭṭhaṅgiko maggo bhāvanāpāripūriṃ gacchatī"ti[^f220]! ↩️ Attheva suttantoti? Āmantā. Tena hi pañcaṅgiko maggoti. ^5-874
 
-Pañcaṅgiko maggoti? Āmantā. Nanu vuttaṃ bhagavatā – "yasmiṃ kho, subhadda, dhammavinaye ariyo aṭṭhaṅgiko maggo na upalabbhati, ↩️ samaṇopi tattha na upalabbhati, dutiyopi tattha samaṇo na upalabbhati, tatiyopi tattha samaṇo na upalabbhati, ↩️ catutthopi tattha samaṇo na upalabbhati. Yasmiñca kho, subhadda, dhammavinaye ariyo aṭṭhaṅgiko maggo upalabbhati, ↩️ samaṇopi tattha upalabbhati, dutiyopi…pe… tatiyopi…pe… catutthopi tattha samaṇo upalabbhati. Imasmiṃ kho, subhadda, ↩️ dhammavinaye ariyo aṭṭhaṅgiko maggo upalabbhati. Idheva, subhadda, samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo. ↩️ Suññā parappavādā samaṇebhi aññehī"ti [dī. ni. 2.214]! Attheva suttantoti? Āmantā. Tena hi aṭṭhaṅgiko maggoti.
+Pañcaṅgiko maggoti? Āmantā. Nanu vuttaṃ bhagavatā – "yasmiṃ kho, subhadda, dhammavinaye ariyo aṭṭhaṅgiko maggo na upalabbhati, ↩️ samaṇopi tattha na upalabbhati, dutiyopi tattha samaṇo na upalabbhati, tatiyopi tattha samaṇo na upalabbhati, ↩️ catutthopi tattha samaṇo na upalabbhati. Yasmiñca kho, subhadda, dhammavinaye ariyo aṭṭhaṅgiko maggo upalabbhati, ↩️ samaṇopi tattha upalabbhati, dutiyopi…pe… tatiyopi…pe… catutthopi tattha samaṇo upalabbhati. Imasmiṃ kho, subhadda, ↩️ dhammavinaye ariyo aṭṭhaṅgiko maggo upalabbhati. Idheva, subhadda, samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo. ↩️ Suññā parappavādā samaṇebhi aññehī"ti[^f221]! Attheva suttantoti? Āmantā. Tena hi aṭṭhaṅgiko maggoti.
 Maggakathā niṭṭhitā. ^5-875
 
 #### Vīsatimavaggo ^5-28-6-0
@@ -4634,7 +4634,7 @@ Maggakathā niṭṭhitā. ^5-875
 
 Dvādasavatthukaṃ ñāṇaṃ lokuttaranti? Āmantā. Dvādasa lokuttarañāṇānīti? Na hevaṃ vattabbe…pe… dvādasa lokuttarañāṇānīti? ↩️ Āmantā. Dvādasa sotāpattimaggāti? Na hevaṃ vattabbe…pe… dvādasa sotāpattimaggāti? Āmantā. ↩️ Dvādasa sotāpattiphalānīti? Na hevaṃ vattabbe…pe… dvādasa sakadāgāmimaggā…pe… anāgāmimaggā…pe… arahattamaggāti? ↩️ Na hevaṃ vattabbe…pe… dvādasa arahattamaggāti? Āmantā. Dvādasa arahattaphalānīti? Na hevaṃ vattabbe…pe…. ^5-876
 
-Na vattabbaṃ – "dvādasavatthukaṃ ñāṇaṃ lokuttara"nti? Āmantā. Nanu vuttaṃ bhagavatā – "idaṃ dukkhaṃ ariyasacca"nti me, bhikkhave, ↩️ pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi. ↩️ ‘Taṃ kho panidaṃ dukkhaṃ ariyasaccaṃ pariññeyya’nti me, bhikkhave…pe… pariññātanti me, bhikkhave…pe… ↩️ ‘idaṃ dukkhasamudayaṃ[^d168] ariyasacca’nti me, bhikkhave…pe… ‘taṃ kho panidaṃ dukkhasamudayaṃ ariyasaccaṃ pahātabba’nti me, ↩️ bhikkhave…pe… pahīnanti me, bhikkhave…pe… ‘idaṃ dukkhanirodhaṃ[^d169] ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhaṃ ariyasaccaṃ sacchikātabba’nti me, bhikkhave…pe… sacchikatanti me, ↩️ bhikkhave…pe… ‘idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ bhāvetabba’nti me, bhikkhave…pe… ↩️ bhāvitanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi…pe… āloko udapādī"ti [mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30]! ↩️ Attheva suttantoti? Āmantā. Tena hi dvādasavatthukaṃ ñāṇaṃ lokuttaranti.
+Na vattabbaṃ – "dvādasavatthukaṃ ñāṇaṃ lokuttara"nti? Āmantā. Nanu vuttaṃ bhagavatā – "idaṃ dukkhaṃ ariyasacca"nti me, bhikkhave, ↩️ pubbe ananussutesu dhammesu cakkhuṃ udapādi, ñāṇaṃ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi. ↩️ ‘Taṃ kho panidaṃ dukkhaṃ ariyasaccaṃ pariññeyya’nti me, bhikkhave…pe… pariññātanti me, bhikkhave…pe… ↩️ ‘idaṃ dukkhasamudayaṃ[^d168] ariyasacca’nti me, bhikkhave…pe… ‘taṃ kho panidaṃ dukkhasamudayaṃ ariyasaccaṃ pahātabba’nti me, ↩️ bhikkhave…pe… pahīnanti me, bhikkhave…pe… ‘idaṃ dukkhanirodhaṃ[^d169] ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhaṃ ariyasaccaṃ sacchikātabba’nti me, bhikkhave…pe… sacchikatanti me, ↩️ bhikkhave…pe… ‘idaṃ dukkhanirodhagāminī paṭipadā ariyasacca’nti me, bhikkhave…pe… ↩️ ‘taṃ kho panidaṃ dukkhanirodhagāminī paṭipadā ariyasaccaṃ bhāvetabba’nti me, bhikkhave…pe… ↩️ bhāvitanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṃ udapādi…pe… āloko udapādī"ti[^f222]! ↩️ Attheva suttantoti? Āmantā. Tena hi dvādasavatthukaṃ ñāṇaṃ lokuttaranti.
 Ñāṇakathā niṭṭhitā.
 Vīsatimavaggo.
 Tassuddānaṃ – ↩️
@@ -4682,7 +4682,7 @@ Uppannā vedanā…pe… saññā… cetanā… cittaṃ… saddhā… vīriya�
 Atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vāti? Āmantā. ↩️ "Rūpaṃ niccaṃ hotū"ti – atthi adhippāyaiddhi… vedanā…pe… saññā…pe… saṅkhārā…pe… "viññāṇaṃ niccaṃ hotū"ti – ↩️ atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vāti? Na hevaṃ vattabbe…pe….
 Atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vāti? Āmantā. ↩️ "Jātidhammā sattā mā jāyiṃsū"ti atthi…pe… "jarādhammā sattā mā jīriṃsū"ti…pe… "byādhidhammā sattā mā byādhiyiṃsū"ti…pe… ↩️ "maraṇadhammā sattā mā mīyiṃsū"ti – atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vāti? Na hevaṃ vattabbe…pe…. ^5-883
 
-Na vattabbaṃ – "atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vā"ti? Āmantā. ↩️ Nanu āyasmā pilindavaccho rañño māgadhassa seniyassa bimbisārassa pāsādaṃ "suvaṇṇa"ntveva adhimucci, suvaṇṇo ca pana āsīti [pārā. ↩️ 621; mahāva. 271]? Āmantā. Hañci āyasmā pilindavaccho rañño māgadhassa seniyassa bimbisārassa pāsādaṃ suvaṇṇantveva adhimucci, ↩️ suvaṇṇo ca pana āsi, tena vata re vattabbe – "atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vā"ti.
+Na vattabbaṃ – "atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vā"ti? Āmantā. ↩️ Nanu āyasmā pilindavaccho rañño māgadhassa seniyassa bimbisārassa pāsādaṃ "suvaṇṇa"ntveva adhimucci, suvaṇṇo ca pana āsīti[^f223]? ↩️ Āmantā. Hañci āyasmā pilindavaccho rañño māgadhassa seniyassa bimbisārassa pāsādaṃ suvaṇṇantveva adhimucci, ↩️ suvaṇṇo ca pana āsi, tena vata re vattabbe – "atthi adhippāyaiddhi buddhānaṃ vā sāvakānaṃ vā"ti.
 Iddhikathā niṭṭhitā. ^5-884
 
 #### Ekavīsatimavaggo ^5-29-5-0
@@ -4706,7 +4706,7 @@ Sabbadisākathā niṭṭhitā. ^5-886
 ##### (206) 7. Dhammakathā ^5-29-7-1-0
 
 Sabbe dhammā niyatāti? Āmantā. Micchattaniyatāti? Na hevaṃ vattabbe…pe… sammattaniyatāti? Na hevaṃ vattabbe…pe… natthi aniyato rāsīti? ↩️ Na hevaṃ vattabbe…pe… nanu atthi aniyato rāsīti? Āmantā. Hañci atthi aniyato rāsi, no ca vata re vattabbe – "sabbe dhammā niyatā"ti. ↩️
-Sabbe dhammā niyatāti? Āmantā. Nanu tayo rāsī vuttā bhagavatā – micchattaniyato rāsi, sammattaniyato rāsi, aniyato rāsīti [dha. sa. ↩️ tikamātikā 15]? Āmantā. Hañci tayo rāsī vuttā bhagavatā – micchattaniyato rāsi, sammattaniyato rāsi, aniyato rāsi, no ca vata re vattabbe – ↩️ "sabbe dhammā niyatā"ti.
+Sabbe dhammā niyatāti? Āmantā. Nanu tayo rāsī vuttā bhagavatā – micchattaniyato rāsi, sammattaniyato rāsi, aniyato rāsīti[^f224]? ↩️ Āmantā. Hañci tayo rāsī vuttā bhagavatā – micchattaniyato rāsi, sammattaniyato rāsi, aniyato rāsi, no ca vata re vattabbe – ↩️ "sabbe dhammā niyatā"ti.
 Rūpaṃ rūpaṭṭhena niyatanti? Āmantā. Micchattaniyatanti? Na hevaṃ vattabbe…pe… sammattaniyatanti? ↩️ Na hevaṃ vattabbe…pe… vedanā…pe… saññā…pe… saṅkhārā…pe… viññāṇaṃ viññāṇaṭṭhena niyatanti? ↩️ Āmantā. Micchattaniyatanti? Na hevaṃ vattabbe…pe… sammattaniyatanti? Na hevaṃ vattabbe…pe…. ^5-887
 
 Na vattabbaṃ – rūpaṃ rūpaṭṭhena niyataṃ…pe… vedanā…pe… saññā…pe… saṅkhārā…pe… viññāṇaṃ viññāṇaṭṭhena niyatanti? ↩️ Āmantā. Rūpaṃ vedanā hoti…pe… saññā hoti… saṅkhārā honti… viññāṇaṃ hoti… vedanā…pe… saññā…pe… ↩️ saṅkhārā…pe… viññāṇaṃ rūpaṃ hoti…pe… vedanā hoti… saññā hoti… saṅkhārā hontīti? Na hevaṃ vattabbe. ↩️ Tena hi rūpaṃ rūpaṭṭhena niyataṃ, vedanā…pe… saññā…pe… saṅkhārā…pe… viññāṇaṃ viññāṇaṭṭhena niyatanti.
@@ -4754,7 +4754,7 @@ Kusalacittakathā niṭṭhitā. ^5-895
 Arahā āneñje ṭhito parinibbāyatīti? Āmantā. Nanu arahā pakaticitte ṭhito parinibbāyatīti? Āmantā. ↩️ Hañci arahā pakaticitte ṭhito parinibbāyati, no ca vata re vattabbe – "arahā āneñje ṭhito parinibbāyatī"ti. ↩️
 Arahā āneñje ṭhito parinibbāyatīti? Āmantā. Arahā kiriyamaye citte ṭhito parinibbāyatīti? ↩️ Na hevaṃ vattabbe…pe… nanu arahā vipākacitte ṭhito parinibbāyatīti? Āmantā. Hañci arahā vipākacitte ṭhito parinibbāyati, ↩️ no ca vata re vattabbe – "arahā āneñje ṭhito parinibbāyatī"ti.
 Arahā āneñje ṭhito parinibbāyatīti? Āmantā. ↩️ Arahā kiriyābyākate citte ṭhito parinibbāyatīti? Na hevaṃ vattabbe…pe… nanu arahā vipākābyākate citte ṭhito parinibbāyatīti? Āmantā. ↩️ Hañci arahā vipākābyākate citte ṭhito parinibbāyati, no ca vata re vattabbe – "arahā āneñje ṭhito parinibbāyatī"ti. ↩️
-Arahā āneñje ṭhito parinibbāyatīti? Āmantā. Nanu bhagavā catutthajjhānā vuṭṭhahitvā samanantarā parinibbutoti [dī. ↩️ ni. 2.219]? Āmantā. Hañci bhagavā catutthajjhānā vuṭṭhahitvā samanantarā parinibbuto, ↩️ no ca vata re vattabbe – "arahā āneñje ṭhito parinibbāyatī"ti.
+Arahā āneñje ṭhito parinibbāyatīti? Āmantā. Nanu bhagavā catutthajjhānā vuṭṭhahitvā samanantarā parinibbutoti[^f225]? ↩️ Āmantā. Hañci bhagavā catutthajjhānā vuṭṭhahitvā samanantarā parinibbuto, ↩️ no ca vata re vattabbe – "arahā āneñje ṭhito parinibbāyatī"ti.
 Āneñjakathā niṭṭhitā. ^5-896
 
 #### Bāvīsatimavaggo ^5-30-4-0
@@ -4791,8 +4791,8 @@ Abyākatakathā niṭṭhitā. ^5-902
 
 ##### (216) 9. Āsevanapaccayakathā ^5-30-7-1-0
 
-Natthi kāci āsevanapaccayatāti? Āmantā. Nanu vuttaṃ bhagavatā – "pāṇātipāto, bhikkhave, ↩️ āsevito bhāvito bahulīkato nirayasaṃvattaniko tiracchānayonisaṃvattaniko pettivisayasaṃvattaniko, ↩️ yo sabbalahuso pāṇātipātassa vipāko manussabhūtassa appāyukasaṃvattaniko hotī"ti [a. ni. 8.40]. Attheva suttantoti? Āmantā. ↩️ Tena hi atthi kāci āsevanapaccayatāti.
-Natthi kāci āsevanapaccayatāti? Āmantā. Nanu vuttaṃ bhagavatā – "adinnādānaṃ, bhikkhave, ↩️ āsevitaṃ bhāvitaṃ bahulīkataṃ nirayasaṃvattanikaṃ tiracchānayonisaṃvattanikaṃ pettivisayasaṃvattanikaṃ, ↩️ yo sabbalahuso adinnādānassa vipāko manussabhūtassa bhogabyasanasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso kāmesumicchācārassa vipāko manussabhūtassa sapattaverasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso musāvādassa vipāko manussabhūtassa abbhūtabbhakkhānasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso pisuṇāya vācāya vipāko manussabhūtassa mittehi bhedanasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso pharusāya vācāya vipāko manussabhūtassa amanāpasaddasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso samphappalāpassa vipāko manussabhūtassa anādeyyavācāsaṃvattaniko hoti, surāmerayapānaṃ, bhikkhave, āsevitaṃ…pe… ↩️ yo sabbalahuso surāmerayapānassa vipāko manussabhūtassa ummattakasaṃvattaniko hotī"ti [a. ↩️ ni. 8.40]! Attheva suttantoti? Āmantā. Tena hi atthi kāci āsevanapaccayatāti. ^5-903
+Natthi kāci āsevanapaccayatāti? Āmantā. Nanu vuttaṃ bhagavatā – "pāṇātipāto, bhikkhave, ↩️ āsevito bhāvito bahulīkato nirayasaṃvattaniko tiracchānayonisaṃvattaniko pettivisayasaṃvattaniko, ↩️ yo sabbalahuso pāṇātipātassa vipāko manussabhūtassa appāyukasaṃvattaniko hotī"ti[^f226]. Attheva suttantoti? Āmantā. ↩️ Tena hi atthi kāci āsevanapaccayatāti.
+Natthi kāci āsevanapaccayatāti? Āmantā. Nanu vuttaṃ bhagavatā – "adinnādānaṃ, bhikkhave, ↩️ āsevitaṃ bhāvitaṃ bahulīkataṃ nirayasaṃvattanikaṃ tiracchānayonisaṃvattanikaṃ pettivisayasaṃvattanikaṃ, ↩️ yo sabbalahuso adinnādānassa vipāko manussabhūtassa bhogabyasanasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso kāmesumicchācārassa vipāko manussabhūtassa sapattaverasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso musāvādassa vipāko manussabhūtassa abbhūtabbhakkhānasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso pisuṇāya vācāya vipāko manussabhūtassa mittehi bhedanasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso pharusāya vācāya vipāko manussabhūtassa amanāpasaddasaṃvattaniko hoti…pe… ↩️ yo sabbalahuso samphappalāpassa vipāko manussabhūtassa anādeyyavācāsaṃvattaniko hoti, surāmerayapānaṃ, bhikkhave, āsevitaṃ…pe… ↩️ yo sabbalahuso surāmerayapānassa vipāko manussabhūtassa ummattakasaṃvattaniko hotī"ti[^f227]! ↩️ Attheva suttantoti? Āmantā. Tena hi atthi kāci āsevanapaccayatāti. ^5-903
 
 Natthi kāci āsevanapaccayatāti? Āmantā. Nanu vuttaṃ bhagavatā – "micchādiṭṭhi, bhikkhave, ↩️ āsevitā bhāvitā bahulīkatā nirayasaṃvattanikā tiracchānayonisaṃvattanikā pettivisayasaṃvattanikā"ti. ↩️ Attheva suttantoti? Āmantā. Tena hi atthi kāci āsevanapaccayatāti.
 Natthi kāci āsevanapaccayatāti? ↩️ Āmantā. Nanu vuttaṃ bhagavatā – "micchāsaṅkappo…pe… micchāsamādhi, bhikkhave, āsevito bhāvito…pe… ↩️ pettivisayasaṃvattaniko"ti! Attheva suttantoti? Āmantā. Tena hi atthi kāci āsevanapaccayatāti. ^5-904
@@ -4806,8 +4806,8 @@ Natthi kāci āsevanapaccayatāti? Āmantā. ↩️ Nanu vuttaṃ bhagavatā –
 ##### (217) 10. Khaṇikakathā ^5-30-8-1-0
 
 Ekacittakkhaṇikā sabbe dhammāti? Āmantā. Citte mahāpathavī saṇṭhāti, mahāsamuddo saṇṭhāti, sinerupabbatarājā saṇṭhāti, āpo saṇṭhāti, ↩️ tejo saṇṭhāti, vāyo saṇṭhāti, tiṇakaṭṭhavanappatayo saṇṭhahantīti? Na hevaṃ vattabbe…pe….
-Ekacittakkhaṇikā sabbe dhammāti? Āmantā. ↩️ Cakkhāyatanaṃ cakkhuviññāṇena sahajātanti? Na hevaṃ vattabbe…pe… cakkhāyatanaṃ cakkhuviññāṇena sahajātanti? ↩️ Āmantā. Nanu āyasmā sāriputto etadavoca – "ajjhattikañceva, āvuso, cakkhuṃ aparibhinnaṃ hoti, ↩️ bāhirā ca rūpā na āpāthaṃ āgacchanti, no ca tajjo samannāhāro hoti, neva tāva tajjassa viññāṇabhāgassa[^d171] pātubhāvo hoti. ↩️ Ajjhattikañceva, āvuso, cakkhuṃ aparibhinnaṃ hoti, bāhirā ca rūpā āpāthaṃ āgacchanti, no ca tajjo samannāhāro hoti, ↩️ neva tāva tajjassa viññāṇabhāgassa pātubhāvo hoti. Yato ca kho, āvuso, ajjhattikañceva cakkhuṃ aparibhinnaṃ hoti, ↩️ bāhirā ca rūpā āpāthaṃ āgacchanti, tajjo ca samannāhāro hoti, evaṃ tajjassa viññāṇabhāgassa pātubhāvo hotī"ti [ma. ni. ↩️ 1.306]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "cakkhāyatanaṃ cakkhuviññāṇena sahajāta"nti. ↩️
-Sotāyatanaṃ…pe… ghānāyatanaṃ…pe… jivhāyatanaṃ…pe… kāyāyatanaṃ kāyaviññāṇena sahajātanti? ↩️ Na hevaṃ vattabbe…pe… kāyāyatanaṃ kāyaviññāṇena sahajātanti? Āmantā. Nanu āyasmā sāriputto etadavoca – ↩️ "ajjhattiko ceva, āvuso, kāyo aparibhinno hoti, bāhirā ca phoṭṭhabbā na āpāthaṃ āgacchanti, no ca…pe… ajjhattiko ceva, āvuso, ↩️ kāyo aparibhinno hoti, bāhirā ca phoṭṭhabbā āpāthaṃ āgacchanti, no ca…pe… yato ca kho, āvuso, ajjhattiko ceva kāyo aparibhinno hoti, ↩️ bāhirā ca phoṭṭhabbā āpāthaṃ āgacchanti, tajjo ca samannāhāro hoti, evaṃ tajjassa viññāṇabhāgassa pātubhāvo hotī"ti [ma. ↩️ ni. 1.306]! Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "kāyāyatanaṃ kāyaviññāṇena sahajāta"nti. ^5-906
+Ekacittakkhaṇikā sabbe dhammāti? Āmantā. ↩️ Cakkhāyatanaṃ cakkhuviññāṇena sahajātanti? Na hevaṃ vattabbe…pe… cakkhāyatanaṃ cakkhuviññāṇena sahajātanti? ↩️ Āmantā. Nanu āyasmā sāriputto etadavoca – "ajjhattikañceva, āvuso, cakkhuṃ aparibhinnaṃ hoti, ↩️ bāhirā ca rūpā na āpāthaṃ āgacchanti, no ca tajjo samannāhāro hoti, neva tāva tajjassa viññāṇabhāgassa[^d171] pātubhāvo hoti. ↩️ Ajjhattikañceva, āvuso, cakkhuṃ aparibhinnaṃ hoti, bāhirā ca rūpā āpāthaṃ āgacchanti, no ca tajjo samannāhāro hoti, ↩️ neva tāva tajjassa viññāṇabhāgassa pātubhāvo hoti. Yato ca kho, āvuso, ajjhattikañceva cakkhuṃ aparibhinnaṃ hoti, ↩️ bāhirā ca rūpā āpāthaṃ āgacchanti, tajjo ca samannāhāro hoti, evaṃ tajjassa viññāṇabhāgassa pātubhāvo hotī"ti[^f228]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "cakkhāyatanaṃ cakkhuviññāṇena sahajāta"nti. ↩️
+Sotāyatanaṃ…pe… ghānāyatanaṃ…pe… jivhāyatanaṃ…pe… kāyāyatanaṃ kāyaviññāṇena sahajātanti? ↩️ Na hevaṃ vattabbe…pe… kāyāyatanaṃ kāyaviññāṇena sahajātanti? Āmantā. Nanu āyasmā sāriputto etadavoca – ↩️ "ajjhattiko ceva, āvuso, kāyo aparibhinno hoti, bāhirā ca phoṭṭhabbā na āpāthaṃ āgacchanti, no ca…pe… ajjhattiko ceva, āvuso, ↩️ kāyo aparibhinno hoti, bāhirā ca phoṭṭhabbā āpāthaṃ āgacchanti, no ca…pe… yato ca kho, āvuso, ajjhattiko ceva kāyo aparibhinno hoti, ↩️ bāhirā ca phoṭṭhabbā āpāthaṃ āgacchanti, tajjo ca samannāhāro hoti, evaṃ tajjassa viññāṇabhāgassa pātubhāvo hotī"ti[^f229]! ↩️ Attheva suttantoti? Āmantā. Tena hi na vattabbaṃ – "kāyāyatanaṃ kāyaviññāṇena sahajāta"nti. ^5-906
 
 Na vattabbaṃ – "ekacittakkhaṇikā sabbe dhammā"ti? Āmantā. Sabbe dhammā niccā dhuvā sassatā avipariṇāmadhammāti? ↩️ Na hevaṃ vattabbe. Tena hi ekacittakkhaṇikā sabbe dhammāti.
 Khaṇikakathā niṭṭhitā.
@@ -4843,7 +4843,7 @@ Bodhisatto issariyakāmakārikāhetu gabbhaseyyaṃ okkamatīti? Āmantā. "Bodh
 Bodhisatto issariyakāmakārikāhetu dukkarakārikaṃ akāsīti? Āmantā. Bodhisatto issariyakāmakārikāhetu "sassato loko"ti paccāgacchi, ↩️ "asassato loko"ti…pe… "antavā loko"ti…pe… "anantavā loko"ti… "taṃ jīvaṃ taṃ sarīra"nti … ↩️ "aññaṃ jīvaṃ aññaṃ sarīra"nti… "hoti tathāgato paraṃ maraṇā"ti… "na hoti tathāgato paraṃ maraṇā"ti… ↩️ "hoti ca na ca hoti tathāgato paraṃ maraṇā"ti…pe… "neva hoti na na hoti tathāgato paraṃ maraṇā"ti paccāgacchīti? Na hevaṃ vattabbe…pe…. ↩️
 Bodhisatto issariyakāmakārikāhetu dukkarakārikaṃ akāsīti? Āmantā. "Bodhisatto issariyakāmakārikāhetu dukkarakārikaṃ akāsī"ti – ↩️ attheva suttantoti? Natthi. Hañci "bodhisatto issariyakāmakārikāhetu dukkarakārikaṃ akāsī"ti – ↩️ nattheva suttanto, no ca vata re vattabbe – "bodhisatto issariyakāmakārikāhetu dukkarakārikaṃ akāsī"ti. ^5-912
 
-Bodhisatto issariyakāmakārikāhetu aparantapaṃ[^d173] akāsi, aññaṃ satthāraṃ uddisīti? Āmantā. Bodhisatto issariyakāmakārikāhetu "sassato ↩️ loko"ti paccāgacchi…pe… "neva hoti na na hoti tathāgato paraṃ maraṇā"ti paccāgacchīti? Na hevaṃ vattabbe…pe…. ^5-913
+Bodhisatto issariyakāmakārikāhetu aparantapaṃ[^f230] akāsi, aññaṃ satthāraṃ uddisīti? Āmantā. Bodhisatto issariyakāmakārikāhetu "sassato ↩️ loko"ti paccāgacchi…pe… "neva hoti na na hoti tathāgato paraṃ maraṇā"ti paccāgacchīti? Na hevaṃ vattabbe…pe…. ^5-913
 
 Bodhisatto issariyakāmakārikāhetu aññaṃ satthāraṃ uddisīti? Āmantā. "Bodhisatto issariyakāmakārikāhetu aññaṃ satthāraṃ uddisī"ti – ↩️ attheva suttantoti? Natthi. Hañci "bodhisatto issariyakāmakārikāhetu aññaṃ satthāraṃ uddisī"ti – nattheva suttanto, ↩️ no ca vata re vattabbe – "bodhisatto issariyakāmakārikāhetu aññaṃ satthāraṃ uddisī"ti.
 Issariyakāmakārikākathā niṭṭhitā. ^5-914
@@ -4862,7 +4862,7 @@ Patirūpakathā niṭṭhitā. ^5-916
 ##### (226) 9. Aparinipphannakathā ^5-31-5-1-0
 
 Rūpaṃ aparinipphannanti? Āmantā. Rūpaṃ na aniccaṃ na saṅkhataṃ na paṭiccasamuppannaṃ na khayadhammaṃ ↩️ na vayadhammaṃ na virāgadhammaṃ na nirodhadhammaṃ na vipariṇāmadhammanti? Na hevaṃ vattabbe…pe… ↩️ nanu rūpaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ nirodhadhammaṃ vipariṇāmadhammanti? Āmantā. ↩️ Hañci rūpaṃ aniccaṃ saṅkhataṃ…pe… vipariṇāmadhammaṃ, no ca vata re vattabbe – "rūpaṃ aparinipphanna"nti. ↩️
-Dukkhaññeva parinipphannanti? Āmantā. Nanu yadaniccaṃ taṃ dukkhaṃ [saṃ. ni. 3.15] vuttaṃ bhagavatā – "rūpaṃ anicca"nti? Āmantā. ↩️ Hañci yadaniccaṃ taṃ dukkhaṃ vuttaṃ bhagavatā – "rūpaṃ aniccaṃ", no ca vata re vattabbe – "dukkhaññeva parinipphanna"nti…pe…. ^5-917
+Dukkhaññeva parinipphannanti? Āmantā. Nanu yadaniccaṃ taṃ dukkhaṃ[^f231] vuttaṃ bhagavatā – "rūpaṃ anicca"nti? Āmantā. ↩️ Hañci yadaniccaṃ taṃ dukkhaṃ vuttaṃ bhagavatā – "rūpaṃ aniccaṃ", no ca vata re vattabbe – "dukkhaññeva parinipphanna"nti…pe…. ^5-917
 
 Vedanā …pe… saññā… saṅkhārā… viññāṇaṃ… cakkhāyatanaṃ…pe… dhammāyatanaṃ… cakkhudhātu… dhammadhātu… cakkhundriyaṃ…pe… ↩️ aññātāvindriyaṃ aparinipphannanti? Āmantā. Aññātāvindriyaṃ na aniccaṃ…pe… na vipariṇāmadhammanti? ↩️ Na hevaṃ vattabbe…pe… nanu aññātāvindriyaṃ aniccaṃ saṅkhataṃ…pe… vipariṇāmadhammanti? Āmantā. ↩️ Hañci aññātāvindriyaṃ aniccaṃ saṅkhataṃ paṭiccasamuppannaṃ khayadhammaṃ vayadhammaṃ virāgadhammaṃ ↩️ nirodhadhammaṃ vipariṇāmadhammaṃ, no ca vata re vattabbe – "aññātāvindriyaṃ aparinipphanna"nti. ↩️
 Dukkhaññeva parinipphannanti? Āmantā. Nanu yadaniccaṃ taṃ dukkhaṃ vuttaṃ bhagavatā – "aññātāvindriyaṃ anicca"nti? Āmantā. ↩️ Hañci yadaniccaṃ taṃ dukkhaṃ vuttaṃ bhagavatā – "aññātāvindriyaṃ aniccaṃ", no ca vata re vattabbe – "dukkhaññeva parinipphanna"nti. ↩️
@@ -4880,9 +4880,241 @@ Ujjotanā satthusamaye, kathāvatthupakaraṇeti.
 Pañcattiṃsabhāṇavāraṃ
 Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 
+[^f1]: iminā lakkhaṇena sakavādīpucchā dassitā
+[^f2]: iminā lakkhaṇena paravādīpucchā dassitā
+[^f3]: ṭīkā oloketabbā
+[^f4]: ṭīkā oloketabbā
+[^f5]: pu. pa. mātikā 4.24; a. ni. 4.95-96
+[^f6]: saṃ. ni. 2.133; itivu. 24 itivuttakepi
+[^f7]: saṃ. ni. 2.124
+[^f8]: evaṃ anantaravārattayepi
+[^f9]: ma. ni. 1.213 thokaṃ visadisaṃ
+[^f10]: ma. ni. 1.125, ālapanamattameva nānaṃ
+[^f11]: katamāni tīṇi (a. ni. 3.47)
+[^f12]: a. ni. 3.47
+[^f13]: a. ni. 3.48
+[^f14]: su. ni. 1125; cūḷani. 88 mogharājamāṇavapucchāniddesa
+[^f15]: a. ni. 1.162-169
+[^f16]: ma. ni. 1.356; dha. pa. 279 dhammapade
+[^f17]: dukkhaṃ (saṃ. ni. 2.15)
+[^f18]: saṃ. ni. 2.15
+[^f19]: saṃ. ni. 1.171
+[^f20]: saṃ. ni. 4.85
+[^f21]: anupalabbhamāne (ma. ni. 1.244)
+[^f22]: yampitaṃ (ma. ni. 1.244)
+[^f23]: ma. ni. 1.244
+[^f24]: pu. pa. 131 puggalapaññattiyaṃ, atthato ekaṃ
+[^f25]: evamuparipi
+[^f26]: mahākaccāno (ma. ni. 1.202 ādayo)
+[^f27]: paṭipādā (aṭṭha.)
+[^f28]: su. ni. 719 suttanipāte
+[^f29]: mahāva. 244; a. ni. 6.55
+[^f30]: a. ni. 5.149
+[^f31]: a. ni. 9.21
+[^f32]: dha. pa. 239 dhammapade
+[^f33]: khu. pā. 6.10; su. ni. 233
+[^f34]: aṅguttaranikāye
+[^f35]: ahiṃsakā (a. ni. 6.54)
+[^f36]: a. ni. 6.54
+[^f37]: a. ni. 7.66
+[^f38]: aṭṭhakathā oloketabbā
+[^f39]: aṭṭhakathā oloketabbā
+[^f40]: aṭṭhakathā oloketabbā
+[^f41]: aṭṭhakathā oloketabbā
+[^f42]: anulomapañhoyeva
+[^f43]: anulomapañhoyeva
+[^f44]: anulomapañhoyeva
+[^f45]: anulomapañhoyeva
+[^f46]: purimapañhehi saṃsandetabbaṃ
+[^f47]: purimañhehi saṃsandetabbaṃ
+[^f48]: anulomapañhoyeva
+[^f49]: anulomapañhoyeva
+[^f50]: purimapañhehi saṃsandetabbaṃ
+[^f51]: purimapañhehi saṃsandetabbaṃ
+[^f52]: saṃ. ni. 3.48
+[^f53]: saṃyuttanikāye
+[^f54]: saṃ. ni. 4.83
+[^f55]: aṅguttaranikāye
+[^f56]: sadaraṃ (saṃ. ni. 2.64) tadeva yuttataraṃ
+[^f57]: saṃ. ni. 2.64
+[^f58]: saṃ. ni. 2.64
+[^f59]: a. ni. 1.600
+[^f60]: dī. ni. 2.373; ma. ni. 1.106; saṃ. ni. 5.367
+[^f61]: saṃ. ni. 5.223
+[^f62]: mahāva. 353 atthato samānaṃ; a. ni. 5.210 passitabbaṃ
+[^f63]: saṃ. ni. 3.101; itivu. 102; saṃ. ni. 5.1095
+[^f64]: saṃ. ni. 5.1095
+[^f65]: saṃ. ni. 4.26; itivu. 7 itivuttakepi
+[^f66]: mahāva. 3; udā. 3
+[^f67]: ye jhāyino (udāne)
+[^f68]: udā. 47 udānepi
+[^f69]: dī. ni. 2.354
+[^f70]: su. ni. 1070 suttanipāte; cūḷani. 33 dhotakamāṇavapucchāniddesa
+[^f71]: evamuparipi
+[^f72]: saṃ. ni. 4.259, 263
+[^f73]: saṃ. ni. 4.259, 263
+[^f74]: saṃ. ni. 4.259, 263
+[^f75]: saṃ. ni. 4.259, 263
+[^f76]: saṃ. ni. 4.259, 263; a. ni. 9.31; dī. ni. 3.344
+[^f77]: a. ni. 10.72
+[^f78]: a. ni. 10.72 kaṇṭakasuttaṃ nissāya pucchati
+[^f79]: a. ni. 10.72
+[^f80]: a. ni. 10.72
+[^f81]: a. ni. 1 tikanipāte; saṃ. ni. 1.285
+[^f82]: aññaṭṭhānesu pana ruhiruppādakotveva dissati
+[^f83]: a. ni. 1.48
+[^f84]: saṃ. ni. 2.61
+[^f85]: yampidaṃ (saṃ. ni. 4.28)
+[^f86]: mahāva. 54; saṃ. ni. 4.28
+[^f87]: ma. ni. 1.166; saṃ. ni. 4.268
+[^f88]: saṃ. ni. 4.135
+[^f89]: saṃ. ni. 4.135
+[^f90]: saṃ. ni. 3.15
+[^f91]: dha. pa. 277; ma. ni. 1.356
+[^f92]: mahāva. 5; udā. 11 udāne ca
+[^f93]: sakavādīpucchālakkhaṇaṃ
+[^f94]: paravādīpucchālakkhaṇaṃ
+[^f95]: sakavādīpucchālakkhaṇaṃ
+[^f96]: sakavādīpucchālakkhaṇaṃ
+[^f97]: sakavādīpucchālakkhaṇaṃ
+[^f98]: sakavādīpucchālakkhaṇaṃ
+[^f99]: sakavādīpucchālakkhaṇaṃ
+[^f100]: cūḷava. 385; a. ni. 8.20; udā. 45 udāne ca
+[^f101]: dha. pa. 239 dhammapade
+[^f102]: saṃ. ni. 5.1100
+[^f103]: ayamettha sādhāraṇapakkhaṃ sandhāya paṭikkhepo (ṭīkā oloketabbā)
+[^f104]: dī. ni. 1.248 ādayo
+[^f105]: saṃ. ni. 5.488
+[^f106]: itivu. 61 itivuttake
+[^f107]: theragā. 996 theragāthāyaṃ
+[^f108]: dī. ni. 1.68
+[^f109]: ma. ni. 2.186
+[^f110]: dī. ni. 2.27; ma. ni. 3.205 vuttaṃ dissāya pucchati
+[^f111]: dī. ni. 3.200
+[^f112]: ma. ni. 2.282 ghaṭikārasuttaṃ nissāya pucchati
+[^f113]: amaraṃ tapaṃ (saṃ. ni. 1.137)
+[^f114]: mahāva. 11; ma. ni. 1.285; 2.341
+[^f115]: mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30
+[^f116]: mahāva. 286; dī. ni. 2.152; udā. 76
+[^f117]: saṃ. ni. 2.20
+[^f118]: saṃ. ni. 5.1090
+[^f119]: ma. ni. 1.400; 3.421; saṃ. ni. 4.60
+[^f120]: evamuparipi
+[^f121]: sakavādivacanaṃ (aṭṭhakathā passitabbā)
+[^f122]: sakavādivacanaṃ (aṭṭhakathā passitabbā)
+[^f123]: phassikāti (aṭṭha.)
+[^f124]: dī. ni. 1.485
+[^f125]: upari vuccamānāya paravādīpucchāya sadisā, aṭṭhakathā oloketabbā
+[^f126]: a. ni. 8.32
+[^f127]: a. ni. 8.39
+[^f128]: saṃ. ni. 3.362-391 thokaṃ visadisaṃ
+[^f129]: a. ni. 4.47
+[^f130]: saṃ. ni. 1.47
+[^f131]: a. ni. 4.51
+[^f132]: khu. pā. 7.6; pe. va. 19
+[^f133]: a. ni. 5.31
+[^f134]: khu. pā. 8.9 khuddakapāṭhe, thokaṃ visadisaṃ
+[^f135]: ma. ni. 1.153
+[^f136]: su. ni. 173; saṃ. ni. 1.30
+[^f137]: a. ni. 6.63 nibbedhikasutte
+[^f138]: itivu. 72; a. ni. 5.200; dī. ni. 3.321
+[^f139]: itivu. 72; a. ni. 5.200; dī. ni. 3.321
+[^f140]: a. ni. 6.63 nibbedhikasutte
+[^f141]: hānanda (saṃ. ni. 2.25)
+[^f142]: hānanda (saṃ. ni. 2.25)
+[^f143]: hānanda (saṃ. ni. 2.25)
+[^f144]: saṃ. ni. 2.25; a. ni. 4.171
+[^f145]: a. ni. 10.217 thokaṃ pana visadisaṃ
+[^f146]: potaliputtassa (ma. ni. 3.300)
+[^f147]: ma. ni. 3.300
+[^f148]: tathā pitughātaarahantaghātakammassātipadesu
+[^f149]: a. ni. 7.19
+[^f150]: ma. ni. 1.6
+[^f151]: dī. ni. 3.305, 353
+[^f152]: kathā. 484 passitabbaṃ
+[^f153]: ma. ni. 1.349; a. ni. 4.37
+[^f154]: sakavādīpucchā viya dissati
+[^f155]: dī. ni. 2.166; saṃ. ni. 5.822; udā. 51
+[^f156]: a. ni. 4.182
+[^f157]: ma. ni. 1.180
+[^f158]: upapajjaṃ (a. ni. 10.17)
+[^f159]: a. ni. 10.217
+[^f160]: dīghanikāye
+[^f161]: cūḷava. 385; a. ni. 8.20; udā. 45
+[^f162]: aṭṭhakathānulomaṃ paravādīpucchālakkhaṇaṃ. tathāpāyaṃ pucchā sakavādissa, purimāyo ca imissaṃ duggatikathāyaṃ paravādissāti gahetabbā viya dissanti
+[^f163]: vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. 621-623 navamapantiyaṃ viya
+[^f164]: vehāsaṃ gacchatīti (?) ayaṃ hi paravādissa paṭiññāyeva, kathā. 621-623 navamapantiyaṃ viya
+[^f165]: cūḷava. 354; a. ni. 10.39; itivu. 18
+[^f166]: a. ni. 4.123
+[^f167]: ma. ni. 3.409 mahātaṇhāsaṅkhaye
+[^f168]: mahāva. 14; dī. ni. 2.400
+[^f169]: nibbattatī (saṃ. ni. 1.235)
+[^f170]: saṃ. ni. 1.235
+[^f171]: ma. ni. 1.347; a. ni. 11.15
+[^f172]: aṅguttaranikāye
+[^f173]: akusalaṃ (ma. ni. 2.194)
+[^f174]: kusalaṃ (ma. ni. 2.104)
+[^f175]: ma. ni. 2.194
+[^f176]: ma. ni. 2.79
+[^f177]: saṃ. ni. 4.416, thokaṃ pana visadisaṃ
+[^f178]: a. ni. 1.306
+[^f179]: dī. ni. 2.58, thokaṃ pana visadisaṃ
+[^f180]: a. ni. 3.68; dī. ni. 3.305
+[^f181]: ma. ni. 2.81 passitabbaṃ
+[^f182]: ma. ni. 2.81
+[^f183]: dha. pa. 165
+[^f184]: ma. ni. 2.148 laṭukikopame
+[^f185]: dha. pa. 277-279
+[^f186]: vattati (ma. ni. 2.460)
+[^f187]: vattati (ma. ni. 2.460)
+[^f188]: ma. ni. 2.460; su. ni. 659
+[^f189]: idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ
+[^f190]: idaṃ-pucchādvayena purimapucchādvayassa purato bhavitabbaṃ
+[^f191]: saṃ. ni. 3.15
+[^f192]: saṃ. ni. 3.15
+[^f193]: mahāva. 300 pana passitabbaṃ
+[^f194]: ma. ni. 3.376
+[^f195]: saṃ. ni. 1.262; vi. va. 642, 751
+[^f196]: vi. va. 645, 754
+[^f197]: vi. va. 1047
+[^f198]: ma. ni. 3.381
+[^f199]: dī. ni. 2.91
+[^f200]: a. ni. 4.21
+[^f201]: dī. ni. 2.180
+[^f202]: dī. ni. 3.11
+[^f203]: a. ni. 4.36
+[^f204]: a. ni. 3.33 sāriputtasutte
+[^f205]: a. ni. 3.126
+[^f206]: a. ni. 2.13; 4.163
+[^f207]: dī. ni. 3.305, 353
+[^f208]: ma. ni. 1.349; a. ni. 4.37 (aṭṭhakathā passitabbā)
+[^f209]: ma. ni. 3.69 āneñjasappāye
+[^f210]: evaṃ kho bhikkhave puggalo (a. ni. 7.15)
+[^f211]: a. ni. 7.15
+[^f212]: a. ni. 7.15
+[^f213]: a. ni. 7.15
+[^f214]: ma. ni. 1.283 tattha "dvākāre duviññāpaye" iccādīnipi padāni dissanti
+[^f215]: cūḷava. 354; a. ni. 10.39; itivu. 18
+[^f216]: karonti (ma. ni. 3.250; a. ni. 3.36)
+[^f217]: ma. ni. 3.250; a. ni. 3.36
+[^f218]: ma. ni. 3.250; a. ni. 3.36; pe. va. 71
+[^f219]: dha. pa. 273 dhammapade
+[^f220]: ma. ni. 3.431
+[^f221]: dī. ni. 2.214
+[^f222]: mahāva. 15; saṃ. ni. 5.1081; paṭi. ma. 2.30
+[^f223]: pārā. 621; mahāva. 271
+[^f224]: dha. sa. tikamātikā 15
+[^f225]: dī. ni. 2.219
+[^f226]: a. ni. 8.40
+[^f227]: a. ni. 8.40
+[^f228]: ma. ni. 1.306
+[^f229]: ma. ni. 1.306
+[^f230]: amaraṃ tapaṃ (saṃ. ni. 1.137)
+[^f231]: saṃ. ni. 3.15
+
 [^d1]: saccikaṭṭhaparamatthenāti ༼syā. | pī. | ka. | sī.༽ saccikaṭṭhaparamaṭṭhenāti
 [^d2]: vata re ༼syā. | pī.༽ no vata re
-[^d3]: tava ༼syā.༽ tvaṃ ṭīkā oloketabbā
+[^d3]: tava ༼syā.༽ tvaṃ
 [^d4]: Suniggahito ca ༼syā.༽ suniggahitova
 [^d5]: hevamevaṃ ༼syā.༽ hevameva
 [^d6]: Dunniggahitā ca ༼syā.༽ dunniggahitāva
@@ -4891,24 +5123,19 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d9]: mahiṃso ༼sī. | syā. | kaṃ. | pī.༽ mahiso
 [^d10]: Bāvīsatīnaṃ ༼?༽ bāvīsatiyā
 [^d11]: cattārova ༼?༽ cattāro
-[^d12]: ( ) ༼?༽ (āmantā) evaṃ anantaravārattayepi
+[^d12]: ( ) ༼?༽ (āmantā)
 [^d13]: kāyasakkhi ༼syā.༽ kāyasakkhī
-[^d14]: dhammānaṃ ༼a. ni. 3.47༽ katamāni tīṇi
 [^d15]: ūhacca ༼syā.༽ ohacca ༼ka.༽ uhacca
-[^d16]: dukkhameva ༼saṃ. ni. 2.15༽ dukkhaṃ
 [^d17]: Yathā hi ༼bahūsu༽ yathāpi
 [^d18]: sammuti ༼syā. | kaṃ.༽ sammati
-[^d19]: anupalabbhiyamāne ༼ma. ni. 1.244༽ anupalabbhamāne
-[^d20]: yampidaṃ ༼syā.༽ yamidaṃ ༼ma. ni. 1.244༽ yampitaṃ
+[^d20]: yampidaṃ ༼syā.༽ yamidaṃ
 [^d21]: thinaṃ ༼sī. | syā. | kaṃ. | pī.༽ thīnaṃ
 [^d22]: anabhāvaṅkato ༼sī.༽ anabhāvakato
-[^d23]: vata re ༼syā. | pī.༽ no vata re evamuparipi
+[^d23]: vata re ༼syā. | pī.༽ no vata re
 [^d24]:  ) ༼ka.༽ (āmantā)
 [^d25]: parihāyatīti ༼ka.༽ na parihāyatīti
 [^d26]: Mahāmoggallāno ༼ka.༽ mahāmoggalāno
-[^d27]: mahākaccāyano ༼ma. ni. 1.202 ādayo༽ mahākaccāno
 [^d28]: mahākoṭṭhiko ༼sī. | syā. | kaṃ. | pī.༽ mahākoṭṭhito
-[^d29]: paṭipadā ༼aṭṭha.༽ paṭipādā
 [^d30]: elamūgā ༼syā.༽ eḷamūgā
 [^d31]: milakkhesu ༼syā. | ka.༽ milakkhūsu
 [^d32]: saññasattesu ༼ka.༽ asaññasattesu
@@ -4922,24 +5149,22 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d40]: arahattappatto ༼?༽ arahattaṃ patto
 [^d41]: (ekadesaṃ sacchikātabbaṃ sacchikataṃ,) ༼?༽ ( )
 [^d42]: abhabba ༼sī. | syā.༽ abhabbo
-[^d43]: te ༼a. ni. 6.54༽ ahiṃsakā
 [^d44]: karuṇedhimuttā ༼sī. | ka.༽ karuṇādhimuttā
 [^d45]: na jahatīti ༼sī. | ka.༽ na jahati
-[^d46]: jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā
-[^d47]: jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā
-[^d48]: jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā
-[^d49]: jahatīti ༼bahūsu༽ na jahatīti aṭṭhakathā oloketabbā
-[^d50]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d51]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d52]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d53]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d54]: na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ
-[^d55]: na jahati ༼?༽ na jahatīti purimañhehi saṃsandetabbaṃ
-[^d56]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d57]: jahatīti ༼bahūsu༽ na jahatīti anulomapañhoyeva
-[^d58]: na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ
-[^d59]: na jahati ༼?༽ na jahatīti purimapañhehi saṃsandetabbaṃ
-[^d60]: sarajaṃ ༼saṃ. ni. 2.64༽ sadaraṃ tadeva yuttataraṃ
+[^d46]: jahatīti ༼bahūsu༽ na jahatīti
+[^d47]: jahatīti ༼bahūsu༽ na jahatīti
+[^d48]: jahatīti ༼bahūsu༽ na jahatīti
+[^d49]: jahatīti ༼bahūsu༽ na jahatīti
+[^d50]: jahatīti ༼bahūsu༽ na jahatīti
+[^d51]: jahatīti ༼bahūsu༽ na jahatīti
+[^d52]: jahatīti ༼bahūsu༽ na jahatīti
+[^d53]: jahatīti ༼bahūsu༽ na jahatīti
+[^d54]: na jahati ༼?༽ na jahatīti
+[^d55]: na jahati ༼?༽ na jahatīti
+[^d56]: jahatīti ༼bahūsu༽ na jahatīti
+[^d57]: jahatīti ༼bahūsu༽ na jahatīti
+[^d58]: na jahati ༼?༽ na jahatīti
+[^d59]: na jahati ༼?༽ na jahatīti
 [^d61]: khandhā dhātu āyatananti ༼syā.༽ khandhadhātuāyatananti
 [^d62]: Atītā avipākā dhammā – te atthīti ༼ka.༽ atītā avipakkavipākā dhammā te natthīti
 [^d63]: avipākā ༼syā.༽ vipakkavipākā ༼ka.༽ avipakkavipākā
@@ -4953,16 +5178,14 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d71]: ye te ༼sī.༽ ye keci
 [^d72]: jānatohaṃ ༼sī.༽ jānatāhaṃ ༼syā. | pī. | ka.༽ jānatvāhaṃ
 [^d73]: Sūriyova ༼sī. | syā. | kaṃ. | pī.༽ suriyova
-[^d74]: Jhāyino ༼udāne༽ ye jhāyino
 [^d75]: Nitthiṇṇaoghaṃ ༼sī. | ka.༽ nitiṇṇaoghaṃ ༼syā. | kaṃ.༽ nittiṇṇaoghaṃ
 [^d76]: sahissāmi ༼sī. | syā. | ka.༽ gamissāmi ༼pī.༽ samīhāmi
 [^d77]: kañci ༼ka.༽ kiñci
-[^d78]: atthi vitakkavicārā"ti ༼syā.༽ atthi vitakkavicārā evamuparipi
-[^d79]: kaṇḍako ༼syā.༽ kaṇṭako a. ni. 10.72
+[^d78]: atthi vitakkavicārā"ti ༼syā.༽ atthi vitakkavicārā
+[^d79]: kaṇḍako ༼syā.༽ kaṇṭako
 [^d80]: vihassati ༼sī. | syā. | kaṃ.༽ vihessati ༼ka.༽ viharissati
-[^d81]: ruhiruppādako ༼sī. | ka.༽ lohituppādako aññaṭṭhānesu pana ruhiruppādakotveva dissati
+[^d81]: ruhiruppādako ༼sī. | ka.༽ lohituppādako
 [^d82]: yamidaṃ ༼bahūsu༽ yadidaṃ
-[^d83]: yamidaṃ ༼saṃ. ni. 4.28༽ yampidaṃ
 [^d84]: Tena hi vattabbaṃ ༼sī. | syā.༽ tena hi ༼ka.༽ tena hi na vattabbaṃ
 [^d85]: paṭiladdho ༼bahūsu༽ paṭividdho
 [^d86]: Tena hi vattabbaṃ ༼syā. | ka.༽ tena hi na vattabbaṃ
@@ -4978,7 +5201,6 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d96]: cittavaṇḍavālamoḷiṃ ༼syā. | kaṃ. | pī.༽ pītavaṇṭavālamoḷikaṃ
 [^d97]: samohito ༼syā.༽ samāhito
 [^d98]: anaññā ༼ka.༽ na aññā
-[^d99]: aparantapaṃ ༼saṃ. ni. 1.137༽ amaraṃ tapaṃ
 [^d100]: Andhībhūtasmiṃ ༼sī. | syā. | kaṃ. | pī.༽ andhabhūtasmiṃ
 [^d101]: āhañchaṃ ༼ka.༽ āhaññiṃ
 [^d102]: amatadundubhi"nti ༼ka.༽ dudrabhinti
@@ -4989,10 +5211,10 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d107]: Paṭuppannañāṇakathā ༼sī.༽ paccuppannakathā
 [^d108]: iddhiṃ ༼?༽ sattiṃ
 [^d109]: attheva ༼?༽ atthi
-[^d110]: passati ༼sī. | syā. | ka.༽ passasi evamuparipi
+[^d110]: passati ༼sī. | syā. | ka.༽ passasi
 [^d111]: saṅgahitāti ༼pī.༽ saṅgahītāti
 [^d112]: katamakkhandhagaṇanaṃ ༼sī. | pī. | ka.༽ katamaṃ khandhagaṇanaṃ
-[^d113]: phassasikāti ༼pī. | aṭṭha.༽ phassikāti
+[^d113]: phassasikāti ༼pī.༽ phassikāti
 [^d114]: anottappāsikāti ༼?༽ anottappikāti
 [^d115]: abyābajjhaṃ ༼syā. | ka.༽ abyāpajjhaṃ
 [^d116]: Anāvaṭṭentassa ༼sī. | pī. | ka.༽ anāvaṭṭantassa ༼syā.༽ anāvajjhantassa
@@ -5003,13 +5225,9 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d121]: vata re ༼sī. | ka.༽ no ca vata re ༼syā.༽ no vata re
 [^d122]: rūpadhātuyā ༼sabbattha༽ arūpadhātuyā
 [^d123]: rūpadhātuyā ༼sabbattha༽ arūpadhātuyā
-[^d124]: ānanda ༼saṃ. ni. 2.25༽ hānanda
-[^d125]: ānanda ༼saṃ. ni. 2.25༽ hānanda
-[^d126]: ānanda ༼saṃ. ni. 2.25༽ hānanda
-[^d127]: pāṭaliputtassa ༼ma. ni. 3.300༽ potaliputtassa
 [^d128]: Āmantā ༼syā. | kaṃ. | pī.༽ na hevaṃ vattabbe
-[^d129]: mātughātakammassa ༼syā.༽ mātughātakakammassa ༼ka.༽ mātughātikammassa tathā pitughātaarahantaghātakammassātipadesu
-[^d130]: Anāvaṭṭentassa ༼pī.༽ anāvaṭṭantassa ༼sī. | syā. | ka.༽ anāvajjantassa kathā. 484 passitabbaṃ
+[^d129]: mātughātakammassa ༼syā.༽ mātughātakakammassa ༼ka.༽ mātughātikammassa
+[^d130]: Anāvaṭṭentassa ༼pī.༽ anāvaṭṭantassa ༼sī. | syā. | ka.༽ anāvajjantassa
 [^d131]: Niyāmasaṅgahagatānisaṃsatā ca nirodhoti ༼sī. | syā. | ka.༽ niyāma saṅgahagatānisaṃsatā atthi pañcavokārabhavo nirodho maggasamaṅgissa pañcavokārabhavoti ༼pī.༽ niyāma saṅgaha gatānisaṃsatā atthi pañcavokārabhavo maggasamaṅgissa no pañcavokārabhavo
 [^d132]: I"ti ༼syā. | pī.༽ īti
 [^d133]: du"ti ༼syā. | pī.༽ dūti
@@ -5017,7 +5235,6 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d135]: sadarāni ༼sī. | pī. | ka.༽ nissārāni ༼syā.༽ dukkhudrayāni
 [^d136]: rattindivāni ༼ka.༽ rattidivāni
 [^d137]: yattha sadde ༼sī.༽ yattha saddo ༼?༽ yathāsaddaṃ
-[^d138]: upapajje ༼a. ni. 10.17༽ upapajjaṃ
 [^d139]: apabyāmato ༼sī. | ka.༽ asabyākato
 [^d140]: tittiravaṭṭakamorakapiñjaraṃ ༼syā. | kaṃ. | pī.༽ … kapiñjalaṃ
 [^d141]: bhetvāna ༼sī. | ka.༽ bhinditvā
@@ -5025,24 +5242,20 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d143]: paṭivinetvā ༼sī. | pī. | ka.༽ paṭivinodetvā
 [^d144]: anāvaṭṭentassa ༼sī. | pī. | ka.༽ anāvaṭṭantassa ༼syā. | kaṃ.༽ anāvajjantassa
 [^d145]: pesi ༼syā. | kaṃ. | pī.༽ pesī
-[^d146]: nibbattate ༼sī. | syā. | saṃ. ni. 1.235༽ nibbattatī ༼pī. | ka.༽ nibbattati
-[^d147]: akusalā ༼ma. ni. 2.194༽ akusalaṃ
-[^d148]: kusalā ༼ma. ni. 2.104༽ kusalaṃ
-[^d149]: sabyābajjhampi abyābajjhampi ༼ka.༽ sabyāpajjhampi abyāpajjhampi ma. ni. 2.81 passitabbaṃ
+[^d146]: nibbattate ༼sī. | syā.༽ nibbattatī ༼pī. | ka.༽ nibbattati
+[^d149]: sabyābajjhampi abyābajjhampi ༼ka.༽ sabyāpajjhampi abyāpajjhampi
 [^d150]: upādāyarūpānaṃ ༼sī. | pī. | ka.༽ upādārūpānaṃ
 [^d151]: adhipaccasaṃvattaniyaṃ ༼?༽ ādhipaccasaṃvattanikaṃ
 [^d152]: abhidakkhiṇaṃ ༼?༽ padakkhiṇaṃ
-[^d153]: vattatī ༼pī. | ka. | ma. ni. 2.460༽ vattati ༼?༽ vattate
-[^d154]: vattatī ༼pī. | ka. | ma. ni. 2.460༽ vattati ༼?༽ vattate
-[^d155]: madhukapānaṃ ༼sī. | syā. | kaṃ. | pī.༽ madhupānaṃ mahāva. 300 pana passitabbaṃ
+[^d153]: vattatī ༼pī. | ka.༽ vattati ༼?༽ vattate
+[^d154]: vattatī ༼pī. | ka.༽ vattati ༼?༽ vattate
+[^d155]: madhukapānaṃ ༼sī. | syā. | kaṃ. | pī.༽ madhupānaṃ
 [^d156]: naravīrasāvakā ༼ka.༽ narasīhasāvakā
 [^d157]: vicaranti ༼sī. | ka.༽ viharanti
 [^d158]: visuddhiyāti ༼syā.༽ visujjhatīti
 [^d159]: tassa ༼sī. | pī. | ka.༽ yañcassa
 [^d160]: ucchādenti ༼sī. | pī. | ka.༽ uccārenti
-[^d161]: so ༼a. ni. 7.15༽ evaṃ kho bhikkhave puggalo
 [^d162]: paṇunnaṃ ༼syā. | ka.༽ paṇuṇṇaṃ ༼sī.༽ panunnaṃ
-[^d163]: kārenti ༼ma. ni. 3.250 | a. ni. 3.36༽ karonti
 [^d164]: kuṭhārīhi ༼sabbattha༽ kudhārīhi
 [^d165]: sajotibhūtāya ༼syā.༽ sañjotibhūtāya
 [^d166]: gaṇḍuppādāti ༼syā. | kaṃ. | pī.༽ gaṇḍupādāti
@@ -5052,4 +5265,3 @@ Kathāvatthupakaraṇaṃ niṭṭhitaṃ. ^5-918
 [^d170]: suvatthi ༼syā.༽ suvuṭṭhikaṃ
 [^d171]: viññāṇabhāgassa ༼bahūsu༽ viññāṇabhāvassa
 [^d172]: mahātāpanaṃ ༼sī. | syā. | kaṃ. | pī.༽ patāpanaṃ
-[^d173]: aparantapaṃ ༼saṃ. ni. 1.137༽ amaraṃ tapaṃ

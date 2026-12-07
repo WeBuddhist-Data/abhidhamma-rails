@@ -297,7 +297,7 @@ Anidassanaappaṭighā dhammā asaṅkhataṃ khandhato ṭhapetvā pañcahi kha
 
 Hetū dhammā… hetū ceva sahetukā ca dhammā… hetū ceva hetusampayuttā ca dhammā ekena khandhena ekenāyatanena ekāya dhātuyā saṅgahitā. ↩️ Katihi asaṅgahitā? Catūhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā. ^3-111
 
-Na hetū dhammā… ahetukā dhammā… hetuvippayuttā dhammā… na hetū ahetukā[^d3] dhammā asaṅkhataṃ ↩️ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā. ↩️ Katihi asaṅgahitā? Na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā. ^3-112
+Na hetū dhammā… ahetukā dhammā… hetuvippayuttā dhammā… na hetū ahetukā[^d3][^f1] dhammā asaṅkhataṃ ↩️ khandhato ṭhapetvā pañcahi khandhehi dvādasahāyatanehi aṭṭhārasahi dhātūhi saṅgahitā. ↩️ Katihi asaṅgahitā? Na kehici khandhehi na kehici āyatanehi na kāhici dhātūhi asaṅgahitā. ^3-112
 
 Sahetukā dhammā… hetusampayuttā dhammā… sahetukā ceva na ca hetū dhammā… hetusampayuttā ceva na ca hetū dhammā… ↩️ na hetū sahetukā dhammā catūhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā. ↩️ Katihi asaṅgahitā? Ekena khandhena dasahāyatanehi soḷasahi dhātūhi asaṅgahitā. ^3-113
 
@@ -1271,9 +1271,11 @@ Samucchede na labbhanti, moghapucchakena cāti. ↩️
 Vippayuttenasaṅgahitāsaṅgahitapadaniddeso cuddasamo.
 Dhātukathāpakaraṇaṃ niṭṭhitaṃ. ^3-518
 
+[^f1]: vibha. dukapañhāpucchakepi
+
 [^d1]: upādānaṃ… kammabhavo ༼sī. | syā.༽ upādānapaccayā kammabhavo
 [^d2]: Parittārammaṇā ༼?༽ parittāramaṇā
-[^d3]: na hetū ahetukā ༼syā. | ka.༽ na hetū ahetukā vibha. dukapañhāpucchakepi
+[^d3]: na hetū ahetukā ༼syā. | ka.༽ na hetū ahetukā
 [^d4]: punadeva ༼pī.༽ punareva
 [^d5]: kammabhavena ༼syā.༽ upādānapaccayā kammabhavena
 [^d6]: cūḷantaradukā ༼sī.༽ cullantaradukā

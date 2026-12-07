@@ -17,7 +17,7 @@ other_ids:
   - tipitaka.org: abh01m
 text_id: aESli4ftWbfCasKi38G6L
 edition_id: 3HVgyHTqmKI7lKjECtbsh
-toc_id: 0j1kIGRP6VTF7ugwcfIAj
+toc_id: CDBVdHBxVoLhVBqX8xMKz
 ---
 
 Namo tassa bhagavato arahato sammāsambuddhassa ^T-1
@@ -2202,7 +2202,7 @@ Rūpāvacarakusalaṃ. ^1-264e
 
 #### Arūpāvacarakusalaṃ ^1-1-3-0
 
-##### Cattāri arūpajhānāni [arūpajjhānāni (sī. syā.)] soḷasakkhattukāni ^1-1-3-1-0
+##### Cattāri arūpajhānāni soḷasakkhattukāni ^1-1-3-1-0
 
 Katame dhammā kusalā? Yasmiṃ samaye arūpūpapattiyā maggaṃ bhāveti sabbaso rūpasaññānaṃ samatikkamā ^1-265a
 

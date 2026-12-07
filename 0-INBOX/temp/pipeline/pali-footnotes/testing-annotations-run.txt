@@ -1,0 +1,42 @@
+send   pi-2
+         sync durchens on KAoqSlcxrqMtx3VRwmnPX  (delete what differs, post what is missing)
+           durchens now match: 116
+send   pi-3
+         sync durchens on ygJ9vnhenIaGvUeIfRJ9i  (delete what differs, post what is missing)
+           durchens now match: 11
+send   pi-4
+         sync durchens on 4bCOP5KnJqlcTxSBZXYA3  (delete what differs, post what is missing)
+           durchens now match: 91
+send   pi-5
+         sync durchens on WjnE60LMIzQETFlXoh9Hd  (delete what differs, post what is missing)
+           durchens now match: 153
+send   pi-6
+         sync durchens on vYtNelE9z5AWQ0jAv82cC  (delete what differs, post what is missing)
+           durchens now match: 39
+send   pi-7
+         sync durchens on 03TkdCHL1y2qqnI0aVBNG  (delete what differs, post what is missing)
+           durchens now match: 22
+
+text update on testing: 6 note(s) sent, 6 done, 0 failed, 0 not possible, 0 blocked
+durchens exit 0
+send   pi-2
+         POST /v2/editions/<edition>/footnotes  (27)
+           27 footnotes read back
+send   pi-3
+         POST /v2/editions/<edition>/footnotes  (1)
+           1 footnotes read back
+send   pi-4
+         POST /v2/editions/<edition>/footnotes  (40)
+           40 footnotes read back
+send   pi-5
+         POST /v2/editions/<edition>/footnotes  (231)
+           231 footnotes read back
+send   pi-6
+         POST /v2/editions/<edition>/footnotes  (8)
+           8 footnotes read back
+send   pi-7
+         POST /v2/editions/<edition>/footnotes  (8)
+           8 footnotes read back
+
+text push on testing: 6 note(s) sent, 6 done, 0 failed, 0 not possible, 0 blocked
+footnotes exit 0

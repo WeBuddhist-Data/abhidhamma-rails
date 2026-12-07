@@ -1,0 +1,42 @@
+send   pi-2-english-plain
+         PATCH /v2/editions/DSHz6piqLAWwZPzL7GpkK/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-2-english-plain-subtitle
+         PATCH /v2/editions/I41E17b1lMVteGaZwDWty/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-4-english-plain
+         PATCH /v2/editions/E9ox1ON9xZVrrjoaE5sHJ/content × 1  (in place)
+           1 edit(s) applied; content and spans read back equal
+
+translation update on prod: 3 note(s) sent, 3 done, 0 failed, 0 not possible, 0 blocked
+content exit 0
+send   pi-2-english-plain
+         sync durchens on DSHz6piqLAWwZPzL7GpkK  (delete what differs, post what is missing)
+           durchens now match: 9
+send   pi-2-english-plain-subtitle
+         sync durchens on I41E17b1lMVteGaZwDWty  (delete what differs, post what is missing)
+           durchens now match: 9
+send   pi-4-english-plain
+         sync durchens on E9ox1ON9xZVrrjoaE5sHJ  (delete what differs, post what is missing)
+           durchens now match: 11
+
+translation update on prod: 3 note(s) sent, 3 done, 0 failed, 0 not possible, 0 blocked
+durchens exit 0
+send   pi-2-english-plain
+         sync footnotes on DSHz6piqLAWwZPzL7GpkK  (delete what differs, post what is missing)
+           5 footnotes read back
+send   pi-2-english-plain-subtitle
+         sync footnotes on I41E17b1lMVteGaZwDWty  (delete what differs, post what is missing)
+           5 footnotes read back
+
+translation update on prod: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked
+footnotes update exit 0
+send   pi-4-english-plain
+         POST /v2/editions/<edition>/footnotes  (3)
+           3 footnotes read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked
+footnotes push exit 0
+
+3 notes on prod:
+  ok                        3

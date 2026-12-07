@@ -487,7 +487,7 @@ What kind of person is one who is stingy? In this context, what is stinginess? T
 
 ![[1-SOURCES/Text/pi-4.md#^4-51]]
 
-What kind of person is one who is crafty? In this context, what is craftiness? Here, someone is crafty, thoroughly crafty. ↩️ Whatever crafty behaviour there is in that, being crafty, craftiness, scheming, schemingness[^d4], wiliness, guile – ↩️ this is called craftiness. The person in whom this craftiness is not abandoned – this person is called "one who is crafty". ^4-51
+What kind of person is one who is crafty? In this context, what is craftiness? Here, someone is crafty, thoroughly crafty. ↩️ Whatever crafty behaviour there is in that, being crafty, craftiness, scheming, schemingness[^d4][^f1], wiliness, guile – ↩️ this is called craftiness. The person in whom this craftiness is not abandoned – this person is called "one who is crafty". ^4-51
 
 ![[1-SOURCES/Text/pi-4.md#^4-52]]
 
@@ -1101,7 +1101,7 @@ On seeing a form with the eye, they do not grasp at its appearance or grasp at i
 ![[1-SOURCES/Text/pi-4.md#^4-182]]
 
 They act with clear awareness when going forward and coming back; they act with clear awareness when looking ahead and looking around; they act with clear awareness when bending and stretching; ↩️ they act with clear awareness when wearing their outer robe, carrying their bowl, and wearing their robes; they act with clear awareness when eating, drinking, chewing and tasting; ↩️ they act with clear awareness when defecating and urinating; they act with clear awareness when walking, standing, sitting, asleep, awake, speaking and keeping silent. ↩️
-Possessing this noble body of moral discipline, this noble restraint of the faculties, ↩️ this noble mindfulness and clear awareness, and this noble contentment [see Ma. Ni. 2 Kandaraka Sutta; and A. Ni. 1 Attantapa Sutta], ↩️ they resort to a secluded dwelling: a forest, the foot of a tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest thicket, the open air, a heap of straw. ↩️ After the meal, returning from their almsround, they sit down, fold their legs crosswise, set their body upright, and establish mindfulness in front of them. ↩️ Having abandoned covetousness for the world, they live with a mind free of covetousness; they cleanse their mind of covetousness. ↩️ Having abandoned ill will and hatred, they live with a mind free of ill will, with compassion for the welfare of all living beings; they cleanse their mind of ill will and hatred. ↩️ Having abandoned sloth and drowsiness, they live free of sloth and drowsiness, perceiving light, mindful and clearly comprehending; they cleanse their mind of sloth and drowsiness. ↩️ Having abandoned restlessness and remorse, they live without restlessness, with a mind calm within; they cleanse their mind of restlessness and remorse. ↩️ Having abandoned doubt, they live beyond doubt, without uncertainty about wholesome states; they cleanse their mind of doubt. ^4-182
+Possessing this noble body of moral discipline, this noble restraint of the faculties, ↩️ this noble mindfulness and clear awareness, and this noble contentment[^f2], ↩️ they resort to a secluded dwelling: a forest, the foot of a tree, a mountain, a ravine, a hillside cave, a charnel ground, a forest thicket, the open air, a heap of straw. ↩️ After the meal, returning from their almsround, they sit down, fold their legs crosswise, set their body upright, and establish mindfulness in front of them. ↩️ Having abandoned covetousness for the world, they live with a mind free of covetousness; they cleanse their mind of covetousness. ↩️ Having abandoned ill will and hatred, they live with a mind free of ill will, with compassion for the welfare of all living beings; they cleanse their mind of ill will and hatred. ↩️ Having abandoned sloth and drowsiness, they live free of sloth and drowsiness, perceiving light, mindful and clearly comprehending; they cleanse their mind of sloth and drowsiness. ↩️ Having abandoned restlessness and remorse, they live without restlessness, with a mind calm within; they cleanse their mind of restlessness and remorse. ↩️ Having abandoned doubt, they live beyond doubt, without uncertainty about wholesome states; they cleanse their mind of doubt. ^4-182
 
 ![[1-SOURCES/Text/pi-4.md#^4-183]]
 
@@ -1261,7 +1261,7 @@ End of the exposition of sevens. ^4-206
 
 ![[1-SOURCES/Text/pi-4.md#^4-207]]
 
-In this context, what are the four persons who possess the path and the four persons who possess the fruit? A stream-enterer, and one practising to realize the fruit of stream-entry; ↩️ a once-returner, and one practising to realize the fruit of once-returning; a non-returner, and one practising to realize the fruit of non-returning; ↩️ an arahant, and one practising to realize the fruit of arahantship[^d11]; these are the four persons who possess the path, and these are the four persons who possess the fruit.
+In this context, what are the four persons who possess the path and the four persons who possess the fruit? A stream-enterer, and one practising to realize the fruit of stream-entry; ↩️ a once-returner, and one practising to realize the fruit of once-returning; a non-returner, and one practising to realize the fruit of non-returning; ↩️ an arahant, and one practising to realize the fruit of arahantship[^d11][^f3]; these are the four persons who possess the path, and these are the four persons who possess the fruit.
 End of the exposition of eights. ^4-207
 
 #### Description of Nines of Persons ^4-1-9-0
@@ -1289,14 +1289,18 @@ That is what the description of persons covers.
 End of the exposition of tens.
 The treatise, the Description of Persons, is complete. ^4-209
 
+[^f1]: Likewise in the exposition of the pairs in the Analysis of Minor Matters.
+[^f2]: See Ma. Ni. 2 Kandaraka Sutta; and A. Ni. 1 Attantapa Sutta.
+[^f3]: A. Ni. 8.59
+
 [^d1]: One practising to realize the fruit of arahantship ༼Sri Lankan edition༽ One practising for arahantship
 [^d2]: mastery of the powers ༼Pali Text Society edition༽ mastery of the fruits
 [^d3]: a returner ༼Thai edition | Cambodian edition༽ a stream-enterer or a once-returner
-[^d4]: scheming, schemingness ༼Thai edition༽ hardness, toughness (likewise in the exposition of the pairs in the Analysis of Minor Matters)
+[^d4]: scheming, schemingness ༼Thai edition༽ hardness, toughness
 [^d5]: who have gone rightly ༼Cambodian edition༽ who are united
 [^d6]: one who satisfies others ༼Sri Lankan edition༽ one who satisfies others, this person is called "one who is satisfied"
 [^d7]: a new hall ༼Sri Lankan edition༽ a new sacrificial hall
 [^d8]: a rough antelope hide ༼Thai edition | Cambodian edition༽ an antelope hide with the hooves
 [^d9]: (let so many horses be slaughtered for the sacrifice) ༼Sri Lankan edition༽ ( )
 [^d10]: living apart ༼Cambodian edition༽ not engaging in it
-[^d11]: one practising to realize the fruit of arahantship ༼Thai edition | Cambodian edition༽ one practising for arahantship (A. Ni. 8.59)
+[^d11]: one practising to realize the fruit of arahantship ༼Thai edition | Cambodian edition༽ one practising for arahantship

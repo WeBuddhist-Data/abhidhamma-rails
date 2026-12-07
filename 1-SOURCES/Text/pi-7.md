@@ -9875,7 +9875,7 @@ Saṃsaṭṭhavāro. ^7-11-44
 
 ######## *Hetupaccayo* ^7-2-1-1-5-38-1-0
 
-Ācayagāmī[^d16] dhammo ācayagāmissa dhammassa hetupaccayena paccayo – ācayagāmī hetū sampayuttakānaṃ khandhānaṃ hetupaccayena paccayo. ↩️ (1)
+Ācayagāmī[^d16][^f1] dhammo ācayagāmissa dhammassa hetupaccayena paccayo – ācayagāmī hetū sampayuttakānaṃ khandhānaṃ hetupaccayena paccayo. ↩️ (1)
 Ācayagāmī dhammo nevācayagāmināpacayagāmissa dhammassa hetupaccayena paccayo – ↩️ ācayagāmī hetū cittasamuṭṭhānānaṃ rūpānaṃ hetupaccayena paccayo. (2)
 Ācayagāmī dhammo ācayagāmissa ca nevācayagāmināpacayagāmissa ca ↩️ dhammassa hetupaccayena paccayo – ācayagāmī hetū sampayuttakānaṃ khandhānaṃ cittasamuṭṭhānānañca rūpānaṃ hetupaccayena paccayo. ↩️ (3)
 Apacayagāmī dhammo apacayagāmissa dhammassa hetupaccayena paccayo… tīṇi. ↩️
@@ -11008,7 +11008,7 @@ Appamāṇo dhammo parittassa dhammassa pacchājātapaccayena paccayo – ↩️
 ######## *Āsevanapaccayo* ^7-2-1-1-7-29-11-0
 
 Paritto dhammo parittassa dhammassa āsevanapaccayena paccayo – purimā purimā parittā khandhā pacchimānaṃ ↩️ pacchimānaṃ parittānaṃ khandhānaṃ…pe… anulomaṃ gotrabhussa, anulomaṃ vodānassa āsevanapaccayena paccayo. (1) ↩️
-Paritto dhammo mahaggatassa dhammassa āsevanapaccayena paccayo – paṭhamassa jhānassa parikammaṃ tasseva[^d18] āsevanapaccayena paccayo…pe… ↩️ nevasaññānāsaññāyatanassa parikammaṃ tasseva[^d19] āsevanapaccayena paccayo. ↩️ Dibbassa cakkhussa parikammaṃ…pe… anāgataṃsañāṇassa parikammaṃ anāgataṃsañāṇassa āsevanapaccayena paccayo. ↩️ (2)
+Paritto dhammo mahaggatassa dhammassa āsevanapaccayena paccayo – paṭhamassa jhānassa parikammaṃ tasseva[^d18] āsevanapaccayena paccayo…pe… ↩️ nevasaññānāsaññāyatanassa parikammaṃ tasseva[^d19][^f2] āsevanapaccayena paccayo. ↩️ Dibbassa cakkhussa parikammaṃ…pe… anāgataṃsañāṇassa parikammaṃ anāgataṃsañāṇassa āsevanapaccayena paccayo. ↩️ (2)
 Paritto dhammo appamāṇassa dhammassa āsevanapaccayena paccayo – gotrabhu maggassa… ↩️ vodānaṃ maggassa āsevanapaccayena paccayo. (3)
 Mahaggato dhammo mahaggatassa dhammassa āsevanapaccayena paccayo – ↩️ purimā purimā mahaggatā khandhā pacchimānaṃ pacchimānaṃ mahaggatānaṃ khandhānaṃ…pe… āsevanapaccayena paccayo. (1) ^7-13-77
 
@@ -13516,7 +13516,7 @@ Hetu dhammo hetussa dhammassa ārammaṇapaccayena paccayo – hetuṃ ārabbha 
 Hetu dhammo nahetussa dhammassa ārammaṇapaccayena paccayo – hetuṃ ārabbha nahetū khandhā uppajjanti. ↩️ (2)
 Hetu dhammo hetussa ca nahetussa ca dhammassa ārammaṇapaccayena paccayo – hetuṃ ārabbha hetū ca sampayuttakā ca khandhā uppajjanti. (3) ^7-24-18
 
-Nahetu dhammo nahetussa dhammassa ārammaṇapaccayena paccayo – dānaṃ datvā sīlaṃ…pe… uposathakammaṃ katvā taṃ paccavekkhati, ↩️ pubbe suciṇṇāni paccavekkhati. Jhānā vuṭṭhahitvā…pe… ariyā maggā vuṭṭhahitvā maggaṃ paccavekkhanti, phalaṃ…pe… ↩️ nibbānaṃ…pe… nibbānaṃ gotrabhussa, vodānassa, maggassa, phalassa, āvajjanāya ārammaṇapaccayena paccayo. ↩️ Ariyā nahetū pahīne kilese paccavekkhanti, vikkhambhite kilese paccavekkhanti, pubbe samudāciṇṇe kilese jānanti, ↩️ cakkhuṃ…pe… vatthuṃ, nahetū khandhe aniccato…pe… domanassaṃ uppajjati; dibbena cakkhunā rūpaṃ passati, ↩️ dibbāya sotadhātuyā saddaṃ suṇāti, cetopariyañāṇena nahetucittasamaṅgissa cittaṃ jānāti. ↩️ Ākāsānañcāyatanaṃ[^d20] viññāṇañcāyatanassa…pe… ākiñcaññāyatanaṃ nevasaññānāsaññāyatanassa…pe… ↩️ rūpāyatanaṃ cakkhuviññāṇassa…pe… phoṭṭhabbāyatanaṃ kāyaviññāṇassa …pe… nahetū khandhā iddhividhañāṇassa, cetopariyañāṇassa, ↩️ pubbenivāsānussatiñāṇassa, yathākammūpagañāṇassa, anāgataṃsañāṇassa, āvajjanāya ārammaṇapaccayena paccayo. ↩️ (1)
+Nahetu dhammo nahetussa dhammassa ārammaṇapaccayena paccayo – dānaṃ datvā sīlaṃ…pe… uposathakammaṃ katvā taṃ paccavekkhati, ↩️ pubbe suciṇṇāni paccavekkhati. Jhānā vuṭṭhahitvā…pe… ariyā maggā vuṭṭhahitvā maggaṃ paccavekkhanti, phalaṃ…pe… ↩️ nibbānaṃ…pe… nibbānaṃ gotrabhussa, vodānassa, maggassa, phalassa, āvajjanāya ārammaṇapaccayena paccayo. ↩️ Ariyā nahetū pahīne kilese paccavekkhanti, vikkhambhite kilese paccavekkhanti, pubbe samudāciṇṇe kilese jānanti, ↩️ cakkhuṃ…pe… vatthuṃ, nahetū khandhe aniccato…pe… domanassaṃ uppajjati; dibbena cakkhunā rūpaṃ passati, ↩️ dibbāya sotadhātuyā saddaṃ suṇāti, cetopariyañāṇena nahetucittasamaṅgissa cittaṃ jānāti. ↩️ Ākāsānañcāyatanaṃ[^d20][^f3] viññāṇañcāyatanassa…pe… ākiñcaññāyatanaṃ nevasaññānāsaññāyatanassa…pe… ↩️ rūpāyatanaṃ cakkhuviññāṇassa…pe… phoṭṭhabbāyatanaṃ kāyaviññāṇassa …pe… nahetū khandhā iddhividhañāṇassa, cetopariyañāṇassa, ↩️ pubbenivāsānussatiñāṇassa, yathākammūpagañāṇassa, anāgataṃsañāṇassa, āvajjanāya ārammaṇapaccayena paccayo. ↩️ (1)
 Nahetu dhammo hetussa dhammassa ārammaṇapaccayena paccayo – dānaṃ datvā (paṭhamagamanaṃyeva, āvajjanā natthi. ↩️ Rūpāyatanaṃ cakkhuviññāṇassa…pe… phoṭṭhabbāyatanaṃ kāyaviññāṇassāti idaṃ natthi). (2)
 Nahetu dhammo hetussa ca ↩️ nahetussa ca dhammassa ārammaṇapaccayena paccayo – dānaṃ datvā sīlaṃ…pe… uposathakammaṃ katvā taṃ paccavekkhati, ↩️ taṃ ārabbha hetū ca sampayuttakā ca khandhā uppajjanti (tattha tattha ṭhitena imaṃ kātabbaṃ dutiyagamanasadisaṃ). (3) ^7-24-19
 
@@ -38986,7 +38986,7 @@ Nanevavipākanavipākadhammadhammaṃ naabyākataṃ dhammaṃ paṭicca…. ^7-
 
 ##### 4-1. Upādinnattika-kusalattikaṃ ^7-5-7-16-0
 
-Naupādinnupādāniyaṃ nakusalaṃ {ito paṭṭhāya yāva ajjhattārammaṇattikā sabbapotthakesu akusalābyākatapadāni na dissanti, ↩️ vedanāttika sanidassanattikesu viya nanu tehipi bhavitabbaṃ} dhammaṃ paṭicca…pe… ↩️ naanupādinnupādāniyaṃ nakusalaṃ dhammaṃ paṭicca…pe… naanupādinnaanupādāniyaṃ nakusalaṃ dhammaṃ paṭicca…. ^7-61-45
+Naupādinnupādāniyaṃ nakusalaṃ[^f4] ↩️ dhammaṃ paṭicca…pe… ↩️ naanupādinnupādāniyaṃ nakusalaṃ dhammaṃ paṭicca…pe… naanupādinnaanupādāniyaṃ nakusalaṃ dhammaṃ paṭicca…. ^7-61-45
 
 ##### 5-1. Saṃkiliṭṭhattika-kusalattikaṃ ^7-5-7-17-0
 
@@ -39879,7 +39879,7 @@ Hetuyā nava. (Sabbattha vitthāro.) ^7-64-13
 ###### 1-7. Paṭiccavārādi ^7-5-10-14-1-0
 
 Lokiyaṃ dhammaṃ paṭicca nalokuttaro dhammo uppajjati hetupaccayā. (1)
-Lokuttaraṃ dhammaṃ paṭicca nalokuttaro dhammo uppajjati ↩️ hetupaccayā. Lokuttaraṃ dhammaṃ paṭicca nalokiyo dhammo uppajjati hetupaccayā. (Lokuttaraṃ dhammaṃ paṭicca nalokiyo ca nalokuttaro ca ↩️ dhammā uppajjanti hetupaccayā.) {ayaṃ saṅkhyā vicāretabbā, nalokiyanalokuttaradhammo nāma natthi} (3) ↩️
+Lokuttaraṃ dhammaṃ paṭicca nalokuttaro dhammo uppajjati ↩️ hetupaccayā. Lokuttaraṃ dhammaṃ paṭicca nalokiyo dhammo uppajjati hetupaccayā. (Lokuttaraṃ dhammaṃ paṭicca nalokiyo ca nalokuttaro ca ↩️ dhammā uppajjanti hetupaccayā.)[^f5] (3) ↩️
 Lokiyañca lokuttarañca dhammaṃ paṭicca nalokuttaro dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)
 Hetuyā pañca. (Sabbattha pañca.) ^7-64-14
 
@@ -41031,7 +41031,7 @@ Savitakkasavicāraṃ nahetuṃ dhammaṃ paṭicca naavitakkavicāramatto nanah
 ##### 7-1. Pītittika-hetudukaṃ ^7-5-12-34-0
 
 Pītisahagataṃ hetuṃ dhammaṃ paṭicca napītisahagato nahetu dhammo uppajjati hetupaccayā… hetuyā aṭṭhavīsa. ↩️
-Pītisahagataṃ nahetuṃ dhammaṃ paṭicca naupekkhāsahagato nanahetu dhammo uppajjati hetupaccayā… hetuyā aṭṭhārasa {hetuyā aṭṭha?}. ^7-66-73
+Pītisahagataṃ nahetuṃ dhammaṃ paṭicca naupekkhāsahagato nanahetu dhammo uppajjati hetupaccayā… hetuyā aṭṭhārasa[^f6]. ^7-66-73
 
 ##### 8-1. Dassanattika-hetudukaṃ ^7-5-12-35-0
 
@@ -41076,7 +41076,7 @@ Micchattaniyataṃ nahetuṃ dhammaṃ paṭicca nasammattaniyato nanahetu dhamm
 ##### 16-1. Maggārammaṇattika-hetudukaṃ ^7-5-12-43-0
 
 Maggārammaṇaṃ hetuṃ dhammaṃ paṭicca namaggārammaṇo nahetu dhammo uppajjati hetupaccayā… hetuyā pañcavīsa. ↩️
-Maggārammaṇaṃ nahetuṃ dhammaṃ paṭicca namaggahetuko nanahetu dhammo uppajjati hetupaccayā… hetuyā terasa {hetuyā aṭṭha?}. ^7-66-82
+Maggārammaṇaṃ nahetuṃ dhammaṃ paṭicca namaggahetuko nanahetu dhammo uppajjati hetupaccayā… hetuyā terasa[^f7]. ^7-66-82
 
 ##### 17-1. Uppannattika-hetudukaṃ ^7-5-12-44-0
 
@@ -42133,7 +42133,7 @@ Nahīnaṃ dhammaṃ paṭicca majjhimo dhammo uppajjati hetupaccayā… hetuyā
 
 Namicchattaniyataṃ dhammaṃ paṭicca sammattaniyato dhammo uppajjati hetupaccayā… hetuyā aṭṭhārasa. ^7-69-23
 
-Namaggārammaṇaṃ dhammaṃ paṭicca maggahetuko dhammo uppajjati hetupaccayā… hetuyā dasa {hetuyā aṭṭha?}. ^7-69-24
+Namaggārammaṇaṃ dhammaṃ paṭicca maggahetuko dhammo uppajjati hetupaccayā… hetuyā dasa[^f8]. ^7-69-24
 
 ##### Uppannattikaṃ ^7-5-15-17-0
 
@@ -44022,6 +44022,15 @@ Dhammapaccanīyānulome dukadukapaṭṭhānaṃ niṭṭhitaṃ.
 Paccanīyānulomapaṭṭhānaṃ niṭṭhitaṃ.
 Paṭṭhānapakaraṇaṃ niṭṭhitaṃ. ^7-74-92
 
+[^f1]: evamuparipi
+[^f2]: aññesu tikesu oloketabbaṃ
+[^f3]: evamuparipi tīsu ṭhānesu
+[^f4]: ito paṭṭhāya yāva ajjhattārammaṇattikā sabbapotthakesu akusalābyākatapadāni na dissanti, vedanāttika sanidassanattikesu viya nanu tehipi bhavitabbaṃ
+[^f5]: ayaṃ saṅkhyā vicāretabbā, nalokiyanalokuttaradhammo nāma natthi
+[^f6]: hetuyā aṭṭha?
+[^f7]: hetuyā aṭṭha?
+[^f8]: hetuyā aṭṭha?
+
 [^d1]: paccayo ༼syā.༽ paccayoti
 [^d2]: kiñci kāle ༼syā.༽ kañci kālaṃ
 [^d3]: kabaḷīkāro ༼ka. | sī. | syā.༽ kabaḷiṅkāro
@@ -44037,10 +44046,10 @@ Paṭṭhānapakaraṇaṃ niṭṭhitaṃ. ^7-74-92
 [^d13]: kātabbā ༼sī.༽ kātabbaṃ
 [^d14]: Naanantarampi ༼ka.༽ naanantarepi
 [^d15]: nānākkhaṇikā ༼syā. | ka.༽ nānākhaṇikā
-[^d16]: Ācayagāmī ༼sī. | syā.༽ ācayagāmi evamuparipi
+[^d16]: Ācayagāmī ༼sī. | syā.༽ ācayagāmi
 [^d17]: nevasekkhanāsekkho ༼sī.༽ nevasekhānāsekho ༼syā. | ka.༽ nevasekkhānāsekkho
 [^d18]: tasseva ༼?༽ paṭhamassa jhānassa
-[^d19]: tasseva ༼?༽ nevasaññānāsaññāyatanassa aññesu tikesu oloketabbaṃ
-[^d20]: Ākāsānañcāyatanaṃ ༼syā.༽ ākāsānañcāyatanakiriyaṃ evamuparipi tīsu ṭhānesu
+[^d19]: tasseva ༼?༽ nevasaññānāsaññāyatanassa
+[^d20]: Ākāsānañcāyatanaṃ ༼syā.༽ ākāsānañcāyatanakiriyaṃ
 [^d21]: thinamiddhanīvaraṇaṃ ༼syā.༽ thīnamiddhanīvaraṇaṃ
 [^d22]: thinaṃ ༼sī. | syā.༽ thīnaṃ

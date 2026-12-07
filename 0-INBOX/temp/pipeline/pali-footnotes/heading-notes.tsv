@@ -1,0 +1,6 @@
+# Notes that stand IN A HEADING in the edition. The parser drops durchen/footnote markers from heading
+# titles (parser.py _strip_inline_tags), so for now they are taken out of the heading and kept here.
+# When the library can hold notes in headings, put them back as durchens on the heading words.
+# User, 2026-12-07.
+book	heading_id	line	heading_now	note_in_source	as_durchen_later
+pi-1	^1-1-3-1-0	1231	Cattāri arūpajhānāni soḷasakkhattukāni	[arūpajjhānāni (sī. syā.)] after "arūpajhānāni"	arūpajhānāni ༼sī. | syā.༽ arūpajjhānāni

@@ -1,0 +1,21 @@
+send   pi-2
+         PATCH /v2/editions/KAoqSlcxrqMtx3VRwmnPX/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-2-subtitle
+         PATCH /v2/editions/7r4F04nq476FNYalLJO9e/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-4
+         PATCH /v2/editions/4bCOP5KnJqlcTxSBZXYA3/content × 3  (in place)
+           3 edit(s) applied; content and spans read back equal
+send   pi-4-subtitle
+         PATCH /v2/editions/ldPQznDlTa3DdxxvbFdZM/content × 4  (in place)
+           4 edit(s) applied; content and spans read back equal
+send   pi-5
+         PATCH /v2/editions/WjnE60LMIzQETFlXoh9Hd/content × 182  (in place)
+           182 edit(s) applied; content and spans read back equal
+send   pi-7
+         PATCH /v2/editions/03TkdCHL1y2qqnI0aVBNG/content × 5  (in place)
+           5 edit(s) applied; content and spans read back equal
+
+text update on prod: 6 note(s) sent, 6 done, 0 failed, 0 not possible, 0 blocked
+exit 0
