@@ -1,0 +1,20 @@
+edition id from the frontmatter (checked on this environment)
+prod 2uWtIs6WrIoXPJ7rFtTlz: live 643953 chars, 1782 segments; note 466638 chars, 1782 segments
+lines 2288 -> 2288, to replace 2216; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/2216
+  sent 400/2216
+  sent 600/2216
+  sent 800/2216
+Traceback (most recent call last):
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 160, in <module>
+    main()
+    ~~~~^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 150, in main
+    c.patch(f"/v2/editions/{eid}/content", op)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 70, in patch
+    return self.call("PATCH", path, body, timeout=timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 49, in call
+    raise ApiError(f"network error for {method} {path} on {self.env.name}: {reason}") from None
+webuddhist.api.ApiError: network error for PATCH /v2/editions/2uWtIs6WrIoXPJ7rFtTlz/content on prod: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond

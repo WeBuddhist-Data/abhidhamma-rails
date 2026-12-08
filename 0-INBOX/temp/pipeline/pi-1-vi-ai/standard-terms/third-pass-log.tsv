@@ -1,0 +1,34 @@
+rule	file	line	block	old	new	count
+A5-pannatti	1-matika	459		khái niệm	chế định	1
+A5-pannatti	1-matika	460	1-M2-108	khái niệm	chế định	1
+C-chanda	2-01-cittuppadakandam	31	1-13	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	49	1-22	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	57	1-26	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	117	1-56	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	166	1-76	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	200	1-92	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-01-cittuppadakandam	211	1-97	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-03-cittuppadakandam	29	1-289	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-03-cittuppadakandam	55	1-302	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-03-cittuppadakandam	63	1-306	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-03-cittuppadakandam	123	1-336	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-04-cittuppadakandam	25	1-376	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-04-cittuppadakandam	39	1-383	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-04-cittuppadakandam	43	1-385	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-04-cittuppadakandam	65	1-396	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+C-chanda	2-05-cittuppadakandam	187	1-571	sự không buông bỏ dục	sự không buông bỏ ý muốn	1
+A2-uddesa	3-01-rupakandam	3	1-2-1-0	Phần nêu đề mục	Phần xiển thuật	1
+A1-niddesa	3-01-rupakandam	183	1-2-3-1-0	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A1-niddesa	3-01-rupakandam	187	1-594	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A1-niddesa	3-02-rupakandam	1	1-2-3-2-0	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A1-niddesa	3-02-rupakandam	307	1-743	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A1-niddesa	3-03-rupakandam	1	1-2-3-3-0	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A1-niddesa	3-03-rupakandam	279	1-881	Giải thích phân loại theo nhóm	Xiển minh phân loại theo nhóm	1
+A6-anantarika	4-01-nikkhepakandam	105	1-1035	có quả không gián đoạn	vô gián	1
+A6-anantarika	4-02-nikkhepakandam	304	1-1297	có quả không gián đoạn	vô gián	1
+A8-sucarita	4-03-nikkhepakandam	21	1-1312	Hành vi tốt bằng thân, hành vi tốt bằng lời nói, hành vi tốt bằng ý	Thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh	1
+A5-pannatti	4-03-nikkhepakandam	23	1-1313	khái niệm	chế định	1
+A5-pannatti	4-03-nikkhepakandam	25	1-1314	khái niệm	chế định	1
+A5-pannatti	4-03-nikkhepakandam	27	1-1315	khái niệm	chế định	4
+C-chanda	4-03-nikkhepakandam	151	1-1377	khởi lên dục	khởi lên ý muốn	4
+C-chanda	4-03-nikkhepakandam	155	1-1379	sự không buông bỏ dục	sự không buông bỏ ý muốn	1

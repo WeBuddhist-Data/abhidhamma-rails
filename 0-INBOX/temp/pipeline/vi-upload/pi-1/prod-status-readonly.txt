@@ -1,0 +1,11 @@
+
+2 notes on prod:
+  details-changed           2   -> update --only details
+  resegment-needed          2   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-1-vietnamese-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1782 -> 1782 segments)
+details-changed, resegment-needed        pi-1-vietnamese-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (4333 -> 4333 segments)

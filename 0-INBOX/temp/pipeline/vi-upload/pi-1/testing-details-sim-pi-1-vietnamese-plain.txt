@@ -1,0 +1,4 @@
+plan   pi-1-vietnamese-plain
+         PATCH /v2/texts/vdSwRV9BRRI1r3ljCzIpB  (title)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,1380 @@
+{
+  "sections": [
+    {
+      "title": {
+        "vi": "Tạng Vi Diệu Pháp"
+      },
+      "span": {
+        "start": 53,
+        "end": 466638
+      },
+      "subsections": [
+        {
+          "title": {
+            "vi": "Bộ Pháp Tụ"
+          },
+          "span": {
+            "start": 53,
+            "end": 466638
+          },
+          "subsections": [
+            {
+              "title": {
+                "vi": "Mẫu đề"
+              },
+              "span": {
+                "start": 53,
+                "end": 11924
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Mẫu đề tam đề"
+                  },
+                  "span": {
+                    "start": 53,
+                    "end": 2213
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề nhị đề"
+                  },
+                  "span": {
+                    "start": 2213,
+                    "end": 11924
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Chùm nhân"
+                      },
+                      "span": {
+                        "start": 2213,
+                        "end": 2666
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đỉnh"
+                      },
+                      "span": {
+                        "start": 2666,
+                        "end": 3006
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm lậu"
+                      },
+                      "span": {
+                        "start": 3006,
+                        "end": 3468
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm kiết sử"
+                      },
+                      "span": {
+                        "start": 3468,
+                        "end": 4011
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phược"
+                      },
+                      "span": {
+                        "start": 4011,
+                        "end": 4518
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm bộc lưu"
+                      },
+                      "span": {
+                        "start": 4518,
+                        "end": 5061
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm ách"
+                      },
+                      "span": {
+                        "start": 5061,
+                        "end": 5532
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm cái"
+                      },
+                      "span": {
+                        "start": 5532,
+                        "end": 6003
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm khinh thị"
+                      },
+                      "span": {
+                        "start": 6003,
+                        "end": 6457
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đại"
+                      },
+                      "span": {
+                        "start": 6457,
+                        "end": 7532
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm thủ"
+                      },
+                      "span": {
+                        "start": 7532,
+                        "end": 8003
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phiền não"
+                      },
+                      "span": {
+                        "start": 8003,
+                        "end": 8733
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề yêu bối"
+                      },
+                      "span": {
+                        "start": 8733,
+                        "end": 9916
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Mẫu đề nhị đề kinh"
+                      },
+                      "span": {
+                        "start": 9916,
+                        "end": 11924
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phần về sự sinh khởi của tâm"
+              },
+              "span": {
+                "start": 11924,
+                "end": 210870
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Tâm thiện dục giới"
+                  },
+                  "span": {
+                    "start": 11924,
+                    "end": 50671
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Phân theo từng từ"
+                      },
+                      "span": {
+                        "start": 11924,
+                        "end": 26781
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Mục về các thành phần"
+                      },
+                      "span": {
+                        "start": 26781,
+                        "end": 40242
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Mục về tánh không"
+                      },
+                      "span": {
+                        "start": 40242,
+                        "end": 50671
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Tâm thiện sắc giới"
+                  },
+                  "span": {
+                    "start": 50671,
+                    "end": 92254
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Phương pháp chia bốn"
+                      },
+                      "span": {
+                        "start": 50671,
+                        "end": 54816
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phương pháp chia năm"
+                      },
+                      "span": {
+                        "start": 54816,
+                        "end": 59692
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bốn cách thực hành"
+                      },
+                      "span": {
+                        "start": 59692,
+                        "end": 61157
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bốn loại cảnh"
+                      },
+                      "span": {
+                        "start": 61157,
+                        "end": 62679
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 62679,
+                        "end": 68660
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tám biến xứ, phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 68660,
+                        "end": 69062
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các thắng xứ hy thiểu"
+                      },
+                      "span": {
+                        "start": 69062,
+                        "end": 69798
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bốn cách thực hành"
+                      },
+                      "span": {
+                        "start": 69798,
+                        "end": 71775
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Hai loại cảnh"
+                      },
+                      "span": {
+                        "start": 71775,
+                        "end": 72995
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân tích theo tám cách"
+                      },
+                      "span": {
+                        "start": 72995,
+                        "end": 77029
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Đây cũng là phân tích theo tám cách"
+                      },
+                      "span": {
+                        "start": 77029,
+                        "end": 77847
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Loại vô lượng"
+                      },
+                      "span": {
+                        "start": 77847,
+                        "end": 78583
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bốn cách thực hành"
+                      },
+                      "span": {
+                        "start": 78583,
+                        "end": 80560
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Hai loại cảnh"
+                      },
+                      "span": {
+                        "start": 80560,
+                        "end": 81780
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Thêm một phân tích theo tám cách"
+                      },
+                      "span": {
+                        "start": 81780,
+                        "end": 85823
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Đây cũng là phân tích theo tám cách"
+                      },
+                      "span": {
+                        "start": 85823,
+                        "end": 87572
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ba giải thoát, phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 87572,
+                        "end": 88405
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Bốn thiền về nơi an trú cao thượng, phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 88405,
+                        "end": 91314
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Thiền về sự không đẹp đẽ, phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 91314,
+                        "end": 92254
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Tâm thiện vô sắc giới"
+                  },
+                  "span": {
+                    "start": 92254,
+                    "end": 93614
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Bốn thiền vô sắc, phân tích theo mười sáu cách"
+                      },
+                      "span": {
+                        "start": 92254,
+                        "end": 93614
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Tâm thiện thuộc ba cõi"
+                  },
+                  "span": {
+                    "start": 93614,
+                    "end": 98656
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Tâm thiện dục giới"
+                      },
+                      "span": {
+                        "start": 93614,
+                        "end": 94838
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tâm thiện sắc giới"
+                      },
+                      "span": {
+                        "start": 94838,
+                        "end": 96047
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tâm thiện vô sắc giới"
+                      },
+                      "span": {
+                        "start": 96047,
+                        "end": 98656
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Tâm thiện siêu thế"
+                  },
+                  "span": {
+                    "start": 98656,
+                    "end": 127951
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Cách thực hành đơn thuần"
+                      },
+                      "span": {
+                        "start": 98656,
+                        "end": 118787
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tánh không"
+                      },
+                      "span": {
+                        "start": 118787,
+                        "end": 119436
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Cách thực hành dựa trên tánh không"
+                      },
+                      "span": {
+                        "start": 119436,
+                        "end": 121229
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Vô nguyện"
+                      },
+                      "span": {
+                        "start": 121229,
+                        "end": 121875
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Cách thực hành dựa trên vô nguyện"
+                      },
+                      "span": {
+                        "start": 121875,
+                        "end": 123659
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Hai mươi phương pháp lớn"
+                      },
+                      "span": {
+                        "start": 123659,
+                        "end": 124393
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Trưởng"
+                      },
+                      "span": {
+                        "start": 124393,
+                        "end": 127951
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Mười hai tâm bất thiện"
+                  },
+                  "span": {
+                    "start": 127951,
+                    "end": 149289
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Loại vô ký là dị thục quả"
+                  },
+                  "span": {
+                    "start": 149289,
+                    "end": 168051
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Năm loại thức là dị thục quả thiện"
+                      },
+                      "span": {
+                        "start": 149289,
+                        "end": 154702
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý giới là dị thục quả thiện"
+                      },
+                      "span": {
+                        "start": 154702,
+                        "end": 157698
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý thức giới là dị thục quả thiện, câu hành với hỷ thọ"
+                      },
+                      "span": {
+                        "start": 157698,
+                        "end": 160922
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý thức giới là dị thục quả thiện, câu hành với xả"
+                      },
+                      "span": {
+                        "start": 160922,
+                        "end": 163976
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tám đại dị thục quả"
+                      },
+                      "span": {
+                        "start": 163976,
+                        "end": 164660
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Dị thục quả sắc giới"
+                      },
+                      "span": {
+                        "start": 164660,
+                        "end": 165625
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Dị thục quả vô sắc giới"
+                      },
+                      "span": {
+                        "start": 165625,
+                        "end": 168051
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Dị thục quả siêu thế: quả của đạo thứ nhất"
+                  },
+                  "span": {
+                    "start": 168051,
+                    "end": 200024
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Cách thực hành đơn thuần"
+                      },
+                      "span": {
+                        "start": 168051,
+                        "end": 171018
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tánh không đơn thuần"
+                      },
+                      "span": {
+                        "start": 171018,
+                        "end": 173080
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tánh không và các cách thực hành"
+                      },
+                      "span": {
+                        "start": 173080,
+                        "end": 176172
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Vô nguyện đơn thuần"
+                      },
+                      "span": {
+                        "start": 176172,
+                        "end": 178227
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Vô nguyện và các cách thực hành"
+                      },
+                      "span": {
+                        "start": 178227,
+                        "end": 181306
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Hai mươi phương pháp lớn"
+                      },
+                      "span": {
+                        "start": 181306,
+                        "end": 182309
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Cách thực hành đơn thuần, lấy dục làm trưởng"
+                      },
+                      "span": {
+                        "start": 182309,
+                        "end": 185653
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tánh không đơn thuần, lấy dục làm trưởng"
+                      },
+                      "span": {
+                        "start": 185653,
+                        "end": 198308
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Quả của đạo thứ hai trở đi"
+                      },
+                      "span": {
+                        "start": 198308,
+                        "end": 200024
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Loại vô ký là dị thục quả bất thiện"
+                  },
+                  "span": {
+                    "start": 200024,
+                    "end": 203759
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Năm loại thức là dị thục quả bất thiện"
+                      },
+                      "span": {
+                        "start": 200024,
+                        "end": 201901
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý giới là dị thục quả bất thiện"
+                      },
+                      "span": {
+                        "start": 201901,
+                        "end": 202805
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý thức giới là dị thục quả bất thiện"
+                      },
+                      "span": {
+                        "start": 202805,
+                        "end": 203759
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Loại vô ký duy tác, vô nhân"
+                  },
+                  "span": {
+                    "start": 203759,
+                    "end": 210870
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Ý giới duy tác"
+                      },
+                      "span": {
+                        "start": 203759,
+                        "end": 204663
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý thức giới duy tác, câu hành với hỷ thọ"
+                      },
+                      "span": {
+                        "start": 204663,
+                        "end": 206687
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Ý thức giới duy tác, câu hành với xả"
+                      },
+                      "span": {
+                        "start": 206687,
+                        "end": 207715
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tâm duy tác dục giới, có nhân"
+                      },
+                      "span": {
+                        "start": 207715,
+                        "end": 208421
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tâm duy tác sắc giới"
+                      },
+                      "span": {
+                        "start": 208421,
+                        "end": 209124
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tâm duy tác vô sắc giới"
+                      },
+                      "span": {
+                        "start": 209124,
+                        "end": 210870
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phần về sắc"
+              },
+              "span": {
+                "start": 210870,
+                "end": 300910
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật"
+                  },
+                  "span": {
+                    "start": 210870,
+                    "end": 211174
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề"
+                  },
+                  "span": {
+                    "start": 211174,
+                    "end": 226589
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm một"
+                      },
+                      "span": {
+                        "start": 211174,
+                        "end": 212319
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm hai"
+                      },
+                      "span": {
+                        "start": 212319,
+                        "end": 215814
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm ba"
+                      },
+                      "span": {
+                        "start": 215814,
+                        "end": 221812
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm bốn"
+                      },
+                      "span": {
+                        "start": 221812,
+                        "end": 224762
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm năm"
+                      },
+                      "span": {
+                        "start": 224762,
+                        "end": 224915
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm sáu"
+                      },
+                      "span": {
+                        "start": 224915,
+                        "end": 225181
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm bảy"
+                      },
+                      "span": {
+                        "start": 225181,
+                        "end": 225489
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm tám"
+                      },
+                      "span": {
+                        "start": 225489,
+                        "end": 225866
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm chín"
+                      },
+                      "span": {
+                        "start": 225866,
+                        "end": 226083
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm mười"
+                      },
+                      "span": {
+                        "start": 226083,
+                        "end": 226338
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm mười một"
+                      },
+                      "span": {
+                        "start": 226338,
+                        "end": 226589
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Phân tích sắc"
+                  },
+                  "span": {
+                    "start": 226589,
+                    "end": 300910
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Xiển minh phân loại theo nhóm một"
+                      },
+                      "span": {
+                        "start": 226589,
+                        "end": 228077
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Xiển minh phân loại theo nhóm hai"
+                      },
+                      "span": {
+                        "start": 228077,
+                        "end": 266567
+                      },
+                      "subsections": [
+                        {
+                          "title": {
+                            "vi": "Phân theo sắc y sinh"
+                          },
+                          "span": {
+                            "start": 228077,
+                            "end": 266567
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "title": {
+                        "vi": "Xiển minh phân loại theo nhóm ba"
+                      },
+                      "span": {
+                        "start": 266567,
+                        "end": 283611
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm bốn"
+                      },
+                      "span": {
+                        "start": 283611,
+                        "end": 297234
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm năm"
+                      },
+                      "span": {
+                        "start": 297234,
+                        "end": 298043
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm sáu"
+                      },
+                      "span": {
+                        "start": 298043,
+                        "end": 298348
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm bảy"
+                      },
+                      "span": {
+                        "start": 298348,
+                        "end": 298740
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm tám"
+                      },
+                      "span": {
+                        "start": 298740,
+                        "end": 299239
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm chín"
+                      },
+                      "span": {
+                        "start": 299239,
+                        "end": 299750
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm mười"
+                      },
+                      "span": {
+                        "start": 299750,
+                        "end": 300408
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Phân loại theo nhóm mười một"
+                      },
+                      "span": {
+                        "start": 300408,
+                        "end": 300910
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phần tóm lược"
+              },
+              "span": {
+                "start": 300910,
+                "end": 409281
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Tóm lược tam đề"
+                  },
+                  "span": {
+                    "start": 300910,
+                    "end": 317040
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Tóm lược nhị đề"
+                  },
+                  "span": {
+                    "start": 317040,
+                    "end": 391898
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Chùm nhân"
+                      },
+                      "span": {
+                        "start": 317040,
+                        "end": 325908
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đỉnh"
+                      },
+                      "span": {
+                        "start": 325908,
+                        "end": 329918
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm lậu"
+                      },
+                      "span": {
+                        "start": 329918,
+                        "end": 334193
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm kiết sử"
+                      },
+                      "span": {
+                        "start": 334193,
+                        "end": 342759
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phược"
+                      },
+                      "span": {
+                        "start": 342759,
+                        "end": 349900
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm bộc lưu"
+                      },
+                      "span": {
+                        "start": 349900,
+                        "end": 350003
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm ách"
+                      },
+                      "span": {
+                        "start": 350003,
+                        "end": 350090
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm cái"
+                      },
+                      "span": {
+                        "start": 350090,
+                        "end": 357287
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm khinh thị"
+                      },
+                      "span": {
+                        "start": 357287,
+                        "end": 359957
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đại"
+                      },
+                      "span": {
+                        "start": 359957,
+                        "end": 364069
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm thủ"
+                      },
+                      "span": {
+                        "start": 364069,
+                        "end": 368801
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phiền não"
+                      },
+                      "span": {
+                        "start": 368801,
+                        "end": 381857
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề yêu bối"
+                      },
+                      "span": {
+                        "start": 381857,
+                        "end": 391898
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Tóm lược nhị đề kinh"
+                  },
+                  "span": {
+                    "start": 391898,
+                    "end": 409281
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phần giải thích"
+              },
+              "span": {
+                "start": 409281,
+                "end": 466638
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Giải thích ý nghĩa tam đề"
+                  },
+                  "span": {
+                    "start": 409281,
+                    "end": 424445
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Giải thích ý nghĩa nhị đề"
+                  },
+                  "span": {
+                    "start": 424445,
+                    "end": 466638
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Chùm nhân"
+                      },
+                      "span": {
+                        "start": 424445,
+                        "end": 428775
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đỉnh"
+                      },
+                      "span": {
+                        "start": 428775,
+                        "end": 430410
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm lậu"
+                      },
+                      "span": {
+                        "start": 430410,
+                        "end": 433282
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm kiết sử"
+                      },
+                      "span": {
+                        "start": 433282,
+                        "end": 436664
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phược"
+                      },
+                      "span": {
+                        "start": 436664,
+                        "end": 440064
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm bộc lưu"
+                      },
+                      "span": {
+                        "start": 440064,
+                        "end": 440090
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm ách"
+                      },
+                      "span": {
+                        "start": 440090,
+                        "end": 440112
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm cái"
+                      },
+                      "span": {
+                        "start": 440112,
+                        "end": 442882
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm khinh thị"
+                      },
+                      "span": {
+                        "start": 442882,
+                        "end": 445457
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề đại"
+                      },
+                      "span": {
+                        "start": 445457,
+                        "end": 449387
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm thủ"
+                      },
+                      "span": {
+                        "start": 449387,
+                        "end": 452317
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Chùm phiền não"
+                      },
+                      "span": {
+                        "start": 452317,
+                        "end": 456105
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề yêu bối"
+                      },
+                      "span": {
+                        "start": 456105,
+                        "end": 466638
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

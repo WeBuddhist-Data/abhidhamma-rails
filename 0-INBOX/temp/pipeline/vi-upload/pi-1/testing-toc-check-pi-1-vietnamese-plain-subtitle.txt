@@ -1,0 +1,21 @@
+== 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-1-vietnamese-plain-subtitle.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 144 | only in note 148 | only live 144
+   note> {"span": {"end": 464181, "start": 53}, "title": {"vi": "Tạng Vi Diệu Pháp"}}
+   note> {"span": {"end": 464181, "start": 53}, "title": {"vi": "Bộ Pháp Tụ"}}
+   note> {"span": {"end": 11924, "start": 53}, "title": {"vi": "Mẫu đề"}}
+   note> {"span": {"end": 2213, "start": 53}, "title": {"vi": "Mẫu đề tam đề"}}
+   note> {"span": {"end": 11924, "start": 2213}, "title": {"vi": "Mẫu đề nhị đề"}}
+   note> {"span": {"end": 2666, "start": 2213}, "title": {"vi": "Chùm nhân"}}
+   note> {"span": {"end": 3006, "start": 2666}, "title": {"vi": "Nhị đề đỉnh"}}
+   note> {"span": {"end": 3468, "start": 3006}, "title": {"vi": "Chùm lậu"}}
+   live> {"span": {"end": 464181, "start": 72}, "title": {"vi": "Tạng Vi Diệu Pháp"}}
+   live> {"span": {"end": 464181, "start": 72}, "title": {"vi": "Liệt kê các hiện tượng"}}
+   live> {"span": {"end": 11924, "start": 72}, "title": {"vi": "Ma trận"}}
+   live> {"span": {"end": 2213, "start": 72}, "title": {"vi": "Ma trận bộ ba"}}
+   live> {"span": {"end": 11924, "start": 2234}, "title": {"vi": "Ma trận bộ đôi"}}
+   live> {"span": {"end": 2666, "start": 2234}, "title": {"vi": "Nhóm về gốc rễ"}}
+   live> {"span": {"end": 3006, "start": 2689}, "title": {"vi": "Bộ đôi xen giữa nhỏ"}}
+   live> {"span": {"end": 3468, "start": 3026}, "title": {"vi": "Nhóm về ô nhiễm"}}
+   parents with a different child order: 1
+     note ('{"vi": "Tạng Vi Diệu Pháp"}', 53, 464181) | live ('{"vi": "Tạng Vi Diệu Pháp"}', 72, 464181)

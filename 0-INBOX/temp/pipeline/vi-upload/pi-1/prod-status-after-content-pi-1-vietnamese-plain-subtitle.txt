@@ -1,0 +1,12 @@
+
+1 notes on prod:
+  details-changed           1   -> update --only details
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-differs               1   -> update --only toc
+
+details-changed, toc-differs, durchens-missing, footnotes-missing pi-1-vietnamese-plain-subtitle
+                                          details-changed: differs: title
+                                          toc-differs: not the note's
+                                          durchens-missing: 7 in the note, none on the environment
+                                          footnotes-missing: 124 in the note, none on the environment

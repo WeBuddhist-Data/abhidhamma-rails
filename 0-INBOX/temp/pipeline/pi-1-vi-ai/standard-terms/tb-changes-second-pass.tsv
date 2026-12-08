@@ -1,0 +1,91 @@
+headword	index	old	new	rules
+bhājanī	0	phân tích	phân theo	bhajaniya
+bhājanīyaṃ	0	phân tích	phân theo	bhajaniya
+kammaññattaṃ	0	trạng thái dễ vận dụng	trạng thái thích dụng	kammannata
+manasikārā	0	chú tâm	tác ý	manasikara
+sacchikiriyāya	0	tự mình chứng nghiệm	tác chứng	sacchikiriya
+sacchikatānaṃ	0	được tự mình chứng nghiệm	được tác chứng	sacchikiriya
+anuparivatti	0	vận hành theo	tùng tâm thông lưu	cittanuparivatti
+samuṭṭhānaṃ	0	do … sinh ra	có … làm sở sinh	samutthana
+cittasahabhu	0	cùng tồn tại với tâm	đồng sinh tồn với tâm	cittasahabhu
+nimittaṃ	0	dấu hiệu	tướng	nimitta
+cittasamuṭṭhānaṃ	0	do tâm sinh ra	có tâm làm sở sinh	cittasamutthana
+rūpaṃ cittasamuṭṭhānaṃ	0	sắc do tâm sinh ra	sắc có tâm làm sở sinh	cittasamutthana
+rūpaṃ cittasahabhu	0	sắc cùng tồn tại với tâm	sắc đồng sinh tồn với tâm	cittasahabhu
+rūpaṃ cittānuparivatti	0	sắc vận hành theo tâm	sắc tùng tâm thông lưu	cittanuparivatti
+samuṭṭhānaṃ kāyakammaṃ	0	do … sinh ra … thân nghiệp	thân nghiệp … có … làm sở sinh	samutthana
+samaṅgissa	0	người có được	người tề toàn	samangi
+upakkileso	0	sự làm ô uế	tùy phiền não	upakkilesa
+saṃsaṭṭhā	0	hòa lẫn	hòa	cittasamsattha
+cittasaṃsaṭṭhā	0	hòa lẫn với tâm	hòa với tâm	cittasamsattha
+dhammā cittasaṃsaṭṭhā	0	pháp hòa lẫn với tâm	pháp hòa với tâm	cittasamsattha
+cittavisaṃsaṭṭhā	0	không hòa lẫn với tâm	phi hòa với tâm	cittavisamsattha
+dhammā cittavisaṃsaṭṭhā	0	pháp không hòa lẫn với tâm	pháp phi hòa với tâm	cittavisamsattha
+samuṭṭhānā	0	do … sinh ra	có … làm sở sinh	samutthana
+cittasamuṭṭhānā	0	do tâm sinh ra	có tâm làm sở sinh	cittasamutthana
+dhammā cittasamuṭṭhānā	0	pháp do tâm sinh ra	pháp có tâm làm sở sinh	cittasamutthana
+dhammā no cittasamuṭṭhānā	0	pháp không do tâm sinh ra	pháp không có tâm làm sở sinh	cittasamutthana
+cittasahabhuno	0	cùng tồn tại với tâm	đồng sinh tồn với tâm	cittasahabhu
+dhammā cittasahabhuno	0	pháp cùng tồn tại với tâm	pháp đồng sinh tồn với tâm	cittasahabhu
+dhammā no cittasahabhuno	0	pháp không cùng tồn tại với tâm	pháp không đồng sinh tồn với tâm	cittasahabhu
+anuparivattino	0	vận hành theo	tùng tâm thông lưu	cittanuparivatti
+cittānuparivattino	0	vận hành theo tâm	tùng tâm thông lưu	cittanuparivatti
+dhammā cittānuparivattino	0	pháp vận hành theo tâm	pháp tùng tâm thông lưu	cittanuparivatti
+dhammā no cittānuparivattino	0	pháp không vận hành theo tâm	pháp không tùng tâm thông lưu	cittanuparivatti
+cittasaṃsaṭṭhasamuṭṭhānā	0	vừa hòa lẫn với tâm vừa do tâm sinh ra	vừa hòa với tâm vừa có tâm làm sở sinh	cittasamsattha,cittasamutthana
+saṃsaṭṭha	0	hòa lẫn	hòa	cittasamsattha
+dhammā cittasaṃsaṭṭhasamuṭṭhānā	0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra	pháp vừa hòa với tâm vừa có tâm làm sở sinh	cittasamsattha,cittasamutthana
+dhammā no cittasaṃsaṭṭhasamuṭṭhānā	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh	cittasamsattha,cittasamutthana
+samuṭṭhāna	0	do … sinh ra	có … làm sở sinh	samutthana
+sahabhuno	0	cùng tồn tại	đồng sinh tồn	cittasahabhu
+dhammā cittasaṃsaṭṭhasamuṭṭhānasahabhuno	0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm	cittasahabhu,cittasamsattha,cittasamutthana
+dhammā no cittasaṃsaṭṭhasamuṭṭhānasahabhuno	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm	cittasahabhu,cittasamsattha,cittasamutthana
+cittasaṃsaṭṭhasamuṭṭhānānuparivattino	0	vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+dhammā cittasaṃsaṭṭhasamuṭṭhānānuparivattino	0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+dhammā no cittasaṃsaṭṭhasamuṭṭhānānuparivattino	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+vatthūni	0	chỗ dựa	tông	hand
+sauttarā	0	còn có điều cao hơn	hữu thượng	sauttara
+dhammā sauttarā	0	pháp còn có điều cao hơn	pháp hữu thượng	sauttara
+anuttarā	0	không có điều gì cao hơn	vô thượng	anuttara
+dhammā anuttarā	0	pháp không có điều gì cao hơn	pháp vô thượng	anuttara
+raṇā	0	xung đột	tranh	sarana
+dhammā saraṇā	0	pháp có xung đột	pháp hữu tranh	sarana
+dhammā araṇā	0	pháp không có xung đột	pháp vô tranh	arana
+bālā	0	thuộc về kẻ ngu	tiểu nhân	bala
+dhammā bālā	0	pháp thuộc về kẻ ngu	pháp tiểu nhân	bala
+paṇḍitā	0	thuộc về người trí	quân tử	pandita
+dhammā paṇḍitā	0	pháp thuộc về người trí	pháp quân tử	pandita
+sutā	0	học hỏi	đa văn	hand
+manasikāra	0	sự chú tâm	tác ý	manasikara
+vuccati manasikārakusalatā	0	được gọi là sự thành thạo về sự chú tâm	được gọi là sự thành thạo về tác ý	manasikara
+manasikārakusalatā	0	sự thành thạo về sự chú tâm	sự thành thạo về tác ý	manasikara
+kodha	0	sự giận dữ	phẫn nộ	hand
+nimitta	0	dấu hiệu tổng quát	tướng chung	nimitta
+santuṭṭhitā	0	sự biết đủ	tri túc	santutthita
+Kammassakata	0	nghiệp là tài sản của chính mình	nghiệp sở	kammassakata
+nivāsa	0	đời sống	túc mạng	hand
+vattabbā maggārammaṇā	0	nên nói … lấy đạo làm cảnh	nên nói … có cảnh là đạo	maggarammana
+dhammā kenaci viññeyyā	0	pháp … một loại thức nào đó có thể nhận biết	pháp … có tâm biết được	kenaci-vinneyya
+saṃsaṭṭhā dhammā	0	pháp hòa lẫn	pháp hòa	cittasamsattha
+visaṃsaṭṭhā dhammā	0	pháp không hòa lẫn	pháp phi hòa	cittavisamsattha
+samuṭṭhānā dhammā	0	pháp do … sinh ra	pháp có … làm sở sinh	samutthana
+no cittasamuṭṭhānā dhammā	0	pháp không do tâm sinh ra	pháp không có tâm làm sở sinh	cittasamutthana
+cittasahabhuno dhammā	0	pháp cùng tồn tại với tâm	pháp đồng sinh tồn với tâm	cittasahabhu
+no cittasahabhuno dhammā	0	pháp không cùng tồn tại với tâm	pháp không đồng sinh tồn với tâm	cittasahabhu
+anuparivattino dhammā	0	pháp vận hành theo	pháp tùng tâm thông lưu	cittanuparivatti
+cittānuparivattino dhammā	0	pháp vận hành theo tâm	pháp tùng tâm thông lưu	cittanuparivatti
+no cittānuparivattino dhammā	0	pháp không vận hành theo tâm	pháp không tùng tâm thông lưu	cittanuparivatti
+saṃsaṭṭhasamuṭṭhānā dhammā	0	pháp vừa hòa lẫn … vừa do tâm sinh ra	pháp vừa hòa … vừa có tâm làm sở sinh	cittasamsattha,cittasamutthana
+no cittasaṃsaṭṭhasamuṭṭhānā dhammā	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh	cittasamsattha,cittasamutthana
+saṃsaṭṭhasamuṭṭhānasahabhuno dhammā	0	pháp vừa hòa lẫn … vừa do tâm sinh ra vừa cùng tồn tại với tâm	pháp vừa hòa … vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm	cittasahabhu,cittasamsattha,cittasamutthana
+no cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm	cittasahabhu,cittasamsattha,cittasamutthana
+saṃsaṭṭhasamuṭṭhānānuparivattino dhammā	0	pháp vừa hòa lẫn … vừa do tâm sinh ra vừa vận hành theo tâm	pháp vừa hòa … vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+no cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā	0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+sauttarā dhammā	0	pháp còn có điều cao hơn	pháp hữu thượng	sauttara
+anuttarā dhammā	0	pháp không có điều gì cao hơn	pháp vô thượng	anuttara
+saraṇā dhammā	0	pháp có xung đột	pháp hữu tranh	sarana
+araṇā dhammā	0	pháp không có xung đột	pháp vô tranh	arana
+bālā dhammā	0	pháp thuộc về kẻ ngu	pháp tiểu nhân	bala
+paṇḍitā dhammā	0	pháp thuộc về người trí	pháp quân tử	pandita
+nimittañca	0	dấu hiệu	tướng	nimitta
+cittānuparivatti	0	vận hành theo tâm	tùng tâm thông lưu	cittanuparivatti

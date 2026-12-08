@@ -1,505 +1,505 @@
-### Ma trận ^1-M-0
+### Mẫu đề ^1-M-0
 
-#### Ma trận bộ ba ^1-M-1-0
+#### Mẫu đề tam đề ^1-M-1-0
 
-(a) Các hiện tượng thiện.
-(b) Các hiện tượng bất thiện.
-(c) Các hiện tượng không xác định về mặt đạo đức. ^1-M1-1
+(a) Các pháp thiện.
+(b) Các pháp bất thiện.
+(c) Các pháp vô ký. ^1-M1-1
 
-(a) Các hiện tượng gắn liền với cảm giác dễ chịu.
-(b) Các hiện tượng gắn liền với cảm giác khó chịu.
-(c) Các hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu. ^1-M1-2
+(a) Các pháp tương ưng với lạc thọ.
+(b) Các pháp tương ưng với khổ thọ.
+(c) Các pháp tương ưng với phi khổ phi lạc thọ. ^1-M1-2
 
-(a) Các hiện tượng là quả của nghiệp.
-(b) Các hiện tượng có khả năng sinh ra quả.
-(c) Các hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả. ^1-M1-3
+(a) Các pháp là dị thục quả.
+(b) Các pháp dị thục nhân.
+(c) Các pháp phi dị thục quả phi dị thục nhân. ^1-M1-3
 
-(a) Các hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu [khác chính tả (Syā.): upādinnupādāniyā].
-(b) Các hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu.
-(c) Các hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu [khác chính tả (Syā.): anupādinnānupādāniyā]. ^1-M1-4
+(a) Các pháp do thủ cảnh thủ [khác chính tả (Syā.): upādinnupādāniyā].
+(b) Các pháp phi do thủ cảnh thủ.
+(c) Các pháp phi do thủ phi cảnh thủ [khác chính tả (Syā.): anupādinnānupādāniyā]. ^1-M1-4
 
-(a) Các hiện tượng bị phiền não làm vẩn đục và là đối tượng của phiền não.
-(b) Các hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não.
-(c) Các hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não [khác chính tả (Syā.): asaṃkiliṭṭhāsaṃkilesikā]. ^1-M1-5
+(a) Các pháp phiền toái cảnh phiền não.
+(b) Các pháp phi phiền toái cảnh phiền não.
+(c) Các pháp phi phiền toái phi cảnh phiền não [khác chính tả (Syā.): asaṃkiliṭṭhāsaṃkilesikā]. ^1-M1-5
 
-(a) Các hiện tượng có sự hướng tâm và sự duy trì tâm.
-(b) Các hiện tượng không có sự hướng tâm, chỉ có sự duy trì tâm.
-(c) Các hiện tượng không có sự hướng tâm cũng không có sự duy trì tâm [khác chính tả (Syā.): avitakkāvicārā]. ^1-M1-6
+(a) Các pháp hữu tầm hữu tứ.
+(b) Các pháp vô tầm hữu tứ.
+(c) Các pháp vô tầm vô tứ [khác chính tả (Syā.): avitakkāvicārā]. ^1-M1-6
 
-(a) Các hiện tượng có sự hân hoan đi kèm.
-(b) Các hiện tượng có hạnh phúc đi kèm.
-(c) Các hiện tượng có sự bình thản đi kèm. ^1-M1-7
+(a) Các pháp câu hành với hỷ.
+(b) Các pháp câu hành với lạc.
+(c) Các pháp câu hành với xả. ^1-M1-7
 
-(a) Các hiện tượng cần dứt bỏ bằng sự thấy chân lý.
-(b) Các hiện tượng cần dứt bỏ bằng sự tu tập.
-(c) Các hiện tượng không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập. ^1-M1-8
+(a) Các pháp cần đoạn trừ bằng sơ đạo.
+(b) Các pháp cần đoạn trừ bằng ba đạo cao.
+(c) Các pháp không cần đoạn trừ bằng sơ đạo cũng không cần đoạn trừ bằng ba đạo cao. ^1-M1-8
 
-(a) Các hiện tượng có gốc rễ cần dứt bỏ bằng sự thấy chân lý.
-(b) Các hiện tượng có gốc rễ cần dứt bỏ bằng sự tu tập.
-(c) Các hiện tượng không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý, cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập. ^1-M1-9
+(a) Các pháp có nhân cần đoạn trừ bằng sơ đạo.
+(b) Các pháp có nhân cần đoạn trừ bằng ba đạo cao.
+(c) Các pháp không có nhân nào cần đoạn trừ bằng sơ đạo, cũng không có nhân nào cần đoạn trừ bằng ba đạo cao. ^1-M1-9
 
-(a) Các hiện tượng dẫn đến sự tích lũy.
-(b) Các hiện tượng dẫn đến sự giảm trừ.
-(c) Các hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ [khác chính tả (Syā.): nevācayagāmino nāpacayagāmino]. ^1-M1-10
+(a) Các pháp nhân sinh tử.
+(b) Các pháp nhân đến Niết-bàn.
+(c) Các pháp phi nhân sinh tử phi nhân đến Niết-bàn [khác chính tả (Syā.): nevācayagāmino nāpacayagāmino]. ^1-M1-10
 
-(a) Các hiện tượng thuộc về người còn đang tu học.
-(b) Các hiện tượng thuộc về người đã hoàn tất tu học.
-(c) Các hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học [khác chính tả (Sī., Syā.): nevasekkhānāsekkhā]. ^1-M1-11
+(a) Các pháp hữu học.
+(b) Các pháp vô học.
+(c) Các pháp phi hữu học phi vô học [khác chính tả (Sī., Syā.): nevasekkhānāsekkhā]. ^1-M1-11
 
-(a) Các hiện tượng hạn hẹp.
-(b) Các hiện tượng rộng lớn.
-(c) Các hiện tượng không thể đo lường. ^1-M1-12
+(a) Các pháp hy thiểu.
+(b) Các pháp đáo đại.
+(c) Các pháp vô lượng. ^1-M1-12
 
-(a) Các hiện tượng có đối tượng hạn hẹp.
-(b) Các hiện tượng có đối tượng rộng lớn.
-(c) Các hiện tượng có đối tượng không thể đo lường. ^1-M1-13
+(a) Các pháp có cảnh hy thiểu.
+(b) Các pháp có cảnh đáo đại.
+(c) Các pháp có cảnh vô lượng. ^1-M1-13
 
-(a) Các hiện tượng thấp kém.
-(b) Các hiện tượng trung bình.
-(c) Các hiện tượng ưu việt. ^1-M1-14
+(a) Các pháp ty hạ.
+(b) Các pháp trung bình.
+(c) Các pháp tinh lương. ^1-M1-14
 
-(a) Các hiện tượng cố định theo hướng sai lầm.
-(b) Các hiện tượng cố định theo hướng đúng đắn.
-(c) Các hiện tượng không cố định. ^1-M1-15
+(a) Các pháp tà cho quả nhất định.
+(b) Các pháp chánh cho quả nhất định.
+(c) Các pháp bất định. ^1-M1-15
 
-(a) Các hiện tượng lấy con đường làm đối tượng.
-(b) Các hiện tượng lấy con đường làm gốc rễ.
-(c) Các hiện tượng lấy con đường làm yếu tố chủ đạo. ^1-M1-16
+(a) Các pháp có cảnh là đạo.
+(b) Các pháp lấy đạo làm nhân.
+(c) Các pháp lấy đạo làm trưởng. ^1-M1-16
 
-(a) Các hiện tượng đã sinh khởi.
-(b) Các hiện tượng chưa sinh khởi.
-(c) Các hiện tượng sẽ sinh khởi. ^1-M1-17
+(a) Các pháp sinh tồn.
+(b) Các pháp phi sinh tồn.
+(c) Các pháp sẽ sinh. ^1-M1-17
 
-(a) Các hiện tượng thuộc quá khứ.
-(b) Các hiện tượng thuộc tương lai.
-(c) Các hiện tượng thuộc hiện tại. ^1-M1-18
+(a) Các pháp quá khứ.
+(b) Các pháp vị lai.
+(c) Các pháp hiện tại. ^1-M1-18
 
-(a) Các hiện tượng có đối tượng thuộc quá khứ.
-(b) Các hiện tượng có đối tượng thuộc tương lai.
-(c) Các hiện tượng có đối tượng thuộc hiện tại. ^1-M1-19
+(a) Các pháp có cảnh quá khứ.
+(b) Các pháp có cảnh vị lai.
+(c) Các pháp có cảnh hiện tại. ^1-M1-19
 
-(a) Các hiện tượng ở nơi bản thân.
-(b) Các hiện tượng ở bên ngoài bản thân.
-(c) Các hiện tượng ở nơi bản thân và ở bên ngoài bản thân. ^1-M1-20
+(a) Các pháp nội phần.
+(b) Các pháp ngoại phần.
+(c) Các pháp nội phần và ngoại phần. ^1-M1-20
 
-(a) Các hiện tượng có đối tượng ở nơi bản thân.
-(b) Các hiện tượng có đối tượng ở bên ngoài bản thân.
-(c) Các hiện tượng có đối tượng ở nơi bản thân và ở bên ngoài bản thân. ^1-M1-21
+(a) Các pháp có cảnh nội phần.
+(b) Các pháp có cảnh ngoại phần.
+(c) Các pháp có cảnh nội phần và ngoại phần. ^1-M1-21
 
-(a) Các hiện tượng thấy được và có tính va chạm.
-(b) Các hiện tượng không thấy được nhưng có tính va chạm.
-(c) Các hiện tượng không thấy được và không có tính va chạm [khác chính tả (Syā.): anidassanāppaṭighā].
-Ma trận bộ ba. ^1-M1-22
+(a) Các pháp hữu kiến hữu đối chiếu.
+(b) Các pháp vô kiến hữu đối chiếu.
+(c) Các pháp vô kiến vô đối chiếu [khác chính tả (Syā.): anidassanāppaṭighā].
+Mẫu đề tam đề. ^1-M1-22
 
-#### Ma trận bộ đôi ^1-M-2-0
+#### Mẫu đề nhị đề ^1-M-2-0
 
-##### Nhóm về gốc rễ ^1-M-2-1-0
+##### Chùm nhân ^1-M-2-1-0
 
-(a) Các hiện tượng là gốc rễ.
-(b) Các hiện tượng không phải là gốc rễ. ^1-M2-1
+(a) Các pháp là nhân.
+(b) Các pháp không phải là nhân. ^1-M2-1
 
-(a) Các hiện tượng có gốc rễ.
-(b) Các hiện tượng không có gốc rễ. ^1-M2-2
+(a) Các pháp có nhân.
+(b) Các pháp vô nhân. ^1-M2-2
 
-(a) Các hiện tượng gắn liền với gốc rễ.
-(b) Các hiện tượng không gắn liền với gốc rễ. ^1-M2-3
+(a) Các pháp tương ưng với nhân.
+(b) Các pháp bất tương ưng với nhân. ^1-M2-3
 
-(a) Các hiện tượng vừa là gốc rễ vừa có gốc rễ.
-(b) Các hiện tượng có gốc rễ nhưng không phải là gốc rễ. ^1-M2-4
+(a) Các pháp vừa là nhân vừa có nhân.
+(b) Các pháp có nhân nhưng không phải là nhân. ^1-M2-4
 
-(a) Các hiện tượng vừa là gốc rễ vừa gắn liền với gốc rễ.
-(b) Các hiện tượng gắn liền với gốc rễ nhưng không phải là gốc rễ. ^1-M2-5
+(a) Các pháp vừa là nhân vừa tương ưng với nhân.
+(b) Các pháp tương ưng với nhân nhưng không phải là nhân. ^1-M2-5
 
-(a) Trong các hiện tượng không phải là gốc rễ, có những hiện tượng có gốc rễ.
-(b) Cũng có những hiện tượng không có gốc rễ.
-Nhóm về gốc rễ. ^1-M2-6
+(a) Trong các pháp không phải là nhân, có những pháp có nhân.
+(b) Cũng có những pháp vô nhân.
+Chùm nhân. ^1-M2-6
 
-##### Bộ đôi xen giữa nhỏ ^1-M-2-2-0
+##### Nhị đề đỉnh ^1-M-2-2-0
 
-(a) Các hiện tượng có điều kiện.
-(b) Các hiện tượng không có điều kiện. ^1-M2-7
+(a) Các pháp hữu duyên.
+(b) Các pháp vô duyên. ^1-M2-7
 
-(a) Các hiện tượng do điều kiện tạo thành.
-(b) Các hiện tượng không do điều kiện tạo thành. ^1-M2-8
+(a) Các pháp hữu vi.
+(b) Các pháp vô vi. ^1-M2-8
 
-(a) Các hiện tượng thấy được.
-(b) Các hiện tượng không thấy được. ^1-M2-9
+(a) Các pháp hữu kiến.
+(b) Các pháp vô kiến. ^1-M2-9
 
-(a) Các hiện tượng có tính va chạm.
-(b) Các hiện tượng không có tính va chạm. ^1-M2-10
+(a) Các pháp hữu đối chiếu.
+(b) Các pháp vô đối chiếu. ^1-M2-10
 
-(a) Các hiện tượng thuộc vật chất.
-(b) Các hiện tượng phi vật chất. ^1-M2-11
+(a) Các pháp sắc.
+(b) Các pháp phi sắc. ^1-M2-11
 
-(a) Các hiện tượng thuộc thế gian.
-(b) Các hiện tượng vượt thế gian. ^1-M2-12
+(a) Các pháp hiệp thế.
+(b) Các pháp siêu thế. ^1-M2-12
 
-(a) Các hiện tượng mà một loại thức nào đó có thể nhận biết.
-(b) Các hiện tượng mà một loại thức nào đó không thể nhận biết.
-Bộ đôi xen giữa nhỏ. ^1-M2-13
+(a) Các pháp có tâm biết được.
+(b) Các pháp có tâm không biết được.
+Nhị đề đỉnh. ^1-M2-13
 
-##### Nhóm về ô nhiễm ^1-M-2-3-0
+##### Chùm lậu ^1-M-2-3-0
 
-(a) Các hiện tượng là ô nhiễm.
-(b) Các hiện tượng không phải là ô nhiễm. ^1-M2-14
+(a) Các pháp là lậu.
+(b) Các pháp không phải là lậu. ^1-M2-14
 
-(a) Các hiện tượng là đối tượng của ô nhiễm.
-(b) Các hiện tượng không phải là đối tượng của ô nhiễm. ^1-M2-15
+(a) Các pháp cảnh lậu.
+(b) Các pháp phi cảnh lậu. ^1-M2-15
 
-(a) Các hiện tượng gắn liền với ô nhiễm.
-(b) Các hiện tượng không gắn liền với ô nhiễm. ^1-M2-16
+(a) Các pháp tương ưng với lậu.
+(b) Các pháp bất tương ưng với lậu. ^1-M2-16
 
-(a) Các hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm.
-(b) Các hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm. ^1-M2-17
+(a) Các pháp vừa là lậu vừa là cảnh lậu.
+(b) Các pháp cảnh lậu nhưng không phải là lậu. ^1-M2-17
 
-(a) Các hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm.
-(b) Các hiện tượng gắn liền với ô nhiễm nhưng không phải là ô nhiễm. ^1-M2-18
+(a) Các pháp vừa là lậu vừa tương ưng với lậu.
+(b) Các pháp tương ưng với lậu nhưng không phải là lậu. ^1-M2-18
 
-(a) Trong các hiện tượng không gắn liền với ô nhiễm, có những hiện tượng là đối tượng của ô nhiễm.
-(b) Cũng có những hiện tượng không phải là đối tượng của ô nhiễm.
-Nhóm về ô nhiễm. ^1-M2-19
+(a) Trong các pháp bất tương ưng với lậu, có những pháp cảnh lậu.
+(b) Cũng có những pháp phi cảnh lậu.
+Chùm lậu. ^1-M2-19
 
-##### Nhóm về xiềng xích ^1-M-2-4-0
+##### Chùm kiết sử ^1-M-2-4-0
 
-(a) Các hiện tượng là xiềng xích.
-(b) Các hiện tượng không phải là xiềng xích. ^1-M2-20
+(a) Các pháp là kiết sử.
+(b) Các pháp không phải là kiết sử. ^1-M2-20
 
-(a) Các hiện tượng là đối tượng của xiềng xích.
-(b) Các hiện tượng không phải là đối tượng của xiềng xích. ^1-M2-21
+(a) Các pháp là cảnh kiết sử.
+(b) Các pháp phi cảnh kiết sử. ^1-M2-21
 
-(a) Các hiện tượng gắn liền với xiềng xích.
-(b) Các hiện tượng không gắn liền với xiềng xích. ^1-M2-22
+(a) Các pháp tương ưng với kiết sử.
+(b) Các pháp bất tương ưng với kiết sử. ^1-M2-22
 
-(a) Các hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích.
-(b) Các hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích. ^1-M2-23
+(a) Các pháp vừa là kiết sử vừa là cảnh kiết sử.
+(b) Các pháp là cảnh kiết sử nhưng không phải là kiết sử. ^1-M2-23
 
-(a) Các hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích.
-(b) Các hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích. ^1-M2-24
+(a) Các pháp vừa là kiết sử vừa tương ưng với kiết sử.
+(b) Các pháp tương ưng với kiết sử nhưng không phải là kiết sử. ^1-M2-24
 
-(a) Trong các hiện tượng không gắn liền với xiềng xích, có những hiện tượng là đối tượng của xiềng xích.
-(b) Cũng có những hiện tượng không phải là đối tượng của xiềng xích.
-Nhóm về xiềng xích. ^1-M2-25
+(a) Trong các pháp bất tương ưng với kiết sử, có những pháp là cảnh kiết sử.
+(b) Cũng có những pháp phi cảnh kiết sử.
+Chùm kiết sử. ^1-M2-25
 
-##### Nhóm về nút thắt ^1-M-2-5-0
+##### Chùm phược ^1-M-2-5-0
 
-(a) Các hiện tượng là nút thắt.
-(b) Các hiện tượng không phải là nút thắt. ^1-M2-26
+(a) Các pháp là phược.
+(b) Các pháp không phải là phược. ^1-M2-26
 
-(a) Các hiện tượng là đối tượng của nút thắt.
-(b) Các hiện tượng không phải là đối tượng của nút thắt. ^1-M2-27
+(a) Các pháp là cảnh phược.
+(b) Các pháp phi cảnh phược. ^1-M2-27
 
-(a) Các hiện tượng gắn liền với nút thắt.
-(b) Các hiện tượng không gắn liền với nút thắt. ^1-M2-28
+(a) Các pháp tương ưng với phược.
+(b) Các pháp bất tương ưng với phược. ^1-M2-28
 
-(a) Các hiện tượng vừa là nút thắt vừa là đối tượng của nút thắt.
-(b) Các hiện tượng là đối tượng của nút thắt nhưng không phải là nút thắt. ^1-M2-29
+(a) Các pháp vừa là phược vừa là cảnh phược.
+(b) Các pháp là cảnh phược nhưng không phải là phược. ^1-M2-29
 
-(a) Các hiện tượng vừa là nút thắt vừa gắn liền với nút thắt.
-(b) Các hiện tượng gắn liền với nút thắt nhưng không phải là nút thắt. ^1-M2-30
+(a) Các pháp vừa là phược vừa tương ưng với phược.
+(b) Các pháp tương ưng với phược nhưng không phải là phược. ^1-M2-30
 
-(a) Trong các hiện tượng không gắn liền với nút thắt, có những hiện tượng là đối tượng của nút thắt.
-(b) Cũng có những hiện tượng không phải là đối tượng của nút thắt.
-Nhóm về nút thắt. ^1-M2-31
+(a) Trong các pháp bất tương ưng với phược, có những pháp là cảnh phược.
+(b) Cũng có những pháp phi cảnh phược.
+Chùm phược. ^1-M2-31
 
-##### Nhóm về dòng lũ ^1-M-2-6-0
+##### Chùm bộc lưu ^1-M-2-6-0
 
-(a) Các hiện tượng là dòng lũ.
-(b) Các hiện tượng không phải là dòng lũ. ^1-M2-32
+(a) Các pháp là bộc lưu.
+(b) Các pháp không phải là bộc lưu. ^1-M2-32
 
-(a) Các hiện tượng là đối tượng của dòng lũ.
-(b) Các hiện tượng không phải là đối tượng của dòng lũ. ^1-M2-33
+(a) Các pháp là cảnh bộc lưu.
+(b) Các pháp phi cảnh bộc lưu. ^1-M2-33
 
-(a) Các hiện tượng gắn liền với dòng lũ.
-(b) Các hiện tượng không gắn liền với dòng lũ. ^1-M2-34
+(a) Các pháp tương ưng với bộc lưu.
+(b) Các pháp bất tương ưng với bộc lưu. ^1-M2-34
 
-(a) Các hiện tượng vừa là dòng lũ vừa là đối tượng của dòng lũ.
-(b) Các hiện tượng là đối tượng của dòng lũ nhưng không phải là dòng lũ. ^1-M2-35
+(a) Các pháp vừa là bộc lưu vừa là cảnh bộc lưu.
+(b) Các pháp là cảnh bộc lưu nhưng không phải là bộc lưu. ^1-M2-35
 
-(a) Các hiện tượng vừa là dòng lũ vừa gắn liền với dòng lũ.
-(b) Các hiện tượng gắn liền với dòng lũ nhưng không phải là dòng lũ. ^1-M2-36
+(a) Các pháp vừa là bộc lưu vừa tương ưng với bộc lưu.
+(b) Các pháp tương ưng với bộc lưu nhưng không phải là bộc lưu. ^1-M2-36
 
-(a) Trong các hiện tượng không gắn liền với dòng lũ, có những hiện tượng là đối tượng của dòng lũ.
-(b) Cũng có những hiện tượng không phải là đối tượng của dòng lũ.
-Nhóm về dòng lũ. ^1-M2-37
+(a) Trong các pháp bất tương ưng với bộc lưu, có những pháp là cảnh bộc lưu.
+(b) Cũng có những pháp phi cảnh bộc lưu.
+Chùm bộc lưu. ^1-M2-37
 
-##### Nhóm về ách ^1-M-2-7-0
+##### Chùm ách ^1-M-2-7-0
 
-(a) Các hiện tượng là ách.
-(b) Các hiện tượng không phải là ách. ^1-M2-38
+(a) Các pháp là ách.
+(b) Các pháp không phải là ách. ^1-M2-38
 
-(a) Các hiện tượng là đối tượng của ách.
-(b) Các hiện tượng không phải là đối tượng của ách. ^1-M2-39
+(a) Các pháp là cảnh ách.
+(b) Các pháp phi cảnh ách. ^1-M2-39
 
-(a) Các hiện tượng gắn liền với ách.
-(b) Các hiện tượng không gắn liền với ách. ^1-M2-40
+(a) Các pháp tương ưng với ách.
+(b) Các pháp bất tương ưng với ách. ^1-M2-40
 
-(a) Các hiện tượng vừa là ách vừa là đối tượng của ách.
-(b) Các hiện tượng là đối tượng của ách nhưng không phải là ách. ^1-M2-41
+(a) Các pháp vừa là ách vừa là cảnh ách.
+(b) Các pháp là cảnh ách nhưng không phải là ách. ^1-M2-41
 
-(a) Các hiện tượng vừa là ách vừa gắn liền với ách.
-(b) Các hiện tượng gắn liền với ách nhưng không phải là ách. ^1-M2-42
+(a) Các pháp vừa là ách vừa tương ưng với ách.
+(b) Các pháp tương ưng với ách nhưng không phải là ách. ^1-M2-42
 
-(a) Trong các hiện tượng không gắn liền với ách, có những hiện tượng là đối tượng của ách.
-(b) Cũng có những hiện tượng không phải là đối tượng của ách.
-Nhóm về ách. ^1-M2-43
+(a) Trong các pháp bất tương ưng với ách, có những pháp là cảnh ách.
+(b) Cũng có những pháp phi cảnh ách.
+Chùm ách. ^1-M2-43
 
-##### Nhóm về chướng ngại ^1-M-2-8-0
+##### Chùm cái ^1-M-2-8-0
 
-(a) Các hiện tượng là chướng ngại.
-(b) Các hiện tượng không phải là chướng ngại. ^1-M2-44
+(a) Các pháp là cái.
+(b) Các pháp không phải là cái. ^1-M2-44
 
-(a) Các hiện tượng là đối tượng của chướng ngại.
-(b) Các hiện tượng không phải là đối tượng của chướng ngại. ^1-M2-45
+(a) Các pháp là cảnh cái.
+(b) Các pháp phi cảnh cái. ^1-M2-45
 
-(a) Các hiện tượng gắn liền với chướng ngại.
-(b) Các hiện tượng không gắn liền với chướng ngại. ^1-M2-46
+(a) Các pháp tương ưng với cái.
+(b) Các pháp bất tương ưng với cái. ^1-M2-46
 
-(a) Các hiện tượng vừa là chướng ngại vừa là đối tượng của chướng ngại.
-(b) Các hiện tượng là đối tượng của chướng ngại nhưng không phải là chướng ngại. ^1-M2-47
+(a) Các pháp vừa là cái vừa là cảnh cái.
+(b) Các pháp là cảnh cái nhưng không phải là cái. ^1-M2-47
 
-(a) Các hiện tượng vừa là chướng ngại vừa gắn liền với chướng ngại.
-(b) Các hiện tượng gắn liền với chướng ngại nhưng không phải là chướng ngại. ^1-M2-48
+(a) Các pháp vừa là cái vừa tương ưng với cái.
+(b) Các pháp tương ưng với cái nhưng không phải là cái. ^1-M2-48
 
-(a) Trong các hiện tượng không gắn liền với chướng ngại, có những hiện tượng là đối tượng của chướng ngại.
-(b) Cũng có những hiện tượng không phải là đối tượng của chướng ngại.
-Nhóm về chướng ngại. ^1-M2-49
+(a) Trong các pháp bất tương ưng với cái, có những pháp là cảnh cái.
+(b) Cũng có những pháp phi cảnh cái.
+Chùm cái. ^1-M2-49
 
-##### Nhóm về sự hiểu sai lệch ^1-M-2-9-0
+##### Chùm khinh thị ^1-M-2-9-0
 
-(a) Các hiện tượng là sự hiểu sai lệch.
-(b) Các hiện tượng không phải là sự hiểu sai lệch. ^1-M2-50
+(a) Các pháp là khinh thị.
+(b) Các pháp không phải là khinh thị. ^1-M2-50
 
-(a) Các hiện tượng bị sự hiểu sai lệch nắm giữ.
-(b) Các hiện tượng không bị sự hiểu sai lệch nắm giữ. ^1-M2-51
+(a) Các pháp là cảnh khinh thị.
+(b) Các pháp phi cảnh khinh thị. ^1-M2-51
 
-(a) Các hiện tượng gắn liền với sự hiểu sai lệch.
-(b) Các hiện tượng không gắn liền với sự hiểu sai lệch. ^1-M2-52
+(a) Các pháp tương ưng với khinh thị.
+(b) Các pháp bất tương ưng với khinh thị. ^1-M2-52
 
-(a) Các hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ.
-(b) Các hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch. ^1-M2-53
+(a) Các pháp vừa là khinh thị vừa là cảnh khinh thị.
+(b) Các pháp là cảnh khinh thị nhưng không phải là khinh thị. ^1-M2-53
 
-(a) Trong các hiện tượng không gắn liền với sự hiểu sai lệch, có những hiện tượng bị sự hiểu sai lệch nắm giữ.
-(b) Cũng có những hiện tượng không bị sự hiểu sai lệch nắm giữ.
-Nhóm về sự hiểu sai lệch. ^1-M2-54
+(a) Trong các pháp bất tương ưng với khinh thị, có những pháp là cảnh khinh thị.
+(b) Cũng có những pháp phi cảnh khinh thị.
+Chùm khinh thị. ^1-M2-54
 
-##### Bộ đôi xen giữa lớn ^1-M-2-10-0
+##### Nhị đề đại ^1-M-2-10-0
 
-(a) Các hiện tượng có đối tượng.
-(b) Các hiện tượng không có đối tượng. ^1-M2-55
+(a) Các pháp hữu cảnh.
+(b) Các pháp vô cảnh. ^1-M2-55
 
-(a) Các hiện tượng là tâm.
-(b) Các hiện tượng không phải là tâm. ^1-M2-56
+(a) Các pháp là tâm.
+(b) Các pháp không phải là tâm. ^1-M2-56
 
-(a) Các hiện tượng là yếu tố đồng hành với tâm.
-(b) Các hiện tượng không phải là yếu tố đồng hành với tâm. ^1-M2-57
+(a) Các pháp là tâm sở.
+(b) Các pháp không phải là tâm sở. ^1-M2-57
 
-(a) Các hiện tượng gắn liền với tâm.
-(b) Các hiện tượng không gắn liền với tâm. ^1-M2-58
+(a) Các pháp tương ưng với tâm.
+(b) Các pháp bất tương ưng với tâm. ^1-M2-58
 
-(a) Các hiện tượng hòa lẫn với tâm.
-(b) Các hiện tượng không hòa lẫn với tâm. ^1-M2-59
+(a) Các pháp hòa với tâm.
+(b) Các pháp phi hòa với tâm. ^1-M2-59
 
-(a) Các hiện tượng do tâm sinh ra.
-(b) Các hiện tượng không do tâm sinh ra. ^1-M2-60
+(a) Các pháp có tâm làm sở sinh.
+(b) Các pháp không có tâm làm sở sinh. ^1-M2-60
 
-(a) Các hiện tượng cùng tồn tại với tâm.
-(b) Các hiện tượng không cùng tồn tại với tâm. ^1-M2-61
+(a) Các pháp đồng sinh tồn với tâm.
+(b) Các pháp không đồng sinh tồn với tâm. ^1-M2-61
 
-(a) Các hiện tượng vận hành theo tâm.
-(b) Các hiện tượng không vận hành theo tâm. ^1-M2-62
+(a) Các pháp tùng tâm thông lưu.
+(b) Các pháp không tùng tâm thông lưu. ^1-M2-62
 
-(a) Các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra.
-(b) Các hiện tượng không phải vừa hòa lẫn với tâm vừa do tâm sinh ra. ^1-M2-63
+(a) Các pháp vừa hòa với tâm vừa có tâm làm sở sinh.
+(b) Các pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh. ^1-M2-63
 
-(a) Các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm.
-(b) Các hiện tượng không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm. ^1-M2-64
+(a) Các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm.
+(b) Các pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm. ^1-M2-64
 
-(a) Các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm.
-(b) Các hiện tượng không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm. ^1-M2-65
+(a) Các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu.
+(b) Các pháp không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu. ^1-M2-65
 
-(a) Các hiện tượng thuộc phần bên trong.
-(b) Các hiện tượng thuộc phần bên ngoài. ^1-M2-66
+(a) Các pháp nội.
+(b) Các pháp ngoại. ^1-M2-66
 
-(a) Các hiện tượng phái sinh.
-(b) Các hiện tượng không phải là phái sinh. ^1-M2-67
+(a) Các pháp y sinh.
+(b) Các pháp không phải là y sinh. ^1-M2-67
 
-(a) Các hiện tượng do nghiệp tạo ra [khác chính tả (Sī., Syā.): upādinnā].
-(b) Các hiện tượng không do nghiệp tạo ra.
-Bộ đôi xen giữa lớn. ^1-M2-68
+(a) Các pháp do thủ [khác chính tả (Sī., Syā.): upādinnā].
+(b) Các pháp phi do thủ.
+Nhị đề đại. ^1-M2-68
 
-##### Nhóm về sự bám víu ^1-M-2-11-0
+##### Chùm thủ ^1-M-2-11-0
 
-(a) Các hiện tượng là sự bám víu.
-(b) Các hiện tượng không phải là sự bám víu. ^1-M2-69
+(a) Các pháp là thủ.
+(b) Các pháp không phải là thủ. ^1-M2-69
 
-(a) Các hiện tượng là đối tượng của sự bám víu.
-(b) Các hiện tượng không phải là đối tượng của sự bám víu. ^1-M2-70
+(a) Các pháp là cảnh thủ.
+(b) Các pháp phi cảnh thủ. ^1-M2-70
 
-(a) Các hiện tượng gắn liền với sự bám víu.
-(b) Các hiện tượng không gắn liền với sự bám víu. ^1-M2-71
+(a) Các pháp tương ưng với thủ.
+(b) Các pháp bất tương ưng với thủ. ^1-M2-71
 
-(a) Các hiện tượng vừa là sự bám víu vừa là đối tượng của sự bám víu.
-(b) Các hiện tượng là đối tượng của sự bám víu nhưng không phải là sự bám víu. ^1-M2-72
+(a) Các pháp vừa là thủ vừa là cảnh thủ.
+(b) Các pháp là cảnh thủ nhưng không phải là thủ. ^1-M2-72
 
-(a) Các hiện tượng vừa là sự bám víu vừa gắn liền với sự bám víu.
-(b) Các hiện tượng gắn liền với sự bám víu nhưng không phải là sự bám víu. ^1-M2-73
+(a) Các pháp vừa là thủ vừa tương ưng với thủ.
+(b) Các pháp tương ưng với thủ nhưng không phải là thủ. ^1-M2-73
 
-(a) Trong các hiện tượng không gắn liền với sự bám víu, có những hiện tượng là đối tượng của sự bám víu.
-(b) Cũng có những hiện tượng không phải là đối tượng của sự bám víu.
-Nhóm về sự bám víu. ^1-M2-74
+(a) Trong các pháp bất tương ưng với thủ, có những pháp là cảnh thủ.
+(b) Cũng có những pháp phi cảnh thủ.
+Chùm thủ. ^1-M2-74
 
-##### Nhóm về phiền não ^1-M-2-12-0
+##### Chùm phiền não ^1-M-2-12-0
 
-(a) Các hiện tượng là phiền não.
-(b) Các hiện tượng không phải là phiền não. ^1-M2-75
+(a) Các pháp là phiền não.
+(b) Các pháp không phải là phiền não. ^1-M2-75
 
-(a) Các hiện tượng là đối tượng của phiền não.
-(b) Các hiện tượng không phải là đối tượng của phiền não. ^1-M2-76
+(a) Các pháp là cảnh phiền não.
+(b) Các pháp phi cảnh phiền não. ^1-M2-76
 
-(a) Các hiện tượng bị phiền não làm vẩn đục.
-(b) Các hiện tượng không bị phiền não làm vẩn đục. ^1-M2-77
+(a) Các pháp phiền toái.
+(b) Các pháp phi phiền toái. ^1-M2-77
 
-(a) Các hiện tượng gắn liền với phiền não.
-(b) Các hiện tượng không gắn liền với phiền não. ^1-M2-78
+(a) Các pháp tương ưng với phiền não.
+(b) Các pháp bất tương ưng với phiền não. ^1-M2-78
 
-(a) Các hiện tượng vừa là phiền não vừa là đối tượng của phiền não.
-(b) Các hiện tượng là đối tượng của phiền não nhưng không phải là phiền não. ^1-M2-79
+(a) Các pháp vừa là phiền não vừa là cảnh phiền não.
+(b) Các pháp là cảnh phiền não nhưng không phải là phiền não. ^1-M2-79
 
-(a) Các hiện tượng vừa là phiền não vừa bị phiền não làm vẩn đục.
-(b) Các hiện tượng bị phiền não làm vẩn đục nhưng không phải là phiền não. ^1-M2-80
+(a) Các pháp vừa là phiền não vừa phiền toái.
+(b) Các pháp phiền toái nhưng không phải là phiền não. ^1-M2-80
 
-(a) Các hiện tượng vừa là phiền não vừa gắn liền với phiền não.
-(b) Các hiện tượng gắn liền với phiền não nhưng không phải là phiền não. ^1-M2-81
+(a) Các pháp vừa là phiền não vừa tương ưng với phiền não.
+(b) Các pháp tương ưng với phiền não nhưng không phải là phiền não. ^1-M2-81
 
-(a) Trong các hiện tượng không gắn liền với phiền não, có những hiện tượng là đối tượng của phiền não.
-(b) Cũng có những hiện tượng không phải là đối tượng của phiền não.
-Nhóm về phiền não. ^1-M2-82
+(a) Trong các pháp bất tương ưng với phiền não, có những pháp là cảnh phiền não.
+(b) Cũng có những pháp phi cảnh phiền não.
+Chùm phiền não. ^1-M2-82
 
-##### Bộ đôi cuối ^1-M-2-13-0
+##### Nhị đề yêu bối ^1-M-2-13-0
 
-(a) Các hiện tượng cần dứt bỏ bằng sự thấy chân lý.
-(b) Các hiện tượng không cần dứt bỏ bằng sự thấy chân lý. ^1-M2-83
+(a) Các pháp cần đoạn trừ bằng sơ đạo.
+(b) Các pháp không cần đoạn trừ bằng sơ đạo. ^1-M2-83
 
-(a) Các hiện tượng cần dứt bỏ bằng sự tu tập.
-(b) Các hiện tượng không cần dứt bỏ bằng sự tu tập. ^1-M2-84
+(a) Các pháp cần đoạn trừ bằng ba đạo cao.
+(b) Các pháp không cần đoạn trừ bằng ba đạo cao. ^1-M2-84
 
-(a) Các hiện tượng có gốc rễ cần dứt bỏ bằng sự thấy chân lý.
-(b) Các hiện tượng không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý. ^1-M2-85
+(a) Các pháp có nhân cần đoạn trừ bằng sơ đạo.
+(b) Các pháp không có nhân nào cần đoạn trừ bằng sơ đạo. ^1-M2-85
 
-(a) Các hiện tượng có gốc rễ cần dứt bỏ bằng sự tu tập.
-(b) Các hiện tượng không có gốc rễ nào cần dứt bỏ bằng sự tu tập. ^1-M2-86
+(a) Các pháp có nhân cần đoạn trừ bằng ba đạo cao.
+(b) Các pháp không có nhân nào cần đoạn trừ bằng ba đạo cao. ^1-M2-86
 
-(a) Các hiện tượng có sự hướng tâm.
-(b) Các hiện tượng không có sự hướng tâm. ^1-M2-87
+(a) Các pháp có tầm.
+(b) Các pháp không có tầm. ^1-M2-87
 
-(a) Các hiện tượng có sự duy trì tâm.
-(b) Các hiện tượng không có sự duy trì tâm. ^1-M2-88
+(a) Các pháp có tứ.
+(b) Các pháp không có tứ. ^1-M2-88
 
-(a) Các hiện tượng có sự hân hoan.
-(b) Các hiện tượng không có sự hân hoan. ^1-M2-89
+(a) Các pháp có hỷ.
+(b) Các pháp không có hỷ. ^1-M2-89
 
-(a) Các hiện tượng có sự hân hoan đi kèm.
-(b) Các hiện tượng không có sự hân hoan đi kèm. ^1-M2-90
+(a) Các pháp câu hành với hỷ.
+(b) Các pháp không câu hành với hỷ. ^1-M2-90
 
-(a) Các hiện tượng có hạnh phúc đi kèm.
-(b) Các hiện tượng không có hạnh phúc đi kèm. ^1-M2-91
+(a) Các pháp câu hành với lạc.
+(b) Các pháp không câu hành với lạc. ^1-M2-91
 
-(a) Các hiện tượng có sự bình thản đi kèm.
-(b) Các hiện tượng không có sự bình thản đi kèm. ^1-M2-92
+(a) Các pháp câu hành với xả.
+(b) Các pháp không câu hành với xả. ^1-M2-92
 
-(a) Các hiện tượng thuộc cõi dục lạc.
-(b) Các hiện tượng không thuộc cõi dục lạc. ^1-M2-93
+(a) Các pháp dục giới.
+(b) Các pháp không dục giới. ^1-M2-93
 
-(a) Các hiện tượng thuộc cõi hình sắc.
-(b) Các hiện tượng không thuộc cõi hình sắc. ^1-M2-94
+(a) Các pháp sắc giới.
+(b) Các pháp không sắc giới. ^1-M2-94
 
-(a) Các hiện tượng thuộc cõi không hình sắc.
-(b) Các hiện tượng không thuộc cõi không hình sắc. ^1-M2-95
+(a) Các pháp vô sắc giới.
+(b) Các pháp không vô sắc giới. ^1-M2-95
 
-(a) Các hiện tượng nằm trong các cõi tồn tại.
-(b) Các hiện tượng không nằm trong các cõi tồn tại. ^1-M2-96
+(a) Các pháp liên quan luân hồi.
+(b) Các pháp bất liên quan luân hồi. ^1-M2-96
 
-(a) Các hiện tượng dẫn đến giải thoát.
-(b) Các hiện tượng không dẫn đến giải thoát. ^1-M2-97
+(a) Các pháp nhân xuất luân hồi.
+(b) Các pháp phi nhân xuất luân hồi. ^1-M2-97
 
-(a) Các hiện tượng cố định.
-(b) Các hiện tượng không cố định. ^1-M2-98
+(a) Các pháp nhất định.
+(b) Các pháp bất định. ^1-M2-98
 
-(a) Các hiện tượng còn có điều cao hơn.
-(b) Các hiện tượng không có điều gì cao hơn. ^1-M2-99
+(a) Các pháp hữu thượng.
+(b) Các pháp vô thượng. ^1-M2-99
 
-(a) Các hiện tượng có xung đột.
-(b) Các hiện tượng không có xung đột.
-Bộ đôi cuối.
-Ma trận bộ đôi Vi Diệu Pháp. ^1-M2-100
+(a) Các pháp hữu tranh.
+(b) Các pháp vô tranh.
+Nhị đề yêu bối.
+Mẫu đề nhị đề Vi Diệu Pháp. ^1-M2-100
 
-##### Ma trận bộ đôi theo kinh ^1-M-2-14-0
+##### Mẫu đề nhị đề kinh ^1-M-2-14-0
 
-(a) Các hiện tượng thuộc về phía hiểu biết chân thật.
-(b) Các hiện tượng thuộc về phía vô minh. ^1-M2-101
+(a) Các pháp thuộc về phía hiểu biết chân thật.
+(b) Các pháp thuộc về phía vô minh. ^1-M2-101
 
-(a) Các hiện tượng giống như tia chớp.
-(b) Các hiện tượng giống như kim cương. ^1-M2-102
+(a) Các pháp giống như tia chớp.
+(b) Các pháp giống như kim cương. ^1-M2-102
 
-(a) Các hiện tượng thuộc về kẻ ngu.
-(b) Các hiện tượng thuộc về người trí. ^1-M2-103
+(a) Các pháp tiểu nhân.
+(b) Các pháp quân tử. ^1-M2-103
 
-(a) Các hiện tượng đen tối.
-(b) Các hiện tượng trong sáng. ^1-M2-104
+(a) Các pháp đen tối.
+(b) Các pháp trong sáng. ^1-M2-104
 
-(a) Các hiện tượng gây dằn vặt.
-(b) Các hiện tượng không gây dằn vặt. ^1-M2-105
+(a) Các pháp gây dằn vặt.
+(b) Các pháp không gây dằn vặt. ^1-M2-105
 
-(a) Các hiện tượng là tên gọi.
-(b) Các hiện tượng là phạm vi của tên gọi. ^1-M2-106
+(a) Các pháp là tên gọi.
+(b) Các pháp là phạm vi của tên gọi. ^1-M2-106
 
-(a) Các hiện tượng là cách diễn đạt.
-(b) Các hiện tượng là phạm vi của cách diễn đạt. ^1-M2-107
+(a) Các pháp là cách diễn đạt.
+(b) Các pháp là phạm vi của cách diễn đạt. ^1-M2-107
 
-(a) Các hiện tượng là khái niệm.
-(b) Các hiện tượng là phạm vi của khái niệm. ^1-M2-108
+(a) Các pháp là chế định.
+(b) Các pháp là phạm vi của chế định. ^1-M2-108
 
-(a) Phần tinh thần.
-(b) Phần vật chất. ^1-M2-109
+(a) Danh.
+(b) Sắc. ^1-M2-109
 
 (a) Vô minh.
-(b) Khao khát được hiện hữu. ^1-M2-110
+(b) Hữu ái. ^1-M2-110
 
-(a) Quan điểm về sự hiện hữu.
-(b) Quan điểm về sự không hiện hữu. ^1-M2-111
+(a) Hữu kiến.
+(b) Ly hữu kiến. ^1-M2-111
 
-(a) Quan điểm về sự trường tồn.
-(b) Quan điểm về sự đoạn diệt. ^1-M2-112
+(a) Thường kiến.
+(b) Đoạn kiến. ^1-M2-112
 
-(a) Quan điểm về sự hữu hạn.
-(b) Quan điểm về sự vô hạn. ^1-M2-113
+(a) Kiến về sự hữu hạn.
+(b) Kiến về sự vô hạn. ^1-M2-113
 
-(a) Quan điểm về quá khứ.
-(b) Quan điểm về tương lai. ^1-M2-114
+(a) Kiến về quá khứ.
+(b) Kiến về tương lai. ^1-M2-114
 
-(a) Sự không biết hổ thẹn.
-(b) Sự không biết ghê sợ tội lỗi. ^1-M2-115
+(a) Vô tàm.
+(b) Vô quý. ^1-M2-115
 
-(a) Sự biết hổ thẹn.
-(b) Sự biết ghê sợ tội lỗi. ^1-M2-116
+(a) Tàm.
+(b) Quý. ^1-M2-116
 
-(a) Sự khó dạy bảo.
-(b) Sự kết bạn với người xấu. ^1-M2-117
+(a) Nan giáo.
+(b) Ác hữu. ^1-M2-117
 
 (a) Sự dễ dạy bảo.
-(b) Sự kết bạn với người tốt. ^1-M2-118
+(b) Thiện hữu. ^1-M2-118
 
 (a) Sự thành thạo về các lỗi vi phạm.
 (b) Sự thành thạo về việc ra khỏi lỗi vi phạm. ^1-M2-119
 
-(a) Sự thành thạo về các thành tựu thiền.
-(b) Sự thành thạo về việc xuất khỏi các thành tựu thiền. ^1-M2-120
+(a) Sự thành thạo về nhập thiền.
+(b) Sự thành thạo về việc xuất khỏi nhập thiền. ^1-M2-120
 
-(a) Sự thành thạo về các yếu tố.
-(b) Sự thành thạo về sự chú tâm. ^1-M2-121
+(a) Sự thành thạo về các giới.
+(b) Sự thành thạo về tác ý. ^1-M2-121
 
-(a) Sự thành thạo về các lĩnh vực nhận biết.
-(b) Sự thành thạo về sự sinh khởi tùy thuộc vào điều kiện. ^1-M2-122
+(a) Sự thành thạo về các xứ.
+(b) Sự thành thạo về duyên khởi. ^1-M2-122
 
 (a) Sự thành thạo về điều có thể xảy ra.
 (b) Sự thành thạo về điều không thể xảy ra. ^1-M2-123
@@ -513,52 +513,52 @@ Ma trận bộ đôi Vi Diệu Pháp. ^1-M2-100
 (a) Sự hòa nhã.
 (b) Sự niềm nở tiếp đón [khác chính tả (Ka.): paṭisandhāro ca]. ^1-M2-126
 
-(a) Sự không phòng hộ cửa các giác quan.
-(b) Sự không biết tiết độ trong ăn uống. ^1-M2-127
+(a) Sự không thu thúc môn quyền.
+(b) Sự không tri độ thực. ^1-M2-127
 
-(a) Sự phòng hộ cửa các giác quan.
-(b) Sự biết tiết độ trong ăn uống. ^1-M2-128
+(a) Thu thúc môn quyền.
+(b) Tri độ thực. ^1-M2-128
 
 (a) Sự mất tỉnh thức.
-(b) Sự thiếu hiểu biết rõ ràng. ^1-M2-129
+(b) Sự thiếu tỉnh giác. ^1-M2-129
 
-(a) Sự tỉnh thức.
-(b) Sự hiểu biết rõ ràng. ^1-M2-130
+(a) Niệm.
+(b) Tỉnh giác. ^1-M2-130
 
-(a) Sức mạnh suy xét.
-(b) Sức mạnh tu tập. ^1-M2-131
+(a) Lực suy xét.
+(b) Lực tu tập. ^1-M2-131
 
-(a) Sự tĩnh lặng.
-(b) Sự thấu suốt. ^1-M2-132
+(a) Chỉ.
+(b) Quán. ^1-M2-132
 
-(a) Dấu hiệu của sự tĩnh lặng.
-(b) Dấu hiệu của sự dốc sức. ^1-M2-133
+(a) Chỉ tướng.
+(b) Sách tấn tướng. ^1-M2-133
 
-(a) Sự dốc sức.
-(b) Sự không tán loạn. ^1-M2-134
+(a) Sách tấn.
+(b) Bất tán loạn. ^1-M2-134
 
-(a) Sự suy đồi về giới hạnh.
-(b) Sự suy đồi về quan điểm. ^1-M2-135
+(a) Giới lụy.
+(b) Kiến lụy. ^1-M2-135
 
-(a) Sự thành tựu về giới hạnh.
-(b) Sự thành tựu về quan điểm. ^1-M2-136
+(a) Đầy đủ giới.
+(b) Sự thành tựu về kiến. ^1-M2-136
 
-(a) Sự trong sạch về giới hạnh.
-(b) Sự trong sạch về quan điểm. ^1-M2-137
+(a) Sự trong sạch về giới.
+(b) Sự trong sạch về kiến. ^1-M2-137
 
-(a) Sự trong sạch về quan điểm.
-(b) Và sự nỗ lực của người có quan điểm tương xứng như thế. ^1-M2-138
+(a) Sự trong sạch về kiến.
+(b) Và sự nỗ lực của người có kiến tương xứng như thế. ^1-M2-138
 
 (a) Sự xúc động trước những điều đáng xúc động.
 (b) Và sự nỗ lực đúng cách của người đã xúc động. ^1-M2-139
 
-(a) Sự không tự mãn với các hiện tượng thiện.
+(a) Sự không tự mãn với các pháp thiện.
 (b) Và sự không thối lui trong nỗ lực. ^1-M2-140
 
 (a) Hiểu biết chân thật.
-(b) Sự giải thoát. ^1-M2-141
+(b) Giải thoát. ^1-M2-141
 
-(a) Hiểu biết về sự diệt tận.
-(b) Hiểu biết về sự không sinh khởi.
-Ma trận bộ đôi theo kinh [dị bản (Syā.): suttantamātikā].
-Ma trận đã hoàn tất. ^1-M2-142
+(a) Trí về sự diệt tận.
+(b) Trí về sự không sinh khởi.
+Mẫu đề nhị đề kinh [dị bản (Syā.): suttantamātikā].
+Mẫu đề đã hoàn tất. ^1-M2-142

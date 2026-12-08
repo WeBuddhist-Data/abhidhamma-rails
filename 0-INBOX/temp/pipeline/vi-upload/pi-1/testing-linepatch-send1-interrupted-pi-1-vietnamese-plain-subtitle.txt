@@ -1,0 +1,32 @@
+edition id from the frontmatter (checked on this environment)
+testing 9nKemQXBzgOpro8uAKZSN: live 641496 chars, 4333 segments; note 464181 chars, 4333 segments
+lines 4745 -> 4745, to replace 4579; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/4579
+  sent 400/4579
+  sent 600/4579
+  sent 800/4579
+  sent 1000/4579
+  sent 1200/4579
+  sent 1400/4579
+  sent 1600/4579
+  sent 1800/4579
+  sent 2000/4579
+  sent 2200/4579
+  sent 2400/4579
+  sent 2600/4579
+  sent 2800/4579
+  sent 3000/4579
+  sent 3200/4579
+Traceback (most recent call last):
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 160, in <module>
+    main()
+    ~~~~^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 150, in main
+    c.patch(f"/v2/editions/{eid}/content", op)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 70, in patch
+    return self.call("PATCH", path, body, timeout=timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 49, in call
+    raise ApiError(f"network error for {method} {path} on {self.env.name}: {reason}") from None
+webuddhist.api.ApiError: network error for PATCH /v2/editions/9nKemQXBzgOpro8uAKZSN/content on testing: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond

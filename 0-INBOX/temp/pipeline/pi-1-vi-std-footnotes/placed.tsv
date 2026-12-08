@@ -1,0 +1,125 @@
+label	pali	term_vi	block	line
+f1	dhamma	pháp	1-M1-1	(a) Các pháp[^f1] thiện.
+f2	kusala	thiện	1-M1-1	(a) Các pháp thiện[^f2].
+f3	akusala	bất thiện	1-M1-1	(b) Các pháp bất thiện[^f3].
+f4	abyākata	vô ký	1-M1-1	(c) Các pháp vô ký[^f4].
+f5	sampayutta	tương ưng	1-M1-2	(a) Các pháp tương ưng[^f5] với lạc thọ.
+f6	sukha	lạc	1-M1-2	(a) Các pháp tương ưng với lạc[^f6] thọ.
+f7	vedanā	thọ	1-M1-2	(a) Các pháp tương ưng với lạc thọ[^f7].
+f8	vipāka	dị thục quả	1-M1-3	(a) Các pháp là dị thục quả[^f8].
+f9	upādāna (upādiṇṇa)	thủ (do thủ)	1-M1-4	(a) Các pháp do thủ[^f9] cảnh thủ.
+f10	ārammaṇa	cảnh	1-M1-4	(a) Các pháp do thủ cảnh[^f10] thủ.
+f11	saṃkiliṭṭha	phiền toái	1-M1-5	(a) Các pháp phiền toái[^f11] cảnh phiền não.
+f12	kilesa	phiền não	1-M1-5	(a) Các pháp phiền toái cảnh phiền não[^f12].
+f13	vitakka	tầm	1-M1-6	(a) Các pháp hữu tầm[^f13] hữu tứ.
+f14	vicāra	tứ	1-M1-6	(a) Các pháp hữu tầm hữu tứ[^f14].
+f15	sahagata	câu hành	1-M1-7	(a) Các pháp câu hành[^f15] với hỷ.
+f16	pīti	hỷ	1-M1-7	(a) Các pháp câu hành với hỷ[^f16].
+f17	upekkhā	xả	1-M1-7	(c) Các pháp câu hành với xả[^f17].
+f18	magga	đạo (sơ đạo)	1-M1-8	(a) Các pháp cần đoạn trừ bằng sơ đạo[^f18].
+f19	hetu	nhân	1-M1-9	(a) Các pháp có nhân[^f19] cần đoạn trừ bằng sơ đạo.
+f20	sekkha / asekkha	hữu học	1-M1-11	(a) Các pháp hữu học[^f20].
+f21	paritta	hy thiểu	1-M1-12	(a) Các pháp hy thiểu[^f21].
+f22	mahaggata	đáo đại	1-M1-12	(b) Các pháp đáo đại[^f22].
+f23	hīna	ty hạ	1-M1-14	(a) Các pháp ty hạ[^f23].
+f24	paṇīta	tinh lương	1-M1-14	(c) Các pháp tinh lương[^f24].
+f25	uppanna	sinh tồn	1-M1-17	(a) Các pháp sinh tồn[^f25].
+f26	sanidassana	hữu kiến	1-M1-22	(a) Các pháp hữu kiến[^f26] hữu đối chiếu.
+f27	sappaṭigha	hữu đối chiếu	1-M1-22	(a) Các pháp hữu kiến hữu đối chiếu[^f27].
+f28	mātikā / tika / duka	mẫu đề (tam đề, nhị đề)	1-M1-22	Mẫu đề[^f28] tam đề.
+f29	paccaya	duyên	1-M2-7	(a) Các pháp hữu duyên[^f29].
+f30	saṅkhata / asaṅkhata	hữu vi	1-M2-8	(a) Các pháp hữu vi[^f30].
+f31	rūpa	sắc	1-M2-11	(a) Các pháp sắc[^f31].
+f32	lokiya	hiệp thế	1-M2-12	(a) Các pháp hiệp thế[^f32].
+f33	lokuttara	siêu thế	1-M2-12	(b) Các pháp siêu thế[^f33].
+f34	āsava	lậu	1-M2-14	(a) Các pháp là lậu[^f34].
+f35	saṃyojana	kiết sử	1-M2-20	(a) Các pháp là kiết sử[^f35].
+f36	gantha	phược	1-M2-26	(a) Các pháp là phược[^f36].
+f37	ogha	bộc lưu	1-M2-32	(a) Các pháp là bộc lưu[^f37].
+f38	yoga	ách	1-M2-38	(a) Các pháp là ách[^f38].
+f39	nīvaraṇa	cái	1-M2-44	(a) Các pháp là cái[^f39].
+f40	parāmāsa	khinh thị	1-M2-50	(a) Các pháp là khinh thị[^f40].
+f41	cetasika	tâm sở	1-M2-57	(a) Các pháp là tâm sở[^f41].
+f42	cittasamuṭṭhāna	sở sinh (có tâm làm sở sinh)	1-M2-60	(a) Các pháp có tâm làm sở sinh[^f42].
+f43	cittānuparivatti	tùng tâm thông lưu	1-M2-62	(a) Các pháp tùng tâm thông lưu[^f43].
+f44	upādā rūpa	y sinh	1-M2-67	(a) Các pháp y sinh[^f44].
+f45	kāmāvacara	dục giới	1-M2-93	(a) Các pháp dục giới[^f45].
+f46	rūpāvacara	sắc giới	1-M2-94	(a) Các pháp sắc giới[^f46].
+f47	arūpāvacara	vô sắc giới	1-M2-95	(a) Các pháp vô sắc giới[^f47].
+f48	saraṇa / araṇa	hữu tranh	1-M2-100	(a) Các pháp hữu tranh[^f48].
+f49	bāla / paṇḍita	tiểu nhân	1-M2-103	(a) Các pháp tiểu nhân[^f49].
+f50	paññatti	chế định	1-M2-108	(a) Các pháp là chế định[^f50].
+f51	nāma	danh	1-M2-109	(a) Danh[^f51].
+f52	rāga / taṇhā	ái	1-M2-110	(b) Hữu ái[^f52].
+f53	bhava	hữu (hữu kiến)	1-M2-111	(a) Hữu kiến[^f53].
+f54	hiri (ahirika)	tàm (vô tàm)	1-M2-115	(a) Vô tàm[^f54].
+f55	anottappa (ottappa)	quý (vô quý)	1-M2-115	(b) Vô quý[^f55].
+f56	dovacassatā	nan giáo	1-M2-117	(a) Nan giáo[^f56].
+f57	jhāna	thiền (nhập thiền)	1-M2-120	(a) Sự thành thạo về nhập thiền[^f57].
+f58	dhātu	giới	1-M2-121	(a) Sự thành thạo về các giới[^f58].
+f59	manasikāra	tác ý	1-M2-121	(b) Sự thành thạo về tác ý[^f59].
+f60	āyatana	xứ	1-M2-122	(a) Sự thành thạo về các xứ[^f60].
+f61	paṭiccasamuppāda	duyên khởi	1-M2-122	(b) Sự thành thạo về duyên khởi[^f61].
+f62	indriya	quyền	1-M2-127	(a) Sự không thu thúc môn quyền[^f62].
+f63	bhojane mattaññutā	tri độ thực	1-M2-127	(b) Sự không tri độ thực[^f63].
+f64	sampajañña	tỉnh giác	1-M2-129	(b) Sự thiếu tỉnh giác[^f64].
+f65	sati	niệm	1-M2-130	(a) Niệm[^f65].
+f66	samatha	chỉ	1-M2-132	(a) Chỉ[^f66].
+f67	vipassanā	quán	1-M2-132	(b) Quán[^f67].
+f68	paggāha	sách tấn	1-M2-133	(b) Sách tấn[^f68] tướng.
+f69	sīlavipatti / diṭṭhivipatti	giới lụy	1-M2-135	(a) Giới lụy[^f69].
+f70	somanassa	hỷ thọ	1-1	 dục giới sinh khởi, câu hành với hỷ thọ[^f70], tương ưng với trí, có cảnh l
+f71	phoṭṭhabba	xúc (hay xúc)	1-1	c, hay thanh, hay hương, hay vị, hay xúc[^f71],  hay pháp, hoặc lấy bất cứ t
+f72	phassa	xúc (có xúc)	1-1	ứ thứ gì làm cảnh, thì vào lúc ấy có xúc[^f72], có thọ, có tưởng, có tư, có 
+f73	saññā	tưởng	1-1	 thì vào lúc ấy có xúc, có thọ, có tưởng[^f73], có tư, có tâm, có tầm, có tứ
+f74	cetanā	tư	1-1	o lúc ấy có xúc, có thọ, có tưởng, có tư[^f74], có tâm, có tầm, có tứ,  có h
+f75	samādhi	định	1-1	ó tinh tấn quyền, có niệm quyền, có định[^f75] quyền,  có tuệ quyền, có ý qu
+f76	dosa (adosa)	sân (vô sân)	1-1	 lực,  có quý lực, có vô tham, có vô sân[^f76], có vô si, có vô tham ác, có 
+f77	moha (amoha)	si (vô si)	1-1	quý lực, có vô tham, có vô sân, có vô si[^f77], có vô tham ác, có vô sân độc
+f78	abhijjhā	tham ác (vô tham ác)	1-1	tham, có vô sân, có vô si, có vô tham ác[^f78], có vô sân độc, có chánh kiến
+f79	byāpāda	sân độc (vô sân độc)	1-1	, có vô si, có vô tham ác, có vô sân độc[^f79], có chánh kiến, có tàm, có qu
+f80	kāya (mental body)	thân (thân khinh an)	1-1	 có chánh kiến, có tàm, có quý,  có thân[^f80] khinh an, có tâm khinh an, có
+f81	passaddhi	khinh an	1-1	 kiến, có tàm, có quý,  có thân khinh an[^f81], có tâm khinh an, có thân khi
+f82	lahutā	khinh (thân khinh)	1-1	khinh an, có tâm khinh an, có thân khinh[^f82],  có tâm khinh, có thân nhu, 
+f83	kammaññatā	thích dụng	1-1	thân nhu, có tâm nhu, có thân thích dụng[^f83], có tâm thích dụng, có sự thu
+f84	paṭiccasamuppanna	duyên sinh	1-1	 bất cứ pháp phi sắc nào khác duyên sinh[^f84] – những pháp này là thiện.
+f85	viññāṇa	thức (ý thức)	1-3	n khoái trong tâm sinh từ xúc của ý thức[^f85] giới tương ứng, lạc trong tâm
+f86	khandha	uẩn	1-6	 ngời, ý,  ý xứ, ý quyền, thức, thức uẩn[^f86], ý thức giới tương ứng – đó l
+f87	dhammavicaya	trạch pháp	1-16	 sự tìm hiểu, sự tìm hiểu kỹ, trạch pháp[^f87], sự nhận xét,  sự nhận diện, 
+f88	saṅkhāra	hành	1-40	hoàn toàn của thọ uẩn, tưởng uẩn và hành[^f88] uẩn – đó là thân khinh an vào
+f89	sasaṅkhārika	hữu trợ	1-146	 với hỷ thọ, tương ưng với trí,  hữu trợ[^f89], có cảnh là sắc… hay pháp, ho
+f90	kasiṇa	biến xứ	1-160	c sinh từ sự tách biệt,  với địa biến xứ[^f90], thì vào lúc ấy có xúc… có bấ
+f91	paṭipadā / abhiññā	hành nan (đắc trì, hành dị, đắc cấp)	1-176	g nhập và an trú sơ thiền,  với hành nan[^f91] và đắc trì, với địa biến xứ, 
+f92	abhibhāyatana	thắng xứ	1-247	Đây cũng là các thắng xứ[^f92], phân tích theo mười sáu cách
+f93	muditā	tùy hỷ	1-260	 và an trú sơ thiền, câu hành với tùy hỷ[^f93], thì vào lúc ấy có xúc… có bấ
+f94	ākāsānañcāyatana	không vô biên xứ	1-265	, câu hành với tưởng về không vô biên xứ[^f94], nhờ đoạn trừ lạc…  chứng nhậ
+f95	viññāṇañcāyatana	thức vô biên xứ	1-266	ứ, câu hành với tưởng về thức vô biên xứ[^f95], nhờ đoạn trừ lạc…  chứng nhậ
+f96	ākiñcaññāyatana	vô sở hữu xứ	1-267	n xứ, câu hành với tưởng về vô sở hữu xứ[^f96], nhờ đoạn trừ lạc…  chứng nhậ
+f97	nevasaññānāsaññāyatana	phi tưởng phi phi tưởng xứ	1-268	 với tưởng về phi tưởng phi phi tưởng xứ[^f97], nhờ đoạn trừ lạc… chứng nhập
+f98	anaññātaññassāmītindriya	tri vị tri quyền	1-277	uyền, có mạng quyền, có tri vị tri quyền[^f98],  có chánh kiến, có chánh tư 
+f99	bojjhaṅga	giác chi	1-285	n chấn, sự hài lòng của tâm, hỷ giác chi[^f99] – đó là hỷ vào lúc ấy.
+f100	suññata	tánh không	1-343	g nhập và an trú sơ thiền, có tánh không[^f100], thì vào lúc ấy có xúc… có bấ
+f101	appaṇihita	vô nguyện	1-350	ng nhập và an trú sơ thiền, có vô nguyện[^f101], thì vào lúc ấy có xúc… có bấ
+f102	iddhipāda	như ý túc	1-357	tập chánh cần siêu thế… tu tập như ý túc[^f102] siêu thế… tu tập quyền siêu t
+f103	aññindriya	tri dĩ tri quyền	1-361	ì vào lúc ấy có xúc… có tri dĩ tri quyền[^f103]… có bất tán loạn… những pháp 
+f104	māna	mạn	1-363	ạn trừ ái sắc giới, ái vô sắc giới,  mạn[^f104], trạo cử và vô minh không còn
+f105	uddhacca	trạo cử	1-363	 sắc giới, ái vô sắc giới,  mạn, trạo cử[^f105] và vô minh không còn sót lại,
+f106	anusaya	tùy miên	1-390	h bộc lưu, vô minh ách, vô minh tùy miên[^f106], vô minh triền, then cài vô m
+f107	pariyuṭṭhāna	triền	1-390	inh ách, vô minh tùy miên, vô minh triền[^f107], then cài vô minh, si, tức bấ
+f108	paṭigha	phẫn nhuế	1-413	câu hành với ưu, tương ưng với phẫn nhuế[^f108], có cảnh là sắc,  hay thanh, 
+f109	animitta	vô tướng	1-506	hiền, với hành nan đắc trì,  có vô tướng[^f109], là quả của chính thiền thiện
+f110	aññātāvindriya	tri cụ tri quyền	1-553	ì vào lúc ấy có xúc… có tri cụ tri quyền[^f110]… có bất tán loạn…  hoặc vào l
+f111	kiriya	duy tác	1-566	vô ký? Vào lúc ý giới sinh khởi, duy tác[^f111], không phải thiện,  không phả
+f112	mahābhūta	đại hiển	1-584	Ở đây, toàn bộ sắc là gì? Bốn đại hiển[^f112] và sắc y sinh từ bốn đại hiển
+f113	viññatti	biểu tri	1-U1	Có loại sắc là biểu tri[^f113], có loại sắc không phải là bi
+f114	kabaḷīkāra āhāra	đoàn thực	1-U1	Có loại sắc là đoàn thực[^f114], có loại sắc không phải là đo
+f115	niddesa	xiển minh	1-594	Xiển minh[^f115] phân loại theo nhóm một.
+f116	pasāda	tịnh sắc	1-596	Sắc nào là nhãn xứ? Nhãn là tịnh sắc[^f116] y sinh từ bốn đại hiển, nằm t
+f117	sakkāyadiṭṭhi	thân kiến	1-1006	 trừ bằng sơ đạo? Ba kiết sử – thân kiến[^f117], hoài nghi, giới cấm thủ.
+f118	sīlabbataparāmāsa	giới cấm thủ	1-1006	 sử – thân kiến, hoài nghi, giới cấm thủ[^f118].
+f119	puthujjana	phàm phu	1-1007	ây, thân kiến là gì? Ở đời này, phàm phu[^f119] không được học hỏi, không thấ
+f120	samaṅgī	tề toàn	1-1039	áp nào lấy đạo làm nhân? Ở người tề toàn[^f120] thánh đạo, ngoại trừ các đạo 
+f121	macchariya	lận sắt	1-1118	 hữu ái kiết sử, tật đố kiết sử, lận sắt[^f121] kiết sử, vô minh kiết sử.
+f122	thīna	hôn trầm	1-1158	i – tham dục cái,  sân độc cái, hôn trầm[^f122] thụy miên cái, trạo hối cái, 
+f123	middha	thụy miên	1-1158	ục cái,  sân độc cái, hôn trầm thụy miên[^f123] cái, trạo hối cái, hoài nghi 
+f124	kukkucca	hối (trạo hối)	1-1158	ộc cái, hôn trầm thụy miên cái, trạo hối[^f124] cái, hoài nghi cái, vô minh c

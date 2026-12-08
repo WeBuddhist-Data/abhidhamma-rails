@@ -1,0 +1,5 @@
+send   pi-1-vietnamese-plain
+         sync toc on 2uWtIs6WrIoXPJ7rFtTlz  (delete what differs, post what is missing)
+           toc TgB7Ijgp5lEds1WpiZdy1 (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

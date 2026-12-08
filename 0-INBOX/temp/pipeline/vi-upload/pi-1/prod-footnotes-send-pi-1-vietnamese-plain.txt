@@ -1,0 +1,5 @@
+send   pi-1-vietnamese-plain
+         POST /v2/editions/<edition>/footnotes  (124)
+           124 footnotes read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

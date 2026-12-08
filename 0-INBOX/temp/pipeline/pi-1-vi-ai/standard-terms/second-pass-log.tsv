@@ -1,0 +1,214 @@
+rule	file	line	old	new	count
+maggarammana	1-matika	65	lấy đạo làm cảnh	có cảnh là đạo	1
+kenaci-vinneyya	1-matika	137	mà một loại thức nào đó có thể nhận biết	có tâm biết được	1
+kenaci-vinneyya	1-matika	138	mà một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+sarammana	1-matika	287	Các pháp có cảnh	Các pháp hữu cảnh	1
+cittasamsattha	1-matika	299	hòa lẫn với tâm	hòa với tâm	1
+cittavisamsattha	1-matika	300	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasamutthana	1-matika	302	do tâm sinh ra	có tâm làm sở sinh	1
+cittasamutthana	1-matika	303	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	1-matika	305	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittasahabhu	1-matika	306	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	1-matika	308	vận hành theo tâm	tùng tâm thông lưu	1
+cittanuparivatti	1-matika	309	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	1-matika	311	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	311	do tâm sinh ra	có tâm làm sở sinh	1
+cittasamsattha	1-matika	312	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	312	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	1-matika	314	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittasamsattha	1-matika	314	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	314	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	1-matika	315	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittasamsattha	1-matika	315	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	315	do tâm sinh ra	có tâm làm sở sinh	1
+cittanuparivatti	1-matika	317	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	1-matika	317	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	317	do tâm sinh ra	có tâm làm sở sinh	1
+cittanuparivatti	1-matika	318	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	1-matika	318	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	1-matika	318	do tâm sinh ra	có tâm làm sở sinh	1
+sauttara	1-matika	428	còn có điều cao hơn	hữu thượng	1
+anuttara	1-matika	429	không có điều gì cao hơn	vô thượng	1
+sarana	1-matika	431	có xung đột	hữu tranh	1
+arana	1-matika	432	không có xung đột	vô tranh	1
+bala	1-matika	444	thuộc về kẻ ngu	tiểu nhân	1
+pandita	1-matika	445	thuộc về người trí	quân tử	1
+manasikara	1-matika	499	sự chú tâm	tác ý	1
+nimitta	1-matika	534	Dấu hiệu của chỉ	Chỉ tướng	1
+nimitta	1-matika	535	Dấu hiệu của sách tấn	Sách tấn tướng	1
+bhajaniya	2-01-cittuppadakandam	5	Phân tích từng từ	Phân theo từng từ	1
+kammannata	2-01-cittuppadakandam	97	dễ vận dụng	thích dụng	2
+kammannata	2-01-cittuppadakandam	99	dễ vận dụng	thích dụng	2
+bhajaniya	2-01-cittuppadakandam	121	Phân tích từng từ	Phân theo từng từ	1
+manasikara	2-02-cittuppadakandam	281	không chú tâm đến	không tác ý đến	1
+manasikara	2-02-cittuppadakandam	309	không chú tâm đến	không tác ý đến	1
+sacchikiriya	2-03-cittuppadakandam	43	tự mình chứng nghiệm	tác chứng	2
+kammannata	2-03-cittuppadakandam	103	dễ vận dụng	thích dụng	2
+kammannata	2-03-cittuppadakandam	105	dễ vận dụng	thích dụng	2
+sacchikiriya	2-03-cittuppadakandam	202	tự mình chứng nghiệm	tác chứng	2
+A8-pariyutthana	2-04-cittuppadakandam	53	triền của vô minh	vô minh triền	1
+manasikara	2-04-cittuppadakandam	310	không chú tâm đến	không tác ý đến	2
+manasikara	2-05-cittuppadakandam	218	không chú tâm đến	không tác ý đến	1
+cittasamutthana	3-01-rupakandam	26	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	3-01-rupakandam	27	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	3-01-rupakandam	28	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamutthana	3-01-rupakandam	70	do tâm sinh ra	có tâm làm sở sinh	3
+cittasahabhu	3-01-rupakandam	71	cùng tồn tại với tâm	đồng sinh tồn với tâm	3
+cittanuparivatti	3-01-rupakandam	72	vận hành theo tâm	tùng tâm thông lưu	3
+bhajaniya	3-02-rupakandam	3	Phân tích sắc y sinh	Phân theo sắc y sinh	1
+nimitta	3-02-rupakandam	79	dấu hiệu nữ tính	tướng nữ tính	1
+nimitta	3-02-rupakandam	81	dấu hiệu nam tính	tướng nam tính	1
+kammannata	3-02-rupakandam	95	dễ vận dụng	thích dụng	2
+bhajaniya	3-02-rupakandam	107	Phân tích sắc y sinh	Phân theo sắc y sinh	1
+cittasamutthana	3-02-rupakandam	151	do tâm sinh ra	có tâm làm sở sinh	3
+cittasamutthana	3-02-rupakandam	153	do tâm sinh ra	có tâm làm sở sinh	3
+cittasahabhu	3-02-rupakandam	155	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasahabhu	3-02-rupakandam	157	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	3-02-rupakandam	159	vận hành theo tâm	tùng tâm thông lưu	2
+cittanuparivatti	3-02-rupakandam	161	vận hành theo tâm	tùng tâm thông lưu	2
+nimitta	3-02-rupakandam	247	dấu hiệu nữ tính	tướng nữ tính	1
+nimitta	3-02-rupakandam	251	dấu hiệu nam tính	tướng nam tính	1
+kammannata	3-02-rupakandam	283	dễ vận dụng	thích dụng	2
+cittasamutthana	3-03-rupakandam	51	do tâm sinh ra	có tâm làm sở sinh	2
+cittasamutthana	3-03-rupakandam	53	do tâm sinh ra	có tâm làm sở sinh	3
+cittasamutthana	3-03-rupakandam	55	do tâm sinh ra	có tâm làm sở sinh	3
+cittasahabhu	3-03-rupakandam	57	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasahabhu	3-03-rupakandam	59	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasahabhu	3-03-rupakandam	61	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	3-03-rupakandam	63	vận hành theo tâm	tùng tâm thông lưu	2
+cittanuparivatti	3-03-rupakandam	65	vận hành theo tâm	tùng tâm thông lưu	2
+cittanuparivatti	3-03-rupakandam	67	vận hành theo tâm	tùng tâm thông lưu	2
+nimitta	3-03-rupakandam	191	dấu hiệu nữ tính	tướng nữ tính	1
+nimitta	3-03-rupakandam	197	dấu hiệu nam tính	tướng nam tính	1
+kammannata	3-03-rupakandam	245	dễ vận dụng	thích dụng	2
+samutthana	4-01-nikkhepakandam	5	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	7	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	29	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	55	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	57	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	69	do chúng sinh ra	có chúng làm sở sinh	2
+samutthana	4-01-nikkhepakandam	71	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-01-nikkhepakandam	99	do chúng sinh ra	có chúng làm sở sinh	1
+maggarammana	4-01-nikkhepakandam	111	lấy đạo làm cảnh	có cảnh là đạo	2
+samangi	4-01-nikkhepakandam	113	người có được	người tề toàn	3
+samangi	4-01-nikkhepakandam	115	người có được	người tề toàn	1
+dukkhanirodhagamini	4-01-nikkhepakandam	166	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A6-tanha	4-01-nikkhepakandam	171	ái sắc, ái thanh, ái hương, ái vị, ái xúc, ái pháp	sắc ái, thanh ái, hương ái, vị ái, xúc ái, pháp ái	1
+A7-nirodhatanha	4-01-nikkhepakandam	171	ái sự chấm dứt	ái đối với sự chấm dứt	1
+upakkilesa	4-01-nikkhepakandam	171	sự làm ô uế	tùy phiền não	1
+dukkhanirodhagamini	4-01-nikkhepakandam	175	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A8-pariyutthana	4-01-nikkhepakandam	175	triền của vô minh	vô minh triền	1
+dukkhanirodhagamini	4-01-nikkhepakandam	194	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+kenaci-vinneyya	4-01-nikkhepakandam	247	mà một loại thức nào đó có thể nhận biết, còn một loại thức nào đó không thể nhận biết	có tâm biết được, có tâm không biết được	2
+dukkhanirodhagamini	4-01-nikkhepakandam	259	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A8-pariyutthana	4-01-nikkhepakandam	259	triền của vô minh	vô minh triền	1
+dukkhanirodhagamini	4-01-nikkhepakandam	307	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A8-pariyutthana	4-01-nikkhepakandam	307	triền của vô minh	vô minh triền	1
+A6-tanha	4-01-nikkhepakandam	336	ái sắc, ái thanh, ái hương, ái vị, ái xúc, ái pháp	sắc ái, thanh ái, hương ái, vị ái, xúc ái, pháp ái	1
+A7-nirodhatanha	4-01-nikkhepakandam	336	ái sự chấm dứt	ái đối với sự chấm dứt	1
+upakkilesa	4-01-nikkhepakandam	336	sự làm ô uế	tùy phiền não	1
+dukkhanirodhagamini	4-02-nikkhepakandam	31	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A8-pariyutthana	4-02-nikkhepakandam	31	triền của vô minh	vô minh triền	1
+sarammana	4-02-nikkhepakandam	83	pháp nào có cảnh	pháp nào hữu cảnh	1
+sarammana	4-02-nikkhepakandam	83	pháp này có cảnh	pháp này hữu cảnh	1
+cittasamsattha	4-02-nikkhepakandam	99	hòa lẫn với tâm	hòa với tâm	2
+cittavisamsattha	4-02-nikkhepakandam	101	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasamsattha	4-02-nikkhepakandam	101	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	4-02-nikkhepakandam	103	do tâm sinh ra	có tâm làm sở sinh	3
+cittasamutthana	4-02-nikkhepakandam	105	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	4-02-nikkhepakandam	107	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasahabhu	4-02-nikkhepakandam	109	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	4-02-nikkhepakandam	111	vận hành theo tâm	tùng tâm thông lưu	2
+cittanuparivatti	4-02-nikkhepakandam	113	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	4-02-nikkhepakandam	115	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	115	do tâm sinh ra	có tâm làm sở sinh	2
+cittasamsattha	4-02-nikkhepakandam	117	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	117	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	4-02-nikkhepakandam	119	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasamsattha	4-02-nikkhepakandam	119	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	119	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	4-02-nikkhepakandam	121	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasamsattha	4-02-nikkhepakandam	121	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	121	do tâm sinh ra	có tâm làm sở sinh	2
+cittanuparivatti	4-02-nikkhepakandam	123	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	4-02-nikkhepakandam	123	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	123	do tâm sinh ra	có tâm làm sở sinh	2
+cittanuparivatti	4-02-nikkhepakandam	125	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	4-02-nikkhepakandam	125	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	4-02-nikkhepakandam	125	do tâm sinh ra	có tâm làm sở sinh	2
+vatthu	4-02-nikkhepakandam	177	chỗ dựa của phiền não	phiền não tông	1
+A6-tanha	4-02-nikkhepakandam	179	ái sắc, ái thanh, ái hương, ái vị, ái xúc, ái pháp	sắc ái, thanh ái, hương ái, vị ái, xúc ái, pháp ái	1
+A7-nirodhatanha	4-02-nikkhepakandam	179	ái sự chấm dứt	ái đối với sự chấm dứt	1
+upakkilesa	4-02-nikkhepakandam	179	sự làm ô uế	tùy phiền não	1
+dukkhanirodhagamini	4-02-nikkhepakandam	183	cách thực hành dẫn đến khổ diệt	khổ diệt tiến hành	1
+A8-pariyutthana	4-02-nikkhepakandam	183	triền của vô minh	vô minh triền	1
+samutthana	4-02-nikkhepakandam	206	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-02-nikkhepakandam	238	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-02-nikkhepakandam	242	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	4-02-nikkhepakandam	252	do chúng sinh ra	có chúng làm sở sinh	2
+samutthana	4-02-nikkhepakandam	256	do chúng sinh ra	có chúng làm sở sinh	1
+sauttara	4-02-nikkhepakandam	308	còn có điều cao hơn	hữu thượng	2
+anuttara	4-02-nikkhepakandam	310	không có điều gì cao hơn	vô thượng	2
+samutthana	4-02-nikkhepakandam	312	do chúng sinh ra	có chúng làm sở sinh	1
+sarana	4-02-nikkhepakandam	312	có xung đột	hữu tranh	2
+arana	4-02-nikkhepakandam	314	không có xung đột	vô tranh	2
+bala	4-03-nikkhepakandam	11	đều thuộc về kẻ ngu	đều là tiểu nhân	1
+bala	4-03-nikkhepakandam	11	thuộc về kẻ ngu	tiểu nhân	2
+pandita	4-03-nikkhepakandam	13	đều thuộc về người trí	đều là quân tử	1
+pandita	4-03-nikkhepakandam	13	thuộc về người trí	quân tử	2
+bahussuta	4-03-nikkhepakandam	67	học hỏi nhiều	đa văn	1
+manasikara	4-03-nikkhepakandam	79	sự chú tâm	tác ý	3
+kodha	4-03-nikkhepakandam	97	gần với sự giận dữ	gần với phẫn nộ	1
+nimitta	4-03-nikkhepakandam	101	nắm giữ dấu hiệu tổng quát	nắm giữ tướng chung	2
+A10-indriya	4-03-nikkhepakandam	101	nghe thanh bằng nhĩ	nghe thanh bằng tai	1
+A10-indriya	4-03-nikkhepakandam	101	thấy sắc bằng nhãn	thấy sắc bằng mắt	1
+A10-indriya	4-03-nikkhepakandam	101	ngửi hương bằng tỷ	ngửi hương bằng mũi	1
+A10-indriya	4-03-nikkhepakandam	101	nếm vị bằng thiệt	nếm vị bằng lưỡi	1
+santutthita	4-03-nikkhepakandam	103	sự không biết đủ	sự không tri túc	1
+nimitta	4-03-nikkhepakandam	105	nắm giữ dấu hiệu tổng quát	nắm giữ tướng chung	2
+A10-indriya	4-03-nikkhepakandam	105	nghe thanh bằng nhĩ	nghe thanh bằng tai	1
+A10-indriya	4-03-nikkhepakandam	105	thấy sắc bằng nhãn	thấy sắc bằng mắt	1
+A10-indriya	4-03-nikkhepakandam	105	ngửi hương bằng tỷ	ngửi hương bằng mũi	1
+A10-indriya	4-03-nikkhepakandam	105	nếm vị bằng thiệt	nếm vị bằng lưỡi	1
+santutthita	4-03-nikkhepakandam	107	là sự biết đủ	là tri túc	1
+nimitta	4-03-nikkhepakandam	125	dấu hiệu của chỉ	chỉ tướng	2
+nimitta	4-03-nikkhepakandam	127	dấu hiệu của sách tấn	sách tấn tướng	2
+kammassakata	4-03-nikkhepakandam	143	Trí rằng nghiệp là tài sản của chính mình	Trí nghiệp sở	1
+samangi	4-03-nikkhepakandam	143	người có được	người tề toàn	2
+pubbenivasanussati	4-03-nikkhepakandam	157	sự nhớ lại các đời sống trước	túc mạng	1
+samangi	4-03-nikkhepakandam	161	người có được	người tề toàn	1
+samangi	4-03-nikkhepakandam	163	người có được	người tề toàn	1
+maggarammana	5-atthakathakandam	95	lấy đạo làm cảnh	có cảnh là đạo	7
+kenaci-vinneyya	5-atthakathakandam	175	mà một loại thức nào đó có thể nhận biết, còn một loại thức nào đó không thể nhận biết	có tâm biết được, có tâm không biết được	1
+sarammana	5-atthakathakandam	313	pháp nào có cảnh	pháp nào hữu cảnh	1
+sarammana	5-atthakathakandam	313	pháp này có cảnh	pháp này hữu cảnh	1
+cittasamsattha	5-atthakathakandam	329	hòa lẫn với tâm	hòa với tâm	2
+cittavisamsattha	5-atthakathakandam	331	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasamsattha	5-atthakathakandam	331	hòa lẫn với tâm	hòa với tâm	1
+cittasamutthana	5-atthakathakandam	333	do tâm sinh ra	có tâm làm sở sinh	3
+cittasamutthana	5-atthakathakandam	335	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	5-atthakathakandam	337	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasahabhu	5-atthakathakandam	339	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	5-atthakathakandam	341	vận hành theo tâm	tùng tâm thông lưu	2
+cittanuparivatti	5-atthakathakandam	343	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	5-atthakathakandam	345	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	345	do tâm sinh ra	có tâm làm sở sinh	2
+cittasamsattha	5-atthakathakandam	347	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	347	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	5-atthakathakandam	349	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasamsattha	5-atthakathakandam	349	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	349	do tâm sinh ra	có tâm làm sở sinh	2
+cittasahabhu	5-atthakathakandam	351	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittasamsattha	5-atthakathakandam	351	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	351	do tâm sinh ra	có tâm làm sở sinh	2
+cittanuparivatti	5-atthakathakandam	353	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	5-atthakathakandam	353	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	353	do tâm sinh ra	có tâm làm sở sinh	2
+cittanuparivatti	5-atthakathakandam	355	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	5-atthakathakandam	355	hòa lẫn với tâm	hòa với tâm	2
+cittasamutthana	5-atthakathakandam	355	do tâm sinh ra	có tâm làm sở sinh	2
+vatthu	5-atthakathakandam	397	chỗ dựa của phiền não	phiền não tông	1
+sauttara	5-atthakathakandam	495	còn có điều cao hơn	hữu thượng	2
+anuttara	5-atthakathakandam	497	không có điều gì cao hơn	vô thượng	2
+sarana	5-atthakathakandam	499	có xung đột	hữu tranh	2
+arana	5-atthakathakandam	501	không có xung đột	vô tranh	2

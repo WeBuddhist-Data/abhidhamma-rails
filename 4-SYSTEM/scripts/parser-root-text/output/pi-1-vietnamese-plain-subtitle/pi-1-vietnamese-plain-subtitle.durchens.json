@@ -1,3 +1,53 @@
 {
-  "durchens": []
+  "durchens": [
+    {
+      "span": {
+        "start": 11886,
+        "end": 11904
+      },
+      "text": "Mẫu đề nhị đề kinh ༼bản Thái Lan༽ Mẫu đề kinh"
+    },
+    {
+      "span": {
+        "start": 210091,
+        "end": 210094
+      },
+      "text": "sắc ༼bản Tích Lan༽ thuộc về sắc"
+    },
+    {
+      "span": {
+        "start": 247238,
+        "end": 247249
+      },
+      "text": "vị chua nhẹ ༼bản Tích Lan༽ vị lapilaka"
+    },
+    {
+      "span": {
+        "start": 362682,
+        "end": 362696
+      },
+      "text": "đã đi đúng đắn ༼bản Campuchia༽ hòa hợp"
+    },
+    {
+      "span": {
+        "start": 387387,
+        "end": 387428
+      },
+      "text": "người an trú trong lạc ngay trong đời này ༼bản Campuchia༽ sự an trú trong lạc ngay trong đời này"
+    },
+    {
+      "span": {
+        "start": 397567,
+        "end": 397583
+      },
+      "text": "cho sự sinh khởi ༼bản Tích Lan | bản Campuchia༽ dựa vào"
+    },
+    {
+      "span": {
+        "start": 406924,
+        "end": 406943
+      },
+      "text": "sự thoát ly của tâm ༼bản Tích Lan | bản Thái Lan༽ cả sự thoát ly của tâm"
+    }
+  ]
 }

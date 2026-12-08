@@ -1,0 +1,381 @@
+pos	pali	sense	term_vi	block	line	count	vs_old	excerpt
+0	arahant	worthy one (epithet)	Ứng Cúng	T-1	38	1	changed	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	bhagavant	Blessed One (homage line)	Đức Thế Tôn	T-1	38	1	same	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	bhūmi	stage (of the path)	bậc	T-1	38	13	changed	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	pariññā	full understanding (duty toward suffering) / full understanding (parijānāti; the pariññāvāra)	biến tri	T-1	38	1	changed	lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	sammā	right	chánh	T-1	38	248	changed	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	sammāsambuddha	perfectly enlightened one (homage, epithet)	chánh biến tri	T-1	38	1	changed	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+1	dhamma	mind-object / phenomenon, state	pháp	1-M1-1	50	2642	changed	(a) Các pháp thiện.
+1	kusala	wholesome	thiện	1-M1-1	50	1074	same	(a) Các pháp thiện.
+2	akusala	unwholesome	bất thiện	1-M1-1	51	293	same	(b) Các pháp bất thiện.
+3	abyākata	indeterminate	vô ký	1-M1-1	52	341	changed	(c) Các pháp vô ký.
+4	sampayoga	conjunction (method name)	tương ưng	1-M1-2	56	598	changed	(a) Các pháp tương ưng với lạc thọ.
+4	sampayutta	associated	tương ưng	1-M1-2	56	598	changed	(a) Các pháp tương ưng với lạc thọ.
+4	sukha	pleasure, pleasant feeling	lạc	1-M1-2	56	414	changed	(a) Các pháp tương ưng với lạc thọ.
+4	vedanā	feeling	thọ	1-M1-2	56	429	changed	(a) Các pháp tương ưng với lạc thọ.
+5	dukkha	pain (feeling)	khổ	1-M1-2	57	119	changed	(b) Các pháp tương ưng với khổ thọ.
+6	adukkhamasukha	neither painful nor pleasant (feeling)	phi khổ phi lạc	1-M1-2	58	40	changed	(c) Các pháp tương ưng với phi khổ phi lạc thọ.
+6	na (negated condition)	not by condition X (negative method)	phi	1-M1-2	58	513	changed	(c) Các pháp tương ưng với phi khổ phi lạc thọ.
+7	phala	fruit (of the path)	quả	1-M1-3	62	394	changed	(a) Các pháp là dị thục quả.
+7	vipāka	kamma result	dị thục quả	1-M1-3	62	273	changed	(a) Các pháp là dị thục quả.
+8	hetu	root	nhân	1-M1-3	63	549	changed	(b) Các pháp dị thục nhân.
+8	vipākadhamma	productive of result	dị thục nhân	1-M1-3	63	12	changed	(b) Các pháp dị thục nhân.
+10	upādiṇṇa	kammically acquired	do thủ	1-M1-4	68	189	changed	(a) Các pháp do thủ cảnh thủ.
+10	upādiṇṇupādāniya	kammically acquired and object of clinging	do thủ cảnh thủ	1-M1-4	68	87	changed	(a) Các pháp do thủ cảnh thủ.
+10	upādāna	clinging	thủ	1-M1-4	68	471	changed	(a) Các pháp do thủ cảnh thủ.
+10	upādāniya	object of clinging	cảnh thủ	1-M1-4	68	129	changed	(a) Các pháp do thủ cảnh thủ.
+10	ārammaṇa	object (of consciousness)	cảnh	1-M1-4	68	785	changed	(a) Các pháp do thủ cảnh thủ.
+11	anupādiṇṇa	not kammically acquired	phi do thủ	1-M1-4	69	93	changed	(b) Các pháp phi do thủ cảnh thủ.
+13	kilesa	defilement	phiền não	1-M1-5	74	309	same	(a) Các pháp phiền toái cảnh phiền não.
+13	saṃkilesika	object of defilements	cảnh phiền não	1-M1-5	74	54	changed	(a) Các pháp phiền toái cảnh phiền não.
+13	saṃkiliṭṭha	defiled	phiền toái	1-M1-5	74	40	changed	(a) Các pháp phiền toái cảnh phiền não.
+13	upāyāsa	despair	não	1-M1-5	74	310	changed	(a) Các pháp phiền toái cảnh phiền não.
+14	asaṃkiliṭṭha	undefiled	phi phiền toái	1-M1-5	75	18	changed	(b) Các pháp phi phiền toái cảnh phiền não.
+16	bhava	becoming, existence	hữu	1-M1-6	80	393	changed	(a) Các pháp hữu tầm hữu tứ.
+16	vicāra	sustained thought	tứ	1-M1-6	80	268	changed	(a) Các pháp hữu tầm hữu tứ.
+16	vitakka	applied thought	tầm	1-M1-6	80	162	changed	(a) Các pháp hữu tầm hữu tứ.
+17	avitakkavicāramatta	without applied, with sustained thought only	vô tầm hữu tứ	1-M1-6	81	12	changed	(b) Các pháp vô tầm hữu tứ.
+19	paṭipadā	mode of practice	hành	1-M1-7	86	729	changed	(a) Các pháp câu hành với hỷ.
+19	pīti	rapture	hỷ	1-M1-7	86	157	changed	(a) Các pháp câu hành với hỷ.
+19	sahagata	accompanied by / accompanied by (rūpa-, arūpasahagata attainments)	câu hành	1-M1-7	86	304	changed	(a) Các pháp câu hành với hỷ.
+19	saṅkhāra	formations / formation (bodily, verbal, mental: the saṅkhārayamaka)	hành	1-M1-7	86	729	changed	(a) Các pháp câu hành với hỷ.
+21	upekkhā	equanimity	xả	1-M1-7	88	135	changed	(c) Các pháp câu hành với xả.
+22	magga	path (noble, supramundane)	đạo	1-M1-8	92	339	changed	(a) Các pháp cần đoạn trừ bằng sơ đạo.
+22	pahāna	abandoning	đoạn trừ	1-M1-8	92	209	changed	(a) Các pháp cần đoạn trừ bằng sơ đạo.
+22	pahātabba	to be abandoned	đoạn trừ	1-M1-8	92	209	changed	(a) Các pháp cần đoạn trừ bằng sơ đạo.
+24	suññata	emptiness (path name)	không	1-M1-8	94	1747	changed	(c) Các pháp không cần đoạn trừ bằng sơ đạo cũng không cần
+28	cavati	passes away (dies)	tử	1-M1-10	104	18	changed	(a) Các pháp nhân sinh tử.
+28	cutūpapāta	death and rebirth (knowledge)	sinh tử	1-M1-10	104	12	changed	(a) Các pháp nhân sinh tử.
+28	jāti	birth	sinh	1-M1-10	104	1127	changed	(a) Các pháp nhân sinh tử.
+28	maraṇa	death	tử	1-M1-10	104	18	changed	(a) Các pháp nhân sinh tử.
+28	uppāda	arising (moment, section)	sinh	1-M1-10	104	1127	changed	(a) Các pháp nhân sinh tử.
+28	ācayagāmī	leading to accumulation (triad name)	nhân sinh tử	1-M1-10	104	12	changed	(a) Các pháp nhân sinh tử.
+29	apacayagāmī	leading to dispersal	nhân đến Niết-bàn	1-M1-10	105	87	changed	(b) Các pháp nhân đến Niết-bàn.
+29	nibbāna	nibbāna	Niết-bàn	1-M1-10	105	179	same	(b) Các pháp nhân đến Niết-bàn.
+31	sekkha	trainee	hữu học	1-M1-11	110	12	changed	(a) Các pháp hữu học.
+32	asekkha	beyond training	vô học	1-M1-11	111	12	changed	(b) Các pháp vô học.
+34	paritta	limited / limited (triad)	hy thiểu	1-M1-12	116	119	changed	(a) Các pháp hy thiểu.
+35	mahaggata	exalted	đáo đại	1-M1-12	117	16	changed	(b) Các pháp đáo đại.
+35	mahantara	greater intermediate dyads (group)	đại	1-M1-12	117	190	changed	(b) Các pháp đáo đại.
+36	appamāṇa	measureless	vô lượng	1-M1-12	118	116	changed	(c) Các pháp vô lượng.
+40	hīna	inferior (triad)	ty hạ	1-M1-14	128	44	changed	(a) Các pháp ty hạ.
+41	majjhima	middling (triad)	trung bình	1-M1-14	129	44	same	(b) Các pháp trung bình.
+42	paṇīta	superior (triad)	tinh lương	1-M1-14	130	44	changed	(c) Các pháp tinh lương.
+43	micchattaniyata	fixed in wrongness (with result)	tà cho quả nhất định	1-M1-15	134	5	changed	(a) Các pháp tà cho quả nhất định.
+43	micchā	wrong	tà	1-M1-15	134	229	changed	(a) Các pháp tà cho quả nhất định.
+43	niyata	fixed (with result)	nhất định	1-M1-15	134	18	changed	(a) Các pháp tà cho quả nhất định.
+43	samādhi	concentration	định	1-M1-15	134	278	changed	(a) Các pháp tà cho quả nhất định.
+44	sammattaniyata	fixed in rightness (with result)	chánh cho quả nhất định	1-M1-15	135	5	changed	(b) Các pháp chánh cho quả nhất định.
+46	maggārammaṇa	having the path as object (triad)	có cảnh là đạo	1-M1-16	140	10	changed	(a) Các pháp có cảnh là đạo.
+48	adhipati	predominance	trưởng	1-M1-16	142	182	changed	(c) Các pháp lấy đạo làm trưởng.
+49	uppanna	arisen (triad)	sinh tồn	1-M1-17	146	58	changed	(a) Các pháp sinh tồn.
+51	uppādī	bound to arise	sẽ sinh	1-M1-17	148	47	changed	(c) Các pháp sẽ sinh.
+52	atīta	past	quá khứ	1-M1-18	152	44	changed	(a) Các pháp quá khứ.
+53	anāgata	future	vị lai	1-M1-18	153	16	changed	(b) Các pháp vị lai.
+53	rasa	taste	vị	1-M1-18	153	212	same	(b) Các pháp vị lai.
+54	paccuppanna	present	hiện tại	1-M1-18	154	17	changed	(c) Các pháp hiện tại.
+58	ajjhatta	internal (triad ajjhatta/bahiddhā) / internal (triad; satipaṭṭhāna) / internal (triad)	nội phần	1-M1-20	164	28	changed	(a) Các pháp nội phần.
+58	ajjhattika	internal (sense bases, dyad) / internal (dyad; sense bases)	nội	1-M1-20	164	194	changed	(a) Các pháp nội phần.
+58	vāra	section (of a yamaka)	phần	1-M1-20	164	95	changed	(a) Các pháp nội phần.
+59	bahiddhā	external (triad) / external (triad; satipaṭṭhāna)	ngoại phần	1-M1-20	165	27	changed	(b) Các pháp ngoại phần.
+59	bāhira	external (sense objects, dyad)	ngoại	1-M1-20	165	477	changed	(b) Các pháp ngoại phần.
+64	bhavadiṭṭhi	view of becoming	hữu kiến	1-M1-22	176	48	changed	(a) Các pháp hữu kiến hữu đối chiếu.
+64	diṭṭhi	view	kiến	1-M1-22	176	626	changed	(a) Các pháp hữu kiến hữu đối chiếu.
+64	sanidassana	visible / visible (dyad)	hữu kiến	1-M1-22	176	48	changed	(a) Các pháp hữu kiến hữu đối chiếu.
+64	sappaṭigha	impinging	hữu đối chiếu	1-M1-22	176	167	changed	(a) Các pháp hữu kiến hữu đối chiếu.
+65	anidassana	invisible	vô kiến	1-M1-22	177	143	changed	(b) Các pháp vô kiến hữu đối chiếu.
+66	appaṭigha	non-impinging	vô đối chiếu	1-M1-22	178	56	changed	(c) Các pháp vô kiến vô đối chiếu.
+67	mātikā	matrix (of triads and dyads) / matrix (of the book)	mẫu đề	1-M1-22	179	5	changed	Mẫu đề tam đề.
+67	tika	triad (heading)	tam đề	1-M1-22	179	3	changed	Mẫu đề tam đề.
+71	ahetuka	rootless	vô nhân	1-M2-2	193	36	changed	(b) Các pháp vô nhân.
+73	vippayoga	non-conjunction (method name)	bất tương ưng	1-M2-3	198	203	changed	(b) Các pháp bất tương ưng với nhân.
+73	vippayutta	dissociated	bất tương ưng	1-M2-3	198	203	changed	(b) Các pháp bất tương ưng với nhân.
+80	gocchaka	cluster of dyads (heading)	chùm	1-M2-6	214	10	changed	Chùm nhân.
+81	paccaya	condition	duyên	1-M2-7	220	164	changed	(a) Các pháp hữu duyên.
+82	appaccaya	without conditions	vô duyên	1-M2-7	221	6	changed	(b) Các pháp vô duyên.
+83	saṅkhata	conditioned	hữu vi	1-M2-8	225	7	changed	(a) Các pháp hữu vi.
+84	asaṅkhata	unconditioned	vô vi	1-M2-8	226	86	changed	(b) Các pháp vô vi.
+89	rūpa	matter / visible form (object)	sắc	1-M2-11	240	2569	changed	(a) Các pháp sắc.
+89	rūpī	material (dyad)	sắc	1-M2-11	240	2569	changed	(a) Các pháp sắc.
+90	arūpī	immaterial	phi sắc	1-M2-11	241	126	changed	(b) Các pháp phi sắc.
+91	lokiya	mundane	hiệp thế	1-M2-12	245	7	changed	(a) Các pháp hiệp thế.
+92	lokuttara	supramundane	siêu thế	1-M2-12	246	207	changed	(b) Các pháp siêu thế.
+93	citta	consciousness, mind	tâm	1-M2-13	250	1366	same	(a) Các pháp có tâm biết được.
+93	kenaci viññeyya	cognizable by some (consciousness)	có tâm biết được	1-M2-13	250	4	changed	(a) Các pháp có tâm biết được.
+95	cūḷantara	lesser intermediate dyads (group)	đỉnh	1-M2-13	252	1	changed	Nhị đề đỉnh.
+95	duka	dyad (heading)	nhị đề	1-M2-13	252	6	changed	Nhị đề đỉnh.
+96	āsava	taint	lậu	1-M2-14	258	185	changed	(a) Các pháp là lậu.
+99	anāsava	not object of taints	phi cảnh lậu	1-M2-15	264	12	changed	(b) Các pháp phi cảnh lậu.
+109	saṃyojana	fetter	kiết sử	1-M2-20	291	245	changed	(a) Các pháp là kiết sử.
+111	saṃyojaniya	object of fetters	cảnh kiết sử	1-M2-21	296	37	changed	(a) Các pháp là cảnh kiết sử.
+122	gantha	tie	phược	1-M2-26	324	151	changed	(a) Các pháp là phược.
+124	ganthaniya	object of ties	cảnh phược	1-M2-27	329	37	changed	(a) Các pháp là cảnh phược.
+135	ogha	flood	bộc lưu	1-M2-32	357	34	changed	(a) Các pháp là bộc lưu.
+148	yoga	yoke	ách	1-M2-38	390	34	same	(a) Các pháp là ách.
+150	yoganiya	object of yokes	cảnh ách	1-M2-39	395	9	changed	(a) Các pháp là cảnh ách.
+161	nīvaraṇa	hindrance	cái	1-M2-44	423	265	changed	(a) Các pháp là cái.
+163	nīvaraṇiya	object of hindrances	cảnh cái	1-M2-45	428	37	changed	(a) Các pháp là cảnh cái.
+174	lahutā	lightness	khinh	1-M2-50	456	227	changed	(a) Các pháp là khinh thị.
+174	parāmāsa	misapprehension	khinh thị	1-M2-50	456	110	changed	(a) Các pháp là khinh thị.
+176	parāmaṭṭha	misapprehended	cảnh khinh thị	1-M2-51	461	37	changed	(a) Các pháp là cảnh khinh thị.
+185	sārammaṇa	having an object (dyad) / having an object	hữu cảnh	1-M2-55	484	5	changed	(a) Các pháp hữu cảnh.
+186	anārammaṇa	objectless (dyad) / objectless	vô cảnh	1-M2-55	485	12	changed	(b) Các pháp vô cảnh.
+189	cetasika	mental factor	tâm sở	1-M2-57	494	25	changed	(a) Các pháp là tâm sở.
+193	cittasaṃsaṭṭha	conjoined with consciousness / conjoined with mind (dyad)	hòa với tâm	1-M2-59	504	44	changed	(a) Các pháp hòa với tâm.
+193	saṃsaṭṭha	conjoined	hòa	1-M2-59	504	52	changed	(a) Các pháp hòa với tâm.
+194	cittavisaṃsaṭṭha	disjoined from consciousness	phi hòa với tâm	1-M2-59	505	7	changed	(b) Các pháp phi hòa với tâm.
+195	cittasamuṭṭhāna	originated by consciousness (dyad name)	có tâm làm sở sinh	1-M2-60	509	61	changed	(a) Các pháp có tâm làm sở sinh.
+195	samuṭṭhāna	originated by	sở sinh	1-M2-60	509	88	changed	(a) Các pháp có tâm làm sở sinh.
+197	cittasahabhū	coexistent with consciousness	đồng sinh tồn với tâm	1-M2-61	514	35	changed	(a) Các pháp đồng sinh tồn với tâm.
+197	sabhāga	of the same class (lakkhaṇa mātikā)	đồng	1-M2-61	514	58	changed	(a) Các pháp đồng sinh tồn với tâm.
+199	cittānuparivatti	following upon consciousness	tùng tâm thông lưu	1-M2-62	519	35	changed	(a) Các pháp tùng tâm thông lưu.
+209	cīvara	robe (requisite)	y	1-M2-67	544	148	changed	(a) Các pháp y sinh.
+209	upādā	derived (matter)	y sinh	1-M2-67	544	148	changed	(a) Các pháp y sinh.
+264	chanda	desire to act, zeal	dục	1-M2-93	683	534	changed	(a) Các pháp dục giới.
+264	dhātu	element / element (the sixfold sets sukha…, kāma…, nekkhamma…) / realm (kāmadhātu, rūpadhātu, arūpadhātu)	giới	1-M2-93	683	1192	changed	(a) Các pháp dục giới.
+264	kāmāvacara	sense sphere	dục giới	1-M2-93	683	178	changed	(a) Các pháp dục giới.
+264	sīla	virtue	giới	1-M2-93	683	1192	changed	(a) Các pháp dục giới.
+266	rūpāvacara	fine-material sphere	sắc giới	1-M2-94	688	382	changed	(a) Các pháp sắc giới.
+268	arūpāvacara	immaterial sphere	vô sắc giới	1-M2-95	693	118	changed	(a) Các pháp vô sắc giới.
+270	pariyāpanna	included in the round	liên quan luân hồi	1-M2-96	698	125	changed	(a) Các pháp liên quan luân hồi.
+270	saṃsāra	round of rebirths	luân hồi	1-M2-96	698	212	changed	(a) Các pháp liên quan luân hồi.
+271	apariyāpanna	not included in the round	bất liên quan luân hồi	1-M2-96	699	118	changed	(b) Các pháp bất liên quan luân hồi.
+272	niyyānika	leading out	nhân xuất luân hồi	1-M2-97	703	87	changed	(a) Các pháp nhân xuất luân hồi.
+276	sauttara	surpassable (dyad)	hữu thượng	1-M2-99	713	5	changed	(a) Các pháp hữu thượng.
+277	anuttara	unsurpassable	vô thượng	1-M2-99	714	5	changed	(b) Các pháp vô thượng.
+278	saraṇa	with conflict	hữu tranh	1-M2-100	718	5	changed	(a) Các pháp hữu tranh.
+279	araṇa	without conflict	vô tranh	1-M2-100	719	5	changed	(b) Các pháp vô tranh.
+280	piṭṭhi	final dyads (group)	yêu bối	1-M2-100	720	1	changed	Nhị đề yêu bối.
+281	abhidhamma	higher teaching (in Abhidhammabhājanīya)	Vi Diệu Pháp	1-M2-100	721	2	same	Mẫu đề nhị đề Vi Diệu Pháp.
+283	avijjā	ignorance	vô minh	1-M2-101	728	101	same	(b) Các pháp thuộc về phía vô minh.
+285	vajirūpama	diamond-like (suttanta dyad)	như kim cương	1-M2-102	733	3	changed	(b) Các pháp giống như kim cương.
+286	bāla	fool (suttanta dyad)	tiểu nhân	1-M2-103	737	4	changed	(a) Các pháp tiểu nhân.
+287	paṇḍita	wise (suttanta dyad)	quân tử	1-M2-103	738	4	changed	(b) Các pháp quân tử.
+296	paññatti	designation	chế định	1-M2-108	762	8	changed	(a) Các pháp là chế định.
+296	paṇṇatti	designation (the paṇṇattivāra)	chế định	1-M2-108	762	8	changed	(a) Các pháp là chế định.
+298	nāma	mentality	danh	1-M2-109	767	14	changed	(a) Danh.
+301	bhavataṇhā	craving for becoming	hữu ái	1-M2-110	773	20	changed	(b) Hữu ái.
+301	rāga	lust	ái	1-M2-110	773	105	changed	(b) Hữu ái.
+301	taṇhā	craving	ái	1-M2-110	773	105	changed	(b) Hữu ái.
+303	vibhavadiṭṭhi	view of non-becoming	ly hữu kiến	1-M2-111	778	3	changed	(b) Ly hữu kiến.
+304	sassatadiṭṭhi	eternalist view / eternalism	thường kiến	1-M2-112	782	3	changed	(a) Thường kiến.
+305	ucchedadiṭṭhi	annihilationism	đoạn kiến	1-M2-112	783	3	changed	(b) Đoạn kiến.
+310	ahirika	shamelessness	vô tàm	1-M2-115	797	66	changed	(a) Vô tàm.
+310	hiri	moral shame	tàm	1-M2-115	797	105	changed	(a) Vô tàm.
+311	anottappa	lack of moral dread	vô quý	1-M2-115	798	66	changed	(b) Vô quý.
+311	ottappa	moral dread	quý	1-M2-115	798	120	changed	(b) Vô quý.
+314	dovacassatā	difficulty to admonish	nan giáo	1-M2-117	807	4	changed	(a) Nan giáo.
+315	pāpamittatā	bad friendship	ác hữu	1-M2-117	808	3	changed	(b) Ác hữu.
+317	kalyāṇamittatā	good friendship	thiện hữu	1-M2-118	813	5	changed	(b) Thiện hữu.
+320	jhāna	meditative absorption	thiền	1-M2-120	822	640	changed	(a) Sự thành thạo về nhập thiền.
+320	samāpatti	meditative attainment	nhập thiền	1-M2-120	822	11	changed	(a) Sự thành thạo về nhập thiền.
+323	manasikāra	attention	tác ý	1-M2-121	828	9	changed	(b) Sự thành thạo về tác ý.
+323	mano	mind	ý	1-M2-121	828	524	same	(b) Sự thành thạo về tác ý.
+324	āyatana	sense base	xứ	1-M2-122	832	1026	changed	(a) Sự thành thạo về các xứ.
+325	paṭiccasamuppāda	dependent origination	duyên khởi	1-M2-122	833	3	changed	(b) Sự thành thạo về duyên khởi.
+334	indriya	faculty	quyền	1-M2-127	857	905	changed	(a) Sự không thu thúc môn quyền.
+334	indriyesu guttadvāratā	guarding the doors of the faculties	thu thúc môn quyền	1-M2-127	857	6	changed	(a) Sự không thu thúc môn quyền.
+334	saṃvara	restraint	thu thúc	1-M2-127	857	23	changed	(a) Sự không thu thúc môn quyền.
+335	bhojane mattaññutā	moderation in eating	tri độ thực	1-M2-127	858	6	changed	(b) Sự không tri độ thực.
+335	āhāra	nutriment / nutriment (one of the nine synonyms of mūla) / nutriment (condition; edible food)	thực	1-M2-127	858	238	changed	(b) Sự không tri độ thực.
+338	viññāṇa	consciousness	thức	1-M2-129	867	518	same	(a) Sự mất tỉnh thức.
+339	bodhi	awakening	giác	1-M2-129	868	79	changed	(b) Sự thiếu tỉnh giác.
+339	sampajañña	clear comprehension	tỉnh giác	1-M2-129	868	46	changed	(b) Sự thiếu tỉnh giác.
+340	sati	mindfulness	niệm	1-M2-130	872	173	changed	(a) Niệm.
+342	bala	power	lực	1-M2-131	877	320	changed	(a) Lực suy xét.
+343	bhāveti	develops (meditation) / develops (bhāvanā; the bhāvanāvāra)	tu tập	1-M2-131	878	310	changed	(b) Lực tu tập.
+343	samudaya	origin (truth)	tập	1-M2-131	878	317	changed	(b) Lực tu tập.
+344	samatha	calm / calm (cetosamatha)	chỉ	1-M2-132	882	95	changed	(a) Chỉ.
+345	vipassanā	insight	quán	1-M2-132	883	36	changed	(b) Quán.
+346	nimitta	sign	tướng	1-M2-133	887	50	changed	(a) Chỉ tướng.
+347	paggāha	exertion	sách tấn	1-M2-133	888	67	changed	(b) Sách tấn tướng.
+349	avikkhepa	non-distraction	bất tán loạn	1-M2-134	893	310	changed	(b) Bất tán loạn.
+350	sīlavipatti	failure in virtue	giới lụy	1-M2-135	897	4	changed	(a) Giới lụy.
+351	diṭṭhivipatti	failure in view	kiến lụy	1-M2-135	898	4	changed	(b) Kiến lụy.
+352	sīlasampadā	accomplishment in virtue	đầy đủ giới	1-M2-136	902	4	changed	(a) Đầy đủ giới.
+353	parinipphanna	produced, concrete (dhamma)	thành tựu	1-M2-136	903	4	changed	(b) Sự thành tựu về kiến.
+357	puggala	person	người	1-M2-138	913	353	changed	(b) Và sự nỗ lực của người có kiến tương xứng như thế.
+358	phassa	contact	xúc	1-M2-139	917	836	changed	(a) Sự xúc động trước những điều đáng xúc động.
+358	phoṭṭhabba	tangible	xúc	1-M2-139	917	836	changed	(a) Sự xúc động trước những điều đáng xúc động.
+363	vimokkha	liberation (jhāna section) / the eight liberations	giải thoát	1-M2-141	928	4	changed	(b) Giải thoát.
+363	vimutti	liberation (suttanta dyad) / liberation (cetovimutti)	giải thoát	1-M2-141	928	4	changed	(b) Giải thoát.
+364	nirodha	cessation (truth)	diệt	1-M2-142	932	22	changed	(a) Trí về sự diệt tận.
+364	ñāṇa	knowledge	trí	1-M2-142	932	134	changed	(a) Trí về sự diệt tận.
+366	suttanta	discourse (in Suttantabhājanīya)	kinh	1-M2-142	934	1	same	Mẫu đề nhị đề kinh.
+368	abhijjhā	covetousness	tham ác	1-1	945	50	changed	 có vô tham, có vô sân, có vô si, có vô tham ác, có vô sân độc, có chánh kiến, có tàm, 
+368	abyāpāda	non-ill-will	vô sân độc	1-1	945	22	changed	 có vô sân, có vô si, có vô tham ác, có vô sân độc, có chánh kiến, có tàm, có quý,  có thâ
+368	adosa	non-hatred	vô sân	1-1	945	73	changed	có tàm lực,  có quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có vô sân độc
+368	alobha	non-greed	vô tham	1-1	945	73	changed	có tuệ lực, có tàm lực,  có quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có
+368	amoha	non-delusion	vô si	1-1	945	70	changed	  có quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có vô sân độc, có chánh
+368	byāpāda	ill will	sân độc	1-1	945	44	changed	 vô sân, có vô si, có vô tham ác, có vô sân độc, có chánh kiến, có tàm, có quý,  có thâ
+368	cetanā	volition	tư	1-1	945	218	changed	vào lúc ấy có xúc, có thọ, có tưởng, có tư, có tâm, có tầm, có tứ,  có hỷ, có lạc,
+368	dosa	hatred	sân	1-1	945	186	changed	tàm lực,  có quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có vô sân độc
+368	ekaggatā	one-pointedness	nhất tâm	1-1	945	85	changed	 tâm, có tầm, có tứ,  có hỷ, có lạc, có nhất tâm, có tín quyền, có tinh tấn quyền, có ni
+368	gandha	odour	hương	1-1	945	121	changed	với trí, có cảnh là sắc, hay thanh, hay hương, hay vị, hay xúc,  hay pháp, hoặc lấy b
+368	jīvitindriya	life faculty	mạng quyền	1-1	945	142	changed	 tuệ quyền, có ý quyền, có hỷ quyền, có mạng quyền, có chánh kiến, có chánh tư duy, có chá
+368	kammaññatā	wieldiness	thích dụng	1-1	945	94	changed	khinh, có thân nhu, có tâm nhu, có thân thích dụng, có tâm thích dụng, có sự thuần thục củ
+368	lobha	greed	tham	1-1	945	222	changed	tuệ lực, có tàm lực,  có quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có
+368	moha	delusion	si	1-1	945	180	changed	ó quý lực, có vô tham, có vô sân, có vô si, có vô tham ác, có vô sân độc, có chánh
+368	mudutā	malleability	nhu	1-1	945	78	changed	, có thân khinh,  có tâm khinh, có thân nhu, có tâm nhu, có thân thích dụng, có tâm
+368	passaddhi	tranquillity	khinh an	1-1	945	40	changed	có chánh kiến, có tàm, có quý,  có thân khinh an, có tâm khinh an, có thân khinh,  có tâ
+368	paññindriya	wisdom faculty	tuệ quyền	1-1	945	51	changed	uyền, có niệm quyền, có định quyền,  có tuệ quyền, có ý quyền, có hỷ quyền, có mạng quyền
+368	paññā	wisdom	tuệ	1-1	945	284	changed	uyền, có niệm quyền, có định quyền,  có tuệ quyền, có ý quyền, có hỷ quyền, có mạng
+368	paṭiccasamuppanna	dependently arisen	duyên sinh	1-1	945	123	changed	 ấy còn có bất cứ pháp phi sắc nào khác duyên sinh – những pháp này là thiện.
+368	sadda	sound	thanh	1-1	945	132	changed	 tương ưng với trí, có cảnh là sắc, hay thanh, hay hương, hay vị, hay xúc,  hay pháp,
+368	saddhā	faith / faith (support list)	tín	1-1	945	78	changed	 có tứ,  có hỷ, có lạc, có nhất tâm, có tín quyền, có tinh tấn quyền, có niệm quyền
+368	samādhindriya	concentration faculty	định quyền	1-1	945	77	changed	n, có tinh tấn quyền, có niệm quyền, có định quyền,  có tuệ quyền, có ý quyền, có hỷ quyền
+368	saññā	perception	tưởng	1-1	945	350	changed	cảnh, thì vào lúc ấy có xúc, có thọ, có tưởng, có tư, có tâm, có tầm, có tứ,  có hỷ, 
+368	saṅkappa	intention	tư duy	1-1	945	54	changed	 có mạng quyền, có chánh kiến, có chánh tư duy, có chánh tinh tấn, có chánh niệm, có c
+368	somanassa	mental joy	hỷ thọ	1-1	945	34	changed	 thiện dục giới sinh khởi, câu hành với hỷ thọ, tương ưng với trí, có cảnh là sắc, hay
+368	suddha	pure, the term alone (section)	thuần	1-1	945	48	changed	ân thích dụng, có tâm thích dụng, có sự thuần thục của thân tinh thần,  có sự thuần t
+368	vāyāma	effort (path factor)	tinh tấn	1-1	945	268	changed	, có lạc, có nhất tâm, có tín quyền, có tinh tấn quyền, có niệm quyền, có định quyền,  c
+368	vīriya	energy	tinh tấn	1-1	945	268	changed	, có lạc, có nhất tâm, có tín quyền, có tinh tấn quyền, có niệm quyền, có định quyền,  c
+368	ājīva	livelihood (path factor)	mạng	1-1	945	153	changed	 tuệ quyền, có ý quyền, có hỷ quyền, có mạng quyền, có chánh kiến, có chánh tư duy, 
+370	cetosamphassa	mental contact	ý xúc	1-3	953	70	changed	m,  cảm nhận khoan khoái và lạc sinh từ ý xúc, thọ khoan khoái và lạc sinh từ ý xúc –
+370	manoviññāṇa	mind-consciousness	ý thức	1-3	953	81	same	ự khoan khoái trong tâm sinh từ xúc của ý thức giới tương ứng, lạc trong tâm,  cảm nhậ
+370	mettā	loving-kindness	từ	1-3	953	241	changed	lúc ấy là sự khoan khoái trong tâm sinh từ xúc của ý thức giới tương ứng, lạc tron
+373	khandha	aggregate	uẩn	1-6	965	700	changed	áng ngời, ý,  ý xứ, ý quyền, thức, thức uẩn, ý thức giới tương ứng – đó là tâm vào 
+375	phandita	agitation	chuyển động	1-8	973	7	changed	 ấy, tứ là gì? Điều mà vào lúc ấy là sự chuyển động của tâm, tứ, tứ liên tục,  tứ sát sao, 
+375	sammuti	convention	tục	1-8	973	74	changed	 là sự chuyển động của tâm, tứ, tứ liên tục,  tứ sát sao, sự gắn kết liên tục của t
+383	dhammavicaya	investigation of states	trạch pháp	1-16	1005	71	changed	ự hiểu rõ, sự tìm hiểu, sự tìm hiểu kỹ, trạch pháp, sự nhận xét,  sự nhận diện, sự nhận di
+399	kusalamūla	wholesome root	thiện căn	1-32	1069	34	changed	g bị cuốn hút, vô tham ác, vô tham, tức thiện căn – đó là vô tham vào lúc ấy.
+399	mada	intoxication (pride)	say	1-32	1069	17	changed	ạng thái không khởi lòng tham, sự không say đắm,  sự không bị cuốn hút, trạng thái 
+399	mūla	root (wholesome or unwholesome)	căn	1-32	1069	47	changed	uốn hút, vô tham ác, vô tham, tức thiện căn – đó là vô tham vào lúc ấy.
+399	mūlaka	count series headed by a condition	căn	1-32	1069	47	changed	uốn hút, vô tham ác, vô tham, tức thiện căn – đó là vô tham vào lúc ấy.
+426	bhājanīya	analysis section (heading)	phân theo	1-57	1171	2	changed	Phân theo từng từ.
+428	pañcaṅgika magga	fivefold path	ngũ chi đạo	1-58	1178	4	changed	m quyền,  có thiền gồm năm chi phần, có ngũ chi đạo, có bảy lực, có ba nhân, có một xúc, có
+528	suññatā	emptiness (of the aggregates)	tánh không	1-145	1541	81	changed	Mục về tánh không.
+530	sasaṅkhārika	prompted	hữu trợ	1-146	1546	23	changed	âu hành với hỷ thọ, tương ưng với trí,  hữu trợ, có cảnh là sắc… hay pháp, hoặc lấy bất
+558	kasiṇa	kasiṇa device	biến xứ	1-160	1620	73	changed	ỷ và lạc sinh từ sự tách biệt,  với địa biến xứ, thì vào lúc ấy có xúc… có bất tán loạn
+558	kāma	sense pleasure (in kāmāvacara, kāmāsava, kāmupādāna)	dục lạc	1-160	1620	190	same	h vào sắc giới, hoàn toàn tách khỏi các dục lạc, tách khỏi các pháp bất thiện,  chứng n
+558	kāmaguṇa	strand of sense pleasure	dục lạc	1-160	1620	190	changed	h vào sắc giới, hoàn toàn tách khỏi các dục lạc, tách khỏi các pháp bất thiện,  chứng n
+558	magga	way (to rebirth in a realm)	đường lối	1-160	1620	114	changed	 nào là thiện? Vào lúc một người tu tập đường lối dẫn đến tái sinh vào sắc giới, hoàn toà
+558	paṭhamajjhāna	first jhāna	sơ thiền	1-160	1620	210	changed	c pháp bất thiện,  chứng nhập và an trú sơ thiền, hữu tầm hữu tứ, có hỷ và lạc sinh từ s
+558	upapajjati	is reborn	tái sinh	1-160	1620	117	changed	 lúc một người tu tập đường lối dẫn đến tái sinh vào sắc giới, hoàn toàn tách khỏi các d
+559	dutiyajjhāna	second jhāna	nhị thiền	1-161	1624	47	changed	 và tứ lắng xuống, chứng nhập và an trú nhị thiền,  có sự trong sáng ở nơi bản thân, có s
+562	ariya	noble	thánh	1-163	1633	21	changed	g thân, là trạng thái mà nhờ đó các bậc thánh mô tả người ấy –  “Người bình thản, có 
+562	tatiyajjhāna	third jhāna	tam thiền	1-163	1633	44	changed	an trú trong lạc”, chứng nhập và an trú tam thiền,  với địa biến xứ, thì vào lúc ấy có xú
+565	catutthajjhāna	fourth jhāna	tứ thiền	1-165	1642	80	changed	biến mất từ trước, chứng nhập và an trú tứ thiền, phi khổ phi lạc,  có niệm hoàn toàn tr
+565	domanassa	grief	ưu	1-165	1642	39	changed	trừ lạc và đoạn trừ khổ,  nhờ hỷ thọ và ưu đã biến mất từ trước, chứng nhập và an 
+579	pañcamajjhāna	fifth jhāna (fivefold method)	ngũ thiền	1-174	1685	40	changed	nhờ đoạn trừ lạc…  chứng nhập và an trú ngũ thiền, với địa biến xứ, thì vào lúc ấy có xúc
+583	dandhābhiññā	sluggish direct knowledge	đắc trì	1-176	1697	147	changed	ập và an trú sơ thiền,  với hành nan và đắc trì, với địa biến xứ, thì vào lúc ấy có xúc
+583	dukkhapaṭipadā	painful practice	hành nan	1-176	1697	147	changed	ạc… chứng nhập và an trú sơ thiền,  với hành nan và đắc trì, với địa biến xứ, thì vào lú
+584	khippābhiññā	swift direct knowledge	đắc cấp	1-177	1701	104	changed	 nhập và an trú sơ thiền,  với hành nan đắc cấp, với địa biến xứ, thì vào lúc ấy có xúc
+585	sukhapaṭipadā	pleasant practice	hành dị	1-178	1705	104	changed	ạc… chứng nhập và an trú sơ thiền,  với hành dị và đắc trì, với địa biến xứ, thì vào lú
+612	vibhaṅga	analysis (chapter titles)	phân tích	1-202	1808	12	same	Phân tích theo mười sáu cách.
+667	abhibhāyatana	base of mastery (jhāna section)	thắng xứ	1-247	2020	1	changed	Đây cũng là các thắng xứ, phân tích theo mười sáu cách.
+679	karuṇā	compassion	bi	1-258	2069	3	changed	g nhập và an trú sơ thiền, câu hành với bi, thì vào lúc ấy có xúc… có bất tán loạn
+679	parideva	lamentation	bi	1-258	2069	3	changed	g nhập và an trú sơ thiền, câu hành với bi, thì vào lúc ấy có xúc… có bất tán loạn
+681	muditā	sympathetic joy	tùy hỷ	1-260	2077	2	changed	g nhập và an trú sơ thiền, câu hành với tùy hỷ, thì vào lúc ấy có xúc… có bất tán loạn
+686	vatthu	physical base (of consciousness)	vật	1-264	2096	7	changed	  câu hành với tưởng về xác chết bị thú vật ăn dở… câu hành với tưởng về xác chết b
+689	ākāsānañcāyatana	base of infinite space	không vô biên xứ	1-265	2106	14	changed	ng về sự đa dạng, câu hành với tưởng về không vô biên xứ, nhờ đoạn trừ lạc…  chứng nhập và an tr
+690	viññāṇañcāyatana	base of infinite consciousness	thức vô biên xứ	1-266	2110	13	changed	không vô biên xứ, câu hành với tưởng về thức vô biên xứ, nhờ đoạn trừ lạc…  chứng nhập và an tr
+691	ākiñcaññāyatana	base of nothingness	vô sở hữu xứ	1-267	2114	13	changed	 thức vô biên xứ, câu hành với tưởng về vô sở hữu xứ, nhờ đoạn trừ lạc…  chứng nhập và an tr
+692	nevasaññānāsaññāyatana	base of neither perception nor non-perception	phi tưởng phi phi tưởng xứ	1-268	2118	9	changed	ua vô sở hữu xứ,  câu hành với tưởng về phi tưởng phi phi tưởng xứ, nhờ đoạn trừ lạc… chứng nhập và an trú
+695	vīmaṃsā	investigation (iddhipāda)	thẩm	1-269	2128	21	changed	 làm trưởng… lấy tâm làm trưởng… lấy sự thẩm xét làm trưởng…  lấy dục làm trưởng, ty
+706	anaññātaññassāmītindriya	faculty 'I shall know the unknown'	tri vị tri quyền	1-277	2171	4	changed	ý quyền, có hỷ quyền, có mạng quyền, có tri vị tri quyền,  có chánh kiến, có chánh tư duy, có ch
+706	diṭṭhi	(wrong) view (defilement)	tà kiến	1-277	2171	165	changed	n hồi và nhân đến Niết-bàn, để đoạn trừ tà kiến, để đạt đến giai đoạn thứ nhất, hoàn to
+706	diṭṭhigata	holding of (wrong) views	tà kiến	1-277	2171	165	changed	n hồi và nhân đến Niết-bàn, để đoạn trừ tà kiến, để đạt đến giai đoạn thứ nhất, hoàn to
+706	kamma	kamma, action	nghiệp	1-277	2171	141	same	có chánh tư duy, có chánh ngữ, có chánh nghiệp, có chánh mạng, có chánh tinh tấn, có c
+706	kammanta	action (path factor)	nghiệp	1-277	2171	141	changed	có chánh tư duy, có chánh ngữ, có chánh nghiệp, có chánh mạng, có chánh tinh tấn, có c
+706	kathā	discussion (chapter title word)	ngữ	1-277	2171	8	changed	ó chánh kiến, có chánh tư duy, có chánh ngữ, có chánh nghiệp, có chánh mạng, có chá
+706	vācā	speech (path factor)	ngữ	1-277	2171	8	changed	ó chánh kiến, có chánh tư duy, có chánh ngữ, có chánh nghiệp, có chánh mạng, có chá
+712	maggaṅga	path factor	đạo chi	1-283	2195	31	changed	sự đặt tâm vào đối tượng, chánh tư duy, đạo chi, nằm trong đạo – đó là tầm vào lúc ấy.
+714	bojjhaṅga	enlightenment factor (heading)	giác chi	1-285	2203	33	changed	, sự phấn chấn, sự hài lòng của tâm, hỷ giác chi – đó là hỷ vào lúc ấy.
+714	sambojjhaṅga	enlightenment factor	giác chi	1-285	2203	33	changed	, sự phấn chấn, sự hài lòng của tâm, hỷ giác chi – đó là hỷ vào lúc ấy.
+725	sacchikiriyā	realization / realization (sacchikaroti)	tác chứng	1-296	2247	4	changed	ấy, tri vị tri quyền là gì? Điều mà, để tác chứng những pháp ấy vốn chưa được biết, chưa 
+728	duccarita	misconduct	ác hạnh	1-299	2259	5	changed	u mà vào lúc ấy là sự tránh xa bốn khẩu ác hạnh, sự kiêng tránh, sự kiêng tránh hoàn to
+728	vacī	speech (verbal)	khẩu	1-299	2259	70	changed	? Điều mà vào lúc ấy là sự tránh xa bốn khẩu ác hạnh, sự kiêng tránh, sự kiêng tránh
+728	veramaṇī	abstention (precept formula)	tránh xa	1-299	2259	3	changed	ánh ngữ là gì? Điều mà vào lúc ấy là sự tránh xa bốn khẩu ác hạnh, sự kiêng tránh, sự ki
+783	appaṇihita	desireless (path name)	vô nguyện	1-350	2473	78	changed	lạc…  chứng nhập và an trú sơ thiền, có vô nguyện, thì vào lúc ấy có xúc… có bất tán loạn
+792	iddhipāda	basis of power	như ý túc	1-357	2507	4	changed	thế…  tu tập chánh cần siêu thế… tu tập như ý túc siêu thế… tu tập quyền siêu thế…  tu tậ
+792	sacca	truth	đế	1-357	2507	5	changed	u thế… tu tập giác chi siêu thế… tu tập đế siêu thế… tu tập chỉ siêu thế… tu tập p
+792	sammappadhāna	right striving	chánh cần	1-357	2507	4	changed	u thế… tu tập niệm xứ siêu thế…  tu tập chánh cần siêu thế… tu tập như ý túc siêu thế… tu
+792	satipaṭṭhāna	foundation of mindfulness	niệm xứ	1-357	2507	4	changed	c một người tu tập đạo siêu thế… tu tập niệm xứ siêu thế…  tu tập chánh cần siêu thế… t
+799	aññindriya	faculty of final knowledge	tri dĩ tri quyền	1-361	2528	9	changed	nan đắc trì,  thì vào lúc ấy có xúc… có tri dĩ tri quyền… có bất tán loạn… những pháp này là thi
+799	kāmarāga	sensual lust	dục ái	1-361	2528	22	changed	ồi và nhân đến Niết-bàn, để làm suy yếu dục ái và sân độc,  để đạt đến giai đoạn thứ h
+803	māna	conceit	mạn	1-363	2538	30	changed	 đoạn trừ ái sắc giới, ái vô sắc giới,  mạn, trạo cử và vô minh không còn sót lại, 
+803	uddhacca	restlessness	trạo cử	1-363	2538	85	changed	 trừ ái sắc giới, ái vô sắc giới,  mạn, trạo cử và vô minh không còn sót lại, để đạt đế
+832	anusaya	latent tendency	tùy miên	1-390	2650	9	changed	  vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, then cài vô minh, si, t
+832	aññāṇa	not-knowing (of the arahant)	vô tri	1-390	2650	48	changed	lúc ấy, si là gì? Điều mà vào lúc ấy là vô tri, sự không thấy, sự không thấu hiểu, sự 
+832	pariyuṭṭhāna	obsession	triền	1-390	2650	9	changed	 vô minh ách, vô minh tùy miên, vô minh triền, then cài vô minh, si, tức bất thiện că
+859	paṭigha	aversion (fetter)	phẫn nhuế	1-413	2746	17	changed	nh khởi, câu hành với ưu, tương ưng với phẫn nhuế, có cảnh là sắc,  hay thanh, hay hương,
+869	kaṅkhā	doubt	nghi	1-422	2783	174	changed	ởi, câu hành với xả, tương ưng với hoài nghi, có cảnh là sắc,  hay thanh, hay hương,
+869	vicikicchā	doubt	hoài nghi	1-422	2783	113	changed	nh khởi, câu hành với xả, tương ưng với hoài nghi, có cảnh là sắc,  hay thanh, hay hương,
+881	cakkhu	eye (organ)	nhãn	1-431	2826	345	changed	Những pháp nào vô ký? Vào lúc nhãn thức sinh khởi, là dị thục quả của nghi
+968	animitta	signless (path name)	vô tướng	1-506	3154	28	changed	trú sơ thiền, với hành nan đắc trì,  có vô tướng, là quả của chính thiền thiện siêu thế 
+1024	aññātāvindriya	faculty of final knower	tri cụ tri quyền	1-553	3367	3	changed	ạo và tu tập, thì vào lúc ấy có xúc… có tri cụ tri quyền… có bất tán loạn…  hoặc vào lúc ấy còn 
+1046	kiriyā	functional (consciousness)	duy tác	1-566	3440	177	changed	áp nào vô ký? Vào lúc ý giới sinh khởi, duy tác, không phải thiện,  không phải bất thiệ
+1076	anicca	impermanent	vô thường	1-584	3542	43	same	có thể được sáu loại thức nhận biết; là vô thường; bị lão chế ngự.
+1076	jarā	ageing	lão	1-584	3542	44	changed	u loại thức nhận biết; là vô thường; bị lão chế ngự.
+1076	mahābhūta	great primary	đại hiển	1-584	3542	149	changed	Ở đây, toàn bộ sắc là gì? Bốn đại hiển và sắc y sinh từ bốn đại hiển – đó được
+1087	viññatti	intimation	biểu tri	1-U1	3558	124	changed	Có loại sắc là biểu tri, có loại sắc không phải là biểu tri.
+1104	purisindriya	masculinity faculty	nam quyền	1-U1	3575	45	changed	Có loại sắc là nam quyền, có loại sắc không phải là nam quyền.
+1106	kāyaviññatti	bodily intimation	thân biểu tri	1-U1	3577	52	changed	Có loại sắc là thân biểu tri, có loại sắc không phải là thân biểu tr
+1108	ākāsadhātu	space element	hư không giới	1-U1	3579	56	changed	Có loại sắc là hư không giới, có loại sắc không phải là hư không giớ
+1109	āpodhātu	water element	thủy giới	1-U1	3580	68	changed	Có loại sắc là thủy giới, có loại sắc không phải là thủy giới.
+1113	upacaya	growth of matter	sắc sinh	1-U1	3584	62	changed	Có loại sắc là sắc sinh, có loại sắc không phải là sắc sinh.
+1114	santati	continuity of matter	sắc tương tục	1-U1	3585	59	changed	Có loại sắc là sắc tương tục, có loại sắc không phải là sắc tương tụ
+1115	jaratā	ageing of matter	sắc lão	1-U1	3586	36	changed	Có loại sắc là sắc lão, có loại sắc không phải là sắc lão.
+1117	kabaḷīkāra āhāra	edible food	đoàn thực	1-U1	3588	155	changed	Có loại sắc là đoàn thực, có loại sắc không phải là đoàn thực.
+1187	pathavīdhātu	earth element	địa giới	1-587	3673	10	changed	Địa giới, thủy giới, hỏa giới, phong giới và loạ
+1187	tejodhātu	fire element	hỏa giới	1-587	3673	7	changed	Địa giới, thủy giới, hỏa giới, phong giới và loại sắc y sinh.
+1187	vāyodhātu	air element	phong giới	1-587	3673	7	changed	Địa giới, thủy giới, hỏa giới, phong giới và loại sắc y sinh.
+1217	niddesa	exposition (heading)	xiển minh	1-594	3740	3	changed	Xiển minh phân loại theo nhóm một.
+1219	pasāda	sensitive matter	tịnh sắc	1-596	3752	31	changed	Sắc nào là nhãn xứ? Nhãn là tịnh sắc y sinh từ bốn đại hiển, nằm trong sự tồ
+1656	sakkāyadiṭṭhi	identity view	thân kiến	1-1006	5441	14	changed	 cần đoạn trừ bằng sơ đạo? Ba kiết sử – thân kiến, hoài nghi, giới cấm thủ.
+1656	sīlabbataparāmāsa	clinging to rules and vows	giới cấm thủ	1-1006	5441	38	changed	đạo? Ba kiết sử – thân kiến, hoài nghi, giới cấm thủ.
+1657	puthujjana	ordinary person	phàm phu	1-1007	5445	4	changed	Ở đây, thân kiến là gì? Ở đời này, phàm phu không được học hỏi, không thấy các bậc 
+1657	sappurisa	good person	chân nhân	1-1007	5445	12	changed	rong Giáo Pháp thánh,  không thấy những chân nhân, không thông thạo Giáo Pháp của những c
+1657	sāsana	dispensation	giáo pháp	1-1007	5445	31	changed	ng thấy các bậc thánh, không thông thạo Giáo Pháp thánh, không được rèn luyện trong Giáo 
+1658	satthar	teacher (founder of a teaching)	giáo chủ	1-1008	5449	6	changed	ghi là gì? Nghi ngờ và hoài nghi về Bậc Giáo Chủ, nghi ngờ và hoài nghi về Giáo Pháp, ng
+1658	saṅgha	community	tăng	1-1008	5449	5	changed	 về Giáo Pháp, nghi ngờ và hoài nghi về Tăng đoàn, nghi ngờ và hoài nghi về sự tu họ
+1659	brāhmaṇa	brahmin / brahmin; also the arahant as true brahmin	bà-la-môn	1-1009	5453	9	same	 đây, giới cấm thủ là gì? Các sa-môn và bà-la-môn bên ngoài Giáo Pháp này cho rằng “Trong
+1659	samaṇa	recluse	sa-môn	1-1009	5453	37	same	Ở đây, giới cấm thủ là gì? Các sa-môn và bà-la-môn bên ngoài Giáo Pháp này ch
+1674	arahant	arahant (person type and stage)	A-la-hán	1-1024	5513	3	changed	Những pháp nào vô học? Quả A-la-hán cao nhất – những pháp này vô học.
+1685	ānantarika	immediate (kamma)	vô gián	1-1035	5557	3	changed	áp nào tà cho quả nhất định? Năm nghiệp vô gián và tà kiến nhất định – những pháp này t
+1689	samaṅgī	endowed with (a path or fruit)	tề toàn	1-1039	5573	8	changed	hững pháp nào lấy đạo làm nhân? Ở người tề toàn thánh đạo, ngoại trừ các đạo chi; thọ u
+1714	dukkhanirodhagāminī paṭipadā	way leading to cessation (4th truth)	khổ diệt tiến hành	1-1063	5674	7	changed	trí về khổ tập, trí về khổ diệt, trí về khổ diệt tiến hành, trí về quá khứ,  trí về tương lai, trí
+1714	paṭipannaka	one on the path (of the four paths)	tiến hành	1-1063	5674	7	changed	ổ tập, trí về khổ diệt, trí về khổ diệt tiến hành, trí về quá khứ,  trí về tương lai, trí
+1717	upakkilesa	mental corruption	tùy phiền não	1-1065	5683	3	changed	che lấp, cái, sự che đậy, sự trói buộc, tùy phiền não, tùy miên, triền, dây leo, sự bủn xỉn, 
+1717	vibhavataṇhā	craving for non-becoming	ly hữu ái	1-1065	5683	3	changed	sự mong ước mãnh liệt, dục ái,  hữu ái, ly hữu ái, ái sắc giới, ái vô sắc giới, ái đối vớ
+1718	vihiṃsā	cruelty	hại	1-1066	5687	30	changed	ận khởi lên với ý nghĩ “Người ấy đã gây hại cho tôi”, sự oán giận khởi lên với ý ng
+1756	diṭṭhāsava	taint of views	kiến lậu	1-1102	5837	8	changed	nào là lậu? Bốn lậu – dục lậu, hữu lậu, kiến lậu, vô minh lậu.
+1757	kāmacchanda	sensual desire (hindrance)	tham dục	1-1103	5841	13	changed	là gì? Điều mà, đối với các dục lạc, là tham dục, dục ái, sự thích thú dục lạc, dục ái, 
+1759	jīva	soul (in 'the soul is the body')	linh hồn	1-1105	5849	10	same	hạn”, hoặc “Thế gian là vô hạn”,  hoặc “Linh hồn và thân thể là một”, hoặc “Linh hồn là 
+1759	tathāgata	Tathāgata	như lai	1-1105	5849	20	changed	h hồn là khác, thân thể là khác”, hoặc “Như Lai còn tồn tại sau khi chết”, hoặc “Như La
+1774	issā	envy	tật đố	1-1118	5905	10	changed	 giới cấm thủ kiết sử,  hữu ái kiết sử, tật đố kiết sử, lận sắt kiết sử, vô minh kiết 
+1774	macchariya	avarice	lận sắt	1-1118	5905	17	changed	ết sử,  hữu ái kiết sử, tật đố kiết sử, lận sắt kiết sử, vô minh kiết sử.
+1816	kukkucca	remorse	hối	1-1158	6075	16	changed	n độc cái, hôn trầm thụy miên cái, trạo hối cái, hoài nghi cái, vô minh cái.
+1816	middha	torpor	thụy miên	1-1158	6075	14	changed	 – tham dục cái,  sân độc cái, hôn trầm thụy miên cái, trạo hối cái, hoài nghi cái, vô mi
+1816	thina	sloth	hôn trầm	1-1158	6075	32	changed	? Sáu cái – tham dục cái,  sân độc cái, hôn trầm thụy miên cái, trạo hối cái, hoài nghi 
+1816	uddhaccakukkucca	restlessness and remorse	trạo hối	1-1158	6075	4	changed	,  sân độc cái, hôn trầm thụy miên cái, trạo hối cái, hoài nghi cái, vô minh cái.
+1879	attavādupādāna	clinging to a doctrine of self	ngã chấp thủ	1-1219	6327	8	changed	 thủ – dục thủ, kiến thủ, giới cấm thủ, ngã chấp thủ.
+1879	diṭṭhupādāna	clinging to views	kiến thủ	1-1219	6327	8	changed	ững pháp nào là thủ? Bốn thủ – dục thủ, kiến thủ, giới cấm thủ, ngã chấp thủ.
+1881	dāna	giving	bố thí	1-1221	6335	3	changed	Ở đây, kiến thủ là gì? “Không có sự bố thí, không có sự cúng tế, không có sự cúng 
+1881	opapātika	spontaneously born	hóa sinh	1-1221	6335	3	same	ó mẹ, không có cha, không có chúng sinh hóa sinh, không có các sa-môn và bà-la-môn trong
+1897	vatthu	basis (ñāṇavatthu, kilesavatthu)	tông	1-1235	6395	2	changed	g pháp nào là phiền não? Mười phiền não tông – tham, sân, si, mạn, kiến, hoài nghi, 
+1950	bhūmi	plane (of existence)	cõi	1-1287	6606	229	changed	  những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: các uẩn, các gi
+1950	deva	deity	chư thiên	1-1287	6606	4	changed	ián ở bên dưới làm giới hạn, bao gồm cả chư thiên Tha Hóa Tự Tại ở bên trên,  những điều 
+1950	niraya	hell	địa ngục	1-1287	6606	1	same	Những pháp nào dục giới? Lấy địa ngục Vô Gián ở bên dưới làm giới hạn, bao gồ
+1950	okāsa	place (plane, in the puggala / okāsa questions)	cõi	1-1287	6606	229	changed	  những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: các uẩn, các gi
+1950	paranimmitavasavatti	Paranimmitavasavatti heaven	tha hóa tự tại	1-1287	6606	1	changed	dưới làm giới hạn, bao gồm cả chư thiên Tha Hóa Tự Tại ở bên trên,  những điều trong khoảng gi
+1952	akaniṭṭha	Akaniṭṭha	sắc cứu cánh	1-1289	6614	1	changed	dưới làm giới hạn, bao gồm cả chư thiên Sắc Cứu Cánh ở bên trên, những điều trong khoảng giữ
+1976	sucarita	good conduct	thiện hạnh	1-1312	6709	3	changed	Những pháp nào không gây dằn vặt? Thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh – những 
+1996	garukaroti	makes weighty (garuṃ katvā)	tôn trọng	1-1332	6789	4	changed	, sự thích thú việc làm trái,  sự thiếu tôn trọng, thái độ thiếu tôn trọng, sự thiếu kính
+1999	bahussuta	learned, of much hearing	đa văn	1-1335	6801	1	changed	là gì? Có những người có tín, giữ giới, đa văn, rộng lượng, có tuệ; điều mà là sự giao
+1999	suta	learning (support list)	văn	1-1335	6801	1	changed	gì? Có những người có tín, giữ giới, đa văn, rộng lượng, có tuệ; điều mà là sự giao
+2007	jarāmaraṇa	ageing and death	lão tử	1-1343	6833	1	changed	 làm duyên cho sinh, sinh làm duyên cho lão tử, sầu, bi, khổ, ưu và não sinh khởi; như
+2007	nāmarūpa	mentality-materiality	danh sắc	1-1343	6833	2	changed	làm duyên cho thức,  thức làm duyên cho danh sắc, danh sắc làm duyên cho lục nhập, lục n
+2007	saḷāyatana	six sense bases (PS link)	lục nhập	1-1343	6833	2	changed	ên cho danh sắc, danh sắc làm duyên cho lục nhập, lục nhập làm duyên cho xúc,  xúc làm d
+2007	soka	sorrow	sầu	1-1343	6833	1	changed	ên cho sinh, sinh làm duyên cho lão tử, sầu, bi, khổ, ưu và não sinh khởi; như vậy 
+2014	kodha	anger	phẫn nộ	1-1350	6861	1	changed	 đau lòng, xúc phạm người khác, gần với phẫn nộ,  không đưa đến định, và nói lời không 
+2017	santuṭṭhitā	contentment	tri túc	1-1353	6873	2	changed	ể làm đẹp.  Điều mà, ở đây, là sự không tri túc, sự không biết tiết độ, sự không suy xé
+2019	brahmacariya	holy life	phạm hạnh	1-1355	6881	1	changed	dài, để chấm dứt sự bức bách, để hỗ trợ phạm hạnh,  với ý nghĩ “Như vậy, ta sẽ diệt trừ t
+2020	muṭṭhassacca	lapsed mindfulness	thất niệm	1-1356	6885	2	changed	Ở đây, thất niệm là gì? Điều mà là sự không tỉnh thức, s
+2037	kammassakatañāṇa	knowledge of kamma as one's own	trí nghiệp sở	1-1373	6953	1	changed	Ở đây, sự trong sạch về kiến là gì? Trí nghiệp sở, trí đế thuận, trí của người tề toàn đạ
+2037	saccānulomikañāṇa	knowledge in conformity with truth	trí đế thuận	1-1373	6953	1	changed	rong sạch về kiến là gì? Trí nghiệp sở, trí đế thuận, trí của người tề toàn đạo, trí của ngư
+2041	bhikkhu	monk	tỳ-khưu	1-1377	6969	1	changed	 của người đã xúc động” – ở đời này, vị tỳ-khưu khởi lên ý muốn, nỗ lực,  khởi động tin
+2044	pubbenivāsānussati	recollection of past lives	túc mạng	1-1380	6981	1	changed	có ba loại hiểu biết chân thật – trí về túc mạng là hiểu biết chân thật, trí về sự chết 
+2060	sāmaññaphala	fruits of recluseship	quả sa-môn	1-1395	7046	26	changed	ủ? Bốn đạo bất liên quan luân hồi,  bốn quả sa-môn và Niết-bàn – những pháp này phi do thủ
+2287	dhammasaṅgaṇī	title of book 1	Bộ Pháp Tụ	1-1616	7964	1	changed	Bộ Pháp Tụ đã hoàn tất.

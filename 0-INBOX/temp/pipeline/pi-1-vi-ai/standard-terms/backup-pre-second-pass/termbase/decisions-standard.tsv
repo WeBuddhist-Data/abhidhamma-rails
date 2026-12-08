@@ -1,0 +1,1338 @@
+# pi-1 Vietnamese plain termbase: approved standard Buddhist terms (standard terms 2026-12-04; vi-standard-terms/standard-terms-proposed.tsv + APPROVED.md). Made by ../standard-terms/apply_standard_tb.py. Only the Buddhist-term part of each rendering changes; senses that already had a decision are changed in decisions.tsv / decisions-user.tsv instead.
+saṅgaṇī|0	Tụ	standard terms 2026-12-04: hand
+Dhammasaṅgaṇī|0	Bộ Pháp Tụ	standard terms 2026-12-04: dhammasangani
+Dhamma|0	pháp	standard terms 2026-12-04: dhamma
+Dhamma|1	pháp	standard terms 2026-12-04: dhamma
+sahagataṃ|0	câu hành	standard terms 2026-12-04: sahagata
+somanassasahagataṃ|0	câu hành với hỷ thọ	standard terms 2026-12-04: sahagata
+vitakko|0	tầm	standard terms 2026-12-04: vitakka
+samuppannā arūpino|0	phi sắc … sinh	standard terms 2026-12-04: hand
+samuppannā arūpino dhammā|0	pháp phi sắc … sinh	standard terms 2026-12-04: hand
+sampayuttaṃ|0	tương ưng	standard terms 2026-12-04: sampayutta
+samatho|0	chỉ	standard terms 2026-12-04: samatha
+samādhi|0	định	standard terms 2026-12-04: samadhi
+phasso|0	xúc	standard terms 2026-12-04: phassa
+paṭicca|0	duyên	standard terms 2026-12-04: hand
+paṭiccasamuppannā|0	duyên sinh	standard terms 2026-12-04: paticcasamuppanna
+paṭiccasamuppannā arūpino|0	phi sắc … duyên sinh	standard terms 2026-12-04: paticcasamuppanna,rupa
+paggāho|0	sách tấn	standard terms 2026-12-04: paggaha
+indriyaṃ|0	quyền	standard terms 2026-12-04: indriya
+samādhindriyaṃ|0	định quyền	standard terms 2026-12-04: indriya
+vīriyindriyaṃ|0	tinh tấn quyền	standard terms 2026-12-04: indriya
+saddhindriyaṃ|0	tín quyền	standard terms 2026-12-04: indriya
+somanassindriyaṃ|0	hỷ quyền	standard terms 2026-12-04: indriya
+jīvitindriyaṃ|0	mạng quyền	standard terms 2026-12-04: indriya
+manindriyaṃ|0	ý quyền	standard terms 2026-12-04: mano
+satindriyaṃ|0	niệm quyền	standard terms 2026-12-04: indriya
+paññindriyaṃ|0	tuệ quyền	standard terms 2026-12-04: indriya
+ottappa|0	quý	standard terms 2026-12-04: hand
+vedanā|0	thọ	standard terms 2026-12-04: vedana
+rūpa|0	sắc	standard terms 2026-12-04: rupa
+rūpa|2	sắc	standard terms 2026-12-04: rupa
+sukhaṃ|0	lạc	standard terms 2026-12-04: sukha
+sukhaṃ|1	lạc	standard terms 2026-12-04: sukha
+arūpino|0	phi sắc	standard terms 2026-12-04: rupa
+arūpino dhammā|0	pháp phi sắc	standard terms 2026-12-04: dhamma,rupa
+vipassanā|0	quán	standard terms 2026-12-04: vipassana
+cetanā|0	tư	standard terms 2026-12-04: cetana
+somanassa|0	hỷ	standard terms 2026-12-04: hand
+ñāṇa|0	trí	standard terms 2026-12-04: nana
+lahutā|0	khinh	standard terms 2026-12-04: kaya-citta
+cittalahutā|0	tâm khinh	standard terms 2026-12-04: kaya-citta
+hiri|0	tàm	standard terms 2026-12-04: hand
+anabhijjhā|0	vô tham ác	standard terms 2026-12-04: abhijjha
+amoho|0	vô si	standard terms 2026-12-04: amoha
+avikkhepo|0	bất tán loạn	standard terms 2026-12-04: avikkhepa
+alobho|0	vô tham	standard terms 2026-12-04: alobha
+adoso|0	vô sân	standard terms 2026-12-04: adosa
+abyāpādo|0	vô sân độc	standard terms 2026-12-04: byapada
+ekaggatā|0	nhất tâm	standard terms 2026-12-04: ekaggata
+cittassekaggatā|0	nhất tâm	standard terms 2026-12-04: ekaggata
+saññā|0	tưởng	standard terms 2026-12-04: sanna
+mudutā|0	nhu	standard terms 2026-12-04: kaya-citta
+cittamudutā|0	tâm nhu	standard terms 2026-12-04: kaya-citta
+balaṃ|0	lực	standard terms 2026-12-04: bala
+samādhibalaṃ|0	định lực	standard terms 2026-12-04: bala
+vīriyabalaṃ|0	tinh tấn lực	standard terms 2026-12-04: bala
+saddhābalaṃ|0	tín lực	standard terms 2026-12-04: bala
+ottappabalaṃ|0	quý lực	standard terms 2026-12-04: bala
+satibalaṃ|0	niệm lực	standard terms 2026-12-04: bala
+hiribalaṃ|0	tàm lực	standard terms 2026-12-04: bala
+paññābalaṃ|0	tuệ lực	standard terms 2026-12-04: bala
+pīti|0	hỷ	standard terms 2026-12-04: piti
+sammā|0	chánh	standard terms 2026-12-04: hand
+sammā|1	Chánh	standard terms 2026-12-04: hand
+kāma|0	dục	standard terms 2026-12-04: hand
+kāmāvacaraṃ|0	dục giới	standard terms 2026-12-04: kama
+gandha|0	hương	standard terms 2026-12-04: gandha
+sadda|0	thanh	standard terms 2026-12-04: object
+avacaraṃ|0	giới	standard terms 2026-12-04: hand
+vicāro|0	tứ	standard terms 2026-12-04: vicara
+phoṭṭhabba|0	xúc	standard terms 2026-12-04: object
+passaddhi|0	khinh an	standard terms 2026-12-04: kaya-citta
+cittapassaddhi|0	tâm khinh an	standard terms 2026-12-04: kaya-citta
+diṭṭhi|0	kiến	standard terms 2026-12-04: ditthi
+dhammā kusalā|0	pháp thiện	standard terms 2026-12-04: dhamma
+paññā|0	tuệ	standard terms 2026-12-04: panna
+kammaññatā|0	thích dụng	standard terms 2026-12-04: kaya-citta
+cittakammaññatā|0	tâm thích dụng	standard terms 2026-12-04: kaya-citta
+Kāmāvacara|0	dục giới	standard terms 2026-12-04: kama
+avacara|0	giới	standard terms 2026-12-04: hand
+Suññata|0	tánh không	standard terms 2026-12-04: sunnata
+Rūpāvacara|0	sắc giới	standard terms 2026-12-04: rupa
+ārammaṇāni|0	loại cảnh	standard terms 2026-12-04: arammana
+kasiṇaṃ|0	biến xứ	standard terms 2026-12-04: kasina
+āyatanāni|0	xứ	standard terms 2026-12-04: ayatana
+āyatanāni|1	xứ	standard terms 2026-12-04: ayatana
+Abhibhāyatanāni|0	thắng xứ	standard terms 2026-12-04: ayatana
+Abhibhu|0	thắng	standard terms 2026-12-04: hand
+Appamāṇāni|0	loại vô lượng	standard terms 2026-12-04: appamana
+vimokkhāni|0	giải thoát	standard terms 2026-12-04: vimokkha
+jhānāni|0	thiền	standard terms 2026-12-04: jhana
+jhānaṃ|0	thiền	standard terms 2026-12-04: jhana
+Arūpāvacara|0	vô sắc giới	standard terms 2026-12-04: rupa
+Lokuttara|0	siêu thế	standard terms 2026-12-04: lokuttara
+Lokuttarakusalaṃ|0	tâm thiện siêu thế	standard terms 2026-12-04: lokuttara
+Appaṇihita|0	vô nguyện	standard terms 2026-12-04: appanihita
+Adhipati|0	trưởng	standard terms 2026-12-04: adhipati
+Abyākata|0	vô ký	standard terms 2026-12-04: abyakata
+vipākapañcaviññāṇāni|0	năm loại thức là dị thục quả	standard terms 2026-12-04: vipaka
+vipāka|0	dị thục quả	standard terms 2026-12-04: vipaka
+Kusalavipāka|0	dị thục quả thiện	standard terms 2026-12-04: vipaka
+dhātu|0	giới	standard terms 2026-12-04: dhatu
+vipākamanodhātu|0	ý giới là dị thục quả	standard terms 2026-12-04: mano,vipaka
+manodhātu|0	ý giới	standard terms 2026-12-04: mano
+sahagatā|0	câu hành	standard terms 2026-12-04: sahagata
+somanassasahagatā|0	câu hành với hỷ thọ	standard terms 2026-12-04: sahagata
+vipākamanoviññāṇadhātu|0	ý thức giới là dị thục quả	standard terms 2026-12-04: mano,vipaka
+manoviññāṇadhātu|0	ý thức giới	standard terms 2026-12-04: mano
+upekkhāsahagatā|0	câu hành với xả	standard terms 2026-12-04: sahagata
+mahāvipākā|0	đại dị thục quả	standard terms 2026-12-04: vipaka
+magga|0	đạo	standard terms 2026-12-04: magga
+Suddhikaappaṇihitaṃ|0	vô nguyện đơn thuần	standard terms 2026-12-04: appanihita
+Chanda|0	dục	standard terms 2026-12-04: chanda
+adhipateyya|0	làm trưởng	standard terms 2026-12-04: adhipati
+suññatā|0	tánh không	standard terms 2026-12-04: sunnata
+vipākaabyākataṃ|0	loại vô ký là dị thục quả	standard terms 2026-12-04: abyakata,vipaka
+kiriyāabyākataṃ|0	loại vô ký duy tác	standard terms 2026-12-04: abyakata,kiriya
+hetuka|0	có nhân	standard terms 2026-12-04: hetu
+Kiriyāmanodhātu|0	ý giới duy tác	standard terms 2026-12-04: kiriya,mano
+dhātusomanassasahagatā|0	giới … câu hành với hỷ thọ	standard terms 2026-12-04: dhatu,sahagata
+Kiriyāmanoviññāṇa|0	ý thức … duy tác	standard terms 2026-12-04: hand
+Kiriyāmanoviññāṇadhātu|0	ý thức giới duy tác	standard terms 2026-12-04: kiriya,mano
+manoviññāṇadhātusomanassasahagatā|0	ý thức giới … câu hành với hỷ thọ	standard terms 2026-12-04: mano,sahagata
+dhātuupekkhāsahagatā|0	giới … câu hành với xả	standard terms 2026-12-04: dhatu,sahagata
+manoviññāṇadhātuupekkhāsahagatā|0	ý thức giới … câu hành với xả	standard terms 2026-12-04: mano,sahagata
+samaye phasso|0	vào lúc ấy … xúc	standard terms 2026-12-04: phassa
+Mātikā|0	Mẫu đề	standard terms 2026-12-04: hand
+Dukaṃ|0	nhị đề	standard terms 2026-12-04: duka
+Duka|0	nhị đề	standard terms 2026-12-04: duka
+Upādā|0	y sinh	standard terms 2026-12-04: upada
+samphassajaṃ|0	sinh từ … xúc	standard terms 2026-12-04: hand
+cetosamphassajaṃ|0	sinh từ ý xúc	standard terms 2026-12-04: cetosamphassa
+cetosamphassajā|0	sinh từ ý xúc	standard terms 2026-12-04: cetosamphassa
+cetasikaṃ|1	tâm sở	standard terms 2026-12-04: cetasika
+cetasikaṃ sukhaṃ|0	lạc trong tâm	standard terms 2026-12-04: sukha
+sukhaṃ vedayitaṃ|0	cảm nhận … lạc	standard terms 2026-12-04: sukha
+sukhā vedanā|0	thọ … lạc	standard terms 2026-12-04: sukha,vedana
+Hetu|0	nhân	standard terms 2026-12-04: hetu
+antara|0	đỉnh	standard terms 2026-12-04: hand
+antaradukaṃ|0	nhị đề	standard terms 2026-12-04: hand
+Āsava|0	lậu	standard terms 2026-12-04: asava
+Saṃyojana|0	kiết sử	standard terms 2026-12-04: samyojana
+Gantha|0	phược	standard terms 2026-12-04: gantha
+Ogha|0	bộc lưu	standard terms 2026-12-04: ogha
+Nīvaraṇa|0	cái	standard terms 2026-12-04: nivarana
+Upādāna|0	thủ	standard terms 2026-12-04: upadana
+Piṭṭhi|0	yêu bối	standard terms 2026-12-04: hand
+samphassajā|0	sinh từ … xúc	standard terms 2026-12-04: hand
+khandho|0	uẩn	standard terms 2026-12-04: khandha
+viññāṇakkhandho|0	thức uẩn	standard terms 2026-12-04: khandha
+manāyatanaṃ|0	ý xứ	standard terms 2026-12-04: mano
+samaye saddhā|0	vào lúc ấy … tín	standard terms 2026-12-04: saddha
+chandatā|0	dục	standard terms 2026-12-04: chanda
+sampaggāho|0	sách tấn	standard terms 2026-12-04: paggaha
+samaye sati|0	vào lúc ấy … niệm	standard terms 2026-12-04: sati
+vicayo|0	trạch	standard terms 2026-12-04: hand
+dhammavicayo|0	trạch pháp	standard terms 2026-12-04: dhamma
+paññāratanaṃ|0	viên ngọc tuệ	standard terms 2026-12-04: panna
+paññāpajjoto|0	ngọn đuốc tuệ	standard terms 2026-12-04: panna
+paññāāloko|0	ánh sáng tuệ	standard terms 2026-12-04: panna
+paññāobhāso|0	hào quang tuệ	standard terms 2026-12-04: panna
+paññāsatthaṃ|0	thanh gươm tuệ	standard terms 2026-12-04: panna
+samaye paññā|0	vào lúc ấy … tuệ	standard terms 2026-12-04: panna
+paññāpāsādo|0	lâu đài tuệ	standard terms 2026-12-04: panna
+arūpīnaṃ|0	phi sắc	standard terms 2026-12-04: rupa
+arūpīnaṃ dhammānaṃ|0	pháp phi sắc	standard terms 2026-12-04: dhamma,rupa
+akusalānaṃ dhammānaṃ|0	pháp … bất thiện	standard terms 2026-12-04: dhamma
+mūlaṃ|0	căn	standard terms 2026-12-04: mula
+samaye alobho|0	vào lúc ấy … vô tham	standard terms 2026-12-04: alobha
+kusalamūlaṃ|0	thiện căn	standard terms 2026-12-04: mula
+samaye adoso|0	vào lúc ấy … vô sân	standard terms 2026-12-04: adosa
+hirī|0	tàm	standard terms 2026-12-04: hiri
+ottappaṃ|0	quý	standard terms 2026-12-04: ottappa
+khandhassa|0	uẩn	standard terms 2026-12-04: khandha
+vedanākkhandhassa|0	thọ uẩn	standard terms 2026-12-04: vedana
+saṅkhārakkhandhassa|0	hành uẩn	standard terms 2026-12-04: khandha
+saññākkhandhassa|0	tưởng uẩn	standard terms 2026-12-04: khandha
+saṅkhāra|0	hành	standard terms 2026-12-04: sankhara
+viññāṇakkhandhassa|0	thức uẩn	standard terms 2026-12-04: khandha
+vedanākkhandho|0	thọ uẩn	standard terms 2026-12-04: vedana
+saṅkhārakkhandho|0	hành uẩn	standard terms 2026-12-04: khandha
+saññākkhandho|0	tưởng uẩn	standard terms 2026-12-04: khandha
+khandhā|0	uẩn	standard terms 2026-12-04: khandha
+dhātuyo|0	giới	standard terms 2026-12-04: dhatu
+indriyāni|0	quyền	standard terms 2026-12-04: indriya
+dhammāyatanaṃ|0	pháp xứ	standard terms 2026-12-04: dhamma
+dhammadhātu|0	pháp giới	standard terms 2026-12-04: dhamma
+āhārā|0	loại thực	standard terms 2026-12-04: ahara
+maggo|0	đạo	standard terms 2026-12-04: magga
+balāni|0	lực	standard terms 2026-12-04: bala
+hetū|0	nhân	standard terms 2026-12-04: hetu
+samaye saññā|0	vào lúc ấy … tưởng	standard terms 2026-12-04: sanna
+viññāṇakkhandhaṃ|0	thức uẩn	standard terms 2026-12-04: khandha
+vedanākkhandhaṃ|0	thọ uẩn	standard terms 2026-12-04: vedana
+saññākkhandhaṃ|0	tưởng uẩn	standard terms 2026-12-04: khandha
+Phassa|0	xúc	standard terms 2026-12-04: phassa
+manosañcetanā|0	ý tư	standard terms 2026-12-04: cetana
+āhāro|0	thực	standard terms 2026-12-04: ahara
+samaye cetanā|0	vào lúc ấy … tư	standard terms 2026-12-04: cetana
+pañcaṅgiko|0	ngũ chi	standard terms 2026-12-04: hand
+saṅkhārena|0	hữu trợ	standard terms 2026-12-04: hand
+vippayuttaṃ|0	bất tương ưng	standard terms 2026-12-04: sampayutta
+ñāṇavippayuttaṃ|0	bất tương ưng với trí	standard terms 2026-12-04: nana
+caturaṅgiko|0	tứ chi	standard terms 2026-12-04: hand
+caturaṅgiko maggo|0	tứ chi đạo	standard terms 2026-12-04: magga
+upekkhāsahagataṃ|0	câu hành với xả	standard terms 2026-12-04: sahagata
+upekkhindriyaṃ|0	xả quyền	standard terms 2026-12-04: indriya
+cetosamphassajaṃ adukkhamasukhaṃ vedayitaṃ|0	cảm nhận phi khổ phi lạc sinh từ ý xúc	standard terms 2026-12-04: adukkhamasukha,cetosamphassa
+cetosamphassajā adukkhamasukhā vedanā|0	phi khổ phi lạc thọ sinh từ ý xúc	standard terms 2026-12-04: cetosamphassa,vedana
+adukkhamasukhaṃ|0	phi khổ phi lạc	standard terms 2026-12-04: adukkhamasukha
+Pañcamaṃ|0	ngũ	standard terms 2026-12-04: hand
+vitakkaṃ|0	tầm	standard terms 2026-12-04: vitakka
+maggaṃ bhāveti|0	tu tập đường lối	standard terms 2026-12-04: hand
+pathavī|0	địa	standard terms 2026-12-04: hand
+maggaṃ|0	đường lối	standard terms 2026-12-04: hand
+upapattiyā maggaṃ|0	đường lối dẫn đến tái sinh	standard terms 2026-12-04: magga
+vicāraṃ|0	tứ	standard terms 2026-12-04: vicara
+akusalehi dhammehi|0	pháp bất thiện	standard terms 2026-12-04: dhamma
+vitakka|0	tầm	standard terms 2026-12-04: vitakka
+samādhijaṃ|0	sinh từ định	standard terms 2026-12-04: samadhi
+vicārānaṃ|0	tứ	standard terms 2026-12-04: vicara
+sampajāno|0	tỉnh giác	standard terms 2026-12-04: sampajanna
+sukhañca|0	lạc	standard terms 2026-12-04: sukha
+pītiyā|0	hỷ	standard terms 2026-12-04: piti
+duvaṅgikaṃ jhānaṃ|0	thiền gồm hai chi phần	standard terms 2026-12-04: jhana
+pahānā|0	đoạn trừ	standard terms 2026-12-04: pahatabba
+sukhassa ca pahānā|0	đoạn trừ lạc	standard terms 2026-12-04: pahatabba,sukha
+catutthaṃ jhānaṃ|0	tứ thiền	standard terms 2026-12-04: jhana
+dukkhassa|0	khổ	standard terms 2026-12-04: dukkha
+dukkha|0	nan	standard terms 2026-12-04: hand
+sukhassa|0	lạc	standard terms 2026-12-04: sukha
+domanassānaṃ|0	ưu	standard terms 2026-12-04: domanassa
+vicāra|0	tứ	standard terms 2026-12-04: vicara
+abhiññaṃ|0	đắc	standard terms 2026-12-04: hand
+dukkhapaṭipadaṃ|0	hành nan	standard terms 2026-12-04: dukkha
+paṭipadaṃ|0	hành	standard terms 2026-12-04: hand
+dandha|0	trì	standard terms 2026-12-04: hand
+dandhābhiññaṃ|0	đắc trì	standard terms 2026-12-04: abhinna
+paṭipadaṃ khippa|0	hành … cấp	standard terms 2026-12-04: hand
+khippa|0	cấp	standard terms 2026-12-04: hand
+khippābhiññaṃ|0	đắc cấp	standard terms 2026-12-04: abhinna
+sukha|0	dị	standard terms 2026-12-04: hand
+sukha|1	lạc	standard terms 2026-12-04: sukha
+sukha|2	lạc	standard terms 2026-12-04: sukha
+sukhapaṭipadaṃ|0	hành dị	standard terms 2026-12-04: sukha
+paṭipadaṃ dandha|0	hành … trì	standard terms 2026-12-04: hand
+parittaṃ|0	hy thiểu	standard terms 2026-12-04: paritta
+parittārammaṇaṃ|0	có cảnh hy thiểu	standard terms 2026-12-04: arammana,paritta
+appamāṇa|0	vô lượng	standard terms 2026-12-04: appamana
+appamāṇārammaṇaṃ|0	có cảnh vô lượng	standard terms 2026-12-04: appamana,arammana
+appamāṇaṃ|0	vô lượng	standard terms 2026-12-04: appamana
+paritta|0	hy thiểu	standard terms 2026-12-04: paritta
+vāyo|0	phong	standard terms 2026-12-04: hand
+tejo|0	hỏa	standard terms 2026-12-04: hand
+āpo|0	thủy	standard terms 2026-12-04: hand
+ajjhattaṃ arūpa|0	không … sắc nơi bản thân	standard terms 2026-12-04: rupa
+rūpāni|0	sắc	standard terms 2026-12-04: rupa
+bahiddhā|0	ngoại phần	standard terms 2026-12-04: bahiddha
+saññī|0	có tưởng	standard terms 2026-12-04: sanna
+rūpasaññī|0	có tưởng về sắc	standard terms 2026-12-04: rupa,sanna
+rūpī|0	có sắc	standard terms 2026-12-04: rupa
+mettāsahagataṃ|0	câu hành với từ	standard terms 2026-12-04: sahagata
+mettā|0	từ	standard terms 2026-12-04: mettā
+karuṇā|0	bi	standard terms 2026-12-04: karuṇā
+muditā|0	tùy hỷ	standard terms 2026-12-04: muditā
+ānañcāyatana|0	không vô biên xứ	standard terms 2026-12-04: ayatana
+ānañca|0	vô biên	standard terms 2026-12-04: hand
+saññānaṃ|0	tưởng	standard terms 2026-12-04: sanna
+ākāsa|0	không	standard terms 2026-12-04: hand
+ānañcāyatanaṃ|0	không vô biên xứ	standard terms 2026-12-04: ayatana
+viññāṇañca|0	thức vô biên	standard terms 2026-12-04: hand
+viññāṇañcāyatanaṃ|0	thức vô biên xứ	standard terms 2026-12-04: ayatana
+ākiñcañña|0	vô sở hữu	standard terms 2026-12-04: hand
+nāsaññā|0	phi phi tưởng	standard terms 2026-12-04: hand
+adhipateyyaṃ|0	làm trưởng	standard terms 2026-12-04: adhipati
+hīnaṃ|0	ty hạ	standard terms 2026-12-04: hina
+paṇītaṃ|0	tinh lương	standard terms 2026-12-04: panita
+pahānāya|0	đoạn trừ	standard terms 2026-12-04: pahatabba
+diṭṭhigatānaṃ pahānāya|0	đoạn trừ tà kiến	standard terms 2026-12-04: ditthi,pahatabba
+apacaya|0	Niết-bàn	standard terms 2026-12-04: hand
+anaññātaññassāmītindriyaṃ|0	tri vị tri quyền	standard terms 2026-12-04: indriya
+lokuttaraṃ jhānaṃ bhāveti|0	tu tập thiền siêu thế	standard terms 2026-12-04: jhana,lokuttara
+aññāta|0	tri	standard terms 2026-12-04: hand
+niyyānikaṃ|0	nhân xuất luân hồi	standard terms 2026-12-04: niyyanika
+gāmiṃ|0	nhân	standard terms 2026-12-04: hand
+niyyānikaṃ apacayagāmiṃ|0	nhân xuất luân hồi và nhân đến Niết-bàn	standard terms 2026-12-04: apacaya,niyyanika
+ājīvo|0	mạng	standard terms 2026-12-04: hand
+diṭṭhigatānaṃ|0	tà kiến	standard terms 2026-12-04: ditthi
+lokuttaraṃ|0	siêu thế	standard terms 2026-12-04: lokuttara
+lokuttaraṃ jhānaṃ|0	thiền siêu thế	standard terms 2026-12-04: jhana,lokuttara
+aṅgaṃ|0	chi	standard terms 2026-12-04: hand
+maggaṅgaṃ|0	đạo chi	standard terms 2026-12-04: magga
+sambojjhaṅgo|0	giác chi	standard terms 2026-12-04: bojjhanga
+samādhisambojjhaṅgo|0	định giác chi	standard terms 2026-12-04: bojjhanga
+vīriyasambojjhaṅgo|0	tinh tấn giác chi	standard terms 2026-12-04: bojjhanga
+vicayasambojjhaṅgo|0	trạch pháp giác chi	standard terms 2026-12-04: dhammavicaya
+duccaritehi|0	ác hạnh	standard terms 2026-12-04: duccarita
+vacī|0	khẩu	standard terms 2026-12-04: hand
+samaye micchāājīvā ārati|0	vào lúc ấy … sự tránh xa tà mạng	standard terms 2026-12-04: micchā-sammā
+micchā|0	tà	standard terms 2026-12-04: hand
+aṭṭhaṅgiko|0	bát chi	standard terms 2026-12-04: hand
+khandhaṃ|0	uẩn	standard terms 2026-12-04: khandha
+bojjhaṅgaṃ|0	giác chi	standard terms 2026-12-04: bojjhanga
+samathaṃ|0	chỉ	standard terms 2026-12-04: samatha
+phassaṃ|0	xúc	standard terms 2026-12-04: phassa
+lokuttaraṃ maggaṃ bhāveti|0	tu tập đạo siêu thế	standard terms 2026-12-04: lokuttara,magga
+lokuttaraṃ samathaṃ bhāveti|0	tu tập chỉ siêu thế	standard terms 2026-12-04: lokuttara,samatha
+lokuttaraṃ phassaṃ bhāveti|0	tu tập xúc siêu thế	standard terms 2026-12-04: lokuttara,phassa
+lokuttaraṃ vedanaṃ bhāveti|0	tu tập thọ siêu thế	standard terms 2026-12-04: lokuttara,vedana
+lokuttaraṃ cetanaṃ bhāveti|0	tu tập tư siêu thế	standard terms 2026-12-04: cetana,lokuttara
+lokuttaraṃ saññaṃ bhāveti|0	tu tập tưởng siêu thế	standard terms 2026-12-04: lokuttara,sanna
+dhātuṃ|0	giới	standard terms 2026-12-04: dhatu
+vedanaṃ|0	thọ	standard terms 2026-12-04: vedana
+paṭṭhānaṃ|0	xứ	standard terms 2026-12-04: hand
+cetanaṃ|0	tư	standard terms 2026-12-04: cetana
+āhāraṃ|0	thực	standard terms 2026-12-04: ahara
+saññaṃ|0	tưởng	standard terms 2026-12-04: sanna
+iddhi|0	như ý	standard terms 2026-12-04: hand
+āyatanaṃ|0	xứ	standard terms 2026-12-04: ayatana
+saccaṃ|0	đế	standard terms 2026-12-04: hand
+lokuttaraṃ khandhaṃ|0	uẩn siêu thế	standard terms 2026-12-04: khandha,lokuttara
+lokuttaraṃ bojjhaṅgaṃ|0	giác chi siêu thế	standard terms 2026-12-04: bojjhanga,lokuttara
+lokuttaraṃ iddhipādaṃ|0	như ý túc siêu thế	standard terms 2026-12-04: iddhipada,lokuttara
+lokuttaraṃ samathaṃ|0	chỉ siêu thế	standard terms 2026-12-04: lokuttara,samatha
+lokuttaraṃ phassaṃ|0	xúc siêu thế	standard terms 2026-12-04: lokuttara,phassa
+lokuttaraṃ dhātuṃ|0	giới siêu thế	standard terms 2026-12-04: dhatu,lokuttara
+lokuttaraṃ indriyaṃ|0	quyền siêu thế	standard terms 2026-12-04: indriya,lokuttara
+lokuttaraṃ vedanaṃ|0	thọ siêu thế	standard terms 2026-12-04: lokuttara,vedana
+lokuttaraṃ satipaṭṭhānaṃ|0	niệm xứ siêu thế	standard terms 2026-12-04: lokuttara,sati
+lokuttaraṃ cetanaṃ|0	tư siêu thế	standard terms 2026-12-04: cetana,lokuttara
+lokuttaraṃ cittaṃ|0	tâm siêu thế	standard terms 2026-12-04: lokuttara
+lokuttaraṃ āhāraṃ|0	thực siêu thế	standard terms 2026-12-04: ahara,lokuttara
+lokuttaraṃ maggaṃ|0	đạo siêu thế	standard terms 2026-12-04: lokuttara,magga
+lokuttaraṃ saññaṃ|0	tưởng siêu thế	standard terms 2026-12-04: lokuttara,sanna
+lokuttaraṃ balaṃ|0	lực siêu thế	standard terms 2026-12-04: bala,lokuttara
+lokuttaraṃ āyatanaṃ|0	xứ siêu thế	standard terms 2026-12-04: ayatana,lokuttara
+lokuttaraṃ dhammaṃ|0	pháp siêu thế	standard terms 2026-12-04: dhamma,lokuttara
+lokuttaraṃ saccaṃ|0	đế siêu thế	standard terms 2026-12-04: lokuttara,sacca
+ādhipateyyaṃ|0	làm trưởng	standard terms 2026-12-04: adhipati
+aññindriyaṃ|0	tri dĩ tri quyền	standard terms 2026-12-04: indriya
+aññā|0	tri dĩ tri	standard terms 2026-12-04: hand
+byāpādānaṃ|0	sân độc	standard terms 2026-12-04: byapada
+abhijjhā|0	tham ác	standard terms 2026-12-04: abhijjha
+moho|0	si	standard terms 2026-12-04: moha
+anottappa|0	vô quý	standard terms 2026-12-04: ottappa
+lobho|0	tham	standard terms 2026-12-04: lobha
+dhammārammaṇaṃ|0	pháp	standard terms 2026-12-04: dhamma
+anottappabalaṃ|0	vô quý lực	standard terms 2026-12-04: bala
+ahirikabalaṃ|0	vô tàm lực	standard terms 2026-12-04: bala
+ahirika|0	vô tàm	standard terms 2026-12-04: hiri
+dhammā akusalā|0	pháp bất thiện	standard terms 2026-12-04: dhamma
+diṭṭhigata|0	tà kiến	standard terms 2026-12-04: ditthi
+micchāsamādhi|0	tà định	standard terms 2026-12-04: samadhi
+micchāvāyāmo|0	tà tinh tấn	standard terms 2026-12-04: micchā-sammā
+micchāsaṅkappo|0	tà tư duy	standard terms 2026-12-04: micchā-sammā
+saṃyojanaṃ|0	kiết sử	standard terms 2026-12-04: samyojana
+diṭṭhisaṃyojanaṃ|0	kiến kiết sử	standard terms 2026-12-04: ditthi
+diṭṭhigataṃ|0	tà kiến	standard terms 2026-12-04: ditthi
+parāmāso|0	khinh thị	standard terms 2026-12-04: paramasa
+samaye diṭṭhi|0	vào lúc ấy … kiến	standard terms 2026-12-04: ditthi
+micchādiṭṭhi|0	tà kiến	standard terms 2026-12-04: ditthi
+samaye lobho|0	vào lúc ấy … tham	standard terms 2026-12-04: lobha
+akusalamūlaṃ|0	bất thiện căn	standard terms 2026-12-04: mula
+ogho|0	bộc lưu	standard terms 2026-12-04: ogha
+aññāṇaṃ|0	vô tri	standard terms 2026-12-04: annana
+pariyuṭṭhānaṃ|0	triền	standard terms 2026-12-04: pariyutthana
+anusayo|0	tùy miên	standard terms 2026-12-04: anusaya
+ahirikaṃ|0	vô tàm	standard terms 2026-12-04: hiri
+anottappaṃ|0	vô quý	standard terms 2026-12-04: ottappa
+diṭṭhigatavippayuttaṃ|0	bất tương ưng với tà kiến	standard terms 2026-12-04: ditthi,sampayutta
+tivaṅgiko|0	tam chi	standard terms 2026-12-04: hand
+domanassasahagataṃ|0	câu hành với ưu	standard terms 2026-12-04: sahagata
+doso|0	sân	standard terms 2026-12-04: dosa
+byāpādo|0	sân độc	standard terms 2026-12-04: byapada
+domanassa|0	ưu	standard terms 2026-12-04: domanassa
+cetasikaṃ dukkhaṃ|0	khổ trong tâm	standard terms 2026-12-04: dukkha
+dukkhā vedanā|0	thọ … khổ	standard terms 2026-12-04: dukkha,vedana
+duvaṅgiko|0	nhị chi	standard terms 2026-12-04: hand
+kaṅkhā|0	nghi	standard terms 2026-12-04: kankha
+uddhaccaṃ|0	trạo cử	standard terms 2026-12-04: uddhacca
+cakkhuviññāṇaṃ|0	nhãn thức	standard terms 2026-12-04: organ
+abyākatā|0	vô ký	standard terms 2026-12-04: abyakata
+dhammā abyākatā|0	pháp vô ký	standard terms 2026-12-04: abyakata,dhamma
+kāmāvacarassa|0	dục giới	standard terms 2026-12-04: kama
+avacarassa|0	giới	standard terms 2026-12-04: hand
+cakkhuviññāṇa|0	nhãn thức	standard terms 2026-12-04: organ
+cakkhuviññāṇadhātu|0	nhãn thức giới	standard terms 2026-12-04: organ
+sukhasahagataṃ|0	câu hành với lạc	standard terms 2026-12-04: sahagata
+kāyaviññāṇaṃ|0	thân thức	standard terms 2026-12-04: organ
+sotaviññāṇaṃ|0	nhĩ thức	standard terms 2026-12-04: organ
+ghānaviññāṇaṃ|0	tỷ thức	standard terms 2026-12-04: organ
+jivhāviññāṇaṃ|0	thiệt thức	standard terms 2026-12-04: organ
+kāyaviññāṇa|0	thân thức	standard terms 2026-12-04: organ
+kāyaviññāṇadhātu|0	thân thức giới	standard terms 2026-12-04: organ
+kāyasamphassajaṃ|0	sinh từ thân xúc	standard terms 2026-12-04: organ
+kāyasamphassajā|0	sinh từ thân xúc	standard terms 2026-12-04: organ
+vipākāni pañcaviññāṇāni|0	năm loại thức là dị thục quả	standard terms 2026-12-04: vipaka
+vipākāni|0	dị thục quả	standard terms 2026-12-04: vipaka
+Kusalavipākāni|0	dị thục quả thiện	standard terms 2026-12-04: vipaka
+dhātu uppannā|0	giới … sinh khởi	standard terms 2026-12-04: dhatu
+vipākā manodhātu|0	ý giới là dị thục quả	standard terms 2026-12-04: mano,vipaka
+vipākā|0	dị thục quả	standard terms 2026-12-04: vipaka
+Kusalavipākā|0	dị thục quả thiện	standard terms 2026-12-04: vipaka
+dhammārammaṇā|0	pháp	standard terms 2026-12-04: dhamma
+vipākā manoviññāṇadhātu|0	ý thức giới là dị thục quả	standard terms 2026-12-04: mano,vipaka
+vipākā upekkhāsahagatā manoviññāṇadhātu|0	ý thức giới là dị thục quả … câu hành với xả	standard terms 2026-12-04: mano,sahagata,vipaka
+sampayuttā|0	tương ưng	standard terms 2026-12-04: sampayutta
+vippayuttā|0	bất tương ưng	standard terms 2026-12-04: sampayutta
+ñāṇavippayuttā|0	bất tương ưng với trí	standard terms 2026-12-04: nana
+abyākatamūlaṃ|0	vô ký căn	standard terms 2026-12-04: mula
+rūpāvacarassa|0	sắc giới	standard terms 2026-12-04: rupa
+arūpāvacarassa|0	vô sắc giới	standard terms 2026-12-04: rupa
+asaññā|0	phi tưởng	standard terms 2026-12-04: hand
+kusalassa jhānassa|0	thiền thiện	standard terms 2026-12-04: jhana
+lokuttarassa kusalassa|0	thiện siêu thế	standard terms 2026-12-04: lokuttara
+lokuttarassa kusalassa jhānassa|0	thiền thiện siêu thế	standard terms 2026-12-04: jhana,lokuttara
+animittaṃ|0	vô tướng	standard terms 2026-12-04: animitta
+appaṇihitanti|0	vô nguyện	standard terms 2026-12-04: appanihita
+abhiññanti|0	đắc	standard terms 2026-12-04: hand
+suññatanti|0	tánh không	standard terms 2026-12-04: sunnata
+animittanti|0	vô tướng	standard terms 2026-12-04: animitta
+dandhābhiññanti|0	đắc trì	standard terms 2026-12-04: abhinna
+lokuttaraṃ satipaṭṭhānaṃ bhāveti|0	tu tập niệm xứ siêu thế	standard terms 2026-12-04: lokuttara,sati
+adhipateyyanti|0	làm trưởng	standard terms 2026-12-04: adhipati
+aññātāvī|0	tri cụ tri	standard terms 2026-12-04: hand
+dukkhindriyaṃ|0	khổ quyền	standard terms 2026-12-04: indriya
+kāyasamphassa|0	thân xúc	standard terms 2026-12-04: organ
+samphassa|0	xúc	standard terms 2026-12-04: phassa
+kammavipākā|0	dị thục quả	standard terms 2026-12-04: vipaka
+Kiriyā manodhātu|0	ý giới duy tác	standard terms 2026-12-04: kiriya,mano
+dhātu somanassasahagatā|0	giới … câu hành với hỷ thọ	standard terms 2026-12-04: dhatu,sahagata
+Kiriyā manoviññāṇa|0	ý thức … duy tác	standard terms 2026-12-04: hand
+Kiriyā manoviññāṇadhātu|0	ý thức giới duy tác	standard terms 2026-12-04: kiriya,mano
+manoviññāṇadhātu somanassasahagatā|0	ý thức giới … câu hành với hỷ thọ	standard terms 2026-12-04: mano,sahagata
+dhātu upekkhāsahagatā|0	giới … câu hành với xả	standard terms 2026-12-04: dhatu,sahagata
+kiriyā abyākatā|0	loại vô ký duy tác	standard terms 2026-12-04: abyakata,kiriya
+manoviññāṇadhātu upekkhāsahagatā|0	ý thức giới … câu hành với xả	standard terms 2026-12-04: mano,sahagata
+jhānaṃ bhāveti|0	tu tập thiền	standard terms 2026-12-04: jhana
+rūpāvacaraṃ|0	sắc giới	standard terms 2026-12-04: rupa
+kiriyaṃ|0	duy tác	standard terms 2026-12-04: kiriya
+kammavipākaṃ|0	dị thục quả	standard terms 2026-12-04: vipaka
+arūpāvacaraṃ|0	vô sắc giới	standard terms 2026-12-04: rupa
+rūpāvacarā|0	sắc giới	standard terms 2026-12-04: rupa
+rūpaṃ|1	sắc	standard terms 2026-12-04: rupa
+arūpāvacarā|0	vô sắc giới	standard terms 2026-12-04: rupa
+kāmāvacarā|0	dục giới	standard terms 2026-12-04: kama
+avacarā|0	giới	standard terms 2026-12-04: hand
+asaṅkhatā|0	vô vi	standard terms 2026-12-04: sankhata
+asaṅkhatā ca dhātu|0	vô vi giới	standard terms 2026-12-04: dhatu
+pahātabbaṃ|0	cần đoạn trừ	standard terms 2026-12-04: pahatabba
+pītisahagataṃ|0	câu hành với hỷ	standard terms 2026-12-04: sahagata
+ācaya|0	sinh tử	standard terms 2026-12-04: hand
+asekkhaṃ|0	vô học	standard terms 2026-12-04: sekkha
+upādāniyaṃ|0	cảnh thủ	standard terms 2026-12-04: upadana
+saṅkhataṃ|0	hữu vi	standard terms 2026-12-04: sankhata
+saṃkilesikaṃ|0	cảnh phiền não	standard terms 2026-12-04: kilesa
+upādāya|0	y sinh từ	standard terms 2026-12-04: upada
+cittavippayuttaṃ|0	bất tương ưng với tâm	standard terms 2026-12-04: sampayutta
+bhūtā|0	đại hiển	standard terms 2026-12-04: hand
+saṃyojaniyaṃ|0	cảnh kiết sử	standard terms 2026-12-04: samyojana
+niyataṃ|0	định	standard terms 2026-12-04: hand
+oghaniyaṃ|0	cảnh bộc lưu	standard terms 2026-12-04: ogha
+upādāya rūpaṃ|0	sắc y sinh từ	standard terms 2026-12-04: rupa,upada
+rūpasaṅgaho|0	phân loại sắc	standard terms 2026-12-04: rupa
+mahābhūtā|0	đại hiển	standard terms 2026-12-04: mahabhuta
+nīvaraṇiyaṃ|0	cảnh cái	standard terms 2026-12-04: nivarana
+gāmi|0	nhân	standard terms 2026-12-04: hand
+parāmaṭṭhaṃ|0	cảnh khinh thị	standard terms 2026-12-04: paramasa
+vipākadhamma|0	dị thục nhân	standard terms 2026-12-04: vipaka
+hetukaṃ|0	có nhân	standard terms 2026-12-04: hetu
+dassanena|0	sơ đạo	standard terms 2026-12-04: pahatabba
+apariyāpannaṃ|0	bất liên quan luân hồi	standard terms 2026-12-04: pariyapanna
+sāsavaṃ|0	cảnh lậu	standard terms 2026-12-04: asava
+ganthaniyaṃ|0	cảnh phược	standard terms 2026-12-04: gantha
+yoganiyaṃ|0	cảnh ách	standard terms 2026-12-04: yoga
+āsavaṃ|0	lậu	standard terms 2026-12-04: asava
+sekkha|0	hữu học	standard terms 2026-12-04: sekkha
+asaṃkiliṭṭha|0	phi phiền toái	standard terms 2026-12-04: kilesa
+lokiyaṃ|0	hiệp thế	standard terms 2026-12-04: lokiya
+upādiṇṇupādāniyaṃ|0	do thủ cảnh thủ	standard terms 2026-12-04: upadana
+anupādiṇṇupādāniyaṃ|0	phi do thủ cảnh thủ	standard terms 2026-12-04: upadana
+jaratā|0	lão	standard terms 2026-12-04: hand
+rūpassa jaratā|0	sắc lão	standard terms 2026-12-04: rupa
+kāyaviññatti|0	thân biểu tri	standard terms 2026-12-04: vinnatti
+kāyāyatanaṃ|0	thân xứ	standard terms 2026-12-04: organ
+kāyadhātu|0	thân giới	standard terms 2026-12-04: organ
+kāyaviññāṇassa|0	thân thức	standard terms 2026-12-04: organ
+kāyasamphassassa|0	thân xúc	standard terms 2026-12-04: organ
+samphassajāya|0	sinh từ … xúc	standard terms 2026-12-04: hand
+kāyasamphassajāya|0	sinh từ thân xúc	standard terms 2026-12-04: organ
+santati|0	tương tục	standard terms 2026-12-04: hand
+rūpassa santati|0	sắc tương tục	standard terms 2026-12-04: rupa
+sota|0	nhĩ	standard terms 2026-12-04: organ
+sotāyatanaṃ|0	nhĩ xứ	standard terms 2026-12-04: organ
+sotadhātu|0	nhĩ giới	standard terms 2026-12-04: organ
+sotasamphassassa|0	nhĩ xúc	standard terms 2026-12-04: organ
+kabaḷīkāro|0	đoàn	standard terms 2026-12-04: hand
+kabaḷīkāro āhāro|0	đoàn thực	standard terms 2026-12-04: ahara
+bhūtaṃ|0	đại hiển	standard terms 2026-12-04: hand
+bāhiraṃ|0	ngoại	standard terms 2026-12-04: bahira
+cakkhu|0	nhãn	standard terms 2026-12-04: organ
+cakkhāyatanaṃ|0	nhãn xứ	standard terms 2026-12-04: organ
+cakkhudhātu|0	nhãn giới	standard terms 2026-12-04: organ
+cakkhuviññāṇassa|0	nhãn thức	standard terms 2026-12-04: organ
+cakkhusamphassassa|0	nhãn xúc	standard terms 2026-12-04: organ
+itthindriyaṃ|0	nữ quyền	standard terms 2026-12-04: indriya
+purisindriyaṃ|0	nam quyền	standard terms 2026-12-04: indriya
+vedanāya|0	thọ	standard terms 2026-12-04: vedana
+samphassajāya vedanāya|0	thọ sinh từ … xúc	standard terms 2026-12-04: hand
+itthi|0	nữ	standard terms 2026-12-04: hand
+mahābhūtaṃ|0	đại hiển	standard terms 2026-12-04: mahabhuta
+rūpassa upacayo|0	sắc sinh	standard terms 2026-12-04: rupa
+aniccatā|0	vô thường	standard terms 2026-12-04: hand
+rūpassa aniccatā|0	sắc vô thường	standard terms 2026-12-04: rupa
+cetanāya|0	tư	standard terms 2026-12-04: cetana
+ajjhattikaṃ|0	nội	standard terms 2026-12-04: ajjhattika
+viññatti|0	biểu tri	standard terms 2026-12-04: vinnatti
+anidassanaṃ|0	vô kiến	standard terms 2026-12-04: sanidassana
+rūpassa lahutā|0	sắc khinh	standard terms 2026-12-04: rupa
+sappaṭighaṃ|0	hữu đối chiếu	standard terms 2026-12-04: patigha
+appaṭighaṃ|0	vô đối chiếu	standard terms 2026-12-04: patigha
+purisa|0	nam	standard terms 2026-12-04: hand
+ghāna|0	tỷ	standard terms 2026-12-04: organ
+ghānāyatanaṃ|0	tỷ xứ	standard terms 2026-12-04: organ
+ghānadhātu|0	tỷ giới	standard terms 2026-12-04: organ
+ghānasamphassassa|0	tỷ xúc	standard terms 2026-12-04: organ
+upādiṇṇaṃ|0	do thủ	standard terms 2026-12-04: upadinna
+saññāya|0	tưởng	standard terms 2026-12-04: sanna
+rūpassa mudutā|0	sắc nhu	standard terms 2026-12-04: rupa
+gandhāyatanaṃ|0	hương xứ	standard terms 2026-12-04: gandha
+gandhadhātu|0	hương giới	standard terms 2026-12-04: gandha
+saddāyatanaṃ|0	thanh xứ	standard terms 2026-12-04: object
+saddadhātu|0	thanh giới	standard terms 2026-12-04: object
+ākāsadhātu|0	hư không giới	standard terms 2026-12-04: dhatu
+rasāyatanaṃ|0	vị xứ	standard terms 2026-12-04: object
+rasadhātu|0	vị giới	standard terms 2026-12-04: object
+jivhā|0	thiệt	standard terms 2026-12-04: organ
+jivhāyatanaṃ|0	thiệt xứ	standard terms 2026-12-04: organ
+jivhādhātu|0	thiệt giới	standard terms 2026-12-04: organ
+jivhāsamphassassa|0	thiệt xúc	standard terms 2026-12-04: organ
+phoṭṭhabbāyatanaṃ|0	xúc xứ	standard terms 2026-12-04: object
+phoṭṭhabbadhātu|0	xúc giới	standard terms 2026-12-04: object
+vacīviññatti|0	khẩu biểu tri	standard terms 2026-12-04: vinnatti
+sanidassanaṃ|0	hữu kiến	standard terms 2026-12-04: sanidassana
+rūpāyatanaṃ|0	sắc xứ	standard terms 2026-12-04: rupa
+rūpadhātu|0	sắc giới	standard terms 2026-12-04: rupa
+āpodhātu|0	thủy giới	standard terms 2026-12-04: dhatu
+rūpassa kammaññatā|0	sắc thích dụng	standard terms 2026-12-04: rupa
+vāyodhātu|0	phong giới	standard terms 2026-12-04: dhatu
+Pathavīdhātu|0	địa giới	standard terms 2026-12-04: dhatu
+tejodhātu|0	hỏa giới	standard terms 2026-12-04: dhatu
+viññeyyaṃ rūpaṃ|0	sắc mà … có thể nhận biết	standard terms 2026-12-04: rupa
+anidassana|0	vô kiến	standard terms 2026-12-04: sanidassana
+anidassanaappaṭighaṃ|0	vô kiến vô đối chiếu	standard terms 2026-12-04: sanidassana
+dhammāyatana|0	pháp xứ	standard terms 2026-12-04: dhamma
+pahātabbameva|0	chắc chắn … cần đoạn trừ	standard terms 2026-12-04: pahatabba
+sahagatameva|0	chắc chắn … câu hành	standard terms 2026-12-04: sahagata
+upekkhāsahagatameva|0	chắc chắn … câu hành với xả	standard terms 2026-12-04: sahagata
+sukhasahagatameva|0	chắc chắn … câu hành với lạc	standard terms 2026-12-04: sahagata
+pītisahagatameva|0	chắc chắn … câu hành với hỷ	standard terms 2026-12-04: sahagata
+asekkhameva|0	chắc chắn … vô học	standard terms 2026-12-04: sekkha
+upādāniyameva|0	chắc chắn là cảnh thủ	standard terms 2026-12-04: upadana
+saṅkhatameva|0	chắc chắn hữu vi	standard terms 2026-12-04: sankhata
+saṃkilesikameva|0	chắc chắn là cảnh phiền não	standard terms 2026-12-04: kilesa
+vippayuttameva|0	chắc chắn bất tương ưng	standard terms 2026-12-04: sampayutta
+cittavippayuttameva|0	chắc chắn bất tương ưng với tâm	standard terms 2026-12-04: sampayutta
+cetasikameva|0	chắc chắn … tâm sở	standard terms 2026-12-04: cetasika
+saṃyojaniyameva|0	chắc chắn là cảnh kiết sử	standard terms 2026-12-04: samyojana
+rūpāvacarameva|0	chắc chắn … sắc giới	standard terms 2026-12-04: rupa
+niyatameva|0	chắc chắn … định	standard terms 2026-12-04: hand
+oghaniyameva|0	chắc chắn là cảnh bộc lưu	standard terms 2026-12-04: ogha
+nīvaraṇiyameva|0	chắc chắn là cảnh cái	standard terms 2026-12-04: nivarana
+arūpāvacarameva|0	chắc chắn … vô sắc giới	standard terms 2026-12-04: rupa
+abyākatameva|0	chắc chắn là vô ký	standard terms 2026-12-04: abyakata
+niyyānikameva|0	chắc chắn … nhân xuất luân hồi	standard terms 2026-12-04: niyyanika
+parittameva|0	chắc chắn là hy thiểu	standard terms 2026-12-04: paritta
+parāmaṭṭhameva|0	chắc chắn là cảnh khinh thị	standard terms 2026-12-04: paramasa
+ārammaṇameva|0	chắc chắn … có cảnh	standard terms 2026-12-04: arammana
+hetukameva|0	chắc chắn … có nhân	standard terms 2026-12-04: hetu
+kāmāvacarameva|0	chắc chắn dục giới	standard terms 2026-12-04: kama
+avacarameva|0	chắc chắn … giới	standard terms 2026-12-04: hand
+apariyāpannameva|0	chắc chắn … bất liên quan luân hồi	standard terms 2026-12-04: pariyapanna
+sāsavameva|0	chắc chắn là cảnh lậu	standard terms 2026-12-04: asava
+ganthaniyameva|0	chắc chắn là cảnh phược	standard terms 2026-12-04: gantha
+yoganiyameva|0	chắc chắn là cảnh ách	standard terms 2026-12-04: yoga
+āsavameva|0	chắc chắn … lậu	standard terms 2026-12-04: asava
+lokiyameva|0	chắc chắn hiệp thế	standard terms 2026-12-04: lokiya
+bhūtānaṃ|0	đại hiển	standard terms 2026-12-04: hand
+mahābhūtānaṃ|0	đại hiển	standard terms 2026-12-04: mahabhuta
+anidassano|0	vô kiến	standard terms 2026-12-04: sanidassana
+anidassano sappaṭigho|0	vô kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+sappaṭigho|0	hữu đối chiếu	standard terms 2026-12-04: patigha
+pasādo|0	tịnh sắc	standard terms 2026-12-04: pasada
+upādāya pasādo|0	tịnh sắc y sinh từ	standard terms 2026-12-04: pasada,upada
+sappaṭighaṃ paṭihaññi|0	hữu đối chiếu đã va chạm	standard terms 2026-12-04: patigha
+sappaṭighamhi|0	hữu đối chiếu	standard terms 2026-12-04: patigha
+rūpamhi|0	sắc	standard terms 2026-12-04: rupa
+sanidassanamhi|0	hữu kiến	standard terms 2026-12-04: sanidassana
+cakkhusamphassajā|0	sinh từ nhãn xúc	standard terms 2026-12-04: organ
+cakkhuṃ nissāya|0	nhãn … dựa vào	standard terms 2026-12-04: organ
+cakkhusamphasso|0	nhãn xúc	standard terms 2026-12-04: organ
+cakkhusamphassajā vedanā|0	thọ sinh từ nhãn xúc	standard terms 2026-12-04: organ,vedana
+ārammaṇo|0	lấy … làm cảnh	standard terms 2026-12-04: arammana
+anidassanaṃ sappaṭighaṃ|0	vô kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+saddaṃ|0	thanh	standard terms 2026-12-04: object
+sappaṭigho paṭihaññi|0	hữu đối chiếu đã va chạm	standard terms 2026-12-04: patigha
+saddo|0	thanh	standard terms 2026-12-04: object
+anidassanamhi sappaṭighamhi|0	vô kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+saddamhi|0	thanh	standard terms 2026-12-04: object
+sotasamphassajā|0	sinh từ nhĩ xúc	standard terms 2026-12-04: organ
+sotaṃ nissāya|0	nhĩ … dựa vào	standard terms 2026-12-04: organ
+sotasamphasso|0	nhĩ xúc	standard terms 2026-12-04: organ
+sotasamphassajā vedanā|0	thọ sinh từ nhĩ xúc	standard terms 2026-12-04: organ,vedana
+gandhaṃ|0	hương	standard terms 2026-12-04: gandha
+gandho|0	hương	standard terms 2026-12-04: gandha
+gandhamhi|0	hương	standard terms 2026-12-04: gandha
+ghānasamphassajā|0	sinh từ tỷ xúc	standard terms 2026-12-04: organ
+ghānasamphassajā vedanā|0	thọ sinh từ tỷ xúc	standard terms 2026-12-04: organ,vedana
+ghānaṃ nissāya|0	tỷ … dựa vào	standard terms 2026-12-04: organ
+ghānasamphasso|0	tỷ xúc	standard terms 2026-12-04: organ
+jivhāsamphassajā|0	sinh từ thiệt xúc	standard terms 2026-12-04: organ
+jivhāsamphassajā vedanā|0	thọ sinh từ thiệt xúc	standard terms 2026-12-04: organ,vedana
+jivhaṃ nissāya|0	thiệt … dựa vào	standard terms 2026-12-04: organ
+jivhāsamphasso|0	thiệt xúc	standard terms 2026-12-04: organ
+anidassanasappaṭighaṃ|0	vô kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+phoṭṭhabbaṃ|0	xúc	standard terms 2026-12-04: object
+phoṭṭhabbo|0	xúc	standard terms 2026-12-04: object
+phoṭṭhabbamhi|0	xúc	standard terms 2026-12-04: object
+kāyasamphasso|0	thân xúc	standard terms 2026-12-04: organ
+kāyasamphassajā vedanā|0	thọ sinh từ thân xúc	standard terms 2026-12-04: organ,vedana
+cakkhunā|0	nhãn	standard terms 2026-12-04: organ
+anidassanena|0	vô kiến	standard terms 2026-12-04: sanidassana
+anidassanena sappaṭighena|0	vô kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+sanidassanaṃ sappaṭighaṃ|0	hữu kiến hữu đối chiếu	standard terms 2026-12-04: sanidassana
+cakkhuṃ|0	nhãn	standard terms 2026-12-04: organ
+cakkhumhi|0	nhãn	standard terms 2026-12-04: organ
+anidassanamhi|0	vô kiến	standard terms 2026-12-04: sanidassana
+sotena|0	nhĩ	standard terms 2026-12-04: organ
+dhātūnaṃ|1	giới	standard terms 2026-12-04: dhatu
+sotaṃ|0	nhĩ	standard terms 2026-12-04: organ
+sotamhi|0	nhĩ	standard terms 2026-12-04: organ
+phala|1	quả	standard terms 2026-12-04: phala
+ghānena|0	tỷ	standard terms 2026-12-04: organ
+ghānaṃ|0	tỷ	standard terms 2026-12-04: organ
+ghānamhi|0	tỷ	standard terms 2026-12-04: organ
+khandha|1	uẩn	standard terms 2026-12-04: khandha
+jivhāya|0	thiệt	standard terms 2026-12-04: organ
+jivhaṃ|0	thiệt	standard terms 2026-12-04: organ
+rūpīnaṃ dhammānaṃ|0	pháp sắc	standard terms 2026-12-04: dhamma,rupa
+bhūtehi|0	đại hiển	standard terms 2026-12-04: hand
+mahābhūtehi|0	đại hiển	standard terms 2026-12-04: mahabhuta
+āyatanānaṃ|0	xứ	standard terms 2026-12-04: ayatana
+indriyānaṃ|0	quyền	standard terms 2026-12-04: indriya
+bandhanattaṃ rūpassa|0	tính kết dính của sắc	standard terms 2026-12-04: rupa
+upādiṇṇa|0	do thủ	standard terms 2026-12-04: upadinna
+rūpaṃ appaṭighaṃ|0	sắc … vô đối chiếu	standard terms 2026-12-04: patigha,rupa
+cakkhusamphassajāya|0	sinh từ nhãn xúc	standard terms 2026-12-04: organ
+cakkhusamphassajāya vedanāya|0	thọ sinh từ nhãn xúc	standard terms 2026-12-04: organ,vedana
+kāyasamphassajāya vedanāya|0	thọ sinh từ thân xúc	standard terms 2026-12-04: organ,vedana
+rūpassa na lahutā|0	không phải là sắc khinh	standard terms 2026-12-04: rupa
+rūpassa na mudutā|0	không phải là sắc nhu	standard terms 2026-12-04: rupa
+rūpassa na kammaññatā|0	không phải là sắc thích dụng	standard terms 2026-12-04: rupa
+rūpassa na upacayo|0	không phải là sắc sinh	standard terms 2026-12-04: rupa
+rūpassa na santati|0	không phải là sắc tương tục	standard terms 2026-12-04: rupa
+rūpassa na jaratā|0	không phải là sắc lão	standard terms 2026-12-04: rupa
+rūpassa na aniccatā|0	không phải là sắc vô thường	standard terms 2026-12-04: rupa
+bāhiraṃ sappaṭighaṃ|0	ngoại và hữu đối chiếu	standard terms 2026-12-04: bahira,patigha
+bāhiraṃ appaṭighaṃ|0	ngoại và vô đối chiếu	standard terms 2026-12-04: bahira,patigha
+upādā sappaṭighaṃ|0	y sinh và hữu đối chiếu	standard terms 2026-12-04: patigha,upada
+upādā appaṭighaṃ|0	y sinh và vô đối chiếu	standard terms 2026-12-04: patigha,upada
+upādiṇṇaṃ sappaṭighaṃ|0	do thủ và hữu đối chiếu	standard terms 2026-12-04: patigha,upadinna
+upādiṇṇaṃ appaṭighaṃ|0	do thủ và vô đối chiếu	standard terms 2026-12-04: patigha,upadinna
+viññātaṃ rūpaṃ|0	sắc được … nhận biết	standard terms 2026-12-04: rupa
+āyatanaṃ cakkhuviññeyyaṃ rūpaṃ|0	xứ … là sắc mà nhãn có thể nhận biết	standard terms 2026-12-04: ayatana,organ,rupa
+rūpaṃ manoviññeyyaṃ rūpaṃ|0	sắc là sắc mà ý có thể nhận biết	standard terms 2026-12-04: rupa
+āyatanaṃ manodhātuviññeyyaṃ rūpaṃ|0	xứ … là sắc mà ý giới có thể nhận biết	standard terms 2026-12-04: ayatana,mano,rupa
+rūpaṃ manoviññāṇadhātuviññeyyaṃ rūpaṃ|0	sắc là sắc mà ý thức giới có thể nhận biết	standard terms 2026-12-04: mano,rupa
+samphasso|0	xúc	standard terms 2026-12-04: phassa
+vacīkammaṃ manokammaṃ|0	khẩu nghiệp ý nghiệp	standard terms 2026-12-04: kamma
+samuṭṭhānaṃ kāyakammaṃ|0	do … sinh ra … thân nghiệp	standard terms 2026-12-04: kamma
+sampayutto|0	tương ưng	standard terms 2026-12-04: sampayutta
+kāyakammaṃ|0	thân nghiệp	standard terms 2026-12-04: kamma
+manokammaṃ|0	ý nghiệp	standard terms 2026-12-04: kamma
+mūlāni|0	căn	standard terms 2026-12-04: mula
+vacīkammaṃ|0	khẩu nghiệp	standard terms 2026-12-04: kamma
+kusalamūlāni|0	thiện căn	standard terms 2026-12-04: mula
+akusalamūlāni|0	bất thiện căn	standard terms 2026-12-04: mula
+rūpāvacare|0	sắc giới	standard terms 2026-12-04: rupa
+sukhāya|0	lạc	standard terms 2026-12-04: sukha
+sukhāya vedanāya|0	lạc thọ	standard terms 2026-12-04: vedana
+kāmāvacare|0	dục giới	standard terms 2026-12-04: kama
+avacare|0	giới	standard terms 2026-12-04: hand
+dukkhāya|0	khổ	standard terms 2026-12-04: dukkha
+dukkhāya vedanāya|0	khổ thọ	standard terms 2026-12-04: vedana
+arūpāvacare|0	vô sắc giới	standard terms 2026-12-04: rupa
+adukkhamasukhāya|0	phi khổ phi lạc	standard terms 2026-12-04: adukkhamasukha
+vipākadhammadhammā|0	pháp dị thục nhân	standard terms 2026-12-04: dhamma,vipaka
+upādiṇṇupādāniyā|0	do thủ cảnh thủ	standard terms 2026-12-04: upadana
+upādāniyā|0	cảnh thủ	standard terms 2026-12-04: upadana
+dhammā upādiṇṇupādāniyā|0	pháp do thủ cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+Sāsavā|0	cảnh lậu	standard terms 2026-12-04: asava
+āsavā|0	lậu	standard terms 2026-12-04: asava
+anupādiṇṇupādāniyā|0	phi do thủ cảnh thủ	standard terms 2026-12-04: upadana
+dhammā anupādiṇṇupādāniyā|0	pháp phi do thủ cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+Sāsavā kusalākusalā dhammā|0	pháp thiện và bất thiện là cảnh lậu	standard terms 2026-12-04: asava,dhamma
+phalāni|0	quả	standard terms 2026-12-04: phala
+maggā|0	đạo	standard terms 2026-12-04: magga
+Apariyāpannā maggā|0	đạo bất liên quan luân hồi	standard terms 2026-12-04: magga,pariyapanna
+dhammā anupādiṇṇaanupādāniyā|0	pháp phi do thủ phi cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+saṃkiliṭṭha|0	phiền toái	standard terms 2026-12-04: kilesa
+saṃkilesikā|0	cảnh phiền não	standard terms 2026-12-04: kilesa
+rūpakkhandho|0	sắc uẩn	standard terms 2026-12-04: rupa
+dhammā savitakkasavicārā|0	pháp hữu tầm hữu tứ	standard terms 2026-12-04: dhamma,vitakka-vicara
+dhammā avitakkavicāramattā|0	pháp vô tầm hữu tứ	standard terms 2026-12-04: dhamma,vitakka-vicara
+dhammā avitakkaavicārā|0	pháp vô tầm vô tứ	standard terms 2026-12-04: dhamma,vitakka-vicara
+pītisahagatā|0	câu hành với hỷ	standard terms 2026-12-04: sahagata
+dhammā pītisahagatā|0	pháp câu hành với hỷ	standard terms 2026-12-04: dhamma,sahagata
+sukhasahagatā|0	câu hành với lạc	standard terms 2026-12-04: sahagata
+dhammā sukhasahagatā|0	pháp câu hành với lạc	standard terms 2026-12-04: dhamma,sahagata
+dhammā upekkhāsahagatā|0	pháp câu hành với xả	standard terms 2026-12-04: dhamma,sahagata
+pahātabbā|0	cần đoạn trừ	standard terms 2026-12-04: pahatabba
+saṃyojanāni|0	kiết sử	standard terms 2026-12-04: samyojana
+sakkāya|0	thân	standard terms 2026-12-04: hand
+sakkāyadiṭṭhi|0	thân kiến	standard terms 2026-12-04: ditthi
+sīlabbataparāmāso|0	giới cấm thủ	standard terms 2026-12-04: paramasa
+vata|0	cấm	standard terms 2026-12-04: hand
+sīla|0	giới	standard terms 2026-12-04: sila
+sīlabbata|0	giới cấm	standard terms 2026-12-04: hand
+Saṅkhāre|0	hành	standard terms 2026-12-04: sankhara
+sappurisānaṃ|0	chân nhân	standard terms 2026-12-04: sappurisa
+puthujjano|0	phàm phu	standard terms 2026-12-04: puthujjana
+purisānaṃ|0	nhân	standard terms 2026-12-04: hand
+rūpavantaṃ|0	có sắc	standard terms 2026-12-04: rupa
+samuppannesu|0	sinh	standard terms 2026-12-04: hand
+samuppannesu dhammesu|0	pháp … sinh	standard terms 2026-12-04: hand
+idappaccayatā|0	quy luật tùy thuộc vào duyên	standard terms 2026-12-04: idappaccayata
+paṭiccasamuppannesu|0	duyên sinh	standard terms 2026-12-04: paticcasamuppanna
+paṭiccasamuppannesu dhammesu|0	pháp duyên sinh	standard terms 2026-12-04: dhamma,paticcasamuppanna
+Satthari|0	Bậc Giáo Chủ	standard terms 2026-12-04: satthar
+dhamme|1	pháp	standard terms 2026-12-04: dhamma
+bhāvanāya pahātabbā|0	cần đoạn trừ bằng ba đạo cao	standard terms 2026-12-04: pahatabba
+pahātabba|0	cần đoạn trừ	standard terms 2026-12-04: pahatabba
+bhāvanāya pahātabba|0	cần đoạn trừ bằng ba đạo cao	standard terms 2026-12-04: pahatabba
+dhammā bhāvanāya pahātabbahetukā|0	pháp có nhân cần đoạn trừ bằng ba đạo cao	standard terms 2026-12-04: dhamma,hetu,pahatabba
+dhammā|0	pháp	standard terms 2026-12-04: dhamma
+akusalābyākatā|0	bất thiện và vô ký	standard terms 2026-12-04: abyakata
+dhammā ācayagāmino|0	pháp nhân sinh tử	standard terms 2026-12-04: acaya,dhamma
+maggā apariyāpannā|0	đạo bất liên quan luân hồi	standard terms 2026-12-04: magga,pariyapanna
+dhammā apacayagāmino|0	pháp nhân đến Niết-bàn	standard terms 2026-12-04: apacaya,dhamma
+dhammā neva ācayagāmi|0	pháp không nhân sinh tử	standard terms 2026-12-04: acaya,dhamma
+sāmañña|0	sa-môn	standard terms 2026-12-04: hand
+sekkhā|0	hữu học	standard terms 2026-12-04: sekkha
+asekkhā|0	vô học	standard terms 2026-12-04: sekkha
+phalaṃ|0	quả	standard terms 2026-12-04: phala
+parittā|0	hy thiểu	standard terms 2026-12-04: paritta
+dhammā parittā|0	pháp hy thiểu	standard terms 2026-12-04: dhamma,paritta
+mahaggatā|0	đáo đại	standard terms 2026-12-04: mahaggata
+dhammā mahaggatā|0	pháp đáo đại	standard terms 2026-12-04: dhamma,mahaggata
+appamāṇā|0	vô lượng	standard terms 2026-12-04: appamana
+dhammā appamāṇā|0	pháp vô lượng	standard terms 2026-12-04: appamana,dhamma
+uppajjanti cittacetasikā|0	tâm và các tâm sở sinh khởi	standard terms 2026-12-04: cetasika
+parittārammaṇā|0	có cảnh hy thiểu	standard terms 2026-12-04: arammana,paritta
+Paritte dhamme|0	pháp hy thiểu	standard terms 2026-12-04: dhamma,paritta
+cittacetasikā|0	tâm và các tâm sở	standard terms 2026-12-04: cetasika
+Paritte dhamme ārabbha|0	lấy các pháp hy thiểu làm	standard terms 2026-12-04: dhamma,paritta
+mahaggata|0	đáo đại	standard terms 2026-12-04: mahaggata
+mahaggatārammaṇā|0	có cảnh đáo đại	standard terms 2026-12-04: arammana,mahaggata
+Mahaggate dhamme|0	pháp đáo đại	standard terms 2026-12-04: dhamma,mahaggata
+Mahaggate dhamme ārabbha|0	lấy các pháp đáo đại làm	standard terms 2026-12-04: dhamma,mahaggata
+appamāṇārammaṇā|0	có cảnh vô lượng	standard terms 2026-12-04: appamana,arammana
+Appamāṇe dhamme|0	pháp vô lượng	standard terms 2026-12-04: appamana,dhamma
+Appamāṇe dhamme ārabbha|0	lấy các pháp vô lượng làm	standard terms 2026-12-04: appamana,dhamma
+hīnā|0	ty hạ	standard terms 2026-12-04: hina
+dhammā hīnā|0	pháp ty hạ	standard terms 2026-12-04: dhamma,hina
+dhammā majjhimā|0	pháp trung bình	standard terms 2026-12-04: dhamma
+paṇītā|0	tinh lương	standard terms 2026-12-04: panita
+dhammā paṇītā|0	pháp tinh lương	standard terms 2026-12-04: dhamma,panita
+niyatā|0	định	standard terms 2026-12-04: hand
+micchatta|0	tà	standard terms 2026-12-04: hand
+sammatta|0	chánh	standard terms 2026-12-04: hand
+dhammā sammattaniyatā|0	pháp chánh cho quả nhất định	standard terms 2026-12-04: dhamma,niyata
+Ariya|0	thánh	standard terms 2026-12-04: ariya
+Ariyamaggaṃ|0	thánh đạo	standard terms 2026-12-04: magga
+maggahetū|0	nhân của đạo	standard terms 2026-12-04: hetu,magga
+aṅgāni|0	chi	standard terms 2026-12-04: hand
+Ariyamagga|0	thánh đạo	standard terms 2026-12-04: magga
+maggaṃ bhāvayantassa|0	đang tu tập đạo	standard terms 2026-12-04: magga
+adhipatino|0	lấy … làm trưởng	standard terms 2026-12-04: adhipati
+saṅkhārā|0	hành	standard terms 2026-12-04: sankhara
+uppādino|0	sẽ sinh	standard terms 2026-12-04: uppanna
+dhammā atītā|0	pháp quá khứ	standard terms 2026-12-04: atita,dhamma
+dhammā anāgatā|0	pháp vị lai	standard terms 2026-12-04: anagata,dhamma
+dhammā paccuppannā|0	pháp hiện tại	standard terms 2026-12-04: dhamma,paccuppanna
+atītārammaṇā|0	có cảnh quá khứ	standard terms 2026-12-04: arammana,atita
+Atīte dhamme|0	pháp quá khứ	standard terms 2026-12-04: atita,dhamma
+Atīte dhamme ārabbha|0	lấy các pháp quá khứ làm	standard terms 2026-12-04: atita,dhamma
+anāgatārammaṇā|0	có cảnh vị lai	standard terms 2026-12-04: anagata,arammana
+Anāgate dhamme|0	pháp vị lai	standard terms 2026-12-04: anagata,dhamma
+Anāgate dhamme ārabbha|0	lấy các pháp vị lai làm	standard terms 2026-12-04: anagata,dhamma
+paccuppannārammaṇā|0	có cảnh hiện tại	standard terms 2026-12-04: arammana,paccuppanna
+Paccuppanne dhamme|0	pháp hiện tại	standard terms 2026-12-04: dhamma,paccuppanna
+Paccuppanne dhamme ārabbha|0	lấy các pháp hiện tại làm	standard terms 2026-12-04: dhamma,paccuppanna
+upādiṇṇā|0	do thủ	standard terms 2026-12-04: upadinna
+dhammā bahiddhā|0	pháp ngoại phần	standard terms 2026-12-04: bahiddha,dhamma
+Bahiddhā dhamme ārabbha|0	lấy các pháp ngoại phần làm	standard terms 2026-12-04: bahiddha,dhamma
+dhamme ārabbha|0	lấy các pháp … làm	standard terms 2026-12-04: dhamma
+sappaṭighā|0	hữu đối chiếu	standard terms 2026-12-04: patigha
+sanidassana|0	hữu kiến	standard terms 2026-12-04: sanidassana
+abyākatahetū|0	nhân vô ký	standard terms 2026-12-04: abyakata,hetu
+apariyāpannahetū|0	nhân bất liên quan luân hồi	standard terms 2026-12-04: hetu,pariyapanna
+kāmāvacarahetū|0	nhân dục giới	standard terms 2026-12-04: hetu,kama
+akusalahetū|0	nhân bất thiện	standard terms 2026-12-04: hetu
+kusalahetū|0	nhân thiện	standard terms 2026-12-04: hetu
+mettāyanā|0	sự khởi lòng từ	standard terms 2026-12-04: mettā
+metti|0	từ	standard terms 2026-12-04: mettā
+samudaye|0	tập	standard terms 2026-12-04: hand
+nirodhe|0	diệt	standard terms 2026-12-04: hand
+dukkhanirodhe|0	khổ diệt	standard terms 2026-12-04: dukkha
+Dukkhe ñāṇaṃ|0	trí về khổ	standard terms 2026-12-04: dukkha,nana
+Dukkhe|0	khổ	standard terms 2026-12-04: dukkha
+upādānaṃ|0	thủ	standard terms 2026-12-04: upadana
+taṇhā|0	ái	standard terms 2026-12-04: tanha
+nīvaraṇaṃ|0	cái	standard terms 2026-12-04: nivarana
+rāgo|0	ái	standard terms 2026-12-04: raga
+gantho|0	phược	standard terms 2026-12-04: gantha
+paṭighaṃ|0	phẫn nhuế	standard terms 2026-12-04: patigha
+padoso|0	sân dữ dội	standard terms 2026-12-04: dosa
+sampadoso|0	sân tột độ	standard terms 2026-12-04: dosa
+Dukkhe aññāṇaṃ|0	vô tri về khổ	standard terms 2026-12-04: annana,dukkha
+asampajaññaṃ|0	sự thiếu tỉnh giác	standard terms 2026-12-04: sampajanna
+kiriya|0	duy tác	standard terms 2026-12-04: kiriya
+abyākatesu vā dhammesu|0	hoặc … pháp vô ký	standard terms 2026-12-04: abyakata,dhamma
+Kusalānaṃ vā dhammānaṃ|0	pháp thiện	standard terms 2026-12-04: dhamma
+rūpāvacarahetū|0	nhân sắc giới	standard terms 2026-12-04: hetu,rupa
+arūpāvacarahetū|0	nhân vô sắc giới	standard terms 2026-12-04: hetu,rupa
+sambojjha|0	giác	standard terms 2026-12-04: hand
+aṅgo|0	chi	standard terms 2026-12-04: hand
+Kusalānaṃ dhammānaṃ|0	pháp thiện	standard terms 2026-12-04: dhamma
+Tehi dhammehi|0	pháp ấy	standard terms 2026-12-04: dhamma
+dhammā sahetukā|0	pháp có nhân	standard terms 2026-12-04: dhamma,hetu
+dhammā ahetukā|0	pháp vô nhân	standard terms 2026-12-04: dhamma,hetu
+dhammā hetuvippayuttā|0	pháp bất tương ưng với nhân	standard terms 2026-12-04: dhamma,hetu,sampayutta
+mohena|0	si	standard terms 2026-12-04: moha
+dhammā appaccayā|0	pháp vô duyên	standard terms 2026-12-04: dhamma,paccaya
+Asaṅkhatā dhātu|0	vô vi giới	standard terms 2026-12-04: dhatu
+saṅkhatā|0	hữu vi	standard terms 2026-12-04: sankhata
+sanidassanā|0	hữu kiến	standard terms 2026-12-04: sanidassana
+dhammā sanidassanā|0	pháp hữu kiến	standard terms 2026-12-04: dhamma,sanidassana
+anidassanā|0	vô kiến	standard terms 2026-12-04: sanidassana
+dhammā anidassanā|0	pháp vô kiến	standard terms 2026-12-04: dhamma,sanidassana
+dhammā sappaṭighā|0	pháp hữu đối chiếu	standard terms 2026-12-04: dhamma,patigha
+dhammā appaṭighā|0	pháp vô đối chiếu	standard terms 2026-12-04: dhamma,patigha
+rūpino|0	sắc	standard terms 2026-12-04: rupa
+dhammā rūpino|0	pháp sắc	standard terms 2026-12-04: dhamma,rupa
+dhammā arūpino|0	pháp phi sắc	standard terms 2026-12-04: dhamma,rupa
+lokiyā|0	hiệp thế	standard terms 2026-12-04: lokiya
+dhammā lokiyā|0	pháp hiệp thế	standard terms 2026-12-04: dhamma,lokiya
+dhammā lokuttarā|0	pháp siêu thế	standard terms 2026-12-04: dhamma,lokuttara
+uttarā|0	siêu	standard terms 2026-12-04: hand
+dhammā kāya|0	pháp mà thân	standard terms 2026-12-04: dhamma
+dhammā sota|0	pháp mà nhĩ	standard terms 2026-12-04: dhamma,organ
+dhammā cakkhu|0	pháp mà nhãn	standard terms 2026-12-04: dhamma,organ
+dhammā ghāna|0	pháp mà tỷ	standard terms 2026-12-04: dhamma,organ
+dhammā jivhā|0	pháp mà thiệt	standard terms 2026-12-04: dhamma,organ
+āsavo|0	lậu	standard terms 2026-12-04: asava
+bhavāsavo|0	hữu lậu	standard terms 2026-12-04: bhava
+avijjāsavo|0	vô minh lậu	standard terms 2026-12-04: asava
+kāmāsavo|0	dục lậu	standard terms 2026-12-04: asava
+diṭṭhāsavo|0	kiến lậu	standard terms 2026-12-04: ditthi
+vuccati kāmāsavo|0	được gọi là dục lậu	standard terms 2026-12-04: asava
+chando|0	dục	standard terms 2026-12-04: chanda
+kāmarāgo|0	dục ái	standard terms 2026-12-04: kamaraga
+vuccati bhavāsavo|0	được gọi là hữu lậu	standard terms 2026-12-04: bhava
+vuccati diṭṭhāsavo|0	được gọi là kiến lậu	standard terms 2026-12-04: ditthi
+vuccati avijjāsavo|0	được gọi là vô minh lậu	standard terms 2026-12-04: asava
+dhammā sāsavā|0	pháp cảnh lậu	standard terms 2026-12-04: asava
+anāsavā|0	phi cảnh lậu	standard terms 2026-12-04: asava
+dhammā anāsavā|0	pháp phi cảnh lậu	standard terms 2026-12-04: asava,dhamma
+āsavavippayuttā|0	bất tương ưng với lậu	standard terms 2026-12-04: asava,sampayutta
+dhammā āsavavippayuttā|0	pháp bất tương ưng với lậu	standard terms 2026-12-04: asava,dhamma,sampayutta
+avasesā sāsavā kusala|0	thiện … còn lại là cảnh lậu	standard terms 2026-12-04: asava
+avijjāsavena|0	vô minh lậu	standard terms 2026-12-04: asava
+paṭighasaṃyojanaṃ|0	phẫn nhuế kiết sử	standard terms 2026-12-04: samyojana
+mānasaṃyojanaṃ|0	mạn kiết sử	standard terms 2026-12-04: samyojana
+vicikicchāsaṃyojanaṃ|0	hoài nghi kiết sử	standard terms 2026-12-04: samyojana
+issāsaṃyojanaṃ|0	tật đố kiết sử	standard terms 2026-12-04: samyojana
+avijjāsaṃyojanaṃ|0	vô minh kiết sử	standard terms 2026-12-04: samyojana
+bhavarāgasaṃyojanaṃ|0	hữu ái kiết sử	standard terms 2026-12-04: samyojana
+sīlabbataparāmāsasaṃyojanaṃ|0	giới cấm thủ kiết sử	standard terms 2026-12-04: samyojana
+kāmarāgasaṃyojanaṃ|0	dục ái kiết sử	standard terms 2026-12-04: samyojana
+macchariyasaṃyojanaṃ|0	lận sắt kiết sử	standard terms 2026-12-04: samyojana
+saṃyojanā|0	kiết sử	standard terms 2026-12-04: samyojana
+sīlabbataparāmāsa|0	giới cấm thủ	standard terms 2026-12-04: paramasa
+macchariya|0	lận sắt	standard terms 2026-12-04: macchariya
+vuccati kāmarāgasaṃyojanaṃ|0	được gọi là dục ái kiết sử	standard terms 2026-12-04: samyojana
+kāmacchando|0	tham dục	standard terms 2026-12-04: chanda
+vuccati paṭighasaṃyojanaṃ|0	được gọi là phẫn nhuế kiết sử	standard terms 2026-12-04: samyojana
+vuccati mānasaṃyojanaṃ|0	được gọi là mạn kiết sử	standard terms 2026-12-04: samyojana
+vuccati diṭṭhisaṃyojanaṃ|0	được gọi là kiến kiết sử	standard terms 2026-12-04: ditthi
+vuccati vicikicchāsaṃyojanaṃ|0	được gọi là hoài nghi kiết sử	standard terms 2026-12-04: samyojana
+vuccati sīlabbataparāmāsasaṃyojanaṃ|0	được gọi là giới cấm thủ kiết sử	standard terms 2026-12-04: samyojana
+vuccati bhavarāgasaṃyojanaṃ|0	được gọi là hữu ái kiết sử	standard terms 2026-12-04: samyojana
+vuccati issāsaṃyojanaṃ|0	được gọi là tật đố kiết sử	standard terms 2026-12-04: samyojana
+issāyanā|0	sự khởi tật đố	standard terms 2026-12-04: issa
+vuccati macchariyasaṃyojanaṃ|0	được gọi là lận sắt kiết sử	standard terms 2026-12-04: samyojana
+macchariyāni|0	loại lận sắt	standard terms 2026-12-04: macchariya
+maccharāyanā|0	sự khởi lận sắt	standard terms 2026-12-04: macchariya
+vuccati avijjāsaṃyojanaṃ|0	được gọi là vô minh kiết sử	standard terms 2026-12-04: samyojana
+dhammā saṃyojanā|0	pháp là kiết sử	standard terms 2026-12-04: dhamma,samyojana
+saṃyojaniyā|0	cảnh kiết sử	standard terms 2026-12-04: samyojana
+dhammā saṃyojaniyā|0	pháp là cảnh kiết sử	standard terms 2026-12-04: dhamma,samyojana
+dhammā asaṃyojaniyā|0	pháp phi cảnh kiết sử	standard terms 2026-12-04: dhamma,samyojana
+saṃyojanavippayuttā|0	bất tương ưng với kiết sử	standard terms 2026-12-04: sampayutta,samyojana
+dhammā saṃyojanavippayuttā|0	pháp bất tương ưng với kiết sử	standard terms 2026-12-04: dhamma,sampayutta,samyojana
+saṃyojanā ceva saṃyojaniyā|0	vừa là kiết sử vừa là cảnh kiết sử	standard terms 2026-12-04: samyojana
+avijjāsaṃyojanena|0	vô minh kiết sử	standard terms 2026-12-04: samyojana
+saṃyojanavippayuttā saṃyojaniyā|0	bất tương ưng với kiết sử nhưng là cảnh kiết sử	standard terms 2026-12-04: sampayutta,samyojana
+kāyagantho|0	thân phược	standard terms 2026-12-04: gantha
+abhijjhā kāyagantho|0	thân phược bằng tham ác	standard terms 2026-12-04: abhijjha,gantha
+idaṃ saccābhiniveso kāyagantho|0	thân phược bằng sự cố chấp rằng chỉ điều này là sự thật	standard terms 2026-12-04: gantha
+byāpādo kāyagantho|0	thân phược bằng sân độc	standard terms 2026-12-04: byapada,gantha
+sīlabbataparāmāso kāyagantho|0	thân phược bằng giới cấm thủ	standard terms 2026-12-04: gantha,paramasa
+ganthā|0	phược	standard terms 2026-12-04: gantha
+vuccati abhijjhā kāya|0	được gọi là … thân phược bằng tham ác	standard terms 2026-12-04: hand
+vuccati byāpādo kāya|0	được gọi là … thân phược bằng sân độc	standard terms 2026-12-04: hand
+vuccati sīlabbataparāmāso kāya|0	được gọi là … thân phược bằng giới cấm thủ	standard terms 2026-12-04: hand
+vuccati idaṃsaccābhiniveso kāya|0	được gọi là … thân phược bằng sự cố chấp rằng chỉ điều này là sự thật	standard terms 2026-12-04: hand
+sīlabbataparāmāsaṃ|0	giới cấm thủ	standard terms 2026-12-04: paramasa
+idaṃsaccābhiniveso kāyagantho|0	thân phược bằng sự cố chấp rằng chỉ điều này là sự thật	standard terms 2026-12-04: gantha
+sīlabbataparāmāsaṃ kāyaganthaṃ|0	thân phược bằng giới cấm thủ	standard terms 2026-12-04: gantha,paramasa
+dhammā ganthaniyā|0	pháp là cảnh phược	standard terms 2026-12-04: dhamma,gantha
+ganthaniyā|0	cảnh phược	standard terms 2026-12-04: gantha
+dhammā aganthaniyā|0	pháp phi cảnh phược	standard terms 2026-12-04: dhamma,gantha
+ganthavippayuttā|0	bất tương ưng với phược	standard terms 2026-12-04: gantha,sampayutta
+dhammā ganthavippayuttā|0	pháp bất tương ưng với phược	standard terms 2026-12-04: dhamma,gantha,sampayutta
+ganthā ceva ganthaniyā|0	vừa là phược vừa là cảnh phược	standard terms 2026-12-04: gantha
+abhijjhākāyaganthena|0	thân phược bằng tham ác	standard terms 2026-12-04: abhijjha,gantha
+ganthavippayuttā ganthaniyā|0	bất tương ưng với phược nhưng là cảnh phược	standard terms 2026-12-04: gantha,sampayutta
+dhammā oghavippayuttā|0	pháp bất tương ưng với bộc lưu	standard terms 2026-12-04: dhamma,ogha,sampayutta
+oghaniyā|0	cảnh bộc lưu	standard terms 2026-12-04: ogha
+dhammā yogavippayuttā|0	pháp bất tương ưng với ách	standard terms 2026-12-04: dhamma,sampayutta
+yoganiyā|0	cảnh ách	standard terms 2026-12-04: yoga
+vicikicchānīvaraṇaṃ|0	hoài nghi cái	standard terms 2026-12-04: nivarana
+avijjānīvaraṇaṃ|0	vô minh cái	standard terms 2026-12-04: nivarana
+byāpādanīvaraṇaṃ|0	sân độc cái	standard terms 2026-12-04: nivarana
+uddhaccakukkuccanīvaraṇaṃ|0	trạo hối cái	standard terms 2026-12-04: nivarana
+kāmacchandanīvaraṇaṃ|0	tham dục cái	standard terms 2026-12-04: nivarana
+thinamiddhanīvaraṇaṃ|0	hôn trầm thụy miên cái	standard terms 2026-12-04: nivarana
+nīvaraṇā|0	cái	standard terms 2026-12-04: nivarana
+byāpāda|0	sân độc	standard terms 2026-12-04: byapada
+kāmacchanda|0	tham dục	standard terms 2026-12-04: chanda
+vuccati kāmacchandanīvaraṇaṃ|0	được gọi là tham dục cái	standard terms 2026-12-04: nivarana
+vuccati byāpādanīvaraṇaṃ|0	được gọi là sân độc cái	standard terms 2026-12-04: nivarana
+thinaṃ|0	hôn trầm	standard terms 2026-12-04: thina
+thiyanā|0	sự khởi hôn trầm	standard terms 2026-12-04: hand
+thiyitattaṃ|0	trạng thái khởi hôn trầm	standard terms 2026-12-04: hand
+akammaññatā|0	sự không thích dụng	standard terms 2026-12-04: kaya-citta
+vuccati thinamiddhanīvaraṇaṃ|0	được gọi là hôn trầm thụy miên cái	standard terms 2026-12-04: nivarana
+middhaṃ|0	thụy miên	standard terms 2026-12-04: middha
+vuccati uddhaccakukkuccanīvaraṇaṃ|0	được gọi là trạo hối cái	standard terms 2026-12-04: nivarana
+saññitā|0	tưởng	standard terms 2026-12-04: sanna
+kukkuccaṃ|0	hối	standard terms 2026-12-04: kukkucca
+kukkuccāyanā|0	sự khởi hối	standard terms 2026-12-04: kukkucca
+vuccati vicikicchānīvaraṇaṃ|0	được gọi là hoài nghi cái	standard terms 2026-12-04: nivarana
+vuccati avijjānīvaraṇaṃ|0	được gọi là vô minh cái	standard terms 2026-12-04: nivarana
+nīvaraṇiyā|0	cảnh cái	standard terms 2026-12-04: nivarana
+dhammā nīvaraṇiyā|0	pháp là cảnh cái	standard terms 2026-12-04: dhamma,nivarana
+dhammā anīvaraṇiyā|0	pháp phi cảnh cái	standard terms 2026-12-04: dhamma,nivarana
+nīvaraṇavippayuttā|0	bất tương ưng với cái	standard terms 2026-12-04: nivarana,sampayutta
+dhammā nīvaraṇavippayuttā|0	pháp bất tương ưng với cái	standard terms 2026-12-04: dhamma,nivarana,sampayutta
+nīvaraṇā ceva nīvaraṇiyā|0	vừa là cái vừa là cảnh cái	standard terms 2026-12-04: nivarana
+nīvaraṇāni|0	cái	standard terms 2026-12-04: nivarana
+avijjānīvaraṇena|0	vô minh cái	standard terms 2026-12-04: nivarana
+kukkuccanīvaraṇaṃ|0	hối cái	standard terms 2026-12-04: nivarana
+uddhaccanīvaraṇaṃ|0	trạo cử cái	standard terms 2026-12-04: nivarana
+nīvaraṇavippayuttā nīvaraṇiyā|0	bất tương ưng với cái nhưng là cảnh cái	standard terms 2026-12-04: nivarana,sampayutta
+parāmāsā|0	khinh thị	standard terms 2026-12-04: paramasa
+parāmaṭṭhā|0	cảnh khinh thị	standard terms 2026-12-04: paramasa
+dhammā parāmaṭṭhā|0	pháp là cảnh khinh thị	standard terms 2026-12-04: dhamma,paramasa
+parāmāsavippayuttā|0	bất tương ưng với khinh thị	standard terms 2026-12-04: paramasa,sampayutta
+dhammā parāmāsavippayuttā|0	pháp bất tương ưng với khinh thị	standard terms 2026-12-04: dhamma,paramasa,sampayutta
+sampayuttanti|0	tương ưng	standard terms 2026-12-04: sampayutta
+cittavippayuttā|0	bất tương ưng với tâm	standard terms 2026-12-04: sampayutta
+dhammā cittavippayuttā|0	pháp bất tương ưng với tâm	standard terms 2026-12-04: dhamma,sampayutta
+dhammā cittasaṃsaṭṭhā|0	pháp hòa lẫn với tâm	standard terms 2026-12-04: dhamma
+dhammā cittavisaṃsaṭṭhā|0	pháp không hòa lẫn với tâm	standard terms 2026-12-04: dhamma
+dhammā cittasamuṭṭhānā|0	pháp do tâm sinh ra	standard terms 2026-12-04: dhamma
+avasesañca rūpaṃ|0	sắc còn lại	standard terms 2026-12-04: rupa
+dhammā no cittasamuṭṭhānā|0	pháp không do tâm sinh ra	standard terms 2026-12-04: dhamma
+dhammā cittasahabhuno|0	pháp cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+dhammā no cittasahabhuno|0	pháp không cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+dhammā cittānuparivattino|0	pháp vận hành theo tâm	standard terms 2026-12-04: dhamma
+dhammā no cittānuparivattino|0	pháp không vận hành theo tâm	standard terms 2026-12-04: dhamma
+dhammā cittasaṃsaṭṭhasamuṭṭhānā|0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra	standard terms 2026-12-04: dhamma
+dhammā no cittasaṃsaṭṭhasamuṭṭhānā|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra	standard terms 2026-12-04: dhamma
+dhammā cittasaṃsaṭṭhasamuṭṭhānasahabhuno|0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+dhammā no cittasaṃsaṭṭhasamuṭṭhānasahabhuno|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+dhammā cittasaṃsaṭṭhasamuṭṭhānānuparivattino|0	pháp vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	standard terms 2026-12-04: dhamma
+dhammā no cittasaṃsaṭṭhasamuṭṭhānānuparivattino|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	standard terms 2026-12-04: dhamma
+ajjhattikā|0	nội	standard terms 2026-12-04: ajjhattika
+dhammā ajjhattikā|0	pháp nội	standard terms 2026-12-04: ajjhattika,dhamma
+bāhirā|0	ngoại	standard terms 2026-12-04: bahira
+dhammā bāhirā|0	pháp ngoại	standard terms 2026-12-04: bahira,dhamma
+dhammā upādā|0	pháp y sinh	standard terms 2026-12-04: dhamma,upada
+dhammā upādiṇṇā|0	pháp do thủ	standard terms 2026-12-04: dhamma,upadinna
+dhammā anupādiṇṇā|0	pháp phi do thủ	standard terms 2026-12-04: dhamma,upadinna
+upādānā|0	thủ	standard terms 2026-12-04: upadana
+sīlabbatupādānaṃ|0	giới cấm thủ	standard terms 2026-12-04: upadana
+kāmupādānaṃ|0	dục thủ	standard terms 2026-12-04: upadana
+diṭṭhupādānaṃ|0	kiến thủ	standard terms 2026-12-04: ditthi
+vāda|0	chấp	standard terms 2026-12-04: hand
+atta|0	ngã	standard terms 2026-12-04: hand
+vuccati kāmupādānaṃ|0	được gọi là dục thủ	standard terms 2026-12-04: upadana
+vuccati diṭṭhupādānaṃ|0	được gọi là kiến thủ	standard terms 2026-12-04: ditthi
+sīlabbatupādānañca|0	giới cấm thủ	standard terms 2026-12-04: upadana
+vuccati sīlabbatupādānaṃ|0	được gọi là giới cấm thủ	standard terms 2026-12-04: upadana
+vuccati attavādupādānaṃ|0	được gọi là ngã chấp thủ	standard terms 2026-12-04: upadana
+dhammā upādāniyā|0	pháp là cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+dhammā anupādāniyā|0	pháp phi cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+upādānavippayuttā|0	bất tương ưng với thủ	standard terms 2026-12-04: sampayutta,upadana
+dhammā upādānavippayuttā|0	pháp bất tương ưng với thủ	standard terms 2026-12-04: dhamma,sampayutta,upadana
+upādānā ceva upādāniyā|0	vừa là thủ vừa là cảnh thủ	standard terms 2026-12-04: upadana
+upādānāni|0	thủ	standard terms 2026-12-04: upadana
+kāmupādānena|0	dục thủ	standard terms 2026-12-04: upadana
+upādānañceva|0	thủ	standard terms 2026-12-04: upadana
+kāmupādānaṃ diṭṭhupādānena|0	dục thủ … kiến thủ	standard terms 2026-12-04: ditthi,upadana
+upādānavippayuttā upādāniyā|0	bất tương ưng với thủ nhưng là cảnh thủ	standard terms 2026-12-04: sampayutta,upadana
+māno|0	mạn	standard terms 2026-12-04: mana
+ahirīkaṃ|0	vô tàm	standard terms 2026-12-04: hiri
+dhammā saṃkilesikā|0	pháp là cảnh phiền não	standard terms 2026-12-04: dhamma,kilesa
+dhammā asaṃkilesikā|0	pháp phi cảnh phiền não	standard terms 2026-12-04: dhamma,kilesa
+saṃkiliṭṭhā|0	phiền toái	standard terms 2026-12-04: kilesa
+dhammā saṃkiliṭṭhā|0	pháp phiền toái	standard terms 2026-12-04: dhamma,kilesa
+asaṃkiliṭṭhā|0	phi phiền toái	standard terms 2026-12-04: kilesa
+dhammā asaṃkiliṭṭhā|0	pháp phi phiền toái	standard terms 2026-12-04: dhamma,kilesa
+kilesavippayuttā|0	bất tương ưng với phiền não	standard terms 2026-12-04: sampayutta
+dhammā kilesavippayuttā|0	pháp bất tương ưng với phiền não	standard terms 2026-12-04: dhamma,sampayutta
+uddhaccaṃ anottappena|0	trạo cử … vô quý	standard terms 2026-12-04: ottappa,uddhacca
+uddhaccaṃ ahirikena|0	trạo cử … vô tàm	standard terms 2026-12-04: hiri,uddhacca
+ahirikaṃ anottappena|0	vô tàm … vô quý	standard terms 2026-12-04: hiri,ottappa
+ahirikaṃ uddhaccena|0	vô tàm … trạo cử	standard terms 2026-12-04: hiri,uddhacca
+anottappaṃ uddhaccena|0	vô quý … trạo cử	standard terms 2026-12-04: ottappa,uddhacca
+anottappaṃ ahirikena|0	vô quý … vô tàm	standard terms 2026-12-04: hiri,ottappa
+kilesavippayuttā saṃkilesikā|0	bất tương ưng với phiền não nhưng là cảnh phiền não	standard terms 2026-12-04: kilesa,sampayutta
+vitakkā|0	tầm	standard terms 2026-12-04: vitakka
+dhammā savitakkā|0	pháp có tầm	standard terms 2026-12-04: dhamma,vitakka
+dhammā avitakkā|0	pháp không có tầm	standard terms 2026-12-04: dhamma,vitakka
+dhammā savicārā|0	pháp có tứ	standard terms 2026-12-04: dhamma,vicara
+vicārā|0	tứ	standard terms 2026-12-04: vicara
+dhammā avicārā|0	pháp không có tứ	standard terms 2026-12-04: dhamma,vicara
+pītikā|0	có hỷ	standard terms 2026-12-04: piti
+dhammā sappītikā|0	pháp có hỷ	standard terms 2026-12-04: dhamma,piti
+dhammā appītikā|0	pháp không có hỷ	standard terms 2026-12-04: dhamma,piti
+dhammā na pītisahagatā|0	pháp không câu hành với hỷ	standard terms 2026-12-04: dhamma,sahagata
+dhammā na sukhasahagatā|0	pháp không câu hành với lạc	standard terms 2026-12-04: dhamma,sahagata
+dhammā na upekkhāsahagatā|0	pháp không câu hành với xả	standard terms 2026-12-04: dhamma,sahagata
+āyatanā|0	xứ	standard terms 2026-12-04: ayatana
+apariyāpannā|0	bất liên quan luân hồi	standard terms 2026-12-04: pariyapanna
+dhammā pariyāpannā|0	pháp liên quan luân hồi	standard terms 2026-12-04: dhamma,pariyapanna
+dhammā apariyāpannā|0	pháp bất liên quan luân hồi	standard terms 2026-12-04: dhamma,pariyapanna
+niyyānikā|0	nhân xuất luân hồi	standard terms 2026-12-04: niyyanika
+dhammā niyyānikā|0	pháp nhân xuất luân hồi	standard terms 2026-12-04: dhamma,niyyanika
+dhammā niyatā|0	pháp nhất định	standard terms 2026-12-04: dhamma,niyata
+dhammā sauttarā|0	pháp còn có điều cao hơn	standard terms 2026-12-04: dhamma
+dhammā anuttarā|0	pháp không có điều gì cao hơn	standard terms 2026-12-04: dhamma
+dhammā saraṇā|0	pháp có xung đột	standard terms 2026-12-04: dhamma
+dhammā araṇā|0	pháp không có xung đột	standard terms 2026-12-04: dhamma
+sampayuttakā|0	tương ưng	standard terms 2026-12-04: sampayutta
+dhammā vijjābhāgino|0	pháp thuộc về phía hiểu biết chân thật	standard terms 2026-12-04: dhamma
+dhammā avijjābhāgino|0	pháp thuộc về phía vô minh	standard terms 2026-12-04: dhamma
+maggesu|0	đạo	standard terms 2026-12-04: magga
+dhammā vijjūpamā|0	pháp giống như tia chớp	standard terms 2026-12-04: dhamma
+magge|0	đạo	standard terms 2026-12-04: magga
+anottappañca|0	vô quý	standard terms 2026-12-04: ottappa
+dhammā bālā|0	pháp thuộc về kẻ ngu	standard terms 2026-12-04: dhamma
+Ahirīkañca|0	vô tàm	standard terms 2026-12-04: hiri
+ottappañca|0	quý	standard terms 2026-12-04: ottappa
+kusalā dhammā|0	pháp thiện	standard terms 2026-12-04: dhamma
+dhammā paṇḍitā|0	pháp thuộc về người trí	standard terms 2026-12-04: dhamma
+dhammā kaṇhā|0	pháp đen tối	standard terms 2026-12-04: dhamma
+dhammā sukkā|0	pháp trong sáng	standard terms 2026-12-04: dhamma
+duccaritaṃ|0	ác hạnh	standard terms 2026-12-04: duccarita
+dhammā atapanīyā|0	pháp không gây dằn vặt	standard terms 2026-12-04: dhamma
+dhammā adhivacanapathā|0	pháp … phạm vi của tên gọi	standard terms 2026-12-04: dhamma
+dhammā niruttipathā|0	pháp … phạm vi của cách diễn đạt	standard terms 2026-12-04: dhamma
+dhammā paññattipathā|0	pháp … phạm vi của khái niệm	standard terms 2026-12-04: dhamma
+nāmaṃ|0	danh	standard terms 2026-12-04: nama
+vuccati rūpaṃ|0	được gọi là sắc	standard terms 2026-12-04: rupa
+vuccati bhavadiṭṭhi|0	được gọi là hữu kiến	standard terms 2026-12-04: bhava
+vuccati vibhavadiṭṭhi|0	được gọi là ly hữu kiến	standard terms 2026-12-04: bhava
+sassata|0	thường	standard terms 2026-12-04: hand
+sassatadiṭṭhi|0	thường kiến	standard terms 2026-12-04: ditthi
+uccheda|0	đoạn	standard terms 2026-12-04: hand
+ucchedadiṭṭhi|0	đoạn kiến	standard terms 2026-12-04: ditthi
+vuccati antavā diṭṭhi|0	được gọi là kiến về sự hữu hạn	standard terms 2026-12-04: ditthi
+vuccati anantavā diṭṭhi|0	được gọi là kiến về sự vô hạn	standard terms 2026-12-04: ditthi
+vuccati pubbantānudiṭṭhi|0	được gọi là kiến về quá khứ	standard terms 2026-12-04: ditthi
+anudiṭṭhi|0	kiến về	standard terms 2026-12-04: ditthi
+uppajjati diṭṭhi|0	sinh khởi … kiến	standard terms 2026-12-04: ditthi
+vuccati aparantānudiṭṭhi|0	được gọi là kiến về tương lai	standard terms 2026-12-04: ditthi
+vacassatā|0	giáo	standard terms 2026-12-04: hand
+dovacassatā|0	nan giáo	standard terms 2026-12-04: dovacassata
+pāpa|0	ác	standard terms 2026-12-04: hand
+mittatā|0	hữu	standard terms 2026-12-04: hand
+maccharino|0	lận sắt	standard terms 2026-12-04: macchariya
+duppaññā|0	kém tuệ	standard terms 2026-12-04: panna
+paññavanto|0	có tuệ	standard terms 2026-12-04: panna
+samāpatti|0	nhập thiền	standard terms 2026-12-04: samapatti
+vuccati samāpattikusalatā|0	được gọi là sự thành thạo về nhập thiền	standard terms 2026-12-04: samapatti
+vuccati samāpattivuṭṭhānakusalatā|0	được gọi là sự thành thạo về việc xuất khỏi nhập thiền	standard terms 2026-12-04: samapatti
+vuccati dhātukusalatā|0	được gọi là sự thành thạo về các giới	standard terms 2026-12-04: dhatu
+sotaviññāṇa|0	nhĩ thức	standard terms 2026-12-04: organ
+ghānaviññāṇa|0	tỷ thức	standard terms 2026-12-04: organ
+jivhāviññāṇa|0	thiệt thức	standard terms 2026-12-04: organ
+āyatana|0	xứ	standard terms 2026-12-04: ayatana
+vuccati āyatanakusalatā|0	được gọi là sự thành thạo về các xứ	standard terms 2026-12-04: ayatana
+vuccati paṭiccasamuppādakusalatā|0	được gọi là sự thành thạo về duyên khởi	standard terms 2026-12-04: paticcasamuppada
+paccayā|0	làm duyên cho	standard terms 2026-12-04: hand
+maraṇaṃ|0	tử	standard terms 2026-12-04: hand
+upāyāsā|0	não	standard terms 2026-12-04: upayasa
+bhavo|0	hữu	standard terms 2026-12-04: bhava
+parideva|0	bi	standard terms 2026-12-04: parideva
+nāma|0	danh	standard terms 2026-12-04: nama
+samuppāda|0	khởi	standard terms 2026-12-04: hand
+soka|0	sầu	standard terms 2026-12-04: soka
+dvāratā|0	môn	standard terms 2026-12-04: hand
+gutta|0	thu thúc	standard terms 2026-12-04: hand
+dhammaṃ|0	pháp	standard terms 2026-12-04: dhamma
+domanassā|0	ưu	standard terms 2026-12-04: domanassa
+indriyesu|0	quyền	standard terms 2026-12-04: hand
+abhijjhādomanassā|0	tham ác ưu	standard terms 2026-12-04: abhijjha,domanassa
+bhojane|0	thực	standard terms 2026-12-04: hand
+brahmacariya|0	phạm hạnh	standard terms 2026-12-04: brahmacariya
+muṭṭhasaccaṃ|0	thất niệm	standard terms 2026-12-04: hand
+bojjhaṅgā|0	giác chi	standard terms 2026-12-04: bojjhanga
+samatha|0	chỉ	standard terms 2026-12-04: samatha
+paggāha|0	sách tấn	standard terms 2026-12-04: paggaha
+vipatti|0	lụy	standard terms 2026-12-04: hand
+sampadā|0	đầy đủ	standard terms 2026-12-04: hand
+anulomika|0	thuận	standard terms 2026-12-04: hand
+diṭṭhissa|0	kiến	standard terms 2026-12-04: ditthi
+chandaṃ|0	dục	standard terms 2026-12-04: chanda
+kusalesu dhammesūti|0	pháp thiện	standard terms 2026-12-04: dhamma
+āsavānaṃ|0	lậu	standard terms 2026-12-04: asava
+ñāṇanti|0	trí	standard terms 2026-12-04: nana
+rūpañca nibbānañca|0	sắc và Niết-bàn	standard terms 2026-12-04: rupa
+kiriyābyākataṃ|0	duy tác vô ký	standard terms 2026-12-04: abyakata,kiriya
+jhānā|0	thiền	standard terms 2026-12-04: jhana
+sahagata|0	câu hành	standard terms 2026-12-04: sahagata
+somanassasahagata|0	câu hành với hỷ thọ	standard terms 2026-12-04: sahagata
+kiriyato|0	duy tác	standard terms 2026-12-04: kiriya
+sahagatacitta|0	tâm … câu hành	standard terms 2026-12-04: sahagata
+vipākato ca kiriyato|0	dị thục quả và duy tác	standard terms 2026-12-04: kiriya,vipaka
+kusalato ca vipākato|0	thiện và dị thục quả	standard terms 2026-12-04: vipaka
+domanassasahagata|0	câu hành với ưu	standard terms 2026-12-04: sahagata
+upekkhāsahagata|0	câu hành với xả	standard terms 2026-12-04: sahagata
+lokuttaraṃ catutthaṃ jhānaṃ|0	tứ thiền siêu thế	standard terms 2026-12-04: jhana,lokuttara
+sāmaññaphalāni nibbānañca|0	quả sa-môn và Niết-bàn	standard terms 2026-12-04: phala
+uppanne vitakkavicāre|0	tầm và tứ sinh khởi	standard terms 2026-12-04: vicara,vitakka
+lokuttaraṃ paṭhamaṃ jhānaṃ|0	sơ thiền siêu thế	standard terms 2026-12-04: jhana,lokuttara
+uppannaṃ vicāraṃ|0	tứ sinh khởi	standard terms 2026-12-04: vicara
+lokuttarapañcakanaye dutiyaṃ jhānaṃ|0	nhị thiền siêu thế theo phương pháp chia năm	standard terms 2026-12-04: jhana,lokuttara
+jhāne|0	thiền	standard terms 2026-12-04: jhana
+āruppā|0	thiền vô sắc	standard terms 2026-12-04: hand
+vattabbo savitakkasavicāro|0	nên nói … hữu tầm hữu tứ	standard terms 2026-12-04: vitakka-vicara
+savitakkasavicāro|0	hữu tầm hữu tứ	standard terms 2026-12-04: vitakka-vicara
+uppanno ca vicāro|0	tứ sinh khởi	standard terms 2026-12-04: vicara
+vattabbaṃ pītisahagatanti|0	nên nói … câu hành với hỷ	standard terms 2026-12-04: sahagata
+sahagato|0	câu hành	standard terms 2026-12-04: sahagata
+vicikicchāsahagato|0	câu hành với hoài nghi	standard terms 2026-12-04: sahagata
+sampayutta|0	tương ưng	standard terms 2026-12-04: sampayutta
+sahagato citta|0	tâm … câu hành	standard terms 2026-12-04: sahagata
+lobhasahagata|0	câu hành với tham	standard terms 2026-12-04: sahagata
+Uddhaccasahagato|0	câu hành với trạo cử	standard terms 2026-12-04: sahagata
+diṭṭhigatavippayuttā|0	bất tương ưng với tà kiến	standard terms 2026-12-04: ditthi,sampayutta
+lobha|0	tham	standard terms 2026-12-04: lobha
+vippayuttā lobha|0	tham … bất tương ưng	standard terms 2026-12-04: lobha,sampayutta
+mohaṃ|0	si	standard terms 2026-12-04: moha
+sahagato moho|0	si … câu hành	standard terms 2026-12-04: moha,sahagata
+dhammā nevācayagāmināpacayagāmino|0	pháp phi nhân sinh tử phi nhân đến Niết-bàn	standard terms 2026-12-04: acaya,dhamma
+kiriyāhetukamanoviññāṇa|0	ý thức … duy tác vô nhân	standard terms 2026-12-04: hand
+kiriyāhetukamanoviññāṇadhātu|0	ý thức giới duy tác vô nhân	standard terms 2026-12-04: hetu,kiriya,mano
+vattabbā parittārammaṇā|0	nên nói … có cảnh hy thiểu	standard terms 2026-12-04: arammana,paritta
+vippayutta|0	bất tương ưng	standard terms 2026-12-04: sampayutta
+ñāṇavippayutta|0	bất tương ưng với trí	standard terms 2026-12-04: nana
+vippayuttacitta|0	tâm … bất tương ưng	standard terms 2026-12-04: sampayutta
+nibbānañca anārammaṇā|0	Niết-bàn vô cảnh	standard terms 2026-12-04: arammana
+diṭṭhigatavippayutta|0	bất tương ưng với tà kiến	standard terms 2026-12-04: ditthi,sampayutta
+vippayuttalobha|0	tham … bất tương ưng	standard terms 2026-12-04: lobha,sampayutta
+vattabbā maggārammaṇā|0	nên nói … lấy đạo làm cảnh	standard terms 2026-12-04: arammana,magga
+vattabbā anuppannā|0	nên nói … phi sinh tồn	standard terms 2026-12-04: uppanna
+anāgatā|0	vị lai	standard terms 2026-12-04: anagata
+atītā|0	quá khứ	standard terms 2026-12-04: atita
+paccuppannā|0	hiện tại	standard terms 2026-12-04: paccuppanna
+vattabbā atītārammaṇā|0	nên nói … có cảnh quá khứ	standard terms 2026-12-04: arammana,atita
+manodhātuyo|0	ý giới	standard terms 2026-12-04: mano
+indriya|0	quyền	standard terms 2026-12-04: indriya
+indriyabaddharūpañca nibbānañca|0	sắc … gắn kết với các quyền và Niết-bàn	standard terms 2026-12-04: indriya,rupa
+jhānassa|0	thiền	standard terms 2026-12-04: jhana
+catutthassa jhānassa|0	tứ thiền	standard terms 2026-12-04: jhana
+sahagatesu|0	câu hành	standard terms 2026-12-04: sahagata
+lobhasahagatesu|0	câu hành với tham	standard terms 2026-12-04: sahagata
+domanassasahagatesu|0	câu hành với ưu	standard terms 2026-12-04: sahagata
+vippayutte|0	bất tương ưng	standard terms 2026-12-04: sampayutta
+ñāṇavippayutte|0	bất tương ưng với trí	standard terms 2026-12-04: nana
+kiriyesu|0	duy tác	standard terms 2026-12-04: kiriya
+kiriyahetu|0	nhân duy tác	standard terms 2026-12-04: hetu,kiriya
+sahagatesu citta|0	tâm … câu hành	standard terms 2026-12-04: sahagata
+vippayutte citta|0	tâm … bất tương ưng	standard terms 2026-12-04: sampayutta
+ahetuke citta|0	tâm … vô nhân	standard terms 2026-12-04: hetu
+vipākahetu|0	nhân là dị thục quả	standard terms 2026-12-04: hetu,vipaka
+kusalahetu|0	nhân thiện	standard terms 2026-12-04: hetu
+Vicikicchāsahagataṃ|0	câu hành với hoài nghi	standard terms 2026-12-04: sahagata
+uddhaccasahagataṃ|0	câu hành với trạo cử	standard terms 2026-12-04: sahagata
+sahagataṃ uddhaccasahagataṃ mohaṃ|0	si câu hành với trạo cử	standard terms 2026-12-04: moha,sahagata
+hetū ekato uppajjanti|0	nhân cùng sinh khởi	standard terms 2026-12-04: hetu
+uppanne hetū|0	nhân sinh khởi	standard terms 2026-12-04: hetu
+Ahetukā dhammā|0	pháp vô nhân	standard terms 2026-12-04: dhamma,hetu
+vippayuttā dhammā|0	pháp bất tương ưng	standard terms 2026-12-04: dhamma,sampayutta
+dhammā kenaci viññeyyā|0	pháp … một loại thức nào đó có thể nhận biết	standard terms 2026-12-04: dhamma
+sampayutte|0	tương ưng	standard terms 2026-12-04: sampayutta
+Anāsavā dhammā|0	pháp phi cảnh lậu	standard terms 2026-12-04: asava,dhamma
+vicikicchāsahagatesu|0	câu hành với hoài nghi	standard terms 2026-12-04: sahagata
+rāgasaṃyojanaṃ|0	ái kiết sử	standard terms 2026-12-04: samyojana
+parāmāsasaṃyojanaṃ|0	thủ kiết sử	standard terms 2026-12-04: hand
+sahagataṃ mohaṃ|0	si … câu hành	standard terms 2026-12-04: moha,sahagata
+saṃyojanāni saṃyojanā|0	kiết sử … kiết sử	standard terms 2026-12-04: samyojana
+Asaṃyojaniyā dhammā|0	pháp phi cảnh kiết sử	standard terms 2026-12-04: dhamma,samyojana
+abhijjhākāyagantho|0	thân phược bằng tham ác	standard terms 2026-12-04: abhijjha,gantha
+abhiniveso kāyagantho|0	thân phược bằng sự cố chấp	standard terms 2026-12-04: gantha
+parāmāso kāyagantho|0	thân phược bằng … thủ	standard terms 2026-12-04: hand
+Aganthaniyā dhammā|0	pháp phi cảnh phược	standard terms 2026-12-04: dhamma,gantha
+oghā|0	bộc lưu	standard terms 2026-12-04: ogha
+uddhaccasahagatesu|0	câu hành với trạo cử	standard terms 2026-12-04: sahagata
+sasaṅkhārikesu|0	hữu trợ	standard terms 2026-12-04: sasankharika
+nīvaraṇāni nīvaraṇā|0	cái … cái	standard terms 2026-12-04: nivarana
+Anīvaraṇiyā dhammā|0	pháp phi cảnh cái	standard terms 2026-12-04: dhamma,nivarana
+Diṭṭhiparāmāso|0	kiến khinh thị	standard terms 2026-12-04: ditthi
+parāmāsaṃ|0	khinh thị	standard terms 2026-12-04: paramasa
+rūpaṃ nibbānañca|0	sắc … và Niết-bàn	standard terms 2026-12-04: rupa
+upādānāni upādānā|0	thủ … thủ	standard terms 2026-12-04: upadana
+Anupādāniyā dhammā|0	pháp phi cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+Asaṃkilesikā dhammā|0	pháp phi cảnh phiền não	standard terms 2026-12-04: dhamma,kilesa
+Asaṃkiliṭṭhā dhammā|0	pháp phi phiền toái	standard terms 2026-12-04: dhamma,kilesa
+uppannaṃ vitakkaṃ|0	tầm sinh khởi	standard terms 2026-12-04: vitakka
+anupādiṇṇaanupādāniyā dhammā|0	pháp phi do thủ phi cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+anupādiṇṇupādāniyā dhammā|0	pháp phi do thủ cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+upādiṇṇupādāniyā dhammā|0	pháp do thủ cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+savitakkasavicārā dhammā|0	pháp hữu tầm hữu tứ	standard terms 2026-12-04: dhamma,vitakka-vicara
+avitakkavicāramattā dhammā|0	pháp vô tầm hữu tứ	standard terms 2026-12-04: dhamma,vitakka-vicara
+sahagatā dhammā|0	pháp câu hành với …	standard terms 2026-12-04: dhamma,sahagata
+hetukā dhammā|0	pháp có nhân	standard terms 2026-12-04: dhamma,hetu
+gāmino dhammā|0	pháp nhân	standard terms 2026-12-04: hand
+mahaggatā dhammā|0	pháp đáo đại	standard terms 2026-12-04: dhamma,mahaggata
+appamāṇā dhammā|0	pháp vô lượng	standard terms 2026-12-04: appamana,dhamma
+parittā dhammā|0	pháp hy thiểu	standard terms 2026-12-04: dhamma,paritta
+hīnā dhammā|0	pháp ty hạ	standard terms 2026-12-04: dhamma,hina
+majjhimā dhammā|0	pháp trung bình	standard terms 2026-12-04: dhamma
+paṇītā dhammā|0	pháp tinh lương	standard terms 2026-12-04: dhamma,panita
+niyatā dhammā|0	pháp … định	standard terms 2026-12-04: hand
+uppannā dhammā|0	pháp sinh tồn	standard terms 2026-12-04: dhamma,uppanna
+anāgatā dhammā|0	pháp vị lai	standard terms 2026-12-04: anagata,dhamma
+atītā dhammā|0	pháp quá khứ	standard terms 2026-12-04: atita,dhamma
+paccuppannā dhammā|0	pháp hiện tại	standard terms 2026-12-04: dhamma,paccuppanna
+bahiddhā dhammā|0	pháp ngoại phần	standard terms 2026-12-04: bahiddha,dhamma
+sahetukā dhammā|0	pháp có nhân	standard terms 2026-12-04: dhamma,hetu
+appaccayā dhammā|0	pháp vô duyên	standard terms 2026-12-04: dhamma,paccaya
+saṅkhatā dhammā|0	pháp hữu vi	standard terms 2026-12-04: dhamma,sankhata
+asaṅkhatā dhammā|0	pháp vô vi	standard terms 2026-12-04: dhamma,sankhata
+anidassanā dhammā|0	pháp vô kiến	standard terms 2026-12-04: dhamma,sanidassana
+sanidassanā dhammā|0	pháp hữu kiến	standard terms 2026-12-04: dhamma,sanidassana
+sappaṭighā dhammā|0	pháp hữu đối chiếu	standard terms 2026-12-04: dhamma,patigha
+rūpino dhammā|0	pháp sắc	standard terms 2026-12-04: dhamma,rupa
+lokuttarā dhammā|0	pháp siêu thế	standard terms 2026-12-04: dhamma,lokuttara
+lokiyā dhammā|0	pháp hiệp thế	standard terms 2026-12-04: dhamma,lokiya
+sāsavā dhammā|0	pháp cảnh lậu	standard terms 2026-12-04: asava
+saṃyojaniyā dhammā|0	pháp là cảnh kiết sử	standard terms 2026-12-04: dhamma,samyojana
+ganthaniyā dhammā|0	pháp là cảnh phược	standard terms 2026-12-04: dhamma,gantha
+anoghaniyā dhammā|0	pháp phi cảnh bộc lưu	standard terms 2026-12-04: dhamma,ogha
+oghaniyā dhammā|0	pháp là cảnh bộc lưu	standard terms 2026-12-04: dhamma,ogha
+ayoganiyā dhammā|0	pháp phi cảnh ách	standard terms 2026-12-04: dhamma,yoga
+yoganiyā dhammā|0	pháp là cảnh ách	standard terms 2026-12-04: dhamma,yoga
+nīvaraṇiyā dhammā|0	pháp là cảnh cái	standard terms 2026-12-04: dhamma,nivarana
+parāmaṭṭhā dhammā|0	pháp là cảnh khinh thị	standard terms 2026-12-04: dhamma,paramasa
+saṃsaṭṭhā dhammā|0	pháp hòa lẫn	standard terms 2026-12-04: dhamma
+visaṃsaṭṭhā dhammā|0	pháp không hòa lẫn	standard terms 2026-12-04: dhamma
+samuṭṭhānā dhammā|0	pháp do … sinh ra	standard terms 2026-12-04: dhamma
+no cittasamuṭṭhānā dhammā|0	pháp không do tâm sinh ra	standard terms 2026-12-04: dhamma
+cittasahabhuno dhammā|0	pháp cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+no cittasahabhuno dhammā|0	pháp không cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+anuparivattino dhammā|0	pháp vận hành theo	standard terms 2026-12-04: dhamma
+cittānuparivattino dhammā|0	pháp vận hành theo tâm	standard terms 2026-12-04: dhamma
+no cittānuparivattino dhammā|0	pháp không vận hành theo tâm	standard terms 2026-12-04: dhamma
+saṃsaṭṭhasamuṭṭhānā dhammā|0	pháp vừa hòa lẫn … vừa do tâm sinh ra	standard terms 2026-12-04: dhamma
+no cittasaṃsaṭṭhasamuṭṭhānā dhammā|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra	standard terms 2026-12-04: dhamma
+saṃsaṭṭhasamuṭṭhānasahabhuno dhammā|0	pháp vừa hòa lẫn … vừa do tâm sinh ra vừa cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+no cittasaṃsaṭṭhasamuṭṭhānasahabhuno dhammā|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm	standard terms 2026-12-04: dhamma
+saṃsaṭṭhasamuṭṭhānānuparivattino dhammā|0	pháp vừa hòa lẫn … vừa do tâm sinh ra vừa vận hành theo tâm	standard terms 2026-12-04: dhamma
+no cittasaṃsaṭṭhasamuṭṭhānānuparivattino dhammā|0	pháp không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	standard terms 2026-12-04: dhamma
+bāhirā dhammā|0	pháp ngoại	standard terms 2026-12-04: bahira,dhamma
+ajjhattikā dhammā|0	pháp nội	standard terms 2026-12-04: ajjhattika,dhamma
+upādā dhammā|0	pháp y sinh	standard terms 2026-12-04: dhamma,upada
+anupādiṇṇā dhammā|0	pháp phi do thủ	standard terms 2026-12-04: dhamma,upadinna
+upādiṇṇā dhammā|0	pháp do thủ	standard terms 2026-12-04: dhamma,upadinna
+upādāniyā dhammā|0	pháp là cảnh thủ	standard terms 2026-12-04: dhamma,upadana
+saṃkilesikā dhammā|0	pháp là cảnh phiền não	standard terms 2026-12-04: dhamma,kilesa
+saṃkiliṭṭhā dhammā|0	pháp phiền toái	standard terms 2026-12-04: dhamma,kilesa
+savitakkā dhammā|0	pháp có tầm	standard terms 2026-12-04: dhamma,vitakka
+avitakkā dhammā|0	pháp không có tầm	standard terms 2026-12-04: dhamma,vitakka
+savicārā dhammā|0	pháp có tứ	standard terms 2026-12-04: dhamma,vicara
+avicārā dhammā|0	pháp không có tứ	standard terms 2026-12-04: dhamma,vicara
+sappītikā dhammā|0	pháp có hỷ	standard terms 2026-12-04: dhamma,piti
+appītikā dhammā|0	pháp không có hỷ	standard terms 2026-12-04: dhamma,piti
+na pītisahagatā dhammā|0	pháp không câu hành với hỷ	standard terms 2026-12-04: dhamma,sahagata
+na sukhasahagatā dhammā|0	pháp không câu hành với lạc	standard terms 2026-12-04: dhamma,sahagata
+na upekkhāsahagatā dhammā|0	pháp không câu hành với xả	standard terms 2026-12-04: dhamma,sahagata
+pariyāpannā dhammā|0	pháp liên quan luân hồi	standard terms 2026-12-04: dhamma,pariyapanna
+apariyāpannā dhammā|0	pháp bất liên quan luân hồi	standard terms 2026-12-04: dhamma,pariyapanna
+niyyānikā dhammā|0	pháp nhân xuất luân hồi	standard terms 2026-12-04: dhamma,niyyanika
+sauttarā dhammā|0	pháp còn có điều cao hơn	standard terms 2026-12-04: dhamma
+anuttarā dhammā|0	pháp không có điều gì cao hơn	standard terms 2026-12-04: dhamma
+saraṇā dhammā|0	pháp có xung đột	standard terms 2026-12-04: dhamma
+araṇā dhammā|0	pháp không có xung đột	standard terms 2026-12-04: dhamma
+bhāgino dhammā|0	pháp thuộc về phía	standard terms 2026-12-04: dhamma
+vijjūpamā dhammā|0	pháp giống như tia chớp	standard terms 2026-12-04: dhamma
+bālā dhammā|0	pháp thuộc về kẻ ngu	standard terms 2026-12-04: dhamma
+paṇḍitā dhammā|0	pháp thuộc về người trí	standard terms 2026-12-04: dhamma
+sukkā dhammā|0	pháp trong sáng	standard terms 2026-12-04: dhamma
+kaṇhā dhammā|0	pháp đen tối	standard terms 2026-12-04: dhamma
+nāmañca|0	danh	standard terms 2026-12-04: nama
+ahirikañca|0	vô tàm	standard terms 2026-12-04: hiri
+asampajaññañca|0	sự thiếu tỉnh giác	standard terms 2026-12-04: sampajanna
+balañca|0	lực	standard terms 2026-12-04: bala
+kusalesu dhammesu|0	pháp thiện	standard terms 2026-12-04: dhamma
+vimutti|0	giải thoát	standard terms 2026-12-04: vimutti
+sambuddhassa|0	Biến Tri	standard terms 2026-12-04: hand
+sammāsambuddhassa|0	bậc Chánh Biến Tri	standard terms 2026-12-04: hand
+arahato|0	bậc Ứng Cúng	standard terms 2026-12-04: hand

@@ -1,0 +1,11 @@
+edition id from the frontmatter (checked on this environment)
+prod 2uWtIs6WrIoXPJ7rFtTlz: live 569868 chars, 1782 segments; note 466638 chars, 1782 segments
+lines 2288 -> 2288, to replace 1352; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/1352
+  sent 400/1352
+  sent 600/1352
+  sent 800/1352
+  sent 1000/1352
+  sent 1200/1352
+sent 1352 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

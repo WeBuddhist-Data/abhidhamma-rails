@@ -1,0 +1,100 @@
+# pi-1 Pāli→Vietnamese plain termbase decisions (brief: ../vi-termbase-brief.md). Format: hw|sense_index TAB term TAB reason. Order of preference: (a) core term, pi-1 term list or user decision; (b) form the pi-1 translation uses most; (c) clearest plain candidate. CITATION-FORM RULE: the form follows the grammar label of the sense tag. A noun headword (nominative/accusative, including "stem and nominative") takes the standalone noun form with its nominaliser as the text uses it on its own (sự tỉnh thức, sự hoài nghi, niềm tin, sự bình thản). A headword labelled only stem / compound member / compound final, an adjective or an adverb takes the bare form (xao động, hối tiếc, tham đắm, hời hợt). Verbs and participles take the bare verb (sinh khởi) unless the Pāli tense is the point (the matrix item uppannā «đã sinh khởi», the past-participle string defining «arisen», futures with «sẽ»). «có» and the classifier «loại» are dropped unless they carry meaning (có X đi kèm, có đối tượng, có gốc rễ; loại tâm = types of mind; «và loại» = the relative yañca). The unbroken form wins over a gapped « … » form when both are attested.
+# USER DECISIONS 2026-11-18: dukkha bodily pain = «khó chịu» (rails: «sự đau khổ» → «sự khó chịu» in ^1-556, ^1-1388, ^1-1404); sukha split in the senses (factor «hạnh phúc» vs pleasant feeling «dễ chịu»; rails: sukhasahagata body-consciousness ^1-443 and parallels → «dễ chịu»); vāro split (section «mục» vs bhāṇavāra «phần»). The three former open-point lines were removed: those senses now have one candidate each.
+uppannaṃ|0	sinh khởi	bare verb (cittaṃ uppannaṃ hoti), 46 of 48; tense is not the point here
+sampajaññaṃ|0	tỉnh giác	noun headword; most used (30); standard terms 2026-12-04
+vāyāmo|0	tinh tấn	noun headword; nỗ lực kept apart from vīriya «tinh tấn» (core); sammāvāyāmo keeps «nỗ lực đúng đắn»; standard terms 2026-12-04
+saddhā|0	tín	core term; «có» dropped; standard terms 2026-12-04
+rūpa|1	sắc	compound member, bare form (277); «cõi» comes from avacara / upapatti (Rūpāvacara «thuộc cõi hình sắc»); same choice as Arūpa; standard terms 2026-12-04
+jīvita|0	mạng	noun form (tag includes nominative); compounds keep the bare member (năng lực sống); standard terms 2026-12-04
+sati|0	niệm	core term, user decision 2026-11-17 (never chánh niệm); standard terms 2026-12-04
+ārammaṇaṃ|0	cảnh	noun; «có» dropped (91 of 92); standard terms 2026-12-04
+parittāni|0	hy thiểu	classifier «loại» dropped; matrix parittā «hạn hẹp»; standard terms 2026-12-04
+Arūpa|0	vô sắc	compound member, bare form (95); covers arūpajhāna «tầng thiền không hình sắc»; «cõi» comes from avacara; standard terms 2026-12-04
+Suññataṃ|0	tánh không	body form (37 of 41; map decision: headings «Sự trống rỗng», body «tính chất …»); same pattern as animittaṃ «tính chất không có dấu hiệu»; standard terms 2026-12-04
+Appaṇihitaṃ|0	vô nguyện	body form (36 of 38); same pattern as Suññataṃ and animittaṃ; standard terms 2026-12-04
+upekkhā|0	xả	core term; noun headword; standard terms 2026-12-04
+abyākataṃ|0	vô ký	core term; classifier «loại» dropped; standard terms 2026-12-04
+kiriyā|0	duy tác	core term (kiriya = mang tính chức năng); adjective form; standard terms 2026-12-04
+Kiriyāmano|0	ý … duy tác	unbroken form over the gapped one; standard terms 2026-12-04
+Yo|0	điều	most used (83); definition frame «Điều có mặt vào lúc ấy»; same as Yā and Yaṃ
+cetasikaṃ|0	trong tâm	adjective, opposite of kāyikaṃ «nơi thân»; most used (20)
+sukhā|0	lạc	core term (sukhā vedanā = cảm giác dễ chịu); 20 of 21; standard terms 2026-12-04
+Yaṃ|0	điều	most used (75); same as Yo and Yā
+Parāmāsa|0	khinh thị	core term and heading «Nhóm về sự hiểu sai lệch»; kept apart from abhiniveso «sự cố chấp» and diṭṭhigata «sự mắc kẹt trong các quan điểm»; standard terms 2026-12-04
+Yā|0	điều	most used (144); same as Yo and Yaṃ
+sañcetanā|0	sự cố ý	kept apart from cetanā «chủ ý» (they stand side by side in the cetanā string «chủ ý, sự cố ý»); 10 of 12
+pilāpanatā|0	hời hợt	compound final (apilāpanatā «sự không hời hợt»), bare form
+dhāraṇatā|0	sự gìn giữ trong trí nhớ	noun headword (sati string)
+paṭissati|0	sự hồi tưởng	noun headword (sati string)
+anussati|0	sự nhớ lại	noun headword (sati string)
+saraṇatā|0	sự ghi nhớ	noun headword (sati string)
+lubbhanā|0	sự khởi lòng tham	noun headword; map decision: unnegated lobha strings keep «sự»
+sārajjanā|0	sự bị cuốn hút	noun headword; same pattern as lubbhanā
+dussanā|0	sự khởi sân	noun headword; same pattern as lubbhanā
+samuppannā|0	sinh	bare verb as in the closing formula (paṭicca)samuppannā, 73 of 77 (UNSURE: the ^1-1041 / ^1-1046 string keeps «đã sinh khởi trọn vẹn» to stay apart from uppannā); standard terms 2026-12-04
+cittāni|0	loại tâm	«loại» carries the meaning 'types of mind'; same as cittuppādā / cittuppādo «loại tâm»
+ajjhattaṃ|0	nơi bản thân	most used (45 of 46)
+dukkha|1	khổ	OPEN POINT dukkha: bodily pain = «khó chịu» as in dukkhā vedanā «cảm giác khó chịu» (core), dukkhindriya «năng lực khó chịu», kāyikaṃ dukkhaṃ «sự khó chịu nơi thân»; «sự đau khổ» reads as anguish; standard terms 2026-12-04
+dukkha|2	khổ	the truth term: Dukkhe «khổ đau», dukkhanirodha «sự chấm dứt khổ đau», «khối khổ đau»; standard terms 2026-12-04
+padhānaṃ|0	cần	noun headword; same word as vāyāma (sammappadhāna = sammāvāyāma, user-accepted pairing); kept apart from vīriya «tinh tấn»; standard terms 2026-12-04
+rāga|0	ái	stem and compound member, bare form (xiềng xích tham đắm hiện hữu); standard terms 2026-12-04
+kāmarāga|0	dục ái	compound member, bare form; same as rāga; standard terms 2026-12-04
+māna|0	mạn	stem and compound member, bare form; māno «sự kiêu mạn» is the noun; standard terms 2026-12-04
+uddhacca|0	trạo	stem and compound member, bare form (chướng ngại xao động); uddhaccaṃ «sự xao động» is the noun; kept apart from kukkucca «hối tiếc»; standard terms 2026-12-04
+gāho|0	sự nắm giữ	noun headword; 27 of 31
+patho|0	lối đi	most used (micchāpatho, 14 of 19); a plain word for 'path, way'
+ñāṇaṃ|0	trí	core: ñāṇa = hiểu biết (kept apart from vijjā); «biết» is the aññāṇa 'not knowing' fragment; standard terms 2026-12-04
+paṭigha|0	phẫn nhuế	compound member, bare form (xiềng xích ác cảm); standard terms 2026-12-04
+dukkhaṃ|0	khổ	OPEN POINT dukkha: as dukkha|1; matches the parallel sukha side «năng lực dễ chịu» and the feeling string «sự khó chịu nơi thân»; standard terms 2026-12-04
+vicikicchā|0	hoài nghi	noun headword (stem and nominative); kept apart from kaṅkhā «sự nghi ngờ»; standard terms 2026-12-04
+uppannā|0	đã sinh khởi	matrix item (uppannā dhammā): tense is the point, contrasts anuppannā «chưa sinh khởi» and uppādino «sẽ sinh khởi»
+ārammaṇā|0	có cảnh	compound final 'having as object' (parittārammaṇā «có đối tượng hạn hẹp»); most used; standard terms 2026-12-04
+Kiriyā mano|0	ý … duy tác	unbroken form; same as Kiriyāmano; standard terms 2026-12-04
+hetukā|0	có nhân	compound final 'having roots' (sahetukā «có gốc rễ»); most used; standard terms 2026-12-04
+rūpaṃ|0	sắc	core term; 510 of 512; standard terms 2026-12-04
+jarā|0	lão	noun headword; same as jaratā «sự lão hóa»; plain modern word; standard terms 2026-12-04
+viññeyyaṃ|0	có thể nhận biết	unbroken form, most used
+viññātaṃ|0	được nhận biết	unbroken form
+rūpaṃ sappaṭighaṃ|0	sắc hữu đối chiếu	unbroken form; standard terms 2026-12-04
+samuddo|0	đại dương	most used (20 of 23)
+uppajjati|0	sinh khởi	bare verb
+rūpaṃ cittasamuṭṭhānaṃ|0	sắc có tâm làm sở sinh	unbroken form; standard terms 2026-12-04; standard terms second pass 2026-12-05: cittasamutthana
+rūpaṃ cittasahabhu|0	sắc đồng sinh tồn với tâm	unbroken form; standard terms 2026-12-04; standard terms second pass 2026-12-05: cittasahabhu
+rūpaṃ cittānuparivatti|0	sắc tùng tâm thông lưu	unbroken form; standard terms 2026-12-04; standard terms second pass 2026-12-05: cittanuparivatti
+akusalā dhammā|0	pháp bất thiện	unbroken form; standard terms 2026-12-04
+yañca|0	và loại	most used (12 of 16); «và» carries ca, «loại» is the relative ('the kind of matter that')
+abyākatā dhammā|0	pháp vô ký	unbroken form; standard terms 2026-12-04
+Sāsavā kusalābyākatā dhammā|0	pháp thiện và vô ký là cảnh lậu	unbroken form; standard terms 2026-12-04
+dhammā dassanena pahātabbahetukā|0	pháp có nhân cần đoạn trừ bằng sơ đạo	unbroken form, matrix item; standard terms 2026-12-04
+pahātabbahetukā|0	có nhân cần đoạn trừ	unbroken form, most used; standard terms 2026-12-04
+cetasikā|0	tâm sở	core term (cetasika); noun headword; standard terms 2026-12-04
+dhammā micchattaniyatā|0	pháp tà cho quả nhất định	unbroken form, matrix item; standard terms 2026-12-04
+dhammā uppannā|0	pháp sinh tồn	unbroken form, matrix item; standard terms 2026-12-04
+jātā|0	đã sinh ra	past participle in the string defining 'arisen' (^1-1041): tense is the point; the bare form comes from ajātā «chưa sinh ra»
+abhinibbattā|0	đã phát sinh rõ rệt	as jātā
+samuṭṭhitā|0	đã trỗi dậy trọn vẹn	as jātā
+nibbattā|0	đã phát sinh	as jātā
+pātubhūtā|0	đã hiện ra	as jātā
+sañjātā|0	đã sinh thành	as jātā
+uṭṭhitā|0	đã trỗi dậy	as jātā
+bhava|0	hữu	stem and compound member, bare form (bhavāsava «ô nhiễm hiện hữu»); core bhavataṇhā «khao khát được hiện hữu»; standard terms 2026-12-04
+vibhava|0	ly hữu	compound member, bare form, most used (vibhavataṇhā); standard terms 2026-12-04
+kamyatā|0	sự mong muốn	plain general word for 'wishing' (sādhukamyatā, ketukamyatā, bhiyyokamyatā); «sự ham» needs an object
+vipākato|0	dị thục quả	core term (vipāka = quả của nghiệp); 26 of 28; standard terms 2026-12-04
+dhammā saṅkhatā|0	pháp hữu vi	unbroken form, matrix item; standard terms 2026-12-04
+dhammā asaṅkhatā|0	pháp vô vi	unbroken form, matrix item; standard terms 2026-12-04
+Sāsavā kusalākusalābyākatā dhammā|0	pháp thiện bất thiện và vô ký là cảnh lậu	unbroken form; standard terms 2026-12-04
+issā|0	tật đố	noun headword (nominative sg.); standard terms 2026-12-04
+kukkucca|0	hối	stem and compound member, bare form (chướng ngại hối tiếc); kukkuccaṃ «sự hối tiếc»; kept apart from uddhacca «xao động»; standard terms 2026-12-04
+thina|0	hôn trầm	stem and compound member, bare form (chướng ngại uể oải và đờ đẫn); standard terms 2026-12-04
+middha|0	thụy miên	stem and compound member, bare form; kept apart from thina; standard terms 2026-12-04
+Bhavissati|0	sẽ tồn tại	future keeps «sẽ»; unbroken form
+sātatā|0	thích thú	compound final (vipaccanīkasātatā), bare form
+jāti|0	sinh	noun headword (stem and nominative); paṭiccasamuppāda chain «sự sinh»; standard terms 2026-12-04
+uppādāya|0	sự sinh khởi	dative noun 'for the arising' (sammappadhāna formula)
+santuṭṭhitā|0	tri túc	noun headword; standard terms second pass 2026-12-05: santutthita
+mattaññutā|0	tri độ	noun headword; standard terms 2026-12-04
+sammusanatā|0	sự quên lãng	noun headword
+rūpañca|0	sắc	core term; 54 of 55 (the matrix pair nāmañca / rūpañca reads «Phần tinh thần / Phần vật chất» by user decision 2026-11-18, a phrase-level choice in the rails); standard terms 2026-12-04
+cittuppādā|0	loại tâm	«loại» carries the meaning 'classes of mind'; same as cittuppādo
+sampajaññañca|0	tỉnh giác	noun form; same as sampajaññaṃ; standard terms 2026-12-04
