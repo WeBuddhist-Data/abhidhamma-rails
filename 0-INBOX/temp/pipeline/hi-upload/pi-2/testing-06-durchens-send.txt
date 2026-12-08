@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 38712 11:59:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+[locked.py] waiting for the lock (60s): 38712 11:59:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+send   pi-2-hindi-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (7)
+           7 durchens read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

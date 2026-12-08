@@ -1,0 +1,7 @@
+
+2 notes on testing:
+  ok                        1
+  gone                      1   -> check by hand (verify)
+
+gone                                     pi-2-hindi-plain
+                                          gone: text 3MD5B0yXfCzG6r2vcXAl8 is recorded (ledger) but not on testing

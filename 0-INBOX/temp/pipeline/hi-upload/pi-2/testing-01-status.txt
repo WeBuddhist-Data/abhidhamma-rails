@@ -1,0 +1,47 @@
+[locked.py] waiting for the lock (0s): 22164 11:18:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain.md 3-TRANS
+[locked.py] waiting for the lock (60s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (120s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (180s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (240s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (300s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (360s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (420s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (480s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (540s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (600s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (660s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (720s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (780s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (840s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (900s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (960s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (1020s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (1080s): 35488 11:29:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md 3-TRANSFORMATIONS/Tra
+[locked.py] waiting for the lock (1140s): 34924 11:38:08 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-pl
+[locked.py] waiting for the lock (1200s): 34924 11:38:08 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-pl
+[locked.py] waiting for the lock (1260s): 40632 11:39:22 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1320s): 40632 11:39:22 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1380s): 40632 11:39:22 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1440s): 40044 11:42:32 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-pl
+[locked.py] waiting for the lock (1500s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1560s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1620s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1680s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1740s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1800s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1860s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1920s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (1980s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (2040s): 36300 11:53:00 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+[locked.py] waiting for the lock (2100s): 36300 11:53:00 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+
+2 notes on testing:
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  gone                      1   -> check by hand (verify)
+
+durchens-missing, footnotes-missing      pi-2-hindi-plain-subtitle
+                                          durchens-missing: 7 in the note, none on the environment
+                                          footnotes-missing: 89 in the note, none on the environment
+gone                                     pi-2-hindi-plain
+                                          gone: text 3MD5B0yXfCzG6r2vcXAl8 is recorded (ledger) but not on testing

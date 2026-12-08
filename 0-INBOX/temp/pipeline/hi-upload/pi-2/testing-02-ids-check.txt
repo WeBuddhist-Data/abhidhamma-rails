@@ -1,0 +1,10 @@
+== testing ledger
+  text 3MD5B0yXfCzG6r2vcXAl8 -> null
+  edition MeAuhqe9iKexJWaKR1Uce -> None
+== prod ledger / frontmatter
+  text 7q51ZzwViK5YrBaOrjI0i -> {"id": "7q51ZzwViK5YrBaOrjI0i", "title": {"hi": "विस्तृत विश्लेषण - सरल हिंदी"}, "language": "hi", "translation_of": "Bkcft6D0nQCPZNb4Kkuf4", "commentary_of": null, "editions": ["3LISDA7YdayuKcgk4rsdI"]}
+  edition 3LISDA7YdayuKcgk4rsdI -> {"id": "3LISDA7YdayuKcgk4rsdI", "text_id": "7q51ZzwViK5YrBaOrjI0i", "type": "critical"}
+  tocs of edition: ['ecqdULzVbHc3vjHZSkYMc'] | expected ecqdULzVbHc3vjHZSkYMc present
+== title search 'विस्तृत विश्लेषण - सरल हिंदी': 2 result(s)
+   EXACT {"id": "7q51ZzwViK5YrBaOrjI0i", "title": {"hi": "विस्तृत विश्लेषण - सरल हिंदी"}, "language": "hi", "translation_of": "Bkcft6D0nQCPZNb4Kkuf4", "commentary_of": null, "editions": ["3LISDA7YdayuKcgk4rsdI"]}
+   partial {"id": "qanP6aPPFfxp9NSqGnE9G", "title": {"hi": "विस्तृत विश्लेषण - सरल हिंदी (subtitles)"}, "language": "hi", "translation_of": "T44X59xi9Yb2Yyw4IPmLJ", "commentary_of": null, "editions": ["yCDR8sKxGtWXJ1orPbiC2"]}
