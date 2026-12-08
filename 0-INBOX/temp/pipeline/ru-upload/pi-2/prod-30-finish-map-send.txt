@@ -1,0 +1,4 @@
+edition gimjgHakWRoD14kb7e1Ip | map status snapshot | rows 6746 | new ids filled 0
+1. 6746 new segment ids recorded (no report: --no-map; the ledger copy has the ids)
+2. 1 alignment(s) re-sent, pairs read back equal: 6746
+map status now done | new ids filled 6746

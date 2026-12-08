@@ -1,0 +1,2 @@
+edition gimjgHakWRoD14kb7e1Ip | map status snapshot | rows 6746 | new ids filled 0
+dry run: add --send

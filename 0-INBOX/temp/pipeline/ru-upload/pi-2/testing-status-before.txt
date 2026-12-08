@@ -1,0 +1,9 @@
+
+2 notes on testing:
+  content-patchable         1   -> update --only content
+  resegment-needed          1   -> replace (developer only if linked)
+
+content-patchable                        pi-2-russian-plain
+                                          content-patchable: 117 edit(s) in place, every segment boundary kept
+resegment-needed                         pi-2-russian-plain-subtitle
+                                          resegment-needed: content edits move segment boundaries (6746 -> 6746 segments)

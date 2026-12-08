@@ -1,0 +1,9 @@
+[
+ {
+  "file": "0-INBOX\\temp\\pipeline\\ru-upload\\pi-2\\studio-id-map\\pi-2-russian-plain-subtitle.part-01.json",
+  "status": 401,
+  "response": {
+   "detail": "Invalid or no token found"
+  }
+ }
+]

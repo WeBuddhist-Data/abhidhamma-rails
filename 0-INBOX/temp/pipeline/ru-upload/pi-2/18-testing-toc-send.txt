@@ -1,0 +1,5 @@
+send   pi-2-russian-plain-subtitle
+         sync toc on gimjgHakWRoD14kb7e1Ip  (delete what differs, post what is missing)
+           toc MssX0YTVcaTQamITDrOuo (old one(s) deleted)
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

@@ -1,0 +1,6 @@
+
+1 notes on testing:
+  toc-differs               1   -> update --only toc
+
+toc-differs                              pi-2-russian-plain-subtitle
+                                          toc-differs: 2 tables of contents on the edition

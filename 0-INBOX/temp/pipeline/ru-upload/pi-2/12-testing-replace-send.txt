@@ -1,0 +1,18 @@
+send   pi-2-russian-plain-subtitle
+         segment map + snapshot  (by-reference: 6746 × 1:1; old ids and alignments saved before anything is deleted)
+           by-reference: 6746 × 1:1; 1 alignment(s), 6746 pairs saved -> 4-SYSTEM/ledgers/testing/segment-maps/gimjgHakWRoD14kb7e1Ip.json
+         DELETE /v2/editions/gimjgHakWRoD14kb7e1Ip/segmentation  (content edits move segment boundaries (6746 -> 6746 segments))  [--dev: breaks it is a translation of text T44X59xi9Yb2Yyw4IPmLJ; 1 alignment(s) with other editions]
+           segmentation deleted
+         PATCH /v2/editions/gimjgHakWRoD14kb7e1Ip/content  (one REPLACE of the whole content, if it differs)
+           content replaced (1097612 -> 1091647 chars)
+         POST /v2/editions/gimjgHakWRoD14kb7e1Ip/segmentation  (6746 segments)
+           FAILED: HTTP 504 from POST /v2/editions/gimjgHakWRoD14kb7e1Ip/segmentation on testing: <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+translation replace on testing: 1 note(s) sent, 0 done, 1 failed, 0 not possible, 0 blocked

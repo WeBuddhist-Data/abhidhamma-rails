@@ -1,0 +1,3 @@
+edition id from the frontmatter (checked on this environment)
+testing gimjgHakWRoD14kb7e1Ip: live 1097612 chars, 6746 segments; note 1091647 chars, 6746 segments
+1 segment(s) need more lines than they have (e.g. 2-1029a): not a line patch

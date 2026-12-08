@@ -1,0 +1,8 @@
+
+1 notes on testing:
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+
+durchens-missing, footnotes-missing      pi-2-russian-plain
+                                          durchens-missing: 10 in the note, none on the environment
+                                          footnotes-missing: 4 in the note, none on the environment

@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-2-russian-plain.md",
+  "validated_at": "2026-12-07T21:20:52.769017+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-2.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 10 from 10 durchen definition(s); footnotes: 4 from 4 footnote definition(s), placed by position",
+    "toc: 430 headers found"
+  ],
+  "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "ru": "Подробный разбор - простой русский"
+    },
+    "alt_titles": null,
+    "language": "ru",
+    "commentary_of": null,
+    "translation_of": "Bkcft6D0nQCPZNb4Kkuf4",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

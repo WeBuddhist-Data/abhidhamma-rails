@@ -1,0 +1,12 @@
+
+1 notes on prod:
+  alignment-missing         1   -> push --only alignment
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-missing               1   -> push --only toc
+
+toc-missing, durchens-missing, footnotes-missing, alignment-missing pi-2-russian-plain-subtitle
+                                          toc-missing: 1 in the note, none on the environment
+                                          durchens-missing: 10 in the note, none on the environment
+                                          footnotes-missing: 4 in the note, none on the environment
+                                          alignment-missing: no alignment with the root on prod

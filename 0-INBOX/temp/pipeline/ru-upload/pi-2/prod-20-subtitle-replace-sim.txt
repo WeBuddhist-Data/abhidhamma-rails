@@ -1,0 +1,13 @@
+plan   pi-2-russian-plain-subtitle
+         segment map + snapshot  (by-reference: 6746 × 1:1; old ids and alignments saved before anything is deleted)
+         DELETE /v2/editions/gimjgHakWRoD14kb7e1Ip/segmentation  (content edits move segment boundaries (6746 -> 6746 segments))  [--dev: breaks it is a translation of text T44X59xi9Yb2Yyw4IPmLJ; 1 alignment(s) with other editions]
+         PATCH /v2/editions/gimjgHakWRoD14kb7e1Ip/content  (one REPLACE of the whole content, if it differs)
+         POST /v2/editions/gimjgHakWRoD14kb7e1Ip/segmentation  (6746 segments)
+         record the new segment ids in the map (old id -> new id), ledger only: no report (--no-map)
+         PUT every dropped alignment again, moved through the map
+         sync toc on gimjgHakWRoD14kb7e1Ip  (offsets are against the new content)
+         sync durchens on gimjgHakWRoD14kb7e1Ip  (offsets are against the new content)
+         sync footnotes on gimjgHakWRoD14kb7e1Ip  (offsets are against the new content)
+         check the recordings' cues
+
+translation replace on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

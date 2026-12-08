@@ -1,0 +1,4 @@
+skip   pi-2-russian-plain-subtitle
+         linked, so only a developer may re-segment it (--dev). Re-segmenting gives every segment a new id and drops: it is a translation of text T44X59xi9Yb2Yyw4IPmLJ; 1 alignment(s) with other editions. The alignments are re-sent through the segment map; anything else that stores segment ids or references (transclusions in other repos, bookmarks) must be moved with the map's report.
+
+translation replace on testing: 0 note(s) planned (dry run: add --yes to send), 1 not possible, 0 blocked

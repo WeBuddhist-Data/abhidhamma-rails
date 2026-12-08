@@ -1,0 +1,118 @@
+K	block	pali_lemma	sigla	pali_variant	ru_lemma	ru_other	same_in_ru	reason
+1	2-5	kabaḷīkāro	sī. | syā.	kabaḷiṃkāro	съедаемая	съедаемая	yes	spelling only
+2	2-33	upādā	sī. | ka.	nupādā	непроизводная	непроизводная	yes	sandhi: no upādā / nupādā
+3	2-156	cakkhu	sī. | syā. | ka.	cakkhuṃ dha. sa. 596-599	Глаз	Глаз (см. «Перечисление явлений», 596-599)	yes	spelling only
+4	2-162	pītakaṃ lohitakaṃ	sī.	pītaṃ lohitaṃ	жёлтое, красное	жёлтое, красное	yes	pītaṃ lohitaṃ / pītakaṃ lohitakaṃ: the same colours
+5	2-162	mañjiṭṭhakaṃ	sī. | syā.	mañjeṭṭhakaṃ	малиновое	малиновое	yes	spelling only
+6	2-162	sūriyamaṇḍalassa	sī. | syā. | kaṃ.	suriyamaṇḍalassa	солнечного диска	солнечного диска	yes	spelling only
+7	2-163	mudiṅgasaddo	sī.	mutiṅgasaddho	звук малых барабанов	звук малых барабанов	yes	spelling only
+8	2-165	loṇikaṃ	sī. ; ka. | sī.	lapilakaṃ ; lampikaṃ	солёный	лапилака ; лампика	no	other taste words: lapilaka, lampika (English, Hindi keep)
+9	2-172	pathavīdhātu	sī. | syā.	paṭhavīdhātu evamuparipi	элемент земли	элемент земли (так же и далее)	yes	spelling only
+10	2-173	nhāru	sī.	nahāru	сухожилия	сухожилия	yes	spelling only
+11	2-173	aṭṭhimiñjaṃ	sī.	aṭṭhimiñjā	костный мозг	костный мозг	yes	gender or case not shown in Russian
+12	2-173	sajjhaṃ	syā.	sajjhu	серебро	серебро	yes	spelling only
+13	2-173	lohitaṅko	syā. | ka. ; ?	lohitaṅgo ; lohitako	рубин	рубин ; рубин	yes	spelling only
+14	2-173	kaṭhalaṃ	ka.	kathalaṃ	черепки	черепки	yes	spelling only
+15	2-174	sineho sinehagataṃ	syā.	sneho snehagataṃ	влага, то, что считается влагой	влага, то, что считается влагой	yes	spelling only
+16	2-175	palālaggi	sabbattha	sakalikaggi	огонь от соломы	огонь от щепок	no	"another fire: sakalikaggi ""of wood chips"" (English, Hindi keep)"
+17	2-176	koṭṭhāsayā	sī. | syā.	koṭṭhasayā	ветры в кишечнике	ветры в кишечнике	yes	spelling only
+18	2-182	rūpā	syā.	rūpaṃ	материальные формы	материальная форма	yes	singular / plural: reads the same here (as pi-1 d49)
+19	2-189	dukkhasamudayaṃ	syā.	dukkhasamudayo	о возникновении страдания	о возникновении страдания	yes	gender or case not shown in Russian
+20	2-189	dukkhanirodhaṃ	syā.	dukkhanirodho	о прекращении страдания	о прекращении страдания	yes	gender or case not shown in Russian
+21	2-195	lālappo lālappanā lālappitattaṃ	syā.	lālapo lālapanā lālapitattaṃ	сетование, проявление сетования, состояние сетования	сетование, проявление сетования, состояние сетования	yes	spelling only
+22	2-203	ponobhavikā	syā. | ka.	ponobbhavikā	ведущая к новому существованию	ведущая к новому существованию	yes	spelling only
+23	2-206	veramaṇī	ka.	veramaṇi evamuparipi	уклонение	уклонение (так же и далее)	yes	spelling only
+24	2-206	vīriyārambho	sī. | syā.	viriyārambho	приложение усердия	приложение усердия	yes	spelling only
+25	2-219	vīriyindriyaṃ	sī. | syā.	viriyindriyaṃ	способность усердия	способность усердия	yes	spelling only
+26	2-236	kālakiriyā	ka.	kālaṃkiriyā	кончина	кончина	yes	spelling only
+27	2-249	sañcetayitattaṃ	sī. | ka.	cetayitattaṃ	состояние намеренности	состояние намеренности	yes	the prefix sañ- does not show in Russian (as pi-1 d17)
+28	2-249	vipariyāsaggāho	bahūsu	vipariyesaggāho	превратная хватка	превратная хватка	yes	spelling only
+29	2-287	asuropo	syā.	asulopo	грубость	грубость	yes	spelling only
+30	2-289	dvidhāpatho	sī. | syā.	dvedhāpatho	распутье	распутье	yes	spelling only
+31	2-289	apariyogāhaṇā	sī. | syā. | ka.	apariyogāhanā	отсутствие углубления	отсутствие углубления	yes	spelling only
+32	2-300	pathavīkasiṇaṃ	sī. | syā.	paṭhavīkasiṇaṃ	со всеохватным объектом земли	со всеохватным объектом земли	yes	spelling only
+33	2-354	Paṭiccasamuppādavibhaṅgo	sī. | syā.	paccayākāravibhaṅgo	Разбор возникновения в зависимости от условий	Разбор способа действия условий	no	another title: paccayākāravibhaṅgo (English, Hindi keep)
+34	2-356	nhāru	sī.	nahāru	сухожилия	сухожилия	yes	spelling only
+35	2-356	aṭṭhimiñjaṃ	sī.	aṭṭhimiñjā	костный мозг	костный мозг	yes	gender or case not shown in Russian
+36	2-359	katamo ātāpo	sabbattha	katamaṃ ātāpaṃ	Что такое здесь ревностность	Что такое здесь ревностность	yes	gender or case not shown in Russian
+37	2-367	thinamiddhaṃ	sī. | syā.	thīnamiddhaṃ	вялость и сонливость	вялость и сонливость	yes	spelling only
+38	2-367	vīriyasambojjhaṅgaṃ	sī. | syā.	viriyasambojjhaṅgaṃ	фактор пробуждения усердия	фактор пробуждения усердия	yes	spelling only
+39	2-392	chandikatā	syā.	chandīkatā	проявление желания	проявление желания	yes	spelling only
+40	2-392	uṭṭhapeti samuṭṭhapeti	syā.	uṭṭhāpeti samuṭṭhāpeti evamuparipi	поднимает, полностью поднимает	поднимает, полностью поднимает (так же и далее)	yes	spelling only
+41	2-432	cittassekaggataṃ	sī. | syā.	cittassa ekaggataṃ	однонаправленность ума	однонаправленность ума	yes	compound written apart or together
+42	2-432	saṅkhyaṃ	sī.	saṅkhaṃ	название	название	yes	spelling only
+43	2-469	kāyapassaddhi	syā. | ka.	kāyappassaddhi	безмятежность умственного тела	безмятежность умственного тела	yes	spelling only
+44	2-469	cittapassaddhi	syā. | ka.	cittappassaddhi	безмятежность ума	безмятежность ума	yes	spelling only
+45	2-474	odagyaṃ	sī.	odaggaṃ dha. sa. 9	воодушевление	воодушевление (см. «Перечисление явлений», 9)	yes	spelling only
+46	2-508	samiñjite	sī. | syā.	sammiñjite	сгибая	сгибая	yes	spelling only
+47	2-508	manussarāhasseyyakaṃ	sī. | syā.	manussarāhaseyyakaṃ	укрытое от людей	укрытое от людей	yes	spelling only
+48	2-513	muggasūpyatāya	sī.	muggasuppatāya	угодничеством	угодничеством	yes	spelling only
+49	2-519	pāde pādaṃ	syā.	pādena pādaṃ	ступню на ступню	ступню на ступню	yes	pāde / pādena: the case does not change the sense
+50	2-527	bibbohanampi	sī. | syā.	bimbohanampi	подушка	подушка	yes	spelling only
+51	2-531	bhīsanakānametaṃ	sī. | syā.	bhiṃsanakānametaṃ	пугающих	пугающих	yes	spelling only
+52	2-542	dussanā dussitattaṃ	syā.	dūsanā dūsitattaṃ	проявление злобы, состояние злобы	проявление злобы, состояние злобы	yes	spelling only
+53	2-546	thinaṃ	sī. | syā.	thīnaṃ	вялость	вялость	yes	spelling only
+54	2-546	thiyanā thiyitattaṃ	sī. | syā.	thīyanā thīyitattaṃ	проявление вялости, состояние вялости	проявление вялости, состояние вялости	yes	spelling only
+55	2-568	gaṇanānupubbatā	syā.	gaṇanānupubbato evamuparipi	по порядку счёта	по порядку счёта (так же и далее)	yes	spelling only
+56	2-588	paññapenti	sī. | syā.	paññāpenti	провозглашают	провозглашают	yes	spelling only
+57	2-642	catutthaṃ	sī.	catutthiṃ	четвёртую	четвёртую	yes	spelling only
+58	2-642	abyāpajjena	sī. | syā.	abyāpajjhena	свободным от неприязни	свободным от неприязни	yes	spelling only
+59	2-650	abyāpajjo	sī. | syā.	abyāpajjho	свободно от неприязни	свободно от неприязни	yes	spelling only
+60	2-718	paṭibhānapaṭisambhidā	syā.	paṭibhāṇapaṭisambhidā evamuparipi	аналитическое знание находчивости	аналитическое знание находчивости (так же и далее)	yes	spelling only
+61	2-750	āsavo	sī.	āsavā dhātuvibhaṅge pana pāṭhanānattaṃ natthi	являющееся влечением	являющееся влечениями (но в «Разборе элементов» разночтений нет)	yes	singular / plural: reads the same here
+62	2-750	āsavo	sī.	āsavā dhātuvibhaṅge pana pāṭhanānattaṃ natthi	не является влечением	не является влечениями (но в «Разборе элементов» разночтений нет)	yes	singular / plural: reads the same here
+63	2-751	kañci	sī. | ka.	kiñci	никакого явления	никакого явления	yes	spelling only
+64	2-754	pariye	sabbattha	paricce passa dīghanikāye	знание охвата умов	знание, охватывающее умы (см. в Дигха-никае)	no	"paricce ""having encompassed"" for pariye ""of encompassing"" (English, Hindi keep)"
+65	2-754	sammutiñāṇaṃ	syā.	sammatiñāṇaṃ passa dīghanikāye	условное знание	условное знание (см. в Дигха-никае)	yes	spelling only
+66	2-760	anekadhātu nānādhātulokaṃ	syā.	anekadhātuṃ nānādhātuṃ lokaṃ ma. ni. 1.148	мир многих элементов и разных элементов	мир многих элементов и разных элементов (см. Маджхима-никаю, 1.148)	yes	compound written apart or together
+67	2-777	upariṭṭhimā	syā. ; ka.	upariṭṭhime ; upariṭṭhimaṃ	в высшем	в высшем ; в высшем	yes	gender or case not shown in Russian
+68	2-796	abbhaññaṃsu	syā.	abbhaññiṃsu evamuparipi	постигли страдание	постигли страдание (так же и далее)	yes	spelling only
+69	2-809	cakkavattī	sī. | syā.	cakkavatti	вращающих колесо	вращающих колесо	yes	spelling only
+70	2-811	"nirayagāmī""ti"	syā.	nirayagāminīti	ведёт в ад»	ведёт в ад»	yes	gender or case not shown in Russian
+71	2-811	"tiracchānayonigāmī""ti"	syā.	tiracchānagāminīti evamuparipi. aṭṭhakathā oloketabbā	ведёт в мир животных»	ведёт в мир животных» (так же и далее; следует свериться с комментарием)	yes	tiracchānagāminī / tiracchānayonigāmī: the same destination in Russian
+72	2-828	sampattiyeva	ka.	sampattiyeva	является успехом	является успехом	yes	spelling only
+73	2-828	vipattiṃyeva	ka.	vipattiyeva	является неудачей	является неудачей	yes	spelling only
+74	2-832	cetaso ca līnattaṃ	syā.	cetaso līnattaṃ	косность ума	косность ума	yes	"without ca ""and"", which the Russian list does not show"
+75	2-832	nijigīsanatā	sī. ; syā.	nijigiṃsanatā ; jigiṃsanatā	добывание приобретений приобретениями	добывание приобретений приобретениями ; добывание приобретений приобретениями	yes	spelling; jigiṃsanatā without the prefix ni-
+76	2-833	paḷāso	sī. | syā.	palāso	заносчивость	заносчивость	yes	spelling only
+77	2-835	vipariyāsā	sī. | syā. | ka.	vipariyesā	превратности	превратности	yes	spelling only
+78	2-836	cetasovinibandhā	ka.	cetasovinibaddhā	пут ума	пут ума	yes	"vinibaddhā / vinibandhā: the same ""fetters"" here"
+79	2-843	unnati unnāmo	syā. | ka.	uṇṇati uṇṇāmo dha. sa. 1121	превознесение, надменность	превознесение, надменность (см. «Перечисление явлений», 1121)	yes	spelling only
+80	2-861	paccayapaṭisevanasaṅkhātena	sī.	paccayapaṭisedhanasaṅkhātena	так называемого использования необходимого	так называемого отказа от необходимого	no	"paṭisedhana ""refusing"", not paṭisevana ""using"" (English, Hindi keep)"
+81	2-861	aṭhapanā	ka.	āṭhapanā	выставление напоказ манеры держаться	выставление напоказ манеры держаться	yes	spelling only
+82	2-866	vijjāṭṭhānena	syā.	vijjaṭṭhānena	науки	науки	yes	spelling only
+83	2-892	makkhāyanā makkhāyitattaṃ	sī. | ka.	makkhiyanā makkhiyitattaṃ	проявление принижения, состояние принижения	проявление принижения, состояние принижения	yes	spelling only
+84	2-892	paḷāsāyanā	syā.	palāsāyanā palāsāyitattaṃ	проявление заносчивости	проявление заносчивости, состояние заносчивости	no	adds an item, palāsāyitattaṃ, that the text does not have (FLAG: English and Hindi drop it)
+85	2-893	aggahitattaṃ	sī. | ka.	paggahitattaṃ dha. sa. 1127	зажатость	крепкая хватка (см. «Перечисление явлений», 1127)	no	"paggahitattaṃ ""a firm grip"", not aggahitattaṃ ""tightness"" (English, Hindi keep)"
+86	2-894	kakkaratā kakkariyaṃ	syā.	kakkhaḷatā kakkhaḷiyaṃ	коварство, коварные уловки	очерствелость, чёрствость	no	"kakkhaḷatā kakkhaḷiyaṃ ""hardness"", not ""scheming"" (English keeps; Hindi drops)"
+87	2-902	kaṭhinatā	syā. | ka.	kathinatā	жёсткость	жёсткость	yes	spelling only
+88	2-904	appaṭisanthāro	ka.	appaṭisandhāro	отсутствие радушия	отсутствие радушия	yes	spelling only
+89	2-909	visaṭā	sī. | ka.	visadā dha. sa. 1141	расползающаяся сила	расползающаяся сила (см. «Перечисление явлений», 1141)	yes	"ṭ / d: the same word here (FLAG: visadā can also mean ""clear""; English and Hindi drop it)"
+90	2-909	āyūhanī	ka.	āyūhinī	побуждающая сила	побуждающая сила	yes	spelling only
+91	2-909	santhavo	ka.	sandhavo	близость	близость	yes	spelling only
+92	2-909	āsīsanā āsīsitattaṃ	sī. | syā.	āsiṃsanā āsiṃsitattaṃ	упование, состояние упования	упование, состояние упования	yes	spelling only
+93	2-916	( )	?	(tattha katamā vibhavataṇhā)	( )	(что такое здесь жажда несуществования)	no	the editor fills an omission (English keeps; Hindi drops)
+94	2-924	katame tayo kiñcanā	?	katamāni tīṇi kiñcanāni dī. ni. 3.305	Что такое здесь три обременения	Что такое здесь три обременения (см. Дигха-никаю, 3.305)	yes	gender or case not shown in Russian
+95	2-931	anaddāyanā anaddāyitattaṃ	syā.	anādā anādāyanā anādāyitattaṃ	проявление пренебрежения, состояние пренебрежения	проявление пренебрежения, состояние пренебрежения	yes	spelling only
+96	2-U47	Ūmibhayaṃ, kumbhīlabhayaṃ	?	kumbhīrabhayaṃ, kumbhīḷabhayaṃ (kumbha + īra + a = bhaya)	Страх перед волнами, страх перед крокодилами	Страх перед волнами, страх перед крокодилами (kumbha + īra + a = bhaya)	yes	spelling only
+97	2-943	evaṃdiṭṭhi	syā.	evaṃdiṭṭhi	такого воззрения	такого воззрения	yes	spelling only
+98	2-951	cātumahābhūtiko	sī. | syā.	cātummahābhūtiko	состоящая из четырёх великих элементов	состоящая из четырёх великих элементов	yes	spelling only
+99	2-953	gilānā vuṭṭhito	saddanībhi	gilānavuṭṭhito a. ni. 6.16 pāḷiyā ṭīkā passitabbā	выздоровел от болезни	выздоровел от болезни (следует смотреть подкомментарий к Ангуттара-никае, 6.16)	yes	compound written apart or together
+100	2-957	codiyamāno	sī. | syā.	codiyamāno a. ni. 8.14	обвиняемый монахами в проступке	обвиняемый монахами в проступке (см. Ангуттара-никаю, 8.14)	yes	spelling only
+101	2-957	codakaṃyeva	syā.	codakasseva a. ni. 8.14	против самого обвинителя	против самого обвинителя (см. Ангуттара-никаю, 8.14)	yes	codakasseva / codakaṃyeva: the case does not change the sense
+102	2-957	sāpattikova	ka.	āpattikova a. ni. 8.14	оставаясь с проступком	оставаясь с проступком (см. Ангуттара-никаю, 8.14)	yes	"āpattiko / sāpattiko: the same ""with an offence"""
+103	2-971	sammaggatā	ka.	samaggatā	идущих верным путём	живущих в согласии	no	"samaggatā ""united"", not sammaggatā ""gone rightly"" (English, Hindi keep; as pi-1)"
+104	2-974	anavakāriṃ	sī. | ka.	anavakārī	Не разделяя какое-либо явление	Не разделяя какое-либо явление	yes	gender or case not shown in Russian
+105	2-974	Parapuggalaṃ	syā.	paraṃ puggalaṃ	Сравнивая себя с другим человеком	Сравнивая себя с другим человеком	yes	compound written apart or together
+106	2-976	avakāriṃ	sī.	avakārī	Выделяя какое-либо явление	Выделяя какое-либо явление	yes	gender or case not shown in Russian
+107	2-985	Kabaḷīkārāhāro	sī. | syā.	kabaḷiṃkāro āhāro	Съедаемая пища	Съедаемая пища	yes	compound written apart or together
+108	2-1007	kassaci	syā.	keci	у некоторых	некоторые	yes	keci / kassaci: the case does not change the sense (English, Hindi drop)
+109	2-1013	Avasesānaṃ sattānaṃ	?	avasesā sattā	У остальных существ	Остальные существа	yes	avasesā sattā / avasesānaṃ sattānaṃ: the case does not change the sense (English, Hindi drop)
+110	2-1021	sammutidevā	syā.	sammatidevā	условные боги	условные боги	yes	spelling only
+111	2-1021	cātumahārājike	sī. | syā.	cātummahārājike	богов Четырёх Великих Царей	богов Четырёх Великих Царей	yes	spelling only
+112	2-1022	appaṃ vā bhiyyo	syā. | ka.	appaṃ vā bhiyyo vā dī. ni. 2.7	немного меньше или больше	немного меньше или больше (см. Дигха-никаю, 2.7)	yes	"adds vā ""or"", which the Russian already has"
+113	2-1023	rattindivo	ka.	rattidivo a. ni. 3.71	одни сутки богов Четырёх Великих Царей	одни сутки богов Четырёх Великих Царей (см. Ангуттара-никаю, 3.71)	yes	spelling only
+114	2-1023	Cha ete	syā.	chapi te	Эти шесть	Эти шесть	yes	the emphatic pi, which the Russian does not show
+115	2-1024	Kappo	syā.	eko kappo	Эпоха	Одна эпоха	yes	"adds eko ""one"": the same length of life (English, Hindi drop)"
+116	2-1029	Bhavaggatampi	syā.	bhavaggaṃ vāpi	даже вершины существования	или даже вершины существования	yes	"vāpi / -mpi: the same ""even"" in the verse (English, Hindi drop)"
+117	2-1029	punāgacchanti	syā.	puna gacchanti	вновь приходят	вновь идут	yes	puna gacchanti / punāgacchanti: the same return to the bad destination (English, Hindi drop)

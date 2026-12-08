@@ -1,0 +1,12 @@
+send   pi-2-russian-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (10)
+           FAILED: HTTP 504 from POST /v2/editions/gimjgHakWRoD14kb7e1Ip/durchens on prod: <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+translation push on prod: 1 note(s) sent, 0 done, 1 failed, 0 not possible, 0 blocked

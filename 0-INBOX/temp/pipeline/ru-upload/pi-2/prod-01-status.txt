@@ -1,0 +1,6 @@
+
+1 notes on prod:
+  content-patchable         1   -> update --only content
+
+content-patchable                        pi-2-russian-plain
+                                          content-patchable: 119 edit(s) in place, every segment boundary kept

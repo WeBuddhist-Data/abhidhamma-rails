@@ -1,0 +1,4 @@
+plan   pi-2-russian-plain
+         POST /v2/editions/<edition>/durchens  (10)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked
