@@ -1,0 +1,11 @@
+[locked.py] waiting for the lock (0s): 23152 16:00:21 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env prod --yes --confirm prod 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidham
+[locked.py] waiting for the lock (60s): 28060 16:01:17 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subt
+
+2 notes on testing:
+  ok                        1
+  durchens-missing          1   -> push --only durchens
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing            pi-3-burmese-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 5 in the note, none on the environment

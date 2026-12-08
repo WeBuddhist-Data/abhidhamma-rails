@@ -1,0 +1,4 @@
+plan   pi-3-burmese-plain
+         sync toc on FJF2ZI29A7lTpsuaEkRvh  (delete what differs, post what is missing)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

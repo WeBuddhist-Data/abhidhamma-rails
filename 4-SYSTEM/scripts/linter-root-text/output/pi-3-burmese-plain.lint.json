@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain.md",
+  "validated_at": "2026-12-08T10:41:44.601891+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-3.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 5 from 5 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "toc: 59 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "my": "ဓာတ်များအကြောင်း ဆွေးနွေးခြင်း - ရိုးရှင်းသော မြန်မာ"
+    },
+    "alt_titles": null,
+    "language": "my",
+    "commentary_of": null,
+    "translation_of": "Us3yilUt8Q4I8m3JuCOhk",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

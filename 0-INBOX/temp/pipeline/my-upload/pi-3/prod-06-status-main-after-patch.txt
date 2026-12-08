@@ -1,0 +1,9 @@
+[locked.py] waiting for the lock (0s): 33728 16:07:40 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env prod 
+
+1 notes on prod:
+  durchens-missing          1   -> push --only durchens
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing            pi-3-burmese-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 5 in the note, none on the environment

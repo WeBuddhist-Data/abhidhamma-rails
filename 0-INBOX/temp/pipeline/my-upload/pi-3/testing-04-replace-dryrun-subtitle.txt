@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 39996 15:51:18 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-3-russian-plain.md 3-TRANS
+plan   pi-3-burmese-plain-subtitle
+         segment map + snapshot  (by-reference: 1423 × 1:1; old ids and alignments saved before anything is deleted)
+         DELETE /v2/editions/QcDox3knaNINz5qElBObW/segmentation  (content edits move segment boundaries (1423 -> 1423 segments))  [--dev: breaks it is a translation of text xvpWrUNC3msJNrTagm2Co; 1 alignment(s) with other editions]
+         PATCH /v2/editions/QcDox3knaNINz5qElBObW/content  (one REPLACE of the whole content, if it differs)
+         POST /v2/editions/QcDox3knaNINz5qElBObW/segmentation  (1423 segments)
+         record the new segment ids in the map (old id -> new id), ledger only: no report (--no-map)
+         PUT every dropped alignment again, moved through the map
+         sync toc on QcDox3knaNINz5qElBObW  (offsets are against the new content)
+         sync durchens on QcDox3knaNINz5qElBObW  (offsets are against the new content)
+         check the recordings' cues
+
+translation replace on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked
