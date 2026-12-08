@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 22716 15:45:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain.md 3-TRANSFORMATIONS/Transla
+[locked.py] waiting for the lock (60s): 37628 15:46:07 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 1-SOURCES/Translations/Thai/th-1-thai_tipitaka.md 1-SOURCES/Translations/Thai/th-1-thai_tipitaka-subtitle.md 
+[locked.py] waiting for the lock (120s): 40992 15:47:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain.md 3-TRANS
+[locked.py] waiting for the lock (180s): 36048 15:48:21 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 1-SOURCES/Translations/Thai/th-1-thai_tipitaka.md 1-SOURCES/Translations/Thai/th-1-thai_tipitaka-subtitle.md 
+
+2 notes on testing:
+  content-patchable         1   -> update --only content
+  resegment-needed          1   -> replace (developer only if linked)
+
+content-patchable                        pi-3-russian-plain
+                                          content-patchable: 11 edit(s) in place, every segment boundary kept
+resegment-needed                         pi-3-russian-plain-subtitle
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1423 -> 1423 segments)

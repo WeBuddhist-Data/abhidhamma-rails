@@ -1,0 +1,6 @@
+plan   pi-3-russian-plain
+         POST /v2/editions/<edition>/durchens  (5)
+plan   pi-3-russian-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (5)
+
+translation push on prod: 2 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,8 @@
+
+2 notes on testing:
+  durchens-missing          2   -> push --only durchens
+
+durchens-missing                         pi-3-russian-plain
+                                          durchens-missing: 5 in the note, none on the environment
+durchens-missing                         pi-3-russian-plain-subtitle
+                                          durchens-missing: 5 in the note, none on the environment

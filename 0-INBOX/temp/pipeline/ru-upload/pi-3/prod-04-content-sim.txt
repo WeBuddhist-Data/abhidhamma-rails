@@ -1,0 +1,4 @@
+plan   pi-3-russian-plain
+         PATCH /v2/editions/a0C77DKCpZevIG0FMcRZO/content × 11  (in place)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

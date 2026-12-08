@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 36808 15:51:37 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+plan   pi-3-russian-plain
+         POST /v2/editions/<edition>/durchens  (5)
+plan   pi-3-russian-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (5)
+
+translation push on testing: 2 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

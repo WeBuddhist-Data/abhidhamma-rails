@@ -1,0 +1,12 @@
+[locked.py] waiting for the lock (0s): 21660 15:56:29 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (60s): 21660 15:56:29 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (120s): 21660 15:56:29 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (180s): 21660 15:56:29 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+send   pi-3-russian-plain
+         POST /v2/editions/<edition>/durchens  (5)
+           5 durchens read back
+send   pi-3-russian-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (5)
+           5 durchens read back
+
+translation push on prod: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked
