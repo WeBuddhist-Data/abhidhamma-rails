@@ -1,0 +1,15 @@
+[locked.py] waiting for the lock (0s): 36416 12:04:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi
+[locked.py] waiting for the lock (60s): 36416 12:04:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi
+[locked.py] waiting for the lock (120s): 38788 12:05:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain.md 3-TRANSFORM
+send   pi-2-burmese-plain-subtitle
+         PUT /v2/editions/ShUQfz8gauS7xtTHiRXZY/alignments/7r4F04nq476FNYalLJO9e  (6746 pairs, this text -> root)
+           FAILED: HTTP 504 from PUT /v2/editions/ShUQfz8gauS7xtTHiRXZY/alignments/7r4F04nq476FNYalLJO9e on testing: <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+
+translation push on testing: 1 note(s) sent, 0 done, 1 failed, 0 not possible, 0 blocked

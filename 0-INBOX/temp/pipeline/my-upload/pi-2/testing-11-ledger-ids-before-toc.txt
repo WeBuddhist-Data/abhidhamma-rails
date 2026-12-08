@@ -1,0 +1,5 @@
+testing ledger entries (read only):
+3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md {"resegmenting": {"date": "2026-12-08", "step": "content set"}}
+frontmatter toc_id (prod ids, testing is a copy of prod):
+3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md:toc_id: 5ydGdCHNewhJhmORnbhT2
+3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain.md:toc_id: kBZ5ngllT8t6TLXyEXsXm

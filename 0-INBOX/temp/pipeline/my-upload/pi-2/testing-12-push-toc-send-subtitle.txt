@@ -1,0 +1,5 @@
+send   pi-2-burmese-plain-subtitle
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           FAILED: network error for POST /v2/editions/ShUQfz8gauS7xtTHiRXZY/table-of-contents on testing: The read operation timed out
+
+translation push on testing: 1 note(s) sent, 0 done, 1 failed, 0 not possible, 0 blocked

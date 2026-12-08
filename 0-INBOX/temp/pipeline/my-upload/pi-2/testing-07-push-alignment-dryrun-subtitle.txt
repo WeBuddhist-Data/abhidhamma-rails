@@ -1,0 +1,11 @@
+[locked.py] waiting for the lock (0s): 33076 11:56:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-
+[locked.py] waiting for the lock (60s): 33076 11:56:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-
+[locked.py] waiting for the lock (120s): 39376 11:58:10 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain
+[locked.py] waiting for the lock (180s): 38712 11:59:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+[locked.py] waiting for the lock (240s): 38712 11:59:28 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-p
+[locked.py] waiting for the lock (300s): 35080 12:00:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-
+[locked.py] waiting for the lock (360s): 35780 12:02:19 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain.md 3-TRANS
+plan   pi-2-burmese-plain-subtitle
+         PUT /v2/editions/ShUQfz8gauS7xtTHiRXZY/alignments/7r4F04nq476FNYalLJO9e  (6746 pairs, this text -> root)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

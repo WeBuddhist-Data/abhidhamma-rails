@@ -1,0 +1,34 @@
+edition ShUQfz8gauS7xtTHiRXZY | map status snapshot | rows 6746 | new ids filled 0 | live segments 6746
+1. 6746 new segment ids recorded (no report: --no-map; the ledger copy has the ids)
+Traceback (most recent call last):
+  File "D:\Work\OpenPecha\abhidhamma-rails\0-INBOX\temp\pipeline\my-upload\pi-2\finish_map_prod.py", line 39, in <module>
+    print("2.", T._map_alignments(it, ctx))
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\text.py", line 1020, in _map_alignments
+    _landed(lambda: ctx.client.put(f"/v2/editions/{a['source']}/alignments/{a['target']}",
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                   {"alignments": body}, timeout=300),
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            lambda: set(_pairs(ctx.client, a["source"], a["target"])) == set(pairs))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\text.py", line 866, in _landed
+    return send()
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\text.py", line 1020, in <lambda>
+    _landed(lambda: ctx.client.put(f"/v2/editions/{a['source']}/alignments/{a['target']}",
+                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                   {"alignments": body}, timeout=300),
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 67, in put
+    return self.call("PUT", path, body, timeout=timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 42, in call
+    raise ApiError(f"HTTP {exc.code} from {method} {path} on {self.env.name}: {detail}",
+                   exc.code) from None
+webuddhist.api.ApiError: HTTP 504 from PUT /v2/editions/ShUQfz8gauS7xtTHiRXZY/alignments/7r4F04nq476FNYalLJO9e on prod: <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+

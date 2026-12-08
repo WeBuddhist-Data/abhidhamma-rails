@@ -1,0 +1,19 @@
+[locked.py] waiting for the lock (0s): 22164 11:18:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain.md 3-TRANS
+[locked.py] waiting for the lock (60s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (120s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (180s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (240s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (300s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (360s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (420s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (480s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (540s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (600s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+
+2 notes on testing:
+  resegment-needed          2   -> replace (developer only if linked)
+
+resegment-needed                         pi-2-burmese-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1113 -> 1113 segments)
+resegment-needed                         pi-2-burmese-plain-subtitle
+                                          resegment-needed: content edits move segment boundaries (6746 -> 6746 segments)

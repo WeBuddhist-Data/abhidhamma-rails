@@ -1,0 +1,5 @@
+send   pi-2-burmese-plain-subtitle
+         sync toc on ShUQfz8gauS7xtTHiRXZY  (delete what differs, post what is missing)
+           FAILED: network error for DELETE /v2/table-of-contents/5ydGdCHNewhJhmORnbhT2 on testing: The read operation timed out
+
+translation update on testing: 1 note(s) sent, 0 done, 1 failed, 0 not possible, 0 blocked

@@ -1,0 +1,197 @@
+[
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-02.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-03.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-04.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-05.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-06.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-07.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-08.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-09.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-10.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-11.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-12.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-13.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-14.json",
+  "status": 200,
+  "response": {
+   "requested": 246,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ }
+]

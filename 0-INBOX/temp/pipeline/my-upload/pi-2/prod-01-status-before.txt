@@ -1,0 +1,8 @@
+
+2 notes on prod:
+  resegment-needed          2   -> replace (developer only if linked)
+
+resegment-needed                         pi-2-burmese-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1113 -> 1113 segments)
+resegment-needed                         pi-2-burmese-plain-subtitle
+                                          resegment-needed: content edits move segment boundaries (6746 -> 6746 segments)

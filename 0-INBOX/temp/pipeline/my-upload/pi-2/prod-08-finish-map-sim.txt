@@ -1,0 +1,2 @@
+edition ShUQfz8gauS7xtTHiRXZY | map status snapshot | rows 6746 | new ids filled 0 | live segments 6746
+dry run: add --send

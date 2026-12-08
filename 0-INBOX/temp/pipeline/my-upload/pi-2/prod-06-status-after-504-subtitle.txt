@@ -1,0 +1,8 @@
+
+1 notes on prod:
+  alignment-missing         1   -> push --only alignment
+  resegment-needed          1   -> replace (developer only if linked)
+
+resegment-needed, alignment-missing      pi-2-burmese-plain-subtitle
+                                          resegment-needed: same text, 0 -> 6746 segments
+                                          alignment-missing: no alignment with the root on prod

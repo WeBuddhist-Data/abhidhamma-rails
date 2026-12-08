@@ -1,0 +1,3 @@
+edition ShUQfz8gauS7xtTHiRXZY | map status segments posted | rows 6746 | new ids filled 6746 | live segments 6746
+2. 1 alignment(s) re-sent, pairs read back equal: 6746
+map status now done | new ids filled 6746

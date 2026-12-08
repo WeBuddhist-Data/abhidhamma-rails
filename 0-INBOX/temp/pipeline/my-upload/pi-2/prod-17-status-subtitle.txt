@@ -1,0 +1,6 @@
+
+1 notes on prod:
+  toc-differs               1   -> update --only toc
+
+toc-differs                              pi-2-burmese-plain-subtitle
+                                          toc-differs: 2 tables of contents on the edition

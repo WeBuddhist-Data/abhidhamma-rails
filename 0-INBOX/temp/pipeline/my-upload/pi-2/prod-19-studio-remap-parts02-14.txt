@@ -1,0 +1,15 @@
+[1/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-02.json
+[2/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-03.json
+[3/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-04.json
+[4/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-05.json
+[5/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-06.json
+[6/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-07.json
+[7/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-08.json
+[8/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-09.json
+[9/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-10.json
+[10/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-11.json
+[11/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-12.json
+[12/13] ok, requested 500, nothing to update  pi-2-burmese-plain-subtitle.part-13.json
+[13/13] ok, requested 246, nothing to update  pi-2-burmese-plain-subtitle.part-14.json
+
+13 sent, 0 with updates or skips, 0 failed; log 0-INBOX/temp/pipeline/my-upload/pi-2/prod-19-studio-remap-parts02-14.json

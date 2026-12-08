@@ -1,0 +1,4 @@
+plan   pi-2-burmese-plain-subtitle
+         sync toc on ShUQfz8gauS7xtTHiRXZY  (delete what differs, post what is missing)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

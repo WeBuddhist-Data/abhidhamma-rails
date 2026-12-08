@@ -1,0 +1,17 @@
+[
+ {
+  "file": "0-INBOX\\temp\\pipeline\\my-upload\\pi-2\\studio-id-map\\pi-2-burmese-plain-subtitle.part-01.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 343,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ }
+]

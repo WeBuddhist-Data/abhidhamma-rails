@@ -1,0 +1,5 @@
+send   pi-2-burmese-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (10)
+           10 durchens read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked
