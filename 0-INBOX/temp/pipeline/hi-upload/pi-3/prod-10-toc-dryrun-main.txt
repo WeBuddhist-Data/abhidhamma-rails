@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 31912 20:19:37 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain-subtitle.md --env prod 
+plan   pi-3-hindi-plain
+         sync toc on XvUmPyocqCn1JlXa8I60u  (delete what differs, post what is missing)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

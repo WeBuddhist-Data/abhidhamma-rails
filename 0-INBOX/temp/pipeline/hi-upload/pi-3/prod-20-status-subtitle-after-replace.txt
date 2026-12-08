@@ -1,0 +1,6 @@
+
+1 notes on prod:
+  details-changed           1   -> update --only details
+
+details-changed                          pi-3-hindi-plain-subtitle
+                                          details-changed: differs: title

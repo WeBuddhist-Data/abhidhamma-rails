@@ -1,0 +1,5 @@
+send   pi-3-hindi-plain-subtitle
+         PATCH /v2/texts/JgTBuHnSp5HfKAIEovGlL  (title)
+           updated: title
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

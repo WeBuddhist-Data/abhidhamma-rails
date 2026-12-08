@@ -1,0 +1,5 @@
+[1/3] would POST 500 segment(s)  0-INBOX\temp\pipeline\hi-upload\pi-3\studio-id-map\pi-3-hindi-plain-subtitle.part-01.json
+[2/3] would POST 500 segment(s)  0-INBOX\temp\pipeline\hi-upload\pi-3\studio-id-map\pi-3-hindi-plain-subtitle.part-02.json
+[3/3] would POST 423 segment(s)  0-INBOX\temp\pipeline\hi-upload\pi-3\studio-id-map\pi-3-hindi-plain-subtitle.part-03.json
+
+3 map(s) would be sent (dry run: add --yes)

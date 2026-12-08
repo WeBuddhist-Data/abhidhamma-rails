@@ -1,0 +1,5 @@
+map xrjQGn7T8wsH6uDtK7MaM.json | status done | method by-reference | rows 1423
+entries 1423 | missing old ids 0 | deleted 0 | old ids distinct True | new ids distinct True
+wrote pi-3-hindi-plain-subtitle.part-01.json 500
+wrote pi-3-hindi-plain-subtitle.part-02.json 500
+wrote pi-3-hindi-plain-subtitle.part-03.json 423

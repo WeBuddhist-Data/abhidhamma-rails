@@ -1,0 +1,7 @@
+edition id from the ledger (checked on this environment)
+prod XvUmPyocqCn1JlXa8I60u: live 175109 chars, 519 segments; note 158897 chars, 519 segments
+lines 614 -> 614, to replace 576; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/576
+  sent 400/576
+sent 576 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

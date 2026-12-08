@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 24696 20:18:38 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env prod --yes --confirm prod 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidha
+
+1 notes on prod:
+  details-changed           1   -> update --only details
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-differs               1   -> update --only toc
+
+details-changed, toc-differs, durchens-missing, footnotes-missing pi-3-hindi-plain
+                                          details-changed: differs: title
+                                          toc-differs: not the note's
+                                          durchens-missing: 5 in the note, none on the environment
+                                          footnotes-missing: 56 in the note, none on the environment

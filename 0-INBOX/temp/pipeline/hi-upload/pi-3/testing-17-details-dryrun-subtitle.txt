@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 23048 20:01:58 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update --only details --env testing --yes 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-mar
+plan   pi-3-hindi-plain-subtitle
+         PATCH /v2/texts/JgTBuHnSp5HfKAIEovGlL  (title)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

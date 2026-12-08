@@ -1,0 +1,23 @@
+send   pi-3-hindi-plain-subtitle
+         segment map + snapshot  (by-reference: 1423 × 1:1; old ids and alignments saved before anything is deleted)
+           by-reference: 1423 × 1:1; 1 alignment(s), 1423 pairs saved -> 4-SYSTEM/ledgers/prod/segment-maps/xrjQGn7T8wsH6uDtK7MaM.json
+         DELETE /v2/editions/xrjQGn7T8wsH6uDtK7MaM/segmentation  (content cannot be patched in place (1423 -> 1423 segments))  [--dev: breaks it is a translation of text xvpWrUNC3msJNrTagm2Co; 1 alignment(s) with other editions]
+           segmentation deleted
+         PATCH /v2/editions/xrjQGn7T8wsH6uDtK7MaM/content  (one REPLACE of the whole content, if it differs)
+           content replaced (174232 -> 158020 chars)
+         POST /v2/editions/xrjQGn7T8wsH6uDtK7MaM/segmentation  (1423 segments)
+           1423 segments read back
+         record the new segment ids in the map (old id -> new id), ledger only: no report (--no-map)
+           1423 new segment ids recorded (no report: --no-map; the ledger copy has the ids)
+         PUT every dropped alignment again, moved through the map
+           1 alignment(s) re-sent, pairs read back equal: 1423
+         sync toc on xrjQGn7T8wsH6uDtK7MaM  (offsets are against the new content)
+           toc lAUohjq5q3jd0sAG7SiP5 (frontmatter: toc_id written) (old one(s) deleted)
+         sync durchens on xrjQGn7T8wsH6uDtK7MaM  (offsets are against the new content)
+           durchens now match: 5
+         sync footnotes on xrjQGn7T8wsH6uDtK7MaM  (offsets are against the new content)
+           56 footnotes read back
+         check the recordings' cues
+           0 recording(s); cues unchanged
+
+translation replace on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

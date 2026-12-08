@@ -1,0 +1,5 @@
+send   pi-3-hindi-plain
+         sync toc on XvUmPyocqCn1JlXa8I60u  (delete what differs, post what is missing)
+           toc ac2jjK3Unaec65mQpVJyQ (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

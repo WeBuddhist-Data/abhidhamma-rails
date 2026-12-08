@@ -1,0 +1,11 @@
+
+2 notes on testing:
+  details-changed           2   -> update --only details
+  resegment-needed          2   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-3-hindi-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (519 -> 519 segments)
+details-changed, resegment-needed        pi-3-hindi-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content cannot be patched in place (1423 -> 1423 segments)

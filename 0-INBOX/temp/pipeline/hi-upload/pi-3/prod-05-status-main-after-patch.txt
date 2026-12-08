@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 23644 20:11:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update --only toc --env prod 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain.md
+
+1 notes on prod:
+  gone                      1   -> check by hand (verify)
+
+gone                                     pi-3-hindi-plain
+                                          gone: cannot read from prod: network error for GET /v2/texts/YntZnI5PDFdshKJHSK4u0 on prod: [Errno 11001] getaddrinfo failed

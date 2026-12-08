@@ -1,0 +1,4 @@
+plan   pi-3-hindi-plain-subtitle
+         PATCH /v2/texts/JgTBuHnSp5HfKAIEovGlL  (title)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

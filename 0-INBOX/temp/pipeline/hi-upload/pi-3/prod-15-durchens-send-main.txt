@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 33140 20:22:54 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env prod 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain-subtitle.md
+send   pi-3-hindi-plain
+         POST /v2/editions/<edition>/durchens  (5)
+           5 durchens read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked
