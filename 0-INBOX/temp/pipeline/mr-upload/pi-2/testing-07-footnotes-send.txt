@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 636 11:54:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain.md 3-TRANSFORMAT
+[locked.py] waiting for the lock (60s): 636 11:54:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain.md 3-TRANSFORMAT
+[locked.py] waiting for the lock (120s): 14076 11:56:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testin
+[locked.py] waiting for the lock (180s): 33076 11:56:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-
+[locked.py] waiting for the lock (240s): 39376 11:58:10 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain
+send   pi-2-marathi-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (86)
+           86 footnotes read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

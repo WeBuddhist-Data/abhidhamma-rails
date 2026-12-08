@@ -1,0 +1,5 @@
+send   pi-2-marathi-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (7)
+           7 durchens read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

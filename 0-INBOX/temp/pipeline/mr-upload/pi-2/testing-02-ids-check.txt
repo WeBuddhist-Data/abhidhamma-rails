@@ -1,0 +1,12 @@
+== texts
+testing-ledger text_id: /v2/texts/Ozna0Blil2cdZdTzU2saS -> 404 (not on testing)
+prod/frontmatter text_id: /v2/texts/CntL7FU0D0Hd2og7CVqjj -> exists {"id": "CntL7FU0D0Hd2og7CVqjj", "title": {"mr": "विश्लेषण - सोपी मराठी"}, "language": "mr", "translation_of": "Bkcft6D0nQCPZNb4Kkuf4", "commentary_of": null, "editions": ["QAEpinV2K6EECx1dzVmYS"]}
+root (translation_of): /v2/texts/Bkcft6D0nQCPZNb4Kkuf4 -> exists {"id": "Bkcft6D0nQCPZNb4Kkuf4", "title": {"pi": "Vibhaṅgapāḷi"}, "language": "pi", "translation_of": null, "commentary_of": null, "editions": ["KAoqSlcxrqMtx3VRwmnPX"]}
+== editions (metadata)
+testing-ledger edition_id: /v2/editions/vjGX9ztuwc5gZ1iE1Shvb -> 404 (not on testing)
+prod/frontmatter edition_id: /v2/editions/QAEpinV2K6EECx1dzVmYS -> exists {"id": "QAEpinV2K6EECx1dzVmYS", "type": "critical", "text_id": "CntL7FU0D0Hd2og7CVqjj"}
+root edition (aligned_to): /v2/editions/KAoqSlcxrqMtx3VRwmnPX -> exists {"id": "KAoqSlcxrqMtx3VRwmnPX", "type": "critical", "text_id": "Bkcft6D0nQCPZNb4Kkuf4"}
+== title search
+  candidate CntL7FU0D0Hd2og7CVqjj {"mr": "विश्लेषण - सोपी मराठी"} editions ['QAEpinV2K6EECx1dzVmYS'] translation_of Bkcft6D0nQCPZNb4Kkuf4
+  candidate 46JjKZrUKoH4ciJPjog0E {"mr": "विश्लेषण - सोपी मराठी (subtitles)"} editions ['A1yVxC3c54ylyuXm5rvVc'] translation_of T44X59xi9Yb2Yyw4IPmLJ
+texts titled exactly 'विश्लेषण - सोपी मराठी' : ['CntL7FU0D0Hd2og7CVqjj']

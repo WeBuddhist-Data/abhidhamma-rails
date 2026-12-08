@@ -1,0 +1,14 @@
+[locked.py] waiting for the lock (0s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (60s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (120s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (180s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (240s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (300s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (360s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (420s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (480s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (540s): 36624 11:43:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-2-burmese-plain-subtitle.md --env testi
+plan   pi-2-marathi-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (86)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

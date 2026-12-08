@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (60s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (120s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (180s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (240s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (300s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (360s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (420s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+[locked.py] waiting for the lock (480s): 10704 11:19:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-2-vietnamese-plain.md 3
+BAD   pi-2-marathi-plain
+        gone: text Ozna0Blil2cdZdTzU2saS is recorded (ledger) but not on testing
+
+1 checked on testing: 0 ok, 1 with problems

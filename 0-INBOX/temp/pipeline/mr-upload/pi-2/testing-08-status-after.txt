@@ -1,0 +1,9 @@
+[locked.py] waiting for the lock (0s): 35080 12:00:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-
+[locked.py] waiting for the lock (60s): 35080 12:00:59 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-
+
+2 notes on testing:
+  ok                        1
+  gone                      1   -> check by hand (verify)
+
+gone                                     pi-2-marathi-plain
+                                          gone: text Ozna0Blil2cdZdTzU2saS is recorded (ledger) but not on testing
