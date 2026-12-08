@@ -1,5 +1,5 @@
 ---
-title: Phân tích các hiện tượng - tiếng Việt phổ thông
+title: Bộ Phân Tích - tiếng Việt phổ thông
 translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
 source_title: Vibhaṅgapāḷi
 root_text: 1-SOURCES/Text/pi-2.md
@@ -24,6 +24,7 @@ senses: AI_translation/vietnamese/pi-2-pali-word-vietnamese-senses-plain.md
 segment_ids: "^T-1 … ^2-1044 (1543 blocks, matching the source)"
 chapters: preamble + 18 vibhaṅgas (Khandhavibhaṅga … Dhammahadayavibhaṅga)
 split_chapters: AI_translation/vietnamese/pi-2-vietnamese-plain-rails_split_chapters
+revised: "2026-12-05: standard Buddhist terms throughout (term list collected at term level from the Tịnh Sự translation, modern spelling, common terms where his are unusual; approved by the user 2026-12-04; 0-INBOX/temp/pipeline/vi-standard-terms/, applied by pi-2-vi-ai/standard-terms/apply_standard_vi.py)"
 generated: 2026-11-20
 status: draft
 ---

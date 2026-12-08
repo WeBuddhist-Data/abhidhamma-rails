@@ -1,8 +1,8 @@
 # Termbase alignment to the reviewed pi-2 Vietnamese rails text (2026-11-20): review fixes (rails/review-fixes-log.tsv, rails/review-fixes-notes.md) and user decisions 2026-11-19 / 2026-11-20. Terms as the reviewed text has them, in citation form; only senses used by changed segments alone.
 ābhilāpe|0	ngôn từ dùng để diễn đạt	review r5 A11 (dhammaniruttābhilāpe «ngôn từ dùng để diễn đạt các hiện tượng»): ^2-718 … ^2-745, ^2-800 (29)
-paññatti|0	sự gọi tên	review r5 A12 (aṭṭhakathā: naming): ^2-725 … ^2-745 (21)
-dhammānaṃ paññatti|0	sự gọi tên những hiện tượng	review r5 A12 («sự gọi tên những hiện tượng ấy»): ^2-725 … ^2-745 (21)
-ñāṇavatthu|0	loại hiểu biết	user decision 2026-11-20 (decision 4): ^2-751 … ^2-760, ^2-766, ^2-767, ^2-792, ^2-803 … ^2-808 (19)
+paññatti|0	chế định	review r5 A12 (aṭṭhakathā: naming): ^2-725 … ^2-745 (21); standard terms third pass 2026-12-05 (APPROVED.md A1, A3, A4, A5, C)
+dhammānaṃ paññatti|0	sự chế định những pháp	review r5 A12 («sự gọi tên những hiện tượng ấy»): ^2-725 … ^2-745 (21); standard terms 2026-12-04; standard terms third pass 2026-12-05 (APPROVED.md A1, A3, A4, A5, C)
+ñāṇavatthu|0	loại trí	user decision 2026-11-20 (decision 4): ^2-751 … ^2-760, ^2-766, ^2-767, ^2-792, ^2-803 … ^2-808 (19); standard terms 2026-12-04
 adhimuccitvā|0	sau khi trải rộng trọn vẹn	review r4 (aṭṭhakathā suppasāritaṃ suvitthataṃ): ^2-645, 651, 655, 661, 665, 671, 675, 681
 pharitvā adhimuccitvā|0	sau khi lan tỏa khắp sau khi trải rộng trọn vẹn	review r4, text «sau khi lan tỏa khắp, sau khi trải rộng trọn vẹn» (comma dropped as before): same 8 segments
 adaṭṭhukamyatā|0	sự mong muốn không nhìn	user decision 2026-11-20 (decision 5): ^2-934
@@ -12,15 +12,15 @@ asavanakamyatā|0	sự mong muốn không lắng nghe	user decision 2026-11-20 (
 anuggahetukamyatā|0	sự mong muốn không học hỏi	user decision 2026-11-20 (decision 5): ^2-U26
 adhāretukamyatā|0	sự mong muốn không ghi nhớ	user decision 2026-11-20 (decision 5): ^2-U26
 cāṭukamyatā|0	sự mong muốn nịnh bợ	user decision 2026-11-20 (decision 5): ^2-862
-samāpattiṃ|0	thành tựu thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-602, ^2-619, ^2-767
-samāpattīsu|0	thành tựu thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-759, ^2-808
-samāpattīnaṃ|0	thành tựu thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-760, ^2-828
-Rūpāvacarārūpāvacarasamāpattiṃ|0	thành tựu thiền thuộc cõi hình sắc và cõi không hình sắc	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-770
-saṅkhārāvasesasamāpattiṃ|0	thành tựu thiền trong đó các sự tạo tác chỉ còn sót lại	user 2026-11-19 samāpatti (family) and review r4: ^2-619
-ākāsānañcāyatanasamāpattiyā|0	thành tựu thiền của lĩnh vực không gian vô tận	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808
-viññāṇañcāyatanasamāpattiyā|0	thành tựu thiền của lĩnh vực thức vô tận	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808
-ākiñcaññāyatanasamāpattiyā|0	thành tựu thiền của lĩnh vực không có gì cả	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808
-nevasaññānāsaññāyatanasamāpattiyā|0	thành tựu thiền của lĩnh vực không phải tri giác cũng không phải không tri giác	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808
+samāpattiṃ|0	nhập thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-602, ^2-619, ^2-767; standard terms 2026-12-04
+samāpattīsu|0	nhập thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-759, ^2-808; standard terms 2026-12-04
+samāpattīnaṃ|0	nhập thiền	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-760, ^2-828; standard terms 2026-12-04
+Rūpāvacarārūpāvacarasamāpattiṃ|0	nhập thiền sắc giới và vô sắc giới	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-770; standard terms 2026-12-04
+saṅkhārāvasesasamāpattiṃ|0	nhập thiền trong đó các hành chỉ còn sót lại	user 2026-11-19 samāpatti (family) and review r4: ^2-619; standard terms 2026-12-04
+ākāsānañcāyatanasamāpattiyā|0	nhập thiền của không vô biên xứ	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808; standard terms 2026-12-04
+viññāṇañcāyatanasamāpattiyā|0	nhập thiền của thức vô biên xứ	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808; standard terms 2026-12-04
+ākiñcaññāyatanasamāpattiyā|0	nhập thiền của vô sở hữu xứ	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808; standard terms 2026-12-04
+nevasaññānāsaññāyatanasamāpattiyā|0	nhập thiền của phi tưởng phi phi tưởng xứ	user 2026-11-19 samāpatti «thành tựu thiền» (family): ^2-808; standard terms 2026-12-04
 samāgamo|0	sự hội tụ	review r3 (samāgamo «sự hội tụ», decision 14): ^2-199
 asamāgamo|0	sự không hội tụ	review r3 (decision 14): ^2-200
 uppalaka|0	bứt tim	review r2 (aṭṭhakathā: winds that wrench the heart), text «gió như bứt tim»: ^2-176
@@ -33,9 +33,9 @@ payirupāsiṃsu|0	đã thân cận	review r5 A10: ^2-813, ^2-818
 bhajanti|0	kết giao	review r5 A10: ^2-813, ^2-818
 bhajiṃsu|0	đã kết giao	review r5 A10: ^2-813, ^2-818
 attha|1	kết quả	review r5 A5 (aṭṭhakathā: attha = result; atthajāpikā / jāpitatthā only): ^2-752, ^2-767
-Atthajāpikā paññā|0	trí tuệ tạo ra kết quả	review r5 A5: ^2-752, ^2-767
-jāpitatthā paññā|0	trí tuệ có kết quả đã được tạo ra	review r5 A5: ^2-752, ^2-767
-yoga|2	trí tuệ	review r5 A13 (yogavihita, aṭṭhakathā: yogo = paññā), text «được tạo dựng bằng trí tuệ»: ^2-768
+Atthajāpikā paññā|0	tuệ tạo ra kết quả	review r5 A5: ^2-752, ^2-767; standard terms 2026-12-04
+jāpitatthā paññā|0	tuệ có kết quả đã được tạo ra	review r5 A5: ^2-752, ^2-767; standard terms 2026-12-04
+yoga|2	tuệ	review r5 A13 (yogavihita, aṭṭhakathā: yogo = paññā), text «được tạo dựng bằng trí tuệ»: ^2-768; standard terms 2026-12-04
 sasaṅkhāra|0	gắng sức	review r5 A14 (aṭṭhakathā: effort): ^2-804
 niggayha|0	đè nén	review r5 A14: ^2-804
 sasaṅkhāraniggayhavāritagato|0	đạt được bằng cách gắng sức đè nén ngăn chặn	review r5 A14, text «đạt được bằng cách gắng sức đè nén, ngăn chặn» (comma dropped): ^2-804

@@ -1,0 +1,598 @@
+file	line	id	kind	old term	new term (stepA) / context (word)
+1-khandhavibhango	32		stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	33	2-9	stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	50		stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	51	2-15	stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	68		stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	69	2-21	stepA:samuppannā|0	sinh khởi	sinh
+1-khandhavibhango	114		stepA:Dukkha|1	khó chịu	khổ
+1-khandhavibhango	114		stepA:samphassaṃ|0	tiếp xúc	xúc
+1-khandhavibhango	114		stepA:sukha|1	dễ chịu	lạc
+2-ayatanavibhango	41	2-164	stepA:gandhā|0	mùi	hương
+2-ayatanavibhango	41	2-164	stepA:gandhaṃ|0	mùi	hương
+2-ayatanavibhango	41	2-164	stepA:gandho|0	mùi	hương
+2-ayatanavibhango	41	2-164	stepA:gandha|0	mùi	hương
+2-ayatanavibhango	45	2-166	stepA:Dukkha|1	khó chịu	khổ
+2-ayatanavibhango	45	2-166	stepA:samphassaṃ|0	tiếp xúc	xúc
+2-ayatanavibhango	45	2-166	stepA:sukha|1	dễ chịu	lạc
+3-dhatuvibhango	8	2-173	stepA:pathavī|0	đất	địa
+3-dhatuvibhango	10		stepA:āpo|0	nước	thủy
+3-dhatuvibhango	11	2-174	stepA:āpo|0	nước	thủy
+3-dhatuvibhango	13		stepA:tejo|0	lửa	hỏa
+3-dhatuvibhango	13		stepA:sammā|0	đúng đắn	chánh
+3-dhatuvibhango	14	2-175	stepA:tejo|0	lửa	hỏa
+3-dhatuvibhango	16		stepA:vāyo|0	gió	phong
+3-dhatuvibhango	17	2-176	stepA:vāyo|0	gió	phong
+3-dhatuvibhango	19		stepA:ākāsa|0	không gian	không
+3-dhatuvibhango	20	2-177	stepA:ākāsa|0	không gian	không
+3-dhatuvibhango	37		stepA:Kāma|0	dục lạc	dục
+3-dhatuvibhango	37		stepA:āvacarā|0	thuộc cõi	giới
+3-dhatuvibhango	37		word	đối tượng	âm, sự gắn tâm chặt chẽ, sự đặt tâm vào đối tượng, tà tư duy, liên quan đến dục lạc – đó 
+3-dhatuvibhango	37		word	thuộc cõi	n trên, những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: các uẩn, các gi
+3-dhatuvibhango	38		stepA:Kodho|0	sự giận dữ	phẫn nộ
+3-dhatuvibhango	42		stepA:avihiṃsā|0	sự không hãm hại	vô hại
+3-dhatuvibhango	42		word	đối tượng	âm, sự gắn tâm chặt chẽ, sự đặt tâm vào đối tượng, chánh tư duy, liên quan đến sự không h
+4-saccavibhango	19	2-195	stepA:vācā|0	lời nói	ngữ
+4-saccavibhango	72		stepA:gāmi|0	dẫn đến	nhân
+4-saccavibhango	76		stepA:sāvako|0	vị đệ tử	vị thanh văn
+4-saccavibhango	79		stepA:ajjhattaṃ|0	ở nơi bản thân	nội phần
+4-saccavibhango	79		stepA:Ajjhatta|0	ở nơi bản thân	nội phần
+4-saccavibhango	92		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+4-saccavibhango	93		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+4-saccavibhango	94		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+5-indriyavibhango	15		stepA:purisa|1	nam tính	nam
+5-indriyavibhango	17		stepA:jīvita|0	sự sống	mạng
+5-indriyavibhango	18		stepA:jīvita|0	sự sống	mạng
+5-indriyavibhango	31		word	hiểu biết	 để tác chứng những pháp ấy vốn đã được hiểu biết trọn vẹn, đã được thấy, đã được đạt đến
+6-paticcasamuppadavibhango	7		stepA:gāmi|0	dẫn đến	nhân
+6-paticcasamuppadavibhango	12	2-226	stepA:vacī|0	lời nói	khẩu
+6-paticcasamuppadavibhango	28		stepA:gāmi|0	dẫn đến	nhân
+6-paticcasamuppadavibhango	38	2-238	stepA:vācā|0	lời nói	ngữ
+6-paticcasamuppadavibhango	61		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	62		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	63		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	64		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	100		stepA:Āyatana|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	100		stepA:āyatanaṃ|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	100		stepA:micchā|0	sai lầm	tà
+6-paticcasamuppadavibhango	100		stepA:maggo|0	con đường	đạo
+6-paticcasamuppadavibhango	100		word	con đường	iữ, sự bám chặt, sự cố chấp, khinh thị, con đường lệch lạc, lối đi sai lầm, sự sai lầm, l
+6-paticcasamuppadavibhango	100		word	lĩnh vực	g lệch lạc, lối đi sai lầm, sự sai lầm, lĩnh vực của các học thuyết ngoại đạo, sự nắm gi
+6-paticcasamuppadavibhango	103		stepA:aniccatā|0	tính vô thường	vô thường
+6-paticcasamuppadavibhango	119		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	129		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	137	2-256	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	140		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	141		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	142		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	143		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	144		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	145		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	146		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	147	2-257	stepA:Āyatana|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	147	2-257	stepA:āyatanaṃ|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	147	2-257	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	147	2-257	word	lĩnh vực	nguyên nhân”? Điều mà là kiến, tà kiến… lĩnh vực của các học thuyết ngoại đạo, sự nắm gi
+6-paticcasamuppadavibhango	149	2-258	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	152		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	153		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	154		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	155		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	156	2-259	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	158	2-260	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	161		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	162		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	163		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	164		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	165		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	166	2-261	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	168	2-262	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	171		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	172		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	173		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	174		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	175		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	176		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	177		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	178		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	179		stepA:Āyatana|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	179		stepA:āyatanaṃ|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	179		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	179		word	lĩnh vực	nguyên nhân”? Điều mà là kiến, tà kiến… lĩnh vực của các học thuyết ngoại đạo, sự nắm gi
+6-paticcasamuppadavibhango	193	2-265	stepA:Āyatana|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	193	2-265	stepA:āyatanaṃ|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	193	2-265	word	lĩnh vực	 ưng với ái”? Điều mà là kiến, tà kiến… lĩnh vực của các học thuyết ngoại đạo, sự nắm gi
+6-paticcasamuppadavibhango	209		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	219		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	244		stepA:Āyatana|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	244		stepA:āyatanaṃ|1	lĩnh vực	xứ
+6-paticcasamuppadavibhango	244		word	lĩnh vực	yên cho thủ”? Điều mà là kiến, tà kiến… lĩnh vực của các học thuyết ngoại đạo, sự nắm gi
+6-paticcasamuppadavibhango	248		stepA:aniccatā|0	tính vô thường	vô thường
+6-paticcasamuppadavibhango	271		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	276		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	287		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	292		stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	397	2-306	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	407	2-308	stepA:Hetu|1	nguyên nhân	nhân
+6-paticcasamuppadavibhango	413	2-311	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	460	2-324	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	516	2-343	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	520	2-345	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	536	2-350	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	540	2-352	stepA:vipāka|0	quả của nghiệp	dị thục quả
+6-paticcasamuppadavibhango	553		stepA:aniccatā|0	tính vô thường	vô thường
+7-satipatthanavibhango	13	2-357	stepA:anupassī|0	quán sát	thường quán
+7-satipatthanavibhango	53	2-368	stepA:anupassī|0	quán sát	thường quán
+7-satipatthanavibhango	71	2-375	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	73	2-376	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	75	2-377	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	77	2-378	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	79	2-379	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	83	2-381	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	85	2-382	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	87	2-383	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	89	2-384	stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	91		stepA:padaṃ|0	điều	giới
+7-satipatthanavibhango	98	2-387	stepA:paṭṭhānā|0	sự thiết lập	xứ
+8-sammappadhanavibhango	17	2-396	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	29	2-402	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	33	2-404	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	39		stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	56	2-414	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	60	2-416	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	64	2-418	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	78	2-425	stepA:padhāna|0	nỗ lực	cần
+8-sammappadhanavibhango	80		stepA:padaṃ|0	điều	giới
+9-iddhipadavibhango	9	2-432	stepA:padhāna|0	nỗ lực	cần
+9-iddhipadavibhango	15		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	21	2-435	stepA:padhāna|0	nỗ lực	cần
+9-iddhipadavibhango	27		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	33	2-438	stepA:padhāna|0	nỗ lực	cần
+9-iddhipadavibhango	39		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	45	2-441	stepA:padhāna|0	nỗ lực	cần
+9-iddhipadavibhango	51		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	68		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	80		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	92		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	104		stepA:Iddhi|0	thần thông	như ý
+9-iddhipadavibhango	110	2-458	stepA:padaṃ|0	điều	giới
+9-iddhipadavibhango	112	2-459	stepA:padaṃ|0	điều	giới
+9-iddhipadavibhango	114	2-460	stepA:padaṃ|0	điều	giới
+9-iddhipadavibhango	116		stepA:padaṃ|0	điều	giới
+9-iddhipadavibhango	123	2-463	stepA:pādā|0	nền tảng	túc
+10-bojjhangavibhango	17		word	hiểu biết	 phần cũng là niệm giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	17		word	hiểu biết	 phần cũng là niệm giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	18		stepA:vicayo|0	sự tìm hiểu	trạch
+10-bojjhangavibhango	18		stepA:vicayo|0	Sự tìm hiểu	Trạch
+10-bojjhangavibhango	18		stepA:vicaya|0	sự tìm hiểu	trạch
+10-bojjhangavibhango	18		stepA:vicaya|0	Sự tìm hiểu	Trạch
+10-bojjhangavibhango	18		word	hiểu biết	cũng là trạch pháp giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	18		word	hiểu biết	cũng là trạch pháp giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	19		word	hiểu biết	n cũng là tinh tấn giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	19		word	hiểu biết	m cũng là tinh tấn giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	20		word	hiểu biết	 hữu tứ cũng là hỷ giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	20		word	hiểu biết	m vô tứ cũng là hỷ giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	21		word	hiểu biết	n cũng là khinh an giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	21		word	hiểu biết	n cũng là khinh an giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	22		word	hiểu biết	ữu tứ cũng là định giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	22		word	hiểu biết	vô tứ cũng là định giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	23	2-469	word	hiểu biết	ội phần cũng là xả giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	23	2-469	word	hiểu biết	ại phần cũng là xả giác chi, dẫn đến sự hiểu biết trực tiếp, đến sự giác ngộ hoàn toàn, đ
+10-bojjhangavibhango	27		stepA:nirodha|0	sự chấm dứt	diệt
+10-bojjhangavibhango	46		stepA:padaṃ|0	điều	giới
+10-bojjhangavibhango	47	2-476	stepA:padaṃ|0	điều	giới
+10-bojjhangavibhango	58		stepA:padaṃ|0	điều	giới
+10-bojjhangavibhango	59		stepA:padaṃ|0	điều	giới
+11-maggangavibhango	7		stepA:gāmi|0	dẫn đến	nhân
+11-maggangavibhango	11		stepA:sāvako|0	vị đệ tử	vị thanh văn
+11-maggangavibhango	14	2-487	stepA:ajjhattaṃ|0	ở nơi bản thân	nội phần
+11-maggangavibhango	14	2-487	stepA:Ajjhatta|0	ở nơi bản thân	nội phần
+11-maggangavibhango	18		stepA:nirodha|0	sự chấm dứt	diệt
+11-maggangavibhango	28		word	đối tượng	âm, sự gắn tâm chặt chẽ, sự đặt tâm vào đối tượng, chánh tư duy, đạo chi, nằm trong đạo –
+11-maggangavibhango	29		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+11-maggangavibhango	30		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+11-maggangavibhango	31		stepA:veramaṇī|0	sự kiềm chế	sự tránh xa
+11-maggangavibhango	48		stepA:padaṃ|0	điều	giới
+11-maggangavibhango	49	2-497	stepA:padaṃ|0	điều	giới
+11-maggangavibhango	61		stepA:padaṃ|0	điều	giới
+11-maggangavibhango	62		stepA:padaṃ|0	điều	giới
+12-jhanavibhango	5	2-508	stepA:Sikkhā|0	tu học	học
+12-jhanavibhango	5	2-508	stepA:bhojane|0	ăn uống	thực
+12-jhanavibhango	5	2-508	stepA:satiṃ|0	tỉnh thức	niệm
+12-jhanavibhango	5	2-508	stepA:gutta|0	phòng hộ	thu thúc
+12-jhanavibhango	5	2-508	stepA:senāsana|0	chỗ ở	sàng tọa
+12-jhanavibhango	22		stepA:sāvakehi|0	đệ tử	thanh văn
+12-jhanavibhango	23	2-514	stepA:sāvakehi|0	đệ tử	thanh văn
+12-jhanavibhango	25	2-515	word	gắn liền	 thúc, cần được xử lý bằng sự khởi tâm, gắn liền với sự chú tâm – những điều này được gọ
+12-jhanavibhango	27	2-516	stepA:Sikkhā|0	tu học	học
+12-jhanavibhango	29		stepA:gutta|0	phòng hộ	thu thúc
+12-jhanavibhango	31	2-517	stepA:gutta|0	phòng hộ	thu thúc
+12-jhanavibhango	33		stepA:bhojane|0	ăn uống	thực
+12-jhanavibhango	34		stepA:bhojane|0	ăn uống	thực
+12-jhanavibhango	35	2-518	stepA:bhojane|0	ăn uống	thực
+12-jhanavibhango	35	2-518	stepA:mattaññutā|0	sự biết tiết độ	tri độ
+12-jhanavibhango	37	2-519	word	chướng ngại	ng sạch hoàn toàn tâm khỏi các pháp gây chướng ngại; vào canh đầu của đêm, bằng việc đi kin
+12-jhanavibhango	37	2-519	word	chướng ngại	ng sạch hoàn toàn tâm khỏi các pháp gây chướng ngại; vào canh giữa của đêm, vị ấy nằm nghiê
+12-jhanavibhango	37	2-519	word	chướng ngại	ng sạch hoàn toàn tâm khỏi các pháp gây chướng ngại. Như vậy, vị tỳ-khưu chuyên tâm thực hà
+12-jhanavibhango	49	2-525	stepA:vicayo|0	sự tìm hiểu	trạch
+12-jhanavibhango	51	2-526	stepA:senāsana|0	chỗ ở	sàng tọa
+12-jhanavibhango	53	2-527	stepA:senāsana|0	chỗ ở	sàng tọa
+12-jhanavibhango	55	2-528	stepA:senāsana|0	chỗ ở	sàng tọa
+12-jhanavibhango	63	2-532	stepA:senāsana|0	chỗ ở	sàng tọa
+12-jhanavibhango	86		stepA:Kodho|0	sự giận dữ	phẫn nộ
+12-jhanavibhango	147	2-564	stepA:Kāma|0	dục lạc	dục
+12-jhanavibhango	150		word	đối tượng	âm, sự gắn tâm chặt chẽ, sự đặt tâm vào đối tượng, chánh tư duy – đó được gọi là “tầm”.
+12-jhanavibhango	151	2-565	word	đối tượng	át sao, sự gắn kết liên tục của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọ
+12-jhanavibhango	151	2-565	word	đối tượng	 của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọi là tứ. Như vậy, vị ấy có 
+12-jhanavibhango	169	2-572	word	đối tượng	át sao, sự gắn kết liên tục của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọ
+12-jhanavibhango	169	2-572	word	đối tượng	 của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọi là “tứ”. Như vậy, tầm này
+12-jhanavibhango	179	2-576	word	đối tượng	át sao, sự gắn kết liên tục của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọ
+12-jhanavibhango	179	2-576	word	đối tượng	 của tâm với đối tượng, sự theo dõi sát đối tượng – đó được gọi là “tứ”. Như vậy, tầm này
+12-jhanavibhango	248	2-605	stepA:ākāsa|0	không gian	không
+12-jhanavibhango	248	2-605	stepA:ākāsa|0	Không gian	Không
+12-jhanavibhango	258	2-610	stepA:ākāsa|0	không gian	không
+12-jhanavibhango	356	2-638	stepA:ajjhattaṃ|0	ở nơi bản thân	nội phần
+12-jhanavibhango	356	2-638	stepA:Ajjhatta|0	ở nơi bản thân	nội phần
+14-sikkhapadavibhango	7		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	8		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	9		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	10	2-704	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	12		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	15		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	16		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	17		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	18	2-706	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	20		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	21	2-707	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	25		stepA:vīmaṃsā|0	sự thẩm xét	thẩm
+14-sikkhapadavibhango	25		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	26		stepA:vīmaṃsā|0	sự thẩm xét	thẩm
+14-sikkhapadavibhango	26		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	27		stepA:vīmaṃsā|0	sự thẩm xét	thẩm
+14-sikkhapadavibhango	27		stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	28	2-709	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	30	2-710	stepA:ādānā|0	lấy	trộm cắp
+14-sikkhapadavibhango	30	2-710	stepA:vīmaṃsā|0	sự thẩm xét	thẩm
+14-sikkhapadavibhango	30	2-710	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	32	2-711	stepA:padaṃ|0	điều	giới
+14-sikkhapadavibhango	34		stepA:Sikkhā|0	tu học	học
+14-sikkhapadavibhango	35	2-712	stepA:Sikkhā|0	tu học	học
+14-sikkhapadavibhango	37		stepA:Sikkhā|0	tu học	học
+14-sikkhapadavibhango	37		stepA:gāmi|0	dẫn đến	nhân
+15-patisambhidavibhango	7	2-718	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	11	2-719	stepA:gāmi|0	dẫn đến	nhân
+15-patisambhidavibhango	23	2-722	stepA:gāmi|0	dẫn đến	nhân
+15-patisambhidavibhango	25	2-723	stepA:gāmi|0	dẫn đến	nhân
+15-patisambhidavibhango	30		stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	38	2-725	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	38	2-725	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	41	2-726	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	41	2-726	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	44	2-727	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	44	2-727	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	47	2-728	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	47	2-728	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	50	2-729	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	50	2-729	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	55	2-730	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	55	2-730	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	58	2-731	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	58	2-731	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	63	2-732	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	63	2-732	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	63	2-732	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	63	2-732	stepA:vipāka|0	quả của nghiệp	dị thục quả
+15-patisambhidavibhango	66	2-733	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	66	2-733	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	66	2-733	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	66	2-733	stepA:vipāka|0	quả của nghiệp	dị thục quả
+15-patisambhidavibhango	68	2-734	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	68	2-734	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	68	2-734	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	71	2-735	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	71	2-735	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	71	2-735	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	74	2-736	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	74	2-736	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	74	2-736	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	77	2-737	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	77	2-737	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	80	2-738	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	80	2-738	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	83	2-739	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	83	2-739	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	86	2-740	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	86	2-740	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	89	2-741	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	89	2-741	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	89	2-741	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	89	2-741	stepA:vipāka|0	quả của nghiệp	dị thục quả
+15-patisambhidavibhango	92	2-742	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	92	2-742	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	92	2-742	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	97	2-743	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	97	2-743	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	97	2-743	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	100	2-744	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	100	2-744	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	100	2-744	stepA:samuppannā|0	sinh khởi	sinh
+15-patisambhidavibhango	103	2-745	stepA:nirutti|0	cách diễn đạt	từ
+15-patisambhidavibhango	103	2-745	stepA:attha|0	ý nghĩa	nghĩa
+15-patisambhidavibhango	128		word	hiểu biết	Cả bốn loại hiểu biết thông suốt đều không phải là kiết sử… k
+16-nanavibhango	158		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	167		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	168	2-754	stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	173		stepA:pañcaṅgiko|0	gồm năm chi phần	ngũ chi
+16-nanavibhango	179		word	hiểu biết	(1) Tuệ trong sáu loại hiểu biết trực tiếp.
+16-nanavibhango	205		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	205		stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	292		stepA:arahato|0	bậc A-la-hán	bậc Ứng Cúng
+16-nanavibhango	292		stepA:abhiññaṃ|0	sự hiểu biết trực tiếp	đắc
+16-nanavibhango	292		word	hiểu biết	 của bậc A-la-hán đang làm sinh khởi sự hiểu biết trực tiếp, đang làm sinh khởi nhập thiề
+16-nanavibhango	292		word	hiểu biết	m duy tác vô ký của bậc A-la-hán khi sự hiểu biết trực tiếp đã sinh khởi, khi nhập thiền 
+16-nanavibhango	299		word	lĩnh vực	 được tạo dựng bằng tuệ, hoặc trong các lĩnh vực học thuật được tạo dựng bằng tuệ, hoặc 
+16-nanavibhango	300		word	lĩnh vực	 được tạo dựng bằng tuệ, hoặc trong các lĩnh vực học thuật được tạo dựng bằng tuệ, hoặc 
+16-nanavibhango	376		stepA:Ñāṇa|0	hiểu biết	trí
+16-nanavibhango	376		stepA:sammā|0	đúng đắn	chánh
+16-nanavibhango	376		stepA:ñāṇaṃ|0	hiểu biết	trí
+16-nanavibhango	376		word	hiểu biết	c hành đúng đắn, những người đã tự mình hiểu biết trực tiếp, tác chứng thế gian này và th
+16-nanavibhango	381		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	383	2-794	stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	383	2-794	stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	383	2-794	stepA:padaṃ|0	điều	giới
+16-nanavibhango	388		stepA:Ñāṇa|0	hiểu biết	trí
+16-nanavibhango	388		stepA:ñāṇaṃ|0	hiểu biết	trí
+16-nanavibhango	388		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	388		stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	388		stepA:padaṃ|0	điều	giới
+16-nanavibhango	388		word	hiểu biết	hay bà-la-môn nào trong thời quá khứ đã hiểu biết trực tiếp khổ  , đã hiểu biết trực tiếp
+16-nanavibhango	388		word	hiểu biết	uá khứ đã hiểu biết trực tiếp khổ  , đã hiểu biết trực tiếp khổ tập, đã hiểu biết trực ti
+16-nanavibhango	388		word	hiểu biết	ổ  , đã hiểu biết trực tiếp khổ tập, đã hiểu biết trực tiếp khổ diệt, đã hiểu biết trực t
+16-nanavibhango	388		word	hiểu biết	ập, đã hiểu biết trực tiếp khổ diệt, đã hiểu biết trực tiếp cách thực hành dẫn đến khổ di
+16-nanavibhango	388		word	hiểu biết	h thực hành dẫn đến khổ diệt, thì họ đã hiểu biết trực tiếp chính khổ này, đã hiểu biết t
+16-nanavibhango	388		word	hiểu biết	ã hiểu biết trực tiếp chính khổ này, đã hiểu biết trực tiếp chính khổ tập này, đã hiểu bi
+16-nanavibhango	388		word	hiểu biết	ểu biết trực tiếp chính khổ tập này, đã hiểu biết trực tiếp chính khổ diệt này, đã hiểu b
+16-nanavibhango	388		word	hiểu biết	u biết trực tiếp chính khổ diệt này, đã hiểu biết trực tiếp chính cách thực hành dẫn đến 
+16-nanavibhango	388		word	hiểu biết	y bà-la-môn nào trong thời tương lai sẽ hiểu biết trực tiếp khổ, sẽ hiểu biết trực tiếp k
+16-nanavibhango	388		word	hiểu biết	ương lai sẽ hiểu biết trực tiếp khổ, sẽ hiểu biết trực tiếp khổ tập, sẽ hiểu biết trực ti
+16-nanavibhango	388		word	hiểu biết	khổ, sẽ hiểu biết trực tiếp khổ tập, sẽ hiểu biết trực tiếp khổ diệt, sẽ hiểu biết trực t
+16-nanavibhango	388		word	hiểu biết	ập, sẽ hiểu biết trực tiếp khổ diệt, sẽ hiểu biết trực tiếp cách thực hành dẫn đến khổ di
+16-nanavibhango	388		word	hiểu biết	h thực hành dẫn đến khổ diệt, thì họ sẽ hiểu biết trực tiếp chính khổ này, sẽ hiểu biết t
+16-nanavibhango	388		word	hiểu biết	ẽ hiểu biết trực tiếp chính khổ này, sẽ hiểu biết trực tiếp chính khổ tập này, sẽ hiểu bi
+16-nanavibhango	388		word	hiểu biết	ểu biết trực tiếp chính khổ tập này, sẽ hiểu biết trực tiếp chính khổ diệt này, sẽ hiểu b
+16-nanavibhango	388		word	hiểu biết	u biết trực tiếp chính khổ diệt này, sẽ hiểu biết trực tiếp chính cách thực hành dẫn đến 
+16-nanavibhango	397		word	hiểu biết	ục lạc, nhưng không thấu triệt các loại hiểu biết trực tiếp, cũng không thấu triệt các đế
+16-nanavibhango	398		word	hiểu biết	ác dục lạc nhờ tuệ, thấu triệt các loại hiểu biết trực tiếp nhưng không thấu triệt các đế
+16-nanavibhango	402		stepA:Kāma|0	dục lạc	dục
+16-nanavibhango	407	2-800	stepA:attha|0	ý nghĩa	nghĩa
+16-nanavibhango	410		word	hiểu biết	khởi định một cách khó nhọc, vất vả, và hiểu biết trực tiếp trạng thái ấy một cách chậm c
+16-nanavibhango	411		word	hiểu biết	khởi định một cách khó nhọc, vất vả, và hiểu biết trực tiếp trạng thái ấy một cách nhanh 
+16-nanavibhango	412		word	hiểu biết	t cách không khó nhọc, không vất vả, và hiểu biết trực tiếp trạng thái ấy một cách chậm c
+16-nanavibhango	413	2-801	word	hiểu biết	t cách không khó nhọc, không vất vả, và hiểu biết trực tiếp trạng thái ấy một cách nhanh 
+16-nanavibhango	416		word	ý muốn	 gì? Nơi người không đạt được định theo ý muốn, lan tỏa cảnh ra một phạm vi nhỏ, điều 
+16-nanavibhango	417		word	ý muốn	 gì? Nơi người không đạt được định theo ý muốn, lan tỏa cảnh ra một phạm vi rộng rãi, 
+16-nanavibhango	418		word	ý muốn	iểu là gì? Nơi người đạt được định theo ý muốn, lan tỏa cảnh ra một phạm vi nhỏ, điều 
+16-nanavibhango	419		word	ý muốn	ợng là gì? Nơi người đạt được định theo ý muốn, lan tỏa cảnh ra một phạm vi rộng rãi, 
+16-nanavibhango	420		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	422	2-802	stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	422	2-802	stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	422	2-802	stepA:padaṃ|0	điều	giới
+16-nanavibhango	424		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	426		stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	426		stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	426		stepA:padaṃ|0	điều	giới
+16-nanavibhango	431		stepA:pañcaṅgiko|0	gồm năm chi phần	ngũ chi
+16-nanavibhango	437		stepA:Iddhi|0	thần thông	như ý
+16-nanavibhango	437		stepA:Ñāṇa|0	hiểu biết	trí
+16-nanavibhango	437		stepA:ñāṇaṃ|0	hiểu biết	trí
+16-nanavibhango	437		stepA:ñāṇavatthu|0	loại hiểu biết	loại trí
+16-nanavibhango	437		word	hiểu biết	Ở đây, tuệ trong sáu loại hiểu biết trực tiếp là gì? Trí về các loại thần t
+16-nanavibhango	437		word	hiểu biết	tận các lậu – đây là tuệ trong sáu loại hiểu biết trực tiếp. Như vậy là các loại trí theo
+16-nanavibhango	457		stepA:attha|0	ý nghĩa	nghĩa
+16-nanavibhango	458		stepA:bhava|0	hiện hữu	hữu
+16-nanavibhango	471	2-811	stepA:gāmi|0	dẫn đến	nhân
+16-nanavibhango	471	2-811	stepA:paṭipadaṃ|0	cách thực hành	hành
+16-nanavibhango	471	2-811	stepA:padaṃ|0	Điều	Giới
+16-nanavibhango	507	2-827	stepA:sammā|0	đúng đắn	chánh
+16-nanavibhango	514		stepA:ajjhattaṃ|0	ở nơi bản thân	nội phần
+16-nanavibhango	514		stepA:bahiddhā|0	ở bên ngoài bản thân	ngoại phần
+16-nanavibhango	514		stepA:Ajjhatta|0	ở nơi bản thân	nội phần
+16-nanavibhango	529		stepA:Ñāṇa|0	hiểu biết	trí
+16-nanavibhango	529		stepA:ñāṇaṃ|0	hiểu biết	trí
+16-nanavibhango	529		word	hiểu biết	lậu, Như Lai ngay trong đời này tự mình hiểu biết trực tiếp, tác chứng, chứng nhập và an 
+17-khuddakavatthuvibhango	5		stepA:Iddhi|0	thần thông	như ý
+17-khuddakavatthuvibhango	5		stepA:paṭibhāna|0	tài ứng đáp	biện
+17-khuddakavatthuvibhango	5		stepA:jīvita|0	sự sống	mạng
+17-khuddakavatthuvibhango	15		stepA:Magga|0	con đường	đạo
+17-khuddakavatthuvibhango	15		stepA:āyatanāni|1	lĩnh vực	xứ
+17-khuddakavatthuvibhango	15		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	15		word	lĩnh vực	nỗi sợ hãi; (14) ba sự tăm tối; (15) ba lĩnh vực của các học thuyết ngoại đạo; (16) ba s
+17-khuddakavatthuvibhango	15		word	con đường	sự chú tâm không khôn ngoan, sự đi theo con đường lệch lạc, sự co rút của tâm.
+17-khuddakavatthuvibhango	30		stepA:mūlāni|0	gốc rễ	căn
+17-khuddakavatthuvibhango	30		stepA:mūlā|0	gốc rễ	căn
+17-khuddakavatthuvibhango	30		word	gốc rễ	(1) Sáu gốc rễ của tranh cãi, (2) sáu ái do dục, (3) s
+17-khuddakavatthuvibhango	40		stepA:vādā|1	nói	ngữ
+17-khuddakavatthuvibhango	50		stepA:micchā|0	sai lầm	tà
+17-khuddakavatthuvibhango	50		word	con đường	 mười chỗ dựa của sự oán giận, (3) mười con đường nghiệp bất thiện, (4) mười kiết sử, (5)
+17-khuddakavatthuvibhango	64	2-844	stepA:Iddhi|0	thần thông	như ý
+17-khuddakavatthuvibhango	64	2-844	stepA:paṭibhāna|0	tài ứng đáp	biện
+17-khuddakavatthuvibhango	64	2-844	stepA:jīvita|0	sự sống	mạng
+17-khuddakavatthuvibhango	72	2-846	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	84	2-849	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	88	2-850	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	152	2-866	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật  , hoặc sự học hỏi, hoặc tài 
+17-khuddakavatthuvibhango	156	2-867	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	160	2-868	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	164	2-869	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	168	2-870	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	172	2-871	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	212	2-881	word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	224	2-884	word	lĩnh vực	ấu ác, hoặc ngành thủ công xấu ác, hoặc lĩnh vực học thuật xấu ác, hoặc sự học hỏi xấu á
+17-khuddakavatthuvibhango	248		word	lĩnh vực	c ngành nghề, hoặc ngành thủ công, hoặc lĩnh vực học thuật, hoặc sự học hỏi, hoặc tài ứn
+17-khuddakavatthuvibhango	276	2-895	stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	320		stepA:vācā|0	lời nói	ngữ
+17-khuddakavatthuvibhango	320		stepA:vācā|0	Lời nói	Ngữ
+17-khuddakavatthuvibhango	326	2-905	stepA:bhojane|0	ăn uống	thực
+17-khuddakavatthuvibhango	336	2-907	word	hiểu biết	g có sự cúng tế… những người đã tự mình hiểu biết trực tiếp, tác chứng thế gian này và th
+17-khuddakavatthuvibhango	348		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	348		stepA:nirodha|0	sự chấm dứt	diệt
+17-khuddakavatthuvibhango	349		stepA:Kodho|0	sự giận dữ	phẫn nộ
+17-khuddakavatthuvibhango	350	2-909	stepA:gāmi|0	dẫn đến	nhân
+17-khuddakavatthuvibhango	355		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	361		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	362		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	370		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	380		stepA:vacī|0	lời nói	khẩu
+17-khuddakavatthuvibhango	381	2-913	stepA:vacī|0	lời nói	khẩu
+17-khuddakavatthuvibhango	386		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	387		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	393		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	394		stepA:Sikkhā|0	tu học	học
+17-khuddakavatthuvibhango	415		stepA:nirodha|0	sự chấm dứt	diệt
+17-khuddakavatthuvibhango	418	2-918	stepA:nirodha|0	sự chấm dứt	diệt
+17-khuddakavatthuvibhango	423		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	424		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	426		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	445	2-17-4-15-0	stepA:āyatanāni|1	lĩnh vực	xứ
+17-khuddakavatthuvibhango	445	2-17-4-15-0	word	lĩnh vực	##### (15) Ba lĩnh vực của các học thuyết ngoại đạo ^2-17-4-15
+17-khuddakavatthuvibhango	447	2-923	stepA:āyatanāni|1	lĩnh vực	xứ
+17-khuddakavatthuvibhango	447	2-923	word	lĩnh vực	Ở đây, ba lĩnh vực của các học thuyết ngoại đạo là những g
+17-khuddakavatthuvibhango	447	2-923	word	lĩnh vực	ều không có nhân, vô duyên” – đây là ba lĩnh vực của các học thuyết ngoại đạo. ^2-923
+17-khuddakavatthuvibhango	467	2-U4	stepA:vacī|0	lời nói	khẩu
+17-khuddakavatthuvibhango	479	2-U7	stepA:vacī|0	lời nói	khẩu
+17-khuddakavatthuvibhango	487	2-U8	stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	491	2-U9	word	hiểu biết	g có sự cúng tế… những người đã tự mình hiểu biết trực tiếp, tác chứng thế gian này và th
+17-khuddakavatthuvibhango	503	2-U11	stepA:vācā|0	lời nói	ngữ
+17-khuddakavatthuvibhango	515	2-U13	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	523	2-U14	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	527	2-U15	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	531	2-929	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	539	2-U17	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	551	2-U19	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	575	2-U23	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	595	2-U26	stepA:aṭṭhaṅgiko|0	gồm tám chi phần	bát chi
+17-khuddakavatthuvibhango	615	2-936	stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	617	2-17-4-58-0	stepA:Magga|0	con đường	đạo
+17-khuddakavatthuvibhango	617	2-17-4-58-0	word	con đường	##### (b) Sự đi theo con đường lệch lạc ^2-17-4-58-0
+17-khuddakavatthuvibhango	619	2-U30	stepA:Magga|0	con đường	đạo
+17-khuddakavatthuvibhango	619	2-U30	stepA:maggo|0	con đường	đạo
+17-khuddakavatthuvibhango	619	2-U30	word	con đường	Ở đây, sự đi theo con đường lệch lạc là gì? Ở đây, con đường lệch l
+17-khuddakavatthuvibhango	619	2-U30	word	con đường	i theo con đường lệch lạc là gì? Ở đây, con đường lệch lạc là gì? Tà kiến, tà tư duy, tà 
+17-khuddakavatthuvibhango	619	2-U30	word	con đường	tấn, tà niệm, tà định – đó được gọi là “con đường lệch lạc”. Điều mà là sự đi theo, sự th
+17-khuddakavatthuvibhango	619	2-U30	word	con đường	sự gắn bó mật thiết, sự nghiêng về phía con đường lệch lạc này – đó được gọi là “sự đi th
+17-khuddakavatthuvibhango	619	2-U30	word	con đường	ch lạc này – đó được gọi là “sự đi theo con đường lệch lạc”. ^2-U30
+17-khuddakavatthuvibhango	634	2-U32	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	638	2-U33	stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	646	2-U35	stepA:gāmi|0	dẫn đến	nhân
+17-khuddakavatthuvibhango	654	2-U36	stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	658	2-U37	word	hiểu biết	g có sự cúng tế… những người đã tự mình hiểu biết trực tiếp, tác chứng thế gian này và th
+17-khuddakavatthuvibhango	666	2-U39	stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	670	2-939	stepA:Hetu|1	nguyên nhân	nhân
+17-khuddakavatthuvibhango	678	2-U41	stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	708		stepA:Sacca|0	sự thật	đế
+17-khuddakavatthuvibhango	735	2-941	stepA:Sikkhā|0	tu học	học
+17-khuddakavatthuvibhango	751	2-U56	stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	751	2-U56	stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	751	2-U56	stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	751	2-U56	stepA:atta|0	Tự ngã	Ngã
+17-khuddakavatthuvibhango	772		stepA:Kāma|0	dục lạc	dục
+17-khuddakavatthuvibhango	772		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	773		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	774		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	775		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	776		stepA:vādā|1	nói	ngữ
+17-khuddakavatthuvibhango	776		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	781	2-17-7-1-0	stepA:mūlāni|0	gốc rễ	căn
+17-khuddakavatthuvibhango	781	2-17-7-1-0	stepA:mūlā|0	gốc rễ	căn
+17-khuddakavatthuvibhango	781	2-17-7-1-0	word	gốc rễ	##### (1) Sáu gốc rễ của tranh cãi ^2-17-7-1-0
+17-khuddakavatthuvibhango	783	2-944	stepA:mūlāni|0	gốc rễ	căn
+17-khuddakavatthuvibhango	783	2-944	stepA:mūlā|0	gốc rễ	căn
+17-khuddakavatthuvibhango	783	2-944	word	gốc rễ	Ở đây, sáu gốc rễ của tranh cãi là những gì? Phẫn nộ, von
+17-khuddakavatthuvibhango	783	2-944	word	gốc rễ	khinh thị về kiến của mình – đây là sáu gốc rễ của tranh cãi. ^2-944
+17-khuddakavatthuvibhango	799	2-945	stepA:Sikkhā|0	tu học	học
+17-khuddakavatthuvibhango	835		stepA:Sacca|0	sự thật	đế
+17-khuddakavatthuvibhango	835		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	835		stepA:atta|0	Tự ngã	Ngã
+17-khuddakavatthuvibhango	866		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	866		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	866		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	866		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	867		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	867		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	867		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	867		stepA:āvacaro|0	thuộc cõi	giới
+17-khuddakavatthuvibhango	867		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	867		word	thuộc cõi	iệt. Thưa ngài, còn có một tự ngã khác, thuộc cõi trời, có sắc, dục giới, dùng đoàn thực.
+17-khuddakavatthuvibhango	868		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	868		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	868		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	868		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	868		word	thuộc cõi	iệt. Thưa ngài, còn có một tự ngã khác, thuộc cõi trời, có sắc, do ý tạo thành, đầy đủ mọ
+17-khuddakavatthuvibhango	869		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	869		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	869		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	869		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	870		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	870		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	870		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	870		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	871		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	871		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	871		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	871		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	872		stepA:bhava|0	hiện hữu	hữu
+17-khuddakavatthuvibhango	872		stepA:vibhava|0	không còn hiện hữu	ly hữu
+17-khuddakavatthuvibhango	872		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	872		stepA:atta|0	tự ngã	ngã
+17-khuddakavatthuvibhango	872		stepA:atta|0	Tự ngã	Ngã
+17-khuddakavatthuvibhango	903	2-956	stepA:micchā|0	sai lầm	tà
+17-khuddakavatthuvibhango	908		word	hiểu biết	i – “Lời nói của ông, kẻ ngu dốt, thiếu hiểu biết, thì có ích gì! Ông mà cũng nghĩ là có 
+17-khuddakavatthuvibhango	941	2-963	stepA:vādā|1	nói	ngữ
+17-khuddakavatthuvibhango	962	2-17-11-3-0	word	con đường	##### (3) Mười con đường nghiệp bất thiện ^2-17-11-3-0
+17-khuddakavatthuvibhango	964	2-968	word	con đường	Ở đây, mười con đường nghiệp bất thiện là những gì? Sát sinh,
+17-khuddakavatthuvibhango	964	2-968	word	con đường	tham ác, sân độc, tà kiến – đây là mười con đường nghiệp bất thiện. ^2-968
+17-khuddakavatthuvibhango	972	2-970	stepA:micchā|0	sai lầm	tà
+17-khuddakavatthuvibhango	976	2-971	stepA:sammā|0	đúng đắn	chánh
+17-khuddakavatthuvibhango	976	2-971	word	hiểu biết	c hành đúng đắn, những người đã tự mình hiểu biết trực tiếp, tác chứng thế gian này và th
+17-khuddakavatthuvibhango	1033		stepA:uccheda|0	sự đoạn diệt	đoạn
+17-khuddakavatthuvibhango	1033		stepA:vādā|1	nói	ngữ
+18-dhammahadayavibhango	245		stepA:āvacarā|0	thuộc cõi	giới
+18-dhammahadayavibhango	245		word	thuộc cõi	n trên, những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: các uẩn, các gi
+18-dhammahadayavibhango	247		stepA:āvacarā|0	thuộc cõi	giới
+18-dhammahadayavibhango	247		word	thuộc cõi	n trên, những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: tâm và các tâm 
+18-dhammahadayavibhango	249		stepA:āvacarā|0	thuộc cõi	giới
+18-dhammahadayavibhango	249		word	thuộc cõi	n trên, những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này: tâm và các tâm 
+18-dhammahadayavibhango	274		stepA:Kāma|0	dục lạc	dục
+18-dhammahadayavibhango	304		stepA:Kāma|0	dục lạc	dục
+18-dhammahadayavibhango	313	2-18-7-0	word	hiểu biết	#### Mục về những gì cần được hiểu biết trực tiếp và các điều khác ^2-18-7-0
+18-dhammahadayavibhango	315	2-1030	word	hiểu biết	Trong năm uẩn, bao nhiêu uẩn cần được hiểu biết trực tiếp, bao nhiêu uẩn cần được biến 
+18-dhammahadayavibhango	315	2-1030	word	hiểu biết	g bảy loại tâm, bao nhiêu loại cần được hiểu biết trực tiếp, bao nhiêu loại cần được biến
+18-dhammahadayavibhango	317		word	hiểu biết	Sắc uẩn cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	317		word	hiểu biết	ng cần được tác chứng. Bốn uẩn cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	318		word	hiểu biết	Mười xứ cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	318		word	hiểu biết	ông cần được tác chứng. Hai xứ cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	319		word	hiểu biết	Mười sáu giới cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	319		word	hiểu biết	g cần được tác chứng. Hai giới cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	320		word	hiểu biết	Tập đế cần được hiểu biết trực tiếp, cần được biến tri, cần đoạn 
+18-dhammahadayavibhango	320		word	hiểu biết	ông cần được tác chứng. Đạo đế cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	320		word	hiểu biết	ng cần được tác chứng. Diệt đế cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	320		word	hiểu biết	ập, cần được tác chứng. Khổ đế cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	321		word	hiểu biết	Chín quyền cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	321		word	hiểu biết	g cần được tác chứng. Ưu quyền cần được hiểu biết trực tiếp, cần được biến tri, cần đoạn 
+18-dhammahadayavibhango	321		word	hiểu biết	ợc tác chứng. Tri vị tri quyền cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	321		word	hiểu biết	ợc tác chứng. Tri dĩ tri quyền cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	321		word	hiểu biết	ợc tác chứng. Tri cụ tri quyền cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	321		word	hiểu biết	, cần được tác chứng. Ba quyền cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	321		word	hiểu biết	 cần được tác chứng. Sáu quyền cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	322		word	hiểu biết	Ba nhân bất thiện cần được hiểu biết trực tiếp, cần được biến tri, cần đoạn 
+18-dhammahadayavibhango	322		word	hiểu biết	 được tác chứng. Ba nhân thiện cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	322		word	hiểu biết	cần được tu tập. Ba nhân vô ký cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	323		word	hiểu biết	Đoàn thực cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	323		word	hiểu biết	n được tác chứng. Ba loại thực cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	324		stepA:Ñāṇa|0	hiểu biết	trí
+18-dhammahadayavibhango	324		word	hiểu biết	Sáu loại xúc cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	324		word	hiểu biết	tác chứng. Xúc của ý thức giới cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	325	2-1031	stepA:Ñāṇa|0	hiểu biết	trí
+18-dhammahadayavibhango	325	2-1031	word	hiểu biết	ởng… sáu loại tư… sáu loại tâm cần được hiểu biết trực tiếp, cần được biến tri, không cần
+18-dhammahadayavibhango	325	2-1031	word	hiểu biết	ần được tác chứng. Ý thức giới cần được hiểu biết trực tiếp, cần được biến tri, đôi khi c
+18-dhammahadayavibhango	420		word	hiểu biết	Cần được hiểu biết trực tiếp, hai mục về cảnh, được thấy, 

@@ -1,0 +1,12 @@
+[locked.py] waiting for the lock (0s): 22164 11:18:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env testing 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain.md 3-TRANS
+
+2 notes on testing:
+  details-changed           2   -> update --only details
+  resegment-needed          2   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-2-vietnamese-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1113 -> 1113 segments)
+details-changed, resegment-needed        pi-2-vietnamese-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (6746 -> 6746 segments)

@@ -1,0 +1,4 @@
+plan   pi-2-vietnamese-plain-subtitle
+         PATCH /v2/texts/Mkw7v1Um0YQ4TFIdE0Zg0  (title)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

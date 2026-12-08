@@ -1,0 +1,4 @@
+plan   pi-2-vietnamese-plain-subtitle
+         sync toc on AR9oiZ3kTyXi60exNb3fJ  (delete what differs, post what is missing)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

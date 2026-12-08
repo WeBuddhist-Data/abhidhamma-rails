@@ -1,0 +1,97 @@
+key	file	old	new
+attānudiṭṭhi|0	decisions-standard.tsv	kiến xem có tự ngã	ngã kiến
+Sārammaṇānārammaṇavāro|0	decisions-standard.tsv	Mục về những gì có cảnh và vô cảnh	Mục về những gì hữu cảnh và vô cảnh
+rūpaṃ cittasamuṭṭhānaṃ|0	decisions-standard.tsv	sắc do tâm sinh ra	sắc có tâm làm sở sinh
+khandhā cittasaṃsaṭṭhā|0	decisions-standard.tsv	uẩn hòa lẫn với tâm	uẩn hòa với tâm
+sārammaṇā|0	decisions-standard.tsv	có cảnh	hữu cảnh
+phoṭṭhabbataṇhā|0	decisions-standard.tsv	ái xúc	xúc ái
+saccā araṇā|0	decisions-standard.tsv	đế không có xung đột	đế vô tranh
+pañcavokāra|0	decisions-standard.tsv	ngũ uẩn	ngũ uẩn hữu
+catuvokāra|0	decisions-standard.tsv	tứ uẩn	tứ uẩn hữu
+vedanānupassī|0	decisions-standard.tsv	quán sát các thọ	thường quán các thọ
+dhammānupassī|0	decisions-standard.tsv	quán sát các pháp	thường quán các pháp
+vedanānupassī viharati|0	decisions-standard.tsv	sống quán sát các thọ	sống thường quán các thọ
+dhammānupassī viharati|0	decisions-standard.tsv	sống quán sát các pháp	sống thường quán các pháp
+vedanāsu vedanānupassī|0	decisions-standard.tsv	thọ … quán sát các thọ	thọ … thường quán các thọ
+dhammesu dhammānupassī|0	decisions-standard.tsv	pháp … quán sát các pháp	pháp … thường quán các pháp
+Sauttarā paññā|0	decisions-standard.tsv	tuệ còn có điều cao hơn	tuệ hữu thượng
+anuttarā paññā|0	decisions-standard.tsv	tuệ không có điều gì cao hơn	tuệ vô thượng
+adhipaññāya|0	decisions-standard.tsv	tuệ cao thượng	tăng thượng tuệ
+Adhisīle paññā|0	decisions-standard.tsv	tuệ trong giới cao thượng	tuệ trong tăng thượng giới
+adhipaññāya paññā|0	decisions-standard.tsv	tuệ trong tuệ cao thượng	tuệ trong tăng thượng tuệ
+sutamayā paññā|0	decisions-standard.tsv	tuệ được tạo nên từ sự lắng nghe	văn tuệ
+Cintāmayā paññā|0	decisions-standard.tsv	tuệ được tạo nên từ sự suy tư	tư tuệ
+tathāgatabalāni|0	decisions-standard.tsv	lực Như Lai	Như Lai lực
+ārammaṇameva|0	decisions-standard.tsv	chắc chắn … có cảnh	chắc chắn … cảnh
+kāmasahagatā saññāmanasikārā|0	decisions-standard.tsv	tưởng và sự chú tâm có dục lạc câu hành	tưởng và tác ý có dục lạc câu hành
+saññāmanasikārā|0	decisions-standard.tsv	tưởng và sự chú tâm	tưởng và tác ý
+kāmaguṇesu|0	decisions-standard.tsv	dục lạc lạc	dục lạc
+kāmaguṇehi|0	decisions-standard.tsv	dục lạc lạc	dục lạc
+nirodhataṇhā|0	decisions-standard.tsv	ái sự chấm dứt	ái đối với sự chấm dứt
+sārammaṇārammaṇā|0	decisions-standard.tsv	lấy những gì có cảnh làm cảnh	lấy những gì hữu cảnh làm cảnh
+Vibhaṅgapakaraṇaṃ|0	decisions-standard.tsv	Bộ Bộ Phân Tích	Bộ Phân Tích
+nekkhamma|0	decisions.tsv	từ bỏ	ly dục
+amanasikārā|0	decisions.tsv	không chú tâm	không tác ý
+nimitta|0	decisions.tsv	dấu hiệu tổng quát	tướng chung
+manasikāro|0	decisions-standard.tsv (new)		tác ý
+ayoniso manasikāro|0	decisions-standard.tsv (new)		tác ý không khôn ngoan
+manasikāra|0	decisions-standard.tsv (new)		tác ý
+manasikārā|0	decisions-standard.tsv (new)		tác ý
+sauttaro|0	decisions-standard.tsv (new)		hữu thượng
+sauttarā|0	decisions-standard.tsv (new)		hữu thượng
+sauttaraṃ|0	decisions-standard.tsv (new)		hữu thượng
+sauttaraṃ vā cittaṃ|0	decisions-standard.tsv (new)		hoặc … tâm hữu thượng
+sauttaraṃ citta|0	decisions-standard.tsv (new)		tâm hữu thượng
+anuttarā|0	decisions-standard.tsv (new)		vô thượng
+anuttaraṃ|0	decisions-standard.tsv (new)		vô thượng
+anuttaraṃ vā cittaṃ|0	decisions-standard.tsv (new)		hoặc … tâm vô thượng
+anuttaraṃ citta|0	decisions-standard.tsv (new)		tâm vô thượng
+saraṇo|0	decisions-standard.tsv (new)		hữu tranh
+saraṇā|0	decisions-standard.tsv (new)		hữu tranh
+saraṇaṃ|0	decisions-standard.tsv (new)		hữu tranh
+araṇo|0	decisions-standard.tsv (new)		vô tranh
+araṇā|0	decisions-standard.tsv (new)		vô tranh
+Araṇāti|0	decisions-standard.tsv (new)		vô tranh
+cittasaṃsaṭṭhā|0	decisions-standard.tsv (new)		hòa với tâm
+cittasaṃsaṭṭhaṃ|0	decisions-standard.tsv (new)		hòa với tâm
+visaṃsaṭṭho|0	decisions-standard.tsv (new)		phi hòa
+sahabhu|0	decisions-standard.tsv (new)		đồng sinh tồn
+sahabhuno|0	decisions-standard.tsv (new)		đồng sinh tồn
+sahabhū|0	decisions-standard.tsv (new)		đồng sinh tồn
+ānuparivatti|0	decisions-standard.tsv (new)		tùng tâm thông lưu
+ānuparivattino|0	decisions-standard.tsv (new)		tùng tâm thông lưu
+samuṭṭhānaṃ|0	decisions-standard.tsv (new)		có … làm sở sinh
+samuṭṭhānā|0	decisions-standard.tsv (new)		có … làm sở sinh
+saṃsaṭṭhā|0	decisions-standard.tsv (new)		hòa
+saṃsaṭṭhaṃ|0	decisions-standard.tsv (new)		hòa
+saṃsaṭṭha|0	decisions-standard.tsv (new)		hòa
+viññeyyā|0	decisions-standard.tsv (new)		biết được
+viññeyyo|0	decisions-standard.tsv (new)		biết được
+Sakkāya|0	decisions-standard.tsv (new)		thân
+kenaci viññeyyo|0	decisions-standard.tsv (new)		có tâm biết được
+kenaci na viññeyyo|0	decisions-standard.tsv (new)		có tâm không biết được
+kenaci|0	decisions-standard.tsv (new)		có tâm … biết được
+nimittaṃ|0	decisions-standard.tsv (new)		tướng
+taṃ nimittaṃ āsevitvā|0	decisions-standard.tsv (new)		thực hành tướng ấy
+taṃ nimittaṃ āsevati|0	decisions-standard.tsv (new)		thực hành tướng ấy
+anattā|0	decisions-standard.tsv (new)		vô ngã
+anattānaṃ|0	decisions-standard.tsv (new)		cái vô ngã
+gihīhi|0	decisions-standard.tsv (new)		cư sĩ
+saṅkhatāni|0	decisions-standard.tsv (new)		điều hữu vi
+saṅkhatametaṃ|0	decisions-standard.tsv (new)		một điều hữu vi
+upakkileso|0	decisions-standard.tsv (new)		tùy phiền não
+akammañño|0	decisions-standard.tsv (new)		không thích dụng
+asantuṭṭhassa|0	decisions-standard.tsv (new)		người không tri túc
+ānupassī|0	decisions-standard.tsv (new)		thường quán
+kāyānupassī|0	decisions-standard.tsv (new)		thường quán thân
+cittānupassī|0	decisions-standard.tsv (new)		thường quán tâm
+kāye kāyānupassī|0	decisions-standard.tsv (new)		thân … thường quán thân
+kāyānupassī viharati|0	decisions-standard.tsv (new)		sống thường quán thân
+cittānupassī viharati|0	decisions-standard.tsv (new)		sống thường quán tâm
+bahussutoti|0	decisions-standard.tsv (new)		người đa văn
+piṇḍapātika|0	decisions-standard.tsv (new)		hạnh thường đi bát
+piṇḍapātikattaṃ|0	decisions-standard.tsv (new)		hạnh thường đi bát
+bhesajja|0	decisions-standard.tsv (new)		y dược
+ekavokāra|0	decisions-standard.tsv (new)		nhất uẩn hữu
+āsekkhaṃ|0	decisions-standard.tsv (new)		vô học
+āsekkha|0	decisions-standard.tsv (new)		vô học

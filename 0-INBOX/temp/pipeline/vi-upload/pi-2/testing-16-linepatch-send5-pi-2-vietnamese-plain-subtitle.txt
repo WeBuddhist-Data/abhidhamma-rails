@@ -1,0 +1,36 @@
+edition id from the frontmatter (checked on this environment)
+testing AR9oiZ3kTyXi60exNb3fJ: live 1080294 chars, 6746 segments; note 857836 chars, 6746 segments
+lines 7804 -> 7803, to replace 6227; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/6227
+  sent 400/6227
+  sent 600/6227
+  sent 800/6227
+  sent 1000/6227
+  sent 1200/6227
+  sent 1400/6227
+  sent 1600/6227
+  sent 1800/6227
+  sent 2000/6227
+  sent 2200/6227
+  sent 2400/6227
+  sent 2600/6227
+  sent 2800/6227
+  sent 3000/6227
+  sent 3200/6227
+  sent 3400/6227
+  sent 3600/6227
+  sent 3800/6227
+  sent 4000/6227
+  sent 4200/6227
+  sent 4400/6227
+  sent 4600/6227
+  sent 4800/6227
+  sent 5000/6227
+  sent 5200/6227
+  sent 5400/6227
+  sent 5600/6227
+  sent 5800/6227
+  sent 6000/6227
+  sent 6200/6227
+sent 6227 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

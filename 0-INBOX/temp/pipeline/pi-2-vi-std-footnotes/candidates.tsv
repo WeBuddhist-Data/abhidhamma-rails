@@ -1,0 +1,488 @@
+pos	pali	sense	term_vi	block	line	count	count_pi1	excerpt
+0	arahant	worthy one (epithet)	Ứng Cúng	T-1	38	5	1	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	bhagavant	Blessed One (homage line)	Đức Thế Tôn	T-1	38	4	1	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	bhūmi	stage (of the path)	bậc	T-1	38	52	13	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	pariññā	full understanding (duty toward suffering) / full 	biến tri	T-1	38	34	1	lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	sammā	right	chánh	T-1	38	443	248	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+0	sammāsambuddha	perfectly enlightened one (homage, epithet)	chánh biến tri	T-1	38	5	1	Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri
+1	khandha	aggregate	uẩn	2-1	50	1518	700	Năm uẩn – sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn
+1	paṭipadā	mode of practice	hành	2-1	50	1782	729	Năm uẩn – sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn, thức uẩn.
+1	rūpa	matter / visible form (object)	sắc	2-1	50	1284	2569	Năm uẩn – sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn, thức
+1	saññā	perception	tưởng	2-1	50	869	350	Năm uẩn – sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn, thức uẩn.
+1	vedanā	feeling	thọ	2-1	50	1471	429	Năm uẩn – sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn, thức uẩn.
+1	viññāṇa	consciousness	thức	2-1	50	1374	518	 sắc uẩn, thọ uẩn, tưởng uẩn, hành uẩn, thức uẩn.
+2	ajjhatta	internal (triad ajjhatta/bahiddhā) / internal (tri	nội phần	2-2	56	298	28	c nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô hay ở dạng 
+2	ajjhattika	internal (sense bases, dyad) / internal (dyad; sen	nội	2-2	56	332	194	c nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô hay ở 
+2	anāgata	future	vị lai	2-2	56	103	16	 uẩn là gì? Bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần, 
+2	atīta	past	quá khứ	2-2	56	130	44	 đây, sắc uẩn là gì? Bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoạ
+2	bahiddhā	external (triad) / external (triad; satipaṭṭhāna)	ngoại phần	2-2	56	262	27	 khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô hay ở dạng vi tế, ty hạ ha
+2	bāhira	external (sense objects, dyad)	ngoại	2-2	56	369	477	 khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô hay ở dạng vi tế, ty 
+2	hīna	inferior (triad)	ty hạ	2-2	56	107	44	oại phần,  ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần, gom tất
+2	paccuppanna	present	hiện tại	2-2	56	113	17	 Bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô h
+2	paṇīta	superior (triad)	tinh lương	2-2	56	117	44	 ở dạng thô hay ở dạng vi tế, ty hạ hay tinh lương, ở xa hay ở gần, gom tất cả lại làm một
+2	rasa	taste	vị	2-2	56	864	212	 uẩn là gì? Bất cứ sắc nào, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại ph
+2	vāra	section (of a yamaka)	phần	2-2	56	664	95	o, dù quá khứ, vị lai hay hiện tại, nội phần hay ngoại phần,  ở dạng thô hay ở dạng 
+3	cīvara	robe (requisite)	y	2-3	60	93	148	 vào phần quá khứ:  bốn đại hiển và sắc y sinh từ bốn đại hiển – đó được gọi là s
+3	jāti	birth	sinh	2-3	60	2298	1127	ã biến mất hoàn toàn, đã mất đi sau khi sinh khởi, quá khứ, được gộp vào phần quá kh
+3	mahantara	greater intermediate dyads (group)	đại	2-3	60	148	190	uá khứ, được gộp vào phần quá khứ:  bốn đại hiển và sắc y sinh từ bốn đại hiển – đó
+3	mahābhūta	great primary	đại hiển	2-3	60	45	149	uá khứ, được gộp vào phần quá khứ:  bốn đại hiển và sắc y sinh từ bốn đại hiển – đó được
+3	mettā	loving-kindness	từ	2-3	60	852	241	ần quá khứ:  bốn đại hiển và sắc y sinh từ bốn đại hiển – đó được gọi là sắc quá k
+3	upādā	derived (matter)	y sinh	2-3	60	73	148	 vào phần quá khứ:  bốn đại hiển và sắc y sinh từ bốn đại hiển – đó được gọi là sắc qu
+6	bhava	becoming, existence	hữu	2-4	66	977	393	ng sinh, nội phần, riêng từng người, cố hữu, thuộc về cá nhân, do thủ:  bốn đại hiể
+6	hetu	root	nhân	2-4	66	1578	549	, riêng từng người, cố hữu, thuộc về cá nhân, do thủ:  bốn đại hiển và sắc y sinh từ
+6	puggala	person	người	2-4	66	1180	353	a từng chúng sinh, nội phần, riêng từng người, cố hữu, thuộc về cá nhân, do thủ:  bốn
+6	upādiṇṇa	kammically acquired	do thủ	2-4	66	240	189	g từng người, cố hữu, thuộc về cá nhân, do thủ:  bốn đại hiển và sắc y sinh từ bốn đại
+6	upādāna	clinging	thủ	2-4	66	889	471	ừng người, cố hữu, thuộc về cá nhân, do thủ:  bốn đại hiển và sắc y sinh từ bốn đại
+8	cakkhu	eye (organ)	nhãn	2-5	71	239	345	Ở đây, sắc ở dạng thô là gì? Nhãn xứ… xúc xứ – đó được gọi là sắc ở dạng 
+8	phassa	contact	xúc	2-5	71	1240	836	Ở đây, sắc ở dạng thô là gì? Nhãn xứ… xúc xứ – đó được gọi là sắc ở dạng thô.
+8	āyatana	sense base	xứ	2-5	71	811	1026	Ở đây, sắc ở dạng thô là gì? Nhãn xứ… xúc xứ – đó được gọi là sắc ở dạng thô
+9	indriya	faculty	quyền	2-5	72	961	905	Ở đây, sắc ở dạng vi tế là gì?  Nữ quyền… đoàn thực – đó được gọi là sắc ở dạng 
+9	kabaḷīkāra āhāra	edible food	đoàn thực	2-5	72	27	155	đây, sắc ở dạng vi tế là gì?  Nữ quyền… đoàn thực – đó được gọi là sắc ở dạng vi tế.
+9	āhāra	nutriment / nutriment (one of the nine synonyms of	thực	2-5	72	267	238	sắc ở dạng vi tế là gì?  Nữ quyền… đoàn thực – đó được gọi là sắc ở dạng vi tế.
+10	gandha	odour	hương	2-6	76	90	121	u mến, không đáng ưa thích: sắc, thanh, hương, vị, xúc – đó được gọi là sắc ty hạ.
+10	lahutā	lightness	khinh	2-6	76	305	227	 coi thường, bị xem nhẹ, bị chê bai, bị khinh miệt, không được quý trọng, ty hạ, được
+10	ottappa	moral dread	quý	2-6	76	71	120	, bị chê bai, bị khinh miệt, không được quý trọng, ty hạ, được xem là ty hạ, được c
+10	sadda	sound	thanh	2-6	76	105	132	đáng yêu mến, không đáng ưa thích: sắc, thanh, hương, vị, xúc – đó được gọi là sắc ty
+10	suññata	emptiness (path name)	không	2-6	76	3648	1747	 bị xem nhẹ, bị chê bai, bị khinh miệt, không được quý trọng, ty hạ, được xem là ty h
+15	adukkhamasukha	neither painful nor pleasant (feeling)	phi khổ phi lạc	2-9	92	184	40	ộp vào phần quá khứ:  lạc thọ, khổ thọ, phi khổ phi lạc thọ – đó được gọi là thọ quá khứ.
+15	dukkha	pain (feeling)	khổ	2-9	92	885	119	ứ, được gộp vào phần quá khứ:  lạc thọ, khổ thọ, phi khổ phi lạc thọ – đó được gọi 
+15	na (negated condition)	not by condition X (negative method)	phi	2-9	92	1440	513	ộp vào phần quá khứ:  lạc thọ, khổ thọ, phi khổ phi lạc thọ – đó được gọi là thọ qu
+15	sukha	pleasure, pleasant feeling	lạc	2-9	92	876	414	i, quá khứ, được gộp vào phần quá khứ:  lạc thọ, khổ thọ, phi khổ phi lạc thọ – đó 
+20	abyākata	indeterminate	vô ký	2-11	103	274	341	 bất thiện thì ở dạng thô, thọ thiện và vô ký thì ở dạng vi tế.  Thọ thiện và bất thi
+20	akusala	unwholesome	bất thiện	2-11	103	389	293	ọ ở dạng thô và ở dạng vi tế là gì? Thọ bất thiện thì ở dạng thô, thọ thiện và vô ký thì 
+20	anāsava	not object of taints	phi cảnh lậu	2-11	103	82	12	ế.  Thọ là cảnh lậu thì ở dạng thô, thọ phi cảnh lậu thì ở dạng vi tế. Hoặc, khi so với từng
+20	jhāna	meditative absorption	thiền	2-11	103	632	640	. Thọ của người không ở trong thành tựu thiền thì ở dạng thô, thọ của người đang ở tr
+20	kusala	wholesome	thiện	2-11	103	970	1074	dạng thô và ở dạng vi tế là gì? Thọ bất thiện thì ở dạng thô, thọ thiện và vô ký thì 
+20	parinipphanna	produced, concrete (dhamma)	thành tựu	2-11	103	94	4	dạng vi tế. Thọ của người không ở trong thành tựu thiền thì ở dạng thô, thọ của người đan
+20	ārammaṇa	object (of consciousness)	cảnh	2-11	103	2101	785	ành tựu thiền thì ở dạng vi tế.  Thọ là cảnh lậu thì ở dạng thô, thọ phi cảnh lậu th
+20	āsava	taint	lậu	2-11	103	640	185	ựu thiền thì ở dạng vi tế.  Thọ là cảnh lậu thì ở dạng thô, thọ phi cảnh lậu thì ở 
+25	mano	mind	ý	2-15	122	1274	524	sinh từ thân xúc, tưởng sinh từ xúc của ý – đó được gọi là tưởng quá khứ.
+30	sampayoga	conjunction (method name)	tương ưng	2-17	133	1944	598	hô, tưởng vô ký thì ở dạng vi tế. Tưởng tương ưng với khổ thọ thì ở dạng thô,  tưởng tươn
+35	cetanā	volition	tư	2-21	152	304	218	i, quá khứ, được gộp vào phần quá khứ:  tư sinh từ nhãn xúc, tư sinh từ nhĩ xúc, t
+45	manoviññāṇa	mind-consciousness	ý thức	2-27	182	224	81	ĩ thức, tỷ thức, thiệt thức, thân thức, ý thức –  đó được gọi là thức quá khứ.
+54	bhājanīya	analysis section (heading)	phân theo	2-31	203	28	2	Phân theo kinh.
+54	suttanta	discourse (in Suttantabhājanīya)	kinh	2-31	203	28	1	Phân theo kinh.
+56	ahetuka	rootless	vô nhân	2-33	215	80	36	m một – toàn bộ sắc không phải là nhân; vô nhân; bất tương ưng với nhân; hữu duyên; hữu
+56	anicca	impermanent	vô thường	2-33	215	26	43	có thể được sáu loại thức nhận biết; là vô thường; bị lão chế ngự.  Như vậy là sắc uẩn th
+56	anārammaṇa	objectless (dyad) / objectless	vô cảnh	2-33	215	74	12	là cảnh thủ;  là cảnh phiền não; vô ký; vô cảnh; không phải là tâm sở; bất tương ưng vớ
+56	apacayagāmī	leading to dispersal	nhân đến Niết-bàn	2-33	215	140	87	 bằng ba đạo cao;  phi nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi vô học; hy thiểu; dục 
+56	apariyāpanna	not included in the round	bất liên quan luân hồi	2-33	215	106	118	i; liên quan luân hồi; không thuộc loại bất liên quan luân hồi; bất định; phi nhân xuất luân hồi; khi 
+56	arūpāvacara	immaterial sphere	vô sắc giới	2-33	215	199	118	 thiểu; dục giới; không sắc giới; không vô sắc giới; liên quan luân hồi; không thuộc loại b
+56	asaṃkiliṭṭha	undefiled	phi phiền toái	2-33	215	64	18	tâm; phi dị thục quả phi dị thục nhân;  phi phiền toái cảnh phiền não; không thuộc loại hữu tầ
+56	asekkha	beyond training	vô học	2-33	215	61	12	 phi nhân đến Niết-bàn; phi hữu học phi vô học; hy thiểu; dục giới; không sắc giới; kh
+56	avitakkavicāramatta	without applied, with sustained thought only	vô tầm hữu tứ	2-33	215	62	12	c loại hữu tầm hữu tứ; không thuộc loại vô tầm hữu tứ;  vô tầm vô tứ; không câu hành với hỷ; 
+56	cavati	passes away (dies)	tử	2-33	215	248	18	oạn trừ bằng ba đạo cao;  phi nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi 
+56	cetasika	mental factor	tâm sở	2-33	215	35	25	hiền não; vô ký; vô cảnh; không phải là tâm sở; bất tương ưng với tâm; phi dị thục quả
+56	chanda	desire to act, zeal	dục	2-33	215	598	534	-bàn; phi hữu học phi vô học; hy thiểu; dục giới; không sắc giới; không vô sắc giới
+56	citta	consciousness, mind	tâm	2-33	215	1779	1366	hiền não; vô ký; vô cảnh; không phải là tâm sở; bất tương ưng với tâm; phi dị thục 
+56	cutūpapāta	death and rebirth (knowledge)	sinh tử	2-33	215	79	12	cần đoạn trừ bằng ba đạo cao;  phi nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi 
+56	dhātu	element / element (the sixfold sets sukha…, kāma…,	giới	2-33	215	1851	1192	; phi hữu học phi vô học; hy thiểu; dục giới; không sắc giới; không vô sắc giới; liê
+56	gantha	tie	phược	2-33	215	362	151	; là cảnh lậu; là cảnh kiết sử; là cảnh phược; là cảnh bộc lưu; là cảnh ách; là cảnh 
+56	ganthaniya	object of ties	cảnh phược	2-33	215	124	37	p thế; là cảnh lậu; là cảnh kiết sử; là cảnh phược; là cảnh bộc lưu; là cảnh ách; là cảnh 
+56	jarā	ageing	lão	2-33	215	150	44	u loại thức nhận biết; là vô thường; bị lão chế ngự.  Như vậy là sắc uẩn theo nhóm 
+56	kilesa	defilement	phiền não	2-33	215	477	309	à cảnh khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký; vô cảnh; không phải là tâm sở; 
+56	kāmāvacara	sense sphere	dục giới	2-33	215	287	178	-bàn; phi hữu học phi vô học; hy thiểu; dục giới; không sắc giới; không vô sắc giới; liê
+56	lokiya	mundane	hiệp thế	2-33	215	57	7	g ưng với nhân; hữu duyên; hữu vi; sắc; hiệp thế; là cảnh lậu; là cảnh kiết sử; là cảnh 
+56	magga	path (noble, supramundane)	đạo	2-33	215	766	339	ành với xả;  không cần đoạn trừ bằng sơ đạo cũng không cần đoạn trừ bằng ba đạo cao
+56	nibbāna	nibbāna	Niết-bàn	2-33	215	176	179	đạo cao;  phi nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi vô học; hy thiểu; dục 
+56	niyyānika	leading out	nhân xuất luân hồi	2-33	215	109	87	i bất liên quan luân hồi; bất định; phi nhân xuất luân hồi; khi đã sinh khởi thì có thể được sáu l
+56	nīvaraṇa	hindrance	cái	2-33	215	378	265	; là cảnh bộc lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cảnh thủ;  là cả
+56	nīvaraṇiya	object of hindrances	cảnh cái	2-33	215	118	37	phược; là cảnh bộc lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cảnh thủ;  là cả
+56	ogha	flood	bộc lưu	2-33	215	99	34	là cảnh kiết sử; là cảnh phược; là cảnh bộc lưu; là cảnh ách; là cảnh cái; là cảnh khin
+56	paccaya	condition	duyên	2-33	215	1583	164	n; vô nhân; bất tương ưng với nhân; hữu duyên; hữu vi; sắc; hiệp thế; là cảnh lậu; là
+56	pahāna	abandoning	đoạn trừ	2-33	215	551	209	 lạc; không câu hành với xả;  không cần đoạn trừ bằng sơ đạo cũng không cần đoạn trừ bằn
+56	paritta	limited / limited (triad)	hy thiểu	2-33	215	88	119	n đến Niết-bàn; phi hữu học phi vô học; hy thiểu; dục giới; không sắc giới; không vô sắc
+56	pariyāpanna	included in the round	liên quan luân hồi	2-33	215	151	125	iới; không sắc giới; không vô sắc giới; liên quan luân hồi; không thuộc loại bất liên quan luân hồ
+56	parāmaṭṭha	misapprehended	cảnh khinh thị	2-33	215	111	37	h bộc lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký
+56	parāmāsa	misapprehension	khinh thị	2-33	215	257	110	 lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký
+56	phala	fruit (of the path)	quả	2-33	215	373	394	 sở; bất tương ưng với tâm; phi dị thục quả phi dị thục nhân;  phi phiền toái cảnh 
+56	pīti	rapture	hỷ	2-33	215	476	157	u tứ;  vô tầm vô tứ; không câu hành với hỷ; không câu hành với lạc; không câu hành
+56	rūpāvacara	fine-material sphere	sắc giới	2-33	215	467	382	c phi vô học; hy thiểu; dục giới; không sắc giới; không vô sắc giới; liên quan luân hồi;
+56	sahagata	accompanied by / accompanied by (rūpa-, arūpasahag	câu hành	2-33	215	607	304	oại vô tầm hữu tứ;  vô tầm vô tứ; không câu hành với hỷ; không câu hành với lạc; không c
+56	samādhi	concentration	định	2-33	215	471	278	 thuộc loại bất liên quan luân hồi; bất định; phi nhân xuất luân hồi; khi đã sinh kh
+56	saṃkilesika	object of defilements	cảnh phiền não	2-33	215	180	54	ái; là cảnh khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký; vô cảnh; không phải là tâm sở; 
+56	saṃkiliṭṭha	defiled	phiền toái	2-33	215	134	40	 phi dị thục quả phi dị thục nhân;  phi phiền toái cảnh phiền não; không thuộc loại hữu tầ
+56	saṃsāra	round of rebirths	luân hồi	2-33	215	260	212	 sắc giới; không vô sắc giới; liên quan luân hồi; không thuộc loại bất liên quan luân hồ
+56	saṃyojana	fetter	kiết sử	2-33	215	418	245	vi; sắc; hiệp thế; là cảnh lậu; là cảnh kiết sử; là cảnh phược; là cảnh bộc lưu; là cản
+56	saṃyojaniya	object of fetters	cảnh kiết sử	2-33	215	134	37	 hữu vi; sắc; hiệp thế; là cảnh lậu; là cảnh kiết sử; là cảnh phược; là cảnh bộc lưu; là cản
+56	saṅkhata	conditioned	hữu vi	2-33	215	31	7	hân; bất tương ưng với nhân; hữu duyên; hữu vi; sắc; hiệp thế; là cảnh lậu; là cảnh ki
+56	sekkha	trainee	hữu học	2-33	215	64	12	nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi vô học; hy thiểu; dục giới; không s
+56	upekkhā	equanimity	xả	2-33	215	415	135	ng câu hành với lạc; không câu hành với xả;  không cần đoạn trừ bằng sơ đạo cũng k
+56	upādāniya	object of clinging	cảnh thủ	2-33	215	274	129	ách; là cảnh cái; là cảnh khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký; vô cảnh; kh
+56	upāyāsa	despair	não	2-33	215	489	310	 khinh thị; là cảnh thủ;  là cảnh phiền não; vô ký; vô cảnh; không phải là tâm sở; 
+56	vicāra	sustained thought	tứ	2-33	215	435	268	phiền não; không thuộc loại hữu tầm hữu tứ; không thuộc loại vô tầm hữu tứ;  vô tầ
+56	vippayoga	non-conjunction (method name)	bất tương ưng	2-33	215	623	203	oàn bộ sắc không phải là nhân; vô nhân; bất tương ưng với nhân; hữu duyên; hữu vi; sắc; hiệp 
+56	vipāka	kamma result	dị thục quả	2-33	215	187	273	i là tâm sở; bất tương ưng với tâm; phi dị thục quả phi dị thục nhân;  phi phiền toái cảnh 
+56	vipākadhamma	productive of result	dị thục nhân	2-33	215	102	12	 tương ưng với tâm; phi dị thục quả phi dị thục nhân;  phi phiền toái cảnh phiền não; không 
+56	vitakka	applied thought	tầm	2-33	215	417	162	ái cảnh phiền não; không thuộc loại hữu tầm hữu tứ; không thuộc loại vô tầm hữu tứ;
+56	yoga	yoke	ách	2-33	215	95	34	là cảnh phược; là cảnh bộc lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cản
+56	yoganiya	object of yokes	cảnh ách	2-33	215	39	9	 sử; là cảnh phược; là cảnh bộc lưu; là cảnh ách; là cảnh cái; là cảnh khinh thị; là cản
+56	ācayagāmī	leading to accumulation (triad name)	nhân sinh tử	2-33	215	74	12	 nào cần đoạn trừ bằng ba đạo cao;  phi nhân sinh tử phi nhân đến Niết-bàn; phi hữu học phi 
+57	anidassana	invisible	vô kiến	2-33	216	77	143	thủ.  Có loại sắc hữu kiến, có loại sắc vô kiến. Có loại sắc hữu đối chiếu, có loại sắc
+57	anupādiṇṇa	not kammically acquired	phi do thủ	2-33	216	139	93	 sinh.  Có loại sắc do thủ, có loại sắc phi do thủ.  Có loại sắc do thủ cảnh thủ, có loại 
+57	appaṭigha	non-impinging	vô đối chiếu	2-33	216	44	56	 Có loại sắc hữu đối chiếu, có loại sắc vô đối chiếu.  Có loại sắc là quyền, có loại sắc khô
+57	bhavadiṭṭhi	view of becoming	hữu kiến	2-33	216	22	48	i sắc phi do thủ cảnh thủ.  Có loại sắc hữu kiến, có loại sắc vô kiến. Có loại sắc hữu đ
+57	cittasahabhū	coexistent with consciousness	đồng sinh tồn với tâm	2-33	216	56	35	c không có tâm làm sở sinh. Có loại sắc đồng sinh tồn với tâm, có loại sắc không đồng sinh tồn với tâ
+57	cittasamuṭṭhāna	originated by consciousness (dyad name)	có tâm làm sở sinh	2-33	216	118	61	ắc không phải là biểu tri.  Có loại sắc có tâm làm sở sinh, có loại sắc không có tâm làm sở sinh. 
+57	cittānuparivatti	following upon consciousness	tùng tâm thông lưu	2-33	216	56	35	ông đồng sinh tồn với tâm.  Có loại sắc tùng tâm thông lưu, có loại sắc không tùng tâm thông lưu. 
+57	diṭṭhi	view	kiến	2-33	216	492	626	c phi do thủ cảnh thủ.  Có loại sắc hữu kiến, có loại sắc vô kiến. Có loại sắc hữu đ
+57	sabhāga	of the same class (lakkhaṇa mātikā)	đồng	2-33	216	95	58	c không có tâm làm sở sinh. Có loại sắc đồng sinh tồn với tâm, có loại sắc không đồn
+57	samuṭṭhāna	originated by	sở sinh	2-33	216	122	88	ải là biểu tri.  Có loại sắc có tâm làm sở sinh, có loại sắc không có tâm làm sở sinh. 
+57	sappaṭigha	impinging	hữu đối chiếu	2-33	216	53	167	 kiến, có loại sắc vô kiến. Có loại sắc hữu đối chiếu, có loại sắc vô đối chiếu.  Có loại sắc
+57	uppanna	arisen (triad)	sinh tồn	2-33	216	136	58	ng có tâm làm sở sinh. Có loại sắc đồng sinh tồn với tâm, có loại sắc không đồng sinh tồ
+57	upādiṇṇupādāniya	kammically acquired and object of clinging	do thủ cảnh thủ	2-33	216	119	87	ủ, có loại sắc phi do thủ.  Có loại sắc do thủ cảnh thủ, có loại sắc phi do thủ cảnh thủ.  Có l
+57	viññatti	intimation	biểu tri	2-33	216	2	124	 không phải là đại hiển. Có loại sắc là biểu tri, có loại sắc không phải là biểu tri.  C
+58	vibhaṅga	analysis (chapter titles)	phân tích	2-33	217	22	12	(Như đã được phân tích trong “Phần về sắc”, ở đây cũng nên phâ
+61	pathavīdhātu	earth element	địa giới	2-33	220	13	10	Sắc uẩn theo nhóm năm – địa giới, thủy giới, hỏa giới, phong giới và loạ
+61	tejodhātu	fire element	hỏa giới	2-33	220	12	7	ẩn theo nhóm năm – địa giới, thủy giới, hỏa giới, phong giới và loại sắc y sinh.  Như vậ
+61	vāyodhātu	air element	phong giới	2-33	220	12	7	óm năm – địa giới, thủy giới, hỏa giới, phong giới và loại sắc y sinh.  Như vậy là sắc uẩn
+61	āpodhātu	water element	thủy giới	2-33	220	11	68	Sắc uẩn theo nhóm năm – địa giới, thủy giới, hỏa giới, phong giới và loại sắc y sin
+65	jīvitindriya	life faculty	mạng quyền	2-33	224	62	142	quyền, thân quyền, nữ quyền, nam quyền, mạng quyền và loại sắc không phải là quyền. Như vậ
+65	purisindriya	masculinity faculty	nam quyền	2-33	224	17	45	yền, thiệt quyền, thân quyền, nữ quyền, nam quyền, mạng quyền và loại sắc không phải là q
+65	ājīva	livelihood (path factor)	mạng	2-33	224	104	153	quyền, thân quyền, nữ quyền, nam quyền, mạng quyền và loại sắc không phải là quyền. 
+67	dhamma	mind-object / phenomenon, state	pháp	2-33	226	1117	2642	oại sắc vô kiến vô đối chiếu, nằm trong pháp xứ.  Như vậy là sắc uẩn theo nhóm mười 
+73	domanassa	grief	ưu	2-34	237	128	39	 quyền, có loại là hỷ quyền, có loại là ưu quyền, có loại là xả quyền.  Như vậy là
+81	adhipati	predominance	trưởng	2-35	248	173	182	i lấy đạo làm nhân, có loại lấy đạo làm trưởng. Có loại đã sinh khởi, có loại chưa sin
+81	appamāṇa	measureless	vô lượng	2-35	248	123	116	loại hy thiểu, có loại đáo đại, có loại vô lượng.  Có loại có cảnh hy thiểu, có loại có 
+81	mahaggata	exalted	đáo đại	2-35	248	89	16	c phi vô học. Có loại hy thiểu, có loại đáo đại, có loại vô lượng.  Có loại có cảnh hy 
+81	majjhima	middling (triad)	trung bình	2-35	248	58	44	ó cảnh vô lượng. Có loại ty hạ, có loại trung bình, có loại tinh lương. Có loại tà cho quả
+81	micchattaniyata	fixed in wrongness (with result)	tà cho quả nhất định	2-35	248	15	5	trung bình, có loại tinh lương. Có loại tà cho quả nhất định, có loại chánh cho quả nhất định, có lo
+81	micchā	wrong	tà	2-35	248	200	229	trung bình, có loại tinh lương. Có loại tà cho quả nhất định, có loại chánh cho qu
+81	niyata	fixed (with result)	nhất định	2-35	248	58	18	 có loại tinh lương. Có loại tà cho quả nhất định, có loại chánh cho quả nhất định, có lo
+81	sammattaniyata	fixed in rightness (with result)	chánh cho quả nhất định	2-35	248	23	5	. Có loại tà cho quả nhất định, có loại chánh cho quả nhất định, có loại bất định.  Có loại lấy đạo làm
+81	uppādī	bound to arise	sẽ sinh	2-35	248	44	47	h khởi, có loại chưa sinh khởi, có loại sẽ sinh khởi. Có loại quá khứ, có loại vị lai, 
+83	anuttara	unsurpassable	vô thượng	2-36	253	27	5	i bất định. Có loại hữu thượng, có loại vô thượng.  Có loại hữu tranh, có loại vô tranh.
+83	araṇa	without conflict	vô tranh	2-36	253	49	5	 vô thượng.  Có loại hữu tranh, có loại vô tranh.
+83	kenaci viññeyya	cognizable by some (consciousness)	có tâm biết được	2-36	253	26	4	oại hiệp thế, có loại siêu thế. Có loại có tâm biết được, có loại có tâm không biết được. Có loạ
+83	lokuttara	supramundane	siêu thế	2-36	253	124	207	n và vô nhân. Có loại hiệp thế, có loại siêu thế. Có loại có tâm biết được, có loại có t
+83	saraṇa	with conflict	hữu tranh	2-36	253	37	5	hữu thượng, có loại vô thượng.  Có loại hữu tranh, có loại vô tranh.
+83	sauttara	surpassable (dyad)	hữu thượng	2-36	253	28	5	ại nhất định, có loại bất định. Có loại hữu thượng, có loại vô thượng.  Có loại hữu tranh,
+88	duka	dyad (heading)	nhị đề	2-37	261	4	6	Phần dựa trên nhị đề.
+104	tika	triad (heading)	tam đề	2-42	292	6	3	Phần dựa trên tam đề.
+497	abhidhamma	higher teaching (in Abhidhammabhājanīya)	Vi Diệu Pháp	2-149	1012	15	2	Phân theo Vi Diệu Pháp.
+506	arūpī	immaterial	phi sắc	2-153	1039	49	126	ô đối chiếu. Sắc uẩn là sắc. Bốn uẩn là phi sắc. Sắc uẩn hiệp thế.  Bốn uẩn đôi khi hiệ
+512	cittasaṃsaṭṭha	conjoined with consciousness / conjoined with mind	hòa với tâm	2-153	1045	115	44	y rằng “bất tương ưng với tâm”.  Ba uẩn hòa với tâm. Sắc uẩn phi hòa với tâm. Về thức uẩn t
+512	cittavisaṃsaṭṭha	disjoined from consciousness	phi hòa với tâm	2-153	1045	15	7	 với tâm”.  Ba uẩn hòa với tâm. Sắc uẩn phi hòa với tâm. Về thức uẩn thì không nên nói – rằng “
+512	saṃsaṭṭha	conjoined	hòa	2-153	1045	136	52	y rằng “bất tương ưng với tâm”.  Ba uẩn hòa với tâm. Sắc uẩn phi hòa với tâm. Về th
+512	sārammaṇa	having an object (dyad) / having an object	hữu cảnh	2-153	1045	49	5	Sắc uẩn vô cảnh. Bốn uẩn hữu cảnh. Thức uẩn là tâm. Bốn uẩn không phải là
+518	pañhāpucchaka	question and answer section	vấn đáp	2-153	1051	14	0	Phần vấn đáp.
+521	anattā	non-self	vô ngã	2-154	1061	16	0	Nhãn là vô thường, là khổ, là vô ngã và có bản chất biến đổi. Các sắc là vô 
+524	pasāda	sensitive matter	tịnh sắc	2-156	1072	12	31	Ở đây, nhãn xứ là gì? Nhãn là tịnh sắc y sinh từ bốn đại hiển,  nằm trong sự t
+524	samatha	calm / calm (cetosamatha)	chỉ	2-156	1072	39	95	ỗ dựa, đây là cái dẫn đường, đây là cái chỉ lối, đây là bờ bên này, đây là ngôi làn
+543	vatthu	physical base (of consciousness)	vật	2-163	1112	32	7	ào của chúng sinh, tiếng va đập của các vật, tiếng gió, tiếng nước,  tiếng người, t
+547	asaṅkhata	unconditioned	vô vi	2-167	1128	10	86	iến vô đối chiếu, nằm trong pháp xứ; và vô vi giới.
+552	dosa	hatred	sân	2-167	1133	166	186	iới là gì?  Sự hủy diệt ái, sự hủy diệt sân, sự hủy diệt si – đó được gọi là “vô vi
+552	moha	delusion	si	2-167	1133	160	180	y diệt ái, sự hủy diệt sân, sự hủy diệt si – đó được gọi là “vô vi giới”.
+552	nirodha	cessation (truth)	diệt	2-167	1133	228	22	Ở đây, vô vi giới là gì?  Sự hủy diệt ái, sự hủy diệt sân, sự hủy diệt si – đ
+552	rāga	lust	ái	2-167	1133	434	105	Ở đây, vô vi giới là gì?  Sự hủy diệt ái, sự hủy diệt sân, sự hủy diệt si – đó đ
+562	appaccaya	without conditions	vô duyên	2-171	1161	4	6	yên. Pháp xứ đôi khi hữu duyên, đôi khi vô duyên. Mười một xứ hữu vi. Pháp xứ đôi khi hữ
+576	ākāsadhātu	space element	hư không giới	2-172	1182	10	56	 giới, thủy giới, hỏa giới, phong giới, hư không giới, thức giới.
+589	avijjā	ignorance	vô minh	2-179	1216	251	101	i, khổ giới, hỷ giới, ưu giới, xả giới, vô minh giới.
+592	cetosamphassa	mental contact	ý xúc	2-180	1222	92	70	âm, cảm nhận khoan khoái và lạc sinh từ ý xúc, thọ khoan khoái và lạc sinh từ ý xúc –
+595	anusaya	latent tendency	tùy miên	2-180	1225	28	9	, vô minh bộc lưu, vô minh ách, vô minh tùy miên, vô minh triền, then cài vô minh, si, t
+595	aññāṇa	not-knowing (of the arahant)	vô tri	2-180	1225	53	48	Ở đây, vô minh giới là gì? Điều mà là vô tri, sự không thấy, sự không thấu hiểu, sự 
+595	bodhi	awakening	giác	2-180	1225	414	79	 sự ngu muội, sự khờ dại, sự thiếu tỉnh giác, si, sự mê muội, sự mê lầm,  vô minh, v
+595	kusalamūla	wholesome root	thiện căn	2-180	1225	110	34	nh triền, then cài vô minh, si, tức bất thiện căn – đó được gọi là “vô minh giới”.
+595	mūla	root (wholesome or unwholesome)	căn	2-180	1225	112	47	ền, then cài vô minh, si, tức bất thiện căn – đó được gọi là “vô minh giới”.
+595	pariyuṭṭhāna	obsession	triền	2-180	1225	12	9	 vô minh ách, vô minh tùy miên, vô minh triền, then cài vô minh, si, tức bất thiện că
+595	sampajañña	clear comprehension	tỉnh giác	2-180	1225	98	46	y rõ, sự ngu muội, sự khờ dại, sự thiếu tỉnh giác, si, sự mê muội, sự mê lầm,  vô minh, v
+597	abyāpāda	non-ill-will	vô sân độc	2-181	1230	9	22	i, sân độc giới, hại giới, ly dục giới, vô sân độc giới, vô hại giới.
+597	adosa	non-hatred	vô sân	2-181	1230	37	73	i, sân độc giới, hại giới, ly dục giới, vô sân độc giới, vô hại giới.
+597	byāpāda	ill will	sân độc	2-181	1230	56	44	Sáu giới khác nữa – dục giới, sân độc giới, hại giới, ly dục giới, vô sân độc
+597	nekkhamma	renunciation	ly dục	2-181	1230	7	0	nữa – dục giới, sân độc giới, hại giới, ly dục giới, vô sân độc giới, vô hại giới.
+597	vihiṃsā	cruelty	hại	2-181	1230	111	30	giới khác nữa – dục giới, sân độc giới, hại giới, ly dục giới, vô sân độc giới, vô 
+598	bhūmi	plane (of existence)	cõi	2-182	1234	72	229	, những điều trong khoảng giữa ấy thuộc cõi này, nằm trong cõi này:  các uẩn, các g
+598	deva	deity	chư thiên	2-182	1234	84	4	ián ở bên dưới làm giới hạn, bao gồm cả chư thiên Tha Hóa Tự Tại ở bên trên, những điều t
+598	kāma	sense pleasure (in kāmāvacara, kāmāsava, kāmupādān	dục lạc	2-182	1234	169	190	vào đối tượng, tà tư duy, liên quan đến dục lạc –  đó được gọi là dục giới. Lấy địa ngụ
+598	niraya	hell	địa ngục	2-182	1234	21	1	dục lạc –  đó được gọi là dục giới. Lấy địa ngục Vô Gián ở bên dưới làm giới hạn, bao gồ
+598	paranimmitavasavatti	Paranimmitavasavatti heaven	tha hóa tự tại	2-182	1234	6	1	dưới làm giới hạn, bao gồm cả chư thiên Tha Hóa Tự Tại ở bên trên, những điều trong khoảng giữ
+598	saṅkappa	intention	tư duy	2-182	1234	77	54	Ở đây, dục giới là gì? Suy nghĩ, tầm, tư duy, sự gắn tâm, sự gắn tâm chặt chẽ, sự đặ
+598	ānantarika	immediate (kamma)	vô gián	2-182	1234	5	3	  đó được gọi là dục giới. Lấy địa ngục Vô Gián ở bên dưới làm giới hạn, bao gồm cả chư
+599	paṭigha	aversion (fetter)	phẫn nhuế	2-182	1235	19	17	i chỗ dựa của sự oán giận, sự phẫn uất, phẫn nhuế, sự đối nghịch, sự nổi nóng, sự nổi nón
+602	cetovimutti	liberation of mind	tâm giải thoát	2-182	1238	43	0	ởi lòng từ, trạng thái khởi lòng từ, từ tâm giải thoát – đó được gọi là “vô sân độc giới”.
+602	vimokkha	liberation (jhāna section) / the eight liberations	giải thoát	2-182	1238	77	4	òng từ, trạng thái khởi lòng từ, từ tâm giải thoát – đó được gọi là “vô sân độc giới”.
+603	karuṇā	compassion	bi	2-182	1239	114	3	 được gọi là “vô hại giới”.  Điều mà là bi đối với chúng sinh, sự khởi lòng bi, tr
+610	ñāṇa	knowledge	trí	2-184	1254	614	134	 nhãn và các sắc, sinh khởi tâm, ý, tâm trí, tấm lòng, sự sáng ngời, ý, ý xứ, ý quy
+662	ariya	noble	thánh	2-189	1328	67	21	Bốn thánh đế – khổ thánh đế, khổ tập thánh đế,  k
+662	ariyasacca	noble truth	thánh đế	2-189	1328	19	0	Bốn thánh đế – khổ thánh đế, khổ tập thánh đế,  khổ 
+662	dukkhanirodhagāminī paṭipadā	way leading to cessation (4th truth)	khổ diệt tiến hành	2-189	1328	32	7	, khổ tập thánh đế,  khổ diệt thánh đế, khổ diệt tiến hành thánh đế.
+662	paṭipannaka	one on the path (of the four paths)	tiến hành	2-189	1328	32	7	 thánh đế,  khổ diệt thánh đế, khổ diệt tiến hành thánh đế.
+662	sacca	truth	đế	2-189	1328	431	5	Bốn thánh đế – khổ thánh đế, khổ tập thánh đế,  khổ 
+662	samudaya	origin (truth)	tập	2-189	1328	580	317	Bốn thánh đế – khổ thánh đế, khổ tập thánh đế,  khổ diệt thánh đế, khổ diệt 
+663	soka	sorrow	sầu	2-190	1334	18	1	à khổ, lão cũng là khổ, tử cũng là khổ, sầu, bi, khổ, ưu và não cũng là khổ,  gặp g
+663	upādānakkhandha	aggregate of clinging	thủ uẩn	2-190	1334	13	0	, điều đó cũng là khổ, nói tóm lại, năm thủ uẩn là khổ.
+667	salla	dart	tiễn	2-194	1350	10	0	 sâu bên trong, sự héo hon của tâm, ưu, tiễn sầu muộn – đó được gọi là “sầu”.
+678	bhavataṇhā	craving for becoming	hữu ái	2-203	1390	23	20	h chỗ này chỗ kia, cụ thể là –  dục ái, hữu ái, ly hữu ái.
+678	kāmarāga	sensual lust	dục ái	2-203	1390	19	22	vui thích chỗ này chỗ kia, cụ thể là –  dục ái, hữu ái, ly hữu ái.
+678	vibhavataṇhā	craving for non-becoming	ly hữu ái	2-203	1390	6	3	y chỗ kia, cụ thể là –  dục ái, hữu ái, ly hữu ái.
+704	aṭṭhaṅgika magga	eightfold path	bát chi thánh đạo	2-205	1426	5	0	diệt tiến hành thánh đế là gì? Chính là bát chi thánh đạo này, cụ thể là –  chánh kiến, chánh tư 
+704	kamma	kamma, action	nghiệp	2-205	1426	149	141	nh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm
+704	kathā	discussion (chapter title word)	ngữ	2-205	1426	41	8	ể là –  chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh t
+704	sati	mindfulness	niệm	2-205	1426	299	173	hiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định.
+704	vāyāma	effort (path factor)	tinh tấn	2-205	1426	309	268	nh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định.
+707	musāvāda	false speech	vọng ngữ	2-205	1429	15	0	Ở đây, chánh ngữ là gì? Sự tránh xa vọng ngữ, sự tránh xa lưỡng thiệt, sự tránh xa á
+707	pharusā vācā	harsh speech	ác khẩu	2-205	1429	6	0	ữ, sự tránh xa lưỡng thiệt, sự tránh xa ác khẩu, sự tránh xa ỷ ngữ – đó được gọi là “ch
+707	pisuṇā vācā	divisive speech	lưỡng thiệt	2-205	1429	6	0	à gì? Sự tránh xa vọng ngữ, sự tránh xa lưỡng thiệt, sự tránh xa ác khẩu, sự tránh xa ỷ ngữ
+707	samphappalāpa	idle chatter	ỷ ngữ	2-205	1429	6	0	thiệt, sự tránh xa ác khẩu, sự tránh xa ỷ ngữ – đó được gọi là “chánh ngữ”.
+707	vacī	speech (verbal)	khẩu	2-205	1429	43	70	sự tránh xa lưỡng thiệt, sự tránh xa ác khẩu, sự tránh xa ỷ ngữ – đó được gọi là “ch
+707	veramaṇī	abstention (precept formula)	tránh xa	2-205	1429	104	3	Ở đây, chánh ngữ là gì? Sự tránh xa vọng ngữ, sự tránh xa lưỡng thiệt, sự t
+708	adinnādāna	taking what is not given	trộm cắp	2-205	1430	12	0	 gì?  Sự tránh xa sát sinh, sự tránh xa trộm cắp, sự tránh xa tà dâm – đó được gọi là “c
+708	kāmesumicchācāra	sexual misconduct	tà dâm	2-205	1430	12	0	sinh, sự tránh xa trộm cắp, sự tránh xa tà dâm – đó được gọi là “chánh nghiệp”.
+708	pāṇātipāta	killing living beings	sát sinh	2-205	1430	45	0	Ở đây, chánh nghiệp là gì?  Sự tránh xa sát sinh, sự tránh xa trộm cắp, sự tránh xa tà d
+710	bala	power	lực	2-205	1432	159	320	  Ở đây, vị tỳ-khưu khởi lên ý muốn, nỗ lực, khởi động tinh tấn, nâng tâm lên, ra s
+710	bhikkhu	monk	tỳ-khưu	2-205	1432	264	1	Ở đây, chánh tinh tấn là gì?  Ở đây, vị tỳ-khưu khởi lên ý muốn, nỗ lực, khởi động tinh
+710	bhāveti	develops (meditation) / develops (bhāvanā; the bhā	tu tập	2-205	1432	332	310	, được tăng trưởng, được lớn mạnh, được tu tập và được hoàn thiện.  Đó được gọi là “ch
+710	saṅgha	community	tăng	2-205	1432	93	5	ởi được duy trì, không bị mai một, được tăng trưởng, được lớn mạnh, được tu tập và đ
+711	abhijjhā	covetousness	tham ác	2-205	1433	64	50	âm, tỉnh giác, có niệm, sau khi chế ngự tham ác và ưu đối với thế gian.  Đối với các th
+711	anupassī	contemplating (satipaṭṭhāna formula)	thường quán	2-205	1433	69	0	?  Ở đây, đối với thân, vị tỳ-khưu sống thường quán thân, nhiệt tâm, tỉnh giác, có niệm, sa
+711	lobha	greed	tham	2-205	1433	140	222	âm, tỉnh giác, có niệm, sau khi chế ngự tham ác và ưu đối với thế gian.  Đối với các
+711	vipassanā	insight	quán	2-205	1433	85	36	y, đối với thân, vị tỳ-khưu sống thường quán thân, nhiệt tâm, tỉnh giác, có niệm, sa
+712	catutthajjhāna	fourth jhāna	tứ thiền	2-205	1434	67	80	ất từ trước, vị ấy chứng nhập và an trú tứ thiền, phi khổ phi lạc, có niệm hoàn toàn tro
+712	dutiyajjhāna	second jhāna	nhị thiền	2-205	1434	56	47	 lắng xuống, vị ấy chứng nhập và an trú nhị thiền,  có sự trong sáng ở nơi bản thân, có s
+712	paṭhamajjhāna	first jhāna	sơ thiền	2-205	1434	143	210	ác pháp bất thiện, chứng nhập và an trú sơ thiền, hữu tầm hữu tứ, có hỷ và lạc sinh từ s
+712	somanassa	mental joy	hỷ thọ	2-205	1434	89	34	  Nhờ đoạn trừ lạc và đoạn trừ khổ, nhờ hỷ thọ và ưu đã biến mất từ trước, vị ấy chứng
+712	tatiyajjhāna	third jhāna	tam thiền	2-205	1434	48	44	an trú trong lạc”, chứng nhập và an trú tam thiền.  Nhờ đoạn trừ lạc và đoạn trừ khổ, nhờ
+717	kiriyā	functional (consciousness)	duy tác	2-206	1444	39	177	và bất thiện mà là cảnh lậu; những pháp duy tác, không phải thiện, không phải bất thiện
+719	dandhābhiññā	sluggish direct knowledge	đắc trì	2-206	1446	87	147	 nhập và an trú sơ thiền,  với hành nan đắc trì, thì vào lúc ấy có bát chi đạo: chánh k
+719	diṭṭhi	(wrong) view (defilement)	tà kiến	2-206	1446	125	165	n hồi và nhân đến Niết-bàn, để đoạn trừ tà kiến, để đạt đến giai đoạn thứ nhất, hoàn to
+719	dukkhapaṭipadā	painful practice	hành nan	2-206	1446	87	147	ạc… chứng nhập và an trú sơ thiền,  với hành nan đắc trì, thì vào lúc ấy có bát chi đạo:
+720	amoha	non-delusion	vô si	2-206	1447	88	70	iến là gì? Điều mà là tuệ, sự hiểu rõ…  vô si, trạch pháp, chánh kiến, trạch pháp giá
+720	bojjhaṅga	enlightenment factor (heading)	giác chi	2-206	1447	293	33	 si, trạch pháp, chánh kiến, trạch pháp giác chi, đạo chi, nằm trong đạo – đó được gọi l
+720	dhammavicaya	investigation of states	trạch pháp	2-206	1447	104	71	gì? Điều mà là tuệ, sự hiểu rõ…  vô si, trạch pháp, chánh kiến, trạch pháp giác chi, đạo c
+720	maggaṅga	path factor	đạo chi	2-206	1447	93	31	 pháp, chánh kiến, trạch pháp giác chi, đạo chi, nằm trong đạo – đó được gọi là “chánh 
+720	paññā	wisdom	tuệ	2-206	1447	603	284	Ở đây, chánh kiến là gì? Điều mà là tuệ, sự hiểu rõ…  vô si, trạch pháp, chánh 
+722	duccarita	misconduct	ác hạnh	2-206	1449	62	5	là gì?  Điều mà là sự tránh xa bốn khẩu ác hạnh, sự kiêng tránh, sự kiêng tránh hoàn to
+748	pañcaṅgika magga	fivefold path	ngũ chi đạo	2-211	1490	14	4	với hành nan đắc trì, thì vào lúc ấy có ngũ chi đạo –  chánh kiến, chánh tư duy, chánh tinh
+762	avikkhepa	non-distraction	bất tán loạn	2-213	1510	66	310	nan đắc trì,  thì vào lúc ấy có xúc… có bất tán loạn. Đó được gọi là “khổ diệt tiến hành”.
+770	dukkhasacca	truth of suffering	khổ đế	2-217	1534	95	0	 thiện. Đạo đế là thiện. Diệt đế vô ký. Khổ đế đôi khi là thiện, đôi khi là bất thiện,
+788	anaññātaññassāmītindriya	faculty 'I shall know the unknown'	tri vị tri quyền	2-219	1564	15	4	ền, niệm quyền,  định quyền, tuệ quyền, tri vị tri quyền, tri dĩ tri quyền, tri cụ tri quyền.
+788	aññindriya	faculty of final knowledge	tri dĩ tri quyền	2-219	1564	13	9	ịnh quyền, tuệ quyền, tri vị tri quyền, tri dĩ tri quyền, tri cụ tri quyền.
+788	aññātāvindriya	faculty of final knower	tri cụ tri quyền	2-219	1564	11	3	ền, tri vị tri quyền, tri dĩ tri quyền, tri cụ tri quyền.
+788	paññindriya	wisdom faculty	tuệ quyền	2-219	1564	15	51	inh tấn quyền, niệm quyền,  định quyền, tuệ quyền, tri vị tri quyền, tri dĩ tri quyền, tr
+788	saddhā	faith / faith (support list)	tín	2-219	1564	110	78	hổ quyền, hỷ quyền, ưu quyền, xả quyền, tín quyền, tinh tấn quyền, niệm quyền,  địn
+788	samādhindriya	concentration faculty	định quyền	2-219	1564	22	77	tín quyền, tinh tấn quyền, niệm quyền,  định quyền, tuệ quyền, tri vị tri quyền, tri dĩ tr
+796	nimitta	sign	tướng	2-220	1575	30	50	quyền là gì? Điều mà ở người nữ là hình tướng nữ tính, tướng nữ tính, cử chỉ nữ tính,
+807	paggāha	exertion	sách tấn	2-220	1586	14	67	uông bỏ ý muốn, sự không buông bỏ gánh, sách tấn gánh vác, tinh tấn, tinh tấn quyền, tin
+811	sacchikiriyā	realization / realization (sacchikaroti)	tác chứng	2-220	1590	85	4	y, tri vị tri quyền là gì?  Điều mà, để tác chứng những pháp ấy vốn chưa được biết, chưa 
+857	jarāmaraṇa	ageing and death	lão tử	2-225	1661	118	1	 làm duyên cho sinh, sinh làm duyên cho lão tử, sầu, bi, khổ, ưu và não sinh khởi. Như
+857	nāma	mentality	danh	2-225	1661	453	14	 làm duyên cho thức, thức làm duyên cho danh sắc, danh sắc làm duyên cho lục nhập,  
+857	nāmarūpa	mentality-materiality	danh sắc	2-225	1661	126	2	 làm duyên cho thức, thức làm duyên cho danh sắc, danh sắc làm duyên cho lục nhập,  lục 
+857	saḷāyatana	six sense bases (PS link)	lục nhập	2-225	1661	298	2	ên cho danh sắc, danh sắc làm duyên cho lục nhập,  lục nhập làm duyên cho xúc, xúc làm d
+859	apuññābhisaṅkhāra	demeritorious formation	phi phước hành	2-226	1666	5	0	nh làm duyên cho các hành”? Phước hành, phi phước hành, bất động hành, thân hành,  khẩu hành, 
+859	puñña	merit	phước	2-226	1666	11	0	ào là “vô minh làm duyên cho các hành”? Phước hành, phi phước hành, bất động hành, th
+859	puññābhisaṅkhāra	meritorious formation	phước hành	2-226	1666	10	0	ào là “vô minh làm duyên cho các hành”? Phước hành, phi phước hành, bất động hành, thân hà
+859	āneñjābhisaṅkhāra	imperturbable formation	bất động hành	2-226	1666	5	0	 các hành”? Phước hành, phi phước hành, bất động hành, thân hành,  khẩu hành, tâm hành.
+860	dāna	giving	bố thí	2-226	1667	13	3	ện dục giới, sắc giới, hình thành từ sự bố thí, hình thành từ giới, hình thành từ sự t
+870	attavādupādāna	clinging to a doctrine of self	ngã chấp thủ	2-233	1698	5	8	thủ”? Dục thủ, kiến thủ,  giới cấm thủ, ngã chấp thủ – đó được gọi là “ái làm duyên cho thủ”
+870	diṭṭhupādāna	clinging to views	kiến thủ	2-233	1698	5	8	nào là “ái làm duyên cho thủ”? Dục thủ, kiến thủ,  giới cấm thủ, ngã chấp thủ – đó được 
+870	sīlabbataparāmāsa	clinging to rules and vows	giới cấm thủ	2-233	1698	10	38	làm duyên cho thủ”? Dục thủ, kiến thủ,  giới cấm thủ, ngã chấp thủ – đó được gọi là “ái làm 
+871	kammabhava	kamma-becoming	nghiệp hữu	2-234	1702	5	0	ho hữu”? Hữu theo nhóm hai – có loại là nghiệp hữu, có loại là sinh hữu.  Ở đây, nghiệp hữ
+871	upapattibhava	rebirth-becoming	sinh hữu	2-234	1702	4	0	hai – có loại là nghiệp hữu, có loại là sinh hữu.  Ở đây, nghiệp hữu là gì? Phước hành, 
+872	asaññasatta	non-percipient beings	vô tưởng	2-234	1703	7	0	c hữu, sắc hữu, vô sắc hữu,  tưởng hữu, vô tưởng hữu, phi tưởng phi phi tưởng hữu, nhất 
+872	catuvokāra	four-constituent (becoming)	tứ uẩn hữu	2-234	1703	1	0	 tưởng phi phi tưởng hữu, nhất uẩn hữu, tứ uẩn hữu, ngũ uẩn hữu –  đó được gọi là “sinh hữ
+872	ekavokārabhava	one-constituent becoming	nhất uẩn hữu	2-234	1703	1	0	tưởng hữu, phi tưởng phi phi tưởng hữu, nhất uẩn hữu, tứ uẩn hữu, ngũ uẩn hữu –  đó được gọi
+872	pañcavokāra	five-constituent (becoming)	ngũ uẩn hữu	2-234	1703	1	0	hi tưởng hữu, nhất uẩn hữu, tứ uẩn hữu, ngũ uẩn hữu –  đó được gọi là “sinh hữu”. Như vậy, 
+902	aññamañña	mutual (roots that are roots of one another)	hỗ tương	2-246	1779	2	0	Bộ bốn về hỗ tương.
+904	mātikā	matrix (of triads and dyads) / matrix (of the book	mẫu đề	2-247	1786	2	5	Mẫu đề.
+913	mada	intoxication (pride)	say	2-249	1803	148	17	họ làm duyên cho ái”? Điều mà là ái, sự say đắm, sự chiều theo, sự xuôi theo, sự th
+1077	adhimokkha	decision	thắng giải	2-280	2062	151	0	 thọ làm duyên cho ái, ái làm duyên cho thắng giải, thắng giải làm duyên cho hữu,  hữu làm
+1077	sasaṅkhārika	prompted	hữu trợ	2-280	2062	66	23	hành với hỷ thọ, tương ưng với tà kiến, hữu trợ…  câu hành với hỷ thọ, bất tương ưng vớ
+1080	niyāma	fixed course (of the path), certainty	quyết định	2-281	2068	34	0	 Điều mà là thắng giải của tâm, sự khởi quyết định, trạng thái đã quyết định về điều đó – 
+1093	kaṅkhā	doubt	nghi	2-288	2102	124	174	ởi, câu hành với xả, tương ưng với hoài nghi, có cảnh là sắc, hay thanh, hay hương, 
+1093	vicikicchā	doubt	hoài nghi	2-288	2102	80	113	nh khởi, câu hành với xả, tương ưng với hoài nghi, có cảnh là sắc, hay thanh, hay hương, 
+1098	uddhacca	restlessness	trạo cử	2-290	2113	35	85	nh khởi, câu hành với xả, tương ưng với trạo cử, có cảnh là sắc, hay thanh, hay hương, 
+1104	niddesa	exposition (heading)	xiển minh	2-291	2122	10	3	Xiển minh về điều bất thiện.
+1105	pasāda	confidence	tịnh tín	2-292	2128	69	0	úc làm duyên cho thọ, thọ làm duyên cho tịnh tín, tịnh tín làm duyên cho thắng giải,  th
+1106	alobha	non-greed	vô tham	2-293	2132	30	73	Ở đây, các thiện căn là gì? Vô tham, vô sân, vô si.
+1128	kasiṇa	kasiṇa device	biến xứ	2-300	2172	25	73	 chứng nhập và an trú sơ thiền, với địa biến xứ, thì vào lúc ấy các thiện căn làm duyên
+1128	magga	way (to rebirth in a realm)	đường lối	2-300	2172	56	114	 nào là thiện? Vào lúc một người tu tập đường lối dẫn đến tái sinh vào sắc giới, hoàn toà
+1128	upapajjati	is reborn	tái sinh	2-300	2172	250	117	 lúc một người tu tập đường lối dẫn đến tái sinh vào sắc giới, hoàn toàn tách khỏi các d
+1131	nevasaññānāsaññāyatana	base of neither perception nor non-perception	phi tưởng phi phi tưởng xứ	2-302	2181	28	9	ua vô sở hữu xứ,  câu hành với tưởng về phi tưởng phi phi tưởng xứ, nhờ đoạn trừ lạc… chứng nhập và an trú
+1131	ākiñcaññāyatana	base of nothingness	vô sở hữu xứ	2-302	2181	34	13	inh vào vô sắc giới, hoàn toàn vượt qua vô sở hữu xứ,  câu hành với tưởng về phi tưởng phi p
+1232	suññatā	emptiness (of the aggregates)	tánh không	2-349	2429	15	81	 trú sơ thiền, với hành nan đắc trì, có tánh không, là quả của chính thiền thiện siêu thế 
+1251	paṭiccasamuppāda	dependent origination	duyên khởi	2-354	2465	2	3	Phân tích duyên khởi đã hoàn tất.
+1252	satipaṭṭhāna	foundation of mindfulness	niệm xứ	2-355	2473	29	4	Bốn niệm xứ – ở đây, đối với thân nội phần, vị tỳ-k
+1253	cūḷantara	lesser intermediate dyads (group)	đỉnh	2-356	2479	4	1	 nội phần, từ lòng bàn chân trở lên, từ đỉnh tóc trở xuống, được bao bọc bởi da, chứ
+1263	sammuti	convention	tục	2-363	2512	89	74	 hoặc khi cảm nhận lạc thọ có tính trần tục, vị ấy hiểu rõ: “Tôi đang cảm nhận lạc 
+1273	kukkucca	remorse	hối	2-367	2538	23	16	hụy miên nội phần…  hoặc khi có sự trạo hối nội phần… hoặc khi có hoài nghi nội phầ
+1273	kāmacchanda	sensual desire (hindrance)	tham dục	2-367	2538	28	13	án các pháp như thế nào?  Ở đây, khi có tham dục nội phần, vị tỳ-khưu hiểu rõ: “Nội phần
+1273	middha	torpor	thụy miên	2-367	2538	24	14	n độc nội phần… hoặc khi có sự hôn trầm thụy miên nội phần…  hoặc khi có sự trạo hối nội 
+1273	thina	sloth	hôn trầm	2-367	2538	35	32	khi có sân độc nội phần… hoặc khi có sự hôn trầm thụy miên nội phần…  hoặc khi có sự trạ
+1273	uddhaccakukkucca	restlessness and remorse	trạo hối	2-367	2538	12	4	rầm thụy miên nội phần…  hoặc khi có sự trạo hối nội phần… hoặc khi có hoài nghi nội phầ
+1274	passaddhi	tranquillity	khinh an	2-367	2539	25	40	hi có hỷ giác chi nội phần… hoặc khi có khinh an giác chi nội phần…  hoặc khi có định gi
+1308	sammappadhāna	right striving	chánh cần	2-390	2654	21	4	Bốn chánh cần – ở đây, vị tỳ-khưu khởi lên ý muốn, nỗ
+1353	iddhipāda	basis of power	như ý túc	2-431	2834	103	4	Bốn như ý túc – ở đây, vị tỳ-khưu tu tập như ý túc đư
+1353	padhānasaṅkhāra	volitional formation of striving	cần hành	2-431	2834	66	0	tập như ý túc được trang bị dục định và cần hành,  tu tập như ý túc được trang bị tinh t
+1353	vīmaṃsā	investigation (iddhipāda)	thẩm	2-431	2834	36	21	n hành,  tu tập như ý túc được trang bị thẩm định và cần hành.
+1354	ekaggatā	one-pointedness	nhất tâm	2-432	2840	45	85	c làm trưởng mà đạt được định, đạt được nhất tâm – đó được gọi là “dục định”.  Vị ấy khở
+1358	iddhi	supernormal power	thần thông	2-434	2850	19	0	Về từ “thần thông”: điều mà ở những pháp ấy là thần thông
+1412	chandiddhipāda	basis of power by desire	dục như ý túc	2-457	2989	4	0	Bốn như ý túc – dục như ý túc, tinh tấn như ý túc, tâm như ý túc, thẩ
+1430	paṭisandhi	rebirth-linking	tục sinh	2-467	3047	1	0	ởi động tinh tấn, hỷ không có tính trần tục sinh khởi – đó được gọi là “hỷ giác chi”.
+1431	abhinandati	delights in (an object)	hân hoan	2-467	3048	1	0	Nơi người có tâm hân hoan, cả thân cũng lắng dịu, cả tâm cũng lắn
+1522	manasikāra	attention	tác ý	2-508	3286	39	9	tưởng về sự va chạm biến mất, nhờ không tác ý đến các tưởng về sự đa dạng, với ý nghĩ
+1522	pātimokkha	monastic code	giới bổn	2-508	3286	5	0	ống được thu thúc bằng sự thu thúc theo giới bổn, thành tựu hạnh kiểm đúng đắn và nơi lu
+1522	samādāna	undertaking (precepts)	thọ trì	2-508	3286	12	0	 sự nguy hiểm trong những lỗi nhỏ nhặt, thọ trì và tu học trong các học giới, phòng hộ 
+1522	saṃvara	restraint	thu thúc	2-508	3286	52	23	Ở đây, vị tỳ-khưu sống được thu thúc bằng sự thu thúc theo giới bổn, thành t
+1522	sikkhāpada	training rule	học giới	2-508	3286	68	0	i nhỏ nhặt, thọ trì và tu học trong các học giới, phòng hộ cửa các giác quan, biết tiết 
+1522	upakkilesa	mental corruption	tùy phiền não	2-508	3286	4	3	nghi.  Sau khi đoạn trừ năm cái này, là tùy phiền não của tâm, làm suy yếu tuệ, vị ấy hoàn to
+1522	viññāṇañcāyatana	base of infinite consciousness	thức vô biên xứ	2-508	3286	19	13	 là vô tận”, vị ấy chứng nhập và an trú thức vô biên xứ;  hoàn toàn vượt qua thức vô biên xứ, v
+1522	ākāsānañcāyatana	base of infinite space	không vô biên xứ	2-508	3286	20	14	 là vô tận”, vị ấy chứng nhập và an trú không vô biên xứ;  hoàn toàn vượt qua không vô biên xứ, 
+1523	brahmacariya	holy life	phạm hạnh	2-509	3292	7	1	Giới Luật này, trong lời dạy này, trong phạm hạnh này, trong giáo huấn của Bậc Đạo Sư này
+1523	sāsana	dispensation	giáo pháp	2-509	3292	36	31	hích này, trong sự tiếp nhận này, trong Giáo Pháp này, trong Giới Luật này,  trong Giáo P
+1524	piṇḍapāta	almsfood (requisite)	khất thực	2-510	3296	12	0	khưu theo sự tự xưng, là tỳ-khưu vì “đi khất thực”, là tỳ-khưu vì là “người khất thực”,  
+1528	buddha	the Buddha	Phật	2-513	3309	8	0	ằng tà mạng này hay tà mạng khác bị Đức Phật chê trách –  đó được gọi là “hạnh kiểm 
+1531	assaddhiya	lack of faith	bất tín	2-514	3315	12	0	ông thích đáng;  hoặc có những gia đình bất tín, không có lòng tin trong sáng, không ph
+1531	bhikkhunī	nun	tỳ-khưu-ni	2-514	3315	6	0	hà người ái nam ái nữ, hoặc lui tới chỗ tỳ-khưu-ni,  hoặc lui tới quán rượu; sống giao du 
+1531	upāsaka	lay follower	ưu-bà-tắc	2-514	3315	4	0	ông an ổn cho các tỳ-khưu, tỳ-khưu-ni,  ưu-bà-tắc, ưu-bà-di; vị ấy gần gũi, kết giao, thâ
+1535	indriyesu guttadvāratā	guarding the doors of the faculties	thu thúc môn quyền	2-517	3328	10	6	Về câu “phòng hộ cửa các giác quan”: có thu thúc môn quyền, có sự không thu thúc môn quyền.
+1538	bhojane mattaññutā	moderation in eating	tri độ thực	2-518	3334	10	6	Về câu “biết tiết độ trong ăn uống”: có tri độ thực, có sự không tri độ thực.
+1539	santuṭṭhitā	contentment	tri túc	2-518	3335	11	2	ể làm đẹp.  Điều mà, ở đây, là sự không tri túc, sự không biết tiết độ, sự không suy xé
+1541	āvaraṇa	obstruction (kamma, defilement, result)	chướng	2-519	3340	7	0	ng sạch hoàn toàn tâm khỏi các pháp gây chướng ngại;  vào canh đầu của đêm, bằng việc 
+1548	pabbajita	one gone forth	xuất gia	2-526	3368	15	0	 nơi ấy không bị người tại gia và người xuất gia chen chúc. Vì thế, chỗ ấy thanh vắng.  
+1576	kammaññatā	wieldiness	thích dụng	2-546	3456	7	94	à sự không khỏe khoắn của tâm, sự không thích dụng, sự chùng xuống, sự chùng xuống hoàn to
+1609	phandita	agitation	chuyển động	2-565	3546	6	7	Ở đây, tứ là gì?  Điều mà là sự chuyển động của tâm, tứ, tứ liên tục, tứ sát sao, s
+1642	suta	learning (support list)	văn	2-588	3648	7	1	h được gọi là các Đức Phật và các thanh văn của Đức Phật. Các vị ấy mô tả, thuyết g
+1642	sāvaka	disciple	thanh văn	2-588	3648	3	0	c thánh được gọi là các Đức Phật và các thanh văn của Đức Phật. Các vị ấy mô tả, thuyết g
+1663	samāpatti	meditative attainment	nhập thiền	2-602	3711	32	11	 ra, trạng thái đã nhận ra của người đã nhập thiền sắc giới,  hoặc của người đã tái sinh v
+1696	pañcamajjhāna	fifth jhāna (fivefold method)	ngũ thiền	2-625	3817	10	40	nhờ đoạn trừ lạc…  chứng nhập và an trú ngũ thiền, với địa biến xứ, thì vào lúc ấy có thi
+1733	muditā	sympathetic joy	tùy hỷ	2-642	3927	97	2	ỏa khắp một phương với tâm câu hành với tùy hỷ, cũng vậy phương thứ hai, cũng vậy phươ
+1831	appamaññā	illimitable	tứ vô lượng	2-702	4221	1	0	Phân tích tứ vô lượng đã hoàn tất.
+1832	pamāda	heedlessness	phóng dật	2-703	4229	51	0	u nấu, rượu men và chất gây say dẫn đến phóng dật.
+1865	atthapaṭisambhidā	analysis of meaning	nghĩa vô ngại giải	2-718	4319	87	0	Bốn vô ngại giải – nghĩa vô ngại giải, pháp vô ngại giải, từ vô ngại giải,  b
+1865	dhammapaṭisambhidā	analysis of dhamma	pháp vô ngại giải	2-718	4319	36	0	Bốn vô ngại giải – nghĩa vô ngại giải, pháp vô ngại giải, từ vô ngại giải,  biện vô ngại giải. T
+1865	niruttipaṭisambhidā	analysis of language	từ vô ngại giải	2-718	4319	64	0	 nghĩa vô ngại giải, pháp vô ngại giải, từ vô ngại giải,  biện vô ngại giải. Trí về ý nghĩa là 
+1865	paṭibhānapaṭisambhidā	analysis of ready wit	biện vô ngại giải	2-718	4319	60	0	i, pháp vô ngại giải, từ vô ngại giải,  biện vô ngại giải. Trí về ý nghĩa là nghĩa vô ngại giải, 
+1865	paṭisambhidā	analytical knowledge	vô ngại giải	2-718	4319	319	0	Bốn vô ngại giải – nghĩa vô ngại giải, pháp vô ngại giải
+1872	abbhutadhamma	marvels (aṅga)	vị tằng hữu	2-724	4354	1	0	tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng. Đó được gọi là “pháp vô 
+1872	geyya	mixed prose and verse (aṅga)	trùng tụng	2-724	4354	1	0	 vị tỳ-khưu biết Giáo Pháp –  khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như 
+1872	gāthā	verse (aṅga)	phúng tụng	2-724	4354	1	0	háp –  khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị t
+1872	itivuttaka	thus it was said (aṅga)	như thị ngữ	2-724	4354	1	0	tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng. Đ
+1872	jātaka	birth story (aṅga)	bản sinh	2-724	4354	1	0	ết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng. Đó được gọi
+1872	sutta	discourse (first of the nine aṅga)	khế kinh	2-724	4354	1	0	gì? Ở đây, vị tỳ-khưu biết Giáo Pháp –  khế kinh, trùng tụng, ký thuyết, phúng tụng, tự 
+1872	udāna	inspired utterance (aṅga)	tự thuyết	2-724	4354	1	0	inh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, ph
+1872	vedalla	catechism (aṅga)	phương quảng	2-724	4354	1	0	ết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng. Đó được gọi là “pháp vô ngại giải”.  V
+1872	veyyākaraṇa	exposition (aṅga)	ký thuyết	2-724	4354	1	0	biết Giáo Pháp –  khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bả
+1875	paññatti	designation	chế định	2-725	4364	21	8	quả của chúng là nghĩa vô ngại giải; sự chế định những pháp ấy có được nhờ cách diễn đạt
+1889	paṭiccasamuppanna	dependently arisen	duyên sinh	2-732	4403	13	123	 ấy còn có bất cứ pháp phi sắc nào khác duyên sinh.  Những pháp này vô ký. Trí về những ph
+1947	iriyāpatha	posture	oai nghi	2-751	4530	9	0	 thức, một người không thực hiện bất cứ oai nghi nào.
+1998	sutamayā paññā	wisdom from learning	văn tuệ	2-753	4591	3	0	(1) Tư tuệ, văn tuệ, tu tuệ.
+2000	adhipaññā	higher wisdom (adhipaññādhammavipassanā)	tăng thượng tuệ	2-753	4593	3	0	i, tuệ trong tăng thượng tâm, tuệ trong tăng thượng tuệ.
+2075	kammassakatañāṇa	knowledge of kamma as one's own	trí nghiệp sở	2-754	4673	4	1	(1) Trí nghiệp sở, trí đế thuận, trí của người tề toàn đạ
+2075	saccānulomikañāṇa	knowledge in conformity with truth	trí đế thuận	2-754	4673	4	1	(1) Trí nghiệp sở, trí đế thuận, trí của người tề toàn đạo, trí của ngư
+2075	samaṅgī	endowed with (a path or fruit)	tề toàn	2-754	4673	6	8	 nghiệp sở, trí đế thuận, trí của người tề toàn đạo, trí của người tề toàn quả.
+2080	nibbidā	disenchantment	yểm ly	2-754	4678	16	0	(6) Có tuệ dẫn đến yểm ly chứ không dẫn đến sự thấu triệt, có tuệ
+2102	paṭṭhāna	conditional relations (book title; the 24 sub-book	vị trí	2-760	4730	12	0	trang bị những lực ấy, Như Lai tuyên bố vị trí của bậc dẫn đầu, rống tiếng rống sư tử 
+2102	tathāgata	Tathāgata	như lai	2-760	4730	137	20	Các loại trí theo nhóm mười – mười Như Lai lực mà Như Lai có; được trang bị những 
+2102	tathāgatabala	power of a Tathāgata	Như Lai lực	2-760	4730	12	0	Các loại trí theo nhóm mười – mười Như Lai lực mà Như Lai có; được trang bị những lực 
+2109	vodāna	cleansing	dũ tịnh	2-760	4737	6	0	ư Lai hiểu rõ đúng như thật sự vẩn đục, dũ tịnh, sự xuất khỏi của các thiền, các giải t
+2110	pubbenivāsānussati	recollection of past lives	túc mạng	2-760	4738	5	1	 Lại nữa, Như Lai hiểu rõ đúng như thật túc mạng.  Việc Như Lai hiểu rõ đúng như thật tú
+2124	khaṇa	moment	sát-na	2-764	4768	127	0	”: chúng không sinh khởi trong cùng một sát-na.
+2179	arahant	arahant (person type and stage)	A-la-hán	2-767	4834	8	3	 và tuệ trong tâm duy tác vô ký của bậc A-la-hán đang làm sinh khởi sự hiểu biết trực ti
+2233	brāhmaṇa	brahmin / brahmin; also the arahant as true brahmi	bà-la-môn	2-793	4970	52	9	ó chúng sinh hóa sinh, có các sa-môn và bà-la-môn trong thế gian đã đi đúng đắn, thực hàn
+2233	opapātika	spontaneously born	hóa sinh	2-793	4970	38	3	gian khác, có mẹ, có cha, có chúng sinh hóa sinh, có các sa-môn và bà-la-môn trong thế g
+2233	samaṇa	recluse	sa-môn	2-793	4970	12	37	 có cha, có chúng sinh hóa sinh, có các sa-môn và bà-la-môn trong thế gian đã đi đúng 
+2258	khippābhiññā	swift direct knowledge	đắc cấp	2-801	5019	6	104	 với hành nan đắc trì, tuệ với hành nan đắc cấp,  tuệ với hành dị đắc trì, tuệ với hành
+2258	sukhapaṭipadā	pleasant practice	hành dị	2-801	5019	6	104	trì, tuệ với hành nan đắc cấp,  tuệ với hành dị đắc trì, tuệ với hành dị đắc cấp.
+2275	dibbacakkhu	divine eye	thiên nhãn	2-804	5047	3	0	 tâm người khác là sự lan tỏa của tâm.  Thiên nhãn là sự lan tỏa của ánh sáng. Trí xem xét
+2282	anāgāmī	non-returner	bất lai	2-807	5069	2	0	  tuệ trong quả nhất lai, tuệ trong đạo bất lai, tuệ trong quả bất lai, tuệ trong đạo A
+2282	sakadāgāmī	once-returner	nhất lai	2-807	5069	2	0	ưu, tuệ trong quả dự lưu, tuệ trong đạo nhất lai,  tuệ trong quả nhất lai, tuệ trong đạo
+2282	sotāpanna	stream-enterer	dự lưu	2-807	5069	2	0	bốn đạo và bốn quả là gì? Tuệ trong đạo dự lưu, tuệ trong quả dự lưu, tuệ trong đạo nh
+2284	nirodhasamāpanna	one in the attainment of cessation	nhập thiền diệt	2-808	5076	2	0	 trí xem xét lại của người đã xuất khỏi nhập thiền diệt –  đây là tuệ trong chín nhập thiền an 
+2284	nirodhasamāpatti	attainment of cessation	thiền diệt	2-808	5076	2	0	xem xét lại của người đã xuất khỏi nhập thiền diệt –  đây là tuệ trong chín nhập thiền an 
+2286	puthujjana	ordinary person	phàm phu	2-809	5083	8	4	 “Nhưng đây là điều có thể xảy ra, rằng phàm phu xem một hành nào đó là thường hằng; điề
+2288	cakkavatti	wheel-turning king	chuyển luân thánh vương	2-809	5085	4	0	cơ hội, rằng trong một thế giới, hai vị chuyển luân thánh vương xuất hiện không trước không sau; điều ấ
+2291	sucarita	good conduct	thiện hạnh	2-809	5088	15	3	 thể xảy ra, không có cơ hội, rằng thân thiện hạnh tạo ra quả không đáng mong muốn, không 
+2292	apāya	state of loss	khổ cảnh	2-809	5089	6	0	thân tan rã, sau khi chết, tái sinh vào khổ cảnh, ác thú, đọa xứ, địa ngục; điều ấy có t
+2292	duggati	bad destination	ác thú	2-809	5089	11	0	ã, sau khi chết, tái sinh vào khổ cảnh, ác thú, đọa xứ, địa ngục; điều ấy có thể xảy r
+2292	sugati	good destination	thiện thú	2-809	5089	7	0	thân tan rã, sau khi chết, tái sinh vào thiện thú, thế giới cõi trời; điều ấy không thể x
+2292	vinipāta	downfall (avinipātadhamma)	đọa xứ	2-809	5089	6	0	hi chết, tái sinh vào khổ cảnh, ác thú, đọa xứ, địa ngục; điều ấy có thể xảy ra”.  Như
+2294	gati	destination (of rebirth)	thú hướng	2-810	5094	5	0	ực hiện bị ngăn trở bởi sự thuận lợi về thú hướng nên không trổ quả.  Có những nghiệp xấu
+2298	manussa	human	nhân loại	2-811	5101	20	0	 đây là cách thực hành dẫn đến thế giới nhân loại”, hiểu rõ: “Đây là đạo, đây là cách thự
+2298	peta	ghost	ngạ quỷ	2-811	5101	13	0	 đạo, đây là cách thực hành dẫn đến cõi ngạ quỷ”, hiểu rõ: “Đây là đạo,  đây là cách th
+2298	tiracchāna	animal realm	bàng sinh	2-811	5101	13	0	 đạo, đây là cách thực hành dẫn đến cõi bàng sinh”,  hiểu rõ: “Đây là đạo, đây là cách th
+2304	jīva	soul (in 'the soul is the body')	linh hồn	2-815	5119	6	10	 hạn”, hoặc “Thế gian là vô hạn”, hoặc “Linh hồn và thân thể là một”, hoặc “Linh hồn là 
+2304	vibhavadiṭṭhi	view of non-becoming	ly hữu kiến	2-815	5119	4	3	ng tựa vào hữu kiến, hoặc nương tựa vào ly hữu kiến. Hoặc, không đi đến hai cực đoan này,  
+2305	anuseti	lies latent	tiềm ẩn	2-816	5123	2	0	ái, thì ở đó tùy miên ái của chúng sinh tiềm ẩn.  Điều gì trong thế gian là điều không 
+2305	māna	conceit	mạn	2-816	5123	127	30	ên dục ái, tùy miên phẫn nhuế, tùy miên mạn,  tùy miên kiến, tùy miên hoài nghi, tù
+2310	ahirika	shamelessness	vô tàm	2-819	5137	9	66	ạn, kiến, hoài nghi, hôn trầm, trạo cử, vô tàm,  vô quý. Nơi những chúng sinh nào mười
+2310	anottappa	lack of moral dread	vô quý	2-819	5137	9	66	 hoài nghi, hôn trầm, trạo cử, vô tàm,  vô quý. Nơi những chúng sinh nào mười phiền nã
+2310	hiri	moral shame	tàm	2-819	5137	9	105	 kiến, hoài nghi, hôn trầm, trạo cử, vô tàm,  vô quý. Nơi những chúng sinh nào mười
+2310	vatthu	basis (ñāṇavatthu, kilesavatthu)	tông	2-819	5137	9	2	i trong mắt là những ai? Mười phiền não tông – tham, sân, si, mạn, kiến, hoài nghi, 
+2330	saññāvedayitanirodha	cessation of perception and feeling	diệt thọ tưởng	2-828	5184	1	0	hi tưởng xứ, vị ấy chứng nhập và an trú diệt thọ tưởng – đây là giải thoát thứ tám.
+2334	bhaṅga	dissolution (moment)	hoại	2-829	5191	2	0	răm nghìn đời,  nhiều kiếp thế giới tan hoại, nhiều kiếp thế giới hình thành, nhiều 
+2334	kappa	aeon	kiếp	2-829	5191	28	0	t nghìn đời, một trăm nghìn đời,  nhiều kiếp thế giới tan hoại, nhiều kiếp thế giới 
+2336	paññāvimutti	liberation by wisdom (also the person paññāvimutta	tuệ giải thoát	2-831	5199	1	0	g, chứng nhập và an trú tâm giải thoát, tuệ giải thoát, không còn lậu. Điều mà, ở đây, là tuệ,
+2339	adhimāna	overestimation	tăng thượng mạn	2-832	5209	4	0	  (63) mạn quá mạn, (64) tự khinh, (65) tăng thượng mạn, (66) mạn “Tôi là”, (67) tà mạn, (68) t
+2339	amata	the deathless (nibbāna)	bất tử	2-832	5209	3	0	n, (69) tầm đến xứ sở,  (70) tầm đến sự bất tử, (71) tầm liên quan đến sự quan tâm đến
+2339	arati	discontent	không hoan hỷ	2-832	5209	10	0	38) lối cư xử không thích đáng, (39) sự không hoan hỷ, (40) sự lười nhác, (41) sự vươn vai, (
+2339	kuhanā	scheming	xảo trá	2-832	5209	5	0	ữa ăn, (43) sự co rút của tâm,  (44) sự xảo trá, (45) sự nói nịnh, (46) sự ra dấu gợi ý
+2339	lapanā	talking up	nói nịnh	2-832	5209	4	0	 rút của tâm,  (44) sự xảo trá, (45) sự nói nịnh, (46) sự ra dấu gợi ý, (47) sự chèn ép,
+2339	mahicchatā	great desire	đa dục	2-832	5209	8	0	anh hơn, (32) sự tham muốn quá độ, (33) đa dục, (34) sự có ước muốn xấu xa, (35) sự ki
+2339	micchāmāna	wrong conceit	tà mạn	2-832	5209	4	0	ăng thượng mạn, (66) mạn “Tôi là”, (67) tà mạn, (68) tầm đến người thân, (69) tầm đến 
+2339	mānātimāna	conceit above conceit	mạn quá mạn	2-832	5209	4	0	gười, (61) mạn, (62) sự ngạo mạn,  (63) mạn quá mạn, (64) tự khinh, (65) tăng thượng mạn, (
+2339	omāna	self-contempt	tự khinh	2-832	5209	19	0	2) sự ngạo mạn,  (63) mạn quá mạn, (64) tự khinh, (65) tăng thượng mạn, (66) mạn “Tôi là
+2339	piṇḍapātika	alms-food eater (dhutaṅga)	thường đi bát	2-832	5209	2	0	ự say vì thâm niên, (16) sự say vì hạnh thường đi bát, (17) sự say vì việc không bị xem nhẹ, 
+2339	sārambha	presumption	tranh hơn	2-832	5209	8	0	9) phóng dật, (30) sự cứng đầu, (31) sự tranh hơn, (32) sự tham muốn quá độ, (33) đa dục,
+2339	thambha	obstinacy	cứng đầu	2-832	5209	5	0	o, (28) sự say, (29) phóng dật, (30) sự cứng đầu, (31) sự tranh hơn, (32) sự tham muốn q
+2341	akkhanti	impatience	bất nhẫn	2-833	5216	7	0	g ngay thật và sự không mềm mỏng,  (13) bất nhẫn và sự không hiền hòa, (14) sự không hòa
+2341	diṭṭhivipatti	failure in view	kiến lụy	2-833	5216	4	4	và sự thiếu tỉnh giác, (17) giới lụy và kiến lụy, (18) kiết sử nội phần và kiết sử ngoại
+2341	dovacassatā	difficulty to admonish	nan giáo	2-833	5216	13	4	tương lai,  (10) vô tàm và vô quý, (11) nan giáo và ác hữu, (12) sự không ngay thật và s
+2341	issā	envy	tật đố	2-833	5216	9	10	và kiết hận, (2) vong ân và ỷ bằng, (3) tật đố và lận sắt, (4) ngụy kế và sự khoe khoa
+2341	kodha	anger	phẫn nộ	2-833	5216	9	1	(1) Phẫn nộ và kiết hận, (2) vong ân và ỷ bằng, (3)
+2341	macchariya	avarice	lận sắt	2-833	5216	36	17	n, (2) vong ân và ỷ bằng, (3) tật đố và lận sắt, (4) ngụy kế và sự khoe khoang, (5) vô 
+2341	makkha	contempt, ingratitude	vong ân	2-833	5216	6	0	(1) Phẫn nộ và kiết hận, (2) vong ân và ỷ bằng, (3) tật đố và lận sắt, (4) n
+2341	muṭṭhassacca	lapsed mindfulness	thất niệm	2-833	5216	8	2	ôn quyền và sự không tri độ thực,  (16) thất niệm và sự thiếu tỉnh giác, (17) giới lụy và
+2341	māyā	deceit	ngụy kế	2-833	5216	5	0	n và ỷ bằng, (3) tật đố và lận sắt, (4) ngụy kế và sự khoe khoang, (5) vô minh và hữu á
+2341	paḷāsa	domineering rivalry	ỷ bằng	2-833	5216	5	0	(1) Phẫn nộ và kiết hận, (2) vong ân và ỷ bằng, (3) tật đố và lận sắt, (4) ngụy kế và 
+2341	pāpamittatā	bad friendship	ác hữu	2-833	5216	10	3	(10) vô tàm và vô quý, (11) nan giáo và ác hữu, (12) sự không ngay thật và sự không mề
+2341	sassatadiṭṭhi	eternalist view / eternalism	thường kiến	2-833	5216	4	3	u ái,  (6) hữu kiến và ly hữu kiến, (7) thường kiến và đoạn kiến, (8) kiến về sự hữu hạn và
+2341	sāṭheyya	fraud	khoe khoang	2-833	5216	6	0	3) tật đố và lận sắt, (4) ngụy kế và sự khoe khoang, (5) vô minh và hữu ái,  (6) hữu kiến v
+2341	sīlavipatti	failure in virtue	giới lụy	2-833	5216	4	4	) thất niệm và sự thiếu tỉnh giác, (17) giới lụy và kiến lụy, (18) kiết sử nội phần và k
+2341	ucchedadiṭṭhi	annihilationism	đoạn kiến	2-833	5216	7	3	kiến và ly hữu kiến, (7) thường kiến và đoạn kiến, (8) kiến về sự hữu hạn và kiến về sự v
+2341	upanāha	resentment	kiết hận	2-833	5216	5	0	(1) Phẫn nộ và kiết hận, (2) vong ân và ỷ bằng, (3) tật đố và l
+2343	assādeti	enjoys (an object)	thỏa thích	2-834	5223	4	0	(23) ba thủy sáp khác;  (24) kiến về sự thỏa thích, ngã kiến, tà kiến; (25) sự không hoan 
+2343	attānudiṭṭhi	self view	ngã kiến	2-834	5223	4	0	 sáp khác;  (24) kiến về sự thỏa thích, ngã kiến, tà kiến; (25) sự không hoan hỷ, sự gây
+2343	aṅgaṇa	blemish	uế nhiễm	2-834	5223	6	0	oại đạo;  (16) ba sự vướng bận; (17) ba uế nhiễm; (18) ba cấu uế; (19) ba sự lệch lạc; (
+2343	garukaroti	makes weighty (garuṃ katvā)	tôn trọng	2-834	5223	13	4	 tàm,  vô quý, phóng dật; (30) sự thiếu tôn trọng, nan giáo, ác hữu; (31) bất tín, sự khô
+2343	kasāva	impurity	thủy sáp	2-834	5223	12	0	ệch lạc khác; (21) ba ngọn lửa; (22) ba thủy sáp; (23) ba thủy sáp khác;  (24) kiến về s
+2343	kosajja	idleness	giải đãi	2-834	5223	6	0	ữu,  tưởng về sự đa dạng; (27) trạo cử, giải đãi, phóng dật; (28) sự không tri túc, sự t
+2343	mala	stain	cấu uế	2-834	5223	9	0	sự vướng bận; (17) ba uế nhiễm; (18) ba cấu uế; (19) ba sự lệch lạc; (20) ba sự lệch l
+2343	pavatti	occurrence (the pavattivāra)	hành vi	2-834	5223	9	0	) sự không hoan hỷ, sự gây phiền nhiễu, hành vi phi pháp; (26) nan giáo, ác hữu,  tưởng
+2345	agati	wrong course	thiên vị	2-835	5230	9	0	ên nhân khởi lên ái, (7) bốn sự đi theo thiên vị,  (8) bốn điên đảo, (9) bốn cách nói kh
+2345	vipariyāsa	perversion	điên đảo	2-835	5230	15	0	, (7) bốn sự đi theo thiên vị,  (8) bốn điên đảo, (9) bốn cách nói không thánh, (10) bốn
+2347	orambhāgiya	lower (fetters)	hạ phần kiết sử	2-836	5237	4	0	(1) Năm hạ phần kiết sử, (2) năm thượng phần kiết sử, (3) năm l
+2347	uddhambhāgiya	higher (fetters)	thượng phần kiết sử	2-836	5237	4	0	(1) Năm hạ phần kiết sử, (2) năm thượng phần kiết sử, (3) năm loại lận sắt, (4) năm sự dính 
+2349	parihāni	falling away (from a fruit)	thối thất	2-837	5244	6	0	 thiếu kính trọng, (6) sáu pháp dẫn đến thối thất,  (7) sáu pháp dẫn đến thối thất khác, 
+2353	lokadhamma	worldly condition	thế pháp	2-839	5258	3	0	biếng, (3) sự va chạm của tâm trước tám thế pháp, (4) tám cách nói không thánh, (5) tám 
+2355	iñjita	perturbation	biến chuyển	2-840	5265	12	0	(4) chín pháp bắt nguồn từ ái, (5) chín biến chuyển,  (6) chín sự tưởng tượng, (7) chín chu
+2355	papañcita	proliferation	hý luận	2-840	5265	10	0	g tượng, (7) chín chuyển động, (8) chín hý luận, (9) chín điều hữu vi.
+2365	mudutā	malleability	nhu	2-847	5310	3	78	h thô lỗ, sự cao ngạo của tâm, sự không nhu – đó được gọi là “sự cứng đầu”.
+2367	gilānapaccayabhesajja	medicine (requisite)	y dược	2-849	5322	4	0	úc với y, vật thực khất thực, sàng tọa, y dược, thế này hay thế khác,  hoặc với năm dụ
+2367	senāsana	lodging (requisite) / lodging (support list)	sàng tọa	2-849	5322	6	0	hông tri túc với y, vật thực khất thực, sàng tọa, y dược, thế này hay thế khác,  hoặc vớ
+2369	bahussuta	learned, of much hearing	đa văn	2-851	5334	1	1	g muốn “Mong người ta biết tôi là người đa văn”;  ưa thích tụ tập mà mong muốn “Mong n
+2406	gihī	householder	cư sĩ	2-888	5556	1	0	ì? Ở đời này, có người sống giao du với cư sĩ, vui cùng họ, buồn cùng họ,  lạc khi họ
+2450	kāmavitakka	thought of sensuality	dục tầm	2-910	5714	6	0	Ở đây, ba tầm bất thiện là những gì? Dục tầm, tầm đến sân độc, tầm đến sự hãm hại.
+2473	sakkāyadiṭṭhi	identity view	thân kiến	2-915	5762	5	14	Ở đây, ba kiết sử là những gì? Thân kiến, hoài nghi, giới cấm thủ.
+2474	sappurisa	good person	chân nhân	2-915	5763	9	12	trong Giáo Pháp thánh, không thấy những chân nhân,  không thông thạo Giáo Pháp của những 
+2475	satthar	teacher (founder of a teaching)	giáo chủ	2-915	5764	3	6	hi là gì?  Nghi ngờ và hoài nghi về Bậc Giáo Chủ, nghi ngờ và hoài nghi về Giáo Pháp, ng
+2550	diṭṭhāsava	taint of views	kiến lậu	2-937	6106	4	8	 bốn lậu là những gì? Dục lậu, hữu lậu, kiến lậu, vô minh lậu.
+2817	asura	asura	a-tu-la	2-1009	6910	12	0	 thuộc kiếp đầu tiên, ngạ quỷ hóa sinh, a-tu-la hóa sinh, bàng sinh hóa sinh và chúng s
+2821	gabbhaseyyaka	womb-born	thai sinh	2-1009	6914	8	0	n ở những chúng sinh nào?  Ở chúng sinh thai sinh, vào sát-na tái sinh, bảy xứ xuất hiện 
+2872	akaniṭṭha	Akaniṭṭha	sắc cứu cánh	2-1020	7006	3	1	dưới làm giới hạn, bao gồm cả chư thiên Sắc Cứu Cánh ở bên trên, những điều trong khoảng giữ
+2880	cātumahārājika	Four Great Kings heaven	tứ thiên vương	2-1021	7021	5	0	hư thiên do tái sinh –  kể từ chư thiên Tứ Thiên Vương, chư thiên từ đó trở lên.
+2882	nimmānarati	Nimmānarati heaven	hóa lạc	2-1021	7023	4	0	ời tái sinh vào cộng đồng của chư thiên Hóa Lạc, một số người tái sinh vào cộng đồng củ
+2882	tusita	Tusita heaven	đâu suất	2-1021	7023	4	0	ời tái sinh vào cộng đồng của chư thiên Đâu Suất, một số người tái sinh vào cộng đồng củ
+2882	tāvatiṃsa	Tāvatiṃsa heaven	đao lợi	2-1021	7023	4	0	ời tái sinh vào cộng đồng của chư thiên Đao Lợi, một số người tái sinh vào cộng đồng củ
+2882	uposatha	uposatha observance / observance day (uposathakamm	bát quan trai	2-1021	7023	2	0	Sau khi bố thí, thọ trì giới, thực hiện bát quan trai, người ta tái sinh ở đâu?  Sau khi bố t
+2882	yāma	Yāma heaven	dạ ma	2-1021	7023	4	0	ời tái sinh vào cộng đồng của chư thiên Dạ Ma,  một số người tái sinh vào cộng đồng c
+2897	parittābha	limited radiance	thiểu quang	2-1025	7052	1	0	ta tái sinh vào cộng đồng của chư thiên Thiểu Quang.  Tuổi thọ của họ là bao nhiêu? Hai kiế
+2899	ābhassara	streaming radiance	quang âm	2-1025	7054	1	0	ta tái sinh vào cộng đồng của chư thiên Quang Âm. Tuổi thọ của họ là bao nhiêu? Tám kiếp
+2900	parittasubha	limited glory	thiểu tịnh	2-1026	7058	1	0	ta tái sinh vào cộng đồng của chư thiên Thiểu Tịnh.  Tuổi thọ của họ là bao nhiêu? Mười sá
+2902	subhakiṇha	refulgent glory	biến tịnh	2-1026	7060	1	0	ta tái sinh vào cộng đồng của chư thiên Biến Tịnh. Tuổi thọ của họ là bao nhiêu? Sáu mươi
+2903	atappa	Atappa	vô nhiệt	2-1027	7064	2	0	ời tái sinh vào cộng đồng của chư thiên Vô Nhiệt, một số người tái sinh vào cộng đồng củ
+2903	aviha	Aviha	vô phiền	2-1027	7064	2	0	ời tái sinh vào cộng đồng của chư thiên Vô Phiền,  một số người tái sinh vào cộng đồng c
+2903	sudassa	Sudassa	thiện hiện	2-1027	7064	2	0	ời tái sinh vào cộng đồng của chư thiên Thiện Hiện,  một số người tái sinh vào cộng đồng c
+2903	sudassī	Sudassī	thiện kiến	2-1027	7064	2	0	ời tái sinh vào cộng đồng của chư thiên Thiện Kiến, một số người tái sinh vào cộng đồng củ
+2903	vehapphala	great fruit	quảng quả	2-1027	7064	2	0	ời tái sinh vào cộng đồng của chư thiên Quảng Quả, một số người tái sinh vào cộng đồng củ
+2987	kalyāṇamittatā	good friendship	thiện hữu	2-1042	7211	1	5	Ba nhân bất thiện hữu tầm hữu tứ.  Sáu nhân đôi khi hữu tầm h
+2996	vibhaṅgapakaraṇa	title of book 2	Bộ Phân Tích	2-1044	7230	1	0	Bộ Phân Tích đã hoàn tất.

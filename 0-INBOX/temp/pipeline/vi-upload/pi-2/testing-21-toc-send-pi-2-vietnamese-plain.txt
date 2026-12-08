@@ -1,0 +1,5 @@
+send   pi-2-vietnamese-plain
+         sync toc on btPjWk2tRFlmJvxNtNDOt  (delete what differs, post what is missing)
+           toc 2Ksw6SI8R2cHYQaDYFvjU (old one(s) deleted)
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

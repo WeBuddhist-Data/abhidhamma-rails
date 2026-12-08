@@ -1,0 +1,513 @@
+rule	file	line	old	new	count
+cittasahabhu	1-khandhavibhango	107	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	1
+cittasamutthana	1-khandhavibhango	107	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	2
+cittanuparivatti	1-khandhavibhango	107	không vận hành theo tâm	không tùng tâm thông lưu	1
+cittasahabhu	1-khandhavibhango	107	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	1-khandhavibhango	107	vận hành theo tâm	tùng tâm thông lưu	1
+kenaci-vinneyya	1-khandhavibhango	138	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	138	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	1-khandhavibhango	138	không có điều gì cao hơn	vô thượng	1
+sauttara	1-khandhavibhango	138	còn có điều cao hơn	hữu thượng	1
+arana	1-khandhavibhango	138	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	138	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	142	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	142	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	155	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	155	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+arana	1-khandhavibhango	155	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	155	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	163	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	163	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+arana	1-khandhavibhango	163	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	163	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	184	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	184	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+kenaci-vinneyya	1-khandhavibhango	274	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	274	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	1-khandhavibhango	274	không có điều gì cao hơn	vô thượng	1
+sauttara	1-khandhavibhango	274	còn có điều cao hơn	hữu thượng	1
+arana	1-khandhavibhango	274	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	274	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	278	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	278	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	288	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	288	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	296	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	296	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	317	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	317	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+kenaci-vinneyya	1-khandhavibhango	411	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	411	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	1-khandhavibhango	415	không có điều gì cao hơn	vô thượng	1
+sauttara	1-khandhavibhango	415	còn có điều cao hơn	hữu thượng	1
+arana	1-khandhavibhango	415	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	415	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	419	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	419	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	428	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	428	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	436	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	436	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	469	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	469	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+kenaci-vinneyya	1-khandhavibhango	551	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	551	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	1-khandhavibhango	554	không có điều gì cao hơn	vô thượng	1
+sauttara	1-khandhavibhango	554	còn có điều cao hơn	hữu thượng	1
+arana	1-khandhavibhango	554	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	554	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	558	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	558	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	567	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	567	có xung đột	hữu tranh	1
+arana	1-khandhavibhango	575	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	575	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	596	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	596	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+arana	1-khandhavibhango	677	không có xung đột	vô tranh	1
+sarana	1-khandhavibhango	677	có xung đột	hữu tranh	1
+kenaci-vinneyya	1-khandhavibhango	690	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	1-khandhavibhango	690	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	1-khandhavibhango	696	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasahabhu	1-khandhavibhango	696	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	2
+cittasamutthana	1-khandhavibhango	696	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	10
+cittanuparivatti	1-khandhavibhango	696	không vận hành theo tâm	không tùng tâm thông lưu	2
+cittavisamsattha	1-khandhavibhango	696	không hòa lẫn với tâm	phi hòa với tâm	2
+cittasahabhu	1-khandhavibhango	696	cùng tồn tại với tâm	đồng sinh tồn với tâm	4
+cittanuparivatti	1-khandhavibhango	696	vận hành theo tâm	tùng tâm thông lưu	4
+cittasamsattha	1-khandhavibhango	696	hòa lẫn với tâm	hòa với tâm	8
+anuttara	1-khandhavibhango	701	không có điều gì cao hơn	vô thượng	1
+sauttara	1-khandhavibhango	701	còn có điều cao hơn	hữu thượng	2
+arana	1-khandhavibhango	701	không có xung đột	vô tranh	2
+sarana	1-khandhavibhango	701	có xung đột	hữu tranh	1
+anatta	2-ayatanavibhango	6	không phải là tự ngã	là vô ngã	12
+arana	2-ayatanavibhango	60	không có xung đột	vô tranh	1
+sarana	2-ayatanavibhango	60	có xung đột	hữu tranh	1
+kenaci-vinneyya	2-ayatanavibhango	72	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	2-ayatanavibhango	72	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	2-ayatanavibhango	78	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+cittasahabhu	2-ayatanavibhango	78	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	2
+cittasamutthana	2-ayatanavibhango	78	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	12
+cittanuparivatti	2-ayatanavibhango	78	không vận hành theo tâm	không tùng tâm thông lưu	2
+cittavisamsattha	2-ayatanavibhango	78	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasahabhu	2-ayatanavibhango	78	cùng tồn tại với tâm	đồng sinh tồn với tâm	4
+cittanuparivatti	2-ayatanavibhango	78	vận hành theo tâm	tùng tâm thông lưu	4
+cittasamsattha	2-ayatanavibhango	78	hòa lẫn với tâm	hòa với tâm	11
+anuttara	2-ayatanavibhango	83	không có điều gì cao hơn	vô thượng	1
+sauttara	2-ayatanavibhango	83	còn có điều cao hơn	hữu thượng	2
+arana	2-ayatanavibhango	83	không có xung đột	vô tranh	2
+sarana	2-ayatanavibhango	83	có xung đột	hữu tranh	1
+A8-pariyutthana	3-dhatuvibhango	32	triền của (dục ái|phẫn nhuế|mạn|kiến|hoài nghi|hữu ái|vô minh)	\1 triền	1
+nekkhamma	3-dhatuvibhango	40	sự từ bỏ	ly dục	1
+arana	3-dhatuvibhango	79	không có xung đột	vô tranh	1
+sarana	3-dhatuvibhango	79	có xung đột	hữu tranh	1
+kenaci-vinneyya	3-dhatuvibhango	96	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	3-dhatuvibhango	96	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	3-dhatuvibhango	103	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+cittavisamsattha	3-dhatuvibhango	103	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasamsattha	3-dhatuvibhango	103	hòa lẫn với tâm	hòa với tâm	2
+cittasahabhu	3-dhatuvibhango	104	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	2
+cittasamutthana	3-dhatuvibhango	104	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	12
+cittanuparivatti	3-dhatuvibhango	104	không vận hành theo tâm	không tùng tâm thông lưu	2
+cittasahabhu	3-dhatuvibhango	104	cùng tồn tại với tâm	đồng sinh tồn với tâm	4
+cittanuparivatti	3-dhatuvibhango	104	vận hành theo tâm	tùng tâm thông lưu	4
+cittasamsattha	3-dhatuvibhango	104	hòa lẫn với tâm	hòa với tâm	9
+anuttara	3-dhatuvibhango	111	không có điều gì cao hơn	vô thượng	1
+sauttara	3-dhatuvibhango	111	còn có điều cao hơn	hữu thượng	2
+arana	3-dhatuvibhango	111	không có xung đột	vô tranh	2
+sarana	3-dhatuvibhango	111	có xung đột	hữu tranh	1
+A6-taṇhā	4-saccavibhango	48	Ái thanh(?! giới)(?!\w)	Thanh ái	1
+A6-taṇhā	4-saccavibhango	48	ái hương(?! giới)(?!\w)	hương ái	1
+A6-taṇhā	4-saccavibhango	48	ái pháp(?! giới)(?!\w)	pháp ái	1
+A6-taṇhā	4-saccavibhango	48	Ái sắc(?! giới)(?!\w)	Sắc ái	1
+A6-taṇhā	4-saccavibhango	48	ái xúc(?! giới)(?!\w)	xúc ái	1
+A6-taṇhā	4-saccavibhango	48	ái vị(?! giới)(?!\w)	vị ái	1
+A6-taṇhā	4-saccavibhango	64	ái thanh(?! giới)(?!\w)	thanh ái	1
+A6-taṇhā	4-saccavibhango	64	ái hương(?! giới)(?!\w)	hương ái	1
+A6-taṇhā	4-saccavibhango	64	ái pháp(?! giới)(?!\w)	pháp ái	1
+A6-taṇhā	4-saccavibhango	64	Ái sắc(?! giới)(?!\w)	Sắc ái	1
+A6-taṇhā	4-saccavibhango	64	ái xúc(?! giới)(?!\w)	xúc ái	1
+A6-taṇhā	4-saccavibhango	64	ái vị(?! giới)(?!\w)	vị ái	1
+anupassi	4-saccavibhango	78	(?<!sự )quán sát	thường quán	2
+arana	4-saccavibhango	151	không có xung đột	vô tranh	1
+sarana	4-saccavibhango	151	có xung đột	hữu tranh	1
+kenaci-vinneyya	4-saccavibhango	163	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	4-saccavibhango	163	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	4-saccavibhango	169	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+cittasahabhu	4-saccavibhango	169	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	2
+cittasamutthana	4-saccavibhango	169	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	16
+cittanuparivatti	4-saccavibhango	169	không vận hành theo tâm	không tùng tâm thông lưu	2
+cittavisamsattha	4-saccavibhango	169	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasahabhu	4-saccavibhango	169	cùng tồn tại với tâm	đồng sinh tồn với tâm	6
+cittanuparivatti	4-saccavibhango	169	vận hành theo tâm	tùng tâm thông lưu	6
+cittasamsattha	4-saccavibhango	169	hòa lẫn với tâm	hòa với tâm	15
+anuttara	4-saccavibhango	173	không có điều gì cao hơn	vô thượng	1
+sauttara	4-saccavibhango	173	còn có điều cao hơn	hữu thượng	1
+arana	4-saccavibhango	173	không có xung đột	vô tranh	2
+sarana	4-saccavibhango	173	có xung đột	hữu tranh	2
+nimitta	5-indriyavibhango	14	dấu hiệu	tướng	1
+nimitta	5-indriyavibhango	15	dấu hiệu	tướng	1
+arana	5-indriyavibhango	38	không có xung đột	vô tranh	1
+sarana	5-indriyavibhango	38	có xung đột	hữu tranh	1
+kenaci-vinneyya	5-indriyavibhango	58	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	5-indriyavibhango	58	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	5-indriyavibhango	71	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+cittasamutthana	5-indriyavibhango	72	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittavisamsattha	5-indriyavibhango	72	không hòa lẫn với tâm	phi hòa với tâm	3
+cittasamsattha	5-indriyavibhango	72	hòa lẫn với tâm	hòa với tâm	3
+cittasahabhu	5-indriyavibhango	73	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	2
+cittanuparivatti	5-indriyavibhango	73	không vận hành theo tâm	không tùng tâm thông lưu	2
+cittasahabhu	5-indriyavibhango	73	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	5-indriyavibhango	73	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamutthana	5-indriyavibhango	74	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	12
+cittasahabhu	5-indriyavibhango	74	cùng tồn tại với tâm	đồng sinh tồn với tâm	4
+cittanuparivatti	5-indriyavibhango	74	vận hành theo tâm	tùng tâm thông lưu	4
+cittasamsattha	5-indriyavibhango	74	hòa lẫn với tâm	hòa với tâm	12
+anuttara	5-indriyavibhango	82	không có điều gì cao hơn	vô thượng	2
+sauttara	5-indriyavibhango	82	còn có điều cao hơn	hữu thượng	2
+arana	5-indriyavibhango	82	không có xung đột	vô tranh	2
+sarana	5-indriyavibhango	82	có xung đột	hữu tranh	2
+A6-taṇhā	6-paticcasamuppadavibhango	24	ái thanh(?! giới)(?!\w)	thanh ái	1
+A6-taṇhā	6-paticcasamuppadavibhango	24	ái hương(?! giới)(?!\w)	hương ái	1
+A6-taṇhā	6-paticcasamuppadavibhango	24	ái pháp(?! giới)(?!\w)	pháp ái	1
+A6-taṇhā	6-paticcasamuppadavibhango	24	Ái sắc(?! giới)(?!\w)	Sắc ái	1
+A6-taṇhā	6-paticcasamuppadavibhango	24	ái xúc(?! giới)(?!\w)	xúc ái	1
+A6-taṇhā	6-paticcasamuppadavibhango	24	ái vị(?! giới)(?!\w)	vị ái	1
+cittasamutthana	6-paticcasamuppadavibhango	119	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	129	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	163	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	173	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	209	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	219	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	271	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	276	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	287	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+cittasamutthana	6-paticcasamuppadavibhango	292	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	1
+anupassi	7-satipatthanavibhango	5	(?<!sự )quán sát	thường quán	12
+nimitta	7-satipatthanavibhango	9	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	9	(?<!sự )quán sát	thường quán	1
+nimitta	7-satipatthanavibhango	10	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	10	(?<!sự )quán sát	thường quán	1
+anupassi	7-satipatthanavibhango	11	(?<!sự )quán sát	thường quán	2
+nimitta	7-satipatthanavibhango	28	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	28	(?<!sự )quán sát	thường quán	1
+nimitta	7-satipatthanavibhango	29	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	29	(?<!sự )quán sát	thường quán	1
+anupassi	7-satipatthanavibhango	30	(?<!sự )quán sát	thường quán	2
+anuttara	7-satipatthanavibhango	37	không có điều gì cao hơn	vô thượng	2
+sauttara	7-satipatthanavibhango	37	còn có điều cao hơn	hữu thượng	2
+nimitta	7-satipatthanavibhango	37	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	37	(?<!sự )quán sát	thường quán	1
+anuttara	7-satipatthanavibhango	38	không có điều gì cao hơn	vô thượng	2
+sauttara	7-satipatthanavibhango	38	còn có điều cao hơn	hữu thượng	2
+nimitta	7-satipatthanavibhango	38	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	38	(?<!sự )quán sát	thường quán	1
+anuttara	7-satipatthanavibhango	39	không có điều gì cao hơn	vô thượng	2
+sauttara	7-satipatthanavibhango	39	còn có điều cao hơn	hữu thượng	2
+anupassi	7-satipatthanavibhango	39	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	46	(?<!sự )quán sát	thường quán	1
+nimitta	7-satipatthanavibhango	47	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	48	(?<!sự )quán sát	thường quán	1
+nimitta	7-satipatthanavibhango	49	dấu hiệu	tướng	2
+anupassi	7-satipatthanavibhango	50	(?<!sự )quán sát	thường quán	1
+anupassi	7-satipatthanavibhango	51	(?<!sự )quán sát	thường quán	1
+anupassi	7-satipatthanavibhango	69	(?<!sự )quán sát	thường quán	4
+anupassi	7-satipatthanavibhango	71	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	73	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	75	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	77	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	79	(?<!sự )quán sát	thường quán	1
+anupassi	7-satipatthanavibhango	81	(?<!sự )quán sát	thường quán	4
+anupassi	7-satipatthanavibhango	83	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	85	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	87	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	89	(?<!sự )quán sát	thường quán	2
+anupassi	7-satipatthanavibhango	96	(?<!sự )quán sát	thường quán	4
+arana	7-satipatthanavibhango	98	không có xung đột	vô tranh	1
+sarana	7-satipatthanavibhango	98	có xung đột	hữu tranh	1
+kenaci-vinneyya	7-satipatthanavibhango	107	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	7-satipatthanavibhango	107	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	7-satipatthanavibhango	107	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	7-satipatthanavibhango	107	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	7-satipatthanavibhango	107	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	7-satipatthanavibhango	107	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	7-satipatthanavibhango	107	hòa lẫn với tâm	hòa với tâm	4
+anuttara	7-satipatthanavibhango	108	không có điều gì cao hơn	vô thượng	1
+arana	7-satipatthanavibhango	108	không có xung đột	vô tranh	1
+samutthana	8-sammappadhanavibhango	7	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	8-sammappadhanavibhango	19	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	8-sammappadhanavibhango	31	do chúng sinh ra	có chúng làm sở sinh	1
+samutthana	8-sammappadhanavibhango	35	do chúng sinh ra	có chúng làm sở sinh	1
+arana	8-sammappadhanavibhango	87	không có xung đột	vô tranh	1
+sarana	8-sammappadhanavibhango	87	có xung đột	hữu tranh	1
+kenaci-vinneyya	8-sammappadhanavibhango	95	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	8-sammappadhanavibhango	95	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	8-sammappadhanavibhango	95	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	8-sammappadhanavibhango	95	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+anuttara	8-sammappadhanavibhango	95	không có điều gì cao hơn	vô thượng	1
+cittasahabhu	8-sammappadhanavibhango	95	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+arana	8-sammappadhanavibhango	95	không có xung đột	vô tranh	1
+cittanuparivatti	8-sammappadhanavibhango	95	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	8-sammappadhanavibhango	95	hòa lẫn với tâm	hòa với tâm	4
+arana	9-iddhipadavibhango	123	không có xung đột	vô tranh	1
+sarana	9-iddhipadavibhango	123	có xung đột	hữu tranh	1
+kenaci-vinneyya	9-iddhipadavibhango	131	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	9-iddhipadavibhango	131	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	9-iddhipadavibhango	132	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasahabhu	9-iddhipadavibhango	132	không cùng tồn tại với tâm	không đồng sinh tồn với tâm	1
+cittasamutthana	9-iddhipadavibhango	132	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	8
+cittanuparivatti	9-iddhipadavibhango	132	không vận hành theo tâm	không tùng tâm thông lưu	1
+cittavisamsattha	9-iddhipadavibhango	132	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	9-iddhipadavibhango	132	cùng tồn tại với tâm	đồng sinh tồn với tâm	3
+cittanuparivatti	9-iddhipadavibhango	132	vận hành theo tâm	tùng tâm thông lưu	3
+cittasamsattha	9-iddhipadavibhango	132	hòa lẫn với tâm	hòa với tâm	8
+anuttara	9-iddhipadavibhango	133	không có điều gì cao hơn	vô thượng	1
+arana	9-iddhipadavibhango	133	không có xung đột	vô tranh	1
+arana	10-bojjhangavibhango	66	không có xung đột	vô tranh	1
+sarana	10-bojjhangavibhango	66	có xung đột	hữu tranh	1
+kenaci-vinneyya	10-bojjhangavibhango	74	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	10-bojjhangavibhango	74	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	10-bojjhangavibhango	74	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	10-bojjhangavibhango	74	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	10-bojjhangavibhango	74	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	10-bojjhangavibhango	74	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	10-bojjhangavibhango	74	hòa lẫn với tâm	hòa với tâm	4
+anuttara	10-bojjhangavibhango	75	không có điều gì cao hơn	vô thượng	1
+arana	10-bojjhangavibhango	75	không có xung đột	vô tranh	1
+anupassi	11-maggangavibhango	13	(?<!sự )quán sát	thường quán	4
+arana	11-maggangavibhango	69	không có xung đột	vô tranh	1
+sarana	11-maggangavibhango	69	có xung đột	hữu tranh	1
+kenaci-vinneyya	11-maggangavibhango	78	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	11-maggangavibhango	78	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	11-maggangavibhango	80	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	11-maggangavibhango	80	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	11-maggangavibhango	80	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	11-maggangavibhango	80	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	11-maggangavibhango	80	hòa lẫn với tâm	hòa với tâm	4
+anuttara	11-maggangavibhango	81	không có điều gì cao hơn	vô thượng	1
+arana	11-maggangavibhango	81	không có xung đột	vô tranh	1
+manasikara	12-jhanavibhango	5	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	1
+manasikara	12-jhanavibhango	25	sự chú tâm	tác ý	1
+nimitta	12-jhanavibhango	30	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	12-jhanavibhango	30	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	12-jhanavibhango	30	bằng nhãn	bằng mắt	1
+A10-indriya-plain	12-jhanavibhango	30	bằng nhĩ	bằng tai	1
+A10-indriya-plain	12-jhanavibhango	30	bằng tỷ	bằng mũi	1
+nimitta	12-jhanavibhango	31	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	12-jhanavibhango	31	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	12-jhanavibhango	31	bằng nhãn	bằng mắt	1
+A10-indriya-plain	12-jhanavibhango	31	bằng nhĩ	bằng tai	1
+A10-indriya-plain	12-jhanavibhango	31	bằng tỷ	bằng mũi	1
+A2-samapatti	12-jhanavibhango	242	chứng nhập nhập thiền	nhập thiền	1
+manasikara	12-jhanavibhango	246	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	2
+arana	12-jhanavibhango	358	không có xung đột	vô tranh	1
+sarana	12-jhanavibhango	358	có xung đột	hữu tranh	1
+kenaci-vinneyya	12-jhanavibhango	367	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	12-jhanavibhango	367	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	12-jhanavibhango	369	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	12-jhanavibhango	369	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	12-jhanavibhango	369	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	12-jhanavibhango	369	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	12-jhanavibhango	369	hòa lẫn với tâm	hòa với tâm	4
+anuttara	12-jhanavibhango	370	không có điều gì cao hơn	vô thượng	1
+sauttara	12-jhanavibhango	370	còn có điều cao hơn	hữu thượng	1
+arana	12-jhanavibhango	370	không có xung đột	vô tranh	1
+A4-sahagata	13-appamannavibhango	11	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	24	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	36	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	49	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	61	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	74	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	86	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+A4-sahagata	13-appamannavibhango	99	Tâm này có (từ|bi|tùy hỷ|xả) này câu hành	Tâm này câu hành với \1 này	1
+arana	13-appamannavibhango	166	không có xung đột	vô tranh	1
+sarana	13-appamannavibhango	166	có xung đột	hữu tranh	1
+kenaci-vinneyya	13-appamannavibhango	175	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	13-appamannavibhango	175	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	13-appamannavibhango	176	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	13-appamannavibhango	176	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	13-appamannavibhango	176	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	13-appamannavibhango	176	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	13-appamannavibhango	176	hòa lẫn với tâm	hòa với tâm	4
+sauttara	13-appamannavibhango	177	còn có điều cao hơn	hữu thượng	1
+arana	13-appamannavibhango	177	không có xung đột	vô tranh	1
+arana	14-sikkhapadavibhango	44	không có xung đột	vô tranh	1
+sarana	14-sikkhapadavibhango	44	có xung đột	hữu tranh	1
+kenaci-vinneyya	14-sikkhapadavibhango	53	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	14-sikkhapadavibhango	53	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	14-sikkhapadavibhango	54	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	14-sikkhapadavibhango	54	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	14-sikkhapadavibhango	54	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	14-sikkhapadavibhango	54	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	14-sikkhapadavibhango	54	hòa lẫn với tâm	hòa với tâm	4
+sauttara	14-sikkhapadavibhango	55	còn có điều cao hơn	hữu thượng	1
+arana	14-sikkhapadavibhango	55	không có xung đột	vô tranh	1
+arana	15-patisambhidavibhango	112	không có xung đột	vô tranh	1
+sarana	15-patisambhidavibhango	112	có xung đột	hữu tranh	1
+kenaci-vinneyya	15-patisambhidavibhango	126	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	15-patisambhidavibhango	126	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	15-patisambhidavibhango	128	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+cittasamutthana	15-patisambhidavibhango	128	do tâm sinh ra|do tâm sinh(?=…)	có tâm làm sở sinh	4
+cittasahabhu	15-patisambhidavibhango	128	cùng tồn tại với tâm	đồng sinh tồn với tâm	2
+cittanuparivatti	15-patisambhidavibhango	128	vận hành theo tâm	tùng tâm thông lưu	2
+cittasamsattha	15-patisambhidavibhango	128	hòa lẫn với tâm	hòa với tâm	4
+anuttara	15-patisambhidavibhango	129	không có điều gì cao hơn	vô thượng	1
+sauttara	15-patisambhidavibhango	129	còn có điều cao hơn	hữu thượng	2
+arana	15-patisambhidavibhango	129	không có xung đột	vô tranh	1
+sarammana	16-nanavibhango	5	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+manasikara	16-nanavibhango	13	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	1
+kenaci-vinneyya	16-nanavibhango	38	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	16-nanavibhango	38	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	16-nanavibhango	70	không có điều gì cao hơn	vô thượng	1
+sauttara	16-nanavibhango	70	còn có điều cao hơn	hữu thượng	1
+sutamaya	16-nanavibhango	77	tuệ được tạo nên từ sự lắng nghe	văn tuệ	1
+cintamaya	16-nanavibhango	77	Tuệ được tạo nên từ sự suy tư	Tư tuệ	1
+bhavanamaya	16-nanavibhango	77	tuệ được tạo nên từ sự tu tập	tu tuệ	1
+bhavanamaya	16-nanavibhango	78	tuệ được tạo nên từ sự tu tập	tu tuệ	1
+adhisila	16-nanavibhango	79	Tuệ trong giới cao thượng	Tuệ trong tăng thượng giới	1
+adhipanna	16-nanavibhango	79	tuệ trong tuệ cao thượng	tuệ trong tăng thượng tuệ	1
+adhicitta	16-nanavibhango	79	tuệ trong tâm cao thượng	tuệ trong tăng thượng tâm	1
+samangi	16-nanavibhango	157	người có được đạo	người tề toàn đạo	1
+samangi	16-nanavibhango	157	người có được quả	người tề toàn quả	1
+tathagatabala	16-nanavibhango	202	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	203	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	204	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	205	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	206	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	207	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	208	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	209	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	210	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	211	lực Như Lai	Như Lai lực	1
+tathagatabala	16-nanavibhango	212	lực Như Lai	Như Lai lực	2
+sarammana	16-nanavibhango	219	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+manasikara	16-nanavibhango	230	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	1
+manasikara	16-nanavibhango	236	sự chú tâm	tác ý	1
+kenaci-vinneyya	16-nanavibhango	258	(?:mà )?một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	16-nanavibhango	258	(?:mà )?một loại thức nào đó có thể nhận biết	có tâm biết được	1
+anuttara	16-nanavibhango	290	không có điều gì cao hơn	vô thượng	1
+sauttara	16-nanavibhango	290	còn có điều cao hơn	hữu thượng	1
+cintamaya	16-nanavibhango	298	tuệ được tạo nên từ sự suy tư	tư tuệ	1
+cintamaya	16-nanavibhango	299	tuệ được tạo nên từ sự suy tư	tư tuệ	1
+sutamaya	16-nanavibhango	300	tuệ được tạo nên từ sự lắng nghe	văn tuệ	2
+bhavanamaya	16-nanavibhango	301	tuệ được tạo nên từ sự tu tập	tu tuệ	1
+bhavanamaya	16-nanavibhango	305	tuệ được tạo nên từ sự tu tập	tu tuệ	1
+adhisila	16-nanavibhango	307	tuệ trong giới cao thượng	tuệ trong tăng thượng giới	2
+adhicitta	16-nanavibhango	308	tuệ trong tâm cao thượng	tuệ trong tăng thượng tâm	2
+A2-samapatti	16-nanavibhango	308	chứng nhập nhập thiền	nhập thiền	1
+adhipanna	16-nanavibhango	309	tuệ trong tuệ cao thượng	tuệ trong tăng thượng tuệ	2
+samangi	16-nanavibhango	378	người có được đạo	người tề toàn đạo	1
+samangi	16-nanavibhango	379	người có được quả	người tề toàn quả	1
+samangi	16-nanavibhango	381	người có được đạo	người tề toàn đạo	1
+anuttara	16-nanavibhango	389	không có điều gì cao hơn	vô thượng	2
+sauttara	16-nanavibhango	389	còn có điều cao hơn	hữu thượng	2
+manasikara	16-nanavibhango	402	sự chú tâm	tác ý	1
+manasikara	16-nanavibhango	404	sự chú tâm	tác ý	1
+manasikara	16-nanavibhango	405	sự chú tâm	tác ý	19
+samangi	16-nanavibhango	420	người có được đạo	người tề toàn đạo	1
+nimitta	16-nanavibhango	431	dấu hiệu	tướng	2
+manasikara	16-nanavibhango	516	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	1
+pannavimutti	16-nanavibhango	529	giải thoát nhờ tuệ	tuệ giải thoát	1
+pindapatika	17-khuddakavatthuvibhango	5	hạnh khất thực	hạnh thường đi bát	1
+manasikara	17-khuddakavatthuvibhango	15	sự chú tâm không khôn ngoan	tác ý không khôn ngoan	1
+attanuditthi	17-khuddakavatthuvibhango	15	kiến xem có tự ngã	ngã kiến	1
+orambhagiya	17-khuddakavatthuvibhango	25	kiết sử thuộc phần thấp	hạ phần kiết sử	1
+uddhambhagiya	17-khuddakavatthuvibhango	25	kiết sử thuộc phần cao	thượng phần kiết sử	1
+sankhata	17-khuddakavatthuvibhango	45	điều được tạo tác	điều hữu vi	1
+pindapatika	17-khuddakavatthuvibhango	64	hạnh khất thực	hạnh thường đi bát	1
+A1-kamaguna	17-khuddakavatthuvibhango	72	dục lạc lạc	dục lạc	1
+gilanapaccayabhesajja	17-khuddakavatthuvibhango	84	thuốc men và vật dụng chữa bệnh	y dược	1
+santutthita	17-khuddakavatthuvibhango	84	không biết đủ	không tri túc	1
+A1-kamaguna	17-khuddakavatthuvibhango	84	dục lạc lạc	dục lạc	1
+gilanapaccayabhesajja	17-khuddakavatthuvibhango	88	thuốc men và vật dụng chữa bệnh	y dược	1
+santutthita	17-khuddakavatthuvibhango	88	không biết đủ	không tri túc	1
+A1-kamaguna	17-khuddakavatthuvibhango	88	dục lạc lạc	dục lạc	1
+bahussuta	17-khuddakavatthuvibhango	92	người học rộng	người đa văn	1
+gihi	17-khuddakavatthuvibhango	240	người tại gia	cư sĩ	1
+nimitta	17-khuddakavatthuvibhango	325	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	17-khuddakavatthuvibhango	325	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	325	bằng nhãn	bằng mắt	1
+A10-indriya-plain	17-khuddakavatthuvibhango	325	bằng nhĩ	bằng tai	1
+A10-indriya-plain	17-khuddakavatthuvibhango	325	bằng tỷ	bằng mũi	1
+orambhagiya	17-khuddakavatthuvibhango	340	kiết sử thuộc phần thấp	hạ phần kiết sử	1
+uddhambhagiya	17-khuddakavatthuvibhango	340	kiết sử thuộc phần cao	thượng phần kiết sử	1
+A7-nirodhatanha	17-khuddakavatthuvibhango	348	ái sự chấm dứt	ái đối với sự chấm dứt	1
+upakkilesa	17-khuddakavatthuvibhango	348	sự làm ô uế	tùy phiền não	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái thanh(?! giới)(?!\w)	thanh ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái hương(?! giới)(?!\w)	hương ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái pháp(?! giới)(?!\w)	pháp ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái sắc(?! giới)(?!\w)	sắc ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái xúc(?! giới)(?!\w)	xúc ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	348	ái vị(?! giới)(?!\w)	vị ái	1
+A7-nirodhatanha	17-khuddakavatthuvibhango	415	ái sự chấm dứt	ái đối với sự chấm dứt	1
+A7-nirodhatanha	17-khuddakavatthuvibhango	418	ái sự chấm dứt	ái đối với sự chấm dứt	2
+attanuditthi	17-khuddakavatthuvibhango	485	Kiến xem có tự ngã	Ngã kiến	1
+attanuditthi	17-khuddakavatthuvibhango	487	kiến xem có tự ngã	ngã kiến	2
+attanuditthi	17-khuddakavatthuvibhango	491	kiến xem có tự ngã	ngã kiến	1
+A1-kamaguna	17-khuddakavatthuvibhango	523	dục lạc lạc	dục lạc	1
+A1-kamaguna	17-khuddakavatthuvibhango	527	dục lạc lạc	dục lạc	1
+gilanapaccayabhesajja	17-khuddakavatthuvibhango	531	thuốc men và vật dụng chữa bệnh	y dược	1
+santutthita	17-khuddakavatthuvibhango	531	không biết đủ	không tri túc	1
+A1-kamaguna	17-khuddakavatthuvibhango	531	dục lạc lạc	dục lạc	1
+gilanapaccayabhesajja	17-khuddakavatthuvibhango	539	thuốc men và vật dụng chữa bệnh	y dược	1
+santutthita	17-khuddakavatthuvibhango	539	không biết đủ	không tri túc	1
+A1-kamaguna	17-khuddakavatthuvibhango	539	dục lạc lạc	dục lạc	1
+A1-kamaguna	17-khuddakavatthuvibhango	551	dục lạc lạc	dục lạc	1
+A1-kamaguna	17-khuddakavatthuvibhango	575	dục lạc lạc	dục lạc	1
+nimitta	17-khuddakavatthuvibhango	583	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	17-khuddakavatthuvibhango	583	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	583	bằng nhãn	bằng mắt	1
+A10-indriya-plain	17-khuddakavatthuvibhango	583	bằng nhĩ	bằng tai	1
+A10-indriya-plain	17-khuddakavatthuvibhango	583	bằng tỷ	bằng mũi	1
+manasikara	17-khuddakavatthuvibhango	613	Sự chú tâm không khôn ngoan	Tác ý không khôn ngoan	1
+manasikara	17-khuddakavatthuvibhango	615	sự chú tâm không khôn ngoan	tác ý không khôn ngoan	5
+manasikara	17-khuddakavatthuvibhango	615	Sự chú tâm không khôn ngoan	Tác ý không khôn ngoan	1
+anatta	17-khuddakavatthuvibhango	615	không phải tự ngã	vô ngã	1
+manasikara	17-khuddakavatthuvibhango	615	sự chú tâm	tác ý	1
+anatta	17-khuddakavatthuvibhango	678	không phải tự ngã	vô ngã	1
+orambhagiya	17-khuddakavatthuvibhango	713	kiết sử thuộc phần thấp	hạ phần kiết sử	1
+orambhagiya	17-khuddakavatthuvibhango	715	kiết sử thuộc phần thấp	hạ phần kiết sử	2
+uddhambhagiya	17-khuddakavatthuvibhango	717	kiết sử thuộc phần cao	thượng phần kiết sử	1
+uddhambhagiya	17-khuddakavatthuvibhango	719	kiết sử thuộc phần cao	thượng phần kiết sử	2
+A1-kamaguna	17-khuddakavatthuvibhango	772	dục lạc lạc	dục lạc	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	ái thanh(?! giới)(?!\w)	thanh ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	ái hương(?! giới)(?!\w)	hương ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	ái pháp(?! giới)(?!\w)	pháp ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	Ái sắc(?! giới)(?!\w)	Sắc ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	ái xúc(?! giới)(?!\w)	xúc ái	1
+A6-taṇhā	17-khuddakavatthuvibhango	795	ái vị(?! giới)(?!\w)	vị ái	1
+A10-indriya-plain	17-khuddakavatthuvibhango	811	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	811	bằng nhãn	bằng mắt	1
+A10-indriya-plain	17-khuddakavatthuvibhango	811	bằng nhĩ	bằng tai	1
+A10-indriya-plain	17-khuddakavatthuvibhango	811	bằng tỷ	bằng mũi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	815	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	815	bằng nhãn	bằng mắt	1
+A10-indriya-plain	17-khuddakavatthuvibhango	815	bằng nhĩ	bằng tai	1
+A10-indriya-plain	17-khuddakavatthuvibhango	815	bằng tỷ	bằng mũi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	819	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	17-khuddakavatthuvibhango	819	bằng nhãn	bằng mắt	1
+A10-indriya-plain	17-khuddakavatthuvibhango	819	bằng nhĩ	bằng tai	1
+A10-indriya-plain	17-khuddakavatthuvibhango	819	bằng tỷ	bằng mũi	1
+anatta	17-khuddakavatthuvibhango	835	không phải tự ngã	vô ngã	2
+A8-pariyutthana	17-khuddakavatthuvibhango	850	triền của (dục ái|phẫn nhuế|mạn|kiến|hoài nghi|hữu ái|vô minh)	\1 triền	6
+A8-pariyutthana	17-khuddakavatthuvibhango	850	Triền của dục ái	Dục ái triền	1
+manasikara	17-khuddakavatthuvibhango	869	(?<=nhờ )không chú tâm|(?<=khi )không chú tâm	không tác ý	1
+kammannata	17-khuddakavatthuvibhango	888	không dễ vận dụng	không thích dụng	1
+kammannata	17-khuddakavatthuvibhango	889	không dễ vận dụng	không thích dụng	1
+kammannata	17-khuddakavatthuvibhango	891	không dễ vận dụng	không thích dụng	1
+sankhata	17-khuddakavatthuvibhango	949	điều được tạo tác	điều hữu vi	11
+manasikara	18-dhammahadayavibhango	291	sự chú tâm	tác ý	1
+sarammana	18-dhammahadayavibhango	327	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+sarammana	18-dhammahadayavibhango	329	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+sarammana	18-dhammahadayavibhango	331	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	1
+sarammana	18-dhammahadayavibhango	332	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+sarammana	18-dhammahadayavibhango	333	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+sarammana	18-dhammahadayavibhango	334	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	2
+sarammana	18-dhammahadayavibhango	335	có cảnh(?=[.,;:”…)]| và vô cảnh|\s*\^|$)	hữu cảnh	5
+sarammana	18-dhammahadayavibhango	337	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	2
+sarammana	18-dhammahadayavibhango	339	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	1
+sarammana	18-dhammahadayavibhango	340	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	2
+sarammana	18-dhammahadayavibhango	341	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	2
+sarammana	18-dhammahadayavibhango	342	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	2
+sarammana	18-dhammahadayavibhango	343	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	2
+sarammana	18-dhammahadayavibhango	344	những gì có cảnh làm cảnh	những gì hữu cảnh làm cảnh	4
