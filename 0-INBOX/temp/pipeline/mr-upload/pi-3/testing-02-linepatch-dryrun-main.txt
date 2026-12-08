@@ -1,0 +1,4 @@
+edition id from the ledger (checked on this environment)
+testing PgxpELc9T65ZvLITICAxB: live 187177 chars, 519 segments; note 165205 chars, 519 segments
+lines 614 -> 614, to replace 581; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send

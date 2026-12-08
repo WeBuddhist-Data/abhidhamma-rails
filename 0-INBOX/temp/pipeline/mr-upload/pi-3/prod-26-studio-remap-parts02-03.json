@@ -1,0 +1,32 @@
+[
+ {
+  "file": "0-INBOX\\temp\\pipeline\\mr-upload\\pi-3\\studio-id-map\\pi-3-marathi-plain-subtitle.part-02.json",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ },
+ {
+  "file": "0-INBOX\\temp\\pipeline\\mr-upload\\pi-3\\studio-id-map\\pi-3-marathi-plain-subtitle.part-03.json",
+  "status": 200,
+  "response": {
+   "requested": 423,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 0,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": []
+  }
+ }
+]

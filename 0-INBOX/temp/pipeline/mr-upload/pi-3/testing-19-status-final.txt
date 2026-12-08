@@ -1,0 +1,4 @@
+[locked.py] waiting for the lock (0s): 38572 20:02:27 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update --only details --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain
+
+2 notes on testing:
+  ok                        2

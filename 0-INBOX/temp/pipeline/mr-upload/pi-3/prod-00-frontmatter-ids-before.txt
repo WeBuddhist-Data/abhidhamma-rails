@@ -1,0 +1,10 @@
+== 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain.md
+text_id: N0YSSNzHWSz8OUVgjrful
+edition_id: PgxpELc9T65ZvLITICAxB
+toc_id: JcfRlTrkY4ucuPOVZqudF
+aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
+== 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-3-marathi-plain-subtitle.md
+text_id: DtV1BpOtgJe2Db8u7e3Jw
+edition_id: AXAFXK4d3Hue7cuin8XM6
+toc_id: zzZM3cUWSl6CyyP94YZ2Y
+aligned_to_edition_id: yZKSuJ9O2pAfJD6Ljv17C

@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 13524 20:22:32 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update --only details --env prod --yes --confirm prod 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamm
+
+1 notes on prod:
+  details-changed           1   -> update --only details
+
+details-changed                          pi-3-marathi-plain-subtitle
+                                          details-changed: differs: title

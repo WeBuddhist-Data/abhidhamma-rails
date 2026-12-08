@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 12476 19:55:43 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain
+send   pi-3-marathi-plain
+         POST /v2/editions/<edition>/footnotes  (57)
+           57 footnotes read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

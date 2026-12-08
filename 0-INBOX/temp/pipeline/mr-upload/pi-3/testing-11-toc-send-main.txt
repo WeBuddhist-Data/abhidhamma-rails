@@ -1,0 +1,5 @@
+send   pi-3-marathi-plain
+         sync toc on PgxpELc9T65ZvLITICAxB  (delete what differs, post what is missing)
+           toc fqhOJed8vTLd9IUNKeswn (old one(s) deleted)
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

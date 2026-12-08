@@ -1,0 +1,12 @@
+[locked.py] waiting for the lock (0s): 37832 20:03:04 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update --only details --env testing --yes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi
+
+2 notes on prod:
+  details-changed           2   -> update --only details
+  resegment-needed          2   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-3-marathi-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (519 -> 519 segments)
+details-changed, resegment-needed        pi-3-marathi-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content cannot be patched in place (1423 -> 1423 segments)

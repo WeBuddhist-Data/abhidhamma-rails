@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 37276 19:59:31 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain-subtitle.md --env testing -
+[locked.py] waiting for the lock (60s): 37276 19:59:31 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain-subtitle.md --env testing -
+plan   pi-3-marathi-plain-subtitle
+         PATCH /v2/texts/DtV1BpOtgJe2Db8u7e3Jw  (title)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,29 @@
+== HEAD baseline (HEAD main -> HEAD subtitle): exact True | same after blank-line squeeze True
+   pieces rebuilt 1423 file 1423 | ids same True
+   pieces differing: 0
+== CURRENT (current main -> current subtitle): exact True | same after blank-line squeeze True
+   pieces rebuilt 1423 file 1423 | ids same True
+   pieces differing: 0
+== frontmatter HEAD: fields differing
+   aligned_to_edition_id: main='ygJ9vnhenIaGvUeIfRJ9i' | sub='yZKSuJ9O2pAfJD6Ljv17C'
+   edition_id: main='PgxpELc9T65ZvLITICAxB' | sub='AXAFXK4d3Hue7cuin8XM6'
+   root_text: main='1-SOURCES/Text/pi-3.md' | sub='1-SOURCES/Text/pi-3-subtitle.md'
+   text_id: main='N0YSSNzHWSz8OUVgjrful' | sub='DtV1BpOtgJe2Db8u7e3Jw'
+   title: main='तत्त्वांवरील चर्चा - सोपी मराठी' | sub='तत्त्वांवरील चर्चा - सोपी मराठी (subtitles)'
+   toc_id: main='JcfRlTrkY4ucuPOVZqudF' | sub='zzZM3cUWSl6CyyP94YZ2Y'
+   translation_of: main='Us3yilUt8Q4I8m3JuCOhk' | sub='xvpWrUNC3msJNrTagm2Co'
+== frontmatter CURRENT: fields differing
+   aligned_to_edition_id: main='ygJ9vnhenIaGvUeIfRJ9i' | sub='yZKSuJ9O2pAfJD6Ljv17C'
+   edition_id: main='PgxpELc9T65ZvLITICAxB' | sub='AXAFXK4d3Hue7cuin8XM6'
+   root_text: main='1-SOURCES/Text/pi-3.md' | sub='1-SOURCES/Text/pi-3-subtitle.md'
+   text_id: main='N0YSSNzHWSz8OUVgjrful' | sub='DtV1BpOtgJe2Db8u7e3Jw'
+   title: main='धातूंवरील चर्चा - सोपी मराठी' | sub='धातूंवरील चर्चा - सोपी मराठी (subtitles)'
+   toc_id: main='JcfRlTrkY4ucuPOVZqudF' | sub='zzZM3cUWSl6CyyP94YZ2Y'
+   translation_of: main='Us3yilUt8Q4I8m3JuCOhk' | sub='xvpWrUNC3msJNrTagm2Co'
+== subtitle frontmatter HEAD -> NOW changes
+   revised: HEAD='None' NOW='"2026-12-06: in line with pi-1 and pi-2 (plain profile; the standard-terms version of 2026-12-02 was not used): re-run f'
+   termbase_approved: HEAD='2026-11-09' NOW='2026-12-06'
+   title: HEAD='तत्त्वांवरील चर्चा - सोपी मराठी (subtitles)' NOW='धातूंवरील चर्चा - सोपी मराठी (subtitles)'
+rev same as main: True
+subtitle markers: ↩️ in sub now 0 | [^f refs/defs 115 | [^d 10
+subtitle CRLF now True
