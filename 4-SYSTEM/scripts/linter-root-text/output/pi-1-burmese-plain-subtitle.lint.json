@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-1-burmese-plain-subtitle.md",
-  "validated_at": "2026-12-04T04:33:18.444716+00:00",
+  "validated_at": "2026-12-08T03:41:18.326525+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,6 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-1-subtitle.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 6 from 6 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
     "toc: 148 headers found"
   ],
   "warnings": [

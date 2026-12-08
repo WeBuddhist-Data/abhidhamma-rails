@@ -1,0 +1,5 @@
+send   pi-1-burmese-plain
+         sync toc on PoSvKHzPDDeXa1AahU5PH  (delete what differs, post what is missing)
+           toc eOwzXLdTECsZlDjpKOndu (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

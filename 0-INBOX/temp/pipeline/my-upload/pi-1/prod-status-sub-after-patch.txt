@@ -1,0 +1,8 @@
+
+1 notes on prod:
+  durchens-missing          1   -> push --only durchens
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing            pi-1-burmese-plain-subtitle
+                                          toc-differs: not the note's
+                                          durchens-missing: 6 in the note, none on the environment

@@ -1,0 +1,4 @@
+plan   pi-1-burmese-plain-subtitle
+         sync toc on Kssny69IKRbZgzWptKO69  (delete what differs, post what is missing)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

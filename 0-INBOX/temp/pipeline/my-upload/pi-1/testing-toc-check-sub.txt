@@ -1,0 +1,21 @@
+== 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-1-burmese-plain-subtitle.md | live tocs: 1 | note sections: 148
+   note: sibling groups sharing a start: 0
+   live sections 144 | only in note 138 | only live 134
+   note> {"span": {"end": 606867, "start": 93}, "title": {"my": "အဘိဓမ္မာပိဋကတွင်"}}
+   note> {"span": {"end": 606867, "start": 93}, "title": {"my": "သဘောတရားများကို စုစည်းရေတွက်ခြင်း"}}
+   note> {"span": {"end": 14092, "start": 93}, "title": {"my": "ခေါင်းစဉ်စာရင်း"}}
+   note> {"span": {"end": 2835, "start": 93}, "title": {"my": "သုံးမျိုးတွဲ ခေါင်းစဉ်စာရင်း"}}
+   note> {"span": {"end": 14092, "start": 2835}, "title": {"my": "နှစ်မျိုးတွဲ ခေါင်းစဉ်စာရင်း"}}
+   note> {"span": {"end": 3300, "start": 2835}, "title": {"my": "ဟိတ်တို့၏ အစု"}}
+   note> {"span": {"end": 3740, "start": 3300}, "title": {"my": "ကြားညှပ် နှစ်မျိုးတွဲ အစုငယ်"}}
+   note> {"span": {"end": 4290, "start": 3740}, "title": {"my": "အာသဝတို့၏ အစု"}}
+   live> {"span": {"end": 606867, "start": 114}, "title": {"my": "အဘိဓမ္မာပိဋကတွင်"}}
+   live> {"span": {"end": 606867, "start": 114}, "title": {"my": "သဘောတရားများကို စုစည်းရေတွက်ခြင်း"}}
+   live> {"span": {"end": 14092, "start": 114}, "title": {"my": "ခေါင်းစဉ်စာရင်း"}}
+   live> {"span": {"end": 2835, "start": 114}, "title": {"my": "သုံးမျိုးတွဲ ခေါင်းစဉ်စာရင်း"}}
+   live> {"span": {"end": 14092, "start": 2861}, "title": {"my": "နှစ်မျိုးတွဲ ခေါင်းစဉ်စာရင်း"}}
+   live> {"span": {"end": 3300, "start": 2861}, "title": {"my": "အမြစ်တို့၏ အစု"}}
+   live> {"span": {"end": 3740, "start": 3329}, "title": {"my": "ကြားညှပ် နှစ်မျိုးတွဲ အစုငယ်"}}
+   live> {"span": {"end": 4290, "start": 3766}, "title": {"my": "စိတ်အစွန်းအထင်းတို့၏ အစု"}}
+   parents with a different child order: 1
+     note ('{"my": "အဘိဓမ္မာပိဋကတွင်"}', 93, 606867) | live ('{"my": "အဘိဓမ္မာပိဋကတွင်"}', 114, 606867)

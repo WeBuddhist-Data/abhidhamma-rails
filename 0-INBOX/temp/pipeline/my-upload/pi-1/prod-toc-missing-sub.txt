@@ -1,0 +1,3 @@
+== 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-1-burmese-plain-subtitle.md 148 note 144 live
+  delete note [(4, 477070, 492196, '{"my": "ကိလေသာတို့၏ အစု"}'), (4, 492196, 505152, '{"my": "နောက်ဆုံး နှစ်မျိုးတွဲများ"}')] | live []
+  delete note [(4, 587199, 592054, '{"my": "ကိလေသာတို့၏ အစု"}'), (4, 592054, 606867, '{"my": "နောက်ဆုံး နှစ်မျိုးတွဲများ"}')] | live []

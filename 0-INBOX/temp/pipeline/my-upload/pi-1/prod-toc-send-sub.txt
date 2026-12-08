@@ -1,0 +1,5 @@
+send   pi-1-burmese-plain-subtitle
+         sync toc on Kssny69IKRbZgzWptKO69  (delete what differs, post what is missing)
+           toc NegalmVaqx2nlheCIrqKI (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked
