@@ -1,0 +1,55 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	8	8	8
+family	puthujjana (pi-1)	194	194	194
+family	abyākata (pi-1)	890	890	890
+family	paṭigha (pi-1)	2072	2072	2072
+family	vitakka (pi-1)	171	171	171
+family	vicāra (pi-1)	171	171	171
+family	nāma (pi-2)	186	186	190
+family	hetu: the hetuvāra (pi-1)	9	9	9
+family	vokāra (pi-5: «पाच समूह असलेला भव»)	658	658	846
+family	khandha (pi-1)	2241	2241	2241
+family	āyatana (pi-1)	4942	4942	4941
+family	dhātu (pi-1)	408	408	397
+family	phoṭṭhabba (pi-1)	31	31	31
+family	viññāṇa (pi-1; cakkhuviññāṇa … as pi-2)	240	240	240
+family	vedanā (pi-1)	1692	1692	1691
+family	saññā (pi-1)	1260	1260	1260
+family	saṅkhāra: the three saṅkhāras (pi-2 संस्कार; the plain's sense kept)	1591	1591	1591
+family	saṅkhāra (pi-1)	211	211	211
+family	kusala (pi-1)	1092	1092	1104
+family	akusala (pi-1)	1059	1059	1055
+family	sīla (pi-1)	4	4	4
+family	sati (pi-1)	70	70	70
+family	samādhi (pi-1)	74	74	74
+family	avijjā (pi-1)	1188	1188	1188
+family	jīvitindriya (pi-1)	815	815	815
+family	vīriya (pi-1)	70	70	70
+family	indriya (pi-1)	10785	10785	11600
+family	upekkhā (pi-1)	352	352	1270
+family	vicikicchā (pi-1)	1548	1548	1548
+family	dhamma: the mind-object (pi-1)	1013	1013	3587
+family	rūpa: matter (pi-1)	659	659	4526
+family	diṭṭhi (pi-1; after micchā)	805	805	811
+family	bhava (pi-1)	1112	1112	1112
+family	citta (pi-1)	3596	3596	3600
+family	dhamma (pi-1)	2965	2965	3587
+family	dhamma: the Teaching (pi-1, as pi-4)	4	4	3587
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रियसुख)	3425	3425	
+rework-agreement (nāma n, was मानसिक घटना f)	«(नसलेले / असलेले) नाम … असलेली(ही) (आहे / नाही)» -> «असलेले(ही)» (nāmaṃ, sg)	6	6	
+rework-agreement (puthujjana m, was सामान्य व्यक्ती f)	«पृथग्जन … युक्त / मुक्त असते / नसते» -> «असतो / नसतो» past «आणि» (mgswap stops there; count = sentences)	29	29	
+rework-agreement (dhātu m, was तत्त्व n)	«जो धातू नाहीत» -> «जे धातू नाहीत» (pl; mgswap read the plain «जे» as n sg)	29	29	
+rework-agreement (dhātu m, was तत्त्व n)	«… वगळून उरलेला हे … नाहीत» -> «उरलेले» (avasesā, pl)	11	11	
+rework-agreement (dhamma f->m)	mūlayamaka: «, त्या सर्व» -> «, ते सर्व» (sabbe te, the subject धम्म)	99	99	
+rework-agreement (dhamma f->m)	mūlayamaka: «… मूळ असलेल्या आहेत / नाहीत» -> «असलेले»	40	40	
+rework-agreement (indriya n, was क्षमता f)	«इन्द्रिय(ही) प्रत्यक्ष अनुभवली» -> «अनुभवले» (sacchikataṃ)	64	64	
+rework-plural (indriya n pl, pi-1 / pi-2 «इन्द्रिये»)	bare «इन्द्रिय(ही) नाहीत / आहेत» -> «इन्द्रिये(ही)» (not the lokuttara «…चे इन्द्रिय», sg)	403	403	
+rework-plural (indriya n pl)	«उरलेली / बावीस इन्द्रिय» -> «इन्द्रिये»	170	170	
+rework-agreement (dhātu m pl)	«… वगळून उरलेले ही … नाही» -> «उरलेले हे» (avasesā, m pl)	1	1	
+rework-agreement (saṅkhāra / dhamma / dhātu m pl)	«उरलेले संस्कार / धम्म / धातू ह्या / ही …» -> «हे» (also past a masked note)	19	19	
+rework-agreement (saṅkhāra m pl)	«उरलेल्या ह्या संस्कार» -> «उरलेले हे संस्कार»	5	5	
+rework-agreement (upekkhā f)	«उरलेला हा उपेक्षा» -> «उरलेली ही उपेक्षा»	4	4	
+rework-agreement (saṅkhāra m)	«X ही …ला घडवणारा संस्कार आहे» -> «हा» (the copula pronoun agrees with the predicate, as the plain's «ही … रचना»)	5	5	
+rework-agreement (dhamma m pl)	«चित्ताशी जोडलेल्या सर्वच धम्म» -> «जोडलेले»	1	1	
+rework-agreement (upekkhā f, was समभाव m)	«ज्या / त्या उपेक्षा नाही» -> «जी / ती उपेक्षा नाही» (sg; the plain «जे / ते» read as pl)	12	12	
+rework-agreement (phoṭṭhabba n, was स्पर्श m)	«जी / ती स्प्रष्टव्य नाही» -> «जे / ते स्प्रष्टव्य नाही» (sg)	5	5	

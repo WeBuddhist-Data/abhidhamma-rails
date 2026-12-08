@@ -1,0 +1,5 @@
+SAME T-1 | उन भगवान, अर्हत्, सम्यक्सम्बुद्ध को नमन | pi-1 | उन भगवान, अर्हत्, सम्यक्सम्बुद्ध को नमन
+SAME 0 | # अभिधम्म पिटक में | pi-1 | # अभिधम्म पिटक में
+SAME book title | ^6-0 «## प्रश्नों के जोड़े» | ^6-10-482 «…खंड। इन्द्रियों पर प्रश्नों के जोड़े पूरे हुए। “प्रश्नों के जोड़े” ग्रंथ समाप्त।»
+headings: 1039; old wording left in a heading whose Pāli has the term: 0
+yamaka titles: 10; with the same title in a closing line: 10; without: 0

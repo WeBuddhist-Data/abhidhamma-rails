@@ -1,0 +1,5 @@
+SAME T-1 | त्या भगवान, अर्हत, सम्यक्सम्बुद्धांना नमन | pi-1 | त्या भगवान, अर्हत, सम्यक्सम्बुद्धांना नमन
+SAME 0 | # अभिधम्म पिटकात | pi-1 | # अभिधम्म पिटकात
+SAME book title | ^6-0 «## जोड्या» | ^6-10-482 «…ित). पूर्ण आकलनाचा विभाग. “इन्द्रियांच्या जोड्या” समाप्त. “जोड्या” ग्रंथ समाप्त.»
+headings: 1039; old wording left in a heading whose Pāli has the term: 0
+yamaka titles: 10; with the same title in a closing line: 10; without: 0

@@ -1,0 +1,40 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	8	8	8
+family	anāgāmī (pi-4)	228	228	228
+family	puthujjana	194	194	194
+family	abyākata (pi-1)	890	890	890
+family	vitakka (pi-1)	171	171	171
+family	vicāra (pi-1)	171	171	171
+family	nāma (pi-1, pi-2)	186	186	190
+family	paṇṇatti (pi-1, pi-2; pi-5 approved)	28	28	28
+family	khandha (pi-1)	2241	2241	2241
+family	vokāra (pi-2, pi-5: «… समूहों वाला भव»)	658	658	846
+family	āyatana (pi-1)	4942	4942	4941
+family	dhātu (pi-1)	408	408	397
+family	phoṭṭhabba (pi-1)	31	31	31
+family	viññāṇa (pi-1)	240	240	240
+family	vedanā (pi-1)	1692	1692	1691
+family	saññā (pi-1)	1260	1260	1260
+family	saṅkhāra: the three saṅkhāras (pi-2)	1591	1591	1591
+family	saṅkhāra (pi-1)	211	211	211
+family	kusala (pi-1)	1092	1092	1104
+family	akusala (pi-1)	1059	1059	1055
+family	sīla (pi-1)	4	4	4
+family	sati (pi-1)	70	70	71
+family	samādhi (pi-1)	74	74	74
+family	vīriya (pi-1)	70	70	70
+family	avijjā (pi-1)	1188	1188	1188
+family	upekkhā (pi-1)	1270	1270	1270
+family	indriya (pi-1)	11600	11600	11600
+family	vicikicchā (pi-1)	1548	1548	1548
+family	paṭigha (pi-1)	2072	2072	2072
+family	rūpa: matter (pi-1)	659	659	4526
+family	bhava (pi-1)	1112	1112	1112
+family	citta (pi-1)	3600	3600	3600
+family	dhamma: the mind-object (pi-1)	936	936	3587
+family	dhamma (pi-1)	3068	3068	3587
+family	dhamma: the Teaching (pi-1, as pi-4)	4	4	3587
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रिय-सुख)	3425	3425	
+rework-agreement (dhamma f->m)	mūlayamaka: «… मूल वाली (नहीं) हैं» -> «… मूल वाले (नहीं) हैं»	80	80	
+rework-agreement (dhamma f->m)	«चित्त से जुड़ा सभी धम्म» -> «जुड़े» (sabbepi cittasampayuttakā dhammā, pl)	1	1	
+rework-agreement (dhamma f->m)	mūlayamaka: «… धम्म नाम की हैं» -> «… धम्म नाम के हैं» (nāmā dhammā)	24	24	
