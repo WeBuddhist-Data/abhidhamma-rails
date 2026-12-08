@@ -1,0 +1,579 @@
+{
+  "sections": [
+    {
+      "title": {
+        "vi": "Tạng Vi Diệu Pháp"
+      },
+      "span": {
+        "start": 53,
+        "end": 192626
+      },
+      "subsections": [
+        {
+          "title": {
+            "vi": "Bộ Nguyên Chất Ngữ"
+          },
+          "span": {
+            "start": 53,
+            "end": 192626
+          },
+          "subsections": [
+            {
+              "title": {
+                "vi": "Phần xiển thuật"
+              },
+              "span": {
+                "start": 53,
+                "end": 1279
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Mẫu đề các phương pháp"
+                  },
+                  "span": {
+                    "start": 53,
+                    "end": 796
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề bên trong"
+                  },
+                  "span": {
+                    "start": 796,
+                    "end": 1109
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề lối vào các phương pháp"
+                  },
+                  "span": {
+                    "start": 1109,
+                    "end": 1212
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề các đặc tính"
+                  },
+                  "span": {
+                    "start": 1212,
+                    "end": 1227
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Mẫu đề bên ngoài"
+                  },
+                  "span": {
+                    "start": 1227,
+                    "end": 1279
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ nhất"
+              },
+              "span": {
+                "start": 1279,
+                "end": 37379
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về yếu hiệp và bất yếu hiệp"
+                  },
+                  "span": {
+                    "start": 1279,
+                    "end": 37379
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các uẩn"
+                      },
+                      "span": {
+                        "start": 1279,
+                        "end": 4857
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các xứ"
+                      },
+                      "span": {
+                        "start": 4857,
+                        "end": 6697
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các giới"
+                      },
+                      "span": {
+                        "start": 6697,
+                        "end": 8869
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các đế"
+                      },
+                      "span": {
+                        "start": 8869,
+                        "end": 11005
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các quyền"
+                      },
+                      "span": {
+                        "start": 11005,
+                        "end": 13437
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Duyên khởi và các mục khác"
+                      },
+                      "span": {
+                        "start": 13437,
+                        "end": 16158
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tam đề"
+                      },
+                      "span": {
+                        "start": 16158,
+                        "end": 23377
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề"
+                      },
+                      "span": {
+                        "start": 23377,
+                        "end": 37379
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ hai"
+              },
+              "span": {
+                "start": 37379,
+                "end": 41069
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều bất yếu hiệp dựa trên điều được yếu hiệp"
+                  },
+                  "span": {
+                    "start": 37379,
+                    "end": 41069
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ ba"
+              },
+              "span": {
+                "start": 41069,
+                "end": 50081
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp dựa trên điều bất yếu hiệp"
+                  },
+                  "span": {
+                    "start": 41069,
+                    "end": 50081
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ tư"
+              },
+              "span": {
+                "start": 50081,
+                "end": 55169
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp dựa trên điều được yếu hiệp"
+                  },
+                  "span": {
+                    "start": 50081,
+                    "end": 55169
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ năm"
+              },
+              "span": {
+                "start": 55169,
+                "end": 80101
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều bất yếu hiệp dựa trên điều bất yếu hiệp"
+                  },
+                  "span": {
+                    "start": 55169,
+                    "end": 80101
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Tam đề"
+                      },
+                      "span": {
+                        "start": 64494,
+                        "end": 68870
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề"
+                      },
+                      "span": {
+                        "start": 68870,
+                        "end": 80101
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ sáu"
+              },
+              "span": {
+                "start": 80101,
+                "end": 100246
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về tương ưng và bất tương ưng"
+                  },
+                  "span": {
+                    "start": 80101,
+                    "end": 100246
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các uẩn"
+                      },
+                      "span": {
+                        "start": 80101,
+                        "end": 80783
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các xứ"
+                      },
+                      "span": {
+                        "start": 80783,
+                        "end": 81178
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các giới"
+                      },
+                      "span": {
+                        "start": 81178,
+                        "end": 81612
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các đế và các mục khác"
+                      },
+                      "span": {
+                        "start": 81612,
+                        "end": 87090
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tam đề"
+                      },
+                      "span": {
+                        "start": 87090,
+                        "end": 92057
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề"
+                      },
+                      "span": {
+                        "start": 92057,
+                        "end": 100246
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ bảy"
+              },
+              "span": {
+                "start": 100246,
+                "end": 104122
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều bất tương ưng dựa trên điều tương ưng"
+                  },
+                  "span": {
+                    "start": 100246,
+                    "end": 104122
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ tám"
+              },
+              "span": {
+                "start": 104122,
+                "end": 105004
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều tương ưng dựa trên điều bất tương ưng"
+                  },
+                  "span": {
+                    "start": 104122,
+                    "end": 105004
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ chín"
+              },
+              "span": {
+                "start": 105004,
+                "end": 115283
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều tương ưng dựa trên điều tương ưng"
+                  },
+                  "span": {
+                    "start": 105004,
+                    "end": 115283
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười"
+              },
+              "span": {
+                "start": 115283,
+                "end": 135834
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều bất tương ưng dựa trên điều bất tương ưng"
+                  },
+                  "span": {
+                    "start": 115283,
+                    "end": 135834
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Tam đề"
+                      },
+                      "span": {
+                        "start": 121065,
+                        "end": 127276
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề"
+                      },
+                      "span": {
+                        "start": 127276,
+                        "end": 135834
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười một"
+              },
+              "span": {
+                "start": 135834,
+                "end": 143215
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều tương ưng và điều bất tương ưng dựa trên điều được yếu hiệp"
+                  },
+                  "span": {
+                    "start": 135834,
+                    "end": 143215
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười hai"
+              },
+              "span": {
+                "start": 143215,
+                "end": 153186
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp và điều bất yếu hiệp dựa trên điều tương ưng"
+                  },
+                  "span": {
+                    "start": 143215,
+                    "end": 153186
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười ba"
+              },
+              "span": {
+                "start": 153186,
+                "end": 166503
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều tương ưng và điều bất tương ưng dựa trên điều bất yếu hiệp"
+                  },
+                  "span": {
+                    "start": 153186,
+                    "end": 166503
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phương pháp thứ mười bốn"
+              },
+              "span": {
+                "start": 166503,
+                "end": 192626
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp và điều bất yếu hiệp dựa trên điều bất tương ưng"
+                  },
+                  "span": {
+                    "start": 166503,
+                    "end": 192626
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Các uẩn và các mục khác"
+                      },
+                      "span": {
+                        "start": 166503,
+                        "end": 168150
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Các đế và các mục khác"
+                      },
+                      "span": {
+                        "start": 168150,
+                        "end": 172759
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhóm bảy mục bắt đầu bằng xúc"
+                      },
+                      "span": {
+                        "start": 172759,
+                        "end": 173449
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Tam đề"
+                      },
+                      "span": {
+                        "start": 173449,
+                        "end": 181133
+                      }
+                    },
+                    {
+                      "title": {
+                        "vi": "Nhị đề"
+                      },
+                      "span": {
+                        "start": 181133,
+                        "end": 192626
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

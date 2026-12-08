@@ -1,0 +1,4 @@
+edition id from the frontmatter (checked on this environment)
+prod OaHFNL2wVy1AZTQomr2Vw: live 251668 chars, 519 segments; note 192626 chars, 519 segments
+lines 614 -> 614, to replace 594; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send

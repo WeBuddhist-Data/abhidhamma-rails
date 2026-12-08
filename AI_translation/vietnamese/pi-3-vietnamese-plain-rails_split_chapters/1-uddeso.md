@@ -1,21 +1,21 @@
-### Phần nêu đề mục ^3-1-0
+### Phần xiển thuật ^3-1-0
 
-#### Ma trận các phương pháp ^3-1-1-0
+#### Mẫu đề các phương pháp ^3-1-1-0
 
-(1) Sự gộp vào và sự không gộp vào; (2) điều không được gộp vào dựa trên điều được gộp vào; (3) điều được gộp vào dựa trên điều không được gộp vào; (4) điều được gộp vào dựa trên điều được gộp vào; (5) điều không được gộp vào dựa trên điều không được gộp vào; (6) sự gắn liền và sự không gắn liền; (7) điều không gắn liền dựa trên điều gắn liền; (8) điều gắn liền dựa trên điều không gắn liền; (9) điều gắn liền dựa trên điều gắn liền; (10) điều không gắn liền dựa trên điều không gắn liền; (11) điều gắn liền và điều không gắn liền dựa trên điều được gộp vào; (12) điều được gộp vào và điều không được gộp vào dựa trên điều gắn liền; (13) điều gắn liền và điều không gắn liền dựa trên điều không được gộp vào; (14) điều được gộp vào và điều không được gộp vào dựa trên điều không gắn liền. ^3-1
+(1) Yếu hiệp và bất yếu hiệp; (2) điều bất yếu hiệp dựa trên điều được yếu hiệp; (3) điều được yếu hiệp dựa trên điều bất yếu hiệp; (4) điều được yếu hiệp dựa trên điều được yếu hiệp; (5) điều bất yếu hiệp dựa trên điều bất yếu hiệp; (6) tương ưng và bất tương ưng; (7) điều bất tương ưng dựa trên điều tương ưng; (8) điều tương ưng dựa trên điều bất tương ưng; (9) điều tương ưng dựa trên điều tương ưng; (10) điều bất tương ưng dựa trên điều bất tương ưng; (11) điều tương ưng và điều bất tương ưng dựa trên điều được yếu hiệp; (12) điều được yếu hiệp và điều bất yếu hiệp dựa trên điều tương ưng; (13) điều tương ưng và điều bất tương ưng dựa trên điều bất yếu hiệp; (14) điều được yếu hiệp và điều bất yếu hiệp dựa trên điều bất tương ưng. ^3-1
 
-#### Ma trận bên trong ^3-1-2-0
+#### Mẫu đề bên trong ^3-1-2-0
 
-(1) Năm khối; (2) mười hai lĩnh vực nhận biết; (3) mười tám yếu tố; (4) bốn sự thật; (5) hai mươi hai năng lực; (6) sự sinh khởi tùy thuộc vào điều kiện; (7) bốn sự thiết lập tỉnh thức; (8) bốn nỗ lực đúng đắn; (9) bốn nền tảng thần thông; (10) bốn tầng thiền; (11) bốn trạng thái không thể đo lường; (12) năm năng lực; (13) năm sức mạnh; (14) bảy chi phần giác ngộ; (15) con đường cao quý gồm tám chi phần; (16) sự tiếp xúc, cảm giác, tri giác, chủ ý, tâm, sự quyết định, sự chú tâm. ^3-2
+(1) Năm uẩn; (2) mười hai xứ; (3) mười tám giới; (4) bốn đế; (5) hai mươi hai quyền; (6) duyên khởi; (7) bốn niệm xứ; (8) bốn chánh cần; (9) bốn như ý túc; (10) bốn thiền; (11) bốn vô lượng; (12) năm quyền; (13) năm lực; (14) bảy giác chi; (15) bát chi thánh đạo; (16) xúc, thọ, tưởng, tư, tâm, thắng giải, tác ý. ^3-2
 
-#### Ma trận lối vào các phương pháp ^3-1-3-0
+#### Mẫu đề lối vào các phương pháp ^3-1-3-0
 
-Sự gộp vào theo ba cách, sự không gộp vào theo ba cách, sự gắn liền theo bốn cách, sự không gắn liền theo bốn cách. ^3-3
+Yếu hiệp theo ba cách, bất yếu hiệp theo ba cách, tương ưng theo bốn cách, bất tương ưng theo bốn cách. ^3-3
 
-#### Ma trận các đặc tính ^3-1-4-0
+#### Mẫu đề các đặc tính ^3-1-4-0
 
-Cùng loại, khác loại. ^3-4
+Đồng, bất đồng. ^3-4
 
-#### Ma trận bên ngoài ^3-1-5-0
+#### Mẫu đề bên ngoài ^3-1-5-0
 
-Toàn bộ “Liệt kê các hiện tượng” là ma trận của “Thảo luận về các yếu tố”. ^3-5
+Toàn bộ Bộ Pháp Tụ là mẫu đề của Bộ Nguyên Chất Ngữ. ^3-5

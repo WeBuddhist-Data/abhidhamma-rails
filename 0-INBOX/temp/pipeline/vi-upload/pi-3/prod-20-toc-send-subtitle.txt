@@ -1,0 +1,5 @@
+send   pi-3-vietnamese-plain-subtitle
+         sync toc on 81c3ZSiNUXM7j5hWaUxn5  (delete what differs, post what is missing)
+           toc vbbPefwsJXHCmpMsZcFcY (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

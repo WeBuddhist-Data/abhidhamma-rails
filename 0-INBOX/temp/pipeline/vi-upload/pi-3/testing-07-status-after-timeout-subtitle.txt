@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 21660 15:56:29 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation replace 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-3-burmese-plain-subtitle.md --env testi
+[locked.py] waiting for the lock (60s): 35844 16:00:39 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status --env prod 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-3-russian-plain.md 3-TRANSFOR
+
+1 notes on testing:
+  details-changed           1   -> update --only details
+  resegment-needed          1   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-3-vietnamese-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1423 -> 1423 segments)

@@ -1,0 +1,5 @@
+send   pi-3-vietnamese-plain-subtitle
+         POST /v2/editions/<edition>/durchens  (5)
+           5 durchens read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

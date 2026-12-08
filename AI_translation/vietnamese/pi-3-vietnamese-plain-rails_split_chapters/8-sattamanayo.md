@@ -1,32 +1,32 @@
 ### Phương pháp thứ bảy ^3-8-0
 
-#### Giải thích đề mục về điều không gắn liền dựa trên điều gắn liền ^3-8-1-0
+#### Xiển minh đề mục về điều bất tương ưng dựa trên điều tương ưng ^3-8-1-0
 
-Những hiện tượng nào gắn liền với khối cảm giác… những hiện tượng nào gắn liền với khối tri giác… những hiện tượng nào gắn liền với khối tạo tác… những hiện tượng nào gắn liền với khối thức… những hiện tượng nào gắn liền với lĩnh vực ý; những hiện tượng nào không gắn liền với các hiện tượng đó, thì những hiện tượng ấy không gắn liền với bao nhiêu khối, bao nhiêu lĩnh vực nhận biết và bao nhiêu yếu tố? Những hiện tượng ấy không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-306
+Những pháp nào tương ưng với thọ uẩn… những pháp nào tương ưng với tưởng uẩn… những pháp nào tương ưng với hành uẩn… những pháp nào tương ưng với thức uẩn… những pháp nào tương ưng với ý xứ; những pháp nào bất tương ưng với các pháp đó, thì những pháp ấy bất tương ưng với bao nhiêu uẩn, bao nhiêu xứ và bao nhiêu giới? Những pháp ấy bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-306
 
-Những hiện tượng nào gắn liền với yếu tố thức qua mắt… những hiện tượng nào gắn liền với yếu tố ý… những hiện tượng nào gắn liền với yếu tố ý thức; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với một yếu tố. ^3-307
+Những pháp nào tương ưng với nhãn thức giới… những pháp nào tương ưng với ý giới… những pháp nào tương ưng với ý thức giới; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với một giới. ^3-307
 
-Những hiện tượng nào gắn liền với năng lực ý; những hiện tượng nào không gắn liền với các hiện tượng đó…, những hiện tượng ấy không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-308
+Những pháp nào tương ưng với ý quyền; những pháp nào bất tương ưng với các pháp đó…, những pháp ấy bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-308
 
-Những hiện tượng nào gắn liền với năng lực bình thản; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với năm yếu tố. ^3-309
+Những pháp nào tương ưng với xả quyền; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với năm giới. ^3-309
 
-Những hiện tượng nào gắn liền với thức do các sự tạo tác làm điều kiện… những hiện tượng nào gắn liền với sự tiếp xúc do sáu lĩnh vực nhận biết làm điều kiện… những hiện tượng nào gắn liền với cảm giác do sự tiếp xúc làm điều kiện… những hiện tượng nào gắn liền với sự tiếp xúc… những hiện tượng nào gắn liền với cảm giác… những hiện tượng nào gắn liền với tri giác… những hiện tượng nào gắn liền với chủ ý… những hiện tượng nào gắn liền với tâm… những hiện tượng nào gắn liền với sự chú tâm; những hiện tượng nào không gắn liền với các hiện tượng đó…, những hiện tượng ấy không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-310
+Những pháp nào tương ưng với thức do các hành làm duyên… những pháp nào tương ưng với xúc do lục nhập làm duyên… những pháp nào tương ưng với thọ do xúc làm duyên… những pháp nào tương ưng với xúc… những pháp nào tương ưng với thọ… những pháp nào tương ưng với tưởng… những pháp nào tương ưng với tư… những pháp nào tương ưng với tâm… những pháp nào tương ưng với tác ý; những pháp nào bất tương ưng với các pháp đó…, những pháp ấy bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-310
 
-Những hiện tượng nào gắn liền với sự quyết định; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với một yếu tố. ^3-311
+Những pháp nào tương ưng với thắng giải; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với một giới. ^3-311
 
-Những hiện tượng nào gắn liền với các hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu… những hiện tượng nào gắn liền với các hiện tượng có sự bình thản đi kèm; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với năm yếu tố. ^3-312
+Những pháp nào tương ưng với các pháp tương ưng với phi khổ phi lạc thọ… những pháp nào tương ưng với các pháp câu hành với xả; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với năm giới. ^3-312
 
-Những hiện tượng nào gắn liền với các hiện tượng có sự hướng tâm và sự duy trì tâm; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với một yếu tố. ^3-313
+Những pháp nào tương ưng với các pháp hữu tầm hữu tứ; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với một giới. ^3-313
 
-Những hiện tượng nào gắn liền với các hiện tượng là tâm… những hiện tượng nào gắn liền với các hiện tượng là yếu tố đồng hành với tâm… những hiện tượng nào gắn liền với các hiện tượng gắn liền với tâm… những hiện tượng nào gắn liền với các hiện tượng hòa lẫn với tâm… những hiện tượng nào gắn liền với các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra… những hiện tượng nào gắn liền với các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm… những hiện tượng nào gắn liền với các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm; những hiện tượng nào không gắn liền với các hiện tượng đó…, những hiện tượng ấy không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-314
+Những pháp nào tương ưng với các pháp là tâm… những pháp nào tương ưng với các pháp là tâm sở… những pháp nào tương ưng với các pháp tương ưng với tâm… những pháp nào tương ưng với các pháp hòa với tâm… những pháp nào tương ưng với các pháp vừa hòa với tâm vừa có tâm làm sở sinh… những pháp nào tương ưng với các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm… những pháp nào tương ưng với các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu; những pháp nào bất tương ưng với các pháp đó…, những pháp ấy bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-314
 
-Những hiện tượng nào gắn liền với các hiện tượng có sự hướng tâm… những hiện tượng nào gắn liền với các hiện tượng có sự duy trì tâm; những hiện tượng nào không gắn liền với các hiện tượng đó…, không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với một yếu tố. ^3-315
+Những pháp nào tương ưng với các pháp có tầm… những pháp nào tương ưng với các pháp có tứ; những pháp nào bất tương ưng với các pháp đó…, không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với một giới. ^3-315
 
-Những hiện tượng nào gắn liền với các hiện tượng có sự bình thản đi kèm; những hiện tượng nào không gắn liền với các hiện tượng đó, thì những hiện tượng ấy không gắn liền với bao nhiêu khối, bao nhiêu lĩnh vực nhận biết và bao nhiêu yếu tố? Không có khối nào, không có lĩnh vực nhận biết nào mà những hiện tượng ấy không gắn liền; nhưng những hiện tượng ấy không gắn liền với năm yếu tố.
-Bốn khối và một lĩnh vực nhận biết;
-Bảy trong các yếu tố, và cũng có hai trong các năng lực.
-Ba trong sự sinh khởi tùy thuộc vào điều kiện, cũng vậy năm mục bắt đầu bằng sự tiếp xúc;
-Sự quyết định, sự chú tâm, ba trong các bộ ba.
-Bảy trong các phần xen giữa, và hai điều kết hợp với ý;
-Sự hướng tâm và sự duy trì tâm, và điều có sự bình thản.
-Giải thích đề mục về điều không gắn liền dựa trên điều gắn liền, phần thứ bảy. ^3-316
+Những pháp nào tương ưng với các pháp câu hành với xả; những pháp nào bất tương ưng với các pháp đó, thì những pháp ấy bất tương ưng với bao nhiêu uẩn, bao nhiêu xứ và bao nhiêu giới? Không có uẩn nào, không có xứ nào mà những pháp ấy bất tương ưng; nhưng những pháp ấy bất tương ưng với năm giới.
+Bốn uẩn và một xứ;
+Bảy trong các giới, và cũng có hai trong các quyền.
+Ba trong duyên khởi, cũng vậy năm mục bắt đầu bằng xúc;
+Thắng giải, tác ý, ba trong các tam đề.
+Bảy trong các phần xen giữa, và hai điều tương ưng với ý;
+Tầm và tứ, và điều có xả.
+Xiển minh đề mục về điều bất tương ưng dựa trên điều tương ưng, phần thứ bảy. ^3-316

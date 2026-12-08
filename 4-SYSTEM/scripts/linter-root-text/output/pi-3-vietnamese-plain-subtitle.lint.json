@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md",
-  "validated_at": "2026-12-04T08:45:19.420743+00:00",
+  "validated_at": "2026-12-08T11:11:47.488253+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,9 +10,11 @@
     "root_text: '1-SOURCES/Text/pi-3-subtitle.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 5 from 5 durchen definition(s); footnotes: 95 from 95 footnote definition(s), placed by position",
     "toc: 59 headers found"
   ],
   "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
     "alt_titles: missing — ignored for now"
   ],
   "text_input": {
@@ -20,7 +22,7 @@
     "wiki": null,
     "date": null,
     "title": {
-      "vi": "Thảo luận về các yếu tố - tiếng Việt phổ thông (subtitles)"
+      "vi": "Bộ Nguyên Chất Ngữ - tiếng Việt phổ thông (subtitles)"
     },
     "alt_titles": null,
     "language": "vi",

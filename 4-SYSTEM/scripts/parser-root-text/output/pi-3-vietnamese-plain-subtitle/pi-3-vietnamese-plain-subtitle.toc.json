@@ -5,71 +5,71 @@
         "vi": "Tạng Vi Diệu Pháp"
       },
       "span": {
-        "start": 60,
-        "end": 250794
+        "start": 53,
+        "end": 191752
       },
       "subsections": [
         {
           "title": {
-            "vi": "Thảo luận về các yếu tố"
+            "vi": "Bộ Nguyên Chất Ngữ"
           },
           "span": {
-            "start": 60,
-            "end": 250794
+            "start": 53,
+            "end": 191752
           },
           "subsections": [
             {
               "title": {
-                "vi": "Phần nêu đề mục"
+                "vi": "Phần xiển thuật"
               },
               "span": {
-                "start": 60,
-                "end": 1539
+                "start": 53,
+                "end": 1274
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Ma trận các phương pháp"
+                    "vi": "Mẫu đề các phương pháp"
                   },
                   "span": {
-                    "start": 60,
-                    "end": 847
+                    "start": 53,
+                    "end": 793
                   }
                 },
                 {
                   "title": {
-                    "vi": "Ma trận bên trong"
+                    "vi": "Mẫu đề bên trong"
                   },
                   "span": {
-                    "start": 847,
-                    "end": 1329
+                    "start": 793,
+                    "end": 1104
                   }
                 },
                 {
                   "title": {
-                    "vi": "Ma trận lối vào các phương pháp"
+                    "vi": "Mẫu đề lối vào các phương pháp"
                   },
                   "span": {
-                    "start": 1329,
-                    "end": 1444
+                    "start": 1104,
+                    "end": 1207
                   }
                 },
                 {
                   "title": {
-                    "vi": "Ma trận các đặc tính"
+                    "vi": "Mẫu đề các đặc tính"
                   },
                   "span": {
-                    "start": 1444,
-                    "end": 1465
+                    "start": 1207,
+                    "end": 1222
                   }
                 },
                 {
                   "title": {
-                    "vi": "Ma trận bên ngoài"
+                    "vi": "Mẫu đề bên ngoài"
                   },
                   "span": {
-                    "start": 1465,
-                    "end": 1539
+                    "start": 1222,
+                    "end": 1274
                   }
                 }
               ]
@@ -79,89 +79,89 @@
                 "vi": "Phương pháp thứ nhất"
               },
               "span": {
-                "start": 1539,
-                "end": 50363
+                "start": 1274,
+                "end": 37165
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về sự gộp vào và sự không gộp vào"
+                    "vi": "Xiển minh đề mục về yếu hiệp và bất yếu hiệp"
                   },
                   "span": {
-                    "start": 1539,
-                    "end": 50363
+                    "start": 1274,
+                    "end": 37165
                   },
                   "subsections": [
                     {
                       "title": {
-                        "vi": "Các khối"
+                        "vi": "Các uẩn"
                       },
                       "span": {
-                        "start": 1539,
-                        "end": 6107
+                        "start": 1274,
+                        "end": 4829
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các lĩnh vực nhận biết"
+                        "vi": "Các xứ"
                       },
                       "span": {
-                        "start": 6107,
-                        "end": 8652
+                        "start": 4829,
+                        "end": 6656
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các yếu tố"
+                        "vi": "Các giới"
                       },
                       "span": {
-                        "start": 8652,
-                        "end": 11427
+                        "start": 6656,
+                        "end": 8813
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các sự thật"
+                        "vi": "Các đế"
                       },
                       "span": {
-                        "start": 11427,
-                        "end": 14379
+                        "start": 8813,
+                        "end": 10937
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các năng lực"
+                        "vi": "Các quyền"
                       },
                       "span": {
-                        "start": 14379,
-                        "end": 17613
+                        "start": 10937,
+                        "end": 13350
                       }
                     },
                     {
                       "title": {
-                        "vi": "Sự sinh khởi tùy thuộc vào điều kiện và các mục khác"
+                        "vi": "Duyên khởi và các mục khác"
                       },
                       "span": {
-                        "start": 17613,
-                        "end": 21495
+                        "start": 13350,
+                        "end": 16054
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ ba"
+                        "vi": "Tam đề"
                       },
                       "span": {
-                        "start": 21495,
-                        "end": 31540
+                        "start": 16054,
+                        "end": 23233
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ đôi"
+                        "vi": "Nhị đề"
                       },
                       "span": {
-                        "start": 31540,
-                        "end": 50363
+                        "start": 23233,
+                        "end": 37165
                       }
                     }
                   ]
@@ -173,17 +173,17 @@
                 "vi": "Phương pháp thứ hai"
               },
               "span": {
-                "start": 50363,
-                "end": 54758
+                "start": 37165,
+                "end": 40843
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều không được gộp vào dựa trên điều được gộp vào"
+                    "vi": "Xiển minh đề mục về điều bất yếu hiệp dựa trên điều được yếu hiệp"
                   },
                   "span": {
-                    "start": 50363,
-                    "end": 54758
+                    "start": 37165,
+                    "end": 40843
                   }
                 }
               ]
@@ -193,17 +193,17 @@
                 "vi": "Phương pháp thứ ba"
               },
               "span": {
-                "start": 54758,
-                "end": 65796
+                "start": 40843,
+                "end": 49826
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều được gộp vào dựa trên điều không được gộp vào"
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp dựa trên điều bất yếu hiệp"
                   },
                   "span": {
-                    "start": 54758,
-                    "end": 65796
+                    "start": 40843,
+                    "end": 49826
                   }
                 }
               ]
@@ -213,17 +213,17 @@
                 "vi": "Phương pháp thứ tư"
               },
               "span": {
-                "start": 65796,
-                "end": 71580
+                "start": 49826,
+                "end": 54901
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều được gộp vào dựa trên điều được gộp vào"
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp dựa trên điều được yếu hiệp"
                   },
                   "span": {
-                    "start": 65796,
-                    "end": 71580
+                    "start": 49826,
+                    "end": 54901
                   }
                 }
               ]
@@ -233,35 +233,35 @@
                 "vi": "Phương pháp thứ năm"
               },
               "span": {
-                "start": 71580,
-                "end": 102532
+                "start": 54901,
+                "end": 79745
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều không được gộp vào dựa trên điều không được gộp vào"
+                    "vi": "Xiển minh đề mục về điều bất yếu hiệp dựa trên điều bất yếu hiệp"
                   },
                   "span": {
-                    "start": 71580,
-                    "end": 102532
+                    "start": 54901,
+                    "end": 79745
                   },
                   "subsections": [
                     {
                       "title": {
-                        "vi": "Bộ ba"
+                        "vi": "Tam đề"
                       },
                       "span": {
-                        "start": 83102,
-                        "end": 88641
+                        "start": 64195,
+                        "end": 68556
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ đôi"
+                        "vi": "Nhị đề"
                       },
                       "span": {
-                        "start": 88641,
-                        "end": 102532
+                        "start": 68556,
+                        "end": 79745
                       }
                     }
                   ]
@@ -273,71 +273,71 @@
                 "vi": "Phương pháp thứ sáu"
               },
               "span": {
-                "start": 102532,
-                "end": 129848
+                "start": 79745,
+                "end": 99794
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về sự gắn liền và sự không gắn liền"
+                    "vi": "Xiển minh đề mục về tương ưng và bất tương ưng"
                   },
                   "span": {
-                    "start": 102532,
-                    "end": 129848
+                    "start": 79745,
+                    "end": 99794
                   },
                   "subsections": [
                     {
                       "title": {
-                        "vi": "Các khối"
+                        "vi": "Các uẩn"
                       },
                       "span": {
-                        "start": 102532,
-                        "end": 103451
+                        "start": 79745,
+                        "end": 80423
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các lĩnh vực nhận biết"
+                        "vi": "Các xứ"
                       },
                       "span": {
-                        "start": 103451,
-                        "end": 103984
+                        "start": 80423,
+                        "end": 80816
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các yếu tố"
+                        "vi": "Các giới"
                       },
                       "span": {
-                        "start": 103984,
-                        "end": 104551
+                        "start": 80816,
+                        "end": 81248
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các sự thật và các mục khác"
+                        "vi": "Các đế và các mục khác"
                       },
                       "span": {
-                        "start": 104551,
-                        "end": 112256
+                        "start": 81248,
+                        "end": 86696
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ ba"
+                        "vi": "Tam đề"
                       },
                       "span": {
-                        "start": 112256,
-                        "end": 119021
+                        "start": 86696,
+                        "end": 91642
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ đôi"
+                        "vi": "Nhị đề"
                       },
                       "span": {
-                        "start": 119021,
-                        "end": 129848
+                        "start": 91642,
+                        "end": 99794
                       }
                     }
                   ]
@@ -349,17 +349,17 @@
                 "vi": "Phương pháp thứ bảy"
               },
               "span": {
-                "start": 129848,
-                "end": 134892
+                "start": 99794,
+                "end": 103654
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều không gắn liền dựa trên điều gắn liền"
+                    "vi": "Xiển minh đề mục về điều bất tương ưng dựa trên điều tương ưng"
                   },
                   "span": {
-                    "start": 129848,
-                    "end": 134892
+                    "start": 99794,
+                    "end": 103654
                   }
                 }
               ]
@@ -369,17 +369,17 @@
                 "vi": "Phương pháp thứ tám"
               },
               "span": {
-                "start": 134892,
-                "end": 136002
+                "start": 103654,
+                "end": 104534
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều gắn liền dựa trên điều không gắn liền"
+                    "vi": "Xiển minh đề mục về điều tương ưng dựa trên điều bất tương ưng"
                   },
                   "span": {
-                    "start": 134892,
-                    "end": 136002
+                    "start": 103654,
+                    "end": 104534
                   }
                 }
               ]
@@ -389,17 +389,17 @@
                 "vi": "Phương pháp thứ chín"
               },
               "span": {
-                "start": 136002,
-                "end": 149554
+                "start": 104534,
+                "end": 114764
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều gắn liền dựa trên điều gắn liền"
+                    "vi": "Xiển minh đề mục về điều tương ưng dựa trên điều tương ưng"
                   },
                   "span": {
-                    "start": 136002,
-                    "end": 149554
+                    "start": 104534,
+                    "end": 114764
                   }
                 }
               ]
@@ -409,35 +409,35 @@
                 "vi": "Phương pháp thứ mười"
               },
               "span": {
-                "start": 149554,
-                "end": 177420
+                "start": 114764,
+                "end": 135225
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều không gắn liền dựa trên điều không gắn liền"
+                    "vi": "Xiển minh đề mục về điều bất tương ưng dựa trên điều bất tương ưng"
                   },
                   "span": {
-                    "start": 149554,
-                    "end": 177420
+                    "start": 114764,
+                    "end": 135225
                   },
                   "subsections": [
                     {
                       "title": {
-                        "vi": "Bộ ba"
+                        "vi": "Tam đề"
                       },
                       "span": {
-                        "start": 157479,
-                        "end": 166058
+                        "start": 120518,
+                        "end": 126704
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ đôi"
+                        "vi": "Nhị đề"
                       },
                       "span": {
-                        "start": 166058,
-                        "end": 177420
+                        "start": 126704,
+                        "end": 135225
                       }
                     }
                   ]
@@ -449,17 +449,17 @@
                 "vi": "Phương pháp thứ mười một"
               },
               "span": {
-                "start": 177420,
-                "end": 186264
+                "start": 135225,
+                "end": 142575
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều gắn liền và điều không gắn liền dựa trên điều được gộp vào"
+                    "vi": "Xiển minh đề mục về điều tương ưng và điều bất tương ưng dựa trên điều được yếu hiệp"
                   },
                   "span": {
-                    "start": 177420,
-                    "end": 186264
+                    "start": 135225,
+                    "end": 142575
                   }
                 }
               ]
@@ -469,17 +469,17 @@
                 "vi": "Phương pháp thứ mười hai"
               },
               "span": {
-                "start": 186264,
-                "end": 199129
+                "start": 142575,
+                "end": 152494
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều được gộp vào và điều không được gộp vào dựa trên điều gắn liền"
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp và điều bất yếu hiệp dựa trên điều tương ưng"
                   },
                   "span": {
-                    "start": 186264,
-                    "end": 199129
+                    "start": 142575,
+                    "end": 152494
                   }
                 }
               ]
@@ -489,17 +489,17 @@
                 "vi": "Phương pháp thứ mười ba"
               },
               "span": {
-                "start": 199129,
-                "end": 215941
+                "start": 152494,
+                "end": 165757
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều gắn liền và điều không gắn liền dựa trên điều không được gộp vào"
+                    "vi": "Xiển minh đề mục về điều tương ưng và điều bất tương ưng dựa trên điều bất yếu hiệp"
                   },
                   "span": {
-                    "start": 199129,
-                    "end": 215941
+                    "start": 152494,
+                    "end": 165757
                   }
                 }
               ]
@@ -509,62 +509,62 @@
                 "vi": "Phương pháp thứ mười bốn"
               },
               "span": {
-                "start": 215941,
-                "end": 250794
+                "start": 165757,
+                "end": 191752
               },
               "subsections": [
                 {
                   "title": {
-                    "vi": "Giải thích đề mục về điều được gộp vào và điều không được gộp vào dựa trên điều không gắn liền"
+                    "vi": "Xiển minh đề mục về điều được yếu hiệp và điều bất yếu hiệp dựa trên điều bất tương ưng"
                   },
                   "span": {
-                    "start": 215941,
-                    "end": 250794
+                    "start": 165757,
+                    "end": 191752
                   },
                   "subsections": [
                     {
                       "title": {
-                        "vi": "Các khối và các mục khác"
+                        "vi": "Các uẩn và các mục khác"
                       },
                       "span": {
-                        "start": 215941,
-                        "end": 218066
+                        "start": 165757,
+                        "end": 167395
                       }
                     },
                     {
                       "title": {
-                        "vi": "Các sự thật và các mục khác"
+                        "vi": "Các đế và các mục khác"
                       },
                       "span": {
-                        "start": 218066,
-                        "end": 224378
+                        "start": 167395,
+                        "end": 171980
                       }
                     },
                     {
                       "title": {
-                        "vi": "Nhóm bảy mục bắt đầu bằng sự tiếp xúc"
+                        "vi": "Nhóm bảy mục bắt đầu bằng xúc"
                       },
                       "span": {
-                        "start": 224378,
-                        "end": 225281
+                        "start": 171980,
+                        "end": 172667
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ ba"
+                        "vi": "Tam đề"
                       },
                       "span": {
-                        "start": 225281,
-                        "end": 235757
+                        "start": 172667,
+                        "end": 180312
                       }
                     },
                     {
                       "title": {
-                        "vi": "Bộ đôi"
+                        "vi": "Nhị đề"
                       },
                       "span": {
-                        "start": 235757,
-                        "end": 250794
+                        "start": 180312,
+                        "end": 191752
                       }
                     }
                   ]

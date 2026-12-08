@@ -1,0 +1,48 @@
+headword	index	old	new	rules
+manasikāro	0	sự chú tâm	tác ý	manasikara
+saṃsaṭṭhā	0	hòa lẫn	hòa	cittasamsattha
+saṃsaṭṭhā dhammā	0	pháp hòa lẫn	pháp hòa	cittasamsattha
+visaṃsaṭṭhā dhammā	0	pháp không hòa lẫn	pháp phi hòa	cittavisamsattha
+samuṭṭhānā	0	do … sinh ra	có … làm sở sinh	samutthana
+samuṭṭhānā dhammā	0	pháp do … sinh ra	pháp có … làm sở sinh	samutthana
+anuparivattino	0	vận hành theo	tùng tâm thông lưu	cittanuparivatti
+cittānuparivattino	0	vận hành theo tâm	tùng tâm thông lưu	cittanuparivatti
+sahabhuno	0	cùng tồn tại	đồng sinh tồn	cittasahabhu
+anuparivattino dhammā	0	pháp vận hành theo	pháp tùng tâm thông lưu	cittanuparivatti
+cittānuparivattino dhammā	0	pháp vận hành theo tâm	pháp tùng tâm thông lưu	cittanuparivatti
+sahabhuno dhammā	0	pháp cùng tồn tại	pháp đồng sinh tồn	cittasahabhu
+citta anuparivattino	0	vận hành theo tâm	tùng tâm thông lưu	cittanuparivatti
+saṃsaṭṭha	0	hòa lẫn	hòa	cittasamsattha
+saṃsaṭṭha dhammā	0	pháp … hòa lẫn	pháp … hòa	cittasamsattha
+no saṃsaṭṭha dhammā	0	pháp không phải … hòa lẫn	pháp không phải … hòa	cittasamsattha
+sauttarā	0	còn có điều cao hơn	hữu thượng	sauttara
+anuttarā	0	không có điều gì cao hơn	vô thượng	anuttara
+anuttarā dhammā	0	pháp không có điều gì cao hơn	pháp vô thượng	anuttara
+raṇā	0	xung đột	tranh	sarana
+saraṇā dhammā	0	pháp có xung đột	pháp hữu tranh	sarana
+manasikārena	0	sự chú tâm	tác ý	manasikara
+anuparivattīhi	0	vận hành theo	tùng tâm thông lưu	cittanuparivatti
+cittasaṃsaṭṭhasamuṭṭhānānuparivattīhi	0	vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+samuṭṭhānehi	0	do … sinh ra	có … làm sở sinh	samutthana
+sahabhūhi	0	cùng tồn tại	đồng sinh tồn	cittasahabhu
+saṃsaṭṭhehi	0	hòa lẫn	hòa	cittasamsattha
+saṃsaṭṭhehi dhammehi	0	pháp hòa lẫn	pháp hòa	cittasamsattha
+cittānuparivattīhi	0	vận hành theo tâm	tùng tâm thông lưu	cittanuparivatti
+sahabhūmi	0	cùng tồn tại	đồng sinh tồn	cittasahabhu
+anuparivattīhi dhammehi	0	pháp vận hành theo	pháp tùng tâm thông lưu	cittanuparivatti
+cittānuparivattīhi dhammehi	0	pháp vận hành theo tâm	pháp tùng tâm thông lưu	cittanuparivatti
+sahabhūmi dhammehi	0	pháp cùng tồn tại	pháp đồng sinh tồn	cittasahabhu
+samuṭṭhānehi dhammehi	0	pháp do … sinh ra	pháp có … làm sở sinh	samutthana
+sahabhūhi dhammehi	0	pháp cùng tồn tại	pháp đồng sinh tồn	cittasahabhu
+visaṃsaṭṭhehi dhammehi	0	pháp không hòa lẫn	pháp phi hòa	cittavisamsattha
+anuparivatti	0	vận hành theo	tùng tâm thông lưu	cittanuparivatti
+samuṭṭhāna	0	do … sinh ra	có … làm sở sinh	samutthana
+raṇehi	0	xung đột	tranh	sarana
+sahabhu	0	cùng tồn tại	đồng sinh tồn	cittasahabhu
+saṃsaṭṭhaṃ	0	hòa lẫn	hòa	cittasamsattha
+saraṇehi dhammehi	0	pháp có xung đột	pháp hữu tranh	sarana
+anuttarehi	0	không có điều gì cao hơn	vô thượng	anuttara
+anuttarehi dhammehi	0	pháp không có điều gì cao hơn	pháp vô thượng	anuttara
+cittasaṃsaṭṭhasamuṭṭhānānuparivattino	0	vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm	vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu	cittanuparivatti,cittasamsattha,cittasamutthana
+manasi	0	sự chú tâm	tác ý	manasikara
+sauttarehi	0	còn có điều cao hơn	hữu thượng	sauttara

@@ -1,178 +1,178 @@
 ### Phương pháp thứ sáu ^3-7-0
 
-#### Giải thích đề mục về sự gắn liền và sự không gắn liền ^3-7-1-0
+#### Xiển minh đề mục về tương ưng và bất tương ưng ^3-7-1-0
 
-##### Các khối ^3-7-1-1-0
+##### Các uẩn ^3-7-1-1-0
 
-Khối vật chất gắn liền với bao nhiêu khối, bao nhiêu lĩnh vực nhận biết và bao nhiêu yếu tố? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-228
+Sắc uẩn tương ưng với bao nhiêu uẩn, bao nhiêu xứ và bao nhiêu giới? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-228
 
-Khối cảm giác… khối tri giác… khối tạo tác gắn liền với ba khối, một lĩnh vực nhận biết và bảy yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-229
+Thọ uẩn… tưởng uẩn… hành uẩn tương ưng với ba uẩn, một xứ và bảy giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-229
 
-Khối thức gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-230
+Thức uẩn tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-230
 
-##### Các lĩnh vực nhận biết ^3-7-1-2-0
+##### Các xứ ^3-7-1-2-0
 
-Lĩnh vực mắt… lĩnh vực vật xúc chạm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-231
+Nhãn xứ… xúc xứ… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-231
 
-Lĩnh vực ý gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-232
+Ý xứ tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-232
 
-##### Các yếu tố ^3-7-1-3-0
+##### Các giới ^3-7-1-3-0
 
-Yếu tố mắt… yếu tố vật xúc chạm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-233
+Nhãn giới… xúc giới… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-233
 
-Yếu tố thức qua mắt… yếu tố ý… yếu tố ý thức gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-234
+Nhãn thức giới… ý giới… ý thức giới tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-234
 
-##### Các sự thật và các mục khác ^3-7-1-4-0
+##### Các đế và các mục khác ^3-7-1-4-0
 
-Sự thật về sự phát sinh… sự thật về con đường gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-235
+Tập đế… đạo đế tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-235
 
-Sự thật về sự chấm dứt… năng lực mắt… năng lực thân… năng lực nữ tính… năng lực nam tính… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-236
+Diệt đế… nhãn quyền… thân quyền… nữ quyền… nam quyền… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-236
 
-Năng lực ý gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-237
+Ý quyền tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-237
 
-Năng lực dễ chịu… năng lực khó chịu… năng lực niềm vui… năng lực nỗi buồn gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-238
+Lạc quyền… khổ quyền… hỷ quyền… ưu quyền tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-238
 
-Năng lực bình thản gắn liền với ba khối, một lĩnh vực nhận biết và sáu yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười một yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-239
+Xả quyền tương ưng với ba uẩn, một xứ và sáu giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười một giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-239
 
-Năng lực niềm tin… năng lực tinh tấn… năng lực tỉnh thức… năng lực định tâm… năng lực trí tuệ… năng lực biết được điều chưa từng biết… năng lực hiểu biết trọn vẹn… năng lực của người đã hiểu biết trọn vẹn… vô minh… các sự tạo tác do vô minh làm điều kiện thì gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-240
+Tín quyền… tinh tấn quyền… niệm quyền… định quyền… tuệ quyền… tri vị tri quyền… tri dĩ tri quyền… tri cụ tri quyền… vô minh… các hành do vô minh làm duyên thì tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-240
 
-Thức do các sự tạo tác làm điều kiện thì gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-241
+Thức do các hành làm duyên thì tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-241
 
-Sự tiếp xúc do sáu lĩnh vực nhận biết làm điều kiện thì gắn liền với ba khối, một lĩnh vực nhận biết và bảy yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-242
+Xúc do lục nhập làm duyên thì tương ưng với ba uẩn, một xứ và bảy giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-242
 
-Cảm giác do sự tiếp xúc làm điều kiện thì gắn liền với ba khối, một lĩnh vực nhận biết và bảy yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-243
+Thọ do xúc làm duyên thì tương ưng với ba uẩn, một xứ và bảy giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-243
 
-Khao khát do cảm giác làm điều kiện… sự bám víu do khao khát làm điều kiện… sự hiện hữu dưới dạng nghiệp gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-244
+Ái do thọ làm duyên… thủ do ái làm duyên… nghiệp hữu tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-244
 
-Sự hiện hữu ở cõi hình sắc… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà nó không gắn liền; nhưng nó không gắn liền với ba yếu tố. ^3-245
+Sắc hữu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà nó bất tương ưng; nhưng nó bất tương ưng với ba giới. ^3-245
 
-Sự hiện hữu ở cõi không hình sắc… sự hiện hữu không phải có tri giác cũng không phải không tri giác… sự hiện hữu gồm bốn khối… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-246
+Vô sắc hữu… hữu phi tưởng phi phi tưởng… tứ uẩn hữu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-246
 
-Sự hiện hữu không có tri giác… sự hiện hữu gồm một khối… sự than khóc… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-247
+Vô tưởng hữu… nhất uẩn hữu… bi… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-247
 
-Sự sầu muộn… sự khó chịu… nỗi buồn gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-248
+Sầu… khổ… ưu tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-248
 
-Sự tuyệt vọng… sự thiết lập tỉnh thức… nỗ lực đúng đắn gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-249
+Não… niệm xứ… chánh cần tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-249
 
-Nền tảng thần thông gắn liền với hai khối; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-250
+Như ý túc tương ưng với hai uẩn; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-250
 
-Tầng thiền gắn liền với hai khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-251
+Thiền tương ưng với hai uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-251
 
-Trạng thái không thể đo lường… năm năng lực… năm sức mạnh… bảy chi phần giác ngộ… con đường cao quý gồm tám chi phần gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-252
+Tứ vô lượng… năm quyền… năm lực… bảy giác chi… bát chi thánh đạo tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-252
 
-Sự tiếp xúc… chủ ý… sự chú tâm gắn liền với ba khối, một lĩnh vực nhận biết và bảy yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-253
+Xúc… tư… tác ý tương ưng với ba uẩn, một xứ và bảy giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-253
 
-Cảm giác… tri giác gắn liền với ba khối, một lĩnh vực nhận biết và bảy yếu tố; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-254
+Thọ… tưởng tương ưng với ba uẩn, một xứ và bảy giới; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-254
 
-Tâm gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-255
+Tâm tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-255
 
-Sự quyết định gắn liền với ba khối, một lĩnh vực nhận biết và hai yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-256
+Thắng giải tương ưng với ba uẩn, một xứ và hai giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-256
 
-##### Bộ ba ^3-7-1-5-0
+##### Tam đề ^3-7-1-5-0
 
-Các hiện tượng thiện… các hiện tượng bất thiện gắn liền với bao nhiêu khối, bao nhiêu lĩnh vực nhận biết và bao nhiêu yếu tố? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-257
+Các pháp thiện… các pháp bất thiện tương ưng với bao nhiêu uẩn, bao nhiêu xứ và bao nhiêu giới? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-257
 
-Các hiện tượng gắn liền với cảm giác dễ chịu… các hiện tượng gắn liền với cảm giác khó chịu thì gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-258
+Các pháp tương ưng với lạc thọ… các pháp tương ưng với khổ thọ thì tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-258
 
-Các hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu thì gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười một yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-259
+Các pháp tương ưng với phi khổ phi lạc thọ thì tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười một giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-259
 
-Các hiện tượng là quả của nghiệp… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-260
+Các pháp là dị thục quả… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-260
 
-Các hiện tượng có khả năng sinh ra quả… các hiện tượng bị phiền não làm vẩn đục và là đối tượng của phiền não… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-261
+Các pháp dị thục nhân… các pháp phiền toái cảnh phiền não… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-261
 
-Các hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả… các hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với năm yếu tố. ^3-262
+Các pháp phi dị thục quả phi dị thục nhân… các pháp phi do thủ cảnh thủ… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với năm giới. ^3-262
 
-Các hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu… các hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-263
+Các pháp phi do thủ phi cảnh thủ… các pháp phi phiền toái phi cảnh phiền não… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-263
 
-Các hiện tượng có sự hướng tâm và sự duy trì tâm thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-264
+Các pháp hữu tầm hữu tứ thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-264
 
-Các hiện tượng không có sự hướng tâm, chỉ có sự duy trì tâm… các hiện tượng có sự hân hoan đi kèm thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-265
+Các pháp vô tầm hữu tứ… các pháp câu hành với hỷ thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-265
 
-Các hiện tượng không có sự hướng tâm cũng không có sự duy trì tâm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với một yếu tố. ^3-266
+Các pháp vô tầm vô tứ… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với một giới. ^3-266
 
-Các hiện tượng có hạnh phúc đi kèm gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-267
+Các pháp câu hành với lạc tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-267
 
-Các hiện tượng có sự bình thản đi kèm gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười một yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-268
+Các pháp câu hành với xả tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười một giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-268
 
-Các hiện tượng cần dứt bỏ bằng sự thấy chân lý… các hiện tượng cần dứt bỏ bằng sự tu tập… các hiện tượng có gốc rễ cần dứt bỏ bằng sự thấy chân lý… các hiện tượng có gốc rễ cần dứt bỏ bằng sự tu tập… các hiện tượng dẫn đến sự tích lũy… các hiện tượng dẫn đến sự giảm trừ… các hiện tượng thuộc về người còn đang tu học… các hiện tượng thuộc về người đã hoàn tất tu học… các hiện tượng rộng lớn… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-269
+Các pháp cần đoạn trừ bằng sơ đạo… các pháp cần đoạn trừ bằng ba đạo cao… các pháp có nhân cần đoạn trừ bằng sơ đạo… các pháp có nhân cần đoạn trừ bằng ba đạo cao… các pháp nhân sinh tử… các pháp nhân đến Niết-bàn… các pháp hữu học… các pháp vô học… các pháp đáo đại… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-269
 
-Các hiện tượng không thể đo lường… các hiện tượng ưu việt… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-270
+Các pháp vô lượng… các pháp tinh lương… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-270
 
-Các hiện tượng có đối tượng hạn hẹp… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-271
+Các pháp có cảnh hy thiểu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-271
 
-Các hiện tượng có đối tượng rộng lớn… các hiện tượng có đối tượng không thể đo lường… các hiện tượng thấp kém… các hiện tượng cố định theo hướng sai lầm… các hiện tượng cố định theo hướng đúng đắn… các hiện tượng lấy con đường làm đối tượng… các hiện tượng lấy con đường làm gốc rễ… các hiện tượng lấy con đường làm yếu tố chủ đạo… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-272
+Các pháp có cảnh đáo đại… các pháp có cảnh vô lượng… các pháp ty hạ… các pháp tà cho quả nhất định… các pháp chánh cho quả nhất định… các pháp có cảnh là đạo… các pháp lấy đạo làm nhân… các pháp lấy đạo làm trưởng… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-272
 
-Các hiện tượng chưa sinh khởi… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với năm yếu tố. ^3-273
+Các pháp phi sinh tồn… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với năm giới. ^3-273
 
-Các hiện tượng có đối tượng thuộc quá khứ… các hiện tượng có đối tượng thuộc tương lai… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-274
+Các pháp có cảnh quá khứ… các pháp có cảnh vị lai… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-274
 
-Các hiện tượng có đối tượng thuộc hiện tại… các hiện tượng có đối tượng ở nơi bản thân… các hiện tượng có đối tượng ở bên ngoài bản thân… các hiện tượng có đối tượng ở nơi bản thân và ở bên ngoài bản thân… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-275
+Các pháp có cảnh hiện tại… các pháp có cảnh nội phần… các pháp có cảnh ngoại phần… các pháp có cảnh nội phần và ngoại phần… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-275
 
-Các hiện tượng thấy được và có tính va chạm… các hiện tượng không thấy được nhưng có tính va chạm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-276
+Các pháp hữu kiến hữu đối chiếu… các pháp vô kiến hữu đối chiếu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-276
 
-##### Bộ đôi ^3-7-1-6-0
+##### Nhị đề ^3-7-1-6-0
 
-Các hiện tượng là gốc rễ… các hiện tượng vừa là gốc rễ vừa có gốc rễ… các hiện tượng vừa là gốc rễ vừa gắn liền với gốc rễ thì gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-277
+Các pháp là nhân… các pháp vừa là nhân vừa có nhân… các pháp vừa là nhân vừa tương ưng với nhân thì tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-277
 
-Các hiện tượng có gốc rễ… các hiện tượng gắn liền với gốc rễ… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-278
+Các pháp có nhân… các pháp tương ưng với nhân… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-278
 
-Các hiện tượng có gốc rễ nhưng không phải là gốc rễ… các hiện tượng gắn liền với gốc rễ nhưng không phải là gốc rễ… các hiện tượng không phải là gốc rễ nhưng có gốc rễ thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-279
+Các pháp có nhân nhưng không phải là nhân… các pháp tương ưng với nhân nhưng không phải là nhân… các pháp không phải là nhân nhưng có nhân thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-279
 
-Các hiện tượng không có điều kiện… các hiện tượng không do điều kiện tạo thành… các hiện tượng thấy được… các hiện tượng có tính va chạm… các hiện tượng thuộc vật chất… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-280
+Các pháp vô duyên… các pháp vô vi… các pháp hữu kiến… các pháp hữu đối chiếu… các pháp sắc… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-280
 
-Các hiện tượng vượt thế gian… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-281
+Các pháp siêu thế… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-281
 
-Các hiện tượng là ô nhiễm… các hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm… các hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm thì gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-282
+Các pháp là lậu… các pháp vừa là lậu vừa là cảnh lậu… các pháp vừa là lậu vừa tương ưng với lậu thì tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-282
 
-Các hiện tượng không phải là đối tượng của ô nhiễm… các hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-283
+Các pháp phi cảnh lậu… các pháp bất tương ưng với lậu và phi cảnh lậu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-283
 
-Các hiện tượng gắn liền với ô nhiễm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-284
+Các pháp tương ưng với lậu… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-284
 
-Các hiện tượng gắn liền với ô nhiễm nhưng không phải là ô nhiễm thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-285
+Các pháp tương ưng với lậu nhưng không phải là lậu thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-285
 
-Các hiện tượng là xiềng xích… các hiện tượng là nút thắt… các hiện tượng là dòng lũ… các hiện tượng là ách… các hiện tượng là chướng ngại… các hiện tượng là sự hiểu sai lệch… các hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ thì gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-286
+Các pháp là kiết sử… các pháp là phược… các pháp là bộc lưu… các pháp là ách… các pháp là cái… các pháp là khinh thị… các pháp vừa là khinh thị vừa là cảnh khinh thị thì tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-286
 
-Các hiện tượng không bị sự hiểu sai lệch nắm giữ… các hiện tượng không gắn liền với sự hiểu sai lệch và không bị sự hiểu sai lệch nắm giữ thì gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-287
+Các pháp phi cảnh khinh thị… các pháp bất tương ưng với khinh thị và phi cảnh khinh thị thì tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-287
 
-Các hiện tượng gắn liền với sự hiểu sai lệch thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-288
+Các pháp tương ưng với khinh thị thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-288
 
-Các hiện tượng có đối tượng… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-289
+Các pháp hữu cảnh… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-289
 
-Các hiện tượng không có đối tượng… các hiện tượng không gắn liền với tâm… các hiện tượng không hòa lẫn với tâm… các hiện tượng phái sinh… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với bốn khối, một lĩnh vực nhận biết và bảy yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-290
+Các pháp vô cảnh… các pháp bất tương ưng với tâm… các pháp phi hòa với tâm… các pháp y sinh… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với bốn uẩn, một xứ và bảy giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-290
 
-Các hiện tượng là tâm gắn liền với ba khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-291
+Các pháp là tâm tương ưng với ba uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-291
 
-Các hiện tượng là yếu tố đồng hành với tâm… các hiện tượng gắn liền với tâm… các hiện tượng hòa lẫn với tâm… các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra… các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm… các hiện tượng vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm thì gắn liền với một khối, một lĩnh vực nhận biết và bảy yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-292
+Các pháp là tâm sở… các pháp tương ưng với tâm… các pháp hòa với tâm… các pháp vừa hòa với tâm vừa có tâm làm sở sinh… các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm… các pháp vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu thì tương ưng với một uẩn, một xứ và bảy giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-292
 
-Các hiện tượng không do nghiệp tạo ra… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với năm yếu tố. ^3-293
+Các pháp phi do thủ… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với năm giới. ^3-293
 
-Các hiện tượng là sự bám víu… các hiện tượng là phiền não… các hiện tượng vừa là phiền não vừa là đối tượng của phiền não… các hiện tượng vừa là phiền não vừa bị phiền não làm vẩn đục… các hiện tượng vừa là phiền não vừa gắn liền với phiền não thì gắn liền với ba khối, một lĩnh vực nhận biết và một yếu tố; gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-294
+Các pháp là thủ… các pháp là phiền não… các pháp vừa là phiền não vừa là cảnh phiền não… các pháp vừa là phiền não vừa phiền toái… các pháp vừa là phiền não vừa tương ưng với phiền não thì tương ưng với ba uẩn, một xứ và một giới; tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-294
 
-Các hiện tượng không phải là đối tượng của phiền não… các hiện tượng không gắn liền với phiền não và không phải là đối tượng của phiền não… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-295
+Các pháp phi cảnh phiền não… các pháp bất tương ưng với phiền não và phi cảnh phiền não… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-295
 
-Các hiện tượng bị phiền não làm vẩn đục… các hiện tượng gắn liền với phiền não… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-296
+Các pháp phiền toái… các pháp tương ưng với phiền não… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-296
 
-Các hiện tượng bị phiền não làm vẩn đục nhưng không phải là phiền não… các hiện tượng gắn liền với phiền não nhưng không phải là phiền não thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-297
+Các pháp phiền toái nhưng không phải là phiền não… các pháp tương ưng với phiền não nhưng không phải là phiền não thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-297
 
-Các hiện tượng cần dứt bỏ bằng sự thấy chân lý… các hiện tượng cần dứt bỏ bằng sự tu tập… các hiện tượng có gốc rễ cần dứt bỏ bằng sự thấy chân lý… các hiện tượng có gốc rễ cần dứt bỏ bằng sự tu tập… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-298
+Các pháp cần đoạn trừ bằng sơ đạo… các pháp cần đoạn trừ bằng ba đạo cao… các pháp có nhân cần đoạn trừ bằng sơ đạo… các pháp có nhân cần đoạn trừ bằng ba đạo cao… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-298
 
-Các hiện tượng có sự hướng tâm… các hiện tượng có sự duy trì tâm thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-299
+Các pháp có tầm… các pháp có tứ thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-299
 
-Các hiện tượng không có sự hướng tâm… các hiện tượng không có sự duy trì tâm… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với một yếu tố. ^3-300
+Các pháp không có tầm… các pháp không có tứ… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với một giới. ^3-300
 
-Các hiện tượng có sự hân hoan… các hiện tượng có sự hân hoan đi kèm thì gắn liền với một số hiện tượng thuộc một khối, một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-301
+Các pháp có hỷ… các pháp câu hành với hỷ thì tương ưng với một số pháp thuộc một uẩn, một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-301
 
-Các hiện tượng có hạnh phúc đi kèm gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười lăm yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-302
+Các pháp câu hành với lạc tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười lăm giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-302
 
-Các hiện tượng có sự bình thản đi kèm gắn liền với một khối; gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười một yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố. ^3-303
+Các pháp câu hành với xả tương ưng với một uẩn; tương ưng với một số pháp thuộc một xứ và một giới. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười một giới; bất tương ưng với một số pháp thuộc một xứ và một giới. ^3-303
 
-Các hiện tượng không thuộc cõi dục lạc… các hiện tượng không nằm trong các cõi tồn tại… các hiện tượng không có điều gì cao hơn… gắn liền với bao nhiêu? Không có. Không gắn liền với bao nhiêu? Không có khối nào, không có lĩnh vực nhận biết nào mà chúng không gắn liền; nhưng chúng không gắn liền với sáu yếu tố. ^3-304
+Các pháp không dục giới… các pháp bất liên quan luân hồi… các pháp vô thượng… tương ưng với bao nhiêu? Không có. Bất tương ưng với bao nhiêu? Không có uẩn nào, không có xứ nào mà chúng bất tương ưng; nhưng chúng bất tương ưng với sáu giới. ^3-304
 
-Các hiện tượng thuộc cõi hình sắc… các hiện tượng thuộc cõi không hình sắc… các hiện tượng dẫn đến giải thoát… các hiện tượng cố định… các hiện tượng có xung đột gắn liền với bao nhiêu khối, bao nhiêu lĩnh vực nhận biết và bao nhiêu yếu tố? Không có. Không gắn liền với bao nhiêu? Không gắn liền với một khối, mười lĩnh vực nhận biết và mười sáu yếu tố; không gắn liền với một số hiện tượng thuộc một lĩnh vực nhận biết và một yếu tố.
-Lĩnh vực đối tượng của ý, yếu tố đối tượng của ý, sự thật về khổ đau và sự sống;
-Sáu lĩnh vực nhận biết, phần tinh thần và vật chất, và bốn sự hiện hữu lớn.
-Sự sinh, sự lão hóa và sự chết, trong các bộ ba có mười chín;
-Và trong các nhóm có năm mươi, trong phần xen giữa nhỏ có tám đề mục.
-Trong phần xen giữa lớn có mười lăm, trong phần sau đó có mười tám;
-Một trăm hai mươi ba đề mục này không tìm thấy trong sự gắn liền.
-Giải thích đề mục về sự gắn liền và sự không gắn liền, phần thứ sáu. ^3-305
+Các pháp sắc giới… các pháp vô sắc giới… các pháp nhân xuất luân hồi… các pháp nhất định… các pháp hữu tranh tương ưng với bao nhiêu uẩn, bao nhiêu xứ và bao nhiêu giới? Không có. Bất tương ưng với bao nhiêu? Bất tương ưng với một uẩn, mười xứ và mười sáu giới; bất tương ưng với một số pháp thuộc một xứ và một giới.
+Pháp xứ, pháp giới, khổ đế và mạng;
+Lục nhập, danh sắc, và bốn hữu lớn.
+Sinh, lão và tử, trong các tam đề có mười chín;
+Và trong các chùm có năm mươi, trong phần đỉnh có tám đề mục.
+Trong phần đại có mười lăm, trong phần sau đó có mười tám;
+Một trăm hai mươi ba đề mục này không tìm thấy trong tương ưng.
+Xiển minh đề mục về tương ưng và bất tương ưng, phần thứ sáu. ^3-305

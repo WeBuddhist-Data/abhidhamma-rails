@@ -1,0 +1,4 @@
+plan   pi-3-vietnamese-plain
+         POST /v2/editions/<edition>/durchens  (5)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

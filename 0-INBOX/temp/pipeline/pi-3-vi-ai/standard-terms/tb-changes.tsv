@@ -1,0 +1,527 @@
+headword	index	old	new	lemmas
+kathā	0	thảo luận	Ngữ	hand
+Dhātukathā	0	Thảo luận về các yếu tố	Bộ Nguyên Chất Ngữ	dhatukatha
+dhātu	0	yếu tố	giới	carry-pi-1
+sampayuttaṃ	0	gắn liền	tương ưng	carry-pi-2
+vippayuttaṃ	0	không gắn liền	bất tương ưng	carry-pi-2
+vippayogo	0	sự không gắn liền	bất tương ưng	sampayoga
+asaṅgahitaṃ	0	không được gộp vào	bất yếu hiệp	sangaha
+asaṅgaho	0	sự không gộp vào	bất yếu hiệp	sangaha
+saṅgaho	0	sự gộp vào	yếu hiệp	sangaha
+saṅgaho asaṅgaho	0	sự gộp vào và sự không gộp vào	yếu hiệp và bất yếu hiệp	sangaha
+mātikā	0	ma trận	mẫu đề	matika
+Bāhiramātikā	0	ma trận bên ngoài	mẫu đề bên ngoài	matika
+jhānāni	0	tầng thiền	thiền	carry-pi-2
+khandhā	0	khối	uẩn	carry-pi-2
+bodhi	0	giác ngộ	giác	hand
+āyatanāni / pādā	0	lĩnh vực nhận biết và nền tảng	xứ và túc	hand
+phasso	0	sự tiếp xúc	xúc	carry-pi-2
+paṭicca	0	tùy thuộc vào điều kiện	duyên	carry-pi-1
+padhānā	0	nỗ lực	cần	hand
+aṭṭhārasa dhātuyo	0	mười tám yếu tố	mười tám giới	carry-pi-2
+aṭṭhaṅgiko	0	gồm tám chi phần	bát chi	carry-pi-2
+dhātuyo	0	yếu tố	giới	carry-pi-2
+aṅgā	0	chi phần	chi	hand
+indriyāni	0	năng lực	quyền	carry-pi-2
+vedanā	0	cảm giác	thọ	carry-pi-2
+upaṭṭhānā	0	sự thiết lập	xứ	hand
+appamaññāyo	0	trạng thái không thể đo lường	vô lượng	carry-pi-2
+cetanā	0	chủ ý	tư	carry-pi-2
+sati	0	tỉnh thức	niệm	hand
+ariyo	0	cao quý	thánh	ariya
+samuppādo	0	sự sinh khởi	khởi	hand
+maggo	0	con đường	đạo	carry-pi-2
+saññā	0	tri giác	tưởng	carry-pi-2
+iddhi	0	thần thông	như ý	carry-pi-1
+balāni	0	sức mạnh	lực	carry-pi-2
+sammā	0	đúng đắn	chánh	carry-pi-2
+sammā	1	Hoàn Toàn	Chánh	carry-pi-1
+āyatanāni	0	lĩnh vực nhận biết	xứ	carry-pi-2
+saccāni	0	sự thật	đế	carry-pi-2
+dvādasāyatanāni	0	mười hai lĩnh vực nhận biết	mười hai xứ	ayatana
+asaṅgaha	0	sự không gộp vào	bất yếu hiệp	sangaha
+saṅgaha	0	sự gộp vào	yếu hiệp	sangaha
+saṅgahāsaṅgaha	0	sự gộp vào và sự không gộp vào	yếu hiệp và bất yếu hiệp	sangaha
+Khandho	0	khối	uẩn	khandha
+Āyatanaṃ	0	lĩnh vực nhận biết	xứ	ayatana
+Saccaṃ	0	sự thật	đế	sacca
+Indriyaṃ	0	năng lực	quyền	indriya
+samuppāda	0	sự sinh khởi	khởi	carry-pi-2
+asaṅgahita	0	điều không được gộp vào	điều bất yếu hiệp	sangaha
+visabhāgo	0	khác loại	bất đồng	sabhaga
+bhāga	0	loại	đồng	hand
+dhātukathāya	0	Thảo luận về các yếu tố	Bộ Nguyên Chất Ngữ	dhatukatha
+saṅgaṇī	0	liệt kê	Tụ	carry-pi-1
+dhammasaṅgaṇī	0	Liệt kê các hiện tượng	Bộ Pháp Tụ	dhammasangani
+dhamma	0	đối tượng của ý	pháp	dhamma
+dhamma	1	hiện tượng	pháp	dhamma
+Rūpakkhandho	0	khối vật chất	sắc uẩn	rupa
+khandhehi	0	khối	uẩn	khandha
+āyatanehi	0	lĩnh vực nhận biết	xứ	ayatana
+āyatanehi ekādasahi	0	lĩnh vực nhận biết mười một	xứ mười một	ayatana
+dhātūhi	0	yếu tố	giới	dhatu
+ekādasahi dhātūhi	0	mười một yếu tố	mười một giới	dhatu
+ekādasahāyatanehi	0	mười một lĩnh vực nhận biết	mười một xứ	ayatana
+asaṅgahito	0	không được gộp vào	bất yếu hiệp	sangaha
+rūpa	0	vật chất	sắc	carry-pi-2
+rūpa	1	hình sắc	sắc	carry-pi-2
+rūpa	2	hình sắc	sắc	carry-pi-2
+āyatanena	0	lĩnh vực nhận biết	xứ	ayatana
+Vedanākkhandho	0	khối cảm giác	thọ uẩn	vedana
+āyatanehi sattarasahi	0	lĩnh vực nhận biết mười bảy	xứ mười bảy	ayatana
+dhātuyā	0	yếu tố	giới	carry-pi-2
+sattarasahi dhātūhi	0	mười bảy yếu tố	mười bảy giới	dhatu
+vippayoga	0	sự không gắn liền	bất tương ưng	sampayoga
+sacca	0	sự thật	đế	sacca
+Saññākkhandho	0	khối tri giác	tưởng uẩn	khandha
+sampayutta	0	điều gắn liền	điều tương ưng	sampayutta
+vippayutta	0	điều không gắn liền	điều bất tương ưng	sampayutta
+Saṅkhārakkhandho	0	khối tạo tác	hành uẩn	khandha
+saṅkhāra	0	tạo tác	hành	carry-pi-2
+saṅkhāra saṅgahito	0	tạo tác được gộp vào	hành uẩn được yếu hiệp	hand
+Viññāṇakkhandho	0	khối thức	thức uẩn	khandha
+viññāṇa saṅgahito	0	thức được gộp vào	thức uẩn được yếu hiệp	hand
+asaṅgahitā	0	không được gộp vào	bất yếu hiệp	sangaha
+āyatanehi aṭṭhārasahi	0	lĩnh vực nhận biết mười tám	xứ mười tám	ayatana
+aṭṭhārasahi dhātūhi	0	mười tám yếu tố	mười tám giới	dhatu
+dvādasahāyatanehi	0	mười hai lĩnh vực nhận biết	mười hai xứ	ayatana
+khandha	0	khối	uẩn	carry-pi-1
+phassa	0	sự tiếp xúc	xúc	carry-pi-2
+saṅkhāra saṅgahitā	0	tạo tác được gộp vào	hành uẩn được yếu hiệp	hand
+viññāṇa saṅgahitā	0	thức được gộp vào	thức uẩn được yếu hiệp	hand
+dvādasāyatanehi	0	mười hai lĩnh vực nhận biết	mười hai xứ	ayatana
+khandhā saṅgahitā	0	khối được gộp vào	uẩn được yếu hiệp	khandha,sangaha
+khandhena	0	khối	uẩn	khandha
+āyatanaṃ saṅgahitaṃ	0	lĩnh vực … được gộp vào	xứ … được yếu hiệp	ayatana,sangaha
+cakkhu	0	mắt	nhãn	carry-pi-2
+Cakkhāyatanaṃ	0	lĩnh vực mắt	nhãn xứ	carry-pi-2
+Cakkhāyatanaṃ saṅgahitaṃ	0	lĩnh vực mắt được gộp vào	nhãn xứ được yếu hiệp	organ,sangaha
+kāyāyatanaṃ	0	lĩnh vực thân	thân xứ	carry-pi-2
+sota	0	tai	nhĩ	carry-pi-2
+Sotāyatanaṃ	0	lĩnh vực tai	nhĩ xứ	organ
+ghāna	0	mũi	tỷ	carry-pi-2
+ghānāyatanaṃ	0	lĩnh vực mũi	tỷ xứ	carry-pi-2
+gandha	0	mùi	hương	carry-pi-2
+gandhāyatanaṃ	0	lĩnh vực mùi	hương xứ	carry-pi-2
+sadda	0	âm thanh	thanh	carry-pi-2
+saddāyatanaṃ	0	lĩnh vực âm thanh	thanh xứ	carry-pi-2
+rasāyatanaṃ	0	lĩnh vực vị	vị xứ	carry-pi-2
+jivhā	0	lưỡi	thiệt	carry-pi-1
+jivhāyatanaṃ	0	lĩnh vực lưỡi	thiệt xứ	carry-pi-2
+phoṭṭhabba	0	vật xúc chạm	xúc	carry-pi-2
+phoṭṭhabbāyatanaṃ	0	lĩnh vực vật xúc chạm	xúc xứ	carry-pi-2
+rūpāyatanaṃ	0	lĩnh vực hình sắc	sắc xứ	carry-pi-2
+Manāyatanaṃ	0	lĩnh vực ý	ý xứ	mano
+khandhato	0	xét theo khối	xét theo uẩn	khandha
+asaṅkhataṃ ṭhapetvā	0	ngoại trừ điều không do điều kiện tạo thành	ngoại trừ điều vô vi	sankhata
+asaṅkhataṃ	0	điều không do điều kiện tạo thành	điều vô vi	sankhata
+āyatanaṃ saṅgahitā	0	lĩnh vực … được gộp vào	xứ … được yếu hiệp	ayatana,sangaha
+āyatanehi soḷasahi	0	lĩnh vực nhận biết mười sáu	xứ mười sáu	ayatana
+soḷasahi dhātūhi	0	mười sáu yếu tố	mười sáu giới	dhatu
+dasahāyatanehi	0	mười lĩnh vực nhận biết	mười xứ	ayatana
+āyatanehi dasahi	0	lĩnh vực nhận biết mười	xứ mười	ayatana
+dasahi dhātūhi	0	mười yếu tố	mười giới	dhatu
+āyatanāni saṅgahitā	0	lĩnh vực nhận biết được gộp vào	xứ được yếu hiệp	ayatana,sangaha
+dhātu saṅgahitā	0	yếu tố … được gộp vào	giới … được yếu hiệp	dhatu,sangaha
+Cakkhudhātu	0	yếu tố mắt	nhãn giới	organ
+Cakkhudhātu saṅgahitā	0	yếu tố mắt được gộp vào	nhãn giới được yếu hiệp	organ,sangaha
+kāyadhātu	0	yếu tố thân	thân giới	carry-pi-2
+kāyaviññāṇa	0	thức qua thân	thân thức	carry-pi-2
+kāyaviññāṇadhātu	0	yếu tố thức qua thân	thân thức giới	carry-pi-2
+Sotadhātu	0	yếu tố tai	nhĩ giới	organ
+sotaviññāṇa	0	thức qua tai	nhĩ thức	carry-pi-2
+sotaviññāṇadhātu	0	yếu tố thức qua tai	nhĩ thức giới	carry-pi-2
+cakkhuviññāṇa	0	thức qua mắt	nhãn thức	carry-pi-1
+cakkhuviññāṇadhātu	0	yếu tố thức qua mắt	nhãn thức giới	carry-pi-1
+manodhātu	0	yếu tố ý	ý giới	carry-pi-2
+manoviññāṇadhātu	0	yếu tố ý thức	ý thức giới	carry-pi-2
+ghānadhātu	0	yếu tố mũi	tỷ giới	carry-pi-2
+ghānaviññāṇa	0	thức qua mũi	tỷ thức	carry-pi-2
+ghānaviññāṇadhātu	0	yếu tố thức qua mũi	tỷ thức giới	carry-pi-2
+gandhadhātu	0	yếu tố mùi	hương giới	carry-pi-2
+saddadhātu	0	yếu tố âm thanh	thanh giới	carry-pi-2
+rasadhātu	0	yếu tố vị	vị giới	carry-pi-2
+jivhādhātu	0	yếu tố lưỡi	thiệt giới	carry-pi-2
+jivhāviññāṇa	0	thức qua lưỡi	thiệt thức	carry-pi-2
+jivhāviññāṇadhātu	0	yếu tố thức qua lưỡi	thiệt thức giới	carry-pi-2
+phoṭṭhabbadhātu	0	yếu tố vật xúc chạm	xúc giới	carry-pi-2
+rūpadhātu	0	yếu tố hình sắc	sắc giới	carry-pi-1
+Aṭṭhārasa dhātuyo saṅgahitā	0	mười tám yếu tố được gộp vào	mười tám giới được yếu hiệp	dhatu,sangaha
+dhātuyo saṅgahitā	0	yếu tố được gộp vào	giới được yếu hiệp	dhatu,sangaha
+dukkha	0	khó chịu	khổ	carry-pi-1
+dukkha	1	khổ đau	khổ	carry-pi-1
+Dukkhasaccaṃ	0	sự thật về khổ đau	khổ đế	carry-pi-2
+samudaya	0	sự phát sinh	tập	hand
+magga	0	con đường	đạo	carry-pi-1
+nirodha	0	sự chấm dứt	diệt	carry-pi-2
+asaṅgahitāni	0	không được gộp vào	bất yếu hiệp	sangaha
+Cakkhundriyaṃ	0	năng lực mắt	nhãn quyền	organ
+Cakkhundriyaṃ saṅgahitaṃ	0	năng lực mắt được gộp vào	nhãn quyền được yếu hiệp	organ,sangaha
+itthi	0	nữ tính	nữ	carry-pi-1
+purisa	0	nam tính	nam	carry-pi-2
+jīvita	0	sống	mạng	hand
+samādhi	0	định tâm	định	carry-pi-2
+upekkhā	0	sự bình thản	xả	carry-pi-1
+saddhā	0	niềm tin	tín	carry-pi-2
+somanassa	0	niềm vui	hỷ	carry-pi-2
+ñassāmi	0	biết được	tri	hand
+aññā / aññātāvī	0	hiểu biết trọn vẹn và người đã hiểu biết trọn vẹn	tri dĩ tri và tri cụ tri	hand
+aññāta	0	biết	tri	carry-pi-1
+sukha	0	hạnh phúc	lạc	carry-pi-2
+sukha	1	dễ chịu	lạc	carry-pi-2
+domanassa	0	nỗi buồn	ưu	carry-pi-2
+paññā	0	trí tuệ	tuệ	carry-pi-2
+āyatanehi terasahi	0	lĩnh vực nhận biết mười ba	xứ mười ba	ayatana
+terasahi dhātūhi	0	mười ba yếu tố	mười ba giới	dhatu
+paccayā	0	làm điều kiện cho	làm duyên cho	carry-pi-2
+saṅkhārā	0	sự tạo tác	hành	carry-pi-2
+nāmarūpaṃ	0	phần tinh thần và vật chất	danh sắc	carry-pi-2
+āyatanehi dvādasahi	0	lĩnh vực nhận biết mười hai	xứ mười hai	ayatana
+nāmarūpa	0	phần tinh thần và vật chất	danh sắc	carry-pi-2
+dvādasahi dhātūhi	0	mười hai yếu tố	mười hai giới	dhatu
+āyatana	0	lĩnh vực nhận biết	xứ	carry-pi-1
+upādānaṃ	0	sự bám víu	thủ	carry-pi-2
+taṇhā	0	khao khát	ái	carry-pi-2
+bhavo	0	sự hiện hữu	hữu	carry-pi-2
+vokāra	0	gồm … khối	uẩn	hand
+upapatti	0	tái sinh	sinh	hand
+kāma / āyatanehi	0	dục lạc và lĩnh vực nhận biết	dục lạc và xứ	ayatana
+kāma	0	dục lạc	dục	carry-pi-1
+arūpa	0	không hình sắc	vô sắc	rupa
+arūpa	1	phi vật chất	phi sắc	rupa
+nāsaññā	0	không phải không tri giác	phi phi tưởng	carry-pi-1
+jarā	0	sự lão hóa	lão	carry-pi-2
+Jāti	0	sự sinh	sinh	carry-pi-2
+maraṇaṃ	0	sự chết	tử	carry-pi-2
+upāyāso	0	sự tuyệt vọng	não	carry-pi-2
+padhānaṃ	0	nỗ lực	cần	hand
+upaṭṭhānaṃ	0	sự thiết lập	xứ	hand
+paridevo	0	sự than khóc	bi	carry-pi-2
+dukkhaṃ	0	sự khó chịu	khổ	dukkha
+domanassaṃ	0	nỗi buồn	ưu	carry-pi-2
+Soko	0	sự sầu muộn	sầu	soka
+Jhānaṃ	0	tầng thiền	thiền	jhana
+Appamaññā	0	trạng thái không thể đo lường	tứ vô lượng	carry-pi-2
+dhammā saṅgahitā	0	hiện tượng … được gộp vào	pháp … được yếu hiệp	dhamma,sangaha
+akusalā dhammā	0	hiện tượng bất thiện	pháp bất thiện	carry-pi-2
+akusalā dhammā saṅgahitā	0	hiện tượng bất thiện được gộp vào	pháp bất thiện được yếu hiệp	dhamma,sangaha
+Kusalā dhammā	0	hiện tượng thiện	pháp thiện	dhamma
+Abyākatā	0	không xác định về mặt đạo đức	vô ký	abyakata
+sampayuttā	0	gắn liền	tương ưng	carry-pi-2
+āyatanehi pannarasahi	0	lĩnh vực nhận biết mười lăm	xứ mười lăm	ayatana
+vedanāya	0	cảm giác	thọ	carry-pi-2
+pannarasahi dhātūhi	0	mười lăm yếu tố	mười lăm giới	dhatu
+dukkhāya	0	khó chịu	khổ	carry-pi-1
+Sukhāya	0	dễ chịu	lạc	sukha
+saṃkiliṭṭha	0	bị phiền não làm vẩn đục	phiền toái	carry-pi-2
+saṃkilesikā	0	đối tượng của phiền não	cảnh phiền não	carry-pi-2
+upādāniyā	0	đối tượng của sự bám víu	cảnh thủ	carry-pi-2
+upādinna	0	do nghiệp tạo ra	do thủ	upadinna
+asaṃkiliṭṭha	0	không bị phiền não làm vẩn đục	phi phiền toái	carry-pi-2
+vitakka	0	sự hướng tâm	tầm	carry-pi-1
+savitakka dhammā	0	hiện tượng có sự hướng tâm	pháp có tầm	dhamma,vitakka
+vicārā	0	sự duy trì tâm	tứ	carry-pi-2
+vitakka / vicārā	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+sahagatā	0	đi kèm	câu hành	carry-pi-2
+pīti	0	sự hân hoan	hỷ	carry-pi-2
+sahagatā dhammā	0	hiện tượng có … đi kèm	pháp câu hành với …	carry-pi-1
+avitakka dhammā	0	hiện tượng không có sự hướng tâm	pháp không có tầm	dhamma,vitakka
+vicāra	0	sự duy trì tâm	tứ	carry-pi-2
+vitakka / vicāra	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+pahātabbā	0	cần dứt bỏ	cần đoạn trừ	carry-pi-2
+bhāvanāya pahātabbā	0	cần dứt bỏ bằng sự tu tập	cần đoạn trừ bằng ba đạo cao	carry-pi-1
+ācaya	0	sự tích lũy	sinh tử	carry-pi-2
+apacaya	0	sự giảm trừ	Niết-bàn	carry-pi-2
+asekkhā	0	thuộc về người đã hoàn tất tu học	vô học	carry-pi-2
+mahaggatā	0	rộng lớn	đáo đại	carry-pi-2
+mahaggatā dhammā	0	hiện tượng rộng lớn	pháp đáo đại	carry-pi-1
+hetukā	0	có gốc rễ	có nhân	carry-pi-2
+Dassanena	0	sự thấy chân lý	sơ đạo	pahatabba
+gāmino dhammā	0	hiện tượng dẫn đến	pháp nhân	carry-pi-1
+hetukā dhammā	0	hiện tượng có gốc rễ	pháp có nhân	carry-pi-1
+sekkhā	0	thuộc về người còn đang tu học	hữu học	carry-pi-2
+sekkha	0	thuộc về người còn đang tu học	hữu học	carry-pi-2
+Parittā	0	hạn hẹp	hy thiểu	paritta
+Parittā dhammā	0	hiện tượng hạn hẹp	pháp hy thiểu	dhamma,paritta
+Appamāṇā	0	không thể đo lường	vô lượng	appamana
+Appamāṇā dhammā	0	hiện tượng không thể đo lường	pháp vô lượng	appamana,dhamma
+paṇītā	0	ưu việt	tinh lương	carry-pi-2
+paṇītā dhammā	0	hiện tượng ưu việt	pháp tinh lương	carry-pi-1
+paritta	0	hạn hẹp	hy thiểu	carry-pi-1
+ārammaṇā	0	có đối tượng	có cảnh	carry-pi-2
+adhipatino	0	lấy … làm yếu tố chủ đạo	lấy … làm trưởng	carry-pi-1
+mahaggata	0	rộng lớn	đáo đại	carry-pi-1
+niyatā	0	cố định	định	carry-pi-2
+appamāṇa	0	không thể đo lường	vô lượng	carry-pi-1
+hīnā	0	thấp kém	ty hạ	carry-pi-2
+hīnā dhammā	0	hiện tượng thấp kém	pháp ty hạ	carry-pi-1
+sammatta	0	hướng đúng đắn	chánh	carry-pi-2
+niyatā dhammā	0	hiện tượng cố định	pháp … định	carry-pi-1
+micchatta	0	hướng sai lầm	tà	carry-pi-2
+Majjhimā dhammā	0	hiện tượng trung bình	pháp trung bình	dhamma
+Uppannā	0	đã sinh khởi	sinh tồn	hand
+Uppannā dhammā	0	hiện tượng đã sinh khởi	pháp sinh tồn	uppanna
+Uppādino	0	sẽ sinh khởi	sẽ sinh	uppanna
+bahiddhā	0	ở bên ngoài bản thân	ngoại phần	carry-pi-2
+Bahiddhā dhammā	0	hiện tượng ở bên ngoài bản thân	pháp ngoại phần	bahiddha,dhamma
+paṭighā saṅgahitā	0	có tính va chạm được gộp vào	đối chiếu … được yếu hiệp	hand
+sanidassana	0	thấy được	hữu kiến	carry-pi-2
+anidassana	0	không thấy được	vô kiến	carry-pi-2
+Hetū	0	gốc rễ	nhân	hetu
+vippayuttā	0	không gắn liền	bất tương ưng	carry-pi-2
+pañhā	0	hỏi đáp	vấn đáp	hand
+pucchake	0	phần hỏi đáp	phần vấn đáp	hand
+vippayuttā dhammā	0	hiện tượng không gắn liền	pháp bất tương ưng	carry-pi-1
+saṅkhatā	0	do điều kiện tạo thành	hữu vi	carry-pi-2
+asaṅkhatā	0	không do điều kiện tạo thành	vô vi	carry-pi-2
+asaṅkhatā dhammā	0	hiện tượng không do điều kiện tạo thành	pháp vô vi	carry-pi-1
+Sanidassanā	0	thấy được	hữu kiến	sanidassana
+Sanidassanā dhammā	0	hiện tượng thấy được	pháp hữu kiến	dhamma,sanidassana
+Anidassanā	0	không thấy được	vô kiến	sanidassana
+Rūpino	0	thuộc vật chất	sắc	rupa
+Rūpino dhammā	0	hiện tượng thuộc vật chất	pháp sắc	dhamma,rupa
+Arūpino	0	phi vật chất	phi sắc	rupa
+Arūpino dhammā	0	hiện tượng phi vật chất	pháp phi sắc	dhamma,rupa
+Lokiyā	0	thuộc thế gian	hiệp thế	lokiya
+Lokiyā dhammā	0	hiện tượng thuộc thế gian	pháp hiệp thế	dhamma,lokiya
+Lokuttarā	0	vượt thế gian	siêu thế	carry-pi-2
+Āsavā	0	ô nhiễm	lậu	asava
+Sāsavā dhammā	0	hiện tượng là đối tượng của ô nhiễm	pháp cảnh lậu	asava
+Anāsavā	0	không phải là đối tượng của ô nhiễm	phi cảnh lậu	asava
+Anāsavā dhammā	0	hiện tượng không phải là đối tượng của ô nhiễm	pháp phi cảnh lậu	carry-pi-1
+āsava	0	ô nhiễm	lậu	carry-pi-2
+Saṃyojanā	0	xiềng xích	kiết sử	samyojana
+oghā	0	dòng lũ	bộc lưu	carry-pi-2
+nīvaraṇā	0	chướng ngại	cái	carry-pi-2
+parāmaṭṭhā	0	bị sự hiểu sai lệch nắm giữ	cảnh khinh thị	carry-pi-2
+parāmāsā	0	sự hiểu sai lệch	khinh thị	carry-pi-2
+ganthā	0	nút thắt	phược	carry-pi-2
+parāmāsa	0	sự hiểu sai lệch	khinh thị	carry-pi-2
+Parāmaṭṭhā dhammā	0	hiện tượng bị sự hiểu sai lệch nắm giữ	pháp là cảnh khinh thị	dhamma,paramasa
+Cittā saṅgahitā	0	tâm được gộp vào	tâm được yếu hiệp	sangaha
+Cetasikā	0	yếu tố đồng hành với tâm	tâm sở	cetasika
+citta saṅgahitā	0	tâm được gộp vào	tâm được yếu hiệp	sangaha
+saṃsaṭṭhā dhammā	0	hiện tượng hòa lẫn	pháp hòa lẫn	carry-pi-1
+visaṃsaṭṭhā dhammā	0	hiện tượng không hòa lẫn	pháp không hòa lẫn	carry-pi-1
+samuṭṭhānā dhammā	0	hiện tượng do … sinh ra	pháp do … sinh ra	carry-pi-1
+anuparivattino dhammā	0	hiện tượng vận hành theo	pháp vận hành theo	carry-pi-1
+cittānuparivattino dhammā	0	hiện tượng vận hành theo tâm	pháp vận hành theo tâm	carry-pi-1
+sahabhuno dhammā	0	hiện tượng cùng tồn tại	pháp cùng tồn tại	dhamma
+saṃsaṭṭha dhammā	0	hiện tượng … hòa lẫn	pháp … hòa lẫn	dhamma
+no saṃsaṭṭha dhammā	0	hiện tượng không phải … hòa lẫn	pháp không phải … hòa lẫn	dhamma
+Ajjhattikā	0	thuộc phần bên trong	nội	ajjhattika
+Ajjhattikā dhammā	0	hiện tượng thuộc phần bên trong	pháp nội	ajjhattika,dhamma
+Bāhirā	0	thuộc phần bên ngoài	ngoại	bahira
+Bāhirā dhammā	0	hiện tượng thuộc phần bên ngoài	pháp ngoại	bahira,dhamma
+Upādā	0	phái sinh	y sinh	carry-pi-1
+Upādā dhammā	0	hiện tượng phái sinh	pháp y sinh	dhamma,upada
+Upādinnā	0	do nghiệp tạo ra	do thủ	upadinna
+Upādānā	0	sự bám víu	thủ	upadana
+saṃkiliṭṭhā	0	bị phiền não làm vẩn đục	phiền toái	carry-pi-2
+asaṃkiliṭṭhā	0	không bị phiền não làm vẩn đục	phi phiền toái	carry-pi-2
+Saṃkilesikā dhammā	0	hiện tượng là đối tượng của phiền não	pháp là cảnh phiền não	dhamma,kilesa
+Saṃkiliṭṭhā dhammā	0	hiện tượng bị phiền não làm vẩn đục	pháp phiền toái	dhamma,kilesa
+vitakkā	0	sự hướng tâm	tầm	carry-pi-2
+Savitakkā dhammā	0	hiện tượng có sự hướng tâm	pháp có tầm	dhamma,vitakka
+savicārā dhammā	0	hiện tượng có sự duy trì tâm	pháp có tứ	carry-pi-1
+vitakkā / vicārā	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+Avitakkā dhammā	0	hiện tượng không có sự hướng tâm	pháp không có tầm	dhamma,vitakka
+Sappītikā dhammā	0	hiện tượng có sự hân hoan	pháp có hỷ	dhamma,piti
+na sahagatā dhammā	0	hiện tượng không có … đi kèm	pháp không câu hành với …	dhamma,sahagata
+pariyāpannā	0	nằm trong các cõi tồn tại	liên quan luân hồi	pariyapanna
+kāmāvacarā	0	thuộc cõi dục lạc	dục giới	carry-pi-2
+avacarā	0	thuộc cõi	giới	carry-pi-1
+anuttarā dhammā	0	hiện tượng không có điều gì cao hơn	pháp không có điều gì cao hơn	carry-pi-1
+niyyānikā dhammā	0	hiện tượng dẫn đến giải thoát	pháp nhân xuất luân hồi	carry-pi-1
+saraṇā dhammā	0	hiện tượng có xung đột	pháp có xung đột	carry-pi-1
+Cakkhāyatanena	0	lĩnh vực mắt	nhãn xứ	organ
+cakkhudhātuyā	0	yếu tố mắt	nhãn giới	organ
+dhammā asaṅgahitā	0	hiện tượng … không được gộp vào	pháp … bất yếu hiệp	dhamma,sangaha
+phoṭṭhabbāyatanena	0	lĩnh vực vật xúc chạm	xúc xứ	object
+phoṭṭhabbadhātuyā	0	yếu tố vật xúc chạm	xúc giới	object
+kāyaviññāṇadhātuyā	0	yếu tố thức qua thân	thân thức giới	organ
+sotaviññāṇadhātuyā	0	yếu tố thức qua tai	nhĩ thức giới	organ
+Cakkhuviññāṇadhātuyā	0	yếu tố thức qua mắt	nhãn thức giới	organ
+manodhātuyā	0	yếu tố ý	ý giới	carry-pi-2
+manoviññāṇadhātuyā	0	yếu tố ý thức	ý thức giới	mano
+ghānaviññāṇadhātuyā	0	yếu tố thức qua mũi	tỷ thức giới	organ
+jivhāviññāṇadhātuyā	0	yếu tố thức qua lưỡi	thiệt thức giới	organ
+Cakkhundriyena	0	năng lực mắt	nhãn quyền	organ
+indriyena	0	năng lực	quyền	indriya
+bhavena	0	sự hiện hữu	hữu	bhava
+Paridevena	0	sự than khóc	bi	parideva
+dhammehi khandhasaṅgahena	0	hiện tượng … theo cách gộp vào khối	pháp … theo cách yếu hiệp với uẩn	dhamma,khandha,sangaha
+Sanidassanehi	0	thấy được	hữu kiến	sanidassana
+Sanidassanehi dhammehi	0	hiện tượng thấy được	pháp hữu kiến	dhamma,sanidassana
+upādādhammehi	0	hiện tượng phái sinh	pháp y sinh	dhamma,upada
+indriyā	0	năng lực	quyền	carry-pi-2
+Anidassanaṃ	0	điều không thấy được	điều vô kiến	sanidassana
+Dasāyatanā	0	mười lĩnh vực nhận biết	mười xứ	ayatana
+Vedanākkhandhena	0	khối cảm giác	thọ uẩn	vedana
+saṅkhārakkhandhena	0	khối tạo tác	hành uẩn	khandha
+saññākkhandhena	0	khối tri giác	tưởng uẩn	khandha
+āyatanasaṅgahena saṅgahitā	0	được gộp vào theo cách gộp vào lĩnh vực nhận biết	được yếu hiệp theo cách yếu hiệp với xứ	ayatana,sangaha
+saccena	0	sự thật	đế	sacca
+indriyena khandhasaṅgahena	0	năng lực … theo cách gộp vào khối	quyền … theo cách yếu hiệp với uẩn	indriya,khandha,sangaha
+upādānena	0	sự bám víu	thủ	upadana
+phassena	0	sự tiếp xúc	xúc	phassa
+taṇhāya	0	khao khát	ái	tanha
+saṅkhārena	0	sự tạo tác	hành	sankhara
+jhānena	0	tầng thiền	thiền	jhana
+jarāya	0	sự lão hóa	lão	jara
+Jātiyā	0	sự sinh	sinh	carry-pi-2
+maraṇena	0	sự chết	tử	marana
+sampayuttehi	0	gắn liền	tương ưng	sampayutta
+upāyāsena	0	sự tuyệt vọng	não	upayasa
+padhānena	0	nỗ lực	cần	hand
+aṭṭhaṅgikena	0	gồm tám chi phần	bát chi	hand
+aṅgehi	0	chi phần	chi	hand
+indriyehi	0	năng lực	quyền	indriya
+upaṭṭhānena	0	sự thiết lập	xứ	hand
+appamaññāya	0	trạng thái không thể đo lường	tứ vô lượng	appamanna
+cetanāya	0	chủ ý	tư	carry-pi-2
+ariyena	0	cao quý	thánh	ariya
+dukkhena	0	sự khó chịu	khổ	dukkha
+maggena	0	con đường	đạo	magga
+saññāya	0	tri giác	tưởng	carry-pi-1
+balehi	0	sức mạnh	lực	bala
+hetūhi	0	gốc rễ	nhân	hetu
+domanassena	0	nỗi buồn	ưu	domanassa
+Sokena	0	sự sầu muộn	sầu	soka
+asaṅkhatehi	0	không do điều kiện tạo thành	vô vi	sankhata
+asaṅkhatehi dhammehi	0	hiện tượng không do điều kiện tạo thành	pháp vô vi	dhamma,sankhata
+Āsavehi	0	ô nhiễm	lậu	asava
+Saṃyojanehi	0	xiềng xích	kiết sử	samyojana
+oghehi	0	dòng lũ	bộc lưu	ogha
+nīvaraṇehi	0	chướng ngại	cái	carry-pi-2
+parāmaṭṭhehi	0	bị sự hiểu sai lệch nắm giữ	cảnh khinh thị	paramasa
+parāmāsehi	0	sự hiểu sai lệch	khinh thị	paramasa
+ganthehi	0	nút thắt	phược	gantha
+Cetasikehi	0	yếu tố đồng hành với tâm	tâm sở	cetasika
+saṃsaṭṭhehi dhammehi	0	hiện tượng hòa lẫn	pháp hòa lẫn	dhamma
+anuparivattīhi dhammehi	0	hiện tượng vận hành theo	pháp vận hành theo	dhamma
+cittānuparivattīhi dhammehi	0	hiện tượng vận hành theo tâm	pháp vận hành theo tâm	dhamma
+sahabhūmi dhammehi	0	hiện tượng cùng tồn tại	pháp cùng tồn tại	dhamma
+Upādānehi	0	sự bám víu	thủ	upadana
+gocchakesu	0	nhóm	chùm	gocchaka
+saṃkiliṭṭhehi	0	bị phiền não làm vẩn đục	phiền toái	kilesa
+saṃkilesikehi	0	đối tượng của phiền não	cảnh phiền não	kilesa
+antara	0	xen giữa	đỉnh	carry-pi-1
+dukā	0	bộ đôi	nhị đề	hand
+saccā	0	sự thật	đế	carry-pi-2
+gocchaka	0	nhóm	chùm	gocchaka
+Rūpakkhandhena	0	khối vật chất	sắc uẩn	rupa
+Viññāṇakkhandhena	0	khối thức	thức uẩn	khandha
+manāyatanena	0	lĩnh vực ý	ý xứ	mano
+nāmarūpena	0	phần tinh thần và vật chất	danh sắc	nama
+paccayā āyatanena	0	làm điều kiện cho … lĩnh vực nhận biết	làm duyên cho … xứ	ayatana,paccaya
+pahātabbehi	0	cần dứt bỏ	cần đoạn trừ	pahatabba
+bhāvanāya pahātabbehi	0	cần dứt bỏ bằng sự tu tập	cần đoạn trừ bằng ba đạo cao	pahatabba
+sahagatehi	0	đi kèm	câu hành	sahagata
+asekkhehi	0	thuộc về người đã hoàn tất tu học	vô học	sekkha
+upādāniyehi	0	đối tượng của sự bám víu	cảnh thủ	upadana
+adhipatīhi	0	lấy … làm yếu tố chủ đạo	lấy … làm trưởng	adhipati
+mahaggatehi	0	rộng lớn	đáo đại	mahaggata
+mahaggatehi dhammehi	0	hiện tượng rộng lớn	pháp đáo đại	dhamma,mahaggata
+niyatehi	0	cố định	định	hand
+appamāṇehi	0	không thể đo lường	vô lượng	appamana
+appamāṇehi dhammehi	0	hiện tượng không thể đo lường	pháp vô lượng	appamana,dhamma
+hīnehi	0	thấp kém	ty hạ	hina
+hīnehi dhammehi	0	hiện tượng thấp kém	pháp ty hạ	dhamma,hina
+ārammaṇehi	0	có đối tượng	có cảnh	arammana
+hetukehi	0	có gốc rễ	có nhân	hetu
+sahagatehi dhammehi	0	hiện tượng có … đi kèm	pháp câu hành với …	dhamma,sahagata
+niyatehi dhammehi	0	hiện tượng cố định	pháp … định	hand
+gāmīhi dhammehi	0	hiện tượng dẫn đến	pháp nhân	hand
+hetukehi dhammehi	0	hiện tượng có gốc rễ	pháp có nhân	dhamma,hetu
+savitakka dhammehi	0	hiện tượng có sự hướng tâm	pháp có tầm	dhamma,vitakka
+avitakka dhammehi	0	hiện tượng không có sự hướng tâm	pháp không có tầm	dhamma,vitakka
+paṇītehi	0	ưu việt	tinh lương	panita
+paṇītehi dhammehi	0	hiện tượng ưu việt	pháp tinh lương	dhamma,panita
+vicārehi	0	sự duy trì tâm	tứ	vicara
+vitakka / vicārehi	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+sekkhehi	0	thuộc về người còn đang tu học	hữu học	sekkha
+akusalehi dhammehi	0	hiện tượng bất thiện	pháp bất thiện	carry-pi-2
+Kusalehi dhammehi	0	hiện tượng thiện	pháp thiện	dhamma
+sahetukehi	0	có gốc rễ	có nhân	hetu
+Rūpīhi	0	thuộc vật chất	sắc	rupa
+Rūpīhi dhammehi	0	hiện tượng thuộc vật chất	pháp sắc	dhamma,rupa
+Arūpīhi	0	phi vật chất	phi sắc	rupa
+Arūpīhi dhammehi	0	hiện tượng phi vật chất	pháp phi sắc	dhamma,rupa
+lokuttarehi	0	vượt thế gian	siêu thế	lokuttara
+vippayuttehi	0	không gắn liền	bất tương ưng	sampayutta
+Anāsavehi	0	không phải là đối tượng của ô nhiễm	phi cảnh lậu	asava
+vippayuttehi dhammehi	0	hiện tượng không gắn liền	pháp bất tương ưng	dhamma,sampayutta
+Anāsavehi dhammehi	0	hiện tượng không phải là đối tượng của ô nhiễm	pháp phi cảnh lậu	asava,dhamma
+bāhirehi	0	thuộc phần bên ngoài	ngoại	bahira
+bāhirehi dhammehi	0	hiện tượng thuộc phần bên ngoài	pháp ngoại	bahira,dhamma
+samuṭṭhānehi dhammehi	0	hiện tượng do … sinh ra	pháp do … sinh ra	dhamma
+sahabhūhi dhammehi	0	hiện tượng cùng tồn tại	pháp cùng tồn tại	dhamma
+visaṃsaṭṭhehi dhammehi	0	hiện tượng không hòa lẫn	pháp không hòa lẫn	dhamma
+Ajjhattikehi	0	thuộc phần bên trong	nội	ajjhattika
+Ajjhattikehi dhammehi	0	hiện tượng thuộc phần bên trong	pháp nội	ajjhattika,dhamma
+vitakkehi	0	sự hướng tâm	tầm	vitakka
+pariyāpannehi	0	nằm trong các cõi tồn tại	liên quan luân hồi	pariyapanna
+maccu	0	sự chết	tử	marana
+saṃkiliṭṭhehi dhammehi	0	hiện tượng bị phiền não làm vẩn đục	pháp phiền toái	dhamma,kilesa
+Bāhiraṃ	0	điều thuộc phần bên ngoài	điều ngoại	bahira
+Rūpaṃ	0	vật chất	sắc	rupa
+jīvitaṃ	0	sự sống	mạng	hand
+pumaṃ	0	nam tính	nam	hand
+ārammaṇaṃ	0	có đối tượng	có cảnh	arammana
+kāma / āyatana	0	dục lạc và lĩnh vực nhận biết	dục lạc và xứ	ayatana
+kāmāvacarehi	0	thuộc cõi dục lạc	dục giới	kama
+avacarehi	0	thuộc cõi	giới	hand
+niyyānikehi dhammehi	0	hiện tượng dẫn đến giải thoát	pháp nhân xuất luân hồi	dhamma,niyyanika
+savitakkehi dhammehi	0	hiện tượng có sự hướng tâm	pháp có tầm	dhamma,vitakka
+saraṇehi dhammehi	0	hiện tượng có xung đột	pháp có xung đột	dhamma
+sappītikehi dhammehi	0	hiện tượng có sự hân hoan	pháp có hỷ	dhamma,piti
+savicārehi dhammehi	0	hiện tượng có sự duy trì tâm	pháp có tứ	dhamma,vicara
+vitakkehi / vicārehi	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+anuttarehi dhammehi	0	hiện tượng không có điều gì cao hơn	pháp không có điều gì cao hơn	dhamma
+sampayutto	0	gắn liền	tương ưng	carry-pi-2
+vippayutto	0	không gắn liền	bất tương ưng	carry-pi-2
+kehici	0	một số hiện tượng	một số pháp	dhamma
+pītikā	0	có sự hân hoan	có hỷ	carry-pi-1
+bhavā	0	sự hiện hữu	hữu	bhava
+dhammā vippayuttā	0	hiện tượng … không gắn liền	pháp … bất tương ưng	dhamma,sampayutta
+indriyato	0	năng lực	quyền	indriya
+yuttā	0	kết hợp	tương ưng	hand
+vicāraṇā	0	sự duy trì tâm	tứ	vicara
+vitakka / vicāraṇā	0	sự hướng tâm và sự duy trì tâm	tầm và tứ	vicara,vitakka
+gocchake	0	nhóm	chùm	gocchaka
+mataṃ	0	sự chết	tử	hand
+sattacattālīsa dhammā	0	bốn mươi bảy hiện tượng	bốn mươi bảy pháp	dhamma
+saṅkhārehi	0	sự tạo tác	hành	sankhara
+pītikehi	0	có sự hân hoan	có hỷ	piti
+duke	0	bộ đôi	nhị đề	hand
+viññāṇena vippayuttā	0	thức … không gắn liền	thức … bất tương ưng	sampayutta
+bhavena vippayuttā	0	sự hiện hữu … không gắn liền	hữu … bất tương ưng	bhava,sampayutta
+Adhimokkhena vippayuttā	0	sự quyết định … không gắn liền	thắng giải … bất tương ưng	adhimokkha,sampayutta
+Kusalehi vippayuttā	0	thiện … không gắn liền	thiện … bất tương ưng	sampayutta
+dhammehi vippayuttā	0	hiện tượng … không gắn liền	pháp … bất tương ưng	dhamma,sampayutta
+uppannehi	0	đã sinh khởi	sinh tồn	hand
+upādinnehi	0	do nghiệp tạo ra	do thủ	upadinna
+Avitakkehi dhammehi	0	hiện tượng không có sự hướng tâm	pháp không có tầm	dhamma,vitakka
+saṃyojaniyehi	0	đối tượng của xiềng xích	cảnh kiết sử	samyojana
+oghaniyehi	0	đối tượng của dòng lũ	cảnh bộc lưu	ogha
+nīvaraṇiyehi	0	đối tượng của chướng ngại	cảnh cái	nivarana
+asaṃyojaniyehi dhammehi	0	hiện tượng không phải là đối tượng của xiềng xích	pháp phi cảnh kiết sử	dhamma,samyojana
+ganthaniyehi	0	đối tượng của nút thắt	cảnh phược	gantha
+yoganiyehi	0	đối tượng của ách	cảnh ách	yoga
+asaṃkiliṭṭhehi	0	không bị phiền não làm vẩn đục	phi phiền toái	kilesa
+Dukkhasaccena	0	sự thật về khổ đau	khổ đế	dukkha
+Abyākatehi	0	không xác định về mặt đạo đức	vô ký	abyakata
+parittehi	0	hạn hẹp	hy thiểu	paritta
+parittehi dhammehi	0	hiện tượng hạn hẹp	pháp hy thiểu	dhamma,paritta
+Majjhimehi dhammehi	0	hiện tượng trung bình	pháp trung bình	dhamma
+uppādīhi	0	sẽ sinh khởi	sẽ sinh	hand
+Uppannehi dhammehi	0	hiện tượng đã sinh khởi	pháp sinh tồn	uppanna
+Lokiyehi	0	thuộc thế gian	hiệp thế	lokiya
+Lokiyehi dhammehi	0	hiện tượng thuộc thế gian	pháp hiệp thế	dhamma,lokiya
+Sāsavehi dhammehi	0	hiện tượng là đối tượng của ô nhiễm	pháp cảnh lậu	asava
+Parāmaṭṭhehi dhammehi	0	hiện tượng bị sự hiểu sai lệch nắm giữ	pháp là cảnh khinh thị	dhamma,paramasa
+Saṃkilesikehi dhammehi	0	hiện tượng là đối tượng của phiền não	pháp là cảnh phiền não	dhamma,kilesa
+sambuddha	0	bậc Tự Giác Ngộ	Biến Tri	hand
+sammāsambuddhassa	0	bậc Tự Giác Ngộ Hoàn Toàn	bậc Chánh Biến Tri	carry-pi-2
+arahato	0	bậc A-la-hán	bậc Ứng Cúng	carry-pi-2

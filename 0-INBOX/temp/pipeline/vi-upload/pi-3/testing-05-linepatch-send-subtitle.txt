@@ -1,0 +1,19 @@
+edition id from the frontmatter (checked on this environment)
+testing 81c3ZSiNUXM7j5hWaUxn5: live 250794 chars, 1423 segments; note 191752 chars, 1423 segments
+lines 1488 -> 1488, to replace 1467; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/1467
+  sent 400/1467
+  sent 600/1467
+Traceback (most recent call last):
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 160, in <module>
+    main()
+    ~~~~^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\line_patch.py", line 150, in main
+    c.patch(f"/v2/editions/{eid}/content", op)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 70, in patch
+    return self.call("PATCH", path, body, timeout=timeout)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Work\OpenPecha\abhidhamma-rails\4-SYSTEM\Skills\library-upload\scripts\webuddhist\api.py", line 49, in call
+    raise ApiError(f"network error for {method} {path} on {self.env.name}: {reason}") from None
+webuddhist.api.ApiError: network error for PATCH /v2/editions/81c3ZSiNUXM7j5hWaUxn5/content on testing: The read operation timed out

@@ -1,5 +1,5 @@
-Kính lễ Đức Thế Tôn, bậc A-la-hán, bậc Tự Giác Ngộ Hoàn Toàn ^T-1
+Kính lễ Đức Thế Tôn, bậc Ứng Cúng, bậc Chánh Biến Tri ^T-1
 
 # Tạng Vi Diệu Pháp ^0
 
-## Thảo luận về các yếu tố ^3-0
+## Bộ Nguyên Chất Ngữ ^3-0

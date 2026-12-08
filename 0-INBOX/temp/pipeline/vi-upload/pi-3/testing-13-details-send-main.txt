@@ -1,0 +1,5 @@
+send   pi-3-vietnamese-plain
+         PATCH /v2/texts/rdivDAUq2zCuSJR7ronhZ  (title)
+           updated: title
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

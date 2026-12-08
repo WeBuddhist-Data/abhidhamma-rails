@@ -1,0 +1,8 @@
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain.md:text_id: rdivDAUq2zCuSJR7ronhZ
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain.md:edition_id: OaHFNL2wVy1AZTQomr2Vw
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain.md:toc_id: KFZZffCrmIciYIa0Bf5TZ
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain.md:aligned_to_edition_id: ygJ9vnhenIaGvUeIfRJ9i
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md:text_id: wdEX9tshNqnBxYdFQS5av
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md:edition_id: 81c3ZSiNUXM7j5hWaUxn5
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md:toc_id: 3HMAyUxXhVCXhtbg6KcUU
+3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-3-vietnamese-plain-subtitle.md:aligned_to_edition_id: yZKSuJ9O2pAfJD6Ljv17C

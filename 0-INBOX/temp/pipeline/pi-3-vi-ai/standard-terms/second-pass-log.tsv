@@ -1,0 +1,115 @@
+rule	file	line	old	new	count
+manasikara	1-uddeso	9	sự chú tâm	tác ý	1
+manasikara	2-pathamanayo	172	sự chú tâm	tác ý	1
+maggarammana	2-pathamanayo	220	lấy đạo làm cảnh	có cảnh là đạo	1
+kenaci-vinneyya	2-pathamanayo	274	mà một loại thức nào đó không thể nhận biết	có tâm không biết được	1
+kenaci-vinneyya	2-pathamanayo	274	mà một loại thức nào đó có thể nhận biết	có tâm biết được	1
+sarammana	2-pathamanayo	296	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittasamsattha	2-pathamanayo	304	hòa lẫn với tâm	hòa với tâm	1
+cittavisamsattha	2-pathamanayo	308	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasamutthana	2-pathamanayo	310	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	2-pathamanayo	312	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	2-pathamanayo	312	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamutthana	2-pathamanayo	312	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	2-pathamanayo	314	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	2-pathamanayo	314	vận hành theo tâm	tùng tâm thông lưu	1
+cittasahabhu	2-pathamanayo	316	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	2-pathamanayo	316	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	2-pathamanayo	316	hòa lẫn với tâm	hòa với tâm	3
+cittasamutthana	2-pathamanayo	316	do tâm sinh ra	có tâm làm sở sinh	3
+cittasahabhu	2-pathamanayo	318	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	2-pathamanayo	318	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	2-pathamanayo	318	hòa lẫn với tâm	hòa với tâm	3
+cittasamutthana	2-pathamanayo	318	do tâm sinh ra	có tâm làm sở sinh	3
+sauttara	2-pathamanayo	360	còn có điều cao hơn	hữu thượng	1
+anuttara	2-pathamanayo	362	không có điều gì cao hơn	vô thượng	1
+sarana	2-pathamanayo	364	có xung đột	hữu tranh	1
+arana	2-pathamanayo	366	không có xung đột	vô tranh	2
+manasikara	4-tatiyanayo	15	sự chú tâm	tác ý	1
+cittasahabhu	4-tatiyanayo	23	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	4-tatiyanayo	23	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	4-tatiyanayo	23	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	4-tatiyanayo	23	do tâm sinh ra	có tâm làm sở sinh	3
+cittasahabhu	4-tatiyanayo	25	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	4-tatiyanayo	25	vận hành theo tâm	tùng tâm thông lưu	1
+manasikara	5-catutthanayo	9	sự chú tâm	tác ý	1
+manasikara	6-pancamanayo	35	sự chú tâm	tác ý	1
+maggarammana	6-pancamanayo	41	lấy đạo làm cảnh	có cảnh là đạo	1
+sarammana	6-pancamanayo	65	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittavisamsattha	6-pancamanayo	67	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	6-pancamanayo	67	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	6-pancamanayo	67	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamutthana	6-pancamanayo	67	do tâm sinh ra	có tâm làm sở sinh	1
+cittasahabhu	6-pancamanayo	71	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	6-pancamanayo	71	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	6-pancamanayo	71	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	6-pancamanayo	71	do tâm sinh ra	có tâm làm sở sinh	3
+anuttara	6-pancamanayo	77	không có điều gì cao hơn	vô thượng	1
+sarana	6-pancamanayo	77	có xung đột	hữu tranh	1
+cittavisamsattha	6-pancamanayo	80	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	6-pancamanayo	80	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	6-pancamanayo	80	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamutthana	6-pancamanayo	80	do tâm sinh ra	có tâm làm sở sinh	1
+manasikara	7-chatthanayo	63	sự chú tâm	tác ý	1
+maggarammana	7-chatthanayo	103	lấy đạo làm cảnh	có cảnh là đạo	1
+sarammana	7-chatthanayo	139	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittavisamsattha	7-chatthanayo	141	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	7-chatthanayo	145	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	7-chatthanayo	145	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	7-chatthanayo	145	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	7-chatthanayo	145	do tâm sinh ra	có tâm làm sở sinh	3
+anuttara	7-chatthanayo	169	không có điều gì cao hơn	vô thượng	1
+sarana	7-chatthanayo	171	có xung đột	hữu tranh	1
+manasikara	8-sattamanayo	13	sự chú tâm	tác ý	1
+cittasahabhu	8-sattamanayo	21	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	8-sattamanayo	21	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	8-sattamanayo	21	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	8-sattamanayo	21	do tâm sinh ra	có tâm làm sở sinh	3
+manasikara	8-sattamanayo	29	sự chú tâm	tác ý	1
+arana	9-atthamanayo	7	không có xung đột	vô tranh	1
+sarana	9-atthamanayo	7	có xung đột	hữu tranh	1
+manasikara	10-navamanayo	37	sự chú tâm	tác ý	1
+cittasahabhu	10-navamanayo	65	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	10-navamanayo	65	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	10-navamanayo	65	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	10-navamanayo	65	do tâm sinh ra	có tâm làm sở sinh	3
+manasikara	11-dasamanayo	33	sự chú tâm	tác ý	1
+maggarammana	11-dasamanayo	69	lấy đạo làm cảnh	có cảnh là đạo	1
+cittasahabhu	11-dasamanayo	95	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	11-dasamanayo	95	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	11-dasamanayo	95	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	11-dasamanayo	95	do tâm sinh ra	có tâm làm sở sinh	3
+sarammana	11-dasamanayo	95	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittavisamsattha	11-dasamanayo	97	không hòa lẫn với tâm	phi hòa với tâm	1
+anuttara	11-dasamanayo	117	không có điều gì cao hơn	vô thượng	1
+sarana	11-dasamanayo	119	có xung đột	hữu tranh	1
+manasikara	12-ekadasamanayo	19	sự chú tâm	tác ý	1
+manasikara	13-dvadasamanayo	37	sự chú tâm	tác ý	1
+cittasahabhu	13-dvadasamanayo	61	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	13-dvadasamanayo	61	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	13-dvadasamanayo	61	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	13-dvadasamanayo	61	do tâm sinh ra	có tâm làm sở sinh	3
+maggarammana	14-terasamanayo	11	lấy đạo làm cảnh	có cảnh là đạo	1
+sarammana	14-terasamanayo	15	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittavisamsattha	14-terasamanayo	17	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	14-terasamanayo	17	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	14-terasamanayo	17	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamutthana	14-terasamanayo	17	do tâm sinh ra	có tâm làm sở sinh	1
+anuttara	14-terasamanayo	19	không có điều gì cao hơn	vô thượng	1
+sarana	14-terasamanayo	19	có xung đột	hữu tranh	1
+cittavisamsattha	14-terasamanayo	22	không hòa lẫn với tâm	phi hòa với tâm	1
+cittasahabhu	14-terasamanayo	22	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	14-terasamanayo	22	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamutthana	14-terasamanayo	22	do tâm sinh ra	có tâm làm sở sinh	1
+manasikara	15-cuddasamanayo	43	sự chú tâm	tác ý	1
+maggarammana	15-cuddasamanayo	79	lấy đạo làm cảnh	có cảnh là đạo	1
+cittasahabhu	15-cuddasamanayo	111	cùng tồn tại với tâm	đồng sinh tồn với tâm	1
+cittanuparivatti	15-cuddasamanayo	111	vận hành theo tâm	tùng tâm thông lưu	1
+cittasamsattha	15-cuddasamanayo	111	hòa lẫn với tâm	hòa với tâm	4
+cittasamutthana	15-cuddasamanayo	111	do tâm sinh ra	có tâm làm sở sinh	3
+sarammana	15-cuddasamanayo	111	pháp có cảnh(?=…| được| theo)	pháp hữu cảnh	1
+cittasamsattha	15-cuddasamanayo	113	hòa lẫn với tâm	hòa với tâm	1
+sauttara	15-cuddasamanayo	133	còn có điều cao hơn	hữu thượng	1
+anuttara	15-cuddasamanayo	135	không có điều gì cao hơn	vô thượng	1
+sarana	15-cuddasamanayo	137	có xung đột	hữu tranh	1
+arana	15-cuddasamanayo	139	không có xung đột	vô tranh	1

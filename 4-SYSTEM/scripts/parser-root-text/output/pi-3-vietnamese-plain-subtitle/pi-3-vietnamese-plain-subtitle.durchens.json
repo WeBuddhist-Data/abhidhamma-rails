@@ -1,3 +1,39 @@
 {
-  "durchens": []
+  "durchens": [
+    {
+      "span": {
+        "start": 14219,
+        "end": 14229
+      },
+      "text": "nghiệp hữu ༼bản Tích Lan | bản Thái Lan༽ nghiệp hữu do thủ làm duyên"
+    },
+    {
+      "span": {
+        "start": 43663,
+        "end": 43673
+      },
+      "text": "nghiệp hữu ༼bản Thái Lan༽ nghiệp hữu do thủ làm duyên"
+    },
+    {
+      "span": {
+        "start": 79611,
+        "end": 79632
+      },
+      "text": "cả hai; đó là phạm vi ༼bản Thái Lan༽ hai mươi hai"
+    },
+    {
+      "span": {
+        "start": 111131,
+        "end": 111142
+      },
+      "text": "các pháp đó ༼nhiều bản༽ các pháp không phải là nhân nhưng có nhân"
+    },
+    {
+      "span": {
+        "start": 130564,
+        "end": 130571
+      },
+      "text": "vô cảnh ༼bản Tích Lan | bản Campuchia༽ phi do thủ"
+    }
+  ]
 }

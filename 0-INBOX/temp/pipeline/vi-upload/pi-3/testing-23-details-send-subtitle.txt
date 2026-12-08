@@ -1,0 +1,5 @@
+send   pi-3-vietnamese-plain-subtitle
+         PATCH /v2/texts/wdEX9tshNqnBxYdFQS5av  (title)
+           updated: title
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

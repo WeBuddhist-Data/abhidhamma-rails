@@ -1,0 +1,32 @@
+rule	file	line	block	old	new	count
+A2-uddesa	1-uddeso	1	3-1-0	Phần nêu đề mục	Phần xiển thuật	1
+A1-niddesa	2-pathamanayo	3	3-2-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	2-pathamanayo	367	3-170	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	3-dutiyanayo	3	3-3-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	3-dutiyanayo	24	3-178	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	4-tatiyanayo	3	3-4-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	4-tatiyanayo	32	3-190	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	5-catutthanayo	3	3-5-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	5-catutthanayo	13	3-192	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	6-pancamanayo	3	3-6-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	6-pancamanayo	82	3-227	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	7-chatthanayo	3	3-7-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	7-chatthanayo	178	3-305	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	8-sattamanayo	3	3-8-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	8-sattamanayo	32	3-316	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	9-atthamanayo	3	3-9-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	9-atthamanayo	13	3-318	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	10-navamanayo	3	3-10-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	10-navamanayo	77		giải thích đề mục	xiển minh đề mục	1
+A1-niddesa	10-navamanayo	78	3-352	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	11-dasamanayo	3	3-11-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	11-dasamanayo	126	3-408	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	12-ekadasamanayo	3	3-12-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	12-ekadasamanayo	22	3-416	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	13-dvadasamanayo	3	3-13-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	13-dvadasamanayo	71		giải thích đề mục	xiển minh đề mục	1
+A1-niddesa	13-dvadasamanayo	72	3-447	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	14-terasamanayo	3	3-14-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	14-terasamanayo	24	3-455	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	15-cuddasamanayo	3	3-15-1-0	Giải thích đề mục	Xiển minh đề mục	1
+A1-niddesa	15-cuddasamanayo	145		Giải thích đề mục	Xiển minh đề mục	1

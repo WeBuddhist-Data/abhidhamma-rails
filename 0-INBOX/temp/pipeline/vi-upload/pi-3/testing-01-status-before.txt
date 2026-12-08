@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 22716 15:45:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-3-hindi-plain.md 3-TRANSFORMATIONS/Transla
+[locked.py] waiting for the lock (60s): 37628 15:46:07 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 1-SOURCES/Translations/Thai/th-1-thai_tipitaka.md 1-SOURCES/Translations/Thai/th-1-thai_tipitaka-subtitle.md 
+
+2 notes on testing:
+  details-changed           2   -> update --only details
+  resegment-needed          2   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-3-vietnamese-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (519 -> 519 segments)
+details-changed, resegment-needed        pi-3-vietnamese-plain-subtitle
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (1423 -> 1423 segments)
