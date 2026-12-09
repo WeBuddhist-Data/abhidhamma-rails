@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 1884 10:54:36 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env prod
+[locked.py] waiting for the lock (60s): 3212 10:54:39 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env prod --send -
+[locked.py] waiting for the lock (120s): 3084 10:56:31 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --env prod --only toc
+[locked.py] waiting for the lock (180s): 13908 10:56:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env prod -
+[locked.py] waiting for the lock (240s): 13908 10:56:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env prod -
+[locked.py] waiting for the lock (300s): 13908 10:56:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env prod -
+plan   pi-4-hindi-plain
+         POST /v2/editions/<edition>/footnotes  (60)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,17 @@
+[locked.py] waiting for the lock (0s): 11600 10:40:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing -
+[locked.py] waiting for the lock (60s): 10320 10:41:10 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env prod --only con
+send   pi-4-hindi-plain-subtitle
+         POST /v2/texts  (व्यक्तियों का विवरण - सरल हिंदी (subtitl, translation_of 4kOhGtTywx0WlV69cILgC)
+           text YGEjzKFXPcBsh8FGyyEcJ
+         POST /v2/texts/<text>/editions  (161861 chars, 1195 segments)
+           edition MVHBhhmKqyMqXUZink6Wg, 1195 segments read back
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc fkri9wB0YDkvrJ7iz7TQL
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (60)
+           60 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

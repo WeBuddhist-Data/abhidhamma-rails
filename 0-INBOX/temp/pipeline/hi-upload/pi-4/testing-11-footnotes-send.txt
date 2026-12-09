@@ -1,0 +1,5 @@
+send   pi-4-hindi-plain
+         POST /v2/editions/<edition>/footnotes  (60)
+           60 footnotes read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

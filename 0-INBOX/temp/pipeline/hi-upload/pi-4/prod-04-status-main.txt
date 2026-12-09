@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 15012 10:48:35 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain-subtitle.md --env prod --y
+[locked.py] waiting for the lock (60s): 4884 10:49:36 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain-subtitle.md --env testing -
+[locked.py] waiting for the lock (120s): 21912 10:50:42 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md 3-TRANSFORMATIONS/Tra
+
+1 notes on prod:
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing, footnotes-missing pi-4-hindi-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 11 in the note, none on the environment
+                                          footnotes-missing: 60 in the note, none on the environment

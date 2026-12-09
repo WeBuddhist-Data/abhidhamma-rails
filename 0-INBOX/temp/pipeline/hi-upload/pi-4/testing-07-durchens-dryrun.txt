@@ -1,0 +1,3 @@
+[locked.py] waiting for the lock (0s): 14324 10:36:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env testing
+
+translation update on testing: 0 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

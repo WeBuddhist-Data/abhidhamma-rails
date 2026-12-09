@@ -1,0 +1,9 @@
+plan   pi-4-hindi-plain-subtitle
+         POST /v2/texts  (व्यक्तियों का विवरण - सरल हिंदी (subtitl, translation_of 4kOhGtTywx0WlV69cILgC)
+         POST /v2/texts/<text>/editions  (161861 chars, 1195 segments)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+         POST /v2/editions/<edition>/durchens  (11)
+         POST /v2/editions/<edition>/footnotes  (60)
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,4 @@
+[locked.py] waiting for the lock (0s): 21816 11:05:04 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md 3-TRANSFORMATIONS/Tra
+
+2 notes on testing:
+  ok                        2

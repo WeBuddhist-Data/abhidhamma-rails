@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 16956 10:43:36 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing --yes 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-bur
+
+2 notes on prod:
+  new                       1   -> push
+  resegment-needed          1   -> replace (developer only if linked)
+
+new                                      pi-4-hindi-plain-subtitle
+                                          new: not on prod
+resegment-needed                         pi-4-hindi-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (226 -> 226 segments)

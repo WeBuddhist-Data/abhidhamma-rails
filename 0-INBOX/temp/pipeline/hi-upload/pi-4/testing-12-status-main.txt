@@ -1,0 +1,4 @@
+[locked.py] waiting for the lock (0s): 10872 10:39:46 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-pl
+
+1 notes on testing:
+  ok                        1

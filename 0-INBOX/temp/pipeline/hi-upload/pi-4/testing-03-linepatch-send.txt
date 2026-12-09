@@ -1,0 +1,11 @@
+[locked.py] waiting for the lock (0s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (60s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (120s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (180s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (240s): 21708 10:25:53 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env testing --se
+edition id from the ledger (checked on this environment)
+testing SBb1PQPmVyp4hKeq63e1k: live 168924 chars, 226 segments; note 162713 chars, 226 segments
+lines 537 -> 537, to replace 333; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/333
+sent 333 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

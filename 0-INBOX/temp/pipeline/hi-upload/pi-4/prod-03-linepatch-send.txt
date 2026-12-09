@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 15628 10:45:25 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain-subtitle.md --env te
+edition id from the ledger (checked on this environment)
+prod SBb1PQPmVyp4hKeq63e1k: live 168924 chars, 226 segments; note 162713 chars, 226 segments
+lines 537 -> 537, to replace 333; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/333
+sent 333 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

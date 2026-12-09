@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 11400 10:35:23 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env testing
+send   pi-4-hindi-plain
+         sync toc on SBb1PQPmVyp4hKeq63e1k  (delete what differs, post what is missing)
+           toc wjDS6nits3dHhkq5fpY9k (old one(s) deleted)
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

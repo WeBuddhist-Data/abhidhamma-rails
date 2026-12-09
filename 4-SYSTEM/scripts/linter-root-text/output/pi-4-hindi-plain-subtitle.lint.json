@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain-subtitle.md",
+  "validated_at": "2026-12-09T05:38:50.607339+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-4-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 11 from 11 durchen definition(s); footnotes: 60 from 60 footnote definition(s), placed by position",
+    "toc: 24 headers found"
+  ],
+  "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "hi": "व्यक्तियों का विवरण - सरल हिंदी (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "hi",
+    "commentary_of": null,
+    "translation_of": "4kOhGtTywx0WlV69cILgC",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}

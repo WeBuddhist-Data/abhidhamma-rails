@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 11204 10:22:14 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain-subtitle.md --env testin
+edition id from the ledger (checked on this environment)
+testing SBb1PQPmVyp4hKeq63e1k: live 168924 chars, 226 segments; note 162713 chars, 226 segments
+lines 537 -> 537, to replace 333; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send
