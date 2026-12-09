@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 10752 11:02:05 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env prod --yes --confirm prod 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidham
+send   pi-4-marathi-plain
+         sync toc on 3hpYY7ZPDYI9wpfqYK2t3  (delete what differs, post what is missing)
+           toc qp41Sy5aNa6gppkH4aEwy (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 21596 10:37:45 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env testing --only durc
+plan   pi-4-marathi-plain
+         POST /v2/editions/<edition>/footnotes  (57)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,5 @@
+send   pi-4-marathi-plain
+         POST /v2/editions/<edition>/footnotes  (57)
+           57 footnotes read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

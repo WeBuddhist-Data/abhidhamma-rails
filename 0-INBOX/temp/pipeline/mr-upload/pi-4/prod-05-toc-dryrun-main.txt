@@ -1,0 +1,4 @@
+plan   pi-4-marathi-plain
+         sync toc on 3hpYY7ZPDYI9wpfqYK2t3  (delete what differs, post what is missing)
+
+translation update on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

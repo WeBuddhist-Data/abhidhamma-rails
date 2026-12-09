@@ -1,0 +1,16 @@
+[locked.py] waiting for the lock (0s): 3604 11:03:46 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain-subtitle.md --env prod --yes --
+send   pi-4-marathi-plain-subtitle
+         POST /v2/texts  (व्यक्तींचे वर्णन - सोपी मराठी (subtitles, translation_of 4kOhGtTywx0WlV69cILgC)
+           text 1YAnIuXKVrnfq116vQNj4 (frontmatter: text_id written)
+         POST /v2/texts/<text>/editions  (154217 chars, 1195 segments)
+           edition wn4dNrHbMkRoFQeSo1uHo, 1195 segments read back (frontmatter: edition_id written)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc TScLp1vqwXjHPj3ftlffL (frontmatter: toc_id written)
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (57)
+           57 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

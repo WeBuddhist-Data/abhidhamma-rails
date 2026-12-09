@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 3228 10:51:26 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md 3-TRANSFORMATION
+edition id from the ledger (checked on this environment)
+prod 3hpYY7ZPDYI9wpfqYK2t3: live 160553 chars, 226 segments; note 155069 chars, 226 segments
+lines 537 -> 537, to replace 313; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send

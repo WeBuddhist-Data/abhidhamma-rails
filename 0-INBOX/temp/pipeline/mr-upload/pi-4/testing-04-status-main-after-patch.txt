@@ -1,0 +1,11 @@
+[locked.py] waiting for the lock (0s): 13968 10:33:44 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env testing
+
+1 notes on testing:
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing, footnotes-missing pi-4-marathi-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 11 in the note, none on the environment
+                                          footnotes-missing: 57 in the note, none on the environment
