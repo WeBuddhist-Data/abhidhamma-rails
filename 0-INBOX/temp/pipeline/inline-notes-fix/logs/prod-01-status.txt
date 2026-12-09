@@ -1,0 +1,18 @@
+8 notes on prod:
+  content-patchable         8   -> update --only content
+content-patchable                        pi-2-bengali-plain
+                                          content-patchable: 2 edit(s) in place, every segment boundary kept
+content-patchable                        pi-2-bengali-plain-subtitle
+                                          content-patchable: 2 edit(s) in place, every segment boundary kept
+content-patchable                        pi-2-hindi-plain
+                                          content-patchable: 3 edit(s) in place, every segment boundary kept
+content-patchable                        pi-2-hindi-plain-subtitle
+                                          content-patchable: 3 edit(s) in place, every segment boundary kept
+content-patchable                        pi-2-marathi-plain
+                                          content-patchable: 3 edit(s) in place, every segment boundary kept
+content-patchable                        pi-2-marathi-plain-subtitle
+                                          content-patchable: 3 edit(s) in place, every segment boundary kept
+content-patchable                        pi-4-russian-plain
+                                          content-patchable: 1 edit(s) in place, every segment boundary kept
+content-patchable                        pi-4-russian-plain-subtitle
+                                          content-patchable: 2 edit(s) in place, every segment boundary kept

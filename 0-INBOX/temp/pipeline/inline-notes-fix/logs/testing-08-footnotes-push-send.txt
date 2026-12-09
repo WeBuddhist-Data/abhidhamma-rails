@@ -1,0 +1,14 @@
+send   pi-2-bengali-plain
+         POST /v2/editions/<edition>/footnotes  (2)
+           2 footnotes read back
+send   pi-2-bengali-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (2)
+           2 footnotes read back
+send   pi-4-russian-plain
+         POST /v2/editions/<edition>/footnotes  (1)
+           1 footnotes read back
+send   pi-4-russian-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (1)
+           1 footnotes read back
+
+translation push on testing: 4 note(s) sent, 4 done, 0 failed, 0 not possible, 0 blocked

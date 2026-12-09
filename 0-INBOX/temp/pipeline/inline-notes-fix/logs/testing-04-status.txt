@@ -1,0 +1,24 @@
+8 notes on testing:
+  durchens-differs          4   -> update --only durchens
+  footnotes-differs         4   -> update --only footnotes
+  footnotes-missing         4   -> push --only footnotes
+durchens-differs, footnotes-differs      pi-2-hindi-plain
+                                          durchens-differs: not the note's
+                                          footnotes-differs: not the note's
+durchens-differs, footnotes-differs      pi-2-hindi-plain-subtitle
+                                          durchens-differs: not the note's
+                                          footnotes-differs: not the note's
+durchens-differs, footnotes-differs      pi-2-marathi-plain
+                                          durchens-differs: not the note's
+                                          footnotes-differs: not the note's
+durchens-differs, footnotes-differs      pi-2-marathi-plain-subtitle
+                                          durchens-differs: not the note's
+                                          footnotes-differs: not the note's
+footnotes-missing                        pi-2-bengali-plain
+                                          footnotes-missing: 2 in the note, none on the environment
+footnotes-missing                        pi-2-bengali-plain-subtitle
+                                          footnotes-missing: 2 in the note, none on the environment
+footnotes-missing                        pi-4-russian-plain
+                                          footnotes-missing: 1 in the note, none on the environment
+footnotes-missing                        pi-4-russian-plain-subtitle
+                                          footnotes-missing: 1 in the note, none on the environment

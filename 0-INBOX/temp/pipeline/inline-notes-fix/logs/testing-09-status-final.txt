@@ -1,0 +1,2 @@
+8 notes on testing:
+  ok                        8

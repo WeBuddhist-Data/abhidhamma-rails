@@ -1,0 +1,26 @@
+send   pi-2-hindi-plain
+         PATCH /v2/editions/3LISDA7YdayuKcgk4rsdI/content × 3  (in place)
+           3 edit(s) applied; content and spans read back equal
+send   pi-2-hindi-plain-subtitle
+         PATCH /v2/editions/yCDR8sKxGtWXJ1orPbiC2/content × 3  (in place)
+           3 edit(s) applied; content and spans read back equal
+send   pi-2-marathi-plain
+         PATCH /v2/editions/QAEpinV2K6EECx1dzVmYS/content × 3  (in place)
+           3 edit(s) applied; content and spans read back equal
+send   pi-2-marathi-plain-subtitle
+         PATCH /v2/editions/A1yVxC3c54ylyuXm5rvVc/content × 3  (in place)
+           3 edit(s) applied; content and spans read back equal
+send   pi-2-bengali-plain
+         PATCH /v2/editions/MEE2k7l6F2od2lc9PDFkg/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-2-bengali-plain-subtitle
+         PATCH /v2/editions/wSmYTgesRGQNc2rafE6Ii/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+send   pi-4-russian-plain
+         PATCH /v2/editions/ficAU92xfHtIoXlx15HuZ/content × 1  (in place)
+           1 edit(s) applied; content and spans read back equal
+send   pi-4-russian-plain-subtitle
+         PATCH /v2/editions/tvOIZrohd2a8wkS7XIRoo/content × 2  (in place)
+           2 edit(s) applied; content and spans read back equal
+
+translation update on prod: 8 note(s) sent, 8 done, 0 failed, 0 not possible, 0 blocked

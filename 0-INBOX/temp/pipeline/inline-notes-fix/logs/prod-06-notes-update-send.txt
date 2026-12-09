@@ -1,0 +1,22 @@
+send   pi-2-hindi-plain
+         sync durchens on 3LISDA7YdayuKcgk4rsdI  (delete what differs, post what is missing)
+           durchens now match: 8
+         sync footnotes on 3LISDA7YdayuKcgk4rsdI  (delete what differs, post what is missing)
+           91 footnotes read back
+send   pi-2-hindi-plain-subtitle
+         sync durchens on yCDR8sKxGtWXJ1orPbiC2  (delete what differs, post what is missing)
+           durchens now match: 8
+         sync footnotes on yCDR8sKxGtWXJ1orPbiC2  (delete what differs, post what is missing)
+           91 footnotes read back
+send   pi-2-marathi-plain
+         sync durchens on QAEpinV2K6EECx1dzVmYS  (delete what differs, post what is missing)
+           durchens now match: 8
+         sync footnotes on QAEpinV2K6EECx1dzVmYS  (delete what differs, post what is missing)
+           88 footnotes read back
+send   pi-2-marathi-plain-subtitle
+         sync durchens on A1yVxC3c54ylyuXm5rvVc  (delete what differs, post what is missing)
+           durchens now match: 8
+         sync footnotes on A1yVxC3c54ylyuXm5rvVc  (delete what differs, post what is missing)
+           88 footnotes read back
+
+translation update on prod: 4 note(s) sent, 4 done, 0 failed, 0 not possible, 0 blocked

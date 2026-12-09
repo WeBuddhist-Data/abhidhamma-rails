@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain.md",
-  "validated_at": "2026-12-08T06:55:29.092220+00:00",
+  "validated_at": "2026-12-09T09:26:33.821392+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,7 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-2.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
-    "durchens: 7 from 7 durchen definition(s); footnotes: 89 from 89 footnote definition(s), placed by position",
+    "durchens: 8 from 8 durchen definition(s); footnotes: 91 from 91 footnote definition(s), placed by position",
     "toc: 430 headers found"
   ],
   "warnings": [

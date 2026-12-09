@@ -1,0 +1,10 @@
+plan   pi-2-bengali-plain
+         POST /v2/editions/<edition>/footnotes  (2)
+plan   pi-2-bengali-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (2)
+plan   pi-4-russian-plain
+         POST /v2/editions/<edition>/footnotes  (1)
+plan   pi-4-russian-plain-subtitle
+         POST /v2/editions/<edition>/footnotes  (1)
+
+translation push on testing: 4 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

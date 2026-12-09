@@ -1,0 +1,14 @@
+plan   pi-2-hindi-plain
+         sync durchens on 3LISDA7YdayuKcgk4rsdI  (delete what differs, post what is missing)
+         sync footnotes on 3LISDA7YdayuKcgk4rsdI  (delete what differs, post what is missing)
+plan   pi-2-hindi-plain-subtitle
+         sync durchens on yCDR8sKxGtWXJ1orPbiC2  (delete what differs, post what is missing)
+         sync footnotes on yCDR8sKxGtWXJ1orPbiC2  (delete what differs, post what is missing)
+plan   pi-2-marathi-plain
+         sync durchens on QAEpinV2K6EECx1dzVmYS  (delete what differs, post what is missing)
+         sync footnotes on QAEpinV2K6EECx1dzVmYS  (delete what differs, post what is missing)
+plan   pi-2-marathi-plain-subtitle
+         sync durchens on A1yVxC3c54ylyuXm5rvVc  (delete what differs, post what is missing)
+         sync footnotes on A1yVxC3c54ylyuXm5rvVc  (delete what differs, post what is missing)
+
+translation update on testing: 4 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked
