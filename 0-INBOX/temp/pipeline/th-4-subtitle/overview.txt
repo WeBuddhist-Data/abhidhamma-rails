@@ -1,0 +1,226 @@
+*T-1         46     1 | Namo tassa bhagavato arahato sammāsambuddhassa || -
+ 4-M-1      116   129 | Cha paññattiyo – khandhapaññatti, āyatanapaññatti, dhāt || **อุทเทสวาร** [๑] บัญญัติ ๖ คือ ↩️ ๑. ขันธบัญ
+ 4-M-2      177   248 | Kittāvatā khandhānaṃ khandhapaññatti? Yāvatā pañcakkhan || ๑. ขันธบัญญัติ [๒] การบัญญัติธรรมที่เป็นหมวดห
+ 4-M-3      270   325 | Kittāvatā āyatanānaṃ āyatanapaññatti? Yāvatā dvādasāyat || ๒. อายตนบัญญัติ [๓] การ บัญญัติธรรมอันเป็นบ่อ
+ 4-M-4      352   418 | Kittāvatā dhātūnaṃ dhātupaññatti? Yāvatā aṭṭhārasa dhāt || ๓. ธาตุบัญญัติ [๔] การบัญญัติธรรมที่ทรงตัวอยู
+ 4-M-5      149   216 | Kittāvatā saccānaṃ saccapaññatti? Yāvatā cattāri saccān || ๔. สัจจบัญญัติ [๕] การบัญญัติธรรมที่เป็นของจร
+ 4-M-6      437   593 | Kittāvatā indriyānaṃ indriyapaññatti? Yāvatā bāvīsatind || ๕. อินทริยบัญญัติ [๖] การบัญญัติธรรมที่เป็นให
+ 4-M-7     1132  1499 | Kittāvatā puggalānaṃ puggalapaññatti? (1) Samayavimutto || **เอกกมาติกา** (บุคคล ๑ จำพวก) [๗] บุคคลผู้พ้
+ 4-M-8      946  1151 | Dve puggalā – (1) Kodhano ca, upanāhī ca. (2) Makkhī ca || [๘] บุคคล ๒ จำพวก บุคคลผู้มักโกรธ บุคคลผู้ผูก
+ 4-M-9     1489  1486 | Tayo puggalā – (1) Nirāso, āsaṃso, vigatāso. (2) Tayo g || [๙]  บุคคล ๓ จำพวก บุคคลผู้ไม่มีความหวัง บุคค
+ 4-M-10    4052  4063 | Cattāro puggalā – (1) Asappuriso, asappurisena asappuri || [๑๐] บุคคล ๔ จำพวก คนที่เป็นอสัตบุรุษ คนที่เป
+ 4-M-11    1296  1535 | Pañca puggalā – (1) Atthekacco puggalo ārabhati[^d12] c || [๑๑] บุคคล ๕ จำพวก ↩️ บุคคลบางคนต้องอาบัติด้ว
+ 4-M-12     925   947 | Cha puggalā – (1) Atthekacco puggalo pubbe ananussutesu || [๑๒] บุคคล ๖ จำพวก ↩️ บุคคลบางคนแทงตลอดสัจจะด
+ 4-M-13     381   493 | Satta puggalā – (1) Satta udakūpamā puggalā. Sakiṃ nimu || [๑๓] บุคคล ๗ จำพวก บุคคลเปรียบด้วยคนจมน้ำ ๗ เ
+ 4-M-14      85    91 | Aṭṭha puggalā – (1) Cattāro maggasamaṅgino, cattāro pha || [๑๔] บุคคล ๘ จำพวก บุคคลผู้พร้อมเพรียงด้วยมรร
+ 4-M-15     164   230 | Nava puggalā – (1) Sammāsambuddho, paccekasambuddho, ub || [๑๕] บุคคล ๙ จำพวก พระสัมมาสัมพุทธะ พระปัจเจก
+ 4-M-16     112   166 | Dasa puggalā – (1) Pañcannaṃ idha niṭṭhā, pañcannaṃ idh || [๑๖] บุคคล ๑๐ จำพวก ความสำเร็จของพระอริยบุคคล
+ 4-1        217   222 | Katamo ca puggalo samayavimutto? Idhekacco puggalo kāle || [๑๗] บุคคลผู้พ้นแล้วในสมัย เป็นไฉน บุคคลบางคน
+ 4-2        270   312 | Katamo ca puggalo asamayavimutto? Idhekacco puggalo na  || [๑๘] บุคคลผู้มิใช่พ้นแล้วในสมัย เป็นไฉน บุคคล
+ 4-3        370   393 | Katamo ca puggalo kuppadhammo? Idhekacco puggalo lābhī  || [๑๙] บุคคลผู้มีธรรมอันกำเริบ เป็นไฉน บุคคลบาง
+ 4-4        405   460 | Katamo ca puggalo akuppadhammo? Idhekacco puggalo lābhī || [๒๐] บุคคลผู้มีธรรมอันไม่กำเริบ เป็นไฉน บุคคล
+ 4-5        374   394 | Katamo ca puggalo parihānadhammo? Idhekacco puggalo lāb || [๒๑] บุคคลผู้มีธรรมอันเสื่อม เป็นไฉน บุคคลบาง
+ 4-6        412   453 | Katamo ca puggalo aparihānadhammo? Idhekacco puggalo lā || [๒๒] บุคคลผู้มีธรรมอันไม่เสื่อม เป็นไฉน บุคคล
+ 4-7        385   379 | Katamo ca puggalo cetanābhabbo? Idhekacco puggalo lābhī || [๒๓] บุคคลผู้ควรโดยเจตนา เป็นไฉน บุคคลบางคนใน
+ 4-8        393   405 | Katamo ca puggalo anurakkhaṇābhabbo? Idhekacco puggalo  || [๒๔] บุคคลผู้ควรโดยการตามรักษา เป็นไฉน บุคคลบ
+ 4-9        153   119 | Katamo ca puggalo puthujjano? Yassa puggalassa tīṇi saṃ || [๒๕] บุคคลที่เป็นปุถุชน เป็นไฉน สัญโญชน์ ๓ อั
+ 4-10       146   124 | Katamo ca puggalo gotrabhū? Yesaṃ dhammānaṃ samanantarā || [๒๖] โคตรภูบุคคล เป็นไฉน ความย่างลงสู่อริยธรร
+ 4-11       104   143 | Katamo ca puggalo bhayūparato? Satta sekkhā bhayūparatā || [๒๗] บุคคลผู้งดเว้นเพราะกลัว เป็นไฉน พระเสขะ 
+ 4-12       257   262 | Katamo ca puggalo abhabbāgamano? Ye te puggalā kammāvar || [๒๘] บุคคลผู้ไม่ควรแก่การบรรลุมรรคผล เป็นไฉน 
+ 4-13       269   259 | Katamo ca puggalo bhabbāgamano? Ye te puggalā na kammāv || [๒๙] บุคคลผู้ควรแก่การบรรลุมรรคผล เป็นไฉน บุค
+ 4-14       135   162 | Katamo ca puggalo niyato? Pañca puggalā ānantarikā, ye  || [๓๐] บุคคลผู้เที่ยงแล้ว เป็นไฉน บุคคลผู้ทำอนั
+ 4-15       118   132 | Katamo ca puggalo paṭipannako? Cattāro maggasamaṅgino p || [๓๑] บุคคลผู้ปฏิบัติ เป็นไฉน บุคคลผู้พร้อมเพร
+ 4-16       140   126 | Katamo ca puggalo samasīsī? Yassa puggalassa apubbaṃ ac || [๓๒] บุคคลชื่อว่าสมสีสี เป็นไฉน การสิ้นไปแห่ง
+ 4-17       277   279 | Katamo ca puggalo ṭhitakappī? Ayañca puggalo sotāpattip || [๓๓] บุคคลชื่อว่าฐิตกัปปี เป็นไฉน บุคคลนี้พึง
+ 4-18        75    77 | Katamo ca puggalo ariyo? Aṭṭha ariyapuggalā ariyā. Avas || [๓๔] บุคคลเป็นอริยะ เป็นไฉน พระอริยบุคคล ๘ เป
+ 4-19       137   153 | Katamo ca puggalo sekkho? Cattāro maggasamaṅgino tayo p || [๓๕] บุคคลเป็นเสขะ เป็นไฉน บุคคลผู้พร้อมเพรีย
+ 4-20        70    73 | Katamo ca puggalo tevijjo? Tīhi vijjāhi samannāgato pug || [๓๖] บุคคลผู้มีวิชชา ๓ เป็นไฉน บุคคลประกอบด้ว
+ 4-21        81    76 | Katamo ca puggalo chaḷabhiñño? Chahi abhiññāhi samannāg || [๓๗] บุคคลผู้มีอภิญญา ๖ เป็นไฉน บุคคลประกอบด้
+ 4-22       204   268 | Katamo ca puggalo sammāsambuddho? Idhekacco puggalo pub || [๓๘] บุคคลเป็นพระสัมมาสัมพุทธะ เป็นไฉน บุคคลบ
+ 4-23       214   265 | Katamo ca puggalo paccekasambuddho? Idhekacco puggalo p || [๓๙] บุคคลเป็นพระปัจเจกพุทธะ เป็นไฉน บุคคลบาง
+ 4-24       184   193 | Katamo ca puggalo ubhatobhāgavimutto? Idhekacco puggalo || [๔๐] บุคคลชื่อว่า อุภโตภาควิมุต เป็นไฉน บุคคล
+ 4-25       183   184 | Katamo ca puggalo paññāvimutto? Idhekacco puggalo na he || [๔๑] บุคคลชื่อว่าปัญญาวิมุต เป็นไฉน บุคคลบางค
+ 4-26       174   189 | Katamo ca puggalo kāyasakkhī? Idhekacco puggalo aṭṭha v || [๔๒] บุคคลชื่อว่ากายสักขี เป็นไฉน บุคคลบางคนใ
+ 4-27       393   418 | Katamo ca puggalo diṭṭhippatto? Idhekacco puggalo "idaṃ || [๔๓] บุคคลชื่อว่าทิฏฐิปัตตะ เป็นไฉน บุคคลบางค
+ 4-28       428   453 | Katamo ca puggalo saddhāvimutto? Idhekacco puggalo "ida || [๔๔] บุคคลชื่อว่าสัทธาวิมุต เป็นไฉน บุคคลบางค
+ 4-29       293   337 | Katamo ca puggalo dhammānusārī? Yassa puggalassa sotāpa || [๔๕] บุคคลชื่อว่าธัมมานุสารี เป็นไฉน ปัญญินทร
+ 4-30       297   307 | Katamo ca puggalo saddhānusārī? Yassa puggalassa sotāpa || [๔๖] บุคคลชื่อว่าสัทธานุสารี เป็นไฉน สัทธินทร
+ 4-31       272   287 | Katamo ca puggalo sattakkhattuparamo? Idhekacco puggalo || [๔๗] บุคคลชื่อว่าสัตตักขัตตุปรมะ เป็นไฉน บุคค
+ 4-32       238   270 | Katamo ca puggalo kolaṅkolo? Idhekacco puggalo tiṇṇaṃ s || [๔๘] บุคคลชื่อว่าโกลังโกละ เป็นไฉน บุคคลบางคน
+ 4-33       227   245 | Katamo ca puggalo ekabījī? Idhekacco puggalo tiṇṇaṃ saṃ || [๔๙] บุคคลชื่อว่าเอกพิชี เป็นไฉน บุคคลบางคนใน
+ 4-34       205   216 | Katamo ca puggalo sakadāgāmī? Idhekacco puggalo tiṇṇaṃ  || [๕๐] บุคคลชื่อว่าสกทาคามี เป็นไฉน บุคคลบางคนใ
+ 4-35       188   215 | Katamo ca puggalo anāgāmī? Idhekacco puggalo pañcannaṃ  || [๕๑] บุคคลชื่อว่าอนาคามี เป็นไฉน บุคคลบางคนใน
+ 4-36       330   363 | Katamo ca puggalo antarāparinibbāyī? Idhekacco puggalo  || [๕๒] บุคคลชื่อว่าอันตราปรินิพพายี เป็นไฉน บุค
+ 4-37       339   360 | Katamo ca puggalo upahaccaparinibbāyī? Idhekacco puggal || [๕๓] บุคคลชื่อว่าอุปหัจจปริพพายี เป็นไฉน บุคค
+ 4-38       289   311 | Katamo ca puggalo asaṅkhāraparinibbāyī? Idhekacco pugga || [๕๔] บุคคลชื่อว่าอสังขารปรินิพพายี เป็นไฉน บุ
+ 4-39       292   312 | Katamo ca puggalo sasaṅkhāraparinibbāyī? Idhekacco pugg || [๕๕] บุคคลชื่อว่าสสังขารปรินิพพายี เป็นไฉน บุ
+ 4-40       423   403 | Katamo ca puggalo uddhaṃsoto akaniṭṭhagāmī? Idhekacco p || [๕๖] บุคคลชื่อว่าอุทธังโสโตอกนิฏฐคามี เป็นไฉน
+ 4-41       233   218 | Katamo ca puggalo sotāpanno sotāpattiphalasacchikiriyāy || [๕๗] บุคคลชื่อว่าโสดาบัน ชื่อว่าปฏิบัติแล้วเพ
+ 4-42       169   157 | Kāmarāgabyāpādānaṃ tanubhāvāya paṭipanno puggalo sakadā || บุคคลปฏิบัติแล้วเพื่อความเบาบางแห่งกามราคะและ
+ 4-43       177   166 | Kāmarāgabyāpādānaṃ anavasesappahānāya paṭipanno puggalo || บุคคลปฏิบัติแล้วเพื่อละไม่ให้เหลือ ซึ่งกามราค
+ 4-44       234   219 | Rūparāgaarūparāgamānauddhaccaavijjāya anavasesappahānāy || บุคคลปฏิบัติแล้ว เพื่อไม่ให้เหลือซึ่งรูปราคะ 
+*4-45       297   698 | Katamo ca puggalo kodhano? Tattha katamo kodho? Yo kodh || [๕๘] บุคคลผู้มักโกรธ เป็นไฉน ความโกรธ ในข้อนั
+*4-46       318   543 | Katamo ca puggalo upanāhī? Tattha katamo upanāho? Pubba || [๕๙] บุคคลผู้มักลบหลู่บุญคุณของผู้อื่น เป็นไฉ
+*4-47       212    32 | Katamo ca puggalo makkhī? Tattha katamo makkho? Yo makk || [๖๐] บุคคลผู้มีความริษยา เป็นไฉน
+ 4-48       227   280 | Katamo ca puggalo paḷāsī? Tattha katamo paḷāso? Yo paḷā || ความริษยา ในข้อนั้นเป็นไฉน ความริษยา กิริยาที
+*4-49       248    29 | Katamo ca puggalo issukī? Tattha katamā issā? Yā paralā || บุคคลผู้มีความตระหนี่ เป็นไฉน
+ 4-50       382   348 | Katamo ca puggalo maccharī? Tattha katamaṃ macchariyaṃ? || ความตระหนี่ ในข้อนั้นเป็นไฉน ความตระหนี่มี ๕ 
+ 4-51       280   297 | Katamo ca puggalo saṭho? Tattha katamaṃ sāṭheyyaṃ? Idhe || [๖๑] บุคคลผู้โอ้อวด เป็นไฉน ความโอ้อวด ในข้อน
+*4-52       554    23 | Katamo ca puggalo māyāvī? Tattha katamā māyā? Idhekacco || บุคคลผู้มีมารยา เป็นไฉน
+*4-53       208   539 | Katamo ca puggalo ahiriko? Tattha katamaṃ ahirikaṃ? Yaṃ || มารยา ในข้อนั้นเป็นไฉน บุคคลบางคนในโลกนี้ ประ
+*4-54       221   460 | Katamo ca puggalo anottappī? Tattha katamaṃ anottappaṃ? || [๖๒] บุคคลผู้ไม่มีหิริ เป็นไฉน ความไม่มีหิริ 
+ 4-55       277   395 | Katamo ca puggalo dubbaco? Tattha katamo dovacassatā? S || [๖๓] บุคคลผู้ว่ายาก เป็นไฉน ความเป็นผู้ว่ายาก
+ 4-56       282   335 | Katamo ca puggalo pāpamitto? Tattha katamā pāpamittatā? || ความเป็นผู้มีมิตรชั่ว ในข้อนั้นเป็นไฉน บุคคลเ
+ 4-57       906  1159 | Katamo ca puggalo indriyesu aguttadvāro? Tattha katamā  || [๖๔] บุคคลผู้มีทวารอันไม่คุ้มครอง แล้วในอินทร
+*4-58       323    35 | Katamo ca puggalo bhojane amattaññū? Tattha katamā bhoj || บุคคลไม่รู้จักประมาณในโภชนะ เป็นไฉน
+ 4-59       231   383 | Katamo ca puggalo muṭṭhassati? Tattha katamaṃ muṭṭhassa || ความเป็นผู้ไม่รู้จักประมาณในโภชนะ ในข้อนั้นเป
+*4-60       428   808 | Katamo ca puggalo asampajāno? Tattha katamaṃ asampajaññ || [๖๕] บุคคลผู้มีสติหลง เป็นไฉน ความเป็นผู้มีสต
+ 4-61       233   251 | Katamo ca puggalo sīlavipanno? Tattha katamā sīlavipatt || [๖๖] บุคคลผู้มีศีลวิบัติ เป็นไฉน ศีลวิบัติ ใน
+ 4-62       720   814 | Katamo ca puggalo diṭṭhivipanno? Tattha katamā diṭṭhivi || บุคคลผู้มีทิฐิวิบัติ เป็นไฉน ↩️ ทิฐิวิบัติ ใน
+*4-63       138   237 | Katamo ca puggalo ajjhattasaṃyojano? Yassa puggalassa p || [๖๗] บุคคลมีสัญโญชน์ภายใน เป็นไฉน โอรัมภาคิยส
+*4-64       140    28 | Katamo ca puggalo bahiddhāsaṃyojano? Yassa puggalassa p || [๖๘] บุคคลผู้ไม่โกรธ เป็นไฉน
+*4-65       293   670 | Katamo ca puggalo akkodhano? Tattha katamo kodho? Yo ko || ความโกรธ ในข้อนั้นเป็นไฉน ความโกรธ กิริยาที่โ
+*4-66       308   594 | Katamo ca puggalo anupanāhī? Tattha katamo upanāho? Pub || [๖๙] บุคคลผู้ไม่ลบหลู่บุญคุณผู้อื่น เป็นไฉน ค
+*4-67       206    35 | Katamo ca puggalo amakkhī? Tattha katamo makkho? Yo mak || [๗๐] บุคคลผู้ไม่มีความริษยา เป็นไฉน
+*4-68       227     1 | Katamo ca puggalo apaḷāsī? Tattha katamo paḷāso? Yo paḷ || -
+ 4-69       239   281 | Katamo ca puggalo anissukī? Tattha katamā issā? Yā para || ความริษยา ในข้อนั้นเป็นไฉน ความริษยา กิริยาที
+*4-70       381    32 | Katamo ca pugalo amaccharī? Tattha katamaṃ macchariyaṃ? || บุคคลผู้ไม่มีความตระหนี่ เป็นไฉน
+ 4-71       268   355 | Katamo ca puggalo asaṭho? Tattha katamaṃ sāṭheyyaṃ? Idh || ความตระหนี่ ในข้อนั้นเป็นไฉน ความตระหนี่ ๕ ปร
+*4-72       563   331 | Katamo ca puggalo amāyāvī? Tattha katamā māyā? Idhekacc || [๗๑] บุคคลผู้ไม่โอ้อวด เป็นไฉน ↩️ ความโอ้อวด 
+*4-73       188   554 | Katamo ca puggalo hirimā? Tattha katamā hirī? Yaṃ hirīy || มายา ในข้อนั้นเป็นไฉน บุคคลบางคนในโลกนี้ ประพ
+*4-74       205   384 | Katamo ca puggalo ottappī? Tattha katamaṃ ottappaṃ? Yaṃ || [๗๒] บุคคลมีหิริ เป็นไฉน ความละอาย ในข้อนั้น 
+ 4-75       277   386 | Katamo ca puggalo suvaco? Tattha katamā sovacassatā? Sa || [๗๓] บุคคลผู้ว่าง่าย เป็นไฉน ความเป็นผู้ว่าง่
+ 4-76       298   301 | Katamo ca puggalo kalyāṇamitto? Tattha katamā kalyāṇami || ความเป็นผู้มีมิตรดี ในข้อนั้นเป็นไฉน บุคคลเหล
+ 4-77       885  1152 | Katamo ca puggalo indriyesu guttadvāro? Tattha katamā i || [๗๔] บุคคลมีทวารอันคุ้มครองแล้วในอินทรีย์ทั้ง
+ 4-78       535   722 | Katamo ca puggalo bhojane mattaññū? Tattha katamā bhoja || ความเป็นผู้รู้จักประมาณในโภชนะ ในข้อนั้นเป็นไ
+ 4-79       238   293 | Katamo ca puggalo upaṭṭhitassati? Tattha katamā sati? Y || [๗๕] บุคคลผู้มีสติอันเข้าไปตั้งไว้แล้ว เป็นไฉ
+ 4-80       465   581 | Katamo ca puggalo sampajāno? Tattha katamaṃ sampajaññaṃ || บุคคลผู้มีสัมปชัญญะ เป็นไฉน สัมปชัญญะ ในข้อนั
+ 4-81       239   335 | Katamo ca puggalo sīlasampanno? Tattha katamā sīlasampa || [๗๖] บุคคลผู้ถึงพร้อมด้วยศีล เป็นไฉน ความถึงพ
+ 4-82       541   544 | Katamo ca puggalo diṭṭhisampanno? Tattha katamā diṭṭhis || ความถึงพร้อมด้วยทิฐิ ในข้อนั้น เป็นไฉน ความรอ
+ 4-83       114   109 | Katame dve puggalā dullabhā lokasmiṃ? Yo ca pubbakārī,  || [๗๗] บุคคลหาได้ยากในโลก ๒ จำพวก เป็นไฉน บุพพก
+ 4-84       129    96 | Katame dve puggalā duttappayā? Yo ca laddhaṃ laddhaṃ ni || [๗๘] บุคคลให้อิ่มได้ยาก ๒ จำพวก เป็นไฉน ผู้ที
+*4-85       133    30 | Katame dve puggalā sutappayā? Yo ca laddhaṃ laddhaṃ na  || บุคคล ๒ จำพวกนี้ ให้อิ่มได้ยาก
+ 4-86       169   135 | Katamesaṃ dvinnaṃ puggalānaṃ āsavā vaḍḍhanti? Yo ca na  || [๗๙] บุคคลให้อิ่มได้ง่าย ๒ จำพวก เป็นไฉน ผู้ท
+ 4-87       175   189 | Katamesaṃ dvinnaṃ puggalānaṃ āsavā na vaḍḍhanti? Yo ca  || [๘๐] อาสวะทั้งหลายย่อมเจริญแก่บุคคล ๒ จำพวก เ
+ 4-88       171   196 | Katamo ca puggalo hīnādhimutto? Idhekacco puggalo dussī || [๘๑] อาสวะทั้งหลายย่อมไม่เจริญแก่บุคคล ๒ จำพว
+*4-89       182   364 | Katamo ca puggalo paṇītādhimutto? Idhekacco puggalo sīl || [๘๒] บุคคลมีอัธยาศัยเลว เป็นไฉน บุคคลบางคนในโ
+ 4-90       144   206 | Katamo ca puggalo titto? Paccekasambuddhā[^d29] ye ca t || [๘๓] บุคคลผู้อิ่มแล้ว เป็นไฉน พระปัจเจกพุทธเจ
+ 4-91       543   810 | Katamo ca puggalo nirāso? Idhekacco puggalo dussīlo hot || **บุคคล ๓ จำพวก** [๘๔] บุคคลผู้ไม่มีความหวัง 
+*4-92       414  1355 | Katamo ca puggalo āsaṃso? Idhekacco puggalo sīlavā hoti || บุคคลผู้มีความหวัง เป็นไฉน บุคคลบางคนในโลกนี้
+*4-93       582  1007 | Katamo ca puggalo vigatāso? Idhekacco puggalo āsavānaṃ  || [๘๕] คนไข้ ๓ จำพวก คนไข้บางคนในโลกนี้ ได้โภชน
+*4-94      2181  1295 | Tattha katame tayo gilānūpamā puggalā? Tayo gilānā – id || [๘๖] บุคคลเปรียบด้วยคนไข้ ๓ จำพวก มีปรากฏอยู่
+ 4-95       175   189 | Katamo ca puggalo kāyasakkhī? Idhekacco puggalo aṭṭha v || [๘๗] บุคคลชื่อว่า กายสักขี เป็นไฉน บุคคลบางคน
+*4-96       393    31 | Katamo ca puggalo diṭṭhippatto? Idhekacco puggalo "idaṃ || บุคคลชื่อว่า ทิฏฐิปัตตะ เป็นไฉน
+ 4-97       279   403 | Katamo ca puggalo saddhāvimutto? Idhekacco puggalo "ida || บุคคลบางคนในโลกนี้ ย่อมรู้ตามความเป็นจริงว่า 
+*4-98       464    31 | Katamo ca puggalo gūthabhāṇī? Idhekacco puggalo musāvād || บุคคลชื่อว่า สัทธาวิมุต เป็นไฉน
+ 4-99       486   325 | Katamo ca puggalo pupphabhāṇī? Idhekacco puggalo musāvā || บุคคลบางคนในโลกนี้ ย่อมรู้ตามความเป็นจริงว่า 
+*4-100      197  1394 | Katamo ca puggalo madhubhāṇī? Idhekacco puggalo yā sā v || [๘๘] บุคคลผู้มีวาทะเหมือนคูถ เป็นไฉน บุคคลบาง
+*4-101      508    40 | Katamo ca puggalo arukūpamacitto? Idhekacco puggalo kod || [๘๙] บุคคลมีจิตเหมือนแผลเรื้อรัง เป็นไฉน
+ 4-102      584   534 | Katamo ca puggalo vijjūpamacitto? Idhekacco puggalo "id || บุคคลบางคนในโลกนี้ เป็นผู้มักโกรธ มากไปด้วยคว
+*4-103      417    30 | Katamo ca puggalo vajirūpamacitto? Idhekacco puggalo ās || บุคคลมีจิตเหมือนฟ้าแลบ เป็นไฉน
+*4-104      378  1091 | Katamo ca puggalo andho? Idhekaccassa puggalassa tathār || บุคคลบางคนในโลกนี้ ย่อมรู้ชัดตามความเป็นจริงว
+*4-105      384    24 | Katamo ca puggalo ekacakkhu? Idhekaccassa puggalassa ta || [๙๐] บุคคลผู้บอด เป็นไฉน
+ 4-106      380   389 | Katamo ca puggalo dvicakkhu? Idhekaccassa puggalassa ta || บุคคลพึงได้โภคะที่ตนยังไม่ได้ หรือพึงกระทำโภค
+ 4-107     1123   787 | Katamo ca puggalo avakujjapañño? Idhekacco puggalo ārām || บุคคลพึงได้โภคะที่ตนยังไม่ได้ หรือพึงกระทำโภค
+*4-108     1179  3145 | Katamo ca puggalo ucchaṅgapañño? Idhekacco puggalo ārām || [๙๑] บุคคลมีปัญญาดังหม้อคว่ำ เป็นไฉน ↩️ บุคคล
+*4-109     1073    50 | Katamo ca puggalo puthupañño? Idhekacco puggalo ārāmaṃ  || [๙๒] บุคคลมีราคะยังไม่ไปปราศแล้วในกามและภพ เป
+ 4-110      128    81 | Katamo ca puggalo kāmesu ca bhavesu ca avītarāgo? Sotāp || พระโสดาบันและสกทาคามีบุคคลเหล่านี้ เรียกว่าบุ
+ 4-111      122   190 | Katamo ca puggalo kāmesu vītarāgo, bhavesu avītarāgo? A || บุคคลมีราคะไปปราศแล้วในกาม แต่มีราคะยังไม่ไปป
+*4-112      110    54 | Katamo ca puggalo kāmesu ca bhavesu ca vītarāgo? Arahā  || พระอรหันต์ นี้เรียกว่า บุคคลมีราคะไปปราศแล้วใ
+*4-113      341  1221 | Katamo ca puggalo pāsāṇalekhūpamo? Idhekacco puggalo ab || [๙๓] บุคคลเหมือนรอยขีดในหิน เป็นไฉน บุคคลบางค
+ 4-114      358   305 | Katamo ca puggalo pathavilekhūpamo? Idhekacco puggalo a || [๙๔] ผ้าป่าน ๓ ชนิด คือ ผ้าแม้ยังใหม่ที่มีสีไ
+ 4-115      441   740 | Katamo ca puggalo udakalekhūpamo? Idhekacco puggalo āgā || [๙๕] บุคคลเปรียบด้วยผ้าป่าน ๓ จำพวกเหล่านี้ ม
+*4-116     1896  1024 | Tattha katame tayo potthakūpamā puggalā? Tayo potthakā  || แม้หากว่า ภิกษุชั้นพระเถระ เป็นผู้ทุศีล มีธรร
+*4-117     1932    71 | Tattha katame tayo kāsikavatthūpamā puggalā? Tīṇi kāsik || [๙๖] ผ้ากาสี ๓ ชนิด คือ ผ้ากาสีแม้ใหม่ก็มีสีง
+ 4-118      192   209 | Katamo ca puggalo suppameyyo? Idhekacco puggalo uddhato || ผ้ากาสีแม้กลางเก่ากลางใหม่ก็มีสีงาม นุ่งห่มสบ
+*4-119      198  1887 | Katamo ca puggalo duppameyyo? Idhekacco puggalo anuddha || [๙๗] บุคคลเปรียบด้วยผ้าแคว้นกาสี ๓ จำพวกเหล่า
+*4-120      196    33 | Katamo ca puggalo appameyyo? Idhekacco puggalo āsavānaṃ || [๙๘] บุคคลที่ประมาณได้ยาก เป็นไฉน
+*4-121      216   485 | Katamo ca puggalo na sevitabbo na bhajitabbo na payirup || บุคคลบางคนในโลกนี้ เป็นผู้ไม่ฟุ้งซ่าน เป็นผู้
+*4-122      598   208 | Katamo ca puggalo sevitabbo bhajitabbo payirupāsitabbo? || [๙๙] บุคคลไม่ควรสมาคม ไม่ควรคบ ไม่ควรเข้าใกล้
+ 4-123      637   764 | Katamo ca puggalo sakkatvā garuṃ katvā sevitabbo bhajit || บุคคลควรสมาคม ควรคบ ควรเข้าใกล้ เป็นไฉน บุคคล
+*4-124      827    51 | Katamo ca puggalo jigucchitabbo na sevitabbo na bhajita || บุคคลที่ควรสักการะเคารพ สมาคม คบหา เข้าใกล้ เ
+*4-125     1255   556 | Katamo ca puggalo ajjhupekkhitabbo na sevitabbo na bhaj || บุคคลบางคนในโลกนี้ เป็นผู้ยิ่งด้วยศีล สมาธิ ป
+*4-126      401    64 | Katamo ca puggalo sevitabbo bhajitabbo payirupāsitabbo? || [๑๐๐] บุคคลควรเกลียด ไม่ควรสมาคม ไม่ควรคบ ไม่
+*4-127      206   853 | Katamo ca puggalo sīlesu paripūrakārī, samādhismiṃ matt || บุคคลบางคนในโลกนี้ เป็นผู้ทุศีล มีธรรมอันลามก
+*4-128      196  1734 | Katamo ca puggalo sīlesu ca paripūrakārī, samādhismiñca || บุคคลที่ควรเฉยๆ เสีย ไม่ควรสมาคม ไม่ควรคบ ไม่
+*4-129      200   585 | Katamo ca puggalo sīlesu ca paripūrakārī, samādhismiñca || [๑๐๑] บุคคลผู้มีปกติกระทำให้บริบูรณ์ในศีล มีป
+ 4-130      869   811 | Tattha katame tayo satthāro? Idhekacco satthā kāmānaṃ p || [๑๐๒] ในศาสดาเหล่านั้น ศาสดา ๓ จำพวก เป็นไฉน 
+ 4-131      969  1263 | Tattha katame aparepi tayo satthāro? Idhekacco satthā d || [๑๐๓] บรรดาศาสดาเหล่านั้น ศาสดา ๓ จำพวก แม้อื
+ 4-132      189   193 | Katamo ca puggalo asappuriso? Idhekacco puggalo pāṇātip || **[บุคคล ๔ จำพวก]** [๑๐๔] คนที่เป็นอสัตบุรุษ 
+ 4-133      444   710 | Katamo ca puggalo asappurisena asappurisataro? Idhekacc || คนที่เป็นอสัตบุรุษยิ่งกว่าอสัตบุรุษ เป็นไฉน บ
+*4-134      242   501 | Katamo ca puggalo sappuriso? Idhekacco puggalo pāṇātipā || บุคคลบางคนในโลกนี้ เป็นผู้เว้นขาดจากปาณาติบาต
+*4-135      550   200 | Katamo ca puggalo sappurisena sappurisataro? Idhekacco  || [๑๐๕] คนลามก เป็นไฉน ↩️ บุคคลบางคนในโลกนี้ เป
+*4-136      278   693 | Katamo ca puggalo pāpo? Idhekacco puggalo pāṇātipātī ho || คนที่ลามกยิ่งกว่าคนลามก เป็นไฉน บุคคลบางคนในโ
+*4-137      695   223 | Katamo ca puggalo pāpena pāpataro? Idhekacco puggalo at || คนบางคนในโลกนี้ เป็นผู้เว้นขาดจากปาณาติบาต จา
+*4-138      355   894 | Katamo ca puggalo kalyāṇo? Idhekacco puggalo pāṇātipātā || คนดียิ่งกว่าคนดี เป็นไฉน คนบางคนในโลกนี้ เป็น
+*4-139      875   457 | Katamo ca puggalo kalyāṇena kalyāṇataro? Idhekacco pugg || [๑๐๖] คนมีธรรมอันลามก เป็นไฉน บุคคลบางคนในโลก
+ 4-140      139   114 | Katamo ca puggalo pāpadhammo? Idhekacco puggalo pāṇātip || คนบางคนในโลกนี้ เป็นผู้เว้นขาดจากปาณาติบาต จา
+ 4-141      297   265 | Katamo ca puggalo pāpadhammena pāpadhammataro? Idhekacc || คนมีธรรมงามยิ่งกว่าคนมีธรรมงาม เป็นไฉน ↩️ คนบ
+ 4-142      165   149 | Katamo ca puggalo kalyāṇadhammo? Idhekacco puggalo pāṇā || [๑๐๗] คนมีที่ติ เป็นไฉน บุคคลบางคนในโลกนี้ เป
+ 4-143      272   278 | Katamo ca puggalo kalyāṇadhammena kalyāṇadhammataro? Id || คนมีที่ติมาก เป็นไฉน คนบางคนในโลกนี้ เป็นผู้ป
+ 4-144      197   232 | Katamo ca puggalo sāvajjo? Idhekacco puggalo sāvajjena  || บุคคลบางคนในโลกนี้ ประกอบด้วยกายกรรมที่ไม่มีโ
+*4-145      280    20 | Katamo ca puggalo vajjabahulo? Idhekacco puggalo sāvajj || คนไม่มีที่ติ เป็นไฉน
+*4-146      276   128 | Katamo ca puggalo appavajjo? Idhekacco puggalo anavajje || บุคคลบางคนในโลกนี้ ประกอบด้วยกายกรรมหาโทษมิได
+*4-147      202    33 | Katamo ca puggalo anavajjo? Idhekacco puggalo anavajjen || [๑๐๘] บุคคลผู้อุคฆติตัญญู เป็นไฉน
+ 4-148      127   105 | Katamo ca puggalo ugghaṭitaññū? Yassa puggalassa saha u || การบรรลุมรรคผล ย่อมมีแก่บุคคลใด พร้อมกับเวลาท
+*4-149      162    28 | Katamo ca puggalo vipañcitaññū? Yassa puggalassa saṃkhi || บุคคลผู้วิปัญจิตัญญู เป็นไฉน
+*4-150      193   468 | Katamo ca puggalo neyyo? Yassa puggalassa uddesato pari || การบรรลุมรรคผล ย่อมมีแก่บุคคลใด ในเมื่อท่านจำ
+*4-151      185   621 | Katamo ca puggalo padaparamo? Yassa puggalassa bahumpi  || [๑๐๙] บุคคลผู้โต้ตอบถูกต้องแต่ไม่ว่องไว เป็นไ
+*4-152      189   982 | Katamo ca puggalo yuttappaṭibhāno[^d51][^f21] no muttap || [๑๑๐] บุคคลเป็นธรรมกถึก ๔ จำพวก เป็นไฉน ธรรมก
+*4-153      177    64 | Katamo ca puggalo muttappaṭibhāno no yuttappaṭibhāno? I || [๑๑๑] วลาหก ๔ อย่าง ฟ้าร้องฝนไม่ตก ↩️ ฝนตกฟ้า
+*4-154      184   575 | Katamo ca puggalo yuttappaṭibhāno ca muttappaṭibhāno ca || **ฟ้าไม่ร้องฝนไม่ตก** [๑๑๒] บุคคลเปรียบด้วยวล
+*4-155      193   389 | Katamo ca puggalo neva yuttappaṭibhāno no muttappaṭibhā || บุคคลบางคนในโลกนี้ เป็นผู้พูดด้วยทำด้วย อย่าง
+*4-156      797    17 | Tattha katame cattāro dhammakathikā puggalā? Idhekacco  || [๑๑๓] หนู ๔ จำพวก
+*4-157     1179    79 | Tattha katame cattāro valāhakūpamā puggalā? Cattāro val || **หนูที่ขุดรูไว้ แต่ไม่อยู่** หนูที่อยู่ แต่ม
+ 4-158     2377  1886 | Tattha katame cattāro mūsikūpamā puggalā? Catasso mūsik || **หนูที่ทั้งไม่ขุดรู ทั้งไม่อยู่** [๑๑๔] บุคค
+*4-159     2039   105 | Tattha katame cattāro ambūpamā puggalā? Cattāri ambāni  || [๑๑๕] มะม่วง ๔ ชนิด มะม่วงดิบ แต่สีเป็นมะม่วง
+ 4-160     1790  1546 | Tattha katame cattāro kumbhūpamā puggalā? Cattāro kumbh || **มะม่วงสุก สีก็เป็นมะม่วงสุก** [๑๑๖] บุคคลเป
+*4-161     1993   459 | Tattha katame cattāro udakarahadūpamā puggalā? Cattāro  || บุคคลบางคนในโลกนี้ มีการก้าวไปข้างหน้า ถอยหลั
+*4-162     1524    30 | Tattha katame cattāro balībaddūpamā puggalā? Cattāro ba || [๑๑๗] หม้อ ๔ ชนิด หม้อเปล่าปิด
+*4-163     1462    30 | Tattha katame cattāro āsīvisūpamā puggalā? Cattāro āsīv || **หม้อเต็มเปิด** หม้อเปล่าเปิด
+ 4-164     1171  1544 | Kathañca puggalo ananuvicca apariyogāhetvā avaṇṇārahass || **หม้อเต็มปิด** [๑๑๘] บุคคลเปรียบด้วยหม้อ ๔ ช
+*4-165     1147    75 | Kathañca puggalo anuvicca pariyogāhetvā avaṇṇārahassa a || [๑๑๙] ห้วงน้ำ ๔ ชนิด ห้วงน้ำตื้นเงาลึก ห้วงน้
+ 4-166     1860  1529 | Kathañca puggalo avaṇṇārahassa avaṇṇaṃ bhāsitā hoti bhū || **ห้วงน้ำลึกเงาลึก** [๑๒๐] บุคคลเปรียบด้วยห้ว
+*4-167      688    45 | Katamo ca puggalo uṭṭhānaphalūpajīvī no puññaphalūpajīv || [๑๒๑] โคถึก ๔ จำพวก โคดุพวกของตน ไม่ดุพวกอื่น
+*4-168     2738    60 | Kathañca puggalo tamo hoti tamaparāyano? Idhekacco pugg || **โคดุพวกอื่น ไม่ดุพวกของตน** โคดุทั้งพวกของต
+*4-169      270  1400 | Kathañca puggalo oṇatoṇato hoti…pe… evaṃ puggalo oṇatoṇ || **โคไม่ดุทั้งพวกของตน ไม่ดุทั้งพวกอื่น** [๑๒๒
+*4-170     1305   120 | Tattha katame cattāro rukkhūpamā puggalā? Cattāro rukkh || [๑๒๓] อสรพิษ ๔ จำพวก อสรพิษมีพิษแล่นเร็ว แต่ไ
+*4-171      455  1413 | Katamo ca puggalo rūpappamāṇo rūpappasanno? Idhekacco p || **อสรพิษมีพิษไม่แล่นเร็วด้วย มีพิษไม่ร้ายด้วย
+*4-172      480   930 | Katamo ca puggalo lūkhappamāṇo lūkhappasanno? Idhekacco || [๑๒๕] บุคคลไม่ใคร่ครวญไม่ไตร่ตรองแล้ว พูดสรรเ
+*4-173     1952   201 | Kathañca puggalo attahitāya paṭipanno hoti no parahitāy || บุคคลบางคนในโลกนี้ ยังความไม่เลื่อมใสให้เกิดข
+*4-174     1831  1086 | Kathañca puggalo attantapo hoti attaparitāpanānuyogaman || [๑๒๖] บุคคลใคร่ครวญไตร่ตรองแล้ว พูดติเตียนคนท
+*4-175      281  1608 | Kathañca puggalo parantapo hoti paraparitāpanānuyogaman || [๑๒๗] บุคคลพูดติเตียนคนที่ควรติเตียนจริงแท้ตา
+ 4-176     1332   924 | Kathañca puggalo attantapo ca hoti attaparitāpanānuyoga || [๑๒๘] บุคคลดำรงชีพอยู่ด้วยผลแห่งความหมั่น มิใ
+*4-177     1332  2716 | Kathañca puggalo neva attantapo ca hoti na attaparitāpa || [๑๒๙] บุคคลผู้มืดมามืดไป เป็นไฉน ↩️ บุคคลบางค
+*4-178     1099   326 | So evaṃ pabbajito samāno bhikkhūnaṃ sikkhāsājīvasamāpan || [๑๓๐] บุคคลผู้ต่ำมาต่ำไป เป็นไฉน ฯลฯ บุคคลอย่
+*4-179      849   117 | So bījagāmabhūtagāmasamārambhā paṭivirato hoti, ekabhat || [๑๓๑] ต้นไม้ ๔ ชนิด คือ ↩️ ไม้กระพี้ แต่บริวา
+*4-180      411  1322 | So santuṭṭho hoti kāyaparihārikena cīvarena kucchiparih || **ไม้มีแก่น บริวารก็มีแก่น** [๑๓๒] บุคคลเปรีย
+ 4-181      707  1130 | So cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañja || [๑๓๓] บุคคลผู้ถือรูปเป็นประมาณ เลื่อมใสในรูป 
+*4-182     1276  2182 | So abhikkante paṭikkante sampajānakārī hoti, ālokite vi || [๑๓๔] บุคคลปฏิบัติเพื่อประโยชน์ตน  ไม่ปฏิบัติ
+*4-183     1480  3106 | So ime pañca nīvaraṇe pahāya cetaso upakkilese paññāya  || [๑๓๕] บุคคลทำตนให้เดือดร้อน ขวนขวายประกอบสิ่ง
+ 4-184      964  1337 | So evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe v || บุคคลบางคนในโลกนี้ เป็นกษัตริย์ผู้พระราชาได้ร
+*4-185     1005  9414 | So evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe v || บุคคลที่ไม่ทำตนให้เดือดร้อน และไม่ขวนขวายประก
+ 4-186      355   291 | Katamo ca puggalo sarāgo? Yassa puggalassa rāgo appahīn || [๑๓๖] บุคคลมีราคะ เป็นไฉน บุคคลใดละราคะยังไม่
+ 4-187     1242  1186 | Kathañca puggalo lābhī hoti ajjhattaṃ cetosamathassa, n || [๑๓๗] บุคคลผู้ได้เจโตสมถะในภายใน แต่ไม่ได้ปัญ
+ 4-188      813   805 | Katamo ca puggalo anusotagāmī? Idhekacco puggalo kāme c || [๑๓๘] บุคคลไปตามกระแส เป็นไฉน บุคคลบางคนในโลก
+ 4-189     1251  1199 | Kathañca puggalo appassuto hoti sutena anupapanno? Idhe || [๑๓๙] บุคคลผู้มีสุตะน้อย และไม่ได้ประโยชน์เพร
+ 4-190      829   977 | Katamo ca puggalo samaṇamacalo? Idhekacco puggalo tiṇṇa || [๑๔๐] บุคคลผู้เป็นสมณะไม่หวั่นไหว เป็นไฉ น ↩️
+ 4-191     1762  2153 | Tatra yvāyaṃ puggalo ārabhati ca vippaṭisārī ca hoti, t || **[บุคคล ๕ จำพวก]** ↩️ [๑๔๑] บรรดาบุคคลที่ได้
+ 4-192      932   993 | Kathañca puggalo datvā avajānāti? Idhekacco puggalo yas || [๑๔๒] บุคคลให้แล้วดูหมิ่น เป็นไฉน ↩️ บุคคลบาง
+*4-193     1292   474 | Tattha katame pañca yodhājīvūpamā puggalā? Pañca yodhāj || [๑๔๓] นักรบอาชีพ ๕ จำพวก ↩️ นักรบบางคนในโลกนี
+ 4-194      839   937 | Evamevaṃ pañcime yodhājīvūpamā puggalā santo saṃvijjamā || นักรบอาชีพอื่นยังมีอยู่อีก คือ นักรบอาชีพบางค
+ 4-195      943   945 | Puna caparaṃ idhekacco bhikkhu sahati rajaggaṃ, api ca  || [๑๔๔] บุคคลเปรียบด้วยนักรบอาชีพ ๕ จำพวกเหล่าน
+*4-196      880  2762 | Puna caparaṃ idhekacco bhikkhu sahati rajaggaṃ sahati d || ภิกษุจำพวกอื่นยังมีอยู่อีก คือภิกษุบางรูปในศา
+*4-197      682  2613 | Puna caparaṃ idhekacco bhikkhu sahati rajaggaṃ sahati d || ภิกษุจำพวกอื่นยังมีอยู่อีก คือภิกษุบางรูปในศา
+*4-198     2684  1474 | Puna caparaṃ idhekacco bhikkhu sahati rajaggaṃ sahati d || [๑๔๕] บรรดาภิกษุเหล่านั้น ภิกษุถือบิณฑบาตเป็น
+*4-199      962    47 | Tattha katame pañca piṇḍapātikā? Mandattā momūhattā piṇ || เหล่านี้ชื่อว่า ภิกษุถือบิณฑบาตเป็นวัตร ๕ จำพ
+*4-200      218  1899 | Tattha katame pañca khalupacchābhattikā…pe… pañca ekāsa || [๑๔๖] ภิกษุถือห้ามภัตรอันนำมาถวาย ต่อภายหลังเ
+*4-201      909    14 | Tattha katame pañca sosānikā? Mandattā momūhattā sosāni || ปัญจกนิทเทส จบ
+ 4-202     1108  1511 | Tatra yvāyaṃ puggalo pubbe ananussutesu dhammesu sāmaṃ  || **[บุคคล ๖ จำพวก]** ↩️ [๑๔๗] บรรดาบุคคลเหล่าน
+ 4-203     2865  3060 | Kathañca puggalo sakiṃ nimuggo nimuggova hoti? Idhekacc || **[บุคคล ๗ จำพวก]** ↩️ [๑๔๘] บุคคลจมแล้วคราวเ
+*4-204      180    39 | Katamo ca puggalo ubhatobhāgavimutto? Idhekacco puggalo || [๑๔๙] บุคคลผู้เป็นอุภโตภาควิมุต เป็นไฉน
+*4-205       91   316 | Katamo ca puggalo paññāvimutto…pe… kāyasakkhī… diṭṭhipp || บุคคลบางคนในโลกนี้ ถูกต้องวิโมกข์ ๘ ด้วยกาย ส
+ 4-206      313   287 | Katamo ca puggalo saddhānusārī? Yassa puggalassa sotāpa || สัทธินทรีย์ของบุคคลใด ผู้ปฏิบัติเพื่อทำให้แจ้
+ 4-207      358   421 | Tattha katame cattāro maggasamaṅgino, cattāro phalasama || **[บุคคล ๘ จำพวก]** [๑๕๐] บุคคลผู้พร้อมเพียงด
+ 4-208     2194  2470 | Katamo ca puggalo sammāsambuddho? Idhekacco puggalo pub || **[บุคคล ๙ จำพวก]** [๑๕๑] บุคคลผู้เป็นพระสัมม
+ 4-209      446   709 | Katamesaṃ pañcannaṃ idha niṭṭhā? Sattakkhattuparamassa  || **[บุคคล ๑๐ จำพวก]** [๑๕๒] ความสำเร็จในกามาวจ
