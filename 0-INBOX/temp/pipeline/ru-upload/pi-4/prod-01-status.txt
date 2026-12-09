@@ -1,0 +1,16 @@
+## main
+[locked.py] waiting for the lock (0s): 22752 10:39:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env test
+[locked.py] waiting for the lock (60s): 27372 10:39:54 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --env testing --only 
+
+1 notes on prod:
+  content-patchable         1   -> update --only content
+
+content-patchable                        pi-4-russian-plain
+                                          content-patchable: 94 edit(s) in place, every segment boundary kept
+## subtitle
+
+1 notes on prod:
+  new                       1   -> push
+
+new                                      pi-4-russian-plain-subtitle
+                                          new: not on prod

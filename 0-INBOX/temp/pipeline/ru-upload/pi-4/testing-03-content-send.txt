@@ -1,0 +1,5 @@
+send   pi-4-russian-plain
+         PATCH /v2/editions/ficAU92xfHtIoXlx15HuZ/content × 94  (in place)
+           94 edit(s) applied; content and spans read back equal
+
+translation update on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

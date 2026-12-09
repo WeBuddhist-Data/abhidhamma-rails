@@ -1,0 +1,9 @@
+[locked.py] waiting for the lock (0s): 4620 10:44:12 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing
+plan   pi-4-russian-plain-subtitle
+         POST /v2/texts  (Описание типов людей - простой русский (, translation_of 4kOhGtTywx0WlV69cILgC)
+         POST /v2/texts/<text>/editions  (168938 chars, 1195 segments)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+         POST /v2/editions/<edition>/durchens  (11)
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

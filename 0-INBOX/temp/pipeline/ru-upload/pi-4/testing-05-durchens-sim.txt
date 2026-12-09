@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 17168 10:35:31 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --env testing --only 
+plan   pi-4-russian-plain
+         POST /v2/editions/<edition>/durchens  (11)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

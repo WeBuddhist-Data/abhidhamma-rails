@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 3708 10:42:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing --yes 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burme
+
+1 notes on prod:
+  durchens-missing          1   -> push --only durchens
+
+durchens-missing                         pi-4-russian-plain
+                                          durchens-missing: 11 in the note, none on the environment

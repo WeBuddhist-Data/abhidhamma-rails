@@ -1,0 +1,16 @@
+[locked.py] waiting for the lock (0s): 23696 10:22:24 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env testing
+[locked.py] waiting for the lock (60s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (120s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (180s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (240s): 21708 10:25:53 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (300s): 21708 10:25:53 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (360s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+[locked.py] waiting for the lock (420s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+[locked.py] waiting for the lock (480s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+[locked.py] waiting for the lock (540s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (600s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (660s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+plan   pi-4-russian-plain
+         PATCH /v2/editions/ficAU92xfHtIoXlx15HuZ/content × 94  (in place)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

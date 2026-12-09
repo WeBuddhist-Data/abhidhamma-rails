@@ -1,0 +1,19 @@
+## main
+[locked.py] waiting for the lock (0s): 9236 10:17:50 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Trans
+[locked.py] waiting for the lock (60s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+[locked.py] waiting for the lock (120s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+[locked.py] waiting for the lock (180s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+[locked.py] waiting for the lock (240s): 26420 10:21:51 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env testing
+
+1 notes on testing:
+  content-patchable         1   -> update --only content
+
+content-patchable                        pi-4-russian-plain
+                                          content-patchable: 94 edit(s) in place, every segment boundary kept
+## subtitle
+
+1 notes on testing:
+  new                       1   -> push
+
+new                                      pi-4-russian-plain-subtitle
+                                          new: not on testing
