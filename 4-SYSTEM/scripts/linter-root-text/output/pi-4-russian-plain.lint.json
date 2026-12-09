@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md",
-  "validated_at": "2026-12-09T05:38:52.161340+00:00",
+  "validated_at": "2026-12-09T09:26:35.118133+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,7 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-4.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
-    "durchens: 11 from 11 durchen definition(s); footnotes: 0 from 0 footnote definition(s), placed by position",
+    "durchens: 11 from 11 durchen definition(s); footnotes: 1 from 1 footnote definition(s), placed by position",
     "toc: 24 headers found"
   ],
   "warnings": [
