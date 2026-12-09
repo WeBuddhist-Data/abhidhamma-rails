@@ -1,0 +1,228 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "In the Abhidhamma Piṭaka"
+      },
+      "span": {
+        "start": 66,
+        "end": 177303
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "The Description of Persons"
+          },
+          "span": {
+            "start": 66,
+            "end": 177303
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "Matrix"
+              },
+              "span": {
+                "start": 66,
+                "end": 17321
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Matrix of Single Types"
+                  },
+                  "span": {
+                    "start": 66,
+                    "end": 4166
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Pairs"
+                  },
+                  "span": {
+                    "start": 4166,
+                    "end": 5710
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Threes"
+                  },
+                  "span": {
+                    "start": 5710,
+                    "end": 7840
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Fours"
+                  },
+                  "span": {
+                    "start": 7840,
+                    "end": 13342
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Fives"
+                  },
+                  "span": {
+                    "start": 13342,
+                    "end": 15096
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Sixes"
+                  },
+                  "span": {
+                    "start": 15096,
+                    "end": 16261
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Sevens"
+                  },
+                  "span": {
+                    "start": 16261,
+                    "end": 16822
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Eights"
+                  },
+                  "span": {
+                    "start": 16822,
+                    "end": 16930
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Nines"
+                  },
+                  "span": {
+                    "start": 16930,
+                    "end": 17161
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Matrix of Tens"
+                  },
+                  "span": {
+                    "start": 17161,
+                    "end": 17321
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "en": "Exposition"
+              },
+              "span": {
+                "start": 17321,
+                "end": 177303
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "en": "Description of Single Types of Persons"
+                  },
+                  "span": {
+                    "start": 17321,
+                    "end": 32357
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Pairs of Persons"
+                  },
+                  "span": {
+                    "start": 32357,
+                    "end": 52962
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Threes of Persons"
+                  },
+                  "span": {
+                    "start": 52962,
+                    "end": 84493
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Fours of Persons"
+                  },
+                  "span": {
+                    "start": 84493,
+                    "end": 150898
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Fives of Persons"
+                  },
+                  "span": {
+                    "start": 150898,
+                    "end": 167135
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Sixes of Persons"
+                  },
+                  "span": {
+                    "start": 167135,
+                    "end": 168666
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Sevens of Persons"
+                  },
+                  "span": {
+                    "start": 168666,
+                    "end": 173199
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Eights of Persons"
+                  },
+                  "span": {
+                    "start": 173199,
+                    "end": 173732
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Nines of Persons"
+                  },
+                  "span": {
+                    "start": 173732,
+                    "end": 176589
+                  }
+                },
+                {
+                  "title": {
+                    "en": "Description of Tens of Persons"
+                  },
+                  "span": {
+                    "start": 176589,
+                    "end": 177303
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

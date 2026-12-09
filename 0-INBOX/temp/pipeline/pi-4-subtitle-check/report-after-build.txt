@@ -1,0 +1,37 @@
+Pali pi-4: 250 blocks, 969 markers; Pali subtitle: 1195 text pieces
+
+== pi-4-english-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== pi-4-hindi-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== pi-4-marathi-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== pi-4-burmese-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== pi-4-russian-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== pi-4-vietnamese-plain
+  1. markers: 969 (Pali 969); blocks with a different count: 0 []; ids missing 0 []; extra 0 []
+  2. subtitle copy: present; equal to a rebuild from the main text: True; pieces differing 0
+  3. segmentation: pieces 1195 (Pali subtitle 1195); same ids in order: True; missing [] extra []; transclusions 1195, bad target 0, not followed by their piece 0
+
+== th-4-thai_tipitaka
+  1. markers: 777 (Pali 969); blocks with a different count: 26 [('4-M-1', 0, 1), ('4-52', 4, 0), ('4-58', 2, 0), ('4-69', 1, 3), ('4-70', 3, 0), ('4-96', 3, 0), ('4-98', 3, 0), ('4-101', 4, 0)]; ids missing 5 ['T-1', '4-M-0', '4-M-1-0', '4-1-0', '4-68']; extra 0 []
+  2. subtitle copy: MISSING (checking a rebuild from the main text instead)
+  3. segmentation: pieces 1001 (Pali subtitle 1195); same ids in order: False; missing ['T-1', '4-M-1', '4-52a', '4-52b', '4-52c'] extra ['4-M-1a', '4-M-1b', '4-52', '4-58', '4-69c']; transclusions 1001, bad target 28, not followed by their piece 0
+

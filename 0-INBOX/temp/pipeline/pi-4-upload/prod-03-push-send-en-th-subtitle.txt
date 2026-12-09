@@ -1,0 +1,25 @@
+[locked.py] waiting for the lock (0s): 12136 10:17:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing
+send   pi-4-english-plain-subtitle
+         POST /v2/texts  (The Description of Persons - Plain Engli, translation_of 4kOhGtTywx0WlV69cILgC)
+           text gOrGoc0M5zUbapbVMovvj (frontmatter: text_id written)
+         POST /v2/texts/<text>/editions  (177303 chars, 1195 segments)
+           edition zKClw1Fdf1mH9BcqIxTZK, 1195 segments read back (frontmatter: edition_id written)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc KqRN8Qe1xMJe6Mv9tWvbR (frontmatter: toc_id written)
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (3)
+           3 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back (frontmatter: aligned_to_edition_id written)
+send   th-4-thai_tipitaka-subtitle
+         POST /v2/texts  (ปุคคลปัญญัติปกรณ์ (subtitles), translation_of 4kOhGtTywx0WlV69cILgC)
+           text E7kZzsPOFuQyUpJIgtKqI (frontmatter: text_id written)
+         POST /v2/texts/<text>/editions  (137498 chars, 1240 segments)
+           edition ShvpGxMtWV718tHdg8bO1, 1240 segments read back (frontmatter: edition_id written)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc OXoTXXj8NfUzZnIGPjK4J (frontmatter: toc_id written)
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1349 pairs, this text -> root)
+           1349 pairs read back (frontmatter: aligned_to_edition_id written)
+
+translation push on prod: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked

@@ -1,0 +1,24 @@
+send   pi-4-english-plain-subtitle
+         POST /v2/texts  (The Description of Persons - Plain Engli, translation_of 4kOhGtTywx0WlV69cILgC)
+           text P3b56DbePrw29OrywyKq2
+         POST /v2/texts/<text>/editions  (177303 chars, 1195 segments)
+           edition YPNxKNhrPBN2jVRtS5ZzN, 1195 segments read back
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc yi2gfa6yDRhlJIRzfM2vc
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (3)
+           3 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back
+send   th-4-thai_tipitaka-subtitle
+         POST /v2/texts  (ปุคคลปัญญัติปกรณ์ (subtitles), translation_of 4kOhGtTywx0WlV69cILgC)
+           text OYuV1VYZOQAsQy6ZkdW9k
+         POST /v2/texts/<text>/editions  (137498 chars, 1240 segments)
+           edition N1vlEhySeWOZNzEiRK7Wb, 1240 segments read back
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc WVWMLflwxkG9q8ETdGqm7
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1349 pairs, this text -> root)
+           1349 pairs read back
+
+translation push on testing: 2 note(s) sent, 2 done, 0 failed, 0 not possible, 0 blocked

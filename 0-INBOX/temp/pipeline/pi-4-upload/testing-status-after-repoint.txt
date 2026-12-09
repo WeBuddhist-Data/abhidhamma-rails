@@ -1,0 +1,7 @@
+3 notes on testing:
+  ok                        1
+  resegment-needed          2   -> replace (developer only if linked)
+resegment-needed                         pi-4-hindi-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (226 -> 226 segments)
+resegment-needed                         pi-4-marathi-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (226 -> 226 segments)
