@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "3-TRANSFORMATIONS/Translations/bn-Contemporary-Bengali-Abhidhamma/pi-2-bengali-plain-subtitle.md",
-  "validated_at": "2026-12-05T05:18:47.203378+00:00",
+  "validated_at": "2026-12-09T09:26:36.128228+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -10,6 +10,7 @@
     "root_text: '1-SOURCES/Text/pi-2-subtitle.md'",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 2 from 2 footnote definition(s), placed by position",
     "toc: 430 headers found"
   ],
   "warnings": [
