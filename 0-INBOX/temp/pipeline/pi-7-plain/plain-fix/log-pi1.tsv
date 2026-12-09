@@ -1,0 +1,84 @@
+kind	rule	count	expected	pali
+family	sammāsambuddha	1	1	1
+family	puthujjana (pi-1)	23	23	23
+family	sekkha / asekkha (pi-1)	1019	1019	1381
+family	abyākata (pi-1)	3023	3023	3111
+family	kusala (pi-1)	4500	4500	5179
+family	akusala (pi-1)	2399	2399	2070
+family	vipāka (pi-1)	5055	5055	5054
+family	kamma (the profile: कम्म, also inside a word)	6250	6250	3356
+family	upādāna (pi-1)	2839	2839	2872
+family	āsava (pi-1)	2828	2828	3083
+family	kilesa (pi-1)	888	888	1863
+family	saṃyojana (pi-1)	1273	1273	1316
+family	gantha (pi-1)	1251	1251	1287
+family	kāyagantha (pi-1)	54	54	54
+family	ogha (pi-1)	43	43	43
+family	yoga (pi-1)	29	29	19
+family	nīvaraṇa (pi-1)	1058	1058	1075
+family	parāmāsa (pi-1)	803	803	836
+family	thina-middha (pi-1)	49	49	106
+family	uddhacca (pi-1)	917	917	917
+family	vicikicchā (pi-1)	911	911	911
+family	avijjā (pi-1)	122	122	122
+family	anottappa (pi-1)	36	36	36
+family	micchā (pi-1)	479	479	483
+family	sammā (pi-1)	190	190	190
+family	hetu (pi-1)	28236	28236	28192
+family	ārammaṇa (pi-1)	9354	9354	9565
+family	indriya (pi-1)	2322	2322	2322
+family	paccaya (pi-1)	83931	83931	157538
+family	kāmāvacara (pi-1)	426	426	426
+family	arūpāvacara (pi-1)	336	336	549
+family	rūpāvacara (pi-1)	385	385	221
+family	ākāsānañcāyatana (pi-2)	78	78	78
+family	viññāṇañcāyatana (pi-1)	74	74	100
+family	ākiñcaññāyatana (pi-2)	78	78	78
+family	nevasaññānāsaññāyatana (pi-2)	153	153	153
+family	khandha (pi-1)	13787	13787	13787
+family	āyatana (pi-1)	1141	1141	1524
+family	dhātu (pi-1)	440	440	441
+family	viññāṇa (pi-1)	1404	1404	1478
+family	cetanā (pi-1)	581	581	581
+family	vedanā (pi-1)	1339	1339	1339
+family	saññā (pi-1)	347	347	815
+family	nāma (pi-2)	5	5	11
+family	vitakka (pi-1)	4601	4601	4601
+family	vicāra (pi-1)	3752	3752	3752
+family	pīti (pi-1)	1246	1246	1246
+family	upekkhā (pi-1)	563	563	563
+family	sīla (pi-1)	507	507	507
+family	rūpa: matter (pi-1)	4087	4087	6413
+family	cetasika (pi-1)	608	608	608
+family	citta (pi-1)	7521	7521	6795
+family	upādā (pi-1, pi-2 «उपादाय»)	864	864	864
+family	vīriya (pi-1)	4	4	4
+family	vokāra (pi-2, pi-5: «… समूहों वाला भव»)	1	1	1
+family	phoṭṭhabba (pi-1)	321	321	321
+family	saṅkhāra (pi-1)	15	15	15
+family	paṭigha (pi-1)	87	87	96
+family	bhava (pi-1)	7	7	85
+family	sīlabbataparāmāsa (pi-1)	21	21	21
+family	sīlabbata (pi-1)	2	2	23
+family	attavādupādāna (pi-1)	4	4	4
+family	alobha / adosa / amoha (pi-1)	98	98	98
+family	kukkucca (pi-1)	2	2	2
+family	byāpāda (pi-1, as pi-4)	8	8	8
+family	dhamma (pi-1)	36214	36214	33262
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रिय-सुख)	111	111	
+rework-frame-f2m	pañhāvāra: «… धम्म, … के लिए … होती है / हैं» -> «होता है / होते हैं» (the subject's new gender)	6124	6124	
+rework-frame-m2f	pañhāvāra: «… विचिकित्सा, … के लिए … होता है / होते हैं» -> «होती है / हैं» (the subject's new gender)	423	423	
+rework-agreement (plural verb)	«होता / जाता हैं» -> «होते / जाते हैं», «हुआ हैं» -> «हुए हैं» (two subjects)	100	100	
+rework-agreement (plural verb)	«हुआ हैं» -> «हुए हैं»	0	0	
+rework-agreement (paccaya chain)	«धम्म X-प्रत्यय से… Y-प्रत्यय से उत्पन्न होती है / हो सकती है» -> «होता है / हो सकता है»	129	129	
+rework-agreement (paccaya chain)	the same, plural «होती / हो सकती हैं» -> «होते / हो सकते हैं»	1	1	
+rework-agreement (paccaya chain)	the same, three chains with a longer note inside	3	3	
+rework-agreement (frame, no comma)	«… धम्म … के लिए … प्रत्यय होती है / हैं» (धम्म before the first «के लिए») -> «होता है / होते हैं»	25	25	
+rework-agreement (time, genitive)	«अतीत / भविष्य / वर्तमान की, … धम्म» -> «का», before an oblique «धम्म के / को / पर / से» -> «के»	28	28	
+rework-agreement (time, genitive)	«अतीत / भविष्य / वर्तमान की न होने वाला / वाले» -> «का / के» (naatīto …)	56	56	
+rework-agreement (purima, genitive)	«पहले-पहले / बाद-बाद की (कुछ) कुशल / अकुशल / अव्याकृत / आलम्बन … धम्म» -> «के»	53	53	
+rework-agreement (gswap over-reach)	the modifiers of a masculine «स्कन्ध / हेतुओं / महाभूत» turned feminine by gswap: «वाली / हुई / जानी / छोड़ी, पहले-पहले की» -> «वाले / हुए / जाने / छोड़े, के»	134	134	
+rework-agreement (gswap over-reach)	«पहले-पहले / बाद-बाद की विचिकित्सा / प्रीति / उपेक्षा / सुख (के साथ होने / से रहित) वाले / स्कन्ध» -> «के» (the head is स्कन्ध)	71	71	
+rework-agreement (gswap over-reach)	«पहले-पहले की विचिकित्सा के साथ होने वाली (या औद्धत्य के साथ होने वाली) मोह» -> «का … वाला … मोह» (purimo purimo … moho)	9	9	
+rework-agreement (gswap over-reach)	«जानी वाली / वाले» -> «जाने वाली / वाले» (the oblique infinitive)	57	57	
+rework-paccaya (headings)	«अकेले-अकेले कारण», «N कारणों का मेल», «साथी कारण», «एक कारण / दो कारणों वाली शृंखला», «… के लिए कारणों की छँटाई» -> «प्रत्यय(ों)»	703	703	

@@ -1,0 +1,2315 @@
+key	pi7	pi1	pi2	pi3	pi4	pi5	pi6	first	status
+Abhidhammapiṭake	अभिधम्म पिटक	अभिधम्म पिटक	अभिधम्म पिटक	अभिधम्म पिटक	अभिधम्म पिटक	अभिधम्म पिटक		1	same
+Paṭṭhānapāḷi	कारण-संबंध								new
+Hetupaccayoti	मुळाचा आधार								new
+dhammānaṃ	घटना		धम्म			धम्म		2	differs
+rūpānaṃ	भौतिक रूप				भौतिक रूप	रूप		4	same
+hetupaccayena	मुळाच्या रूपाने आधार असणे					हेतूच्या रूपाने		5	differs
+paccayo	आधार					अवलंबून असणारा | आधार	आधार	5	same
+Dhammānulome	घटनांचा होकारार्थी क्रम								new
+Tikapaṭṭhānaṃ	तिहेरी गटांचे कारण-संबंध								new
+Paccayaniddeso	आधारांचे स्पष्टीकरण								new
+Paccayānulomaṃ	आधारांचा होकारार्थी क्रम								new
+Ekamūlakaṃ	एक आधार असलेले			एकेक घेऊन				3	differs
+Kusalapadaṃ	हितकारक पद								new
+Akusalapadaṃ	हानिकारक पद								new
+Abyākatapadaṃ	नैतिकदृष्ट्या अनिर्धारित पद								new
+Kusalābyākatapadaṃ	हितकारक आणि नैतिकदृष्ट्या अनिर्धारित पद								new
+Akusalābyākatapadaṃ	हानिकारक आणि नैतिकदृष्ट्या अनिर्धारित पद								new
+Paccayapaccanīyaṃ	आधारांचा नकारार्थी क्रम								new
+Paccayānulomapaccanīyaṃ	आधारांचा होकारार्थी-नकारार्थी क्रम								new
+Paccayapaccanīyānulomaṃ	आधारांचा नकारार्थी-होकारार्थी क्रम								new
+Kusalattikaṃ	हितकारक इत्यादींचा तिहेरी गट								new
+Vibhaṅgavāro	विश्लेषणाचा विभाग								new
+Anulomaṃ	अनुरूपता | होकारार्थी क्रम								new
+hetupaccayo	मुळाचा आधार								new
+Ārammaṇapaccayo	विषयाचा आधार								new
+Adhipatipaccayo	प्रमुखतेचा आधार								new
+Anantara	लगेच नंतर येणे								new
+Sahajātapaccayo	एकत्र उत्पन्न होण्याचा आधार								new
+Aññamaññapaccayo	परस्परतेचा आधार								new
+Nissayapaccayo	आश्रयाचा आधार								new
+Upanissayapaccayo	प्रबळ आश्रयाचा आधार								new
+Purejātapaccayo	आधी उत्पन्न होण्याचा आधार								new
+Āsevanapaccayo	पुनरावृत्तीचा आधार								new
+Kammapaccayo	कर्माचा आधार								new
+Vipākapaccayo	परिणामाचा आधार								new
+Āhārapaccayo	आहाराचा आधार								new
+Indriyapaccayo	क्षमतेचा आधार								new
+Jhāna	ध्यान		ध्यान					2	same
+Sampayuttapaccayo	जोडलेले असण्याचा आधार								new
+Vippayuttapaccayo	वेगळे असण्याचा आधार								new
+Atthipaccayo	अस्तित्वाचा आधार								new
+Natthi	अभाव | नसणे	नाही	व्यर्थ	कशाशीही नाही	नाही			1	differs
+vigatapaccayā	निघून जाण्याचा आधार								new
+Avigatapaccayo	निघून न जाण्याचा आधार								new
+Saṅkhyāvāro	गणनेचा विभाग								new
+Suddhaṃ	एकेकटे								new
+Gaṇanā	गणना								new
+Tikaṃ	तिघांचा गट		तिहेरी गट		तीन-तीन प्रकार			2	differs
+Dvādasakaṃ	बारांचा गट								new
+Bāvīsakaṃ	बावीसांचा गट								new
+Terasakaṃ	तेरांचा गट								new
+Āsevanadukaṃ	पुनरावृत्तीच्या आधारासह दोघांचा गट								new
+Vipākadukaṃ	परिणामाच्या आधारासह दोघांचा गट								new
+Paccanīyaṃ	नकारार्थी क्रम								new
+nahetupaccayo	मुळाचा आधार नसणे								new
+Naārammaṇapaccayo	विषयाचा आधार नसणे								new
+Naadhipatipaccayo	प्रमुखतेचा आधार नसणे								new
+Naanantara	लगेच नंतर येण्याचा आधार नसणे								new
+Napurejātapaccayo	आधी उत्पन्न होण्याचा आधार नसणे								new
+Napacchājāta	नंतर उत्पन्न होण्याचा आधार नसणे								new
+Nakammapaccayo	कर्माचा आधार नसणे								new
+Navipākapaccayo	परिणामाचा आधार नसणे								new
+Najhānapaccayo	ध्यानाचा आधार नसणे								new
+Namaggapaccayo	मार्गाचा आधार नसणे								new
+Nasampayuttapaccayo	जोडलेले असण्याचा आधार नसणे								new
+Navippayuttapaccayo	वेगळे असण्याचा आधार नसणे								new
+Nonatthi	अभावाचा आधार नसणे								new
+Nahetudukaṃ	मुळाचा आधार नसण्यासह दोघांचा गट								new
+Vīsakaṃ	वीसांचा गट								new
+Catukkaṃ	चौघांचा गट				चार-चार प्रकार			4	differs
+Naadhipatidukaṃ	प्रमुखतेचा आधार नसण्यासह दोघांचा गट								new
+Navippayuttadukaṃ	वेगळे असण्याचा आधार नसण्यासह दोघांचा गट								new
+Hetudukaṃ	मुळाच्या आधारासह दोघांचा गट | स्वतः मूळ असलेल्या घटनांचा दुहेरी गट								new
+Ekādasakaṃ	अकरांचा गट	अकरा						1	differs
+Tevīsakaṃ	तेवीसांचा गट								new
+Sahajātadukaṃ	एकत्र उत्पन्न होण्याच्या आधारासह दोघांचा गट								new
+Aññamaññadukaṃ	परस्परतेच्या आधारासह दोघांचा गट								new
+Nissaya	आश्रय								new
+Pañcakaṃ	पाचांचा गट		पाच		पाच-पाच प्रकार			2	differs
+Indriyadukaṃ	क्षमतेच्या आधारासह दोघांचा गट								new
+Jhānadukaṃ	ध्यानाच्या आधारासह दोघांचा गट								new
+Maggadukaṃ	मार्गाच्या आधारासह दोघांचा गट								new
+Vippayuttadukaṃ	वेगळे असण्याच्या आधारासह दोघांचा गट								new
+Cuddasakaṃ	चौदांचा गट								new
+Sattakaṃ	सातांचा गट		सात प्रकारांचे वर्गीकरण		सात-सात प्रकार			2	differs
+Ekavīsakaṃ	एकवीसांचा गट								new
+Najhānadukaṃ	ध्यानाचा आधार नसण्यासह दोघांचा गट								new
+Aṭṭhakaṃ	आठांचा गट		आठ प्रकारांचे वर्गीकरण		आठ-आठ प्रकार			2	differs
+Pannarasakaṃ	पंधरांचा गट								new
+Paccayavāro	आधाराचा विभाग								new
+Kamma	कर्म								new
+Namaggadukaṃ	मार्गाचा आधार नसण्यासह दोघांचा गट								new
+Nissayavāro	आश्रयाचा विभाग								new
+Saṃsaṭṭhavāro	मिसळलेले असण्याचा विभाग								new
+Chakkaṃ	सहांचा गट		सहा प्रकारांचे वर्गीकरण		सहा-सहा प्रकार			2	differs
+Navakaṃ	नवांचा गट		नऊ प्रकारांचे वर्गीकरण		नऊ-नऊ प्रकार			2	differs
+Dasakaṃ	दहांचा गट	दहा	दहा		दहा-दहा प्रकार			1	differs
+Pañhāvāro	प्रश्नांचा विभाग								new
+Anantarapaccayo	लगेच नंतर येण्याचा आधार								new
+Samanantarapaccayo	अगदी लगेच नंतर येण्याचा आधार								new
+Pacchājātapaccayo	नंतर उत्पन्न होण्याचा आधार								new
+Jhānapaccayo	ध्यानाचा आधार								new
+Maggapaccayo	मार्गाचा आधार								new
+Natthipaccayo	अभावाचा आधार								new
+Vigatapaccayo	निघून जाण्याचा आधार								new
+Hetusāmaññaghaṭanā	मुळाच्या आधाराची सामान्य जोडणी								new
+Sādhipati	प्रमुखता … सह								new
+indriya	क्षमता	इन्द्रिय			इन्द्रिय	इन्द्रिय		1	differs
+Adhipatimissakaghaṭanā	प्रमुखतेच्या आधाराची मिश्र जोडणी								new
+Pakiṇṇakaghaṭanā	संमिश्र जोडणी								new
+Cittādhipatighaṭanā	प्रमुख बनलेल्या मनाची जोडणी								new
+Vīriyādhipatighaṭanā	प्रमुख बनलेल्या उत्साहाची जोडणी								new
+Vīmaṃsādhipatighaṭanā	प्रमुख बनलेल्या परीक्षणाची जोडणी								new
+Sahajātaghaṭanā	एकत्र उत्पन्न होण्याच्या आधाराची जोडणी								new
+Aññamaññaghaṭanā	परस्परतेच्या आधाराची जोडणी								new
+Nissayamissakaghaṭanā	आश्रयाच्या आधाराची मिश्र जोडणी								new
+Upanissayaghaṭanā	प्रबळ आश्रयाच्या आधाराची जोडणी								new
+Purejātaghaṭanā	आधी उत्पन्न होण्याच्या आधाराची जोडणी								new
+Pacchājātaghaṭanā	नंतर उत्पन्न होण्याच्या आधाराची जोडणी								new
+Āsevanaghaṭanā	पुनरावृत्तीच्या आधाराची जोडणी								new
+Kammapakiṇṇakaghaṭanā	कर्माच्या आधाराची संमिश्र जोडणी								new
+Vipākaghaṭanā	परिणामाच्या आधाराची जोडणी								new
+Āhāramissakaghaṭanā	आहाराच्या आधाराची मिश्र जोडणी								new
+Sahajātasāmaññaghaṭanā	एकत्र उत्पन्न होण्याच्या आधाराची सामान्य जोडणी								new
+Saindriyaghaṭanā	क्षमतेसह जोडणी								new
+Indriyamissakaghaṭanā	क्षमतेच्या आधाराची मिश्र जोडणी								new
+Sahajāta	एकत्र उत्पन्न होणे								new
+sāmaññaghaṭanā	सामान्य जोडणी								new
+Sajhānaghaṭanā	ध्यानासह जोडणी								new
+Sajhāna	ध्यान … सह								new
+adhipati	प्रमुख घटक | प्रमुखता					प्रमुख		5	differs
+Saindriya	क्षमता … सह								new
+Sahetādhipati	मूळ आणि प्रमुखता … सह								new
+Sampayuttaghaṭanā	जोडलेले असण्याच्या आधाराची जोडणी								new
+Vippayuttamissakaghaṭanā	वेगळे असण्याच्या आधाराची मिश्र जोडणी								new
+Atthimissakaghaṭanā	अस्तित्वाच्या आधाराची मिश्र जोडणी								new
+Natthighaṭanā	अभावाच्या आधाराची जोडणी								new
+Avigatamissakaghaṭanā	निघून न जाण्याच्या आधाराची मिश्र जोडणी								new
+Paccanīyuddhāro	नकारार्थी क्रमासाठी निवड								new
+Sattarasakaṃ	सतरांचा गट								new
+Soḷasakaṃ	सोळांचा गट								new
+Aṭṭhārasakaṃ	अठरांचा गट								new
+Catuvīsakaṃ	चोवीसांचा गट								new
+Vedanāttikaṃ	अनुभूतींचा तिहेरी गट								new
+Navipāka	परिणामाचा आधार नसणे								new
+Aññamañña	परस्परता		परस्परता					2	same
+Vipākattikaṃ	परिणामरूप इत्यादींचा तिहेरी गट		विपाकाचा तिहेरी गट					2	differs
+Naanantarapaccayādi	लगेच नंतर येण्याचा आधार नसणे इत्यादी								new
+Upanissaya	प्रबळ आश्रय								new
+purejātapaccayā	आधी उत्पन्न होण्याचा आधार								new
+vigatāvigatapaccayā	निघून जाण्याचा आधार आणि निघून न जाण्याचा आधार								new
+Upādinnattikaṃ	कर्मामुळे निर्माण झालेल्या इत्यादींचा तिहेरी गट								new
+upanissayapaccayā	प्रबळ आश्रयाचा आधार								new
+Paccayacatukkaṃ	आधारांचे चार क्रम		प्रत्ययांची चौकडी					2	differs
+Naāhārapaccayādi	आहाराचा आधार नसणे इत्यादी								new
+Saṃkiliṭṭhattikaṃ	क्लेशांनी मलिन झालेल्या इत्यादींचा तिहेरी गट								new
+paccaya	आधार		कारण			आधार		2	same
+saṃsaṭṭha	मिसळलेले असणे	चित्ताशी मिसळलेला	चित्ताशी मिसळलेला	मिसळलेला				1	differs
+sampayuttavāro	जोडलेले असण्याचा विभाग								new
+rūpāyatanaṃ	दृश्य रूपाचे इंद्रिय-क्षेत्र	दृश्य रूपाचे आयतन	दृश्य रूपाचे आयतन	दृश्य रूपाचे आयतन		दृश्य रूपाचे आयतन	दृश्य रूपाचे आयतन	1	differs
+taṃsampayuttakānañca	त्याच्याशी जोडलेला								new
+ārammaṇapaccayena	विषयाच्या रूपाने आधार असणे					आलम्बनाच्या रूपाने		5	differs
+Saddāyatanaṃ	आवाजाचे इंद्रिय-क्षेत्र								new
+Gandhāyatanaṃ	वासाचे इंद्रिय-क्षेत्र								new
+Rasāyatanaṃ	चवीचे इंद्रिय-क्षेत्र								new
+Phoṭṭhabbāyatanaṃ	स्पर्शाचे इंद्रिय-क्षेत्र								new
+manodhātuyā	मनाचे तत्त्व		मनाचा धातू	मनाचा धातू				2	differs
+manoviññāṇadhātuyā	मनाच्या चेतनेचे तत्त्व			मनाद्वारे होणाऱ्या विज्ञानाचा धातू				3	differs
+ārabbha	विषय करणे	आलम्बन करून	आलम्बन करून			विषय करून		1	differs
+uppajjanti	उत्पन्न होणे	उत्पन्न होणे	उत्पन्न होणे			उत्पन्न होणे	उत्पन्न होणे	1	same
+cittacetasikā	मन आणि मनाच्या सहचर घटना	चित्त व चेतसिक						1	differs
+Adhipatipaccayoti	प्रमुखतेचा आधार								new
+adhipatipaccayena	प्रमुखतेच्या रूपाने आधार असणे					प्रमुखतेच्या रूपाने		5	differs
+garuṃ	महत्त्व					महत्त्व		5	same
+katvā	देणे | पाळणे		करून			असे धरून | केल्यावर		2	differs
+Anantarapaccayoti	लगेच नंतर येण्याचा आधार								new
+cakkhuviññāṇadhātu	डोळ्याच्या चेतनेचे तत्त्व	डोळ्याद्वारे होणाऱ्या विज्ञानाचा धातू		डोळ्याद्वारे होणाऱ्या विज्ञानाचा धातू			डोळ्याद्वारे होणाऱ्या विज्ञानाचा धातू	1	differs
+taṃsampayuttakā	त्याच्याशी जोडलेला								new
+dhammā	घटना	धम्म	धम्म | स्वभाव		धम्म	धम्म		1	differs
+anantarapaccayena	लगेच नंतर येण्याच्या रूपाने आधार असणे					लगेच नंतर येण्याच्या रूपाने		5	differs
+Sotaviññāṇadhātu	कानाच्या चेतनेचे तत्त्व								new
+Purimā	आधीचा								new
+kusalā	हितकारक	कुशल	कुशल		कुशल	कुशल	कुशल	1	differs
+abyākatānaṃ	नैतिकदृष्ट्या अनिर्धारित								new
+akusalā	हानिकारक	अकुशल		अकुशल	अकुशल	अकुशल	अकुशल	1	differs
+anantarā	नंतर लगेच					नंतर लगेच | पुढच्याच जन्मात निश्चित फळ देणारे कम्म	नंतर लगेच	5	same
+Samanantarapaccayoti	अगदी लगेच नंतर येण्याचा आधार								new
+samanantarapaccayena	अगदी लगेच नंतर येण्याच्या रूपाने आधार असणे								new
+samanantarā	नंतर अगदी लगेच		लगेच नंतर		नंतर लगेच	नंतर लगेच		2	differs
+khandhā	समूह	गट | स्कन्ध	स्कन्ध	स्कन्ध		स्कन्ध	स्कन्ध	1	differs
+arūpino	अभौतिक	अभौतिक	अभौतिक			अभौतिक		1	same
+aññamaññaṃ	परस्पर								new
+sahajātapaccayena	एकत्र उत्पन्न होण्याच्या रूपाने आधार असणे					एकत्र उत्पन्न होण्याच्या रूपाने		5	differs
+mahābhūtā	मूळ भौतिक घटक	महाभूत	महाभूत			महाभूते		1	differs
+Okkantikkhaṇe	गर्भात प्रवेशाचा क्षण								new
+cittasamuṭṭhānānaṃ	मनातून उद्भवलेला								new
+upādārūpānaṃ	मूळ भौतिक घटकांवर आधारलेले भौतिक रूप								new
+Rūpino	भौतिक			भौतिक		भौतिक		3	same
+arūpīnaṃ	अभौतिक	अभौतिक				अभौतिक		1	same
+kiñci	कधी					जे काही		5	differs
+kāle	कधी					वेळ		5	differs
+aññamaññapaccayena	परस्परतेच्या रूपाने आधार असणे								new
+nissayapaccayena	आश्रयाच्या रूपाने आधार असणे								new
+Cakkhāyatanaṃ	डोळ्याचे इंद्रिय-क्षेत्र		चक्षूचे आयतन	डोळ्याचे आयतन				2	differs
+Sotāyatanaṃ	कानाचे इंद्रिय-क्षेत्र			कानाचे आयतन				3	differs
+Kāyāyatanaṃ	शरीराचे इंद्रिय-क्षेत्र								new
+manoviññāṇadhātu	मनाच्या चेतनेचे तत्त्व	मनाद्वारे होणाऱ्या विज्ञानाचा धातू	मनाद्वारे होणाऱ्या विज्ञानाचा धातू	मनाद्वारे होणाऱ्या विज्ञानाचा धातू			मनाद्वारे होणाऱ्या विज्ञानाचा धातू	1	differs
+upanissayapaccayena	प्रबळ आश्रयाच्या रूपाने आधार असणे								new
+akusalānaṃ	हानिकारक	अकुशल	अकुशल		अकुशल			1	differs
+purejātapaccayena	आधी उत्पन्न होण्याच्या रूपाने आधार असणे								new
+rūpaṃ	दृश्य रूप | भौतिक रूप	दृश्य रूप | रूप	दृश्य रूप | रूप		दृश्य रूप	दृश्य रूप | रूप	रूप	1	differs
+pacchājātā	नंतर उत्पन्न झालेला								new
+imassa	हा								new
+kāyassa	शरीर	मानसिक काया | शरीर	मानसिक काया | शरीर		शरीर	शरीर		1	same
+pacchājātapaccayena	नंतर उत्पन्न होण्याच्या रूपाने आधार असणे								new
+āsevanapaccayena	पुनरावृत्तीच्या रूपाने आधार असणे					पुनरावृत्तीच्या रूपाने		5	differs
+kiriyābyākatā	क्रियात्मक नैतिकदृष्ट्या अनिर्धारित								new
+kusalākusalaṃ	हितकारक आणि हानिकारक		कुशल व अकुशल					2	differs
+kammaṃ	कर्म				कम्म | करणे			4	differs
+vipākānaṃ	परिणामरूप								new
+khandhānaṃ	समूह		स्कन्ध		स्कन्ध	स्कन्ध		2	differs
+kaṭattā	कर्मामुळे निर्माण झालेला								new
+kammapaccayena	कर्माच्या रूपाने आधार असणे								new
+Cetanā	इरादा								new
+sampayuttakānaṃ	जोडलेला								new
+vipākā	परिणामरूप	विपाक	विपाक			विपाक		1	differs
+vipākapaccayena	परिणामाच्या रूपाने आधार असणे								new
+kabaḷīkāro	घासाघासाने खाल्ला जाणारा	घासाघासाने खाल्ला जाणारा	घासाघासाने खाल्ला जाणारा					1	same
+āhāro	आहार	आहार	आहार		आहार | वृत्ती	आहार | उच्चारणे		1	same
+āhārapaccayena	आहाराच्या रूपाने आधार असणे								new
+cakkhundriyaṃ	डोळ्याची क्षमता		डोळा-इन्द्रिय		डोळा-इन्द्रिय		डोळा-इन्द्रिय	2	differs
+indriyapaccayena	क्षमतेच्या रूपाने आधार असणे					इन्द्रियाच्या रूपाने		5	differs
+Kāyindriyaṃ	शरीराची क्षमता								new
+Rūpajīvitindriyaṃ	भौतिक जीवनशक्तीची क्षमता								new
+kaṭattārūpānaṃ	कर्मामुळे निर्माण झालेले भौतिक रूप								new
+indriyā	क्षमता		इन्द्रिय	इन्द्रिय		इन्द्रिय	इन्द्रिय	2	differs
+jhānaṅgāni	ध्यानाचा घटक								new
+jhānapaccayena	ध्यानाच्या रूपाने आधार असणे								new
+maggaṅgāni	मार्गाचे अंग								new
+maggapaccayena	मार्गाच्या रूपाने आधार असणे					मार्गाच्या रूपाने		5	differs
+sampayuttapaccayena	जोडलेले असण्याच्या रूपाने आधार असणे								new
+vippayuttapaccayena	वेगळे असण्याच्या रूपाने आधार असणे								new
+atthipaccayena	अस्तित्वाच्या रूपाने आधार असणे								new
+natthipaccayena	अभावाच्या रूपाने आधार असणे								new
+Vigatapaccayoti	निघून जाण्याचा आधार								new
+vigatapaccayena	निघून जाण्याच्या रूपाने आधार असणे								new
+avigatapaccayena	निघून न जाण्याच्या रूपाने आधार असणे								new
+kusalaṃ	हितकारक	कुशल	कुशल			कुशल	कुशल धम्म	1	differs
+dhammaṃ	घटना	धम्म	धम्म		धम्म	धम्म		1	differs
+paṭicca	…वर अवलंबून असणे	प्रतीत्य		प्रतीत्य		अवलंबून | परस्परावलंबी		1	differs
+uppajjeyya	उत्पन्न होणे					उत्पन्न होणे		5	same
+hetupaccayā	मुळाचा आधार								new
+akusalo	हानिकारक		अकुशल			अकुशल		2	differs
+abyākato	नैतिकदृष्ट्या अनिर्धारित		अव्याकृत			अव्याकृत		2	differs
+uppajjeyyuṃ	उत्पन्न होणे		उत्पन्न होणे					2	same
+akusalaṃ	हानिकारक	अकुशल				अकुशल	अकुशल धम्म	1	differs
+kusalo	हितकारक		कुशल | निपुण			कुशल		2	differs
+abyākataṃ	नैतिकदृष्ट्या अनिर्धारित	अव्याकृत	अव्याकृत			अव्याकृत	अव्याकृत धम्म	1	differs
+ārammaṇapaccayā	विषयाचा आधार								new
+vitthāretabbo	विस्ताराने मांडणे								new
+vācanāmaggena	पठणाची पद्धत								new
+adhipatipaccayā	प्रमुखतेचा आधार								new
+anantarapaccayā	लगेच नंतर येण्याचा आधार								new
+samanantarapaccayā	अगदी लगेच नंतर येण्याचा आधार								new
+sahajātapaccayā	एकत्र उत्पन्न होण्याचा आधार								new
+aññamaññapaccayā	परस्परतेचा आधार								new
+pacchājātapaccayā	नंतर उत्पन्न होण्याचा आधार								new
+āsevanapaccayā	पुनरावृत्तीचा आधार								new
+kammapaccayā	कर्माचा आधार								new
+vipākapaccayā	परिणामाचा आधार								new
+āhārapaccayā	आहाराचा आधार								new
+indriyapaccayā	क्षमतेचा आधार								new
+jhānapaccayā	ध्यानाचा आधार								new
+maggapaccayā	मार्गाचा आधार								new
+sampayuttapaccayā	जोडलेले असण्याचा आधार								new
+vippayuttapaccayā	वेगळे असण्याचा आधार								new
+atthipaccayā	अस्तित्वाचा आधार								new
+natthipaccayā	अभावाचा आधार								new
+avigatapaccayā	निघून न जाण्याचा आधार								new
+kusalañca	हितकारक						कुशल	6	differs
+Dumūlakaṃ	दोन आधार असलेले								new
+Timūlakaṃ	तीन आधार असलेले								new
+Catumūlakaṃ	चार आधार असलेले								new
+Pañcamūlakādikā	पाच आधार असलेले इत्यादी								new
+saṃkhittā	संक्षिप्त केलेला								new
+pañcamūlakaṃ	पाच आधार असलेले								new
+asammuyhantena	गोंधळ टाळणे								new
+vitthāretabbaṃ	विस्ताराने मांडणे					विस्तार करणे		5	differs
+tikañca	तिहेरी गट								new
+paṭṭhānavaraṃ	श्रेष्ठ कारण-संबंध								new
+dukuttamaṃ	दुहेरी गटांचे उत्तम कारण-संबंध								new
+tikañceva	तिहेरी								new
+anulome	होकारार्थी क्रम								new
+naadhipatipaccayā	प्रमुखतेचा आधार नसणे								new
+napurejātapaccayā	आधी उत्पन्न होण्याचा आधार नसणे								new
+naāsevanapaccayā	पुनरावृत्तीचा आधार नसणे								new
+nakammapaccayā	कर्माचा आधार नसणे								new
+navipākapaccayā	परिणामाचा आधार नसणे								new
+najhānapaccayā	ध्यानाचा आधार नसणे								new
+namaggapaccayā	मार्गाचा आधार नसणे								new
+nasampayuttapaccayā	जोडलेले असण्याचा आधार नसणे								new
+navippayuttapaccayā	वेगळे असण्याचा आधार नसणे								new
+nonatthipaccayā	अभावाचा आधार नसणे								new
+tevīsatimūlakaṃ	तेवीस आधार असलेले								new
+Vitakkattikaṃ	आरंभिक विचार व सततचा विचार असलेल्या इत्यादींचा तिहेरी गट								new
+Atthi	असणे | अस्तित्व								new
+Navipākapaccayādi	परिणामाचा आधार नसणे इत्यादी								new
+Natthivigatāvigatapaccayā	अभावाचा आधार आणि निघून जाण्याचा आधार आणि निघून न जाण्याचा आधार								new
+Pītittikaṃ	उल्हासासह असलेल्या इत्यादींचा तिहेरी गट								new
+Naadhipati	प्रमुखतेचा आधार नसणे								new
+Najhānapaccayādi	ध्यानाचा आधार नसणे इत्यादी								new
+Dassanenapahātabbattikaṃ	सत्याच्या दर्शनाने सोडल्या जाणाऱ्या इत्यादींचा तिहेरी गट								new
+Naadhipatipaccayādi	प्रमुखतेचा आधार नसणे इत्यादी								new
+Dassanenapahātabbahetukattikaṃ	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या इत्यादींचा तिहेरी गट								new
+Navippayuttapaccayādi	वेगळे असण्याचा आधार नसणे इत्यादी								new
+Ācayagāmittikaṃ	संचयाकडे नेणाऱ्या इत्यादींचा तिहेरी गट								new
+Naāsevanapaccayo	पुनरावृत्तीचा आधार नसणे								new
+Sekkhattikaṃ	अजून शिकत असलेल्यांच्या इत्यादींचा तिहेरी गट								new
+Naārammaṇapaccayādi	विषयाचा आधार नसणे इत्यादी								new
+Parittattikaṃ	मर्यादित इत्यादींचा तिहेरी गट								new
+Parittārammaṇattikaṃ	मर्यादित विषय असलेल्या इत्यादींचा तिहेरी गट								new
+Hīnattikaṃ	हीन इत्यादींचा तिहेरी गट								new
+Micchattaniyatattikaṃ	चुकीच्या दिशेने निश्चित झालेल्या इत्यादींचा तिहेरी गट								new
+Maggārammaṇattikaṃ	मार्गाला विषय करणाऱ्या इत्यादींचा तिहेरी गट								new
+Uppannattikaṃ	उत्पन्न झालेल्या इत्यादींचा तिहेरी गट								new
+Paccanīyānulomaṃ	नकारार्थी-होकारार्थी क्रम								new
+Atītattikaṃ	भूतकाळातील इत्यादींचा तिहेरी गट								new
+Atītārammaṇattikaṃ	भूतकाळातील विषय असलेल्या इत्यादींचा तिहेरी गट								new
+Ajjhattattikaṃ	स्वतःमधील इत्यादींचा तिहेरी गट								new
+Ajjhattārammaṇattikaṃ	स्वतःमधील विषय असलेल्या इत्यादींचा तिहेरी गट								new
+uppajjati	उत्पन्न होणे	उत्पन्न होणे	उत्पन्न होणे | जन्म होणे		उत्पन्न होणे	उत्पन्न होणे	उत्पन्न होणे	1	same
+khandhaṃ	समूह	स्कन्ध						1	differs
+cittasamuṭṭhānaṃ	मनातून उद्भवलेला	चित्तातून उद्भवलेला						1	differs
+cittasamuṭṭhānañca	मनातून उद्भवलेला								new
+vipākābyākataṃ	परिणामरूप नैतिकदृष्ट्या अनिर्धारित								new
+kiriyābyākataṃ	क्रियात्मक नैतिकदृष्ट्या अनिर्धारित	क्रिया अव्याकृत चित्त						1	differs
+paṭisandhikkhaṇe	पुनर्जन्माचा क्षण								new
+vatthuṃ	भौतिक स्थान | वस्तू					भौतिक आधार		5	differs
+mahābhūtaṃ	मूळ भौतिक घटक	महाभूत						1	differs
+kaṭattārūpaṃ	कर्मामुळे निर्माण झालेले भौतिक रूप								new
+upādārūpaṃ	मूळ भौतिक घटकांवर आधारलेले भौतिक रूप								new
+vatthu	भौतिक स्थान | वस्तू		बाब | विषय		जमीन	बुंधा | विषय		2	differs
+bāhiraṃ	बाह्य	बाह्य	बाह्य					1	same
+āhārasamuṭṭhānaṃ	आहारातून उद्भवलेला								new
+utusamuṭṭhānaṃ	हवामानातून उद्भवलेला								new
+asaññasattānaṃ	ओळख नसलेले प्राणी		असंज्ञसत्त्व				संज्ञा नसलेले प्राणी	2	differs
+nissayapaccayā	आश्रयाचा आधार								new
+sajjhāyantena	पठण करणे								new
+vitthāretabbā	विस्ताराने मांडणे								new
+Hetuyā	मुळाचा आधार								new
+ārammaṇe	विषयाचा आधार		आलम्बन			आलम्बन		2	differs
+adhipatiyā	प्रमुखतेचा आधार								new
+anantare	लगेच नंतर येण्याचा आधार								new
+samanantare	अगदी लगेच नंतर येण्याचा आधार								new
+sahajāte	एकत्र उत्पन्न होण्याचा आधार								new
+aññamaññe	परस्परतेचा आधार								new
+upanissaye	प्रबळ आश्रयाचा आधार								new
+purejāte	आधी उत्पन्न होण्याचा आधार								new
+āsevane	पुनरावृत्तीचा आधार								new
+kamme	कर्माचा आधार								new
+āhāre	आहाराचा आधार					आहार		5	differs
+indriye	क्षमतेचा आधार		इन्द्रिय			इन्द्रिय	इन्द्रिय	2	differs
+magge	मार्गाचा आधार	मार्ग	मार्ग			मार्ग		1	differs
+vippayutte	वेगळे असण्याचा आधार	वेगळा				वेगळा		1	differs
+atthiyā	अस्तित्वाचा आधार								new
+natthiyā	अभावाचा आधार								new
+vigate	निघून जाण्याचा आधार					नाहीसे होणे		5	differs
+avigate	निघून न जाण्याचा आधार								new
+jhāne	ध्यानाचा आधार	ध्यान						1	differs
+sampayutte	जोडलेले असण्याचा आधार	जोडलेला						1	differs
+vipākaṃ	परिणाम | परिणामरूप		विपाक					2	differs
+āsevanaṃ	पुनरावृत्ती								new
+paccayaṃ	आधार								new
+gaṇetabbāti	मोजणे								new
+vicikicchāsahagate	संशयासह असलेला								new
+uddhaccasahagate	अस्वस्थतेसह असलेला								new
+khandhe	समूह					स्कन्ध	स्कन्ध	5	differs
+uddhaccasahagato	अस्वस्थतेसह असलेला								new
+moho	मोह	मोह	मोह		मोह	मोह		1	same
+ahetukaṃ	मुळे नसलेला						मुळे नसलेला	6	same
+ahetukapaṭisandhikkhaṇe	मुळे नसलेल्या पुनर्जन्माचा क्षण								new
+vipākābyākate	परिणामरूप नैतिकदृष्ट्या अनिर्धारित					विपाकरूप अव्याकृत		5	differs
+kiriyābyākate	क्रियात्मक नैतिकदृष्ट्या अनिर्धारित		क्रिया अव्याकृत			अव्याकृत क्रिया		2	differs
+naārammaṇapaccayasadisaṃ	विषयाचा आधार नसण्यासारखा								new
+mahābhūte	मूळ भौतिक घटक								new
+bāhire	बाह्य								new
+āhārasamuṭṭhāne	आहारातून उद्भवलेला								new
+utusamuṭṭhāne	हवामानातून उद्भवलेला								new
+arūpe	अभौतिक लोक						अभौतिक लोक	6	same
+pañcaviññāṇasahagataṃ	पाच प्रकारच्या चेतनांसह असलेला								new
+Nahetuyā	मुळाचा आधार नसणे								new
+naārammaṇe	विषयाचा आधार नसणे								new
+naadhipatiyā	प्रमुखतेचा आधार नसणे								new
+naanantare	लगेच नंतर येण्याचा आधार नसणे								new
+nasamanantare	अगदी लगेच नंतर येण्याचा आधार नसणे								new
+naaññamaññe	परस्परतेचा आधार नसणे								new
+naupanissaye	प्रबळ आश्रयाचा आधार नसणे								new
+napurejāte	आधी उत्पन्न होण्याचा आधार नसणे								new
+napacchājāte	नंतर उत्पन्न होण्याचा आधार नसणे								new
+naāsevane	पुनरावृत्तीचा आधार नसणे								new
+nakamme	कर्माचा आधार नसणे								new
+navipāke	परिणामाचा आधार नसणे								new
+naāhāre	आहाराचा आधार नसणे								new
+naindriye	क्षमतेचा आधार नसणे								new
+namagge	मार्गाचा आधार नसणे								new
+nasampayutte	जोडलेले असण्याचा आधार नसणे								new
+navippayutte	वेगळे असण्याचा आधार नसणे								new
+nonatthiyā	अभावाचा आधार नसणे								new
+novigate	निघून जाण्याचा आधार नसणे								new
+Nahetupaccayā	मुळाचा आधार नसणे								new
+naārammaṇapaccayā	विषयाचा आधार नसणे								new
+sabbattha	सर्वत्र		सर्वत्र		सर्वत्र			2	same
+pacchājāte	नंतर उत्पन्न होण्याचा आधार								new
+naaññamaññapaccayā	परस्परतेचा आधार नसणे								new
+gaṇite	मोजणे								new
+pañhā	प्रश्न			प्रश्न				3	same
+novigatapaccayā	निघून जाण्याचा आधार नसणे								new
+Saṃkhittaṃ	संक्षिप्त					संकुचित | संक्षिप्त		5	same
+naaññamañña	परस्परतेचा आधार नसणे								new
+paccayā	आधार	प्रत्ययाने	प्रत्ययाने	च्या प्रत्ययाने		मुळे		1	differs
+sahajāto	एकत्र जन्मलेला	सोबत						1	differs
+abyākatañca	नैतिकदृष्ट्या अनिर्धारित						अव्याकृत धम्म	6	differs
+kusale	हितकारक		कुशल					2	differs
+akusale	हानिकारक				अकुशल	अकुशल		4	differs
+Anulomapaccanīyaṃ	होकारार्थी-नकारार्थी क्रम								new
+vatthuñca	भौतिक स्थान								new
+Akusalañca	हानिकारक								new
+cakkhuviññāṇaṃ	डोळ्याची चेतना	डोळ्याद्वारे होणारे विज्ञान	डोळ्याद्वारे होणारे विज्ञान			डोळ्याद्वारे होणारे विज्ञान	डोळ्याद्वारे होणारे विज्ञान	1	differs
+sotaviññāṇaṃ	कानाची चेतना	कानाद्वारे होणारे विज्ञान	कानाद्वारे होणारे विज्ञान			कानाद्वारे होणारे विज्ञान	कानाद्वारे होणारे विज्ञान	1	differs
+ghānāyatanaṃ	नाकाचे इंद्रिय-क्षेत्र	नाकाचे आयतन	घ्राणाचे आयतन	नाकाचे आयतन		नाकाचे आयतन	नाकाचे आयतन	1	differs
+jivhāviññāṇaṃ	जिभेची चेतना	जिभेद्वारे होणारे विज्ञान	जिभेद्वारे होणारे विज्ञान			जिभेद्वारे होणारे विज्ञान	जिभेद्वारे होणारे विज्ञान	1	differs
+kāyaviññāṇaṃ	शरीराची चेतना	शरीराद्वारे होणारे विज्ञान	शरीराद्वारे होणारे विज्ञान			शरीराद्वारे होणारे विज्ञान	शरीराद्वारे होणारे विज्ञान	1	differs
+khandhañca	समूह								new
+hetupaccayaṃ	मुळाचा आधार								new
+ārammaṇapaccayaṃ	विषयाचा आधार								new
+sahajātapaccayaṃ	एकत्र उत्पन्न होण्याचा आधार								new
+vipākābyākatā	परिणामरूप नैतिकदृष्ट्या अनिर्धारित								new
+Paripuṇṇaṃ	पूर्ण								new
+sattarasa	सतरा								new
+Paccayavāre	आधाराचा विभाग								new
+vicikicchāsahagato	संशयासह असलेला	विचिकित्सेसह असलेला						1	differs
+gaṇetabbaṃ	मोजणे								new
+nissāya	आश्रय घेणे	आश्रय घेऊन	आश्रय घेऊन		मुळे	आधारून		1	differs
+Nissayavāre	आश्रयाचा विभाग								new
+saṃsaṭṭho	मिसळलेला		मिसळलेला			मिसळलेला		2	same
+padāni	पद		पद			शब्द		2	same
+Saṃsaṭṭhavāre	मिसळलेले असण्याचा विभाग								new
+avasesesu	उरलेला								new
+najhāne	ध्यानाचा आधार नसणे								new
+vitthāretabbāni	विस्ताराने मांडणे								new
+ṭhitena	थांबणे								new
+dhammo	घटना				प्राप्ती | स्वभाव	धम्म | स्वभाव		4	differs
+abyākatassa	नैतिकदृष्ट्या अनिर्धारित								new
+dānaṃ	दान					दान		5	same
+datvā	देणे								new
+sīlaṃ	सदाचार		शील		शील	शील		2	differs
+samādiyitvā	स्वीकारणे		स्वीकारणे			व्रत स्वीकारून		2	same
+uposathakammaṃ	उपोसथाचे व्रत								new
+paccavekkhati	आढावा घेणे		परीक्षण करणे			परीक्षण करणे		2	differs
+pubbe	पूर्वी					पूर्वी		5	same
+suciṇṇāni	चांगल्या प्रकारे केलेले कृत्य								new
+jhānā	ध्यान	ध्यान				ध्यान		1	same
+vuṭṭhahitvā	बाहेर येणे					बाहेर येऊन		5	differs
+sekkhā	अजून शिकत असलेला	शैक्ष	शैक्ष	शैक्ष	शैक्ष			1	differs
+gotrabhuṃ	वंश-परिवर्तन								new
+paccavekkhanti	आढावा घेणे								new
+vodānaṃ	शुद्धी		शुद्धी			शुद्ध होणे		2	same
+maggā	मार्ग	मार्ग				मार्ग		1	same
+puthujjanā	सामान्य व्यक्ती						पृथग्जन	6	differs
+aniccato	अनित्य					अनित्य		5	same
+dukkhato	दुःखमय					दुःख		5	differs
+anattato	अनात्म								new
+vipassanti	अंतर्दृष्टीने पाहणे								new
+cetopariyañāṇena	दुसऱ्याचे मन जाणण्याचे ज्ञान								new
+kusalacittasamaṅgissa	हितकारक मनाने युक्त असलेली व्यक्ती								new
+cittaṃ	मन | स्वतः मन असलेला	चित्त	चित्त	चित्त		चित्त	चित्त	1	differs
+jānanti	जाणणे					जाणणे		5	same
+iddhividhañāṇassa	सिद्धींचे ज्ञान								new
+pubbenivāsānussatiñāṇassa	पूर्वजन्मांच्या स्मरणाचे ज्ञान								new
+yathākammūpagañāṇassa	कर्मानुसार होणाऱ्या गतीचे ज्ञान								new
+anāgataṃsañāṇassa	भविष्याचे ज्ञान								new
+akusalassa	हानिकारक	अकुशल	अकुशल					1	differs
+assādeti	आस्वाद घेणे					आस्वाद घेणे		5	same
+abhinandati	आनंद मानणे					आनंद मानणे		5	same
+rāgo	आसक्ती	आसक्ती	आसक्ती		आसक्ती	आसक्ती		1	same
+diṭṭhi	दृष्टी	दृष्टी	दृष्टी		दृष्टी	दृष्टी		1	same
+vicikicchā	संशय	विचिकित्सा	विचिकित्सा			विचिकित्सा		1	differs
+uddhaccaṃ	अस्वस्थता	औद्धत्य	औद्धत्य			औद्धत्य		1	differs
+domanassaṃ	खिन्नता		खिन्नता	खिन्नता			खिन्नता	2	same
+parihīne	गमावणे					गमावणे		5	same
+vippaṭisārissa	पस्तावा करणारा								new
+arahā	अर्हत					अर्हत	अर्हत	5	same
+jānāti	जाणणे		जाणणे		जाणणे	जाणणे		2	same
+niruddhe	लोप पावणे					लोप पावणे		5	same
+vipāko	परिणामरूप								new
+tadārammaṇatā	तोच विषय घेणे								new
+viññāṇañcāyatanavipākassa	अनंत चेतनेच्या क्षेत्रातील परिणामरूप मन								new
+kiriyassa	क्रियात्मक मन								new
+āvajjanāya	लक्ष वळवणे								new
+rāgaṃ	आसक्ती		आसक्ती			आसक्ती		2	same
+kusalassa	हितकारक	कुशल	कुशल			निपुण		1	differs
+pahīne	सोडलेला								new
+kilese	मनाचे क्लेश					क्लेश		5	differs
+vikkhambhite	दडपलेला								new
+samudāciṇṇe	घडून गेलेला								new
+akusalacittasamaṅgissa	हानिकारक मनाने युक्त असलेली व्यक्ती								new
+vipassati	अंतर्दृष्टीने पाहणे					पाहणे		5	differs
+phalaṃ	फळ	फळ	फळ		फळ	फळ		1	same
+nibbānaṃ	निर्वाण								new
+cakkhuṃ	डोळा	डोळा				अंतर्दृष्टी | डोळा	डोळा	1	same
+Sotaṃ	कान		कान | प्रवाह					2	same
+ghānaṃ	नाक	नाक				नाक	नाक	1	same
+jivhaṃ	जीभ	जीभ				जीभ	जीभ	1	same
+kāyaṃ	शरीर	शरीर	शरीर		शरीर	शरीर		1	same
+rūpe	दृश्य रूप		दृश्य रूप | भौतिक			दृश्य रूप		2	same
+sadde	आवाज		आवाज			आवाज | शब्द		2	same
+gandhe	वास		वास			वास		2	same
+rase	चव		चव			चव		2	same
+phoṭṭhabbe	स्पर्श		स्प्रष्टव्य			स्प्रष्टव्य		2	differs
+dibbena	दिव्य		दिव्य		दिव्य	दिव्य		2	same
+cakkhunā	डोळा	डोळा	डोळा		डोळा | दृष्टी	डोळा | दृष्टी		1	same
+passati	पाहणे								new
+sotadhātuyā	कानाचे तत्त्व					श्रवणशक्ती		5	differs
+suṇāti	ऐकणे	ऐकणे	ऐकणे		ऐकणे	ऐकणे		1	same
+vipākābyākatakiriyābyākatacittasamaṅgissa	परिणामरूप किंवा क्रियात्मक नैतिकदृष्ट्या अनिर्धारित मनाने युक्त असलेली व्यक्ती								new
+viññāṇañcāyatanakiriyassa	अनंत चेतनेच्या क्षेत्रातील क्रियात्मक मन								new
+cakkhuviññāṇassa	डोळ्याची चेतना	डोळ्याद्वारे होणारे विज्ञान	डोळ्याद्वारे होणारे विज्ञान					1	differs
+sotaviññāṇassa	कानाची चेतना		कानाद्वारे होणारे विज्ञान					2	differs
+ghānaviññāṇassa	नाकाची चेतना		नाकाद्वारे होणारे विज्ञान					2	differs
+jivhāviññāṇassa	जिभेची चेतना		जिभेद्वारे होणारे विज्ञान					2	differs
+kāyaviññāṇassa	शरीराची चेतना	शरीराद्वारे होणारे विज्ञान	शरीराद्वारे होणारे विज्ञान					1	differs
+gotrabhussa	वंश-परिवर्तन								new
+vodānassa	शुद्धी								new
+maggassa	मार्ग				मार्ग	मार्ग	मार्ग	4	same
+suṇanti	ऐकणे					ऐकणे		5	same
+Abyākatā	नैतिकदृष्ट्या अनिर्धारित			अव्याकृत				3	differs
+Ārammaṇādhipati	विषय आणि प्रमुखता | विषयाच्या रूपातील प्रमुखता								new
+sahajātādhipati	एकत्र उत्पन्न होण्याच्या रूपातील प्रमुखता								new
+kusalādhipati	हितकारक प्रमुख घटक								new
+akusalādhipati	हानिकारक प्रमुख घटक								new
+pacchimānaṃ	नंतरचा								new
+gotrabhu	वंश-परिवर्तन								new
+vuṭṭhānassa	बाहेर येण्याचे मन								new
+phalassa	फळ				फळ	फळ	फळ	4	same
+sekkhāya	अजून शिकत असलेला								new
+phalasamāpattiyā	फळाची ध्यान-प्राप्ती								new
+nirodhā	लोप पावण्याची ध्यान-प्राप्ती					अंत | लोपाची अवस्था		5	differs
+vuṭṭhahantassa	बाहेर येणारा					बाहेर येणारा		5	same
+nevasaññānāsaññāyatanakusalaṃ	ओळख आणि ओळखीचा अभाव या दोन्हींच्या पलीकडील क्षेत्रातील हितकारक मन								new
+Bhavaṅgaṃ	जीवनप्रवाहाचे मन								new
+arahato	अर्हत	अर्हत	अर्हत	अर्हत	अर्हत	अर्हत	अर्हत	1	same
+nevasaññānāsaññāyatanakiriyaṃ	ओळख आणि ओळखीचा अभाव या दोन्हींच्या पलीकडील क्षेत्रातील क्रियात्मक मन								new
+khandho	समूह	स्कन्ध	स्कन्ध	स्कन्ध	स्कन्ध	स्कन्ध	स्कन्ध	1	differs
+vipākābyākato	परिणामरूप नैतिकदृष्ट्या अनिर्धारित								new
+vipākābyākatānaṃ	परिणामरूप नैतिकदृष्ट्या अनिर्धारित								new
+kiriyābyākatānaṃ	क्रियात्मक नैतिकदृष्ट्या अनिर्धारित								new
+ārammaṇūpanissayo	विषयाच्या रूपातील प्रबळ आश्रय								new
+anantarūpanissayo	लगेच नंतर येण्याच्या रूपातील प्रबळ आश्रय								new
+pakatūpanissayo	नैसर्गिक प्रबळ आश्रय								new
+saddhaṃ	श्रद्धा				श्रद्धा	श्रद्धा	श्रद्धा	4	same
+upanissāya	प्रबळ आश्रय घेणे								new
+deti	देणे				देणे	देणे		4	same
+samādiyati	स्वीकारणे								new
+karoti	करणे | पाळणे					करणे		5	differs
+uppādeti	निर्माण करणे								new
+vipassanaṃ	अंतर्दृष्टी								new
+abhiññaṃ	उच्च ज्ञान	उच्च ज्ञान	उच्च ज्ञान					1	same
+samāpattiṃ	ध्यान-प्राप्ती		ध्यान-प्राप्ती			ध्यान-प्राप्ती		2	same
+sutaṃ	विद्या	ऐकलेला	ऐकलेला			ऐकलेला		1	differs
+cāgaṃ	त्याग								new
+paññaṃ	प्रज्ञा				प्रज्ञा	प्रज्ञा	प्रज्ञा	4	same
+parikammaṃ	पूर्वतयारी					पाठ चोळून देणे		5	differs
+Dutiyassa	दुसरा								new
+Tatiyassa	तिसरा								new
+Catutthassa	चौथा								new
+Ākāsānañcāyatanassa	अनंत आकाशाचे क्षेत्र								new
+Viññāṇañcāyatanassa	अनंत चेतनेचे क्षेत्र								new
+Ākiñcaññāyatanassa	काहीही नसण्याचे क्षेत्र								new
+Nevasaññānāsaññāyatanassa	ओळख आणि ओळखीचा अभाव या दोन्हींच्या पलीकडील क्षेत्र								new
+Dibbassa	दिव्य								new
+cakkhussa	डोळा								new
+Cetopariyañāṇassa	दुसऱ्याचे मन जाणण्याचे ज्ञान								new
+Dibbacakkhu	दिव्य डोळा								new
+Dibbasotadhātu	दिव्य कानाचे तत्त्व								new
+anuppannaṃ	उत्पन्न न झालेला								new
+uppādenti	निर्माण करणे					उत्पन्न करणे		5	differs
+uppannaṃ	उत्पन्न झालेला	उत्पन्न झालेला	उत्पन्न झालेला			उत्पन्न होणे	उत्पन्न झालेला	1	same
+samāpajjanti	प्रवेश करणे					प्रवेश करणे		5	same
+saṅkhāre	मानसिक रचना					संस्कार	संस्कार	5	differs
+atthappaṭisambhidāya	अर्थाचे विश्लेषणात्मक ज्ञान								new
+dhammappaṭisambhidāya	शिकवणीचे विश्लेषणात्मक ज्ञान								new
+niruttippaṭisambhidāya	भाषेचे विश्लेषणात्मक ज्ञान								new
+paṭibhānappaṭisambhidāya	प्रतिभेचे विश्लेषणात्मक ज्ञान								new
+ṭhānāṭhānakosallassa	शक्य-अशक्य जाणण्याचे कौशल्य								new
+mānaṃ	अहंकार		अहंकार			अहंकार		2	same
+jappeti	बाळगणे		बाळगणे					2	same
+diṭṭhiṃ	दृष्टी		दृष्टी			दृष्टी		2	same
+gaṇhāti	धरणे								new
+dosassa	द्वेष								new
+mohassa	मोह								new
+patthanāya	अभिलाषा								new
+attānaṃ	स्वतः		स्वतः		आत्मा	आत्मा		2	same
+ātāpeti	तापवणे								new
+paritāpeti	छळणे								new
+pariyiṭṭhimūlakaṃ	शोधामुळे येणारा								new
+paccanubhoti	भोगणे		भोगणे					2	same
+kāyikassa	शारीरिक								new
+vipākassa	परिणामरूप								new
+kiriyasamāpattiṃ	क्रियात्मक ध्यान-प्राप्ती								new
+samāpajjati	प्रवेश करणे		प्रवेश करणे		प्रवेश करणे	प्रवेश करणे		2	same
+pāṇaṃ	प्राणी					प्राणी		5	same
+hanati	मारणे					मारणे		5	same
+adinnaṃ	न दिलेले								new
+ādiyati	घेणे								new
+musā	खोटे				खोटे	खोटे		4	same
+bhaṇati	बोलणे		बोलणे		बोलणे	बोलणे		2	same
+pisuṇaṃ	चुगली				चहाडी	चहाडी		4	differs
+pharusaṃ	कठोर	खरखरीत	खरखरीत		कठोर	कठोर | खरखरीत		1	same
+samphaṃ	निरर्थक					निरर्थक		5	same
+palapati	बडबड करणे								new
+sandhiṃ	घरफोडी					घरफोडी		5	same
+chindati	घरफोडी करणे								new
+nillopaṃ	लूट					लूटमार		5	differs
+harati	लूट करणे		वस्तू					2	differs
+ekāgārikaṃ	एकाच घरावर दरोडा								new
+paripanthe	वाटमारी					वाट		5	differs
+tiṭṭhati	वाटमारी करणे				उभा राहणे	उभा राहणे | टिकणे		4	differs
+paradāraṃ	परस्त्रीगमन								new
+gāmaghātaṃ	गावावर हल्ला								new
+nigamaghātaṃ	शहरावर हल्ला								new
+mātaraṃ	आई		आई			आई		2	same
+pitaraṃ	वडील		वडील			वडील		2	same
+arahantaṃ	अर्हत					अर्हत		5	same
+cittena	मन		चित्त			चित्त		2	differs
+saṅghaṃ	संघ		संघ					2	same
+bhindati	फूट पाडणे		भेद करणे					2	differs
+Pāṇātipāto	जीवहत्या		जीवहत्या			जीवहत्या		2	same
+adinnādānassa	न दिलेले घेणे								new
+kāmesumicchācārassa	इंद्रियसुखांबाबत गैरवर्तन								new
+musāvādassa	खोटे बोलणे								new
+samphappalāpassa	निरर्थक बडबड								new
+abhijjhāya	लोभ		अभिध्या		अभिध्या			2	differs
+byāpādassa	दुर्भावना								new
+Adinnādānaṃ	न दिलेले घेणे								new
+Cakkaṃ	चक्राकार क्रम								new
+bandhitabbaṃ	जोडणे								new
+pisuṇavācā	चुगली								new
+pharusavācā	कठोर बोलणे								new
+Mātughātikammaṃ	आईच्या हत्येचे कर्म								new
+pitughātikammassa	वडिलांच्या हत्येचे कर्म								new
+arahantaghātikammassa	अर्हताच्या हत्येचे कर्म								new
+ruhiruppādakammassa	तथागताचे रक्त सांडण्याचे कर्म								new
+saṅghabhedakammassa	संघात फूट पाडण्याचे कर्म								new
+niyatamicchādiṭṭhiyā	निश्चित चुकीची दृष्टी								new
+kātabbaṃ	करणे | जोडणे								new
+hantvā	मारणे					मारणे		5	same
+paṭighātatthāya	प्रतिकार करणे								new
+ādiyitvā	घेणे								new
+bhaṇitvā	बोलणे					बोलणे		5	same
+uppādetvā	निर्माण करणे | सांडणे								new
+bhinditvā	फूट पाडणे								new
+kiriyaṃ	क्रियात्मक मन	क्रिया	क्रिया					1	differs
+Utu	हवामान								new
+Bhojanaṃ	भोजन								new
+Senāsanaṃ	निवासस्थान								new
+ārammaṇapurejātaṃ	विषयाच्या रूपात आधी उत्पन्न होणारा								new
+vatthupurejātaṃ	भौतिक स्थानाच्या रूपात आधी उत्पन्न होणारा								new
+sahajātā	एकत्र उत्पन्न होणारा					सोबत जन्मलेला		5	differs
+nānākkhaṇikā	वेगवेगळ्या क्षणी असणारा								new
+āhārā	आहार	आहार	आहार			आहार		1	same
+vipākābyākatāni	परिणामरूप नैतिकदृष्ट्या अनिर्धारित								new
+kiriyābyākatāni	क्रियात्मक नैतिकदृष्ट्या अनिर्धारित								new
+sahajātaṃ	एकत्र उत्पन्न होणारा		सोबत जन्मलेला					2	differs
+pacchājātaṃ	नंतर उत्पन्न होणारा								new
+purejātassa	आधी उत्पन्न झालेला								new
+āhāraṃ	आहार	आहार	आहार		आहार			1	same
+indriyaṃ	क्षमता	इन्द्रिय	इन्द्रिय	इन्द्रिय	इन्द्रिय	इन्द्रिय	इन्द्रिय	1	differs
+anantarapaccayaṃ	लगेच नंतर येण्याचा आधार								new
+atthipaccayaṃ	अस्तित्वाचा आधार								new
+Pañhāvārassa	प्रश्नांचा विभाग								new
+terasa	तेरा								new
+vippayutta	वेगळे असणे	वेगळा	वेगळा	वेगळे		वेगळा		1	differs
+magga	मार्ग	मार्ग		मार्ग	मार्ग	मार्ग | रस्ता		1	same
+Hetādhipati	मूळ आणि प्रमुखता								new
+Ārammaṇa	विषय								new
+purejāta	आधी उत्पन्न होणे					आधी उत्पन्न झालेला		5	differs
+āhāra	आहार					उच्चारणे		5	differs
+sampayutta	जोडलेले असणे	जोडलेला		जोडलेले				1	differs
+samanantara	अगदी लगेच नंतर येणे					अगदी लगेच नंतर येणे		5	same
+āsevana	पुनरावृत्ती					पुनरावृत्ती		5	same
+nissaye	आश्रयाचा आधार								new
+Pacchājāta	नंतर उत्पन्न होणे								new
+vipāke	परिणामरूप | परिणामाचा आधार								new
+vipāka	परिणाम	विपाक	विपाक					1	differs
+Āhārādhipati	आहार आणि प्रमुखता								new
+Indriyādhipati	क्षमता आणि प्रमुखता								new
+Vigata	निघून जाणे		विना					2	differs
+Avigata	निघून न जाणे								new
+anulomagaṇanā	होकारार्थी क्रमाची गणना								new
+purejātaṃ	आधी उत्पन्न होणारा								new
+pannarasa	पंधरा			पंधरा		पंधरा		3	same
+ekādasa	अकरा			अकरा				3	same
+nanissaye	आश्रयाचा आधार नसणे								new
+noatthiyā	अस्तित्वाचा आधार नसणे								new
+noavigate	निघून न जाण्याचा आधार नसणे								new
+nasahajāte	एकत्र उत्पन्न होण्याचा आधार नसणे								new
+Noavigatapaccayā	निघून न जाण्याचा आधार नसणे								new
+paccanīyagaṇanā	नकारार्थी क्रमाची गणना								new
+avigatanti	निघून न जाणे								new
+Nasahajātapaccayā	एकत्र उत्पन्न होण्याचा आधार नसणे								new
+Nanissayapaccayā	आश्रयाचा आधार नसणे								new
+noatthimūlakaṃ	अस्तित्वाचा आधार नसण्यापासून सुरू होणारे								new
+niṭṭhitaṃ	समाप्त	समाप्त		समाप्त	समाप्त			1	same
+vedanāya	अनुभूती	वेदना	वेदना	वेदना		वेदना	वेदना	1	differs
+Adukkhamasukhāya	न दुःखद न सुखद								new
+Hetugocchakaṃ	मुळांचा गुच्छ								new
+Sahetukadukaṃ	मुळांसह असलेल्या घटनांचा दुहेरी गट								new
+Hetusampayuttadukaṃ	मुळांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Hetusahetukadukaṃ	स्वतः मूळ असलेल्या व मुळांसहही असलेल्या घटनांचा दुहेरी गट								new
+Hetuhetusampayuttadukaṃ	स्वतः मूळ असलेल्या व मुळांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Nahetusahetukadukaṃ	स्वतः मूळ नसलेल्या पण मुळांसह असलेल्या घटनांचा दुहेरी गट								new
+Cūḷantaradukaṃ	लहान मधले दुहेरी गट								new
+Sappaccayadukaṃ	आधार असलेल्या घटनांचा दुहेरी गट								new
+Saṅkhatadukaṃ	निर्मित घटनांचा दुहेरी गट								new
+Sanidassanadukaṃ	दिसणाऱ्या घटनांचा दुहेरी गट								new
+Sappaṭighadukaṃ	आघात करणाऱ्या घटनांचा दुहेरी गट								new
+Rūpīdukaṃ	भौतिक घटनांचा दुहेरी गट								new
+Vipākāhārapaccayā	परिणामाचा आधार आणि आहाराचा आधार								new
+Lokiyadukaṃ	या जगाशी संबंधित घटनांचा दुहेरी गट								new
+Kenaciviññeyyadukaṃ	कोणत्यातरी चेतनेने जाणता येणाऱ्या घटनांचा दुहेरी गट								new
+Āsavagocchakaṃ	मनाच्या मळांचा गुच्छ								new
+Āsavadukaṃ	स्वतः मनाचा मळ असलेल्या घटनांचा दुहेरी गट								new
+Sāsavadukaṃ	मनाच्या मळांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Āsavasampayuttadukaṃ	मनाच्या मळांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Āsavasāsavadukaṃ	स्वतः मनाचा मळ असलेल्या व मनाच्या मळांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Āsavavippayuttasāsavadukaṃ	मनाच्या मळांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Saññojanagocchakaṃ	बंधनांचा गुच्छ								new
+Saññojanadukaṃ	स्वतः बंधन असलेल्या घटनांचा दुहेरी गट								new
+Saññojaniyadukaṃ	बंधनांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Paṭiccavārādi	अवलंबून असण्याचा विभाग इत्यादी								new
+Saññojanasampayuttadukaṃ	बंधनांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Saññojanasaññojaniyadukaṃ	स्वतः बंधन असलेल्या व बंधनांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Saññojanasaññojanasampayuttadukaṃ	स्वतः बंधन असलेल्या व बंधनांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Saññojanavippayuttasaññojaniyadukaṃ	बंधनांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthagocchakaṃ	गाठींचा गुच्छ								new
+Ganthadukaṃ	स्वतः गाठ असलेल्या घटनांचा दुहेरी गट								new
+Ganthaniyadukaṃ	गाठींचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthasampayuttadukaṃ	गाठींशी जोडलेल्या घटनांचा दुहेरी गट								new
+Ganthaganthaniyadukaṃ	स्वतः गाठ असलेल्या व गाठींचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthaganthasampayuttadukaṃ	स्वतः गाठ असलेल्या व गाठींशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Ganthavippayuttaganthaniyadukaṃ	गाठींपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Oghayogagocchakaṃ	पुरांचा आणि जोखडांचा गुच्छ								new
+Nīvaraṇagocchakaṃ	अडथळ्यांचा गुच्छ								new
+Nīvaraṇadukaṃ	स्वतः अडथळा असलेल्या घटनांचा दुहेरी गट								new
+Nīvaraṇiyadukaṃ	अडथळ्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Pacchājātāsevanapaccayā	नंतर उत्पन्न होण्याचा आधार आणि पुनरावृत्तीचा आधार								new
+Nīvaraṇanīvaraṇiyadukaṃ	स्वतः अडथळा असलेल्या व अडथळ्यांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Nīvaraṇanīvaraṇasampayuttadukaṃ	स्वतः अडथळा असलेल्या व अडथळ्यांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Nīvaraṇavippayuttanīvaraṇiyadukaṃ	अडथळ्यांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmaṭṭhadukaṃ	चुकीच्या धारणेचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmāsasampayuttadukaṃ	चुकीच्या धारणेशी जोडलेल्या घटनांचा दुहेरी गट								new
+Parāmāsaparāmaṭṭhadukaṃ	स्वतः चुकीची धारणा असलेल्या व चुकीच्या धारणेचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmāsavippayuttaparāmaṭṭhadukaṃ	चुकीच्या धारणेपासून वेगळ्या पण तिचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Mahantaradukaṃ	मोठे मधले दुहेरी गट								new
+Sārammaṇadukaṃ	विषय असलेल्या घटनांचा दुहेरी गट								new
+Cetasikadukaṃ	मनाचे सहचर असलेल्या घटनांचा दुहेरी गट								new
+Cittasampayuttadukaṃ	मनाशी जोडलेल्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhadukaṃ	मनाशी मिसळलेल्या घटनांचा दुहेरी गट								new
+Cittasamuṭṭhānadukaṃ	मनातून उद्भवलेल्या घटनांचा दुहेरी गट								new
+Cittasahabhūdukaṃ	मनासोबत अस्तित्वात असणाऱ्या घटनांचा दुहेरी गट								new
+Cittānuparivattidukaṃ	मनाला अनुसरणाऱ्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānadukaṃ	मनाशी मिसळलेल्या व मनातून उद्भवलेल्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānasahabhūdukaṃ	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनासोबत अस्तित्वात असणाऱ्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattidukaṃ	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनाला अनुसरणाऱ्या घटनांचा दुहेरी गट								new
+Ajjhattikadukaṃ	आंतरिक घटनांचा दुहेरी गट								new
+Upādādukaṃ	मूळ भौतिक घटकांवर आधारलेल्या घटनांचा दुहेरी गट								new
+Upādinnadukaṃ	कर्मामुळे निर्माण झालेल्या घटनांचा दुहेरी गट								new
+Upādānagocchakaṃ	धरून ठेवण्याच्या प्रकारांचा गुच्छ								new
+Upādāniyadukaṃ	धरून ठेवण्याचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Upādānasampayuttadukaṃ	धरून ठेवण्याशी जोडलेल्या घटनांचा दुहेरी गट								new
+Upādānaupādāniyadukaṃ	स्वतः धरून ठेवणे असलेल्या व धरून ठेवण्याचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Upādānaupādānasampayuttadukaṃ	स्वतः धरून ठेवणे असलेल्या व धरून ठेवण्याशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Upādānavippayuttaupādāniyadukaṃ	धरून ठेवण्यापासून वेगळ्या पण त्याचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+sampayuttaṃ	जोडलेला	जोडलेला	जोडलेला	जोडलेले		जोडलेला	जोडलेला	1	same
+Sukhāya	सुखद								new
+dukkhasahagataṃ	दुःखासह असलेला								new
+kāyaviññāṇasahagataṃ	शरीराच्या चेतनेसह असलेला								new
+kusalattikassa	हितकारक इत्यादींचा तिहेरी गट								new
+dukkhāya	दुःखद	दुःखद		दुःखद	दुःख	दुःख | दुःखद		1	same
+catuviññāṇasahagataṃ	चार प्रकारच्या चेतनांसह असलेला								new
+phalā	फळ					फळ		5	same
+Ariyā	आर्य								new
+sampayuttacittasamaṅgissa	जोडलेल्या मनाने युक्त असलेली व्यक्ती								new
+sampayutto	जोडलेला	जोडलेला	जोडलेला	जोडलेला		जोडलेला		1	same
+dosaṃ	द्वेष		द्वेष		द्वेष	द्वेष		2	same
+Ākāsānañcāyatanaṃ	अनंत आकाशाचे क्षेत्र								new
+Ākiñcaññāyatanaṃ	काहीही नसण्याचे क्षेत्र								new
+sampayuttādhipati	जोडलेला प्रमुख घटक								new
+upapatticittassa	जन्माच्या वेळचे मन						जन्म घेतानाचे चित्त	6	differs
+Sukhasahagataṃ	सुखासह असलेला								new
+vipākamanodhātuyā	परिणामरूप मनाचे तत्त्व								new
+vipākamanoviññāṇadhātu	परिणामरूप मनाच्या चेतनेचे तत्त्व	विपाक मनाद्वारे होणाऱ्या विज्ञानाचा धातू						1	differs
+nevasaññānāsaññāyatanaṃ	ओळख आणि ओळखीचा अभाव या दोन्हींच्या पलीकडील क्षेत्र		नैवसंज्ञानासंज्ञायतन					2	differs
+Āvajjanā	लक्ष वळवणे								new
+Vipākamanodhātu	परिणामरूप मनाचे तत्त्व								new
+jhānaṃ	ध्यान	ध्यान	ध्यान		ध्यान	ध्यान		1	same
+maggaṃ	मार्ग	मार्ग	मार्ग		मार्ग	मार्ग	मार्ग	1	same
+mohaṃ	मोह	मोह	मोह			मोह		1	same
+patthanaṃ	अभिलाषा								new
+saddhāpañcamakesu	श्रद्धा इत्यादी पाच								new
+jīvitā	प्राण		जीव			जीव		2	differs
+duṭṭhena	दुष्ट		दुष्ट			दुष्ट		2	same
+tathāgatassa	तथागत								new
+lohitaṃ	रक्त		रक्त			रक्त | लाल		2	same
+dukkhasahagatassa	दुःखासह असलेला								new
+saddhāya	श्रद्धा					श्रद्धा		5	same
+sukhasahagatassa	सुखासह असलेला								new
+sajjhāyamaggena	पठणाची पद्धत								new
+gaṇitā	मोजणे								new
+nevavipākanavipākadhammadhammo	न परिणामरूप न परिणाम देणाऱ्या स्वभावाचा		न विपाक न विपाक देणाऱ्या स्वभावाचा					2	differs
+Kilesagocchakaṃ	मनाच्या क्लेशांचा गुच्छ								new
+Kilesadukaṃ	स्वतः क्लेश असलेल्या घटनांचा दुहेरी गट								new
+Saṃkilesikadukaṃ	क्लेशांकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Saṃkiliṭṭhadukaṃ	क्लेशांनी मलिन झालेल्या घटनांचा दुहेरी गट								new
+Kilesasampayuttadukaṃ	क्लेशांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Kilesasaṃkilesikadukaṃ	स्वतः क्लेश असलेल्या व क्लेशांकडेही नेणाऱ्या घटनांचा दुहेरी गट								new
+Kilesasaṃkiliṭṭhadukaṃ	स्वतः क्लेश असलेल्या व क्लेशांनी मलिनही झालेल्या घटनांचा दुहेरी गट								new
+Kilesakilesasampayuttadukaṃ	स्वतः क्लेश असलेल्या व क्लेशांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Kilesavippayuttasaṃkilesikadukaṃ	क्लेशांपासून वेगळ्या पण क्लेशांकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Piṭṭhidukaṃ	शेवटचे दुहेरी गट								new
+Dassanenapahātabbahetukadukaṃ	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या घटनांचा दुहेरी गट								new
+Bhāvanāyapahātabbahetukadukaṃ	मानसिक साधनेने सोडली जाणारी मुळे असलेल्या घटनांचा दुहेरी गट								new
+Savitakkadukaṃ	आरंभिक विचार असलेल्या घटनांचा दुहेरी गट								new
+Savicāradukaṃ	सततचा विचार असलेल्या घटनांचा दुहेरी गट								new
+Sappītikadukaṃ	उल्हास असलेल्या घटनांचा दुहेरी गट								new
+Pītisahagatadukaṃ	उल्हासासह असलेल्या घटनांचा दुहेरी गट								new
+Sukhasahagatadukaṃ	सुखासह असलेल्या घटनांचा दुहेरी गट								new
+Upekkhāsahagatadukaṃ	समभावासह असलेल्या घटनांचा दुहेरी गट								new
+Kāmāvacaradukaṃ	इंद्रियसुखांच्या लोकाशी संबंधित घटनांचा दुहेरी गट								new
+Rūpāvacaradukaṃ	सूक्ष्म भौतिक लोकाशी संबंधित घटनांचा दुहेरी गट								new
+Arūpāvacaradukaṃ	अभौतिक लोकाशी संबंधित घटनांचा दुहेरी गट								new
+Pariyāpannadukaṃ	अस्तित्वाच्या लोकांमध्ये मोडणाऱ्या घटनांचा दुहेरी गट								new
+Niyyānikadukaṃ	मुक्तीकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Niyatadukaṃ	निश्चित घटनांचा दुहेरी गट								new
+Sauttaradukaṃ	सर्वोच्च नसलेल्या घटनांचा दुहेरी गट								new
+Saraṇadukaṃ	संघर्षयुक्त घटनांचा दुहेरी गट								new
+Vipākadhammadhammaṃ	परिणाम देणाऱ्या स्वभावाचा								new
+dukatikapaṭṭhānaṃ	दुहेरी-तिहेरी गटांचे कारण-संबंध								new
+Hetuduka	स्वतः मूळ असलेल्या घटनांचा दुहेरी गट								new
+Vipākadhammapadaṃ	परिणाम देणाऱ्या स्वभावाचे पद								new
+Anupādinnupādāniyapadaṃ	कर्मामुळे निर्माण न झालेले पण धरून ठेवण्याचा विषय होणारे पद								new
+Anupādinnaanupādāniyapadaṃ	कर्मामुळे निर्माण न झालेले व धरून ठेवण्याचा विषयही न होणारे पद								new
+Saṃkiliṭṭhasaṃkilesikapadaṃ	क्लेशांनी मलिन झालेले व क्लेशांकडे नेणारे पद								new
+Asaṃkiliṭṭhasaṃkilesikapadaṃ	क्लेशांनी मलिन न झालेले पण क्लेशांकडे नेणारे पद								new
+Asaṃkiliṭṭhaasaṃkilesikapadaṃ	क्लेशांनी मलिन न झालेले व क्लेशांकडेही न नेणारे पद								new
+Savitakkasavicārapadaṃ	आरंभिक विचार व सततचा विचार असलेले पद								new
+Avitakkavicāramattapadaṃ	आरंभिक विचार नसलेले पण सततचा विचार असलेले पद								new
+Avitakkaavicārapadaṃ	आरंभिक विचार व सततचा विचार दोन्ही नसलेले पद								new
+Dassanenapahātabbapadaṃ	सत्याच्या दर्शनाने सोडले जाणारे पद								new
+Bhāvanāyapahātabbapadaṃ	मानसिक साधनेने सोडले जाणारे पद								new
+Nevadassanenanabhāvanāyapahātabbapadaṃ	सत्याच्या दर्शनाने किंवा मानसिक साधनेने सोडले न जाणारे पद								new
+Dassanenapahātabbahetukapadaṃ	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेले पद								new
+Bhāvanāyapahātabbahetukapadaṃ	मानसिक साधनेने सोडली जाणारी मुळे असलेले पद								new
+Nevadassanenanabhāvanāyapahātabbahetukapadaṃ	सत्याच्या दर्शनाने किंवा मानसिक साधनेने सोडली जाणारी मुळे नसलेले पद								new
+Ācayagāmipadaṃ	संचयाकडे नेणारे पद								new
+Apacayagāmipadaṃ	संचय कमी करण्याकडे नेणारे पद								new
+Nevācayagāmināpacayagāmipadaṃ	संचयाकडेही न नेणारे व संचय कमी करण्याकडेही न नेणारे पद								new
+Sekkhapadaṃ	अजून शिकत असलेल्यांचे पद								new
+Asekkhapadaṃ	शिकणे पूर्ण झालेल्यांचे पद								new
+Nevasekkhanāsekkhapadaṃ	अजून शिकत असलेल्यांच्याही नसलेले व शिकणे पूर्ण झालेल्यांच्याही नसलेले पद								new
+Mahaggatārammaṇapadaṃ	उन्नत विषय असलेले पद								new
+Appamāṇārammaṇapadaṃ	अमर्याद विषय असलेले पद								new
+Hīnapadaṃ	हीन पद								new
+Sammattaniyatapadaṃ	योग्य दिशेने निश्चित झालेले पद								new
+Maggahetukapadaṃ	मार्ग हे मूळ असलेले पद								new
+Anāgatārammaṇapadaṃ	भविष्यकाळातील विषय असलेले पद								new
+Paccuppannārammaṇapadaṃ	वर्तमानकाळातील विषय असलेले पद								new
+Ajjhattapadaṃ	स्वतःमधील पद								new
+Bahiddhārammaṇapadaṃ	इतरांमधील विषय असलेले पद								new
+Anidassanasappaṭighapadaṃ	न दिसणारे पण आघात करणारे पद								new
+Anidassanaappaṭighapadaṃ	न दिसणारे व आघात न करणारे पद								new
+Sahetukaduka	मुळांसह असलेल्या घटनांचा दुहेरी गट								new
+Hetusampayuttaduka	मुळांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Hetusahetukaduka	स्वतः मूळ असलेल्या व मुळांसहही असलेल्या घटनांचा दुहेरी गट								new
+Hetuhetusampayuttaduka	स्वतः मूळ असलेल्या व मुळांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Nahetusahetukaduka	स्वतः मूळ नसलेल्या पण मुळांसह असलेल्या घटनांचा दुहेरी गट								new
+Kusalākusalapadaṃ	हितकारक आणि हानिकारक पद								new
+Sappaccayaduka	आधार असलेल्या घटनांचा दुहेरी गट								new
+Saṅkhataduka	निर्मित घटनांचा दुहेरी गट								new
+Sanidassanaduka	दिसणाऱ्या घटनांचा दुहेरी गट								new
+Sappaṭighaduka	आघात करणाऱ्या घटनांचा दुहेरी गट								new
+Rūpīduka	भौतिक घटनांचा दुहेरी गट								new
+Lokiyaduka	या जगाशी संबंधित घटनांचा दुहेरी गट								new
+Kenaciviññeyyaduka	कोणत्यातरी चेतनेने जाणता येणाऱ्या घटनांचा दुहेरी गट								new
+Āsavaduka	स्वतः मनाचा मळ असलेल्या घटनांचा दुहेरी गट								new
+Sāsavaduka	मनाच्या मळांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Āsavasampayuttaduka	मनाच्या मळांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Āsavasāsavaduka	स्वतः मनाचा मळ असलेल्या व मनाच्या मळांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Āsavavippayuttasāsavaduka	मनाच्या मळांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Saññojanaduka	स्वतः बंधन असलेल्या घटनांचा दुहेरी गट								new
+Saññojaniyaduka	बंधनांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Saññojanasampayuttaduka	बंधनांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Saññojanasaññojaniyaduka	स्वतः बंधन असलेल्या व बंधनांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Saññojanasaññojanasampayuttaduka	स्वतः बंधन असलेल्या व बंधनांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Saññojanavippayuttasaññojaniyaduka	बंधनांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthaduka	स्वतः गाठ असलेल्या घटनांचा दुहेरी गट								new
+Ganthaniyaduka	गाठींचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthasampayuttaduka	गाठींशी जोडलेल्या घटनांचा दुहेरी गट								new
+Ganthaganthaniyaduka	स्वतः गाठ असलेल्या व गाठींचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Ganthaganthasampayuttaduka	स्वतः गाठ असलेल्या व गाठींशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Ganthavippayuttaganthaniyaduka	गाठींपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Nīvaraṇaduka	स्वतः अडथळा असलेल्या घटनांचा दुहेरी गट								new
+Nīvaraṇanīvaraṇiyaduka	स्वतः अडथळा असलेल्या व अडथळ्यांचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Nīvaraṇanīvaraṇasampayuttaduka	स्वतः अडथळा असलेल्या व अडथळ्यांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Nīvaraṇavippayuttanīvaraṇiyaduka	अडथळ्यांपासून वेगळ्या पण त्यांचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmaṭṭhaduka	चुकीच्या धारणेचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmāsasampayuttaduka	चुकीच्या धारणेशी जोडलेल्या घटनांचा दुहेरी गट								new
+Parāmāsaparāmaṭṭhaduka	स्वतः चुकीची धारणा असलेल्या व चुकीच्या धारणेचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Parāmāsavippayuttaparāmaṭṭhaduka	चुकीच्या धारणेपासून वेगळ्या पण तिचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Sārammaṇaduka	विषय असलेल्या घटनांचा दुहेरी गट								new
+Cetasikaduka	मनाचे सहचर असलेल्या घटनांचा दुहेरी गट								new
+Cittasampayuttaduka	मनाशी जोडलेल्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhaduka	मनाशी मिसळलेल्या घटनांचा दुहेरी गट								new
+Cittasamuṭṭhānaduka	मनातून उद्भवलेल्या घटनांचा दुहेरी गट								new
+Cittasahabhūduka	मनासोबत अस्तित्वात असणाऱ्या घटनांचा दुहेरी गट								new
+Cittānuparivattiduka	मनाला अनुसरणाऱ्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānaduka	मनाशी मिसळलेल्या व मनातून उद्भवलेल्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānasahabhūduka	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनासोबत अस्तित्वात असणाऱ्या घटनांचा दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattiduka	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनाला अनुसरणाऱ्या घटनांचा दुहेरी गट								new
+Ajjhattikaduka	आंतरिक घटनांचा दुहेरी गट								new
+Upādāduka	मूळ भौतिक घटकांवर आधारलेल्या घटनांचा दुहेरी गट								new
+Upādinnaduka	कर्मामुळे निर्माण झालेल्या घटनांचा दुहेरी गट								new
+Upādāniyaduka	धरून ठेवण्याचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Upādānasampayuttaduka	धरून ठेवण्याशी जोडलेल्या घटनांचा दुहेरी गट								new
+Upādānaupādāniyaduka	स्वतः धरून ठेवणे असलेल्या व धरून ठेवण्याचा विषयही होणाऱ्या घटनांचा दुहेरी गट								new
+Upādānaupādānasampayuttaduka	स्वतः धरून ठेवणे असलेल्या व धरून ठेवण्याशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Upādānavippayuttaupādāniyaduka	धरून ठेवण्यापासून वेगळ्या पण त्याचा विषय होणाऱ्या घटनांचा दुहेरी गट								new
+Kilesaduka	स्वतः क्लेश असलेल्या घटनांचा दुहेरी गट								new
+Saṃkilesikaduka	क्लेशांकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Saṃkiliṭṭhaduka	क्लेशांनी मलिन झालेल्या घटनांचा दुहेरी गट								new
+Kilesasampayuttaduka	क्लेशांशी जोडलेल्या घटनांचा दुहेरी गट								new
+Kilesasaṃkiliṭṭhaduka	स्वतः क्लेश असलेल्या व क्लेशांनी मलिनही झालेल्या घटनांचा दुहेरी गट								new
+Kilesakilesasampayuttaduka	स्वतः क्लेश असलेल्या व क्लेशांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Kilesavippayuttasaṃkilesikaduka	क्लेशांपासून वेगळ्या पण क्लेशांकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Dassanenapahātabbahetukaduka	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या घटनांचा दुहेरी गट								new
+Bhāvanāyapahātabbahetukaduka	मानसिक साधनेने सोडली जाणारी मुळे असलेल्या घटनांचा दुहेरी गट								new
+Savitakkaduka	आरंभिक विचार असलेल्या घटनांचा दुहेरी गट								new
+Sappītikaduka	उल्हास असलेल्या घटनांचा दुहेरी गट								new
+Upekkhāsahagataduka	समभावासह असलेल्या घटनांचा दुहेरी गट								new
+Pariyāpannaduka	अस्तित्वाच्या लोकांमध्ये मोडणाऱ्या घटनांचा दुहेरी गट								new
+Niyyānikaduka	मुक्तीकडे नेणाऱ्या घटनांचा दुहेरी गट								new
+Niyataduka	निश्चित घटनांचा दुहेरी गट								new
+Sauttaraduka	सर्वोच्च नसलेल्या घटनांचा दुहेरी गट								new
+Saraṇaduka	संघर्षयुक्त घटनांचा दुहेरी गट								new
+micchattattikaṃ	चुकीच्या दिशेने निश्चित झालेल्या इत्यादींचा तिहेरी गट								new
+sanidassanattikaṃ	दिसणाऱ्या व आघात करणाऱ्या इत्यादींचा तिहेरी गट								new
+Nevavipākanavipākadhammadhammaṃ	न परिणामरूप न परिणाम देणाऱ्या स्वभावाचा								new
+tikadukapaṭṭhānaṃ	तिहेरी-दुहेरी गटांचे कारण-संबंध								new
+Kusalattika	हितकारक इत्यादींचा तिहेरी गट								new
+Nahetupadaṃ	स्वतः मूळ नसलेले पद								new
+Vedanāttika	अनुभूतींचा तिहेरी गट								new
+Vipākattika	परिणामरूप इत्यादींचा तिहेरी गट								new
+Upādinnattika	कर्मामुळे निर्माण झालेल्या इत्यादींचा तिहेरी गट								new
+Saṃkiliṭṭhattika	क्लेशांनी मलिन झालेल्या इत्यादींचा तिहेरी गट								new
+Vitakkattika	आरंभिक विचार व सततचा विचार असलेल्या इत्यादींचा तिहेरी गट								new
+Pītittika	उल्हासासह असलेल्या इत्यादींचा तिहेरी गट								new
+Dassanenapahātabbattika	सत्याच्या दर्शनाने सोडल्या जाणाऱ्या इत्यादींचा तिहेरी गट								new
+Dassanenapahātabbahetukattika	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या इत्यादींचा तिहेरी गट								new
+Ācayagāmittika	संचयाकडे नेणाऱ्या इत्यादींचा तिहेरी गट								new
+Sekkhattika	अजून शिकत असलेल्यांच्या इत्यादींचा तिहेरी गट								new
+Parittattika	मर्यादित इत्यादींचा तिहेरी गट								new
+Parittārammaṇattika	मर्यादित विषय असलेल्या इत्यादींचा तिहेरी गट								new
+Hīnattika	हीन इत्यादींचा तिहेरी गट								new
+Micchattaniyatattika	चुकीच्या दिशेने निश्चित झालेल्या इत्यादींचा तिहेरी गट								new
+Maggārammaṇattika	मार्गाला विषय करणाऱ्या इत्यादींचा तिहेरी गट								new
+Uppannattika	उत्पन्न झालेल्या इत्यादींचा तिहेरी गट								new
+Atītattika	भूतकाळातील इत्यादींचा तिहेरी गट								new
+Atītārammaṇattika	भूतकाळातील विषय असलेल्या इत्यादींचा तिहेरी गट								new
+Ajjhattattika	स्वतःमधील इत्यादींचा तिहेरी गट								new
+Ajjhattārammaṇattika	स्वतःमधील विषय असलेल्या इत्यादींचा तिहेरी गट								new
+Hetuvippayuttapadaṃ	मुळांपासून वेगळे पद								new
+Sahetukanahetupadaṃ	मुळांसह असलेले पण स्वतः मूळ नसलेले पद								new
+Hetusampayuttanahetupadaṃ	मुळांशी जोडलेले पण स्वतः मूळ नसलेले पद								new
+Nahetuahetukapadaṃ	स्वतः मूळ नसलेले व मुळेही नसलेले पद								new
+Anāsavapadaṃ	मनाच्या मळांचा विषय न होणारे पद								new
+saññojanādidukāni	स्वतः बंधन असलेल्या घटनांचा दुहेरी गट इत्यादी								new
+Hetusahajātapaccayādi	मुळाचा आधार आणि एकत्र उत्पन्न होण्याचा आधार इत्यादी								new
+Araṇapadaṃ	संघर्षरहित पद								new
+Dassanattika	सत्याच्या दर्शनाने सोडल्या जाणाऱ्या इत्यादींचा तिहेरी गट								new
+Dassanahetuttika	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या इत्यादींचा तिहेरी गट								new
+Sanidassanattika	दिसणाऱ्या व आघात करणाऱ्या इत्यादींचा तिहेरी गट								new
+Vipākañca	परिणामरूप								new
+nevavipākanavipākadhammadhammañca	न परिणामरूप न परिणाम देणाऱ्या स्वभावाचा								new
+Vipākadhammadhammañca	परिणाम देणाऱ्या स्वभावाचा								new
+vipākadhammadhamme	परिणाम देणाऱ्या स्वभावाचा								new
+ahetuke	मुळे नसलेला								new
+dvādasa	बारा			बारा	बारा	बारा		3	same
+vipākadhammadhammo	परिणाम देणाऱ्या स्वभावाचा		विपाक देणाऱ्या स्वभावाचा			विपाक देणाऱ्या स्वभावाचा धम्म		2	differs
+cakkhuviññāṇasahagataṃ	डोळ्याच्या चेतनेसह असलेला								new
+sota	कान	कान	कान	कान	कान | प्रवाह	कान		1	same
+ghāna	नाक	नाक	नाक	नाक	नाक	नाक		1	same
+jivhā	जीभ	जीभ		जीभ	जीभ	जीभ	जीभ	1	same
+kāya	शरीर	मानसिक काया | शरीर	मानसिक काया | शरीर	शरीर	काय	शरीर		1	same
+kusalattike	हितकारक इत्यादींचा तिहेरी गट								new
+vibhajitabbāni	विश्लेषण करणे								new
+nevavipākanavipākadhammadhammassa	न परिणामरूप न परिणाम देणाऱ्या स्वभावाचा								new
+kusalākusale	हितकारक आणि हानिकारक					कुशल आणि अकुशल		5	differs
+vipākadhammadhammassa	परिणाम देणाऱ्या स्वभावाचा								new
+assādenti	आस्वाद घेणे								new
+abhinandanti	आनंद मानणे								new
+vipākadhammadhammacittasamaṅgissa	परिणाम देणाऱ्या स्वभावाच्या मनाने युक्त असलेली व्यक्ती								new
+nevasaññānāsaññāyatanakusalassa	ओळख आणि ओळखीचा अभाव या दोन्हींच्या पलीकडील क्षेत्रातील हितकारक मन								new
+dhammassa	घटना	धम्म	धम्म			धम्म		1	differs
+vipākādhipati	परिणामरूप प्रमुख घटक								new
+vipākadhammadhammādhipati	परिणाम देणाऱ्या स्वभावाचा प्रमुख घटक								new
+Pañcaviññāṇaṃ	पाच प्रकारची चेतना								new
+sekkhānaṃ	अजून शिकत असलेला								new
+viññāṇānaṃ	चेतना								new
+cakkhāyatanañca	डोळ्याचे इंद्रिय-क्षेत्र						डोळ्याचे आयतन	6	differs
+kāyikaṃ	शारीरिक	शारीरिक	शारीरिक			शारीरिक		1	same
+jhānassa	ध्यान	ध्यान	ध्यान			ध्यान		1	same
+tatiyo	तिसरा								new
+dukkhaṃ	दुःख	दुःख	दुःख	दुःख	दुःख	दुःख	दुःख	1	same
+utuṃ	हवामान								new
+saddaṃ	आवाज	आवाज	आवाज		आवाज	आवाज	आवाज	1	same
+kātabbā	करणे | जोडणे								new
+cittasamuṭṭhānānañca	मनातून उद्भवलेला								new
+cakkhuviññāṇasahagatānaṃ	डोळ्याच्या चेतनेसह असलेला								new
+kāyaviññāṇasahagatānaṃ	शरीराच्या चेतनेसह असलेला								new
+jhānaṅgā	ध्यानाचा घटक								new
+maggaṅgā	मार्गाचे अंग		मार्गाचे अंग					2	same
+rūpajīvitindriyañca	भौतिक जीवनशक्तीची क्षमता								new
+vigataṃ	निघून जाणे		निघून गेलेला			निघून गेलेला		2	differs
+avigataṃ	निघून न जाणे								new
+soḷasa	सोळा			सोळा		सोळा		3	same
+cuddasa	चौदा			चौदा				3	same
+Upādinnupādāniyaṃ	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+upādinnupādāniyo	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+anupādinnupādāniyo	कर्मामुळे निर्माण न झालेला पण धरून ठेवण्याचा विषय होणारा								new
+Anupādinnupādāniyaṃ	कर्मामुळे निर्माण न झालेला पण धरून ठेवण्याचा विषय होणारा								new
+Anupādinnaanupādāniyaṃ	कर्मामुळे निर्माण न झालेला व धरून ठेवण्याचा विषयही न होणारा								new
+anupādinnaanupādāniyo	कर्मामुळे निर्माण न झालेला व धरून ठेवण्याचा विषयही न होणारा								new
+Anupādinnupādāniyañca	कर्मामुळे निर्माण न झालेला पण धरून ठेवण्याचा विषय होणारा								new
+tikatikapaṭṭhānaṃ	तिहेरी-तिहेरी गटांचे कारण-संबंध								new
+dassanattikaṃ	सत्याच्या दर्शनाने सोडल्या जाणाऱ्या इत्यादींचा तिहेरी गट								new
+Micchattattika	चुकीच्या दिशेने निश्चित झालेल्या इत्यादींचा तिहेरी गट								new
+dukadukapaṭṭhānaṃ	दुहेरी-दुहेरी गटांचे कारण-संबंध								new
+Cūḷantaraduka	लहान मधले दुहेरी गट								new
+Āsavagocchaka	मनाच्या मळांचा गुच्छ								new
+Saññojanādiduka	स्वतः बंधन असलेल्या घटनांचा दुहेरी गट इत्यादी								new
+Mahantaraduka	मोठे मधले दुहेरी गट								new
+Upādānagocchaka	धरून ठेवण्याच्या प्रकारांचा गुच्छ								new
+Kilesagocchaka	मनाच्या क्लेशांचा गुच्छ								new
+Piṭṭhiduka	शेवटचे दुहेरी गट								new
+anupādinnaanupādāniye	कर्मामुळे निर्माण न झालेला व धरून ठेवण्याचा विषयही न होणारा								new
+Dhammapaccanīye	घटनांचा नकारार्थी क्रम								new
+Dassanahetuttikaṃ	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या इत्यादींचा तिहेरी गट								new
+Hetusahetukadukādi	स्वतः मूळ असलेल्या व मुळांसहही असलेल्या घटनांचा दुहेरी गट इत्यादी								new
+Cūḷantaradukāni	लहान मधले दुहेरी गट								new
+saññojanādigocchakāni	बंधनांचा गुच्छ इत्यादी								new
+mahantaradukāni	मोठे मधले दुहेरी गट								new
+hetvādidukāni	स्वतः मूळ असलेल्या घटनांचा दुहेरी गट इत्यादी								new
+sahetukādidukāni	मुळांसह असलेल्या घटनांचा दुहेरी गट इत्यादी								new
+Dhammānulomapaccanīye	घटनांचा होकारार्थी-नकारार्थी क्रम								new
+Pītisahagataduka	उल्हासासह असलेल्या घटनांचा दुहेरी गट								new
+Sukhasahagataduka	सुखासह असलेल्या घटनांचा दुहेरी गट								new
+saññojanādigocchakaṃ	बंधनांचा गुच्छ इत्यादी								new
+mahantaradukādi	मोठे मधले दुहेरी गट इत्यादी								new
+ekā	एक								new
+Dhammapaccanīyānulome	घटनांचा नकारार्थी-होकारार्थी क्रम								new
+Saññojanādichagocchakāni	बंधनांचा गुच्छ इत्यादी सहा गुच्छ								new
+Piṭṭhidukāni	शेवटचे दुहेरी गट								new
+āsavagocchakāni	मनाच्या मळांचा गुच्छ								new
+atītattikadvayaṃ	भूतकाळातील इत्यादींचा तिहेरी गट आणि त्यापुढील तिहेरी गट								new
+ajjhattattikadvayaṃ	स्वतःमधील इत्यादींचा तिहेरी गट आणि त्यापुढील तिहेरी गट								new
+gaṇetabbā	मोजणे								new
+anupādinnupādāniyā	कर्मामुळे निर्माण न झालेला पण धरून ठेवण्याचा विषय होणारा								new
+anupādinnaanupādāniyā	कर्मामुळे निर्माण न झालेला व धरून ठेवण्याचा विषयही न होणारा								new
+Upādinnupādāniyañca	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+upādinnupādāniye	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+Paccayavāropi	आधाराचा विभाग								new
+Saṃsaṭṭhavāropi	मिसळलेले असण्याचा विभाग								new
+sampayuttavāropi	जोडलेले असण्याचा विभाग								new
+anupādinnupādāniyassa	कर्मामुळे निर्माण न झालेला पण धरून ठेवण्याचा विषय होणारा								new
+upādinnupādāniyassa	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+upādinnupādāniyā	कर्मामुळे निर्माण झालेला व धरून ठेवण्याचा विषय होणारा								new
+anupādinnaanupādāniyassa	कर्मामुळे निर्माण न झालेला व धरून ठेवण्याचा विषयही न होणारा								new
+dukkhassa	दुःख	दुःख	दुःख		दुःख	दुःख		1	same
+sutassa	विद्या								new
+cāgassa	त्याग								new
+paññāya	प्रज्ञा		प्रज्ञा		प्रज्ञा	प्रज्ञा		2	same
+rāgassa	आसक्ती								new
+mānassa	अहंकार								new
+diṭṭhiyā	दृष्टी		दृष्टी			दृष्टी		2	same
+niyatamicchādiṭṭhi	निश्चित चुकीची दृष्टी								new
+maggo	मार्ग	मार्ग	प्रवास | मार्ग	मार्ग	मार्ग	मार्ग	मार्ग	1	same
+rūpāyatanañca	दृश्य रूपाचे इंद्रिय-क्षेत्र						दृश्य रूपाचे आयतन	6	differs
+tevīsa	तेवीस								new
+Saṃkiliṭṭhasaṃkilesikaṃ	क्लेशांनी मलिन झालेला व क्लेशांकडे नेणारा								new
+asaṃkiliṭṭhasaṃkilesiko	क्लेशांनी मलिन न झालेला पण क्लेशांकडे नेणारा		क्लेशांनी मलिन न झालेला पण क्लेशांचा विषय होणारा					2	differs
+Asaṃkiliṭṭhaasaṃkilesikaṃ	क्लेशांनी मलिन न झालेला व क्लेशांकडेही न नेणारा								new
+saṃkiliṭṭhasaṃkilesike	क्लेशांनी मलिन झालेला व क्लेशांकडे नेणारा								new
+Asaṃkiliṭṭhasaṃkilesikaṃ	क्लेशांनी मलिन न झालेला पण क्लेशांकडे नेणारा								new
+Saṃkiliṭṭhasaṃkilesiko	क्लेशांनी मलिन झालेला व क्लेशांकडे नेणारा								new
+asaṃkiliṭṭhasaṃkilesikassa	क्लेशांनी मलिन न झालेला पण क्लेशांकडे नेणारा								new
+Asaṃkiliṭṭhaasaṃkilesiko	क्लेशांनी मलिन न झालेला व क्लेशांकडेही न नेणारा								new
+saṃkiliṭṭhasaṃkilesikacittasamaṅgissa	क्लेशांनी मलिन झालेल्या व क्लेशांकडे नेणाऱ्या मनाने युक्त असलेली व्यक्ती								new
+saṃkiliṭṭhasaṃkilesikassa	क्लेशांनी मलिन झालेला व क्लेशांकडे नेणारा								new
+asaṃkiliṭṭhasaṃkilesikādhipati	क्लेशांनी मलिन न झालेला पण क्लेशांकडे नेणारा प्रमुख घटक								new
+asaṃkiliṭṭhaasaṃkilesikassa	क्लेशांनी मलिन न झालेला व क्लेशांकडेही न नेणारा								new
+patthanā	अभिलाषा	अभिलाषा				अभिलाषा		1	same
+Savitakkasavicāraṃ	आरंभिक विचार व सततचा विचार असलेला								new
+avitakkavicāramatto	आरंभिक विचार नसलेला पण सततचा विचार असलेला		वितर्क नसलेला पण विचार असलेला					2	differs
+vitakko	आरंभिक विचार	वितर्क	विचार | वितर्क			वितर्क		1	differs
+avitakkaavicāro	आरंभिक विचार व सततचा विचार दोन्ही नसलेला								new
+Avitakkavicāramattaṃ	आरंभिक विचार नसलेला पण सततचा विचार असलेला								new
+savitakkasavicāro	आरंभिक विचार व सततचा विचार असलेला	वितर्क व विचार असलेला	वितर्क व विचार असलेला					1	differs
+vitakkaṃ	आरंभिक विचार	वितर्क	वितर्क		वितर्क	विचार | वितर्क		1	differs
+vicāro	सततचा विचार	विचार	विचार			विचार		1	differs
+Avitakkaavicāraṃ	आरंभिक विचार व सततचा विचार दोन्ही नसलेला								new
+vicāraṃ	सततचा विचार	विचार	विचार		विचार	विचार		1	differs
+Savitakkasavicārañca	आरंभिक विचार व सततचा विचार असलेला								new
+vitakkañca	आरंभिक विचार								new
+vicārañca	सततचा विचार								new
+avasesā	उरलेला	उरलेला	उरलेला			उरलेला	उरलेला	1	same
+vīsatipaccayā	वीस आधार								new
+vibhajitabbā	विश्लेषण करणे								new
+sattatiṃsa	सदतीस								new
+ekavīsa	एकवीस								new
+aṭṭhavīsa	अठ्ठावीस								new
+vicikicchāsahagataṃ	संशयासह असलेला								new
+uddhaccasahagataṃ	अस्वस्थतेसह असलेला	औद्धत्यासह असलेला						1	differs
+Avitakkavicāramattañca	आरंभिक विचार नसलेला पण सततचा विचार असलेला								new
+savitakkasavicāre	आरंभिक विचार व सततचा विचार असलेला								new
+avitakkavicāramatte	आरंभिक विचार नसलेला पण सततचा विचार असलेला								new
+suddhikaṃ	एकेकटे								new
+gacchantena	नेणे								new
+dassetabbo	दाखवणे								new
+tettiṃsa	तेहतीस								new
+bāvīsa	बावीस								new
+paṭiccavārasadisā	अवलंबून असण्याच्या विभागासारखा								new
+paṭhamaudāharaṇe	पहिले उदाहरण								new
+Paccanīye	नकारार्थी क्रम								new
+sattasu	सात								new
+ṭhānesu	ठिकाण	प्रसंग			ठिकाण			1	same
+uddharitabbā	वेगळे काढणे								new
+cittasamuṭṭhānā	मनातून उद्भवलेला	चित्तातून उद्भवलेला						1	differs
+āgacchati	येणे								new
+Naanantarampi	लगेच नंतर येण्याचा आधार नसणे								new
+Naāhāra	आहाराचा आधार नसणे								new
+naindriya	क्षमतेचा आधार नसणे								new
+namagga	मार्गाचा आधार नसणे								new
+avitakkavicāramattassa	आरंभिक विचार नसलेला पण सततचा विचार असलेला								new
+avitakkaavicārassa	आरंभिक विचार व सततचा विचार दोन्ही नसलेला								new
+savitakkasavicārassa	आरंभिक विचार व सततचा विचार असलेला								new
+vicārassa	सततचा विचार								new
+vitakkassa	आरंभिक विचार								new
+pañcannaṃ	पाच प्रकारचा								new
+purimo	आधीचा								new
+pacchimassa	नंतरचा								new
+bhavaṅgañca	जीवनप्रवाहाचे मन								new
+cuticittañca	मृत्यूच्या वेळचे मन								new
+Anulomañca	अनुरूपता								new
+vodānañca	शुद्धी								new
+dīpetabbā	दाखवणे								new
+saddhā	श्रद्धा	श्रद्धा	श्रद्धा	श्रद्धा	श्रद्धा | श्रद्धाळू	श्रद्धा	श्रद्धा	1	same
+cāgo	त्याग		त्याग					2	same
+paññā	प्रज्ञा	प्रज्ञा	प्रज्ञा	प्रज्ञा	प्रज्ञा	प्रज्ञा	प्रज्ञा	1	same
+doso	द्वेष	द्वेष	दोष | द्वेष		द्वेष	द्वेष		1	same
+māno	अहंकार	अहंकार	अहंकार		मान	अहंकार		1	same
+vicākānaṃ	परिणामरूप								new
+paripuṇṇā	पूर्ण								new
+Avitakkavicāramattamūlakā	आरंभिक विचार नसलेल्या पण सततचा विचार असलेल्यापासून सुरू होणारे								new
+pañcavīsa	पंचवीस								new
+tiṃsa	तीस		तीस	तीस		तीस		2	same
+asammohantena	गोंधळ टाळणे								new
+pañcatiṃsa	पस्तीस								new
+ekūnatiṃsa	एकोणतीस								new
+catuttiṃsa	चौतीस								new
+sattavīsa	सत्तावीस								new
+anumajjantena	अनुसरणे								new
+vibhajitabbaṃ	विश्लेषण करणे								new
+Pītisahagataṃ	उल्हासासह असलेला								new
+pītisahagato	उल्हासासह असलेला		प्रीतीसह असलेला					2	differs
+sukhasahagato	सुखासह असलेला		सुखासह असलेला					2	same
+sukhasahagatā	सुखासह असलेला	सुखासह असलेला	सुखासह असलेला					1	same
+pītisahagatā	उल्हासासह असलेला	प्रीतीसह असलेला	प्रीतीसह असलेला					1	differs
+Upekkhāsahagataṃ	समभावासह असलेला								new
+upekkhāsahagato	समभावासह असलेला		उपेक्षेसह असलेला					2	differs
+Pītisahagatañca	उल्हासासह असलेला								new
+niyāmetabbaṃ	निश्चित करणे								new
+pītisahagatassa	उल्हासासह असलेला								new
+pītisahagatānañca	उल्हासासह असलेला								new
+upekkhāsahagatassa	समभावासह असलेला								new
+pītisahagatacittasamaṅgissa	उल्हासासह असलेल्या मनाने युक्त असलेली व्यक्ती								new
+dīpetabbo	दाखवणे								new
+kiriyamanoviññāṇadhātuyā	क्रियात्मक मनाच्या चेतनेचे तत्त्व								new
+vipākamanoviññāṇadhātuyā	परिणामरूप मनाच्या चेतनेचे तत्त्व								new
+gamanāni	मांडणी		जाणे					2	differs
+niyāmetabbāni	निश्चित करणे								new
+gacchati	करणे		जाणे			जाणे | येणे		2	differs
+passitvā	पाहणे				पाहून			4	differs
+gaṇanāni	गणना								new
+kātabbāni	करणे								new
+hetupaccaye	मुळाचा आधार								new
+Dassanena	सत्याचे दर्शन			सत्याचे दर्शन				3	same
+pahātabbaṃ	सोडला जाणारा	सोडला जाणारा	सोडला जाणारा			सोडायला हवे		1	same
+nabhāvanāya	मानसिक साधनेने … न								new
+Bhāvanāya	मानसिक साधना								new
+nevadassanena	सत्याच्या दर्शनाने किंवा मानसिक साधनेने सोडला न जाणारा								new
+pahātabbo	सोडला जाणारा		सोडला जाणारा					2	same
+Ajjhattikā	आंतरिक			आंतरिक				3	same
+paṭiccavārasadiso	अवलंबून असण्याच्या विभागासारखा								new
+pahātabbacittasamaṅgissa	सोडल्या जाणाऱ्या मनाने युक्त असलेली व्यक्ती								new
+Sakabhaṇḍe	स्वतःच्या वस्तू								new
+cakkhundriyañca	डोळ्याची क्षमता						डोळा-इन्द्रिय	6	differs
+pahātabbahetukaṃ	सोडली जाणारी मुळे असलेला								new
+sampayuttakā	जोडलेला	जोडलेला						1	same
+pahātabbahetukañca	सोडली जाणारी मुळे असलेला								new
+pahātabbahetuko	सोडली जाणारी मुळे असलेला		सोडले जाणारे हेतू असलेला					2	differs
+mohañca	मोह								new
+paṭiccavārasadisaṃ	अवलंबून असण्याच्या विभागासारखा								new
+vicikicchāsahagatā	संशयासह असलेला								new
+uddhaccasahagatā	अस्वस्थतेसह असलेला								new
+vicikicchāsahagatassa	संशयासह असलेला								new
+uddhaccasahagatassa	अस्वस्थतेसह असलेला								new
+nissayavārasadisaṃ	आश्रयाच्या विभागासारखा								new
+vicikicchāsahagatānaṃ	संशयासह असलेला								new
+uddhaccasahagatānaṃ	अस्वस्थतेसह असलेला								new
+vuṭṭhānassapi	बाहेर येण्याचे मन								new
+pavattipaṭisandhi	जीवनकाळ आणि पुनर्जन्म								new
+kātabbo	करणे | जोडणे								new
+missagataṃ	मिश्र प्रकार								new
+pāḷiyaṃ	पाठ								new
+Gaṇanāya	गणना								new
+missakapañhā	मिश्र प्रश्न								new
+ārammaṇaupanissayā	विषय आणि प्रबळ आश्रय								new
+likhitā	लिहिलेला								new
+byañjanena	शब्दरचना					वेश		5	differs
+samenti	जुळणे								new
+atthipaccaye	अस्तित्वाचा आधार								new
+Ācayagāmiṃ	संचयाकडे नेणारा								new
+ācayagāmī	संचयाकडे नेणारा		संचयाकडे नेणारा					2	same
+nevācayagāmināpacayagāmī	संचयाकडेही न नेणारा व संचय कमी करण्याकडेही न नेणारा								new
+Apacayagāmiṃ	संचय कमी करण्याकडे नेणारा								new
+apacayagāmī	संचय कमी करण्याकडे नेणारा		संचय कमी करण्याकडे नेणारा					2	same
+Nevācayagāmināpacayagāmiṃ	संचयाकडेही न नेणारा व संचय कमी करण्याकडेही न नेणारा								new
+Ācayagāmiñca	संचयाकडे नेणारा								new
+Apacayagāmiñca	संचय कमी करण्याकडे नेणारा								new
+ahetukā	मुळे नसलेला		हेतू नसलेला					2	differs
+nevācayagāmināpacayagāmissa	संचयाकडेही न नेणारा व संचय कमी करण्याकडेही न नेणारा								new
+ācayagāmissa	संचयाकडे नेणारा								new
+Sahajātapaccaye	एकत्र उत्पन्न होण्याचा आधार								new
+Aññamaññapaccaye	परस्परतेचा आधार								new
+ghaṭanā	जोडणी								new
+Paṭhamassa	पहिला								new
+kusalasamāpattiṃ	हितकारक ध्यान-प्राप्ती								new
+paṭibhānapaṭisambhidāya	प्रतिभेचे विश्लेषणात्मक ज्ञान								new
+ācayagāmiyā	संचयाकडे नेणारा								new
+ācayagāmīnaṃ	संचयाकडे नेणारा								new
+apacayagāmīnaṃ	संचय कमी करण्याकडे नेणारा								new
+dassitanayena	दाखवलेली पद्धत								new
+Sekkhaṃ	अजून शिकत असलेल्यांचा								new
+nevasekkhanāsekkho	अजून शिकत असलेल्यांच्याही नसलेला व शिकणे पूर्ण झालेल्यांच्याही नसलेला								new
+Asekkhaṃ	शिकणे पूर्ण झालेल्यांचा								new
+Nevasekkhanāsekkhaṃ	अजून शिकत असलेल्यांच्याही नसलेला व शिकणे पूर्ण झालेल्यांच्याही नसलेला								new
+nevasekkhanāsekkhañca	अजून शिकत असलेल्यांच्याही नसलेला व शिकणे पूर्ण झालेल्यांच्याही नसलेला								new
+sekkhe	अजून शिकत असलेल्यांचा								new
+asekkhe	शिकणे पूर्ण झालेल्यांचा								new
+maggapaccaya	मार्गाचा आधार								new
+sekkhañca	अजून शिकत असलेल्यांचा								new
+sekkho	अजून शिकत असलेल्यांचा		शैक्ष		शैक्ष			2	differs
+asekkho	शिकणे पूर्ण झालेल्यांचा		अशैक्ष		अशैक्ष			2	differs
+aññamaññapaccaya	परस्परतेचा आधार					परस्परांना प्रत्यय असणे		5	differs
+nevasekkhanāsekkhassa	अजून शिकत असलेल्यांच्याही नसलेला व शिकणे पूर्ण झालेल्यांच्याही नसलेला								new
+sekkhassa	अजून शिकत असलेल्यांचा								new
+asekkhassa	शिकणे पूर्ण झालेल्यांचा								new
+phalasamāpatti	फळाची ध्यान-प्राप्ती								new
+Parittaṃ	मर्यादित								new
+mahaggato	उन्नत		उन्नत			महान		2	same
+mahaggatā	उन्नत	उन्नत	उन्नत	उन्नत				1	same
+Mahaggataṃ	उन्नत								new
+paritto	मर्यादित		मर्यादित					2	same
+Appamāṇaṃ	अमर्याद								new
+appamāṇe	अमर्याद								new
+mahaggate	उन्नत								new
+mahaggatādhipati	उन्नत प्रमुख घटक								new
+appamāṇādhipati	अमर्याद प्रमुख घटक								new
+appamāṇo	अमर्याद		अमर्याद					2	same
+niddisitabbaṃ	निर्देशित करणे								new
+mahaggatassa	उन्नत								new
+parittassa	मर्यादित								new
+dibbaṃ	दिव्य								new
+sotadhātuṃ	कानाचे तत्त्व						कानाचा धातू	6	differs
+anāgataṃsañāṇaṃ	भविष्याचे ज्ञान								new
+appamāṇassa	अमर्याद								new
+Samanantarapaccayaṃ	अगदी लगेच नंतर येण्याचा आधार								new
+uposathaṃ	उपोसथाचे व्रत								new
+phalasamāpattiṃ	फळाची ध्यान-प्राप्ती								new
+sukhassa	सुख	सुख			सुख	सुख		1	same
+tasseva	तोच								new
+Parittārammaṇaṃ	मर्यादित विषय असलेला								new
+Mahaggatārammaṇaṃ	उन्नत विषय असलेला								new
+Appamāṇārammaṇaṃ	अमर्याद विषय असलेला								new
+Parittārammaṇo	मर्यादित विषय असलेला								new
+Mahaggatārammaṇo	उन्नत विषय असलेला								new
+Appamāṇārammaṇo	अमर्याद विषय असलेला								new
+paritte	मर्यादित								new
+mahaggatārammaṇassa	उन्नत विषय असलेला								new
+iddhividhañāṇaṃ	सिद्धींचे ज्ञान								new
+viññāṇañcāyatanaṃ	अनंत चेतनेचे क्षेत्र	विज्ञानानन्त्यायतन	विज्ञानानन्त्यायतन					1	differs
+cetopariyañāṇaṃ	दुसऱ्याचे मन जाणण्याचे ज्ञान								new
+pubbenivāsānussatiñāṇaṃ	पूर्वजन्मांच्या स्मरणाचे ज्ञान								new
+yathākammūpagañāṇaṃ	कर्मानुसार होणाऱ्या गतीचे ज्ञान								new
+parittārammaṇassa	मर्यादित विषय असलेला								new
+paṭhamajjhānapaccavekkhaṇaṃ	पहिल्या ध्यानाचा आढावा								new
+appamāṇārammaṇaappamāṇacittasamaṅgissa	अमर्याद विषय असलेल्या अमर्याद मनाने युक्त असलेली व्यक्ती								new
+appamāṇā	अमर्याद	अमर्याद	अमर्याद					1	same
+maggapaccavekkhaṇaṃ	मार्गाचा आढावा								new
+appamāṇārammaṇassa	अमर्याद विषय असलेला								new
+sukhaṃ	सुख	सुख	सुख		सुख	सुख	सुख	1	same
+Hīnaṃ	हीन								new
+majjhimo	मध्यम		मध्यम					2	same
+Majjhimaṃ	मध्यम								new
+Paṇītaṃ	उत्कृष्ट								new
+Majjhimañca	मध्यम								new
+paṇīte	उत्कृष्ट		उत्कृष्ट		उत्तम			2	same
+hīne	हीन		हीन		हीन			2	same
+Micchattaniyataṃ	चुकीच्या दिशेने निश्चित झालेला					मिथ्यात्वात निश्चित		5	differs
+micchattaniyato	चुकीच्या दिशेने निश्चित झालेला		मिथ्यात्वात निश्चित झालेला					2	differs
+aniyato	अनिश्चित		अनिश्चित					2	same
+Sammattaniyataṃ	योग्य दिशेने निश्चित झालेला								new
+sammattaniyato	योग्य दिशेने निश्चित झालेला					सम्यक्त्वात निश्चित		5	differs
+Aniyataṃ	अनिश्चित								new
+micchattaniyate	चुकीच्या दिशेने निश्चित झालेला								new
+sammattaniyate	योग्य दिशेने निश्चित झालेला								new
+micchattaniyatādhipati	चुकीच्या दिशेने निश्चित झालेला प्रमुख घटक								new
+micchattaniyatā	चुकीच्या दिशेने निश्चित झालेला								new
+sammattaniyatā	योग्य दिशेने निश्चित झालेला					सम्यक्त्वात निश्चित		5	differs
+aniyatañca	अनिश्चित								new
+micchattaniyatassa	चुकीच्या दिशेने निश्चित झालेला								new
+aniyatassa	अनिश्चित								new
+sammattaniyatassa	योग्य दिशेने निश्चित झालेला								new
+mātughātikammassa	आईच्या हत्येचे कर्म								new
+sammattaniyatādhipati	योग्य दिशेने निश्चित झालेला प्रमुख घटक								new
+aniyatādhipati	अनिश्चित प्रमुख घटक								new
+pitughātikammaṃ	वडिलांच्या हत्येचे कर्म								new
+arahantaghātikammaṃ	अर्हताच्या हत्येचे कर्म								new
+ruhiruppādakammaṃ	तथागताचे रक्त सांडण्याचे कर्म								new
+saṅghabhedakammaṃ	संघात फूट पाडण्याचे कर्म								new
+voropeti	घेणे					जीव घेणे		5	differs
+Maggārammaṇaṃ	मार्गाला विषय करणारा								new
+maggādhipati	मार्ग प्रमुख असलेला								new
+Maggahetukaṃ	मार्ग हे मूळ असलेला								new
+maggārammaṇo	मार्गाला विषय करणारा								new
+maggahetuko	मार्ग हे मूळ असलेला								new
+maggādhipatiñca	मार्ग प्रमुख असलेला								new
+maggādhipatī	मार्ग प्रमुख असलेला								new
+maggādhipatīnaṃ	मार्ग प्रमुख असलेला								new
+maggārammaṇassa	मार्गाला विषय करणारा								new
+maggahetukassa	मार्ग हे मूळ असलेला								new
+paccavekkhaṇā	आढावा	प्रत्यवेक्षण करणे	प्रत्यवेक्षण करणे		प्रत्यवेक्षण करणे	आढावा घेणे		1	differs
+gahite	घेणे								new
+Uppanno	उत्पन्न झालेला					उत्पन्न झालेला		5	same
+Anuppanno	उत्पन्न न झालेला								new
+uppannassa	उत्पन्न झालेला		उत्पन्न झालेला			उत्पन्न झालेला		2	same
+Uppādī	उत्पन्न होणार असलेला								new
+uppādiṃ	उत्पन्न होणार असलेला								new
+vaṇṇasampadaṃ	रंगरूपाची संपन्नता								new
+saddasampadaṃ	आवाजाची संपन्नता								new
+gandhasampadaṃ	वासाची संपन्नता								new
+sotasampadaṃ	कानाची संपन्नता								new
+Paccuppanno	वर्तमानकाळातील								new
+Atīto	भूतकाळातील								new
+paccuppannassa	वर्तमानकाळातील								new
+Anāgato	भविष्यकाळातील								new
+anāgataṃ	भविष्यकाळातील		भविष्यकाळातील				भविष्यकाळातील	2	same
+cakkhusampadaṃ	डोळ्याची संपन्नता								new
+ghānasampadaṃ	नाकाची संपन्नता								new
+uppannattike	उत्पन्न झालेल्या इत्यादींचा तिहेरी गट								new
+Atītārammaṇaṃ	भूतकाळातील विषय असलेला					भूतकाळविषयक		5	differs
+Anāgatārammaṇaṃ	भविष्यकाळातील विषय असलेला								new
+Paccuppannārammaṇaṃ	वर्तमानकाळातील विषय असलेला								new
+Atītārammaṇo	भूतकाळातील विषय असलेला								new
+Anāgatārammaṇo	भविष्यकाळातील विषय असलेला								new
+Paccuppannārammaṇo	वर्तमानकाळातील विषय असलेला								new
+anāgatārammaṇassa	भविष्यकाळातील विषय असलेला								new
+paccuppannārammaṇassa	वर्तमानकाळातील विषय असलेला								new
+atītārammaṇassa	भूतकाळातील विषय असलेला								new
+cuticittaṃ	मृत्यूच्या वेळचे मन								new
+paṭisandhicittaṃ	पुनर्जन्माच्या वेळचे मन								new
+bhavaṅgassa	जीवनप्रवाहाचे मन								new
+aniccānupassanā	अनित्य म्हणून पाहणे								new
+Ajjhattaṃ	स्वतःमधील								new
+Bahiddhā	इतरांमधील								new
+ninnānākaraṇaṃ	कोणताही फरक नाही								new
+pañcāyatanāni	पाच इंद्रिय-क्षेत्रे								new
+Ajjhatto	स्वतःमधील								new
+paro	दुसरा कोणी								new
+cittasamaṅgissa	मनाने युक्त असलेली व्यक्ती								new
+ajjhattassa	स्वतःमधील								new
+mātikāpadāni	मातिकेतील पदे								new
+gaṇetabbāni	मोजणे								new
+Ajjhattārammaṇaṃ	स्वतःमधील विषय असलेला								new
+Bahiddhārammaṇaṃ	इतरांमधील विषय असलेला								new
+ajjhattārammaṇe	स्वतःमधील विषय असलेला								new
+Ajjhattārammaṇo	स्वतःमधील विषय असलेला								new
+Bahiddhārammaṇo	इतरांमधील विषय असलेला								new
+bahiddhārammaṇassa	इतरांमधील विषय असलेला								new
+ajjhattārammaṇabahiddhācittasamaṅgissa	स्वतःमधील विषय असलेल्या इतरांमधील मनाने युक्त असलेली व्यक्ती								new
+ajjhattārammaṇassa	स्वतःमधील विषय असलेला								new
+Anidassanasappaṭighaṃ	न दिसणारा पण आघात करणारा								new
+sanidassanasappaṭigho	दिसणारा व आघात करणारा								new
+anidassanaappaṭigho	न दिसणारा व आघात न करणारा								new
+āpodhātu	पाण्याचे तत्त्व	पाण्याचा धातू	पाण्याचा धातू			पाण्याचा धातू		1	differs
+itthindriyaṃ	स्त्रीत्वाची क्षमता	स्त्रीत्व-इन्द्रिय					स्त्रीत्व-इन्द्रिय	1	differs
+sanidassanasappaṭighañca	दिसणारा व आघात करणारा								new
+anidassanaappaṭighañca	न दिसणारा व आघात न करणारा								new
+anidassanasappaṭighañca	न दिसणारा पण आघात करणारा								new
+Anidassanaappaṭighaṃ	न दिसणारा व आघात न करणारा								new
+Āpodhātuṃ	पाण्याचे तत्त्व								new
+anidassanasappaṭigho	न दिसणारा पण आघात करणारा		न दिसणारा पण आघात करणारा					2	same
+anidassanaappaṭighe	न दिसणारा व आघात न करणारा								new
+Anidassanasappaṭighe	न दिसणारा पण आघात करणारा								new
+āpodhātuñca	पाण्याचे तत्त्व								new
+Phoṭṭhabbāyatanañca	स्पर्शाचे इंद्रिय-क्षेत्र								new
+mahābhūtañca	मूळ भौतिक घटक								new
+Anidassanasappaṭighamūlake	न दिसणाऱ्या पण आघात करणाऱ्यापासून सुरू होणारे								new
+kāraṇena	प्रकारे					कारण		5	differs
+pariyosānapadā	शेवटचे पद								new
+anidassanaappaṭighamūlake	न दिसणाऱ्या व आघात न करणाऱ्यापासून सुरू होणारे								new
+Anidassanasappaṭighamūlakā	न दिसणाऱ्या पण आघात करणाऱ्यापासून सुरू होणारे								new
+sattapi	सातही								new
+Anidassanaappaṭighamūlakā	न दिसणाऱ्या व आघात न करणाऱ्यापासून सुरू होणारे								new
+Ghaṭane	जोडणी								new
+vibhajitvā	विश्लेषण करणे								new
+nakammeneva	कर्माचा आधार नसणे								new
+anidassanaappaṭighānañca	न दिसणारा व आघात न करणारा								new
+sanidassanasappaṭighassa	दिसणारा व आघात करणारा								new
+anidassanaappaṭighassa	न दिसणारा व आघात न करणारा								new
+purisindriyaṃ	पुरुषत्वाची क्षमता	पुरुषत्व-इन्द्रिय	पुरुषत्व-इन्द्रिय				पुरुषत्व-इन्द्रिय	1	differs
+jīvitindriyaṃ	जीवनशक्तीची क्षमता	जीवितेन्द्रिय	जीवितेन्द्रिय			जीवितेन्द्रिय	जीवितेन्द्रिय	1	differs
+kabaḷīkāraṃ	घासाघासाने खाल्ला जाणारा								new
+tividharūpasaṅgahena	भौतिक रूपाचा तिहेरी संग्रह								new
+sādhukaṃ	नीट								new
+patthayamāno	अभिलाषा बाळगणे								new
+phoṭṭhabbasampadaṃ	स्पर्शाची संपन्नता								new
+tividharūpasaṅgaho	भौतिक रूपाचा तिहेरी संग्रह								new
+ante	शेवटी		टोक					2	differs
+kāyindriyañca	शरीराची क्षमता						शरीर-इन्द्रिय	6	differs
+cakkhāyatanassa	डोळ्याचे इंद्रिय-क्षेत्र								new
+rasāyatanassa	चवीचे इंद्रिय-क्षेत्र								new
+Utusamuṭṭhānā	हवामानातून उद्भवलेला								new
+yāva	पर्यंत								new
+ninnānākaraṇā	कोणताही फरक नाही								new
+asaññasattā	ओळख नसलेले प्राणी						संज्ञा नसलेल्या प्राण्यांचा लोक	6	differs
+Natthivigatapaccayaṃ	अभावाचा आधार आणि निघून जाण्याचा आधार								new
+Avigatapaccayaṃ	निघून न जाण्याचा आधार								new
+gaṇetabbo	मोजणे								new
+anidassanasappaṭighassa	न दिसणारा पण आघात करणारा								new
+catuvīsa	चोवीस								new
+niṭṭhito	समाप्त	समाप्त	समाप्त					1	same
+Hetuṃ	मूळ | स्वतः मूळ असलेला								new
+adoso	द्वेषाचा अभाव	अद्वेष	अद्वेष			अद्वेष		1	differs
+amoho	मोहाचा अभाव	अमोह	अमोह		अमोह	अमोह		1	differs
+lobhaṃ	लोभ								new
+Nahetuṃ	स्वतः मूळ नसलेला								new
+alobhañca	लोभाचा अभाव								new
+sampayuttake	जोडलेला								new
+Lobhañca	लोभ								new
+adosassa	द्वेषाचा अभाव								new
+amohassa	मोहाचा अभाव								new
+Lobho	लोभ								new
+nahetucittasamaṅgissa	स्वतः मूळ नसलेल्या मनाने युक्त असलेली व्यक्ती								new
+kāyaviññāṇassāti	शरीराची चेतना								new
+dutiyagamanasadisaṃ	दुसऱ्या मांडणीसारखा								new
+hetūnañca	मूळ								new
+Sahetukaṃ	मुळांसह असलेला								new
+ahetuko	मुळे नसलेला		हेतू नसलेला					2	differs
+sahetuko	मुळांसह असलेला		हेतूंसह असलेला					2	differs
+sahetuke	मुळांसह असलेला								new
+bāhirā	बाह्य	बाह्य	बाह्य			बाहेरचा		1	same
+pavatteyeva	जीवनकाळ								new
+ahetukassa	मुळे नसलेला								new
+sahetukassa	मुळांसह असलेला								new
+sahetukādhipati	मुळांसह असलेला प्रमुख घटक								new
+vajjetabbā	वगळणे								new
+hetuvippayutto	मुळांपासून वेगळा		हेतूंपासून वेगळा					2	differs
+sahetukānañceva	मुळांसह असलेला								new
+ekasadisā	एकसारखा								new
+pañhānaṃ	प्रश्न								new
+Sappaccayaṃ	आधार असलेला								new
+Sappaccayo	आधार असलेला								new
+Appaccayo	आधार नसलेला								new
+ekāyeva	एकच								new
+Saṅkhataṃ	निर्मित								new
+Anidassanaṃ	न दिसणारा			न दिसणारा				3	same
+sanidassano	दिसणारा		दिसणारा			दिसणारा		2	same
+sanidassanañca	दिसणारा								new
+anidassanañca	न दिसणारा								new
+Anidassano	न दिसणारा								new
+sanidassanassa	दिसणारा								new
+sanidassanānañca	दिसणारा								new
+anidassanānañca	न दिसणारा								new
+anidassanassa	न दिसणारा								new
+anidassanacittasamaṅgissa	न दिसणाऱ्या मनाने युक्त असलेली व्यक्ती								new
+anidassanādhipati	न दिसणारा प्रमुख घटक								new
+Sappaṭighaṃ	आघात करणारा								new
+appaṭigho	आघात न करणारा								new
+sappaṭighañca	आघात करणारा								new
+Appaṭighaṃ	आघात न करणारा								new
+sappaṭigho	आघात करणारा	आघात करणारा	आघात करणारा					1	same
+appaṭighe	आघात न करणारा								new
+kaṭattārūpā	कर्मामुळे निर्माण झालेले भौतिक रूप								new
+jānitvā	जाणणे								new
+sappaṭighassa	आघात करणारा								new
+sappaṭighānañca	आघात करणारा								new
+appaṭighassa	आघात न करणारा					आघात न करणारा		5	same
+dvinnampi	दोन्ही								new
+appaṭighānañca	आघात न करणारा								new
+agge	सुरुवात		टोक					2	differs
+kabaḷīkārassa	घासाघासाने खाल्ला जाणारा								new
+āhārassa	आहार								new
+mahābhūtānaṃ	मूळ भौतिक घटक	महाभूत	महाभूत			महाभूते		1	differs
+phoṭṭhabbāyatanassa	स्पर्शाचे इंद्रिय-क्षेत्र								new
+anulomamātikā	होकारार्थी क्रमाची यादी								new
+rūpī	भौतिक	भौतिक						1	same
+arūpī	अभौतिक		रूप नसलेला					2	differs
+Arūpiṃ	अभौतिक								new
+gaṇanāpi	गणना								new
+arūpissa	अभौतिक								new
+rūpissa	भौतिक								new
+arūpicittasamaṅgissa	अभौतिक मनाने युक्त असलेली व्यक्ती								new
+Lokiyaṃ	या जगाशी संबंधित								new
+lokiyo	या जगाशी संबंधित		लौकिक					2	differs
+Lokuttaraṃ	जगाच्या पलीकडील					लोकोत्तर		5	differs
+Lokiyañca	या जगाशी संबंधित								new
+lokuttare	जगाच्या पलीकडील								new
+suddhake	शुद्ध भाग								new
+lokuttaro	जगाच्या पलीकडील					लोकोत्तर		5	differs
+vipākanti	परिणाम								new
+lokiyā	या जगाशी संबंधित	लौकिक	लौकिक			लौकिक		1	differs
+lokiyassa	या जगाशी संबंधित								new
+lokiyādhipati	या जगाशी संबंधित प्रमुख घटक								new
+lokuttarādhipati	जगाच्या पलीकडील प्रमुख घटक								new
+lokuttarassa	जगाच्या पलीकडील								new
+lokuttarasa	जगाच्या पलीकडील								new
+Kenaci	कोणत्यातरी चेतनेने								new
+viññeyyaṃ	जाणता येणारा	जाणता येणारा	जाणता येणारा			जाणता येणारा		1	same
+naviññeyyo	जाणता न येणारा								new
+naviññeyyaṃ	जाणता न येणारा								new
+viññeyyo	जाणता येणारा		जाणता येणारा			जाणला जाणारा		2	same
+cattāripi	चार								new
+Āsavaṃ	स्वतः मनाचा मळ असलेला								new
+diṭṭhāsavo	दृष्टीचा मळ	दृष्टीचा आस्रव	दृष्टीचा आस्रव					1	differs
+avijjāsavo	अज्ञानाचा मळ	अविद्येचा आस्रव	अविद्येचा आस्रव					1	differs
+bhavāsavaṃ	अस्तित्वाचा मळ								new
+ekekampi	प्रत्येक								new
+āsavo	स्वतः मनाचा मळ असलेला	स्वतः आस्रव असलेला	स्वतः आस्रव असलेला			आस्रव		1	differs
+Āsavañca	स्वतः मनाचा मळ असलेला								new
+diṭṭhāsavassa	दृष्टीचा मळ								new
+avijjāsavassa	अज्ञानाचा मळ								new
+bhavāsavo	अस्तित्वाचा मळ	भवाचा आस्रव	भवाचा आस्रव					1	differs
+āsavassa	स्वतः मनाचा मळ असलेला								new
+garukārammaṇā	महत्त्व दिलेले विषय								new
+dassetabbaṃ	दाखवणे								new
+Noāsavo	स्वतः मनाचा मळ नसलेला								new
+Sāsavaṃ	मनाच्या मळांचा विषय होणारा		आस्रवांचा विषय होणारा					2	differs
+Anāsavaṃ	मनाच्या मळांचा विषय न होणारा								new
+cūḷantaraduke	लहान मधले दुहेरी गट								new
+āsavavippayutto	मनाच्या मळांपासून वेगळा		आस्रवांपासून वेगळा					2	differs
+domanassasahagate	खिन्नतेसह असलेला								new
+Āsavavippayuttaṃ	मनाच्या मळांपासून वेगळा								new
+domanassasahagataṃ	खिन्नतेसह असलेला	खिन्नतेसह असलेला						1	same
+Āsavasampayuttaṃ	मनाच्या मळांशी जोडलेला								new
+āsavavippayuttassa	मनाच्या मळांपासून वेगळा								new
+āsavasampayuttassa	मनाच्या मळांशी जोडलेला								new
+domanassasahagatā	खिन्नतेसह असलेला								new
+assādanā	आस्वाद घेणे								new
+āsavavippayuttacittasamaṅgissa	मनाच्या मळांपासून वेगळ्या मनाने युक्त असलेली व्यक्ती								new
+Āsavasampayutto	मनाच्या मळांशी जोडलेला								new
+domanassasahagatādhipati	खिन्नतेसह असलेला प्रमुख घटक								new
+domanassasahagatassa	खिन्नतेसह असलेला								new
+domanassasahagatānaṃ	खिन्नतेसह असलेला								new
+sāsavañca	मनाच्या मळांचा विषय होणारा								new
+ceva	व								new
+sāsavo	मनाच्या मळांचा विषय होणारा		आस्रवांचा विषय होणारा			आस्रवांनी युक्त		2	differs
+Sāsavañceva	मनाच्या मळांचा विषय होणारा								new
+Āsavadukepi	स्वतः मनाचा मळ असलेल्या घटनांचा दुहेरी गट								new
+anantaraṃ	लगेच नंतर येणे								new
+sahajātavārampi	एकत्र उत्पन्न होण्याचा विभाग								new
+sampayuttavārampi	जोडलेले असण्याचा विभाग								new
+Upanissayaṃ	प्रबळ आश्रय								new
+Saññojanaṃ	स्वतः बंधन असलेला								new
+kāmarāgasaññojanaṃ	इंद्रियसुखांच्या आसक्तीचे बंधन								new
+diṭṭhisaññojanaṃ	दृष्टीचे बंधन								new
+avijjāsaññojanaṃ	अज्ञानाचे बंधन								new
+sīlabbataparāmāsasaññojanaṃ	कर्मकांड आणि व्रतांना चिकटून राहण्याचे बंधन								new
+mānasaññojanaṃ	अहंकाराचे बंधन								new
+vicikicchāsaññojanaṃ	संशयाचे बंधन								new
+saññojano	स्वतः बंधन असलेला								new
+Saññojanañca	बंधन | स्वतः बंधन असलेला								new
+Ārammaṇapaccaye	विषयाचा आधार								new
+nosaññojanañca	स्वतः बंधन नसलेला								new
+labbhati	आढळणे			आढळणे				3	same
+ninnetabbaṃ	घेणे								new
+Nosaññojano	स्वतः बंधन नसलेला								new
+saññojanassa	स्वतः बंधन असलेला								new
+saññojanasampayuttakā	बंधनांशी जोडलेला								new
+tiṇṇampi	तिन्ही								new
+sahajātādhipatipi	एकत्र उत्पन्न होण्याच्या रूपातील प्रमुखता								new
+Saññojaniyaṃ	बंधनांचा विषय होणारा								new
+saññojaniyo	बंधनांचा विषय होणारा								new
+lokiyadukasadisaṃ	या जगाशी संबंधित घटनांच्या दुहेरी गटासारखा								new
+Saññojanasampayuttaṃ	बंधनांशी जोडलेला								new
+saññojanavippayutto	बंधनांपासून वेगळा								new
+Saññojanavippayuttaṃ	बंधनांपासून वेगळा								new
+saññojanasampayutto	बंधनांशी जोडलेला								new
+saññojanavippayuttañca	बंधनांपासून वेगळा								new
+saññojanasampayuttassa	बंधनांशी जोडलेला								new
+Saññojanañceva	स्वतः बंधन असलेला								new
+saññojaniyañca	बंधनांचा विषय होणारा								new
+Saññojaniyañceva	बंधनांचा विषय होणारा								new
+Saññojanagocchake	बंधनांचा गुच्छ								new
+paṭhamadukasadisaṃ	पहिल्या दुहेरी गटासारखा								new
+Saññojanasampayuttañceva	बंधनांशी जोडलेला								new
+diṭṭhisaññojanassa	दृष्टीचे बंधन								new
+avijjāsaññojanassa	अज्ञानाचे बंधन								new
+Tīsuyeva	तिन्ही								new
+Ganthaṃ	स्वतः गाठ असलेला								new
+sīlabbataparāmāsaṃ	कर्मकांड आणि व्रतांना चिकटून राहणे	शीलव्रतपरामर्श				शीलव्रतपरामर्श		1	differs
+kāyaganthaṃ	गाठ								new
+abhijjhākāyagantho	लोभाची गाठ	अभिध्येचा कायग्रन्थ						1	differs
+idaṃsaccābhinivesaṃ	‘हेच सत्य’ असा आग्रह धरणे								new
+gantho	स्वतः गाठ असलेला	ग्रन्थ	ग्रन्थ					1	differs
+Ganthañca	स्वतः गाठ असलेला								new
+noganthañca	स्वतः गाठ नसलेला								new
+kāyaganthañca	गाठ								new
+Noganthaṃ	स्वतः गाठ नसलेला								new
+sīlabbataparāmāso	कर्मकांड आणि व्रतांना चिकटून राहणे	शीलव्रतपरामर्श				शीलव्रतपरामर्श		1	differs
+ganthassa	स्वतः गाठ असलेला								new
+noganthādhipati	स्वतः गाठ नसलेला प्रमुख घटक								new
+majjhe	मधला		मधला		मध्य	मधोमध		2	same
+Nogantho	स्वतः गाठ नसलेला								new
+kāyagantho	गाठ	कायग्रन्थ						1	differs
+abhijjhākāyaganthassa	लोभाची गाठ								new
+Ganthaniyaṃ	गाठींचा विषय होणारा								new
+Ganthasampayuttaṃ	गाठींशी जोडलेला								new
+ganthavippayutto	गाठींपासून वेगळा		ग्रन्थांपासून वेगळा					2	differs
+diṭṭhigatavippayuttalobhasahagate	चुकीच्या मतापासून वेगळ्या लोभासह असलेला								new
+paṭighaṃ	तिटकारा	प्रतिघ	प्रतिघ			प्रतिघ		1	differs
+paṭighañca	तिटकारा								new
+Ganthavippayuttaṃ	गाठींपासून वेगळा								new
+ganthasampayutto	गाठींशी जोडलेला		ग्रन्थांशी जोडलेला					2	differs
+diṭṭhigatavippayuttalobhasahagataṃ	चुकीच्या मतापासून वेगळ्या लोभासह असलेला								new
+vibhajantena	विश्लेषण करणे								new
+arūpaṃ	अभौतिक | अभौतिक लोक		अभौतिक लोक			अभौतिक	अभौतिक लोक	2	same
+pacchā	नंतर					नंतर		5	same
+ganthasampayuttakā	गाठींशी जोडलेला								new
+diṭṭhigatavippayuttalobhasahagatā	चुकीच्या मतापासून वेगळ्या लोभासह असलेला								new
+ganthavippayuttassa	गाठींपासून वेगळा								new
+diṭṭhigatavippayuttalobhasahagato	चुकीच्या मतापासून वेगळ्या लोभासह असलेला								new
+lobhassa	लोभ								new
+paṭighassa	तिटकारा					प्रतिघ		5	differs
+ganthasampayuttassa	गाठींशी जोडलेला								new
+diṭṭhigatavippayutto	चुकीच्या मतापासून वेगळा								new
+diṭṭhigatavippayuttalobhasahagatādhipati	चुकीच्या मतापासून वेगळ्या लोभासह असलेला प्रमुख घटक								new
+diṭṭhigatavippayuttalobhasahagatānaṃ	चुकीच्या मतापासून वेगळ्या लोभासह असलेला								new
+upanissayā	प्रबळ आश्रय								new
+Ganthañceva	स्वतः गाठ असलेला								new
+ganthaniyo	गाठींचा विषय होणारा		ग्रन्थांचा विषय होणारा			ग्रन्थांचा विषय होणारा		2	differs
+idaṃsaccābhinivesakāyaganthaṃ	‘हेच सत्य’ असा आग्रह धरण्याची गाठ								new
+ganthadukasadisaṃ	स्वतः गाठ असलेल्या घटनांच्या दुहेरी गटासारखा								new
+ganthasampayuttañca	गाठींशी जोडलेला								new
+idaṃsaccābhiniveso	‘हेच सत्य’ असा आग्रह धरणे								new
+anantarepi	लगेच नंतर येण्याचा आधार								new
+Ārammaṇañca	विषय								new
+pañhāvārepi	प्रश्नांचा विभाग								new
+Oghaṃ	स्वतः पूर असलेला								new
+Yogaṃ	स्वतः जोखड असलेला								new
+Nīvaraṇaṃ	स्वतः अडथळा असलेला								new
+thinamiddhanīvaraṇaṃ	सुस्ती व गुंगीचा अडथळा	स्त्यान व मिद्धाचे नीवरण						1	differs
+uddhaccanīvaraṇaṃ	अस्वस्थतेचा अडथळा	औद्धत्याचे नीवरण						1	differs
+avijjānīvaraṇaṃ	अज्ञानाचा अडथळा	अविद्येचे नीवरण				अविद्येचे नीवरण		1	differs
+byāpādanīvaraṇaṃ	दुर्भावनेचा अडथळा	व्यापादाचे नीवरण						1	differs
+vicikicchānīvaraṇaṃ	संशयाचा अडथळा	विचिकित्सेचे नीवरण				विचिकित्सेचे नीवरण		1	differs
+Nonīvaraṇaṃ	स्वतः अडथळा नसलेला								new
+nīvaraṇo	स्वतः अडथळा असलेला								new
+nonīvaraṇo	स्वतः अडथळा नसलेला								new
+nonīvaraṇe	स्वतः अडथळा नसलेला								new
+nonīvaraṇañca	स्वतः अडथळा नसलेला								new
+nonīvaraṇā	स्वतः अडथळा नसलेला								new
+nīvaraṇassa	स्वतः अडथळा असलेला								new
+nonīvaraṇānaṃ	स्वतः अडथळा नसलेला								new
+nīvaraṇānaṃ	अडथळा					आवरण		5	differs
+thinamiddhanīvaraṇassa	सुस्ती व गुंगीचा अडथळा								new
+uddhaccanīvaraṇassa	अस्वस्थतेचा अडथळा								new
+avijjānīvaraṇassa	अज्ञानाचा अडथळा								new
+Nīvaraṇiyaṃ	अडथळ्यांचा विषय होणारा								new
+nīvaraṇiyo	अडथळ्यांचा विषय होणारा		नीवरणांचा विषय होणारा			नीवरणांचा विषय होणारा		2	differs
+Dvikkhattuṃ	दोनदा								new
+kāmacchandena	इंद्रियसुखांची इच्छा								new
+catukkhattuṃ	चारदा								new
+paṭighena	तिटकारा								new
+ubhopete	दोन्ही								new
+Nīvaraṇadukassa	स्वतः अडथळा असलेल्या घटनांचा दुहेरी गट								new
+Nīvaraṇasampayuttaṃ	अडथळ्यांशी जोडलेला								new
+nīvaraṇavippayutto	अडथळ्यांपासून वेगळा								new
+Nīvaraṇavippayuttaṃ	अडथळ्यांपासून वेगळा								new
+nīvaraṇasampayutte	अडथळ्यांशी जोडलेला								new
+nīvaraṇavippayuttañca	अडथळ्यांपासून वेगळा								new
+nīvaraṇasampayutto	अडथळ्यांशी जोडलेला								new
+nīvaraṇasampayuttassa	अडथळ्यांशी जोडलेला								new
+nīvaraṇiyañca	अडथळ्यांचा विषय होणारा								new
+nīvaraṇānañca	अडथळा								new
+paccavekkhitvā	आढावा घेणे								new
+Nīvaraṇañceva	स्वतः अडथळा असलेला								new
+nīvaraṇasampayuttañca	अडथळ्यांशी जोडलेला								new
+Nīvaraṇasampayuttañceva	अडथळ्यांशी जोडलेला								new
+parivattetabbā	फिरवून मांडणे								new
+Parāmāsaṃ	स्वतः चुकीची धारणा असलेला								new
+noparāmāso	स्वतः चुकीची धारणा नसलेला								new
+Noparāmāsaṃ	स्वतः चुकीची धारणा नसलेला								new
+parāmāso	स्वतः चुकीची धारणा असलेला	परामर्श	परामर्श		परामर्श	चिकटून राहणे		1	differs
+Parāmāsañca	स्वतः चुकीची धारणा असलेला								new
+noparāmāsañca	स्वतः चुकीची धारणा नसलेला								new
+parāmāse	चुकीची धारणा								new
+parāmāsassa	चुकीची धारणा | स्वतः चुकीची धारणा असलेला								new
+noparāmāsā	स्वतः चुकीची धारणा नसलेला								new
+noparāmāsānaṃ	स्वतः चुकीची धारणा नसलेला								new
+noparāmāsassa	स्वतः चुकीची धारणा नसलेला								new
+Parāmaṭṭhaṃ	चुकीच्या धारणेचा विषय होणारा								new
+Parāmāsasampayuttaṃ	चुकीच्या धारणेशी जोडलेला								new
+parāmāsavippayutto	चुकीच्या धारणेपासून वेगळा		परामर्शापासून वेगळा					2	differs
+Parāmāsavippayuttaṃ	चुकीच्या धारणेपासून वेगळा								new
+parāmāsasampayutte	चुकीच्या धारणेशी जोडलेला								new
+parāmāsasampayutto	चुकीच्या धारणेशी जोडलेला								new
+parāmāsavippayuttassa	चुकीच्या धारणेपासून वेगळा								new
+parāmāsasampayuttassa	चुकीच्या धारणेशी जोडलेला								new
+parāmaṭṭho	चुकीच्या धारणेचा विषय होणारा		परामर्शाचा विषय होणारा			चुकीच्या धारणेचा विषय होणारा		2	same
+parāmāsadukasadisaṃ	स्वतः चुकीची धारणा असलेल्या घटनांच्या दुहेरी गटासारखा								new
+anārammaṇo	विषय नसलेला		आलम्बन नसलेला					2	differs
+Anārammaṇaṃ	विषय नसलेला								new
+anārammaṇañca	विषय नसलेला								new
+cittañca	मन | स्वतः मन असलेला						चित्त	6	differs
+cakkhuviññāṇasahagatā	डोळ्याच्या चेतनेसह असलेला								new
+kāyaviññāṇasahagatā	शरीराच्या चेतनेसह असलेला								new
+cakkhuviññāṇañca	डोळ्याची चेतना								new
+paṭhamagamanasadisaṃ	पहिल्या मांडणीसारखा								new
+cittādhipati	प्रमुख बनलेले मन								new
+cittassa	स्वतः मन असलेला	चित्त	चित्त		चित्त	चित्त	चित्त	1	differs
+gamanā	मांडणी								new
+purimaṃ	आधीचा								new
+pūretukāmena	पूर्ण करू इच्छिणारा								new
+Cetasikaṃ	मनाचे सहचर असलेला								new
+acetasiko	मनाचे सहचर नसलेला		चेतसिक नसलेला					2	differs
+Acetasikaṃ	मनाचे सहचर नसलेला								new
+cetasiko	मनाचे सहचर असलेला	मानसिक	मानसिक			चेतसिक धम्म		1	differs
+Cetasikañca	मनाचे सहचर असलेला								new
+dvepi	दोन्ही								new
+pavattipaṭisandhiyā	जीवनकाळ आणि पुनर्जन्म								new
+acetasikassa	मनाचे सहचर नसलेला								new
+uppajanti	उत्पन्न होणे								new
+cetasikassa	मनाचे सहचर असलेला								new
+cittavippayutto	मनापासून वेगळा								new
+Cittavippayuttaṃ	मनापासून वेगळा								new
+cittavippayuttassa	मनापासून वेगळा								new
+Cittasaṃsaṭṭhaṃ	मनाशी मिसळलेला								new
+nocittasamuṭṭhāno	मनातून न उद्भवलेला								new
+nocittasamuṭṭhānañca	मनातून न उद्भवलेला								new
+cittasamuṭṭhāno	मनातून उद्भवलेला								new
+cakkhuviññāṇasahagate	डोळ्याच्या चेतनेसह असलेला								new
+kāyaviññāṇasahagate	शरीराच्या चेतनेसह असलेला								new
+Nocittasamuṭṭhānaṃ	मनातून न उद्भवलेला								new
+cittasaṃsaṭṭhā	मनाशी मिसळलेला	चित्ताशी मिसळलेला	चित्ताशी मिसळलेला					1	differs
+nocittasamuṭṭhānassa	मनातून न उद्भवलेला								new
+cittasamuṭṭhānādhipati	मनातून उद्भवलेला प्रमुख घटक								new
+itare	इतर								new
+iminākāreneva	याच प्रकारे								new
+upekkhindriyañca	समभावाची क्षमता						उपेक्षा-इन्द्रिय	6	differs
+cittasamuṭṭhānassa	मनातून उद्भवलेला								new
+Cittasahabhuṃ	मनासोबत अस्तित्वात असणारा								new
+cittasahabhū	मनासोबत अस्तित्वात असणारा								new
+nocittasahabhū	मनासोबत अस्तित्वात नसणारा								new
+Cittasahabhuñca	मनासोबत अस्तित्वात असणारा								new
+uddharitabbaṃ	वेगळे काढणे								new
+Cittasamuṭṭhānadukasadisaṃ	मनातून उद्भवलेल्या घटनांच्या दुहेरी गटासारखा								new
+pañhesu	प्रश्न								new
+cittasamuṭṭhānaduke	मनातून उद्भवलेल्या घटनांचा दुहेरी गट								new
+Paccayavārassa	आधाराचा विभाग								new
+nocittasahabhūnaṃ	मनासोबत अस्तित्वात नसणारा								new
+cittasahabhūnañca	मनासोबत अस्तित्वात असणारा								new
+nocittasahabhūnañca	मनासोबत अस्तित्वात नसणारा								new
+cittasamuṭṭhānadukasadisā	मनातून उद्भवलेल्या घटनांच्या दुहेरी गटासारखा								new
+nocittasahabhussa	मनासोबत अस्तित्वात नसणारा								new
+cittasahabhūnaṃ	मनासोबत अस्तित्वात असणारा								new
+cittasahabhussa	मनासोबत अस्तित्वात असणारा								new
+Cittānuparivattiṃ	मनाला अनुसरणारा								new
+cittānuparivatti	मनाला अनुसरणारा	चित्ताला अनुसरणारा						1	differs
+Cittasaṃsaṭṭhasamuṭṭhānaṃ	मनाशी मिसळलेला व मनातून उद्भवलेला								new
+cittasaṃsaṭṭhasamuṭṭhāno	मनाशी मिसळलेला व मनातून उद्भवलेला								new
+nocittasaṃsaṭṭhasamuṭṭhāno	मनाशी मिसळलेल्या व मनातून उद्भवलेल्यांपैकी नसलेला								new
+Cittasaṃsaṭṭhasamuṭṭhānañca	मनाशी मिसळलेला व मनातून उद्भवलेला								new
+cittasaṃsaṭṭhasamuṭṭhāne	मनाशी मिसळलेला व मनातून उद्भवलेला								new
+cittasahabhūduke	मनासोबत अस्तित्वात असणाऱ्या घटनांचा दुहेरी गट								new
+ārammaṇaṃ	विषय	आलम्बन	आलम्बन	आलम्बन		आलम्बन		1	differs
+adhipatī	प्रमुखता								new
+cittasahabhūdukasadisā	मनासोबत अस्तित्वात असणाऱ्या घटनांच्या दुहेरी गटासारखा								new
+nocittasaṃsaṭṭhasamuṭṭhānassa	मनाशी मिसळलेल्या व मनातून उद्भवलेल्यांपैकी नसलेला								new
+cittasaṃsaṭṭhasamuṭṭhānassa	मनाशी मिसळलेला व मनातून उद्भवलेला								new
+Cittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ	मनाशी मिसळलेला आणि मनातून उद्भवलेला व मनाला अनुसरणारा								new
+Ajjhattikaṃ	आंतरिक								new
+bāhiro	बाह्य					बाहेरचा		5	differs
+ajjhattikañca	आंतरिक								new
+bāhirañca	बाह्य								new
+ajjhattiko	आंतरिक		आंतरिक					2	same
+pavesetvā	समाविष्ट करणे								new
+bāhirānañca	बाह्य								new
+ajjhattikassa	आंतरिक								new
+ajjhattikānañca	आंतरिक								new
+bāhiracittasamaṅgissa	बाह्य मनाने युक्त असलेली व्यक्ती								new
+bāhirassa	बाह्य								new
+pacchājātasadisaṃ	नंतर उत्पन्न होण्याच्या आधारासारखा								new
+sabbaṭṭhāne	सर्व ठिकाणी								new
+padā	पद					वाक्य		5	differs
+Upādā	मूळ भौतिक घटकांवर आधारलेला	उपादाय						1	differs
+noupādā	मूळ भौतिक घटकांवर न आधारलेला								new
+noupādācittasamaṅgissa	मूळ भौतिक घटकांवर न आधारलेल्या मनाने युक्त असलेली व्यक्ती								new
+rasasampadaṃ	चवीची संपन्नता								new
+Upādinnaṃ	कर्मामुळे निर्माण झालेला								new
+anupādinno	कर्मामुळे निर्माण न झालेला								new
+Anupādinnaṃ	कर्मामुळे निर्माण न झालेला								new
+upādinne	कर्मामुळे निर्माण झालेला								new
+Upādinnañca	कर्मामुळे निर्माण झालेला								new
+Upādinno	कर्मामुळे निर्माण झालेला								new
+anupādinnassa	कर्मामुळे निर्माण न झालेला								new
+upādinnassa	कर्मामुळे निर्माण झालेला								new
+ākāsānañcāyatanakusalaṃ	अनंत आकाशाच्या क्षेत्रातील हितकारक मन								new
+Upādinnamūlake	कर्मामुळे निर्माण झालेल्यापासून सुरू होणारे								new
+paṭhamasseva	पहिला								new
+upādāno	स्वतः धरून ठेवणे असलेला								new
+diṭṭhupādānaṃ	दृष्टीला धरून ठेवणे	दृष्टीचे उपादान	दृष्टीचे उपादान					1	differs
+kāmupādānaṃ	इंद्रियसुखांना धरून ठेवणे	इन्द्रियसुखांचे उपादान	इन्द्रियसुखांचे उपादान					1	differs
+attavādupādānaṃ	आत्मवादाला धरून ठेवणे		आत्मवादाचे उपादान					2	differs
+Upādānañca	स्वतः धरून ठेवणे असलेला								new
+noupādānañca	स्वतः धरून ठेवणे नसलेला								new
+diṭṭhupādānañca	दृष्टीला धरून ठेवणे								new
+cakkā	चक्राकार क्रम								new
+upādāne	धरून ठेवण्याचा प्रकार		उपादान					2	differs
+noupādāno	स्वतः धरून ठेवणे नसलेला								new
+upādānassa	स्वतः धरून ठेवणे असलेला								new
+ekoyeva	एकच								new
+kāmupādānassa	इंद्रियसुखांना धरून ठेवणे								new
+Upādāniyaṃ	धरून ठेवण्याचा विषय होणारा								new
+upādānavippayutto	धरून ठेवण्यापासून वेगळा		उपादानापासून वेगळा					2	differs
+Upādānavippayuttaṃ	धरून ठेवण्यापासून वेगळा								new
+viññāṇā	चेतना		विज्ञान			विज्ञान		2	differs
+arūpaṃyeva	अभौतिक								new
+upādānavippayuttassa	धरून ठेवण्यापासून वेगळा								new
+upādānavippayuttā	धरून ठेवण्यापासून वेगळा	उपादानापासून वेगळा	उपादानापासून वेगळा					1	differs
+Upādānasampayutto	धरून ठेवण्याशी जोडलेला								new
+kammapaccaye	कर्माचा आधार								new
+Upādānañceva	स्वतः धरून ठेवणे असलेला								new
+upādāniyo	धरून ठेवण्याचा विषय होणारा		उपादानाचा विषय होणारा			उपादानाचा विषय होणारा		2	differs
+ninnānā	कोणताही फरक नाही								new
+upādānadukasadisā	स्वतः धरून ठेवणे असलेल्या घटनांच्या दुहेरी गटासारखा								new
+ghaṭanādhipatipi	जोडणीतील प्रमुखता								new
+bhāgo	भाग								new
+Kilesaṃ	स्वतः क्लेश असलेला								new
+thinaṃ	आळस	स्त्यान	स्त्यान			स्त्यान		1	differs
+ahirikaṃ	निर्लज्जपणा	निर्लज्जपणा	निर्लज्जपणा		निर्लज्जपणा	निर्लज्जपणा		1	same
+anottappaṃ	वाईट कृत्याची भीती नसण्याची वृत्ती	अनपत्राप्य	अनपत्राप्य		अनपत्राप्य	अनपत्राप्य		1	differs
+vicikicchaṃ	संशय		विचिकित्सा		विचिकित्सा	विचिकित्सा		2	differs
+nokileso	स्वतः क्लेश नसलेला								new
+Nokilesaṃ	स्वतः क्लेश नसलेला								new
+kileso	स्वतः क्लेश असलेला	स्वतः क्लेश असलेला	स्वतः क्लेश असलेला			क्लेश		1	same
+nokilesañca	स्वतः क्लेश नसलेला								new
+vicikicchañca	संशय								new
+nokilesā	स्वतः क्लेश नसलेला								new
+kilesassa	स्वतः क्लेश असलेला								new
+nokilesānaṃ	स्वतः क्लेश नसलेला								new
+kilesānaṃ	मनाचे क्लेश		क्लेश					2	differs
+nokilesassa	स्वतः क्लेश नसलेला								new
+thinassa	आळस								new
+uddhaccassa	अस्वस्थता								new
+ahirikassa	निर्लज्जपणा								new
+anottappassa	वाईट कृत्याची भीती नसण्याची वृत्ती								new
+Saṃkilesikaṃ	क्लेशांकडे नेणारा								new
+Saṃkiliṭṭhaṃ	क्लेशांनी मलिन झालेला								new
+asaṃkiliṭṭho	क्लेशांनी मलिन न झालेला		क्लेशांनी मलिन न झालेला					2	same
+Saṃkiliṭṭhañca	क्लेशांनी मलिन झालेला								new
+asaṃkiliṭṭhañca	क्लेशांनी मलिन न झालेला								new
+Asaṃkiliṭṭhaṃ	क्लेशांनी मलिन न झालेला								new
+saṃkiliṭṭho	क्लेशांनी मलिन झालेला		क्लेशांनी मलिन झालेला					2	same
+asaṃkiliṭṭhassa	क्लेशांनी मलिन न झालेला								new
+uddhacca	अस्वस्थता	औद्धत्य	औद्धत्य		औद्धत्य	औद्धत्य		1	differs
+saṃkiliṭṭhacittasamaṅgissa	क्लेशांनी मलिन झालेल्या मनाने युक्त असलेली व्यक्ती								new
+saṃkiliṭṭhassa	क्लेशांनी मलिन झालेला								new
+Kilesasampayuttaṃ	क्लेशांशी जोडलेला								new
+saṃkilesiko	क्लेशांकडे नेणारा		क्लेशांचा विषय होणारा			क्लेशांचा विषय होणारा		2	differs
+kilesadukasadisaṃ	स्वतः क्लेश असलेल्या घटनांच्या दुहेरी गटासारखा								new
+kilesadukasadisā	स्वतः क्लेश असलेल्या घटनांच्या दुहेरी गटासारखा								new
+Kilesañceva	स्वतः क्लेश असलेला								new
+Saṃkiliṭṭhañceva	क्लेशांनी मलिन झालेला								new
+kilesānañca	मनाचे क्लेश								new
+kilesasampayutto	क्लेशांशी जोडलेला		क्लेशांशी जोडलेला					2	same
+Nadassanena	सत्याच्या दर्शनाने … न								new
+dassanadukaṃ	सत्याच्या दर्शनाने सोडल्या जाणाऱ्या घटनांचा दुहेरी गट								new
+uddharitabbo	वेगळे काढणे								new
+pahātabbā	सोडला जाणारा	सोडला जाणारा	सोडला जाणारा	सोडला जाणारा				1	same
+vibhajitabbo	विश्लेषण करणे								new
+pahātabbahetukādhipati	सोडली जाणारी मुळे असलेला प्रमुख घटक								new
+pahātabbahetukadukasadisā	सत्याच्या दर्शनाने सोडली जाणारी मुळे असलेल्या घटनांच्या दुहेरी गटासारखा								new
+Anantarapaccaye	लगेच नंतर येण्याचा आधार								new
+pahātabbabhājanakāraṇe	सोडल्या जाणाऱ्यांच्या विभागणीचे कारण								new
+Savitakkaṃ	आरंभिक विचार असलेला								new
+avitakko	आरंभिक विचार नसलेला		वितर्क नसलेला					2	differs
+Avitakkaṃ	आरंभिक विचार नसलेला								new
+savitakko	आरंभिक विचार असलेला								new
+paṭisandhiyāpi	पुनर्जन्माचा क्षण								new
+niyāmetabbā	निश्चित करणे								new
+pañcaviññāṇā	पाच प्रकारची चेतना					पाच इन्द्रियांद्वारे होणारी विज्ञाने		5	differs
+avitakkā	आरंभिक विचार नसलेला								new
+savitakkassa	आरंभिक विचार असलेला								new
+avitakkassa	आरंभिक विचार नसलेला								new
+parikammañca	पूर्वतयारी								new
+likhitaṃ	लिहिलेला मजकूर				घासलेला			4	differs
+dutiyavāre	दुसरा भाग								new
+nānākkhaṇikāpi	वेगवेगळ्या क्षणी असणारा								new
+Savicāraṃ	सततचा विचार असलेला								new
+Savicāraduke	सततचा विचार असलेल्या घटनांचा दुहेरी गट								new
+Sappītikaṃ	उल्हास असलेला								new
+appītiko	उल्हास नसलेला								new
+pīti	उल्हास	प्रीती	प्रीती	प्रीती	प्रीती	प्रीती		1	differs
+pītiṃ	उल्हास		प्रीती			प्रीती		2	differs
+sappītiko	उल्हास असलेला								new
+pītiñca	उल्हास								new
+savitakkaduke	आरंभिक विचार असलेल्या घटनांचा दुहेरी गट								new
+anulomapaccayavāraṃ	होकारार्थी क्रमातील आधाराचा विभाग								new
+Appītikaṃ	उल्हास नसलेला								new
+appītikassa	उल्हास नसलेला								new
+pītiyā	उल्हास	प्रीती	प्रीती			प्रीती		1	differs
+sappītikassa	उल्हास असलेला								new
+sappītikādhipati	उल्हास असलेला प्रमुख घटक								new
+pacchimāya	नंतरचा								new
+sappītikānaṃ	उल्हास असलेला								new
+dutiyavārasadisaṃ	दुसऱ्या भागासारखा								new
+sappītikadukasadisaṃ	उल्हास असलेल्या घटनांच्या दुहेरी गटासारखा								new
+āmasanaṃ	उल्लेख								new
+nasukhasahagato	सुखासह नसलेला								new
+sappītikadukassa	उल्हास असलेल्या घटनांचा दुहेरी गट								new
+anulomapaṭiccavāro	होकारार्थी क्रमातील अवलंबून असण्याचा विभाग								new
+sukhañca	सुख	सुख	सुख				सुख	1	same
+sappītike	उल्हास असलेला								new
+sabbatthameva	सर्वत्र								new
+sappītikaduke	उल्हास असलेल्या घटनांचा दुहेरी गट								new
+nissayavāropi	आश्रयाचा विभाग								new
+sappītikadukasadisā	उल्हास असलेल्या घटनांच्या दुहेरी गटासारखा								new
+kusalākusalañca	हितकारक आणि हानिकारक								new
+kammāni	कर्म	कम्म	कम्म			कम्म		1	differs
+naupekkhāsahagato	समभावासह नसलेला								new
+upekkhā	समभाव	उपेक्षा		उपेक्षा	उपेक्षा	उपेक्षा	उपेक्षा	1	differs
+upekkhaṃ	समभाव		उपेक्षा				उपेक्षा	2	differs
+upekkhāsahagatā	समभावासह असलेला	उपेक्षेसह असलेला	उपेक्षेसह असलेला					1	differs
+vatthupi	भौतिक स्थान								new
+savitakkadukassa	आरंभिक विचार असलेल्या घटनांचा दुहेरी गट								new
+upekkhāya	समभाव					उपेक्षा	उपेक्षा	5	differs
+upekkhāsahagatānaṃ	समभावासह असलेला								new
+kāyaviññāṇadhātu	शरीराच्या चेतनेचे तत्त्व	शरीराद्वारे होणाऱ्या विज्ञानाचा धातू	शरीराद्वारे होणाऱ्या विज्ञानाचा धातू	शरीराद्वारे होणाऱ्या विज्ञानाचा धातू			शरीराद्वारे होणाऱ्या विज्ञानाचा धातू	1	differs
+dutiyagamanasadisā	दुसऱ्या मांडणीसारखा								new
+naupekkhāsahagatassa	समभावासह नसलेला								new
+Kāmāvacaraṃ	इंद्रियसुखांच्या लोकाशी संबंधित					इन्द्रियसुखांच्या लोकाशी संबंधित		5	differs
+nakāmāvacaro	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला								new
+Nakāmāvacaraṃ	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला								new
+kāmāvacaro	इंद्रियसुखांच्या लोकाशी संबंधित		कामावचर					2	differs
+Kāmāvacarañca	इंद्रियसुखांच्या लोकाशी संबंधित								new
+nakāmāvacarañca	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला								new
+nakāmāvacare	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला								new
+nakāmāvacarādhipati	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला प्रमुख घटक								new
+pākatikā	नेहमीप्रमाणे								new
+arūpamissake	अभौतिकाशी मिश्र भाग								new
+nakāmāvacarassa	इंद्रियसुखांच्या लोकाशी संबंधित नसलेला								new
+paṭhamaṃ	पहिला								new
+tatiyaṃ	तिसरा								new
+catutthaṃ	चौथा								new
+atthapaṭisambhidāya	अर्थाचे विश्लेषणात्मक ज्ञान								new
+Rūpāvacaraṃ	सूक्ष्म भौतिक लोकाशी संबंधित								new
+narūpāvacaro	सूक्ष्म भौतिक लोकाशी संबंधित नसलेला								new
+Narūpāvacaraṃ	सूक्ष्म भौतिक लोकाशी संबंधित नसलेला								new
+rūpāvacaro	सूक्ष्म भौतिक लोकाशी संबंधित		रूपावचर					2	differs
+Rūpāvacarañca	सूक्ष्म भौतिक लोकाशी संबंधित								new
+nti	असे								new
+narūpāvacarassa	सूक्ष्म भौतिक लोकाशी संबंधित नसलेला								new
+Arūpāvacaraṃ	अभौतिक लोकाशी संबंधित								new
+naarūpāvacaro	अभौतिक लोकाशी संबंधित नसलेला								new
+Naarūpāvacaraṃ	अभौतिक लोकाशी संबंधित नसलेला								new
+arūpāvacare	अभौतिक लोकाशी संबंधित	अरूपावचर					अभौतिक लोक	1	differs
+arūpāvacaro	अभौतिक लोकाशी संबंधित		अरूपावचर					2	differs
+naarūpāvacarassa	अभौतिक लोकाशी संबंधित नसलेला								new
+Pariyāpannaṃ	अस्तित्वाच्या लोकांमध्ये मोडणारा								new
+Niyyānikaṃ	मुक्तीकडे नेणारा								new
+aniyyāniko	मुक्तीकडे न नेणारा								new
+Niyyānikañca	मुक्तीकडे नेणारा								new
+Aniyyānikaṃ	मुक्तीकडे न नेणारा								new
+niyyānikādhipati	मुक्तीकडे नेणारा प्रमुख घटक								new
+niyyāniko	मुक्तीकडे नेणारा		मुक्तीकडे नेणारा			मुक्तीकडे नेणारा		2	same
+aniyyānikassa	मुक्तीकडे न नेणारा								new
+niyyānikassa	मुक्तीकडे नेणारा								new
+arūpadukasadisā	अभौतिक लोकाशी संबंधित घटनांच्या दुहेरी गटासारखा								new
+āmasanā	उल्लेख								new
+niyato	निश्चित		निश्चित		निश्चित भवितव्य असलेला	निश्चित		2	same
+Pañcapi	पाच								new
+niyatassa	निश्चित					निश्चित भवितव्य असलेला | निश्चितपणे स्थिर झालेला		5	differs
+arūpadukasadisaṃ	अभौतिक लोकाशी संबंधित घटनांच्या दुहेरी गटासारखा								new
+arūpāvacaradukasadisaṃ	अभौतिक लोकाशी संबंधित घटनांच्या दुहेरी गटासारखा								new
+Sauttaraṃ	सर्वोच्च नसलेला								new
+Saraṇaṃ	संघर्षयुक्त								new
+arūpāvacaradukasadisā	अभौतिक लोकाशी संबंधित घटनांच्या दुहेरी गटासारखा								new
+Araṇaṃ	संघर्षरहित								new
+arūpāvacaradukassa	अभौतिक लोकाशी संबंधित घटनांचा दुहेरी गट								new
+Saraṇo	संघर्षयुक्त								new
+araṇassa	संघर्षरहित								new
+Araṇo	संघर्षरहित								new
+saraṇassa	संघर्षयुक्त								new
+saraṇādhipati	संघर्षयुक्त प्रमुख घटक								new
+anuloma	होकारार्थी क्रम					सरळ क्रम		5	differs
+anulomampi	होकारार्थी क्रम						होकारार्थी	6	differs
+anulomapaccanīyampi	होकारार्थी-नकारार्थी क्रम								new
+sampayuttañca	जोडलेला								new
+asekkhañca	शिकणे पूर्ण झालेल्यांचा								new
+gaṇitaṃ	मोजणे								new
+hīno	हीन	हीन	हीन		हीन			1	same
+paṇīto	उत्कृष्ट		उत्कृष्ट					2	same
+Imamhi	हा								new
+Hetuvippayuttaṃ	मुळांपासून वेगळा								new
+Sahajātavārepi	एकत्र उत्पन्न होण्याचा विभाग								new
+Rūpiṃ	भौतिक								new
+Noāsavaṃ	स्वतः मनाचा मळ नसलेला								new
+Anāsavo	मनाच्या मळांचा विषय न होणारा								new
+sāsavassa	मनाच्या मळांचा विषय होणारा								new
+Nosaññojanaṃ	स्वतः बंधन नसलेला								new
+lokiyalokuttaragamanasadisaṃ	या जगाशी संबंधित व जगाच्या पलीकडील घटनांच्या दुहेरी गटाच्या पद्धतीसारखा								new
+aganthaniyo	गाठींचा विषय न होणारा		ग्रन्थांचा विषय न होणारा					2	differs
+Cittadukakusalasadisaṃ	स्वतः मन असलेल्या घटनांच्या दुहेरी गटातील हितकारक पदासारखा								new
+ādimhi	सुरुवातीला								new
+cetasikadukamūlā	मनाचे सहचर असलेल्या घटनांच्या दुहेरी गटापासून सुरू होणारा								new
+cittānuparivattī	मनाला अनुसरणारा								new
+mahantaraduke	मोठे मधले दुहेरी गट								new
+Cittasaṃsaṭṭhasamuṭṭhānadukaabyākatasadisaṃ	मनाशी मिसळलेल्या व मनातून उद्भवलेल्या घटनांच्या दुहेरी गटातील नैतिकदृष्ट्या अनिर्धारित पदासारखा								new
+cittasaṃsaṭṭhasamuṭṭhānānuparivattī	मनाशी मिसळलेला आणि मनातून उद्भवलेला व मनाला अनुसरणारा								new
+Lokiyadukaabyākatasadisaṃ	या जगाशी संबंधित घटनांच्या दुहेरी गटातील नैतिकदृष्ट्या अनिर्धारित पदासारखा								new
+upādānavippayutte	धरून ठेवण्यापासून वेगळा								new
+upādānadukaakusalasadisaṃ	स्वतः धरून ठेवणे असलेल्या घटनांच्या दुहेरी गटातील हानिकारक पदासारखा								new
+Lokiyadukakusalasadisaṃ	या जगाशी संबंधित घटनांच्या दुहेरी गटातील हितकारक पदासारखा								new
+Asaṃkilesikaṃ	क्लेशांकडे न नेणारा								new
+Kilesavippayuttaṃ	क्लेशांपासून वेगळा								new
+kilesadukaakusalasadisaṃ	स्वतः क्लेश असलेल्या घटनांच्या दुहेरी गटातील हानिकारक पदासारखा								new
+dassane	सत्याच्या दर्शनाने								new
+nadassane	सत्याच्या दर्शनाने … न								new
+dhamma	घटना			धम्म	धम्म | स्वभाव	धम्म | मानसिक धम्म | विषय		3	differs
+avitakke	आरंभिक विचार नसलेला								new
+pañhāvāraṃ	प्रश्नांचा विभाग								new
+Avicāraṃ	सततचा विचार नसलेला								new
+Savicāro	सततचा विचार असलेला								new
+pañhāvāre	प्रश्नांचा विभाग								new
+upekkhāti	समभाव						उपेक्षा	6	differs
+abyākate	नैतिकदृष्ट्या अनिर्धारित					अव्याकृत		5	differs
+narūpāvacare	सूक्ष्म भौतिक लोकाशी संबंधित नसलेला								new
+kāmāvacaradukaabyākatasadisaṃ	इंद्रियसुखांच्या लोकाशी संबंधित घटनांच्या दुहेरी गटातील नैतिकदृष्ट्या अनिर्धारित पदासारखा								new
+naarūpāvacare	अभौतिक लोकाशी संबंधित नसलेला								new
+Apariyāpannaṃ	अस्तित्वाच्या लोकांमध्ये न मोडणारा		अस्तित्वाच्या लोकांमध्ये न मोडणारा					2	same
+Anuttaraṃ	सर्वोच्च								new
+nahetuñca	स्वतः मूळ नसलेला								new
+nahetu	स्वतः मूळ नसलेला								new
+saṅkhato	निर्मित					निर्मित		5	same
+sappaccayadukasadisaṃ	आधार असलेल्या घटनांच्या दुहेरी गटासारखा								new
+asaṃkilesiko	क्लेशांकडे न नेणारा								new
+kilesavippayutto	क्लेशांपासून वेगळा		क्लेशांपासून वेगळा					2	same
+nasukhasahagataṃ	सुखासह नसलेला								new
+pariyāpanno	अस्तित्वाच्या लोकांमध्ये मोडणारा		अस्तित्वाच्या लोकांमध्ये मोडणारा					2	same
+apariyāpanno	अस्तित्वाच्या लोकांमध्ये न मोडणारा		अस्तित्वाच्या लोकांमध्ये न मोडणारा					2	same
+niyataṃ	निश्चित	निश्चित	निश्चित			निश्चित		1	same
+sauttaro	सर्वोच्च नसलेला		सर्वोच्च नसलेला					2	same
+anuttaro	सर्वोच्च				अनुपम	सर्वश्रेष्ठ		4	differs
+saraṇañca	संघर्षयुक्त								new
+vitthāro	विस्तार		विस्तार					2	same
+Kusalattikasanidassanattikaṃ	हितकारक इत्यादींचा तिहेरी गट आणि दिसणाऱ्या व आघात करणाऱ्या इत्यादींचा तिहेरी गट								new
+lokuttarañca	जगाच्या पलीकडील								new
+cittavisaṃsaṭṭhaṃ	मनाशी न मिसळलेला								new
+nocittasahabhuṃ	मनासोबत अस्तित्वात नसणारा								new
+nocittānuparivattī	मनाला न अनुसरणारा								new
+nocittasaṃsaṭṭhasamuṭṭhānasahabhuṃ	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनासोबत अस्तित्वात असणाऱ्यांपैकी नसलेला								new
+nocittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनाला अनुसरणाऱ्यांपैकी नसलेला								new
+Nakusalaṃ	हितकारक नसलेला								new
+naakusalo	हानिकारक नसलेला								new
+naabyākato	नैतिकदृष्ट्या अनिर्धारित नसलेला								new
+Naakusalaṃ	हानिकारक नसलेला								new
+nakusalo	हितकारक नसलेला								new
+naabyākatañca	नैतिकदृष्ट्या अनिर्धारित नसलेला								new
+naakusalassa	हानिकारक नसलेला								new
+chattiṃsa	छत्तीस		छत्तीस					2	same
+aṭṭhārasa	अठरा		अठरा	अठरा	अठरा	अठरा		2	same
+Nasukhāya	सुखद नसलेला								new
+nadukkhāya	दुःखद नसलेला								new
+Navipākadhammadhammaṃ	“परिणाम देणाऱ्या स्वभावाचे” नसलेला								new
+Nanevavipākanavipākadhammadhammaṃ	“न परिणामरूप न परिणाम देणाऱ्या स्वभावाचे” नसलेला								new
+Naupādinnupādāniyaṃ	“कर्मामुळे निर्माण झालेले व धरून ठेवण्याचा विषय होणारे” नसलेला								new
+Nasaṃkiliṭṭhasaṃkilesikaṃ	“क्लेशांनी मलिन झालेले व क्लेशांकडे नेणारे” नसलेला								new
+Naasaṃkiliṭṭhasaṃkilesikaṃ	“क्लेशांनी मलिन न झालेले पण क्लेशांकडे नेणारे” नसलेला								new
+Naasaṃkiliṭṭhaasaṃkilesikaṃ	“क्लेशांनी मलिन न झालेले व क्लेशांकडेही न नेणारे” नसलेला								new
+Naavitakkaavicāraṃ	“आरंभिक विचार व सततचा विचार दोन्ही नसलेले” नसलेला								new
+Napītisahagataṃ	उल्हासासह नसलेला								new
+naupekkhāsahagataṃ	समभावासह नसलेला								new
+Naparittārammaṇaṃ	मर्यादित विषय नसलेला								new
+namahaggatārammaṇaṃ	उन्नत विषय नसलेला								new
+naappamāṇārammaṇaṃ	अमर्याद विषय नसलेला								new
+Nahīnaṃ	हीन नसलेला								new
+namajjhimaṃ	मध्यम नसलेला								new
+napaṇītaṃ	उत्कृष्ट नसलेला								new
+Namicchattaniyataṃ	चुकीच्या दिशेने निश्चित न झालेला								new
+Namaggārammaṇaṃ	मार्गाला विषय न करणारा								new
+namaggahetukaṃ	मार्ग हे मूळ नसलेला								new
+Naanuppannaṃ	“उत्पन्न न झालेले” नसलेला								new
+Naanuppannañca	“उत्पन्न न झालेले” नसलेला								new
+Naatītārammaṇaṃ	भूतकाळातील विषय नसलेला								new
+naanāgatārammaṇaṃ	भविष्यकाळातील विषय नसलेला								new
+napaccuppannārammaṇaṃ	वर्तमानकाळातील विषय नसलेला								new
+Naajjhattārammaṇaṃ	स्वतःमधील विषय नसलेला								new
+nabahiddhārammaṇo	इतरांमधील विषय नसलेला								new
+Nasanidassanasappaṭighaṃ	“दिसणारे व आघात करणारे” नसलेला								new
+naanidassanasappaṭigho	“न दिसणारे पण आघात करणारे” नसलेला								new
+naanidassanaappaṭigho	“न दिसणारे व आघात न करणारे” नसलेला								new
+Naanidassanasappaṭighaṃ	“न दिसणारे पण आघात करणारे” नसलेला								new
+nasanidassanasappaṭigho	“दिसणारे व आघात करणारे” नसलेला								new
+Naanidassanaappaṭighaṃ	“न दिसणारे व आघात न करणारे” नसलेला								new
+sahetukā	मुळांसह असलेला		हेतूंसह असलेला					2	differs
+nahetuvippayutto	मुळांपासून वेगळा नसलेला								new
+Naasaṅkhataṃ	अनिर्मित नसलेला								new
+naanidassano	“न दिसणारे” नसलेला								new
+Nasappaṭighañca	आघात न करणारा								new
+Narūpiṃ	भौतिक नसलेला								new
+Naarūpiṃ	अभौतिक नसलेला								new
+Narūpiñca	भौतिक नसलेला								new
+nalokuttaro	जगाच्या पलीकडील नसलेला								new
+nanoāsavo	“स्वतः मनाचा मळ नसलेले” नसलेला								new
+nanoāsavañca	“स्वतः मनाचा मळ नसलेले” नसलेला								new
+naanāsavo	“मनाच्या मळांचा विषय न होणारे” नसलेला								new
+Nasāsavañca	मनाच्या मळांचा विषय न होणारा								new
+naanāsavañca	“मनाच्या मळांचा विषय न होणारे” नसलेला								new
+naāsavo	स्वतः मनाचा मळ नसलेला								new
+nanosaññojanañca	“स्वतः बंधन नसलेले” नसलेला								new
+Nasaññojanañceva	स्वतः बंधन नसलेला								new
+nanoganthañca	“स्वतः गाठ नसलेले” नसलेला								new
+naaganthaniyo	“गाठींचा विषय न होणारे” नसलेला								new
+naaganthaniyañca	“गाठींचा विषय न होणारे” नसलेला								new
+Nooghaṃ	स्वतः पूर नसलेला								new
+noyogaṃ	स्वतः जोखड नसलेला								new
+āsavagocchake	मनाच्या मळांचा गुच्छ								new
+Nīvaraṇagocchake	अडथळ्यांचा गुच्छ								new
+naaparāmaṭṭhañca	“चुकीच्या धारणेचा विषय न होणारे” नसलेला								new
+naaparāmaṭṭho	“चुकीच्या धारणेचा विषय न होणारे” नसलेला								new
+Nasārammaṇañca	विषय नसलेला								new
+Nacetasikaṃ	मनाचे सहचर नसलेला								new
+cittasampayuttakā	मनाशी जोडलेला						चित्ताशी जोडलेला	6	differs
+Paccanīyadukamattāni	नकारार्थी दुहेरी गटांपुरते								new
+vattabbaṃ	म्हणणे	म्हणता येणे	म्हणता येणे					1	differs
+pañhāni	प्रश्न								new
+Nacittasaṃsaṭṭhaṃ	मनाशी न मिसळलेला								new
+Nacittānuparivattiṃ	मनाला न अनुसरणारा								new
+Nacittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ	“मनाशी मिसळलेले आणि मनातून उद्भवलेले व मनाला अनुसरणारे” नसलेला								new
+Naajjhattikaṃ	आंतरिक नसलेला								new
+nanoupādā	“मूळ भौतिक घटकांवर न आधारलेले” नसलेला								new
+Nasaṃkilesikañca	क्लेशांकडे न नेणारा								new
+Nakilesavippayuttaṃ	क्लेशांपासून वेगळा नसलेला								new
+nakilesavippayuttañca	क्लेशांपासून वेगळा नसलेला								new
+Naapariyāpannaṃ	“अस्तित्वाच्या लोकांमध्ये न मोडणारे” नसलेला								new
+Naniyyānikaṃ	मुक्तीकडे न नेणारा								new
+Nasauttaraṃ	“सर्वोच्च नसलेले” नसलेला								new
+Naanuttaraṃ	सर्वोच्च नसलेला								new
+Nasaraṇaṃ	संघर्षयुक्त नसलेला								new
+nakusalañca	हितकारक नसलेला								new
+nabahiddhārammaṇaṃ	इतरांमधील विषय नसलेला								new
+Ekapañhameva	एकच प्रश्न								new
+nalokuttaraṃ	जगाच्या पलीकडील नसलेला								new
+nanakenaci	“कोणत्यातरी चेतनेने नसलेले” नसलेला								new
+naanāsavaṃ	“मनाच्या मळांचा विषय न होणारे” नसलेला								new
+naanāsavañceva	“मनाच्या मळांचा विषय न होणारे” नसलेला								new
+naāsavavippayuttañceva	मनाच्या मळांपासून वेगळा नसलेला								new
+nanosaññojanaṃ	“स्वतः बंधन नसलेले” नसलेला								new
+Nocittānuparivattiṃ	मनाला न अनुसरणारा								new
+nanokilesaṃ	“स्वतः क्लेश नसलेले” नसलेला								new
+Nakilesañceva	स्वतः क्लेश नसलेला								new
+nahetuvippayuttaṃ	मुळांपासून वेगळा नसलेला								new
+nahetuvippayuttañca	मुळांपासून वेगळा नसलेला								new
+naaraṇaṃ	संघर्षरहित नसलेला								new
+naaraṇo	संघर्षरहित नसलेला								new
+navipākañca	परिणामरूप नसलेला								new
+ekūnapaññāsa	एकोणपन्नास								new
+aṭṭhacattālīsa	अठ्ठेचाळीस								new
+naanupādinnaṃ	“कर्मामुळे निर्माण न झालेले” नसलेला								new
+noupādānaṃ	स्वतः धरून ठेवणे नसलेला								new
+Cittasamuṭṭhānarūpameva	मनातून उद्भवलेले भौतिक रूप								new
+ekūnavīsati	एकोणीस			एकोणीस				3	same
+ekūnavīsa	एकोणीस								new
+chabbīsa	सव्वीस								new
+nakusalassa	हितकारक नसलेला								new
+navipākadhammadhammo	“परिणाम देणाऱ्या स्वभावाचे” नसलेला								new
+nanevavipākanavipākadhammadhammo	“न परिणामरूप न परिणाम देणाऱ्या स्वभावाचे” नसलेला								new
+nanevavipākanavipākadhammadhammassa	“न परिणामरूप न परिणाम देणाऱ्या स्वभावाचे” नसलेला								new
+nasaṃkiliṭṭhasaṃkilesiko	“क्लेशांनी मलिन झालेले व क्लेशांकडे नेणारे” नसलेला								new
+naasaṃkiliṭṭhasaṃkilesiko	“क्लेशांनी मलिन न झालेले पण क्लेशांकडे नेणारे” नसलेला								new
+namahaggato	उन्नत नसलेला								new
+napaccuppannārammaṇo	वर्तमानकाळातील विषय नसलेला								new
+nasanidassanasappaṭighassa	“दिसणारे व आघात करणारे” नसलेला								new
+naanidassanasappaṭighassa	“न दिसणारे पण आघात करणारे” नसलेला								new
+sahetukañca	मुळांसह असलेला								new
+sappaccayasadisaṃ	आधार असलेले पदासारखे								new
+nasappaṭigho	आघात न करणारा								new
+noāsavañca	स्वतः मनाचा मळ नसलेला								new
+āsavasampayuttañca	मनाच्या मळांशी जोडलेला								new
+noogho	स्वतः पूर नसलेला								new
+noyogo	स्वतः जोखड नसलेला								new
+naajjhattiko	आंतरिक नसलेला								new
+nabāhiro	बाह्य नसलेला								new
+naanupādinno	“कर्मामुळे निर्माण न झालेले” नसलेला								new
+apariyāpannañca	अस्तित्वाच्या लोकांमध्ये न मोडणारा								new
+naanuttaro	सर्वोच्च नसलेला								new
+nanaaraṇo	“संघर्षरहित नसलेले” नसलेला								new
+nanevasekkhanāsekkho	“अजून शिकत असलेल्यांच्याही नसलेले व शिकणे पूर्ण झालेल्यांच्याही नसलेले” नसलेला								new
+naaniyato	अनिश्चित नसलेला								new
+maggādhipatiṃ	मार्ग प्रमुख असलेला								new
+naanuppannassa	“उत्पन्न न झालेले” नसलेला								new
+nasāsavo	मनाच्या मळांचा विषय न होणारा								new
+Āsavaāsavasampayuttadukaṃ	स्वतः मनाचा मळ असलेल्या व मनाच्या मळांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+Abyākatamūlaṃ	नैतिकदृष्ट्या अनिर्धारित घटनेपासून सुरू होणारे								new
+paccayavasena	आधारांनुसार								new
+Abyākatamūle	नैतिकदृष्ट्या अनिर्धारित घटनेपासून सुरू होणारे								new
+naappaccayassa	“आधार नसलेले” नसलेला								new
+Asaṅkhataṃ	अनिर्मित								new
+Akusalena	हानिकारक					अकुशल		5	differs
+Abyākatena	नैतिकदृष्ट्या अनिर्धारित								new
+sārammaṇaṃ	विषय असलेला								new
+Abyākatāni	नैतिकदृष्ट्या अनिर्धारित								new
+Acetasikāni	मनाचे सहचर नसलेला								new
+Cittavippayutte	मनापासून वेगळा								new
+Ete	हे								new
+namajjhimo	मध्यम नसलेला								new
+atītasadisaṃ	भूतकाळातील पदासारखे								new
+nocittasaṃsaṭṭhasamuṭṭhānasahabhū	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनासोबत अस्तित्वात असणाऱ्यांपैकी नसलेला								new
+naasaṅkhatassa	अनिर्मित नसलेला								new
+nasauttaro	“सर्वोच्च नसलेले” नसलेला								new
+Naabyākataṃ	नैतिकदृष्ट्या अनिर्धारित नसलेला								new
+chabbīsati	सव्वीस								new
+dvāvīsa	बावीस								new
+Naanuppanno	“उत्पन्न न झालेले” नसलेला								new
+Nasappaṭighaṃ	आघात न करणारा								new
+Nalokiyaṃ	या जगाशी संबंधित नसलेला								new
+Nalokiyañca	या जगाशी संबंधित नसलेला								new
+Nanoāsavaṃ	“स्वतः मनाचा मळ नसलेले” नसलेला								new
+ogho	स्वतः पूर असलेला	ओघ	ओघ		पूर	ओघ		1	differs
+yogo	स्वतः जोखड असलेला	योग	योग		जोखड	योग | साधना		1	differs
+citto	स्वतः मन असलेला				मन	चित्त		4	differs
+cittasaṃsaṭṭho	मनाशी मिसळलेला								new
+Nabāhiraṃ	बाह्य नसलेला								new
+Naajjhattikañca	आंतरिक नसलेला								new
+Nasauttarañca	“सर्वोच्च नसलेले” नसलेला								new
+Naabyākate	नैतिकदृष्ट्या अनिर्धारित नसलेला								new
+nanevasekkhanāsekkhaṃ	“अजून शिकत असलेल्यांच्याही नसलेले व शिकणे पूर्ण झालेल्यांच्याही नसलेले” नसलेला								new
+nasammattaniyataṃ	योग्य दिशेने निश्चित न झालेला								new
+Ajjhattattiko	स्वतःमधील इत्यादींचा तिहेरी गट								new
+hetuhetusampayuttaduke	स्वतः मूळ असलेल्या व मुळांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+purimanayena	आधीच्या पद्धतीने								new
+Āsavaāsavasampayuttaduke	स्वतः मनाचा मळ असलेल्या व मनाच्या मळांशीही जोडलेल्या घटनांचा दुहेरी गट								new
+nocittasaṃsaṭṭhasamuṭṭhānānuparivattī	मनाशी मिसळलेल्या आणि मनातून उद्भवलेल्या व मनाला अनुसरणाऱ्यांपैकी नसलेला								new
+avicāro	सततचा विचार नसलेला		विचार नसलेला					2	differs
+sappaccayassa	आधार असलेला								new
+nasāsavaṃ	मनाच्या मळांचा विषय न होणारा								new
+naaraṇañca	संघर्षरहित नसलेला								new
+ovattā	उलट करणे								new
+cittavisaṃsaṭṭho	मनाशी न मिसळलेला								new
+Nasaraṇo	संघर्षयुक्त नसलेला								new
+sauttarassa	सर्वोच्च नसलेला								new
+Anulomadukatikapaṭṭhānato	होकारार्थी क्रमातील दुहेरी-तिहेरी गटांचे कारण-संबंध								new
+Navipākaṃ	परिणामाचा आधार नसणे								new
+namaggaṃ	मार्गाचा आधार नसणे								new
+navippayuttaṃ	वेगळे असण्याचा आधार नसणे								new
+Avasesāni	उरलेला								new
+ekasadisāni	एकसारखा								new
+Naaññamaññamūlakaṃ	परस्परतेचा आधार नसण्यापासून सुरू होणारे								new
+Nanissayamūlakaṃ	आश्रयाचा आधार नसण्यापासून सुरू होणारे								new
+mūlakaṃ	सुरुवातीचा भाग		आधारित					2	differs
+naārammaṇa	विषयाचा आधार नसणे								new
+nanissaya	आश्रयाचा आधार नसणे								new
+naupanissaya	प्रबळ आश्रयाचा आधार नसणे								new
+napurejāta	आधी उत्पन्न होण्याचा आधार नसणे								new
+naāsevana	पुनरावृत्तीचा आधार नसणे								new
+nasampayutta	जोडलेले असण्याचा आधार नसणे								new
+navippayutta	वेगळे असण्याचा आधार नसणे								new
+sajjhāyamaggo	पठणाची पद्धत								new
+upādinnattike	कर्मामुळे निर्माण झालेल्या इत्यादींचा तिहेरी गट								new
+gambhīrā	गहन								new
+sukhumatarā	अधिक सूक्ष्म								new
+Mahābhūtesu	मूळ भौतिक घटक								new
+niṭṭhitesu	संपणे								new
+paripuṇṇo	पूर्ण								new
+dassetabbāni	दाखवणे								new
+kāmupādāna	इंद्रियसुखांना धरून ठेवणे								new
+upādānadukaṃ	स्वतः धरून ठेवणे असलेल्या घटनांचा दुहेरी गट								new
+paṭiccavāropi	अवलंबून असण्याचा विभाग								new
+nānākaraṇaṃ	फरक					फरक		5	same
+vicikicchāsahagatamohaṭṭhāne	संशयासह असलेल्या मोहाची जागा								new
+Namo	नमन	नमन	नमन					1	same
+bhagavato	भगवान	भगवान	भगवान	भगवान	भगवान	भगवान	भगवान	1	same
+sammāsambuddhassa	पूर्णपणे जागृत बुद्ध	सम्यक्सम्बुद्ध	सम्यक्सम्बुद्ध	सम्यक्सम्बुद्ध	सम्यक्सम्बुद्ध	सम्यक्सम्बुद्ध	सम्यक्सम्बुद्ध	1	differs

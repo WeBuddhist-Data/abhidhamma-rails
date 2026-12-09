@@ -1,0 +1,101 @@
+kind	rule	count	expected	pali
+family	kāmāvacara (pi-1)	426	426	426
+family	arūpāvacara (pi-1)	336	336	549
+family	rūpāvacara (pi-1)	385	385	221
+family	kenaciviññeyya (pi-1 «कोणत्यातरी विज्ञानाने जाणता येणारे»)	251	251	200
+family	saṃkilesika (pi-1)	862	862	862
+family	sammāsambuddha	1	1	1
+family	puthujjana (pi-1)	23	23	23
+family	sekkha / asekkha (pi-1, pi-2 «शैक्ष / अशैक्ष»)	1379	1379	1381
+family	sīlabbataparāmāsa (pi-1; «… चिकटून राहणे»)	21	21	21
+family	abyākata (pi-1)	3023	3023	3111
+family	alobha / adosa / amoha (pi-1)	98	98	98
+family	lokuttara (pi-1)	247	247	247
+family	lokiya (pi-1)	310	310	310
+family	upādā (pi-1, pi-2 «उपादाय»)	864	864	864
+family	mahābhūta (pi-1; all plural here)	1824	1824	1824
+family	paṭigha (pi-1)	87	87	96
+family	nāmarūpa (pi-2)	5	5	5
+family	kiriya (pi-1 «क्रिया अव्याकृत»)	170	170	170
+family	cetasika (pi-1 / pi-2: चेतसिक धम्म)	608	608	608
+family	vitakka (pi-1)	4601	4601	4601
+family	vicāra (pi-1)	3752	3752	3752
+family	anottappa (pi-1)	36	36	36
+family	vipāka (pi-1)	5055	5055	5054
+family	āsava (pi-1)	2776	2776	3083
+family	kilesa (pi-1)	328	328	1863
+family	ākāsānañcāyatana (pi-2)	78	78	78
+family	viññāṇañcāyatana (pi-1)	74	74	100
+family	ākiñcaññāyatana (pi-2)	78	78	78
+family	nevasaññānāsaññāyatana (pi-1)	150	150	153
+family	khandha (pi-1)	13786	13786	13787
+family	āyatana (pi-1)	1141	1141	1524
+family	dhātu (pi-1)	440	440	441
+family	saṃyojana (pi-1)	1285	1285	1316
+family	gantha (pi-1)	1263	1263	1287
+family	kāyagantha (pi-1)	54	54	54
+family	nīvaraṇa (pi-1)	1058	1058	1075
+family	parāmāsa (pi-1)	792	792	836
+family	phoṭṭhabba (pi-1)	321	321	321
+family	viññāṇa (pi-1; cakkhuviññāṇa … as pi-2)	1153	1153	1227
+family	vedanā (pi-1)	1339	1339	1339
+family	saññā (pi-1)	347	347	1965
+family	saṅkhāra (pi-1)	15	15	15
+family	kusala (pi-1)	4500	4500	5179
+family	akusala (pi-1)	2399	2399	2070
+family	sīla (pi-1)	484	484	507
+family	avijjā (pi-1)	122	122	122
+family	jīvitindriya (pi-1)	148	148	148
+family	vīriya (pi-1)	4	4	4
+family	indriya (pi-1)	2174	2174	2322
+family	upekkhā (pi-1)	556	556	563
+family	cetanā (pi-1; after viññāṇa)	581	581	581
+family	pīti (pi-1)	1246	1246	1246
+family	vicikicchā (pi-1)	911	911	911
+family	thinamiddha (pi-1)	24	24	24
+family	thina (pi-1)	25	25	82
+family	uddhacca (pi-1)	917	917	917
+family	kukkucca (pi-1)	2	2	2
+family	ogha (pi-1)	43	43	22
+family	yoga (pi-1)	41	41	17
+family	upādāna (pi-1; upādāniya as pi-2 «उपादानाचा विषय होणारा»)	2839	2839	2872
+family	hetu (pi-1)	28193	28193	27749
+family	ārammaṇa (pi-1)	9565	9565	9565
+family	rūpa: matter (pi-1)	4081	4081	6413
+family	micchā (pi-1)	288	288	288
+family	sammā (pi-1)	190	190	190
+family	kamma (the profile: कम्म, also inside a word)	6250	6250	3356
+family	bhava (pi-1)	7	7	85
+family	citta (pi-1)	7802	7802	6795
+family	paccaya (pi-1)	63002	63002	157538
+family	dhamma (pi-1)	33112	33112	33262
+family	dhamma: the Teaching (pi-1, as pi-4)	4	4	33262
+family	byāpāda (pi-1, as pi-4)	8	8	8
+rework-spelling (pi-1)	इंद्रिय -> इन्द्रिय (pi-1's spelling, also in इंद्रियसुख)	111	111	
+rework-agreement (frame)	pañhāvāra: «… धम्म / धातू / हेतू / परामर्श / ग्रन्थ / योग … साठी … प्रत्यय असते» -> «असतो» (the subject's new gender)	3320	3320	
+rework-agreement (frame, to f / n)	pañhāvāra: «… चेतना / विचिकित्सा / उपेक्षा / प्रीती / एक महाभूत … साठी … प्रत्यय असतो» -> «असते»	264	264	
+rework-agreement (frame, list)	«… प्रत्यय असतो… Y-च्या रूपाने प्रत्यय असते…» -> «असतो» (every later member of the list)	577	577	
+rework-agreement (relative)	«ज्या ज्या धम्म उत्पन्न होतात» -> «जे जे धम्म» (ye ye dhammā)	4	4	
+rework-agreement (participle)	«… झालेल्या / पावलेल्या / गेलेल्या चित्त आणि चेतसिक धम्म» (direct) -> «…लेले»	3	3	
+rework-agreement (mgswap over-reach)	«मार्गाला आलम्बन करणारी स्कन्ध / हेतू» -> «करणारे» (maggārammaṇā khandhā / hetū)	6	6	
+rework-agreement (mgswap over-reach)	«विचिकित्सेसह असलेली मोह» -> «असलेला मोह» (vicikicchāsahagato moho)	2	2	
+rework-agreement (mgswap over-reach)	«स्वतः हेतू नसलेली हेतूंसह नसलेला धम्म» -> «नसलेला» (nahetu ahetuko dhammo)	4	4	
+rework-agreement (mgswap over-reach)	«वितर्क नसलेला, पण विचार असलेली चेतना», «… असलेला, … असलेली चेतना» -> «नसलेली / असलेली» (every modifier of चेतना, was इरादा m)	45	45	
+rework-agreement (nānākkhaṇikā)	«वेगवेगळ्या क्षणी असणारा – … चेतना» -> «असणारी» (nānākkhaṇikā, the label agrees with cetanā; 30 already have «असणारी»)	122	122	
+rework-agreement (mgswap over-reach)	«स्वतः हेतू नसलेली “हेतू नसलेले” नसलेला धम्म» -> «नसलेला» (nahetu naahetuko dhammo)	5	5	
+rework-agreement (mgswap over-reach)	«… स्कन्धांशी मिसळलेला (कुशल) चेतना.», «… असलेला चेतना.» -> «…ली» (the list's last member, after the sentence)	4	4	
+rework-spelling	«ग्रन्थांला» -> «ग्रन्थांना» (the base's «…ांला»; ganthe ārabbha)	6	6	
+rework-agreement (paccaya chain)	«धम्म X-च्या प्रत्ययाने… Y-च्या प्रत्ययाने उत्पन्न होते» -> «होतो»	13	13	
+rework-agreement (dhamma m pl)	«त्या त्या धम्म ते त्या धम्मांसाठी» -> «ते ते धम्म त्या त्या धम्मांसाठी» (te te dhammā tesaṃ tesaṃ)	4	4	
+rework-paccaya (headings)	«एक / दोन आधार असलेले» -> «प्रत्यय» (Ekamūlakaṃ, Dumūlakādi)	2	2	
+rework-vicāra (title)	«वितर्क व सततचा विचार असलेल्या इत्यादींचा तिहेरी गट» -> «वितर्क व विचार …» (pi-1)	25	25	
+rework-agreement (parāmāsa m)	«परामर्शापासून वेगळा, पण तिचा विषय» -> «त्याचा» (परामर्श m, as pi-1)	21	21	
+rework-title wording (Phase B, approved)	the six «X-vippayutta X-iya» duka names: «Xपासून वेगळा, पण त्यांचा / त्याचा विषय» -> «पण Xचा विषय» (the noun repeated, as pi-1's mātikā), titles, closing lines and body alike	161	161	
+rework-agreement (vīriya n)	«प्रमुख बनलेला वीर्य … प्रत्यय असतो» -> «बनलेले … असते» (वीर्य n; the plain «उत्साह» m)	1	1	
+rework-note (terms)	{मुळाच्या आधारात आठ?} -> {हेतूच्या प्रत्ययात आठ?} (the line «हेतूच्या प्रत्ययात दहा»)	3	3	
+rework-note (terms)	the note on the missing akusala / abyākata padas: «विषय असलेल्या», «हानिकारक आणि नैतिकदृष्ट्या अनिर्धारित», «अनुभूतींच्या» -> «आलम्बन असलेल्या», «अकुशल आणि अव्याकृत», «वेदनांच्या» (the titles)	3	3	
+rework-note (terms)	{… या जगाशी संबंधित नसलेली व जगाच्या पलीकडील नसलेली अशी घटना नसते} -> «लौकिक नसलेला व लोकोत्तर नसलेला असा धम्म नसतो» (nalokiyanalokuttaradhammo)	1	1	
+rework-agreement (saṃsaṭṭha / sampayutta)	«धम्माशी मिसळलेली / जोडलेली … धम्म» -> «मिसळलेला / जोडलेला» (sg)	177	177	
+rework-agreement (saṃsaṭṭha / sampayutta)	«धम्माशी मिसळलेल्या … धम्म … होतात» -> «मिसळलेले» (pl)	6	6	
+rework-agreement (saṃsaṭṭha / sampayutta)	the same, the first member of the plural chain «… हेतू असलेल्या आणि …» -> «असलेले»	1	1	
+rework-agreement (saṃsaṭṭha / sampayutta)	the same before «प्रीती असलेला धम्म» (the noun list above stops at प्रीती)	1	1	
