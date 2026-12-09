@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 26448 11:05:33 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain-subtitle.md --env prod
+send   pi-4-vietnamese-plain
+         POST /v2/editions/<edition>/footnotes  (126)
+           126 footnotes read back
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

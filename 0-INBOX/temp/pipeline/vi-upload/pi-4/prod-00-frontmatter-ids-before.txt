@@ -1,0 +1,16 @@
+== pi-4-vietnamese-plain
+category_id: MZUUxphQ0yFwLBon3Vng8
+source_text_id: leKc1Ei0OBaZN2FNMqlpL
+source_edition_id: 4bCOP5KnJqlcTxSBZXYA3
+translation_of: leKc1Ei0OBaZN2FNMqlpL
+segment_ids: "^T-1 … ^4-209 (250 blocks, matching the source)"
+text_id: dOlsrxTXd1Ikdhrt4rmQe
+edition_id: yEsNJL4vaB0HrChdMCNKh
+toc_id: IfRojZOzSVoZz3OXYg1IK
+aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
+== pi-4-vietnamese-plain-subtitle
+category_id: MZUUxphQ0yFwLBon3Vng8
+source_text_id: leKc1Ei0OBaZN2FNMqlpL
+source_edition_id: 4bCOP5KnJqlcTxSBZXYA3
+segment_ids: "^T-1 … ^4-209 (250 blocks, matching the source)"
+translation_of: 4kOhGtTywx0WlV69cILgC

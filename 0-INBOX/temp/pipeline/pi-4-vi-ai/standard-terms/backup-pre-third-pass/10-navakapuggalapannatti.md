@@ -1,0 +1,12 @@
+#### Nhân chế định theo nhóm chín ^4-1-9-0
+
+Thế nào là bậc Chánh Đẳng Chánh Giác? Ở đời này, có người tự mình giác ngộ các đế trong những điều chưa từng được nghe trước đây, và trong đó đạt đến nhất thiết chủng trí cùng sự làm chủ đối với các lực. Người này được gọi là bậc Chánh Đẳng Chánh Giác.
+Thế nào là bậc Độc Giác? Ở đời này, có người tự mình giác ngộ các đế trong những điều chưa từng được nghe trước đây, và trong đó không đạt đến nhất thiết chủng trí, và không đạt đến sự làm chủ đối với các lực. Người này được gọi là bậc Độc Giác.
+Thế nào là người câu giải thoát? Ở đời này, có người chạm đến tám giải thoát bằng thân rồi an trú, và nhờ thấy bằng tuệ, các lậu của người ấy được diệt tận. Người này được gọi là người câu giải thoát.
+Thế nào là người tuệ giải thoát? Ở đời này, có người quả thật không chạm đến tám giải thoát bằng thân rồi an trú, và nhờ thấy bằng tuệ, các lậu của người ấy được diệt tận. Người này được gọi là người tuệ giải thoát.
+Thế nào là người thân chứng? Ở đời này, có người chạm đến tám giải thoát bằng thân rồi an trú, và nhờ thấy bằng tuệ, một số lậu của người ấy được diệt tận. Người này được gọi là người thân chứng.
+Thế nào là người kiến chí? Ở đời này, có người hiểu rõ đúng như thật: “Đây là khổ”… hiểu rõ đúng như thật: “Đây là khổ diệt tiến hành”, và những điều do Như Lai tuyên bố được người ấy thấy rõ và thông suốt bằng tuệ, và nhờ thấy bằng tuệ, một số lậu của người ấy được diệt tận. Người này được gọi là người kiến chí.
+Thế nào là người tín giải? Ở đời này, có người hiểu rõ đúng như thật: “Đây là khổ”… hiểu rõ đúng như thật: “Đây là khổ diệt tiến hành”, và những điều do Như Lai tuyên bố được người ấy thấy rõ và thông suốt bằng tuệ, và nhờ thấy bằng tuệ, một số lậu của người ấy được diệt tận, nhưng quả thật không như ở người kiến chí. Người này được gọi là người tín giải.
+Thế nào là người tùy pháp hành? Người nào, khi đang thực hành để tác chứng quả dự lưu, có tuệ quyền vượt trội, tu tập thánh đạo được tuệ dẫn dắt, có tuệ đi trước. Người này được gọi là người tùy pháp hành. Người đang thực hành để tác chứng quả dự lưu là người tùy pháp hành, người đình trụ bậc quả là người kiến chí.
+Thế nào là người tùy tín hành? Người nào, khi đang thực hành để tác chứng quả dự lưu, có tín quyền vượt trội, tu tập thánh đạo được tín dẫn dắt, có tín đi trước. Người này được gọi là người tùy tín hành. Người đang thực hành để tác chứng quả dự lưu là người tùy tín hành, người đình trụ bậc quả là người tín giải.
+Giải thích phân loại theo nhóm chín. ^4-208

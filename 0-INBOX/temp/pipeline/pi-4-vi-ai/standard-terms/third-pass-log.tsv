@@ -1,0 +1,31 @@
+rule	file	line	old	new	count
+A2-uddesa	1-matika	3	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	74	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	105	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	127	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	162	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	181	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	187	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	194	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	200	Phần nêu đề mục	Phần xiển thuật	1
+A2-uddesa	1-matika	206	Phần nêu đề mục	Phần xiển thuật	1
+A1-niddesa	2-ekakapuggalapannatti	1	giải thích	xiển minh	1
+C-chanda	2-ekakapuggalapannatti	27	không có dục	không có ý muốn	1
+C-chanda	2-ekakapuggalapannatti	29	có dục	có ý muốn	1
+A1-niddesa	2-ekakapuggalapannatti	92	Giải thích	Xiển minh	1
+A1-niddesa	3-dukapuggalapannatti	94	Giải thích	Xiển minh	1
+A4-anuseti	4-tikapuggalapannatti	54	âm ỉ	tiềm ẩn	2
+A4-anuseti	4-tikapuggalapannatti	56	âm ỉ	tiềm ẩn	1
+A4-anuseti	4-tikapuggalapannatti	56	âm ỉ	tiềm ẩn	1
+A1-niddesa	4-tikapuggalapannatti	98	Giải thích	Xiển minh	1
+A4-anuseti	5-catukkapuggalapannatti	96	âm ỉ	tiềm ẩn	1
+A4-anuseti	5-catukkapuggalapannatti	97	âm ỉ	tiềm ẩn	1
+A4-anuseti	5-catukkapuggalapannatti	98	âm ỉ	tiềm ẩn	1
+A4-anuseti	5-catukkapuggalapannatti	99	âm ỉ	tiềm ẩn	1
+A1-niddesa	5-catukkapuggalapannatti	206	Giải thích	Xiển minh	1
+A1-niddesa	6-pancakapuggalapannatti	45	Giải thích	Xiển minh	1
+A1-niddesa	7-chakkapuggalapannatti	9	Giải thích	Xiển minh	1
+A1-niddesa	8-sattakapuggalapannatti	16	Giải thích	Xiển minh	1
+A1-niddesa	9-atthakapuggalapannatti	4	Giải thích	Xiển minh	1
+A1-niddesa	10-navakapuggalapannatti	12	Giải thích	Xiển minh	1
+A1-niddesa	11-dasakapuggalapannatti	6	Giải thích	Xiển minh	1

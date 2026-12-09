@@ -1,0 +1,16 @@
+[locked.py] waiting for the lock (0s): 12588 10:44:55 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain-subtitle.md --env testing 
+send   pi-4-vietnamese-plain-subtitle
+         POST /v2/texts  (Bộ Nhân Chế Định - tiếng Việt phổ thông , translation_of 4kOhGtTywx0WlV69cILgC)
+           text Buxo5afDLahxpTKLY1qDn
+         POST /v2/texts/<text>/editions  (158867 chars, 1195 segments)
+           edition 0TTCp5wfbYPI3uQkefZga, 1195 segments read back
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc YU8Oir3LmFJeUkaGuvKxi
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (126)
+           126 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

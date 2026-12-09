@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 13968 10:33:44 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env testing
+plan   pi-4-vietnamese-plain
+         sync toc on yEsNJL4vaB0HrChdMCNKh  (delete what differs, post what is missing)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

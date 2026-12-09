@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (60s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+[locked.py] waiting for the lock (120s): 25840 10:30:58 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env testing --se
+plan   pi-4-vietnamese-plain
+         PATCH /v2/texts/dOlsrxTXd1Ikdhrt4rmQe  (title)
+
+translation update on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

@@ -1,0 +1,93 @@
+K	block	pali_lemma	sigla	pali_variant	vi_lemma	vi_other	same_in_vi	reason
+1	4-M-7	Paccekasambuddho	sī.	paccekabuddho	Bậc Độc Giác	Bậc Độc Giác	yes	paccekasambuddha / paccekabuddha: the same person type; the Vietnamese is the same
+2	4-M-7	Arahattaphalasacchikiriyāya	sī.	arahattāya	để tác chứng quả A-la-hán	để đạt quả vị A-la-hán	no	reading: arahattāya «for arahantship» in place of «to realize the fruit of arahantship» (as English)
+3	4-M-8	paḷāsī	syā. | ka.	palāsī	người ỷ bằng	người ỷ bằng	yes	spelling only; the Vietnamese is the same (ḷ / l)
+4	4-M-9	ucchaṅgapañño	syā.	uccaṅgupañño	người có tuệ như vạt áo	người có tuệ như vạt áo	yes	spelling only; the Vietnamese is the same (ucchaṅga- / uccaṅgu-)
+5	4-M-9	garuṃ katvā	sī.	garukatvā	sự trân trọng	sự trân trọng	yes	spelling only; the Vietnamese is the same (garuṃ katvā / garukatvā)
+6	4-M-9	paripūrakārī	syā.	paripūrīkārī	thực hành trọn vẹn	thực hành trọn vẹn	yes	spelling only; the Vietnamese is the same (paripūra- / paripūrī-)
+7	4-M-10	appavajjo	syā. | ka.	appasāvajjo a. ni. 4.135	người ít lỗi	người ít lỗi (Tăng Chi Bộ Kinh 4.135)	yes	appavajja / appasāvajja: both «with little fault»; the Vietnamese is the same; reference a. ni. 4.135 kept
+8	4-M-10	vipañcitaññū	sī.	vipacitaññū a. ni. 4.133	người tỏ ngộ xiển minh	người tỏ ngộ xiển minh (Tăng Chi Bộ Kinh 4.133)	yes	spelling only; the Vietnamese is the same (vipañcita- / vipacita-); reference kept
+9	4-M-10	balībaddūpamā	sī.	balibaddūpamā	giống như con bò đực	giống như con bò đực	yes	spelling only; the Vietnamese is the same (balī- / bali-)
+10	4-M-10	sītībhūto	sī. | ka.	sītibhūto	đã trở nên mát mẻ	đã trở nên mát mẻ	yes	spelling only; the Vietnamese is the same (sītī- / sīti-)
+11	4-M-10	pāraṅgato	sī. | syā.	pāragato	đã đến bờ bên kia	đã đến bờ bên kia	yes	pāraṅgata / pāragata: both «gone to the far shore»; the Vietnamese is the same
+12	4-M-11	ārabhati	sī. | syā.	ārambhati	phạm lỗi	phạm lỗi	yes	spelling only; the Vietnamese is the same (ārabhati / ārambhati)
+13	4-M-12	balesu	pī.	phalesu	các lực	các quả	no	reading: phalesu «the fruits» in place of balesu «the powers»
+14	4-M-12	anāgantā	syā. | ka.	anāgantvā a. ni. 4.171	người không trở lại	người không trở lại (Tăng Chi Bộ Kinh 4.171)	yes	anāgantā / anāgantvā: agent noun / absolutive of the same verb; the Vietnamese is the same; reference kept
+15	4-M-12	āgāmī	syā. | ka.	sotāpannasakadāgāmī	người còn trở lại	bậc dự lưu hoặc bậc nhất lai	no	reading: sotāpannasakadāgāmī «stream-enterer or once-returner» in place of āgāmī «a returner»
+16	4-1	phusitvā	sī. | pī.	phassitvā	chạm đến	chạm đến	yes	spelling only; the Vietnamese is the same (phusitvā / phassitvā)
+17	4-13	paññavanto	sī.	paññavantā	có tuệ	có tuệ	yes	ending only (-vanto / -vantā); the Vietnamese is the same
+18	4-31	sambodhiparāyano	sī. | ka.	sambodhiparāyaṇo	hướng đến sự giác ngộ trọn vẹn	hướng đến sự giác ngộ trọn vẹn	yes	spelling only; the Vietnamese is the same (n / ṇ)
+19	4-37	kālakiriyaṃ	ka.	kālaṃ kiriyaṃ	mạng chung	mạng chung	yes	spelling only; the Vietnamese is the same (one word or two)
+20	4-45	dussanā dussitattaṃ	syā.	dūsanā dūsitattaṃ	sự khởi sân, trạng thái khởi sân	sự khởi sân, trạng thái khởi sân	yes	spelling only; the Vietnamese is the same (dussanā / dūsanā)
+21	4-46	aṭṭhapanā	ka.	āṭhapanā vibha. 891	sự lưu giữ	sự lưu giữ (xem “Bộ Phân Tích” 891)	yes	spelling only; the Vietnamese is the same (aṭṭhapanā / āṭhapanā); the editor's reference vibha. 891 kept, with the new pi-2 title («Phân tích các hiện tượng» → «Bộ Phân Tích»)
+22	4-47	makkhāyanā makkhāyitattaṃ	sī. ; ka.	makkhīyanā makkhīyitattaṃ ; makkhiyanā makkhiyitattaṃ	sự khởi gièm pha, trạng thái khởi gièm pha	sự khởi gièm pha, trạng thái khởi gièm pha ; sự khởi gièm pha, trạng thái khởi gièm pha	yes	spelling only; the Vietnamese is the same (makkhāyanā / makkhīyanā / makkhiyanā)
+23	4-49	usūyā usūyanā	ka.	ussuyā ussuyanā vibha. 893	sự đố kỵ, sự khởi đố kỵ	sự đố kỵ, sự khởi đố kỵ (xem “Bộ Phân Tích” 893)	yes	spelling only; the Vietnamese is the same (usūyā / ussuyā); the editor's reference vibha. 893 kept, with the new pi-2 title
+24	4-51	kakkaratā kakkariyaṃ	syā.	kakkhaḷatā kakkhaḷiyaṃ evaṃ khuddakavibhaṅgadukaniddesepi	sự xảo quyệt, tính xảo quyệt	sự thô cứng, tính thô cứng (cũng như vậy trong phần xiển minh phân loại theo nhóm hai của “Phân tích các chủ đề nhỏ”)	no	reading: kakkhaḷatā kakkhaḷiyaṃ «hardness» in place of kakkaratā kakkariyaṃ «deceit» (as pi-2 d86); the editor's remark kept
+25	4-60	asaṅgāhaṇā apariyogāhaṇā	sī. | syā. | ka.	asaṃgāhanā apariyogāhanā	sự không nắm bắt, sự không đi sâu	sự không nắm bắt, sự không đi sâu	yes	spelling only; the Vietnamese is the same (ṇ / n, ṅ / ṃ)
+26	4-62	sukatadukkaṭānaṃ	sī.	sukaṭadukkaṭānaṃ	các nghiệp làm tốt và làm xấu	các nghiệp làm tốt và làm xấu	yes	spelling only; the Vietnamese is the same (sukata / sukaṭa)
+27	4-62	sammaggatā	ka.	samaggatā	đã đi đúng đắn	hòa hợp	no	reading: samaggatā «united» in place of sammaggatā «gone rightly» (as pi-2 d103)
+28	4-62	vipariyāsaggāho	sabbattha	vipariyesaggāho padasiddhi cintetabbā	sự nắm giữ điều đảo ngược	sự nắm giữ điều đảo ngược (cách cấu tạo của từ này cần được xem xét)	yes	spelling only; the Vietnamese is the same (vipariyāsa / vipariyesa); the editor's remark padasiddhi cintetabbā kept
+29	4-90	Paccekasambuddhā	sī.	paccekabuddho	bậc Độc Giác	bậc Độc Giác	yes	number only (Paccekasambuddhā / paccekabuddho); the Vietnamese «bậc Độc Giác» is the same
+30	4-90	tappetā ca	sī.	tappetā ca, ayaṃ vuccati puggalo titto	vừa là người làm cho người khác thỏa mãn	vừa là người làm cho người khác thỏa mãn, người này được gọi là “người đã thỏa mãn”	no	reading: the Sri Lankan edition adds «ayaṃ vuccati puggalo titto»
+31	4-94	Evamevaṃ	sī.	evameva	Cũng như vậy	Cũng như vậy	yes	spelling only; the Vietnamese is the same (evamevaṃ / evameva)
+32	4-98	ehambho	syā. | ka.	ehi bho ma. ni. 1.440; a. ni. 3.28	Này ông, hãy đến đây	Này ông, hãy đến đây (Trung Bộ Kinh 1.440; Tăng Chi Bộ Kinh 3.28)	yes	ehambho = ehi bho (sandhi); the Vietnamese is the same; references kept
+33	4-101	patitthīyati	syā. | ka.	patiṭṭhīyati a. ni. 3.25	trở nên cố chấp	trở nên cố chấp (Tăng Chi Bộ Kinh 3.25)	yes	spelling only; the Vietnamese is the same (t / ṭ); reference kept
+34	4-101	kaṭhalāya	ka. ; aṭṭhakathā	kathalāya ; kathalena a. ni. 3.25	mảnh sành	mảnh sành ; mảnh sành (Tăng Chi Bộ Kinh 3.25)	yes	spelling only; the Vietnamese is the same and case only (kaṭhalāya / kathalāya / kathalena); reference kept
+35	4-101	āsavaṃ deti	sī.	assavanoti	chảy mủ	chảy mủ	yes	assavanoti: a form of assavati «oozes»; the Vietnamese is the same (as English)
+36	4-107	gantā	sī. ; syā.	gato ; gantvā	đến	đến ; đến	yes	gantā / gato / gantvā: forms of the same verb «go»; the Vietnamese is the same
+37	4-107	dhammassavaṇāya	syā.	dhammassavanāya	để nghe Giáo Pháp	để nghe Giáo Pháp	yes	spelling only; the Vietnamese is the same (ṇ / n)
+38	4-107	nikkujjo	syā.	nikujjo a. ni. 3.30	bị úp ngược	bị úp ngược (Tăng Chi Bộ Kinh 3.30)	yes	spelling only; the Vietnamese is the same (kk / k); reference kept
+39	4-108	tilā taṇḍulā	ka.	tilataṇḍulā a. ni. 3.30	mè, gạo	mè, gạo (Tăng Chi Bộ Kinh 3.30)	yes	one compound or two words; the Vietnamese is the same; reference kept
+40	4-114	pathaviyā	sī. | syā.	paṭhaviyā	đất	đất	yes	spelling only; the Vietnamese is the same (t / ṭ)
+41	4-115	saṃsandatimeva	syā.	… ceva a. ni. 3.133	vẫn hòa hợp	vẫn hòa hợp (Tăng Chi Bộ Kinh 3.133)	yes	particle only (-meva / ceva); the Vietnamese is the same; reference kept
+42	4-115	sandhiyatimeva	syā.	… ceva a. ni. 3.133	vẫn gắn bó	vẫn gắn bó (Tăng Chi Bộ Kinh 3.133)	yes	particle only (-meva / ceva); the Vietnamese is the same; reference kept
+43	4-115	sammodatimeva	syā.	… ceva a. ni. 3.133	vẫn thân thiện	vẫn thân thiện (Tăng Chi Bộ Kinh 3.133)	yes	particle only (-meva / ceva); the Vietnamese is the same; reference kept
+44	4-117	Yesaṃ kho pana so	sabbattha	yesaṃ kho pana a. ni. 3.100	Những người mà từ họ vị ấy	Những người mà từ họ vị ấy (Tăng Chi Bộ Kinh 3.100)	yes	the pronoun so omitted; the Vietnamese needs the subject anyway and is the same; reference kept
+45	4-117	paṭiggaṇhāti	sī.	patigaṇhāti rūpasiddhiṭīkāya pana sameti	nhận	nhận (nhưng phù hợp với Phụ chú giải về cách cấu tạo hình thức từ)	yes	spelling only; the Vietnamese is the same (paṭiggaṇhāti / patigaṇhāti); the editor's remark (rūpasiddhiṭīkā) kept as the text has it
+46	4-122	pavattinī	sī.	pavattanī a. ni. 3.26	được tiếp diễn	được tiếp diễn (Tăng Chi Bộ Kinh 3.26)	yes	spelling only; the Vietnamese is the same (pavattinī / pavattanī); reference kept
+47	4-130	paññapeti	sī. | syā.	paññāpeti	đề ra	đề ra	yes	spelling only; the Vietnamese is the same (paññapeti / paññāpeti)
+48	4-136	pharusavāco	sī.	pharusāvāco dī. ni. 3.115	nói lời thô ác	nói lời thô ác (Trường Bộ Kinh 3.115)	yes	spelling only; the Vietnamese is the same (pharusa- / pharusā-); reference kept
+49	4-136	micchādiṭṭhi	ka.	micchādiṭṭhī	tà kiến	tà kiến	yes	spelling only; the Vietnamese is the same (-diṭṭhi / -diṭṭhī)
+50	4-138	sammādiṭṭhi	ka.	sammādiṭṭhī	chánh kiến	chánh kiến	yes	spelling only; the Vietnamese is the same (-diṭṭhi / -diṭṭhī)
+51	4-152	yuttappaṭibhāno	syā.	yuttapaṭibhāṇo a. ni. 4.132	người có tài ứng đáp xác đáng	người có tài ứng đáp xác đáng (Tăng Chi Bộ Kinh 4.132)	yes	spelling only; the Vietnamese is the same (ppaṭibhāno / paṭibhāṇo); reference kept
+52	4-159	āmavaṇṇi	syā. | ka.	āmavaṇṇī a. ni. 4.105	trông như còn xanh	trông như còn xanh (Tăng Chi Bộ Kinh 4.105)	yes	spelling only; the Vietnamese is the same (-vaṇṇi / -vaṇṇī); reference kept
+53	4-159	samiñjitaṃ	sī. | syā.	sammiñjitaṃ	khi co tay chân	khi co tay chân	yes	spelling only; the Vietnamese is the same (samiñjita / sammiñjita)
+54	4-162	balībaddā	syā.	balibaddhā	bò đực	bò đực	yes	spelling only; the Vietnamese is the same (balībaddā / balibaddhā)
+55	4-162	sakagavacaṇḍo	ka. | sī.	sagavacaṇḍo a. ni. 4.108	loại hung dữ với đàn bò của mình	loại hung dữ với đàn bò của mình (Tăng Chi Bộ Kinh 4.108)	yes	saka- / sa- «own»: the same; the Vietnamese is the same; reference kept
+56	4-163	āsīvisā	syā.	āsivisā	rắn độc	rắn độc	yes	spelling only; the Vietnamese is the same (āsī- / āsi-)
+57	4-163	naheva kho	sī.	neva kho a. ni. 4.110	quả thật không	quả thật không (Tăng Chi Bộ Kinh 4.110)	yes	naheva kho / neva kho: both «not indeed»; the Vietnamese is the same; reference kept
+58	4-167	Paranimmitavasavattī deve	sī. | syā.	paranimmitavasavattideve	Chư thiên Tha Hóa Tự Tại	Chư thiên Tha Hóa Tự Tại	yes	spelling only; the Vietnamese is the same (one word or two)
+59	4-168	venakule	sī. | syā.	veṇakule	gia đình thợ đan tre	gia đình thợ đan tre	yes	spelling only; the Vietnamese is the same (n / ṇ)
+60	4-168	dalidde	sī.	daḷidde passa aṅguttaranikāye	nghèo khổ	nghèo khổ (xem Tăng Chi Bộ Kinh)	yes	spelling only; the Vietnamese is the same (d / ḷ); the editor's reference passa aṅguttaranikāye kept
+61	4-171	paravaṇṇahārikāya	sī.	paravaṇṇahāriyā	lời truyền tụng tiếng tốt của người khác	lời truyền tụng tiếng tốt của người khác	yes	paravaṇṇahārikā / paravaṇṇahāriyā: two forms of the same noun; the Vietnamese is the same
+62	4-174	hatthāpalekhano	syā.	hatthāvalekhano	liếm tay	liếm tay	yes	spelling only; the Vietnamese is the same (p / v)
+63	4-174	kaḷopimukhā	sī. | syā.	kalopimukhā ma. ni. 2.7	từ miệng chảo	từ miệng chảo (Trung Bộ Kinh 2.7)	yes	spelling only; the Vietnamese is the same (ḷ / l); reference kept
+64	4-174	dvīhikampi	sī.	dvāhikampi	hai ngày một lần	hai ngày một lần	yes	spelling only; the Vietnamese is the same (dvīhika / dvāhika)
+65	4-174	ulūkapakkhampi	sī. | syā.	ulukapakkhampi	lông cánh chim cú	lông cánh chim cú	yes	spelling only; the Vietnamese is the same (ū / u)
+66	4-174	sāyatatiyakampi	syā. | ka.	sāyaṃtatiyakampi ma. ni. 2.7	ba lần mỗi ngày, lần thứ ba vào buổi chiều	ba lần mỗi ngày, lần thứ ba vào buổi chiều (Trung Bộ Kinh 2.7)	yes	spelling only; the Vietnamese is the same (sāya- / sāyaṃ-); reference kept
+67	4-176	muddhāvasitto	syā. | ka.	muddhābhisitto	đã làm lễ đăng quang	đã làm lễ đăng quang	yes	muddhāvasitta / muddhābhisitta: both «head-anointed»; the Vietnamese is the same
+68	4-176	sandhāgāraṃ	syā. ; sī.	santāgāraṃ ; yaññāgāraṃ	hội trường	hội trường ; hội trường tế lễ	no	reading: the Sri Lankan yaññāgāraṃ «sacrificial hall» (the Thai santāgāraṃ is a spelling of sandhāgāraṃ)
+69	4-176	kharājinaṃ	syā. | ka.	khurājinaṃ	tấm da linh dương thô ráp	tấm da linh dương còn nguyên móng	no	reading: khurājinaṃ «antelope hide with the hooves» in place of kharājinaṃ «rough antelope hide»
+70	4-176	kaṇḍuvamāno	sī.	kaṇḍūyamāno	gãi	gãi	yes	spelling only; the Vietnamese is the same (kaṇḍuva- / kaṇḍūya-)
+71	4-176	(ettakā assā haññantu yaññatthāya)	sī.	( )	(hãy giết chừng này con ngựa để tế lễ)	( )	no	omission: the Sri Lankan edition has not the words in ( ) (the text's note «phần trong ( ) không có trong bản chép tay Tích Lan …»; its Kandaraka mention is the reference of d72)
+72	4-176	"barihisatthāyā""ti"	sī. | syā. | ka.	parihiṃsatthāyāti ma. ni. 2.9	để rải nơi tế lễ”	để rải nơi tế lễ” (Trung Bộ Kinh 2.9)	yes	parihiṃsa- taken as a spelling of barihisa- «sacrificial grass» (as English); reference kept
+73	4-178	ārācārī	ka.	anācārī	sống tránh xa	sống không thực hành điều ấy	no	reading: anācārī «not practising it» in place of ārācārī «living apart»
+74	4-179	ukkoṭanavañcananikatisāciyogā	syā. | ka.	… sāviyogā	các thủ đoạn hối lộ, lừa đảo, gian lận, quanh co	… quanh co	yes	spelling only; the Vietnamese is the same (sāci- / sāvi-)
+75	4-182	thinamiddhaṃ	sī. | syā.	thīnamiddhaṃ	sự hôn trầm thụy miên	sự hôn trầm thụy miên	yes	spelling only; the Vietnamese is the same (thina / thīna)
+76	4-189	dhammamaññāya dhammānudhammappaṭipanno	syā. ; ka.	na dhammamaññāya na dhammānudhammapaṭipanno ; na dhammamaññāya dhammānudhammappaṭipanno	hiểu Giáo Pháp của điều đã học ít ỏi ấy rồi thực hành Giáo Pháp theo đúng Giáo Pháp	hiểu Giáo Pháp của điều đã học ít ỏi ấy rồi thực hành Giáo Pháp theo đúng Giáo Pháp ; hiểu Giáo Pháp của điều đã học ít ỏi ấy rồi thực hành Giáo Pháp theo đúng Giáo Pháp	yes	the other editions repeat na before each member; the Vietnamese «Người ấy không phải là người …» already denies all of them, so it reads the same
+77	4-191	ārambhajā	ka.	ārabbhajā a. ni. 5.142	sinh từ việc phạm lỗi	sinh từ việc phạm lỗi (Tăng Chi Bộ Kinh 5.142)	yes	spelling only; the Vietnamese is the same (ārambhajā / ārabbhajā); reference kept
+78	4-192	ayaṃ	syā. | ka.	ayaṃ pana a. ni. 5.141	người này	người này (Tăng Chi Bộ Kinh 5.141)	yes	particle pana added; the Vietnamese is the same; reference kept
+79	4-193	santhambhati	sī.	satthambhati a. ni. 5.141	đứng vững	đứng vững (Tăng Chi Bộ Kinh 5.141)	yes	spelling only; the Vietnamese is the same (nth / tth); reference kept
+80	4-193	ussāraṇaññeva	sī. ; syā. | ka.	ussādanaṃyeva ; ussādanaññeva a. ni. 5.141	tiếng hò hét	tiếng hò hét ; tiếng hò hét (Tăng Chi Bộ Kinh 5.141)	yes	ussāraṇa / ussādana: both the outcry; the Vietnamese is the same; reference kept
+81	4-194	sandhāretuṃ	sī. | syā.	santānetuṃ a. ni. 5.75	duy trì	duy trì (Tăng Chi Bộ Kinh 5.75)	yes	sandhāretuṃ / santānetuṃ: both «keep up»; the Vietnamese is the same; reference kept
+82	4-194	āvikatvā	sī.	āvīkatvā	bày tỏ	bày tỏ	yes	spelling only; the Vietnamese is the same (āvi- / āvī-)
+83	4-195	sāmaṃ	sī.	sāmaṃyeva	tự mình	tự mình	yes	particle yeva added; the Vietnamese is the same
+84	4-196	ūhasati	aṭṭhakathā	uhasati a. ni. 5.75	cười cợt	cười cợt (Tăng Chi Bộ Kinh 5.75)	yes	spelling only; the Vietnamese is the same (ū / u); reference kept
+85	4-199	appicchataṃyeva	syā.	appicchaṃyeva a. ni. 5.181	thiểu dục	thiểu dục (Tăng Chi Bộ Kinh 5.181)	yes	appicchatā / appiccha: fewness of wishes / having few wishes; the Vietnamese is the same; reference kept
+86	4-199	idamatthitaṃyeva	sī.	idamaṭṭhitaṃyeva	việc lấy điều này làm mục đích	việc lấy điều này làm mục đích	yes	spelling only; the Vietnamese is the same (tth / ṭṭh)
+87	4-199	pāmokkho	sī.	mokkho	đứng đầu	đứng đầu	yes	pāmokkha / mokkha: both «chief» in this list (as English); the Vietnamese is the same
+88	4-199	navanītaṃ	sī.	nonītaṃ	bơ tươi	bơ tươi	yes	spelling only; the Vietnamese is the same (navanīta / nonīta)
+89	4-202	dukkhassantakaro hoti	sī.	dukkhassantaṃ karoti evamuparipi	trở thành người đi đến tận cùng của khổ	đi đến tận cùng của khổ (cũng vậy ở các chỗ sau)	yes	agent noun / verb of the same phrase; the meaning is the same; the editor's remark evamuparipi kept
+90	4-203	sādhu	sī. | syā.	sāhu evaṃ tīsu ṭhānesupi	tốt thay	tốt thay (cũng vậy ở cả ba chỗ)	yes	spelling only; the Vietnamese is the same (sādhu / sāhu); the editor's remark kept
+91	4-203	vīriyaṃ	sī. | syā.	viriyaṃ	tinh tấn	tinh tấn	yes	spelling only; the Vietnamese is the same (vī / vi)
+92	4-207	arahattaphalasacchikiriyāya	syā. | ka.	arahattāya a. ni. 8.59	để tác chứng quả A-la-hán	để đạt quả vị A-la-hán (Tăng Chi Bộ Kinh 8.59)	no	reading: arahattāya «for arahantship» (as d2); reference kept

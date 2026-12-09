@@ -1,0 +1,1559 @@
+rule	file	line	old	new	count
+homage	preamble	1	bậc A-la-hán, bậc Tự Giác Ngộ Hoàn Toàn	bậc Ứng Cúng, bậc Chánh Biến Tri	1
+puggalapannatti	preamble	5	Định danh các hạng người	Bộ Nhân Chế Định	1
+matika	1-matika	1	Ma trận	Mẫu đề	1
+pannatti	1-matika	5	sự định danh về các lĩnh vực nhận biết	xứ chế định	1
+puggalapannatti	1-matika	5	sự định danh về các hạng người	nhân chế định	1
+pannatti	1-matika	5	sự định danh về các năng lực	quyền chế định	1
+pannatti	1-matika	5	sự định danh về các sự thật	đế chế định	1
+pannatti	1-matika	5	sự định danh về các yếu tố	giới chế định	1
+pannatti	1-matika	5	sự định danh về các khối	uẩn chế định	1
+pannatti	1-matika	5	sáu sự định danh	sáu chế định	1
+pannatti	1-matika	7	sự định danh về các khối	uẩn chế định	1
+pannatti	1-matika	7	Sự định danh về các khối	Uẩn chế định	1
+rupa	1-matika	7	khối vật chất	sắc uẩn	1
+vedana	1-matika	7	khối cảm giác	thọ uẩn	1
+khandha	1-matika	7	khối tri giác	tưởng uẩn	1
+khandha	1-matika	7	khối tạo tác	hành uẩn	1
+khandha	1-matika	7	khối thức	thức uẩn	1
+khandha	1-matika	7	năm khối	năm uẩn	1
+pannatti	1-matika	9	sự định danh về các lĩnh vực nhận biết	xứ chế định	1
+pannatti	1-matika	9	Sự định danh về các lĩnh vực nhận biết	Xứ chế định	1
+dhamma	1-matika	9	lĩnh vực đối tượng của ý	pháp xứ	1
+object	1-matika	9	lĩnh vực vật xúc chạm	xúc xứ	1
+ayatana	1-matika	9	lĩnh vực nhận biết	xứ	1
+rupa	1-matika	9	lĩnh vực hình sắc	sắc xứ	1
+object	1-matika	9	lĩnh vực âm thanh	thanh xứ	1
+organ	1-matika	9	lĩnh vực lưỡi	thiệt xứ	1
+organ	1-matika	9	lĩnh vực thân	thân xứ	1
+organ	1-matika	9	lĩnh vực mắt	nhãn xứ	1
+organ	1-matika	9	lĩnh vực tai	nhĩ xứ	1
+organ	1-matika	9	lĩnh vực mũi	tỷ xứ	1
+gandha	1-matika	9	lĩnh vực mùi	hương xứ	1
+object	1-matika	9	lĩnh vực vị	vị xứ	1
+mano	1-matika	9	lĩnh vực ý	ý xứ	1
+pannatti	1-matika	11	sự định danh về các yếu tố	giới chế định	1
+pannatti	1-matika	11	Sự định danh về các yếu tố	Giới chế định	1
+dhamma	1-matika	11	yếu tố đối tượng của ý	pháp giới	1
+organ	1-matika	11	yếu tố thức qua lưỡi	thiệt thức giới	1
+organ	1-matika	11	yếu tố thức qua thân	thân thức giới	1
+organ	1-matika	11	yếu tố thức qua mắt	nhãn thức giới	1
+organ	1-matika	11	yếu tố thức qua tai	nhĩ thức giới	1
+organ	1-matika	11	yếu tố thức qua mũi	tỷ thức giới	1
+object	1-matika	11	yếu tố vật xúc chạm	xúc giới	1
+rupa	1-matika	11	yếu tố hình sắc	sắc giới	1
+object	1-matika	11	yếu tố âm thanh	thanh giới	1
+mano	1-matika	11	yếu tố ý thức	ý thức giới	1
+organ	1-matika	11	yếu tố lưỡi	thiệt giới	1
+organ	1-matika	11	yếu tố thân	thân giới	1
+organ	1-matika	11	yếu tố mắt	nhãn giới	1
+organ	1-matika	11	yếu tố tai	nhĩ giới	1
+organ	1-matika	11	yếu tố mũi	tỷ giới	1
+gandha	1-matika	11	yếu tố mùi	hương giới	1
+object	1-matika	11	yếu tố vị	vị giới	1
+mano	1-matika	11	yếu tố ý	ý giới	1
+dhatu	1-matika	11	yếu tố(?! (cơ bản|chủ đạo|đồng hành))	giới	1
+pannatti	1-matika	13	sự định danh về các sự thật	đế chế định	1
+pannatti	1-matika	13	Sự định danh về các sự thật	Đế chế định	1
+sacca	1-matika	13	sự thật về sự phát sinh	tập đế	1
+sacca	1-matika	13	sự thật về sự chấm dứt	diệt đế	1
+sacca	1-matika	13	sự thật về con đường	đạo đế	1
+dukkha	1-matika	13	sự thật về khổ đau	khổ đế	1
+sacca	1-matika	13	(?<!là )sự thật	đế	1
+indriya	1-matika	15	năng lực của người đã hiểu biết trọn vẹn	tri cụ tri quyền	1
+indriya	1-matika	15	năng lực biết được điều chưa từng biết	tri vị tri quyền	1
+pannatti	1-matika	15	sự định danh về các năng lực	quyền chế định	1
+pannatti	1-matika	15	Sự định danh về các năng lực	Quyền chế định	1
+indriya	1-matika	15	năng lực hiểu biết trọn vẹn	tri dĩ tri quyền	1
+indriya	1-matika	15	năng lực tỉnh thức	niệm quyền	1
+indriya	1-matika	15	năng lực bình thản	xả quyền	1
+indriya	1-matika	15	năng lực niềm tin	tín quyền	1
+indriya	1-matika	15	năng lực tinh tấn	tinh tấn quyền	1
+indriya	1-matika	15	năng lực định tâm	định quyền	1
+indriya	1-matika	15	năng lực niềm vui	hỷ quyền	1
+indriya	1-matika	15	năng lực khó chịu	khổ quyền	1
+indriya	1-matika	15	năng lực nỗi buồn	ưu quyền	1
+indriya	1-matika	15	năng lực nam tính	nam quyền	1
+indriya	1-matika	15	năng lực trí tuệ	tuệ quyền	1
+indriya	1-matika	15	năng lực dễ chịu	lạc quyền	1
+indriya	1-matika	15	năng lực nữ tính	nữ quyền	1
+organ	1-matika	15	năng lực lưỡi	thiệt quyền	1
+organ	1-matika	15	năng lực thân	thân quyền	1
+indriya	1-matika	15	năng lực sống	mạng quyền	1
+organ	1-matika	15	năng lực mắt	nhãn quyền	1
+organ	1-matika	15	năng lực tai	nhĩ quyền	1
+organ	1-matika	15	năng lực mũi	tỷ quyền	1
+mano	1-matika	15	năng lực ý	ý quyền	1
+indriya	1-matika	15	năng lực	quyền	1
+puggalapannatti	1-matika	17	Sự định danh về các hạng người	Nhân chế định	1
+samayavimutta	1-matika	18	được giải thoát theo từng thời điểm	thời giải thoát	1
+samayavimutta	1-matika	19	được giải thoát không theo từng thời điểm	bất thời giải thoát	1
+kuppadhamma	1-matika	20	có thể bị lay chuyển	di động pháp	1
+kuppadhamma	1-matika	21	không thể bị lay chuyển	bất di động pháp	1
+parihanadhamma	1-matika	22	có thể bị sa sút	có pháp suy đồi	1
+parihanadhamma	1-matika	23	không thể bị sa sút	có pháp không suy đồi	1
+cetanabhabba	1-matika	24	có khả năng không sa sút nhờ chủ ý	thích hợp tư	1
+anurakkhanabhabba	1-matika	25	có khả năng không sa sút nhờ sự gìn giữ	ưng hộ trợ	1
+puthujjana	1-matika	26	Người phàm phu	Phàm phu	1
+gotrabhu	1-matika	27	chuyển đổi dòng dõi	chuyển tộc	1
+bhayuparata	1-matika	28	kiêng tránh vì sợ hãi	chừa bỏ do sợ	1
+bhayuparata	1-matika	29	kiêng tránh không vì sợ hãi	chừa bỏ không do sợ	1
+bhabbagamana	1-matika	30	có khả năng tiến bước	đáng đắc chứng	1
+bhabbagamana	1-matika	31	không có khả năng tiến bước	không đáng đắc chứng	1
+niyata	1-matika	32	có hướng đi cố định	nhất định	1
+niyata	1-matika	33	không có hướng đi cố định	bất định	1
+patipannaka	1-matika	34	đang thực hành	tiến hành	1
+phaletthita	1-matika	35	đã đứng vững trong thành quả	đình trụ bậc quả	1
+samasisi	1-matika	36	có hai sự kết thúc cùng lúc	lậu mạng đồng tận	1
+thitakappi	1-matika	37	khiến kiếp dừng lại	đắc khi kiếp hoại lửa	1
+sekkha	1-matika	40	còn đang tu học	hữu học	1
+sekkha	1-matika	41	đã hoàn tất tu học	vô học	1
+sekkha	1-matika	42	không phải còn đang tu học cũng không phải đã hoàn tất tu học	phi hữu học phi vô học	1
+tevijja	1-matika	43	có ba loại hiểu biết chân thật	tam minh	1
+chalabhinna	1-matika	44	có sáu loại hiểu biết trực tiếp	lục thông	1
+sammasambuddha	1-matika	45	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+ubhatobhagavimutta	1-matika	47	được giải thoát theo cả hai cách	câu giải thoát	1
+pannavimutta	1-matika	48	được giải thoát nhờ trí tuệ	tuệ giải thoát	1
+kayasakkhi	1-matika	49	chứng nghiệm bằng thân	thân chứng	1
+ditthippatta	1-matika	50	đạt đến quan điểm	kiến chí	1
+saddhavimutta	1-matika	51	được giải thoát nhờ niềm tin	tín giải	1
+dhammanusari	1-matika	52	đi theo Giáo Pháp	tùy pháp hành	1
+saddhanusari	1-matika	53	đi theo niềm tin	tùy tín hành	1
+sattakkhattuparama	1-matika	54	tái sinh tối đa bảy lần	thất lai	1
+kolankola	1-matika	55	đi từ gia đình này sang gia đình khác	gia gia	1
+ekabiji	1-matika	56	có một hạt giống	nhất chủng	1
+sakadagami	1-matika	57	trở lại một lần	nhất lai	1
+anagami	1-matika	58	không trở lại	bất lai	1
+antaraparinibbayi	1-matika	59	nhập Niết-bàn trọn vẹn trong khoảng giữa	trung gian Bát-niết-bàn	1
+upahaccaparinibbayi	1-matika	60	nhập Niết-bàn trọn vẹn khi gần mạng chung	sinh Bát-niết-bàn	1
+asankharaparinibbayi	1-matika	61	nhập Niết-bàn trọn vẹn không có sự thúc đẩy	vô hành Bát-niết-bàn	1
+sasankharaparinibbayi	1-matika	62	nhập Niết-bàn trọn vẹn có sự thúc đẩy	hữu hành Bát-niết-bàn	1
+uddhamsota	1-matika	63	theo dòng đi lên đến cõi Sắc Cứu Cánh	thượng lưu Sắc Cứu Cánh	1
+sotapanna	1-matika	64	vào dòng	dự lưu	1
+sacchikiriya	1-matika	65	tự mình chứng nghiệm	tác chứng	1
+phala	1-matika	65	thành quả	quả	1
+sotapatti	1-matika	65	vào dòng	dự lưu	1
+sakadagami	1-matika	66	trở lại một lần	nhất lai	1
+sacchikiriya	1-matika	67	tự mình chứng nghiệm	tác chứng	1
+sakadagami	1-matika	67	trở lại một lần	nhất lai	1
+phala	1-matika	67	thành quả	quả	1
+anagami	1-matika	68	không trở lại	bất lai	1
+sacchikiriya	1-matika	69	tự mình chứng nghiệm	tác chứng	1
+anagami	1-matika	69	không trở lại	bất lai	1
+phala	1-matika	69	thành quả	quả	1
+sacchikiriya	1-matika	71	tự mình chứng nghiệm	tác chứng	1
+phala	1-matika	71	thành quả	quả	1
+kodha	1-matika	77	Người giận dữ	Người phẫn nộ	1
+upanaha	1-matika	77	người ôm hận	người kiết hận	1
+makkha	1-matika	78	Người gièm pha	Người vong ân	1
+palasa	1-matika	78	người ganh đua	người ỷ bằng	1
+macchariya	1-matika	79	keo kiệt	lận sắt	1
+issa	1-matika	79	ganh tị	tật đố	1
+satheyya	1-matika	80	Người gian trá(?!, rất gian trá)	Người khoe khoang	1
+maya	1-matika	80	người xảo trá	người ngụy kế	1
+ottappa	1-matika	81	người không biết ghê sợ tội lỗi	người vô quý	1
+hiri	1-matika	81	Người không biết hổ thẹn	Người vô tàm	1
+papamitta	1-matika	82	người kết bạn với người xấu	người có ác hữu	1
+dovacassata	1-matika	82	Người khó dạy bảo	Người nan giáo	1
+guttadvarata	1-matika	83	không phòng hộ cửa các giác quan	không thu thúc môn quyền	1
+mattannuta	1-matika	83	không biết tiết độ trong ăn uống	không tri độ thực	1
+sampajanna	1-matika	84	hiểu biết rõ ràng	tỉnh giác	1
+mutthassati	1-matika	84	mất tỉnh thức	thất niệm	1
+sila	1-matika	85	Người suy đồi về giới hạnh	Người giới lụy	1
+ditthivipatti	1-matika	85	người suy đồi về quan điểm	người kiến lụy	1
+bahiddha	1-matika	86	ở bên ngoài bản thân	ngoại phần	1
+ajjhatta	1-matika	86	ở nơi bản thân	nội phần	1
+samyojana	1-matika	86	xiềng xích	kiết sử	2
+kodha	1-matika	87	Người không giận dữ	Người không phẫn nộ	1
+upanaha	1-matika	87	người không ôm hận	người không kiết hận	1
+makkha	1-matika	88	Người không gièm pha	Người không vong ân	1
+palasa	1-matika	88	người không ganh đua	người không ỷ bằng	1
+macchariya	1-matika	89	keo kiệt	lận sắt	1
+issa	1-matika	89	ganh tị	tật đố	1
+satheyya	1-matika	90	Người không gian trá	Người không khoe khoang	1
+maya	1-matika	90	người không xảo trá	người không ngụy kế	1
+ottappa	1-matika	91	người biết ghê sợ tội lỗi	người có quý	1
+hiri	1-matika	91	Người biết hổ thẹn	Người có tàm	1
+kalyanamitta	1-matika	92	người kết bạn với người tốt	người có thiện hữu	1
+guttadvarata	1-matika	93	phòng hộ cửa các giác quan	thu thúc môn quyền	1
+mattannuta	1-matika	93	biết tiết độ trong ăn uống	tri độ thực	1
+sampajanna	1-matika	94	hiểu biết rõ ràng	tỉnh giác	1
+sati	1-matika	94	sự tỉnh thức	niệm	1
+sila	1-matika	95	Người thành tựu về giới hạnh	Người đầy đủ giới	1
+ditthisampada	1-matika	95	người thành tựu về quan điểm	người đầy đủ kiến thức	1
+asava	1-matika	99	Ô nhiễm	Lậu	1
+asava	1-matika	100	Ô nhiễm	Lậu	1
+saddhavimutta	1-matika	110	được giải thoát nhờ niềm tin	tín giải	1
+kayasakkhi	1-matika	110	chứng nghiệm bằng thân	thân chứng	1
+ditthippatta	1-matika	110	đạt đến quan điểm	kiến chí	1
+panna	1-matika	114	trí tuệ	tuệ	2
+panna	1-matika	114	trí tuệ	tuệ	1
+bhava	1-matika	115	sự hiện hữu	hữu	3
+raga	1-matika	115	tham đắm	ái	4
+sila	1-matika	122	giới hạnh	giới	1
+sila	1-matika	122	giới hạnh	giới	2
+samadhi	1-matika	122	định tâm	định	3
+panna	1-matika	122	trí tuệ	tuệ	3
+satthar	1-matika	123	bậc đạo sư	bậc giáo chủ	1
+satthar	1-matika	124	bậc đạo sư	bậc giáo chủ	1
+sappurisa	1-matika	130	người không chân chính	phi chân nhân	2
+sappurisa	1-matika	130	Người không chân chính	Phi chân nhân	1
+sappurisa	1-matika	130	người chân chính	chân nhân	3
+vipancitannu	1-matika	134	người biết khi được giải thích chi tiết	người tỏ ngộ xiển minh	1
+ugghatitannu	1-matika	134	Người biết ngay khi vừa được nêu ra	Người tỏ ngộ đầu đề	1
+padaparama	1-matika	134	người chỉ dừng lại ở câu chữ	người văn học cao siêu	1
+neyya	1-matika	134	người cần được dẫn dắt	người đáng tiếp độ	1
+dhammakathika	1-matika	136	người thuyết giảng Giáo Pháp	pháp sư	1
+pasada	1-matika	144	lòng tin trong sáng	tịnh tín	4
+pasada	1-matika	145	lòng tin trong sáng	tịnh tín	4
+rupa	1-matika	151	hình sắc	sắc	2
+parahita	1-matika	153	lợi ích của người khác	lợi tha	4
+attahita	1-matika	153	lợi ích của bản thân	tự lợi	4
+sukha	1-matika	154	hạnh phúc	lạc	1
+raga	1-matika	155	tham đắm	ái	1
+mana	1-matika	155	kiêu mạn	mạn	1
+dosa	1-matika	155	(?<!không )sân hận	sân	1
+moha	1-matika	155	(?<!không )si mê	si	1
+adhipanna	1-matika	156	sự thấu suốt các hiện tượng nhờ trí tuệ cao thượng	quán các pháp nhờ tăng thượng tuệ	4
+samatha	1-matika	156	sự tĩnh lặng của tâm	tâm chỉ	4
+bahussuta	1-matika	158	học hỏi nhiều	đa văn	2
+pannavimutti	1-matika	165	sự giải thoát nhờ trí tuệ	tuệ giải thoát	5
+cetovimutti	1-matika	165	sự giải thoát của tâm	tâm giải thoát	5
+dhamma	1-matika	165	hiện tượng	pháp	5
+dhutanga	1-matika	168	chỉ ăn thức ăn khất thực	thường đi bát	1
+dhutanga	1-matika	169	không nhận thức ăn dâng sau bữa	ngăn vật thực khi ngồi rồi	1
+dhutanga	1-matika	170	chỉ ăn trong một lần ngồi	nhất tọa thực	1
+dhutanga	1-matika	171	mặc y may từ vải bỏ đi	phấn tảo y	1
+dhutanga	1-matika	172	chỉ dùng ba y	trì tam y	1
+dhutanga	1-matika	173	sống trong rừng	thường ở rừng	1
+dhutanga	1-matika	174	sống dưới gốc cây	ở cội cây	1
+dhutanga	1-matika	175	sống ngoài trời	lộ địa tọa	1
+dhutanga	1-matika	176	chỉ ngồi không nằm	thường ngồi	1
+dhutanga	1-matika	177	ở bất cứ chỗ nào được chỉ định	ở chỗ tọa ngọa tự sắp	1
+dhutanga	1-matika	178	sống ở bãi tha ma	trủng gian tọa	1
+savakaparami	1-matika	184	sự toàn hảo của hàng đệ tử	thanh văn độ	2
+anagami	1-matika	184	không trở lại	bất lai	2
+sabbannuta	1-matika	184	sự toàn tri	nhất thiết chủng trí	1
+sabbannuta	1-matika	184	sự toàn tri	nhất thiết chủng trí	1
+bala	1-matika	184	sức mạnh	lực	1
+bala	1-matika	184	sức mạnh	lực	1
+dukkha	1-matika	184	khổ đau	khổ	3
+dukkha	1-matika	184	khổ đau	khổ	1
+sacca	1-matika	184	(?<!là )sự thật	đế	1
+sacca	1-matika	184	(?<!là )sự thật	đế	4
+sacca	1-matika	184	(?<!là )sự thật	đế	1
+anagami	1-matika	184	người bất lai	người không trở lại	1
+ubhatobhagavimutta	1-matika	191	được giải thoát theo cả hai cách	câu giải thoát	1
+saddhavimutta	1-matika	191	được giải thoát nhờ niềm tin	tín giải	1
+pannavimutta	1-matika	191	được giải thoát nhờ trí tuệ	tuệ giải thoát	1
+kayasakkhi	1-matika	191	chứng nghiệm bằng thân	thân chứng	1
+ditthippatta	1-matika	191	đạt đến quan điểm	kiến chí	1
+dhammanusari	1-matika	191	đi theo Giáo Pháp	tùy pháp hành	1
+saddhanusari	1-matika	191	đi theo niềm tin	tùy tín hành	1
+samangi	1-matika	197	có được con đường	tề toàn đạo	1
+samangi	1-matika	197	có được thành quả	tề toàn quả	1
+ubhatobhagavimutta	1-matika	203	được giải thoát theo cả hai cách	câu giải thoát	1
+saddhavimutta	1-matika	203	được giải thoát nhờ niềm tin	tín giải	1
+pannavimutta	1-matika	203	được giải thoát nhờ trí tuệ	tuệ giải thoát	1
+kayasakkhi	1-matika	203	chứng nghiệm bằng thân	thân chứng	1
+sammasambuddha	1-matika	203	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+ditthippatta	1-matika	203	đạt đến quan điểm	kiến chí	1
+dhammanusari	1-matika	203	đi theo Giáo Pháp	tùy pháp hành	1
+saddhanusari	1-matika	203	đi theo niềm tin	tùy tín hành	1
+puggalapannatti	1-matika	211	“Định danh các hạng người”	Bộ Nhân Chế Định	1
+matika	1-matika	211	Ma trận	Mẫu đề	1
+puggalapannatti	2-ekakapuggalapannatti	3	Định danh các hạng người theo	Nhân chế định theo	1
+samayavimutta	2-ekakapuggalapannatti	5	được giải thoát theo từng thời điểm	thời giải thoát	1
+samayavimutta	2-ekakapuggalapannatti	5	được giải thoát theo từng thời điểm	thời giải thoát	1
+vimokkha	2-ekakapuggalapannatti	5	sự giải thoát	giải thoát	1
+panna	2-ekakapuggalapannatti	5	trí tuệ	tuệ	1
+asava	2-ekakapuggalapannatti	5	ô nhiễm	lậu	1
+samayavimutta	2-ekakapuggalapannatti	7	đều được giải thoát không theo từng thời điểm	đều là bất thời giải thoát	1
+samayavimutta	2-ekakapuggalapannatti	7	được giải thoát không theo từng thời điểm	bất thời giải thoát	2
+vimokkha	2-ekakapuggalapannatti	7	sự giải thoát cao quý	thánh giải thoát	1
+vimokkha	2-ekakapuggalapannatti	7	sự giải thoát	giải thoát	1
+panna	2-ekakapuggalapannatti	7	trí tuệ	tuệ	1
+asava	2-ekakapuggalapannatti	7	ô nhiễm	lậu	1
+sahagata	2-ekakapuggalapannatti	9	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+kuppadhamma	2-ekakapuggalapannatti	9	có thể bị lay chuyển	di động pháp	2
+samapatti	2-ekakapuggalapannatti	9	các thành tựu thiền	nhập thiền	2
+samapatti	2-ekakapuggalapannatti	9	thành tựu thiền	nhập thiền	1
+pamada	2-ekakapuggalapannatti	9	sự buông thả	phóng dật	1
+rupa	2-ekakapuggalapannatti	9	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	9	đi kèm	câu hành	1
+sahagata	2-ekakapuggalapannatti	11	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+kuppadhamma	2-ekakapuggalapannatti	11	đều không thể bị lay chuyển	đều là bất di động pháp	1
+kuppadhamma	2-ekakapuggalapannatti	11	không thể bị lay chuyển	bất di động pháp	2
+vimokkha	2-ekakapuggalapannatti	11	sự giải thoát cao quý	thánh giải thoát	1
+samapatti	2-ekakapuggalapannatti	11	các thành tựu thiền	nhập thiền	2
+samapatti	2-ekakapuggalapannatti	11	thành tựu thiền	nhập thiền	1
+pamada	2-ekakapuggalapannatti	11	sự buông thả	phóng dật	1
+rupa	2-ekakapuggalapannatti	11	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	11	đi kèm	câu hành	1
+sahagata	2-ekakapuggalapannatti	13	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samapatti	2-ekakapuggalapannatti	13	các thành tựu thiền	nhập thiền	2
+parihanadhamma	2-ekakapuggalapannatti	13	có thể bị sa sút	có pháp suy đồi	2
+samapatti	2-ekakapuggalapannatti	13	thành tựu thiền	nhập thiền	1
+pamada	2-ekakapuggalapannatti	13	sự buông thả	phóng dật	1
+rupa	2-ekakapuggalapannatti	13	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	13	đi kèm	câu hành	1
+sahagata	2-ekakapuggalapannatti	15	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+vimokkha	2-ekakapuggalapannatti	15	sự giải thoát cao quý	thánh giải thoát	1
+samapatti	2-ekakapuggalapannatti	15	các thành tựu thiền	nhập thiền	2
+parihanadhamma	2-ekakapuggalapannatti	15	không thể bị sa sút	có pháp không suy đồi	3
+samapatti	2-ekakapuggalapannatti	15	thành tựu thiền	nhập thiền	1
+pamada	2-ekakapuggalapannatti	15	sự buông thả	phóng dật	1
+rupa	2-ekakapuggalapannatti	15	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	15	đi kèm	câu hành	1
+cetanabhabba	2-ekakapuggalapannatti	17	có khả năng không sa sút nhờ chủ ý	thích hợp tư	2
+sahagata	2-ekakapuggalapannatti	17	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samapatti	2-ekakapuggalapannatti	17	các thành tựu thiền	nhập thiền	3
+samapatti	2-ekakapuggalapannatti	17	thành tựu thiền	nhập thiền	1
+rupa	2-ekakapuggalapannatti	17	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	17	đi kèm	câu hành	1
+anurakkhanabhabba	2-ekakapuggalapannatti	19	có khả năng không sa sút nhờ sự gìn giữ	ưng hộ trợ	2
+sahagata	2-ekakapuggalapannatti	19	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samapatti	2-ekakapuggalapannatti	19	các thành tựu thiền	nhập thiền	3
+samapatti	2-ekakapuggalapannatti	19	thành tựu thiền	nhập thiền	1
+rupa	2-ekakapuggalapannatti	19	hình sắc	sắc	1
+sahagata	2-ekakapuggalapannatti	19	đi kèm	câu hành	1
+puthujjana	2-ekakapuggalapannatti	21	người phàm phu	phàm phu	2
+dhamma	2-ekakapuggalapannatti	21	hiện tượng	pháp	1
+samyojana	2-ekakapuggalapannatti	21	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	21	dứt bỏ	đoạn trừ	2
+gotrabhu	2-ekakapuggalapannatti	23	chuyển đổi dòng dõi	chuyển tộc	2
+dhamma	2-ekakapuggalapannatti	23	hiện tượng	pháp	1
+ariya	2-ekakapuggalapannatti	23	cao quý	thánh	1
+bhayuparata	2-ekakapuggalapannatti	25	kiêng tránh không vì sợ hãi	chừa bỏ không do sợ	1
+bhayuparata	2-ekakapuggalapannatti	25	kiêng tránh vì sợ hãi	chừa bỏ do sợ	2
+sekkha	2-ekakapuggalapannatti	25	còn đang tu học	hữu học	1
+puthujjana	2-ekakapuggalapannatti	25	người phàm phu	phàm phu	1
+bhabbagamana	2-ekakapuggalapannatti	27	không có khả năng tiến bước	không đáng đắc chứng	2
+avarana	2-ekakapuggalapannatti	27	sự ngăn che do phiền não	phiền não chướng	1
+avarana	2-ekakapuggalapannatti	27	sự ngăn che do nghiệp	nghiệp chướng	1
+saddha	2-ekakapuggalapannatti	27	không có niềm tin	bất tín	1
+vipaka	2-ekakapuggalapannatti	27	(?<!dị thục )quả của nghiệp	dị thục quả	1
+dhamma	2-ekakapuggalapannatti	27	hiện tượng	pháp	1
+niyama	2-ekakapuggalapannatti	27	sự cố định	quyết định	1
+panna	2-ekakapuggalapannatti	27	trí tuệ	tuệ	1
+chanda	2-ekakapuggalapannatti	27	ý muốn	dục	1
+avarana	2-ekakapuggalapannatti	29	sự ngăn che do phiền não	phiền não chướng	1
+avarana	2-ekakapuggalapannatti	29	sự ngăn che do nghiệp	nghiệp chướng	1
+bhabbagamana	2-ekakapuggalapannatti	29	có khả năng tiến bước	đáng đắc chứng	1
+bhabbagamana	2-ekakapuggalapannatti	29	có khả năng tiến bước	đáng đắc chứng	1
+vipaka	2-ekakapuggalapannatti	29	(?<!dị thục )quả của nghiệp	dị thục quả	1
+dhamma	2-ekakapuggalapannatti	29	hiện tượng	pháp	1
+niyama	2-ekakapuggalapannatti	29	sự cố định	quyết định	1
+saddha	2-ekakapuggalapannatti	29	niềm tin	tín	1
+panna	2-ekakapuggalapannatti	29	trí tuệ	tuệ	1
+chanda	2-ekakapuggalapannatti	29	ý muốn	dục	1
+anantarika	2-ekakapuggalapannatti	31	nghiệp có quả không gián đoạn	nghiệp vô gián	1
+niyata	2-ekakapuggalapannatti	31	không có hướng đi cố định	bất định	1
+niyata	2-ekakapuggalapannatti	31	có hướng đi cố định	nhất định	2
+ditthi	2-ekakapuggalapannatti	31	quan điểm sai lầm	tà kiến	1
+niyata	2-ekakapuggalapannatti	31	cố định	nhất định	1
+phaletthita	2-ekakapuggalapannatti	33	đã đứng vững trong thành quả	đình trụ bậc quả	1
+samangi	2-ekakapuggalapannatti	33	có được con đường	tề toàn đạo	1
+samangi	2-ekakapuggalapannatti	33	có được thành quả	tề toàn quả	1
+patipannaka	2-ekakapuggalapannatti	33	đang thực hành	tiến hành	2
+samasisi	2-ekakapuggalapannatti	35	có hai sự kết thúc cùng lúc	lậu mạng đồng tận	2
+asava	2-ekakapuggalapannatti	35	ô nhiễm	lậu	1
+sacchikiriya	2-ekakapuggalapannatti	37	tự mình chứng nghiệm	tác chứng	2
+thitakappi	2-ekakapuggalapannatti	37	khiến kiếp dừng lại	đắc khi kiếp hoại lửa	3
+samangi	2-ekakapuggalapannatti	37	có được con đường	tề toàn đạo	1
+phala	2-ekakapuggalapannatti	37	thành quả	quả	2
+sotapatti	2-ekakapuggalapannatti	37	vào dòng	dự lưu	2
+sekkha	2-ekakapuggalapannatti	41	không phải còn đang tu học cũng không phải đã hoàn tất tu học	phi hữu học phi vô học	1
+sekkha	2-ekakapuggalapannatti	41	đã hoàn tất tu học	vô học	1
+samangi	2-ekakapuggalapannatti	41	có được con đường	tề toàn đạo	1
+samangi	2-ekakapuggalapannatti	41	có được thành quả	tề toàn quả	1
+sekkha	2-ekakapuggalapannatti	41	còn đang tu học	hữu học	2
+tevijja	2-ekakapuggalapannatti	43	có ba loại hiểu biết chân thật	tam minh	2
+tevijja	2-ekakapuggalapannatti	43	ba loại hiểu biết chân thật	tam minh	1
+chalabhinna	2-ekakapuggalapannatti	45	có sáu loại hiểu biết trực tiếp	lục thông	2
+chalabhinna	2-ekakapuggalapannatti	45	sáu loại hiểu biết trực tiếp	lục thông	1
+sammasambuddha	2-ekakapuggalapannatti	47	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	2
+sabbannuta	2-ekakapuggalapannatti	47	sự toàn tri	nhất thiết chủng trí	1
+bala	2-ekakapuggalapannatti	47	sức mạnh	lực	1
+sacca	2-ekakapuggalapannatti	47	(?<!là )sự thật	đế	1
+sabbannuta	2-ekakapuggalapannatti	49	sự toàn tri	nhất thiết chủng trí	1
+bala	2-ekakapuggalapannatti	49	sức mạnh	lực	1
+sacca	2-ekakapuggalapannatti	49	(?<!là )sự thật	đế	1
+ubhatobhagavimutta	2-ekakapuggalapannatti	51	được giải thoát theo cả hai cách	câu giải thoát	2
+vimokkha	2-ekakapuggalapannatti	51	sự giải thoát	giải thoát	1
+panna	2-ekakapuggalapannatti	51	trí tuệ	tuệ	1
+asava	2-ekakapuggalapannatti	51	ô nhiễm	lậu	1
+pannavimutta	2-ekakapuggalapannatti	53	được giải thoát nhờ trí tuệ	tuệ giải thoát	2
+vimokkha	2-ekakapuggalapannatti	53	sự giải thoát	giải thoát	1
+panna	2-ekakapuggalapannatti	53	trí tuệ	tuệ	1
+asava	2-ekakapuggalapannatti	53	ô nhiễm	lậu	1
+kayasakkhi	2-ekakapuggalapannatti	55	chứng nghiệm bằng thân	thân chứng	2
+vimokkha	2-ekakapuggalapannatti	55	sự giải thoát	giải thoát	1
+panna	2-ekakapuggalapannatti	55	trí tuệ	tuệ	1
+asava	2-ekakapuggalapannatti	55	ô nhiễm	lậu	1
+dukkhanirodhagamini	2-ekakapuggalapannatti	57	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	2-ekakapuggalapannatti	57	sự phát sinh của khổ đau	khổ tập	1
+dukkha	2-ekakapuggalapannatti	57	sự chấm dứt khổ đau	khổ diệt	1
+ditthippatta	2-ekakapuggalapannatti	57	đạt đến quan điểm	kiến chí	2
+dukkha	2-ekakapuggalapannatti	57	khổ đau	khổ	1
+panna	2-ekakapuggalapannatti	57	trí tuệ	tuệ	2
+asava	2-ekakapuggalapannatti	57	ô nhiễm	lậu	1
+dukkhanirodhagamini	2-ekakapuggalapannatti	59	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+saddhavimutta	2-ekakapuggalapannatti	59	được giải thoát nhờ niềm tin	tín giải	2
+dukkha	2-ekakapuggalapannatti	59	sự phát sinh của khổ đau	khổ tập	1
+dukkha	2-ekakapuggalapannatti	59	sự chấm dứt khổ đau	khổ diệt	1
+ditthippatta	2-ekakapuggalapannatti	59	đạt đến quan điểm	kiến chí	1
+dukkha	2-ekakapuggalapannatti	59	khổ đau	khổ	1
+panna	2-ekakapuggalapannatti	59	trí tuệ	tuệ	2
+asava	2-ekakapuggalapannatti	59	ô nhiễm	lậu	1
+phaletthita	2-ekakapuggalapannatti	61	đã đứng vững trong thành quả	đình trụ bậc quả	1
+sacchikiriya	2-ekakapuggalapannatti	61	tự mình chứng nghiệm	tác chứng	2
+magga	2-ekakapuggalapannatti	61	con đường cao quý	thánh đạo	1
+ditthippatta	2-ekakapuggalapannatti	61	đạt đến quan điểm	kiến chí	1
+dhammanusari	2-ekakapuggalapannatti	61	đi theo Giáo Pháp	tùy pháp hành	3
+indriya	2-ekakapuggalapannatti	61	năng lực trí tuệ	tuệ quyền	1
+phala	2-ekakapuggalapannatti	61	thành quả	quả	2
+sotapatti	2-ekakapuggalapannatti	61	vào dòng	dự lưu	2
+panna	2-ekakapuggalapannatti	61	trí tuệ	tuệ	2
+phaletthita	2-ekakapuggalapannatti	63	đã đứng vững trong thành quả	đình trụ bậc quả	1
+saddhavimutta	2-ekakapuggalapannatti	63	được giải thoát nhờ niềm tin	tín giải	1
+sacchikiriya	2-ekakapuggalapannatti	63	tự mình chứng nghiệm	tác chứng	2
+indriya	2-ekakapuggalapannatti	63	năng lực niềm tin	tín quyền	1
+magga	2-ekakapuggalapannatti	63	con đường cao quý	thánh đạo	1
+saddhanusari	2-ekakapuggalapannatti	63	đi theo niềm tin	tùy tín hành	3
+phala	2-ekakapuggalapannatti	63	thành quả	quả	2
+saddha	2-ekakapuggalapannatti	63	niềm tin	tín	2
+sotapatti	2-ekakapuggalapannatti	63	vào dòng	dự lưu	2
+sattakkhattuparama	2-ekakapuggalapannatti	65	tái sinh tối đa bảy lần	thất lai	1
+sattakkhattuparama	2-ekakapuggalapannatti	65	tái sinh tối đa bảy lần	thất lai	1
+niyata	2-ekakapuggalapannatti	65	có hướng đi cố định	nhất định	1
+vinipata	2-ekakapuggalapannatti	65	nơi đọa lạc	đọa xứ	1
+samyojana	2-ekakapuggalapannatti	65	xiềng xích	kiết sử	1
+sotapanna	2-ekakapuggalapannatti	65	vào dòng	dự lưu	1
+dukkha	2-ekakapuggalapannatti	65	khổ đau	khổ	1
+kolankola	2-ekakapuggalapannatti	67	đi từ gia đình này sang gia đình khác	gia gia	2
+niyata	2-ekakapuggalapannatti	67	có hướng đi cố định	nhất định	1
+vinipata	2-ekakapuggalapannatti	67	nơi đọa lạc	đọa xứ	1
+samyojana	2-ekakapuggalapannatti	67	xiềng xích	kiết sử	1
+sotapanna	2-ekakapuggalapannatti	67	vào dòng	dự lưu	1
+dukkha	2-ekakapuggalapannatti	67	khổ đau	khổ	1
+niyata	2-ekakapuggalapannatti	69	có hướng đi cố định	nhất định	1
+ekabiji	2-ekakapuggalapannatti	69	có một hạt giống	nhất chủng	2
+vinipata	2-ekakapuggalapannatti	69	nơi đọa lạc	đọa xứ	1
+samyojana	2-ekakapuggalapannatti	69	xiềng xích	kiết sử	1
+sotapanna	2-ekakapuggalapannatti	69	vào dòng	dự lưu	1
+dukkha	2-ekakapuggalapannatti	69	khổ đau	khổ	1
+sakadagami	2-ekakapuggalapannatti	71	trở lại một lần	nhất lai	3
+samyojana	2-ekakapuggalapannatti	71	xiềng xích	kiết sử	1
+raga	2-ekakapuggalapannatti	71	tham đắm	ái	1
+dukkha	2-ekakapuggalapannatti	71	khổ đau	khổ	1
+dosa	2-ekakapuggalapannatti	71	(?<!không )sân hận	sân	1
+moha	2-ekakapuggalapannatti	71	(?<!không )si mê	si	1
+orambhagiya	2-ekakapuggalapannatti	73	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	73	nhập Niết-bàn trọn vẹn	viên tịch	1
+anagami	2-ekakapuggalapannatti	73	không trở lại	bất lai	2
+antaraparinibbayi	2-ekakapuggalapannatti	75	nhập Niết-bàn trọn vẹn trong khoảng giữa	trung gian Bát-niết-bàn	2
+orambhagiya	2-ekakapuggalapannatti	75	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	75	nhập Niết-bàn trọn vẹn	viên tịch	1
+magga	2-ekakapuggalapannatti	75	con đường cao quý	thánh đạo	1
+samyojana	2-ekakapuggalapannatti	75	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	75	dứt bỏ	đoạn trừ	1
+upahaccaparinibbayi	2-ekakapuggalapannatti	77	nhập Niết-bàn trọn vẹn khi gần mạng chung	sinh Bát-niết-bàn	1
+upahaccaparinibbayi	2-ekakapuggalapannatti	77	nhập Niết-bàn trọn vẹn khi gần mạng chung	sinh Bát-niết-bàn	1
+orambhagiya	2-ekakapuggalapannatti	77	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	77	nhập Niết-bàn trọn vẹn	viên tịch	1
+magga	2-ekakapuggalapannatti	77	con đường cao quý	thánh đạo	1
+samyojana	2-ekakapuggalapannatti	77	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	77	dứt bỏ	đoạn trừ	1
+asankharaparinibbayi	2-ekakapuggalapannatti	79	nhập Niết-bàn trọn vẹn không có sự thúc đẩy	vô hành Bát-niết-bàn	2
+orambhagiya	2-ekakapuggalapannatti	79	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	79	nhập Niết-bàn trọn vẹn	viên tịch	1
+magga	2-ekakapuggalapannatti	79	con đường cao quý	thánh đạo	1
+samyojana	2-ekakapuggalapannatti	79	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	79	dứt bỏ	đoạn trừ	1
+sasankharaparinibbayi	2-ekakapuggalapannatti	81	nhập Niết-bàn trọn vẹn có sự thúc đẩy	hữu hành Bát-niết-bàn	2
+orambhagiya	2-ekakapuggalapannatti	81	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	81	nhập Niết-bàn trọn vẹn	viên tịch	1
+magga	2-ekakapuggalapannatti	81	con đường cao quý	thánh đạo	1
+samyojana	2-ekakapuggalapannatti	81	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	81	dứt bỏ	đoạn trừ	1
+uddhamsota	2-ekakapuggalapannatti	83	theo dòng đi lên đến cõi Sắc Cứu Cánh	thượng lưu Sắc Cứu Cánh	2
+orambhagiya	2-ekakapuggalapannatti	83	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	2-ekakapuggalapannatti	83	nhập Niết-bàn trọn vẹn	viên tịch	1
+magga	2-ekakapuggalapannatti	83	con đường cao quý	thánh đạo	1
+samyojana	2-ekakapuggalapannatti	83	xiềng xích	kiết sử	1
+pahatabba	2-ekakapuggalapannatti	83	dứt bỏ	đoạn trừ	1
+sacchikiriya	2-ekakapuggalapannatti	85	tự mình chứng nghiệm	tác chứng	2
+samyojana	2-ekakapuggalapannatti	85	xiềng xích	kiết sử	2
+phala	2-ekakapuggalapannatti	85	thành quả	quả	2
+sotapatti	2-ekakapuggalapannatti	85	vào dòng	dự lưu	4
+pahatabba	2-ekakapuggalapannatti	85	dứt bỏ	đoạn trừ	2
+sacchikiriya	2-ekakapuggalapannatti	87	tự mình chứng nghiệm	tác chứng	1
+kamaraga	2-ekakapuggalapannatti	87	sự tham đắm dục lạc	dục ái	2
+sakadagami	2-ekakapuggalapannatti	87	trở lại một lần	nhất lai	2
+phala	2-ekakapuggalapannatti	87	thành quả	quả	1
+byapada	2-ekakapuggalapannatti	87	ác ý	sân độc	2
+sacchikiriya	2-ekakapuggalapannatti	89	tự mình chứng nghiệm	tác chứng	1
+kamaraga	2-ekakapuggalapannatti	89	sự tham đắm dục lạc	dục ái	2
+anagami	2-ekakapuggalapannatti	89	không trở lại	bất lai	2
+phala	2-ekakapuggalapannatti	89	thành quả	quả	1
+pahatabba	2-ekakapuggalapannatti	89	dứt bỏ	đoạn trừ	2
+byapada	2-ekakapuggalapannatti	89	ác ý	sân độc	2
+sacchikiriya	2-ekakapuggalapannatti	91	tự mình chứng nghiệm	tác chứng	1
+rupa	2-ekakapuggalapannatti	91	cõi không hình sắc	vô sắc giới	2
+rupa	2-ekakapuggalapannatti	91	cõi hình sắc	sắc giới	2
+raga	2-ekakapuggalapannatti	91	sự tham đắm	ái	4
+mana	2-ekakapuggalapannatti	91	sự kiêu mạn	mạn	2
+uddhacca	2-ekakapuggalapannatti	91	sự xao động	trạo cử	2
+phala	2-ekakapuggalapannatti	91	thành quả	quả	1
+pahatabba	2-ekakapuggalapannatti	91	dứt bỏ	đoạn trừ	2
+puggalapannatti	3-dukapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+kodha	3-dukapuggalapannatti	3	người giận dữ	người phẫn nộ	1
+kodha	3-dukapuggalapannatti	3	người giận dữ	người phẫn nộ	1
+dosa	3-dukapuggalapannatti	3	sự sân hận	sân	1
+kodha	3-dukapuggalapannatti	3	sự giận dữ	phẫn nộ	2
+kodha	3-dukapuggalapannatti	3	sự giận dữ	phẫn nộ	2
+pahatabba	3-dukapuggalapannatti	3	dứt bỏ	đoạn trừ	1
+upanaha	3-dukapuggalapannatti	5	trạng thái khởi ôm hận	trạng thái khởi kiết hận	1
+upanaha	3-dukapuggalapannatti	5	sự khởi ôm hận	sự khởi kiết hận	1
+upanaha	3-dukapuggalapannatti	5	người ôm hận	người kiết hận	1
+upanaha	3-dukapuggalapannatti	5	người ôm hận	người kiết hận	1
+kodha	3-dukapuggalapannatti	5	sự giận dữ	phẫn nộ	1
+kodha	3-dukapuggalapannatti	5	sự giận dữ	phẫn nộ	1
+upanaha	3-dukapuggalapannatti	5	sự ôm hận	kiết hận	3
+upanaha	3-dukapuggalapannatti	5	sự ôm hận	kiết hận	2
+pahatabba	3-dukapuggalapannatti	5	dứt bỏ	đoạn trừ	1
+makkha	3-dukapuggalapannatti	7	người gièm pha	người vong ân	1
+makkha	3-dukapuggalapannatti	7	người gièm pha	người vong ân	1
+makkha	3-dukapuggalapannatti	7	sự gièm pha	vong ân	2
+makkha	3-dukapuggalapannatti	7	sự gièm pha	vong ân	2
+pahatabba	3-dukapuggalapannatti	7	dứt bỏ	đoạn trừ	1
+palasa	3-dukapuggalapannatti	9	người ganh đua	người ỷ bằng	2
+palasa	3-dukapuggalapannatti	9	sự ganh đua	ỷ bằng	5
+pahatabba	3-dukapuggalapannatti	9	dứt bỏ	đoạn trừ	1
+issa	3-dukapuggalapannatti	11	sự ganh tị	tật đố	2
+issa	3-dukapuggalapannatti	11	sự ganh tị	tật đố	2
+issa	3-dukapuggalapannatti	11	ganh tị	tật đố	3
+issa	3-dukapuggalapannatti	11	ganh tị	tật đố	1
+pahatabba	3-dukapuggalapannatti	11	dứt bỏ	đoạn trừ	1
+macchariya	3-dukapuggalapannatti	13	sự keo kiệt	lận sắt	4
+macchariya	3-dukapuggalapannatti	13	keo kiệt	lận sắt	10
+pahatabba	3-dukapuggalapannatti	13	dứt bỏ	đoạn trừ	1
+satheyya	3-dukapuggalapannatti	15	người gian trá(?!, rất gian trá)	người khoe khoang	1
+satheyya	3-dukapuggalapannatti	15	người gian trá(?!, rất gian trá)	người khoe khoang	1
+satheyya	3-dukapuggalapannatti	15	sự gian xảo	sự khoe khoang	2
+satheyya	3-dukapuggalapannatti	15	sự gian xảo	sự khoe khoang	2
+pahatabba	3-dukapuggalapannatti	15	dứt bỏ	đoạn trừ	1
+duccarita	3-dukapuggalapannatti	17	hành vi xấu bằng lời nói	khẩu ác hạnh	1
+duccarita	3-dukapuggalapannatti	17	hành vi xấu bằng thân	thân ác hạnh	1
+duccarita	3-dukapuggalapannatti	17	hành vi xấu bằng ý	ý ác hạnh	1
+maya	3-dukapuggalapannatti	17	người xảo trá	người ngụy kế	2
+maya	3-dukapuggalapannatti	17	tính xảo trá	tính ngụy kế	1
+maya	3-dukapuggalapannatti	17	sự xảo trá	ngụy kế	4
+pahatabba	3-dukapuggalapannatti	17	dứt bỏ	đoạn trừ	1
+hiri	3-dukapuggalapannatti	19	người không biết hổ thẹn	người vô tàm	2
+hiri	3-dukapuggalapannatti	19	sự không biết hổ thẹn	vô tàm	3
+dhamma	3-dukapuggalapannatti	19	hiện tượng	pháp	1
+ottappa	3-dukapuggalapannatti	21	người không biết ghê sợ tội lỗi	người vô quý	2
+ottappa	3-dukapuggalapannatti	21	sự không biết ghê sợ tội lỗi	vô quý	3
+dhamma	3-dukapuggalapannatti	21	hiện tượng	pháp	1
+dovacassata	3-dukapuggalapannatti	23	người khó dạy bảo	người nan giáo	2
+dovacassata	3-dukapuggalapannatti	23	sự khó dạy bảo	nan giáo	4
+papamitta	3-dukapuggalapannatti	25	người kết bạn với người xấu	người có ác hữu	2
+papamittata	3-dukapuggalapannatti	25	sự kết bạn với người xấu	ác hữu	3
+saddha	3-dukapuggalapannatti	25	không có niềm tin	bất tín	1
+macchariya	3-dukapuggalapannatti	25	keo kiệt	lận sắt	1
+panna	3-dukapuggalapannatti	25	trí tuệ	tuệ	1
+guttadvarata	3-dukapuggalapannatti	27	sự không phòng hộ cửa các giác quan	sự không thu thúc môn quyền	3
+guttadvarata	3-dukapuggalapannatti	27	không phòng hộ cửa các giác quan	không thu thúc môn quyền	2
+dhamma	3-dukapuggalapannatti	27	đối tượng của ý	pháp	1
+organ	3-dukapuggalapannatti	27	năng lực mắt	nhãn quyền	3
+object	3-dukapuggalapannatti	27	vật xúc chạm	xúc	1
+abhijjha	3-dukapuggalapannatti	27	sự thèm muốn	tham ác	2
+dhamma	3-dukapuggalapannatti	27	hiện tượng	pháp	2
+mano	3-dukapuggalapannatti	27	năng lực ý	ý quyền	3
+rupa	3-dukapuggalapannatti	27	hình sắc	sắc	1
+domanassa	3-dukapuggalapannatti	27	nỗi buồn	ưu	2
+object	3-dukapuggalapannatti	27	âm thanh	thanh	1
+indriya	3-dukapuggalapannatti	27	năng lực	quyền	3
+organ	3-dukapuggalapannatti	27	lưỡi	thiệt	1
+organ	3-dukapuggalapannatti	27	mắt	nhãn	1
+organ	3-dukapuggalapannatti	27	tai	nhĩ	1
+organ	3-dukapuggalapannatti	27	mũi	tỷ	1
+gandha	3-dukapuggalapannatti	27	mùi(?! (thơm|hôi|rễ|lõi|vỏ|lá|hoa|trái|tanh|ôi))	hương	1
+mattannuta	3-dukapuggalapannatti	29	sự không biết tiết độ trong ăn uống	sự không tri độ thực	3
+mattannuta	3-dukapuggalapannatti	29	không biết tiết độ trong ăn uống	không tri độ thực	2
+mada	3-dukapuggalapannatti	29	say sưa	say	1
+sati	3-dukapuggalapannatti	31	sự mất tỉnh thức	thất niệm	3
+mutthassati	3-dukapuggalapannatti	31	mất tỉnh thức	thất niệm	2
+anusaya	3-dukapuggalapannatti	33	khuynh hướng tiềm ẩn vô minh	vô minh tùy miên	1
+sampajanna	3-dukapuggalapannatti	33	hiểu biết rõ ràng	tỉnh giác	2
+sampajanna	3-dukapuggalapannatti	33	hiểu biết rõ ràng	tỉnh giác	4
+mula	3-dukapuggalapannatti	33	gốc rễ bất thiện	bất thiện căn	1
+ogha	3-dukapuggalapannatti	33	dòng lũ vô minh	vô minh bộc lưu	1
+annana	3-dukapuggalapannatti	33	sự không biết(?! (đủ|tiết độ|hổ thẹn|ghê sợ))	vô tri	1
+yoga	3-dukapuggalapannatti	33	ách vô minh	vô minh ách	1
+pariyutthana	3-dukapuggalapannatti	33	sự ám ảnh	triền	1
+moha	3-dukapuggalapannatti	33	sự si mê	si	2
+sila	3-dukapuggalapannatti	35	người suy đồi về giới hạnh	người giới lụy	2
+sila	3-dukapuggalapannatti	35	sự suy đồi về giới hạnh	giới lụy	4
+ditthi	3-dukapuggalapannatti	37	sự mắc kẹt trong các quan điểm	tà kiến	1
+ditthivipatti	3-dukapuggalapannatti	37	người suy đồi về quan điểm	người kiến lụy	1
+ditthivipatti	3-dukapuggalapannatti	37	người suy đồi về quan điểm	người kiến lụy	1
+ditthivipatti	3-dukapuggalapannatti	37	sự suy đồi về quan điểm	kiến lụy	1
+ditthivipatti	3-dukapuggalapannatti	37	sự suy đồi về quan điểm	kiến lụy	3
+ditthi	3-dukapuggalapannatti	37	xiềng xích quan điểm	kiến kiết sử	1
+ditthi	3-dukapuggalapannatti	37	quan điểm sai lầm	tà kiến	1
+paramasa	3-dukapuggalapannatti	37	sự hiểu sai lệch	khinh thị	1
+sacchikiriya	3-dukapuggalapannatti	37	chứng nghiệm	tác chứng	1
+ditthi	3-dukapuggalapannatti	37	quan điểm	kiến	5
+orambhagiya	3-dukapuggalapannatti	39	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+ajjhatta	3-dukapuggalapannatti	39	ở nơi bản thân	nội phần	2
+samyojana	3-dukapuggalapannatti	39	xiềng xích	kiết sử	2
+pahatabba	3-dukapuggalapannatti	39	dứt bỏ	đoạn trừ	1
+uddhambhagiya	3-dukapuggalapannatti	41	xiềng xích thuộc phần cao	thượng phần kiết sử	1
+bahiddha	3-dukapuggalapannatti	41	ở bên ngoài bản thân	ngoại phần	2
+samyojana	3-dukapuggalapannatti	41	xiềng xích	kiết sử	2
+pahatabba	3-dukapuggalapannatti	41	dứt bỏ	đoạn trừ	1
+kodha	3-dukapuggalapannatti	43	người không giận dữ	người không phẫn nộ	2
+dosa	3-dukapuggalapannatti	43	sự sân hận	sân	1
+kodha	3-dukapuggalapannatti	43	sự giận dữ	phẫn nộ	4
+pahatabba	3-dukapuggalapannatti	43	dứt bỏ	đoạn trừ	1
+upanaha	3-dukapuggalapannatti	45	trạng thái khởi ôm hận	trạng thái khởi kiết hận	1
+upanaha	3-dukapuggalapannatti	45	người không ôm hận	người không kiết hận	2
+upanaha	3-dukapuggalapannatti	45	sự khởi ôm hận	sự khởi kiết hận	1
+kodha	3-dukapuggalapannatti	45	sự giận dữ	phẫn nộ	2
+upanaha	3-dukapuggalapannatti	45	sự ôm hận	kiết hận	5
+pahatabba	3-dukapuggalapannatti	45	dứt bỏ	đoạn trừ	1
+makkha	3-dukapuggalapannatti	47	người không gièm pha	người không vong ân	2
+makkha	3-dukapuggalapannatti	47	sự gièm pha	vong ân	4
+pahatabba	3-dukapuggalapannatti	47	dứt bỏ	đoạn trừ	1
+palasa	3-dukapuggalapannatti	49	người không ganh đua	người không ỷ bằng	2
+palasa	3-dukapuggalapannatti	49	sự ganh đua	ỷ bằng	5
+pahatabba	3-dukapuggalapannatti	49	dứt bỏ	đoạn trừ	1
+issa	3-dukapuggalapannatti	51	sự ganh tị	tật đố	4
+issa	3-dukapuggalapannatti	51	ganh tị	tật đố	4
+pahatabba	3-dukapuggalapannatti	51	dứt bỏ	đoạn trừ	1
+macchariya	3-dukapuggalapannatti	53	sự keo kiệt	lận sắt	4
+macchariya	3-dukapuggalapannatti	53	keo kiệt	lận sắt	10
+pahatabba	3-dukapuggalapannatti	53	dứt bỏ	đoạn trừ	1
+satheyya	3-dukapuggalapannatti	55	người không gian trá	người không khoe khoang	2
+satheyya	3-dukapuggalapannatti	55	sự gian xảo	sự khoe khoang	4
+pahatabba	3-dukapuggalapannatti	55	dứt bỏ	đoạn trừ	1
+duccarita	3-dukapuggalapannatti	57	hành vi xấu bằng lời nói	khẩu ác hạnh	1
+duccarita	3-dukapuggalapannatti	57	hành vi xấu bằng thân	thân ác hạnh	1
+maya	3-dukapuggalapannatti	57	người không xảo trá	người không ngụy kế	2
+duccarita	3-dukapuggalapannatti	57	hành vi xấu bằng ý	ý ác hạnh	1
+maya	3-dukapuggalapannatti	57	tính xảo trá	tính ngụy kế	1
+maya	3-dukapuggalapannatti	57	sự xảo trá	ngụy kế	4
+pahatabba	3-dukapuggalapannatti	57	dứt bỏ	đoạn trừ	1
+hiri	3-dukapuggalapannatti	59	người biết hổ thẹn	người có tàm	2
+hiri	3-dukapuggalapannatti	59	sự biết hổ thẹn	tàm	3
+dhamma	3-dukapuggalapannatti	59	hiện tượng	pháp	1
+ottappa	3-dukapuggalapannatti	61	người biết ghê sợ tội lỗi	người có quý	2
+ottappa	3-dukapuggalapannatti	61	sự biết ghê sợ tội lỗi	quý	3
+dhamma	3-dukapuggalapannatti	61	hiện tượng	pháp	1
+kalyanamitta	3-dukapuggalapannatti	65	người kết bạn với người tốt	người có thiện hữu	2
+kalyanamittata	3-dukapuggalapannatti	65	sự kết bạn với người tốt	thiện hữu	3
+bahussuta	3-dukapuggalapannatti	65	học hỏi nhiều	đa văn	1
+saddha	3-dukapuggalapannatti	65	niềm tin	tín	1
+panna	3-dukapuggalapannatti	65	trí tuệ	tuệ	1
+guttadvarata	3-dukapuggalapannatti	67	sự phòng hộ cửa các giác quan	thu thúc môn quyền	3
+guttadvarata	3-dukapuggalapannatti	67	phòng hộ cửa các giác quan	thu thúc môn quyền	2
+dhamma	3-dukapuggalapannatti	67	đối tượng của ý	pháp	1
+organ	3-dukapuggalapannatti	67	năng lực mắt	nhãn quyền	3
+object	3-dukapuggalapannatti	67	vật xúc chạm	xúc	1
+abhijjha	3-dukapuggalapannatti	67	sự thèm muốn	tham ác	2
+dhamma	3-dukapuggalapannatti	67	hiện tượng	pháp	2
+mano	3-dukapuggalapannatti	67	năng lực ý	ý quyền	3
+rupa	3-dukapuggalapannatti	67	hình sắc	sắc	1
+domanassa	3-dukapuggalapannatti	67	nỗi buồn	ưu	2
+object	3-dukapuggalapannatti	67	âm thanh	thanh	1
+indriya	3-dukapuggalapannatti	67	năng lực	quyền	3
+organ	3-dukapuggalapannatti	67	lưỡi	thiệt	1
+organ	3-dukapuggalapannatti	67	mắt	nhãn	1
+organ	3-dukapuggalapannatti	67	tai	nhĩ	1
+organ	3-dukapuggalapannatti	67	mũi	tỷ	1
+gandha	3-dukapuggalapannatti	67	mùi(?! (thơm|hôi|rễ|lõi|vỏ|lá|hoa|trái|tanh|ôi))	hương	1
+mattannuta	3-dukapuggalapannatti	69	sự biết tiết độ trong ăn uống	tri độ thực	3
+brahmacariya	3-dukapuggalapannatti	69	đời sống tu hành trong sạch	phạm hạnh	1
+mattannuta	3-dukapuggalapannatti	69	biết tiết độ trong ăn uống	tri độ thực	2
+vedana	3-dukapuggalapannatti	69	cảm giác	thọ	2
+mada	3-dukapuggalapannatti	69	say sưa	say	1
+indriya	3-dukapuggalapannatti	71	năng lực tỉnh thức	niệm quyền	1
+bala	3-dukapuggalapannatti	71	sức mạnh tỉnh thức	niệm lực	1
+sati	3-dukapuggalapannatti	71	tỉnh thức đúng đắn	chánh niệm	1
+sati	3-dukapuggalapannatti	71	sự tỉnh thức	niệm	8
+dhamma	3-dukapuggalapannatti	73	sự tìm hiểu các hiện tượng	trạch pháp	2
+sampajanna	3-dukapuggalapannatti	73	sự hiểu biết rõ ràng	tỉnh giác	4
+ditthi	3-dukapuggalapannatti	73	quan điểm đúng đắn	chánh kiến	1
+sampajanna	3-dukapuggalapannatti	73	hiểu biết rõ ràng	tỉnh giác	2
+indriya	3-dukapuggalapannatti	73	năng lực trí tuệ	tuệ quyền	1
+bala	3-dukapuggalapannatti	73	sức mạnh trí tuệ	tuệ lực	1
+amoha	3-dukapuggalapannatti	73	sự không si mê	vô si	1
+vipassana	3-dukapuggalapannatti	73	sự thấu suốt	quán	1
+panna	3-dukapuggalapannatti	73	trí tuệ	tuệ	8
+sila	3-dukapuggalapannatti	75	người thành tựu về giới hạnh	người đầy đủ giới	2
+sila	3-dukapuggalapannatti	75	sự thành tựu về giới hạnh	đầy đủ giới	4
+sila	3-dukapuggalapannatti	75	giới hạnh	giới	1
+ditthisampada	3-dukapuggalapannatti	77	người thành tựu về quan điểm	người đầy đủ kiến thức	2
+dhamma	3-dukapuggalapannatti	77	sự tìm hiểu các hiện tượng	trạch pháp	1
+ditthisampada	3-dukapuggalapannatti	77	sự thành tựu về quan điểm	đầy đủ kiến thức	4
+ditthi	3-dukapuggalapannatti	77	quan điểm đúng đắn	chánh kiến	2
+amoha	3-dukapuggalapannatti	77	sự không si mê	vô si	1
+sacchikiriya	3-dukapuggalapannatti	77	chứng nghiệm	tác chứng	1
+panna	3-dukapuggalapannatti	77	trí tuệ	tuệ	1
+asava	3-dukapuggalapannatti	85	ô nhiễm	lậu	1
+asava	3-dukapuggalapannatti	85	Ô nhiễm	Lậu	1
+asava	3-dukapuggalapannatti	87	ô nhiễm	lậu	1
+asava	3-dukapuggalapannatti	87	Ô nhiễm	Lậu	1
+sammasambuddha	3-dukapuggalapannatti	93	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+savaka	3-dukapuggalapannatti	93	đệ tử	thanh văn	1
+puggalapannatti	4-tikapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+brahmacariya	4-tikapuggalapannatti	3	sống đời sống tu hành trong sạch	sống phạm hạnh	2
+pannavimutti	4-tikapuggalapannatti	3	sự giải thoát nhờ trí tuệ	tuệ giải thoát	2
+cetovimutti	4-tikapuggalapannatti	3	sự giải thoát của tâm	tâm giải thoát	2
+sacchikiriya	4-tikapuggalapannatti	3	chứng nghiệm	tác chứng	2
+asava	4-tikapuggalapannatti	3	ô nhiễm	lậu	4
+pannavimutti	4-tikapuggalapannatti	5	sự giải thoát nhờ trí tuệ	tuệ giải thoát	2
+cetovimutti	4-tikapuggalapannatti	5	sự giải thoát của tâm	tâm giải thoát	2
+sacchikiriya	4-tikapuggalapannatti	5	chứng nghiệm	tác chứng	2
+asava	4-tikapuggalapannatti	5	ô nhiễm	lậu	4
+pannavimutti	4-tikapuggalapannatti	7	sự giải thoát nhờ trí tuệ	tuệ giải thoát	3
+cetovimutti	4-tikapuggalapannatti	7	sự giải thoát của tâm	tâm giải thoát	3
+sacchikiriya	4-tikapuggalapannatti	7	chứng nghiệm	tác chứng	3
+asava	4-tikapuggalapannatti	7	ô nhiễm	lậu	6
+dhamma	4-tikapuggalapannatti	13	hiện tượng	pháp	1
+niyama	4-tikapuggalapannatti	13	sự cố định	quyết định	1
+dhamma	4-tikapuggalapannatti	14	hiện tượng	pháp	1
+niyama	4-tikapuggalapannatti	14	sự cố định	quyết định	1
+dhamma	4-tikapuggalapannatti	15	hiện tượng	pháp	1
+niyama	4-tikapuggalapannatti	15	sự cố định	quyết định	1
+dhamma	4-tikapuggalapannatti	16	hiện tượng	pháp	1
+niyama	4-tikapuggalapannatti	16	sự cố định	quyết định	1
+kayasakkhi	4-tikapuggalapannatti	18	chứng nghiệm bằng thân	thân chứng	2
+vimokkha	4-tikapuggalapannatti	18	sự giải thoát	giải thoát	1
+panna	4-tikapuggalapannatti	18	trí tuệ	tuệ	1
+asava	4-tikapuggalapannatti	18	ô nhiễm	lậu	1
+dukkhanirodhagamini	4-tikapuggalapannatti	20	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	4-tikapuggalapannatti	20	sự phát sinh của khổ đau	khổ tập	1
+dukkha	4-tikapuggalapannatti	20	sự chấm dứt khổ đau	khổ diệt	1
+ditthippatta	4-tikapuggalapannatti	20	đạt đến quan điểm	kiến chí	2
+dukkha	4-tikapuggalapannatti	20	khổ đau	khổ	1
+panna	4-tikapuggalapannatti	20	trí tuệ	tuệ	2
+asava	4-tikapuggalapannatti	20	ô nhiễm	lậu	1
+saddhavimutta	4-tikapuggalapannatti	22	được giải thoát nhờ niềm tin	tín giải	2
+ditthippatta	4-tikapuggalapannatti	22	đạt đến quan điểm	kiến chí	1
+dukkha	4-tikapuggalapannatti	22	khổ đau	khổ	1
+panna	4-tikapuggalapannatti	22	trí tuệ	tuệ	2
+asava	4-tikapuggalapannatti	22	ô nhiễm	lậu	1
+musavada	4-tikapuggalapannatti	26	việc nói dối	vọng ngữ	2
+pahatabba	4-tikapuggalapannatti	26	dứt bỏ	đoạn trừ	1
+kodha	4-tikapuggalapannatti	30	người giận dữ	người phẫn nộ	1
+kodha	4-tikapuggalapannatti	30	người giận dữ	người phẫn nộ	1
+dosa	4-tikapuggalapannatti	30	sự sân hận	sân	1
+dosa	4-tikapuggalapannatti	30	sự sân hận	sân	1
+dukkhanirodhagamini	4-tikapuggalapannatti	32	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	2
+dukkha	4-tikapuggalapannatti	32	sự phát sinh của khổ đau	khổ tập	2
+dukkha	4-tikapuggalapannatti	32	sự chấm dứt khổ đau	khổ diệt	2
+rupa	4-tikapuggalapannatti	32	hình sắc	sắc	1
+dukkha	4-tikapuggalapannatti	32	khổ đau	khổ	2
+pannavimutti	4-tikapuggalapannatti	34	sự giải thoát nhờ trí tuệ	tuệ giải thoát	2
+cetovimutti	4-tikapuggalapannatti	34	sự giải thoát của tâm	tâm giải thoát	2
+sacchikiriya	4-tikapuggalapannatti	34	chứng nghiệm	tác chứng	2
+asava	4-tikapuggalapannatti	34	ô nhiễm	lậu	4
+dhamma	4-tikapuggalapannatti	36	hiện tượng	pháp	4
+hina	4-tikapuggalapannatti	36	thấp kém	ty hạ	1
+panita	4-tikapuggalapannatti	36	ưu việt	tinh lương	1
+dhamma	4-tikapuggalapannatti	38	hiện tượng	pháp	4
+hina	4-tikapuggalapannatti	38	thấp kém	ty hạ	1
+panita	4-tikapuggalapannatti	38	ưu việt	tinh lương	1
+dhamma	4-tikapuggalapannatti	40	hiện tượng	pháp	4
+hina	4-tikapuggalapannatti	40	thấp kém	ty hạ	1
+panita	4-tikapuggalapannatti	40	ưu việt	tinh lương	1
+brahmacariya	4-tikapuggalapannatti	42	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	4-tikapuggalapannatti	42	đời sống tu hành trong sạch	phạm hạnh	1
+panna	4-tikapuggalapannatti	42	trí tuệ	tuệ	1
+panna	4-tikapuggalapannatti	42	trí tuệ	tuệ	1
+brahmacariya	4-tikapuggalapannatti	44	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	4-tikapuggalapannatti	44	đời sống tu hành trong sạch	phạm hạnh	1
+panna	4-tikapuggalapannatti	44	trí tuệ	tuệ	1
+panna	4-tikapuggalapannatti	44	trí tuệ	tuệ	1
+brahmacariya	4-tikapuggalapannatti	46	đời sống tu hành trong sạch	phạm hạnh	2
+panna	4-tikapuggalapannatti	46	trí tuệ	tuệ	2
+sakadagami	4-tikapuggalapannatti	48	trở lại một lần	nhất lai	1
+bhava	4-tikapuggalapannatti	48	sự hiện hữu	hữu	2
+raga	4-tikapuggalapannatti	48	tham đắm	ái	2
+sotapanna	4-tikapuggalapannatti	48	vào dòng	dự lưu	1
+anagami	4-tikapuggalapannatti	50	không trở lại	bất lai	1
+bhava	4-tikapuggalapannatti	50	sự hiện hữu	hữu	2
+raga	4-tikapuggalapannatti	50	tham đắm	ái	4
+bhava	4-tikapuggalapannatti	52	sự hiện hữu	hữu	2
+raga	4-tikapuggalapannatti	52	tham đắm	ái	2
+kodha	4-tikapuggalapannatti	54	sự giận dữ	phẫn nộ	2
+kodha	4-tikapuggalapannatti	56	sự giận dữ	phẫn nộ	1
+kodha	4-tikapuggalapannatti	56	sự giận dữ	phẫn nộ	1
+pindapata	4-tikapuggalapannatti	60	đồ ăn khất thực	vật thực khất thực	1
+civara	4-tikapuggalapannatti	60	y phục	y	1
+senasana	4-tikapuggalapannatti	60	chỗ ở	sàng tọa	1
+pindapata	4-tikapuggalapannatti	61	đồ ăn khất thực	vật thực khất thực	1
+civara	4-tikapuggalapannatti	61	y phục	y	1
+senasana	4-tikapuggalapannatti	61	chỗ ở	sàng tọa	1
+pindapata	4-tikapuggalapannatti	65	đồ ăn khất thực	vật thực khất thực	1
+civara	4-tikapuggalapannatti	65	y phục	y	1
+senasana	4-tikapuggalapannatti	65	chỗ ở	sàng tọa	1
+pindapata	4-tikapuggalapannatti	66	đồ ăn khất thực	vật thực khất thực	1
+civara	4-tikapuggalapannatti	66	y phục	y	1
+senasana	4-tikapuggalapannatti	66	chỗ ở	sàng tọa	1
+sampajanna	4-tikapuggalapannatti	69	hiểu biết rõ ràng	tỉnh giác	1
+mutthassati	4-tikapuggalapannatti	69	mất tỉnh thức	thất niệm	1
+sampajanna	4-tikapuggalapannatti	71	hiểu biết rõ ràng	tỉnh giác	1
+sati	4-tikapuggalapannatti	71	sự tỉnh thức	niệm	1
+pannavimutti	4-tikapuggalapannatti	73	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	4-tikapuggalapannatti	73	sự giải thoát của tâm	tâm giải thoát	1
+sacchikiriya	4-tikapuggalapannatti	73	chứng nghiệm	tác chứng	1
+asava	4-tikapuggalapannatti	73	ô nhiễm	lậu	2
+sila	4-tikapuggalapannatti	75	giới hạnh	giới	1
+samadhi	4-tikapuggalapannatti	75	định tâm	định	1
+panna	4-tikapuggalapannatti	75	trí tuệ	tuệ	1
+sila	4-tikapuggalapannatti	77	giới hạnh	giới	3
+samadhi	4-tikapuggalapannatti	77	định tâm	định	3
+panna	4-tikapuggalapannatti	77	trí tuệ	tuệ	1
+panna	4-tikapuggalapannatti	77	trí tuệ	tuệ	2
+khandha	4-tikapuggalapannatti	79	khối giới hạnh	giới uẩn	2
+khandha	4-tikapuggalapannatti	79	khối định tâm	định uẩn	2
+khandha	4-tikapuggalapannatti	79	khối trí tuệ	tuệ uẩn	2
+sila	4-tikapuggalapannatti	79	giới hạnh	giới	1
+samadhi	4-tikapuggalapannatti	79	định tâm	định	1
+panna	4-tikapuggalapannatti	79	trí tuệ	tuệ	4
+brahmacariya	4-tikapuggalapannatti	81	sống đời sống tu hành trong sạch	sống phạm hạnh	2
+kodha	4-tikapuggalapannatti	83	người giận dữ	người phẫn nộ	4
+dosa	4-tikapuggalapannatti	83	sự sân hận	sân	4
+sakadagami	4-tikapuggalapannatti	87	trở lại một lần	nhất lai	1
+sila	4-tikapuggalapannatti	87	giới hạnh	giới	2
+samadhi	4-tikapuggalapannatti	87	định tâm	định	2
+sotapanna	4-tikapuggalapannatti	87	vào dòng	dự lưu	1
+panna	4-tikapuggalapannatti	87	trí tuệ	tuệ	2
+anagami	4-tikapuggalapannatti	89	không trở lại	bất lai	1
+sila	4-tikapuggalapannatti	89	giới hạnh	giới	2
+samadhi	4-tikapuggalapannatti	89	định tâm	định	2
+panna	4-tikapuggalapannatti	89	trí tuệ	tuệ	2
+sila	4-tikapuggalapannatti	91	giới hạnh	giới	2
+samadhi	4-tikapuggalapannatti	91	định tâm	định	2
+panna	4-tikapuggalapannatti	91	trí tuệ	tuệ	2
+parinna	4-tikapuggalapannatti	93	hiểu biết trọn vẹn	biến tri	9
+satthar	4-tikapuggalapannatti	93	bậc đạo sư	bậc giáo chủ	2
+satthar	4-tikapuggalapannatti	93	bậc đạo sư	bậc giáo chủ	2
+rupa	4-tikapuggalapannatti	93	hình sắc	sắc	3
+vedana	4-tikapuggalapannatti	93	cảm giác	thọ	3
+rupa	4-tikapuggalapannatti	94	thuộc cõi không hình sắc	vô sắc giới	1
+sammasambuddha	4-tikapuggalapannatti	94	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+rupa	4-tikapuggalapannatti	94	thuộc cõi hình sắc	sắc giới	1
+parinna	4-tikapuggalapannatti	94	hiểu biết trọn vẹn	biến tri	9
+samapatti	4-tikapuggalapannatti	94	thành tựu thiền	nhập thiền	2
+satthar	4-tikapuggalapannatti	94	bậc đạo sư	bậc giáo chủ	9
+rupa	4-tikapuggalapannatti	94	hình sắc	sắc	3
+vedana	4-tikapuggalapannatti	94	cảm giác	thọ	3
+satthar	4-tikapuggalapannatti	96	bậc đạo sư	bậc giáo chủ	4
+sammasambuddha	4-tikapuggalapannatti	97	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+satthar	4-tikapuggalapannatti	97	bậc đạo sư	bậc giáo chủ	9
+puggalapannatti	5-catukkapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+kamesumicchacara	5-catukkapuggalapannatti	3	hành vi sai trái trong các dục lạc	tà dâm	1
+sappurisa	5-catukkapuggalapannatti	3	người không chân chính	phi chân nhân	2
+pamada	5-catukkapuggalapannatti	3	sự buông thả	phóng dật	1
+kamesumicchacara	5-catukkapuggalapannatti	5	hành vi sai trái trong các dục lạc	tà dâm	2
+sappurisa	5-catukkapuggalapannatti	5	người không chân chính	phi chân nhân	4
+pamada	5-catukkapuggalapannatti	5	sự buông thả	phóng dật	2
+kamesumicchacara	5-catukkapuggalapannatti	7	hành vi sai trái trong các dục lạc	tà dâm	1
+adinnadana	5-catukkapuggalapannatti	7	việc lấy của không được cho	trộm cắp	1
+panatipata	5-catukkapuggalapannatti	7	việc sát hại sinh mạng	sát sinh	1
+sappurisa	5-catukkapuggalapannatti	7	người chân chính	chân nhân	2
+musavada	5-catukkapuggalapannatti	7	việc nói dối	vọng ngữ	1
+pamada	5-catukkapuggalapannatti	7	sự buông thả	phóng dật	1
+kamesumicchacara	5-catukkapuggalapannatti	9	hành vi sai trái trong các dục lạc	tà dâm	2
+adinnadana	5-catukkapuggalapannatti	9	việc lấy của không được cho	trộm cắp	2
+panatipata	5-catukkapuggalapannatti	9	việc sát hại sinh mạng	sát sinh	2
+sappurisa	5-catukkapuggalapannatti	9	người chân chính	chân nhân	4
+musavada	5-catukkapuggalapannatti	9	việc nói dối	vọng ngữ	2
+pamada	5-catukkapuggalapannatti	9	sự buông thả	phóng dật	2
+kamesumicchacara	5-catukkapuggalapannatti	11	hành vi sai trái trong các dục lạc	tà dâm	1
+ditthi	5-catukkapuggalapannatti	11	quan điểm sai lầm	tà kiến	1
+abhijjha	5-catukkapuggalapannatti	11	sự thèm muốn	tham ác	1
+byapada	5-catukkapuggalapannatti	11	có tâm ác ý	có tâm sân độc	1
+kamesumicchacara	5-catukkapuggalapannatti	13	hành vi sai trái trong các dục lạc	tà dâm	2
+ditthi	5-catukkapuggalapannatti	13	quan điểm sai lầm	tà kiến	2
+pisuna	5-catukkapuggalapannatti	13	lời nói chia rẽ	lưỡng thiệt	1
+pharusa	5-catukkapuggalapannatti	13	lời nói thô ác	ác khẩu	1
+abhijjha	5-catukkapuggalapannatti	13	sự thèm muốn	tham ác	2
+byapada	5-catukkapuggalapannatti	13	có tâm ác ý	có tâm sân độc	1
+byapada	5-catukkapuggalapannatti	13	ác ý	sân độc	1
+kamesumicchacara	5-catukkapuggalapannatti	15	hành vi sai trái trong các dục lạc	tà dâm	1
+adinnadana	5-catukkapuggalapannatti	15	việc lấy của không được cho	trộm cắp	1
+panatipata	5-catukkapuggalapannatti	15	việc sát hại sinh mạng	sát sinh	1
+samphappalapa	5-catukkapuggalapannatti	15	việc nói lời phù phiếm	ỷ ngữ	1
+ditthi	5-catukkapuggalapannatti	15	quan điểm đúng đắn	chánh kiến	1
+byapada	5-catukkapuggalapannatti	15	có tâm không ác ý	có tâm không sân độc	1
+pisuna	5-catukkapuggalapannatti	15	lời nói chia rẽ	lưỡng thiệt	1
+pharusa	5-catukkapuggalapannatti	15	lời nói thô ác	ác khẩu	1
+abhijjha	5-catukkapuggalapannatti	15	sự thèm muốn	tham ác	1
+musavada	5-catukkapuggalapannatti	15	việc nói dối	vọng ngữ	1
+kamesumicchacara	5-catukkapuggalapannatti	17	hành vi sai trái trong các dục lạc	tà dâm	2
+adinnadana	5-catukkapuggalapannatti	17	việc lấy của không được cho	trộm cắp	2
+panatipata	5-catukkapuggalapannatti	17	việc sát hại sinh mạng	sát sinh	2
+samphappalapa	5-catukkapuggalapannatti	17	việc nói lời phù phiếm	ỷ ngữ	2
+ditthi	5-catukkapuggalapannatti	17	quan điểm đúng đắn	chánh kiến	2
+byapada	5-catukkapuggalapannatti	17	có tâm không ác ý	có tâm không sân độc	1
+pisuna	5-catukkapuggalapannatti	17	lời nói chia rẽ	lưỡng thiệt	2
+pharusa	5-catukkapuggalapannatti	17	lời nói thô ác	ác khẩu	2
+abhijjha	5-catukkapuggalapannatti	17	sự thèm muốn	tham ác	2
+musavada	5-catukkapuggalapannatti	17	việc nói dối	vọng ngữ	2
+byapada	5-catukkapuggalapannatti	17	ác ý	sân độc	1
+ditthi	5-catukkapuggalapannatti	19	quan điểm sai lầm	tà kiến	1
+ditthi	5-catukkapuggalapannatti	21	quan điểm sai lầm	tà kiến	2
+adinnadana	5-catukkapuggalapannatti	23	việc lấy của không được cho	trộm cắp	1
+panatipata	5-catukkapuggalapannatti	23	việc sát hại sinh mạng	sát sinh	1
+ditthi	5-catukkapuggalapannatti	23	quan điểm đúng đắn	chánh kiến	1
+panatipata	5-catukkapuggalapannatti	25	việc sát hại sinh mạng	sát sinh	2
+ditthi	5-catukkapuggalapannatti	25	quan điểm đúng đắn	chánh kiến	2
+kamma	5-catukkapuggalapannatti	27	nghiệp (có lỗi|không có lỗi) bằng lời nói	khẩu nghiệp \1	1
+kamma	5-catukkapuggalapannatti	27	nghiệp (có lỗi|không có lỗi) bằng thân	thân nghiệp \1	1
+kamma	5-catukkapuggalapannatti	27	nghiệp (có lỗi|không có lỗi) bằng ý	ý nghiệp \1	1
+kamma	5-catukkapuggalapannatti	29	nghiệp (có lỗi|không có lỗi) bằng lời nói	khẩu nghiệp \1	1
+kamma	5-catukkapuggalapannatti	29	nghiệp (có lỗi|không có lỗi) bằng thân	thân nghiệp \1	1
+kamma	5-catukkapuggalapannatti	29	nghiệp (có lỗi|không có lỗi) bằng ý	ý nghiệp \1	1
+kamma	5-catukkapuggalapannatti	31	nghiệp (có lỗi|không có lỗi) bằng lời nói	khẩu nghiệp \1	1
+kamma	5-catukkapuggalapannatti	31	nghiệp (có lỗi|không có lỗi) bằng thân	thân nghiệp \1	1
+kamma	5-catukkapuggalapannatti	31	nghiệp (có lỗi|không có lỗi) bằng ý	ý nghiệp \1	1
+kamma	5-catukkapuggalapannatti	33	nghiệp (có lỗi|không có lỗi) bằng lời nói	khẩu nghiệp \1	1
+kamma	5-catukkapuggalapannatti	33	nghiệp (có lỗi|không có lỗi) bằng thân	thân nghiệp \1	1
+kamma	5-catukkapuggalapannatti	33	nghiệp (có lỗi|không có lỗi) bằng ý	ý nghiệp \1	1
+ugghatitannu	5-catukkapuggalapannatti	35	người biết ngay khi vừa được nêu ra	người tỏ ngộ đầu đề	2
+vipancitannu	5-catukkapuggalapannatti	37	người biết khi được giải thích chi tiết	người tỏ ngộ xiển minh	2
+neyya	5-catukkapuggalapannatti	39	người cần được dẫn dắt	người đáng tiếp độ	2
+padaparama	5-catukkapuggalapannatti	41	người chỉ dừng lại ở câu chữ	người văn học cao siêu	2
+dhammakathika	5-catukkapuggalapannatti	51	người thuyết giảng Giáo Pháp	pháp sư	3
+dhammakathika	5-catukkapuggalapannatti	51	Người thuyết giảng Giáo Pháp	Pháp sư	1
+dhammakathika	5-catukkapuggalapannatti	52	người thuyết giảng Giáo Pháp	pháp sư	2
+dhammakathika	5-catukkapuggalapannatti	52	Người thuyết giảng Giáo Pháp	Pháp sư	1
+dhammakathika	5-catukkapuggalapannatti	53	người thuyết giảng Giáo Pháp	pháp sư	2
+dhammakathika	5-catukkapuggalapannatti	53	Người thuyết giảng Giáo Pháp	Pháp sư	1
+dhammakathika	5-catukkapuggalapannatti	54	người thuyết giảng Giáo Pháp	pháp sư	3
+dhammakathika	5-catukkapuggalapannatti	54	Người thuyết giảng Giáo Pháp	Pháp sư	1
+anga	5-catukkapuggalapannatti	64	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	64	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	64	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	64	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	64	khổ đau	khổ	1
+anga	5-catukkapuggalapannatti	65	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	65	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	65	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	65	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	65	khổ đau	khổ	1
+anga	5-catukkapuggalapannatti	66	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	66	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	66	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	66	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	66	khổ đau	khổ	1
+anga	5-catukkapuggalapannatti	67	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	67	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	67	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	67	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	67	khổ đau	khổ	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	71	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	71	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	71	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	71	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	71	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	72	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	72	sự phát sinh của khổ đau	khổ tập	1
+dukkha	5-catukkapuggalapannatti	72	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	5-catukkapuggalapannatti	72	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	72	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	73	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	73	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	73	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	74	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	74	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	74	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	78	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	78	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	78	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	79	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	79	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	79	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	80	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	80	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	80	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	81	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	81	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	81	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	84	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	84	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	84	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	85	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	85	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	85	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	86	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	86	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	86	y phục	y	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	87	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+dukkha	5-catukkapuggalapannatti	87	khổ đau	khổ	1
+civara	5-catukkapuggalapannatti	87	y phục	y	1
+kodha	5-catukkapuggalapannatti	96	sự giận dữ	phẫn nộ	1
+kodha	5-catukkapuggalapannatti	97	sự giận dữ	phẫn nộ	1
+kodha	5-catukkapuggalapannatti	98	sự giận dữ	phẫn nộ	1
+kodha	5-catukkapuggalapannatti	99	sự giận dữ	phẫn nộ	1
+savaka	5-catukkapuggalapannatti	102	đệ tử	thanh văn	1
+pasada	5-catukkapuggalapannatti	103	lòng tin trong sáng	tịnh tín	5
+pasada	5-catukkapuggalapannatti	104	lòng tin trong sáng	tịnh tín	5
+savaka	5-catukkapuggalapannatti	107	đệ tử	thanh văn	1
+pasada	5-catukkapuggalapannatti	108	lòng tin trong sáng	tịnh tín	5
+pasada	5-catukkapuggalapannatti	109	lòng tin trong sáng	tịnh tín	5
+sampajanna	5-catukkapuggalapannatti	114	hiểu biết rõ ràng	tỉnh giác	1
+duccarita	5-catukkapuggalapannatti	121	hành vi xấu bằng lời nói	khẩu ác hạnh	2
+duccarita	5-catukkapuggalapannatti	121	hành vi xấu bằng thân	thân ác hạnh	2
+duccarita	5-catukkapuggalapannatti	121	hành vi xấu bằng ý	ý ác hạnh	2
+vinipata	5-catukkapuggalapannatti	121	nơi đọa lạc	đọa xứ	1
+apaya	5-catukkapuggalapannatti	121	cõi khổ	khổ cảnh	1
+duggati	5-catukkapuggalapannatti	121	cõi xấu	ác thú	1
+sucarita	5-catukkapuggalapannatti	122	hành vi tốt bằng lời nói	khẩu thiện hạnh	2
+sucarita	5-catukkapuggalapannatti	122	hành vi tốt bằng thân	thân thiện hạnh	2
+sucarita	5-catukkapuggalapannatti	122	hành vi tốt bằng ý	ý thiện hạnh	2
+sugati	5-catukkapuggalapannatti	122	cõi tốt lành	thiện thú	1
+duccarita	5-catukkapuggalapannatti	123	hành vi xấu bằng lời nói	khẩu ác hạnh	2
+duccarita	5-catukkapuggalapannatti	123	hành vi xấu bằng thân	thân ác hạnh	2
+duccarita	5-catukkapuggalapannatti	123	hành vi xấu bằng ý	ý ác hạnh	2
+vinipata	5-catukkapuggalapannatti	123	nơi đọa lạc	đọa xứ	1
+apaya	5-catukkapuggalapannatti	123	cõi khổ	khổ cảnh	1
+duggati	5-catukkapuggalapannatti	123	cõi xấu	ác thú	1
+sucarita	5-catukkapuggalapannatti	124	hành vi tốt bằng lời nói	khẩu thiện hạnh	2
+sucarita	5-catukkapuggalapannatti	124	hành vi tốt bằng thân	thân thiện hạnh	2
+sucarita	5-catukkapuggalapannatti	124	hành vi tốt bằng ý	ý thiện hạnh	2
+sugati	5-catukkapuggalapannatti	124	cõi tốt lành	thiện thú	1
+pasada	5-catukkapuggalapannatti	137	lòng tin trong sáng	tịnh tín	3
+rupa	5-catukkapuggalapannatti	137	hình sắc	sắc	4
+pasada	5-catukkapuggalapannatti	138	lòng tin trong sáng	tịnh tín	1
+pasada	5-catukkapuggalapannatti	138	lòng tin trong sáng	tịnh tín	2
+pasada	5-catukkapuggalapannatti	140	lòng tin trong sáng	tịnh tín	3
+civara	5-catukkapuggalapannatti	140	y phục	y	1
+senasana	5-catukkapuggalapannatti	140	chỗ ở	sàng tọa	1
+pasada	5-catukkapuggalapannatti	141	lòng tin trong sáng	tịnh tín	3
+sila	5-catukkapuggalapannatti	141	giới hạnh	giới	1
+samadhi	5-catukkapuggalapannatti	141	định tâm	định	1
+panna	5-catukkapuggalapannatti	141	trí tuệ	tuệ	1
+sampada	5-catukkapuggalapannatti	143	thành tựu về sự hiểu biết và thấy rõ về sự giải thoát	đầy đủ giải thoát tri kiến	2
+sampada	5-catukkapuggalapannatti	143	thành tựu về sự giải thoát	đầy đủ giải thoát	2
+parahita	5-catukkapuggalapannatti	143	lợi ích của người khác	lợi tha	2
+sampada	5-catukkapuggalapannatti	143	thành tựu về giới hạnh	đầy đủ giới	2
+sampada	5-catukkapuggalapannatti	143	thành tựu về định tâm	đầy đủ định	2
+attahita	5-catukkapuggalapannatti	143	lợi ích của bản thân	tự lợi	2
+sampada	5-catukkapuggalapannatti	143	thành tựu về trí tuệ	đầy đủ tuệ	2
+sampada	5-catukkapuggalapannatti	144	thành tựu về sự hiểu biết và thấy rõ về sự giải thoát	đầy đủ giải thoát tri kiến	2
+sampada	5-catukkapuggalapannatti	144	thành tựu về sự giải thoát	đầy đủ giải thoát	2
+parahita	5-catukkapuggalapannatti	144	lợi ích của người khác	lợi tha	2
+sampada	5-catukkapuggalapannatti	144	thành tựu về giới hạnh	đầy đủ giới	2
+sampada	5-catukkapuggalapannatti	144	thành tựu về định tâm	đầy đủ định	2
+attahita	5-catukkapuggalapannatti	144	lợi ích của bản thân	tự lợi	2
+sampada	5-catukkapuggalapannatti	144	thành tựu về trí tuệ	đầy đủ tuệ	2
+sampada	5-catukkapuggalapannatti	145	thành tựu về sự hiểu biết và thấy rõ về sự giải thoát	đầy đủ giải thoát tri kiến	2
+sampada	5-catukkapuggalapannatti	145	thành tựu về sự giải thoát	đầy đủ giải thoát	2
+parahita	5-catukkapuggalapannatti	145	lợi ích của người khác	lợi tha	2
+sampada	5-catukkapuggalapannatti	145	thành tựu về giới hạnh	đầy đủ giới	2
+sampada	5-catukkapuggalapannatti	145	thành tựu về định tâm	đầy đủ định	2
+attahita	5-catukkapuggalapannatti	145	lợi ích của bản thân	tự lợi	2
+sampada	5-catukkapuggalapannatti	145	thành tựu về trí tuệ	đầy đủ tuệ	2
+sampada	5-catukkapuggalapannatti	146	thành tựu về sự hiểu biết và thấy rõ về sự giải thoát	đầy đủ giải thoát tri kiến	2
+sampada	5-catukkapuggalapannatti	146	thành tựu về sự giải thoát	đầy đủ giải thoát	2
+parahita	5-catukkapuggalapannatti	146	lợi ích của người khác	lợi tha	2
+sampada	5-catukkapuggalapannatti	146	thành tựu về giới hạnh	đầy đủ giới	2
+sampada	5-catukkapuggalapannatti	146	thành tựu về định tâm	đầy đủ định	2
+attahita	5-catukkapuggalapannatti	146	lợi ích của bản thân	tự lợi	2
+sampada	5-catukkapuggalapannatti	146	thành tựu về trí tuệ	đầy đủ tuệ	2
+sukha	5-catukkapuggalapannatti	154	hạnh phúc	lạc	1
+epithet	5-catukkapuggalapannatti	155	là bậc A-la-hán, bậc Tự Giác Ngộ Hoàn Toàn, bậc thành tựu hiểu biết chân thật và hạnh kiểm, bậc đã khéo đi đến đích, bậc hiểu biết thế gian, bậc vô song, bậc dẫn dắt những người đàn ông cần được rèn luyện, bậc đạo sư của chư thiên và loài người, Đức Phật, Đức Thế Tôn	là bậc Ứng Cúng, Chánh Biến Tri, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn	1
+brahmacariya	5-catukkapuggalapannatti	155	đời sống tu hành trong sạch	phạm hạnh	2
+sacchikiriya	5-catukkapuggalapannatti	155	chứng nghiệm	tác chứng	1
+manussa	5-catukkapuggalapannatti	155	loài người	nhân loại	1
+saddha	5-catukkapuggalapannatti	155	niềm tin	tín	2
+panatipata	5-catukkapuggalapannatti	157	việc sát hại sinh mạng	sát sinh	2
+pahatabba	5-catukkapuggalapannatti	157	dứt bỏ	đoạn trừ	1
+adinnadana	5-catukkapuggalapannatti	158	việc lấy của không được cho	trộm cắp	2
+pahatabba	5-catukkapuggalapannatti	158	dứt bỏ	đoạn trừ	1
+brahmacariya	5-catukkapuggalapannatti	159	sống đời sống tu hành trong sạch	sống phạm hạnh	1
+pahatabba	5-catukkapuggalapannatti	159	dứt bỏ	đoạn trừ	1
+musavada	5-catukkapuggalapannatti	160	việc nói dối	vọng ngữ	2
+pahatabba	5-catukkapuggalapannatti	160	dứt bỏ	đoạn trừ	1
+pisuna	5-catukkapuggalapannatti	161	lời nói chia rẽ	lưỡng thiệt	2
+pahatabba	5-catukkapuggalapannatti	161	dứt bỏ	đoạn trừ	1
+pharusa	5-catukkapuggalapannatti	162	lời nói thô ác	ác khẩu	2
+pahatabba	5-catukkapuggalapannatti	162	dứt bỏ	đoạn trừ	1
+samphappalapa	5-catukkapuggalapannatti	163	việc nói lời phù phiếm	ỷ ngữ	2
+pahatabba	5-catukkapuggalapannatti	163	dứt bỏ	đoạn trừ	1
+khandha	5-catukkapuggalapannatti	168	khối giới hạnh cao quý	thánh giới uẩn	1
+pindapata	5-catukkapuggalapannatti	168	thức ăn khất thực	vật thực khất thực	2
+sukha	5-catukkapuggalapannatti	168	hạnh phúc	lạc	1
+civara	5-catukkapuggalapannatti	168	y phục	y	2
+dhamma	5-catukkapuggalapannatti	170	đối tượng của ý	pháp	1
+organ	5-catukkapuggalapannatti	170	năng lực mắt	nhãn quyền	3
+object	5-catukkapuggalapannatti	170	vật xúc chạm	xúc	1
+abhijjha	5-catukkapuggalapannatti	170	sự thèm muốn	tham ác	2
+dhamma	5-catukkapuggalapannatti	170	hiện tượng	pháp	2
+mano	5-catukkapuggalapannatti	170	năng lực ý	ý quyền	3
+sukha	5-catukkapuggalapannatti	170	hạnh phúc	lạc	1
+rupa	5-catukkapuggalapannatti	170	hình sắc	sắc	1
+domanassa	5-catukkapuggalapannatti	170	nỗi buồn	ưu	2
+object	5-catukkapuggalapannatti	170	âm thanh	thanh	1
+indriya	5-catukkapuggalapannatti	170	năng lực	quyền	2
+ariya	5-catukkapuggalapannatti	170	cao quý	thánh	1
+organ	5-catukkapuggalapannatti	170	lưỡi	thiệt	1
+organ	5-catukkapuggalapannatti	170	mắt	nhãn	1
+organ	5-catukkapuggalapannatti	170	tai	nhĩ	1
+organ	5-catukkapuggalapannatti	170	mũi	tỷ	1
+gandha	5-catukkapuggalapannatti	170	mùi(?! (thơm|hôi|rễ|lõi|vỏ|lá|hoa|trái|tanh|ôi))	hương	1
+sampajanna	5-catukkapuggalapannatti	172	sự hiểu biết rõ ràng	tỉnh giác	7
+civara	5-catukkapuggalapannatti	172	y phục	y	1
+khandha	5-catukkapuggalapannatti	173	khối giới hạnh cao quý	thánh giới uẩn	1
+uddhacca	5-catukkapuggalapannatti	173	xao động và hối tiếc	trạo hối	2
+sampajanna	5-catukkapuggalapannatti	173	hiểu biết rõ ràng	tỉnh giác	1
+sampajanna	5-catukkapuggalapannatti	173	hiểu biết rõ ràng	tỉnh giác	1
+thina	5-catukkapuggalapannatti	173	uể oải và đờ đẫn	hôn trầm thụy miên	1
+thina	5-catukkapuggalapannatti	173	uể oải và đờ đẫn	hôn trầm thụy miên	2
+sati	5-catukkapuggalapannatti	173	sự tỉnh thức	niệm	1
+sati	5-catukkapuggalapannatti	173	sự tỉnh thức	niệm	1
+abhijjha	5-catukkapuggalapannatti	173	sự thèm muốn	tham ác	3
+vicikiccha	5-catukkapuggalapannatti	173	sự hoài nghi	hoài nghi	3
+dhamma	5-catukkapuggalapannatti	173	hiện tượng	pháp	1
+dosa	5-catukkapuggalapannatti	173	sự sân hận	sân	2
+santutthita	5-catukkapuggalapannatti	173	sự biết đủ	tri túc	1
+sanna	5-catukkapuggalapannatti	173	tri giác	tưởng	1
+uddhacca	5-catukkapuggalapannatti	173	xao động	trạo cử	1
+ariya	5-catukkapuggalapannatti	173	cao quý	thánh	3
+pahatabba	5-catukkapuggalapannatti	173	dứt bỏ	đoạn trừ	3
+pahatabba	5-catukkapuggalapannatti	173	dứt bỏ	đoạn trừ	2
+byapada	5-catukkapuggalapannatti	173	ác ý	sân độc	3
+vitakka-vicara	5-catukkapuggalapannatti	175	không có sự hướng tâm cũng không có sự duy trì tâm	vô tầm vô tứ	1
+adukkhamasukha	5-catukkapuggalapannatti	175	không khó chịu cũng không dễ chịu	phi khổ phi lạc	1
+vitakka-vicara	5-catukkapuggalapannatti	175	có sự hướng tâm và sự duy trì tâm	hữu tầm hữu tứ	1
+upakkilesa	5-catukkapuggalapannatti	175	những thứ làm vẩn đục tâm	tùy phiền não của tâm	1
+jhana	5-catukkapuggalapannatti	175	tầng thiền thứ nhất	sơ thiền	1
+jhana	5-catukkapuggalapannatti	175	tầng thiền thứ hai	nhị thiền	1
+sampajanna	5-catukkapuggalapannatti	175	hiểu biết rõ ràng	tỉnh giác	1
+jhana	5-catukkapuggalapannatti	175	tầng thiền thứ ba	tam thiền	1
+jhana	5-catukkapuggalapannatti	175	tầng thiền thứ tư	tứ thiền	1
+vicara	5-catukkapuggalapannatti	175	sự duy trì tâm	tứ	1
+upekkha	5-catukkapuggalapannatti	175	sự bình thản	xả	1
+vitakka	5-catukkapuggalapannatti	175	sự hướng tâm	tầm	1
+sati	5-catukkapuggalapannatti	175	sự tỉnh thức	niệm	2
+dukkha	5-catukkapuggalapannatti	175	sự khó chịu	khổ	1
+piti	5-catukkapuggalapannatti	175	sự hân hoan	hỷ	3
+nivarana	5-catukkapuggalapannatti	175	chướng ngại	cái	1
+dhamma	5-catukkapuggalapannatti	175	hiện tượng	pháp	1
+sukha	5-catukkapuggalapannatti	175	sự dễ chịu	lạc	1
+sukha	5-catukkapuggalapannatti	175	hạnh phúc	lạc	4
+somanassa	5-catukkapuggalapannatti	175	niềm vui	hỷ thọ	1
+domanassa	5-catukkapuggalapannatti	175	nỗi buồn	ưu	1
+samadhi	5-catukkapuggalapannatti	175	định tâm	định	1
+panna	5-catukkapuggalapannatti	175	trí tuệ	tuệ	1
+pahatabba	5-catukkapuggalapannatti	175	dứt bỏ	đoạn trừ	3
+pubbenivasa	5-catukkapuggalapannatti	176	sự hiểu biết về sự nhớ lại các đời sống trước	túc mạng thông	1
+upakkilesa	5-catukkapuggalapannatti	176	đã lìa những thứ làm vẩn đục	đã lìa tùy phiền não	1
+dukkha	5-catukkapuggalapannatti	176	(?<!thì )khó chịu	khổ	2
+sukha	5-catukkapuggalapannatti	176	(?<!thì )dễ chịu(?! với tai)	lạc	2
+angana	5-catukkapuggalapannatti	176	vết nhơ	uế nhiễm	1
+cutupapata	5-catukkapuggalapannatti	178	sự hiểu biết về sự chết và sự tái sinh của chúng sinh	trí tử sinh của chúng sinh	1
+upakkilesa	5-catukkapuggalapannatti	178	đã lìa những thứ làm vẩn đục	đã lìa tùy phiền não	1
+duccarita	5-catukkapuggalapannatti	178	hành vi xấu bằng lời nói	khẩu ác hạnh	1
+sucarita	5-catukkapuggalapannatti	178	hành vi tốt bằng lời nói	khẩu thiện hạnh	1
+duccarita	5-catukkapuggalapannatti	178	hành vi xấu bằng thân	thân ác hạnh	1
+sucarita	5-catukkapuggalapannatti	178	hành vi tốt bằng thân	thân thiện hạnh	1
+ditthi	5-catukkapuggalapannatti	178	quan điểm đúng đắn	chánh kiến	2
+duccarita	5-catukkapuggalapannatti	178	hành vi xấu bằng ý	ý ác hạnh	1
+sucarita	5-catukkapuggalapannatti	178	hành vi tốt bằng ý	ý thiện hạnh	1
+ditthi	5-catukkapuggalapannatti	178	quan điểm sai lầm	tà kiến	2
+sugati	5-catukkapuggalapannatti	178	cõi tốt lành	thiện thú	3
+vinipata	5-catukkapuggalapannatti	178	nơi đọa lạc	đọa xứ	1
+apaya	5-catukkapuggalapannatti	178	cõi khổ	khổ cảnh	1
+angana	5-catukkapuggalapannatti	178	vết nhơ	uế nhiễm	1
+duggati	5-catukkapuggalapannatti	178	cõi xấu	ác thú	3
+asava	5-catukkapuggalapannatti	180	cách thực hành dẫn đến sự chấm dứt các ô nhiễm	lậu diệt tiến hành	1
+dukkhanirodhagamini	5-catukkapuggalapannatti	180	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+asavakkhaya	5-catukkapuggalapannatti	180	sự hiểu biết về sự diệt tận các ô nhiễm	lậu tận thông	1
+upakkilesa	5-catukkapuggalapannatti	180	đã lìa những thứ làm vẩn đục	đã lìa tùy phiền não	1
+asava	5-catukkapuggalapannatti	180	sự phát sinh của các ô nhiễm	lậu tập	1
+brahmacariya	5-catukkapuggalapannatti	180	đời sống tu hành trong sạch	phạm hạnh	1
+dukkha	5-catukkapuggalapannatti	180	sự phát sinh của khổ đau	khổ tập	1
+asava	5-catukkapuggalapannatti	180	sự chấm dứt các ô nhiễm	lậu diệt	1
+dukkha	5-catukkapuggalapannatti	180	sự chấm dứt khổ đau	khổ diệt	1
+bhava	5-catukkapuggalapannatti	180	ô nhiễm hiện hữu	hữu lậu	1
+asava	5-catukkapuggalapannatti	180	ô nhiễm dục lạc	dục lậu	1
+asava	5-catukkapuggalapannatti	180	ô nhiễm vô minh	vô minh lậu	1
+nana	5-catukkapuggalapannatti	180	sự hiểu biết(?! (trực tiếp|rõ ràng|trọn vẹn|chân thật|thông suốt))	trí	1
+sukha	5-catukkapuggalapannatti	180	hạnh phúc	lạc	1
+dukkha	5-catukkapuggalapannatti	180	khổ đau	khổ	1
+asava	5-catukkapuggalapannatti	180	ô nhiễm	lậu	1
+jati	5-catukkapuggalapannatti	180	Sự sinh	Sinh	1
+angana	5-catukkapuggalapannatti	180	vết nhơ	uế nhiễm	1
+raga	5-catukkapuggalapannatti	182	sự tham đắm	ái	1
+raga	5-catukkapuggalapannatti	182	tham đắm	ái	2
+pahatabba	5-catukkapuggalapannatti	182	dứt bỏ	đoạn trừ	1
+dosa	5-catukkapuggalapannatti	183	sự sân hận	sân	1
+dosa	5-catukkapuggalapannatti	183	(?<!không )sân hận	sân	2
+pahatabba	5-catukkapuggalapannatti	183	dứt bỏ	đoạn trừ	1
+moha	5-catukkapuggalapannatti	184	sự si mê	si	1
+pahatabba	5-catukkapuggalapannatti	184	dứt bỏ	đoạn trừ	1
+moha	5-catukkapuggalapannatti	184	(?<!không )si mê	si	2
+mana	5-catukkapuggalapannatti	185	sự kiêu mạn	mạn	1
+mana	5-catukkapuggalapannatti	185	kiêu mạn	mạn	2
+pahatabba	5-catukkapuggalapannatti	185	dứt bỏ	đoạn trừ	1
+adhipanna	5-catukkapuggalapannatti	187	sự thấu suốt các hiện tượng nhờ trí tuệ cao thượng	quán các pháp nhờ tăng thượng tuệ	2
+sahagata	5-catukkapuggalapannatti	187	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samatha	5-catukkapuggalapannatti	187	sự tĩnh lặng của tâm	tâm chỉ	2
+samapatti	5-catukkapuggalapannatti	187	các thành tựu thiền	nhập thiền	1
+lokuttara	5-catukkapuggalapannatti	187	vượt thế gian	siêu thế	1
+magga	5-catukkapuggalapannatti	187	con đường(?! lệch lạc)	đạo	1
+phala	5-catukkapuggalapannatti	187	thành quả	quả	1
+rupa	5-catukkapuggalapannatti	187	hình sắc	sắc	1
+sahagata	5-catukkapuggalapannatti	187	đi kèm	câu hành	1
+adhipanna	5-catukkapuggalapannatti	188	sự thấu suốt các hiện tượng nhờ trí tuệ cao thượng	quán các pháp nhờ tăng thượng tuệ	2
+sahagata	5-catukkapuggalapannatti	188	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samatha	5-catukkapuggalapannatti	188	sự tĩnh lặng của tâm	tâm chỉ	2
+samapatti	5-catukkapuggalapannatti	188	các thành tựu thiền	nhập thiền	1
+lokuttara	5-catukkapuggalapannatti	188	vượt thế gian	siêu thế	1
+magga	5-catukkapuggalapannatti	188	con đường(?! lệch lạc)	đạo	1
+phala	5-catukkapuggalapannatti	188	thành quả	quả	1
+rupa	5-catukkapuggalapannatti	188	hình sắc	sắc	1
+sahagata	5-catukkapuggalapannatti	188	đi kèm	câu hành	1
+adhipanna	5-catukkapuggalapannatti	189	sự thấu suốt các hiện tượng nhờ trí tuệ cao thượng	quán các pháp nhờ tăng thượng tuệ	2
+sahagata	5-catukkapuggalapannatti	189	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samatha	5-catukkapuggalapannatti	189	sự tĩnh lặng của tâm	tâm chỉ	2
+samapatti	5-catukkapuggalapannatti	189	các thành tựu thiền	nhập thiền	1
+lokuttara	5-catukkapuggalapannatti	189	vượt thế gian	siêu thế	1
+magga	5-catukkapuggalapannatti	189	con đường(?! lệch lạc)	đạo	1
+phala	5-catukkapuggalapannatti	189	thành quả	quả	1
+rupa	5-catukkapuggalapannatti	189	hình sắc	sắc	1
+sahagata	5-catukkapuggalapannatti	189	đi kèm	câu hành	1
+adhipanna	5-catukkapuggalapannatti	190	sự thấu suốt các hiện tượng nhờ trí tuệ cao thượng	quán các pháp nhờ tăng thượng tuệ	2
+sahagata	5-catukkapuggalapannatti	190	đi kèm với cái không có hình sắc	câu hành với vô sắc	1
+samatha	5-catukkapuggalapannatti	190	sự tĩnh lặng của tâm	tâm chỉ	2
+samapatti	5-catukkapuggalapannatti	190	các thành tựu thiền	nhập thiền	1
+lokuttara	5-catukkapuggalapannatti	190	vượt thế gian	siêu thế	1
+magga	5-catukkapuggalapannatti	190	con đường(?! lệch lạc)	đạo	1
+phala	5-catukkapuggalapannatti	190	thành quả	quả	1
+rupa	5-catukkapuggalapannatti	190	hình sắc	sắc	1
+sahagata	5-catukkapuggalapannatti	190	đi kèm	câu hành	1
+brahmacariya	5-catukkapuggalapannatti	193	đời sống tu hành trong sạch	phạm hạnh	1
+dukkha	5-catukkapuggalapannatti	193	sự khó chịu	khổ	1
+domanassa	5-catukkapuggalapannatti	193	nỗi buồn	ưu	1
+orambhagiya	5-catukkapuggalapannatti	194	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	5-catukkapuggalapannatti	194	nhập Niết-bàn trọn vẹn	viên tịch	1
+pannavimutti	5-catukkapuggalapannatti	195	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	5-catukkapuggalapannatti	195	sự giải thoát của tâm	tâm giải thoát	1
+sacchikiriya	5-catukkapuggalapannatti	195	chứng nghiệm	tác chứng	1
+asava	5-catukkapuggalapannatti	195	ô nhiễm	lậu	2
+anga	5-catukkapuggalapannatti	197	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+anga	5-catukkapuggalapannatti	198	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+anga	5-catukkapuggalapannatti	199	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+bahussuta	5-catukkapuggalapannatti	199	học hỏi nhiều	đa văn	2
+anga	5-catukkapuggalapannatti	200	kinh, văn xuôi xen kệ, lời giải thích, kệ, lời cảm hứng, lời đã được nói như vậy, chuyện tiền thân, chuyện kỳ diệu chưa từng có, lời vấn đáp	khế kinh, trùng tụng, ký thuyết, phúng tụng, tự thuyết, như thị ngữ, bản sinh, vị tằng hữu, phương quảng	1
+bahussuta	5-catukkapuggalapannatti	200	học hỏi nhiều	đa văn	2
+niyata	5-catukkapuggalapannatti	202	có hướng đi cố định	nhất định	1
+vinipata	5-catukkapuggalapannatti	202	nơi đọa lạc	đọa xứ	1
+samyojana	5-catukkapuggalapannatti	202	xiềng xích	kiết sử	1
+sotapanna	5-catukkapuggalapannatti	202	vào dòng	dự lưu	1
+sakadagami	5-catukkapuggalapannatti	203	trở lại một lần	nhất lai	1
+samyojana	5-catukkapuggalapannatti	203	xiềng xích	kiết sử	1
+raga	5-catukkapuggalapannatti	203	tham đắm	ái	1
+dukkha	5-catukkapuggalapannatti	203	khổ đau	khổ	1
+dosa	5-catukkapuggalapannatti	203	(?<!không )sân hận	sân	1
+moha	5-catukkapuggalapannatti	203	(?<!không )si mê	si	1
+orambhagiya	5-catukkapuggalapannatti	204	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+parinibbayi	5-catukkapuggalapannatti	204	nhập Niết-bàn trọn vẹn	viên tịch	1
+pannavimutti	5-catukkapuggalapannatti	205	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	5-catukkapuggalapannatti	205	sự giải thoát của tâm	tâm giải thoát	1
+sacchikiriya	5-catukkapuggalapannatti	205	chứng nghiệm	tác chứng	1
+asava	5-catukkapuggalapannatti	205	ô nhiễm	lậu	2
+puggalapannatti	6-pancakapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+pannavimutti	6-pancakapuggalapannatti	3	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	6-pancakapuggalapannatti	3	sự giải thoát của tâm	tâm giải thoát	1
+dhamma	6-pancakapuggalapannatti	3	hiện tượng	pháp	1
+panna	6-pancakapuggalapannatti	3	trí tuệ	tuệ	1
+asava	6-pancakapuggalapannatti	3	ô nhiễm	lậu	1
+asava	6-pancakapuggalapannatti	3	ô nhiễm	lậu	3
+pahatabba	6-pancakapuggalapannatti	3	dứt bỏ	đoạn trừ	1
+pannavimutti	6-pancakapuggalapannatti	4	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	6-pancakapuggalapannatti	4	sự giải thoát của tâm	tâm giải thoát	1
+dhamma	6-pancakapuggalapannatti	4	hiện tượng	pháp	1
+panna	6-pancakapuggalapannatti	4	trí tuệ	tuệ	1
+asava	6-pancakapuggalapannatti	4	ô nhiễm	lậu	3
+pahatabba	6-pancakapuggalapannatti	4	dứt bỏ	đoạn trừ	1
+pannavimutti	6-pancakapuggalapannatti	5	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	6-pancakapuggalapannatti	5	sự giải thoát của tâm	tâm giải thoát	1
+dhamma	6-pancakapuggalapannatti	5	hiện tượng	pháp	1
+panna	6-pancakapuggalapannatti	5	trí tuệ	tuệ	1
+asava	6-pancakapuggalapannatti	5	ô nhiễm	lậu	3
+pannavimutti	6-pancakapuggalapannatti	6	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+cetovimutti	6-pancakapuggalapannatti	6	sự giải thoát của tâm	tâm giải thoát	1
+dhamma	6-pancakapuggalapannatti	6	hiện tượng	pháp	1
+panna	6-pancakapuggalapannatti	6	trí tuệ	tuệ	1
+asava	6-pancakapuggalapannatti	6	ô nhiễm	lậu	3
+pindapata	6-pancakapuggalapannatti	8	đồ ăn khất thực	vật thực khất thực	1
+civara	6-pancakapuggalapannatti	8	y phục	y	1
+senasana	6-pancakapuggalapannatti	8	chỗ ở	sàng tọa	1
+pasada	6-pancakapuggalapannatti	11	lòng tin trong sáng	tịnh tín	1
+saddha	6-pancakapuggalapannatti	11	niềm tin	tín	1
+dhamma	6-pancakapuggalapannatti	12	hiện tượng	pháp	4
+hina	6-pancakapuggalapannatti	12	thấp kém	ty hạ	1
+panita	6-pancakapuggalapannatti	12	ưu việt	tinh lương	1
+brahmacariya	6-pancakapuggalapannatti	20	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	6-pancakapuggalapannatti	20	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	6-pancakapuggalapannatti	23	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	6-pancakapuggalapannatti	23	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	6-pancakapuggalapannatti	26	đời sống tu hành trong sạch	phạm hạnh	1
+brahmacariya	6-pancakapuggalapannatti	26	đời sống tu hành trong sạch	phạm hạnh	1
+uddhacca	6-pancakapuggalapannatti	33	xao động và hối tiếc	trạo hối	2
+sampajanna	6-pancakapuggalapannatti	33	hiểu biết rõ ràng	tỉnh giác	1
+thina	6-pancakapuggalapannatti	33	uể oải và đờ đẫn	hôn trầm thụy miên	3
+sati	6-pancakapuggalapannatti	33	sự tỉnh thức	niệm	1
+abhijjha	6-pancakapuggalapannatti	33	sự thèm muốn	tham ác	3
+vicikiccha	6-pancakapuggalapannatti	33	sự hoài nghi	hoài nghi	3
+dhamma	6-pancakapuggalapannatti	33	hiện tượng	pháp	1
+dosa	6-pancakapuggalapannatti	33	sự sân hận	sân	2
+sanna	6-pancakapuggalapannatti	33	tri giác	tưởng	1
+uddhacca	6-pancakapuggalapannatti	33	xao động	trạo cử	1
+pahatabba	6-pancakapuggalapannatti	33	dứt bỏ	đoạn trừ	5
+byapada	6-pancakapuggalapannatti	33	ác ý	sân độc	3
+vitakka-vicara	6-pancakapuggalapannatti	34	có sự hướng tâm và sự duy trì tâm	hữu tầm hữu tứ	1
+upakkilesa	6-pancakapuggalapannatti	34	những thứ làm vẩn đục tâm	tùy phiền não của tâm	1
+jhana	6-pancakapuggalapannatti	34	tầng thiền thứ nhất	sơ thiền	1
+jhana	6-pancakapuggalapannatti	34	tầng thiền thứ hai	nhị thiền	1
+jhana	6-pancakapuggalapannatti	34	tầng thiền thứ ba	tam thiền	1
+jhana	6-pancakapuggalapannatti	34	tầng thiền thứ tư	tứ thiền	1
+vicara	6-pancakapuggalapannatti	34	sự duy trì tâm	tứ	1
+vitakka	6-pancakapuggalapannatti	34	sự hướng tâm	tầm	1
+piti	6-pancakapuggalapannatti	34	sự hân hoan	hỷ	1
+nivarana	6-pancakapuggalapannatti	34	chướng ngại	cái	1
+dhamma	6-pancakapuggalapannatti	34	hiện tượng	pháp	1
+sukha	6-pancakapuggalapannatti	34	hạnh phúc	lạc	1
+panna	6-pancakapuggalapannatti	34	trí tuệ	tuệ	1
+pahatabba	6-pancakapuggalapannatti	34	dứt bỏ	đoạn trừ	1
+asava	6-pancakapuggalapannatti	35	cách thực hành dẫn đến sự chấm dứt các ô nhiễm	lậu diệt tiến hành	1
+dukkhanirodhagamini	6-pancakapuggalapannatti	35	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+asavakkhaya	6-pancakapuggalapannatti	35	sự hiểu biết về sự diệt tận các ô nhiễm	lậu tận thông	1
+upakkilesa	6-pancakapuggalapannatti	35	đã lìa những thứ làm vẩn đục	đã lìa tùy phiền não	1
+asava	6-pancakapuggalapannatti	35	sự phát sinh của các ô nhiễm	lậu tập	1
+dukkha	6-pancakapuggalapannatti	35	sự phát sinh của khổ đau	khổ tập	1
+asava	6-pancakapuggalapannatti	35	sự chấm dứt các ô nhiễm	lậu diệt	1
+dukkha	6-pancakapuggalapannatti	35	sự chấm dứt khổ đau	khổ diệt	1
+dukkha	6-pancakapuggalapannatti	35	khổ đau	khổ	1
+asava	6-pancakapuggalapannatti	35	ô nhiễm	lậu	1
+angana	6-pancakapuggalapannatti	35	vết nhơ	uế nhiễm	1
+brahmacariya	6-pancakapuggalapannatti	36	đời sống tu hành trong sạch	phạm hạnh	1
+bhava	6-pancakapuggalapannatti	36	ô nhiễm hiện hữu	hữu lậu	1
+asava	6-pancakapuggalapannatti	36	ô nhiễm dục lạc	dục lậu	1
+asava	6-pancakapuggalapannatti	36	ô nhiễm vô minh	vô minh lậu	1
+nana	6-pancakapuggalapannatti	36	sự hiểu biết(?! (trực tiếp|rõ ràng|trọn vẹn|chân thật|thông suốt))	trí	1
+jati	6-pancakapuggalapannatti	36	Sự sinh	Sinh	1
+dhutanga	6-pancakapuggalapannatti	38	chỉ ăn thức ăn khất thực	thường đi bát	5
+dhutanga	6-pancakapuggalapannatti	38	chỉ ăn thức ăn khất thực	thường đi bát	3
+dhutanga	6-pancakapuggalapannatti	38	chỉ ăn thức ăn khất thực	thường đi bát	1
+sallekha	6-pancakapuggalapannatti	38	sự giảm trừ phiền não	đoạn giảm	1
+sallekha	6-pancakapuggalapannatti	38	sự giảm trừ phiền não	đoạn giảm	1
+appicchata	6-pancakapuggalapannatti	38	sự ít ước muốn	thiểu dục	1
+appicchata	6-pancakapuggalapannatti	38	sự ít ước muốn	thiểu dục	1
+santutthita	6-pancakapuggalapannatti	38	sự biết đủ	tri túc	1
+santutthita	6-pancakapuggalapannatti	38	sự biết đủ	tri túc	1
+savaka	6-pancakapuggalapannatti	38	đệ tử	thanh văn	1
+dhutanga	6-pancakapuggalapannatti	39	chỉ ăn thức ăn khất thực	thường đi bát	4
+sallekha	6-pancakapuggalapannatti	39	sự giảm trừ phiền não	đoạn giảm	1
+appicchata	6-pancakapuggalapannatti	39	sự ít ước muốn	thiểu dục	1
+santutthita	6-pancakapuggalapannatti	39	sự biết đủ	tri túc	1
+dhutanga	6-pancakapuggalapannatti	41	không nhận thức ăn dâng sau bữa	ngăn vật thực khi ngồi rồi	1
+dhutanga	6-pancakapuggalapannatti	41	ở bất cứ chỗ nào được chỉ định	ở chỗ tọa ngọa tự sắp	1
+dhutanga	6-pancakapuggalapannatti	41	chỉ ăn trong một lần ngồi	nhất tọa thực	1
+dhutanga	6-pancakapuggalapannatti	41	mặc y may từ vải bỏ đi	phấn tảo y	1
+dhutanga	6-pancakapuggalapannatti	41	chỉ ngồi không nằm	thường ngồi	1
+dhutanga	6-pancakapuggalapannatti	41	sống dưới gốc cây	ở cội cây	1
+dhutanga	6-pancakapuggalapannatti	41	sống trong rừng	thường ở rừng	1
+dhutanga	6-pancakapuggalapannatti	41	sống ngoài trời	lộ địa tọa	1
+dhutanga	6-pancakapuggalapannatti	41	chỉ dùng ba y	trì tam y	1
+sallekha	6-pancakapuggalapannatti	43	sự giảm trừ phiền não	đoạn giảm	2
+dhutanga	6-pancakapuggalapannatti	43	sống ở bãi tha ma	trủng gian tọa	9
+appicchata	6-pancakapuggalapannatti	43	sự ít ước muốn	thiểu dục	2
+santutthita	6-pancakapuggalapannatti	43	sự biết đủ	tri túc	2
+savaka	6-pancakapuggalapannatti	43	đệ tử	thanh văn	1
+sallekha	6-pancakapuggalapannatti	44	sự giảm trừ phiền não	đoạn giảm	1
+dhutanga	6-pancakapuggalapannatti	44	sống ở bãi tha ma	trủng gian tọa	4
+appicchata	6-pancakapuggalapannatti	44	sự ít ước muốn	thiểu dục	1
+santutthita	6-pancakapuggalapannatti	44	sự biết đủ	tri túc	1
+puggalapannatti	7-chakkapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+sammasambuddha	7-chakkapuggalapannatti	3	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	1
+sabbannuta	7-chakkapuggalapannatti	3	sự toàn tri	nhất thiết chủng trí	1
+bala	7-chakkapuggalapannatti	3	sức mạnh	lực	1
+sacca	7-chakkapuggalapannatti	3	(?<!là )sự thật	đế	1
+sabbannuta	7-chakkapuggalapannatti	4	sự toàn tri	nhất thiết chủng trí	1
+bala	7-chakkapuggalapannatti	4	sức mạnh	lực	1
+sacca	7-chakkapuggalapannatti	4	(?<!là )sự thật	đế	1
+savakaparami	7-chakkapuggalapannatti	5	sự toàn hảo của hàng đệ tử	thanh văn độ	1
+dukkha	7-chakkapuggalapannatti	5	khổ đau	khổ	1
+sacca	7-chakkapuggalapannatti	5	(?<!là )sự thật	đế	1
+savakaparami	7-chakkapuggalapannatti	6	sự toàn hảo của hàng đệ tử	thanh văn độ	1
+dukkha	7-chakkapuggalapannatti	6	khổ đau	khổ	1
+sacca	7-chakkapuggalapannatti	6	(?<!là )sự thật	đế	1
+anagami	7-chakkapuggalapannatti	7	không trở lại	bất lai	3
+dukkha	7-chakkapuggalapannatti	7	khổ đau	khổ	1
+sacca	7-chakkapuggalapannatti	7	(?<!là )sự thật	đế	1
+anagami	7-chakkapuggalapannatti	7	người bất lai	người không trở lại	1
+sakadagami	7-chakkapuggalapannatti	8	trở lại một lần	nhất lai	1
+sotapanna	7-chakkapuggalapannatti	8	vào dòng	dự lưu	1
+dukkha	7-chakkapuggalapannatti	8	khổ đau	khổ	1
+sacca	7-chakkapuggalapannatti	8	(?<!là )sự thật	đế	1
+puggalapannatti	8-sattakapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+dhamma	8-sattakapuggalapannatti	3	hiện tượng	pháp	1
+ottappa	8-sattakapuggalapannatti	4	sự biết ghê sợ tội lỗi	quý	1
+ottappa	8-sattakapuggalapannatti	4	sự biết ghê sợ tội lỗi	quý	1
+hiri	8-sattakapuggalapannatti	4	sự biết hổ thẹn	tàm	1
+hiri	8-sattakapuggalapannatti	4	sự biết hổ thẹn	tàm	1
+viriya	8-sattakapuggalapannatti	4	sự tinh tấn	tinh tấn	1
+viriya	8-sattakapuggalapannatti	4	sự tinh tấn	tinh tấn	1
+dhamma	8-sattakapuggalapannatti	4	hiện tượng	pháp	1
+dhamma	8-sattakapuggalapannatti	4	hiện tượng	pháp	2
+dhamma	8-sattakapuggalapannatti	4	hiện tượng	pháp	2
+saddha	8-sattakapuggalapannatti	4	niềm tin	tín	1
+saddha	8-sattakapuggalapannatti	4	Niềm tin	Tín	1
+panna	8-sattakapuggalapannatti	4	trí tuệ	tuệ	2
+ottappa	8-sattakapuggalapannatti	5	sự biết ghê sợ tội lỗi	quý	2
+hiri	8-sattakapuggalapannatti	5	sự biết hổ thẹn	tàm	2
+viriya	8-sattakapuggalapannatti	5	sự tinh tấn	tinh tấn	2
+dhamma	8-sattakapuggalapannatti	5	hiện tượng	pháp	5
+saddha	8-sattakapuggalapannatti	5	niềm tin	tín	1
+saddha	8-sattakapuggalapannatti	5	Niềm tin	Tín	1
+panna	8-sattakapuggalapannatti	5	trí tuệ	tuệ	2
+ottappa	8-sattakapuggalapannatti	6	sự biết ghê sợ tội lỗi	quý	1
+niyata	8-sattakapuggalapannatti	6	có hướng đi cố định	nhất định	1
+hiri	8-sattakapuggalapannatti	6	sự biết hổ thẹn	tàm	1
+viriya	8-sattakapuggalapannatti	6	sự tinh tấn	tinh tấn	1
+vinipata	8-sattakapuggalapannatti	6	nơi đọa lạc	đọa xứ	1
+dhamma	8-sattakapuggalapannatti	6	hiện tượng	pháp	5
+samyojana	8-sattakapuggalapannatti	6	xiềng xích	kiết sử	1
+saddha	8-sattakapuggalapannatti	6	niềm tin	tín	1
+sotapanna	8-sattakapuggalapannatti	6	vào dòng	dự lưu	1
+panna	8-sattakapuggalapannatti	6	trí tuệ	tuệ	1
+ottappa	8-sattakapuggalapannatti	7	sự biết ghê sợ tội lỗi	quý	1
+hiri	8-sattakapuggalapannatti	7	sự biết hổ thẹn	tàm	1
+sakadagami	8-sattakapuggalapannatti	7	trở lại một lần	nhất lai	1
+viriya	8-sattakapuggalapannatti	7	sự tinh tấn	tinh tấn	1
+dhamma	8-sattakapuggalapannatti	7	hiện tượng	pháp	5
+samyojana	8-sattakapuggalapannatti	7	xiềng xích	kiết sử	1
+saddha	8-sattakapuggalapannatti	7	niềm tin	tín	1
+raga	8-sattakapuggalapannatti	7	tham đắm	ái	1
+dukkha	8-sattakapuggalapannatti	7	khổ đau	khổ	1
+panna	8-sattakapuggalapannatti	7	trí tuệ	tuệ	1
+dosa	8-sattakapuggalapannatti	7	(?<!không )sân hận	sân	1
+moha	8-sattakapuggalapannatti	7	(?<!không )si mê	si	1
+orambhagiya	8-sattakapuggalapannatti	8	xiềng xích thuộc phần thấp	hạ phần kiết sử	1
+ottappa	8-sattakapuggalapannatti	8	sự biết ghê sợ tội lỗi	quý	1
+parinibbayi	8-sattakapuggalapannatti	8	nhập Niết-bàn trọn vẹn	viên tịch	1
+hiri	8-sattakapuggalapannatti	8	sự biết hổ thẹn	tàm	1
+viriya	8-sattakapuggalapannatti	8	sự tinh tấn	tinh tấn	1
+dhamma	8-sattakapuggalapannatti	8	hiện tượng	pháp	5
+saddha	8-sattakapuggalapannatti	8	niềm tin	tín	1
+panna	8-sattakapuggalapannatti	8	trí tuệ	tuệ	1
+pannavimutti	8-sattakapuggalapannatti	9	sự giải thoát nhờ trí tuệ	tuệ giải thoát	1
+ottappa	8-sattakapuggalapannatti	9	sự biết ghê sợ tội lỗi	quý	1
+cetovimutti	8-sattakapuggalapannatti	9	sự giải thoát của tâm	tâm giải thoát	1
+hiri	8-sattakapuggalapannatti	9	sự biết hổ thẹn	tàm	1
+sacchikiriya	8-sattakapuggalapannatti	9	chứng nghiệm	tác chứng	1
+viriya	8-sattakapuggalapannatti	9	sự tinh tấn	tinh tấn	1
+dhamma	8-sattakapuggalapannatti	9	hiện tượng	pháp	5
+saddha	8-sattakapuggalapannatti	9	niềm tin	tín	1
+panna	8-sattakapuggalapannatti	9	trí tuệ	tuệ	1
+asava	8-sattakapuggalapannatti	9	ô nhiễm	lậu	2
+ubhatobhagavimutta	8-sattakapuggalapannatti	11	được giải thoát theo cả hai cách	câu giải thoát	2
+vimokkha	8-sattakapuggalapannatti	11	sự giải thoát	giải thoát	1
+panna	8-sattakapuggalapannatti	11	trí tuệ	tuệ	1
+asava	8-sattakapuggalapannatti	11	ô nhiễm	lậu	1
+saddhavimutta	8-sattakapuggalapannatti	13	được giải thoát nhờ niềm tin	tín giải	1
+pannavimutta	8-sattakapuggalapannatti	13	được giải thoát nhờ trí tuệ	tuệ giải thoát	1
+kayasakkhi	8-sattakapuggalapannatti	13	chứng nghiệm bằng thân	thân chứng	1
+ditthippatta	8-sattakapuggalapannatti	13	đạt đến quan điểm	kiến chí	1
+dhammanusari	8-sattakapuggalapannatti	13	đi theo Giáo Pháp	tùy pháp hành	1
+phaletthita	8-sattakapuggalapannatti	15	đã đứng vững trong thành quả	đình trụ bậc quả	1
+saddhavimutta	8-sattakapuggalapannatti	15	được giải thoát nhờ niềm tin	tín giải	1
+sacchikiriya	8-sattakapuggalapannatti	15	tự mình chứng nghiệm	tác chứng	2
+indriya	8-sattakapuggalapannatti	15	năng lực niềm tin	tín quyền	1
+magga	8-sattakapuggalapannatti	15	con đường cao quý	thánh đạo	1
+saddhanusari	8-sattakapuggalapannatti	15	đi theo niềm tin	tùy tín hành	3
+phala	8-sattakapuggalapannatti	15	thành quả	quả	2
+saddha	8-sattakapuggalapannatti	15	niềm tin	tín	2
+sotapatti	8-sattakapuggalapannatti	15	vào dòng	dự lưu	2
+puggalapannatti	9-atthakapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+sacchikiriya	9-atthakapuggalapannatti	3	tự mình chứng nghiệm	tác chứng	4
+samangi	9-atthakapuggalapannatti	3	có được con đường	tề toàn đạo	1
+samangi	9-atthakapuggalapannatti	3	có được con đường	tề toàn đạo	1
+samangi	9-atthakapuggalapannatti	3	có được thành quả	tề toàn quả	1
+samangi	9-atthakapuggalapannatti	3	có được thành quả	tề toàn quả	1
+sakadagami	9-atthakapuggalapannatti	3	trở lại một lần	nhất lai	2
+anagami	9-atthakapuggalapannatti	3	không trở lại	bất lai	2
+phala	9-atthakapuggalapannatti	3	thành quả	quả	4
+sotapatti	9-atthakapuggalapannatti	3	vào dòng	dự lưu	2
+puggalapannatti	10-navakapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+sammasambuddha	10-navakapuggalapannatti	3	Tự Giác Ngộ Hoàn Toàn	Chánh Đẳng Chánh Giác	2
+sabbannuta	10-navakapuggalapannatti	3	sự toàn tri	nhất thiết chủng trí	1
+bala	10-navakapuggalapannatti	3	sức mạnh	lực	1
+sacca	10-navakapuggalapannatti	3	(?<!là )sự thật	đế	1
+sabbannuta	10-navakapuggalapannatti	4	sự toàn tri	nhất thiết chủng trí	1
+bala	10-navakapuggalapannatti	4	sức mạnh	lực	1
+sacca	10-navakapuggalapannatti	4	(?<!là )sự thật	đế	1
+ubhatobhagavimutta	10-navakapuggalapannatti	5	được giải thoát theo cả hai cách	câu giải thoát	2
+vimokkha	10-navakapuggalapannatti	5	sự giải thoát	giải thoát	1
+panna	10-navakapuggalapannatti	5	trí tuệ	tuệ	1
+asava	10-navakapuggalapannatti	5	ô nhiễm	lậu	1
+pannavimutta	10-navakapuggalapannatti	6	được giải thoát nhờ trí tuệ	tuệ giải thoát	2
+vimokkha	10-navakapuggalapannatti	6	sự giải thoát	giải thoát	1
+panna	10-navakapuggalapannatti	6	trí tuệ	tuệ	1
+asava	10-navakapuggalapannatti	6	ô nhiễm	lậu	1
+kayasakkhi	10-navakapuggalapannatti	7	chứng nghiệm bằng thân	thân chứng	2
+vimokkha	10-navakapuggalapannatti	7	sự giải thoát	giải thoát	1
+panna	10-navakapuggalapannatti	7	trí tuệ	tuệ	1
+asava	10-navakapuggalapannatti	7	ô nhiễm	lậu	1
+dukkhanirodhagamini	10-navakapuggalapannatti	8	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+ditthippatta	10-navakapuggalapannatti	8	đạt đến quan điểm	kiến chí	2
+dukkha	10-navakapuggalapannatti	8	khổ đau	khổ	1
+panna	10-navakapuggalapannatti	8	trí tuệ	tuệ	2
+asava	10-navakapuggalapannatti	8	ô nhiễm	lậu	1
+dukkhanirodhagamini	10-navakapuggalapannatti	9	cách thực hành dẫn đến sự chấm dứt khổ đau	khổ diệt tiến hành	1
+saddhavimutta	10-navakapuggalapannatti	9	được giải thoát nhờ niềm tin	tín giải	2
+ditthippatta	10-navakapuggalapannatti	9	đạt đến quan điểm	kiến chí	1
+dukkha	10-navakapuggalapannatti	9	khổ đau	khổ	1
+panna	10-navakapuggalapannatti	9	trí tuệ	tuệ	2
+asava	10-navakapuggalapannatti	9	ô nhiễm	lậu	1
+phaletthita	10-navakapuggalapannatti	10	đã đứng vững trong thành quả	đình trụ bậc quả	1
+sacchikiriya	10-navakapuggalapannatti	10	tự mình chứng nghiệm	tác chứng	2
+magga	10-navakapuggalapannatti	10	con đường cao quý	thánh đạo	1
+ditthippatta	10-navakapuggalapannatti	10	đạt đến quan điểm	kiến chí	1
+dhammanusari	10-navakapuggalapannatti	10	đi theo Giáo Pháp	tùy pháp hành	3
+indriya	10-navakapuggalapannatti	10	năng lực trí tuệ	tuệ quyền	1
+phala	10-navakapuggalapannatti	10	thành quả	quả	2
+sotapatti	10-navakapuggalapannatti	10	vào dòng	dự lưu	2
+panna	10-navakapuggalapannatti	10	trí tuệ	tuệ	2
+phaletthita	10-navakapuggalapannatti	11	đã đứng vững trong thành quả	đình trụ bậc quả	1
+saddhavimutta	10-navakapuggalapannatti	11	được giải thoát nhờ niềm tin	tín giải	1
+sacchikiriya	10-navakapuggalapannatti	11	tự mình chứng nghiệm	tác chứng	2
+indriya	10-navakapuggalapannatti	11	năng lực niềm tin	tín quyền	1
+magga	10-navakapuggalapannatti	11	con đường cao quý	thánh đạo	1
+saddhanusari	10-navakapuggalapannatti	11	đi theo niềm tin	tùy tín hành	3
+phala	10-navakapuggalapannatti	11	thành quả	quả	2
+saddha	10-navakapuggalapannatti	11	niềm tin	tín	2
+sotapatti	10-navakapuggalapannatti	11	vào dòng	dự lưu	2
+puggalapannatti	11-dasakapuggalapannatti	1	Định danh các hạng người theo	Nhân chế định theo	1
+kolankola	11-dasakapuggalapannatti	3	đi từ gia đình này sang gia đình khác	gia gia	1
+sattakkhattuparama	11-dasakapuggalapannatti	3	tái sinh tối đa bảy lần	thất lai	1
+ekabiji	11-dasakapuggalapannatti	3	có một hạt giống	nhất chủng	1
+sakadagami	11-dasakapuggalapannatti	3	trở lại một lần	nhất lai	1
+asankharaparinibbayi	11-dasakapuggalapannatti	4	nhập Niết-bàn trọn vẹn không có sự thúc đẩy	vô hành Bát-niết-bàn	1
+upahaccaparinibbayi	11-dasakapuggalapannatti	4	nhập Niết-bàn trọn vẹn khi gần mạng chung	sinh Bát-niết-bàn	1
+antaraparinibbayi	11-dasakapuggalapannatti	4	nhập Niết-bàn trọn vẹn trong khoảng giữa	trung gian Bát-niết-bàn	1
+sasankharaparinibbayi	11-dasakapuggalapannatti	4	nhập Niết-bàn trọn vẹn có sự thúc đẩy	hữu hành Bát-niết-bàn	1
+uddhamsota	11-dasakapuggalapannatti	4	theo dòng đi lên đến cõi Sắc Cứu Cánh	thượng lưu Sắc Cứu Cánh	1
+puggalapannatti	11-dasakapuggalapannatti	5	Sự định danh về các hạng người	Nhân chế định	1
+puggalapannatti	11-dasakapuggalapannatti	7	Bộ “Định danh các hạng người”	Bộ Nhân Chế Định	1

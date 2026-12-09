@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 17360 10:42:17 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes --env testing 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-p
+[locked.py] waiting for the lock (60s): 14776 10:43:16 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env prod --only durch
+send   pi-4-vietnamese-plain
+         POST /v2/editions/<edition>/footnotes  (126)
+           126 footnotes read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

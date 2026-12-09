@@ -1,0 +1,8 @@
+[locked.py] waiting for the lock (0s): 14588 10:22:07 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env testing
+edition id from the frontmatter (checked on this environment)
+testing yEsNJL4vaB0HrChdMCNKh: live 181790 chars, 226 segments; note 159707 chars, 226 segments
+lines 537 -> 537, to replace 415; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/415
+  sent 400/415
+sent 415 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 22384 11:03:34 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --env prod
+[locked.py] waiting for the lock (60s): 12992 11:04:14 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain-subtitle.md --env prod --y
+send   pi-4-vietnamese-plain
+         sync toc on yEsNJL4vaB0HrChdMCNKh  (delete what differs, post what is missing)
+           toc 2KH4Sb7dulrtcHRf3lF5F (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

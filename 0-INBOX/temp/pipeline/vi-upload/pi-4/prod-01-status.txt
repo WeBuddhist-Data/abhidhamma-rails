@@ -1,0 +1,12 @@
+[locked.py] waiting for the lock (0s): 1996 10:51:45 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env prod
+
+2 notes on prod:
+  details-changed           1   -> update --only details
+  new                       1   -> push
+  resegment-needed          1   -> replace (developer only if linked)
+
+details-changed, resegment-needed        pi-4-vietnamese-plain
+                                          details-changed: differs: title
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (226 -> 226 segments)
+new                                      pi-4-vietnamese-plain-subtitle
+                                          new: not on prod

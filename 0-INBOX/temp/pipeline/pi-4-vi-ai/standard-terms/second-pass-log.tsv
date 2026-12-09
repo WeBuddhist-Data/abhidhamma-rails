@@ -1,0 +1,31 @@
+rule	file	line	old	new	count
+nimitta	3-dukapuggalapannatti	27	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	3-dukapuggalapannatti	27	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	3-dukapuggalapannatti	27	bằng nhãn	bằng mắt	1
+A10-indriya-plain	3-dukapuggalapannatti	27	bằng nhĩ	bằng tai	1
+A10-indriya-plain	3-dukapuggalapannatti	27	bằng tỷ	bằng mũi	1
+santutthita	3-dukapuggalapannatti	29	sự không biết đủ	sự không tri túc	1
+A8-pariyutthana	3-dukapuggalapannatti	33	triền của (dục ái|phẫn nhuế|mạn|kiến|hoài nghi|hữu ái|vô minh)	\1 triền	1
+nimitta	3-dukapuggalapannatti	67	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	3-dukapuggalapannatti	67	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	3-dukapuggalapannatti	67	bằng nhãn	bằng mắt	1
+A10-indriya-plain	3-dukapuggalapannatti	67	bằng nhĩ	bằng tai	1
+A10-indriya-plain	3-dukapuggalapannatti	67	bằng tỷ	bằng mũi	1
+santutthita	3-dukapuggalapannatti	69	là sự biết đủ	là tri túc	1
+dhammadesana	4-tikapuggalapannatti	16	việc thuyết giảng Giáo Pháp	việc thuyết pháp	1
+gilanapaccayabhesajja	4-tikapuggalapannatti	60	thuốc men và vật dụng chữa bệnh	y dược	1
+gilanapaccayabhesajja	4-tikapuggalapannatti	61	thuốc men và vật dụng chữa bệnh	y dược	1
+gilanapaccayabhesajja	4-tikapuggalapannatti	65	thuốc men và vật dụng chữa bệnh	y dược	1
+gilanapaccayabhesajja	4-tikapuggalapannatti	66	thuốc men và vật dụng chữa bệnh	y dược	1
+abyapada	5-catukkapuggalapannatti	17	người khác không có sân độc	người khác vô sân độc	1
+santutthita	5-catukkapuggalapannatti	168	biết đủ	tri túc	2
+nimitta	5-catukkapuggalapannatti	170	dấu hiệu tổng quát	tướng chung	2
+A10-indriya-plain	5-catukkapuggalapannatti	170	bằng thiệt	bằng lưỡi	1
+A10-indriya-plain	5-catukkapuggalapannatti	170	bằng nhãn	bằng mắt	1
+A10-indriya-plain	5-catukkapuggalapannatti	170	bằng nhĩ	bằng tai	1
+A10-indriya-plain	5-catukkapuggalapannatti	170	bằng tỷ	bằng mũi	1
+kammannata	5-catukkapuggalapannatti	176	dễ vận dụng	thích dụng	1
+kammannata	5-catukkapuggalapannatti	178	dễ vận dụng	thích dụng	1
+kammannata	5-catukkapuggalapannatti	180	dễ vận dụng	thích dụng	1
+gilanapaccayabhesajja	6-pancakapuggalapannatti	8	thuốc men và vật dụng chữa bệnh	y dược	1
+kammannata	6-pancakapuggalapannatti	35	dễ vận dụng	thích dụng	1

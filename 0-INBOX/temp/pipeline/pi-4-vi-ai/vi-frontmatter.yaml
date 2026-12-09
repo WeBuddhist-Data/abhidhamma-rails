@@ -1,5 +1,5 @@
 ---
-title: Định danh các hạng người - tiếng Việt phổ thông
+title: Bộ Nhân Chế Định - tiếng Việt phổ thông
 translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
 source_title: Puggalapaññattipāḷi
 root_text: 1-SOURCES/Text/pi-4.md
@@ -24,6 +24,7 @@ senses: AI_translation/vietnamese/pi-4-pali-word-vietnamese-senses-plain.md
 segment_ids: "^T-1 … ^4-209 (250 blocks, matching the source)"
 chapters: preamble + Mātikā + 10 niddesas (Ekaka … Dasaka puggalapaññatti)
 split_chapters: AI_translation/vietnamese/pi-4-vietnamese-plain-rails_split_chapters
+revised: "2026-12-05: standard Buddhist terms throughout (term list collected at term level from the Tịnh Sự translation, modern spelling, common terms where his are unusual; approved by the user 2026-12-04; 0-INBOX/temp/pipeline/vi-standard-terms/, applied by pi-4-vi-ai/standard-terms/apply_standard_vi.py)"
 generated: 2026-11-21
 status: draft
 ---

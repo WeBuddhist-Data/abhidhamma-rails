@@ -1,0 +1,15 @@
+send   pi-4-vietnamese-plain-subtitle
+         POST /v2/texts  (Bộ Nhân Chế Định - tiếng Việt phổ thông , translation_of 4kOhGtTywx0WlV69cILgC)
+           text 5M8EbGC9aIdsGfiKNr7JB (frontmatter: text_id written)
+         POST /v2/texts/<text>/editions  (158867 chars, 1195 segments)
+           edition 2w5DLugc3lFgweQiV4GeO, 1195 segments read back (frontmatter: edition_id written)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+           toc dgiBDT5hxvDM95mHj62ng (frontmatter: toc_id written)
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+         POST /v2/editions/<edition>/footnotes  (126)
+           126 footnotes read back
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+           1195 pairs read back (frontmatter: aligned_to_edition_id written)
+
+translation push on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

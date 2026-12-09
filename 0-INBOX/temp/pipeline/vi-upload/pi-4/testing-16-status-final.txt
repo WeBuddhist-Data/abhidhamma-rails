@@ -1,0 +1,9 @@
+[locked.py] waiting for the lock (0s): 13896 10:45:55 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env prod --send --co
+[locked.py] waiting for the lock (60s): 13896 10:45:55 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env prod --send --co
+[locked.py] waiting for the lock (120s): 13896 10:45:55 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env prod --send --co
+[locked.py] waiting for the lock (180s): 15012 10:48:35 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain-subtitle.md --env prod --y
+[locked.py] waiting for the lock (240s): 4884 10:49:36 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain-subtitle.md --env testing -
+[locked.py] waiting for the lock (300s): 12544 10:50:53 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain-subtitle.md --env prod
+
+2 notes on testing:
+  ok                        2

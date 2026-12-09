@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 10752 11:02:05 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env prod --yes --confirm prod 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidham
+plan   pi-4-vietnamese-plain
+         POST /v2/editions/<edition>/durchens  (11)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

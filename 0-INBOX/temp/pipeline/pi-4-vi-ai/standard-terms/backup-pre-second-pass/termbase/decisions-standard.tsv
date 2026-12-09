@@ -1,0 +1,504 @@
+# pi-4 Vietnamese plain termbase: approved standard Buddhist terms (standard terms 2026-12-04; vi-standard-terms/standard-terms-proposed.tsv + APPROVED.md). Made by ../standard-terms/apply_standard_tb.py. Only the Buddhist-term part of each rendering changes; senses that already had a decision are changed in decisions.tsv / decisions-user.tsv / decisions-review.tsv instead.
+puggala|0	nhân	standard terms 2026-12-04: hand
+vimutto|0	giải	standard terms 2026-12-04: hand
+vimokkhe|0	giải thoát	standard terms 2026-12-04: vimokkha
+āsavā|0	lậu	standard terms 2026-12-04: carry-pi-2
+samaya|0	thời	standard terms 2026-12-04: hand
+paññāya|0	tuệ	standard terms 2026-12-04: carry-pi-2
+ariya|0	thánh	standard terms 2026-12-04: carry-pi-2
+pamādaṃ|0	phóng dật	standard terms 2026-12-04: pamada
+sahagatānaṃ|0	câu hành	standard terms 2026-12-04: sahagata
+rūpasahagatānaṃ|0	câu hành với sắc	standard terms 2026-12-04: rupa,sahagata
+rūpa|2	sắc	standard terms 2026-12-04: carry-pi-3
+rūpa|3	sắc	standard terms 2026-12-04: carry-pi-3
+lābhī samāpattīnaṃ|0	có được nhập thiền	standard terms 2026-12-04: samapatti
+samāpattīnaṃ|0	nhập thiền	standard terms 2026-12-04: carry-pi-2
+kuppa|0	di động	standard terms 2026-12-04: hand
+yadicchakaṃ|0	nhập thiền nào mình muốn	standard terms 2026-12-04: hand
+akuppa|0	bất di động	standard terms 2026-12-04: hand
+parihāna|0	suy đồi	standard terms 2026-12-04: hand
+cetanā|0	tư	standard terms 2026-12-04: carry-pi-3
+anurakkhaṇā|0	ưng hộ	standard terms 2026-12-04: hand
+pahānāya|0	đoạn trừ	standard terms 2026-12-04: carry-pi-2
+saṃyojanāni|0	kiết sử	standard terms 2026-12-04: carry-pi-2
+puthujjano|0	phàm phu	standard terms 2026-12-04: carry-pi-2
+bhū|0	chuyển	standard terms 2026-12-04: hand
+gotra|0	tộc	standard terms 2026-12-04: hand
+bhaya|0	sợ	standard terms 2026-12-04: hand
+sekkhā|0	người hữu học	standard terms 2026-12-04: sekkha
+uparatā|0	chừa bỏ	standard terms 2026-12-04: hand
+uparato|0	chừa bỏ	standard terms 2026-12-04: hand
+niyāmaṃ|0	quyết định	standard terms 2026-12-04: carry-pi-2
+duppaññā|0	kém tuệ	standard terms 2026-12-04: carry-pi-2
+āgamano|0	đắc chứng	standard terms 2026-12-04: hand
+abhabba|0	không đáng	standard terms 2026-12-04: hand
+kusalesu dhammesu|0	pháp thiện	standard terms 2026-12-04: carry-pi-2
+paññā|0	tuệ	standard terms 2026-12-04: carry-pi-3
+chandikā|0	có dục	standard terms 2026-12-04: carry-pi-2
+bhabba|0	thích hợp	standard terms 2026-12-04: hand
+paññavanto|0	có tuệ	standard terms 2026-12-04: carry-pi-1
+ānantarikā|0	phạm nghiệp vô gián	standard terms 2026-12-04: anantarika
+diṭṭhikā|0	có kiến	standard terms 2026-12-04: ditthi
+micchā|0	tà	standard terms 2026-12-04: carry-pi-2
+micchādiṭṭhikā|0	có tà kiến	standard terms 2026-12-04: carry-pi-2
+ṭhitā|0	đình trụ	standard terms 2026-12-04: hand
+phala|0	quả	standard terms 2026-12-04: carry-pi-2
+magga|0	đạo	standard terms 2026-12-04: carry-pi-3
+samaṅgino puggalā|0	người tề toàn	standard terms 2026-12-04: hand
+samaṅgino|0	tề toàn	standard terms 2026-12-04: hand
+sīsī|0	lậu mạng đồng tận	standard terms 2026-12-04: hand
+sama|0	đồng	standard terms 2026-12-04: hand
+āsava|0	lậu	standard terms 2026-12-04: carry-pi-3
+sotāpattiphala|0	quả dự lưu	standard terms 2026-12-04: phala,sotapatti
+sacchikiriyāya paṭipanno|0	đang thực hành để tác chứng	standard terms 2026-12-04: sacchikiriya
+sacchikiriyāya|0	tác chứng	standard terms 2026-12-04: carry-pi-2
+phalasacchikiriyāya|0	tác chứng quả	standard terms 2026-12-04: phala,sacchikiriya
+sacchikaroti|0	tác chứng	standard terms 2026-12-04: sacchikiriya
+ṭhita|0	đắc khi kiếp hoại lửa	standard terms 2026-12-04: hand
+sotāpatti|0	dự lưu	standard terms 2026-12-04: sotapatti
+asekkho|0	người vô học	standard terms 2026-12-04: sekkha
+sekkho|0	người hữu học	standard terms 2026-12-04: sekkha
+vijjo|0	minh	standard terms 2026-12-04: hand
+abhiñño|0	thông	standard terms 2026-12-04: hand
+sabbaññutaṃ|0	nhất thiết chủng trí	standard terms 2026-12-04: sabbannuta
+sammā|0	Chánh	standard terms 2026-12-04: carry-pi-3
+sammā|1	chánh	standard terms 2026-12-04: carry-pi-3
+balesu|0	lực	standard terms 2026-12-04: bala
+saccāni|0	đế	standard terms 2026-12-04: carry-pi-3
+bhāga|0	câu	standard terms 2026-12-04: hand
+kāyasakkhī|0	người thân chứng	standard terms 2026-12-04: kayasakkhi
+nirodho|0	diệt	standard terms 2026-12-04: hand
+dukkhanirodho|0	khổ diệt	standard terms 2026-12-04: carry-pi-2
+samudayo|0	tập	standard terms 2026-12-04: carry-pi-2
+dukkhasamudayo|0	khổ tập	standard terms 2026-12-04: carry-pi-2
+paṭipadā|0	tiến hành	standard terms 2026-12-04: hand
+gāminī paṭipadā|0	tiến hành	standard terms 2026-12-04: hand
+dukkha|0	khổ	standard terms 2026-12-04: carry-pi-3
+diṭṭhi|0	kiến	standard terms 2026-12-04: carry-pi-2
+pattassa|0	chí	standard terms 2026-12-04: hand
+saddhāvimutto|0	người tín giải	standard terms 2026-12-04: saddhavimutta
+ṭhito|0	đình trụ	standard terms 2026-12-04: hand
+indriyaṃ|0	quyền	standard terms 2026-12-04: carry-pi-2
+anusārī|0	tùy … hành	standard terms 2026-12-04: hand
+ariyamaggaṃ|0	thánh đạo	standard terms 2026-12-04: magga
+maggaṃ|0	đạo	standard terms 2026-12-04: hand
+sacchikiriyāya paṭipannassa|0	đang thực hành để tác chứng	standard terms 2026-12-04: sacchikiriya
+dhamma|1	pháp	standard terms 2026-12-04: carry-pi-3
+dhamma|3	pháp	standard terms 2026-12-04: carry-pi-3
+saddhānusārī|0	người tùy tín hành	standard terms 2026-12-04: saddhanusari
+dukkhassantaṃ|0	tận cùng của khổ	standard terms 2026-12-04: dukkha
+saṃyojanānaṃ|0	kiết sử	standard terms 2026-12-04: samyojana
+vinipātadhammo|0	phải rơi vào đọa xứ	standard terms 2026-12-04: vinipata
+sotāpanno|0	bậc dự lưu	standard terms 2026-12-04: sotapanna
+dukkhassa|0	khổ	standard terms 2026-12-04: dukkha
+dukkhassa|1	khổ	standard terms 2026-12-04: carry-pi-2
+kola|0	gia	standard terms 2026-12-04: hand
+bījī|0	chủng	standard terms 2026-12-04: hand
+eka|0	nhất	standard terms 2026-12-04: hand
+mohānaṃ|0	si	standard terms 2026-12-04: moha
+dosa|0	sân	standard terms 2026-12-04: carry-pi-2
+sakadāgāmī|0	bậc nhất lai	standard terms 2026-12-04: sakadagami
+parinibbāyī|0	viên tịch	standard terms 2026-12-04: parinibbayi
+orambhāgiyānaṃ saṃyojanānaṃ|0	hạ phần kiết sử	standard terms 2026-12-04: orambhagiya
+anāgāmī|0	bậc bất lai	standard terms 2026-12-04: anagami
+upariṭṭhimānaṃ saṃyojanānaṃ|0	kiết sử cao hơn	standard terms 2026-12-04: samyojana
+antarā|0	trung gian	standard terms 2026-12-04: hand
+saṅkhāra|1	hành	standard terms 2026-12-04: carry-pi-3
+akaniṭṭha|0	Sắc Cứu Cánh	standard terms 2026-12-04: hand
+byāpādānaṃ|0	sân độc	standard terms 2026-12-04: carry-pi-1
+sakadāgāmi|0	nhất lai	standard terms 2026-12-04: carry-pi-2
+kāma|0	dục	standard terms 2026-12-04: carry-pi-3
+anāgāmi|0	bất lai	standard terms 2026-12-04: carry-pi-2
+māna|0	mạn	standard terms 2026-12-04: mana
+uddhacca|0	trạo cử	standard terms 2026-12-04: uddhacca
+kodho|0	phẫn nộ	standard terms 2026-12-04: kodha
+upanayhanā|0	sự khởi kiết hận	standard terms 2026-12-04: upanaha
+upanāho|0	kiết hận	standard terms 2026-12-04: carry-pi-2
+makkho|0	vong ân	standard terms 2026-12-04: makkha
+paḷāso|0	ỷ bằng	standard terms 2026-12-04: carry-pi-2
+issāyitattaṃ|0	trạng thái khởi tật đố	standard terms 2026-12-04: issa
+issā|0	tật đố	standard terms 2026-12-04: carry-pi-1
+issāyanā|0	sự khởi tật đố	standard terms 2026-12-04: carry-pi-2
+maccharāyitattaṃ|0	trạng thái khởi lận sắt	standard terms 2026-12-04: macchariya
+macchariyaṃ|0	lận sắt	standard terms 2026-12-04: carry-pi-2
+sāṭheyyaṃ|0	sự khoe khoang	standard terms 2026-12-04: carry-pi-2
+māyā|0	ngụy kế	standard terms 2026-12-04: maya
+māyāvitā|0	tính ngụy kế	standard terms 2026-12-04: maya
+duccaritaṃ|0	ác hạnh	standard terms 2026-12-04: carry-pi-2
+vuccati ahirikaṃ|0	được gọi là vô tàm	standard terms 2026-12-04: hiri
+hiriko|0	tàm	standard terms 2026-12-04: hand
+samāpattiyā|1	nhập thiền	standard terms 2026-12-04: samapatti
+ahirikaṃ|0	vô tàm	standard terms 2026-12-04: carry-pi-2
+akusalānaṃ dhammānaṃ|0	pháp … bất thiện	standard terms 2026-12-04: carry-pi-2
+vuccati anottappaṃ|0	được gọi là vô quý	standard terms 2026-12-04: ottappa
+anottappaṃ|0	vô quý	standard terms 2026-12-04: carry-pi-2
+vaco|0	giáo	standard terms 2026-12-04: hand
+dubbaco|0	người nan giáo	standard terms 2026-12-04: dovacassata
+dovacassatā|0	nan giáo	standard terms 2026-12-04: carry-pi-1
+mitto|0	hữu	standard terms 2026-12-04: hand
+sutā|0	đa văn	standard terms 2026-12-04: hand
+maccharino|0	lận sắt	standard terms 2026-12-04: carry-pi-2
+dvāro|0	môn quyền	standard terms 2026-12-04: hand
+sotena|0	nhĩ	standard terms 2026-12-04: carry-pi-2
+cakkhunā|0	nhãn	standard terms 2026-12-04: carry-pi-2
+cakkhundriyaṃ|0	nhãn quyền	standard terms 2026-12-04: carry-pi-2
+indriyānaṃ|0	quyền	standard terms 2026-12-04: carry-pi-2
+indriyaṃ asaṃvutaṃ|0	quyền … không được thu thúc	standard terms 2026-12-04: carry-pi-2
+aguttadvāratāya|0	sự không thu thúc môn quyền	standard terms 2026-12-04: aguttadvarata
+rūpaṃ|0	sắc	standard terms 2026-12-04: carry-pi-2
+gutta|0	thu thúc	standard terms 2026-12-04: carry-pi-2
+guttadvāro|0	thu thúc môn quyền	standard terms 2026-12-04: hand
+abhijjhā|0	tham ác	standard terms 2026-12-04: carry-pi-2
+dhammaṃ|1	pháp	standard terms 2026-12-04: carry-pi-2
+manindriyaṃ|0	ý quyền	standard terms 2026-12-04: carry-pi-2
+ghānena|0	tỷ	standard terms 2026-12-04: carry-pi-2
+domanassā|0	ưu	standard terms 2026-12-04: carry-pi-2
+indriyesu|0	quyền	standard terms 2026-12-04: carry-pi-1
+gandhaṃ|0	hương	standard terms 2026-12-04: carry-pi-2
+saddaṃ|0	thanh	standard terms 2026-12-04: carry-pi-2
+jivhāya|0	thiệt	standard terms 2026-12-04: carry-pi-2
+phoṭṭhabbaṃ|0	xúc	standard terms 2026-12-04: carry-pi-2
+akusalā dhammā|0	pháp … bất thiện	standard terms 2026-12-04: dhamma
+bhojane|0	thực	standard terms 2026-12-04: carry-pi-2
+madāya|0	say	standard terms 2026-12-04: mada
+matta|0	độ	standard terms 2026-12-04: hand
+bhojane mattaññū|0	tri độ thực	standard terms 2026-12-04: mattannuta
+muṭṭhassaccaṃ|0	thất niệm	standard terms 2026-12-04: carry-pi-2
+vuccati asampajaññaṃ|0	được gọi là sự thiếu tỉnh giác	standard terms 2026-12-04: sampajanna
+ogho|0	bộc lưu	standard terms 2026-12-04: carry-pi-2
+ñāṇaṃ|0	tri	standard terms 2026-12-04: hand
+asampajaññaṃ|0	sự thiếu tỉnh giác	standard terms 2026-12-04: carry-pi-2
+pariyuṭṭhānaṃ|0	triền	standard terms 2026-12-04: carry-pi-2
+mūlaṃ|0	căn	standard terms 2026-12-04: carry-pi-2
+anusayo|0	tùy miên	standard terms 2026-12-04: carry-pi-2
+vuccati sīlavipatti|0	được gọi là giới lụy	standard terms 2026-12-04: sila
+vipanno|0	lụy	standard terms 2026-12-04: hand
+vipatti|0	lụy	standard terms 2026-12-04: carry-pi-2
+sīlavipatti|0	giới lụy	standard terms 2026-12-04: sila
+sīla|0	giới	standard terms 2026-12-04: carry-pi-1
+vuccati diṭṭhivipatti|0	được gọi là kiến lụy	standard terms 2026-12-04: ditthivipatti
+parāmāso|0	khinh thị	standard terms 2026-12-04: carry-pi-2
+diṭṭhivipatti|0	kiến lụy	standard terms 2026-12-04: carry-pi-2
+saṃyojanaṃ|0	kiết sử	standard terms 2026-12-04: carry-pi-2
+sacchikatvā|0	tác chứng	standard terms 2026-12-04: carry-pi-2
+maggo|0	đạo	standard terms 2026-12-04: carry-pi-3
+vipariyāsa|0	điên đảo	standard terms 2026-12-04: vipariyasa
+micchādiṭṭhi|0	tà kiến	standard terms 2026-12-04: carry-pi-2
+saṃyojano|0	kiết sử	standard terms 2026-12-04: samyojana
+ajjhatta|0	nội phần	standard terms 2026-12-04: ajjhatta
+orambhāgiyāni saṃyojanāni|0	hạ phần kiết sử	standard terms 2026-12-04: orambhagiya
+uddhambhāgiyāni saṃyojanāni|0	thượng phần kiết sử	standard terms 2026-12-04: uddhambhagiya
+bahiddhā|0	ngoại phần	standard terms 2026-12-04: carry-pi-3
+akkodhano|0	người không phẫn nộ	standard terms 2026-12-04: kodha
+anissukī|0	người không tật đố	standard terms 2026-12-04: issa
+amaccharī|0	người không lận sắt	standard terms 2026-12-04: macchariya
+maccharāyanā|0	sự khởi lận sắt	standard terms 2026-12-04: carry-pi-2
+hirimā|0	người có tàm	standard terms 2026-12-04: hiri
+vuccati mattaññutā|0	được gọi là tri độ	standard terms 2026-12-04: hand
+vedanaṃ|0	thọ	standard terms 2026-12-04: carry-pi-2
+brahma|0	phạm	standard terms 2026-12-04: hand
+brahmacariya|0	phạm hạnh	standard terms 2026-12-04: carry-pi-1
+cariya|0	hạnh	standard terms 2026-12-04: hand
+balaṃ|0	lực	standard terms 2026-12-04: carry-pi-2
+vuccati sampajaññaṃ|0	được gọi là tỉnh giác	standard terms 2026-12-04: sampajanna
+vipassanā|0	quán	standard terms 2026-12-04: carry-pi-2
+vicayo|0	trạch	standard terms 2026-12-04: carry-pi-2
+amoho|0	vô si	standard terms 2026-12-04: carry-pi-2
+sampanno|0	đầy đủ	standard terms 2026-12-04: hand
+sampadā|0	đầy đủ	standard terms 2026-12-04: carry-pi-1
+sīlasampadā|0	đầy đủ giới	standard terms 2026-12-04: sila
+vuccati sīlasampadā|0	được gọi là đầy đủ giới	standard terms 2026-12-04: sila
+diṭṭhisampadā|0	đầy đủ kiến thức	standard terms 2026-12-04: ditthisampada
+vuccati diṭṭhisampadā|0	được gọi là đầy đủ kiến thức	standard terms 2026-12-04: ditthisampada
+puggalānaṃ āsavā|0	lậu của … hạng người	standard terms 2026-12-04: asava
+sāvakā|0	thanh văn	standard terms 2026-12-04: carry-pi-2
+anāsavaṃ|0	không còn lậu	standard terms 2026-12-04: carry-pi-2
+vimuttiṃ|0	giải thoát	standard terms 2026-12-04: carry-pi-2
+paññāvimuttiṃ|0	tuệ giải thoát	standard terms 2026-12-04: pannavimutti
+cetovimuttiṃ|0	tâm giải thoát	standard terms 2026-12-04: carry-pi-2
+cetovimuttiṃ paññāvimuttiṃ|0	tâm giải thoát tuệ giải thoát	standard terms 2026-12-04: cetovimutti,pannavimutti
+āsavānaṃ|0	lậu	standard terms 2026-12-04: carry-pi-2
+sampajāna|1	tỉnh giác	standard terms 2026-12-04: carry-pi-2
+musā|0	vọng	standard terms 2026-12-04: hand
+purisa|1	nam	standard terms 2026-12-04: carry-pi-3
+musāvādaṃ|0	vọng ngữ	standard terms 2026-12-04: musavada
+dosaṃ|0	sân	standard terms 2026-12-04: dosa
+puggalo kodhano|0	người phẫn nộ	standard terms 2026-12-04: kodha
+rūpāni|0	sắc	standard terms 2026-12-04: carry-pi-2
+anavajje dhamme|0	pháp … không có lỗi	standard terms 2026-12-04: dhamma
+sukka dhamme|0	pháp … trong sáng	standard terms 2026-12-04: dhamma
+paṇīte|0	tinh lương	standard terms 2026-12-04: carry-pi-2
+paṇīte dhamme|0	pháp … tinh lương	standard terms 2026-12-04: hand
+akusale dhamme|0	pháp … bất thiện	standard terms 2026-12-04: dhamma
+brahmacariyaṃ|0	phạm hạnh	standard terms 2026-12-04: brahmacariya
+cariyaṃ|0	hạnh	standard terms 2026-12-04: hand
+puggalo pañño|0	người có tuệ	standard terms 2026-12-04: panna
+brahmacariyaṃ pakāsenti|0	làm sáng tỏ phạm hạnh	standard terms 2026-12-04: brahmacariya
+pañño|0	có tuệ	standard terms 2026-12-04: panna
+bhavesu|0	hữu	standard terms 2026-12-04: bhava
+sakadāgāmino|0	bậc nhất lai	standard terms 2026-12-04: sakadagami
+sotāpanna|0	bậc dự lưu	standard terms 2026-12-04: sotapanna
+piṇḍapāta|0	vật thực khất thực	standard terms 2026-12-04: carry-pi-2
+senāsana|0	sàng tọa	standard terms 2026-12-04: carry-pi-2
+cīvara|0	y	standard terms 2026-12-04: carry-pi-2
+samphasso|0	xúc	standard terms 2026-12-04: carry-pi-1
+gandha|1	hương	standard terms 2026-12-04: carry-pi-3
+sukha|0	lạc	standard terms 2026-12-04: carry-pi-3
+samphassaṃ|0	xúc	standard terms 2026-12-04: carry-pi-2
+uddhato|0	trạo cử	standard terms 2026-12-04: hand
+samādhinā|0	định	standard terms 2026-12-04: samadhi
+samādhinā paññāya|0	định và tuệ	standard terms 2026-12-04: panna,samadhi
+sīlena|0	giới	standard terms 2026-12-04: carry-pi-2
+samādhismiṃ|0	định	standard terms 2026-12-04: samadhi
+samādhismiṃ paññāya|0	định … tuệ	standard terms 2026-12-04: panna,samadhi
+sīlesu paripūrakārī|0	thực hành trọn vẹn các giới	standard terms 2026-12-04: sila
+sīlesu|0	giới	standard terms 2026-12-04: sila
+puggalo sīlesu paripūrakārī|0	người thực hành trọn vẹn các giới	standard terms 2026-12-04: sila
+vedanānaṃ|0	thọ	standard terms 2026-12-04: vedana
+rūpānaṃ|0	sắc	standard terms 2026-12-04: rupa
+pariññaṃ|0	sự biến tri	standard terms 2026-12-04: parinna
+avacara|0	giới	standard terms 2026-12-04: carry-pi-1
+satthā|0	bậc giáo chủ	standard terms 2026-12-04: satthar
+satthā paññapeti|0	bậc giáo chủ đề ra	standard terms 2026-12-04: satthar
+satthāro|0	bậc giáo chủ	standard terms 2026-12-04: satthar
+pariññaṃ paññapeti|0	đề ra sự biến tri	standard terms 2026-12-04: parinna
+vedanānaṃ pariññaṃ|0	sự biến tri về các thọ	standard terms 2026-12-04: parinna,vedana
+rūpānaṃ pariññaṃ|0	sự biến tri về các sắc	standard terms 2026-12-04: parinna,rupa
+kāmānaṃ pariññaṃ|0	sự biến tri về các dục lạc	standard terms 2026-12-04: parinna
+asappuriso|0	phi chân nhân	standard terms 2026-12-04: sappurisa
+pamāda|0	phóng dật	standard terms 2026-12-04: carry-pi-2
+micchācārī|0	có tà dâm	standard terms 2026-12-04: hand
+kāmesumicchācārī|0	có tà dâm	standard terms 2026-12-04: kamesumicchacara
+asappurisena|0	phi chân nhân	standard terms 2026-12-04: sappurisa
+cāre|0	tà dâm	standard terms 2026-12-04: hand
+asappurisataro|0	phi chân nhân hơn	standard terms 2026-12-04: sappurisa
+sappuriso|0	chân nhân	standard terms 2026-12-04: sappurisa
+atipātā|0	sát	standard terms 2026-12-04: hand
+pāṇātipātā|0	sát sinh	standard terms 2026-12-04: panatipata
+micchācārā|0	tà dâm	standard terms 2026-12-04: carry-pi-2
+pāṇātipātā paṭivirato|0	kiêng tránh sát sinh	standard terms 2026-12-04: panatipata
+kāmesumicchācārā paṭivirato|0	kiêng tránh tà dâm	standard terms 2026-12-04: kamesumicchacara
+adinnādānā paṭivirato|0	kiêng tránh trộm cắp	standard terms 2026-12-04: adinnadana
+musāvādā paṭivirato|0	kiêng tránh vọng ngữ	standard terms 2026-12-04: musavada
+kāmesumicchācārā|0	tà dâm	standard terms 2026-12-04: kamesumicchacara
+ādānā|0	trộm cắp	standard terms 2026-12-04: carry-pi-2
+vādā|0	ngữ	standard terms 2026-12-04: carry-pi-2
+musāvādā|0	vọng ngữ	standard terms 2026-12-04: musavada
+sappurisena|0	chân nhân	standard terms 2026-12-04: sappurisa
+pāṇātipātā veramaṇiyā|0	kiềm chế sát sinh	standard terms 2026-12-04: panatipata
+adinnādānā veramaṇiyā|0	kiềm chế trộm cắp	standard terms 2026-12-04: adinnadana
+musāvādā veramaṇiyā|0	kiềm chế vọng ngữ	standard terms 2026-12-04: musavada
+abhijjhālu|0	có tham ác	standard terms 2026-12-04: abhijjha
+sampha|0	ỷ ngữ	standard terms 2026-12-04: hand
+byāpanna|0	sân độc	standard terms 2026-12-04: hand
+abhijjhāya|0	tham ác	standard terms 2026-12-04: carry-pi-2
+palāpā|0	ỷ ngữ	standard terms 2026-12-04: hand
+pisuṇāya|0	lưỡng thiệt	standard terms 2026-12-04: hand
+abyāpanna|0	không sân độc	standard terms 2026-12-04: hand
+pharusāya|0	ác khẩu	standard terms 2026-12-04: hand
+abyāpannacitto|0	có tâm không sân độc	standard terms 2026-12-04: hand
+anabhijjhāya|0	không có tham ác	standard terms 2026-12-04: abhijjha
+samā|0	chánh	standard terms 2026-12-04: hand
+vacī|0	khẩu	standard terms 2026-12-04: carry-pi-2
+ugghaṭita|0	tỏ ngộ đầu đề	standard terms 2026-12-04: hand
+vipañcita|0	tỏ ngộ xiển minh	standard terms 2026-12-04: hand
+neyyo|0	người đáng tiếp độ	standard terms 2026-12-04: neyya
+dhammakathikā puggalā|0	hạng pháp sư	standard terms 2026-12-04: dhammakathika
+kathikā|0	pháp sư	standard terms 2026-12-04: hand
+dhammakathikā|0	pháp sư	standard terms 2026-12-04: hand
+kathiko|0	pháp sư	standard terms 2026-12-04: hand
+dhammakathiko bhāsati|0	pháp sư nói	standard terms 2026-12-04: dhammakathika
+abbhutadhammaṃ|0	vị tằng hữu	standard terms 2026-12-04: hand
+jātakaṃ|0	bản sinh	standard terms 2026-12-04: hand
+veyyākaraṇaṃ|0	ký thuyết	standard terms 2026-12-04: carry-pi-2
+udānaṃ|0	tự thuyết	standard terms 2026-12-04: hand
+abbhuta|0	vị tằng hữu	standard terms 2026-12-04: hand
+geyyaṃ|0	trùng tụng	standard terms 2026-12-04: hand
+vedallaṃ|0	phương quảng	standard terms 2026-12-04: hand
+gāthaṃ|0	phúng tụng	standard terms 2026-12-04: hand
+cīvaradhāraṇaṃ|0	khi mang … y	standard terms 2026-12-04: civara
+nirodha|0	diệt	standard terms 2026-12-04: carry-pi-3
+dukkhanirodha|0	khổ diệt	standard terms 2026-12-04: carry-pi-2
+pasādaṃ janeti|0	làm phát sinh tịnh tín	standard terms 2026-12-04: pasada
+sāvakānaṃ|0	thanh văn	standard terms 2026-12-04: savaka
+appasādaṃ|0	sự thiếu tịnh tín	standard terms 2026-12-04: pasada
+puggalo appasādaṃ janeti|0	người làm phát sinh sự thiếu tịnh tín	standard terms 2026-12-04: pasada
+puggalo pasādaṃ janeti|0	người làm phát sinh tịnh tín	standard terms 2026-12-04: pasada
+pasādaṃ upadaṃsitā|0	bày tỏ tịnh tín	standard terms 2026-12-04: pasada
+pasādanīye ṭhāne pasādaṃ|0	tịnh tín ở nơi đáng có tịnh tín	standard terms 2026-12-04: pasada
+duggatiṃ|0	ác thú	standard terms 2026-12-04: carry-pi-2
+duccaritaṃ carati|0	thực hiện … ác hạnh	standard terms 2026-12-04: hand
+vinipātaṃ|0	đọa xứ	standard terms 2026-12-04: carry-pi-2
+pasanno|0	có tịnh tín	standard terms 2026-12-04: hand
+samādhiṃ|0	định	standard terms 2026-12-04: carry-pi-2
+sīlaṃ|0	giới	standard terms 2026-12-04: carry-pi-2
+paññaṃ|0	tuệ	standard terms 2026-12-04: panna
+samādhisampanno|0	đầy đủ định	standard terms 2026-12-04: sampada
+vimuttisampanno|0	đầy đủ giải thoát	standard terms 2026-12-04: sampada
+paññāsampanno|0	đầy đủ tuệ	standard terms 2026-12-04: sampada
+sampadāya|0	đầy đủ	standard terms 2026-12-04: hand
+samādhisampadāya|0	đầy đủ định	standard terms 2026-12-04: sampada
+vimuttisampadāya|0	đầy đủ giải thoát	standard terms 2026-12-04: sampada
+sīlasampadāya|0	đầy đủ giới	standard terms 2026-12-04: sampada
+paññāsampadāya|0	đầy đủ tuệ	standard terms 2026-12-04: sampada
+samādhi|0	định	standard terms 2026-12-04: carry-pi-3
+ñāṇa|0	tri	standard terms 2026-12-04: hand
+ñāṇadassana|0	tri kiến	standard terms 2026-12-04: nanadassana
+vimutti|0	giải thoát	standard terms 2026-12-04: carry-pi-2
+dassana|0	kiến	standard terms 2026-12-04: hand
+vimuttiñāṇadassana|0	giải thoát tri kiến	standard terms 2026-12-04: vimuttinanadassana
+arahaṃ|0	Ứng Cúng	standard terms 2026-12-04: hand
+bhagavā|0	Thế Tôn	standard terms 2026-12-04: hand
+caraṇa|0	Hạnh	standard terms 2026-12-04: hand
+saddhaṃ|0	tín	standard terms 2026-12-04: saddha
+sārathi|0	Trượng Phu	standard terms 2026-12-04: hand
+manussānaṃ|0	nhân loại	standard terms 2026-12-04: carry-pi-2
+vijjā|0	Minh	standard terms 2026-12-04: hand
+damma|0	Điều Ngự	standard terms 2026-12-04: hand
+anuttaro|0	Vô Thượng Sĩ	standard terms 2026-12-04: hand
+sugato|0	Thiện Thệ	standard terms 2026-12-04: hand
+pharusaṃ|0	ác khẩu	standard terms 2026-12-04: hand
+atipātaṃ|0	sát	standard terms 2026-12-04: hand
+pāṇātipātaṃ|0	sát sinh	standard terms 2026-12-04: panatipata
+ādānaṃ|0	trộm cắp	standard terms 2026-12-04: carry-pi-2
+sacca|0	đế	standard terms 2026-12-04: carry-pi-3
+itthi|1	nữ	standard terms 2026-12-04: carry-pi-3
+piṇḍapātena|0	vật thực khất thực	standard terms 2026-12-04: pindapata
+sukhaṃ|0	lạc	standard terms 2026-12-04: carry-pi-2
+ariyena|0	thánh	standard terms 2026-12-04: carry-pi-3
+ariyena sīlakkhandhena|0	thánh giới uẩn	standard terms 2026-12-04: khandha
+iminā ariyena samannāgato|0	được trang bị … thánh này	standard terms 2026-12-04: ariya
+cīvarena|0	y	standard terms 2026-12-04: civara
+indriya|1	quyền	standard terms 2026-12-04: carry-pi-1
+sampajānakārī|0	hành động với tỉnh giác	standard terms 2026-12-04: carry-pi-2
+khandhena|0	uẩn	standard terms 2026-12-04: carry-pi-3
+santuṭṭhiyā|0	tri túc	standard terms 2026-12-04: santutthita
+vicikicchaṃ|0	hoài nghi	standard terms 2026-12-04: carry-pi-2
+middhaṃ|0	thụy miên	standard terms 2026-12-04: middha
+thina|0	hôn trầm	standard terms 2026-12-04: carry-pi-2
+padosaṃ|0	sân dữ dội	standard terms 2026-12-04: carry-pi-2
+byāpāda|0	sân độc	standard terms 2026-12-04: carry-pi-2
+vigatathinamiddho viharati|0	sống đã lìa sự hôn trầm thụy miên	standard terms 2026-12-04: thina
+abhijjhaṃ|0	tham ác	standard terms 2026-12-04: carry-pi-2
+vigatābhijjhena cetasā|0	tâm đã lìa tham ác	standard terms 2026-12-04: hand
+saññī|0	có tưởng	standard terms 2026-12-04: carry-pi-2
+kukkuccaṃ|0	hối	standard terms 2026-12-04: kukkucca
+cīvaradhāraṇe|0	khi mang … y	standard terms 2026-12-04: civara
+jhānaṃ|0	thiền	standard terms 2026-12-04: carry-pi-2
+pīti|0	hỷ	standard terms 2026-12-04: carry-pi-3
+vicāraṃ|0	tứ	standard terms 2026-12-04: carry-pi-2
+pahānā|0	đoạn trừ	standard terms 2026-12-04: carry-pi-2
+nīvaraṇe|0	cái	standard terms 2026-12-04: carry-pi-2
+somanassa|0	hỷ	standard terms 2026-12-04: carry-pi-3
+ñāṇāya|0	thông	standard terms 2026-12-04: hand
+satimā|0	có niệm	standard terms 2026-12-04: carry-pi-2
+sukhassa|0	lạc	standard terms 2026-12-04: carry-pi-1
+domanassānaṃ|0	ưu	standard terms 2026-12-04: carry-pi-2
+vitakkaṃ|0	tầm	standard terms 2026-12-04: carry-pi-2
+anaṅgaṇe|0	không còn uế nhiễm	standard terms 2026-12-04: angana
+akusalehi dhammehi|0	pháp bất thiện	standard terms 2026-12-04: carry-pi-3
+duggate|0	ác thú	standard terms 2026-12-04: carry-pi-2
+caritena|0	hạnh	standard terms 2026-12-04: hand
+hīne|0	ty hạ	standard terms 2026-12-04: carry-pi-2
+jāti|0	sinh	standard terms 2026-12-04: carry-pi-1
+bhava|0	hữu	standard terms 2026-12-04: carry-pi-2
+samathassa|0	chỉ	standard terms 2026-12-04: samatha
+cetosamathassa|0	tâm chỉ	standard terms 2026-12-04: samatha
+phalassa|0	quả	standard terms 2026-12-04: phala
+adhipaññā|0	tăng thượng tuệ	standard terms 2026-12-04: hand
+vipassanāya|0	quán	standard terms 2026-12-04: vipassana
+dhammavipassanāya|0	quán các pháp	standard terms 2026-12-04: dhamma,vipassana
+maggassa|0	đạo	standard terms 2026-12-04: magga
+puggalo lābhī vipassanāya|0	người có được quán	standard terms 2026-12-04: vipassana
+adhipaññādhamma|0	pháp nhờ tăng thượng tuệ	standard terms 2026-12-04: hand
+lokuttara|0	siêu thế	standard terms 2026-12-04: lokuttara
+lokuttaramaggassa|0	đạo … siêu thế	standard terms 2026-12-04: lokuttara,magga
+dukkhena|0	khổ	standard terms 2026-12-04: carry-pi-3
+domanassena|0	ưu	standard terms 2026-12-04: carry-pi-3
+sota|0	nhĩ	standard terms 2026-12-04: carry-pi-3
+cittaṃ paññaṃ|0	tâm và tuệ	standard terms 2026-12-04: panna
+ārambhajā āsavā|0	lậu sinh từ việc phạm lỗi	standard terms 2026-12-04: asava
+saddho|0	có tín	standard terms 2026-12-04: saddha
+puggalo deti cīvara|0	người cho … y	standard terms 2026-12-04: civara
+satiṃ|0	niệm	standard terms 2026-12-04: sati
+dukkhaṃ|0	khổ	standard terms 2026-12-04: carry-pi-2
+piṇḍa|0	đi bát	standard terms 2026-12-04: hand
+piṇḍapātikā|0	hạng người thường đi bát	standard terms 2026-12-04: dhutanga
+eva piṇḍapātiko|0	chỉ … thường đi bát	standard terms 2026-12-04: dhutanga
+sallekhaṃ|0	đoạn giảm	standard terms 2026-12-04: sallekha
+santuṭṭhiṃ|0	tri túc	standard terms 2026-12-04: santutthita
+sāvakehi|0	thanh văn	standard terms 2026-12-04: carry-pi-2
+appa|0	thiểu	standard terms 2026-12-04: hand
+santuṭṭhiṃ nissāya|0	dựa vào tri túc	standard terms 2026-12-04: santutthita
+sallekhaṃ nissāya|0	dựa vào đoạn giảm	standard terms 2026-12-04: sallekha
+abbhokāsikā|0	hạng người lộ địa tọa	standard terms 2026-12-04: dhutanga
+bhattikā|0	vật thực khi ngồi rồi	standard terms 2026-12-04: hand
+mūlikā|0	cội cây	standard terms 2026-12-04: hand
+āraññikā|0	hạng người thường ở rừng	standard terms 2026-12-04: dhutanga
+nesajjikā|0	hạng người thường ngồi	standard terms 2026-12-04: dhutanga
+santhatikā|0	tọa ngọa tự sắp	standard terms 2026-12-04: hand
+paṃsukūlikā|0	hạng người phấn tảo y	standard terms 2026-12-04: dhutanga
+khalu|0	ngăn	standard terms 2026-12-04: hand
+cīvarikā|0	tam y	standard terms 2026-12-04: hand
+āsanikā|0	nhất tọa thực	standard terms 2026-12-04: hand
+sosānikā|0	hạng người trủng gian tọa	standard terms 2026-12-04: dhutanga
+eva sosāniko|0	chỉ … trủng gian tọa	standard terms 2026-12-04: dhutanga
+sosāniko|0	người trủng gian tọa	standard terms 2026-12-04: dhutanga
+sāvaka|0	thanh văn	standard terms 2026-12-04: hand
+dukkhassanta|0	tận cùng của khổ	standard terms 2026-12-04: dukkha
+pāramiṃ|0	độ	standard terms 2026-12-04: hand
+hirī|0	tàm	standard terms 2026-12-04: carry-pi-1
+hirī kusalesu|0	tàm trong … thiện	standard terms 2026-12-04: hiri
+vīriyaṃ kusalesu|0	tinh tấn trong … thiện	standard terms 2026-12-04: viriya
+saddhā kusalesu|0	tín trong … thiện	standard terms 2026-12-04: saddha
+ottappaṃ|0	quý	standard terms 2026-12-04: carry-pi-1
+ottappaṃ kusalesu|0	quý trong … thiện	standard terms 2026-12-04: ottappa
+sāhu dhammesu|0	tốt thay … pháp	standard terms 2026-12-04: dhamma
+paññā kusalesu|0	tuệ trong … thiện	standard terms 2026-12-04: panna
+parinibbāyissa|0	viên tịch	standard terms 2026-12-04: parinibbayi
+sakadāgāmissa|0	bậc nhất lai	standard terms 2026-12-04: sakadagami
+bījissa|0	chủng	standard terms 2026-12-04: hand
+Mātikā|0	Mẫu đề	standard terms 2026-12-04: carry-pi-2
+khandha|0	uẩn	standard terms 2026-12-04: carry-pi-3
+āyatana|0	xứ	standard terms 2026-12-04: carry-pi-3
+paññattiyo|0	chế định	standard terms 2026-12-04: hand
+dhātu|0	giới	standard terms 2026-12-04: carry-pi-3
+khandho|0	uẩn	standard terms 2026-12-04: carry-pi-2
+khandhānaṃ|0	uẩn	standard terms 2026-12-04: carry-pi-2
+Kittāvatā khandhānaṃ|0	uẩn chế định bao quát đến mức nào	standard terms 2026-12-04: hand
+ettāvatā khandhānaṃ|0	uẩn chế định bao quát đến mức ấy	standard terms 2026-12-04: hand
+vedanā|0	thọ	standard terms 2026-12-04: carry-pi-3
+saññā|0	tưởng	standard terms 2026-12-04: carry-pi-3
+āyatanānaṃ|0	xứ	standard terms 2026-12-04: carry-pi-2
+Kittāvatā āyatanānaṃ|0	xứ chế định bao quát đến mức nào	standard terms 2026-12-04: hand
+ettāvatā āyatanānaṃ|0	xứ chế định bao quát đến mức ấy	standard terms 2026-12-04: hand
+manāyatanaṃ|0	ý xứ	standard terms 2026-12-04: carry-pi-2
+ghāna|0	tỷ	standard terms 2026-12-04: carry-pi-3
+sadda|0	thanh	standard terms 2026-12-04: carry-pi-3
+jivhā|0	thiệt	standard terms 2026-12-04: carry-pi-3
+phoṭṭhabba|0	xúc	standard terms 2026-12-04: carry-pi-3
+kāyaviññāṇa|0	thân thức	standard terms 2026-12-04: carry-pi-3
+sotaviññāṇa|0	nhĩ thức	standard terms 2026-12-04: carry-pi-3
+dhātūnaṃ|0	giới	standard terms 2026-12-04: carry-pi-2
+Kittāvatā dhātūnaṃ|0	giới chế định bao quát đến mức nào	standard terms 2026-12-04: hand
+ettāvatā dhātūnaṃ|0	giới chế định bao quát đến mức ấy	standard terms 2026-12-04: hand
+cakkhuviññāṇa|0	nhãn thức	standard terms 2026-12-04: carry-pi-3
+manodhātu|0	ý giới	standard terms 2026-12-04: carry-pi-3
+ghānaviññāṇa|0	tỷ thức	standard terms 2026-12-04: carry-pi-3
+jivhāviññāṇa|0	thiệt thức	standard terms 2026-12-04: carry-pi-3
+samudaya|0	tập	standard terms 2026-12-04: carry-pi-3
+saccaṃ|0	đế	standard terms 2026-12-04: carry-pi-2
+saccānaṃ|0	đế	standard terms 2026-12-04: carry-pi-2
+Kittāvatā saccānaṃ|0	đế chế định bao quát đến mức nào	standard terms 2026-12-04: hand
+ettāvatā saccānaṃ|0	đế chế định bao quát đến mức ấy	standard terms 2026-12-04: hand
+upekkhā|0	xả	standard terms 2026-12-04: hand
+ñassāmi|0	tri	standard terms 2026-12-04: carry-pi-3
+aññā|0	tri dĩ tri	standard terms 2026-12-04: carry-pi-1
+aññāta|0	tri	standard terms 2026-12-04: carry-pi-3
+domanassa|0	ưu	standard terms 2026-12-04: carry-pi-3
+Kittāvatā puggalānaṃ|0	nhân chế định bao quát đến mức nào	standard terms 2026-12-04: hand
+pañño puggalo|0	người có tuệ	standard terms 2026-12-04: panna
+dukkhassantakaro|0	người đi đến tận cùng của khổ	standard terms 2026-12-04: dukkha
+sambuddha|0	Biến Tri	standard terms 2026-12-04: carry-pi-3
+sammāsambuddhassa|0	bậc Chánh Biến Tri	standard terms 2026-12-04: carry-pi-3
+arahato|0	bậc Ứng Cúng	standard terms 2026-12-04: carry-pi-3

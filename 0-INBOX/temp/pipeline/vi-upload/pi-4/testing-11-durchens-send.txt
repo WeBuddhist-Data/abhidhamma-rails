@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 24832 10:41:01 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --env testing --only du
+[locked.py] waiting for the lock (60s): 3708 10:42:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only durchens --env testing --yes 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burme
+send   pi-4-vietnamese-plain
+         POST /v2/editions/<edition>/durchens  (11)
+           11 durchens read back
+
+translation push on testing: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

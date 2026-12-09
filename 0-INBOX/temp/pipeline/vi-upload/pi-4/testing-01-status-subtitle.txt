@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 17180 10:18:07 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --env testing
+
+1 notes on testing:
+  new                       1   -> push
+
+new                                      pi-4-vietnamese-plain-subtitle
+                                          new: not on testing

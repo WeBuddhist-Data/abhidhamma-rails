@@ -1,0 +1,9 @@
+[locked.py] waiting for the lock (0s): 3212 10:54:39 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env prod --send -
+[locked.py] waiting for the lock (60s): 3212 10:54:39 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain.md --kind translation --env prod --send -
+edition id from the frontmatter (checked on this environment)
+prod yEsNJL4vaB0HrChdMCNKh: live 181790 chars, 226 segments; note 159707 chars, 226 segments
+lines 537 -> 537, to replace 415; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/415
+  sent 400/415
+sent 415 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

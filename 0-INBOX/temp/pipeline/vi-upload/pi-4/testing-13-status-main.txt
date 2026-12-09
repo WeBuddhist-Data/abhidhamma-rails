@@ -1,0 +1,4 @@
+[locked.py] waiting for the lock (0s): 25988 10:43:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env prod --only durch
+
+1 notes on testing:
+  ok                        1

@@ -1,0 +1,4 @@
+[locked.py] waiting for the lock (0s): 22552 11:06:45 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/my-Contemporary-Burmese-Abhidhamma/pi-4-burmese-plain-subtitle.md --env prod --y
+
+2 notes on prod:
+  ok                        2

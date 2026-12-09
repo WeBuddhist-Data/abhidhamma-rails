@@ -1,0 +1,7 @@
+[locked.py] waiting for the lock (0s): 17192 10:52:03 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env prod --send 
+[locked.py] waiting for the lock (60s): 17192 10:52:03 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env prod --send 
+[locked.py] waiting for the lock (120s): 17192 10:52:03 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --kind translation --env prod --send 
+edition id from the frontmatter (checked on this environment)
+prod yEsNJL4vaB0HrChdMCNKh: live 181790 chars, 226 segments; note 159707 chars, 226 segments
+lines 537 -> 537, to replace 415; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send

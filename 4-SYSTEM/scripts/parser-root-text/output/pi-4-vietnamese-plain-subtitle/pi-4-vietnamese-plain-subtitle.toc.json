@@ -1,0 +1,228 @@
+{
+  "sections": [
+    {
+      "title": {
+        "vi": "Tạng Vi Diệu Pháp"
+      },
+      "span": {
+        "start": 53,
+        "end": 158867
+      },
+      "subsections": [
+        {
+          "title": {
+            "vi": "Bộ Nhân Chế Định"
+          },
+          "span": {
+            "start": 53,
+            "end": 158867
+          },
+          "subsections": [
+            {
+              "title": {
+                "vi": "Mẫu đề"
+              },
+              "span": {
+                "start": 53,
+                "end": 14770
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm một"
+                  },
+                  "span": {
+                    "start": 53,
+                    "end": 2690
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm hai"
+                  },
+                  "span": {
+                    "start": 2690,
+                    "end": 3912
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm ba"
+                  },
+                  "span": {
+                    "start": 3912,
+                    "end": 5717
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm bốn"
+                  },
+                  "span": {
+                    "start": 5717,
+                    "end": 11053
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm năm"
+                  },
+                  "span": {
+                    "start": 11053,
+                    "end": 12584
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm sáu"
+                  },
+                  "span": {
+                    "start": 12584,
+                    "end": 13736
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm bảy"
+                  },
+                  "span": {
+                    "start": 13736,
+                    "end": 14266
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm tám"
+                  },
+                  "span": {
+                    "start": 14266,
+                    "end": 14365
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm chín"
+                  },
+                  "span": {
+                    "start": 14365,
+                    "end": 14585
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Phần xiển thuật theo nhóm mười"
+                  },
+                  "span": {
+                    "start": 14585,
+                    "end": 14770
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Phần xiển minh"
+              },
+              "span": {
+                "start": 14770,
+                "end": 158867
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm một"
+                  },
+                  "span": {
+                    "start": 14770,
+                    "end": 27548
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm hai"
+                  },
+                  "span": {
+                    "start": 27548,
+                    "end": 44937
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm ba"
+                  },
+                  "span": {
+                    "start": 44937,
+                    "end": 74258
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm bốn"
+                  },
+                  "span": {
+                    "start": 74258,
+                    "end": 134997
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm năm"
+                  },
+                  "span": {
+                    "start": 134997,
+                    "end": 149777
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm sáu"
+                  },
+                  "span": {
+                    "start": 149777,
+                    "end": 151262
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm bảy"
+                  },
+                  "span": {
+                    "start": 151262,
+                    "end": 155437
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm tám"
+                  },
+                  "span": {
+                    "start": 155437,
+                    "end": 155855
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm chín"
+                  },
+                  "span": {
+                    "start": 155855,
+                    "end": 158279
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Nhân chế định theo nhóm mười"
+                  },
+                  "span": {
+                    "start": 158279,
+                    "end": 158867
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
