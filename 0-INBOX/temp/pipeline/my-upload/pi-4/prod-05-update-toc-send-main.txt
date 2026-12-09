@@ -1,0 +1,6 @@
+[locked.py] waiting for the lock (0s): 11916 11:00:20 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env prod
+send   pi-4-burmese-plain
+         sync toc on CxTyUM6fdQlv0mNM9O8Md  (delete what differs, post what is missing)
+           toc pJVAxIN8GWDLndbJq5AQ9 (frontmatter: toc_id written) (old one(s) deleted)
+
+translation update on prod: 1 note(s) sent, 1 done, 0 failed, 0 not possible, 0 blocked

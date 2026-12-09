@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 16912 10:42:10 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing --o
+plan   pi-4-burmese-plain
+         POST /v2/editions/<edition>/footnotes  (6)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

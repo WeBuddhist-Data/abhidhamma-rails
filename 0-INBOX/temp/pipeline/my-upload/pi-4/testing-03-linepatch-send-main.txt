@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (60s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (120s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+[locked.py] waiting for the lock (180s): 13404 10:22:32 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --kind translation --env testin
+edition id from the frontmatter (checked on this environment)
+testing CxTyUM6fdQlv0mNM9O8Md: live 194176 chars, 226 segments; note 184845 chars, 226 segments
+lines 537 -> 537, to replace 212; replayed content == note: True; replayed segments == note: True (0 differ)
+  sent 200/212
+sent 212 | live content == note: True | live segments == note: True
+next: update --only toc, then the annotations, then status

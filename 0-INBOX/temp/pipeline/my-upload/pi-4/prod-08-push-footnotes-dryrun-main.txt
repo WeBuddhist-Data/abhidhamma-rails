@@ -1,0 +1,5 @@
+[locked.py] waiting for the lock (0s): 5724 11:02:37 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation update 3-TRANSFORMATIONS/Translations/mr-Contemporary-Marathi-Abhidhamma/pi-4-marathi-plain.md --env prod --only toc 
+plan   pi-4-burmese-plain
+         POST /v2/editions/<edition>/footnotes  (6)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

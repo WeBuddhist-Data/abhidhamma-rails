@@ -1,0 +1,8 @@
+[locked.py] waiting for the lock (0s): 17112 10:18:19 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain-subtitle.md --env 
+[locked.py] waiting for the lock (60s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+[locked.py] waiting for the lock (120s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+[locked.py] waiting for the lock (180s): 17432 10:18:24 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Tran
+edition id from the frontmatter (checked on this environment)
+testing CxTyUM6fdQlv0mNM9O8Md: live 194176 chars, 226 segments; note 184845 chars, 226 segments
+lines 537 -> 537, to replace 212; replayed content == note: True; replayed segments == note: True (0 differ)
+dry run: add --send to send

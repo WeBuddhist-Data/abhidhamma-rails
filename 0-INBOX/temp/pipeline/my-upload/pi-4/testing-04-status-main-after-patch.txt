@@ -1,0 +1,13 @@
+[locked.py] waiting for the lock (0s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+[locked.py] waiting for the lock (60s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+[locked.py] waiting for the lock (120s): 756 10:27:38 python 4-SYSTEM/Skills/library-upload/scripts/line_patch.py 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --kind translation --env testing --send
+
+1 notes on testing:
+  durchens-missing          1   -> push --only durchens
+  footnotes-missing         1   -> push --only footnotes
+  toc-differs               1   -> update --only toc
+
+toc-differs, durchens-missing, footnotes-missing pi-4-burmese-plain
+                                          toc-differs: not the note's
+                                          durchens-missing: 14 in the note, none on the environment
+                                          footnotes-missing: 6 in the note, none on the environment

@@ -30,7 +30,7 @@ revised: "2026-12-07: standard Buddhist terms from the Religious Affairs Burmese
 status: draft
 text_id: EryDIny3ell2GojVvMcmU
 edition_id: CxTyUM6fdQlv0mNM9O8Md
-toc_id: wbRHzyHnZRdBA2zi0Vxm4
+toc_id: pJVAxIN8GWDLndbJq5AQ9
 aligned_to_edition_id: 4bCOP5KnJqlcTxSBZXYA3
 ---
 

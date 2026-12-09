@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 13940 10:43:44 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing --o
+plan   pi-4-burmese-plain-subtitle
+         POST /v2/texts  (ပုဂ္ဂိုလ်များကို သတ်မှတ်ဖော်ပြခြင်း - ရိ, translation_of 4kOhGtTywx0WlV69cILgC)
+         POST /v2/texts/<text>/editions  (184005 chars, 1195 segments)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+         POST /v2/editions/<edition>/durchens  (14)
+         POST /v2/editions/<edition>/footnotes  (6)
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

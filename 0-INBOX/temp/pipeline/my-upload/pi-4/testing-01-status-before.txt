@@ -1,0 +1,15 @@
+== main
+[locked.py] waiting for the lock (0s): 9236 10:17:50 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/en-Contemporary-English-Abhidhamma/pi-4-english-plain-subtitle.md 1-SOURCES/Trans
+
+1 notes on testing:
+  resegment-needed          1   -> replace (developer only if linked)
+
+resegment-needed                         pi-4-burmese-plain
+                                          resegment-needed: content edits move segment boundaries; whole-line replaces would keep every segment: scripts/line_patch.py, not replace (Rule 14) (226 -> 226 segments)
+== subtitle
+
+1 notes on testing:
+  new                       1   -> push
+
+new                                      pi-4-burmese-plain-subtitle
+                                          new: not on testing

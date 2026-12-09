@@ -1,0 +1,8 @@
+[locked.py] waiting for the lock (0s): 18700 10:36:06 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/vi-Contemporary-Vietnamese-Abhidhamma/pi-4-vietnamese-plain.md --env testing --o
+[locked.py] waiting for the lock (60s): 14324 10:36:57 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain.md --env testing
+[locked.py] waiting for the lock (120s): 16024 10:38:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push 3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-4-russian-plain-subtitle.md --env testing 
+[locked.py] waiting for the lock (180s): 22752 10:39:02 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation push --only footnotes 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md --env test
+plan   pi-4-burmese-plain
+         POST /v2/editions/<edition>/durchens  (14)
+
+translation push on testing: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked

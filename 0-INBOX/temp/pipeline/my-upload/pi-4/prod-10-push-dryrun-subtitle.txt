@@ -1,0 +1,10 @@
+[locked.py] waiting for the lock (0s): 27132 11:04:48 python 4-SYSTEM/Skills/library-upload/scripts/library.py translation status 3-TRANSFORMATIONS/Translations/hi-Contemporary-Hindi-Abhidhamma/pi-4-hindi-plain.md 3-TRANSFORMATIONS/Transla
+plan   pi-4-burmese-plain-subtitle
+         POST /v2/texts  (ပုဂ္ဂိုလ်များကို သတ်မှတ်ဖော်ပြခြင်း - ရိ, translation_of 4kOhGtTywx0WlV69cILgC)
+         POST /v2/texts/<text>/editions  (184005 chars, 1195 segments)
+         POST /v2/editions/<edition>/table-of-contents  (1 top section(s))
+         POST /v2/editions/<edition>/durchens  (14)
+         POST /v2/editions/<edition>/footnotes  (6)
+         PUT /v2/editions/<edition>/alignments/ldPQznDlTa3DdxxvbFdZM  (1195 pairs, this text -> root)
+
+translation push on prod: 1 note(s) planned (dry run: add --yes to send), 0 not possible, 0 blocked
