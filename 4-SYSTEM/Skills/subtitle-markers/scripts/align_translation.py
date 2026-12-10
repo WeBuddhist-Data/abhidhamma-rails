@@ -1,4 +1,4 @@
-"""Give a block-aligned translation the same ↩️ piece structure as its marked root (subtitle-markers skill, step 2).
+"""Give a block-aligned translation the same ↩️ piece structure as its marked root (subtitle-markers skill, step 3).
 Generic aligner, used for every language without its own profile in lang/ (English, Hindi, Marathi, Burmese,
 Russian, Sinhala, …) and for AI translation tracks. A unit is a translation paragraph ending in ^id; the Pāḷi it
 covers is the ![[…#^id]] lines above it (or its own ^id if there are none). The unit gets (sum of the covered
@@ -7,6 +7,7 @@ proportional length), preferring the same kind of break (? . ; – …pe…), ne
 with punctuation. Units with too few legal cut points are left unmarked and reported as "short".
 usage: python3 -I align_translation.py <marked-root.md> <translation.md> <out.md>   (prints JSON stats)"""
 import re,sys,json
+sys.stdout.reconfigure(encoding='utf-8')
 MARK=' ↩️'; MK='↩️'
 pi_path,tr_path,dst=sys.argv[1:4]
 FN=re.compile(r'\[\^[^\]]+\]')
@@ -129,6 +130,6 @@ for s,ix,e in segs(RL,True):
     cnt=' '.join(RL[i] for i in ix).count(MK)
     if s in exp and cnt!=exp[s] : bad.append(s)
 assert sum(1 for _ in segs(RL))==sum(1 for _ in segs(TL))
-open(dst,'w',encoding='utf-8').write(res)
+open(dst,'w',encoding='utf-8',newline='\n').write(res)
 st=dict(units=len(units),merged=sum(1 for u in units if len(u[1])>1),split=sum(1 for u in units if u[2]>0),markers=res.count(MK),short=len(short),nonseg=len(nonseg),missing=len(missing),empty=len(empty),bad=len(bad))
 print(json.dumps(dict(file=tr_path,stats=st,short=[x[0] for x in short],short_detail=short[:40],nonseg=nonseg[:20],missing=missing[:20],bad=bad[:10]),ensure_ascii=False))

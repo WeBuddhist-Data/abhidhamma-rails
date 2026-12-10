@@ -2,6 +2,7 @@
 with ฯ / ๆ / ฯลฯ (also across line breaks), never cuts after Kathāvatthu speaker labels «ส.» «ป.», after a bare
 ditto mark «"» or inside **bold** headings; a numeral ending a sentence mid-line is a valid cut."""
 import re,sys,json
+sys.stdout.reconfigure(encoding='utf-8')
 MARK=' ↩️'; MK='↩️'
 pi_path,tr_path,dst=sys.argv[1:4]
 FN=re.compile(r'\[\^[^\]]+\]')
@@ -145,6 +146,6 @@ for s,ix,e in segs(RL,True):
     cnt=' '.join(RL[i] for i in ix).count(MK)
     if s in exp and cnt!=exp[s] : bad.append(s)
 assert sum(1 for _ in segs(RL))==sum(1 for _ in segs(TL))
-open(dst,'w',encoding='utf-8').write(res)
+open(dst,'w',encoding='utf-8',newline='\n').write(res)
 st=dict(units=len(units),merged=sum(1 for u in units if len(u[1])>1),split=sum(1 for u in units if u[2]>0),markers=res.count(MK),short=len(short),nonseg=len(nonseg),missing=len(missing),empty=len(empty),bad=len(bad))
 print(json.dumps(dict(file=tr_path,stats=st,short=[x[0] for x in short],short_detail=short[:40],nonseg=nonseg[:20],missing=missing[:20],bad=bad[:10]),ensure_ascii=False))

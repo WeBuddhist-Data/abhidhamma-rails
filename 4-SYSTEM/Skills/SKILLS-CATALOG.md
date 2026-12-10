@@ -234,9 +234,9 @@ Sends segment id maps (old_segment_id -> new_segment_id) to the WeBuddhist studi
 → [`segment-id-remap/SKILL.md`](segment-id-remap/SKILL.md)
 
 ### `subtitle-markers` **[exists]**
-**Purpose:** Mark subtitle cut points (` ↩️`) inside long segments of a root text and give every translation of it exactly the same number of pieces per segment, so Pāḷi and translation can be shown together, piece by piece, under a chanting video.
-**Inputs:** A root text `1-SOURCES/Text/pi-<N>.md` and its translations (AI tracks in `3-TRANSFORMATIONS/Translations/`, human block-aligned translations in `1-SOURCES/Translations/`), on a human contributor's explicit request; piece window 90–120 non-space characters by default.
-**Outputs:** The same files with ` ↩️` inserted and nothing else changed, verified to round-trip and to match the Pāḷi piece counts unit by unit; a report of unsplittable units and source defects. Scripts in `subtitle-markers/scripts/` (root splitter, generic aligner, Bengali/Khmer/Thai/Vietnamese profiles, verifier, side-by-side viewer).
+**Purpose:** Mark subtitle cut points (` ↩️`) in a root text (the root is the base), give every translation exactly the same number of pieces per segment, check them in number and content, and build the subtitle copies (one block per piece) for the library, so the root and a translation can be shown together, piece by piece, under a chanting video.
+**Inputs:** A root text `1-SOURCES/Text/pi-<N>.md` and its translations (AI tracks in `3-TRANSFORMATIONS/Translations/`, human block-aligned translations in `1-SOURCES/Translations/`), on a human contributor's explicit request; a root window confirmed by a person (90–120 by default), optionally the screen capacity and font factors.
+**Outputs:** The same files with ` ↩️` inserted and nothing else changed, verified to round-trip and to match the root's piece counts unit by unit; their `-subtitle.md` copies; a report of unsplittable units, content-check flags, pieces too wide for the screen and source defects. Scripts in `subtitle-markers/scripts/`: width measurer, root splitter, generic aligner and Bengali/Khmer/Thai/Vietnamese profiles, verifier, content checker and refit, side-by-side viewer, subtitle-copy builders.
 → [`subtitle-markers/SKILL.md`](subtitle-markers/SKILL.md)
 
 ---

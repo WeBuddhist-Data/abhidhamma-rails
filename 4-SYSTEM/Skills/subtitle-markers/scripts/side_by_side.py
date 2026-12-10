@@ -1,6 +1,7 @@
 """Print units side by side: each Pāḷi piece (all segments a unit covers) next to its translation piece.
 usage: python3 -I side_by_side.py <marked-root.md> <marked-translation.md> <id> [<id> …]   (W=width env var)"""
 import re,sys
+sys.stdout.reconfigure(encoding='utf-8')
 sys.path.insert(0,str(__import__('pathlib').Path(__file__).resolve().parent))
 from verify_lib import units
 MK='↩️'; SID=re.compile(r'\s*\^([A-Za-z0-9-]+)\s*$')

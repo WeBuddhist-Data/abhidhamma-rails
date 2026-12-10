@@ -1,8 +1,9 @@
 """Vietnamese profile of align_translation.py (same usage). Penalises cuts between syllables that usually
-form one word (bigram counts in vi_bigrams.json, built by vi_bigrams.py from the Vietnamese corpus) and after
+form one word (bigram counts from the Vietnamese corpus, computed in memory by vi_bigrams.py) and after
 phi/bất/vô; uses Kathāvatthu/Yamaka answers (Āmantā↔Phải rồi, Na hevaṃ vattabbe↔Không nên nói thế đó) as anchors;
-penalises cuts inside **bold** headings. Run vi_bigrams.py once first if vi_bigrams.json is missing."""
+penalises cuts inside **bold** headings."""
 import re,sys,json
+sys.stdout.reconfigure(encoding='utf-8')
 from pathlib import Path
 MARK=' ↩️'; MK='↩️'
 pi_path,tr_path,dst=sys.argv[1:4]
@@ -57,9 +58,10 @@ và của là các những sự được một không trong với cho có
 និង ឬ នៃ ក្នុង ដែល ជា
 ও এবং বা যে
 හා හෝ ද'''.split())
-# Vietnamese: syllable-bigram cohesion from the corpus itself (bigrams.json built by bigr.py)
-_BG=json.load(open(Path(__file__).resolve().parent/'vi_bigrams.json',encoding='utf-8'))
-_C1=_BG['c1']; _C2=_BG['c2']
+# Vietnamese: syllable-bigram cohesion from the corpus itself (vi_bigrams.py, in memory)
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import vi_bigrams
+_C1,_C2=vi_bigrams.counts()
 _PS=re.compile(r'^[\W_]+|[\W_]+$')
 PREFIX={'phi','bất','vô'}
 GOODSTART={'do','bằng','và','hoặc','trong','nơi','khi','thì','làm','là'}
@@ -159,6 +161,6 @@ for s,ix,e in segs(RL,True):
     cnt=' '.join(RL[i] for i in ix).count(MK)
     if s in exp and cnt!=exp[s] : bad.append(s)
 assert sum(1 for _ in segs(RL))==sum(1 for _ in segs(TL))
-open(dst,'w',encoding='utf-8').write(res)
+open(dst,'w',encoding='utf-8',newline='\n').write(res)
 st=dict(units=len(units),merged=sum(1 for u in units if len(u[1])>1),split=sum(1 for u in units if u[2]>0),markers=res.count(MK),short=len(short),nonseg=len(nonseg),missing=len(missing),empty=len(empty),bad=len(bad))
 print(json.dumps(dict(file=tr_path,stats=st,short=[x[0] for x in short],short_detail=short[:40],nonseg=nonseg[:20],missing=missing[:20],bad=bad[:10]),ensure_ascii=False))

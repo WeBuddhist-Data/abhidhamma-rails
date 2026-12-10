@@ -1,10 +1,11 @@
-"""Mark subtitle cut points inside long segments of a root text (subtitle-markers skill, step 1).
+"""Mark subtitle cut points inside long segments of a root text (subtitle-markers skill, step 2).
 
 A segment runs from the previous ^id tag or heading to its ^id tag and may span lines. Segments over --max
 non-space characters get ' ↩️' after the last word of each piece; pieces aim for --min..--max, cutting at
 sentence ends, then ; : –, then commas / …pe…, never mid-word. Removing every ' ↩️' restores the input.
 usage: split_root.py <root.md> <out.md> [--min 90] [--max 120]"""
 import re,sys
+sys.stdout.reconfigure(encoding='utf-8')
 import argparse
 ap=argparse.ArgumentParser(description="Insert ' ↩️' subtitle break markers into long segments of a root text.")
 ap.add_argument('src'); ap.add_argument('dst')
@@ -86,6 +87,6 @@ for idx,l in enumerate(lines):
 if cur: process(cur)
 res='\n'.join(out)
 assert res.replace(MARK,'')==text
-open(dst,'w',encoding='utf-8').write(res)
+open(dst,'w',encoding='utf-8',newline='\n').write(res)
 print('segments split',stats[0],'markers',stats[1],'chunks',len(chunks),'max',max(chunks),'avg',sum(chunks)/len(chunks))
 print('<90:',sum(1 for c in chunks if c<90),'<60:',sum(1 for c in chunks if c<60),'>120:',sum(1 for c in chunks if c>120))
