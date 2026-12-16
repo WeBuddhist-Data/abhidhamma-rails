@@ -309,3 +309,5 @@ Skills are reusable, step-by-step procedures stored in `4-SYSTEM/Skills/`. Each 
 | Audit vault integrity (weekly maintenance) | `vault-audit` |
 | Extract biterm frequencies (no Pāli stemming, Zipf IDF) | `pali-biterm-extraction` |
 | Add subtitle break markers (↩️) to a root text and its translations, and build their subtitle copies | `subtitle-markers` |
+| Translate a book into a language, from first draft to upload (the whole `AI_translation/` pipeline) | `translation-pipeline` |
+| Extract the keywords of an English draft, per block ID | `keyword-extractor` |

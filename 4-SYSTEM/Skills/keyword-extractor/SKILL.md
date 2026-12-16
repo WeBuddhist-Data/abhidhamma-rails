@@ -1,0 +1,128 @@
+---
+name: keyword-extractor
+description: Run the AI_translation keyword extractor scripts in order (TF-IDF words, YAKE phrases, then the by-reference merge) on an English draft translation, to get one keyword list per block ID for keyword-equivalence-mapper.
+---
+
+# keyword-extractor
+
+Takes a finished **English** draft translation and lists the keywords of every block (`[4-1] body, destroyed, kind of person, …`). That list is the input of the next pipeline step, `keyword-equivalence-mapper`, which pairs each keyword with its Pāli word. The skill only runs scripts: no keyword is picked, added or removed by hand, so the same draft always gives the same keywords.
+
+The scripts work on English only: the word scores come from an English news corpus, and the phrase step runs YAKE in English. So English goes first: draft, this skill, then the map `pali=english`. The Pāli words of that map are kept as `AI_translation/pali/pi-<N>-keywords-by-reference-pali-<audience>.md`, and every other language uses that list instead of this skill. `translation-pipeline` has the whole route.
+
+Keywords belong to **one audience profile**, because they come from that profile's English draft. Another profile needs its own draft and its own run.
+
+Not the same as `pali-keyword-extraction`, which uses another script, gives one ranked list with no block IDs, and feeds the bilingual glossaries.
+
+---
+
+## Inputs
+
+1. **The English draft, merged into one file:** `AI_translation/english/pi-<N>-english-<audience>-zeroshot.md`
+   - Every block ends with its block ID (`^4-1`), with a blank line between blocks.
+   - No frontmatter: step 2 does not strip it, so its words would be scored as text.
+   - The final draft: run the skill after the consistency pass, not before.
+2. **Python with `yake`.** On this machine the repo's `venv` has it; the system Python does not. Elsewhere: `pip install yake`. The other packages in `requirements.txt` are not needed for steps 1 to 3 (`scikit-learn` and `nltk` are for step 0 only).
+3. **The English word table:** `AI_translation/skills/scripts/Keyword_extractor/output/idf_corpus.py`. It is already in the repo.
+
+If the draft is missing or still changing, stop and say so.
+
+## Output
+
+All files go to `AI_translation/skills/scripts/Keyword_extractor/output/`. `<stem>` is the draft's file name without `.md`, e.g. `pi-4-english-plain-zeroshot`.
+
+| Step | Script | Writes | What it holds |
+|---|---|---|---|
+| 1 | `generate_en_translation_idf.py` | `<stem>_keyword.json` | single words, each with its block IDs |
+| 1 | | `<stem>_scores.md` | the same words with their scores, highest first; for reading only |
+| 2 | `keywords.py` | `<stem>-keywords.md` | phrases of 2 or 3 words, each with score and block IDs |
+| 2 | | `<stem>-raw.json` | the same phrases as JSON |
+| 2 | | `<stem>-preview.md` | every phrase before the cut-off; for reading only |
+| 3 | `keywords_by_reference.py` | **`<stem>-by-reference.md`** | **the result:** block ID, then all its keywords |
+
+Mind the names: step 1 uses an underscore (`_keyword.json`), step 2 a hyphen (`-keywords.md`). Step 3 needs both files.
+
+---
+
+## Output file format
+
+`<stem>-by-reference.md`, one line per block, sorted by block ID, keywords in alphabetical order and separated by `, `:
+
+```
+[4-1] body, destroyed, having, kind, kind of person, liberated, liberations, person, taints, wisdom
+[4-1-0] exposition
+[4-2] body, destroyed, having, kind, kind of person, liberated, noble, noble persons, wisdom
+```
+
+A block with no keyword gets no line. These are usually short headings.
+
+---
+
+## Flow
+
+```
+draft (…-zeroshot.md)
+  ├─ step 1  generate_en_translation_idf.py  → _keyword.json   (words)   ─┐
+  │            (reads output/idf_corpus.py)                               ├─ step 3  keywords_by_reference.py → -by-reference.md
+  └─ step 2  keywords.py                     → -keywords.md    (phrases) ─┘
+                                                                              ↓
+                                                            keyword-equivalence-mapper
+```
+
+- **Step 1, words.** Counts each word and weighs it by how rare it is in ordinary English (TF-IDF against 10,788 Reuters articles). Drops stop words, words of one or two letters, common words (IDF 5.0 or less) and words with Pāli letters (ā, ṭ, ñ …).
+- **Step 2, phrases.** YAKE finds phrases of 2 or 3 words and keeps those with a score of 0.2 or less (lower is better).
+- **Step 3, merge.** Turns "keyword → blocks" into "block → keywords". Phrases found in no block are dropped.
+
+Steps 1 and 2 don't depend on each other, so their order does not matter. Step 3 must come last.
+
+---
+
+## Rules
+
+1. **English drafts only.** Never run it on another language or on the Pāli.
+2. **Run all three steps on the same version of the draft.** If the draft changes, run all three again. Don't correct an output by hand.
+3. **Step 3 always comes last.** It stops with `Not found` if step 1 or 2 has not run. It can't tell when their files are old, so Rule 2 matters.
+4. **Always pass `-X utf8`.** Without it, step 1 crashes on Windows (`UnicodeEncodeError`) before it writes `_scores.md`.
+5. **Don't judge or clean the keywords here.** The list has noise ("person is called", and "variant" from bracketed notes). The mapper marks words without a Pāli match `(no direct equivalent)`, and they drop out there.
+6. **Outputs overwrite the last run of the same draft.** If the old ones are needed, they must be committed first.
+7. **Don't commit unless asked.**
+
+---
+
+## Procedure
+
+Run from the vault root. Replace `<N>` (book number) and `<audience>` (profile, e.g. `plain`).
+
+1. **Check the draft.** It exists, its first line is not `---`, and nobody is still editing it.
+2. **Check YAKE.** This must print `ok`:
+   ```powershell
+   venv\Scripts\python.exe -X utf8 -c "import yake; print('ok')"
+   ```
+3. **Step 1, words:**
+   ```powershell
+   venv\Scripts\python.exe -X utf8 -B AI_translation\skills\scripts\Keyword_extractor\generate_en_translation_idf.py AI_translation\english\pi-<N>-english-<audience>-zeroshot.md
+   ```
+   Give it one file only. With two or more, it writes one combined file under another name, and step 3 won't find it.
+4. **Step 2, phrases:**
+   ```powershell
+   venv\Scripts\python.exe -X utf8 -B AI_translation\skills\scripts\Keyword_extractor\keywords.py AI_translation\english\pi-<N>-english-<audience>-zeroshot.md
+   ```
+5. **Step 3, merge:**
+   ```powershell
+   venv\Scripts\python.exe -X utf8 -B AI_translation\skills\scripts\Keyword_extractor\keywords_by_reference.py AI_translation\english\pi-<N>-english-<audience>-zeroshot.md
+   ```
+   It prints how many block IDs the index covers.
+6. **Check the result.** Compare that number with the number of blocks in the draft. Only a few blocks, mostly headings, should be missing (pi-1: 14 of 1,930; pi-3: 10 of 578; pi-4: none of 250). Open five blocks of running text and see that their keywords really stand in them.
+7. **Report** the counts and the path of `<stem>-by-reference.md`, and name the next step: `AI_translation/skills/keyword-equivalence-mapper.md`, with this file as its keyword list. After the map is done, `make_pali_keywords.py <N> <audience>` (in `translation-pipeline`) keeps its Pāli words for the other languages.
+
+**Step 0, only if `output/idf_corpus.py` is lost.** `generate_idf_corpus.py` builds it again. It needs `scikit-learn`, `nltk` and the Reuters corpus (`python -c "import nltk; nltk.download('reuters')"`), so ask before downloading. A new table can change which words pass, so never rebuild it just to tidy up.
+
+---
+
+## Completion check
+
+- [ ] The draft was English, final, merged and without frontmatter.
+- [ ] Steps 1, 2 and 3 all ran on the same version of the draft, in that order, with no error.
+- [ ] `<stem>_keyword.json`, `<stem>-keywords.md` and `<stem>-by-reference.md` exist and carry this run's date.
+- [ ] The blocks without a line were counted and are mostly headings; five blocks were read against the draft.
+- [ ] No output was edited by hand.
+- [ ] The report names `<stem>-by-reference.md` and the next step.
