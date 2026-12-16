@@ -146,7 +146,7 @@ The user decides how the short forms are written (step 2) and approves: a sample
 | 4 | `guides/keyword-equivalence-mapper.md` | `mapper_chunks.py`; English also `make_root_keywords.py` |
 | 5 | `guides/word-sense-grouper.md` | `sense_prepare.py` |
 | 6 | `guides/termbase-builder.md` | `termbase_assemble.py` |
-| 7 | `guides/rails-verse-translator.md` | `check_translation.py`, `termbase_adherence.py`, with `languages/<tag>.json` |
+| 7 | `guides/rails-verse-translator.md` | `check_translation.py`, `termbase_adherence.py` |
 | 8 | a written brief (the annex may name a model) | same checks as step 7 |
 | 9 | this file | `merge_rails.py` |
 | 10 | `guides/notes-out-of-text.md` | `move_notes.py`, `add_transclusions.py`, `verify_transclusions.py` |
@@ -258,8 +258,8 @@ Translate straight from the root text, following the audience profile. This hold
 3. Consistency pass over the whole text: the same root line must have the same translation everywhere.
 4. Check the structure as in step 2, with the same `--mark` pairs, on the `rails_split_chapters` folder.
 5. Check the terms:
-   `S/termbase_adherence.py <tag> AI_translation/<root>/<text>-keywords-by-reference-<root>-<audience>.md <termbase> <final chapters> <report.md>`
-   - How a language's words change is data, not code: `S/languages/<tag>.json` (there for `en`, `hi`, `mr`, `ru`, `vi`). Without a file, terms are looked up literally. That works for every language but reports inflected forms as missing. If that gives too many false misses, write a file for the language; the keys are explained at the top of the script.
+   `S/termbase_adherence.py AI_translation/<root>/<text>-keywords-by-reference-<root>-<audience>.md <termbase> <final chapters> <report.md>`
+   - One rule serves every language; there is nothing to set up. It allows for different word endings, so a reported miss is something to read, not yet a mistake.
    - Some misses are false. Read them and fix the real ones.
 
 ### Step 8: Review and fixes

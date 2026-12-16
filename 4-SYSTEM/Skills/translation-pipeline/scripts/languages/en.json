@@ -1,7 +1,0 @@
-{
-  "language": "English",
-  "match": "stem",
-  "word": "[A-Za-zĀāĪīŪūṂṃṄṅÑñṬṭḌḍṆṇḶḷ]+",
-  "min_letters": 3,
-  "skip": ["the", "of", "to", "and", "in", "by", "with", "from", "that", "is", "are", "be", "as", "on", "an", "at", "it", "for", "has", "not", "one", "who", "what", "there"]
-}

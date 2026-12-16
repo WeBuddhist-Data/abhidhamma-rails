@@ -187,7 +187,7 @@ The `translation-pipeline` and `keyword-extractor` skills work for any root lang
 - **`AI_translation/` stays as it is.** Its `skills/` folder and prompts are the older versions, and the finished extractor results are in `AI_translation/skills/scripts/Keyword_extractor/output/`. For new work use the guides and scripts in the two skills.
 - **Python with `yake`:** `venv\Scripts\python.exe` (the system Python does not have it).
 - **Names of the editions** (sī., syā., ka., pī. …) and the decisions on variants so far: `AI_translation/variants-to-durchens-prompt.md` and `0-INBOX/temp/pipeline/variant-readings-record.md`. Copy the approved names of a language into `0-INBOX/temp/pipeline/<lang>-editions.tsv` before its next book.
-- **Usual share of misses** in `termbase_adherence.py` on finished books: 0.5 to 13%, depending on how much the language inflects.
+- **Usual share of misses** in `termbase_adherence.py` on finished books: 0.4 to 9%, depending on the book and on how much the language inflects.
 
 ---
 
