@@ -9,7 +9,7 @@ Checks, reading the files line by line (not reusing the insertion logic):
  3. the block right after each transclusion carries the same ^id
  4. no heading is transcluded; every non-heading root block is transcluded
     exactly once, in root order; no transclusion is left dangling
-Prints a few random Pāli/English pairs for a by-eye check.
+Prints a few random root/translation pairs for a by-eye check.
 """
 import random, re, sys
 from pathlib import Path
@@ -61,7 +61,7 @@ for i, ln in enumerate(lines):
         errors.append(f"line {i+1}: ^{bid} occurs {occ.get(bid, 0)} times in {rel}")
     if bid in blocks and blocks[bid][0]:
         errors.append(f"line {i+1}: ^{bid} is a heading")
-    # next non-blank lines up to the following blank line = the English block
+    # next non-blank lines up to the following blank line = the translated block
     j = i + 1
     if j >= len(lines) or lines[j].strip():
         errors.append(f"line {i+1}: not followed by a blank line")
@@ -90,7 +90,7 @@ if linked != expected:
     errors.append(f"coverage: {len(linked)} linked vs {len(expected)} expected; "
                   f"missing {missing[:5]}, extra {extra[:5]}")
 
-# English content blocks without a transclusion above them
+# translated content blocks without a transclusion above them
 text = "\n".join(lines)
 body = text[text.find("\n---", 3) + 4:]
 for para in re.split(r"\n\s*\n", body.strip()):
@@ -98,11 +98,11 @@ for para in re.split(r"\n\s*\n", body.strip()):
         continue
     m = re.search(r"\^([\w-]+)\s*$", para.split("\n")[-1])
     if m and m.group(1) not in linked:
-        errors.append(f"English block ^{m.group(1)} has no transclusion")
+        errors.append(f"translated block ^{m.group(1)} has no transclusion")
 
 print("\n".join(errors[:30]))
 print(f"{len(linked)} transclusions checked; {len(expected)} root content blocks — "
       + ("ALL OK" if not errors else f"{len(errors)} problem(s)"))
 random.seed(7)
-for bid, pali, eng in random.sample(pairs, min(sample_n, len(pairs))):
-    print(f"\n[^{bid}]\n  PĀLI: {pali[:220]}\n  EN:   {eng[:220]}")
+for bid, root_block, eng in random.sample(pairs, min(sample_n, len(pairs))):
+    print(f"\n[^{bid}]\n  ROOT:        {root_block[:220]}\n  TRANSLATION: {eng[:220]}")

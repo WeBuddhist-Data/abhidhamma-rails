@@ -1,0 +1,6 @@
+{
+  "language": "Vietnamese",
+  "match": "phrase",
+  "spaces": true,
+  "lead": ["sự", "niềm", "lòng", "trạng thái", "tính chất", "loại", "đã", "đang", "sẽ", "có"]
+}

@@ -1,4 +1,4 @@
-"""Split a book-wide keyword file into per-chapter chunks, or reassemble mapped chunks.
+"""Split a text-wide keyword file into per-chapter chunks, or reassemble mapped chunks.
 
 The keyword file is sorted by ID, so one chapter's IDs are scattered across it.
 

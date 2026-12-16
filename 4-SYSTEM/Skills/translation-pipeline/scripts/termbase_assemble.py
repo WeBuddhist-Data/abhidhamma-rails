@@ -1,30 +1,35 @@
-"""Assemble a Pāli→<language> termbase (termbase-builder) from the senses file plus decision files.
+"""Assemble a root→<language> termbase (termbase-builder) from the senses file plus decision files.
 
-usage: python -I -X utf8 termbase_assemble.py <book number> <language> <lang tag> <audience slug>
-  e.g. python -I -X utf8 termbase_assemble.py 3 hindi hi plain
+usage: python -I -X utf8 termbase_assemble.py <text> <root> <language> <lang tag> <audience>
+  e.g. termbase_assemble.py pi-3 pali hindi hi plain   or   termbase_assemble.py zh-1 chinese hindi hi plain
+  <text> = file name of the root text without .md; <root> = root language, the name of its folder
 
-Senses:    AI_translation/<language>/pi-N-pali-word-<language>-senses-<audience>.md   (hw: {tag: a / b; tag2: c})
-Decisions: 0-INBOX/temp/pipeline/pi-N-<tag>/termbase/decisions*.tsv, lines  hw|sense_index <TAB> term <TAB> reason
+Senses:    AI_translation/<language>/<text>-<root>-word-<language>-senses-<audience>.md   (hw: {tag: a / b; tag2: c})
+Decisions: 0-INBOX/temp/pipeline/<text>-<tag>/termbase/decisions*.tsv, lines  hw|sense_index <TAB> term <TAB> reason
            (sense_index is 0-based, in the senses file's order; blank lines and lines starting with # ignored)
-(pi-N-<tag>-<audience>/ instead of pi-N-<tag>/ when the audience is not plain)
+(<text>-<tag>-<audience>/ instead of <text>-<tag>/ when the audience is not plain)
 Rules:
   - single-candidate sense, no decision      -> keep the candidate
   - multi-candidate sense                     -> MUST have exactly one decision
   - a decision on a single-candidate sense    -> allowed (family alignment); listed as ALIGNED
   - a decision term not among the candidates  -> allowed; listed as OUTSIDE for the user's approval
-Output: AI_translation/<language>/pi-N-pali-<language>-termbase-<audience>.md (hw: {tag: term; tag2: term})
-Report: 0-INBOX/temp/pipeline/pi-N-<tag>/termbase/termbase-decisions.md
+Output: AI_translation/<language>/<text>-<root>-<language>-termbase-<audience>.md (hw: {tag: term; tag2: term})
+Report: 0-INBOX/temp/pipeline/<text>-<tag>/termbase/termbase-decisions.md
 Checks: same headwords and sense tags as the senses file; one term per sense; no ", " / " / " / "; " inside a term;
         every decision used exactly once; no duplicate decisions.
 """
 import pathlib, sys
 
-BOOK, LANG, TAG, AUD = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+if len(sys.argv) != 6:
+    sys.exit(__doc__)
+TEXT, ROOT, LANG, TAG, AUD = sys.argv[1:]
 BASE = pathlib.Path(__file__).resolve().parents[4]  # vault root
-WORK = f"pi-{BOOK}-{TAG}" + ("" if AUD == "plain" else f"-{AUD}")  # one scratch folder per profile
-SENSES = BASE / f"AI_translation/{LANG}/pi-{BOOK}-pali-word-{LANG}-senses-{AUD}.md"
+WORK = f"{TEXT}-{TAG}" + ("" if AUD == "plain" else f"-{AUD}")  # one scratch folder per profile
+SENSES = BASE / f"AI_translation/{LANG}/{TEXT}-{ROOT}-word-{LANG}-senses-{AUD}.md"
 TB = BASE / f"0-INBOX/temp/pipeline/{WORK}/termbase"
-OUT = BASE / f"AI_translation/{LANG}/pi-{BOOK}-pali-{LANG}-termbase-{AUD}.md"
+OUT = BASE / f"AI_translation/{LANG}/{TEXT}-{ROOT}-{LANG}-termbase-{AUD}.md"
+if not SENSES.exists():
+    sys.exit(f"not found: {SENSES.relative_to(BASE).as_posix()}")
 REPORT = TB / "termbase-decisions.md"
 
 dec, errs = {}, []
@@ -83,12 +88,12 @@ if errs:
 
 OUT.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
 REPORT.write_text(
-    f"# pi-{BOOK} Pāli→{LANG} {AUD} termbase: decision report\n\n"
+    f"# {TEXT} {ROOT}→{LANG} {AUD} termbase: decision report\n\n"
     f"Headwords {n_hw}, senses {n_sense}; single-candidate kept {n_single}; multi-candidate decided {len(multi_rows)}; "
     f"single-candidate re-aligned {len(aligned_rows)}; chosen outside the candidates {len(outside_rows)}.\n\n"
-    "## Chosen outside the attested candidates (needs approval)\n\npali | sense | candidates | chosen | reason\n---|---|---|---|---\n"
-    + "\n".join(outside_rows) + "\n\n## Multi-candidate decisions\n\npali | sense | candidates → chosen | reason\n---|---|---|---\n"
-    + "\n".join(multi_rows) + "\n\n## Single-candidate senses re-aligned for consistency\n\npali | sense | before → after | reason\n---|---|---|---\n"
+    "## Chosen outside the attested candidates (needs approval)\n\nroot word | sense | candidates | chosen | reason\n---|---|---|---|---\n"
+    + "\n".join(outside_rows) + "\n\n## Multi-candidate decisions\n\nroot word | sense | candidates → chosen | reason\n---|---|---|---\n"
+    + "\n".join(multi_rows) + "\n\n## Single-candidate senses re-aligned for consistency\n\nroot word | sense | before → after | reason\n---|---|---|---\n"
     + "\n".join(aligned_rows) + "\n", encoding="utf-8", newline="\n")
-print(f"pi-{BOOK}: headwords {n_hw} senses {n_sense} | single {n_single} | multi {len(multi_rows)} | aligned {len(aligned_rows)} "
+print(f"{TEXT}: headwords {n_hw} senses {n_sense} | single {n_single} | multi {len(multi_rows)} | aligned {len(aligned_rows)} "
       f"| outside {len(outside_rows)} | no errors -> {OUT.name}")

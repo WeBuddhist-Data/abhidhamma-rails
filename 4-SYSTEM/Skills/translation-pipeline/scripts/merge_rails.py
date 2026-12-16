@@ -1,7 +1,7 @@
 """Merge rails chapter files into one translation file with frontmatter, then re-verify
-the whole document against the concatenated Pāli split (IDs + per-segment line counts).
+the whole document against the concatenated root split (IDs + per-segment line counts).
 
-usage: python -I -X utf8 merge_rails.py <pali_split_dir> <translation_split_dir> <frontmatter.yaml | -> <out.md>
+usage: python -I -X utf8 merge_rails.py <root_split_dir> <translation_split_dir> <frontmatter.yaml | -> <out.md>
 "-" = no frontmatter (the first draft).
 Chapter order: preamble, then files sorted by their leading number.
 """

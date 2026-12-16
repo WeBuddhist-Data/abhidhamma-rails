@@ -4,7 +4,7 @@ Usage: python add_transclusions.py <translation.md> <root-text-vault-path> <repo
 
 Before every content block (not headings) that ends with a block ID, inserts
     ![[<root-text-vault-path>#^<id>]]
-followed by a blank line, matching the pi-2 track file's format. Then checks
+followed by a blank line. Then checks
 that every link targets a block ID present in the root text and that every
 content block ID of the root text is linked exactly once. Idempotent: refuses
 to run on a file that already contains transclusions.

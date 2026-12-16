@@ -162,7 +162,36 @@ The default for every Pāli source is `-pi`. Other tags appear only in `1-SOURCE
 
 ---
 
-## 7. Where to look next
+## 8. Translation pipeline — this vault's settings
+
+The `translation-pipeline` and `keyword-extractor` skills work for any root language; what belongs to this vault is here.
+
+- **Root:** `<root>` = `pali`; `<text>` = `pi-1` to `pi-7`. The split chapters and the Pāli keyword lists of the `plain` profile exist for all seven books, in `AI_translation/pali/`.
+- **Tracks:** `3-TRANSFORMATIONS/Translations/<tag>-Contemporary-<Language>-Abhidhamma/`.
+- **Frontmatter:** `translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]`, `category_id: MZUUxphQ0yFwLBon3Vng8`.
+- **Profiles:** `plain` is used for all translations so far. `tipitaka-practitioner` is a draft, so ask before using it. Finished translations point to the older copies in `AI_translation/audience_profile/`, so those stay; use and edit the ones in the skill.
+- **Style files** exist for Burmese, English, Hindi, Marathi, Russian and Vietnamese (`0-INBOX/temp/pipeline/<lang>-style.md`). Model for a new one: `hindi-style.md`; for a review brief: `hindi-review-brief.md`, in the same folder.
+- **Short forms already decided.** Every other form, and every other language, is asked for:
+
+  | Pāli | English | Hindi, Marathi | Bengali | Russian, Burmese, Vietnamese |
+  | --- | --- | --- | --- | --- |
+  | `…pe…` | `…pe…` | `…पे०…` | `…পে…` | `…` |
+  | any other `…` | `…` | `…` | `…` | `…` |
+
+  Older briefs say that `…pe…` becomes `…` in every language; this table replaces that.
+- **Terms by language:**
+  - English: *dhamma* is "state" and *mātikā* "matrix". *tattha* opening a question is "Of these," after a list, otherwise "Therein,", never "In this context,".
+  - Hindi, Marathi: standard Buddhist terms (वेदना, संस्कार, धम्म …), each explained in one footnote at its first use in the book; no Pāli in brackets.
+  - Burmese: standard Buddhist terms follow `0-INBOX/temp/pipeline/my-std-terms/standard-terms.md`; all other words are ours.
+  - Every language: *abyākata* is "neither wholesome nor unwholesome", never "neutral". Keep close pairs apart, such as *vicikicchā* / *kaṅkhā*, *mettā* / *abyāpāda* and *vīriya* / *vāyāma*.
+- **`AI_translation/` stays as it is.** Its `skills/` folder and prompts are the older versions, and the finished extractor results are in `AI_translation/skills/scripts/Keyword_extractor/output/`. For new work use the guides and scripts in the two skills.
+- **Python with `yake`:** `venv\Scripts\python.exe` (the system Python does not have it).
+- **Names of the editions** (sī., syā., ka., pī. …) and the decisions on variants so far: `AI_translation/variants-to-durchens-prompt.md` and `0-INBOX/temp/pipeline/variant-readings-record.md`. Copy the approved names of a language into `0-INBOX/temp/pipeline/<lang>-editions.tsv` before its next book.
+- **Usual share of misses** in `termbase_adherence.py` on finished books: 0.5 to 13%, depending on how much the language inflects.
+
+---
+
+## 9. Where to look next
 
 - [`0-VAULT-Structure.md`](0-VAULT-Structure.md) — the architecture in full.
 - [`../../1-SOURCES/About Sources.md`](../../1-SOURCES/About Sources.md) — source-file rules (frontmatter, block IDs, language tags, per-type file format).

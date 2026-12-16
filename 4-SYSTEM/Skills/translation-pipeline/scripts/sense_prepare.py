@@ -1,20 +1,25 @@
-"""Aggregate a Pāli→<language> keyword map by Pāli headword and split it into parts for word-sense-grouper agents.
-Pairs without a Pāli word, "(no direct equivalent)=value" (English maps only), are skipped.
+"""Aggregate a root→<language> keyword map by root word and split it into parts for word-sense-grouper agents.
+Pairs without a root word, "(no direct equivalent)=value" (English maps only), are skipped.
 
-usage: python -I -X utf8 sense_prepare.py <book number> <language> <lang tag> <audience slug> <n parts>
-  e.g. python -I -X utf8 sense_prepare.py 3 hindi hi plain 1
-in:  AI_translation/<language>/pi-N-keywords-by-reference-pali-<language>-<audience>.md
-     AI_translation/english/pi-N-pali-word-english-senses-<audience>.md (optional; gives headword order + English tags)
-out: 0-INBOX/temp/pipeline/pi-N-<tag>/senses/agg-partK.tsv   (pi-N-<tag>-<audience>/ when the audience is not plain)
+usage: python -I -X utf8 sense_prepare.py <text> <root> <language> <lang tag> <audience> <n parts>
+  e.g. sense_prepare.py pi-3 pali hindi hi plain 1   or   sense_prepare.py zh-1 chinese hindi hi plain 1
+  <text> = file name of the root text without .md; <root> = root language, the name of its folder
+in:  AI_translation/<language>/<text>-keywords-by-reference-<root>-<language>-<audience>.md
+     AI_translation/english/<text>-<root>-word-english-senses-<audience>.md (optional; gives headword order + English tags)
+out: 0-INBOX/temp/pipeline/<text>-<tag>/senses/agg-partK.tsv   (<text>-<tag>-<audience>/ when the audience is not plain)
      headword <TAB> english_tags <TAB> value=count[ids] | … <TAB> NDE=<no-equivalent count>
 """
 import collections, pathlib, sys
 
-BOOK, LANG, TAG, AUD, N_PARTS = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], int(sys.argv[5])
+if len(sys.argv) != 7:
+    sys.exit(__doc__)
+TEXT, ROOT, LANG, TAG, AUD = sys.argv[1:6]; N_PARTS = int(sys.argv[6])
 B = pathlib.Path(__file__).resolve().parents[4]  # vault root
-WORK = f"pi-{BOOK}-{TAG}" + ("" if AUD == "plain" else f"-{AUD}")  # one scratch folder per profile
-MAP = B / f"AI_translation/{LANG}/pi-{BOOK}-keywords-by-reference-pali-{LANG}-{AUD}.md"
-EN = B / f"AI_translation/english/pi-{BOOK}-pali-word-english-senses-{AUD}.md"
+WORK = f"{TEXT}-{TAG}" + ("" if AUD == "plain" else f"-{AUD}")  # one scratch folder per profile
+MAP = B / f"AI_translation/{LANG}/{TEXT}-keywords-by-reference-{ROOT}-{LANG}-{AUD}.md"
+EN = B / f"AI_translation/english/{TEXT}-{ROOT}-word-english-senses-{AUD}.md"
+if not MAP.exists():
+    sys.exit(f"not found: {MAP.relative_to(B).as_posix()}")
 OUT = B / f"0-INBOX/temp/pipeline/{WORK}/senses"; OUT.mkdir(parents=True, exist_ok=True)
 NDE = "(no direct equivalent)"
 
@@ -29,13 +34,13 @@ if EN.exists():
 vals = collections.defaultdict(lambda: collections.defaultdict(list))
 nde = collections.Counter()
 first_seen = []
-no_pali = 0
+no_root = 0
 for line in MAP.read_text(encoding="utf-8-sig").splitlines():
     i, body = line.split("] ", 1); i = i[1:]
     for pair in body.split(", "):
         k, v = pair.split("=", 1)
         if k == NDE:
-            no_pali += 1
+            no_root += 1
             continue
         key = k.lower()
         if key not in vals and key not in nde:
@@ -66,5 +71,5 @@ for n in range(N_PARTS):
     (OUT / f"agg-part{n + 1}.tsv").write_text("\n".join(part) + "\n", encoding="utf-8", newline="\n")
     print(f"part{n + 1}: {len(part)} headwords ({part[0].split(chr(9))[0]} … {part[-1].split(chr(9))[0]})")
 omitted = sorted(k for k in nde if k not in vals)
-print("headwords with values:", len(rows), "| only-no-equivalent (omitted):", len(omitted), "| pairs without a Pāli word (skipped):", no_pali)
+print("headwords with values:", len(rows), "| only-no-equivalent (omitted):", len(omitted), "| pairs without a root word (skipped):", no_root)
 (OUT / "omitted-nde-only.txt").write_text("\n".join(omitted) + "\n", encoding="utf-8")

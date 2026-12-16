@@ -161,15 +161,15 @@ These skills populate `2-RAILS/` with the structured context that translation an
 → [`zero-shot-translate/SKILL.md`](zero-shot-translate/SKILL.md)
 
 ### `keyword-extractor` **[exists]**
-**Purpose:** Run the AI_translation keyword extractor scripts in order (TF-IDF words, YAKE phrases, then the by-reference merge) on an English draft translation, to get one keyword list per block ID for keyword-equivalence-mapper.
-**Inputs:** The merged English draft `AI_translation/english/pi-<N>-english-<audience>-zeroshot.md` (final, without frontmatter) and a Python with `yake`.
-**Outputs:** `<draft>-by-reference.md` (block ID, then its keywords), with the word and phrase lists it is made from, in `AI_translation/skills/scripts/Keyword_extractor/output/`.
+**Purpose:** Run the keyword extractor scripts in order (TF-IDF words, YAKE phrases, then the by-reference merge) on an English draft translation, to get one keyword list per block ID for keyword-equivalence-mapper.
+**Inputs:** The merged English draft `AI_translation/english/<text>-english-<audience>-zeroshot.md` (final, without frontmatter) and a Python with `yake`.
+**Outputs:** `<draft>-by-reference.md` (block ID, then its keywords), with the word and phrase lists it is made from, in `AI_translation/english/keywords/`. Scripts in `keyword-extractor/scripts/`.
 → [`keyword-extractor/SKILL.md`](keyword-extractor/SKILL.md)
 
 ### `translation-pipeline` **[exists]**
-**Purpose:** Translate one Abhidhamma book into one language from start to finish - split, first draft, keywords, keyword map, word senses, termbase, final translation, review, merge, notes, subtitle copy, upload - naming the skill, script, output, check and approval for every step.
-**Inputs:** Book number, language and tag, audience profile (`translation-pipeline/audience_profile/`; each profile is its own run, English first); the Pāli root text, and the language's style file.
-**Outputs:** The draft, keyword map, senses, termbase and final translation in `AI_translation/<language>/`; the published copy and its subtitle copy in the track folder. Helper scripts in `translation-pipeline/scripts/`.
+**Purpose:** Translate one text into one language from start to finish - split, first draft, keywords, keyword map, word senses, termbase, final translation, review, merge, notes, subtitle copy, upload - naming the skill, script, output, check and approval for every step, for any root language.
+**Inputs:** Root language, root text, target language and tag, audience profile (`translation-pipeline/audience_profile/`; each profile is its own run); the language's style file; the vault's annex. English always goes first, because the keyword extractor only works on English.
+**Outputs:** The draft, keyword map, senses, termbase and final translation in `AI_translation/<language>/`; the root-only keyword list in `AI_translation/<root>/`; the published copy and its subtitle copy in the track folder. Guides for the single steps in `translation-pipeline/guides/`, scripts in `translation-pipeline/scripts/`.
 → [`translation-pipeline/SKILL.md`](translation-pipeline/SKILL.md)
 
 ---
