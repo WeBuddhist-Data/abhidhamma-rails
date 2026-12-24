@@ -29,7 +29,8 @@ from webuddhist import envs, payloads, spans as SP          # noqa: E402
 from webuddhist import frontmatter as FM                     # noqa: E402
 from webuddhist.api import Client                            # noqa: E402
 from webuddhist.ledger import Ledger                         # noqa: E402
-from webuddhist.vault import FRONTMATTER_ENV, rel            # noqa: E402
+from webuddhist.vault import rel                             # noqa: E402
+from urllib.parse import quote                               # noqa: E402
 
 
 def pages(c, path):
@@ -46,6 +47,50 @@ def pages(c, path):
 def content_of(c, eid):
     x = c.get(f"/v2/editions/{eid}/content")
     return x if isinstance(x, str) else x.get("content")
+
+
+def _edition_of_text(c, text_id, eid=None):
+    """eid if the text on this env lists it; else the text's only edition; else None"""
+    t = c.get_or_none(f"/v2/texts/{text_id}") if text_id else None
+    eds = [str(e) for e in (t or {}).get("editions") or []]
+    if eid and eid in eds:
+        return eid
+    return eds[0] if len(eds) == 1 else None
+
+
+def find_edition(c, env, note, key):
+    """(edition id, where it came from). Ids may differ between environments, and testing is refreshed
+    from prod now and then (so its ledger can be stale), so each candidate is checked on this
+    environment: the env's ledger; then the note's frontmatter ids (they record the frontmatter env,
+    but an env copied from it has the same ones); then the text whose title is exactly the note's title."""
+    led = Ledger(env.name, "texts").get(key) or {}
+    lid = str(led.get("edition_id") or "") or None
+    if lid and _edition_of_text(c, str(led.get("text_id") or "") or None, lid) == lid:
+        return lid, "the ledger (checked on this environment)"
+    fm = FM.read(note)
+    fid = str(fm.get("edition_id") or "") or None
+    tid = str(fm.get("text_id") or "") or None
+    if fid and tid:
+        e = _edition_of_text(c, tid, fid)
+        if e == fid:
+            return fid, "the frontmatter (checked on this environment)"
+    title = str(fm.get("title") or "").strip()
+    if not title:
+        return None, "not in the ledger, frontmatter ids not on this environment, no title"
+    hits, off = [], 0
+    while True:
+        p = c.get(f"/v2/texts?title={quote(title)}&limit=50&offset={off}")
+        items = p.get("items", [])
+        hits += [t for t in items if title in [str(v).strip() for v in (t.get("title") or {}).values()]]
+        if not p.get("has_more") or not items:
+            break
+        off += len(items)
+    if len(hits) != 1:
+        return None, f"not in the ledger, frontmatter ids not on this environment, {len(hits)} texts titled exactly {title!r}"
+    e = _edition_of_text(c, str(hits[0]["id"]), fid)
+    if not e:
+        return None, f"the text titled {title!r} ({hits[0]['id']}) has no single edition to patch"
+    return e, f"the title (text {hits[0]['id']})"
 
 
 def lines_of(segs):
@@ -69,13 +114,11 @@ def main(argv=None):
         sys.exit("writing to prod needs --confirm prod (and the person's word for this action)")
     note = Path(a.note).resolve()
     key = rel(note)
-    led = Ledger(env.name, "texts").get(key) or {}
-    eid = led.get("edition_id")
-    if not eid and env.name == FRONTMATTER_ENV:
-        eid = str(FM.read(note).get("edition_id") or "") or None
-    if not eid:
-        sys.exit(f"no edition id for {key} on {env.name}")
     c = Client(env)
+    eid, source = find_edition(c, env, note, key)
+    if not eid:
+        sys.exit(f"no edition id for {key} on {env.name}: {source}")
+    print(f"edition id from {source}")
     p = payloads.build(note, a.kind)
     new = p["edition"]["content"]
     seg_new = p["edition"]["segmentation"]["segments"]

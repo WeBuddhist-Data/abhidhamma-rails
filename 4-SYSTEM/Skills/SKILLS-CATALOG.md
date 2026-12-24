@@ -226,7 +226,7 @@ Ingests a structural outline (TOC) into a source or rails file.
 ## Publishing
 
 ### `library-upload` **[exists]**
-Keeps the WeBuddhist library in step with the vault, per environment (dev, testing, prod): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify. Covers root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment) and audio (audio, recordings, cues). Payloads come from the vault's own linter and parser in `4-SYSTEM/scripts/`. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids. Copied from rails-template.
+Keeps the WeBuddhist library in step with the vault, per environment (dev, testing, prod): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify. Covers root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment), transliterations (an edition of the root's text, segment by block id) and audio (audio, recordings, cues). `push --no-segmentation` creates a text and its edition before its segmentation is final. Payloads come from the vault's own linter and parser in `4-SYSTEM/scripts/`. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids. Copied from rails-template.
 → [`library-upload/SKILL.md`](library-upload/SKILL.md)
 
 ### `convert-audio` **[exists]**
@@ -242,7 +242,7 @@ Judges how a text's old segments (live on a library environment) map onto its ne
 → [`segment-mapping/SKILL.md`](segment-mapping/SKILL.md)
 
 ### `segment-id-remap` **[exists]**
-Sends segment id maps (old_segment_id -> new_segment_id) to the WeBuddhist studio's id-remap endpoint, so the studio's records that point at segments (sub-tasks, tag segments, bookmarks, recitation play times) move to the new ids after a re-segmentation. The person gives the map path(s). Copied from rails-template.
+Sends segment id maps (old_segment_id -> new_segment_id) and edition id maps (old_edition_id -> new_edition_id) to the WeBuddhist studio's id-remap endpoints, so the studio's records that point at them (sub-tasks, tag segments, bookmarks, recitation play times) move to the new ids after a re-segmentation, or after a phonetics edition was deleted and created again. Dry run first. The person gives the map path(s). Copied from rails-template.
 → [`segment-id-remap/SKILL.md`](segment-id-remap/SKILL.md)
 
 ### `subtitle-markers` **[exists]**
