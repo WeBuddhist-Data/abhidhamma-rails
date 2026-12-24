@@ -1,0 +1,808 @@
+{
+  "footnotes": [
+    {
+      "position": 77,
+      "text": "By this mark the question of our own school is shown."
+    },
+    {
+      "position": 1182,
+      "text": "By this mark the question of the other school is shown."
+    },
+    {
+      "position": 2626,
+      "text": "The sub-commentary should be consulted."
+    },
+    {
+      "position": 23043,
+      "text": "Pu. Pa. Mātikā 4.24; A. Ni. 4.95-96"
+    },
+    {
+      "position": 63538,
+      "text": "Saṃ. Ni. 2.133; Itivu. 24, also in the Itivuttaka"
+    },
+    {
+      "position": 64029,
+      "text": "Saṃ. Ni. 2.124"
+    },
+    {
+      "position": 81825,
+      "text": "Likewise in the three rounds that follow."
+    },
+    {
+      "position": 88752,
+      "text": "Ma. Ni. 1.213, slightly different"
+    },
+    {
+      "position": 112409,
+      "text": "Ma. Ni. 1.125, differing only in the form of address"
+    },
+    {
+      "position": 113729,
+      "text": "What three? (A. Ni. 3.47)"
+    },
+    {
+      "position": 113809,
+      "text": "A. Ni. 3.47"
+    },
+    {
+      "position": 114357,
+      "text": "A. Ni. 3.48"
+    },
+    {
+      "position": 119438,
+      "text": "Su. Ni. 1125; Cūḷani. 88, in the Exposition of the Question of the Young Brahmin Mogharāja"
+    },
+    {
+      "position": 121134,
+      "text": "A. Ni. 1.162-169"
+    },
+    {
+      "position": 121529,
+      "text": "Ma. Ni. 1.356; Dha. Pa. 279, in the Dhammapada"
+    },
+    {
+      "position": 122003,
+      "text": "suffering (Saṃ. Ni. 2.15)"
+    },
+    {
+      "position": 122155,
+      "text": "Saṃ. Ni. 2.15"
+    },
+    {
+      "position": 122815,
+      "text": "Saṃ. Ni. 1.171"
+    },
+    {
+      "position": 124218,
+      "text": "Saṃ. Ni. 4.85"
+    },
+    {
+      "position": 125183,
+      "text": "Ma. Ni. 1.244"
+    },
+    {
+      "position": 126890,
+      "text": "Pu. Pa. 131, in the Puggalapaññatti; the same in meaning"
+    },
+    {
+      "position": 163352,
+      "text": "Su. Ni. 719, in the Suttanipāta"
+    },
+    {
+      "position": 164511,
+      "text": "Mahāva. 244; A. Ni. 6.55"
+    },
+    {
+      "position": 165062,
+      "text": "A. Ni. 5.149"
+    },
+    {
+      "position": 178430,
+      "text": "A. Ni. 9.21"
+    },
+    {
+      "position": 195195,
+      "text": "Dha. Pa. 239, in the Dhammapada"
+    },
+    {
+      "position": 195629,
+      "text": "Khu. Pā. 6.10; Su. Ni. 233"
+    },
+    {
+      "position": 196158,
+      "text": "Aṅguttara Nikāya"
+    },
+    {
+      "position": 204267,
+      "text": "there were six harmless teachers of renown (A. Ni. 6.54)"
+    },
+    {
+      "position": 204646,
+      "text": "A. Ni. 6.54"
+    },
+    {
+      "position": 205976,
+      "text": "A. Ni. 7.66"
+    },
+    {
+      "position": 214796,
+      "text": "The commentary should be consulted."
+    },
+    {
+      "position": 214873,
+      "text": "The commentary should be consulted."
+    },
+    {
+      "position": 214980,
+      "text": "The commentary should be consulted."
+    },
+    {
+      "position": 215056,
+      "text": "The commentary should be consulted."
+    },
+    {
+      "position": 216700,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 216797,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 216924,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 217020,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 219067,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 219163,
+      "text": "The same as the forward question."
+    },
+    {
+      "position": 243982,
+      "text": "Saṃ. Ni. 3.48"
+    },
+    {
+      "position": 246345,
+      "text": "Saṃyutta Nikāya"
+    },
+    {
+      "position": 247571,
+      "text": "Saṃ. Ni. 4.83"
+    },
+    {
+      "position": 247969,
+      "text": "Aṅguttara Nikāya"
+    },
+    {
+      "position": 248822,
+      "text": "by anguish (Saṃ. Ni. 2.64), which is more fitting"
+    },
+    {
+      "position": 249068,
+      "text": "Saṃ. Ni. 2.64"
+    },
+    {
+      "position": 250125,
+      "text": "Saṃ. Ni. 2.64"
+    },
+    {
+      "position": 269842,
+      "text": "A. Ni. 1.600"
+    },
+    {
+      "position": 270375,
+      "text": "Dī. Ni. 2.373; Ma. Ni. 1.106; Saṃ. Ni. 5.367"
+    },
+    {
+      "position": 271959,
+      "text": "Saṃ. Ni. 5.223"
+    },
+    {
+      "position": 295984,
+      "text": "Mahāva. 353, similar in meaning; see A. Ni. 5.210"
+    },
+    {
+      "position": 308180,
+      "text": "Saṃ. Ni. 3.101; Itivu. 102; Saṃ. Ni. 5.1095"
+    },
+    {
+      "position": 309074,
+      "text": "Saṃ. Ni. 5.1095"
+    },
+    {
+      "position": 309605,
+      "text": "Saṃ. Ni. 4.26; Itivu. 7, also in the Itivuttaka"
+    },
+    {
+      "position": 320854,
+      "text": "Mahāva. 3; Udā. 3"
+    },
+    {
+      "position": 320999,
+      "text": "Udā. 47, also in the Udāna"
+    },
+    {
+      "position": 321354,
+      "text": "Dī. Ni. 2.354"
+    },
+    {
+      "position": 332234,
+      "text": "Su. Ni. 1070, in the Suttanipāta; Cūḷani. 33, Exposition of the Question of the Student Dhotaka"
+    },
+    {
+      "position": 344138,
+      "text": "Saṃ. Ni. 4.259, 263"
+    },
+    {
+      "position": 344429,
+      "text": "Saṃ. Ni. 4.259, 263"
+    },
+    {
+      "position": 344603,
+      "text": "Saṃ. Ni. 4.259, 263"
+    },
+    {
+      "position": 344788,
+      "text": "Saṃ. Ni. 4.259, 263"
+    },
+    {
+      "position": 345555,
+      "text": "Saṃ. Ni. 4.259, 263; A. Ni. 9.31; Dī. Ni. 3.344"
+    },
+    {
+      "position": 345852,
+      "text": "A. Ni. 10.72; the question is asked on the basis of the Thorn Discourse"
+    },
+    {
+      "position": 346345,
+      "text": "A. Ni. 10.72"
+    },
+    {
+      "position": 346898,
+      "text": "A. Ni. 10.72"
+    },
+    {
+      "position": 347561,
+      "text": "A. Ni. 1, in the Book of Threes; Saṃ. Ni. 1.285"
+    },
+    {
+      "position": 350503,
+      "text": "A. Ni. 1.48"
+    },
+    {
+      "position": 351018,
+      "text": "Saṃ. Ni. 2.61"
+    },
+    {
+      "position": 358491,
+      "text": "Mahāva. 54; Saṃ. Ni. 4.28"
+    },
+    {
+      "position": 359179,
+      "text": "Ma. Ni. 1.166; Saṃ. Ni. 4.268"
+    },
+    {
+      "position": 360236,
+      "text": "Saṃ. Ni. 4.135"
+    },
+    {
+      "position": 361263,
+      "text": "Saṃ. Ni. 4.135"
+    },
+    {
+      "position": 361547,
+      "text": "Saṃ. Ni. 3.15"
+    },
+    {
+      "position": 361584,
+      "text": "Dha. Pa. 277; Ma. Ni. 1.356"
+    },
+    {
+      "position": 363550,
+      "text": "Mahāva. 5; Udā. 11, also in the Udāna"
+    },
+    {
+      "position": 374261,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 374797,
+      "text": "Mark of the question of the other school."
+    },
+    {
+      "position": 374956,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 375143,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 375309,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 375488,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 375722,
+      "text": "Mark of the question of our own school."
+    },
+    {
+      "position": 376769,
+      "text": "Cūḷava. 385; A. Ni. 8.20; Udā. 45, also in the Udāna."
+    },
+    {
+      "position": 377066,
+      "text": "Dha. Pa. 239, in the Dhammapada"
+    },
+    {
+      "position": 377955,
+      "text": "Saṃ. Ni. 5.1100"
+    },
+    {
+      "position": 395866,
+      "text": "Here the rejection refers to the side of what is shared (the sub-commentary should be consulted)."
+    },
+    {
+      "position": 414024,
+      "text": "Dī. Ni. 1.248 and elsewhere"
+    },
+    {
+      "position": 425649,
+      "text": "Saṃ. Ni. 5.488"
+    },
+    {
+      "position": 428938,
+      "text": "Itivu. 61, in the Itivuttaka"
+    },
+    {
+      "position": 434352,
+      "text": "Theragā. 996, in the Theragāthā"
+    },
+    {
+      "position": 443039,
+      "text": "Dī. Ni. 1.68"
+    },
+    {
+      "position": 453360,
+      "text": "Ma. Ni. 2.186"
+    },
+    {
+      "position": 478881,
+      "text": "Dī. Ni. 2.27; Ma. Ni. 3.205; the question is asked with reference to what is said there"
+    },
+    {
+      "position": 482311,
+      "text": "Dī. Ni. 3.200"
+    },
+    {
+      "position": 482560,
+      "text": "Ma. Ni. 2.282; the question is asked on the basis of the Ghaṭikāra Discourse"
+    },
+    {
+      "position": 484152,
+      "text": "austerities for immortality (Saṃ. Ni. 1.137)"
+    },
+    {
+      "position": 487473,
+      "text": "Mahāva. 11; Ma. Ni. 1.285; 2.341"
+    },
+    {
+      "position": 488879,
+      "text": "Mahāva. 15; Saṃ. Ni. 5.1081; Paṭi. Ma. 2.30"
+    },
+    {
+      "position": 526597,
+      "text": "Mahāva. 286; Dī. Ni. 2.152; Udā. 76"
+    },
+    {
+      "position": 536453,
+      "text": "Saṃ. Ni. 2.20"
+    },
+    {
+      "position": 541592,
+      "text": "Saṃ. Ni. 5.1090"
+    },
+    {
+      "position": 548682,
+      "text": "Ma. Ni. 1.400; 3.421; Saṃ. Ni. 4.60"
+    },
+    {
+      "position": 557569,
+      "text": "Statement of our own school (the commentary should be consulted)."
+    },
+    {
+      "position": 557780,
+      "text": "Statement of our own school (the commentary should be consulted)."
+    },
+    {
+      "position": 561964,
+      "text": "Dī. Ni. 1.485"
+    },
+    {
+      "position": 563164,
+      "text": "This is like the question of the other school stated below; the commentary should be consulted."
+    },
+    {
+      "position": 563971,
+      "text": "A. Ni. 8.32"
+    },
+    {
+      "position": 566449,
+      "text": "A. Ni. 8.39"
+    },
+    {
+      "position": 566788,
+      "text": "Saṃ. Ni. 3.362-391, slightly different"
+    },
+    {
+      "position": 570951,
+      "text": "A. Ni. 4.47"
+    },
+    {
+      "position": 571564,
+      "text": "Saṃ. Ni. 1.47"
+    },
+    {
+      "position": 573054,
+      "text": "A. Ni. 4.51"
+    },
+    {
+      "position": 575715,
+      "text": "Khu. Pā. 7.6; Pe. Va. 19"
+    },
+    {
+      "position": 577001,
+      "text": "A. Ni. 5.31"
+    },
+    {
+      "position": 580478,
+      "text": "Khu. Pā. 8.9, in the Khuddakapāṭha, slightly different"
+    },
+    {
+      "position": 591310,
+      "text": "Ma. Ni. 1.153"
+    },
+    {
+      "position": 603331,
+      "text": "Su. Ni. 173; Saṃ. Ni. 1.30"
+    },
+    {
+      "position": 608887,
+      "text": "A. Ni. 6.63, in the Nibbedhika Sutta"
+    },
+    {
+      "position": 622881,
+      "text": "Itivu. 72; A. Ni. 5.200; Dī. Ni. 3.321"
+    },
+    {
+      "position": 622964,
+      "text": "Itivu. 72; A. Ni. 5.200; Dī. Ni. 3.321"
+    },
+    {
+      "position": 643442,
+      "text": "A. Ni. 6.63, in the Nibbedhika Sutta"
+    },
+    {
+      "position": 643888,
+      "text": "Saṃ. Ni. 2.25; A. Ni. 4.171"
+    },
+    {
+      "position": 644781,
+      "text": "A. Ni. 10.217, though slightly different"
+    },
+    {
+      "position": 645031,
+      "text": "Potaliputta (Ma. Ni. 3.300)"
+    },
+    {
+      "position": 645600,
+      "text": "Ma. Ni. 3.300"
+    },
+    {
+      "position": 655090,
+      "text": "A. Ni. 7.19"
+    },
+    {
+      "position": 660227,
+      "text": "Ma. Ni. 1.6"
+    },
+    {
+      "position": 673522,
+      "text": "Dī. Ni. 3.305, 353"
+    },
+    {
+      "position": 692872,
+      "text": "Ma. Ni. 1.349; A. Ni. 4.37"
+    },
+    {
+      "position": 730483,
+      "text": "This appears to be like a question of our own school."
+    },
+    {
+      "position": 736920,
+      "text": "Dī. Ni. 2.166; Saṃ. Ni. 5.822; Udā. 51"
+    },
+    {
+      "position": 738117,
+      "text": "A. Ni. 4.182"
+    },
+    {
+      "position": 739993,
+      "text": "Ma. Ni. 1.180"
+    },
+    {
+      "position": 748821,
+      "text": "A. Ni. 10.217"
+    },
+    {
+      "position": 750475,
+      "text": "Dīgha Nikāya"
+    },
+    {
+      "position": 758445,
+      "text": "Cūḷava. 385; A. Ni. 8.20; Udā. 45."
+    },
+    {
+      "position": 761281,
+      "text": "Following the commentary, this is the mark of a question by the other school. Even so, this question appears to be one to be taken as belonging to our own school, and the earlier ones in this Discussion of Bad Destinations as belonging to the other school."
+    },
+    {
+      "position": 763847,
+      "text": "\"They go through the air\" (editor's suggestion), for this is just the other school's own assertion, as in line nine of Kathā. 621-623."
+    },
+    {
+      "position": 763878,
+      "text": "\"They go through the air\" (editor's suggestion), for this is just the other school's own assertion, as in line nine of Kathā. 621-623."
+    },
+    {
+      "position": 764712,
+      "text": "Cūḷava. 354; A. Ni. 10.39; Itivu. 18."
+    },
+    {
+      "position": 776146,
+      "text": "A. Ni. 4.123"
+    },
+    {
+      "position": 777779,
+      "text": "Ma. Ni. 3.409, in the Mahātaṇhāsaṅkhaya"
+    },
+    {
+      "position": 780234,
+      "text": "Mahāva. 14; Dī. Ni. 2.400"
+    },
+    {
+      "position": 790588,
+      "text": "Saṃ. Ni. 1.235"
+    },
+    {
+      "position": 796999,
+      "text": "Ma. Ni. 1.347; A. Ni. 11.15"
+    },
+    {
+      "position": 807011,
+      "text": "Aṅguttara Nikāya"
+    },
+    {
+      "position": 807315,
+      "text": "Ma. Ni. 2.194"
+    },
+    {
+      "position": 807599,
+      "text": "Ma. Ni. 2.79"
+    },
+    {
+      "position": 808434,
+      "text": "Saṃ. Ni. 4.416, though slightly different"
+    },
+    {
+      "position": 808950,
+      "text": "A. Ni. 1.306"
+    },
+    {
+      "position": 817754,
+      "text": "Dī. Ni. 2.58, though slightly different"
+    },
+    {
+      "position": 820372,
+      "text": "A. Ni. 3.68; Dī. Ni. 3.305"
+    },
+    {
+      "position": 835365,
+      "text": "Ma. Ni. 2.81"
+    },
+    {
+      "position": 837982,
+      "text": "Dha. Pa. 165"
+    },
+    {
+      "position": 842001,
+      "text": "Ma. Ni. 2.148, in the Laṭukikopama"
+    },
+    {
+      "position": 846436,
+      "text": "Dha. Pa. 277-279"
+    },
+    {
+      "position": 868594,
+      "text": "Ma. Ni. 2.460; Su. Ni. 659"
+    },
+    {
+      "position": 870067,
+      "text": "This pair of questions should come before the previous pair."
+    },
+    {
+      "position": 870182,
+      "text": "This pair of questions should come before the previous pair."
+    },
+    {
+      "position": 870358,
+      "text": "Saṃ. Ni. 3.15"
+    },
+    {
+      "position": 870494,
+      "text": "Saṃ. Ni. 3.15"
+    },
+    {
+      "position": 877602,
+      "text": "but see Mahāva. 300"
+    },
+    {
+      "position": 879217,
+      "text": "Ma. Ni. 3.376"
+    },
+    {
+      "position": 879882,
+      "text": "Saṃ. Ni. 1.262; Vi. Va. 642, 751"
+    },
+    {
+      "position": 880455,
+      "text": "Vi. Va. 645, 754"
+    },
+    {
+      "position": 882080,
+      "text": "Vi. Va. 1047"
+    },
+    {
+      "position": 884604,
+      "text": "Ma. Ni. 3.381"
+    },
+    {
+      "position": 886459,
+      "text": "Dī. Ni. 2.91"
+    },
+    {
+      "position": 886580,
+      "text": "A. Ni. 4.21"
+    },
+    {
+      "position": 886686,
+      "text": "Dī. Ni. 2.180"
+    },
+    {
+      "position": 886881,
+      "text": "Dī. Ni. 3.11"
+    },
+    {
+      "position": 887200,
+      "text": "A. Ni. 4.36"
+    },
+    {
+      "position": 888467,
+      "text": "A. Ni. 3.33, in the Discourse to Sāriputta"
+    },
+    {
+      "position": 889474,
+      "text": "A. Ni. 3.126"
+    },
+    {
+      "position": 899887,
+      "text": "A. Ni. 2.13; 4.163"
+    },
+    {
+      "position": 903997,
+      "text": "Dī. Ni. 3.305, 353"
+    },
+    {
+      "position": 908837,
+      "text": "Ma. Ni. 1.349; A. Ni. 4.37 (the commentary should be consulted)"
+    },
+    {
+      "position": 915183,
+      "text": "Ma. Ni. 3.69, in the Āneñjasappāya Discourse"
+    },
+    {
+      "position": 927767,
+      "text": "in this way, monks, a person (A. Ni. 7.15)"
+    },
+    {
+      "position": 927791,
+      "text": "A. Ni. 7.15"
+    },
+    {
+      "position": 928217,
+      "text": "A. Ni. 7.15"
+    },
+    {
+      "position": 928749,
+      "text": "A. Ni. 7.15"
+    },
+    {
+      "position": 931860,
+      "text": "Ma. Ni. 1.283; there the words \"of bad disposition, hard to teach\" (dvākāre duviññāpaye) and so on are also found"
+    },
+    {
+      "position": 936727,
+      "text": "Cūḷava. 354; A. Ni. 10.39; Itivu. 18."
+    },
+    {
+      "position": 939849,
+      "text": "Ma. Ni. 3.250; A. Ni. 3.36"
+    },
+    {
+      "position": 941153,
+      "text": "Ma. Ni. 3.250; A. Ni. 3.36; Pe. Va. 71"
+    },
+    {
+      "position": 942722,
+      "text": "Dha. Pa. 273, in the Dhammapada"
+    },
+    {
+      "position": 944239,
+      "text": "Ma. Ni. 3.431"
+    },
+    {
+      "position": 944975,
+      "text": "Dī. Ni. 2.214"
+    },
+    {
+      "position": 946840,
+      "text": "Mahāva. 15; Saṃ. Ni. 5.1081; Paṭi. Ma. 2.30"
+    },
+    {
+      "position": 953920,
+      "text": "Pārā. 621; Mahāva. 271"
+    },
+    {
+      "position": 956354,
+      "text": "Dha. Sa., Matrix of Triads 15"
+    },
+    {
+      "position": 964997,
+      "text": "Dī. Ni. 2.219"
+    },
+    {
+      "position": 969186,
+      "text": "A. Ni. 8.40"
+    },
+    {
+      "position": 970266,
+      "text": "A. Ni. 8.40"
+    },
+    {
+      "position": 972939,
+      "text": "Ma. Ni. 1.306"
+    },
+    {
+      "position": 973739,
+      "text": "Ma. Ni. 1.306"
+    },
+    {
+      "position": 979235,
+      "text": "austerity for immortality (Saṃ. Ni. 1.137)"
+    },
+    {
+      "position": 981807,
+      "text": "Saṃ. Ni. 3.15"
+    }
+  ]
+}
