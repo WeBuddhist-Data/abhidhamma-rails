@@ -55,7 +55,7 @@ dhātu: {element, an irreducible constituent (stem and compound final): ধা�
 rūpaṃ: {matter, material form, also 'the material' in nāmarūpa and 'material' as predicate (nominative/accusative sg.): রূপ}
 dhātuyo: {elements, irreducible constituents (nominative pl.): ধাতু}
 saṅkhārakkhandho: {the aggregate of formations (nominative sg.): সংস্কারস্কন্ধ}
-phassapaccayā: {conditioned by contact, with contact as condition, in the dependent origination formula (ablative): স্পর্শের কারণে}
+phassapaccayā: {conditioned by contact, with contact as condition, in the dependent origination formula (ablative): স্পর্শের প্রত্যয়ে}
 uppannā: {arisen, come into being (feminine sg. or pl. participle): উৎপন্ন}
 viññāṇadhātu: {consciousness element, as in cakkhuviññāṇadhātu (stem and compound final): বিজ্ঞানধাতু}
 cetanā: {volition, the act of intending (nominative sg.): চেতনা}
@@ -68,24 +68,25 @@ taṇhā: {craving, thirst (stem and nominative): তৃষ্ণা}
 jānāti: {knows, understands (3rd sg. present): জানে}
 vedanākkhandho: {the aggregate of feeling (nominative sg.): বেদনাস্কন্ধ}
 avijjā: {ignorance, not knowing the truths (stem and nominative): অবিদ্যা}
+avijjālaṅgī: {the bar of ignorance, ignorance as a door-bar (nominative sg.): অবিদ্যারূপ অর্গল}
 saññākkhandho: {the aggregate of perception (nominative sg.): সংজ্ঞাস্কন্ধ}
 ñāṇaṃ: {knowledge, knowing (nominative sg.): জ্ঞান}
-bahiddhā: {externally, external, of what lies outside oneself (adverb and adjective): বাহ্যিক}
+bahiddhā: {externally, external, of what lies outside oneself (adverb and adjective): বাহ্যিক; outside this teaching, in ito bahiddhā: বাইরের}
 bhikkhu: {a monk, an ordained practitioner (nominative sg.): ভিক্ষু}
 kāya: {the physical body, or bodily, including the body sense (compound member, as in kāyāyatana, kāyindriya and kāyaviññāṇa): কায়}
 Gantha: {ties, knots binding body and mind (stem and heading member): গ্রন্থি}
 jāti: {birth, being born (stem and nominative): জন্ম}
 samādhi: {concentration, collectedness of mind (stem and compound member): সমাধি}
-tathā: {likewise, in the same way (adverb): তদ্রুপভাবে}
+tathā: {likewise, in the same way (adverb): তদ্রূপভাবে}
 vipāka: {result of action, resultant (compound member): বিপাক}
 hetukā: {having roots, rooted, in sahetuka and ahetuka (compound final, nominative): হেতুক}
 sukhāya: {pleasant, of the feeling (feminine dative/genitive sg.): সুখ}
 sahagata: {accompanied by, compound final (stem): সহগত}
-sati: {mindfulness, present awareness (stem and nominative): স্মৃতি}
+sati: {mindfulness, present awareness (stem and nominative): স্মৃতি; being there, in tasmiṃ sati 'when that is there' (locative participle): থাকলে}
 avitakka: {absence of directed thought, as in avitakkavicāramatta (compound member): অবিতর্ক}
 Saṃyojana: {fetters, binding the mind to existence (stem and heading member): সংযোজন}
 ahetukā: {without roots, rootless (nominative pl.): অহেতুক}
-manoviññāṇa: {mind-consciousness, consciousness at the mind door (compound member): মনোবিজ্ঞান}
+manoviññāṇa: {mind-consciousness, consciousness at the mind door (compound member): মনো-বিজ্ঞান}
 ārammaṇa: {object, what the mind takes up, as in sārammaṇa (compound member): আলম্বন}
 rūpā: {visible forms, the objects of the eye (nominative pl.): রূপ; material, of matter, as predicate 'are material' and in a list of the aggregates (nominative pl.): রূপ}
 viññāṇakkhandho: {the aggregate of consciousness (nominative sg.): বিজ্ঞানস্কন্ধ}
@@ -96,7 +97,7 @@ cakkhu: {the eye, the seeing organ, as in cakkhāyatana, cakkhudhātu and the ey
 Ajjhatta: {internal, within oneself (stem and compound member): অভ্যন্তরীণ}
 Dasa: {ten, the number (cardinal numeral): দশ}
 pīti: {rapture, joyful interest (stem and nominative): প্রীতি}
-manoviññāṇadhātu: {the mind-consciousness element (stem and nominative): মনোবিজ্ঞানধাতু}
+manoviññāṇadhātu: {the mind-consciousness element (stem and nominative): মনো-বিজ্ঞানধাতু}
 bhāvanā: {mental development, meditative cultivation (stem and nominative): ভাবনা}
 sambojjhaṅgo: {factor of awakening (nominative sg.): সম্বোধ্যঙ্গ}
 Tena: {therefore, for that reason, in 'tena vuccati' (instrumental of ta, adverbial): তদ্ধেতু}
@@ -106,7 +107,7 @@ sampayuttaṃ: {conjoined as co-arising mental states (neuter sg. participle): �
 nāmaṃ: {mentality, the mental side of name-and-form (nominative sg.): নাম}
 bhāveti: {develops, cultivates (3rd sg. verb): ভাবনা করা}
 eka: {one, as in the one-item section label Ekamūlaka: এক}
-upasampajja: {having entered, attaining (absolutive): উৎপন্ন করে}
+upasampajja: {having entered, attaining (absolutive): লাভ করে}
 ārammaṇaṃ: {object of the mind, what the mind takes up (nominative/accusative sg.): আলম্বন}
 khandhā: {aggregates, groups of phenomena (nominative pl.): স্কন্ধ}
 dhātuyā: {a single element as counted unit (instrumental or ablative sg.): ধাতু}
@@ -169,15 +170,15 @@ khandhassa: {of the aggregate, also of the mass in dukkhakkhandhassa 'of the mas
 hetuka: {having roots, rooted, in sahetuka and ahetuka (compound final): হেতুক}
 ghāna: {the nose, the smelling organ, as in ghānāyatana, ghānadhātu and the nose faculty ghānindriya (stem and compound member): ঘ্রাণ}
 Duvidhena: {in two ways, the twofold classification (instrumental): দুই প্রকারে}
-upapatti: {rebirth, birth into a new existence, as in upapattibhava (compound member): উৎপত্তি}
+upapatti: {rebirth, birth into a new existence, as in upapattibhava (compound member): পুনর্জন্ম}
 Kāmadhātu: {the element of sensual desire, in the six elements (nominative sg.): কামধাতু; the world of sense desire, the sense sphere (heading and nominative sg.): কামধাতু}
 Ekavidhena: {in one way, the single classification (instrumental): এক প্রকারে}
 nirodha: {cessation, the third noble truth, as in nirodhasacca (compound member): নিরোধ}
 kevalassa: {of the whole, the entire mass of suffering (genitive sg.): সমগ্র}
 dukkhakkhandhassa: {of the mass of suffering, the aggregate of suffering (genitive sg.): দুঃখস্কন্ধ}
 Kilesa: {defilements, staining the mind (compound member): ক্লেশ}
-vattabbaṃ: {to be said, describable as (neuter sg. gerundive): বক্তব্য}
-upapattikkhaṇe: {at the moment of rebirth (locative sg.): উৎপত্তিক্ষণে}
+vattabbaṃ: {to be said, describable as (neuter sg. gerundive): বলা যায়}
+upapattikkhaṇe: {at the moment of rebirth (locative sg.): পুনর্জন্ম-ক্ষণে}
 abyākatā: {ethically indeterminate, neither wholesome nor unwholesome (nominative pl.): অব্যাকৃত}
 bhavo: {existence, becoming (nominative sg.): ভব}
 vicāra: {sustained thought, keeping the mind on its object (stem and compound member): বিচার}
@@ -212,7 +213,7 @@ karuṇā: {compassion, wishing beings free of suffering (stem and nominative): 
 maggā: {paths, the four noble paths (nominative pl.): মার্গ}
 ṭhānaṃ: {position, standing, in 'āsabhaṃ ṭhānaṃ paṭijānāti' (accusative sg.): স্থান; standing, the standing posture, among walking, standing, sitting and lying down (accusative sg.): দাঁড়ানো}
 vipākadhamma: {producing results, having the nature of yielding results (compound member): বিপাকধর্মী}
-ajjhattabahiddhā: {internal and external, both one's own and another's (nominative pl.): অধ্যাত্ম-বাহির}
+ajjhattabahiddhā: {internal and external, both one's own and another's (nominative pl.): অভ্যন্তরীণ-বাহ্যিক}
 asaññā: {non-percipient, without perception, in asaññābhava (compound member): অসংজ্ঞা}
 saṃsaṭṭha: {conjoined, mixed together (compound member): সংশ্লিষ্ট}
 saṃkilesikā: {liable to defilement, defileable (nominative pl.): সংক্লেশিক}
@@ -228,12 +229,12 @@ muditā: {sympathetic joy, gladness at others' success (stem and nominative): �
 vicāro: {sustained thought, keeping the mind on its object (nominative sg.): বিচার}
 pahātabbā: {to be abandoned (nominative pl. gerundive): পরিত্যাজ্য}
 upādānaṃ: {clinging, grasping (nominative sg.): উপাদান}
-attānaṃ: {oneself, reflexive (accusative sg.): নিজেকে}
+attānaṃ: {oneself, reflexive (accusative sg.): নিজেকে; self, the self as taken in the sakkāyadiṭṭhi formula (accusative sg.): আত্মাকে}
 māna: {conceit, self-esteem (stem and compound member): মান}
 Dukkhasaccaṃ: {the truth of suffering, first of the four noble truths (nominative sg.): দুঃখসত্য}
 rūpāvacaro: {belonging to the fine-material sphere (masculine nominative sg.): রূপাবচর}
 jātipaccayā: {conditioned by birth, with birth as condition, in the dependent origination formula (ablative): জন্মের প্রত্যয়ে}
-apacaya: {dismantling, decrease of the round of rebirth (compound member, as in apacayagāmi): অপচয়}
+apacaya: {dismantling, decrease of the round of rebirth (compound member, as in apacayagāmi): ক্ষয়}
 kileso: {a defilement, mental stain (nominative sg.): ক্লেশ}
 sahetukā: {with roots, accompanied by root conditions (nominative pl.): সহেতুক}
 jarāmaraṇaṃ: {ageing and death, the last link of dependent origination (nominative sg.): জরা-মরণ}
@@ -252,7 +253,7 @@ patti: {reaching, attainment, in the definition of success (nominative sg.): প
 amoho: {absence of delusion (nominative sg.): অমোহ}
 cetasikaṃ: {mental, of the mind as opposed to the body (neuter sg. adjective): চৈতসিক; a mental concomitant, in the dyad predicates of the question sections (neuter sg.): চৈতসিক}
 vīriyaṃ: {energy, effort, in 'na vīriyaṃ ārabhati' (accusative sg.): বীর্য}
-veramaṇī: {abstinence, refraining (nominative sg.): বিরতি}
+veramaṇī: {abstinence, refraining (nominative sg.): বিরমণ}
 atītā: {past, gone by, of phenomena (nominative pl.): অতীত}
 atthapaṭisambhidā: {analytical knowledge of meaning, the first analytical knowledge (nominative sg.): অর্থ-প্রতিসম্ভিদা}
 somanassa: {mental joy, gladness (stem and compound member): সৌমনস্য}
@@ -301,6 +302,8 @@ vicayo: {investigation, examining (nominative sg.): বিচয়}
 chandaṃ: {desire to act, wholesome zeal (accusative sg.): ছন্দ}
 kiriyā: {merely functional, producing no result (stem and compound member): ক্রিয়া; deed, doing, in pāpakiriyā 'evil deed' (compound final): কর্ম}
 vāyāmo: {effort, striving, as a path factor (nominative sg.): প্রচেষ্টা}
+sammāājīvo: {right livelihood, a factor of the path (nominative sg.): সম্যক জীবিকা}
+micchāājīvo: {wrong livelihood, a factor of the wrong path (nominative sg.): মিথ্যা জীবিকা}
 āpatti: {offence, an infraction of the monastic rule (compound member): আপত্তি}
 tajjā: {appropriate to it, corresponding (feminine nominative sg.): তদুৎপন্ন}
 Maggaṅga: {path factor, as in Maggaṅgavibhaṅga (stem and compound member): মার্গাঙ্গ}
@@ -369,7 +372,7 @@ sātaṃ: {agreeable, comfortable to the mind (neuter sg.): স্বস্ত�
 sahagato: {accompanied by, compound final (masculine nominative sg. participle): সহগত}
 Bojjhaṅga: {factor of awakening, as in Bojjhaṅgavibhaṅga (stem and compound member): সম্বোধ্যঙ্গ}
 Sikkhāpada: {training rule, precept, as in Sikkhāpadavibhaṅga (stem and compound member): শিক্ষাপদ}
-paṭibhāna: {ready wit, quick discernment, as in paṭibhānapaṭisambhidā (compound member): প্রতিভাণ}
+paṭibhāna: {ready wit, quick discernment, as in paṭibhānapaṭisambhidā (compound member): প্রতিভান}
 jīvitindriya: {the controlling faculty of life, vitality (stem and compound member): জীবিত-ইন্দ্রিয়}
 paṭicca: {in dependence on conditions, first member of paṭiccasamuppāda (compound member): কারণসাপেক্ষে}
 vipākaṃ: {resultant, a result of action (neuter sg.): বিপাক}
@@ -379,14 +382,14 @@ abhijjhā: {covetousness, longing for others' property (stem and nominative): �
 viññāṇā: {kinds of consciousness, the five sense consciousnesses (nominative pl.): বিজ্ঞান}
 ārabhati: {arouses energy, begins effort (3rd sg. verb): উদ্যোগ গ্রহণ করেন}
 sikkhāpadaṃ: {training rule, precept (nominative sg.): শিক্ষাপদ}
-paṭibhānapaṭisambhidā: {analytical knowledge of ready wit, the fourth analytical knowledge (nominative sg.): প্রতিভাণ-প্রতিসম্ভিদা}
+paṭibhānapaṭisambhidā: {analytical knowledge of ready wit, the fourth analytical knowledge (nominative sg.): প্রতিভান-প্রতিসম্ভিদা}
 jīvitindriyaṃ: {the controlling faculty of life, vitality (nominative sg.): জীবিত-ইন্দ্রিয়}
 vedayita: {what is felt, in saññāvedayitanirodha (compound member): অনুভূত}
 vitakkavicāra: {directed and sustained thought (compound member): বিতর্ক-বিচার}
 paṭigha: {sensory impingement, resistance, in paṭighasaññā (compound member): প্রতিঘ; aversion, repugnance (compound member, as in paṭighasampayutta): প্রতিঘ}
 kusalassa: {wholesome, often standing for the wholesome mind (genitive sg.): কুশল}
 sāra: {heartwood, the core of a tree (compound member): সার}
-samāpannassa: {of one who has entered a meditative attainment (genitive sg. participle): সমাপন্ন}
+samāpannassa: {of one who has entered a meditative attainment (genitive sg. participle): সমাপত্তিতে প্রবিষ্ট}
 upādāya: {derived, dependent on the great elements (absolutive, as in upādārūpa): নির্ভর করে; with reference to, in 'ajjhattikassa upādāya' of the currents of craving (absolutive): সম্পর্কে; by virtue of, owing to, in the definition of the possible and the impossible (absolutive): কারণে}
 domanassa: {sadness, mental displeasure (stem and compound member): দৌর্মনস্য}
 samphasso: {contact, the touching of sense and object (nominative sg.): সংস্পর্শ}
@@ -394,12 +397,12 @@ Yoga: {yokes, binding one to existence (stem and heading member): যোগ; sec
 sotasamphassa: {contact of the ear, ear contact (compound member): শ্রোত্র-সংস্পর্শ}
 ghānasamphassa: {contact of the nose, nose contact (compound member): ঘ্রাণ-সংস্পর্শ}
 jivhāsamphassa: {contact of the tongue, tongue contact (compound member): জিহ্বা-সংস্পর্শ}
-paṇītā: {superior, excellent (nominative pl.): প্রণীত}
+paṇītā: {superior, excellent (nominative pl.): উত্তম}
 dahati: {regards, holds oneself to be (3rd sg. present): মনে করে}
-nevasaññīnāsaññī: {neither percipient nor non-percipient, of the self after death (nominative sg.): নৈবসংজ্ঞী-না-অসংজ্ঞী}
+nevasaññīnāsaññī: {neither percipient nor non-percipient, of the self after death (nominative sg.): নৈবসংজ্ঞী-নাসংজ্ঞী}
 āyatanassa: {base, sphere, as head of a named base such as ākāsānañcāyatana (compound final, genitive sg.): আয়তনের}
-nāsaññī: {nor non-percipient, in nevasaññīnāsaññī 'neither percipient nor non-percipient' (masculine nominative sg., with na): না-অসংজ্ঞী}
-saññīnāsaññī: {neither percipient nor non-percipient, of the self (masculine nominative sg.): নৈবসংজ্ঞী-না-অসংজ্ঞী}
+nāsaññī: {nor non-percipient, in nevasaññīnāsaññī 'neither percipient nor non-percipient' (masculine nominative sg., with na): নাসংজ্ঞী}
+saññīnāsaññī: {neither percipient nor non-percipient, of the self (masculine nominative sg.): নৈবসংজ্ঞী-নাসংজ্ঞী}
 katattā: {from having been done, performed (ablative sg. participle): কৃত হওয়ার ফলে}
 rūpūpapattiyā: {for rebirth in the fine-material sphere (dative sg.): রূপভবে জন্মানোর জন্য}
 ūpapattiyā: {for rebirth, compound final in rūpūpapattiyā and arūpūpapattiyā (dative sg.): জন্মানোর জন্য}
@@ -429,14 +432,14 @@ saha: {together, along with (adverb and prefix): সহ}
 manosamphassa: {contact of the mind, mind contact (compound member): মনো-সংস্পর্শ}
 saṃkilesiko: {liable to defilement, defileable (masculine nominative sg.): সংক্লেশিক}
 Rūpāvacara: {belonging to the fine-material sphere, or that sphere (compound member and heading): রূপাবচর}
-aññāṇaṃ: {absence of knowledge, not knowing (neuter sg.): অজ্ঞান}
+aññāṇaṃ: {absence of knowledge, not knowing (neuter sg.): অজ্ঞতা}
 aniyatā: {not fixed, uncertain in its result (nominative pl.): অনিয়ত}
 pāpakā: {bad, evil, of unwholesome states (nominative pl.): পাপ}
 upādānapaccayā: {conditioned by clinging, with clinging as condition, in the dependent origination formula (ablative): উপাদান-প্রত্যয়ে}
 phoṭṭhabbā: {tangibles, the objects of the body sense (nominative pl.): স্পর্শযোগ্য}
 saṃyojanaṃ: {fetter, a binding to existence (nominative sg.): সংযোজন}
 ānuparivatti: {following after, in cittānuparivatti (compound final): অনুপরিবর্তী}
-kāyasamphassajā: {arising from contact of the body (feminine nominative sg.): কায়-সংস্পর্শজাত}
+kāyasamphassajā: {arising from contact of the body (feminine nominative sg.): কায়-সংস্পর্শজ}
 sotaviññāṇa: {ear-consciousness, cognition by hearing (compound member): শ্রোত্র-বিজ্ঞান}
 cakkhusamphassajā: {arising from contact of the eye (feminine nominative sg.): চক্ষু-সংস্পর্শজ}
 aṭṭhāna: {the impossible, what cannot occur (compound member): অসম্ভব}
@@ -474,19 +477,19 @@ kāyā: {groups, classes, in taṇhākāyā 'groups of craving' (compound final)
 ganthā: {ties, knots binding to existence (nominative pl.): গ্রন্থি}
 upādānā: {clingings, the four kinds of clinging (nominative pl.): উপাদান}
 maraṇā: {after death, in 'paraṃ maraṇā' (ablative sg.): মৃত্যুর পর}
-sampajāno: {clearly comprehending (masculine nominative sg.): সম্প্রজ্ঞাত}
+sampajāno: {clearly comprehending (masculine nominative sg.): সম্প্রজ্ঞানী}
 sato: {mindful, aware (masculine nominative sg.): স্মৃতিমান; existing, of a being, in 'sato sattassa' of the views (genitive sg. participle of atthi): বিদ্যমান}
 kammassa: {of action, a past deed (genitive sg.): কর্ম}
 uddhacca: {restlessness, agitation of mind (stem and compound member): ঔদ্ধত্য}
-paṇītaṃ: {superior, excellent (neuter sg.): প্রণীত}
+paṇītaṃ: {superior, excellent (neuter sg.): উত্তম}
 cetosamphassajaṃ: {arising from contact of the mind (neuter sg.): চিত্ত-সংস্পর্শজাত}
 cetosamphassajā: {arising from contact of the mind (feminine nominative sg.): চিত্ত-সংস্পর্শজাত}
 citte: {in the mind, the mind as the field of contemplation (locative sg.): চিত্ত}
 mahaggatā: {exalted, grown great, of the fine-material and immaterial minds (nominative pl.): মহদ্গত}
 ārambho: {arousing of energy, undertaking (nominative sg.): আরম্ভ}
-somanassasahagata: {accompanied by mental joy (stem and compound member): সৌমনস্য-সহগত}
+somanassasahagata: {accompanied by mental joy (stem and compound member): সৌমনস্যসহগত}
 bahiddhārammaṇā: {having an external object (nominative pl.): বাহ্যিক-আলম্বন}
-somanassasahagataṃ: {accompanied by mental joy (neuter sg. participle): সৌমনস্য-সহগত}
+somanassasahagataṃ: {accompanied by mental joy (neuter sg. participle): সৌমনস্যসহগত}
 anārammaṇā: {without an object, objectless (nominative pl.): অনালম্বন}
 cetayitattaṃ: {the state of having intended (neuter sg.): সঞ্চেতনাত্ব}
 sārammaṇā: {having an object, of mental phenomena (nominative pl.): সালম্বন; the sections on objects, as named in 'abhiññā dve sārammaṇā' of the closing summary verse (nominative pl., verse): সালম্বন}
@@ -515,7 +518,7 @@ saddā: {sounds, the objects of the ear (nominative pl.): শব্দ}
 cittasaṃsaṭṭhasamuṭṭhānā: {conjoined with and originating from the mind (nominative pl.): চিত্ত-সংশ্লিষ্ট-সমুত্থান}
 sadda: {sound, the object of the ear (stem and compound member): শব্দ}
 vāyamati: {makes effort, strives (3rd sg. verb): চেষ্টা করে}
-padahati: {strives, puts forth effort (3rd sg. verb): চেষ্টা করে}
+padahati: {strives, puts forth effort (3rd sg. verb): প্রযত্ন করে}
 Iddhipāda: {base of supernormal power, as in Iddhipādavibhaṅga (stem and compound member): ঋদ্ধিপাদ}
 disaṃ: {direction, quarter of the world (accusative sg.): দিক}
 pamāṇa: {measure, duration, in āyuppamāṇa (compound final): পরিমাণ}
@@ -578,7 +581,7 @@ kusalamūlaṃ: {wholesome root (nominative sg.): কুশলমূল}
 akusalānaṃ: {of unwholesome (genitive pl.): অকুশল}
 vīriyārambho: {the arousing of energy (nominative sg.): বীর্য আরম্ভ}
 adukkhamasukhaṃ: {neither painful nor pleasant, neutral feeling (neuter sg.): অদুঃখ-অসুখ}
-āpacaya: {dismantling, in nevācayagāmināpacayagāmī (compound member): অপচয়}
+āpacaya: {dismantling, in nevācayagāmināpacayagāmī (compound member): ক্ষয়}
 sotasamphassajā: {arising from contact of the ear (feminine nominative sg.): শ্রোত্র-সংস্পর্শজ}
 ghānasamphassajā: {arising from contact of the nose (feminine nominative sg.): ঘ্রাণ-সংস্পর্শজ}
 jivhāsamphassajā: {arising from contact of the tongue (feminine nominative sg.): জিহ্বা-সংস্পর্শজ}
@@ -643,7 +646,7 @@ paṭisaṃyutto: {connected with, bound up with (masculine nominative sg. parti
 aniyato: {not fixed, uncertain in its result (masculine nominative sg.): অনিয়ত}
 aññataraññatarena: {with one thing or another, with something or other (instrumental pronoun): কোনো একটির দ্বারা}
 vattati: {occurs, functions, of the mind-consciousness element dependent on matter (3rd sg. verb): প্রবর্তিত হয়; lives, carries on, in the synonyms of viharati (3rd sg. verb): যাপন করেন; proceeds, conducts oneself, in 'samādāya vattati' (3rd sg. verb): আচরণ করে}
-upeto: {possessed of, endowed with (masculine nominative sg. participle): সমন্বিত}
+upeto: {possessed of, endowed with (masculine nominative sg. participle): উপেত}
 upekkhāsambojjhaṅgo: {equanimity as a factor of awakening (nominative sg.): উপেক্ষা-সম্বোধ্যঙ্গ}
 phale: {fruit of the path, fruition, as in arahattaphale and sotāpattiphale (locative sg.): ফল; fruit, result of a cause, in 'hetuphale ñāṇaṃ' 'knowledge of the fruit of a cause' (locative sg.): ফল}
 phalesu: {in the fruits, the four fruitions of the noble path (locative pl.): ফল}
@@ -699,7 +702,7 @@ evarūpā: {of such a kind, such (feminine nominative sg. or pl.): এরূপ}
 uddhaccaṃ: {restlessness, agitation of mind (neuter sg.): ঔদ্ধত্য}
 Ariya: {noble, of the noble ones (stem and compound member): আর্য; the noble ones, in ariyasāvaka 'disciple of the noble ones' (compound member): আর্য}
 nāsaññā: {'nor non-perception', in nevasaññānāsaññābhava (compound member): নাসংজ্ঞা}
-nevasaññānāsaññā: {neither percipient nor non-percipient, of a kind of existence (compound member): নৈবসংজ্ঞা-না-অসংজ্ঞা}
+nevasaññānāsaññā: {neither percipient nor non-percipient, of a kind of existence (compound member): নৈবসংজ্ঞা-নাসংজ্ঞা}
 anussati: {recollection, calling to mind (nominative sg.): অনুস্মৃতি}
 aṭṭhi: {bones, in the list of body parts (nominative): অস্থি}
 vicayasambojjhaṅgo: {investigation as a factor of awakening (nominative sg.): ধর্মবিচয়-সম্বোধ্যঙ্গ}
@@ -716,10 +719,10 @@ vicārānaṃ: {of sustained thought (genitive pl.): বিচার}
 vitakkavicārānaṃ: {of directed and sustained thought (dvandva, genitive pl.): বিতর্ক-বিচার}
 samuṭṭhānaṃ: {originating from, produced by (compound final, as in cittasamuṭṭhāna): সমুত্থান}
 cittānuparivatti: {following upon the mind (neuter sg.): চিত্তানুপরিবর্তী}
-Antavā: {finite, having an end, of the self or the world (adjective and stem): অন্তবান}
+Antavā: {finite, having an end, of the self or the world (adjective and stem): সসীম}
 saḷāyatana: {the six sense bases (stem and compound member): ষড়ায়তন}
 cittena: {with a mind, as the reference term in 'cittena ye dhammā' (instrumental sg.): চিত্ত}
-ācaya: {accumulation, building up (compound member): আচয়}
+ācaya: {accumulation, building up (compound member): সঞ্চয়}
 sabbā: {entire, the book in its totality (nominative fem.): সকল}
 parittārammaṇā: {having a limited object (nominative pl.): সামান্য-আলম্বন}
 atītārammaṇā: {having a past object (nominative pl.): অতীত-আলম্বন}
@@ -755,10 +758,10 @@ Suttanta: {the discourses, as the method of Suttantabhājanīya (compound member
 vipākadhammadhammo: {having the nature of yielding results (masculine nominative sg.): বিপাকধর্মী-ধর্ম}
 asaṃyojaniyo: {not liable to the fetters (masculine nominative sg.): অসংযোজনীয়}
 nivisati: {settles, takes root (3rd sg. verb): স্থিত হয়}
-vineyya: {having removed, having put away (absolutive): দমন করে}
+vineyya: {having removed, having put away (absolutive): দূর করে}
 abhijjhādomanassa: {covetousness and grief (dvandva stem): অভিধ্যা-দৌর্মনস্য}
 sampatti: {full attainment, winning, in the definition of success (nominative sg.): সম্প্রাপ্তি; favourable condition, good fortune, in gatisampatti and upadhisampatti (compound final): সম্পত্তি; success as opposed to failure, of a meditator taking success for failure (noun): সফলতা}
-sevati: {frequents, resorts to (3rd sg. verb): সেবন করে}
+sevati: {frequents, resorts to (3rd sg. verb): সঙ্গ করে}
 paññapenti: {declare, make known (3rd pl. verb): প্রজ্ঞাপন করেন}
 paṭilabhati: {obtains, gains (3rd sg. present): লাভ করে}
 āyatane: {sense base, the sense field, in 'saḷāyatane ñāṇaṃ' (locative sg.): আয়তন}
@@ -770,9 +773,9 @@ passaddhi: {tranquillity, calming (nominative sg.): প্রশান্তি}
 cetasikā: {mental concomitants, factors accompanying the mind (nominative pl.): চৈতসিক}
 Catukka: {sets of four topics, tetrads (section label): চতুষ্ক}
 vīmaṃsā: {inquiry, investigation as a basis of power (stem and nominative): মীমাংসা}
-Duka: {sets of two topics, dyads (section label): দুক}
+Duka: {sets of two topics, dyads (section label): দ্বিক}
 Tika: {sets of three topics, triads (section label): ত্রিক}
-somanassasahagatā: {accompanied by mental joy (feminine nominative sg. participle): সৌমনস্য-সহগত}
+somanassasahagatā: {accompanied by mental joy (feminine nominative sg. participle): সৌমনস্যসহগত}
 Mātikā: {the matrix, the schedule of topics a chapter expounds (heading and heading member): মাতিকা}
 samatikkamma: {having passed beyond, surmounting (absolutive): সমতিক্রম করে}
 sacca: {truth, a noble truth, as in the heading Saccādi (stem and compound member): সত্য}
@@ -790,7 +793,7 @@ jhānassa: {of the meditative absorption (genitive sg.): ধ্যান}
 cakkhundriyaṃ: {the controlling faculty of the eye (nominative sg.): চক্ষু-ইন্দ্রিয়}
 āghāto: {annoyance, vexation (nominative sg.): আঘাত}
 ñāṇavippayuttā: {dissociated from knowledge (feminine nominative participle): জ্ঞান-বিপ্রযুক্ত}
-ākiñcaññāyatanaṃ: {the base of nothingness, the third formless attainment (nominative/accusative sg.): আকিঞ্চন-আয়তন}
+ākiñcaññāyatanaṃ: {the base of nothingness, the third formless attainment (nominative/accusative sg.): আকিঞ্চন্য-আয়তন}
 nevasaññānāsaññāyatana: {the base of neither perception nor non-perception (stem and compound member): নৈবসংজ্ঞা-নাসংজ্ঞা-আয়তন}
 jhānāni: {meditative absorptions, the jhānas (nominative pl.): ধ্যান}
 vitakkaṃ: {directed thought, initial application of mind (accusative sg.): বিতর্ক}
@@ -828,7 +831,7 @@ vaṇṇa: {complexion, beauty of appearance, in vaṇṇapokkharatā and vaṇ�
 rūpāvacaraṃ: {belonging to the fine-material sphere, or that sphere (neuter sg.): রূপাবচর}
 saṃyojanāni: {fetters, the bonds binding to existence (nominative pl.): সংযোজন}
 rūpī: {possessing material form, one who has form (masculine nominative sg.): রূপী}
-sevanā: {associating with, keeping company (nominative sg.): সেবন; following, practising, in kummaggasevanā 'following the crooked road' (nominative sg.): সেবন}
+sevanā: {associating with, keeping company (nominative sg.): সঙ্গ; following, practising, in kummaggasevanā 'following the crooked road' (nominative sg.): অনুসরণ}
 khanti: {acceptance, approval of a view (nominative sg.): ক্ষান্তি}
 Jātiyā: {being born, the birth link (instrumental sg.): জন্ম}
 maññitattaṃ: {the state of being conceited (neuter sg.): অভিমান}
@@ -844,7 +847,7 @@ samādānā: {through undertaking, in kammasamādānā (ablative): গ্রহ�
 viññeyyaṃ: {cognisable, to be known (neuter sg. gerundive): জ্ঞাতব্য}
 nimittaṃ: {sign, distinguishing mark (neuter sg.): নিমিত্ত; hint, a suggestive sign given to others, in the definition of nemittikatā (neuter sg.): ইশারা}
 Appamaññā: {the measureless states, the four boundless abidings (nominative): অপ্রমেয়}
-Manoviññāṇadhātusamphassajā: {arising from contact of the mind-consciousness element (feminine nominative sg.): মনোবিজ্ঞান-ধাতু-সংস্পর্শজ}
+Manoviññāṇadhātusamphassajā: {arising from contact of the mind-consciousness element (feminine nominative sg.): মনো-বিজ্ঞান-ধাতু-সংস্পর্শজ}
 paññatti: {designation, making known (nominative sg.): প্রজ্ঞপ্তি}
 mūlāni: {roots, the root conditions (nominative pl.): মূল}
 āsekkhā: {beyond training, in nevasekkhanāsekkhā (nominative pl., compound final): অশৈক্ষ্য}
@@ -922,7 +925,7 @@ kāyena: {with the body, by the body (instrumental sg.): কায়ের দ�
 icchaṃ: {desire (accusative): ইচ্ছা}
 Pannarasindriyā: {fifteen controlling faculties, as counted in the question sections (nominative pl.): পনেরো ইন্দ্রিয়}
 hīnohamasmī: {'I am inferior', the thought of the conceit of inferiority (quoted phrase): আমি হীন}
-abbhatthaṅgatā: {completely gone down, vanished (nominative pl. participle): অস্তমিত}
+abbhatthaṅgatā: {completely gone down, vanished (nominative pl. participle): বিলুপ্ত}
 pītisambojjhaṅgo: {rapture as a factor of awakening (nominative sg.): প্রীতি-সম্বোধ্যঙ্গ}
 abhisaṅkhipitvā: {having condensed, summing up into one (absolutive): সংক্ষিপ্ত করে}
 tadekajjhaṃ: {all that, taken together as one (adverb): একত্রিতভাবে}
@@ -947,7 +950,7 @@ micchāsaṅkappo: {wrong resolve, wrong directed thinking (nominative sg.): ম
 Araṇāti: {'free from conflict', the quoted dyad word (nominative pl. with iti): দ্বন্দ্বহীন}
 padoso: {strong hatred, malice (nominative sg.): প্রদ্বেষ}
 middha: {torpor, drowsiness of the mental body (stem and compound member): মিদ্ধ}
-mahaggatārammaṇā: {having an exalted object (nominative pl.): মহদ্গত}
+mahaggatārammaṇā: {having an exalted object (nominative pl.): মহদ্গত-আলম্বন}
 vītikkamo: {transgression, overstepping (nominative sg.): ব্যতিক্রম}
 akiriyā: {not doing, non-performance (nominative sg.): অক্রিয়া}
 bhavataṇhā: {craving for existence (nominative sg.): ভবতৃষ্ণা}
@@ -969,7 +972,7 @@ appamaññāyo: {the measureless states, the four immeasurables (nominative pl.)
 abhisaññūhitvā: {having heaped together into one mass (absolutive): একত্রিত করে}
 Hīnassa: {of one who is inferior, in the nine kinds of conceit (genitive sg.): হীন}
 vatthukā: {topic, point, in dasavatthukā 'with ten topics' (compound final): বস্তুক; having a base, in uppannavatthukā and purejātavatthukā (compound final): বস্তুক}
-manoviññāṇaṃ: {mind-consciousness, mental consciousness (nominative sg.): মনোবিজ্ঞান}
+manoviññāṇaṃ: {mind-consciousness, mental consciousness (nominative sg.): মনো-বিজ্ঞান}
 bahiddho: {external, of another's states (masculine nominative sg.): বাহ্যিক}
 saṃyojanasampayutto: {conjoined with the fetters (masculine nominative sg. participle): সংযোজন-সম্প্রযুক্ত}
 upekkhāsahagato: {accompanied by equanimity (masculine nominative sg. participle): উপেক্ষাসহগত}
@@ -994,10 +997,10 @@ bhāvitattā: {from having been developed, cultivated (ablative sg. participle):
 byāpādo: {ill will, malevolence (nominative sg.): ব্যাপাদ}
 jāyati: {arises, is born (3rd sg. verb): জন্মায়}
 jivhāyatanaṃ: {the tongue base, the tongue as a sense field (nominative sg.): জিহ্বা-আয়তন}
-cittasahabhu: {coexisting with the mind (compound final): চিত্তের সহগামী}
+cittasahabhu: {coexisting with the mind (compound final): চিত্তসহভূ}
 ghānāyatanaṃ: {the nose base, the nose as a sense field (nominative sg.): ঘ্রাণ-আয়তন}
 anidassanā: {invisible, not seen by the eye (nominative pl.): অনিদর্শন}
-cittasamuṭṭhānaṃ: {originating from the mind, mind-produced (neuter sg.): চিত্তজ}
+cittasamuṭṭhānaṃ: {originating from the mind, mind-produced (neuter sg.): চিত্তসমুত্থান}
 vācā: {speech, verbal expression (stem and nominative): বাক্য}
 kukkucca: {remorse, worry over wrongdoing (stem and compound member): কৌকৃত্য}
 gandhārammaṇaṃ: {odour as object, the object of the nose (neuter sg.): গন্ধ-আলম্বন}
@@ -1007,7 +1010,7 @@ rasārammaṇaṃ: {taste as object, the object of the tongue (neuter sg.): র�
 kammavipākā: {result of action, kamma-result (nominative pl.): কর্মবিপাক}
 Tikaṃ: {triads, groups of three, as the matrix triads and in Kusalattikaṃ (heading and heading member): ত্রিক; classification by threes, closing label of the threefold sections of the knowledge and minor-topics chapters (heading): ত্রিক}
 bhojane: {in eating, regarding food (locative sg.): ভোজনে}
-Dukaṃ: {pairs, the dyads of the matrix (heading member, as in Rūpadukaṃ): দুক; classification by twos, closing label of the twofold sections of the knowledge and minor-topics chapters (heading): দুক}
+Dukaṃ: {pairs, the dyads of the matrix (heading member, as in Rūpadukaṃ): দ্বিক; classification by twos, closing label of the twofold sections of the knowledge and minor-topics chapters (heading): দ্বিক}
 dhammārammaṇā: {having a mind-object as object (nominative): ধর্ম-আলম্বন}
 kusalamūlāni: {wholesome roots (nominative pl.): কুশলমূল}
 ānusayo: {underlying tendency, in avijjānusayo (nominative sg., compound final): অনুশয়}
@@ -1025,7 +1028,7 @@ saṃsaṭṭhaṃ: {conjoined, mixed together (neuter sg. participle): সং�
 pahātabbaṃ: {to be abandoned (neuter sg. gerundive): পরিত্যাজ্য}
 saṃkiliṭṭho: {defiled, stained by defilements (masculine nominative sg. participle): সংক্লিষ্ট}
 araṇo: {without conflict, free from strife (masculine nominative sg.): দ্বন্দ্বহীন}
-pahīyati: {is abandoned (3rd sg. passive): প্রহীন হয়}
+pahīyati: {is abandoned (3rd sg. passive): পরিত্যক্ত হয়}
 dhammānupassī: {contemplating phenomena, one who observes mind-objects (masculine nominative sg.): ধর্মানুদর্শী}
 lābho: {gaining, obtaining (nominative sg.): লাভ}
 paccanubhoti: {experiences, undergoes (3rd sg. present): অনুভব করে}
@@ -1036,7 +1039,7 @@ pariññeyyā: {to be fully understood (gerundive, nominative pl.): পরিজ
 phoṭṭhabbāyatanaṃ: {the base of tangibles, the touchable as a sense field (nominative sg.): স্পর্শযোগ্য-আয়তন}
 anidassano: {invisible, not seen by the eye (masculine nominative sg.): অনিদর্শন}
 oḷārikaṃ: {gross, coarse (neuter sg.): স্থূল}
-kaṅkhati: {doubts, is uncertain (3rd sg. verb): সন্দেহ করে}
+kaṅkhati: {doubts, is uncertain (3rd sg. verb): সংশয় করে}
 vicikicchati: {is perplexed, wavers (3rd sg. verb): সন্দেহ করে}
 hadayaṃ: {heart, figuratively the mind, in the citta synonym string (neuter sg.): হৃদয়; heart, the bodily organ, in the list of body parts (neuter sg.): হৃদয়}
 micchatta: {wrongness, falsity (compound member): মিথ্যাত্ব}
@@ -1044,7 +1047,7 @@ sallaṃ: {dart, arrow of sorrow (nominative/accusative sg.): শল্য}
 kāyakammaṃ: {bodily action, deed done by the body (nominative sg.): কায়কর্ম}
 sotindriya: {the controlling faculty of the ear (stem and compound member): শ্রোত্র-ইন্দ্রিয়}
 ānañcāyatana: {the base of infinite space (compound member): অনন্ত-আয়তন}
-kāyaviññāṇadhātu: {the element of body-consciousness (nominative sg.): কায়-বিজ্ঞান}
+kāyaviññāṇadhātu: {the element of body-consciousness (nominative sg.): কায়-বিজ্ঞানধাতু}
 cittasaṃsaṭṭhasamuṭṭhānānuparivattino: {conjoined with, originating from and following upon the mind (nominative pl.): চিত্ত-সংশ্লিষ্ট-সমুত্থান-অনুপরিবর্তী}
 ākāsānañcāyatana: {the base of infinite space, the first formless attainment (compound member): আকাশ-অনন্ত-আয়তন}
 kāmacchanda: {sensual desire (stem and compound member): কামচ্ছন্দ}
@@ -1059,7 +1062,7 @@ icchāya: {by wishing (instrumental sg.): ইচ্ছা}
 duccaritaṃ: {misconduct, wrong conduct in deed, word or thought (nominative sg.): দুশ্চরিত}
 kusalahetu: {a wholesome root (nominative sg.): কুশল-হেতু}
 dhajo: {flag, flaunting oneself as a flag (nominative sg.): ধ্বজা}
-unnati: {loftiness, self-elevation (nominative sg.): উন্নতি}
+unnati: {loftiness, self-elevation (nominative sg.): উন্নতভাব}
 ṭhitiyā: {for persistence, lasting of arisen wholesome states (dative sg.): স্থিতির জন্য}
 Sadisohamasmīti: {'I am equal', the thought of the conceit of equality (quoted phrase): আমি সদৃশ}
 tiṃsa: {thirty, the number (cardinal numeral): ত্রিশ}
@@ -1081,7 +1084,7 @@ samitā: {calmed, appeased (nominative pl. participle): শমিত}
 visositā: {completely dried up (nominative pl. participle): শুষ্ক}
 byappitā: {completely brought to an end (nominative pl. participle): শমিত}
 vūpasantā: {quieted, appeased (nominative pl. participle): শমিত}
-upasampadā: {full acquisition, entering upon, in the definition of success (nominative sg.): উপসম্পদা}
+upasampadā: {full acquisition, entering upon, in the definition of success (nominative sg.): অর্জন}
 ijjhanā: {succeeding, coming to fruition (nominative sg.): সিদ্ধি}
 tiriyaṃ: {across, crosswise, to the sides (adverb): তির্যক}
 sabbāvantaṃ: {entire, all-containing (accusative sg.): সমগ্র}
@@ -1092,7 +1095,7 @@ kammasamādānāni: {actions undertaken (nominative pl.): কর্ম-সমা
 samādānāni: {undertaken, of actions undertaken (neuter nominative pl.): সমাদান}
 vicaritāni: {wanderings, the courses of craving, in taṇhāvicaritāni (compound final, nominative pl.): বিচরিত}
 taṇhāvicaritāni: {the wanderings of craving, the hundred and eight (nominative pl.): তৃষ্ণাবিচরিত}
-unnāmo: {haughtiness, holding oneself high (nominative sg.): অভিমান}
+unnāmo: {haughtiness, holding oneself high (nominative sg.): উন্নমন}
 gottena: {by clan, lineage, as a ground of conceit (instrumental sg.): গোত্র}
 kolaputtiyena: {by being of good family, as a ground of conceit (instrumental sg.): কুলপুত্রত্ব}
 arogo: {unimpaired, healthy, of the self after death (masculine nominative sg.): নীরোগ}
@@ -1101,7 +1104,7 @@ Parapuggalaṃ: {another person (accusative sg.): অপর ব্যক্ত�
 viññātā: {cognised, what is known by the mind, in the question sections (nominative pl. participle): বিজ্ঞাত}
 mutā: {sensed, what is smelled, tasted or touched, in the question sections (nominative pl. participle): অনুভূত}
 bāhiraṃ: {external, outside oneself (neuter sg.): বাহ্যিক}
-samuppannā: {arisen, fully arisen (nominative pl. participle): উৎপন্ন}
+samuppannā: {arisen, fully arisen (nominative pl. participle): সমুৎপন্ন}
 Suññata: {emptiness, as a name of the path (compound member and heading): শূন্যতা}
 Suññataṃ: {empty, emptiness, as a name of the path and its liberation (neuter sg.): শূন্যতা}
 ākāsa: {space, open extent (stem and compound member): আকাশ}
@@ -1128,7 +1131,7 @@ aṃsena: {by the category, portion, in uppannaṃsena (instrumental sg.): অ�
 middhaṃ: {torpor, drowsiness of the mental body (neuter sg.): মিদ্ধ}
 kukkuccaṃ: {remorse, worry over wrongdoing (neuter sg.): কৌকৃত্য}
 akaraṇaṃ: {not doing, non-commission (nominative sg.): অকরণ}
-nevasaññānāsaññāyatanasaññāsahagataṃ: {accompanied by the perception of the base of neither perception nor non-perception (neuter sg. participle): নৈবসংজ্ঞা-নাসংজ্ঞা-আয়তন}
+nevasaññānāsaññāyatanasaññāsahagataṃ: {accompanied by the perception of the base of neither perception nor non-perception (neuter sg. participle): নৈবসংজ্ঞা-নাসংজ্ঞা-আয়তন-সংজ্ঞাসহগত}
 pañcaṅgiko: {having five factors (masculine nominative sg.): পঞ্চাঙ্গিক}
 ganthasampayutto: {conjoined with the ties (masculine nominative sg. participle): গ্রন্থি-সম্প্রযুক্ত}
 pītisukhaṃ: {rapture and happiness (dvandva, neuter sg.): প্রীতিসুখ}
@@ -1141,7 +1144,7 @@ vepullāya: {for abundance, full growth (dative sg.): বৈপুল্য}
 atītaṃ: {past, gone by (neuter sg.): অতীত}
 paccuppannaṃ: {present, existing now (neuter sg.): বর্তমান}
 savitakkasavicāraṃ: {with directed and sustained thought (neuter sg.): সবিতর্ক-সবিচার}
-viveka: {seclusion, withdrawal (stem and compound member): বিবেক}
+viveka: {seclusion, withdrawal (stem and compound member): নির্জনতা}
 Sadisassa: {of one who is equal, in the nine kinds of conceit (genitive sg.): সদৃশ}
 mānā: {conceits, kinds of conceit (nominative pl.): মান}
 hetuvippayutto: {dissociated from roots (masculine nominative sg. participle): হেতু-বিপ্রযুক্ত}
@@ -1153,8 +1156,8 @@ pahānaṃ: {abandoning, giving up (nominative sg.): পরিত্যাগ}
 ābhisaṅkhāro: {volitional formation, a kamma-forming act, compound final (nominative sg.): অভিসংস্কার}
 vedanānupassī: {contemplating feelings, one who observes feelings (masculine nominative sg.): বেদনানুদর্শী}
 cittānupassī: {contemplating the mind, one who observes the mind (masculine nominative sg.): চিত্তানুদর্শী}
-sāmisaṃ: {carnal, worldly, bound up with sensual things (neuter sg.): সামিষ}
-nirāmisaṃ: {not carnal, unworldly, free from sensual things (neuter sg.): নিরামিষ}
+sāmisaṃ: {carnal, worldly, bound up with sensual things (neuter sg.): ভোগ-আশ্রিত}
+nirāmisaṃ: {not carnal, unworldly, free from sensual things (neuter sg.): ভোগ-অনাশ্রিত}
 samāhitaṃ: {concentrated, collected (neuter sg. participle): সমাহিত}
 abhiññāya: {for direct knowledge (dative sg.): অভিজ্ঞা}
 moceti: {frees, releases (3rd sg. verb): মোচন করেন}
@@ -1186,18 +1189,18 @@ khāyita: {what is chewed, solid food eaten (compound member): খাদিত}
 anidassanaappaṭighā: {invisible and non-impinging (nominative pl.): অনিদর্শন-অপ্রতিঘ}
 duvaṅgikaṃ: {having two factors (neuter sg.): দুই অঙ্গযুক্ত}
 vicikicchāya: {from doubt (ablative sg.): সন্দেহ}
-ārati: {avoidance, keeping away (nominative sg.): বিরতি}
+ārati: {avoidance, keeping away (nominative sg.): আরতি}
 velā: {boundary, a limit not crossed (nominative sg.): সীমা}
 setu: {causeway, bridge, in setughāta 'breaking the causeway' (compound member): সেতু}
 ajjhāpatti: {committing an offence, transgression (compound member, as in anajjhāpatti): আপত্তি}
 atikkamo: {overstepping, transgression (nominative sg.): অতিক্রম}
-paṭivirati: {refraining, full abstention (nominative sg.): বিরতি}
+paṭivirati: {refraining, full abstention (nominative sg.): প্রতিবিরতি}
 sukhasahagataṃ: {accompanied by happiness, of the mind in general (neuter sg. participle): সুখসহগত; accompanied by bodily pleasure, of body-consciousness (neuter sg. participle): সুখসহগত}
 anatikkamo: {not overstepping, non-transgression (nominative sg.): অনতিক্রম}
-anajjhāpatti: {not committing an offence, non-transgression (nominative sg.): অনতিক্রম}
+anajjhāpatti: {not committing an offence, non-transgression (nominative sg.): অনাপত্তি}
 Cuddasindriyā: {fourteen controlling faculties, as counted in the question sections (nominative pl.): চৌদ্দ ইন্দ্রিয়}
 Uddhaṃ: {above, further on in the count (adverb, summary verse): ঊর্ধ্ব}
-mettāyanā: {showing loving-kindness, being friendly (nominative sg.): মৈত্রীভাব}
+mettāyanā: {showing loving-kindness, being friendly (nominative sg.): মৈত্রীকরণ}
 metti: {loving-kindness, friendliness (nominative sg.): মৈত্রী}
 pāripūriyā: {for fulfilment, completion (dative sg.): পরিপূর্ণতা}
 maggaṅgā: {path factors, factors of the path (nominative pl.): মার্গাঙ্গ}
@@ -1218,8 +1221,8 @@ paramadiṭṭhadhammanibbāna: {the highest nirvana here and now (compound stem
 dhammehi: {phenomena, states (instrumental/ablative pl.): ধর্ম}
 sukhumaṃ: {subtle, fine (neuter sg.): সূক্ষ্ম}
 suddhi: {purification, purity (nominative sg.): শুদ্ধি}
-parāmāsavippayuttā: {dissociated from misapprehension (nominative pl. participle): পরামাস}
-cakkhuviññāṇadhātu: {the element of eye-consciousness (nominative sg.): চক্ষু-বিজ্ঞান}
+parāmāsavippayuttā: {dissociated from misapprehension (nominative pl. participle): পরামাস-বিপ্রযুক্ত}
+cakkhuviññāṇadhātu: {the element of eye-consciousness (nominative sg.): চক্ষু-বিজ্ঞানধাতু}
 ganthavippayuttā: {dissociated from the ties (nominative pl. participle): গ্রন্থি-বিপ্রযুক্ত}
 upādānavippayuttā: {dissociated from clinging (nominative pl. participle): উপাদান-বিপ্রযুক্ত}
 Pathavīdhātu: {the earth element, solidity (nominative sg.): পৃথিবীধাতু}
@@ -1228,7 +1231,7 @@ saddaṃ: {sound, the object of the ear (accusative sg.): শব্দ; noise, i
 Taṇhāya: {thirst, a dependent-origination link (instrumental sg.): তৃষ্ণা}
 dassāvī: {seeing, one who sees, in bhayadassāvī (compound final): দর্শী}
 adassāvī: {one who has not seen the noble ones (masculine nominative sg.): আর্যদর্শনহীন}
-mettāsahagataṃ: {accompanied by loving-kindness (neuter sg. participle): মৈত্রী-সহগত}
+mettāsahagataṃ: {accompanied by loving-kindness (neuter sg. participle): মৈত্রীসহগত}
 cittasaṃsaṭṭhā: {conjoined with the mind (nominative pl. participle): চিত্ত-সংশ্লিষ্ট}
 cittasampayuttā: {conjoined with the mind (nominative pl. participle): চিত্ত-সম্প্রযুক্ত}
 majjhimā: {middling, medium (nominative pl.): মধ্যম}
@@ -1238,11 +1241,11 @@ indriyesu: {the sense faculties, the six senses to be guarded (locative pl.): �
 akusalehi: {from unwholesome (instrumental/ablative pl.): অকুশল হতে}
 nānattasaññā: {perception of diversity (nominative sg. and pl.): নানাত্ব-সংজ্ঞা}
 sampayuttanti: {'conjoined', with the quotation marker (neuter sg. participle): সম্প্রযুক্ত}
-saṃvara: {restraint, self-control, in pātimokkhasaṃvara (compound final): সংযম}
+saṃvara: {restraint, self-control, in pātimokkhasaṃvara (compound final): সংবর}
 puggalā: {persons, individuals (nominative pl.): ব্যক্তি}
 pāpamittatā: {having bad friends, friendship with evil people (nominative sg.): পাপমিত্রতা}
 upekkhako: {equanimous, one who has equanimity (masculine nominative sg.): উপেক্ষক}
-passaddhisambojjhaṅgo: {tranquillity as a factor of awakening (nominative sg.): প্রশ্রদ্ধি-সম্বোধ্যঙ্গ}
+passaddhisambojjhaṅgo: {tranquillity as a factor of awakening (nominative sg.): প্রশান্তি-সম্বোধ্যঙ্গ}
 suta: {heard, what is heard, as in sutamayā paññā and sutavāditā (compound member): শ্রুত; learning, erudition, in sutamada 'pride in learning' (compound member): শ্রুত}
 anuppādāya: {for the non-arising (dative sg.): অনুৎপাদনের জন্য}
 asammosāya: {for non-decline, not being lost (dative sg.): অবিলোপের জন্য}
@@ -1251,7 +1254,7 @@ Sukhadukkhāhi: {pleasant and painful feelings together, the dvandva (instrument
 gehasitā: {connected with the household life, worldly (feminine nominative pl.): গৃহীজনোচিত}
 anattā: {not-self, without a self (nominative, predicate): অনাত্ম}
 Dvādasindriyā: {twelve controlling faculties, as counted in the question sections (nominative pl.): বারো ইন্দ্রিয়}
-parisodheti: {purifies, cleanses thoroughly (3rd sg. verb): শোধন করে}
+parisodheti: {purifies, cleanses thoroughly (3rd sg. verb): পরিশোধন করে}
 sīha: {lion, as in sīhaseyyaṃ and sīhanāda (compound member): সিংহ}
 tiracchāna: {animals, in tiracchānayoni (compound member): পশু}
 manussānaṃ: {of human beings (genitive pl.): মানুষ}
@@ -1268,13 +1271,13 @@ kilesavippayuttā: {dissociated from the defilements (nominative pl. participle)
 acetasikā: {not mental concomitants, not accompanying the mind (nominative pl.): অচৈতসিক}
 saṃyojanavippayuttā: {dissociated from the fetters (nominative pl. participle): সংযোজন-বিপ্রযুক্ত}
 nīvaraṇavippayuttā: {dissociated from the hindrances (nominative pl. participle): নীবরণ-বিপ্রযুক্ত}
-kaṅkhā: {uncertainty, doubt as a state (nominative sg.): শঙ্কা}
+kaṅkhā: {uncertainty, doubt as a state (nominative sg.): সংশয়}
 dānena: {by giving, by gifts (instrumental sg.): দান}
 attamanatā: {contentment, being pleased (nominative sg.): প্রফুল্লতা}
 sotadhātu: {the ear element (nominative sg.): শ্রোত্রধাতু}
 Sassato: {eternal, in the speculative view 'the world is eternal' (masculine nominative sg.): শাশ্বত}
 aññaṃ: {another, different, in 'aññaṃ jīvaṃ aññaṃ sarīraṃ' (neuter sg.): অন্য}
-anantavā: {infinite, without end, of the self or the world (adjective and stem): অনন্তবান}
+anantavā: {infinite, without end, of the self or the world (adjective and stem): অসীম}
 vācasiko: {verbal, done by speech (masculine nominative sg.): বাচনিক}
 vāyodhātu: {the air element, motion (nominative sg.): বায়ুধাতু}
 tejodhātu: {the fire element, heat (nominative sg.): তেজধাতু}
@@ -1287,7 +1290,7 @@ assu: {tears, in the list of body parts (nominative): অশ্রু}
 bhave: {existence, becoming, in 'bhave ñāṇaṃ' (locative sg.): ভব}
 sucarita: {good conduct (compound final): সুচরিত্র}
 vacana: {expression, phrase, in pariyādāyavacana (compound final): বচন}
-sakkāra: {honour, hospitality received, in the envy list (compound member): সৎকার}
+sakkāra: {honour, hospitality received, in the envy list (compound member): সমাদর}
 uppādī: {bound to arise, the not yet arisen (masculine nominative sg.): উৎপত্তিশীল}
 adhimuccanā: {deciding, the act of resolving (nominative sg.): সিদ্ধান্ত}
 kiriyābyākate: {in the functional indeterminate (locative sg.): ক্রিয়া-অব্যাকৃত}
@@ -1304,7 +1307,7 @@ Ekādasindriyā: {eleven controlling faculties, as counted in the question secti
 tadadhimuttatā: {being resolved on that, decidedness (nominative sg.): তন্নিবিষ্টতা}
 pahāyā: {having abandoned, the quoted word of the definition (absolutive): পরিত্যাগ করে}
 Vigata: {gone, free from, the quoted word (compound member): বিগত}
-karuṇāyanā: {showing compassion, being compassionate (nominative sg.): করুণাভাব}
+karuṇāyanā: {showing compassion, being compassionate (nominative sg.): করুণাকরণ}
 uppādinī: {bound to arise, not yet arisen (feminine nominative sg.): উৎপত্তিশীল}
 parisāsu: {in the assemblies (locative pl.): পরিষদ}
 āsabhaṃ: {of the leader of the herd, the bull's place (accusative sg.): বৃষভ}
@@ -1322,7 +1325,7 @@ asurānaṃ: {of the asuras, the demons (genitive pl.): অসুর}
 petānaṃ: {of ghosts, departed spirits (genitive pl.): প্রেত}
 nerayikānaṃ: {of hell beings (genitive pl.): নারকীয়গণ}
 vipariyāso: {distortion, perversion (nominative sg.): বিপর্যাস}
-Amanāpiyesu: {displeasing, disagreeable, of sense objects (locative pl.): অপ্রিয়}
+Amanāpiyesu: {displeasing, disagreeable, of sense objects (locative pl.): অমনোজ্ঞ}
 sampayutte: {conjoined with, compound final (accusative pl. participle): সম্প্রযুক্ত}
 Dvādasa: {twelve, the number (cardinal numeral): বারো}
 uppajji: {arose, came into being (3rd sg. aorist): উৎপন্ন হয়েছিল}
@@ -1334,7 +1337,7 @@ pañcama: {ordinal 5th, in method headings: পঞ্চম}
 Pañcamaṃ: {fifth, ordinal (neuter sg.): পঞ্চম}
 kāyaviññāṇassa: {of body-consciousness, tactile consciousness (genitive sg.): কায়-বিজ্ঞান}
 cakkhuviññāṇassa: {of eye-consciousness (genitive sg.): চক্ষু-বিজ্ঞান}
-saṇṭhiti: {steadiness, firm settledness (nominative sg.): স্থিতি}
+saṇṭhiti: {steadiness, firm settledness (nominative sg.): সংস্থিতি}
 etthuppannaṃ: {arisen therein (neuter sg. participle): এখানে উৎপন্ন}
 paṭivirodho: {antagonism, opposing (nominative sg.): প্রতিবিরোধ}
 ghānadhātu: {the nose element (nominative sg.): ঘ্রাণধাতু}
@@ -1350,7 +1353,7 @@ Bhavadiṭṭhi: {the view of existence, eternalism (nominative sg.): ভবদ�
 guttadvāratā: {guarding of the sense doors (nominative sg.): গুপ্তদ্বারতা}
 kodho: {anger, wrath (nominative sg.): ক্রোধ}
 sotaviññāṇadhātu: {the element of ear-consciousness (nominative sg.): শ্রোত্র-বিজ্ঞান-ধাতু}
-aññātāvindriyaṃ: {the controlling faculty of one who has final knowledge (nominative sg.): জ্ঞাতাবী-ইন্দ্রিয়}
+aññātāvindriyaṃ: {the controlling faculty of one who has final knowledge (nominative sg.): আজ্ঞাতাবী-ইন্দ্রিয়}
 cakkhunā: {with the eye, by the eye (instrumental sg.): চক্ষু; with the divine eye, in 'dibbena cakkhunā' of the knowledge of beings' passing away and rebirth (instrumental sg.): দিব্যচক্ষু}
 yoniso: {wisely, thoroughly, with proper attention (adverb and compound member): সম্যকভাবে}
 Catubbidhena: {in four ways, the fourfold classification (instrumental): চার প্রকারে}
@@ -1360,7 +1363,7 @@ sacchikiriyāya: {for the realisation (dative sg.): সাক্ষাৎকর�
 disvā: {having seen (absolutive): দেখে}
 kilesavatthūni: {grounds of defilement, the eight or ten (nominative pl.): ক্লেশবস্তু}
 karuṇāsahagataṃ: {accompanied by compassion (neuter sg. participle): করুণাসহগত}
-muditāsahagataṃ: {accompanied by sympathetic joy (neuter sg. participle): মুদিতা-সহগত}
+muditāsahagataṃ: {accompanied by sympathetic joy (neuter sg. participle): মুদিতাসহগত}
 vivicca: {having withdrawn, secluded (absolutive): পৃথক হয়ে}
 āsavaṃ: {a taint, an influx (neuter sg.): আসব}
 uppajjitvā: {having arisen (absolutive): উৎপন্ন হয়ে}
@@ -1370,15 +1373,15 @@ diṭṭhiṃ: {view, as a path factor in sammādiṭṭhi (accusative sg.): দ
 āsavavippayutto: {dissociated from the taints (masculine nominative sg. participle): আসব-বিপ্রযুক্ত}
 āsavavippayuttasāsavo: {dissociated from the taints but liable to them (masculine nominative sg.): আসব-বিপ্রযুক্ত সাসব}
 samudayaṃ: {origin, arising, of suffering (accusative sg.): সমুদয়}
-samupeto: {fully possessed of, well endowed with (masculine nominative sg. participle): সম্পন্ন}
+samupeto: {fully possessed of, well endowed with (masculine nominative sg. participle): সমুপেত}
 vicikicchaṃ: {doubt, sceptical wavering (accusative sg.): সন্দেহ}
 chandasamādhi: {concentration through desire to act (stem and compound member): ছন্দ-সমাধি}
 vīriyasamādhi: {concentration through energy (stem and compound member): বীর্য-সমাধি}
 vīmaṃsāsamādhi: {concentration through investigation (stem and compound member): মীমাংসা-সমাধি}
 cittasamādhi: {concentration through mind (stem and compound member): চিত্তসমাধি}
-muditācetovimutti: {liberation of mind through sympathetic joy (nominative sg.): মুদিতা-চেতোবিমুক্তি}
+muditācetovimutti: {liberation of mind through sympathetic joy (nominative sg.): মুদিতা-চিত্তবিমুক্তি}
 muditāyitattaṃ: {the state of sympathetic gladness (neuter sg.): মুদিতাভাব}
-samāpajjati: {attains, goes into an attainment (3rd sg.): সমাপন্ন হয়}
+samāpajjati: {attains, goes into an attainment (3rd sg.): সমাপত্তিতে প্রবিষ্ট হয়}
 gāminiṃ: {leading to, in sabbatthagāminiṃ paṭipadaṃ (feminine accusative sg.): গামী}
 kappe: {world cycles (accusative pl.): কল্প}
 parehi: {than others, compared with others (instrumental/ablative pl.): অন্য}
@@ -1394,20 +1397,21 @@ ahirika: {absence of moral shame, shamelessness (stem and compound member): ন�
 Pañcaka: {fives, the groups of five items (heading member): পঞ্চক; classification by fives, the fivefold exposition, in Pañcakaniddesa of the knowledge and minor-topics chapters (heading member): পঞ্চক}
 issā: {envy, jealousy at others' gain (nominative sg.): ঈর্ষা}
 apacayagāmino: {leading to dismantling, to the decrease of the round (nominative pl.): ক্ষয়গামী}
-kāyasamphassajaṃ: {arising from contact of the body (neuter sg.): কায়-সংস্পর্শজাত}
+kāyasamphassajaṃ: {arising from contact of the body (neuter sg.): কায়-সংস্পর্শজ}
 cittajaṃ: {born of the mind (neuter sg.): চিত্তজ}
 cittahetukaṃ: {caused by the mind (neuter sg.): চিত্তহেতুক}
 sammappadhānaṃ: {a right endeavour, right effort (nominative sg.): সম্যক-প্রধান}
 arūpāvacaraṃ: {belonging to the immaterial sphere (neuter sg.): অরূপাবচর}
-saṃvaro: {restraint, control (nominative sg.): সংযম}
-ghānaviññāṇadhātu: {the element of nose-consciousness (nominative sg.): ঘ্রাণ-বিজ্ঞান}
+saṃvaro: {restraint, control (nominative sg.): সংবর}
+saṃyamo: {self-control, restraint, kept apart from saṃvaro (nominative sg.): সংযম}
+ghānaviññāṇadhātu: {the element of nose-consciousness (nominative sg.): ঘ্রাণ-বিজ্ঞানধাতু}
 jivhāviññāṇadhātu: {the element of tongue-consciousness (nominative sg.): জিহ্বা-বিজ্ঞান-ধাতু}
 phoṭṭhabbārammaṇā: {having the tangible as object, the object of the body (nominative): স্পর্শযোগ্য-আলম্বন}
 balaṃ: {power, strength, as in saddhābalaṃ, samādhibalaṃ and tathāgatabalaṃ (nominative sg., compound final): বল}
 manosañcetanā: {mental volition, volition as a nutriment (nominative sg.): মনোসঞ্চেতনা}
 ariyānaṃ: {of the noble ones (genitive pl.): আর্যগণ}
-abhinibbattā: {fully produced, completely generated (nominative pl. participle): সঞ্জাত}
-pātubhūtā: {become manifest, appeared (nominative pl. participle): প্রাদুর্ভূত}
+abhinibbattā: {fully produced, completely generated (nominative pl. participle): অভিনির্বৃত্ত}
+pātubhūtā: {become manifest, appeared (nominative pl. participle): আবির্ভূত}
 sañjātā: {come into existence, engendered (nominative pl. participle): সঞ্জাত}
 asaññi: {non-percipient, in the doctrines about the self (compound member): অসংজ্ঞী}
 visama: {lawless, excessive, in visamalobho (compound member): বিষম; wrong, unrighteous, in visamacariyā (compound member): বিষম}
@@ -1415,7 +1419,7 @@ manasikāro: {attention, bringing the object to mind (nominative sg.): মনস
 vigatā: {gone away, departed (nominative pl. participle): বিগত}
 viññāta: {cognised, what is known by the mind (compound member): বিজ্ঞাত}
 puggalānaṃ: {of persons, individuals, in parapuggalānaṃ (genitive pl.): ব্যক্তি}
-ayoniso: {unwise, unwisely, without proper reflection (adverb and adjective): অবিবেচনা}
+ayoniso: {unwise, unwisely, without proper reflection (adverb and adjective): অযথাযথভাবে}
 parapuggalānaṃ: {of other people, beings other than oneself (genitive pl.): অপর ব্যক্তি}
 daṭṭhabbā: {to be regarded, should be seen as (nominative pl. gerundive): দ্রষ্টব্য}
 Mahicchatā: {great desire, having many wishes (nominative sg.): মহেচ্ছুতা}
@@ -1424,11 +1428,11 @@ asekkho: {beyond training, belonging to those who have completed it (masculine n
 asaṃkiliṭṭhasaṃkilesiko: {undefiled but liable to defilement (masculine nominative sg.): অসংক্লিষ্ট-সংক্লেশিক}
 paritto: {limited, of small scope (masculine nominative sg.): সামান্য}
 majjhimo: {middling, medium (masculine nominative sg.): মধ্যম}
-paṇīto: {superior, excellent (masculine nominative sg.): প্রণীত}
+paṇīto: {superior, excellent (masculine nominative sg.): উত্তম}
 vihiṃsādhātu: {the element of cruelty, in the six elements (nominative sg.): বিহিংসা-ধাতু}
 byāpādadhātu: {the element of ill will, in the six elements (nominative sg.): ব্যাপাদ-ধাতু}
 sattesu: {towards beings, living creatures (locative pl.): সত্ত্ব}
-pātubhāvo: {manifestation, appearance (nominative sg.): প্রাদুর্ভাব}
+pātubhāvo: {manifestation, appearance (nominative sg.): আবির্ভাব}
 kappeti: {carries on, maintains, in 'jīvikaṃ kappeti' 'makes a living' (3rd sg. verb): নির্বাহ করে; adopts, assumes, in 'iriyāpathaṃ kappeti' 'adopts a posture' (3rd sg. verb): গ্রহণ করে; lies down, in 'sīhaseyyaṃ kappeti' 'lies in the lion's posture' (3rd sg. verb): শয়ন করে}
 Puññābhisaṅkhāro: {meritorious volitional formation, kamma producing merit (nominative sg.): পুণ্যাভিসংস্কার}
 kāyāyatanassa: {of the body base, the body as a sense field (genitive sg.): কায়-আয়তন}
@@ -1436,14 +1440,14 @@ sotāyatanassa: {of the ear base, the ear as a sense field (genitive sg.): শ�
 Cakkhāyatanassa: {of the eye base, the eye as a sense field (genitive sg.): চক্ষু-আয়তন}
 ghānāyatanassa: {of the nose base, the nose as a sense field (genitive sg.): ঘ্রাণ-আয়তন}
 jivhāyatanassa: {of the tongue base, the tongue as a sense field (genitive sg.): জিহ্বা-আয়তন}
-upapanno: {provided with, possessed of (masculine nominative sg. participle): সম্পন্ন}
+upapanno: {provided with, possessed of (masculine nominative sg. participle): উপপন্ন}
 samādhiṃ: {concentration (accusative sg.): সমাধি}
 paññāya: {with wisdom, by discernment (instrumental sg.): প্রজ্ঞা}
 satiyā: {with mindfulness (instrumental sg.): স্মৃতি}
 cīvara: {monastic robes, garments (stem and compound member): চীবর}
 parisodhetī: {purifies, the quoted word of the definition (3rd sg. verb): শোধন করে}
 sahajātaṃ: {born together, conascent (neuter sg. participle): সহজাত}
-muditāyanā: {showing sympathetic joy, being glad for others (nominative sg.): মুদিতা}
+muditāyanā: {showing sympathetic joy, being glad for others (nominative sg.): মুদিতাকরণ}
 Nānā: {different, various, as in nānāvatthukā and nānādhātu (compound member): নানা}
 gocaravisayaṃ: {the field and range of a consciousness (accusative sg.): গোচর-বিষয়}
 ādhipatinī: {having as dominant factor, in maggādhipatinī 'with the path as dominant' (feminine compound final): অধিপতি}
@@ -1451,10 +1455,10 @@ bhavaṃ: {existence, a life (accusative sg.): ভব}
 nibbatteyya: {would produce, bring forth (3rd sg. optative): উৎপন্ন করবে}
 siloka: {renown, praise, as in lābhasakkārasiloka (compound member): সুখ্যাতি}
 papañcitāni: {proliferations, mental elaborations of 'I am' (nominative pl.): প্রপঞ্চ}
-hīḷanā: {disparaging oneself (nominative sg.): আত্ম-অপমান}
+hīḷanā: {disparaging oneself (nominative sg.): আত্ম-হেয়তা}
 vadesi: {you speak of, you say (2nd sg. verb): বলছ}
-ārāmatā: {delight in, fondness for, as in kammārāmatā (compound final): আরামতা}
-thetato: {firmly, as reliable fact (ablative used adverbially): সত্যরূপে}
+ārāmatā: {delight in, fondness for, as in kammārāmatā (compound final): আনন্দ-মগ্নতা}
+thetato: {firmly, as reliable fact (ablative used adverbially): দৃঢ়রূপে}
 saccato: {truly, as true (ablative used adverbially): সত্যরূপে}
 avaññā: {scorn, contempt (nominative sg.): অবহেলা}
 asiloka: {disrepute, bad name (compound member): অখ্যাতি}
@@ -1474,7 +1478,7 @@ arūpūpapattiyā: {for rebirth in the immaterial sphere (dative sg.): অরূ
 pariyuṭṭhānaṃ: {obsession, possession of the mind (compound final, as in avijjāpariyuṭṭhāna): পর্যুত্থান}
 ānañcāyatanaṃ: {the base of infinity, in ākāsānañcāyatana 'base of infinite space' (compound final): অনন্ত-আয়তন}
 viññāṇañcāyatanaṃ: {the base of infinite consciousness (accusative sg.): বিজ্ঞান-অনন্ত-আয়তন}
-asuropo: {abusiveness, harsh behaviour (nominative sg.): অসুর-স্বভাব}
+asuropo: {abusiveness, harsh behaviour (nominative sg.): রূঢ়তা}
 caṇḍikkaṃ: {fierceness, ferocity (neuter sg.): উগ্রতা}
 gandhaṃ: {smell, the object of the nose (accusative sg.): গন্ধ}
 rasaṃ: {taste, the object of the tongue (accusative sg.): রস}
@@ -1489,7 +1493,7 @@ kusalākusalānaṃ: {of the wholesome and unwholesome (genitive pl.): কুশ
 vihāraṃ: {abiding, a dwelling, in sukhavihāra (accusative sg.): বিহার}
 kiriyaṃ: {merely functional, producing no result (neuter sg.): ক্রিয়া}
 kammavipākaṃ: {result of action, kamma-result (neuter sg.): কর্মবিপাক}
-līyanā: {being sluggish, inertia in action (nominative sg.): জড়তা}
+līyanā: {being sluggish, inertia in action (nominative sg.): জড় হওয়া}
 sukhavihāraṃ: {a happy abiding, dwelling in happiness (accusative sg.): সুখবিহার}
 nākusalaṃ: {nor unwholesome, in 'neva kusalaṃ nākusalaṃ' (neuter sg., with na): অকুশল নয়}
 manodhātuyā: {of the mind element (genitive/instrumental sg.): মনোধাতু}
@@ -1499,16 +1503,16 @@ Appamāṇe: {immeasurable, in 'appamāṇe dhamme ārabbha' (accusative pl.): �
 sotena: {with the ear, by the ear (instrumental sg.): শ্রোত্র}
 ghānena: {with the nose, by the nose (instrumental sg.): ঘ্রাণ দ্বারা}
 amattaññutā: {not knowing the right measure, immoderation (nominative sg.): অমাত্রাজ্ঞতা}
-ācayagāmī: {leading to accumulation of the round of rebirth (masculine nominative sg.): আচয়গামী}
-apacayagāmī: {leading to the dismantling of the round of rebirth (masculine nominative sg.): অপচয়গামী}
+ācayagāmī: {leading to accumulation of the round of rebirth (masculine nominative sg.): সঞ্চয়গামী}
+apacayagāmī: {leading to the dismantling of the round of rebirth (masculine nominative sg.): ক্ষয়গামী}
 Dvādasāyatanāni: {the twelve sense bases (nominative pl.): দ্বাদশ আয়তন}
 anto: {inner, within, in antosoko (compound member): অভ্যন্তর}
-saṃvaraṃ: {restraint, self-control (accusative sg.): সংযম}
+saṃvaraṃ: {restraint, self-control (accusative sg.): সংবর}
 manasā: {with the mind, by the mind (instrumental sg.): মন দ্বারা}
 nidānaṃ: {source, cause, in dukkhanidānaṃ (compound final): নিদান}
 Bāvīsatindriyā: {the twenty-two controlling faculties (nominative pl.): বাইশ ইন্দ্রিয়}
 bāvīsati: {the number 22, counting the faculties: বাইশ}
-vivekajaṃ: {born of seclusion (neuter sg.): বিবেকজ}
+vivekajaṃ: {born of seclusion (neuter sg.): নির্জনতাজাত}
 niyataṃ: {fixed, certain in its result (neuter sg.): নিয়ত}
 anādariyaṃ: {disregard, lack of esteem (neuter sg.): অনাদর}
 vipākadhammadhammaṃ: {having the nature of yielding results (neuter sg.): বিপাকধর্মী-ধর্ম}
@@ -1519,8 +1523,8 @@ Lapanā: {ingratiating talk, flattery (nominative sg.): লপনা}
 āghāta: {annoyance, resentment, in āghātavatthu (compound member): আঘাত}
 Asañña: {without perception, in asaññasatta 'non-percipient beings' (compound member): অসংজ্ঞ}
 mahaggato: {exalted, grown great, of the fine-material and immaterial minds (masculine nominative sg.): মহদ্গত}
-mahaggatārammaṇo: {having an exalted object (masculine nominative sg.): মহদ্গত}
-ajjhattabahiddho: {internal and external, both one's own and another's (masculine nominative sg.): অধ্যাত্ম-বাহির}
+mahaggatārammaṇo: {having an exalted object (masculine nominative sg.): মহদ্গত-আলম্বন}
+ajjhattabahiddho: {internal and external, both one's own and another's (masculine nominative sg.): অভ্যন্তরীণ-বাহ্যিক}
 micchattaniyato: {fixed in wrongness, certain to lead to a wrong destiny (masculine nominative sg.): মিথ্যাত্বনিয়ত}
 asaṃkiliṭṭhaasaṃkilesiko: {undefiled and not liable to defilement (masculine nominative sg.): অসংক্লিষ্ট-অসংক্লেশিক}
 anāgato: {future, not yet come (masculine nominative sg.): অনাগত}
@@ -1550,9 +1554,9 @@ anuppannassa: {of what has not arisen (genitive sg. participle): অনুৎপ
 gacchati: {comes to, in 'saṅkhyaṃ gacchati' 'is reckoned as' (3rd sg. verb): বিবেচিত হয়; goes, follows a course, in 'chandāgatiṃ gacchati' (3rd sg. verb): গমন করে}
 samiddhi: {success, prosperity (nominative sg.): সমৃদ্ধি}
 rattiyā: {of the night (genitive sg.): রাত্রি}
-ācayāya: {for accumulation, of the round of rebirth (dative sg.): আচয়}
+ācayāya: {for accumulation, of the round of rebirth (dative sg.): সঞ্চয়}
 nibbidāya: {for disenchantment (dative sg.): নির্বেদ}
-apacayāya: {for dismantling, for the decrease of the round (dative sg.): অপচয়}
+apacayāya: {for dismantling, for the decrease of the round (dative sg.): ক্ষয়}
 visesa: {distinction, progress to a higher state, in visesabhāginī (compound member): বিশেষ}
 paṭivedhāya: {for penetration (dative sg.): প্রতিবেধ}
 Hānabhāginī: {partaking of decline, conducive to deterioration (feminine nominative sg.): হানিভাগীয়}
@@ -1566,7 +1570,7 @@ vijjāṭṭhānena: {by a branch of learning, a science, as a ground of conceit
 sippāyatanena: {by a craft, a field of skill, as a ground of conceit (instrumental sg.): শিল্পায়তন}
 kammāyatanena: {by an occupation, a field of work, as a ground of conceit (instrumental sg.): কর্মায়তন}
 sutena: {by learning, erudition, as a ground of conceit (instrumental sg.): শ্রুত}
-paṭibhānena: {by ready wit, as a ground of conceit (instrumental sg.): প্রতিভাণ}
+paṭibhānena: {by ready wit, as a ground of conceit (instrumental sg.): প্রতিভান}
 adhigata: {attained, reached, in the overestimation of oneself (compound member): অধিগত}
 sacchikata: {directly realised, in the overestimation of oneself (compound member): সাক্ষাৎকৃত}
 paramadiṭṭhadhammanibbānappatto: {having attained the highest nirvana here and now (masculine nominative sg.): পরম দৃষ্টধর্ম-নির্বাণপ্রাপ্ত}
@@ -1585,7 +1589,7 @@ sappaṭighā: {impinging, capable of striking against (nominative pl.): সপ�
 cetanāya: {volition (instrumental sg.): চেতনা}
 uppanne: {arisen, of the states arisen there (accusative pl. participle): উৎপন্ন}
 diṭṭhigatavippayutta: {dissociated from adherence to views (stem and compound member): দৃষ্টিগত-বিপ্রযুক্ত}
-vīmaṃsādhipateyyaṃ: {having investigation as dominant factor (neuter sg.): মীমাংসা-অধিপতি}
+vīmaṃsādhipateyyaṃ: {having investigation as dominant factor (neuter sg.): মীমাংসা-অধিপতিযুক্ত}
 phassaṃ: {contact, sense contact (accusative sg.): স্পর্শ}
 sineho: {affection, fond attachment, in the lists of craving and the taints (nominative sg.): স্নেহ; moisture, the liquidity of the water element (nominative sg.): স্নেহ}
 mūlakaṃ: {based on, in the headings Dukamūlakaṃ and Tikamūlakaṃ (heading member): মূলক}
@@ -1597,7 +1601,7 @@ sappaṭighena: {by what is impinging, capable of striking against (instrumental
 dukkhanirodhe: {about the cessation of suffering (locative sg.): দুঃখনিরোধ}
 asaṃkiliṭṭhā: {undefiled, not stained by defilements (nominative pl. participle): অসংক্লিষ্ট}
 dukkhasamudaye: {about the origin of suffering, the second noble truth (locative sg.): দুঃখসমুদয়}
-ācayagāmino: {leading to accumulation, of rebirth (nominative pl.): আচয়গামী}
+ācayagāmino: {leading to accumulation, of rebirth (nominative pl.): সঞ্চয়গামী}
 bhatti: {devotion, loyal attachment (nominative sg.): ভক্তি}
 diṭṭhigatavippayuttaṃ: {dissociated from adherence to views (neuter sg. participle): দৃষ্টিগত-বিপ্রযুক্ত}
 puthujjano: {ordinary person, worldling (nominative sg.): পৃথগ্জন}
@@ -1606,7 +1610,7 @@ anvāssaveyyuṃ: {might flow in, invade (3rd pl. optative): প্রবেশ 
 rakkhati: {guards, protects (3rd sg. verb): রক্ষা করে}
 viharantaṃ: {dwelling, living on, in 'indriyaṃ asaṃvutaṃ viharantaṃ' 'living with the faculty unrestrained' (accusative sg. present participle): অবস্থান করা}
 paṭipajjati: {practises, applies oneself (3rd sg. verb): অনুশীলন করে}
-saṃvarāya: {for restraint, to restrain (dative sg.): সংযম}
+saṃvarāya: {for restraint, to restrain (dative sg.): সংবর}
 abhijjhādomanassā: {covetousness and sadness (nominative pl.): অভিধ্যা-দৌর্মনস্য}
 asaṃvutaṃ: {unrestrained, unguarded (neuter sg. participle): অসংযত}
 santuṭṭhitā: {contentment, satisfaction with little, in moderation in eating (nominative sg.): সন্তুষ্টি}
@@ -1620,7 +1624,7 @@ māyā: {deceit, concealing one's own faults (nominative sg.): মায়া; 
 ucchedadiṭṭhi: {the annihilationist view, that the self perishes (nominative sg.): উচ্ছেদদৃষ্টি}
 Bāvīsatindriyāni: {the twenty-two controlling faculties (nominative pl.): বাইশ ইন্দ্রিয়}
 jīvitā: {from life, in 'jīvitā voropeyya' (ablative sg.): জীবন}
-usmā: {warmth, a synonym of the fire element (nominative sg.): উষ্ণতা}
+usmā: {warmth, a synonym of the fire element (nominative sg.): উষ্মা}
 sutvā: {having heard (absolutive): শুনে}
 Aññamañña: {mutual, reciprocal, as in Aññamaññacatukkaṃ (compound member): পারস্পরিক}
 muta: {sensed, what is smelled, tasted or touched (compound member): অনুভূত}
@@ -1642,7 +1646,7 @@ nibbattaṃ: {produced, generated (neuter sg. participle): উৎপন্ন}
 aṅga: {factor, a component, as in maggaṅga and bojjhaṅga (compound final): অঙ্গ}
 Bhatta: {food, a meal, in bhattasammado (compound member): ভোজন}
 līnattaṃ: {sluggishness, sinking of mind (nominative sg.): অলসতা}
-Antavādiṭṭhi: {the view that the self or the world is finite (nominative sg.): অন্তবান-দৃষ্টি}
+Antavādiṭṭhi: {the view that the self or the world is finite (nominative sg.): সসীম-দৃষ্টি}
 malāni: {stains, impurities of the mind (nominative pl.): মল}
 visamāni: {unevennesses, crooked ways of conduct (nominative pl.): বিষম}
 kasāvā: {impurities, dregs of the mind (nominative pl.): কষায়}
@@ -1665,19 +1669,19 @@ vavatthapeti: {defines, determines clearly (3rd sg. verb): নির্ধার
 āsevitvā: {having practised, having pursued (absolutive): অভ্যাস করে}
 yāpeti: {keeps going, prolongs existence, in the synonyms of viharati (3rd sg. verb): বজায় রাখে}
 pāleti: {keeps, protects oneself, in the synonyms of viharati (3rd sg. verb): রক্ষা করে}
-yapeti: {maintains oneself, in the synonyms of viharati (3rd sg. verb): বজায় রাখে}
+yapeti: {maintains oneself, in the synonyms of viharati (3rd sg. verb): নির্বাহ করে}
 Iriyati: {moves, changes posture, in the synonyms of viharati (3rd sg. verb): চালিত করে}
 pāripūrī: {fulfilment, completion (nominative sg.): পরিপূর্ণতা}
 nibbatteti: {produces, gives rise to (3rd sg. verb): উৎপন্ন করে}
 Vāyamatīti: {'strives', the quoted word of the definition (3rd sg. verb with iti): চেষ্টা করে}
 upatthambheti: {supports, props up (3rd sg. verb): সমর্থন করে}
 Padahatīti: {'endeavours', the quoted word of the definition (3rd sg. verb with iti): চেষ্টা করে}
-paggaṇhātīti: {'exerts', the quoted word of the definition (3rd sg. verb with iti): প্রচেষ্টা করে}
+paggaṇhātīti: {'exerts', the quoted word of the definition (3rd sg. verb with iti): উৎসাহিত করে}
 janetīti: {'generates', the quoted word of the definition (3rd sg. verb with iti): জন্ম দেয়}
 ārabhatīti: {'arouses', the quoted word of the definition (3rd sg. verb with iti): আরম্ভ করে}
 padhānasaṅkhārā: {formations of endeavour (nominative pl.): প্রধান-সংস্কার}
 samādhipadhānasaṅkhārasamannāgato: {endowed with concentration and the formation of endeavour (masculine nominative sg.): সমাধি-প্রধান-সংস্কার-সমন্বিত}
-samijjhanā: {complete succeeding, prospering (nominative sg.): সিদ্ধি}
+samijjhanā: {complete succeeding, prospering (nominative sg.): সংসিদ্ধি}
 rukkha: {tree, as in rukkhamūla (stem in compound): বৃক্ষ}
 cariye: {in the life, way of living, in brahmacariye (compound final, locative sg.): চর্যা}
 kilesānaṃ: {of the defilements (genitive pl.): ক্লেশ}
@@ -1689,8 +1693,8 @@ atikkanto: {having surmounted, gone beyond (masculine nominative sg. participle)
 vipulena: {abundant, vast (instrumental sg.): বিপুল}
 karuṇāsahagatena: {accompanied by compassion (instrumental sg. participle): করুণাসহগত}
 upekkhāsahagatena: {accompanied by equanimity (instrumental sg. participle): উপেক্ষাসহগত}
-mettāsahagatena: {accompanied by loving-kindness (instrumental sg. participle): মৈত্রী-সহগত}
-muditāsahagatena: {accompanied by sympathetic joy (instrumental sg. participle): মুদিতা-সহগত}
+mettāsahagatena: {accompanied by loving-kindness (instrumental sg. participle): মৈত্রীসহগত}
+muditāsahagatena: {accompanied by sympathetic joy (instrumental sg. participle): মুদিতাসহগত}
 mahaggatena: {exalted, grown great (instrumental sg.): মহদ্গত}
 averena: {free from enmity (instrumental sg.): অবৈর}
 abyāpajjena: {free from ill will, without affliction (instrumental sg.): ব্যাপাদহীন}
@@ -1700,7 +1704,7 @@ adhimuccitvā: {having resolved upon, firmly determined (absolutive): অধি�
 avero: {free from enmity (masculine nominative sg.): অবৈর}
 apacayagāminī: {leading to dismantling, to the decrease of the round (feminine nominative sg.): ক্ষয়গামী}
 vuṭṭhāti: {emerges, rises out of a state (3rd sg. present): উত্থিত হয়}
-ācayagāminī: {leading to accumulation of the round of rebirth (feminine nominative sg.): আচয়গামী}
+ācayagāminī: {leading to accumulation of the round of rebirth (feminine nominative sg.): সঞ্চয়গামী}
 nibbedha: {penetration, breaking through, in nibbedhabhāginī (compound member): নির্বেধ}
 pariye: {encompassing others' minds, in 'pariye ñāṇaṃ' (locative sg.): পরচিত্ত}
 nibbedhabhāginī: {partaking of penetration, conducive to breakthrough (feminine nominative sg.): নির্বেধভাগীয়}
@@ -1714,7 +1718,7 @@ upapajjeyya: {would appear, be reborn (3rd sg. optative): জন্মগ্র�
 paṭibāḷhāni: {blocked, suppressed (neuter nominative pl. participle): প্রতিহত}
 pāpakāni: {evil, bad (neuter nominative pl.): পাপ}
 hīnādhimuttikā: {of inferior inclination (nominative pl.): হীন-অধিমুক্তিক}
-paṇītādhimuttikā: {of superior inclination (nominative pl.): প্রণীত-অভিপ্রায়}
+paṇītādhimuttikā: {of superior inclination (nominative pl.): উত্তম-অধিমুক্তিক}
 chattiṃsa: {thirty-six, the number (cardinal numeral): ছত্রিশ}
 pokkharatāya: {beauty, in vaṇṇapokkharatāya (compound final, instrumental sg.): সৌন্দর্য}
 vaṇṇapokkharatāya: {beauty of skin colour (instrumental): বর্ণ-সৌন্দর্য}
@@ -1757,7 +1761,7 @@ avijjāsavo: {the taint of ignorance (nominative sg.): অবিদ্যা-আ
 vuṭṭhāna: {'emergence', the quoted word, emergence from an attainment (stem with iti): ব্যুত্থান}
 pañcaṅgikaṃ: {having five factors (neuter sg.): পঞ্চাঙ্গিক}
 Aṭṭhaka: {eights, the groups of eight items (heading member): অষ্টক; classification by eights, the eightfold exposition, in Aṭṭhakaniddesa of the knowledge and minor-topics chapters (heading member): অষ্টক}
-abhippasādo: {confidence, deep conviction (nominative sg.): বিশ্বাস}
+abhippasādo: {confidence, deep conviction (nominative sg.): অভিপ্রসাদ}
 okappanā: {placing trust, settled confidence (nominative sg.): আস্থা}
 saddahanā: {trusting, believing (nominative sg.): বিশ্বাস}
 bhavāsavo: {the taint of existence, craving for becoming (nominative sg.): ভবাসব}
@@ -1790,7 +1794,7 @@ sukhavihārissa: {of one dwelling in happiness, in diṭṭhadhammasukhavihārī
 maṇḍanā: {adorning, adornment of the body (nominative sg.): মণ্ডন}
 sātacca: {persistence, continuity, the quoted word of the definition (stem): ধারাবাহিকতা}
 aniyataṃ: {not fixed, uncertain in its result (neuter sg.): অনিয়ত}
-parāmāsavippayutto: {dissociated from misapprehension (masculine nominative sg. participle): পরামাস}
+parāmāsavippayutto: {dissociated from misapprehension (masculine nominative sg. participle): পরামাস-বিপ্রযুক্ত}
 mado: {intoxication, the vanity that intoxicates (nominative sg.): মদ}
 Pāpicchatā: {evil desire, having evil wishes (nominative sg.): পাপেচ্ছুতা}
 Makkho: {disparagement, belittling others' worth (nominative sg.): ম্রক্ষ}
@@ -1814,7 +1818,8 @@ micchācārā: {from misconduct, in kāmesumicchācārā 'sexual misconduct' (ab
 bahiddhārammaṇaṃ: {having an external object (neuter sg.): বাহ্যিক-আলম্বন}
 dāna: {giving, generosity, in dānamaya (compound member): দান}
 saṅgati: {coming together, the meeting of sense, object and consciousness (nominative sg.): সঙ্গতি}
-nibbatti: {production, coming into being, in the definition of birth (nominative sg.): জন্মগ্রহণ}
+nibbatti: {production, coming into being, in the definition of birth (nominative sg.): নির্বৃত্তি}
+abhinibbatti: {full coming into being, in the definition of birth (nominative sg.): অভিনির্বৃত্তি}
 saṃkhittaṃ: {contracted, drawn in, of the mind (neuter sg. participle): সংক্ষিপ্ত}
 vikkhittaṃ: {distracted, scattered (neuter sg. participle): বিক্ষিপ্ত}
 sauttaraṃ: {surpassable, having something higher (neuter sg.): সউত্তর}
@@ -1828,13 +1833,13 @@ kattu: {to act, in kattukamyatā 'the wish to act' (infinitive stem, compound me
 chandikatā: {wishfulness, being desirous (nominative sg.): আগ্রহ}
 pavicarati: {examines, ponders (3rd sg. verb): বিচার করে}
 majjhattatā: {balance of mind, neutrality (nominative sg.): মধ্যস্থতা}
-ajjhupekkhanā: {looking on with full equanimity (nominative sg.): মধ্যস্থতা}
+ajjhupekkhanā: {looking on with full equanimity (nominative sg.): অধ্যুপেক্ষা}
 tiṇṇa: {crossed over, having overcome, in tiṇṇavicikiccho (compound member): উত্তীর্ণ}
 bhaya: {danger, peril, in vajjesu bhayadassāvī (compound member): ভয়}
 anuyutto: {devoted to, given to (masculine nominative sg. participle): অনুযুক্ত}
 brahmacariye: {in the holy life, the life of purity (locative sg.): ব্রহ্মচর্য}
 agocaro: {improper resort, an unsuitable place to go to (nominative sg.): অগোচর}
-seyyaṃ: {lying down, the reclining posture, as in sīhaseyyaṃ and the four postures (accusative sg.): শয়ন}
+seyyaṃ: {lying down, the reclining posture, as in sīhaseyyaṃ and the four postures (accusative sg.): শয়ন; better, superior, in the conceit 'I am better' (accusative sg., predicate): শ্রেষ্ঠ}
 adhivacanaṃ: {designation, a name for (nominative sg.): অধিবচন}
 senāsanānaṃ: {of lodgings, dwelling places (genitive pl.): শয়নাসন}
 pharati: {pervades, suffuses (3rd sg. verb): পরিব্যাপ্ত করে}
@@ -1855,7 +1860,7 @@ lābhiṃ: {one who has gained, the obtainer (accusative sg.): লাভী}
 duggatiṃ: {unhappy destination (accusative): দুর্গতি}
 bhabbā: {capable, fit for progress (nominative pl.): যোগ্য}
 ṭhāniyesu: {standing in the place of, in garuṭṭhāniyesu 'those worthy of respect' (compound final, locative pl.): স্থানীয়}
-Musāvādo: {false speech, lying (nominative sg.): মিথ্যাভাষণ}
+Musāvādo: {false speech, lying (nominative sg.): মিথ্যাবাক্য}
 sampasīdati: {gains clear confidence, becomes settled in faith (3rd sg. verb): প্রসন্ন হয়}
 nādhimuccati: {does not resolve, does not come to decision (3rd sg. verb with na): অধিমুক্ত হয় না}
 vinassati: {perishes, is destroyed (3rd sg. verb): বিনষ্ট হয়}
@@ -1871,7 +1876,7 @@ jānāmi: {I know (1st sg. verb): জানি}
 ṭṭhiti: {stability, establishment, in dhammaṭṭhitiñāṇa (compound member): স্থিতি}
 samuddo: {ocean, a name for the sense organ in the base definitions (nominative sg.): সমুদ্র}
 sotaṃ: {the ear, the hearing organ (nominative/accusative sg.): শ্রোত্র; stream, current, a synonym of craving (nominative sg.): স্রোত}
-dussanā: {hating, being hostile (nominative sg.): বিরোধ}
+dussanā: {hating, being hostile (nominative sg.): দুষ্ট হওয়া}
 dussitattaṃ: {the state of hating (neuter sg.): বিদ্বেষ}
 attanā: {by oneself (instrumental): নিজে}
 cittacetasikā: {the mind and its mental concomitants (nominative pl.): চিত্ত-চৈতসিক}
@@ -1881,7 +1886,7 @@ thambhitattaṃ: {distension, the state of being supported, said of the air elem
 samanupassati: {regards as, considers to be (3rd sg. verb): মনে করে}
 attato: {as self, regarded as a self (ablative): আত্মরূপে}
 piyassa: {of one who is dear, a loved one (genitive sg.): প্রিয়}
-pakopo: {exasperation, strong indignation (nominative sg.): কোপ}
+pakopo: {exasperation, strong indignation (nominative sg.): প্রকোপ}
 manāpassa: {of one who is pleasing, agreeable (genitive sg.): মনোজ্ঞ}
 jīvaṃ: {the soul, life-principle (neuter sg.): জীব}
 sarīra: {the body, in 'taṃ jīvaṃ taṃ sarīraṃ' (neuter sg.): শরীর}
@@ -1892,7 +1897,7 @@ manussa: {humans, people (compound member): মানুষ}
 taca: {bark, the rind of a tree, in the lists of smells and tastes (compound member): ছাল; skin, in valittacatā 'wrinkled skin' (compound member): ত্বক}
 avinīto: {undisciplined, untrained in the noble teaching (masculine nominative sg.): অবিনীত}
 akovido: {unskilled, unversed in the noble teaching (masculine nominative sg.): অনভিজ্ঞ}
-abyāpajjo: {free from malice, absence of malice (masculine nominative sg., adjective and noun): অব্যাপাদ}
+abyāpajjo: {free from malice, absence of malice (masculine nominative sg., adjective and noun): অব্যাপন্নতা}
 byāpajjo: {malice, aversion (nominative sg.): ব্যাপাদ}
 dandha: {slow, sluggish (compound member, as in dandhābhiñña): মন্থর}
 evarūpaṃ: {of such a kind, such (neuter sg.): এরূপ}
@@ -1920,7 +1925,7 @@ sayaṃ: {by oneself (adverb): স্বয়ং}
 vācāya: {by speech (instrumental): বাক্য}
 viññātaṃ: {cognised, what is known by the mind (neuter sg. participle): বিজ্ঞাত}
 mutaṃ: {sensed, what is smelled, tasted or touched (neuter sg. participle): অনুভূত}
-pāṭipuggalikā: {individual, belonging to a single person (nominative pl.): ব্যক্তিগত}
+pāṭipuggalikā: {individual, belonging to a single person (nominative pl.): স্বকীয়}
 asati: {absence of mindfulness (nominative sg.): অস্মৃতি}
 soko: {sorrow, grief (nominative sg.): শোক}
 upāyāso: {despair, deep distress (nominative sg.): হতাশা}
@@ -1971,7 +1976,7 @@ samādhisambojjhaṅga: {concentration as a factor of awakening (stem and compou
 vīriyasambojjhaṅga: {energy as a factor of awakening (stem and compound member): বীর্য-সম্বোধ্যঙ্গ}
 dhammavicayasambojjhaṅga: {investigation of phenomena as a factor of awakening (stem and compound member): ধর্মবিচয়-সম্বোধ্যঙ্গ}
 pītisambojjhaṅga: {rapture as a factor of awakening (stem and compound member): প্রীতি-সম্বোধ্যঙ্গ}
-passaddhisambojjhaṅga: {tranquillity as a factor of awakening (stem and compound member): প্রশ্রদ্ধি-সম্বোধ্যঙ্গ}
+passaddhisambojjhaṅga: {tranquillity as a factor of awakening (stem and compound member): প্রশান্তি-সম্বোধ্যঙ্গ}
 vāyāmena: {with effort, as a path factor (instrumental sg.): প্রচেষ্টা}
 bodhi: {awakening (stem and compound member): বোধি}
 vivittaṃ: {solitary, secluded (accusative sg.): নির্জন}
@@ -2000,7 +2005,7 @@ rajakkhā: {with dust in their eyes, in apparajakkhā and mahārajakkhā (compou
 āvaraṇena: {by an obstruction (instrumental): আবরণ}
 Vodāna: {'cleansing', the quoted word, a state partaking of distinction (stem with iti): পবিত্রতা}
 majjanā: {intoxication, the act of being intoxicated (nominative sg.): মত্ততা}
-majjitattaṃ: {the state of intoxication (neuter sg.): মত্ততা}
+majjitattaṃ: {the state of intoxication (neuter sg.): মত্ততার ভাব}
 manoduccarite: {in mental misconduct (locative sg.): মনো-দুশ্চরিত}
 ṭhapanā: {posing, an affected way of setting the body, in the hypocrisy definition (nominative sg.): সংস্থাপন; keeping, holding on to resentment, in the resentment definition (nominative sg.): ধরে রাখা}
 vihiṃsāvitakko: {thought of cruelty, an unwholesome thought (nominative sg.): বিহিংসা-বিতর্ক}
@@ -2037,9 +2042,9 @@ ajjhattikaṃ: {internal, belonging to oneself (neuter sg.): অভ্যন্�
 hirī: {moral shame, conscience (nominative sg.): লজ্জা}
 appamāṇārammaṇaṃ: {having an immeasurable object (neuter sg.): অপ্রমাণ-আলম্বন}
 sīlabbata: {rules and rituals, ascetic observances (compound member): শীলব্রত}
-Pannarasa: {fifteen, the number (cardinal numeral): পনের}
+Pannarasa: {fifteen, the number (cardinal numeral): পনেরো}
 paññāsa: {fifty, the number (cardinal numeral): পঞ্চাশ}
-asesaṃ: {without remainder, entirely (adverb): নিঃশেষে}
+asesaṃ: {without remainder, entirely (adverb): অশেষে}
 pavicayo: {close investigation, thorough examination (nominative sg.): প্রবিচয়}
 dvārā: {door, a name for the sense organ in the base definitions (nominative): দ্বার}
 attabhāva: {individual existence, one's personal being (compound member): আত্মভাব}
@@ -2080,7 +2085,7 @@ nigghosa: {cries, the noise of voices, in nigghosasadda (compound member): ন�
 Adhipati: {predominance, the dominant factors (heading member): অধিপতি}
 anusayo: {underlying tendency, latent disposition (compound final): অনুশয়}
 bhantattaṃ: {agitation, a whirling state of mind (neuter sg.): ভ্রান্তত্ব}
-saṃhāni: {dwindling, decline of the lifespan (nominative sg.): আয়ুক্ষয়}
+saṃhāni: {dwindling, decline of the lifespan (nominative sg.): ক্ষয়}
 jīraṇatā: {decrepitude, growing old (nominative sg.): জীর্ণতা}
 āyuno: {of the lifespan, of life (genitive sg.): আয়ু}
 antaradhānaṃ: {disappearance, vanishing (neuter sg.): অন্তর্ধান}
@@ -2089,14 +2094,14 @@ sassatadiṭṭhi: {the eternalist view, that self and world are eternal (nomina
 ajjavo: {straightness of character, honesty (nominative sg.): ঋজুতা}
 ñāṇanti: {knowledge, with the quotation marker (nominative sg.): জ্ঞান}
 vibhavadiṭṭhi: {the view of non-existence, annihilationism (nominative sg.): বিভবদৃষ্টি}
-phoṭṭhabbataṇhā: {craving for tangibles (nominative sg.): স্পৃশ্যতৃষ্ণা}
+phoṭṭhabbataṇhā: {craving for tangibles (nominative sg.): স্পর্শযোগ্য-তৃষ্ণা}
 phuṭṭhaṃ: {pervaded, touched (neuter sg. participle): স্পৃষ্ট}
 maraṇe: {death, dying (locative sg.): মরণ}
 pavedentī: {declare, proclaim (3rd pl. present): ঘোষণা করে}
 nikāma: {at will, as one wishes, in nikāmalābhī (compound member): ইচ্ছামতো}
 bhūtā: {elements, the primaries (nominative pl.): ভূত}
 agāravatā: {disrespect, lack of reverence (nominative sg.): অগৌরব}
-āmisa: {material things, in āmisapaṭisanthāra (compound member): আমিষ}
+āmisa: {material things, in āmisapaṭisanthāra (compound member): বস্তুগত}
 āsevanā: {practice, cultivation (nominative sg.): অনুশীলন}
 bahulīkammaṃ: {repeated practice, making much of (neuter sg.): বহুলীকরণ}
 kammabhavo: {existence as action, the kamma-process of becoming (nominative sg.): কর্মভব}
@@ -2106,10 +2111,10 @@ sakkacca: {carefully, thoroughly, in sakkaccakiriyatā (compound member): সয
 atītaṃsena: {as part of the past, by way of the past portion (instrumental): অতীত অংশ}
 acetasikaṃ: {not a mental concomitant, not accompanying the mind (neuter sg.): অচৈতসিক}
 padhānā: {endeavours, efforts, in sammappadhānā (nominative pl.): প্রচেষ্টা}
-sammappadhānā: {the right endeavours, the four right efforts (nominative pl.): সম্যক প্রচেষ্টা}
+sammappadhānā: {the right endeavours, the four right efforts (nominative pl.): সম্যক-প্রধান}
 adhipatiṃ: {dominant factor, making it predominant (accusative sg.): অধিপতি}
 vajje: {regarding what is blameworthy (locative sg.): নিন্দনীয়}
-Sampasādana: {inner clarity, serene confidence, the quoted word (stem): সম্প্রসাদ}
+Sampasādana: {inner clarity, serene confidence, the quoted word (stem): প্রসন্নতা}
 ekodibhāva: {unification of mind (stem): একীভাব}
 saṅkhāresu: {formations, the volitional factors, in 'saṅkhāresu ñāṇaṃ' (locative pl.): সংস্কার}
 assaddhā: {without faith, lacking confidence (nominative pl.): শ্রদ্ধাহীন}
@@ -2117,7 +2122,7 @@ assaddhā: {without faith, lacking confidence (nominative pl.): শ্রদ্�
 vuttitā: {behaviour, in olīnavuttitā 'sluggish behaviour' (compound final): আচরণ}
 Kāyaduccaritaṃ: {bodily misconduct, wrong deeds by body (nominative sg.): কায়-দুশ্চরিত}
 olīna: {sluggish, slack, in olīnavuttitā (compound member): শিথিল}
-upādāyarūpaṃ: {derived matter, dependent on the great elements (nominative sg.): মহাভূতোৎপন্ন রূপ}
+upādāyarūpaṃ: {derived matter, dependent on the great elements (nominative sg.): মহাভূত-হতে-উৎপন্ন রূপ}
 daṭṭhabbaṃ: {to be regarded, should be seen as (neuter sg. gerundive): দ্রষ্টব্য}
 Chandiddhipādo: {the base of supernormal power consisting in desire to act (nominative sg.): ছন্দ-ঋদ্ধিপাদ}
 Vīriyiddhipādo: {the base of supernormal power consisting in energy (nominative sg.): বীর্য-ঋদ্ধিপাদ}
@@ -2152,14 +2157,14 @@ Ajjhattikassa: {internal, pertaining to oneself, in 'ajjhattikassa upādāya' (g
 Bāhirassa: {external, pertaining to what is outside, in 'bāhirassa upādāya' (genitive sg.): বাহ্যিক}
 anāsavaṃ: {free from the taints, not an object of the taints, in the classifications (neuter sg.): অনাসব; taintless, with the taints destroyed, of the liberation of mind in 'anāsavaṃ cetovimuttiṃ' (accusative sg.): অনাসব}
 upādānavippayutto: {dissociated from clinging (masculine nominative sg. participle): উপাদান-বিপ্রযুক্ত}
-sauttaro: {surpassable, having something higher (masculine nominative sg.): উত্তরযুক্ত}
+sauttaro: {surpassable, having something higher (masculine nominative sg.): সউত্তর}
 asaṃkiliṭṭho: {undefiled, not stained by defilements (masculine nominative sg. participle): অসংক্লিষ্ট}
 kilesavippayutto: {dissociated from the defilements (masculine nominative sg. participle): ক্লেশ-বিপ্রযুক্ত}
 dhātudvayaṃ: {the element being twofold, a pair of elements, in pathavīdhātudvayaṃ (neuter sg.): দুই ধাতু}
 dvayaṃ: {the two together, a pair, as in pathavīdhātudvayaṃ (neuter sg., compound final): যুগল}
 sañjāti: {conception, coming to birth (nominative sg.): জন্মগ্রহণ}
 apuññābhisaṅkhāro: {demeritorious volitional formation, kamma producing demerit (nominative sg.): অপুণ্যাভিসংস্কার}
-āneñjābhisaṅkhāro: {imperturbable volitional formation, kamma leading to the formless (nominative sg.): আনেঞ্জাভিসংস্কার}
+āneñjābhisaṅkhāro: {imperturbable volitional formation, kamma leading to the formless (nominative sg.): অচলাভিসংস্কার}
 viharatīti: {'dwells', lives in a given manner, the quoted word of the definition (3rd sg. verb with iti): অবস্থান করেন}
 pātimokkha: {the monastic code of rules, as in pātimokkhasaṃvara (compound member): প্রাতিমোক্ষ}
 ananto: {infinite, without limit, of space or consciousness (masculine nominative sg.): অনন্ত}
@@ -2172,7 +2177,7 @@ sīlaṃ: {virtue, ethical conduct (nominative/accusative sg.): শীল}
 ācāro: {proper conduct (nominative sg.): আচার}
 anācāro: {improper conduct (nominative sg.): অনাচার}
 sabbathā: {in every respect, in all ways (adverb): সর্বপ্রকারে}
-nissesaṃ: {completely, leaving nothing (adverb): নিঃশেষ}
+nissesaṃ: {completely, leaving nothing (adverb): নিঃশেষে}
 parimoceti: {fully releases, frees completely (3rd sg. verb): মুক্ত করে}
 vimoceti: {releases thoroughly, sets free (3rd sg. verb): বিমোচন করে}
 upekkhācetovimutti: {liberation of mind through equanimity (nominative sg.): উপেক্ষা-চিত্তবিমুক্তি}
@@ -2181,7 +2186,7 @@ Jarāmaraṇe: {aging and death, in 'jarāmaraṇe ñāṇaṃ' (locative sg.): 
 vītarāgo: {one whose passion is gone (nominative sg.): বীতরাগ}
 paccattaññeva: {personally, for oneself, with emphatic eva (adverb): ব্যক্তিগতভাবে}
 diṭṭhisampanno: {accomplished in view, a noble disciple (masculine nominative sg.): দৃষ্টিসম্পন্ন}
-amanāpo: {disagreeable, displeasing (masculine nominative sg.): অপ্রিয়}
+amanāpo: {disagreeable, displeasing (masculine nominative sg.): অমনোজ্ঞ}
 sugatiṃ: {happy destination (accusative sg.): সুগতি}
 saggaṃ: {the celestial world (accusative): স্বর্গ}
 rājā: {monarch (nominative): রাজা}
@@ -2209,16 +2214,16 @@ guṇehi: {strands, kinds, in kāmaguṇehi (compound final, instrumental pl.): 
 kāmaguṇehi: {with the strands of sense pleasure (instrumental pl.): কামগুণ}
 appatissavatā: {lack of deference, disobedience (nominative sg.): অবাধ্যতা}
 omaññanā: {belittling oneself, self-depreciation (nominative sg.): আত্ম-অপমান}
-ohīḷanā: {looking down on oneself, self-disdain (nominative sg.): আত্ম-অপমান}
-attuññā: {disregard of oneself, self-neglect (nominative sg.): আত্ম-অপমান}
-attaparibhavo: {self-disparagement, humbling oneself (nominative sg.): আত্ম-অপমান}
-attavaññā: {despising oneself, contempt for oneself (nominative sg.): আত্ম-অপমান}
+ohīḷanā: {looking down on oneself, self-disdain (nominative sg.): আত্ম-তুচ্ছতা}
+attuññā: {disregard of oneself, self-neglect (nominative sg.): আত্ম-অবহেলা}
+attaparibhavo: {self-disparagement, humbling oneself (nominative sg.): আত্ম-পরাভব}
+attavaññā: {despising oneself, contempt for oneself (nominative sg.): আত্ম-অশ্রদ্ধা}
 omaññitattaṃ: {the state of belittling oneself (neuter sg.): অবমাননা}
 sadisaṃ: {equal, as an equal (accusative sg.): সদৃশ}
 sāṭheyyaṃ: {deceptiveness (nominative): শঠতা}
 Pāṇātipāto: {killing living beings, destruction of life (nominative sg.): প্রাণিহত্যা}
 ātipāto: {killing, striking down, in pāṇātipāto (compound final): হত্যা}
-brahmacariyesanā: {the quest for the holy life, one of the three quests (nominative sg.): ব্রহ্ম-এষণা}
+brahmacariyesanā: {the quest for the holy life, one of the three quests (nominative sg.): ব্রহ্মচর্য-এষণা}
 bhavesanā: {the quest for existence, one of the three quests (nominative sg.): ভব-এষণা}
 Kāmesanā: {the quest for sensual pleasures, one of the three quests (nominative sg.): কাম-এষণা}
 nimmāna: {creating, member of the god name Nimmānarati, the gods delighting in creation (compound member): নির্মাণ; creation, making, in issaranimmāna 'creation by a supreme lord' (compound member): সৃষ্টি}
@@ -2242,18 +2247,19 @@ samatho: {calming of the mind, serenity (nominative sg.): শমথ}
 parittārammaṇaṃ: {having a limited object (neuter sg.): সামান্য-আলম্বন}
 nīvaraṇe: {hindrances, obstructions of the mind (accusative pl.): নীবরণ}
 anikkhitta: {not laid down, not given up, in anikkhittachandatā and anikkhittadhuratā (compound member): অনিক্ষিপ্ত}
+anikkhittadhuratā: {not putting down the burden, persistence (nominative sg.): অনিক্ষিপ্ত দায়ভার}
 akammaññatā: {unworkability, unfitness for work (nominative sg.): অকর্মক্ষমতা}
 avaṭṭhiti: {stability, settledness (nominative sg.): অবস্থিতি}
 mānasatā: {mind, mentality, in avisāhaṭamānasatā (compound final): মানসিকতা}
 avisāhāro: {absence of scattering (nominative sg.): অবিক্ষিপ্ততা}
 avisāhaṭa: {unscattered, not dispersed (compound member): অবিক্ষিপ্ত}
-avisāhaṭamānasatā: {unscattered state of mind (nominative sg.): অবিক্ষেপ}
+avisāhaṭamānasatā: {unscattered state of mind (nominative sg.): অবিক্ষিপ্ত-মানসতা}
 cintā: {consideration, reflection (nominative sg.): চিন্তা}
 jīvita: {life, vitality (compound member, as in jīvitindriya, and nominative): জীবিত}
 hirīyati: {is ashamed, feels shame (3rd sg. verb): লজ্জিত হয়}
 ottappati: {fears wrongdoing, shrinks from evil (3rd sg. verb): ভীত হয়}
 sīlabbataparāmāso: {misapprehension of rules and rituals (nominative sg.): শীলব্রত-পরামাস}
-domanassasahagata: {accompanied by sadness, mental displeasure (stem and compound member): দৌর্মনস্য-সহগত}
+domanassasahagata: {accompanied by sadness, mental displeasure (stem and compound member): দৌর্মনস্যসহগত}
 saddo: {sound, the object of the ear (nominative sg.): শব্দ}
 raso: {taste, the object of the tongue (nominative sg.): রস; juice, sap, in mūlaraso and the other plant juices (compound final): রস}
 pilāpanatā: {superficiality, floating on the surface (nominative sg.): বিস্মৃতি}
@@ -2261,7 +2267,7 @@ dhāraṇatā: {keeping in mind, retention (nominative sg.): ধারণতা}
 saraṇatā: {remembering, the state of recollecting (nominative sg.): স্মরণ}
 rāgasaṃyojanaṃ: {the fetter of lust (nominative sg.): রাগ-সংযোজন}
 saḷāyatanapaccayā: {conditioned by the six sense bases, with the six sense bases as condition, in the dependent origination formula (ablative): ষড়ায়তনের প্রত্যয়ে}
-abhiniropanā: {directing onto the object, mounting the mind (nominative sg.): চিত্ত-স্থাপন}
+abhiniropanā: {directing onto the object, mounting the mind (nominative sg.): স্থাপন}
 samuppannesu: {arisen, fully arisen (locative pl. participle): উৎপন্ন}
 idappaccayatā: {specific conditionality, the law of conditions (nominative sg.): ইদং-প্রত্যয়তা}
 paṭiccasamuppannesu: {arisen in dependence on conditions (locative pl. participle): কারণসাপেক্ষে উৎপন্ন}
@@ -2271,24 +2277,25 @@ samphassaṃ: {contact, touching (accusative sg.): সংস্পর্শ}
 samaṇa: {ascetics, recluses, in samaṇabrāhmaṇa (compound member): শ্রমণ}
 antare: {in the intermediate sections of the Mātikā (locative): অন্তর}
 vilekho: {mental scratching, torment of mind, in manovilekho (compound final): আলোড়ন}
-manovilekho: {scratching of the mind, perplexity (nominative sg.): মানসিক বিভ্রান্তি}
+manovilekho: {scratching of the mind, perplexity (nominative sg.): বিভ্রান্তি}
 padhānena: {a right striving (instrumental sg.): প্রচেষ্টা}
-byāpajjanā: {being malicious, showing ill will (nominative sg.): বিরোধ}
+byāpajjanā: {being malicious, showing ill will (nominative sg.): ব্যাপন্ন হওয়া}
+byāpajjitattaṃ: {the state of being malicious (neuter sg.): ব্যাপন্নতা}
 cittavippayuttā: {dissociated from the mind (nominative pl. participle): চিত্ত-বিপ্রযুক্ত}
 cittavisaṃsaṭṭhā: {disjoined from the mind (nominative pl. participle): চিত্ত-বিসংশ্লিষ্ট}
 avaṅkatā: {absence of crookedness (nominative sg.): অবক্রতা}
 sīle: {in virtue, morality (locative sg.): শীল}
 vatena: {by a vow, an observance (instrumental sg.): ব্রত}
 sīlena: {by rules or morality, ethical conduct, in the wrong conceit, in the adherence to rules and vows and in 'imināhaṃ sīlena vā vatena vā' (instrumental sg.): শীল}
-kaṅkhāyanā: {doubting, the act of being uncertain (nominative sg.): সংশয়}
-kujjhanā: {being angry, irascibility (nominative sg.): ক্রোধ}
+kaṅkhāyanā: {doubting, the act of being uncertain (nominative sg.): সংশয় করা}
+kujjhanā: {being angry, irascibility (nominative sg.): ক্রুদ্ধ হওয়া}
 kujjhitattaṃ: {state of being enraged (neuter sg.): ক্রুদ্ধতা}
 parisa: {assembly, in parisasārajja (compound member): পরিষদ}
 arūpāvacarassa: {belonging to the immaterial sphere (genitive sg.): অরূপাবচর}
 suṇi: {heard, did hear (3rd sg. aorist): শুনল}
 bandhanattaṃ: {the binding property, cohesion of the water element (neuter sg.): বন্ধনত্ব}
-sinehagataṃ: {considered as moisture, of a liquid nature, in the water-element definition (neuter sg.): তরল}
-āpogataṃ: {considered as water, of a watery nature, in the water-element definition (neuter sg.): তরল}
+sinehagataṃ: {considered as moisture, of a liquid nature, in the water-element definition (neuter sg.): স্নেহগত}
+āpogataṃ: {considered as water, of a watery nature, in the water-element definition (neuter sg.): আপোগত}
 diṭṭhiyā: {view, belief (instrumental sg.): দৃষ্টি}
 payoga: {effort, application, in payogasampatti (compound member): প্রয়োগ}
 garu: {respect, weight, in garuṭṭhāniyesu (compound member): ভারী}
@@ -2296,29 +2303,29 @@ saṅghe: {towards the Order, the monastic community (locative sg.): সঙ্�
 samādhijaṃ: {born of concentration (neuter sg.): সমাধিজ}
 vivaro: {opening, gap, an empty interval (nominative sg.): ছিদ্র}
 asamphuṭṭhaṃ: {untouched, not reached by the great elements (neuter sg.): অস্পৃষ্ট}
-aghaṃ: {void, unobstructed space (neuter sg.): ছিদ্র}
+aghaṃ: {void, unobstructed space (neuter sg.): শূন্য}
 nīvaraṇāni: {hindrances, obstructions of the mind (neuter nominative pl.): নীবরণ}
 pitā: {father, a parent, among those dear to one and in the wrong-view lists (nominative sg.): পিতা}
 samuppāda: {origination, arising together, in paṭiccasamuppāda (compound final): সমুৎপাদ}
 maddavo: {gentleness, softness of character (nominative sg.): মৃদুতা}
-vivaragataṃ: {considered as a gap, an aperture, in the space-element definition (neuter sg.): ছিদ্র}
-aghagataṃ: {considered as void, unobstructed, in the space-element definition (neuter sg.): ছিদ্র}
+vivaragataṃ: {considered as a gap, an aperture, in the space-element definition (neuter sg.): ছিদ্রগত}
+aghagataṃ: {considered as void, unobstructed, in the space-element definition (neuter sg.): শূন্যগত}
 ākāsagataṃ: {considered as space, in the space-element definition (neuter sg.): আকাশগত}
 uparito: {from above, upwards (adverb): ওপরে}
 nevasaññānāsaññāyatanaṃ: {the base of neither perception nor non-perception, the fourth formless attainment (nominative/accusative sg.): নৈবসংজ্ঞা-নাসংজ্ঞা-আয়তন}
 nirodhataṇhā: {craving for cessation, for non-existence (nominative sg.): নিরোধতৃষ্ণা}
 tivaṅgikaṃ: {having three factors (neuter sg.): তিন-অঙ্গবিশিষ্ট}
 duccaritehi: {from misconduct, bad conduct (ablative pl.): দুশ্চরিত}
-domanassasahagataṃ: {accompanied by sadness, mental displeasure (neuter sg. participle): দৌর্মনস্য-সহগত}
+domanassasahagataṃ: {accompanied by sadness, mental displeasure (neuter sg. participle): দৌর্মনস্যসহগত}
 pītisahagataṃ: {accompanied by rapture (neuter sg. participle): প্রীতিসহগত}
 kammāni: {actions, deeds (nominative pl.): কর্ম}
 ānantarikāni: {with immediate result, the deeds bearing fruit in the next life (neuter pl.): আনন্তরিক}
 sātatā: {delight, taking pleasure in, in vipaccanīkasātatā (compound final): আনন্দ}
 vipaccanīka: {opposing, contrary, in vipaccanīkasātatā (compound member): বিপরীত}
 gāhitā: {the tendency to take up, in vippaṭikūlagāhitā (compound final): গ্রাহিতা}
-sambhajanā: {close resorting to, intimacy, of bad friends, also strong devotion to the crooked road in kummaggasevanā (nominative sg.): ভজনা}
-nisevanā: {frequenting, repeated association (nominative sg.): সেবন; frequent following, in kummaggasevanā (nominative sg.): সেবন}
-saṃsevanā: {intimate association (nominative sg.): সংসেবন}
+sambhajanā: {close resorting to, intimacy, of bad friends, also strong devotion to the crooked road in kummaggasevanā (nominative sg.): একনিষ্ঠ ভজনা}
+nisevanā: {frequenting, repeated association (nominative sg.): নিবিড় সঙ্গ; frequent following, in kummaggasevanā (nominative sg.): নিবিড় অনুসরণ}
+saṃsevanā: {intimate association (nominative sg.): ঘনিষ্ঠ সঙ্গ}
 sampavaṅkatā: {leaning towards, inclination (nominative sg.): ঝোঁক}
 appaṭisaṅkhā: {without reflection, unreflectingly (absolutive used adverbially): অবিবেচনা}
 ārakkho: {watching over, care (nominative sg.): রক্ষণ; guarding of possessions, in the chain arising from craving (nominative sg.): রক্ষণ}
@@ -2334,19 +2341,19 @@ pārisuddhiṃ: {purity, complete purification (accusative sg.): পরিশু
 aniccaṃ: {impermanent, transient (neuter sg.): অনিত্য}
 kakkhaḷattaṃ: {the state of hardness, solidity (neuter sg.): কঠিনতা}
 usumaṃ: {heat, the warmth of the fire element (neuter sg.): উষ্ণতা}
-anādaratā: {disregarding, the state of disrespect (nominative sg.): অনাদর}
-duppaññā: {unwise, of poor understanding (nominative pl.): দুষ্প্রাজ্ঞ}
+anādaratā: {disregarding, the state of disrespect (nominative sg.): অনাদরতা}
+duppaññā: {unwise, of poor understanding (nominative pl.): দুষ্প্রজ্ঞ}
 upāyāsā: {despair, deep distress (nominative pl.): হতাশা}
 tejogataṃ: {considered as fire, of a fiery nature, in the fire-element definition (neuter sg.): তেজোগত}
-usmāgataṃ: {considered as warmth, in the fire-element definition (neuter sg.): উষ্ণতা}
-usumagataṃ: {considered as heat, in the fire-element definition (neuter sg.): উষ্ণতা}
+usmāgataṃ: {considered as warmth, in the fire-element definition (neuter sg.): উষ্মাগত}
+usumagataṃ: {considered as heat, in the fire-element definition (neuter sg.): উষ্ণতাগত}
 vāyogataṃ: {considered as wind, of an airy nature, in the air-element definition (neuter sg.): বায়ুগত}
 sokaparidevadukkhadomanassupāyāsā: {sorrow, lamentation, pain, grief and despair (dvandva compound, nominative pl.): শোক-বিলাপ-দুঃখ-দৌর্মনস্য-হতাশা}
-domanassupāyāsā: {grief and despair (dvandva, nominative pl.): দৌর্মনস্য-উপায়াস}
-upapattibhavo: {existence as rebirth, the resultant process of becoming (nominative sg.): উৎপত্তিভব}
+domanassupāyāsā: {grief and despair (dvandva, nominative pl.): দৌর্মনস্য-হতাশা}
+upapattibhavo: {existence as rebirth, the resultant process of becoming (nominative sg.): পুনর্জন্ম-ভব}
 samāpattīnaṃ: {the meditative absorptions attained (genitive pl.): সমাপত্তি}
 kāyasucarita: {good bodily conduct (compound member): কায়সুচরিত}
-manosucarita: {good mental conduct (compound member): মনোসুচরিত্র}
+manosucarita: {good mental conduct (compound member): মনোসুচরিত}
 vacīsucarita: {good verbal conduct (compound member): বাক্-সুচরিত}
 asantuṭṭhassa: {of one who is discontented (genitive sg.): অসন্তুষ্ট}
 bhiyyokamyatā: {wanting more, the wish for more (nominative sg.): অধিক কামনা}
@@ -2355,7 +2362,7 @@ vacīduccaritaṃ: {verbal misconduct, wrong deeds by speech (nominative sg.): �
 subha: {attractive, beautiful, in 'asubhe subhanti' (stem with iti): শুভ}
 vipākato: {as result, among the resultants, in kusalato vipākato kiriyato (ablative used adverbially): বিপাক}
 mudutā: {pliancy, softness (nominative sg.): কোমলতা}
-lahu: {quick, light, in lahupariṇāmatā (compound member): লহু}
+lahu: {quick, light, in lahupariṇāmatā (compound member): লঘু}
 ārammaṇe: {on the object (locative sg.): আলম্বনে}
 aniccatā: {impermanence, transience (stem and nominative): অনিত্যতা}
 amudutā: {lack of softness, unpliability of mind (nominative sg.): অকোমলতা}
@@ -2366,7 +2373,7 @@ micchāsamādhi: {wrong concentration, a factor of the wrong path (stem and nomi
 micchāvāyāmo: {wrong effort, a factor of the wrong path (nominative sg.): মিথ্যা-প্রচেষ্টা}
 jīvitaṃ: {life, being alive, in the life-faculty definition and among the grounds of pride (neuter sg.): জীবন}
 phasse: {contact, in 'phasse ñāṇaṃ' (locative sg.): স্পর্শ}
-vokāra: {constituent aggregates of a mode of being (one-, four-, five-constituent existence): বোকার}
+vokāra: {constituent aggregates of a mode of being (one-, four-, five-constituent existence): স্কন্ধ}
 yāpanā: {keeping going, prolonging of life (nominative sg.): জীবনযাপন}
 kummaggo: {crooked road, a synonym of wrong view (nominative sg.): কুপথ}
 anidassanasappaṭighā: {invisible but impinging (nominative pl.): অনিদর্শন-সপ্রতিঘ}
@@ -2382,35 +2389,35 @@ vaṇṇaṃ: {beauty, good looks, as a ground of intoxication (accusative sg.):
 cāro: {movement of thought, roaming over the object (nominative sg.): বিচরণ}
 anupekkhanatā: {continuous observation of the object (nominative sg.): অনুপেক্ষণ}
 pabhavo: {origin, source, in dukkhappabhavo (compound final): উৎপত্তি}
-kāyaviññeyyaṃ: {cognisable by the body (neuter sg. gerundive): কায়বিজ্ঞেয়}
+kāyaviññeyyaṃ: {cognisable by the body (neuter sg. gerundive): কায় দ্বারা জ্ঞাতব্য}
 upavicāro: {close sustained thought, scrutinising the object (nominative sg.): উপবিচরণ}
 ārammaṇāni: {objects, the objects of the mind (nominative pl.): আলম্বন}
 āhāraṃ: {edible food, in 'āhāraṃ āhāreti' 'takes food' (accusative sg.): আহার}
 dhātūnaṃ: {of things, material objects, in 'dhātūnaṃ sannighātasaddo' (genitive pl.): ধাতু; of the elements, in 'aṭṭhārasannaṃ dhātūnaṃ' (genitive pl.): ধাতু}
 Satthari: {about the Teacher, the Buddha (locative sg.): শাস্তা}
-sotaviññeyyaṃ: {cognisable by the ear (neuter sg. gerundive): শ্রোত্র-বিজ্ঞেয়}
-cakkhuviññeyyaṃ: {cognisable by the eye (neuter sg. gerundive): চক্ষুবিজ্ঞেয়}
-ghānaviññeyyaṃ: {cognisable by the nose (neuter sg. gerundive): ঘ্রাণবিজ্ঞেয়}
-jivhāviññeyyaṃ: {cognisable by the tongue (neuter sg. gerundive): জিহ্বা-বিজ্ঞেয়}
+sotaviññeyyaṃ: {cognisable by the ear (neuter sg. gerundive): শ্রোত্র দ্বারা জ্ঞাতব্য}
+cakkhuviññeyyaṃ: {cognisable by the eye (neuter sg. gerundive): চক্ষু দ্বারা জ্ঞাতব্য}
+ghānaviññeyyaṃ: {cognisable by the nose (neuter sg. gerundive): ঘ্রাণ দ্বারা জ্ঞাতব্য}
+jivhāviññeyyaṃ: {cognisable by the tongue (neuter sg. gerundive): জিহ্বা দ্বারা জ্ঞাতব্য}
 pītiṃ: {rapture (accusative sg.): প্রীতি}
 sīlabbatena: {by rules and vows (instrumental sg.): শীলব্রত}
 avijjānusayo: {the underlying tendency to ignorance (nominative sg.): অবিদ্যা-অনুশয়}
 āmodanā: {delight, amusement (nominative sg.): আমোদ}
 odagyaṃ: {elation, uplift of spirits (neuter sg.): উল্লাস}
 pāmojjaṃ: {gladness, rejoicing joy (neuter sg.): প্রমোদ}
-pahāso: {merriment, great mirth (nominative sg.): আমোদ}
+pahāso: {merriment, great mirth (nominative sg.): প্রহাস}
 hāso: {mirth, laughter-like joy (nominative sg.): হাস্য}
-pamodanā: {rejoicing, animation (nominative sg.): প্রমোদ}
+pamodanā: {rejoicing, animation (nominative sg.): প্রমোদন}
 vitti: {satisfaction, gratification (nominative sg.): আহ্লাদ}
 Aṭṭhama: {eighth, ordinal in a heading (stem): অষ্টম}
-sampakopo: {fury, extreme indignation (nominative sg.): প্রকোপ}
+sampakopo: {fury, extreme indignation (nominative sg.): সম্প্রকোপ}
 sampadoso: {intense hatred, extreme malice (nominative sg.): প্রচণ্ড বিদ্বেষ}
 kopo: {irritation, indignation (nominative sg.): কোপ}
 acarī: {did (harm), in 'anatthaṃ acari' (3rd sg. aorist): করেছিল}
 manopadoso: {malice of mind, intense mental hatred (nominative sg.): মনোপ্রদোষ}
 Sattakaṃ: {classification by sevens, closing label of the sevenfold sections of the knowledge and minor-topics chapters (heading): সপ্তক}
 appiyassa: {of one who is not dear (genitive sg.): অপ্রিয়}
-amanāpassa: {of one who is displeasing (genitive sg.): অপ্রিয়}
+amanāpassa: {of one who is displeasing (genitive sg.): অমনোজ্ঞ}
 pāṇi: {hand-clapping, the hands (compound member): হাত}
 sappurisānaṃ: {of good people, the worthy ones (genitive pl.): সৎপুরুষ}
 purisānaṃ: {of persons, people, in sappurisānaṃ (genitive pl.): পুরুষ}
@@ -2422,7 +2429,7 @@ upādānāni: {clingings, the four as phenomena (neuter nominative pl.): উপ�
 Chakkaṃ: {classification by sixes, closing label of the sixfold sections of the knowledge and minor-topics chapters (heading): ছক্ক}
 Aṭṭhakaṃ: {classification by eights, closing label of the eightfold sections of the knowledge and minor-topics chapters (heading): অষ্টক}
 Navakaṃ: {classification by nines, closing label of the ninefold sections of the knowledge and minor-topics chapters (heading): নবক}
-paribhedo: {complete breaking up, falling apart (nominative sg.): ভাঙন}
+paribhedo: {complete breaking up, falling apart (nominative sg.): সম্পূর্ণ ভাঙন}
 vayo: {passing away, vanishing (nominative sg.): ব্যয়}
 khayo: {destruction, wearing away (nominative sg.): ক্ষয়}
 arahatta: {arahantship, the state of an arahant (compound member): অর্হত্ত্ব}
@@ -2451,7 +2458,7 @@ arahato: {the Worthy One, the arahant, in the homage line (genitive sg.): অর
 Uppādaka: {generating, productive, in uppādakakamma (compound member): উৎপাদক}
 Lokiya: {mundane, belonging to the world (stem and compound member): লৌকিক}
 vippayogo: {the method of non-conjunction (nominative noun): বিপ্রযোগ}
-līyitattaṃ: {state of sluggishness (neuter sg.): জড়তা}
+līyitattaṃ: {state of sluggishness (neuter sg.): জড়ভাব}
 nāmarūpe: {mentality and materiality, name-and-form (locative sg.): নামরূপ}
 Ekakaṃ: {classification by ones, closing label of the onefold sections of the knowledge and minor-topics chapters (heading): একক}
 paṭisanthāre: {towards hospitality, friendly welcome (locative sg.): আতিথেয়তা}
@@ -2466,14 +2473,14 @@ upalakkhaṇā: {distinguishing, recognising marks (nominative sg.): উপল�
 uppādesu: {in the arisings, counted kinds of mind (locative pl.): উৎপত্তি}
 cittuppādesu: {in the arisings of mind, the classes of consciousness (locative pl.): চিত্তোৎপত্তি}
 satibalaṃ: {the power of mindfulness (nominative sg.): স্মৃতিবল}
-anabhijjhā: {absence of covetousness (nominative sg.): অলালসা}
+anabhijjhā: {absence of covetousness (nominative sg.): অনভিধ্যা}
 abyāpādo: {absence of ill will (nominative sg.): অব্যাপাদ}
 obhāso: {radiance, shining (nominative sg.): আভা; hinting, a suggestive remark, in the definition of nemittikatā (nominative sg.): ইঙ্গিত}
 pāsādo: {tower, palace terrace (nominative sg.): প্রাসাদ}
 vicāre: {sustained thought (accusative pl.): বিচার}
-ussoḷhī: {ardour, persistence (nominative sg.): পরাক্রম}
+ussoḷhī: {ardour, persistence (nominative sg.): অধ্যবসায়}
 parakkamo: {pressing forward, onward effort (nominative sg.): পরাক্রম}
-nikkamo: {setting out, exertion (nominative sg.): পরাক্রম}
+nikkamo: {setting out, exertion (nominative sg.): নিষ্ক্রম}
 thāmo: {strength, stamina (nominative sg.): শক্তি}
 uyyāmo: {striving, endeavour (nominative sg.): উদ্যম}
 asithila: {unslackening, not lax (compound member, as in asithilaparakkamatā): অশিথিল}
@@ -2489,12 +2496,12 @@ pālanā: {protection, maintaining of life (nominative sg.): পালন}
 avijjāsaṃyojanaṃ: {the fetter of ignorance (nominative sg.): অবিদ্যা-সংযোজন}
 rūpīnaṃ: {of material things, of what has matter (genitive pl.): রূপী}
 aṭṭhāne: {groundlessly, without reason (locative used adverbially): অকারণে}
-apilāpanatā: {not floating on the surface, the depth of mindfulness (nominative sg.): ধারণতা}
+apilāpanatā: {not floating on the surface, the depth of mindfulness (nominative sg.): অভাসমানতা}
 ottappitabbena: {by what ought to be dreaded (instrumental gerundive): ভীতিকর}
 patiṭṭhā: {foundation, support (nominative sg.): প্রতিষ্ঠা}
 lubbhanā: {greed in action, being greedy (nominative sg.): লুব্ধতা}
 sārajjanā: {lusting, being infatuated (nominative sg.): আসক্তি}
-passambhanā: {calming, subsiding (nominative sg.): প্রশান্তি}
+passambhanā: {calming, subsiding (nominative sg.): প্রশমন}
 caturaṅgikaṃ: {having four factors (neuter sg.): চতুরঙ্গিক}
 hari: {green, yellowish-green in colour (neuter sg.): সবুজ}
 manussasaddo: {the sound of human voices (nominative sg.): মানুষের শব্দ}
@@ -2506,10 +2513,10 @@ asārāgo: {absence of lust (nominative sg.): অনাসক্তি}
 madhu: {honey, in the list of external liquids (nominative sg.): মধু}
 ottappañca: {and moral dread, with ca (neuter sg.): ভয়}
 jhāne: {in the meditative absorption (locative sg.): ধ্যান}
-alubbhanā: {not being greedy, absence of greediness (nominative sg.): অলোভ}
-adussanā: {not hating, absence of hating (nominative sg.): অদ্বেষ}
+alubbhanā: {not being greedy, absence of greediness (nominative sg.): অলুব্ধ হওয়া}
+adussanā: {not hating, absence of hating (nominative sg.): অদুষ্ট হওয়া}
 sampayuttesu: {conjoined, associated with, in 'ñāṇasampayuttesu cittuppādesu' (locative pl. participle): সম্প্রযুক্ত}
-Cakkhuviññāṇadhātuyā: {the element of eye-door consciousness (instrumental sg.): চক্ষু-বিজ্ঞান}
+Cakkhuviññāṇadhātuyā: {the element of eye-door consciousness (instrumental sg.): চক্ষু-বিজ্ঞানধাতু}
 kuttaṃ: {conduct, typical behaviour (neuter sg.): আচরণ}
 liṅgaṃ: {outward feature, characteristic appearance (neuter sg.): লক্ষণ}
 ākappo: {manner, deportment (nominative sg.): চলাফেরা}
@@ -2517,7 +2524,7 @@ brāhmaṇānaṃ: {of brahmins, in samaṇabrāhmaṇānaṃ (genitive pl.): �
 Ariyamagga: {the noble path (compound member): আর্যমার্গ}
 nandī: {delight, relish (nominative sg.): নন্দি}
 patthanā: {longing, aspiring (nominative sg.): প্রার্থনা}
-paṭighasaṃyojanaṃ: {the fetter of aversion (nominative sg.): বিদ্বেষ-সংযোজন}
+paṭighasaṃyojanaṃ: {the fetter of aversion (nominative sg.): প্রতিঘ-সংযোজন}
 mānasaṃyojanaṃ: {the fetter of conceit (nominative sg.): মান-সংযোজন}
 vicikicchāsaṃyojanaṃ: {the fetter of doubt (nominative sg.): সন্দেহ-সংযোজন}
 bhavarāgasaṃyojanaṃ: {the fetter of lust for existence (nominative sg.): ভবরাগ-সংযোজন}
@@ -2525,10 +2532,10 @@ kāmarāgasaṃyojanaṃ: {the fetter of sensual lust (nominative sg.): কা�
 naya: {modes of treatment, in the heading Nayamātikā: পদ্ধতি}
 ekaṃsa: {certainty, definiteness, in anekaṃsaggāha (compound member): নিশ্চিত}
 anekaṃsaggāho: {failure to reach certainty, indecisiveness (nominative sg.): অনিশ্চয়তা}
-parisappanā: {faltering, aimless wandering of mind (nominative sg.): দোদুল্যমানতা}
+parisappanā: {faltering, aimless wandering of mind (nominative sg.): ইতস্তত ভাব}
 āsappanā: {hesitation, wandering about (nominative sg.): দোদুল্যমানতা}
 dveḷhakaṃ: {indecision, being in two minds (neuter sg.): দ্বিধা}
-vimati: {perplexity, uncertainty of mind (nominative sg.): দ্বিধা}
+vimati: {perplexity, uncertainty of mind (nominative sg.): বিমতি}
 saṃsayo: {wavering, irresolution (nominative sg.): সংশয়}
 phalaṃ: {fruit of deeds, the result of good and bad actions, in 'kammānaṃ phalaṃ vipāko' (nominative sg.): ফল}
 anekaṃsa: {inability to settle on one side, in anekaṃsagāha (compound member): দোদুল্যমানতা}
@@ -2561,14 +2568,15 @@ anurodho: {indulgence, going along with desire (nominative sg.): অনুরো
 paṇidhi: {aspiration, setting the heart on (nominative sg.): প্রণিধি}
 anunayo: {compliance, fawning inclination (nominative sg.): অনুনয়}
 pucchañjikatā: {fawning, wagging like a dog's tail (nominative sg.): তোষামোদ}
-loluppāyanā: {acting greedily, voracious behaviour (nominative sg.): লোলুপতা}
+loluppāyanā: {acting greedily, voracious behaviour (nominative sg.): লোলুপ আচরণ}
+nikanti: {longing, settled liking (nominative sg.): অভিলাষ}
 loluppaṃ: {voracity, greediness (neuter sg.): লোলুপতা}
 dukkaṭānaṃ: {badly done, of ill-done deeds (genitive pl.): দুষ্কৃত}
 paṭipannā: {practising, having entered the right way (nominative pl. participle): প্রতিপন্ন}
 hutaṃ: {what is offered in sacrifice, an oblation (neuter sg. participle): আহুতি}
 Ekādasavidhena: {in eleven ways, the elevenfold classification (instrumental): এগারো প্রকারে}
 vali: {wrinkled, in valittacatā 'wrinkledness of skin' (compound member): বলি}
-sammaggatā: {gone the right way, rightly practising (nominative pl.): সম্যক-প্রতিপন্ন}
+sammaggatā: {gone the right way, rightly practising (nominative pl.): সম্যক-গত}
 sukata: {well done, of good deeds, in sukatadukkaṭa (compound member): সুকৃত}
 kusalato: {as wholesome, among the wholesome minds, in kusalato vipākato kiriyato (ablative used adverbially): কুশল হিসেবে}
 kiriyato: {as functional, among the functional minds, in kusalato vipākato kiriyato (ablative used adverbially): ক্রিয়া}
@@ -2592,17 +2600,18 @@ pariṇāyikā: {guide, wisdom as a leading power (nominative sg.): পরিচ
 ratanaṃ: {jewel, treasure (neuter sg.): রত্ন}
 paññāratanaṃ: {wisdom as a jewel (neuter sg.): প্রজ্ঞারত্ন}
 pajjoto: {lamp, torch (nominative sg.): প্রদীপ}
-paññāpajjoto: {wisdom as a lamp (nominative sg.): প্রজ্ঞা-আলো}
+paññāpajjoto: {wisdom as a lamp (nominative sg.): প্রজ্ঞা-প্রদীপ}
 paṇḍiccaṃ: {learning, erudition (neuter sg.): পাণ্ডিত্য}
 paññāāloko: {wisdom as light (nominative sg.): প্রজ্ঞালোক}
-paññāobhāso: {wisdom as radiance (nominative sg.): প্রজ্ঞার আলো}
+paññāobhāso: {wisdom as radiance (nominative sg.): প্রজ্ঞা-আভা}
 nepuññaṃ: {subtlety, expertise (neuter sg.): নৈপুণ্য}
 satthaṃ: {sword, a cutting weapon (neuter sg.): অস্ত্র}
 paññāsatthaṃ: {wisdom as a sword (neuter sg.): প্রজ্ঞাস্ত্র}
 paññāpāsādo: {wisdom as a tower (nominative sg.): প্রজ্ঞাপ্রাসাদ}
 abhiniveso: {adherence, dogmatic insistence on a view, also in idaṃsaccābhinivesa (nominative sg.): অভিনিবেশ}
 visūkāyikaṃ: {contortion, the distortion of views (neuter sg.): বিকৃতি}
-gāho: {grasp, seizing, holding (nominative sg.): অভিনিবেশ}
+gāho: {grasp, seizing, holding (nominative sg.): গ্রহণ}
+diṭṭhikantāro: {the wilderness of views (nominative sg.): দৃষ্টির কান্তার}
 gahanaṃ: {thicket, jungle of views (neuter sg.): গহন}
 vipphanditaṃ: {vacillation, writhing of views (neuter sg.): বিস্পন্দন}
 kantāro: {wilderness, desert of views (nominative sg.): গহন অরণ্য}
@@ -2614,7 +2623,7 @@ saññākkhandhassa: {of the aggregate of perception (genitive sg.): সংজ�
 viññāṇakkhandhassa: {of the aggregate of consciousness (genitive sg.): বিজ্ঞানস্কন্ধ}
 sammussanatā: {forgetting, forgetfulness, in asammussanatā (compound final): বিস্মৃতি}
 asammussanatā: {not forgetting, absence of forgetfulness (nominative sg.): অবিস্মৃতি}
-patiṭṭhāho: {fixation, firm settling on a view (nominative sg.): অভিনিবেশ}
+patiṭṭhāho: {fixation, firm settling on a view (nominative sg.): দৃঢ় গ্রহণ}
 Terasa: {thirteen, the number (cardinal numeral): তেরো}
 arūpīnaṃ: {of the immaterial (genitive pl.): অরূপ}
 lohitaka: {a bleeding corpse, an unattractiveness object (compound member): লোহিতক}
@@ -2626,7 +2635,7 @@ odāta: {white, as a colour kasiṇa (compound member): সাদা}
 pīta: {what is drunk, liquid taken in (compound member): পীত}
 phoṭṭhabbo: {tangible object, what is touched (nominative sg.): স্পর্শযোগ্য}
 ambilaṃ: {sour in taste (neuter sg.): অম্ল}
-ekavokāra: {one-constituent, of existence with only the matter aggregate (compound member): একবোকার}
+ekavokāra: {one-constituent, of existence with only the matter aggregate (compound member): এক-স্কন্ধ}
 nīvaraṇehi: {from the hindrances (instrumental/ablative pl.): নীবরণ}
 ariyena: {noble, of the path in 'ariyena aṭṭhaṅgikena maggena' (masculine instrumental sg.): আর্য}
 Anāsavehi: {without cankers (instrumental pl.): অনাসব}
@@ -2635,36 +2644,36 @@ sanidassanā: {visible, seen by the eye (nominative pl.): সনিদর্শ�
 sīlabbataparāmāsasaṃyojanaṃ: {the fetter of misapprehension of rules and rituals (nominative sg.): শীলব্রত-পরামাস-সংযোজন}
 vicikicchānīvaraṇaṃ: {the hindrance of doubt (nominative sg.): সন্দেহ-নীবরণ}
 byāpādanīvaraṇaṃ: {the hindrance of ill will (nominative sg.): ব্যাপাদ-নীবরণ}
-kāmacchandanīvaraṇaṃ: {the hindrance of sensual desire (nominative sg.): কামচ্ছন্দ}
-thinamiddhanīvaraṇaṃ: {the hindrance of sloth and torpor (nominative sg.): আলস্য-তন্দ্রা-নীবরণ}
-kukkuccanīvaraṇaṃ: {the hindrance of remorse (nominative sg.): অনুতাপ-নীবরণ}
+kāmacchandanīvaraṇaṃ: {the hindrance of sensual desire (nominative sg.): কামচ্ছন্দ-নীবরণ}
+thinamiddhanīvaraṇaṃ: {the hindrance of sloth and torpor (nominative sg.): স্ত্যানমিদ্ধ-নীবরণ}
+kukkuccanīvaraṇaṃ: {the hindrance of remorse (nominative sg.): কৌকৃত্য-নীবরণ}
 parāmāsasaṃyojanaṃ: {the fetter of misapprehension, in sīlabbataparāmāsasaṃyojana (compound final): পরামাস}
 Piṭṭhi: {closing, the final group of dyads (heading member, as in piṭṭhiduka): সমাপনী}
 sambodho: {full understanding, awakening, in asambodho (compound final): সম্বোধ}
 samapekkhanā: {careful consideration, in asamapekkhanā (compound final): সমীক্ষা}
 pamoho: {deep delusion, bewilderment (nominative sg.): প্রমোহ}
 bālyaṃ: {foolishness, childishness (neuter sg.): মূর্খতা}
-appaṭivedho: {absence of penetration (nominative sg.): অনুপলব্ধি}
+appaṭivedho: {absence of penetration (nominative sg.): অপ্রতিবেধ}
 anabhisamayo: {absence of realisation, non-comprehension (nominative sg.): অনুপলব্ধি}
 paccakkhakammaṃ: {direct experience, seeing for oneself, in apaccakkhakamma (compound final): প্রত্যক্ষকরণ}
 dummejjhaṃ: {stupidity, dullness of wit (neuter sg.): দুর্মেধা}
 anubodho: {understanding, comprehension, in ananubodho (compound final): অনুবোধ}
 sammoho: {utter delusion, complete bewilderment (nominative sg.): সম্মোহ}
-thambhanā: {acting obstinately, stubbornness (nominative sg.): একগুঁয়েমি}
+thambhanā: {acting obstinately, stubbornness (nominative sg.): স্তম্ভন}
 jappā: {talk, in sāmantajappā 'roundabout talk' (compound final): জল্পনা; hankering, craving (nominative sg.): তৃষ্ণা}
 asamapekkhanā: {absence of careful consideration (nominative sg.): অসমীক্ষণ}
 apaccakkhakammaṃ: {inability to see for oneself, no direct experience (neuter sg.): অপ্রত্যক্ষকরণ}
 ananubodho: {absence of understanding (nominative sg.): অননুবোধ}
 asambodho: {absence of awakening, non-comprehension (nominative sg.): অসম্বোধি}
-catuvokāra: {four-constituent, of formless existence with four aggregates (compound member): চতুর্বোকার}
+catuvokāra: {four-constituent, of formless existence with four aggregates (compound member): চার-স্কন্ধ}
 viññāṇena: {consciousness, incl. the dependent-origination link (instrumental sg.): বিজ্ঞান}
-jimhatā: {deviousness, crookedness of mind (nominative sg.): কুটিলতা}
+jimhatā: {deviousness, crookedness of mind (nominative sg.): জিহ্মতা}
 kuṭilatā: {twistedness, tortuousness (nominative sg.): কুটিলতা}
 niṭṭhitaṃ: {finished, completed, closing a section (neuter sg. participle): সমাপ্ত}
 visayo: {domain, realm, in māravisayo 'Māra's domain' (compound final): বিষয়}
 apaccavekkhaṇā: {absence of reviewing, not reflecting (nominative sg.): অপ্রত্যবেক্ষণ}
 issāsaṃyojanaṃ: {the fetter of envy (nominative sg.): ঈর্ষা-সংযোজন}
-macchariyasaṃyojanaṃ: {the fetter of stinginess (nominative sg.): কৃপণতা-সংযোজন}
+macchariyasaṃyojanaṃ: {the fetter of stinginess (nominative sg.): মাৎসর্য-সংযোজন}
 saṇha: {smooth, gentle, in saṇhavācatā (compound member): মসৃণ}
 cuddasa: {the number 14 (cardinal): চৌদ্দ}
 āloko: {light, illumination (nominative sg.): আলোক}
@@ -2672,20 +2681,20 @@ passambhitattaṃ: {the state of being calmed (neuter sg.): প্রশান�
 veḷuriyassa: {of beryl, cat's-eye gem (genitive sg.): বৈদূর্য}
 kāḷakaṃ: {black, dark in colour (neuter sg.): কালো}
 nīlaṃ: {blue, dark blue in colour (neuter sg.): নীল}
-parimaṇḍalaṃ: {circular, ring-shaped (neuter sg.): গোলাকার}
+parimaṇḍalaṃ: {circular, ring-shaped (neuter sg.): বৃত্তাকার}
 abbhā: {clouds, rain clouds (nominative pl.): মেঘ}
 ambaṅkuravaṇṇaṃ: {the colour of mango shoots (neuter sg.): আম্রাঙ্কুর-বর্ণ}
 mañjiṭṭhakaṃ: {crimson, madder-red (neuter sg.): গাঢ় লাল}
 andhakāro: {darkness, gloom (nominative sg.): অন্ধকার}
 rajo: {dust, airborne dirt (nominative sg.): ধূলি}
 aṭṭhaṃsaṃ: {octagonal, having eight sides (neuter sg.): অষ্টকোণ}
-harivaṇṇaṃ: {greenish, of green colour (neuter sg.): সবুজ}
+harivaṇṇaṃ: {greenish, of green colour (neuter sg.): সবুজ বর্ণ}
 amba: {mango, the mango tree (compound member): আম}
 ādāsa: {mirror, in ādāsamaṇḍala 'disc of a mirror' (compound member): আয়না}
 mahikā: {mist, fog (nominative sg.): কুয়াশা}
 canda: {moon, in candamaṇḍala 'disc of the moon' (compound member): চন্দ্র}
 lohitakaṃ: {red in colour (neuter sg.): লাল}
-vaṭṭaṃ: {round, rounded (neuter sg.): গোলাকার}
+vaṭṭaṃ: {round, rounded (neuter sg.): গোল}
 chāyā: {shadow, shade (nominative sg.): ছায়া}
 aṅkura: {shoots, sprouts (compound member, as in ambaṅkura): অঙ্কুর}
 rajatassa: {of silver (genitive sg.): রূপা}
@@ -2724,7 +2733,7 @@ phalagandho: {the smell of fruits (nominative sg.): ফলের গন্ধ}
 sāragandho: {the smell of heartwood (nominative sg.): সারগন্ধ}
 pattagandho: {the smell of leaves (nominative sg.): পত্রগন্ধ}
 mūlagandho: {the smell of roots (nominative sg.): মূলগন্ধ}
-vissagandho: {the smell of rot, putrid smell (nominative sg.): দুর্গন্ধ}
+vissagandho: {the smell of rot, putrid smell (nominative sg.): পচা গন্ধ}
 duggandho: {unpleasant smell, stench (nominative sg.): দুর্গন্ধ}
 khārikaṃ: {alkaline, caustic in taste (neuter sg.): ক্ষারীয়}
 tittakaṃ: {bitter in taste (neuter sg.): তিক্ত}
