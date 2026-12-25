@@ -1,0 +1,1524 @@
+{
+  "footnotes": [
+    {
+      "position": 66,
+      "text": "Với dấu hiệu này, câu hỏi của người theo học thuyết của chúng ta được trình bày."
+    },
+    {
+      "position": 105,
+      "text": "“Chân thể siêu lý” là một điều có thật theo nghĩa rốt ráo, cao nhất, chứ không chỉ là một tên gọi theo quy ước."
+    },
+    {
+      "position": 1143,
+      "text": "Ở đây, “thuận tùng” không có nghĩa là vâng theo, mà là chiều thuận của cuộc tranh luận: người theo học thuyết của chúng ta hỏi về quan điểm của người theo học thuyết khác; chiều ngược lại, khi người kia hỏi lại, gọi là “đối lập”."
+    },
+    {
+      "position": 1157,
+      "text": "Với dấu hiệu này, câu hỏi của người theo học thuyết khác được trình bày."
+    },
+    {
+      "position": 2599,
+      "text": "Cần tham khảo Phụ chú giải."
+    },
+    {
+      "position": 17419,
+      "text": "Ở đây, “sắc” không có nghĩa là màu sắc hay sắc đẹp, mà là vật chất. Ở nhiều chỗ khác, “sắc” là đối tượng của mắt, tức những gì mắt thấy được."
+    },
+    {
+      "position": 18345,
+      "text": "Ở đây, “thọ” không có nghĩa là sống lâu, mà là cảm giác đi kèm mỗi kinh nghiệm: dễ chịu, khó chịu, hay không dễ chịu cũng không khó chịu."
+    },
+    {
+      "position": 18394,
+      "text": "Ở đây, “tưởng” không có nghĩa là tưởng tượng hay tưởng rằng, mà là sự nhận biết, ghi nhận đối tượng, như nhận ra một màu là màu xanh."
+    },
+    {
+      "position": 18421,
+      "text": "Ở đây, “hành” không có nghĩa là hành động hay củ hành, mà là các yếu tố tâm tạo tác, như tư (ý muốn làm)."
+    },
+    {
+      "position": 18444,
+      "text": "Ở đây, “thức” là sự biết đối tượng, như mắt thấy hay tai nghe."
+    },
+    {
+      "position": 19375,
+      "text": "Ở đây, “xứ” không có nghĩa là xứ sở, mà là nơi kinh nghiệm sinh khởi, tức một giác quan hay đối tượng của nó, như mắt hay màu sắc."
+    },
+    {
+      "position": 19627,
+      "text": "Ở đây, “xúc” là đối tượng mà thân cảm nhận được, như cứng, mềm, nóng, lạnh."
+    },
+    {
+      "position": 19676,
+      "text": "Ở đây, “pháp” không có nghĩa là luật pháp hay phương pháp, mà là bất cứ hiện tượng nào của thân hay của tâm, vật chất hay phi vật chất. Ở vài chỗ, “pháp” cũng có nghĩa là lời dạy của Đức Phật."
+    },
+    {
+      "position": 19731,
+      "text": "Ở đây, “giới” không có nghĩa là giới luật hay ranh giới, mà là yếu tố căn bản, mang tính chất riêng của nó."
+    },
+    {
+      "position": 20217,
+      "text": "“Ý thức” ở đây không mang nghĩa thông thường là sự nhận thức hay ý thức trách nhiệm, mà là thức sinh khởi nơi ý, biết các đối tượng của ý."
+    },
+    {
+      "position": 20311,
+      "text": "Ở đây, “quyền” không có nghĩa là quyền lợi hay quyền hành, mà là năng lực làm chủ trong phạm vi của nó, như các giác quan mắt, tai. Trong hai mươi hai quyền có “nữ quyền”: đây không phải là quyền của phụ nữ, mà là năng lực làm nên tính nữ."
+    },
+    {
+      "position": 20582,
+      "text": "Ở đây, “lạc” không có nghĩa là lạc đường, mà là sự dễ chịu, an vui."
+    },
+    {
+      "position": 20643,
+      "text": "“Hỷ quyền” là cảm giác vui trong tâm, một loại thọ, cũng gọi là hỷ thọ; khác với “hỷ” là niềm phấn khởi."
+    },
+    {
+      "position": 20670,
+      "text": "“Ưu” là cảm giác buồn khổ trong tâm, một loại thọ, ngược với hỷ thọ."
+    },
+    {
+      "position": 20691,
+      "text": "Ở đây, “xả” không có nghĩa là xả bỏ hay thải ra, mà là cảm giác không dễ chịu cũng không khó chịu, hoặc sự quân bình của tâm."
+    },
+    {
+      "position": 20781,
+      "text": "Ở đây, “niệm” không có nghĩa là tụng niệm, mà là sự ghi nhớ, giữ điều đang xảy ra trong tâm, không để quên."
+    },
+    {
+      "position": 20810,
+      "text": "Ở đây, “định” không có nghĩa là dự định hay quyết định, mà là sự an định, tâm vững chắc trên một đối tượng."
+    },
+    {
+      "position": 20879,
+      "text": "Năng lực “ta sẽ biết điều chưa từng biết”: trí tuệ ở sơ đạo."
+    },
+    {
+      "position": 20914,
+      "text": "Năng lực hiểu biết của người đã biết chân lý, có ở các chặng giữa của con đường giác ngộ."
+    },
+    {
+      "position": 20949,
+      "text": "Năng lực hiểu biết của người đã biết trọn vẹn, tức của bậc A-la-hán."
+    },
+    {
+      "position": 22067,
+      "text": "Bộ Nhân Chế Định, mẫu đề 4.24; Tăng Chi Bộ Kinh 4.95-96"
+    },
+    {
+      "position": 46024,
+      "text": "Ở đây, “duyên” không có nghĩa là duyên số hay nét duyên dáng, mà là điều kiện giúp cho một pháp sinh khởi. “Hữu duyên” là có điều kiện như thế."
+    },
+    {
+      "position": 46054,
+      "text": "“Hữu vi” là do các duyên tạo thành; “vô vi” là không do duyên nào tạo thành, tức Niết-bàn."
+    },
+    {
+      "position": 48324,
+      "text": "Thuộc về cõi vật chất vi tế."
+    },
+    {
+      "position": 48378,
+      "text": "Thuộc về cõi dục, tức thế giới của các thú vui giác quan."
+    },
+    {
+      "position": 48585,
+      "text": "Thuộc về cõi phi vật chất."
+    },
+    {
+      "position": 55171,
+      "text": "Những sợi dây trói buộc chúng sinh vào vòng sinh tử."
+    },
+    {
+      "position": 55172,
+      "text": "Tương Ưng Bộ Kinh 2.133; Kinh Phật Thuyết Như Vậy 24, cũng có trong Kinh Phật Thuyết Như Vậy."
+    },
+    {
+      "position": 55632,
+      "text": "Ở đây, “cái” không phải là từ chỉ đồ vật, mà có nghĩa là sự che lấp: những chướng ngại che lấp tâm, ngăn cản các điều tốt và sự an định của tâm."
+    },
+    {
+      "position": 55639,
+      "text": "Ở đây, “ái” không có nghĩa là tình yêu, mà là lòng khao khát, thèm muốn."
+    },
+    {
+      "position": 55698,
+      "text": "Tương Ưng Bộ Kinh 2.124"
+    },
+    {
+      "position": 56783,
+      "text": "“Dị thục quả” là quả của nghiệp đã làm trước đây."
+    },
+    {
+      "position": 56837,
+      "text": "Ở đây, “thiện” không chỉ có nghĩa là hiền lành, tốt bụng, mà là lành mạnh về mặt đạo đức, không có lỗi và đem lại quả tốt."
+    },
+    {
+      "position": 56850,
+      "text": "Ngược với thiện: có hại về mặt đạo đức, có lỗi và đem lại quả xấu."
+    },
+    {
+      "position": 57153,
+      "text": "Loài vật."
+    },
+    {
+      "position": 60081,
+      "text": "Tên của các bậc thánh: “dự lưu” là đã vào dòng thánh, “nhất lai” là còn trở lại cõi này một lần, “bất lai” là không còn trở lại cõi này."
+    },
+    {
+      "position": 63720,
+      "text": "“Uẩn” có nghĩa là nhóm, khối. Có năm uẩn: sắc, thọ, tưởng, hành và thức."
+    },
+    {
+      "position": 63973,
+      "text": "Sự đặt ra tên gọi, cách gọi để chỉ một điều gì."
+    },
+    {
+      "position": 64041,
+      "text": "Sinh khởi nương vào các duyên."
+    },
+    {
+      "position": 65069,
+      "text": "Ở đây, “hữu kiến” có nghĩa là thấy được bằng mắt; “vô kiến” là không thấy được bằng mắt."
+    },
+    {
+      "position": 65117,
+      "text": "Ở đây, “đối chiếu” không có nghĩa là so sánh, mà là sự va chạm. “Hữu đối chiếu” là có va chạm, như mắt với màu sắc hay tai với âm thanh; “vô đối chiếu” là không có va chạm như thế."
+    },
+    {
+      "position": 66574,
+      "text": "Không thiện cũng không bất thiện."
+    },
+    {
+      "position": 72037,
+      "text": "“Ngũ uẩn hữu”, “tứ uẩn hữu” và “nhất uẩn hữu” là sự hiện hữu có năm uẩn, có bốn uẩn, hay chỉ có một uẩn."
+    },
+    {
+      "position": 72476,
+      "text": "Cũng vậy trong cả ba lượt kế tiếp."
+    },
+    {
+      "position": 78127,
+      "text": "“Ty hạ” có nghĩa là thấp kém."
+    },
+    {
+      "position": 78139,
+      "text": "“Tinh lương” có nghĩa là cao quý, tốt đẹp nhất."
+    },
+    {
+      "position": 78168,
+      "text": "Ở đây, “thú” không có nghĩa là con thú, mà là nơi tái sinh: “thiện thú” là nơi tái sinh tốt, “ác thú” là nơi tái sinh xấu."
+    },
+    {
+      "position": 78226,
+      "text": "Trung Bộ Kinh 1.213, hơi khác một chút."
+    },
+    {
+      "position": 80208,
+      "text": "Ở đây, “viên tịch” không chỉ là sự qua đời của một vị tu sĩ, mà là sự tịch diệt hoàn toàn (Bát-niết-bàn), không còn tái sinh nữa."
+    },
+    {
+      "position": 96998,
+      "text": "Ở đây, “lậu” không có nghĩa là buôn lậu, mà là những ô nhiễm rỉ ra trong tâm, làm tâm nhơ bẩn."
+    },
+    {
+      "position": 100392,
+      "text": "“Người câu giải thoát” là người được giải thoát theo cả hai cách: vừa nhờ các tầng thiền cao, vừa nhờ tuệ diệt tận các lậu; “người tuệ giải thoát” là người diệt tận các lậu chỉ nhờ tuệ."
+    },
+    {
+      "position": 100448,
+      "text": "“Người thân chứng” là người đã tự mình chứng nghiệm các giải thoát của thiền, nhưng mới diệt tận một số lậu. Ở đây, “thân” không phải là thân thể, mà là nhóm các pháp của tâm."
+    },
+    {
+      "position": 100472,
+      "text": "“Người kiến chí” là người đã đạt đến nhờ cái thấy của tuệ; “người tín giải” là người được giải thoát phần nào nhờ tín. Cả hai đã thấy rõ bốn đế nhưng mới diệt tận một số lậu."
+    },
+    {
+      "position": 100525,
+      "text": "“Người tùy pháp hành” là người đang thực hành để đạt quả dự lưu, đi theo sự dẫn dắt của tuệ; “người tùy tín hành” là người đang thực hành như thế, đi theo sự dẫn dắt của tín."
+    },
+    {
+      "position": 103459,
+      "text": "Trung Bộ Kinh 1.125, chỉ khác ở lời xưng hô."
+    },
+    {
+      "position": 104637,
+      "text": "Ba điều nào? (Tăng Chi Bộ Kinh 3.47)."
+    },
+    {
+      "position": 104743,
+      "text": "Tăng Chi Bộ Kinh 3.47"
+    },
+    {
+      "position": 105318,
+      "text": "Tăng Chi Bộ Kinh 3.48"
+    },
+    {
+      "position": 108238,
+      "text": "Ở đây, “quán” không có nghĩa là quán xá, mà là sự chú tâm quan sát: “thường quán thân” là luôn chú tâm quan sát thân."
+    },
+    {
+      "position": 109967,
+      "text": "Kinh Tập 1125; Tiểu Nghĩa Thích 88, phần xiển minh câu hỏi của thanh niên Mô-gha-ra-gia."
+    },
+    {
+      "position": 111470,
+      "text": "Tăng Chi Bộ Kinh 1.162-169"
+    },
+    {
+      "position": 111838,
+      "text": "Trung Bộ Kinh 1.356; Kinh Pháp Cú 279, trong Kinh Pháp Cú."
+    },
+    {
+      "position": 112438,
+      "text": "Tương Ưng Bộ Kinh 2.15"
+    },
+    {
+      "position": 113102,
+      "text": "Tương Ưng Bộ Kinh 1.171"
+    },
+    {
+      "position": 113814,
+      "text": "Ở đây, “xúc” không chỉ là sự đụng chạm bằng tay, mà là sự gặp nhau của giác quan, đối tượng và thức."
+    },
+    {
+      "position": 114495,
+      "text": "Tương Ưng Bộ Kinh 4.85"
+    },
+    {
+      "position": 115602,
+      "text": "Trung Bộ Kinh 1.244"
+    },
+    {
+      "position": 117547,
+      "text": "Bộ Nhân Chế Định 131, trong Bộ Nhân Chế Định, giống nhau về ý nghĩa."
+    },
+    {
+      "position": 122747,
+      "text": "Người thường, chưa đạt đến bậc thánh."
+    },
+    {
+      "position": 123480,
+      "text": "Ở đây, “phiền não” không có nghĩa là buồn phiền, mà là những điều làm nhơ bẩn tâm, như tham, sân, si."
+    },
+    {
+      "position": 126057,
+      "text": "Ở đây, “đạo” không có nghĩa là tôn giáo, mà là con đường giác ngộ của bậc thánh, gồm bốn chặng."
+    },
+    {
+      "position": 126481,
+      "text": "Ở đây, “xứ” không phải là giác quan hay đối tượng của nó; “niệm xứ” là chỗ để niệm (sự ghi nhớ, không để quên) được thiết lập: thân, thọ, tâm và các pháp."
+    },
+    {
+      "position": 126552,
+      "text": "Nền tảng để thành tựu điều mình mong muốn; có bốn: dục, tinh tấn, tâm và thẩm xét."
+    },
+    {
+      "position": 126616,
+      "text": "Yếu tố đưa đến giác ngộ; có bảy giác chi."
+    },
+    {
+      "position": 129946,
+      "text": "“Đế” là sự thật: “bốn đế” là bốn sự thật của bậc thánh, tức khổ đế, tập đế, diệt đế và đạo đế."
+    },
+    {
+      "position": 134242,
+      "text": "Ở đây, “thân” không phải là thân thể, mà là năm uẩn: “thân kiến” là quan điểm sai lầm cho rằng một uẩn là tự ngã, hoặc tự ngã có uẩn, uẩn ở trong tự ngã, hay tự ngã ở trong uẩn."
+    },
+    {
+      "position": 134528,
+      "text": "Ở đây, “giới cấm” không có nghĩa là giới luật nhà Phật, mà là các quy tắc và nghi thức bên ngoài: “giới cấm thủ” là sự bám chặt vào quan điểm cho rằng chỉ cần giữ các quy tắc và nghi thức ấy là được thanh tịnh."
+    },
+    {
+      "position": 134588,
+      "text": "Ở đây, “sân” không có nghĩa là cái sân, mà là sự giận dữ, ghét bỏ; “vô sân” là không có sự giận ghét ấy."
+    },
+    {
+      "position": 134626,
+      "text": "Ở đây, “si” không có nghĩa là si mê một người, mà là sự mê mờ, không thấy rõ sự thật; “vô si” là không có sự mê mờ ấy."
+    },
+    {
+      "position": 134805,
+      "text": "Sự tự cao, so sánh mình với người khác."
+    },
+    {
+      "position": 134883,
+      "text": "Sự uể oải, nặng nề của tâm."
+    },
+    {
+      "position": 134909,
+      "text": "Sự xao động, bất an của tâm."
+    },
+    {
+      "position": 134934,
+      "text": "“Tàm” là sự hổ thẹn trong lòng khi nghĩ đến việc làm xấu; “vô tàm” là không có sự hổ thẹn ấy."
+    },
+    {
+      "position": 134959,
+      "text": "Ở đây, “quý” không có nghĩa là quý giá, mà là sự ghê sợ hậu quả của việc làm xấu, khiến ta tránh xa điều xấu; “vô quý” là không có sự ghê sợ ấy."
+    },
+    {
+      "position": 136052,
+      "text": "“Sân độc” là ý muốn điều xấu cho người khác; “vô sân độc” là không có ý muốn ấy."
+    },
+    {
+      "position": 147261,
+      "text": "“Người thời giải thoát” là người chỉ thỉnh thoảng, vào từng thời điểm, an trú trong các giải thoát của thiền; “người bất thời giải thoát” là người được giải thoát không tùy thuộc vào thời điểm như thế."
+    },
+    {
+      "position": 153886,
+      "text": "Kinh Tập 719, trong Kinh Tập."
+    },
+    {
+      "position": 154380,
+      "text": "Dòng nước lũ, cuốn chúng sinh trôi đi trong vòng sinh tử."
+    },
+    {
+      "position": 155197,
+      "text": "Đại Phẩm 244; Tăng Chi Bộ Kinh 6.55"
+    },
+    {
+      "position": 155640,
+      "text": "Ở đây, “phản khán” là xem xét lại, nhìn lại điều mình đã làm hay đã đạt được."
+    },
+    {
+      "position": 155763,
+      "text": "Tăng Chi Bộ Kinh 5.149"
+    },
+    {
+      "position": 156049,
+      "text": "Sự vây phủ của phiền não khi nó đã khởi lên trong tâm."
+    },
+    {
+      "position": 156087,
+      "text": "Ở đây, “ách” không có nghĩa là tai ách, mà là cái ách buộc lên cổ trâu bò: những gì buộc chặt chúng sinh vào vòng sinh tử."
+    },
+    {
+      "position": 156730,
+      "text": "Khuynh hướng xấu tiềm ẩn trong tâm, chờ dịp để sinh khởi."
+    },
+    {
+      "position": 156911,
+      "text": "Sự bực tức, chống đối trong tâm."
+    },
+    {
+      "position": 156977,
+      "text": "Ở đây, “hữu” là sự hiện hữu, tức sự có mặt hay tái sinh trong một cõi. “Hữu ái” là sự khao khát được hiện hữu, được tiếp tục sống; “ly hữu ái” là sự khao khát không còn hiện hữu nữa."
+    },
+    {
+      "position": 160140,
+      "text": "Ở đây, “quyết định” không có nghĩa là sự quyết định, mà là con đường đã cố định: bước vào đó là chắc chắn đi đến giác ngộ."
+    },
+    {
+      "position": 160348,
+      "text": "“Vọng ngữ” là nói dối; “lưỡng thiệt” là nói lời chia rẽ; “ác khẩu” là nói lời thô ác; “ỷ ngữ” là nói chuyện vô ích."
+    },
+    {
+      "position": 160389,
+      "text": "“Tham ác” là sự tham muốn chiếm lấy của người khác; “vô tham ác” là không có sự tham muốn ấy."
+    },
+    {
+      "position": 161942,
+      "text": "Các đệ tử nghe và theo lời dạy của Đức Phật."
+    },
+    {
+      "position": 169553,
+      "text": "Tăng Chi Bộ Kinh 9.21"
+    },
+    {
+      "position": 172292,
+      "text": "Ở đây, “người đang tiến hành” không có nghĩa là người đang làm một việc gì, mà là người đang đi trên đạo của bậc thánh, chưa đạt đến quả."
+    },
+    {
+      "position": 175897,
+      "text": "Đây là ba hạng bậc dự lưu, gọi theo số lần còn tái sinh: “người thất lai” còn tái sinh nhiều nhất bảy lần; “người gia gia” còn tái sinh qua hai hoặc ba gia đình; “người nhất chủng” chỉ còn tái sinh một lần nữa."
+    },
+    {
+      "position": 179602,
+      "text": "“Bát-niết-bàn” là sự tịch diệt hoàn toàn, không còn tái sinh. Bốn tên này chỉ bốn hạng bậc bất lai, gọi theo lúc và cách họ đạt đến đó: “trung gian” là trước khi đến giữa tuổi thọ, “sinh” là sau khi đã qua giữa tuổi thọ, “vô hành” là không cần sự thúc đẩy, “hữu hành” là cần có sự thúc đẩy."
+    },
+    {
+      "position": 179715,
+      "text": "Ở đây, “thượng lưu” không có nghĩa là tầng lớp trên của xã hội, mà là đi ngược dòng lên cao: bậc bất lai này tái sinh lần lượt lên các cõi cao hơn, cho đến cõi Sắc Cứu Cánh, cao nhất trong các cõi ấy."
+    },
+    {
+      "position": 184429,
+      "text": "Kinh Pháp Cú 239, trong Kinh Pháp Cú."
+    },
+    {
+      "position": 184847,
+      "text": "Tiểu Tụng 6.10; Kinh Tập 233"
+    },
+    {
+      "position": 185397,
+      "text": "Trong Tăng Chi Bộ Kinh."
+    },
+    {
+      "position": 188114,
+      "text": "Ở đây, “cảnh” không có nghĩa là phong cảnh, mà là đối tượng mà tâm nhận biết, như một màu sắc hay một âm thanh. “Cảnh lậu” là pháp có thể làm đối tượng cho lậu; “cảnh kiết sử”, “cảnh thủ”, “cảnh phiền não” và các cụm tương tự cũng hiểu theo cách ấy."
+    },
+    {
+      "position": 188152,
+      "text": "Sự trói buộc, như những nút thắt buộc chặt chúng sinh."
+    },
+    {
+      "position": 188218,
+      "text": "Ở đây, “khinh thị” không có nghĩa là coi thường người khác, mà là sự bám giữ một quan điểm sai lầm, cho đó là đúng."
+    },
+    {
+      "position": 190286,
+      "text": "Ở đây, “tư” không có nghĩa là riêng tư, mà là sự cố ý, ý muốn thúc đẩy việc làm và tạo nên nghiệp."
+    },
+    {
+      "position": 192003,
+      "text": "Những vị không làm hại (Tăng Chi Bộ Kinh 6.54)."
+    },
+    {
+      "position": 192072,
+      "text": "Ở đây, “bi” không có nghĩa là bi thương hay bi quan, mà là lòng thương xót, mong cho chúng sinh thoát khổ."
+    },
+    {
+      "position": 192347,
+      "text": "Tăng Chi Bộ Kinh 6.54"
+    },
+    {
+      "position": 192673,
+      "text": "Ở đây, “bi” không phải là lòng thương xót, mà là sự than khóc khi gặp điều khổ."
+    },
+    {
+      "position": 192689,
+      "text": "Ở đây, “não” không có nghĩa là bộ não, mà là sự phiền muộn, tuyệt vọng."
+    },
+    {
+      "position": 193486,
+      "text": "Tăng Chi Bộ Kinh 7.66"
+    },
+    {
+      "position": 202327,
+      "text": "Cần tham khảo Chú giải."
+    },
+    {
+      "position": 202403,
+      "text": "Cần tham khảo Chú giải."
+    },
+    {
+      "position": 202494,
+      "text": "Cần tham khảo Chú giải."
+    },
+    {
+      "position": 202570,
+      "text": "Cần tham khảo Chú giải."
+    },
+    {
+      "position": 204164,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 204248,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 204347,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 204431,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 206310,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 206396,
+      "text": "Chỉ là câu hỏi thuận tùng."
+    },
+    {
+      "position": 209404,
+      "text": "Sự hướng tâm đến đối tượng."
+    },
+    {
+      "position": 225397,
+      "text": "Vị vua cai trị khắp thế gian bằng chánh pháp."
+    },
+    {
+      "position": 230168,
+      "text": "Tương Ưng Bộ Kinh 3.48"
+    },
+    {
+      "position": 232804,
+      "text": "Tương Ưng Bộ Kinh."
+    },
+    {
+      "position": 233975,
+      "text": "Tương Ưng Bộ Kinh 4.83"
+    },
+    {
+      "position": 234367,
+      "text": "Trong Tăng Chi Bộ Kinh."
+    },
+    {
+      "position": 234594,
+      "text": "Thức ăn được ăn từng miếng, tức thức ăn vật chất."
+    },
+    {
+      "position": 234754,
+      "text": "Ở đây, “danh” không có nghĩa là tên gọi hay danh tiếng, mà là phần phi vật chất, đối lại với “sắc” là phần vật chất."
+    },
+    {
+      "position": 235043,
+      "text": "“Lão tử” là già và chết."
+    },
+    {
+      "position": 235175,
+      "text": "Có lo âu (Tương Ưng Bộ Kinh 2.64); chính cách đọc ấy hợp lý hơn."
+    },
+    {
+      "position": 235427,
+      "text": "Tương Ưng Bộ Kinh 2.64"
+    },
+    {
+      "position": 236582,
+      "text": "Tương Ưng Bộ Kinh 2.64"
+    },
+    {
+      "position": 255030,
+      "text": "Ở đây, “điều bất tử” không phải là sự sống mãi, mà là Niết-bàn, nơi không còn sinh và chết."
+    },
+    {
+      "position": 255125,
+      "text": "Tăng Chi Bộ Kinh 1.600"
+    },
+    {
+      "position": 255595,
+      "text": "Trường Bộ Kinh 2.373; Trung Bộ Kinh 1.106; Tương Ưng Bộ Kinh 5.367"
+    },
+    {
+      "position": 256434,
+      "text": "Sự xem xét, phân biệt các pháp; một tên gọi khác của tuệ."
+    },
+    {
+      "position": 256522,
+      "text": "Ở đây, “hỷ” là niềm phấn khởi, hân hoan làm cho tâm tươi tỉnh."
+    },
+    {
+      "position": 256569,
+      "text": "Sự lắng dịu, êm ả, hết bứt rứt."
+    },
+    {
+      "position": 256789,
+      "text": "Tương Ưng Bộ Kinh 5.223"
+    },
+    {
+      "position": 279625,
+      "text": "Sự hiểu biết rõ ràng, tức trí tuệ."
+    },
+    {
+      "position": 279929,
+      "text": "Đại Phẩm 353, tương đồng về ý nghĩa; Tăng Chi Bộ Kinh 5.210, cần xem."
+    },
+    {
+      "position": 290389,
+      "text": "Tương Ưng Bộ Kinh 3.101; Kinh Phật Thuyết Như Vậy 102; Tương Ưng Bộ Kinh 5.1095"
+    },
+    {
+      "position": 290933,
+      "text": "Ở đây, “tập” không có nghĩa là luyện tập hay tập hợp, mà là nguồn gốc sinh khởi: “khổ tập” là nguồn gốc của khổ."
+    },
+    {
+      "position": 291013,
+      "text": "Ở đây, “diệt” không có nghĩa là tiêu diệt, mà là sự chấm dứt: “khổ diệt” là sự chấm dứt của khổ."
+    },
+    {
+      "position": 291103,
+      "text": "Ở đây, “tiến hành” không có nghĩa là thực hiện một việc, mà là con đường thực hành dẫn đến: “khổ diệt tiến hành” là con đường thực hành dẫn đến sự chấm dứt của khổ."
+    },
+    {
+      "position": 291259,
+      "text": "Tương Ưng Bộ Kinh 5.1095"
+    },
+    {
+      "position": 291729,
+      "text": "Tương Ưng Bộ Kinh 4.26; Kinh Phật Thuyết Như Vậy 7, cũng trong Kinh Phật Thuyết Như Vậy."
+    },
+    {
+      "position": 302121,
+      "text": "Đại Phẩm 3; Kinh Phật Tự Thuyết 3"
+    },
+    {
+      "position": 302292,
+      "text": "Kinh Phật Tự Thuyết 47, cũng trong Kinh Phật Tự Thuyết."
+    },
+    {
+      "position": 302632,
+      "text": "Trường Bộ Kinh 2.354"
+    },
+    {
+      "position": 314525,
+      "text": "Kinh Tập 1070, trong Kinh Tập; Tiểu Nghĩa Thích 33, phần xiển minh câu hỏi của thanh niên Đô-ta-ca."
+    },
+    {
+      "position": 315780,
+      "text": "Ở đây, “thiền” không chỉ là việc ngồi thiền nói chung, mà là trạng thái tâm lắng sâu, an trú vững vàng trên một đối tượng; “nhập thiền” là đi vào trạng thái ấy."
+    },
+    {
+      "position": 319201,
+      "text": "Vật dùng làm đối tượng để tu thiền, như một đĩa đất tròn; “địa biến xứ” là biến xứ đất."
+    },
+    {
+      "position": 319475,
+      "text": "Xứ của không gian vô tận: tầng thiền vô sắc thứ nhất, lấy không gian vô tận làm đối tượng."
+    },
+    {
+      "position": 319492,
+      "text": "Xứ của thức vô tận: tầng thiền vô sắc thứ hai, lấy thức vô tận làm đối tượng."
+    },
+    {
+      "position": 319506,
+      "text": "Xứ của “không có gì cả”: tầng thiền vô sắc thứ ba."
+    },
+    {
+      "position": 319534,
+      "text": "Xứ của “không có tưởng cũng không phải không có tưởng”: tầng thiền vô sắc thứ tư, trong đó tưởng vi tế đến mức không thể nói là có, cũng không thể nói là không có."
+    },
+    {
+      "position": 320359,
+      "text": "“Hiệp thế” là thuộc về thế gian, tức vòng sinh tử."
+    },
+    {
+      "position": 320697,
+      "text": "Ở đây, “tứ” là số bốn: “tứ thiền” là tầng thiền thứ tư, khác với “tứ” trong “hữu tầm hữu tứ”."
+    },
+    {
+      "position": 321532,
+      "text": "“Siêu thế” là vượt khỏi thế gian: Niết-bàn, cùng với các đạo và quả của bậc thánh."
+    },
+    {
+      "position": 323135,
+      "text": "Ở đây, “tầm” không có nghĩa là tầm mức hay tìm kiếm, mà là việc đưa tâm đến và đặt tâm lên đối tượng."
+    },
+    {
+      "position": 323141,
+      "text": "Ở đây, “tứ” không có nghĩa là số bốn, mà là việc tâm dừng lại trên đối tượng và tiếp tục xem xét nó."
+    },
+    {
+      "position": 323158,
+      "text": "Ở đây, “khẩu hành” không phải là lời nói hay việc làm bằng miệng, mà là cái làm cho lời nói sinh khởi."
+    },
+    {
+      "position": 324239,
+      "text": "“Có tâm làm sở sinh” là do tâm làm cho sinh ra."
+    },
+    {
+      "position": 325290,
+      "text": "Tương Ưng Bộ Kinh 4.259, 263"
+    },
+    {
+      "position": 325573,
+      "text": "Tương Ưng Bộ Kinh 4.259, 263"
+    },
+    {
+      "position": 325715,
+      "text": "Tương Ưng Bộ Kinh 4.259, 263"
+    },
+    {
+      "position": 325859,
+      "text": "Tương Ưng Bộ Kinh 4.259, 263"
+    },
+    {
+      "position": 326405,
+      "text": "“Diệt thọ tưởng”, cũng gọi là “thiền diệt”, là sự chứng nhập trong đó tưởng và thọ tạm thời chấm dứt."
+    },
+    {
+      "position": 326429,
+      "text": "Tương Ưng Bộ Kinh 4.259, 263; Tăng Chi Bộ Kinh 9.31; Trường Bộ Kinh 3.344"
+    },
+    {
+      "position": 326668,
+      "text": "Tăng Chi Bộ Kinh 10.72, câu hỏi dựa vào Kinh Cái Gai."
+    },
+    {
+      "position": 327157,
+      "text": "Tăng Chi Bộ Kinh 10.72"
+    },
+    {
+      "position": 327646,
+      "text": "Tăng Chi Bộ Kinh 10.72"
+    },
+    {
+      "position": 328271,
+      "text": "Tăng Chi Bộ Kinh 1, trong Chương Bộ Ba; Tương Ưng Bộ Kinh 1.285"
+    },
+    {
+      "position": 331173,
+      "text": "Tăng Chi Bộ Kinh 1.48"
+    },
+    {
+      "position": 331707,
+      "text": "Tương Ưng Bộ Kinh 2.61"
+    },
+    {
+      "position": 332012,
+      "text": "“Câu hành với” có nghĩa là cùng đi với, cùng có mặt với."
+    },
+    {
+      "position": 337883,
+      "text": "Đại Phẩm 54; Tương Ưng Bộ Kinh 4.28"
+    },
+    {
+      "position": 338581,
+      "text": "Trung Bộ Kinh 1.166; Tương Ưng Bộ Kinh 4.268"
+    },
+    {
+      "position": 339712,
+      "text": "Tương Ưng Bộ Kinh 4.135"
+    },
+    {
+      "position": 340819,
+      "text": "Tương Ưng Bộ Kinh 4.135"
+    },
+    {
+      "position": 341114,
+      "text": "Tương Ưng Bộ Kinh 3.15"
+    },
+    {
+      "position": 341158,
+      "text": "Kinh Pháp Cú 277; Trung Bộ Kinh 1.356"
+    },
+    {
+      "position": 343107,
+      "text": "Đại Phẩm 5; Kinh Phật Tự Thuyết 11, và trong Kinh Phật Tự Thuyết."
+    },
+    {
+      "position": 352433,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 352894,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết khác."
+    },
+    {
+      "position": 353019,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 353173,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 353337,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 353508,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 353705,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 354728,
+      "text": "Tiểu Phẩm 385; Tăng Chi Bộ Kinh 8.20; Kinh Phật Tự Thuyết 45, và trong Kinh Phật Tự Thuyết."
+    },
+    {
+      "position": 355033,
+      "text": "Kinh Pháp Cú 239, trong Kinh Pháp Cú."
+    },
+    {
+      "position": 355735,
+      "text": "Tương Ưng Bộ Kinh 5.1100"
+    },
+    {
+      "position": 369571,
+      "text": "Sự trong sạch, ngược với sự vẩn đục."
+    },
+    {
+      "position": 369989,
+      "text": "Các đời sống trước đây."
+    },
+    {
+      "position": 372037,
+      "text": "Sự phủ nhận ở đây nhắm vào phương diện chung (cần tham khảo Phụ chú giải)."
+    },
+    {
+      "position": 373253,
+      "text": "Ở đây, “tánh không” là tên gọi của thiền siêu thế: thấy các pháp là trống rỗng, không có tự ngã."
+    },
+    {
+      "position": 373785,
+      "text": "“Vô tướng” là không có dấu hiệu; ở đây là tên gọi của một loại quả siêu thế."
+    },
+    {
+      "position": 373811,
+      "text": "Ở đây, “vô nguyện” là tên gọi của thiền siêu thế: không còn mong cầu nơi các pháp."
+    },
+    {
+      "position": 381227,
+      "text": "Ở đây, “tương ưng” không có nghĩa là “tương ứng”, mà là đi liền với nhau: cùng sinh khởi, cùng diệt và cùng nhận một đối tượng."
+    },
+    {
+      "position": 387326,
+      "text": "Trường Bộ Kinh 1.248 và các chỗ khác."
+    },
+    {
+      "position": 387686,
+      "text": "Ở trạng thái dễ sử dụng, sẵn sàng cho việc làm."
+    },
+    {
+      "position": 388675,
+      "text": "“Người thứ tám” là người đang ở đạo dự lưu: tính từ bậc A-la-hán trở xuống, đó là bậc thứ tám trong tám bậc thánh."
+    },
+    {
+      "position": 393242,
+      "text": "Ở đây, “chuyển tộc” không có nghĩa là đổi dòng họ, mà là sự chuyển từ hàng phàm phu sang hàng thánh: người có những pháp mà ngay sau đó trạng thái thánh khởi lên."
+    },
+    {
+      "position": 398675,
+      "text": "Tương Ưng Bộ Kinh 5.488"
+    },
+    {
+      "position": 399792,
+      "text": "Ở đây, “thủ” không có nghĩa là giữ gìn hay phòng thủ, mà là sự bám chặt. “Do thủ” là do nghiệp sinh ra, tức là quả của nghiệp đã làm với sự bám chặt ấy."
+    },
+    {
+      "position": 401678,
+      "text": "Kinh Phật Thuyết Như Vậy 61, trong Kinh Phật Thuyết Như Vậy."
+    },
+    {
+      "position": 406386,
+      "text": "Trưởng Lão Tăng Kệ 996, trong Trưởng Lão Tăng Kệ."
+    },
+    {
+      "position": 408517,
+      "text": "Ở đây, “phóng dật” là sự buông lung, lơ là, không giữ tâm cẩn trọng."
+    },
+    {
+      "position": 414039,
+      "text": "Trường Bộ Kinh 1.68"
+    },
+    {
+      "position": 421685,
+      "text": "Trung Bộ Kinh 2.186"
+    },
+    {
+      "position": 445024,
+      "text": "Trường Bộ Kinh 2.27; Trung Bộ Kinh 3.205, hỏi sau khi thấy điều đã được nói."
+    },
+    {
+      "position": 448482,
+      "text": "Trường Bộ Kinh 3.200"
+    },
+    {
+      "position": 448705,
+      "text": "Trung Bộ Kinh 2.282, hỏi dựa vào Kinh Ghá-ti-ka-ra."
+    },
+    {
+      "position": 450174,
+      "text": "Khổ hạnh cầu bất tử (Tương Ưng Bộ Kinh 1.137)."
+    },
+    {
+      "position": 453509,
+      "text": "Đại Phẩm 11; Trung Bộ Kinh 1.285; 2.341"
+    },
+    {
+      "position": 454898,
+      "text": "Đại Phẩm 15; Tương Ưng Bộ Kinh 5.1081; Phân Tích Đạo 2.30"
+    },
+    {
+      "position": 472325,
+      "text": "“Người hữu học” là bậc thánh còn đang tu học, ở đạo hoặc quả; “người vô học” là bậc thánh đã tu học xong, tức A-la-hán."
+    },
+    {
+      "position": 474678,
+      "text": "“Trí huyễn biến” là cái biết sai lệch, thấy ngược với sự thật, như thấy cái vô thường là thường."
+    },
+    {
+      "position": 478171,
+      "text": "Ở đây, “người nhất định” không có nghĩa là một người nào đó, mà là người có hướng đi đã cố định, chắc chắn, hoặc về cảnh khổ hoặc về giác ngộ; “người bất định” là người có hướng đi chưa cố định như thế."
+    },
+    {
+      "position": 480723,
+      "text": "Sự hiểu biết thông suốt, không bị gì ngăn ngại; có bốn, kể ra ngay sau đó."
+    },
+    {
+      "position": 480756,
+      "text": "Trí về những điều theo quy ước, cách gọi thông thường."
+    },
+    {
+      "position": 483593,
+      "text": "“Đáo đại” có nghĩa là đã trở nên lớn, tức tâm đã được mở rộng nhờ thiền."
+    },
+    {
+      "position": 485757,
+      "text": "Ở đây, “nhân duyên” không có nghĩa là duyên số hay mối duyên giữa người với người, mà là một cách làm duyên: tham, sân, si hay không tham, không sân, không si làm duyên như gốc rễ cho các pháp cùng có mặt với chúng."
+    },
+    {
+      "position": 485799,
+      "text": "“Cảnh duyên” là cách một pháp làm duyên bằng cách làm đối tượng cho tâm biết."
+    },
+    {
+      "position": 485832,
+      "text": "“Trưởng duyên” là cách một pháp làm duyên bằng cách đứng đầu, chi phối, như ý muốn mạnh hay sự tinh tấn khi làm một việc, hoặc một đối tượng được hết sức coi trọng."
+    },
+    {
+      "position": 485866,
+      "text": "“Vô gián duyên” là cách một tâm vừa diệt làm duyên cho tâm kế tiếp sinh khởi ngay sau nó, không có khoảng cách."
+    },
+    {
+      "position": 485905,
+      "text": "“Đẳng vô gián duyên” cũng là cách một tâm vừa diệt làm duyên cho tâm kế tiếp, nhấn mạnh rằng tâm sau sinh khởi liền ngay và đúng thứ tự."
+    },
+    {
+      "position": 486525,
+      "text": "Đại Phẩm 286; Trường Bộ Kinh 2.152; Kinh Phật Tự Thuyết 76"
+    },
+    {
+      "position": 488752,
+      "text": "Ở đây, “nhân” không có nghĩa là nguyên nhân, mà là người: “nhân chế định” là sự chế định về các hạng người."
+    },
+    {
+      "position": 492729,
+      "text": "Sự sinh khởi nương vào các duyên."
+    },
+    {
+      "position": 495508,
+      "text": "Tương Ưng Bộ Kinh 2.20"
+    },
+    {
+      "position": 499679,
+      "text": "Tương Ưng Bộ Kinh 5.1090"
+    },
+    {
+      "position": 502689,
+      "text": "Ở đây, “thân hành” là hơi thở vào ra, và “tâm hành” là tưởng và thọ: những gì tạo tác thân và tâm, chấm dứt khi nhập thiền diệt."
+    },
+    {
+      "position": 506420,
+      "text": "Trung Bộ Kinh 1.400; 3.421; Tương Ưng Bộ Kinh 4.60"
+    },
+    {
+      "position": 511173,
+      "text": "Bốn yếu tố vật chất căn bản: đất, nước, lửa và gió."
+    },
+    {
+      "position": 511250,
+      "text": "“Yếu hiệp” có nghĩa là được tính vào: một pháp “được yếu hiệp với” một uẩn, một xứ hay một giới là pháp ấy được tính vào uẩn, xứ hay giới đó; “bất yếu hiệp” là không được tính vào."
+    },
+    {
+      "position": 513482,
+      "text": "Lời của người theo học thuyết của chúng ta (cần xem Chú giải)."
+    },
+    {
+      "position": 513725,
+      "text": "Lời của người theo học thuyết của chúng ta (cần xem Chú giải)."
+    },
+    {
+      "position": 515072,
+      "text": "Những yếu tố sinh khởi cùng với tâm và đi cùng với tâm, như thọ."
+    },
+    {
+      "position": 516898,
+      "text": "Trường Bộ Kinh 1.485"
+    },
+    {
+      "position": 518074,
+      "text": "Giống với câu hỏi của người theo học thuyết khác sẽ được nói ở phần sau, cần tham khảo Chú giải."
+    },
+    {
+      "position": 518859,
+      "text": "Tăng Chi Bộ Kinh 8.32"
+    },
+    {
+      "position": 521424,
+      "text": "Tăng Chi Bộ Kinh 8.39"
+    },
+    {
+      "position": 521768,
+      "text": "Tương Ưng Bộ Kinh 3.362-391, hơi khác một chút."
+    },
+    {
+      "position": 525940,
+      "text": "Tăng Chi Bộ Kinh 4.47"
+    },
+    {
+      "position": 526557,
+      "text": "Tương Ưng Bộ Kinh 1.47"
+    },
+    {
+      "position": 527956,
+      "text": "Tăng Chi Bộ Kinh 4.51"
+    },
+    {
+      "position": 530831,
+      "text": "Tiểu Tụng 7.6; Ngạ Quỷ Sự 19"
+    },
+    {
+      "position": 532230,
+      "text": "Tăng Chi Bộ Kinh 5.31"
+    },
+    {
+      "position": 535276,
+      "text": "Tiểu Tụng 8.9 trong Tiểu Tụng, hơi khác một chút."
+    },
+    {
+      "position": 542629,
+      "text": "“Pháp dị thục nhân” là pháp có thể đem lại dị thục quả."
+    },
+    {
+      "position": 544039,
+      "text": "“Hỗ tương duyên” là cách các pháp làm duyên qua lại cho nhau, cùng nâng đỡ nhau."
+    },
+    {
+      "position": 544668,
+      "text": "Trung Bộ Kinh 1.153"
+    },
+    {
+      "position": 546256,
+      "text": "“Trung hữu” là một sự hiện hữu được cho là có ở giữa lúc chết và lúc tái sinh."
+    },
+    {
+      "position": 551543,
+      "text": "“Vô gián” là không có khoảng cách: “nghiệp vô gián” là nghiệp nặng đến mức chắc chắn cho quả ngay sau khi chết."
+    },
+    {
+      "position": 553445,
+      "text": "Có sự thúc đẩy, do tự mình hay do người khác nhắc bảo."
+    },
+    {
+      "position": 554665,
+      "text": "Kinh Tập 173; Tương Ưng Bộ Kinh 1.30"
+    },
+    {
+      "position": 559427,
+      "text": "Tăng Chi Bộ Kinh 6.63, trong kinh Thấu Triệt."
+    },
+    {
+      "position": 563620,
+      "text": "“Lục nhập” là sáu xứ, tức sáu giác quan: mắt, tai, mũi, lưỡi, thân và ý."
+    },
+    {
+      "position": 570353,
+      "text": "Kinh Phật Thuyết Như Vậy 72; Tăng Chi Bộ Kinh 5.200; Trường Bộ Kinh 3.321"
+    },
+    {
+      "position": 570430,
+      "text": "Kinh Phật Thuyết Như Vậy 72; Tăng Chi Bộ Kinh 5.200; Trường Bộ Kinh 3.321"
+    },
+    {
+      "position": 587235,
+      "text": "Tăng Chi Bộ Kinh 6.63, trong kinh Thấu Triệt."
+    },
+    {
+      "position": 587687,
+      "text": "Tương Ưng Bộ Kinh 2.25; Tăng Chi Bộ Kinh 4.171"
+    },
+    {
+      "position": 588474,
+      "text": "Tăng Chi Bộ Kinh 10.217, nhưng hơi khác một chút."
+    },
+    {
+      "position": 589295,
+      "text": "Trung Bộ Kinh 3.300"
+    },
+    {
+      "position": 598200,
+      "text": "Tăng Chi Bộ Kinh 7.19"
+    },
+    {
+      "position": 602985,
+      "text": "Trung Bộ Kinh 1.6"
+    },
+    {
+      "position": 612914,
+      "text": "Trường Bộ Kinh 3.305, 353"
+    },
+    {
+      "position": 622091,
+      "text": "Tâm chỉ làm công việc của nó: không phải là nghiệp, cũng không phải là quả của nghiệp."
+    },
+    {
+      "position": 629617,
+      "text": "Trung Bộ Kinh 1.349; Tăng Chi Bộ Kinh 4.37"
+    },
+    {
+      "position": 642706,
+      "text": "Đi theo tâm: cùng sinh khởi và cùng diệt với tâm."
+    },
+    {
+      "position": 647033,
+      "text": "Cử động của thân hay lời nói, qua đó ý muốn của mình được người khác biết; “vô biểu tri” là điều không biểu lộ ra như thế."
+    },
+    {
+      "position": 661250,
+      "text": "Có vẻ là câu hỏi của người theo học thuyết của chúng ta."
+    },
+    {
+      "position": 665535,
+      "text": "Ở đây, “sinh tồn” không có nghĩa là sống sót, mà là đã sinh khởi và đang có mặt."
+    },
+    {
+      "position": 666920,
+      "text": "Trường Bộ Kinh 2.166; Tương Ưng Bộ Kinh 5.822; Kinh Phật Tự Thuyết 51"
+    },
+    {
+      "position": 668130,
+      "text": "Tăng Chi Bộ Kinh 4.182"
+    },
+    {
+      "position": 669796,
+      "text": "Trung Bộ Kinh 1.180"
+    },
+    {
+      "position": 669932,
+      "text": "Ở đây, “thành tựu” không có nghĩa là đạt được kết quả tốt, mà là được tạo thành, có thật như một pháp riêng."
+    },
+    {
+      "position": 678275,
+      "text": "Tăng Chi Bộ Kinh 10.217"
+    },
+    {
+      "position": 679837,
+      "text": "Trong Trường Bộ Kinh."
+    },
+    {
+      "position": 686853,
+      "text": "Ở đây, “giới” không phải là yếu tố, mà là giới điều: “học giới” là các điều học, các giới điều mà người tu học và giữ gìn."
+    },
+    {
+      "position": 686955,
+      "text": "Tiểu Phẩm 385; Tăng Chi Bộ Kinh 8.20; Kinh Phật Tự Thuyết 45"
+    },
+    {
+      "position": 689582,
+      "text": "Dấu hiệu câu hỏi của người theo học thuyết khác, phù hợp với Chú giải. Tuy vậy, câu hỏi này dường như nên được hiểu là của người theo học thuyết của chúng ta, và các câu hỏi trước trong phần bàn về ác thú này là của người theo học thuyết khác."
+    },
+    {
+      "position": 689956,
+      "text": "“Người thất sinh” là bậc dự lưu chỉ còn tái sinh nhiều nhất bảy lần."
+    },
+    {
+      "position": 690740,
+      "text": "Ở đây, “người bát kiếp” không phải là người sống tám kiếp, mà là người phải chịu quả khổ suốt một kiếp, như người đã chia rẽ Tăng đoàn."
+    },
+    {
+      "position": 692038,
+      "text": "Đi đến qua không trung (?): đây chính là lời khẳng định của người theo học thuyết khác, như ở dòng thứ chín của Bộ Ngữ Tông 621-623"
+    },
+    {
+      "position": 692085,
+      "text": "Đi đến qua không trung (?): đây chính là lời khẳng định của người theo học thuyết khác, như ở dòng thứ chín của Bộ Ngữ Tông 621-623"
+    },
+    {
+      "position": 692750,
+      "text": "Tiểu Phẩm 354; Tăng Chi Bộ Kinh 10.39; Kinh Phật Thuyết Như Vậy 18"
+    },
+    {
+      "position": 694325,
+      "text": "Ở đây, “sự hối hận” là sự hối tiếc, lo lắng về việc đã làm hay chưa làm."
+    },
+    {
+      "position": 703645,
+      "text": "Tăng Chi Bộ Kinh 4.123"
+    },
+    {
+      "position": 705133,
+      "text": "Trung Bộ Kinh 3.409, trong Kinh Lớn về Sự Diệt Tận Ái."
+    },
+    {
+      "position": 707051,
+      "text": "Đại Phẩm 14; Trường Bộ Kinh 2.400"
+    },
+    {
+      "position": 711420,
+      "text": "Ở đây, “từ” không phải là “từ” trong “từ ngữ” hay “bắt đầu từ”, mà là lòng thương mến, mong cho chúng sinh được an vui."
+    },
+    {
+      "position": 711489,
+      "text": "Niềm vui theo khi thấy người khác được hạnh phúc, thành công."
+    },
+    {
+      "position": 715651,
+      "text": "Tương Ưng Bộ Kinh 1.235"
+    },
+    {
+      "position": 720246,
+      "text": "“Sắc thánh” là lời nói đúng, việc làm đúng và cách sống đúng của bậc thánh (chánh ngữ, chánh nghiệp, chánh mạng), mà một số người cho là thuộc về sắc."
+    },
+    {
+      "position": 720253,
+      "text": "Ở đây, “y sinh” không liên quan đến ngành y, mà có nghĩa là nương vào bốn yếu tố vật chất căn bản (đất, nước, lửa, gió) mà có."
+    },
+    {
+      "position": 721202,
+      "text": "Trung Bộ Kinh 1.347; Tăng Chi Bộ Kinh 11.15"
+    },
+    {
+      "position": 724118,
+      "text": "Ở đây, “phiền toái” không có nghĩa là rắc rối, mà là bị phiền não làm cho nhơ bẩn."
+    },
+    {
+      "position": 729459,
+      "text": "Trong Tăng Chi Bộ Kinh."
+    },
+    {
+      "position": 729738,
+      "text": "Trung Bộ Kinh 2.194"
+    },
+    {
+      "position": 730019,
+      "text": "Trung Bộ Kinh 2.79"
+    },
+    {
+      "position": 730788,
+      "text": "Tương Ưng Bộ Kinh 4.416, nhưng hơi khác một chút."
+    },
+    {
+      "position": 731286,
+      "text": "Tăng Chi Bộ Kinh 1.306"
+    },
+    {
+      "position": 732806,
+      "text": "“Đồng sinh duyên” là cách một pháp làm duyên cho những pháp cùng sinh khởi với nó."
+    },
+    {
+      "position": 733298,
+      "text": "“Quyền duyên” là cách một pháp làm duyên bằng cách làm chủ trong phạm vi của nó, như mắt làm chủ việc thấy."
+    },
+    {
+      "position": 733560,
+      "text": "“Đạo duyên” là cách các yếu tố của con đường, như chánh kiến hay tà kiến, làm duyên bằng cách dẫn các pháp cùng có mặt đi về một hướng."
+    },
+    {
+      "position": 734029,
+      "text": "Ở đây, “thực” không chỉ là thức ăn, mà là những gì nuôi dưỡng: “thực duyên” là cách một pháp làm duyên bằng cách nuôi dưỡng, duy trì pháp khác."
+    },
+    {
+      "position": 735646,
+      "text": "“Trùng dụng duyên” là cách một pháp làm duyên bằng sự lặp đi lặp lại, làm cho pháp sau quen thuộc và mạnh hơn."
+    },
+    {
+      "position": 737683,
+      "text": "Trường Bộ Kinh 2.58, nhưng hơi khác một chút."
+    },
+    {
+      "position": 737913,
+      "text": "“Kỳ gian” là khoảng thời gian: quá khứ, vị lai hay hiện tại."
+    },
+    {
+      "position": 740389,
+      "text": "Tăng Chi Bộ Kinh 3.68; Trường Bộ Kinh 3.305"
+    },
+    {
+      "position": 752586,
+      "text": "Trung Bộ Kinh 2.81"
+    },
+    {
+      "position": 754998,
+      "text": "Kinh Pháp Cú 165"
+    },
+    {
+      "position": 759112,
+      "text": "Trung Bộ Kinh 2.148, trong kinh Ví Dụ Chim Cút."
+    },
+    {
+      "position": 763342,
+      "text": "Kinh Pháp Cú 277-279"
+    },
+    {
+      "position": 763494,
+      "text": "Ở đây, “nhân” không chỉ có nghĩa là nguyên nhân nói chung, mà là gốc rễ của tâm: tham, sân, si, hoặc không tham, không sân, không si."
+    },
+    {
+      "position": 783144,
+      "text": "Trung Bộ Kinh 2.460; Kinh Tập 659"
+    },
+    {
+      "position": 784605,
+      "text": "Cặp câu hỏi này nên đứng trước cặp câu hỏi trước đó."
+    },
+    {
+      "position": 784725,
+      "text": "Cặp câu hỏi này nên đứng trước cặp câu hỏi trước đó."
+    },
+    {
+      "position": 784891,
+      "text": "Tương Ưng Bộ Kinh 3.15"
+    },
+    {
+      "position": 785030,
+      "text": "Tương Ưng Bộ Kinh 3.15"
+    },
+    {
+      "position": 791651,
+      "text": "Nhưng cần xem Đại Phẩm 300"
+    },
+    {
+      "position": 793171,
+      "text": "Trung Bộ Kinh 3.376"
+    },
+    {
+      "position": 793800,
+      "text": "Tương Ưng Bộ Kinh 1.262; Chuyện Thiên Cung 642, 751"
+    },
+    {
+      "position": 794447,
+      "text": "Chuyện Thiên Cung 645, 754"
+    },
+    {
+      "position": 796163,
+      "text": "Chuyện Thiên Cung 1047"
+    },
+    {
+      "position": 799083,
+      "text": "Trung Bộ Kinh 3.381"
+    },
+    {
+      "position": 800876,
+      "text": "Trường Bộ Kinh 2.91"
+    },
+    {
+      "position": 800991,
+      "text": "Tăng Chi Bộ Kinh 4.21"
+    },
+    {
+      "position": 801068,
+      "text": "Trường Bộ Kinh 2.180"
+    },
+    {
+      "position": 801244,
+      "text": "Trường Bộ Kinh 3.11"
+    },
+    {
+      "position": 801566,
+      "text": "Tăng Chi Bộ Kinh 4.36"
+    },
+    {
+      "position": 802945,
+      "text": "Tăng Chi Bộ Kinh 3.33, trong Kinh Xá-lợi-phất."
+    },
+    {
+      "position": 804113,
+      "text": "Tăng Chi Bộ Kinh 3.126"
+    },
+    {
+      "position": 813307,
+      "text": "Tăng Chi Bộ Kinh 2.13; 4.163"
+    },
+    {
+      "position": 813448,
+      "text": "“Thiền hữu gián” là một tầng thiền được cho là có xen vào khoảng giữa hai tầng thiền."
+    },
+    {
+      "position": 816426,
+      "text": "Trường Bộ Kinh 3.305, 353"
+    },
+    {
+      "position": 820278,
+      "text": "Trung Bộ Kinh 1.349; Tăng Chi Bộ Kinh 4.37 (cần xem Chú giải)."
+    },
+    {
+      "position": 826074,
+      "text": "Trung Bộ Kinh 3.69, trong kinh Thích Hợp Với Trạng Thái Bất Động."
+    },
+    {
+      "position": 836259,
+      "text": "Như vậy, này các tỳ-khưu, người (Tăng Chi Bộ Kinh 7.15)."
+    },
+    {
+      "position": 836287,
+      "text": "Tăng Chi Bộ Kinh 7.15"
+    },
+    {
+      "position": 836683,
+      "text": "Tăng Chi Bộ Kinh 7.15"
+    },
+    {
+      "position": 837213,
+      "text": "Tăng Chi Bộ Kinh 7.15"
+    },
+    {
+      "position": 840507,
+      "text": "Trung Bộ Kinh 1.283, ở đó cũng thấy các từ như “dvākāre duviññāpaye”."
+    },
+    {
+      "position": 844720,
+      "text": "Tiểu Phẩm 354; Tăng Chi Bộ Kinh 10.39; Kinh Phật Thuyết Như Vậy 18"
+    },
+    {
+      "position": 847660,
+      "text": "Trung Bộ Kinh 3.250; Tăng Chi Bộ Kinh 3.36"
+    },
+    {
+      "position": 849031,
+      "text": "Trung Bộ Kinh 3.250; Tăng Chi Bộ Kinh 3.36; Ngạ Quỷ Sự 71"
+    },
+    {
+      "position": 850630,
+      "text": "Kinh Pháp Cú 273, trong Kinh Pháp Cú."
+    },
+    {
+      "position": 851736,
+      "text": "“Chi” là yếu tố: “bát chi thánh đạo” là con đường của bậc thánh gồm tám yếu tố."
+    },
+    {
+      "position": 851971,
+      "text": "Trung Bộ Kinh 3.431"
+    },
+    {
+      "position": 852860,
+      "text": "Trường Bộ Kinh 2.214"
+    },
+    {
+      "position": 854533,
+      "text": "Đại Phẩm 15; Tương Ưng Bộ Kinh 5.1081; Phân Tích Đạo 2.30"
+    },
+    {
+      "position": 860831,
+      "text": "Các tội bị trục xuất 621; Đại Phẩm 271"
+    },
+    {
+      "position": 861370,
+      "text": "“Nhất thiết chủng trí” là trí biết tất cả mọi điều, trí của một vị Phật toàn giác."
+    },
+    {
+      "position": 863110,
+      "text": "Bộ Pháp Tụ, Mẫu đề tam đề 15"
+    },
+    {
+      "position": 870978,
+      "text": "Trường Bộ Kinh 2.219"
+    },
+    {
+      "position": 871451,
+      "text": "“Thu thúc môn quyền” là canh giữ các cửa giác quan: khi thấy, nghe, ngửi, nếm, chạm hay nghĩ, không để tâm chạy theo đối tượng mà sinh tham ác hay ưu."
+    },
+    {
+      "position": 871464,
+      "text": "Biết vừa đủ trong việc ăn uống."
+    },
+    {
+      "position": 874920,
+      "text": "Tăng Chi Bộ Kinh 8.40"
+    },
+    {
+      "position": 876005,
+      "text": "Tăng Chi Bộ Kinh 8.40"
+    },
+    {
+      "position": 878761,
+      "text": "Trung Bộ Kinh 1.306"
+    },
+    {
+      "position": 879402,
+      "text": "Trung Bộ Kinh 1.306"
+    },
+    {
+      "position": 884440,
+      "text": "Khổ hạnh cầu bất tử (Tương Ưng Bộ Kinh 1.137)."
+    },
+    {
+      "position": 886844,
+      "text": "Tương Ưng Bộ Kinh 3.15"
+    }
+  ]
+}

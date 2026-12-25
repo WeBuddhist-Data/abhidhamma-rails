@@ -1,0 +1,4783 @@
+{
+  "sections": [
+    {
+      "title": {
+        "vi": "Tạng Vi Diệu Pháp"
+      },
+      "span": {
+        "start": 53,
+        "end": 884168
+      },
+      "subsections": [
+        {
+          "title": {
+            "vi": "Bộ Ngữ Tông"
+          },
+          "span": {
+            "start": 53,
+            "end": 884168
+          },
+          "subsections": [
+            {
+              "title": {
+                "vi": "Bàn về người"
+              },
+              "span": {
+                "start": 53,
+                "end": 118263
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Chân thể thuần túy"
+                  },
+                  "span": {
+                    "start": 53,
+                    "end": 5995
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Thuận tùng và đối lập"
+                      },
+                      "span": {
+                        "start": 53,
+                        "end": 5995
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chân thể thuần túy"
+                  },
+                  "span": {
+                    "start": 5995,
+                    "end": 11957
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Đối lập và thuận tùng"
+                      },
+                      "span": {
+                        "start": 5995,
+                        "end": 11957
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(a) Chân thể xét theo nơi chốn"
+                  },
+                  "span": {
+                    "start": 11957,
+                    "end": 12798
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Thuận tùng và đối lập"
+                      },
+                      "span": {
+                        "start": 11957,
+                        "end": 12798
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(a) Chân thể xét theo thời gian"
+                  },
+                  "span": {
+                    "start": 12798,
+                    "end": 13649
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Thuận tùng và đối lập"
+                      },
+                      "span": {
+                        "start": 12798,
+                        "end": 13649
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(a) Chân thể xét theo các bộ phận"
+                  },
+                  "span": {
+                    "start": 13649,
+                    "end": 14511
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Thuận tùng và đối lập"
+                      },
+                      "span": {
+                        "start": 13649,
+                        "end": 14511
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(b) Chân thể xét theo nơi chốn"
+                  },
+                  "span": {
+                    "start": 14511,
+                    "end": 15414
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Đối lập và thuận tùng"
+                      },
+                      "span": {
+                        "start": 14511,
+                        "end": 15414
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(b) Chân thể xét theo thời gian"
+                  },
+                  "span": {
+                    "start": 15414,
+                    "end": 16326
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Đối lập và thuận tùng"
+                      },
+                      "span": {
+                        "start": 15414,
+                        "end": 16326
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "(b) Chân thể xét theo các bộ phận"
+                  },
+                  "span": {
+                    "start": 16326,
+                    "end": 17249
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "Đối lập và thuận tùng"
+                      },
+                      "span": {
+                        "start": 16326,
+                        "end": 17249
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Sự đối chiếu thuần túy"
+                  },
+                  "span": {
+                    "start": 17249,
+                    "end": 25768
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Sự đối chiếu bằng phép so sánh"
+                  },
+                  "span": {
+                    "start": 25768,
+                    "end": 38765
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Sự đối chiếu theo phương pháp bốn cách"
+                  },
+                  "span": {
+                    "start": 38765,
+                    "end": 45620
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về lập luận dựa trên đặc tính"
+                  },
+                  "span": {
+                    "start": 45620,
+                    "end": 46238
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Sự làm sáng tỏ từ ngữ"
+                  },
+                  "span": {
+                    "start": 46238,
+                    "end": 47982
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về chế định"
+                  },
+                  "span": {
+                    "start": 47982,
+                    "end": 53140
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về thú hướng"
+                  },
+                  "span": {
+                    "start": 53140,
+                    "end": 63561
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về chế định phụ thuộc"
+                  },
+                  "span": {
+                    "start": 63561,
+                    "end": 79118
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về việc làm của con người"
+                  },
+                  "span": {
+                    "start": 79118,
+                    "end": 95953
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về các loại hiểu biết trực tiếp"
+                  },
+                  "span": {
+                    "start": 95953,
+                    "end": 97257
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "15-18. Chất vấn về người thân và các mục khác"
+                  },
+                  "span": {
+                    "start": 97257,
+                    "end": 99427
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về sự thấu triệt"
+                  },
+                  "span": {
+                    "start": 99427,
+                    "end": 101434
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về Tăng đoàn"
+                  },
+                  "span": {
+                    "start": 101434,
+                    "end": 102232
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chất vấn về những gì cùng bản chất với chân thể"
+                  },
+                  "span": {
+                    "start": 102232,
+                    "end": 118263
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về thối thất"
+              },
+              "span": {
+                "start": 118263,
+                "end": 158641
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Thối thất xét theo lập luận dựa trên học thuyết"
+                  },
+                  "span": {
+                    "start": 118263,
+                    "end": 119902
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Thối thất xét theo sự đối chiếu với các bậc thánh"
+                  },
+                  "span": {
+                    "start": 119902,
+                    "end": 152822
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Thối thất xét theo chứng cứ từ kinh"
+                  },
+                  "span": {
+                    "start": 152822,
+                    "end": 158641
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về phạm hạnh"
+              },
+              "span": {
+                "start": 158641,
+                "end": 184573
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Bàn về phạm hạnh thuần túy"
+                  },
+                  "span": {
+                    "start": 158641,
+                    "end": 170487
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về phạm hạnh xét theo sự đối chiếu"
+                  },
+                  "span": {
+                    "start": 170487,
+                    "end": 174480
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về từng phần"
+                  },
+                  "span": {
+                    "start": 174480,
+                    "end": 184573
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về sự đoạn trừ"
+              },
+              "span": {
+                "start": 184573,
+                "end": 192615
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Bàn về việc không dẫn kinh"
+                  },
+                  "span": {
+                    "start": 184573,
+                    "end": 189745
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về việc dẫn kinh"
+                  },
+                  "span": {
+                    "start": 189745,
+                    "end": 192615
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về việc tất cả đều tồn tại"
+              },
+              "span": {
+                "start": 192615,
+                "end": 235460
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Lập luận dựa trên học thuyết"
+                  },
+                  "span": {
+                    "start": 192615,
+                    "end": 193561
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Sự đối chiếu theo thời gian"
+                  },
+                  "span": {
+                    "start": 193561,
+                    "end": 206523
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Sự làm sáng tỏ từ ngữ"
+                  },
+                  "span": {
+                    "start": 206523,
+                    "end": 208224
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về nhãn quá khứ, sắc và các mục khác"
+                  },
+                  "span": {
+                    "start": 208224,
+                    "end": 212576
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về trí quá khứ và các mục khác"
+                  },
+                  "span": {
+                    "start": 212576,
+                    "end": 214868
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về bậc A-la-hán và các mục khác"
+                  },
+                  "span": {
+                    "start": 214868,
+                    "end": 221240
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về bàn tay quá khứ và các mục khác"
+                  },
+                  "span": {
+                    "start": 221240,
+                    "end": 222867
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về sự gộp chung các uẩn quá khứ và các mục khác"
+                  },
+                  "span": {
+                    "start": 222867,
+                    "end": 224673
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về câu lọc"
+                  },
+                  "span": {
+                    "start": 224673,
+                    "end": 228429
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chứng cứ từ kinh"
+                  },
+                  "span": {
+                    "start": 228429,
+                    "end": 235460
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về các uẩn quá khứ và các mục khác"
+              },
+              "span": {
+                "start": 235460,
+                "end": 243492
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Chứng cứ không từ kinh"
+                  },
+                  "span": {
+                    "start": 235460,
+                    "end": 242443
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chứng cứ từ kinh"
+                  },
+                  "span": {
+                    "start": 242443,
+                    "end": 243492
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về việc một số tồn tại"
+              },
+              "span": {
+                "start": 243492,
+                "end": 250206
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "Bàn về một số trong quá khứ và các mục khác"
+                  },
+                  "span": {
+                    "start": 243492,
+                    "end": 247471
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Bàn về một số trong tương lai và các mục khác"
+                  },
+                  "span": {
+                    "start": 247471,
+                    "end": 250206
+                  }
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Bàn về niệm xứ"
+              },
+              "span": {
+                "start": 250206,
+                "end": 255829
+              }
+            },
+            {
+              "title": {
+                "vi": "Bàn về việc tồn tại theo cách như vậy"
+              },
+              "span": {
+                "start": 255829,
+                "end": 263986
+              }
+            },
+            {
+              "title": {
+                "vi": "Chương thứ hai"
+              },
+              "span": {
+                "start": 263986,
+                "end": 363975
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(10) 1. Bàn về việc người khác đưa đến"
+                  },
+                  "span": {
+                    "start": 263986,
+                    "end": 279247
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 279247,
+                    "end": 292035
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(11) 2. Bàn về vô tri"
+                      },
+                      "span": {
+                        "start": 279247,
+                        "end": 292035
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 292035,
+                    "end": 292035
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "(12) 3. Bàn về nghi"
+                  },
+                  "span": {
+                    "start": 292035,
+                    "end": 301975
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 301975,
+                    "end": 314090
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(13) 4. Bàn về việc được người khác giảng giải"
+                      },
+                      "span": {
+                        "start": 301975,
+                        "end": 314090
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 314090,
+                    "end": 326687
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(14) 5. Bàn về sự phát ra lời nói"
+                      },
+                      "span": {
+                        "start": 314090,
+                        "end": 326687
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 326687,
+                    "end": 327313
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(15) 6. Bàn về việc nêu lên khổ"
+                      },
+                      "span": {
+                        "start": 326687,
+                        "end": 327313
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 327313,
+                    "end": 334067
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(16) 7. Bàn về sự duy trì của tâm"
+                      },
+                      "span": {
+                        "start": 327313,
+                        "end": 334067
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 334067,
+                    "end": 341582
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(17) 8. Bàn về tro nóng"
+                      },
+                      "span": {
+                        "start": 334067,
+                        "end": 341582
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 341582,
+                    "end": 354902
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(18) 9. Bàn về sự thấu hiểu tuần tự"
+                      },
+                      "span": {
+                        "start": 341582,
+                        "end": 354902
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 354902,
+                    "end": 361733
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(19) 10. Bàn về lời nói"
+                      },
+                      "span": {
+                        "start": 354902,
+                        "end": 361733
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai"
+                  },
+                  "span": {
+                    "start": 361733,
+                    "end": 363975
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(20) 11. Bàn về diệt"
+                      },
+                      "span": {
+                        "start": 361733,
+                        "end": 363975
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ ba"
+              },
+              "span": {
+                "start": 363975,
+                "end": 418438
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(21) 1. Bàn về lực"
+                  },
+                  "span": {
+                    "start": 363975,
+                    "end": 370802
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 370802,
+                    "end": 379085
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(22) 2. Bàn về việc là thánh"
+                      },
+                      "span": {
+                        "start": 370802,
+                        "end": 379085
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 379085,
+                    "end": 382590
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(23) 3. Bàn về giải thoát"
+                      },
+                      "span": {
+                        "start": 379085,
+                        "end": 382590
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 382590,
+                    "end": 386582
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(24) 4. Bàn về cái đang được giải thoát"
+                      },
+                      "span": {
+                        "start": 382590,
+                        "end": 386582
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 386582,
+                    "end": 391526
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(25) 5. Bàn về người thứ tám"
+                      },
+                      "span": {
+                        "start": 386582,
+                        "end": 391526
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 391526,
+                    "end": 396761
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(26) 6. Bàn về các quyền của người thứ tám"
+                      },
+                      "span": {
+                        "start": 391526,
+                        "end": 396761
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 396761,
+                    "end": 399652
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(27) 7. Bàn về thiên nhãn"
+                      },
+                      "span": {
+                        "start": 396761,
+                        "end": 399652
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 399652,
+                    "end": 401606
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(28) 8. Bàn về thiên nhĩ"
+                      },
+                      "span": {
+                        "start": 399652,
+                        "end": 401606
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 401606,
+                    "end": 404353
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(29) 9. Bàn về tùy nghiệp thông"
+                      },
+                      "span": {
+                        "start": 401606,
+                        "end": 404353
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 404353,
+                    "end": 408305
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(30) 10. Bàn về sự thu thúc"
+                      },
+                      "span": {
+                        "start": 404353,
+                        "end": 408305
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 408305,
+                    "end": 412682
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(31) 11. Bàn về sự không có tưởng"
+                      },
+                      "span": {
+                        "start": 408305,
+                        "end": 412682
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ ba"
+                  },
+                  "span": {
+                    "start": 412682,
+                    "end": 418438
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(32) 12. Bàn về phi tưởng phi phi tưởng xứ"
+                      },
+                      "span": {
+                        "start": 412682,
+                        "end": 418438
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ tư"
+              },
+              "span": {
+                "start": 418438,
+                "end": 466299
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(33) 1. Bàn về việc cư sĩ có thể là bậc A-la-hán"
+                  },
+                  "span": {
+                    "start": 418438,
+                    "end": 421089
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 421089,
+                    "end": 424613
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(34) 2. Bàn về sự tái sinh"
+                      },
+                      "span": {
+                        "start": 421089,
+                        "end": 424613
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 424613,
+                    "end": 429235
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(35) 3. Bàn về những gì phi cảnh lậu"
+                      },
+                      "span": {
+                        "start": 424613,
+                        "end": 429235
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 429235,
+                    "end": 436482
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(36) 4. Bàn về sự thành tựu"
+                      },
+                      "span": {
+                        "start": 429235,
+                        "end": 436482
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 436482,
+                    "end": 437452
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(37) 5. Bàn về sự hiệp với xả"
+                      },
+                      "span": {
+                        "start": 436482,
+                        "end": 437452
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 437452,
+                    "end": 441479
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(38) 6. Bàn về bậc giác ngộ nhờ sự giác ngộ"
+                      },
+                      "span": {
+                        "start": 437452,
+                        "end": 441479
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 441479,
+                    "end": 446234
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(39) 7. Bàn về các tướng hảo"
+                      },
+                      "span": {
+                        "start": 441479,
+                        "end": 446234
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 446234,
+                    "end": 452698
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(40) 8. Bàn về việc bước vào quyết định"
+                      },
+                      "span": {
+                        "start": 446234,
+                        "end": 452698
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 452698,
+                    "end": 463274
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(41) 9. Bàn thêm về sự thành tựu"
+                      },
+                      "span": {
+                        "start": 452698,
+                        "end": 463274
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tư"
+                  },
+                  "span": {
+                    "start": 463274,
+                    "end": 466299
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(42) 10. Bàn về sự đoạn trừ tất cả các kiết sử"
+                      },
+                      "span": {
+                        "start": 463274,
+                        "end": 466299
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ năm"
+              },
+              "span": {
+                "start": 466299,
+                "end": 487345
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(43) 1. Bàn về giải thoát"
+                  },
+                  "span": {
+                    "start": 466299,
+                    "end": 469779
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 469779,
+                    "end": 472077
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(44) 2. Bàn về trí vô học"
+                      },
+                      "span": {
+                        "start": 469779,
+                        "end": 472077
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 472077,
+                    "end": 475525
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(45) 3. Bàn về huyễn biến"
+                      },
+                      "span": {
+                        "start": 472077,
+                        "end": 475525
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 475525,
+                    "end": 478125
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(46) 4. Bàn về quyết định"
+                      },
+                      "span": {
+                        "start": 475525,
+                        "end": 478125
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 478125,
+                    "end": 479616
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(47) 5. Bàn về vô ngại giải"
+                      },
+                      "span": {
+                        "start": 478125,
+                        "end": 479616
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 479616,
+                    "end": 480573
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(48) 6. Bàn về tục trí"
+                      },
+                      "span": {
+                        "start": 479616,
+                        "end": 480573
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 480573,
+                    "end": 482745
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(49) 7. Bàn về tâm làm cảnh"
+                      },
+                      "span": {
+                        "start": 480573,
+                        "end": 482745
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 482745,
+                    "end": 484037
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(50) 8. Bàn về trí về vị lai"
+                      },
+                      "span": {
+                        "start": 482745,
+                        "end": 484037
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 484037,
+                    "end": 485629
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(51) 9. Bàn về hiện tại"
+                      },
+                      "span": {
+                        "start": 484037,
+                        "end": 485629
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ năm"
+                  },
+                  "span": {
+                    "start": 485629,
+                    "end": 487345
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(52) 10. Bàn về trí về quả"
+                      },
+                      "span": {
+                        "start": 485629,
+                        "end": 487345
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ sáu"
+              },
+              "span": {
+                "start": 487345,
+                "end": 508466
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(53) 1. Bàn về quyết định"
+                  },
+                  "span": {
+                    "start": 487345,
+                    "end": 490082
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 490082,
+                    "end": 494164
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(54) 2. Bàn về duyên khởi"
+                      },
+                      "span": {
+                        "start": 490082,
+                        "end": 494164
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 494164,
+                    "end": 497097
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(55) 3. Bàn về các đế"
+                      },
+                      "span": {
+                        "start": 494164,
+                        "end": 497097
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 497097,
+                    "end": 498887
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(56) 4. Bàn về các vô sắc"
+                      },
+                      "span": {
+                        "start": 497097,
+                        "end": 498887
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 498887,
+                    "end": 501123
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(57) 5. Bàn về nhập thiền diệt"
+                      },
+                      "span": {
+                        "start": 498887,
+                        "end": 501123
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 501123,
+                    "end": 503117
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(58) 6. Bàn về không gian"
+                      },
+                      "span": {
+                        "start": 501123,
+                        "end": 503117
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 503117,
+                    "end": 504288
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(59) 7. Bàn về việc không gian hữu kiến"
+                      },
+                      "span": {
+                        "start": 503117,
+                        "end": 504288
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 504288,
+                    "end": 506003
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(60) 8. Bàn về việc địa giới hữu kiến và các mục khác"
+                      },
+                      "span": {
+                        "start": 504288,
+                        "end": 506003
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 506003,
+                    "end": 507020
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(61) 9. Bàn về việc nhãn quyền hữu kiến và các mục khác"
+                      },
+                      "span": {
+                        "start": 506003,
+                        "end": 507020
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ sáu"
+                  },
+                  "span": {
+                    "start": 507020,
+                    "end": 508466
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(62) 10. Bàn về việc thân nghiệp hữu kiến"
+                      },
+                      "span": {
+                        "start": 507020,
+                        "end": 508466
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ bảy"
+              },
+              "span": {
+                "start": 508466,
+                "end": 541591
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(63) 1. Bàn về những gì được yếu hiệp"
+                  },
+                  "span": {
+                    "start": 508466,
+                    "end": 511007
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 511007,
+                    "end": 512264
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(64) 2. Bàn về những gì tương ưng"
+                      },
+                      "span": {
+                        "start": 511007,
+                        "end": 512264
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 512264,
+                    "end": 514215
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(65) 3. Bàn về tâm sở"
+                      },
+                      "span": {
+                        "start": 512264,
+                        "end": 514215
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 514215,
+                    "end": 519979
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(66) 4. Bàn về sự bố thí"
+                      },
+                      "span": {
+                        "start": 514215,
+                        "end": 519979
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 519979,
+                    "end": 526248
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(67) 5. Bàn về phước phát sinh từ sự thọ hưởng"
+                      },
+                      "span": {
+                        "start": 519979,
+                        "end": 526248
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 526248,
+                    "end": 529536
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(68) 6. Bàn về những gì được cho từ đây"
+                      },
+                      "span": {
+                        "start": 526248,
+                        "end": 529536
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 529536,
+                    "end": 533936
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(69) 7. Bàn về việc đất là dị thục quả"
+                      },
+                      "span": {
+                        "start": 529536,
+                        "end": 533936
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 533936,
+                    "end": 536752
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(70) 8. Bàn về việc lão tử là quả"
+                      },
+                      "span": {
+                        "start": 533936,
+                        "end": 536752
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 536752,
+                    "end": 539683
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(71) 9. Bàn về quả của các pháp thánh"
+                      },
+                      "span": {
+                        "start": 536752,
+                        "end": 539683
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ bảy"
+                  },
+                  "span": {
+                    "start": 539683,
+                    "end": 541591
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(72) 10. Bàn về việc quả là pháp dị thục nhân"
+                      },
+                      "span": {
+                        "start": 539683,
+                        "end": 541591
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ tám"
+              },
+              "span": {
+                "start": 541591,
+                "end": 592908
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(73) 1. Bàn về sáu thú hướng"
+                  },
+                  "span": {
+                    "start": 541591,
+                    "end": 543308
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 543308,
+                    "end": 550546
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(74) 2. Bàn về trung hữu"
+                      },
+                      "span": {
+                        "start": 543308,
+                        "end": 550546
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 550546,
+                    "end": 554673
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(75) 3. Bàn về các loại dục lạc"
+                      },
+                      "span": {
+                        "start": 550546,
+                        "end": 554673
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 554673,
+                    "end": 556556
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(76) 4. Bàn về các dục lạc"
+                      },
+                      "span": {
+                        "start": 554673,
+                        "end": 556556
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 556556,
+                    "end": 558318
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(77) 5. Bàn về sắc giới"
+                      },
+                      "span": {
+                        "start": 556556,
+                        "end": 558318
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 558318,
+                    "end": 560540
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(78) 6. Bàn về vô sắc giới"
+                      },
+                      "span": {
+                        "start": 558318,
+                        "end": 560540
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 560540,
+                    "end": 564927
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(79) 7. Bàn về các xứ ở sắc giới"
+                      },
+                      "span": {
+                        "start": 560540,
+                        "end": 564927
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 564927,
+                    "end": 567830
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(80) 8. Bàn về sắc trong vô sắc giới"
+                      },
+                      "span": {
+                        "start": 564927,
+                        "end": 567830
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 567830,
+                    "end": 586200
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(81) 9. Bàn về việc sắc là nghiệp"
+                      },
+                      "span": {
+                        "start": 567830,
+                        "end": 586200
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 586200,
+                    "end": 590910
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(82) 10. Bàn về mạng quyền"
+                      },
+                      "span": {
+                        "start": 586200,
+                        "end": 590910
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ tám"
+                  },
+                  "span": {
+                    "start": 590910,
+                    "end": 592908
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(83) 11. Bàn về nghiệp làm nhân"
+                      },
+                      "span": {
+                        "start": 590910,
+                        "end": 592908
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ chín"
+              },
+              "span": {
+                "start": 592908,
+                "end": 618618
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(84) 1. Bàn về người thấy lợi ích"
+                  },
+                  "span": {
+                    "start": 592908,
+                    "end": 595082
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 595082,
+                    "end": 599824
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(85) 2. Bàn về điều bất tử làm cảnh"
+                      },
+                      "span": {
+                        "start": 595082,
+                        "end": 599824
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 599824,
+                    "end": 601250
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(86) 3. Bàn về việc sắc hữu cảnh"
+                      },
+                      "span": {
+                        "start": 599824,
+                        "end": 601250
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 601250,
+                    "end": 604427
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(87) 4. Bàn về việc các tùy miên vô cảnh"
+                      },
+                      "span": {
+                        "start": 601250,
+                        "end": 604427
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 604427,
+                    "end": 606098
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(88) 5. Bàn về việc trí vô cảnh"
+                      },
+                      "span": {
+                        "start": 604427,
+                        "end": 606098
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 606098,
+                    "end": 608650
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(89) 6. Bàn về cảnh quá khứ và tương lai"
+                      },
+                      "span": {
+                        "start": 606098,
+                        "end": 608650
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 608650,
+                    "end": 609792
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(90) 7. Bàn về điều có tầm đi theo"
+                      },
+                      "span": {
+                        "start": 608650,
+                        "end": 609792
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 609792,
+                    "end": 611002
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(91) 8. Bàn về thanh lan tỏa của tầm"
+                      },
+                      "span": {
+                        "start": 609792,
+                        "end": 611002
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 611002,
+                    "end": 613377
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(92) 9. Bàn về việc lời nói không tùy theo tâm"
+                      },
+                      "span": {
+                        "start": 611002,
+                        "end": 613377
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 613377,
+                    "end": 615560
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(93) 10. Bàn về việc thân nghiệp không tùy theo tâm"
+                      },
+                      "span": {
+                        "start": 613377,
+                        "end": 615560
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ chín"
+                  },
+                  "span": {
+                    "start": 615560,
+                    "end": 618618
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(94) 11. Bàn về sự hiệp với quá khứ và tương lai"
+                      },
+                      "span": {
+                        "start": 615560,
+                        "end": 618618
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười"
+              },
+              "span": {
+                "start": 618618,
+                "end": 646998
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(95) 1. Bàn về diệt"
+                  },
+                  "span": {
+                    "start": 618618,
+                    "end": 619951
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 619951,
+                    "end": 622859
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(96) 2. Bàn về việc sắc là đạo"
+                      },
+                      "span": {
+                        "start": 619951,
+                        "end": 622859
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 622859,
+                    "end": 626322
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(97) 3. Bàn về đạo của người có được năm loại thức"
+                      },
+                      "span": {
+                        "start": 622859,
+                        "end": 626322
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 626322,
+                    "end": 629668
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(98) 4. Bàn về việc năm loại thức vừa là thiện vừa là bất thiện"
+                      },
+                      "span": {
+                        "start": 626322,
+                        "end": 629668
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 629668,
+                    "end": 632642
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(99) 5. Bàn về việc có sự chú hướng"
+                      },
+                      "span": {
+                        "start": 629668,
+                        "end": 632642
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 632642,
+                    "end": 635254
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(100) 6. Bàn về hai giới"
+                      },
+                      "span": {
+                        "start": 632642,
+                        "end": 635254
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 635254,
+                    "end": 639137
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(101) 7. Bàn về việc giới không phải là tâm sở"
+                      },
+                      "span": {
+                        "start": 635254,
+                        "end": 639137
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 639137,
+                    "end": 641280
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(102) 8. Bàn về việc giới không tùng tâm thông lưu"
+                      },
+                      "span": {
+                        "start": 639137,
+                        "end": 641280
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 641280,
+                    "end": 643461
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(103) 9. Bàn về sự thọ trì làm nguyên nhân"
+                      },
+                      "span": {
+                        "start": 641280,
+                        "end": 643461
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 643461,
+                    "end": 644547
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(104) 10. Bàn về việc biểu tri là giới"
+                      },
+                      "span": {
+                        "start": 643461,
+                        "end": 644547
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười"
+                  },
+                  "span": {
+                    "start": 644547,
+                    "end": 646998
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(105) 11. Bàn về việc vô biểu tri là sự phạm giới"
+                      },
+                      "span": {
+                        "start": 644547,
+                        "end": 646998
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười một"
+              },
+              "span": {
+                "start": 646998,
+                "end": 669838
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(106-108) 1-3. Cả ba phần bàn về các tùy miên"
+                  },
+                  "span": {
+                    "start": 646998,
+                    "end": 654604
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 654604,
+                    "end": 655801
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(109) 4. Bàn về trí"
+                      },
+                      "span": {
+                        "start": 654604,
+                        "end": 655801
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 655801,
+                    "end": 657783
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(110) 5. Bàn về việc trí bất tương ưng với tâm"
+                      },
+                      "span": {
+                        "start": 655801,
+                        "end": 657783
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 657783,
+                    "end": 660464
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(111) 6. Bàn về “đây là khổ”"
+                      },
+                      "span": {
+                        "start": 657783,
+                        "end": 660464
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 660464,
+                    "end": 664616
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(112) 7. Bàn về thần thông lực"
+                      },
+                      "span": {
+                        "start": 660464,
+                        "end": 664616
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 664616,
+                    "end": 666215
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(113) 8. Bàn về định"
+                      },
+                      "span": {
+                        "start": 664616,
+                        "end": 666215
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 666215,
+                    "end": 667412
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(114) 9. Bàn về pháp trụ"
+                      },
+                      "span": {
+                        "start": 666215,
+                        "end": 667412
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười một"
+                  },
+                  "span": {
+                    "start": 667412,
+                    "end": 669838
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(115) 10. Bàn về tính vô thường"
+                      },
+                      "span": {
+                        "start": 667412,
+                        "end": 669838
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười hai"
+              },
+              "span": {
+                "start": 669838,
+                "end": 686917
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(116) 1. Bàn về việc sự thu thúc là nghiệp"
+                  },
+                  "span": {
+                    "start": 669838,
+                    "end": 672441
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 672441,
+                    "end": 674652
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(117) 2. Bàn về nghiệp"
+                      },
+                      "span": {
+                        "start": 672441,
+                        "end": 674652
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 674652,
+                    "end": 676202
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(118) 3. Bàn về việc thanh là quả"
+                      },
+                      "span": {
+                        "start": 674652,
+                        "end": 676202
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 676202,
+                    "end": 678236
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(119) 4. Bàn về lục nhập"
+                      },
+                      "span": {
+                        "start": 676202,
+                        "end": 678236
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 678236,
+                    "end": 680858
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(120) 5. Bàn về người thất lai"
+                      },
+                      "span": {
+                        "start": 678236,
+                        "end": 680858
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 680858,
+                    "end": 681160
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(121) 6. Bàn về người gia gia"
+                      },
+                      "span": {
+                        "start": 680858,
+                        "end": 681160
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 681160,
+                    "end": 681483
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(122) 7. Bàn về người nhất chủng"
+                      },
+                      "span": {
+                        "start": 681160,
+                        "end": 681483
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 681483,
+                    "end": 683361
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(123) 8. Bàn về việc tước đoạt mạng sống"
+                      },
+                      "span": {
+                        "start": 681483,
+                        "end": 683361
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 683361,
+                    "end": 686112
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(124) 9. Bàn về ác thú"
+                      },
+                      "span": {
+                        "start": 683361,
+                        "end": 686112
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười hai"
+                  },
+                  "span": {
+                    "start": 686112,
+                    "end": 686917
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(125) 10. Bàn về người thất sinh"
+                      },
+                      "span": {
+                        "start": 686112,
+                        "end": 686917
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười ba"
+              },
+              "span": {
+                "start": 686917,
+                "end": 706042
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(126) 1. Bàn về người bát kiếp"
+                  },
+                  "span": {
+                    "start": 686917,
+                    "end": 689074
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 689074,
+                    "end": 690119
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(127) 2. Bàn về sự có được điều thiện"
+                      },
+                      "span": {
+                        "start": 689074,
+                        "end": 690119
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 690119,
+                    "end": 692364
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(128) 3. Bàn về người đã khởi xướng nghiệp vô gián"
+                      },
+                      "span": {
+                        "start": 690119,
+                        "end": 692364
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 692364,
+                    "end": 693386
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(129) 4. Bàn về quyết định của người nhất định"
+                      },
+                      "span": {
+                        "start": 692364,
+                        "end": 693386
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 693386,
+                    "end": 695560
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(130) 5. Bàn về người bị các cái che lấp"
+                      },
+                      "span": {
+                        "start": 693386,
+                        "end": 695560
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 695560,
+                    "end": 697589
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(131) 6. Bàn về người đang đối diện với các kiết sử"
+                      },
+                      "span": {
+                        "start": 695560,
+                        "end": 697589
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 697589,
+                    "end": 699965
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(132) 7. Bàn về việc người đang nhập thiền thỏa thích"
+                      },
+                      "span": {
+                        "start": 697589,
+                        "end": 699965
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 699965,
+                    "end": 701413
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(133) 8. Bàn về ái đối với điều không khoan khoái"
+                      },
+                      "span": {
+                        "start": 699965,
+                        "end": 701413
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 701413,
+                    "end": 703472
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(134) 9. Bàn về việc pháp ái là vô ký"
+                      },
+                      "span": {
+                        "start": 701413,
+                        "end": 703472
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười ba"
+                  },
+                  "span": {
+                    "start": 703472,
+                    "end": 706042
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(135) 10. Bàn về việc pháp ái không phải là khổ tập"
+                      },
+                      "span": {
+                        "start": 703472,
+                        "end": 706042
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười bốn"
+              },
+              "span": {
+                "start": 706042,
+                "end": 728304
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(136) 1. Bàn về sự nối kết giữa thiện và bất thiện"
+                  },
+                  "span": {
+                    "start": 706042,
+                    "end": 709944
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 709944,
+                    "end": 711900
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(137) 2. Bàn về sự sinh khởi của lục nhập"
+                      },
+                      "span": {
+                        "start": 709944,
+                        "end": 711900
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 711900,
+                    "end": 716274
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(138) 3. Bàn về vô gián duyên"
+                      },
+                      "span": {
+                        "start": 711900,
+                        "end": 716274
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 716274,
+                    "end": 717360
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(139) 4. Bàn về sắc thánh"
+                      },
+                      "span": {
+                        "start": 716274,
+                        "end": 717360
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 717360,
+                    "end": 719879
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(140) 5. Bàn về việc tùy miên là khác"
+                      },
+                      "span": {
+                        "start": 717360,
+                        "end": 719879
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 719879,
+                    "end": 720457
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(141) 6. Bàn về việc triền bất tương ưng với tâm"
+                      },
+                      "span": {
+                        "start": 719879,
+                        "end": 720457
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 720457,
+                    "end": 724418
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(142) 7. Bàn về điều nằm trong"
+                      },
+                      "span": {
+                        "start": 720457,
+                        "end": 724418
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 724418,
+                    "end": 727379
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(143) 8. Bàn về điều vô ký"
+                      },
+                      "span": {
+                        "start": 724418,
+                        "end": 727379
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bốn"
+                  },
+                  "span": {
+                    "start": 727379,
+                    "end": 728304
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(144) 9. Bàn về điều bất liên quan luân hồi"
+                      },
+                      "span": {
+                        "start": 727379,
+                        "end": 728304
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười lăm"
+              },
+              "span": {
+                "start": 728304,
+                "end": 749119
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(145) 1. Bàn về tính chất làm duyên"
+                  },
+                  "span": {
+                    "start": 728304,
+                    "end": 732705
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 732705,
+                    "end": 733840
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(146) 2. Bàn về hỗ tương duyên"
+                      },
+                      "span": {
+                        "start": 732705,
+                        "end": 733840
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 733840,
+                    "end": 736418
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(147) 3. Bàn về kỳ gian"
+                      },
+                      "span": {
+                        "start": 733840,
+                        "end": 736418
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 736418,
+                    "end": 737298
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(148) 4. Bàn về sát-na, chốc lát và thời khắc"
+                      },
+                      "span": {
+                        "start": 736418,
+                        "end": 737298
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 737298,
+                    "end": 737663
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(149) 5. Bàn về lậu"
+                      },
+                      "span": {
+                        "start": 737298,
+                        "end": 737663
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 737663,
+                    "end": 738657
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(150) 6. Bàn về lão tử"
+                      },
+                      "span": {
+                        "start": 737663,
+                        "end": 738657
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 738657,
+                    "end": 738976
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(151) 7. Bàn về thọ tưởng"
+                      },
+                      "span": {
+                        "start": 738657,
+                        "end": 738976
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 738976,
+                    "end": 739497
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(152) 8. Bàn lần thứ hai về thọ tưởng"
+                      },
+                      "span": {
+                        "start": 738976,
+                        "end": 739497
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 739497,
+                    "end": 742449
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(153) 9. Bàn lần thứ ba về thọ tưởng"
+                      },
+                      "span": {
+                        "start": 739497,
+                        "end": 742449
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 742449,
+                    "end": 744268
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(154) 10. Bàn về việc hướng đến cõi chúng sinh Vô Tưởng"
+                      },
+                      "span": {
+                        "start": 742449,
+                        "end": 744268
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười lăm"
+                  },
+                  "span": {
+                    "start": 744268,
+                    "end": 749119
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(155) 11. Bàn về sự tích lũy nghiệp"
+                      },
+                      "span": {
+                        "start": 744268,
+                        "end": 749119
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười sáu"
+              },
+              "span": {
+                "start": 749119,
+                "end": 772751
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(156) 1. Bàn về sự chế ngự"
+                  },
+                  "span": {
+                    "start": 749119,
+                    "end": 751304
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 751304,
+                    "end": 753563
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(157) 2. Bàn về sự nâng lên"
+                      },
+                      "span": {
+                        "start": 751304,
+                        "end": 753563
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 753563,
+                    "end": 755060
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(158) 3. Bàn về việc trao lạc"
+                      },
+                      "span": {
+                        "start": 753563,
+                        "end": 755060
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 755060,
+                    "end": 759276
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(159) 4. Bàn về tác ý bằng cách nắm gộp lại"
+                      },
+                      "span": {
+                        "start": 755060,
+                        "end": 759276
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 759276,
+                    "end": 760854
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(160) 5. Bàn về việc sắc là nhân"
+                      },
+                      "span": {
+                        "start": 759276,
+                        "end": 760854
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 760854,
+                    "end": 762412
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(161) 6. Bàn về việc sắc có nhân"
+                      },
+                      "span": {
+                        "start": 760854,
+                        "end": 762412
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 762412,
+                    "end": 764940
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(162) 7. Bàn về việc sắc là thiện và bất thiện"
+                      },
+                      "span": {
+                        "start": 762412,
+                        "end": 764940
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 764940,
+                    "end": 766427
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(163) 8. Bàn về việc sắc là quả"
+                      },
+                      "span": {
+                        "start": 764940,
+                        "end": 766427
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 766427,
+                    "end": 768638
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(164) 9. Bàn về việc sắc thuộc sắc giới và thuộc vô sắc giới"
+                      },
+                      "span": {
+                        "start": 766427,
+                        "end": 768638
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười sáu"
+                  },
+                  "span": {
+                    "start": 768638,
+                    "end": 772751
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(165) 10. Bàn về những gì nằm trong sắc giới và vô sắc giới"
+                      },
+                      "span": {
+                        "start": 768638,
+                        "end": 772751
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười bảy"
+              },
+              "span": {
+                "start": 772751,
+                "end": 795340
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(166) 1. Bàn về sự tích lũy phước của bậc A-la-hán"
+                  },
+                  "span": {
+                    "start": 772751,
+                    "end": 775219
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 775219,
+                    "end": 777330
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(167) 2. Bàn về việc bậc A-la-hán không có cái chết không đúng lúc"
+                      },
+                      "span": {
+                        "start": 775219,
+                        "end": 777330
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 777330,
+                    "end": 779177
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(168) 3. Bàn về việc tất cả điều này đều do nghiệp"
+                      },
+                      "span": {
+                        "start": 777330,
+                        "end": 779177
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 779177,
+                    "end": 781472
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(169) 4. Bàn về điều gắn kết với các quyền"
+                      },
+                      "span": {
+                        "start": 779177,
+                        "end": 781472
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 781472,
+                    "end": 782763
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(170) 5. Bàn về việc ngoại trừ thánh đạo"
+                      },
+                      "span": {
+                        "start": 781472,
+                        "end": 782763
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 782763,
+                    "end": 784559
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(171) 6. Bàn về việc không nên nói rằng Tăng đoàn nhận phần cúng dường"
+                      },
+                      "span": {
+                        "start": 782763,
+                        "end": 784559
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 784559,
+                    "end": 786340
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(172) 7. Bàn về việc không nên nói rằng Tăng đoàn làm thanh tịnh phần cúng dường"
+                      },
+                      "span": {
+                        "start": 784559,
+                        "end": 786340
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 786340,
+                    "end": 787814
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(173) 8. Bàn về việc không nên nói rằng Tăng đoàn ăn"
+                      },
+                      "span": {
+                        "start": 786340,
+                        "end": 787814
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 787814,
+                    "end": 790273
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(174) 9. Bàn về việc không nên nói rằng điều được bố thí cho Tăng đoàn có quả lớn"
+                      },
+                      "span": {
+                        "start": 787814,
+                        "end": 790273
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 790273,
+                    "end": 791983
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(175) 10. Bàn về việc không nên nói rằng điều được bố thí cho Đức Phật có quả lớn"
+                      },
+                      "span": {
+                        "start": 790273,
+                        "end": 791983
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười bảy"
+                  },
+                  "span": {
+                    "start": 791983,
+                    "end": 795340
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(176) 11. Bàn về sự thanh tịnh của phần cúng dường"
+                      },
+                      "span": {
+                        "start": 791983,
+                        "end": 795340
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười tám"
+              },
+              "span": {
+                "start": 795340,
+                "end": 816370
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(177) 1. Bàn về thế giới nhân loại"
+                  },
+                  "span": {
+                    "start": 795340,
+                    "end": 797460
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 797460,
+                    "end": 799858
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(178) 2. Bàn về việc thuyết pháp"
+                      },
+                      "span": {
+                        "start": 797460,
+                        "end": 799858
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 799858,
+                    "end": 801283
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(179) 3. Bàn về bi"
+                      },
+                      "span": {
+                        "start": 799858,
+                        "end": 801283
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 801283,
+                    "end": 802082
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(180) 4. Bàn về các loại hương thơm"
+                      },
+                      "span": {
+                        "start": 801283,
+                        "end": 802082
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 802082,
+                    "end": 804576
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(181) 5. Bàn về một đạo"
+                      },
+                      "span": {
+                        "start": 802082,
+                        "end": 804576
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 804576,
+                    "end": 808968
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(182) 6. Bàn về sự chuyển thiền"
+                      },
+                      "span": {
+                        "start": 804576,
+                        "end": 808968
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 808968,
+                    "end": 812158
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(183) 7. Bàn về thiền hữu gián"
+                      },
+                      "span": {
+                        "start": 808968,
+                        "end": 812158
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 812158,
+                    "end": 814312
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(184) 8. Bàn về việc nghe thanh"
+                      },
+                      "span": {
+                        "start": 812158,
+                        "end": 814312
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười tám"
+                  },
+                  "span": {
+                    "start": 814312,
+                    "end": 816370
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(185) 9. Bàn về việc thấy sắc bằng mắt"
+                      },
+                      "span": {
+                        "start": 814312,
+                        "end": 816370
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ mười chín"
+              },
+              "span": {
+                "start": 816370,
+                "end": 836349
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(186) 1. Bàn về sự đoạn trừ phiền não"
+                  },
+                  "span": {
+                    "start": 816370,
+                    "end": 819417
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 819417,
+                    "end": 821663
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(187) 2. Bàn về tánh không"
+                      },
+                      "span": {
+                        "start": 819417,
+                        "end": 821663
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 821663,
+                    "end": 823012
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(188) 3. Bàn về quả sa-môn"
+                      },
+                      "span": {
+                        "start": 821663,
+                        "end": 823012
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 823012,
+                    "end": 825646
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(189) 4. Bàn về sự đạt đến"
+                      },
+                      "span": {
+                        "start": 823012,
+                        "end": 825646
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 825646,
+                    "end": 827269
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(190) 5. Bàn về chân như"
+                      },
+                      "span": {
+                        "start": 825646,
+                        "end": 827269
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 827269,
+                    "end": 828717
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(191) 6. Bàn về điều thiện"
+                      },
+                      "span": {
+                        "start": 827269,
+                        "end": 828717
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 828717,
+                    "end": 832805
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(192) 7. Bàn về quyết định hoàn toàn"
+                      },
+                      "span": {
+                        "start": 828717,
+                        "end": 832805
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ mười chín"
+                  },
+                  "span": {
+                    "start": 832805,
+                    "end": 836349
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(193) 8. Bàn về các quyền"
+                      },
+                      "span": {
+                        "start": 832805,
+                        "end": 836349
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ hai mươi"
+              },
+              "span": {
+                "start": 836349,
+                "end": 850506
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(194) 1. Bàn về việc không cố ý"
+                  },
+                  "span": {
+                    "start": 836349,
+                    "end": 840237
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi"
+                  },
+                  "span": {
+                    "start": 840237,
+                    "end": 841409
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(195) 2. Bàn về trí"
+                      },
+                      "span": {
+                        "start": 840237,
+                        "end": 841409
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi"
+                  },
+                  "span": {
+                    "start": 841409,
+                    "end": 844514
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(196) 3. Bàn về những ngục tốt"
+                      },
+                      "span": {
+                        "start": 841409,
+                        "end": 844514
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi"
+                  },
+                  "span": {
+                    "start": 844514,
+                    "end": 845490
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(197) 4. Bàn về bàng sinh"
+                      },
+                      "span": {
+                        "start": 844514,
+                        "end": 845490
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi"
+                  },
+                  "span": {
+                    "start": 845490,
+                    "end": 848289
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(198) 5. Bàn về đạo"
+                      },
+                      "span": {
+                        "start": 845490,
+                        "end": 848289
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi"
+                  },
+                  "span": {
+                    "start": 848289,
+                    "end": 850506
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(199) 6. Bàn về trí"
+                      },
+                      "span": {
+                        "start": 848289,
+                        "end": 850506
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ hai mươi mốt"
+              },
+              "span": {
+                "start": 850506,
+                "end": 862140
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(200) 1. Bàn về giáo pháp"
+                  },
+                  "span": {
+                    "start": 850506,
+                    "end": 852120
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 852120,
+                    "end": 853072
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(201) 2. Bàn về sự không tách khỏi"
+                      },
+                      "span": {
+                        "start": 852120,
+                        "end": 853072
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 853072,
+                    "end": 854299
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(202) 3. Bàn về kiết sử"
+                      },
+                      "span": {
+                        "start": 853072,
+                        "end": 854299
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 854299,
+                    "end": 856421
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(203) 4. Bàn về thần thông"
+                      },
+                      "span": {
+                        "start": 854299,
+                        "end": 856421
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 856421,
+                    "end": 856720
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(204) 5. Bàn về Đức Phật"
+                      },
+                      "span": {
+                        "start": 856421,
+                        "end": 856720
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 856720,
+                    "end": 857837
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(205) 6. Bàn về tất cả các phương"
+                      },
+                      "span": {
+                        "start": 856720,
+                        "end": 857837
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 857837,
+                    "end": 859417
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(206) 7. Bàn về các pháp"
+                      },
+                      "span": {
+                        "start": 857837,
+                        "end": 859417
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi mốt"
+                  },
+                  "span": {
+                    "start": 859417,
+                    "end": 862140
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(207) 8. Bàn về nghiệp"
+                      },
+                      "span": {
+                        "start": 859417,
+                        "end": 862140
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ hai mươi hai"
+              },
+              "span": {
+                "start": 862140,
+                "end": 875588
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(208) 1. Bàn về viên tịch"
+                  },
+                  "span": {
+                    "start": 862140,
+                    "end": 862946
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 862946,
+                    "end": 864734
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(209) 2. Bàn về tâm thiện"
+                      },
+                      "span": {
+                        "start": 862946,
+                        "end": 864734
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 864734,
+                    "end": 866457
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(210) 3. Bàn về trạng thái bất động"
+                      },
+                      "span": {
+                        "start": 864734,
+                        "end": 866457
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 866457,
+                    "end": 867824
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(211) 4. Bàn về sự thấu hiểu Giáo Pháp"
+                      },
+                      "span": {
+                        "start": 866457,
+                        "end": 867824
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 867824,
+                    "end": 868448
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(212-4) 5-7. Cả ba phần bàn"
+                      },
+                      "span": {
+                        "start": 867824,
+                        "end": 868448
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 868448,
+                    "end": 869793
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(215) 8. Bàn về điều vô ký"
+                      },
+                      "span": {
+                        "start": 868448,
+                        "end": 869793
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 869793,
+                    "end": 872937
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(216) 9. Bàn về trùng dụng duyên"
+                      },
+                      "span": {
+                        "start": 869793,
+                        "end": 872937
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi hai"
+                  },
+                  "span": {
+                    "start": 872937,
+                    "end": 875588
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(217) 10. Bàn về việc kéo dài trong sát-na"
+                      },
+                      "span": {
+                        "start": 872937,
+                        "end": 875588
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": {
+                "vi": "Chương thứ hai mươi ba"
+              },
+              "span": {
+                "start": 875588,
+                "end": 884168
+              },
+              "subsections": [
+                {
+                  "title": {
+                    "vi": "(218) 1. Bàn về cùng một ý định"
+                  },
+                  "span": {
+                    "start": 875588,
+                    "end": 876264
+                  }
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi ba"
+                  },
+                  "span": {
+                    "start": 876264,
+                    "end": 876732
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(219) 2. Bàn về hình dạng của các bậc A-la-hán"
+                      },
+                      "span": {
+                        "start": 876264,
+                        "end": 876732
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi ba"
+                  },
+                  "span": {
+                    "start": 876732,
+                    "end": 880430
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(220-4) 3-7. Bàn về việc làm theo ý muốn nhờ quyền uy và các mục khác"
+                      },
+                      "span": {
+                        "start": 876732,
+                        "end": 880430
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi ba"
+                  },
+                  "span": {
+                    "start": 880430,
+                    "end": 881327
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(225) 8. Bàn về cái tương tự"
+                      },
+                      "span": {
+                        "start": 880430,
+                        "end": 881327
+                      }
+                    }
+                  ]
+                },
+                {
+                  "title": {
+                    "vi": "Chương thứ hai mươi ba"
+                  },
+                  "span": {
+                    "start": 881327,
+                    "end": 884168
+                  },
+                  "subsections": [
+                    {
+                      "title": {
+                        "vi": "(226) 9. Bàn về cái không thành tựu"
+                      },
+                      "span": {
+                        "start": 881327,
+                        "end": 884168
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
