@@ -9870,7 +9870,7 @@ The joined section. ^7-11-44
 
 ######## *Root Condition* ^7-2-1-1-5-38-1-0
 
-A state leading to accumulation[^d16] is a root condition for a state leading to accumulation – roots leading to accumulation are a root condition for the associated aggregates. (1)
+A state leading to accumulation[^d16][^f2] is a root condition for a state leading to accumulation – roots leading to accumulation are a root condition for the associated aggregates. (1)
 A state leading to accumulation is a root condition for a state leading neither to accumulation nor to dispersal – roots leading to accumulation are a root condition for mind-produced material form. (2)
 A state leading to accumulation is a root condition for both a state leading to accumulation and a state leading neither to accumulation nor to dispersal – roots leading to accumulation are a root condition for the associated aggregates and mind-produced material form. (3)
 A state leading to dispersal is a root condition for a state leading to dispersal… three.
@@ -11003,7 +11003,7 @@ A measureless state is a post-arising condition for a limited state – post-ari
 ######## *Repetition Condition* ^7-2-1-1-7-29-11-0
 
 A limited state is a repetition condition for a limited state – each preceding limited aggregate is a condition for each following limited aggregate…pe… conformity is a condition for change-of-lineage; conformity is a repetition condition for cleansing. (1)
-A limited state is a repetition condition for an exalted state – the preliminary work for the first jhāna is a repetition condition for that same jhāna[^d18]…pe… the preliminary work for the base of neither perception nor non-perception is a repetition condition for that same base[^d19]. The preliminary work for the divine eye…pe… the preliminary work for the knowledge of the future is a repetition condition for the knowledge of the future. (2)
+A limited state is a repetition condition for an exalted state – the preliminary work for the first jhāna is a repetition condition for that same jhāna[^d18]…pe… the preliminary work for the base of neither perception nor non-perception is a repetition condition for that same base[^d19][^f3]. The preliminary work for the divine eye…pe… the preliminary work for the knowledge of the future is a repetition condition for the knowledge of the future. (2)
 A limited state is a repetition condition for a measureless state – change-of-lineage is a condition for the path… cleansing is a repetition condition for the path. (3)
 An exalted state is a repetition condition for an exalted state – each preceding exalted aggregate is a condition for each following exalted aggregate…pe… a repetition condition. (1) ^7-13-77
 
@@ -13511,7 +13511,7 @@ A state that is a root is an object condition for a state that is a root – wit
 A state that is a root is an object condition for a state that is not a root – with a root as object, aggregates that are not roots arise. (2)
 A state that is a root is an object condition for both a state that is a root and a state that is not a root – with a root as object, roots and the associated aggregates arise. (3) ^7-24-18
 
-A state that is not a root is an object condition for a state that is not a root – having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this, reviews good deeds done formerly. Having emerged from jhāna…pe… having emerged from the path, noble ones review the path, review the fruit…pe… Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, cleansing, the path, the fruit and adverting. Noble ones review the abandoned defilements that are not roots, review the suppressed defilements, know the defilements formerly habitually indulged in; one sees the eye…pe… the physical base and aggregates that are not roots with insight as impermanent…pe… displeasure arises; with the divine eye, one sees a visible form; with the divine ear element, one hears a sound; with the knowledge of others' minds, one knows the mind of one who possesses a mind that is not a root. The base of infinite space[^d20] is a condition for the base of infinite consciousness…pe… the base of nothingness is a condition for the base of neither perception nor non-perception…pe… the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… aggregates that are not roots are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions, the knowledge of the future, and adverting. (1)
+A state that is not a root is an object condition for a state that is not a root – having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this, reviews good deeds done formerly. Having emerged from jhāna…pe… having emerged from the path, noble ones review the path, review the fruit…pe… Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, cleansing, the path, the fruit and adverting. Noble ones review the abandoned defilements that are not roots, review the suppressed defilements, know the defilements formerly habitually indulged in; one sees the eye…pe… the physical base and aggregates that are not roots with insight as impermanent…pe… displeasure arises; with the divine eye, one sees a visible form; with the divine ear element, one hears a sound; with the knowledge of others' minds, one knows the mind of one who possesses a mind that is not a root. The base of infinite space[^d20][^f4] is a condition for the base of infinite consciousness…pe… the base of nothingness is a condition for the base of neither perception nor non-perception…pe… the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… aggregates that are not roots are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions, the knowledge of the future, and adverting. (1)
 A state that is not a root is an object condition for a state that is a root – having given a gift (only the first course; there is no adverting. "The visible-form base is a condition for eye-consciousness…pe… the tangible base for body-consciousness": this is not found here). (2)
 A state that is not a root is an object condition for both a state that is a root and a state that is not a root – having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this; with it as object, roots and the associated aggregates arise (one should stop at each place in turn and work this out in the same way as the second course). (3) ^7-24-19
 
@@ -38981,7 +38981,7 @@ Dependent on a state that is not indeterminate and not one that neither is a res
 
 ##### 4-1. Clung-to Triad and Wholesome Triad ^7-5-7-16-0
 
-Dependent on a state that is not wholesome and not one that is clung to and subject to clinging [variant note: from here up to the internal-object triad, the unwholesome and indeterminate items are not seen in any of the books; should they not be here too, as in the feeling triad and the visible-and-with-impact triad?]…pe… dependent on a state that is not wholesome and not one that is not clung to but subject to clinging…pe… dependent on a state that is not wholesome and not one that is neither clung to nor subject to clinging…. ^7-61-45
+Dependent on a state that is not wholesome and not one that is clung to and subject to clinging[^f5]…pe… dependent on a state that is not wholesome and not one that is not clung to but subject to clinging…pe… dependent on a state that is not wholesome and not one that is neither clung to nor subject to clinging…. ^7-61-45
 
 ##### 5-1. Defiled Triad and Wholesome Triad ^7-5-7-17-0
 
@@ -39874,7 +39874,7 @@ Nine for root. (There is an expansion in every case.) ^7-64-13
 ###### 1-7. Dependence Section and the Rest ^7-5-10-14-1-0
 
 Dependent on a mundane state, a state that is not supramundane arises through the root condition. (1)
-Dependent on a supramundane state, a state that is not supramundane arises through the root condition. Dependent on a supramundane state, a state that is not mundane arises through the root condition. (Dependent on a supramundane state, both a state that is not mundane and a state that is not supramundane arise through the root condition.) [variant note: this count should be examined; there is no such thing as a state that is not mundane and not supramundane] (3)
+Dependent on a supramundane state, a state that is not supramundane arises through the root condition. Dependent on a supramundane state, a state that is not mundane arises through the root condition. (Dependent on a supramundane state, both a state that is not mundane and a state that is not supramundane arise through the root condition.)[^f6] (3)
 Dependent on a mundane state and a supramundane state, a state that is not supramundane arises through the root condition. (1) (Abbreviated.)
 Five for root. (Five in every case.) ^7-64-14
 
@@ -41026,7 +41026,7 @@ Dependent on a non-root state with thinking and holding the thought, a state tha
 ##### 7-1. Rapture Triad and Root Pair ^7-5-12-34-0
 
 Dependent on a root state accompanied by rapture, a non-root state not accompanied by rapture arises through the root condition… twenty-eight for root.
-Dependent on a non-root state accompanied by rapture, a state that is not a non-root and not accompanied by equanimity arises through the root condition… eighteen for root [variant: hetuyā aṭṭha?]. ^7-66-73
+Dependent on a non-root state accompanied by rapture, a state that is not a non-root and not accompanied by equanimity arises through the root condition… eighteen for root[^f7]. ^7-66-73
 
 ##### 8-1. Abandoned-by-Seeing Triad and Root Pair ^7-5-12-35-0
 
@@ -41071,7 +41071,7 @@ Dependent on a non-root state fixed in wrongness, a state that is not a non-root
 ##### 16-1. Path-Object Triad and Root Pair ^7-5-12-43-0
 
 Dependent on a root state with the path as its object, a non-root state that is not one with the path as its object arises through the root condition… twenty-five for root.
-Dependent on a non-root state with the path as its object, a state that is not a non-root and not one with the path as its root arises through the root condition… thirteen for root [variant: hetuyā aṭṭha?]. ^7-66-82
+Dependent on a non-root state with the path as its object, a state that is not a non-root and not one with the path as its root arises through the root condition… thirteen for root[^f8]. ^7-66-82
 
 ##### 17-1. Arisen Triad and Root Pair ^7-5-12-44-0
 
@@ -42128,7 +42128,7 @@ Dependent on a state that is not inferior, a middling state arises through the r
 
 Dependent on a state not fixed in wrongness, a state fixed in rightness arises through the root condition… eighteen for root. ^7-69-23
 
-Dependent on a state that is not one with the path as its object, a state with the path as its root arises through the root condition… ten for root [variant: hetuyā aṭṭha?]. ^7-69-24
+Dependent on a state that is not one with the path as its object, a state with the path as its root arises through the root condition… ten for root[^f9]. ^7-69-24
 
 ##### Arisen Triad ^7-5-15-17-0
 
@@ -44018,6 +44018,14 @@ The conditional relations in the negative-positive method are complete.
 The Book of Conditional Relations is complete. ^7-74-92
 
 [^f1]: "States" here translates the Pāli word *dhamma*.
+[^f2]: And so too below.
+[^f3]: To be checked in the other triads.
+[^f4]: And so too in three places below.
+[^f5]: From here up to the internal-object triad, the unwholesome and indeterminate items are not seen in any of the books; should they not be here too, as in the feeling triad and the visible-and-with-impact triad?
+[^f6]: This count should be examined; there is no such thing as a state that is not mundane and not supramundane.
+[^f7]: Eight for root?
+[^f8]: Eight for root?
+[^f9]: Eight for root?
 
 [^d1]: a root condition ༼Thai edition༽ a root condition
 [^d2]: sometimes ༼Thai edition༽ sometimes
@@ -44034,10 +44042,10 @@ The Book of Conditional Relations is complete. ^7-74-92
 [^d13]: should be worked out ༼Sri Lankan edition༽ should be worked out
 [^d14]: For not-proximity ༼Cambodian edition༽ For not-proximity
 [^d15]: from a different moment ༼Thai edition | Cambodian edition༽ from a different moment
-[^d16]: leading to accumulation ༼Sri Lankan edition | Thai edition༽ leading to accumulation (and so too below)
+[^d16]: leading to accumulation ༼Sri Lankan edition | Thai edition༽ leading to accumulation
 [^d17]: neither learner nor adept ༼Sri Lankan edition༽ neither learner nor adept ༼Thai edition | Cambodian edition༽ neither learner nor adept
 [^d18]: that same jhāna ༼editor's suggestion༽ the first jhāna
-[^d19]: that same base ༼editor's suggestion༽ the base of neither perception nor non-perception (to be checked in the other triads)
-[^d20]: The base of infinite space ༼Thai edition༽ The functional state of the base of infinite space (and so too in three places below)
+[^d19]: that same base ༼editor's suggestion༽ the base of neither perception nor non-perception
+[^d20]: The base of infinite space ༼Thai edition༽ The functional state of the base of infinite space
 [^d21]: sloth and torpor ༼Thai edition༽ sloth and torpor
 [^d22]: sloth ༼Sri Lankan edition | Thai edition༽ sloth

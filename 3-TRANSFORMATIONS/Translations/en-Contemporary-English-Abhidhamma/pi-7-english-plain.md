@@ -72,8 +72,8 @@ The tongue-consciousness element and the states associated with it are a proximi
 The body-consciousness element and the states associated with it are a proximity condition for the mind element and the states associated with it. ↩️ The mind element and the states associated with it are a proximity condition for the mind-consciousness element and the states associated with it. ↩️
 Each preceding wholesome state is a proximity condition for each following wholesome state. ↩️ Each preceding wholesome state is a proximity condition for each following indeterminate state. ↩️
 Each preceding unwholesome state is a proximity condition for each following unwholesome state. ↩️ Each preceding unwholesome state is a proximity condition for each following indeterminate state. ↩️
-Each preceding indeterminate state is a proximity condition for each following indeterminate state. ↩️ Each preceding indeterminate state is a proximity condition for each following wholesome state. ↩️ Each preceding indeterminate state is a proximity condition for each following unwholesome state.
-Whenever mind ↩️ and mental factors arise immediately after any other states, those other states are a proximity condition for them. ^7-1-4
+Each preceding indeterminate state is a proximity condition for each following indeterminate state. ↩️ Each preceding indeterminate state is a proximity condition for each following wholesome state. ↩️ Each preceding indeterminate state is a proximity condition for each following unwholesome state. ↩️
+Whenever mind and mental factors arise immediately after any other states, those other states are a proximity condition for them. ^7-1-4
 
 ![[1-SOURCES/Text/pi-7.md#^7-1-5]]
 
@@ -84,8 +84,8 @@ The tongue-consciousness element and the states associated with it are an immedi
 The body-consciousness element and the states associated with it are an immediate-proximity condition for the mind element and the states associated with it. ↩️ The mind element and the states associated with it are an immediate-proximity condition for the mind-consciousness element and the states associated with it. ↩️
 Each preceding wholesome state is an immediate-proximity condition for each following wholesome state. ↩️ Each preceding wholesome state is an immediate-proximity condition for each following indeterminate state. ↩️
 Each preceding unwholesome state is an immediate-proximity condition for each following unwholesome state. ↩️ Each preceding unwholesome state is an immediate-proximity condition for each following indeterminate state. ↩️
-Each preceding indeterminate state is an immediate-proximity condition for each following indeterminate state. ↩️ Each preceding indeterminate state is an immediate-proximity condition for each following wholesome state. ↩️ Each preceding indeterminate state is an immediate-proximity condition for each following unwholesome state.
-Whenever mind ↩️ and mental factors arise right after any other states, those other states are an immediate-proximity condition for them. ^7-1-5
+Each preceding indeterminate state is an immediate-proximity condition for each following indeterminate state. ↩️ Each preceding indeterminate state is an immediate-proximity condition for each following wholesome state. ↩️ Each preceding indeterminate state is an immediate-proximity condition for each following unwholesome state. ↩️
+Whenever mind and mental factors arise right after any other states, those other states are an immediate-proximity condition for them. ^7-1-5
 
 ![[1-SOURCES/Text/pi-7.md#^7-1-6]]
 
@@ -475,8 +475,8 @@ Dependent on an indeterminate state, an indeterminate state arises through the r
 Dependent on a wholesome state, a wholesome state arises through the nutriment condition – dependent on one wholesome aggregate… three. ↩️
 Dependent on an unwholesome state, an unwholesome state arises through the nutriment condition – dependent on one unwholesome aggregate… three. ↩️
 Dependent on an indeterminate state, an indeterminate state arises through the nutriment condition – dependent on one resultant indeterminate or functional indeterminate aggregate…pe… ↩️ at the moment of rebirth…pe… dependent on one great element, three great elements arise…pe… dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form; ↩️ dependent on one great element produced by nutriment…pe… dependent on the great elements, derived material form arises.
-Dependent on a wholesome state and an indeterminate state…pe….
-Dependent on an unwholesome state and an indeterminate state, ↩️ an indeterminate state arises through the nutriment condition – dependent on unwholesome aggregates and the great elements, mind-produced material form arises. ^7-2-65
+Dependent on a wholesome state and an indeterminate state…pe…. ↩️
+Dependent on an unwholesome state and an indeterminate state, an indeterminate state arises through the nutriment condition – dependent on unwholesome aggregates and the great elements, mind-produced material form arises. ^7-2-65
 
 ######## *Faculty Condition* ^7-1-1-1-4-2-15-0
 
@@ -676,8 +676,8 @@ Dependent on a wholesome state, an indeterminate state arises not through the pr
 ![[1-SOURCES/Text/pi-7.md#^7-2-90]]
 
 Dependent on a wholesome state, an indeterminate state arises not through the mutual condition – dependent on wholesome aggregates, mind-produced material form arises. (1) ↩️
-Dependent on an unwholesome state, an indeterminate state arises not through the mutual condition – dependent on unwholesome aggregates, mind-produced material form arises. (1)
-Dependent on an indeterminate state, an indeterminate state arises not through the mutual condition – ↩️ dependent on resultant indeterminate or functional indeterminate aggregates, mind-produced material form arises; ↩️ at the moment of rebirth, dependent on resultant indeterminate aggregates, material form produced by past action arises; dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form; ↩️ dependent on external great elements, derived material form arises; dependent on great elements produced by nutriment, derived material form arises; ↩️ dependent on great elements produced by temperature, derived material form arises; for non-percipient beings, dependent on the great elements, material form produced by past action arises as derived material form. ↩️ (1)
+Dependent on an unwholesome state, an indeterminate state arises not through the mutual condition – dependent on unwholesome aggregates, mind-produced material form arises. (1) ↩️
+Dependent on an indeterminate state, an indeterminate state arises not through the mutual condition – dependent on resultant indeterminate or functional indeterminate aggregates, mind-produced material form arises; ↩️ at the moment of rebirth, dependent on resultant indeterminate aggregates, material form produced by past action arises; dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form; ↩️ dependent on external great elements, derived material form arises; dependent on great elements produced by nutriment, derived material form arises; ↩️ dependent on great elements produced by temperature, derived material form arises; for non-percipient beings, dependent on the great elements, material form produced by past action arises as derived material form. ↩️ (1)
 Dependent on a wholesome state and an indeterminate state, an indeterminate state arises not through the mutual condition – ↩️ dependent on wholesome aggregates and the great elements, mind-produced material form arises. (1)
 Dependent on an unwholesome state and an indeterminate state, ↩️ an indeterminate state arises not through the mutual condition – dependent on unwholesome aggregates and the great elements, mind-produced material form arises. (1) ^7-2-90
 
@@ -1765,7 +1765,7 @@ With an indeterminate state as condition, a wholesome state arises through the c
 ![[1-SOURCES/Text/pi-7.md#^7-2-256]]
 
 With a wholesome state as condition, a wholesome state arises through the mutual condition… one.
-With an unwholesome state as condition, an unwholesome state arises through the mutual condition… ↩️ one.
+With an unwholesome state as condition, an unwholesome state arises through the mutual condition… one. ↩️
 With an indeterminate state as condition, an indeterminate state arises through the mutual condition – ↩️ with one resultant indeterminate or functional indeterminate aggregate as condition, three aggregates arise…pe… with two aggregates as condition, two aggregates arise; ↩️ at the moment of rebirth, with one resultant indeterminate aggregate as condition, three aggregates and the physical base arise…pe… with two aggregates as condition, two aggregates and the physical base arise; ↩️ with the aggregates as condition, the physical base arises; with the physical base as condition, the aggregates arise; with one great element as condition, three great elements arise…pe… with two great elements as condition, two great elements arise; ↩️ with one great element that is external… produced by nutriment… produced by temperature… of non-percipient beings, as condition, three great elements arise…pe… ↩️ with two great elements as condition, two great elements arise; with the eye base as condition, eye-consciousness arises…pe… with the body base as condition, body-consciousness arises; ↩️ with the physical base as condition, resultant indeterminate or functional indeterminate aggregates arise.
 With an indeterminate state as condition, a wholesome state arises through the mutual condition – ↩️ with the physical base as condition, wholesome aggregates arise.
 (This should be expanded in the same way as the object condition.) ^7-2-256
@@ -2167,8 +2167,8 @@ Not through the result condition, not through the root condition, not through th
 ![[1-SOURCES/Text/pi-7.md#^7-2-295]]
 
 Not through the nutriment condition: one for not-root, (one in every case) one for not-disappearance.
-Not through the faculty condition: one for not-root, (one in every case).
-Not through the jhāna condition: ↩️ one for not-root, (one in every case).
+Not through the faculty condition: one for not-root, (one in every case). ↩️
+Not through the jhāna condition: one for not-root, (one in every case).
 Not through the path condition: one for not-root, (one in every case).
 Not through the association condition (the same as the not-object condition). ^7-2-295
 
@@ -2447,8 +2447,8 @@ Through the dissociation condition, through the root condition, through the obje
 ![[1-SOURCES/Text/pi-7.md#^7-U47]]
 
 Through the dissociation condition, through the root condition…pe… through the pre-arising condition, through the action condition, through the result condition, through the nutriment condition. ↩️ (Abbreviated.) Through the non-disappearance condition: one for not-post-arising, one for not-repetition.
-Through the presence condition… (the same as the co-arising condition).
-Through the absence condition, ↩️ through the disappearance condition… (the same as the object condition).
+Through the presence condition… (the same as the co-arising condition). ↩️
+Through the absence condition, through the disappearance condition… (the same as the object condition).
 Through the non-disappearance condition… (the same as the co-arising condition).
 The positive-negative method in the condition section. ^7-U47
 
@@ -3927,8 +3927,8 @@ Predominance, object and strong-support: seven. Predominance, object, strong-sup
 
 ![[1-SOURCES/Text/pi-7.md#^7-2-449]]
 
-Predominance, co-arising, support, presence and non-disappearance: seven. Predominance, co-arising, mutual, support, association, presence and non-disappearance: three. ↩️ Predominance, co-arising, support, dissociation, presence and non-disappearance: three. (Without result – 3)
-Predominance, co-arising, support, result, presence and non-disappearance: ↩️ one. Predominance, co-arising, mutual, support, result, association, presence and non-disappearance: one. ↩️ Predominance, co-arising, support, result, dissociation, presence and non-disappearance: one. (With result – 3) ^7-2-449
+Predominance, co-arising, support, presence and non-disappearance: seven. Predominance, co-arising, mutual, support, association, presence and non-disappearance: three. ↩️ Predominance, co-arising, support, dissociation, presence and non-disappearance: three. (Without result – 3) ↩️
+Predominance, co-arising, support, result, presence and non-disappearance: one. Predominance, co-arising, mutual, support, result, association, presence and non-disappearance: one. ↩️ Predominance, co-arising, support, result, dissociation, presence and non-disappearance: one. (With result – 3) ^7-2-449
 
 ######## *Mind-Predominance Combinations (6)* ^7-1-1-1-4-54-12-0
 
@@ -4187,8 +4187,8 @@ Faculty, co-arising, support, result, presence and non-disappearance: one. Facul
 
 ![[1-SOURCES/Text/pi-7.md#^7-2-488]]
 
-Faculty, co-arising, support, path, presence and non-disappearance: seven. Faculty, co-arising, mutual, support, path, presence and non-disappearance: three. ↩️ Faculty, co-arising, mutual, support, path, association, presence and non-disappearance: three. ↩️ Faculty, co-arising, support, path, dissociation, presence and non-disappearance: three. (Without result – 4)
-Faculty, co-arising, ↩️ support, result, path, presence and non-disappearance: one. Faculty, co-arising, mutual, support, result, path, presence and non-disappearance: one. ↩️ Faculty, co-arising, mutual, support, result, path, association, presence and non-disappearance: one. ↩️ Faculty, co-arising, support, result, path, dissociation, presence and non-disappearance: one. ↩️ Faculty, co-arising, mutual, support, result, path, dissociation, presence and non-disappearance: one. (With result – 5) ^7-2-488
+Faculty, co-arising, support, path, presence and non-disappearance: seven. Faculty, co-arising, mutual, support, path, presence and non-disappearance: three. ↩️ Faculty, co-arising, mutual, support, path, association, presence and non-disappearance: three. ↩️ Faculty, co-arising, support, path, dissociation, presence and non-disappearance: three. (Without result – 4) ↩️
+Faculty, co-arising, support, result, path, presence and non-disappearance: one. Faculty, co-arising, mutual, support, result, path, presence and non-disappearance: one. ↩️ Faculty, co-arising, mutual, support, result, path, association, presence and non-disappearance: one. ↩️ Faculty, co-arising, support, result, path, dissociation, presence and non-disappearance: one. ↩️ Faculty, co-arising, mutual, support, result, path, dissociation, presence and non-disappearance: one. (With result – 5) ^7-2-488
 
 ######## *Combinations with Jhāna (9)* ^7-1-1-1-4-54-51-0
 
@@ -7030,7 +7030,7 @@ Through the association condition: three for root, three for predominance, three
 
 ![[1-SOURCES/Text/pi-7.md#^7-U255]]
 
-Association, co-arising, mutual, support, presence and non-disappearance: three. Association, co-arising, mutual, support, result, presence and non-disappearance: ↩️ three.
+Association, co-arising, mutual, support, presence and non-disappearance: three. Association, co-arising, mutual, support, result, presence and non-disappearance: three. ↩️
 (Through the presence condition… through the absence condition… through the disappearance condition… through the non-disappearance condition…pe….)
 The positive method in the analysis section. ^7-U255
 
@@ -7250,8 +7250,8 @@ Dependent on a state that neither is a result nor produces results, a state that
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-12]]
 
-Dependent on both a state that is a result, and a state that neither is a result nor produces results, a state that neither is a result nor produces results arises through the predominance condition – ↩️ dependent on resultant aggregates and the great elements, mind-produced material form arises. (1)
-Dependent on both a state that produces results, ↩️ and a state that neither is a result nor produces results, a state that neither is a result nor produces results arises through the predominance condition – ↩️ dependent on aggregates that produce results, and on the great elements, mind-produced material form arises. (1) ^7-4-12
+Dependent on both a state that is a result, and a state that neither is a result nor produces results, a state that neither is a result nor produces results arises through the predominance condition – ↩️ dependent on resultant aggregates and the great elements, mind-produced material form arises. (1) ↩️
+Dependent on both a state that produces results, and a state that neither is a result nor produces results, a state that neither is a result nor produces results arises through the predominance condition – ↩️ dependent on aggregates that produce results, and on the great elements, mind-produced material form arises. (1) ^7-4-12
 
 ######## *Proximity Condition and the Rest* ^7-1-1-1-6-3-4-0
 
@@ -7350,7 +7350,7 @@ Dependent on a state that is a result, both a state that is a result, and a stat
 
 Dependent on a state that produces results, a state that produces results arises not through the root condition – ↩️ dependent on aggregates accompanied by doubt or restlessness, delusion accompanied by doubt or restlessness arises. ↩️ (1)
 Dependent on a state that neither is a result nor produces results, a state that neither is a result nor produces results arises not through the root condition – ↩️ dependent on one aggregate without roots that neither is a result nor produces results, three aggregates and mind-produced material form arise…pe… ↩️ dependent on two aggregates, two aggregates and mind-produced material form arise; dependent on one great element, three great elements arise…pe… ↩️ dependent on two great elements, two great elements arise; dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form; dependent on one great element that is external… produced by nutriment… ↩️ produced by temperature… of non-percipient beings, three great elements arise…pe… dependent on the great elements, material form produced by past action arises as derived material form. ↩️ (1)
-Dependent on a state that neither is a result nor produces results, a state that is a result arises not through the root condition – at the moment of rebirth without roots, dependent on the physical base, ↩️ resultant aggregates arise. (2)
+Dependent on a state that neither is a result nor produces results, a state that is a result arises not through the root condition – at the moment of rebirth without roots, dependent on the physical base, resultant aggregates arise. (2) ↩️
 Dependent on a state that neither is a result nor produces results, both a state that is a result, and a state that neither is a result nor produces results, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on the physical base, resultant aggregates arise; dependent on the great elements, material form produced by past action arises. (3) ^7-4-25
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-26]]
@@ -7405,8 +7405,8 @@ Dependent on a state that produces results, ↩️ a state that neither is a res
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-35]]
 
-Dependent on a state that neither is a result nor produces results, a state that neither is a result nor produces results arises not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate that neither is a result nor produces results, three aggregates arise…pe… dependent on two aggregates, two aggregates arise; ↩️ dependent on aggregates that neither are results nor produce results, mind-produced material form arises; dependent on one great element, three great elements arise…pe… dependent on one great element that is external… ↩️ produced by nutriment… produced by temperature… of non-percipient beings…pe…. (1)
-Dependent on a state that neither is a result nor produces results, ↩️ a state that is a result arises not through the pre-arising condition – at the moment of rebirth, dependent on the physical base, resultant aggregates arise. ↩️ (2)
+Dependent on a state that neither is a result nor produces results, a state that neither is a result nor produces results arises not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate that neither is a result nor produces results, three aggregates arise…pe… dependent on two aggregates, two aggregates arise; ↩️ dependent on aggregates that neither are results nor produce results, mind-produced material form arises; dependent on one great element, three great elements arise…pe… dependent on one great element that is external… ↩️ produced by nutriment… produced by temperature… of non-percipient beings…pe…. (1) ↩️
+Dependent on a state that neither is a result nor produces results, a state that is a result arises not through the pre-arising condition – at the moment of rebirth, dependent on the physical base, resultant aggregates arise. ↩️ (2)
 Dependent on a state that neither is a result nor produces results, both a state that is a result, and a state that neither is a result nor produces results, arise not through the pre-arising condition – ↩️ at the moment of rebirth, dependent on the physical base, resultant aggregates arise; dependent on the great elements, material form produced by past action arises. (3) ^7-4-35
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-36]]
@@ -7429,7 +7429,7 @@ Dependent on a state that is a result, a state that is a result arises not throu
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-39]]
 
-Dependent on a state that produces results, a state that produces results arises not through the action condition – dependent on aggregates that produce results, ↩️ volition that produces results arises.
+Dependent on a state that produces results, a state that produces results arises not through the action condition – dependent on aggregates that produce results, volition that produces results arises. ↩️
 Dependent on a state that neither is a result nor produces results, a state that neither is a result nor produces results arises not through the action condition – ↩️ dependent on aggregates that neither are results nor produce results, volition that neither is a result nor produces results arises; ↩️ dependent on one great element that is external… produced by nutriment… produced by temperature, three great elements arise…pe… dependent on the great elements, derived material form arises. ^7-4-39
 
 ######## *Not-Result Condition* ^7-1-1-1-6-7-8-0
@@ -7476,8 +7476,8 @@ Dependent on both a state that is a result, and a state that neither is a result
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-46]]
 
-Dependent on a state that is a result, a state that neither is a result nor produces results arises not through the association condition… two.
-Dependent on a state that produces results, ↩️ a state that neither is a result nor produces results arises not through the association condition… two.
+Dependent on a state that is a result, a state that neither is a result nor produces results arises not through the association condition… two. ↩️
+Dependent on a state that produces results, a state that neither is a result nor produces results arises not through the association condition… two.
 Dependent on a state that neither is a result nor produces results… one. ^7-4-46
 
 ######## *Not-Dissociation Condition* ^7-1-1-1-6-7-14-0
@@ -7649,7 +7649,7 @@ With a state that is a result, as condition, a state that is a result arises thr
 With a state that produces results, as condition, a state that produces results arises through the object condition – ↩️ with one aggregate that produces results, as condition, three aggregates arise…pe… with two aggregates as condition, two aggregates arise. ↩️ (1)
 With a state that neither is a result nor produces results, as condition, a state that neither is a result nor produces results arises through the object condition – ↩️ with one aggregate that neither is a result nor produces results, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition, two aggregates arise; with the physical base as condition, aggregates that neither are results nor produce results arise. ↩️ (1)
 With a state that neither is a result nor produces results, as condition, a state that is a result arises through the object condition – with the eye base as condition, eye-consciousness arises; ↩️ with the ear base as condition, ear-consciousness arises; with the nose base as condition, nose-consciousness arises; with the tongue base as condition, tongue-consciousness arises; ↩️ with the body base as condition, body-consciousness arises; with the physical base as condition, resultant aggregates arise; at the moment of rebirth, with the physical base as condition, resultant aggregates arise. ↩️ (2)
-With a state that neither is a result nor produces results, as condition, a state that produces results arises through the object condition – with the physical base as condition, ↩️ aggregates that produce results arise. (3)
+With a state that neither is a result nor produces results, as condition, a state that produces results arises through the object condition – with the physical base as condition, aggregates that produce results arise. (3) ↩️
 With both a state that is a result, and a state that neither is a result nor produces results, as condition, a state that is a result arises through the object condition – ↩️ with one aggregate accompanied by eye-consciousness, and the eye base, as condition, three aggregates arise…pe… with two aggregates and the eye base as condition, two aggregates arise; ↩️ the ear… the nose… the tongue… the body… with one resultant aggregate and the physical base as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise; ↩️ at the moment of rebirth, with one resultant aggregate and the physical base as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise. ↩️ (1)
 With both a state that produces results, and a state that neither is a result nor produces results, as condition, a state that produces results arises through the object condition – ↩️ with one aggregate that produces results, and the physical base, as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise. (1) ^7-4-61
 
@@ -7696,7 +7696,7 @@ With a state that is a result, as condition, both a state that is a result, and 
 With a state that produces results, as condition, a state that produces results arises through the mutual condition – ↩️ with one aggregate that produces results, as condition, three aggregates arise…pe… with two aggregates as condition, two aggregates arise. ↩️ (1)
 With a state that neither is a result nor produces results, as condition, a state that neither is a result nor produces results arises through the mutual condition – ↩️ with one aggregate that neither is a result nor produces results, as condition, three aggregates arise…pe… with two aggregates as condition, two aggregates arise; with one great element as condition, ↩️ three great elements arise…pe… with one great element that is external… produced by nutriment… produced by temperature… of non-percipient beings, as condition, three great elements arise…pe… ↩️ with two great elements as condition, two great elements arise; with the physical base as condition, aggregates that neither are results nor produce results arise. ↩️ (1)
 With a state that neither is a result nor produces results, as condition, a state that is a result arises through the mutual condition – with the eye base as condition, eye-consciousness arises…pe… ↩️ with the body base as condition, body-consciousness arises; with the physical base as condition, resultant aggregates arise; at the moment of rebirth, with the physical base as condition, resultant aggregates arise. ↩️ (2)
-With a state that neither is a result nor produces results, as condition, a state that produces results arises through the mutual condition – with the physical base as condition, ↩️ aggregates that produce results arise. (3)
+With a state that neither is a result nor produces results, as condition, a state that produces results arises through the mutual condition – with the physical base as condition, aggregates that produce results arise. (3) ↩️
 With both a state that is a result, and a state that neither is a result nor produces results, as condition, a state that is a result arises through the mutual condition – ↩️ with one aggregate accompanied by eye-consciousness, and the eye base, as condition, three aggregates arise…pe… with two aggregates and the eye base as condition, two aggregates arise; ↩️ the ear… the nose… the tongue… the body…pe… with one resultant aggregate and the physical base as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise; ↩️ at the moment of rebirth, with one resultant aggregate and the physical base as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise. ↩️ (1)
 With both a state that produces results, and a state that neither is a result nor produces results, as condition, a state that produces results arises through the mutual condition – ↩️ with one aggregate that produces results, and the physical base, as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise. (1) ^7-4-67
 
@@ -7731,8 +7731,8 @@ With a state that is a result, as condition, a state that is a result arises thr
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-72]]
 
-With a state that is a result, as condition, a state that is a result arises through the result condition… three.
-With a state that neither is a result nor produces results, as condition, a state that neither is a result nor produces results arises through the result condition – ↩️ with one great element as condition, three great elements arise…pe… ↩️ with two great elements as condition, two great elements arise; with the great elements as condition, mind-produced material form and material form produced by past action arise as derived material form…pe… ↩️ a state that is a result, and both… three.
+With a state that is a result, as condition, a state that is a result arises through the result condition… three. ↩️
+With a state that neither is a result nor produces results, as condition, a state that neither is a result nor produces results arises through the result condition – with one great element as condition, three great elements arise…pe… ↩️ with two great elements as condition, two great elements arise; with the great elements as condition, mind-produced material form and material form produced by past action arise as derived material form…pe… ↩️ a state that is a result, and both… three.
 Both a state that is a result, and a state that neither is a result nor produces results… three. ^7-4-72
 
 ######## *Nutriment Condition and the Rest* ^7-1-1-1-6-17-11-0
@@ -8119,7 +8119,7 @@ A state that neither is a result nor produces results is a nutriment condition f
 
 ![[1-SOURCES/Text/pi-7.md#^7-4-111]]
 
-A state that is a result is a faculty condition for a state that is a result… three (rebirth should be worked out.) A state that produces results is a faculty condition for a state that produces results… ↩️ three.
+A state that is a result is a faculty condition for a state that is a result… three (rebirth should be worked out.) A state that produces results is a faculty condition for a state that produces results… three. ↩️
 A state that neither is a result nor produces results is a faculty condition for a state that neither is a result nor produces results – ↩️ faculties that neither are results nor produce results are a faculty condition for the associated aggregates and mind-produced material form; ↩️ the material faculty of life is a faculty condition for material form produced by past action. (1)
 A state that neither is a result nor produces results is a faculty condition for a state that is a result – ↩️ the eye faculty is a faculty condition for eye-consciousness; the body faculty…pe…. ↩️ (2)
 Both a state that is a result, and a state that neither is a result nor produces results, are a faculty condition for a state that is a result – ↩️ the eye faculty and eye-consciousness are a faculty condition for aggregates accompanied by eye-consciousness…pe… ↩️ the body faculty and body-consciousness are a faculty condition for aggregates accompanied by body-consciousness. (1) ^7-4-111
@@ -8223,8 +8223,8 @@ A state that neither is a result nor produces results is an object condition for
 A state that neither is a result nor produces results is an object condition for a state that produces results… a strong-support condition… ↩️ a pre-arising condition. (3)
 Both a state that is a result, and a state that neither is a result nor produces results, are a condition for a state that is a result: co-arising… pre-arising. (1) ↩️
 Both a state that is a result, and a state that neither is a result nor produces results, are a condition for a state that neither is a result nor produces results: co-arising… post-arising… nutriment… faculty. (2) ↩️
-Both a state that produces results, and a state that neither is a result nor produces results, are a condition for a state that produces results: co-arising… pre-arising. (1)
-Both a state that produces results, and a state that neither is a result nor produces results, are a condition for a state that neither is a result nor produces results: ↩️ co-arising… post-arising… nutriment… faculty. (2) ^7-4-121
+Both a state that produces results, and a state that neither is a result nor produces results, are a condition for a state that produces results: co-arising… pre-arising. (1) ↩️
+Both a state that produces results, and a state that neither is a result nor produces results, are a condition for a state that neither is a result nor produces results: co-arising… post-arising… nutriment… faculty. (2) ^7-4-121
 
 ####### *Negative Method of the Conditions* ^7-1-1-1-6-43-0
 
@@ -8642,9 +8642,9 @@ With a state that is clung to and subject to clinging as condition, a state that
 
 ![[1-SOURCES/Text/pi-7.md#^7-5-38]]
 
-With a state that is clung to and subject to clinging as condition, a state that is clung to and subject to clinging arises not through the predominance condition – ↩️ with one aggregate that is clung to and subject to clinging as condition…pe…. (1)
-With a state that is clung to and subject to clinging as condition, a state that is not clung to but subject to clinging arises not through the predominance condition – ↩️ with aggregates that are clung to and subject to clinging as condition, mind-produced material form arises; with the physical base as condition, aggregates that are not clung to but subject to clinging arise. (2)
-With a state that is clung to and subject to clinging as condition, ↩️ a state that is neither clung to nor subject to clinging arises not through the predominance condition – with the physical base as condition, predominance that is neither clung to nor subject to clinging arises. ↩️ (3)
+With a state that is clung to and subject to clinging as condition, a state that is clung to and subject to clinging arises not through the predominance condition – with one aggregate that is clung to and subject to clinging as condition…pe…. (1) ↩️
+With a state that is clung to and subject to clinging as condition, a state that is not clung to but subject to clinging arises not through the predominance condition – ↩️ with aggregates that are clung to and subject to clinging as condition, mind-produced material form arises; with the physical base as condition, aggregates that are not clung to but subject to clinging arise. (2) ↩️
+With a state that is clung to and subject to clinging as condition, a state that is neither clung to nor subject to clinging arises not through the predominance condition – with the physical base as condition, predominance that is neither clung to nor subject to clinging arises. ↩️ (3)
 With a state that is clung to and subject to clinging as condition, both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging arise not through the predominance condition – ↩️ with one aggregate that is clung to and subject to clinging as condition, three aggregates and mind-produced material form arise…pe…. (4)
 With a state that is not clung to but subject to clinging as condition. ↩️ (One question.)
 With a state that is neither clung to nor subject to clinging as condition, a state that is neither clung to nor subject to clinging arises not through the predominance condition – ↩️ with aggregates that are neither clung to nor subject to clinging as condition, predominance that is neither clung to nor subject to clinging arises. (1) ↩️
@@ -8676,8 +8676,8 @@ With a state that is clung to and subject to clinging as condition, a state that
 With a state that is clung to and subject to clinging as condition, a state that is not clung to but subject to clinging arises not through the result condition; ↩️ with the physical base as condition, aggregates that are not clung to but subject to clinging arise. (2)
 With a state that is clung to and subject to clinging as condition, ↩️ a state that is neither clung to nor subject to clinging arises not through the result condition – with the physical base as condition, wholesome aggregates that are neither clung to nor subject to clinging arise. ↩️ (3)
 With a state that is not clung to but subject to clinging as condition… one.
-With a state that is neither clung to nor subject to clinging as condition… three.
-With both a state that is clung to and subject to clinging and a state that is neither clung to nor subject to clinging as condition, ↩️ a state that is neither clung to nor subject to clinging arises not through the result condition. (Abbreviated.) ↩️
+With a state that is neither clung to nor subject to clinging as condition… three. ↩️
+With both a state that is clung to and subject to clinging and a state that is neither clung to nor subject to clinging as condition, a state that is neither clung to nor subject to clinging arises not through the result condition. (Abbreviated.) ↩️
 With both a state that is not clung to but subject to clinging and a state that is neither clung to nor subject to clinging as condition, a state that is not clung to but subject to clinging arises not through the result condition. ↩️ (Abbreviated.)
 With both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging as condition, a state that is not clung to but subject to clinging arises not through the result condition – ↩️ with one aggregate that is not clung to but subject to clinging, and the physical base, as condition, three aggregates arise…pe… with two aggregates and the physical base as condition, two aggregates arise. ^7-5-41
 
@@ -8809,8 +8809,8 @@ A state that is neither clung to nor subject to clinging is an object condition 
 A state that is clung to and subject to clinging is a predominance condition for a state that is not clung to but subject to clinging. ↩️ Object-predominance – one enjoys the eye and delights in it, giving weight to it; with weight given to it, lust arises, a view arises. ↩️ One enjoys the ear… the nose… the tongue… the body… visible forms that are clung to and subject to clinging… smells… tastes… tangibles… the physical base… ↩️ aggregates that are clung to and subject to clinging and delights in them, giving weight to them; with weight given to them, lust arises, a view arises. ↩️ (1)
 A state that is not clung to but subject to clinging is a predominance condition for a state that is not clung to but subject to clinging – object-predominance, co-arising predominance. ↩️ Object-predominance – having given a gift, undertaken moral discipline and kept the observance day, one reviews this, giving weight to it; ↩️ one reviews good deeds done formerly, giving weight to them; having emerged from jhāna, one reviews jhāna, giving weight to it; ↩️ learners review change-of-lineage, giving weight to it; they review cleansing, giving weight to it. They enjoy visible forms that are not clung to but subject to clinging… sounds… smells… tastes… ↩️ tangibles… aggregates that are not clung to but subject to clinging and delight in them, giving weight to them; with weight given to them, lust arises, a view arises. ↩️ Co-arising predominance – predominance that is not clung to but subject to clinging is a predominance condition for the associated aggregates and mind-produced material form. ↩️ (1)
 A state that is neither clung to nor subject to clinging is a predominance condition for a state that is neither clung to nor subject to clinging – ↩️ object-predominance, co-arising predominance. Object-predominance – Nibbāna is a predominance condition for the path and the fruit. ↩️ Co-arising predominance – predominance that is neither clung to nor subject to clinging is a predominance condition for the associated aggregates. ↩️ (1)
-A state that is neither clung to nor subject to clinging is a predominance condition for a state that is not clung to but subject to clinging – object-predominance, co-arising predominance. ↩️ Object-predominance – having emerged from the path, noble ones review the path, giving weight to it; they review the fruit, giving weight to it; ↩️ they review Nibbāna, giving weight to it. Nibbāna is a predominance condition for change-of-lineage and cleansing. ↩️ Co-arising predominance – predominance that is neither clung to nor subject to clinging is a predominance condition for mind-produced material form. (2)
-A state that is neither clung to nor subject to clinging is a predominance condition for both a state that is not clung to but subject to clinging and a state that is neither clung to nor subject to clinging. ↩️ Co-arising predominance – ↩️ predominance that is neither clung to nor subject to clinging is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-5-55
+A state that is neither clung to nor subject to clinging is a predominance condition for a state that is not clung to but subject to clinging – object-predominance, co-arising predominance. ↩️ Object-predominance – having emerged from the path, noble ones review the path, giving weight to it; they review the fruit, giving weight to it; ↩️ they review Nibbāna, giving weight to it. Nibbāna is a predominance condition for change-of-lineage and cleansing. ↩️ Co-arising predominance – predominance that is neither clung to nor subject to clinging is a predominance condition for mind-produced material form. (2) ↩️
+A state that is neither clung to nor subject to clinging is a predominance condition for both a state that is not clung to but subject to clinging and a state that is neither clung to nor subject to clinging. Co-arising predominance – ↩️ predominance that is neither clung to nor subject to clinging is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-5-55
 
 ######## *Proximity Condition* ^7-1-1-1-7-29-4-0
 
@@ -8821,8 +8821,8 @@ A state that is clung to and subject to clinging is a proximity condition for a 
 A state that is not clung to but subject to clinging is a proximity condition for a state that is not clung to but subject to clinging – ↩️ each preceding aggregate that is not clung to but subject to clinging is a proximity condition for each following aggregate that is not clung to but subject to clinging; ↩️ conformity is a condition for change-of-lineage… conformity is a condition for cleansing… adverting is a proximity condition for aggregates that are not clung to but subject to clinging. ↩️ (1)
 A state that is not clung to but subject to clinging is a proximity condition for a state that is clung to and subject to clinging – ↩️ adverting is a proximity condition for the five kinds of sense consciousness; aggregates that are not clung to but subject to clinging are a proximity condition for emergence. ↩️ (2)
 A state that is not clung to but subject to clinging is a proximity condition for a state that is neither clung to nor subject to clinging – change-of-lineage is a condition for the path… cleansing is a condition for the path… ↩️ conformity is a condition for the attainment of the fruit… for one emerging from cessation… the base of neither perception nor non-perception is a proximity condition for the attainment of the fruit. ↩️ (3)
-A state that is neither clung to nor subject to clinging is a proximity condition for a state that is neither clung to nor subject to clinging – ↩️ each preceding aggregate that is neither clung to nor subject to clinging is a proximity condition for each following aggregate that is neither clung to nor subject to clinging. ↩️ The path is a condition for the fruit… the fruit is a proximity condition for the fruit. (1)
-A state that is neither clung to nor subject to clinging is a proximity condition for a state that is clung to and subject to clinging – ↩️ the fruit is a proximity condition for emergence. (2) ^7-5-56
+A state that is neither clung to nor subject to clinging is a proximity condition for a state that is neither clung to nor subject to clinging – ↩️ each preceding aggregate that is neither clung to nor subject to clinging is a proximity condition for each following aggregate that is neither clung to nor subject to clinging. ↩️ The path is a condition for the fruit… the fruit is a proximity condition for the fruit. (1) ↩️
+A state that is neither clung to nor subject to clinging is a proximity condition for a state that is clung to and subject to clinging – the fruit is a proximity condition for emergence. (2) ^7-5-56
 
 ######## *Immediate-Proximity Condition* ^7-1-1-1-7-29-5-0
 
@@ -9054,8 +9054,8 @@ A state that is clung to and subject to clinging is a presence condition for bot
 ![[1-SOURCES/Text/pi-7.md#^7-5-83]]
 
 A state that is not clung to but subject to clinging is a presence condition for a state that is not clung to but subject to clinging – co-arising, pre-arising, post-arising, nutriment. ↩️ Co-arising – one aggregate that is not clung to but subject to clinging is a presence condition for three aggregates and mind-produced material form…pe… ↩️ two aggregates are a presence condition for two aggregates and mind-produced material form. ↩️ One great element is a condition for three great elements…pe… the great elements are a presence condition for mind-produced material form that arises as derived material form. ↩️ One great element that is external… produced by nutriment… produced by temperature…pe…. Pre-arising – one sees visible forms that are not clung to but subject to clinging… sounds… smells… tastes… ↩️ tangibles with insight as impermanent, as suffering and as not-self, enjoys them and delights in them; with them as object, lust arises…pe… displeasure arises. ↩️ With the divine eye, one sees a visible form that is not clung to but subject to clinging. With the divine ear element, one hears a sound. Post-arising – ↩️ aggregates that are not clung to but subject to clinging are a presence condition for this body that is not clung to but subject to clinging, which arose earlier. ↩️ Edible food that is not clung to but subject to clinging is a presence condition for the body that is not clung to but subject to clinging. ↩️ (1)
-A state that is not clung to but subject to clinging is a presence condition for a state that is clung to and subject to clinging – pre-arising, post-arising, nutriment. ↩️ Pre-arising – one sees visible forms that are not clung to but subject to clinging… sounds… smells… tastes… tangibles with insight as impermanent, as suffering and as not-self, enjoys them and delights in them; ↩️ with them as object, lust arises…pe… displeasure arises. When what is wholesome or unwholesome has ceased, a result arises as registration. ↩️ The visible-form base that is not clung to but subject to clinging is a condition for eye-consciousness…pe… the tangible base is a presence condition for body-consciousness. ↩️ Post-arising – aggregates that are not clung to but subject to clinging are a presence condition for this body that is clung to and subject to clinging, which arose earlier. ↩️ Edible food that is not clung to but subject to clinging is a presence condition for the body that is clung to and subject to clinging. (2)
-A state that is not clung to but subject to clinging is a presence condition for both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging – ↩️ post-arising, nutriment. Post-arising – ↩️ aggregates that are not clung to but subject to clinging are a presence condition for this body that is clung to and subject to clinging, and for this body that is not clung to but subject to clinging, which arose earlier. ↩️ Edible food that is not clung to but subject to clinging is a presence condition for the body that is clung to and subject to clinging, and for the body that is not clung to but subject to clinging. (3) ^7-5-83
+A state that is not clung to but subject to clinging is a presence condition for a state that is clung to and subject to clinging – pre-arising, post-arising, nutriment. ↩️ Pre-arising – one sees visible forms that are not clung to but subject to clinging… sounds… smells… tastes… tangibles with insight as impermanent, as suffering and as not-self, enjoys them and delights in them; ↩️ with them as object, lust arises…pe… displeasure arises. When what is wholesome or unwholesome has ceased, a result arises as registration. ↩️ The visible-form base that is not clung to but subject to clinging is a condition for eye-consciousness…pe… the tangible base is a presence condition for body-consciousness. ↩️ Post-arising – aggregates that are not clung to but subject to clinging are a presence condition for this body that is clung to and subject to clinging, which arose earlier. ↩️ Edible food that is not clung to but subject to clinging is a presence condition for the body that is clung to and subject to clinging. (2) ↩️
+A state that is not clung to but subject to clinging is a presence condition for both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging – post-arising, nutriment. Post-arising – ↩️ aggregates that are not clung to but subject to clinging are a presence condition for this body that is clung to and subject to clinging, and for this body that is not clung to but subject to clinging, which arose earlier. ↩️ Edible food that is not clung to but subject to clinging is a presence condition for the body that is clung to and subject to clinging, and for the body that is not clung to but subject to clinging. (3) ^7-5-83
 
 ![[1-SOURCES/Text/pi-7.md#^7-5-84]]
 
@@ -9116,8 +9116,8 @@ A state that is clung to and subject to clinging is a strong-support condition f
 A state that is clung to and subject to clinging is a co-arising condition for both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging… ↩️ a post-arising condition… a nutriment condition. ↩️ (4)
 A state that is not clung to but subject to clinging is an object condition for a state that is not clung to but subject to clinging… a co-arising condition… ↩️ a strong-support condition… a pre-arising condition… a post-arising condition… a nutriment condition. ↩️ (1)
 A state that is not clung to but subject to clinging is an object condition for a state that is clung to and subject to clinging… a strong-support condition… ↩️ a pre-arising condition… a post-arising condition… an action condition… a nutriment condition. ↩️ (2)
-A state that is not clung to but subject to clinging is a strong-support condition for a state that is neither clung to nor subject to clinging. (3)
-A state that is not clung to but subject to clinging is a post-arising condition for both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging… ↩️ a nutriment condition. (4) ^7-5-89
+A state that is not clung to but subject to clinging is a strong-support condition for a state that is neither clung to nor subject to clinging. (3) ↩️
+A state that is not clung to but subject to clinging is a post-arising condition for both a state that is clung to and subject to clinging and a state that is not clung to but subject to clinging… a nutriment condition. (4) ^7-5-89
 
 ![[1-SOURCES/Text/pi-7.md#^7-5-90]]
 
@@ -9294,8 +9294,8 @@ A state that is undefiled and not subject to defilement is an object condition f
 ![[1-SOURCES/Text/pi-7.md#^7-6-11]]
 
 A state that is defiled and subject to defilement is a predominance condition for a state that is defiled and subject to defilement – object-predominance, co-arising predominance. ↩️ Object-predominance – one enjoys lust and delights in it, giving weight to it; with weight given to it, lust arises, a view arises; ↩️ one enjoys a view and delights in it, giving weight to it; with weight given to it, lust arises, a view arises. ↩️ Co-arising predominance – predominance that is defiled and subject to defilement is a predominance condition for the associated aggregates. ↩️ (1)
-A state that is defiled and subject to defilement is a predominance condition for a state that is undefiled but subject to defilement. ↩️ Co-arising predominance – predominance that is defiled and subject to defilement is a predominance condition for mind-produced material form. (2)
-A state ↩️ that is defiled and subject to defilement is a predominance condition for both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement. Co-arising predominance – ↩️ predominance that is defiled and subject to defilement is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-6-11
+A state that is defiled and subject to defilement is a predominance condition for a state that is undefiled but subject to defilement. ↩️ Co-arising predominance – predominance that is defiled and subject to defilement is a predominance condition for mind-produced material form. (2) ↩️
+A state that is defiled and subject to defilement is a predominance condition for both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement. Co-arising predominance – ↩️ predominance that is defiled and subject to defilement is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-6-11
 
 ![[1-SOURCES/Text/pi-7.md#^7-6-12]]
 
@@ -9312,8 +9312,8 @@ A state that is undefiled and not subject to defilement is a predominance condit
 A state that is defiled and subject to defilement is a proximity condition for a state that is defiled and subject to defilement – ↩️ each preceding aggregate that is defiled and subject to defilement is a proximity condition for each following aggregate that is defiled and subject to defilement. ↩️ (1)
 A state that is defiled and subject to defilement is a proximity condition for a state that is undefiled but subject to defilement – ↩️ aggregates that are defiled and subject to defilement are a proximity condition for emergence. (2) ↩️
 A state that is undefiled but subject to defilement is a proximity condition for a state that is undefiled but subject to defilement – ↩️ each preceding aggregate that is undefiled but subject to defilement is a proximity condition for each following aggregate that is undefiled but subject to defilement. ↩️ Conformity is a condition for change-of-lineage… conformity is a condition for cleansing… adverting is a proximity condition for aggregates that are undefiled but subject to defilement. ↩️ (1)
-A state that is undefiled but subject to defilement is a proximity condition for a state that is defiled and subject to defilement – ↩️ adverting is a proximity condition for aggregates that are defiled and subject to defilement. (2)
-A state that is undefiled but subject to defilement is a proximity condition for a state that is undefiled and not subject to defilement – ↩️ change-of-lineage is a condition for the path… cleansing is a condition for the path… ↩️ conformity is a condition for the attainment of the fruit… for one emerging from cessation, the base of neither perception nor non-perception is a proximity condition for the attainment of the fruit. ↩️ (3)
+A state that is undefiled but subject to defilement is a proximity condition for a state that is defiled and subject to defilement – ↩️ adverting is a proximity condition for aggregates that are defiled and subject to defilement. (2) ↩️
+A state that is undefiled but subject to defilement is a proximity condition for a state that is undefiled and not subject to defilement – change-of-lineage is a condition for the path… cleansing is a condition for the path… ↩️ conformity is a condition for the attainment of the fruit… for one emerging from cessation, the base of neither perception nor non-perception is a proximity condition for the attainment of the fruit. ↩️ (3)
 A state that is undefiled and not subject to defilement is a proximity condition for a state that is undefiled and not subject to defilement – ↩️ each preceding aggregate that is undefiled and not subject to defilement is a proximity condition for each following aggregate that is undefiled and not subject to defilement. ↩️ The path is a condition for the fruit… the fruit is a proximity condition for the fruit. (1)
 A state that is undefiled and not subject to defilement is a proximity condition for a state that is undefiled but subject to defilement – ↩️ the fruit is a proximity condition for emergence. (2) ^7-6-13
 
@@ -9466,7 +9466,7 @@ Through the root condition: four for predominance, seven for co-arising, three f
 ![[1-SOURCES/Text/pi-7.md#^7-6-32]]
 
 Root, co-arising, support, presence and non-disappearance: seven. Root, co-arising, mutual, support, presence and non-disappearance: three. ↩️ Root, co-arising, mutual, support, association, presence and non-disappearance: three. Root, co-arising, support, dissociation, presence and non-disappearance: three. ↩️ (Without result – 4)
-Root, co-arising, support, result, presence and non-disappearance: four. Root, co-arising, mutual, support, result, presence and non-disappearance: ↩️ two. Root, co-arising, mutual, support, result, association, presence and non-disappearance: two. ↩️ Root, co-arising, support, result, dissociation, presence and non-disappearance: two. ↩️ Root, co-arising, mutual, support, result, dissociation, presence and non-disappearance: one. ↩️ (With result – 5) (abbreviated.)
+Root, co-arising, support, result, presence and non-disappearance: four. Root, co-arising, mutual, support, result, presence and non-disappearance: two. ↩️ Root, co-arising, mutual, support, result, association, presence and non-disappearance: two. ↩️ Root, co-arising, support, result, dissociation, presence and non-disappearance: two. ↩️ Root, co-arising, mutual, support, result, dissociation, presence and non-disappearance: one. ↩️ (With result – 5) (abbreviated.)
 (This should be expanded in the same way as in the wholesome triad).
 The positive method. ^7-6-32
 
@@ -9487,10 +9487,10 @@ A state that is undefiled but subject to defilement is a strong-support conditio
 A state that is undefiled and not subject to defilement is a co-arising condition for a state that is undefiled and not subject to defilement… ↩️ a strong-support condition. (1)
 A state that is undefiled and not subject to defilement is an object condition for a state that is undefiled but subject to defilement… ↩️ a co-arising condition… a strong-support condition… a post-arising condition. ↩️ (2)
 A state that is undefiled and not subject to defilement is a co-arising condition for both a state that is undefiled but subject to defilement and a state that is undefiled and not subject to defilement. ↩️ (3)
-Both a state that is undefiled but subject to defilement and a state that is undefiled and not subject to defilement are a condition for a state that is undefiled but subject to defilement: ↩️ co-arising, post-arising, nutriment, faculty. (1)
-Both a state that is undefiled but subject to defilement and a state that is undefiled and not subject to defilement are a condition for a state that is undefiled and not subject to defilement: ↩️ co-arising, pre-arising. (2)
-Both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement are a condition for a state that is defiled and subject to defilement: ↩️ co-arising, pre-arising. (1)
-Both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement are a condition for a state that is undefiled but subject to defilement: ↩️ co-arising, post-arising, nutriment, faculty. (2) ^7-6-34
+Both a state that is undefiled but subject to defilement and a state that is undefiled and not subject to defilement are a condition for a state that is undefiled but subject to defilement: ↩️ co-arising, post-arising, nutriment, faculty. (1) ↩️
+Both a state that is undefiled but subject to defilement and a state that is undefiled and not subject to defilement are a condition for a state that is undefiled and not subject to defilement: co-arising, pre-arising. (2) ↩️
+Both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement are a condition for a state that is defiled and subject to defilement: co-arising, pre-arising. (1) ↩️
+Both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement are a condition for a state that is undefiled but subject to defilement: co-arising, post-arising, nutriment, faculty. (2) ^7-6-34
 
 ####### *Negative Method of the Conditions* ^7-1-1-1-8-13-0
 
@@ -9777,8 +9777,8 @@ Dependent on both a state with thinking and holding the thought, and a state wit
 Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, ↩️ a state without thinking and with only holding the thought arises not through the root condition – at the moment of rebirth without roots, dependent on aggregates with thinking and holding the thought, and on the physical base, thinking arises. ↩️ (2)
 Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, a state without thinking and without holding the thought arises not through the root condition – ↩️ dependent on aggregates without roots that have thinking and holding the thought, and on the great elements, mind-produced material form arises. ↩️ At the moment of rebirth without roots, dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (3) ↩️
 Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, both a state with thinking and holding the thought, and a state without thinking and without holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with thinking and holding the thought, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates and the physical base, two aggregates arise; dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (4) ↩️
-Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on aggregates with thinking and holding the thought, and on the physical base, thinking arises; ↩️ dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (5)
-Dependent on both a state with thinking and holding the thought, ↩️ and a state without thinking and without holding the thought, both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with thinking and holding the thought, and on the physical base, thinking arises, and so do three aggregates…pe… ↩️ dependent on two aggregates and the physical base, thinking arises, and so do two aggregates. (6)
+Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on aggregates with thinking and holding the thought, and on the physical base, thinking arises; ↩️ dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (5) ↩️
+Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with thinking and holding the thought, and on the physical base, thinking arises, and so do three aggregates…pe… ↩️ dependent on two aggregates and the physical base, thinking arises, and so do two aggregates. (6)
 Dependent on both a state with thinking and holding the thought, ↩️ and a state without thinking and without holding the thought, a state with thinking and holding the thought, a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with thinking and holding the thought, and on the physical base, thinking arises, and so do three aggregates…pe… ↩️ dependent on two aggregates and the physical base, thinking arises, and so do two aggregates; dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (7) ^7-7-25
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-26]]
@@ -9811,8 +9811,8 @@ Dependent on a state without thinking and without holding the thought, a state w
 
 Dependent on both a state with thinking and holding the thought, and a state without thinking and without holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates with thinking and holding the thought, and on the great elements, mind-produced material form arises. ↩️ At the moment of rebirth, dependent on aggregates with thinking and holding the thought, and on the great elements, material form produced by past action arises. (1) ↩️
 Dependent on both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates without thinking and with only holding the thought, and on holding the thought, mind-produced material form arises; dependent on aggregates without thinking and with only holding the thought, ↩️ and on the great elements, mind-produced material form arises; dependent on thinking and the great elements, mind-produced material form arises. ↩️ At the moment of rebirth, dependent on aggregates without thinking and with only holding the thought, and on holding the thought…pe… material form produced by past action. (1) ↩️
-Dependent on both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates with thinking and holding the thought, and on thinking, mind-produced material form arises. At the moment of rebirth…pe…. (1)
-Dependent on a state with thinking and holding the thought, ↩️ on a state without thinking and with only holding the thought and on a state without thinking and without holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates with thinking and holding the thought, on thinking, and on the great elements, mind-produced material form arises. At the moment of rebirth…pe… material form produced by past action. (1) ^7-7-30
+Dependent on both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates with thinking and holding the thought, and on thinking, mind-produced material form arises. At the moment of rebirth…pe…. (1) ↩️
+Dependent on a state with thinking and holding the thought, on a state without thinking and with only holding the thought and on a state without thinking and without holding the thought, a state without thinking and without holding the thought arises not through the object condition – ↩️ dependent on aggregates with thinking and holding the thought, on thinking, and on the great elements, mind-produced material form arises. At the moment of rebirth…pe… material form produced by past action. (1) ^7-7-30
 
 ######## *Not-Predominance Condition* ^7-2-1-1-1-6-3-0
 
@@ -9974,8 +9974,8 @@ With a state without thinking and without holding the thought, as condition, a s
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-48]]
 
-With both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with one aggregate with thinking and holding the thought, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe… at the moment of rebirth…pe… ↩️ with both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state without thinking and with only holding the thought…pe… ↩️ (in the first example, seven questions should be worked out, in the course of life and at the moment of rebirth).
-With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, ↩️ as condition, a state with thinking and holding the thought…pe… with thinking and the physical base as condition, aggregates with thinking and holding the thought arise. ↩️ At the moment of rebirth…pe…. (1)
+With both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with one aggregate with thinking and holding the thought, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe… at the moment of rebirth…pe… ↩️ with both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state without thinking and with only holding the thought…pe… ↩️ (in the first example, seven questions should be worked out, in the course of life and at the moment of rebirth). ↩️
+With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… with thinking and the physical base as condition, aggregates with thinking and holding the thought arise. ↩️ At the moment of rebirth…pe…. (1)
 With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state without thinking and with only holding the thought…pe… ↩️ with holding the thought, and one aggregate without thinking and with only holding the thought, as condition, three aggregates arise…pe… with one aggregate without thinking and with only holding the thought, and the physical base, ↩️ as condition, three aggregates arise…pe… at the moment of rebirth, with holding the thought, and one aggregate without thinking and with only holding the thought, as condition, three aggregates arise…pe… ↩️ at the moment of rebirth, with one aggregate without thinking and with only holding the thought, and the physical base, as condition, three aggregates arise…pe…. ↩️ (2)
 With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state without thinking and without holding the thought arises…pe… ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as condition, mind-produced material form arises; with aggregates without thinking and with only holding the thought, ↩️ and the great elements, as condition, mind-produced material form arises; with thinking and the great elements as condition, mind-produced material form arises; ↩️ with aggregates without thinking and with only holding the thought, and the physical base, as condition, holding the thought arises (in the same way, there are four at the moment of rebirth). ↩️ (3)
 With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, both a state with thinking and holding the thought, and a state without thinking and without holding the thought, arise…pe… ↩️ with thinking and the physical base as condition, aggregates with thinking and holding the thought arise; with thinking and the great elements as condition, mind-produced material form arises. ↩️ At the moment of rebirth…pe…. (4)
@@ -10030,11 +10030,11 @@ With a state without thinking and without holding the thought, as condition, a s
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-55]]
 
-With both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with aggregates with thinking and holding the thought, and the physical base, as condition, volition with thinking and holding the thought arises. (1)
-With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, ↩️ as condition, a state with thinking and holding the thought…pe… with thinking and the physical base as condition, volition with thinking and holding the thought arises. ↩️ (1)
+With both a state with thinking and holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with aggregates with thinking and holding the thought, and the physical base, as condition, volition with thinking and holding the thought arises. (1) ↩️
+With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought…pe… with thinking and the physical base as condition, volition with thinking and holding the thought arises. ↩️ (1)
 With both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state without thinking and with only holding the thought…pe… ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as condition, volition without thinking and with only holding the thought arises. With aggregates without thinking and with only holding the thought, and the physical base, as condition, volition without thinking and with only holding the thought arises. ↩️ (2)
-With both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with thinking, and aggregates with thinking and holding the thought, as condition, volition with thinking and holding the thought arises. (1)
-With a state with thinking and holding the thought, ↩️ a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought arises not through the action condition – ↩️ with thinking, and aggregates with thinking and holding the thought, and the physical base, as condition, volition with thinking and holding the thought arises. (1)
+With both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, as condition, a state with thinking and holding the thought…pe… ↩️ with thinking, and aggregates with thinking and holding the thought, as condition, volition with thinking and holding the thought arises. (1) ↩️
+With a state with thinking and holding the thought, a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, as condition, a state with thinking and holding the thought arises not through the action condition – ↩️ with thinking, and aggregates with thinking and holding the thought, and the physical base, as condition, volition with thinking and holding the thought arises. (1)
 (For not-result, thirty-seven questions should be worked out. ↩️ The not-nutriment, not-faculty, not-jhāna, not-path, not-association, not-dissociation, not-absence and not-disappearance conditions should be expanded.) ^7-7-55
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-1-15-0
@@ -10191,15 +10191,15 @@ A state without thinking and without holding the thought is an object condition 
 
 Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are an object condition for a state with thinking and holding the thought – ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as object, aggregates with thinking and holding the thought arise. ↩️ (1)
 Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are an object condition for a state without thinking and with only holding the thought – ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as object, thinking arises. (2)
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, ↩️ are an object condition for a state without thinking and without holding the thought – holding the thought, and aggregates without thinking and with only holding the thought, ↩️ are an object condition for the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions and the knowledge of the future. ↩️ With holding the thought, and aggregates without thinking and with only holding the thought, as object, aggregates without thinking and without holding the thought arise. (3)
-Both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought, are an object condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as object, thinking arises, and so do aggregates with thinking and holding the thought. (4) ^7-7-72
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, ↩️ are an object condition for a state without thinking and without holding the thought – holding the thought, and aggregates without thinking and with only holding the thought, ↩️ are an object condition for the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions and the knowledge of the future. ↩️ With holding the thought, and aggregates without thinking and with only holding the thought, as object, aggregates without thinking and without holding the thought arise. (3) ↩️
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are an object condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ with holding the thought, and aggregates without thinking and with only holding the thought, as object, thinking arises, and so do aggregates with thinking and holding the thought. (4) ^7-7-72
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-73]]
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for a state with thinking and holding the thought – ↩️ with thinking, and aggregates with thinking and holding the thought, as object, aggregates with thinking and holding the thought arise. ↩️ (1)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for a state without thinking and with only holding the thought – ↩️ with thinking, and aggregates with thinking and holding the thought, as object, thinking arises. (2)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, ↩️ are an object condition for a state without thinking and without holding the thought – thinking, and aggregates with thinking and holding the thought, ↩️ are an object condition for the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions and the knowledge of the future. ↩️ With thinking, and aggregates with thinking and holding the thought, as object, aggregates without thinking and without holding the thought arise. (3)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and with only holding the thought, are an object condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ with thinking, and aggregates with thinking and holding the thought, as object, thinking arises, and so do aggregates with thinking and holding the thought. (4) ^7-7-73
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, ↩️ are an object condition for a state without thinking and without holding the thought – thinking, and aggregates with thinking and holding the thought, ↩️ are an object condition for the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions and the knowledge of the future. ↩️ With thinking, and aggregates with thinking and holding the thought, as object, aggregates without thinking and without holding the thought arise. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ with thinking, and aggregates with thinking and holding the thought, as object, thinking arises, and so do aggregates with thinking and holding the thought. (4) ^7-7-73
 
 ######## *Predominance Condition* ^7-2-1-1-1-26-4-0
 
@@ -10232,14 +10232,14 @@ A state without thinking and without holding the thought is a predominance condi
 ![[1-SOURCES/Text/pi-7.md#^7-7-77]]
 
 Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a predominance condition for a state with thinking and holding the thought. ↩️ Object-predominance – with weight given to holding the thought, and aggregates without thinking and with only holding the thought, aggregates with thinking and holding the thought arise. ↩️ (1)
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a predominance condition for a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to holding the thought, and aggregates without thinking and with only holding the thought, thinking arises. (2)
-Both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought, are a predominance condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to holding the thought, and aggregates without thinking and with only holding the thought, thinking arises, and so do aggregates with thinking and holding the thought. (3) ^7-7-77
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a predominance condition for a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to holding the thought, and aggregates without thinking and with only holding the thought, thinking arises. (2) ↩️
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a predominance condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to holding the thought, and aggregates without thinking and with only holding the thought, thinking arises, and so do aggregates with thinking and holding the thought. (3) ^7-7-77
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-78]]
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a predominance condition for a state with thinking and holding the thought. ↩️ Object-predominance – with weight given to thinking, and aggregates with thinking and holding the thought, aggregates with thinking and holding the thought arise. ↩️ (1)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a predominance condition for a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to thinking, and aggregates with thinking and holding the thought, thinking arises. (2)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and with only holding the thought, are a predominance condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to thinking, and aggregates with thinking and holding the thought, thinking arises, and so do aggregates with thinking and holding the thought. (3) ^7-7-78
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a predominance condition for a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to thinking, and aggregates with thinking and holding the thought, thinking arises. (2) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a predominance condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought. ↩️ Object-predominance – with weight given to thinking, and aggregates with thinking and holding the thought, thinking arises, and so do aggregates with thinking and holding the thought. (3) ^7-7-78
 
 ######## *Proximity Condition* ^7-2-1-1-1-26-5-0
 
@@ -10279,8 +10279,8 @@ Both a state without thinking and with only holding the thought, and a state wit
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for a state with thinking and holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, is a proximity condition for each following aggregate with thinking and holding the thought. ↩️ Conformity and thinking are a condition for change-of-lineage… conformity and thinking are a condition for cleansing… ↩️ change-of-lineage and thinking are a condition for the path with thinking and holding the thought… cleansing and thinking are a condition for the path with thinking and holding the thought… ↩️ thinking, and the path with thinking and holding the thought, are a condition for the fruit with thinking and holding the thought… thinking, and the fruit with thinking and holding the thought, are a condition for the fruit with thinking and holding the thought… ↩️ conformity and thinking are a proximity condition for the attainment of the fruit with thinking and holding the thought. ↩️ (1)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for a state without thinking and with only holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, is a proximity condition for each following instance of thinking. ↩️ Thinking, and the death-consciousness with thinking and holding the thought, are a proximity condition for the rebirth-consciousness without thinking and with only holding the thought. ↩️ Thinking, and aggregates with thinking and holding the thought, are a proximity condition for emergence without thinking and with only holding the thought. ↩️ Thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a proximity condition for jhāna without thinking and with only holding the thought. ↩️ Change-of-lineage and thinking are a condition for the path without thinking and with only holding the thought… cleansing and thinking are a condition for the path without thinking and with only holding the thought… ↩️ conformity and thinking are a proximity condition for the attainment of the fruit without thinking and with only holding the thought. ↩️ (2)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for a state without thinking and without holding the thought – ↩️ thinking, and the death-consciousness with thinking and holding the thought, are a proximity condition for the rebirth-consciousness without thinking and without holding the thought, and for holding the thought. ↩️ Adverting and thinking are a proximity condition for the five kinds of sense consciousness. Thinking, and aggregates with thinking and holding the thought, ↩️ are a proximity condition for emergence without thinking and without holding the thought, and for holding the thought. The preliminary work for the second jhāna, ↩️ and thinking, are a proximity condition for holding the thought in the second jhāna. The preliminary work for the third jhāna, and thinking…pe… ↩️ the preliminary work for the fourth jhāna, and thinking…pe… the preliminary work for the base of infinite space, and thinking…pe… ↩️ the preliminary work for the base of infinite consciousness, and thinking…pe… the preliminary work for the base of nothingness, and thinking…pe… ↩️ the preliminary work for the base of neither perception nor non-perception, and thinking…pe… the preliminary work for the divine eye, and thinking…pe… ↩️ the preliminary work for the divine ear element, and thinking…pe… the preliminary work for the knowledge of the kinds of spiritual power, and thinking…pe… ↩️ the preliminary work for the knowledge of others' minds, and thinking…pe… the preliminary work for the knowledge of recollecting past lives, and thinking…pe… ↩️ the preliminary work for the knowledge of how beings fare according to their actions, and thinking…pe… the preliminary work for the knowledge of the future, and thinking…pe… ↩️ change-of-lineage and thinking are a condition for the path without thinking and without holding the thought, and for holding the thought… cleansing and thinking are a condition for the path without thinking and without holding the thought, and for holding the thought… ↩️ conformity and thinking are a proximity condition for the attainment of the fruit without thinking and without holding the thought, and for holding the thought. (3)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ thinking, ↩️ and the death-consciousness with thinking and holding the thought, are a proximity condition for the rebirth-consciousness without thinking and with only holding the thought, and for holding the thought. ↩️ Thinking, and aggregates with thinking and holding the thought, are a proximity condition for emergence without thinking and with only holding the thought, and for holding the thought. ↩️ Thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a proximity condition for jhāna without thinking and with only holding the thought, and for holding the thought. ↩️ Change-of-lineage and thinking are a proximity condition for the path without thinking and with only holding the thought, and for holding the thought. ↩️ Cleansing and thinking are a condition for the path without thinking and with only holding the thought, and for holding the thought… conformity and thinking are a proximity condition for the attainment of the fruit without thinking and with only holding the thought, and for holding the thought. ↩️ (4)
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for a state without thinking and without holding the thought – ↩️ thinking, and the death-consciousness with thinking and holding the thought, are a proximity condition for the rebirth-consciousness without thinking and without holding the thought, and for holding the thought. ↩️ Adverting and thinking are a proximity condition for the five kinds of sense consciousness. Thinking, and aggregates with thinking and holding the thought, ↩️ are a proximity condition for emergence without thinking and without holding the thought, and for holding the thought. The preliminary work for the second jhāna, ↩️ and thinking, are a proximity condition for holding the thought in the second jhāna. The preliminary work for the third jhāna, and thinking…pe… ↩️ the preliminary work for the fourth jhāna, and thinking…pe… the preliminary work for the base of infinite space, and thinking…pe… ↩️ the preliminary work for the base of infinite consciousness, and thinking…pe… the preliminary work for the base of nothingness, and thinking…pe… ↩️ the preliminary work for the base of neither perception nor non-perception, and thinking…pe… the preliminary work for the divine eye, and thinking…pe… ↩️ the preliminary work for the divine ear element, and thinking…pe… the preliminary work for the knowledge of the kinds of spiritual power, and thinking…pe… ↩️ the preliminary work for the knowledge of others' minds, and thinking…pe… the preliminary work for the knowledge of recollecting past lives, and thinking…pe… ↩️ the preliminary work for the knowledge of how beings fare according to their actions, and thinking…pe… the preliminary work for the knowledge of the future, and thinking…pe… ↩️ change-of-lineage and thinking are a condition for the path without thinking and without holding the thought, and for holding the thought… cleansing and thinking are a condition for the path without thinking and without holding the thought, and for holding the thought… ↩️ conformity and thinking are a proximity condition for the attainment of the fruit without thinking and without holding the thought, and for holding the thought. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – thinking, ↩️ and the death-consciousness with thinking and holding the thought, are a proximity condition for the rebirth-consciousness without thinking and with only holding the thought, and for holding the thought. ↩️ Thinking, and aggregates with thinking and holding the thought, are a proximity condition for emergence without thinking and with only holding the thought, and for holding the thought. ↩️ Thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a proximity condition for jhāna without thinking and with only holding the thought, and for holding the thought. ↩️ Change-of-lineage and thinking are a proximity condition for the path without thinking and with only holding the thought, and for holding the thought. ↩️ Cleansing and thinking are a condition for the path without thinking and with only holding the thought, and for holding the thought… conformity and thinking are a proximity condition for the attainment of the fruit without thinking and with only holding the thought, and for holding the thought. ↩️ (4)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a proximity condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, ↩️ is a proximity condition for each following aggregate with thinking and holding the thought, and for each following instance of thinking. ↩️ Conformity and thinking are a condition for change-of-lineage and thinking… conformity and thinking are a condition for cleansing and thinking… ↩️ change-of-lineage and thinking are a condition for the path with thinking and holding the thought, and for thinking… cleansing and thinking are a proximity condition for the path with thinking and holding the thought, and for thinking. ↩️ Thinking, and the path with thinking and holding the thought, ↩️ are a condition for the fruit with thinking and holding the thought, and for thinking… thinking, and the fruit with thinking and holding the thought, are a condition for the fruit with thinking and holding the thought, and for thinking… ↩️ conformity and thinking are a proximity condition for the attainment of the fruit with thinking and holding the thought, and for thinking. (5) ^7-7-83
 
 ######## *Immediate-Proximity Condition* ^7-2-1-1-1-26-6-0
@@ -10298,8 +10298,8 @@ A state with thinking and holding the thought is a co-arising condition for a st
 A state with thinking and holding the thought is a co-arising condition for a state without thinking and without holding the thought – ↩️ aggregates with thinking and holding the thought are a co-arising condition for mind-produced material form. At the moment of rebirth…pe… is a condition for material form produced by past action…pe…. ↩️ (3)
 A state with thinking and holding the thought is a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and without holding the thought – ↩️ one aggregate with thinking and holding the thought is a co-arising condition for three aggregates and mind-produced material form…pe… ↩️ two aggregates are a co-arising condition for two aggregates and mind-produced material form. At the moment of rebirth…pe…. ↩️ (4)
 A state with thinking and holding the thought is a co-arising condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ aggregates with thinking and holding the thought are a co-arising condition for thinking and mind-produced material form. At the moment of rebirth…pe…. ↩️ (5)
-A state with thinking and holding the thought is a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ one aggregate with thinking and holding the thought is a co-arising condition for three aggregates and thinking…pe… ↩️ two aggregates are a co-arising condition for two aggregates and thinking. At the moment of rebirth…pe…. (6)
-A state with thinking and holding the thought is a co-arising condition for a state with thinking and holding the thought, ↩️ a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ one aggregate with thinking and holding the thought is a co-arising condition for three aggregates, thinking and mind-produced material form…pe… ↩️ two aggregates are a condition for two aggregates, thinking and mind-produced material form…pe… at the moment of rebirth…pe…. (7) ^7-7-85
+A state with thinking and holding the thought is a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ one aggregate with thinking and holding the thought is a co-arising condition for three aggregates and thinking…pe… ↩️ two aggregates are a co-arising condition for two aggregates and thinking. At the moment of rebirth…pe…. (6) ↩️
+A state with thinking and holding the thought is a co-arising condition for a state with thinking and holding the thought, a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ one aggregate with thinking and holding the thought is a co-arising condition for three aggregates, thinking and mind-produced material form…pe… ↩️ two aggregates are a condition for two aggregates, thinking and mind-produced material form…pe… at the moment of rebirth…pe…. (7) ^7-7-85
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-86]]
 
@@ -10321,15 +10321,15 @@ A state without thinking and without holding the thought is a co-arising conditi
 
 Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a co-arising condition for three aggregates…pe… ↩️ two aggregates and the physical base are a co-arising condition for two aggregates. (1) ↩️
 Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, aggregates with thinking and holding the thought, and the physical base, are a co-arising condition for thinking. ↩️ (2)
-Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and without holding the thought – ↩️ aggregates with thinking and holding the thought, and the great elements, are a co-arising condition for mind-produced material form. ↩️ At the moment of rebirth, aggregates with thinking and holding the thought, and the great elements, are a co-arising condition for material form produced by past action. (3)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and without holding the thought, are a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a condition for three aggregates and thinking…pe… ↩️ two aggregates and the physical base are a co-arising condition for two aggregates and thinking. (4) ^7-7-88
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and without holding the thought – ↩️ aggregates with thinking and holding the thought, and the great elements, are a co-arising condition for mind-produced material form. ↩️ At the moment of rebirth, aggregates with thinking and holding the thought, and the great elements, are a co-arising condition for material form produced by past action. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a condition for three aggregates and thinking…pe… ↩️ two aggregates and the physical base are a co-arising condition for two aggregates and thinking. (4) ^7-7-88
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-89]]
 
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, thinking and the physical base are a co-arising condition for aggregates with thinking and holding the thought. (1)
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and with only holding the thought – holding the thought, ↩️ and one aggregate without thinking and with only holding the thought, ↩️ are a condition for three aggregates…pe… holding the thought, and two aggregates, are a co-arising condition for two aggregates. ↩️ At the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a condition for three aggregates…pe… holding the thought, and two aggregates, are a condition for two aggregates…pe… ↩️ at the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, are a co-arising condition for three aggregates. ↩️ (2)
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and without holding the thought – ↩️ holding the thought, and aggregates without thinking and with only holding the thought, are a co-arising condition for mind-produced material form. ↩️ Aggregates without thinking and with only holding the thought, and the great elements, are a condition for mind-produced material form…pe… thinking and the great elements are a condition for mind-produced material form…pe… ↩️ at the moment of rebirth, holding the thought, and aggregates without thinking and with only holding the thought, are a condition for material form produced by past action…pe… at the moment of rebirth, aggregates without thinking and with only holding the thought, ↩️ and the great elements, are a condition for material form produced by past action…pe… at the moment of rebirth, thinking and the great elements are a condition for material form produced by past action…pe… ↩️ at the moment of rebirth, aggregates without thinking and with only holding the thought, and the physical base, are a co-arising condition for holding the thought. (3)
-Both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought, are a co-arising condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ holding the thought, and one aggregate without thinking and with only holding the thought, are a co-arising condition for three aggregates and mind-produced material form. ↩️ Holding the thought, and three aggregates, are a co-arising condition for one aggregate and mind-produced material form. ↩️ Holding the thought, and two aggregates, are a co-arising condition for two aggregates and mind-produced material form. ↩️ At the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a co-arising condition for three aggregates and material form produced by past action…pe… ↩️ two aggregates…pe… at the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, ↩️ are a co-arising condition for three aggregates, and for holding the thought…pe… two aggregates and the physical base are a co-arising condition for two aggregates, and for holding the thought. (4) ^7-7-89
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, thinking and the physical base are a co-arising condition for aggregates with thinking and holding the thought. (1) ↩️
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and with only holding the thought – holding the thought, and one aggregate without thinking and with only holding the thought, ↩️ are a condition for three aggregates…pe… holding the thought, and two aggregates, are a co-arising condition for two aggregates. ↩️ At the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a condition for three aggregates…pe… holding the thought, and two aggregates, are a condition for two aggregates…pe… ↩️ at the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, are a co-arising condition for three aggregates. ↩️ (2)
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for a state without thinking and without holding the thought – ↩️ holding the thought, and aggregates without thinking and with only holding the thought, are a co-arising condition for mind-produced material form. ↩️ Aggregates without thinking and with only holding the thought, and the great elements, are a condition for mind-produced material form…pe… thinking and the great elements are a condition for mind-produced material form…pe… ↩️ at the moment of rebirth, holding the thought, and aggregates without thinking and with only holding the thought, are a condition for material form produced by past action…pe… at the moment of rebirth, aggregates without thinking and with only holding the thought, ↩️ and the great elements, are a condition for material form produced by past action…pe… at the moment of rebirth, thinking and the great elements are a condition for material form produced by past action…pe… ↩️ at the moment of rebirth, aggregates without thinking and with only holding the thought, and the physical base, are a co-arising condition for holding the thought. (3) ↩️
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a co-arising condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ holding the thought, and one aggregate without thinking and with only holding the thought, are a co-arising condition for three aggregates and mind-produced material form. ↩️ Holding the thought, and three aggregates, are a co-arising condition for one aggregate and mind-produced material form. ↩️ Holding the thought, and two aggregates, are a co-arising condition for two aggregates and mind-produced material form. ↩️ At the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a co-arising condition for three aggregates and material form produced by past action…pe… ↩️ two aggregates…pe… at the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, ↩️ are a co-arising condition for three aggregates, and for holding the thought…pe… two aggregates and the physical base are a co-arising condition for two aggregates, and for holding the thought. (4) ^7-7-89
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-90]]
 
@@ -10373,21 +10373,21 @@ A state without thinking and without holding the thought is a mutual condition f
 ![[1-SOURCES/Text/pi-7.md#^7-7-95]]
 
 Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a condition for three aggregates…pe… ↩️ two aggregates and the physical base are a mutual condition for two aggregates. (1) ↩️
-Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, aggregates with thinking and holding the thought, and the physical base, are a mutual condition for thinking. (2)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and without holding the thought, are a mutual condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a mutual condition for three aggregates and thinking…pe… ↩️ two aggregates and the physical base are a mutual condition for two aggregates and thinking. (3) ^7-7-95
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, aggregates with thinking and holding the thought, and the physical base, are a mutual condition for thinking. (2) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a mutual condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ at the moment of rebirth, one aggregate with thinking and holding the thought, and the physical base, are a mutual condition for three aggregates and thinking…pe… ↩️ two aggregates and the physical base are a mutual condition for two aggregates and thinking. (3) ^7-7-95
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-96]]
 
 Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, thinking and the physical base are a mutual condition for aggregates with thinking and holding the thought. ↩️ (1)
 Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state without thinking and with only holding the thought – ↩️ holding the thought, and one aggregate without thinking and with only holding the thought, are a mutual condition for three aggregates…pe… ↩️ holding the thought, and two aggregates, are a mutual condition for two aggregates. At the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, ↩️ and the physical base, are a condition for three aggregates…pe… holding the thought, and two aggregates, and the physical base, are a mutual condition for two aggregates. ↩️ (2)
-Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state without thinking and without holding the thought – ↩️ at the moment of rebirth, holding the thought, and aggregates without thinking and with only holding the thought, are a mutual condition for the physical base. ↩️ At the moment of rebirth, aggregates without thinking and with only holding the thought, and the physical base, are a mutual condition for holding the thought. (3)
-Both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought, are a mutual condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ at the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a mutual condition for three aggregates and the physical base…pe… ↩️ holding the thought, and two aggregates, are a mutual condition for two aggregates and the physical base. ↩️ At the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, are a mutual condition for three aggregates, and for holding the thought…pe… ↩️ two aggregates and the physical base are a mutual condition for two aggregates, and for holding the thought. (4) ^7-7-96
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state without thinking and without holding the thought – ↩️ at the moment of rebirth, holding the thought, and aggregates without thinking and with only holding the thought, are a mutual condition for the physical base. ↩️ At the moment of rebirth, aggregates without thinking and with only holding the thought, and the physical base, are a mutual condition for holding the thought. (3) ↩️
+Both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ at the moment of rebirth, holding the thought, and one aggregate without thinking and with only holding the thought, are a mutual condition for three aggregates and the physical base…pe… ↩️ holding the thought, and two aggregates, are a mutual condition for two aggregates and the physical base. ↩️ At the moment of rebirth, one aggregate without thinking and with only holding the thought, and the physical base, are a mutual condition for three aggregates, and for holding the thought…pe… ↩️ two aggregates and the physical base are a mutual condition for two aggregates, and for holding the thought. (4) ^7-7-96
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-97]]
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a mutual condition for a state with thinking and holding the thought – ↩️ thinking, and one aggregate with thinking and holding the thought, are a mutual condition for three aggregates…pe… ↩️ two aggregates and thinking are a mutual condition for two aggregates. At the moment of rebirth…pe…. ↩️ (1)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a mutual condition for a state without thinking and without holding the thought – ↩️ at the moment of rebirth, thinking, and aggregates with thinking and holding the thought, are a mutual condition for the physical base. (2)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and with only holding the thought, are a mutual condition for both a state with thinking and holding the thought, and a state without thinking and without holding the thought – ↩️ at the moment of rebirth, thinking, and one aggregate with thinking and holding the thought, are a mutual condition for three aggregates and the physical base…pe… ↩️ two aggregates and thinking are a mutual condition for two aggregates and the physical base. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a mutual condition for a state without thinking and without holding the thought – ↩️ at the moment of rebirth, thinking, and aggregates with thinking and holding the thought, are a mutual condition for the physical base. (2) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a mutual condition for both a state with thinking and holding the thought, and a state without thinking and without holding the thought – ↩️ at the moment of rebirth, thinking, and one aggregate with thinking and holding the thought, are a mutual condition for three aggregates and the physical base…pe… ↩️ two aggregates and thinking are a mutual condition for two aggregates and the physical base. (3) ↩️
 A state with thinking and holding the thought, a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a mutual condition for a state with thinking and holding the thought – ↩️ at the moment of rebirth, thinking, and one aggregate with thinking and holding the thought, and the physical base, are a mutual condition for three aggregates…pe… ↩️ two aggregates, thinking and the physical base are a mutual condition for two aggregates. (1) ^7-7-97
 
 ######## *Support Condition* ^7-2-1-1-1-26-9-0
@@ -10406,8 +10406,8 @@ A state without thinking and without holding the thought is a support condition 
 
 Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a support condition for a state with thinking and holding the thought – ↩️ one aggregate with thinking and holding the thought, and the physical base, are a support condition for three aggregates…pe… (both the course of life and rebirth should be shown). ↩️ (1)
 Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a support condition for a state without thinking and with only holding the thought – ↩️ aggregates with thinking and holding the thought, and the physical base, are a condition for thinking…pe… at the moment of rebirth…pe…. (2) ↩️
-Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a support condition for a state without thinking and without holding the thought – aggregates with thinking and holding the thought, ↩️ and the great elements, are a support condition for mind-produced material form. At the moment of rebirth…pe…. (3)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and without holding the thought, are a support condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ one aggregate with thinking and holding the thought, and the physical base, are a support condition for three aggregates and thinking…pe… at the moment of rebirth…pe…. (4) ^7-7-99
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a support condition for a state without thinking and without holding the thought – aggregates with thinking and holding the thought, ↩️ and the great elements, are a support condition for mind-produced material form. At the moment of rebirth…pe…. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and without holding the thought, are a support condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ one aggregate with thinking and holding the thought, and the physical base, are a support condition for three aggregates and thinking…pe… at the moment of rebirth…pe…. (4) ^7-7-99
 
 ![[1-SOURCES/Text/pi-7.md#^7-7-100]]
 
@@ -10517,8 +10517,8 @@ Both a state without thinking and with only holding the thought, and a state wit
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for a state with thinking and holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, is a repetition condition for each following aggregate with thinking and holding the thought. ↩️ Conformity and thinking are a condition for change-of-lineage… conformity and thinking are a condition for cleansing… ↩️ change-of-lineage and thinking are a condition for the path with thinking and holding the thought… cleansing and thinking are a repetition condition for the path with thinking and holding the thought. ↩️ (1)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for a state without thinking and with only holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, is a repetition condition for each following instance of thinking. ↩️ Thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a repetition condition for jhāna without thinking and with only holding the thought. Change-of-lineage and thinking are a condition for the path without thinking and with only holding the thought… ↩️ cleansing and thinking are a repetition condition for the path without thinking and with only holding the thought. ↩️ (2)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for a state without thinking and without holding the thought – ↩️ the preliminary work for the second jhāna, and thinking, are a repetition condition for holding the thought in the second jhāna…pe… ↩️ the preliminary work for the base of neither perception nor non-perception, and thinking…pe… the preliminary work for the divine eye, and thinking…pe… ↩️ the preliminary work for the knowledge of the future, and thinking, are a repetition condition for the knowledge of the future. ↩️ Change-of-lineage and thinking are a repetition condition for the path without thinking and without holding the thought, and for holding the thought. ↩️ Cleansing and thinking are a repetition condition for the path without thinking and without holding the thought, and for holding the thought. (3)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought – ↩️ thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a condition for jhāna without thinking and with only holding the thought, and for holding the thought… ↩️ change-of-lineage and thinking are a condition for the path without thinking and with only holding the thought, and for holding the thought… cleansing and thinking are a repetition condition for the path without thinking and with only holding the thought, and for holding the thought. ↩️ (4)
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for a state without thinking and without holding the thought – ↩️ the preliminary work for the second jhāna, and thinking, are a repetition condition for holding the thought in the second jhāna…pe… ↩️ the preliminary work for the base of neither perception nor non-perception, and thinking…pe… the preliminary work for the divine eye, and thinking…pe… ↩️ the preliminary work for the knowledge of the future, and thinking, are a repetition condition for the knowledge of the future. ↩️ Change-of-lineage and thinking are a repetition condition for the path without thinking and without holding the thought, and for holding the thought. ↩️ Cleansing and thinking are a repetition condition for the path without thinking and without holding the thought, and for holding the thought. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – ↩️ thinking, and the preliminary work for jhāna without thinking and with only holding the thought, are a condition for jhāna without thinking and with only holding the thought, and for holding the thought… ↩️ change-of-lineage and thinking are a condition for the path without thinking and with only holding the thought, and for holding the thought… cleansing and thinking are a repetition condition for the path without thinking and with only holding the thought, and for holding the thought. ↩️ (4)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a repetition condition for both a state with thinking and holding the thought, and a state without thinking and with only holding the thought – ↩️ each preceding instance of thinking, and each preceding aggregate with thinking and holding the thought, is a repetition condition for each following aggregate with thinking and holding the thought, and for each following instance of thinking. ↩️ Conformity and thinking are a condition for change-of-lineage and thinking… ↩️ conformity and thinking are a condition for cleansing and thinking… change-of-lineage and thinking are a condition for the path with thinking and holding the thought, and for thinking… ↩️ cleansing and thinking are a repetition condition for the path with thinking and holding the thought, and for thinking. (5) ^7-7-113
 
 ######## *Action Condition* ^7-2-1-1-1-26-14-0
@@ -10536,8 +10536,8 @@ A state with thinking and holding the thought is an action condition for a state
 ![[1-SOURCES/Text/pi-7.md#^7-7-115]]
 
 A state without thinking and with only holding the thought is an action condition for a state without thinking and with only holding the thought – co-arising, from a different moment. ↩️ Co-arising – volition without thinking and with only holding the thought is an action condition for the associated aggregates. At the moment of rebirth…pe…. ↩️ From a different moment – volition without thinking and with only holding the thought is an action condition for resultant aggregates without thinking and with only holding the thought. ↩️ (1)
-A state without thinking and with only holding the thought is an action condition for a state without thinking and without holding the thought – co-arising, from a different moment. ↩️ Co-arising – volition without thinking and with only holding the thought is an action condition for holding the thought, and for mind-produced material form. ↩️ At the moment of rebirth, volition without thinking and with only holding the thought is an action condition for resultant holding the thought, and for material form produced by past action. ↩️ From a different moment – volition without thinking and with only holding the thought is an action condition for resultant holding the thought, and for material form produced by past action. (2)
-A state without thinking and with only holding the thought is an action condition for both a state without thinking and with only holding the thought, ↩️ and a state without thinking and without holding the thought – co-arising, from a different moment. ↩️ Co-arising – volition without thinking and with only holding the thought is an action condition for the associated aggregates, for holding the thought, and for mind-produced material form. ↩️ At the moment of rebirth, volition without thinking and with only holding the thought is an action condition for the associated aggregates, for holding the thought, and for material form produced by past action. ↩️ From a different moment – volition without thinking and with only holding the thought is an action condition for resultant aggregates without thinking and with only holding the thought, for holding the thought, and for material form produced by past action. ↩️ (3)
+A state without thinking and with only holding the thought is an action condition for a state without thinking and without holding the thought – co-arising, from a different moment. ↩️ Co-arising – volition without thinking and with only holding the thought is an action condition for holding the thought, and for mind-produced material form. ↩️ At the moment of rebirth, volition without thinking and with only holding the thought is an action condition for resultant holding the thought, and for material form produced by past action. ↩️ From a different moment – volition without thinking and with only holding the thought is an action condition for resultant holding the thought, and for material form produced by past action. (2) ↩️
+A state without thinking and with only holding the thought is an action condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought – co-arising, from a different moment. ↩️ Co-arising – volition without thinking and with only holding the thought is an action condition for the associated aggregates, for holding the thought, and for mind-produced material form. ↩️ At the moment of rebirth, volition without thinking and with only holding the thought is an action condition for the associated aggregates, for holding the thought, and for material form produced by past action. ↩️ From a different moment – volition without thinking and with only holding the thought is an action condition for resultant aggregates without thinking and with only holding the thought, for holding the thought, and for material form produced by past action. ↩️ (3)
 A state without thinking and without holding the thought is an action condition for a state without thinking and without holding the thought – co-arising, ↩️ from a different moment. Co-arising – volition without thinking and without holding the thought is an action condition for the associated aggregates and mind-produced material form. ↩️ At the moment of rebirth, volition without thinking and without holding the thought is an action condition for the associated aggregates and material form produced by past action. ↩️ From a different moment – volition without thinking and without holding the thought is an action condition for resultant aggregates without thinking and without holding the thought, and for material form produced by past action. (1) ^7-7-115
 
 ######## *Result Condition* ^7-2-1-1-1-26-15-0
@@ -10781,8 +10781,8 @@ Both a state without thinking and with only holding the thought, and a state wit
 
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for a state with thinking and holding the thought… ↩️ a co-arising condition… a strong-support condition. (1)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, ↩️ are an object condition for a state without thinking and with only holding the thought… a strong-support condition. ↩️ (2)
-Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for a state without thinking and without holding the thought… ↩️ a co-arising condition… a strong-support condition… a post-arising condition. (3)
-Both a state with thinking and holding the thought, ↩️ and a state without thinking and with only holding the thought, are a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and without holding the thought. ↩️ (4)
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for a state without thinking and without holding the thought… ↩️ a co-arising condition… a strong-support condition… a post-arising condition. (3) ↩️
+Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are a co-arising condition for both a state with thinking and holding the thought, and a state without thinking and without holding the thought. ↩️ (4)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, ↩️ are a strong-support condition for both a state without thinking and with only holding the thought, and a state without thinking and without holding the thought. (5)
 Both a state with thinking and holding the thought, and a state without thinking and with only holding the thought, are an object condition for both a state with thinking and holding the thought, ↩️ and a state without thinking and with only holding the thought… a strong-support condition. ↩️ (6)
 A state with thinking and holding the thought, a state without thinking and with only holding the thought, and a state without thinking and without holding the thought, are a condition for a state with thinking and holding the thought: co-arising… ↩️ pre-arising. (1)
@@ -11022,8 +11022,8 @@ A state accompanied by happiness is a predominance condition for a state accompa
 
 A state accompanied by equanimity is a predominance condition for a state accompanied by equanimity – object-predominance, co-arising predominance…pe…. ↩️ Co-arising predominance – predominance accompanied by equanimity is a predominance condition for the associated aggregates. ↩️ (1)
 A state accompanied by equanimity is a predominance condition for a state accompanied by rapture – object-predominance (abbreviated). ↩️ (2)
-A state accompanied by equanimity is a predominance condition for a state accompanied by happiness – object-predominance (abbreviated). (3)
-A state accompanied by equanimity is a predominance condition for a state accompanied by rapture and a state accompanied by happiness – ↩️ object-predominance (abbreviated). (4) ^7-8-24
+A state accompanied by equanimity is a predominance condition for a state accompanied by happiness – object-predominance (abbreviated). (3) ↩️
+A state accompanied by equanimity is a predominance condition for a state accompanied by rapture and a state accompanied by happiness – object-predominance (abbreviated). (4) ^7-8-24
 
 ![[1-SOURCES/Text/pi-7.md#^7-8-25]]
 
@@ -12108,8 +12108,8 @@ Dependent on both a state whose roots are to be abandoned by development and a s
 ![[1-SOURCES/Text/pi-7.md#^7-10-9]]
 
 Dependent on a state whose roots are to be abandoned by seeing, a state whose roots are to be abandoned by seeing arises through the predominance condition… three (the same as root). ↩️
-Dependent on a state whose roots are to be abandoned by development…pe… three (the same as root; in predominance there is no delusion).
-Dependent on a state with no roots to be abandoned by seeing or by development, ↩️ a state with no roots to be abandoned by seeing or by development arises through the predominance condition – ↩️ dependent on one aggregate with no roots to be abandoned by seeing or by development, three aggregates and mind-produced material form arise…pe… two aggregates. ↩️ Dependent on one great element, three great elements arise…pe… dependent on the great elements, mind-produced material form arises as derived material form. (1) ^7-10-9
+Dependent on a state whose roots are to be abandoned by development…pe… three (the same as root; in predominance there is no delusion). ↩️
+Dependent on a state with no roots to be abandoned by seeing or by development, a state with no roots to be abandoned by seeing or by development arises through the predominance condition – ↩️ dependent on one aggregate with no roots to be abandoned by seeing or by development, three aggregates and mind-produced material form arise…pe… two aggregates. ↩️ Dependent on one great element, three great elements arise…pe… dependent on the great elements, mind-produced material form arises as derived material form. (1) ^7-10-9
 
 ![[1-SOURCES/Text/pi-7.md#^7-10-10]]
 
@@ -12479,8 +12479,8 @@ With a state whose roots are to be abandoned by seeing, as condition, a state wh
 ![[1-SOURCES/Text/pi-7.md#^7-10-57]]
 
 With a state whose roots are to be abandoned by seeing, as condition, a state whose roots are to be abandoned by seeing arises not through the action condition – ↩️ with aggregates whose roots are to be abandoned by seeing, as condition, volition whose roots are to be abandoned by seeing arises. (1) ↩️
-With a state whose roots are to be abandoned by development, as condition, a state whose roots are to be abandoned by development arises not through the action condition – ↩️ with aggregates whose roots are to be abandoned by development, as condition, volition whose roots are to be abandoned by development arises. (1)
-With a state with no roots to be abandoned by seeing or by development, ↩️ as condition, a state with no roots to be abandoned by seeing or by development arises not through the action condition – ↩️ with aggregates with no roots to be abandoned by seeing or by development, as condition, volition with no roots to be abandoned by seeing or by development arises; ↩️ external… produced by nutriment… produced by temperature…pe… with the physical base as condition, volition with no roots to be abandoned by seeing or by development arises. ↩️ (1)
+With a state whose roots are to be abandoned by development, as condition, a state whose roots are to be abandoned by development arises not through the action condition – ↩️ with aggregates whose roots are to be abandoned by development, as condition, volition whose roots are to be abandoned by development arises. (1) ↩️
+With a state with no roots to be abandoned by seeing or by development, as condition, a state with no roots to be abandoned by seeing or by development arises not through the action condition – ↩️ with aggregates with no roots to be abandoned by seeing or by development, as condition, volition with no roots to be abandoned by seeing or by development arises; ↩️ external… produced by nutriment… produced by temperature…pe… with the physical base as condition, volition with no roots to be abandoned by seeing or by development arises. ↩️ (1)
 With a state with no roots to be abandoned by seeing or by development, as condition, a state whose roots are to be abandoned by seeing arises not through the action condition – ↩️ with the physical base as condition, volition whose roots are to be abandoned by seeing arises; with delusion accompanied by doubt as condition, the associated volition arises. ↩️ (2)
 With a state with no roots to be abandoned by seeing or by development, as condition, a state whose roots are to be abandoned by development arises not through the action condition – ↩️ with the physical base as condition, volition whose roots are to be abandoned by development arises; with delusion accompanied by restlessness as condition, the associated volition arises. (3) ^7-10-57
 
@@ -12655,11 +12655,11 @@ A state whose roots are to be abandoned by development… three. ^7-10-75
 
 ![[1-SOURCES/Text/pi-7.md#^7-10-76]]
 
-A state with no roots ↩️ to be abandoned by seeing or by development is a root condition for a state with no roots to be abandoned by seeing or by development…pe….
+A state with no roots to be abandoned by seeing or by development is a root condition for a state with no roots to be abandoned by seeing or by development…pe…. ↩️
 A state with no roots to be abandoned by seeing or by development is a root condition for a state whose roots are to be abandoned by seeing – ↩️ delusion accompanied by doubt is a root condition for the associated aggregates. (2) ↩️
 A state with no roots to be abandoned by seeing or by development is a root condition for a state whose roots are to be abandoned by development – ↩️ delusion accompanied by restlessness is a root condition for the associated aggregates. (3)
 A state with no roots to be abandoned by seeing or by development is a root condition ↩️ for both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing or by development – ↩️ delusion accompanied by doubt is a root condition for the associated aggregates and mind-produced material form. ↩️ (4)
-A state with no roots to be abandoned by seeing or by development ↩️ is a root condition for both a state whose roots are to be abandoned by development and a state with no roots to be abandoned by seeing or by development – ↩️ delusion accompanied by restlessness is a root condition for the associated aggregates and mind-produced material form. (5) ^7-10-76
+A state with no roots to be abandoned by seeing or by development is a root condition for both a state whose ↩️ roots are to be abandoned by development and a state with no roots to be abandoned by seeing or by development – ↩️ delusion accompanied by restlessness is a root condition for the associated aggregates and mind-produced material form. (5) ^7-10-76
 
 ######## *Object Condition* ^7-2-1-1-4-38-2-0
 
@@ -12804,8 +12804,8 @@ Both a state whose roots are to be abandoned by development and a state with no 
 
 A state whose roots are to be abandoned by seeing is a repetition condition for a state whose roots are to be abandoned by seeing – ↩️ each preceding aggregate whose roots are to be abandoned by seeing is a repetition condition for each following aggregate whose roots are to be abandoned by seeing. ↩️ (1)
 A state whose roots are to be abandoned by seeing is a repetition condition for a state with no roots to be abandoned by seeing or by development – ↩️ each preceding aggregate accompanied by doubt is a repetition condition for each following delusion. ↩️ (2)
-A state whose roots are to be abandoned by seeing is a repetition condition for both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing or by development – ↩️ each preceding aggregate accompanied by doubt is a repetition condition for each following aggregate accompanied by doubt and each following ↩️ delusion.
-A state whose roots are to be abandoned by development is a condition for a state whose roots are to be abandoned by development (abbreviated), ↩️ three.
+A state whose roots are to be abandoned by seeing is a repetition condition for both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing or by development – ↩️ each preceding aggregate accompanied by doubt is a repetition condition for each following aggregate accompanied by doubt and each following delusion. ↩️
+A state whose roots are to be abandoned by development is a condition for a state whose roots are to be abandoned by development (abbreviated), three. ↩️
 A state with no roots to be abandoned by seeing or by development…pe…. ↩️ (In the series based on repetition, both "for emergence" and "for adverting" should be left out; the seventeen questions are complete; the same as proximity). ^7-10-95
 
 ######## *Action Condition* ^7-2-1-1-4-38-10-0
@@ -13182,7 +13182,7 @@ With both a state leading to dispersal and a state leading neither to accumulati
 
 With a state leading to accumulation as condition, a state leading to accumulation arises through the predominance condition… three.
 With a state leading to dispersal as condition, a state leading to dispersal… three. ↩️
-With a state leading neither to accumulation nor to dispersal as condition, a state leading neither to accumulation nor to dispersal… one…pe… with the physical base as condition, ↩️ aggregates leading neither to accumulation nor to dispersal arise.
+With a state leading neither to accumulation nor to dispersal as condition, a state leading neither to accumulation nor to dispersal… one…pe… with the physical base as condition, aggregates leading neither to accumulation nor to dispersal arise. ↩️
 With a state leading neither to accumulation nor to dispersal as condition, a state leading to accumulation…pe… (here too the combinations are the same as root). ^7-11-22
 
 ######## *Proximity Condition and the Rest* ^7-2-1-1-5-15-4-0
@@ -13220,8 +13220,8 @@ The positive method. ^7-11-25
 ![[1-SOURCES/Text/pi-7.md#^7-11-26]]
 
 With a state leading to accumulation as condition, a state leading to accumulation arises not through the root condition – ↩️ with aggregates accompanied by doubt or restlessness as condition, delusion accompanied by doubt or restlessness arises. ↩️ (1)
-With a state leading neither to accumulation nor to dispersal as condition, a state leading neither to accumulation nor to dispersal arises not through the root condition – ↩️ with one aggregate without roots that leads neither to accumulation nor to dispersal, as condition, three aggregates and mind-produced material form arise…pe… with two aggregates as condition…pe… ↩️ at the moment of rebirth without roots…pe… with one great element of non-percipient beings as condition…pe… with the eye base as condition, eye-consciousness arises…pe… ↩️ with the body base as condition, body-consciousness arises. With the physical base as condition, aggregates without roots that lead neither to accumulation nor to dispersal arise. (1)
-With a state leading neither to accumulation nor to dispersal as condition, ↩️ a state leading to accumulation arises not through the root condition – with the physical base as condition, delusion accompanied by doubt or restlessness arises. ↩️ (2)
+With a state leading neither to accumulation nor to dispersal as condition, a state leading neither to accumulation nor to dispersal arises not through the root condition – ↩️ with one aggregate without roots that leads neither to accumulation nor to dispersal, as condition, three aggregates and mind-produced material form arise…pe… with two aggregates as condition…pe… ↩️ at the moment of rebirth without roots…pe… with one great element of non-percipient beings as condition…pe… with the eye base as condition, eye-consciousness arises…pe… ↩️ with the body base as condition, body-consciousness arises. With the physical base as condition, aggregates without roots that lead neither to accumulation nor to dispersal arise. (1) ↩️
+With a state leading neither to accumulation nor to dispersal as condition, a state leading to accumulation arises not through the root condition – with the physical base as condition, delusion accompanied by doubt or restlessness arises. ↩️ (2)
 With both a state leading to accumulation and a state leading neither to accumulation nor to dispersal as condition, a state leading to accumulation arises not through the root condition – ↩️ with aggregates accompanied by doubt or restlessness, and the physical base, as condition, delusion accompanied by doubt or restlessness arises. (1) ^7-11-26
 
 ######## *Not-Object Condition* ^7-2-1-1-5-19-2-0
@@ -13435,8 +13435,8 @@ A state leading to dispersal is an object condition for a state leading neither 
 ![[1-SOURCES/Text/pi-7.md#^7-11-48]]
 
 A state leading neither to accumulation nor to dispersal is an object condition for a state leading neither to accumulation nor to dispersal – an arahant reviews the fruit, ↩️ reviews Nibbāna; Nibbāna is an object condition for the fruit and adverting. An arahant sees the eye with insight as impermanent, as suffering and as not-self; ↩️ the arahant sees the ear…pe… the physical base… aggregates leading neither to accumulation nor to dispersal with insight as impermanent, as suffering and as not-self; with the divine eye, the arahant sees a visible form; ↩️ with the divine ear element, the arahant hears a sound; with the knowledge of others' minds, the arahant knows the mind of one who possesses a mind leading neither to accumulation nor to dispersal; ↩️ the functional state of the base of infinite space is an object condition for the functional state of the base of infinite consciousness. ↩️ The functional state of the base of nothingness is a condition for the functional state of the base of neither perception nor non-perception…pe… the visible-form base is a condition for eye-consciousness…pe… ↩️ the tangible base is a condition for body-consciousness…pe… aggregates leading neither to accumulation nor to dispersal are an object condition for the knowledge of the kinds of spiritual power, ↩️ the knowledge of others' minds, the knowledge of recollecting past lives, the knowledge of the future, and adverting. ↩️ (1)
-A state leading neither to accumulation nor to dispersal is an object condition for a state leading to accumulation – ↩️ learners review the fruit, review Nibbāna; Nibbāna is an object condition for change-of-lineage and cleansing. ↩️ Learners or ordinary people see the eye with insight as impermanent, as suffering and as not-self, enjoy it and delight in it; with it as object, lust arises…pe… ↩️ displeasure arises. They see the ear…pe… the physical base… aggregates leading neither to accumulation nor to dispersal with insight as impermanent, as suffering and as not-self, ↩️ enjoy them and delight in them; with them as object, lust arises, a view arises, doubt…pe… ↩️ restlessness…pe… displeasure…pe… with the divine eye, they see a visible form; with the divine ear element, they hear a sound; ↩️ with the knowledge of others' minds, they know the mind of one who possesses a mind leading neither to accumulation nor to dispersal; aggregates leading neither to accumulation nor to dispersal are an object condition for the knowledge of the kinds of spiritual power, ↩️ the knowledge of others' minds, the knowledge of recollecting past lives and the knowledge of the future. (2)
-A state leading neither to accumulation nor to dispersal is an object condition for a state leading to dispersal – ↩️ Nibbāna is an object condition for the path. (3) ^7-11-48
+A state leading neither to accumulation nor to dispersal is an object condition for a state leading to accumulation – ↩️ learners review the fruit, review Nibbāna; Nibbāna is an object condition for change-of-lineage and cleansing. ↩️ Learners or ordinary people see the eye with insight as impermanent, as suffering and as not-self, enjoy it and delight in it; with it as object, lust arises…pe… ↩️ displeasure arises. They see the ear…pe… the physical base… aggregates leading neither to accumulation nor to dispersal with insight as impermanent, as suffering and as not-self, ↩️ enjoy them and delight in them; with them as object, lust arises, a view arises, doubt…pe… ↩️ restlessness…pe… displeasure…pe… with the divine eye, they see a visible form; with the divine ear element, they hear a sound; ↩️ with the knowledge of others' minds, they know the mind of one who possesses a mind leading neither to accumulation nor to dispersal; aggregates leading neither to accumulation nor to dispersal are an object condition for the knowledge of the kinds of spiritual power, ↩️ the knowledge of others' minds, the knowledge of recollecting past lives and the knowledge of the future. (2) ↩️
+A state leading neither to accumulation nor to dispersal is an object condition for a state leading to dispersal – Nibbāna is an object condition for the path. (3) ^7-11-48
 
 ######## *Predominance Condition* ^7-2-1-1-5-38-3-0
 
@@ -13615,8 +13615,8 @@ A state leading neither to accumulation nor to dispersal is a strong-support con
 
 Both a state leading to accumulation and a state leading neither to accumulation nor to dispersal are a condition for a state leading to accumulation: co-arising, pre-arising. ↩️ (1)
 Both a state leading to accumulation and a state leading neither to accumulation nor to dispersal are a condition for a state leading neither to accumulation nor to dispersal: co-arising, post-arising, nutriment, faculty. ↩️ (2)
-Both a state leading to dispersal and a state leading neither to accumulation nor to dispersal are a condition for a state leading to dispersal: co-arising, pre-arising. (1)
-Both a state leading to dispersal and a state leading neither to accumulation nor to dispersal are a condition for a state leading neither to accumulation nor to dispersal: ↩️ co-arising, post-arising, nutriment, faculty. (2) ^7-11-72
+Both a state leading to dispersal and a state leading neither to accumulation nor to dispersal are a condition for a state leading to dispersal: co-arising, pre-arising. (1) ↩️
+Both a state leading to dispersal and a state leading neither to accumulation nor to dispersal are a condition for a state leading neither to accumulation nor to dispersal: co-arising, post-arising, nutriment, faculty. (2) ^7-11-72
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-5-41-0
 
@@ -14116,7 +14116,7 @@ A learner state is an immediate-proximity condition for a learner state…pe… 
 
 ![[1-SOURCES/Text/pi-7.md#^7-12-52]]
 
-A learner state is a co-arising condition for a learner state…pe… (the same as co-arising in the dependence section, nine questions) a mutual condition (the same as mutual in the dependence section, ↩️ three. In the support condition, it is the same as the support condition in the wholesome triad; thirteen questions). ^7-12-52
+A learner state is a co-arising condition for a learner state…pe… (the same as co-arising in the dependence section, nine questions) a mutual condition (the same as mutual in the dependence section, three. ↩️ In the support condition, it is the same as the support condition in the wholesome triad; thirteen questions). ^7-12-52
 
 ######## *Strong-Support Condition* ^7-2-1-1-6-39-7-0
 
@@ -14172,7 +14172,7 @@ A learner state is an action condition for a learner state and a state that is n
 ![[1-SOURCES/Text/pi-7.md#^7-12-60]]
 
 An adept state is an action condition for an adept state – adept volition is an action condition for the associated aggregates. ↩️ (1)
-An adept state is an action condition for a state that is neither learner nor adept – adept volition is an action condition for mind-produced material form. ↩️ (2)
+An adept state is an action condition for a state that is neither learner nor adept – adept volition is an action condition for mind-produced material form. (2) ↩️
 An adept state is an action condition for an adept state and a state that is neither learner nor adept – ↩️ adept volition is an action condition for the associated aggregates and mind-produced material form. (3) ^7-12-60
 
 ![[1-SOURCES/Text/pi-7.md#^7-12-61]]
@@ -14485,8 +14485,8 @@ Dependent on a limited state and an exalted state, a limited state arises not th
 ![[1-SOURCES/Text/pi-7.md#^7-13-24]]
 
 Dependent on a limited state, a limited state arises not through the nutriment condition – external… produced by temperature… ↩️ for non-percipient beings (this should be expanded)… not through the faculty condition – external… produced by nutriment… produced by temperature… for non-percipient beings…pe… ↩️ dependent on the great elements, the material faculty of life arises, not through the jhāna condition – dependent on one aggregate accompanied by one of the five kinds of sense consciousness…pe… dependent on one great element that is external…pe… ↩️ of non-percipient beings…pe… (all the great elements should be worked out), not through the path condition – dependent on one limited aggregate without roots…pe… ↩️ at the moment of rebirth without roots, one…pe… (all the great elements should be worked out) not through the association condition… not through the dissociation condition – ↩️ in the formless world, dependent on one limited aggregate, three aggregates arise…pe… dependent on two aggregates…pe… external… produced by nutriment… produced by temperature… for non-percipient beings…pe…. ↩️
-Dependent on an exalted state, an exalted state arises not through the dissociation condition – in the formless world, dependent on one exalted aggregate…pe…. (1)
-Dependent on a measureless state, ↩️ a measureless state arises not through the dissociation condition – in the formless world, dependent on one measureless aggregate…pe… not through the absence condition… not through the disappearance condition. ^7-13-24
+Dependent on an exalted state, an exalted state arises not through the dissociation condition – in the formless world, dependent on one exalted aggregate…pe…. (1) ↩️
+Dependent on a measureless state, a measureless state arises not through the dissociation condition – in the formless world, dependent on one measureless aggregate…pe… not through the absence condition… not through the disappearance condition. ^7-13-24
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-7-6-0
 
@@ -14721,7 +14721,7 @@ Joined with a measureless state, a measureless state arises not through the resu
 
 ![[1-SOURCES/Text/pi-7.md#^7-13-51]]
 
-Joined with a limited state, a limited state arises not through the jhāna condition… not through the path condition… ↩️ not through the dissociation condition – in the formless world, joined with one limited aggregate, ↩️ three aggregates arise…pe…. (1)
+Joined with a limited state, a limited state arises not through the jhāna condition… not through the path condition… ↩️ not through the dissociation condition – in the formless world, joined with one limited aggregate, three aggregates arise…pe…. ↩️ (1)
 Joined with an exalted state, an exalted state arises not through the dissociation condition – ↩️ in the formless world, joined with one exalted aggregate, three aggregates arise…pe…. (1)
 Joined with a measureless state, ↩️ a measureless state arises not through the dissociation condition – in the formless world, joined with one measureless aggregate, three aggregates arise…pe…. (1) ^7-13-51
 
@@ -14838,7 +14838,7 @@ An exalted state is a co-arising condition for a limited state and an exalted st
 
 ![[1-SOURCES/Text/pi-7.md#^7-13-66]]
 
-A measureless state is a co-arising condition for a measureless state – one measureless aggregate is a co-arising condition for three aggregates…pe…. ↩️ (1)
+A measureless state is a co-arising condition for a measureless state – ↩️ one measureless aggregate is a co-arising condition for three aggregates…pe…. (1)
 A measureless state is a co-arising condition for a limited state – ↩️ measureless aggregates are a co-arising condition for mind-produced material form. ↩️ (2)
 A measureless state is a co-arising condition for a limited state and a measureless state – ↩️ one measureless aggregate is a co-arising condition for three aggregates and mind-produced material form…pe…. (3) ^7-13-66
 
@@ -14852,11 +14852,11 @@ A limited state and an exalted state are a co-arising condition for an exalted s
 
 ![[1-SOURCES/Text/pi-7.md#^7-13-68]]
 
-A limited state is a mutual condition for a limited state – one limited aggregate is a mutual condition for three aggregates…pe… ↩️ at the moment of rebirth…pe… the aggregates are a condition for the physical base…pe… the physical base is a mutual condition for the aggregates; ↩️ one great element…pe… for non-percipient beings…pe…. (1)
+A limited state is a mutual condition for a limited state – ↩️ one limited aggregate is a mutual condition for three aggregates…pe… at the moment of rebirth…pe… the aggregates are a condition for the physical base…pe… the physical base is a mutual condition for the aggregates; ↩️ one great element…pe… for non-percipient beings…pe…. (1)
 A limited state is a mutual condition for an exalted state…pe… ↩️ at the moment of rebirth, the physical base is a mutual condition for exalted aggregates…pe…. (2) ↩️
-An exalted state is a mutual condition for an exalted state – one exalted aggregate is a mutual condition for three aggregates…pe… ↩️ at the moment of rebirth…pe…. (1)
+An exalted state is a mutual condition for an exalted state – ↩️ one exalted aggregate is a mutual condition for three aggregates…pe… at the moment of rebirth…pe…. (1)
 An exalted state is a mutual condition for a limited state – ↩️ at the moment of rebirth, exalted aggregates are a mutual condition for the physical base. (2)
-An exalted state is a mutual condition for a limited state and an exalted state – ↩️ at the moment of rebirth, one exalted aggregate is a mutual condition for three aggregates and the physical base…pe…. ↩️ (3)
+An exalted state is a mutual condition for a limited state and an exalted state – ↩️ at the moment of rebirth, ↩️ one exalted aggregate is a mutual condition for three aggregates and the physical base…pe…. (3)
 A measureless state is a mutual condition for a measureless state – ↩️ one measureless aggregate is a mutual condition for three aggregates…pe… two aggregates…pe…. ↩️ (1)
 A limited state and an exalted state are a mutual condition for an exalted state – ↩️ at the moment of rebirth, one exalted aggregate and the physical base are a mutual condition for three aggregates…pe…. (1) ^7-13-68
 
@@ -14925,7 +14925,7 @@ A measureless state is a post-arising condition for a limited state – ↩️ p
 ![[1-SOURCES/Text/pi-7.md#^7-13-77]]
 
 A limited state is a repetition condition for a limited state – ↩️ each preceding limited aggregate is a condition for each following limited aggregate…pe… conformity is a condition for change-of-lineage; conformity is a repetition condition for cleansing. (1) ↩️
-A limited state is a repetition condition for an exalted state – the preliminary work for the first jhāna is a repetition condition for that same jhāna[^d4]…pe… ↩️ the preliminary work for the base of neither perception nor non-perception is a repetition condition for that same base[^d5]. ↩️ The preliminary work for the divine eye…pe… the preliminary work for the knowledge of the future is a repetition condition for the knowledge of the future. ↩️ (2)
+A limited state is a repetition condition for an exalted state – the preliminary work for the first jhāna is a repetition condition for that same jhāna[^d4]…pe… ↩️ the preliminary work for the base of neither perception nor non-perception is a repetition condition for that same base[^d5][^f2]. ↩️ The preliminary work for the divine eye…pe… the preliminary work for the knowledge of the future is a repetition condition for the knowledge of the future. ↩️ (2)
 A limited state is a repetition condition for a measureless state – change-of-lineage is a condition for the path… ↩️ cleansing is a repetition condition for the path. (3)
 An exalted state is a repetition condition for an exalted state – ↩️ each preceding exalted aggregate is a condition for each following exalted aggregate…pe… a repetition condition. (1) ^7-13-77
 
@@ -15757,8 +15757,8 @@ A state fixed in rightness is a predominance condition for both a state fixed in
 
 ![[1-SOURCES/Text/pi-7.md#^7-16-41]]
 
-A state that is not fixed is a predominance condition for a state that is not fixed – object-predominance, co-arising predominance. ↩️ Object-predominance – having given a gift, undertaken moral discipline and kept the observance day, one reviews this, ↩️ giving weight to it; one reviews good deeds done formerly, giving weight to them; having emerged from jhāna…pe… noble ones review the fruit, ↩️ giving weight to it; they review Nibbāna, giving weight to it; Nibbāna is a predominance condition for change-of-lineage, cleansing and the fruit. ↩️ One enjoys the eye…pe… the physical base…pe… aggregates that are not fixed and delights in them, giving weight to them; with weight given to them, lust that is not fixed arises, a view arises. ↩️ Co-arising predominance – predominance that is not fixed is a predominance condition for the associated aggregates and mind-produced material form. (1)
-A state that is not fixed is a predominance condition for a state fixed in rightness. ↩️ Object-predominance – Nibbāna is a predominance condition for the path. (2) ^7-16-41
+A state that is not fixed is a predominance condition for a state that is not fixed – object-predominance, co-arising predominance. ↩️ Object-predominance – having given a gift, undertaken moral discipline and kept the observance day, one reviews this, ↩️ giving weight to it; one reviews good deeds done formerly, giving weight to them; having emerged from jhāna…pe… noble ones review the fruit, ↩️ giving weight to it; they review Nibbāna, giving weight to it; Nibbāna is a predominance condition for change-of-lineage, cleansing and the fruit. ↩️ One enjoys the eye…pe… the physical base…pe… aggregates that are not fixed and delights in them, giving weight to them; with weight given to them, lust that is not fixed arises, a view arises. ↩️ Co-arising predominance – predominance that is not fixed is a predominance condition for the associated aggregates and mind-produced material form. (1) ↩️
+A state that is not fixed is a predominance condition for a state fixed in rightness. Object-predominance – Nibbāna is a predominance condition for the path. (2) ^7-16-41
 
 ######## *Proximity Condition* ^7-2-1-1-10-38-4-0
 
@@ -16017,7 +16017,7 @@ Dependent on a state with the path as its root, both a state with the path as it
 
 ![[1-SOURCES/Text/pi-7.md#^7-17-11]]
 
-Dependent on a state under the predominance of the path, a state under the predominance of the path arises not through the predominance condition – ↩️ dependent on aggregates under the predominance of the path, predominance under the predominance of the path arises. Dependent on one aggregate under the predominance of the path, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state under the predominance of the path, a state under the predominance of the path arises not through the predominance condition – ↩️ dependent on aggregates under the predominance of the path, predominance under the predominance of the path arises. Dependent on one aggregate under the predominance of the path, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state under the predominance of the path, a state with the path as its object arises not through the predominance condition – ↩️ dependent on one aggregate under the predominance of the path, three aggregates with the path as their object arise…pe… dependent on two aggregates…pe…. (2) ↩️
 Dependent on a state under the predominance of the path, a state with the path as its root arises not through the predominance condition – dependent on aggregates under the predominance of the path, predominance with the path as its root arises. ↩️ (3)
 Dependent on a state under the predominance of the path, both a state with the path as its object and a state under the predominance of the path arise not through the predominance condition – ↩️ dependent on one aggregate under the predominance of the path, three aggregates with the path as their object and under the predominance of the path arise…pe… dependent on two aggregates…pe…. ↩️ (4)
@@ -16077,7 +16077,7 @@ Dependent on a state with the path as its root, both a state with the path as it
 
 ![[1-SOURCES/Text/pi-7.md#^7-17-20]]
 
-Dependent on a state under the predominance of the path, a state under the predominance of the path arises not through the action condition – dependent on aggregates under the predominance of the path, ↩️ volition under the predominance of the path arises (five questions).
+Dependent on a state under the predominance of the path, a state under the predominance of the path arises not through the action condition – dependent on aggregates under the predominance of the path, volition under the predominance of the path arises (five questions). ↩️
 Dependent on both a state with the path as its object and a state under the predominance of the path, a state with the path as its object arises not through the action condition (three in the first combination). ↩️
 Dependent on both a state with the path as its root and a state under the predominance of the path, a state with the path as its root arises not through the action condition (three questions in the second combination). ^7-17-20
 
@@ -16222,8 +16222,8 @@ A state under the predominance of the path is a proximity condition for both a s
 ![[1-SOURCES/Text/pi-7.md#^7-17-38]]
 
 Both a state with the path as its object and a state under the predominance of the path are a proximity condition for a state with the path as its object – ↩️ each preceding aggregate with the path as its object and under the predominance of the path is a proximity condition for each following aggregate with the path as its object. ↩️ (1)
-Both a state with the path as its object and a state under the predominance of the path are a proximity condition for a state under the predominance of the path – each preceding aggregate with the path as its object and under the predominance of the path is a proximity condition for each following aggregate under the predominance of the path. ↩️ (2)
-Both a state with the path as its object and a state under the predominance of the path are a proximity condition for both a state with the path as its object and a state under the predominance of the path – ↩️ each preceding aggregate with the path as its object and under the predominance of the path is a proximity condition for each following aggregate with the path as its object and under the predominance of the path. ↩️ (3) ^7-17-38
+Both a state with the path as its object and a state under the predominance of the path are a proximity condition for a state under the predominance of the path – each preceding aggregate ↩️ with the path as its object and under the predominance of the path is a proximity condition for each following aggregate under the predominance of the path. (2) ↩️
+Both a state with the path as its object and a state under the predominance of the path are a proximity condition for both a state with the path as its object and a state under the predominance of the path – each preceding aggregate ↩️ with the path as its object and under the predominance of the path is a proximity condition for each following aggregate with the path as its object and under the predominance of the path. (3) ^7-17-38
 
 ######## *Immediate-Proximity Condition and the Rest* ^7-2-1-1-11-15-5-0
 
@@ -16332,8 +16332,8 @@ Both a state with the path as its object and a state under the predominance of t
 Both a state with the path as its root and a state under the predominance of the path are an object condition for a state with the path as its object… a strong-support condition. ↩️ (1)
 Both a state with the path as its root and a state under the predominance of the path are a co-arising condition for a state with the path as its root… a strong-support condition. ↩️ (2)
 Both a state with the path as its root and a state under the predominance of the path are a co-arising condition for a state under the predominance of the path… a strong-support condition. (3) ↩️
-Both a state with the path as its root and a state under the predominance of the path are a strong-support condition for both a state with the path as its object and a state under the predominance of the path. (4)
-Both a state with the path as its root and a state under the predominance of the path are a co-arising condition for both a state with the path as its root and a state under the predominance of the path… ↩️ a strong-support condition. (5) ^7-17-53
+Both a state with the path as its root and a state under the predominance of the path are a strong-support condition for both a state with the path as its object and a state under the predominance of the path. (4) ↩️
+Both a state with the path as its root and a state under the predominance of the path are a co-arising condition for both a state with the path as its root and a state under the predominance of the path… a strong-support condition. (5) ^7-17-53
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-11-18-0
 
@@ -17486,7 +17486,7 @@ Dependent on a state with an external object, ↩️ a state with an external ob
 ![[1-SOURCES/Text/pi-7.md#^7-22-7]]
 
 Dependent on a state with an internal object, a state with an internal object arises not through the result condition (there is no rebirth)… ↩️ not through the jhāna condition…pe… one aggregate accompanied by one of the five kinds of sense consciousness that has an internal object…pe…. ↩️ (1)
-Dependent on a state with an external object, a state with an external object arises not through the jhāna condition – ↩️ dependent on one aggregate accompanied by one of the five kinds of sense consciousness that has an external object, three aggregates arise…pe… not through the path condition (the same as not-root. ↩️ There is no delusion)… not through the dissociation condition – in the formless world, dependent on one aggregate with an internal object, ↩️ three aggregates arise…pe…. (1)
+Dependent on a state with an external object, a state with an external object arises not through the jhāna condition – ↩️ dependent on one aggregate accompanied by one of the five kinds of sense consciousness that has an external object, three aggregates arise…pe… not through the path condition (the same as not-root. ↩️ There is no delusion)… not through the dissociation condition – in the formless world, dependent on one aggregate with an internal object, three aggregates arise…pe…. ↩️ (1)
 Dependent on a state with an external object, a state with an external object arises not through the dissociation condition – ↩️ in the formless world, dependent on one aggregate with an external object, three aggregates arise…pe…. (1) ^7-22-7
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-16-8-0
@@ -17625,8 +17625,8 @@ The positive method. ^7-22-24
 
 A state with an internal object is an object condition for a state with an internal object… ↩️ a co-arising condition… a strong-support condition… an action condition. (1) ↩️
 A state with an internal object is an object condition for a state with an external object… a strong-support condition… ↩️ an action condition. (2)
-A state with an external object is an object condition for a state with an external object… ↩️ a co-arising condition… a strong-support condition… an action condition. (1)
-A state with an external object is an object condition for a state with an internal object… ↩️ a strong-support condition… an action condition. (2) ^7-22-25
+A state with an external object is an object condition for a state with an external object… ↩️ a co-arising condition… a strong-support condition… an action condition. (1) ↩️
+A state with an external object is an object condition for a state with an internal object… a strong-support condition… an action condition. (2) ^7-22-25
 
 ####### *Negative Method of the Conditions* ^7-2-1-1-16-18-0
 
@@ -17688,8 +17688,8 @@ Dependent on a state that is invisible and without impact, a state that is visib
 Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, a state that is visible and with impact arises through the root condition – ↩️ dependent on aggregates that are invisible and without impact, and on the great elements, mind-produced material form that is visible and with impact arises. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, material form that is produced by past action and is visible and with impact arises. ↩️ Dependent on great elements that are invisible and with impact, and on the water element, ↩️ mind-produced material form and material form produced by past action arise as derived material form that is visible and with impact. Dependent on the tangible base and the water element, the visible-form base arises. (1) ↩️
 Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, a state that is invisible and with impact arises through the root condition – ↩️ dependent on aggregates that are invisible and without impact, and on the great elements, mind-produced material form that is invisible and with impact arises. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, material form that is produced by past action and is invisible and with impact arises. ↩️ Dependent on one great element that is invisible and with impact, and on the water element, two great elements arise; dependent on two great elements and the water element, one great element arises. ↩️ Dependent on great elements that are invisible and with impact, and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is invisible and with impact. ↩️ Dependent on the tangible base and the water element, there arise the eye base…pe… the taste base. (2) ↩️
 Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, a state that is invisible and without impact arises through the root condition – ↩️ dependent on aggregates that are invisible and without impact, and on the great elements, mind-produced material form that is invisible and without impact arises. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, material form that is produced by past action and is invisible and without impact arises. ↩️ Dependent on great elements that are invisible and with impact, and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the faculty of femininity…pe… edible food. (3) ↩️
-Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, both a state that is visible and with impact, ↩️ and a state that is invisible and without impact, arise through the root condition – dependent on aggregates that are invisible and without impact, and on the great elements, ↩️ mind-produced material form that is visible and with impact, and mind-produced material form that is invisible and without impact, arise. At the moment of rebirth, dependent on aggregates that are invisible and without impact, ↩️ and on the great elements, material form that is produced by past action and is visible and with impact, and material form that is produced by past action and is invisible and without impact, arise. Dependent on great elements that are invisible and with impact, ↩️ and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is visible and with impact and as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the visible-form base, the faculty of femininity…pe… edible food. (4)
-Dependent on both a state that is invisible and with impact, ↩️ and a state that is invisible and without impact, both a state that is invisible and with impact, and a state that is invisible and without impact, arise through the root condition – ↩️ dependent on aggregates that are invisible and without impact, and on the great elements, mind-produced material form that is invisible and with impact, and mind-produced material form that is invisible and without impact, arise. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, material form that is produced by past action and is invisible and with impact, and material form that is produced by past action and is invisible and without impact, arise. ↩️ Dependent on great elements that are invisible and with impact, and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is invisible and with impact and as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the eye base…pe… the taste base, the faculty of femininity…pe… edible food. ↩️ (5)
+Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, both a state that is visible and with impact, ↩️ and a state that is invisible and without impact, arise through the root condition – dependent on aggregates that are invisible and without impact, and on the great elements, ↩️ mind-produced material form that is visible and with impact, and mind-produced material form that is invisible and without impact, arise. At the moment of rebirth, dependent on aggregates that are invisible and without impact, ↩️ and on the great elements, material form that is produced by past action and is visible and with impact, and material form that is produced by past action and is invisible and without impact, arise. Dependent on great elements that are invisible and with impact, ↩️ and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is visible and with impact and as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the visible-form base, the faculty of femininity…pe… edible food. (4) ↩️
+Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, both a state that is invisible and with impact, and a state that is invisible and without impact, arise through the root condition – ↩️ dependent on aggregates that are invisible and without impact, and on the great elements, mind-produced material form that is invisible and with impact, and mind-produced material form that is invisible and without impact, arise. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, material form that is produced by past action and is invisible and with impact, and material form that is produced by past action and is invisible and without impact, arise. ↩️ Dependent on great elements that are invisible and with impact, and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is invisible and with impact and as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the eye base…pe… the taste base, the faculty of femininity…pe… edible food. ↩️ (5)
 Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, both a state that is visible and with impact, ↩️ and a state that is invisible and with impact, arise through the root condition – dependent on aggregates that are invisible and without impact, and on the great elements, ↩️ mind-produced material form that is visible and with impact, and mind-produced material form that is invisible and with impact, arise. At the moment of rebirth, dependent on aggregates that are invisible and without impact, ↩️ and on the great elements, material form that is produced by past action and is visible and with impact, and material form that is produced by past action and is invisible and with impact, arise. Dependent on great elements that are invisible and with impact, ↩️ and on the water element, mind-produced material form and material form produced by past action arise as derived material form that is visible and with impact and as derived material form that is invisible and with impact. ↩️ Dependent on the tangible base and the water element, there arise the visible-form base, the eye base…pe… the taste base. ↩️ (6)
 Dependent on both a state that is invisible and with impact, and a state that is invisible and without impact, a state that is visible and with impact, a state that is invisible and with impact, ↩️ and a state that is invisible and without impact, arise through the root condition – dependent on aggregates that are invisible and without impact, and on the great elements, ↩️ mind-produced material form that is visible and with impact, and mind-produced material form that is invisible and with impact, and mind-produced material form that is invisible and without impact, arise. ↩️ At the moment of rebirth, dependent on aggregates that are invisible and without impact, and on the great elements, ↩️ material form that is produced by past action and is visible and with impact, and material form that is produced by past action and is invisible and with impact, and material form that is produced by past action and is invisible and without impact, arise. Dependent on great elements that are invisible and with impact, and on the water element, ↩️ mind-produced material form and material form produced by past action arise as derived material form that is visible and with impact, as derived material form that is invisible and with impact and as derived material form that is invisible and without impact. ↩️ Dependent on the tangible base and the water element, there arise the visible-form base, the eye base…pe… the taste base, the faculty of femininity…pe… edible food. (7) ^7-23-3
 
@@ -17878,7 +17878,7 @@ The dependence section. ^7-23-28
 
 ![[1-SOURCES/Text/pi-7.md#^7-23-29]]
 
-A state that is invisible and without impact is a root condition for a state that is invisible and without impact – ↩️ roots that are invisible and without impact are a root condition for the associated aggregates, and for mind-produced material form that is invisible and without impact. ↩️ At the moment of rebirth, roots that are invisible and without impact are a root condition for the associated aggregates, and for material form that is produced by past action and is invisible and without impact. ↩️ (1)
+A state that is invisible and without impact is a root condition for a state that is invisible and without impact – ↩️ roots that are invisible and without impact are a root condition for the associated aggregates, and for mind-produced material form that is invisible and without impact. ↩️ At the moment of rebirth, roots that are invisible and without impact are a root condition for the associated aggregates, and for material form that is produced by past action and is invisible and without impact. (1) ↩️
 A state that is invisible and without impact is a root condition for a state that is visible and with impact – ↩️ roots that are invisible and without impact are a root condition for mind-produced material form that is visible and with impact. ↩️ At the moment of rebirth…pe…. (2)
 (Seven questions should be analysed by this method, only in the series based on a state that is invisible and without impact.) ^7-23-29
 
@@ -18036,8 +18036,8 @@ A state that is invisible and without impact is a presence condition for a state
 ![[1-SOURCES/Text/pi-7.md#^7-23-53]]
 
 Both a state that is visible and with impact, and a state that is invisible and without impact, are a presence condition for a state that is invisible and without impact. ↩️ Pre-arising – the visible-form base and the physical base are a presence condition for aggregates that are invisible and without impact. ↩️ (1)
-Both a state that is invisible and with impact, and a state that is invisible and without impact, are a presence condition for a state that is visible and with impact – ↩️ aggregates that are invisible and without impact, and the great elements, are a presence condition for mind-produced material form that is visible and with impact. ↩️ At the moment of rebirth… (abbreviated; those for non-percipient beings should be worked out too). (1)
-Both a state that is invisible and with impact, ↩️ and a state that is invisible and without impact, are a presence condition for a state that is invisible and with impact (abbreviated). (2) ^7-23-53
+Both a state that is invisible and with impact, and a state that is invisible and without impact, are a presence condition for a state that is visible and with impact – ↩️ aggregates that are invisible and without impact, and the great elements, are a presence condition for mind-produced material form that is visible and with impact. ↩️ At the moment of rebirth… (abbreviated; those for non-percipient beings should be worked out too). (1) ↩️
+Both a state that is invisible and with impact, and a state that is invisible and without impact, are a presence condition for a state that is invisible and with impact (abbreviated). (2) ^7-23-53
 
 ![[1-SOURCES/Text/pi-7.md#^7-23-54]]
 
@@ -18333,7 +18333,7 @@ A state that is a root is an object condition for both a state that is a root an
 
 ![[1-SOURCES/Text/pi-7.md#^7-24-19]]
 
-A state that is not a root is an object condition for a state that is not a root – having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this, ↩️ reviews good deeds done formerly. Having emerged from jhāna…pe… having emerged from the path, noble ones review the path, review the fruit…pe… ↩️ Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, cleansing, the path, the fruit and adverting. ↩️ Noble ones review the abandoned defilements that are not roots, review the suppressed defilements, know the defilements formerly habitually indulged in; ↩️ one sees the eye…pe… the physical base and aggregates that are not roots with insight as impermanent…pe… displeasure arises; with the divine eye, one sees a visible form; ↩️ with the divine ear element, one hears a sound; with the knowledge of others' minds, one knows the mind of one who possesses a mind that is not a root. ↩️ The base of infinite space[^d6] is a condition for the base of infinite consciousness…pe… the base of nothingness is a condition for the base of neither perception nor non-perception…pe… ↩️ the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… aggregates that are not roots are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, ↩️ the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions, the knowledge of the future, and adverting. ↩️ (1)
+A state that is not a root is an object condition for a state that is not a root – having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this, ↩️ reviews good deeds done formerly. Having emerged from jhāna…pe… having emerged from the path, noble ones review the path, review the fruit…pe… ↩️ Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, cleansing, the path, the fruit and adverting. ↩️ Noble ones review the abandoned defilements that are not roots, review the suppressed defilements, know the defilements formerly habitually indulged in; ↩️ one sees the eye…pe… the physical base and aggregates that are not roots with insight as impermanent…pe… displeasure arises; with the divine eye, one sees a visible form; ↩️ with the divine ear element, one hears a sound; with the knowledge of others' minds, one knows the mind of one who possesses a mind that is not a root. ↩️ The base of infinite space[^d6][^f3] is a condition for the base of infinite consciousness…pe… the base of nothingness is a condition for the base of neither perception nor non-perception…pe… ↩️ the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… aggregates that are not roots are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, ↩️ the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions, the knowledge of the future, and adverting. ↩️ (1)
 A state that is not a root is an object condition for a state that is a root – having given a gift (only the first course; there is no adverting. ↩️ "The visible-form base is a condition for eye-consciousness…pe… the tangible base for body-consciousness": this is not found here). (2)
 A state that is not a root is an object condition for both a state that is a root and a state that is not a root – ↩️ having given a gift and undertaken moral discipline…pe… having kept the observance day, one reviews this; ↩️ with it as object, roots and the associated aggregates arise (one should stop at each place in turn and work this out in the same way as the second course). (3) ^7-24-19
 
@@ -19520,7 +19520,7 @@ Dependent on a state that is not a root and has no roots, both a state that is n
 
 ![[1-SOURCES/Text/pi-7.md#^7-24-161]]
 
-Dependent on both a state that is not a root but has roots, and a state that is not a root and has no roots, a state that is not a root but has roots arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate that is not a root but has roots, and on the physical base, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on both a state that is not a root but has roots, and a state that is not a root and has no roots, a state that is not a root but has roots arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate that is not a root but has roots, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on both a state that is not a root but has roots, and a state that is not a root and has no roots, a state that is not a root and has no roots arises through the root condition – ↩️ dependent on aggregates that are not roots but have roots, and on the great elements, mind-produced material form arises; at the moment of rebirth…pe…. ↩️ (2)
 Dependent on both a state that is not a root but has roots, and a state that is not a root and has no roots, both a state that is not a root but has roots, and a state that is not a root and has no roots, arise through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate that is not a root but has roots, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates…pe… dependent on aggregates that are not roots but have roots, and on the great elements, material form produced by past action arises. (3) ^7-24-161
 
@@ -20358,7 +20358,7 @@ Dependent on a state without impact, a state without impact arises through the o
 
 ![[1-SOURCES/Text/pi-7.md#^7-25-57]]
 
-Dependent on a state with impact, a state without impact arises through the predominance condition (rebirth should be excluded, ↩️ and material form produced by past action too)… through the proximity condition… through the immediate-proximity condition… through the co-arising condition (all the great elements should be worked out)… ↩️ through the mutual condition – dependent on one great element with impact, ↩️ two great elements arise; dependent on two great elements…pe…. (1)
+Dependent on a state with impact, a state without impact arises through the predominance condition (rebirth should be excluded, and material form produced by past action too)… ↩️ through the proximity condition… through the immediate-proximity condition… through the co-arising condition (all the great elements should be worked out)… ↩️ through the mutual condition – dependent on one great element with impact, two great elements arise; dependent on two great elements…pe…. ↩️ (1)
 Dependent on a state with impact, a state without impact arises through the mutual condition – dependent on great elements with impact, the water element arises…pe…. ↩️ (2)
 Dependent on a state with impact, a state with impact and a state without impact arise through the mutual condition – ↩️ dependent on one great element with impact, two great elements and the water element arise; dependent on two great elements…pe…. (3) ^7-25-57
 
@@ -21909,9 +21909,9 @@ Dependent on a state dissociated from taints, a state associated with taints and
 
 ![[1-SOURCES/Text/pi-7.md#^7-26-50]]
 
-Dependent on a state associated with taints and a state dissociated from taints, a state associated with taints arises through the root condition – ↩️ dependent on one aggregate accompanied by displeasure, doubt or restlessness, and on delusion, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state associated with taints and a state dissociated from taints, a state associated with taints arises through the root condition – ↩️ dependent on one aggregate accompanied by displeasure, doubt or restlessness, and on delusion, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state associated with taints and a state dissociated from taints, a state dissociated from taints arises through the root condition – ↩️ dependent on aggregates associated with taints, and on the great elements, mind-produced material form arises; ↩️ dependent on aggregates accompanied by displeasure, doubt or restlessness, and on delusion, mind-produced material form arises. ↩️ (2)
-Dependent on a state associated with taints and a state dissociated from taints, a state associated with taints and a state dissociated from taints arise through the root condition – ↩️ dependent on one aggregate accompanied by displeasure, doubt or restlessness, ↩️ and on delusion, three aggregates and mind-produced material form arise; dependent on two aggregates…pe…. (3) ^7-26-50
+Dependent on a state associated with taints and a state dissociated from taints, ↩️ a state associated with taints and a state dissociated from taints arise through the root condition – dependent on one aggregate accompanied by displeasure, doubt or restlessness, ↩️ and on delusion, three aggregates and mind-produced material form arise; dependent on two aggregates…pe…. (3) ^7-26-50
 
 ####### *Object Condition* ^7-3-1-3-36-2-0
 
@@ -22167,8 +22167,8 @@ A state associated with taints is an object condition for a state associated wit
 
 ![[1-SOURCES/Text/pi-7.md#^7-26-78]]
 
-A state dissociated from taints is an object condition for a state dissociated from taints – having given a gift and undertaken moral discipline…pe… ↩️ having kept the observance day, one reviews this; good deeds done formerly…pe… having emerged from jhāna…pe… noble ones review the path…pe… the fruit…pe… Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, ↩️ cleansing, the path, the fruit and adverting; noble ones review the abandoned defilements dissociated from taints; ↩️ they review the suppressed defilements…pe… they know the defilements formerly habitually indulged in…pe… one sees the eye…pe… the physical base and aggregates dissociated from taints with insight as impermanent, as suffering and as not-self. ↩️ (Here there is no enjoyment.) With the divine eye, one sees a visible form; with the divine ear element, one hears a sound. ↩️ With the knowledge of others' minds, one knows the mind of one who possesses a mind dissociated from taints; the base of infinite space is a condition for the base of infinite consciousness…pe… ↩️ the base of nothingness is a condition for the base of neither perception nor non-perception…pe… the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… ↩️ aggregates dissociated from taints are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, the knowledge of recollecting past lives, ↩️ the knowledge of how beings fare according to their actions, the knowledge of the future, adverting and delusion. ↩️ (1)
-A state dissociated from taints is an object condition for a state associated with taints – having given a gift and undertaken moral discipline…pe… ↩️ having kept the observance day, one enjoys this and delights in it; with it as object, lust arises, a view…pe… doubt…pe… restlessness…pe… displeasure arises; ↩️ good deeds done formerly…pe… having emerged from jhāna, one enjoys jhāna…pe… one enjoys the eye…pe… ↩️ the physical base and aggregates dissociated from taints and delights in them; with them as object, lust…pe… a view… displeasure… doubt… restlessness arises. ↩️ (2)
+A state dissociated from taints is an object condition for a state dissociated from taints – having given a gift and undertaken moral discipline…pe… ↩️ having kept the observance day, one reviews this; good deeds done formerly…pe… having emerged from jhāna…pe… noble ones review the path…pe… the fruit…pe… Nibbāna…pe… Nibbāna is an object condition for change-of-lineage, ↩️ cleansing, the path, the fruit and adverting; noble ones review the abandoned defilements dissociated from taints; ↩️ they review the suppressed defilements…pe… they know the defilements formerly habitually indulged in…pe… one sees the eye…pe… the physical base and aggregates dissociated from taints with insight as impermanent, as suffering and as not-self. ↩️ (Here there is no enjoyment.) With the divine eye, one sees a visible form; with the divine ear element, one hears a sound. ↩️ With the knowledge of others' minds, one knows the mind of one who possesses a mind dissociated from taints; the base of infinite space is a condition for the base of infinite consciousness…pe… ↩️ the base of nothingness is a condition for the base of neither perception nor non-perception…pe… the visible-form base is a condition for eye-consciousness…pe… the tangible base is a condition for body-consciousness…pe… ↩️ aggregates dissociated from taints are an object condition for the knowledge of the kinds of spiritual power, the knowledge of others' minds, ↩️ the knowledge of recollecting past lives, the knowledge of how beings fare according to their actions, the knowledge of the future, adverting and delusion. ↩️ (1)
+A state dissociated from taints is an object condition for a state associated with taints – having given a gift and undertaken moral discipline…pe… ↩️ having kept the observance day, one enjoys this and delights in it; with it as object, lust arises, a view…pe… doubt…pe… ↩️ restlessness…pe… displeasure arises; good deeds done formerly…pe… having emerged from jhāna, one enjoys jhāna…pe… one enjoys the eye…pe… ↩️ the physical base and aggregates dissociated from taints and delights in them; with them as object, lust…pe… a view… displeasure… doubt… restlessness arises. ↩️ (2)
 A state dissociated from taints is an object condition for a state associated with taints and a state dissociated from taints – with the eye…pe… ↩️ the physical base and aggregates dissociated from taints as object, aggregates accompanied by displeasure, doubt or restlessness, and delusion, arise. (3) ^7-26-78
 
 ![[1-SOURCES/Text/pi-7.md#^7-26-79]]
@@ -22529,7 +22529,7 @@ A state that is a taint and also associated with taints is an object condition f
 A state that is associated with taints but is not a taint is an object condition for a state that is associated with taints but is not a taint – ↩️ with aggregates that are associated with taints but are not taints as object, aggregates that are associated with taints but are not taints arise. ↩️ (1)
 A state that is associated with taints but is not a taint is an object condition for a state that is a taint and also associated with taints – ↩️ with aggregates that are associated with taints but are not taints as object, taints arise. (2)
 A state that is associated with taints but is not a taint is an object condition for both a state that is a taint and also associated with taints, ↩️ and a state that is associated with taints but is not a taint – ↩️ with aggregates that are associated with taints but are not taints as object, taints and aggregates associated with taints arise. ↩️ (3)
-Both a state that is a taint and also associated with taints, and a state that is associated with taints but is not a taint, are an object condition for a state that is a taint and also associated with taints… ↩️ three.
+Both a state that is a taint and also associated with taints, and a state that is associated with taints but is not a taint, are an object condition for a state that is a taint and also associated with taints… three. ↩️
 Through the predominance condition… (the same as object, with an object that is given weight) through the proximity condition… ↩️ (just the same as object; "each preceding" should be worked out.) Through the immediate-proximity condition… through the co-arising condition… through the mutual condition… ↩️ through the support condition… through the strong-support condition (just the same as object; there is no analysis… three. Strong-support should all be worked out). ^7-26-122
 
 ####### *Action Condition and the Rest* ^7-3-1-3-85-3-0
@@ -22955,15 +22955,15 @@ Dependent on a state associated with fetters, a state associated with fetters an
 
 ![[1-SOURCES/Text/pi-7.md#^7-27-41]]
 
-Dependent on a state dissociated from fetters, a state dissociated from fetters arises through the root condition – ↩️ dependent on one aggregate dissociated from fetters, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ dependent on delusion accompanied by restlessness, mind-produced material form arises; at the moment of rebirth…pe… dependent on one great element…pe…. (1)
-Dependent on a state dissociated from fetters, ↩️ a state associated with fetters arises through the root condition – dependent on delusion accompanied by restlessness, the associated aggregates arise. ↩️ (2)
+Dependent on a state dissociated from fetters, a state dissociated from fetters arises through the root condition – ↩️ dependent on one aggregate dissociated from fetters, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ dependent on delusion accompanied by restlessness, mind-produced material form arises; at the moment of rebirth…pe… dependent on one great element…pe…. (1) ↩️
+Dependent on a state dissociated from fetters, a state associated with fetters arises through the root condition – dependent on delusion accompanied by restlessness, the associated aggregates arise. ↩️ (2)
 Dependent on a state dissociated from fetters, a state associated with fetters and a state dissociated from fetters arise through the root condition – ↩️ dependent on delusion accompanied by restlessness, the associated aggregates and mind-produced material form arise. (3) ^7-27-41
 
 ![[1-SOURCES/Text/pi-7.md#^7-27-42]]
 
 Dependent on a state associated with fetters and a state dissociated from fetters, a state associated with fetters arises through the root condition – ↩️ dependent on one aggregate accompanied by restlessness, and on delusion, three aggregates arise…pe… dependent on two aggregates…pe…. (1) ↩️
-Dependent on a state associated with fetters and a state dissociated from fetters, a state dissociated from fetters arises through the root condition – ↩️ dependent on aggregates associated with fetters, and on the great elements, mind-produced material form arises; dependent on aggregates accompanied by restlessness, ↩️ and on delusion, mind-produced material form arises. (2)
-Dependent on a state associated with fetters and a state dissociated from fetters, ↩️ a state associated with fetters and a state dissociated from fetters arise through the root condition – ↩️ dependent on one aggregate accompanied by restlessness, and on delusion, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. (3) ^7-27-42
+Dependent on a state associated with fetters and a state dissociated from fetters, a state dissociated from fetters arises through the root condition – ↩️ dependent on aggregates associated with fetters, and on the great elements, mind-produced material form arises; dependent on aggregates accompanied by restlessness, ↩️ and on delusion, mind-produced material form arises. (2) ↩️
+Dependent on a state associated with fetters and a state dissociated from fetters, a state associated with fetters and a state dissociated from fetters arise through the root condition – ↩️ dependent on one aggregate accompanied by restlessness, and on delusion, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. (3) ^7-27-42
 
 ####### *Object Condition* ^7-3-1-4-33-2-0
 
@@ -23109,8 +23109,8 @@ With a state associated with fetters as condition, ↩️ a state dissociated fr
 
 ![[1-SOURCES/Text/pi-7.md#^7-27-58]]
 
-With a state dissociated from fetters as condition, a state dissociated from fetters arises not through the root condition – ↩️ with one aggregate without roots that is dissociated from fetters, as condition…pe… (up to the non-percipient beings), with the eye base as condition, eye-consciousness arises…pe… with the body base as condition, ↩️ body-consciousness arises; with the physical base as condition, there arise aggregates without roots that are dissociated from fetters, and delusion accompanied by restlessness. (1)
-With a state dissociated from fetters as condition, ↩️ a state associated with fetters arises not through the root condition – with the physical base as condition, delusion accompanied by doubt arises. (2) ^7-27-58
+With a state dissociated from fetters as condition, a state dissociated from fetters arises not through the root condition – ↩️ with one aggregate without roots that is dissociated from fetters, as condition…pe… (up to the non-percipient beings), with the eye base as condition, eye-consciousness arises…pe… with the body base as condition, ↩️ body-consciousness arises; with the physical base as condition, there arise aggregates without roots that are dissociated from fetters, and delusion accompanied by restlessness. (1) ↩️
+With a state dissociated from fetters as condition, a state associated with fetters arises not through the root condition – with the physical base as condition, delusion accompanied by doubt arises. (2) ^7-27-58
 
 ![[1-SOURCES/Text/pi-7.md#^7-27-59]]
 
@@ -23215,8 +23215,8 @@ A state associated with fetters and a state dissociated from fetters are an obje
 ![[1-SOURCES/Text/pi-7.md#^7-27-71]]
 
 A state associated with fetters is a predominance condition for a state associated with fetters – object-predominance, co-arising predominance. ↩️ Object-predominance – one enjoys lust…pe… a view and delights in it, giving weight to it; with weight given to it, lust arises, a view arises. ↩️ Co-arising predominance – predominance associated with fetters is a predominance condition for the associated aggregates. ↩️ (1)
-A state associated with fetters is a predominance condition for a state dissociated from fetters. ↩️ Co-arising predominance – predominance associated with fetters is a predominance condition for mind-produced material form. (2)
-A state associated with fetters is a predominance condition for a state associated with fetters and a state dissociated from fetters. ↩️ Co-arising predominance – ↩️ predominance associated with fetters is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-27-71
+A state associated with fetters is a predominance condition for a state dissociated from fetters. ↩️ Co-arising predominance – predominance associated with fetters is a predominance condition for mind-produced material form. (2) ↩️
+A state associated with fetters is a predominance condition for a state associated with fetters and a state dissociated from fetters. Co-arising predominance – ↩️ predominance associated with fetters is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-27-71
 
 ![[1-SOURCES/Text/pi-7.md#^7-27-72]]
 
@@ -24956,7 +24956,7 @@ The hindrance pair is complete. ^7-30-50
 
 ![[1-SOURCES/Text/pi-7.md#^7-30-51]]
 
-Dependent on a state subject to hindrances, a state subject to hindrances arises through the root condition…pe… (the subject-to-hindrances pair should be worked out in the same way as the mundane pair, ↩️ without difference).
+Dependent on a state subject to hindrances, a state subject to hindrances arises through the root condition…pe… (the subject-to-hindrances pair should be worked out in the same way as the mundane pair, without difference). ↩️
 Twice with sensual desire, and four times with aversion;
 Restlessness and doubt, both of these once each; ↩️
 Of hindrances with hindrances, the joining is eightfold.
@@ -25051,9 +25051,9 @@ With a state dissociated from hindrances as condition, a state associated with h
 
 ![[1-SOURCES/Text/pi-7.md#^7-30-60]]
 
-With a state associated with hindrances and a state dissociated from hindrances as condition, a state associated with hindrances arises through the root condition – ↩️ with one aggregate associated with hindrances, and the physical base, as condition, ↩️ three aggregates arise…pe… with two aggregates as condition…pe…. (1)
+With a state associated with hindrances and a state dissociated from hindrances as condition, a state associated with hindrances arises through the root condition – ↩️ with one aggregate associated with hindrances, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe…. ↩️ (1)
 With a state associated with hindrances and a state dissociated from hindrances as condition, a state dissociated from hindrances arises through the root condition – ↩️ with aggregates associated with hindrances, and the great elements, as condition, mind-produced material form arises. (2) ↩️
-With a state associated with hindrances and a state dissociated from hindrances as condition, ↩️ a state associated with hindrances and a state dissociated from hindrances arise through the root condition – with one aggregate associated with hindrances, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates associated with hindrances, and the great elements, as condition, mind-produced material form arises (abbreviated). (3) ^7-30-60
+With a state associated with hindrances and a state dissociated from hindrances as condition, a state associated with hindrances and a state dissociated from hindrances arise through the root condition – ↩️ with one aggregate associated with hindrances, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates associated with hindrances, and the great elements, as condition, mind-produced material form arises (abbreviated). (3) ^7-30-60
 
 ###### Positive Method of the Conditions ^7-3-1-7-51-0
 
@@ -25868,7 +25868,7 @@ Dependent on a state associated with misapprehension, a state associated with mi
 
 ![[1-SOURCES/Text/pi-7.md#^7-31-47]]
 
-Dependent on a state dissociated from misapprehension, a state dissociated from misapprehension arises through the root condition – ↩️ dependent on one aggregate dissociated from misapprehension, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, ↩️ the aggregates arise; dependent on one great element…pe…. (1)
+Dependent on a state dissociated from misapprehension, a state dissociated from misapprehension arises through the root condition – ↩️ dependent on one aggregate dissociated from misapprehension, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, the aggregates arise; dependent on one great element…pe…. ↩️ (1)
 Dependent on a state associated with misapprehension and a state dissociated from misapprehension, a state dissociated from misapprehension arises through the root condition – ↩️ dependent on aggregates associated with misapprehension, and on the great elements, mind-produced material form arises (abbreviated). (1) ^7-31-47
 
 ###### Positive Method of the Conditions ^7-3-1-8-42-0
@@ -25945,9 +25945,9 @@ With a state dissociated from misapprehension as condition, a state associated w
 
 ![[1-SOURCES/Text/pi-7.md#^7-31-55]]
 
-With a state associated with misapprehension and a state dissociated from misapprehension as condition, a state associated with misapprehension arises through the root condition – ↩️ with one aggregate associated with misapprehension, and the physical base, as condition, ↩️ three aggregates arise…pe… with two aggregates as condition…pe…. (1)
+With a state associated with misapprehension and a state dissociated from misapprehension as condition, a state associated with misapprehension arises through the root condition – ↩️ with one aggregate associated with misapprehension, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe…. ↩️ (1)
 With a state associated with misapprehension and a state dissociated from misapprehension as condition, a state dissociated from misapprehension arises through the root condition – ↩️ with aggregates associated with misapprehension, and the great elements, as condition, mind-produced material form arises. (2) ↩️
-With a state associated with misapprehension and a state dissociated from misapprehension as condition, ↩️ a state associated with misapprehension and a state dissociated from misapprehension arise through the root condition – with one aggregate associated with misapprehension, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates associated with misapprehension, and the great elements, as condition, mind-produced material form arises (abbreviated). (3) ^7-31-55
+With a state associated with misapprehension and a state dissociated from misapprehension as condition, a state associated with misapprehension and a state dissociated from misapprehension arise through the root condition – ↩️ with one aggregate associated with misapprehension, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates associated with misapprehension, and the great elements, as condition, mind-produced material form arises (abbreviated). (3) ^7-31-55
 
 ###### Positive Method of the Conditions ^7-3-1-8-54-0
 
@@ -26281,7 +26281,7 @@ Dependent on a state without an object, a state with an object and a state witho
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-3]]
 
-Dependent on a state with an object and a state without an object, a state with an object arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate with an object, and on the physical base, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state with an object and a state without an object, a state with an object arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate with an object, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state with an object and a state without an object, a state without an object arises through the root condition – ↩️ dependent on aggregates with an object, and on the great elements, mind-produced material form arises; at the moment of rebirth…pe…. ↩️ (2)
 Dependent on a state with an object and a state without an object, a state with an object and a state without an object arise through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate with an object, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates…pe… dependent on aggregates with an object, and on the great elements, material form produced by past action arises. (3) ^7-32-3
 
@@ -26323,7 +26323,7 @@ Dependent on a state without an object, a state with an object and a state witho
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-8]]
 
-Dependent on a state with an object and a state without an object, a state with an object arises not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with an object, and on the physical base, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state with an object and a state without an object, a state with an object arises not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with an object, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state with an object and a state without an object, a state without an object arises not through the root condition – ↩️ dependent on aggregates without roots that have an object, and on the great elements, mind-produced material form arises; at the moment of rebirth without roots…pe…. ↩️ (2)
 Dependent on a state with an object and a state without an object, a state with an object and a state without an object arise not through the root condition – ↩️ at the moment of rebirth without roots, dependent on one aggregate with an object, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates…pe… dependent on aggregates with an object, and on the great elements, material form produced by past action arises. (3) ^7-32-8
 
@@ -27484,8 +27484,8 @@ Dependent on a state dissociated from mind, a state associated with mind and a s
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-146]]
 
-Dependent on a state associated with mind and a state dissociated from mind, a state associated with mind arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate associated with mind, and on the physical base, ↩️ two aggregates arise; dependent on two aggregates…pe…. (1)
-Dependent on a state associated with mind and a state dissociated from mind, a state dissociated from mind arises through the root condition – ↩️ dependent on aggregates associated with mind, and on the great elements, mind-produced material form arises; at the moment of rebirth, dependent on aggregates associated with mind, and on the great elements, material form produced by past action arises. ↩️ (2)
+Dependent on a state associated with mind and a state dissociated from mind, a state associated with mind arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate associated with mind, and on the physical base, two aggregates arise; dependent on two aggregates…pe…. ↩️ (1)
+Dependent on a state associated with mind and a state dissociated from mind, a state dissociated from mind arises through the root condition – dependent on aggregates associated with mind, and on the great elements, ↩️ mind-produced material form arises; at the moment of rebirth, dependent on aggregates associated with mind, and on the great elements, material form produced by past action arises. ↩️ (2)
 Dependent on a state associated with mind and a state dissociated from mind, a state associated with mind and a state dissociated from mind arise through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate associated with mind, and on the physical base, two aggregates arise; ↩️ dependent on two aggregates…pe… dependent on aggregates associated with mind, and on the great elements, material form produced by past action arises. (3) ^7-32-146
 
 ####### *Object Condition* ^7-3-1-9-113-2-0
@@ -27724,8 +27724,8 @@ A state associated with mind is an action condition for a state associated with 
 ![[1-SOURCES/Text/pi-7.md#^7-32-173]]
 
 A state associated with mind is a result condition for a state associated with mind… three. ↩️
-A state associated with mind is a nutriment condition for a state associated with mind… three.
-A state dissociated from mind is a nutriment condition for a state dissociated from mind – ↩️ edible food is a nutriment condition for this body. (1) ^7-32-173
+A state associated with mind is a nutriment condition for a state associated with mind… three. ↩️
+A state dissociated from mind is a nutriment condition for a state dissociated from mind – edible food is a nutriment condition for this body. (1) ^7-32-173
 
 ####### *Faculty Condition and the Rest* ^7-3-1-9-139-10-0
 
@@ -27963,7 +27963,7 @@ Not through the root condition: nine for object, nine for proximity, nine for im
 
 With a state arising from mind as condition, a state arising from mind arises through the root condition… three (the same as the dependence section). ↩️
 With a state not arising from mind as condition, a state not arising from mind arises through the root condition – with the physical base as condition, mind arises; ↩️ at the moment of rebirth…pe… (the same as the dependence section). (1)
-With a state not arising from mind as condition, a state arising from mind arises through the root condition – ↩️ with mind as condition, the associated aggregates and mind-produced material form arise; with the physical base as condition, aggregates arising from mind arise (at the moment of rebirth, ↩️ both should be worked out). (1)
+With a state not arising from mind as condition, a state arising from mind arises through the root condition – ↩️ with mind as condition, the associated aggregates and mind-produced material form arise; with the physical base as condition, aggregates arising from mind arise (at the moment of rebirth, both should be worked out). (1) ↩️
 With a state not arising from mind as condition, a state arising from mind and a state not arising from mind arise through the root condition – ↩️ with the physical base as condition, mind and the associated aggregates arise; at the moment of rebirth, two (the same as the dependence section). (3) ^7-32-201
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-202]]
@@ -28232,8 +28232,8 @@ A state not arising from mind is an object condition for a state arising from mi
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-235]]
 
-A state arising from mind and a state not arising from mind are an object condition for a state arising from mind… a co-arising condition… ↩️ a strong-support condition… a pre-arising condition… a post-arising condition. (1)
-A state arising from mind and a state not arising from mind are an object condition for a state not arising from mind… ↩️ a co-arising condition… ↩️ a strong-support condition… a pre-arising condition… a post-arising condition… a nutriment condition. (2) ↩️
+A state arising from mind and a state not arising from mind are an object condition for a state arising from mind… a co-arising condition… ↩️ a strong-support condition… a pre-arising condition… a post-arising condition. (1) ↩️
+A state arising from mind and a state not arising from mind are an object condition for a state not arising from mind… a co-arising condition… ↩️ a strong-support condition… a pre-arising condition… a post-arising condition… a nutriment condition. (2) ↩️
 A state arising from mind and a state not arising from mind are an object condition for a state arising from mind and a state not arising from mind… ↩️ a co-arising condition… a strong-support condition… a pre-arising condition… a post-arising condition. (3) ^7-32-235
 
 ###### Negative Method of the Conditions ^7-3-1-9-179-0
@@ -28610,8 +28610,8 @@ Dependent on a state joined with and arising from mind, ↩️ a state joined wi
 ![[1-SOURCES/Text/pi-7.md#^7-32-279]]
 
 Dependent on a state that is not both joined with and arising from mind, a state that is not both joined with and arising from mind arises through the root condition – ↩️ dependent on mind, mind-produced material form arises; at the moment of rebirth, dependent on mind, material form produced by past action arises; dependent on mind, the physical base arises; ↩️ dependent on the physical base, mind arises; dependent on one great element…pe… dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form. ↩️ (1)
-Dependent on a state that is not both joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ dependent on mind, the associated aggregates arise; at the moment of rebirth, dependent on mind, the associated aggregates arise; ↩️ at the moment of rebirth, dependent on the physical base, aggregates joined with and arising from mind arise. (2)
-Dependent on a state that is not both joined with and arising from mind, ↩️ a state joined with and arising from mind and a state that is not both joined with and arising from mind arise through the root condition – ↩️ dependent on mind, the associated aggregates and mind-produced material form arise; at the moment of rebirth, dependent on mind, the associated aggregates and material form produced by past action arise; ↩️ at the moment of rebirth, dependent on the physical base, mind and the associated aggregates arise. (3) ^7-32-279
+Dependent on a state that is not both joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ dependent on mind, the associated aggregates arise; at the moment of rebirth, dependent on mind, the associated aggregates arise; ↩️ at the moment of rebirth, dependent on the physical base, aggregates joined with and arising from mind arise. (2) ↩️
+Dependent on a state that is not both joined with and arising from mind, a state joined with and arising from mind and a state that is not both joined with and arising from mind arise through the root condition – ↩️ dependent on mind, the associated aggregates and mind-produced material form arise; at the moment of rebirth, dependent on mind, the associated aggregates and material form produced by past action arise; ↩️ at the moment of rebirth, dependent on the physical base, mind and the associated aggregates arise. (3) ^7-32-279
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-280]]
 
@@ -28700,7 +28700,7 @@ Not through the root condition: nine for object, nine for proximity (abbreviated
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-289]]
 
-With a state joined with and arising from mind as condition, a state joined with and arising from mind arises through the root condition (abbreviated), ↩️ three (the same as the dependence section).
+With a state joined with and arising from mind as condition, a state joined with and arising from mind arises through the root condition (abbreviated), three (the same as the dependence section). ↩️
 With a state that is not both joined with and arising from mind as condition, a state that is not both joined with and arising from mind arises through the root condition – ↩️ with mind as condition, mind-produced material form arises; with the physical base as condition, mind arises; at the moment of rebirth…pe… (up to the great elements). ↩️ (1)
 With a state that is not both joined with and arising from mind as condition, a state joined with and arising from mind arises through the root condition – ↩️ with mind as condition, the associated aggregates arise; with the physical base as condition, aggregates joined with and arising from mind arise (at the moment of rebirth, both should be worked out), three. (3) ^7-32-289
 
@@ -28770,8 +28770,8 @@ Nine for not-root, three for not-object, nine for not-predominance, three for no
 Joined with a state joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ joined with one aggregate joined with and arising from mind, two aggregates arise; joined with two aggregates…pe… at the moment of rebirth…pe…. ↩️ (1)
 Joined with a state joined with and arising from mind, a state that is not both joined with and arising from mind arises through the root condition – ↩️ joined with aggregates joined with and arising from mind, mind arises; at the moment of rebirth…pe…. (2) ↩️
 Joined with a state joined with and arising from mind, ↩️ a state joined with and arising from mind and a state that is not both joined with and arising from mind arise through the root condition – joined with one aggregate joined with and arising from mind, ↩️ two aggregates and mind arise; joined with two aggregates…pe… at the moment of rebirth…pe…. (3)
-Joined with a state that is not both joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ joined with mind, the associated aggregates arise; at the moment of rebirth…pe…. (1)
-Joined with a state joined with and arising from mind and a state that is not both joined with and arising from mind, ↩️ a state joined with and arising from mind arises through the root condition – ↩️ joined with one aggregate joined with and arising from mind, and with mind, two aggregates arise; joined with two aggregates…pe… at the moment of rebirth…pe…. (1) (Abbreviated.) ^7-32-296
+Joined with a state that is not both joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ joined with mind, the associated aggregates arise; at the moment of rebirth…pe…. (1) ↩️
+Joined with a state joined with and arising from mind and a state that is not both joined with and arising from mind, a state joined with and arising from mind arises through the root condition – ↩️ joined with one aggregate joined with and arising from mind, and with mind, two aggregates arise; joined with two aggregates…pe… at the moment of rebirth…pe…. (1) (Abbreviated.) ^7-32-296
 
 ###### Positive Method of the Conditions ^7-3-1-9-240-0
 
@@ -28903,8 +28903,8 @@ A state that is not both joined with and arising from mind is an object conditio
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-312]]
 
-A state joined with and arising from mind and a state that is not both joined with and arising from mind are an object condition for a state joined with and arising from mind… ↩️ a co-arising condition… a strong-support condition. (1)
-A state joined with and arising from mind and a state that is not both joined with and arising from mind are an object condition for a state that is not both joined with and arising from mind… ↩️ a co-arising condition… ↩️ a strong-support condition… a post-arising condition. ↩️ (2)
+A state joined with and arising from mind and a state that is not both joined with and arising from mind are an object condition for a state joined with and arising from mind… ↩️ a co-arising condition… a strong-support condition. (1) ↩️
+A state joined with and arising from mind and a state that is not both joined with and arising from mind are an object condition for a state that is not both joined with and arising from mind… a co-arising condition… ↩️ a strong-support condition… a post-arising condition. ↩️ (2)
 A state joined with and arising from mind and a state that is not both joined with and arising from mind are an object condition for a state joined with and arising from mind and a state that is not both joined with and arising from mind… ↩️ a co-arising condition… a strong-support condition. (3) ^7-32-312
 
 ###### Negative Method of the Conditions ^7-3-1-9-250-0
@@ -29191,7 +29191,7 @@ An internal state and an external state are a predominance condition for an inte
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-343]]
 
-An internal state is a proximity condition for an internal state – each preceding instance of mind is a proximity condition for each following instance of mind… ↩️ three.
+An internal state is a proximity condition for an internal state – each preceding instance of mind is a proximity condition for each following instance of mind… three. ↩️
 An external state is a proximity condition for an external state – ↩️ each preceding external aggregate is a proximity condition for each following aggregate; ↩️ conformity is a condition for change-of-lineage…pe… three (all three are alike).
 An internal state and an external state are a proximity condition for an internal state… ↩️ three; an immediate-proximity condition… nine; a co-arising condition… nine (the same as dependence), ↩️ a mutual condition… five (the same as dependence), a support condition… nine, (the same as the condition section). ^7-32-343
 
@@ -30194,11 +30194,11 @@ Both a state that is clung to and a state that is not clung to are a nutriment c
 
 ![[1-SOURCES/Text/pi-7.md#^7-32-461]]
 
-A state that is clung to is a faculty condition for a state that is clung to – faculties that are clung to are a faculty condition for the associated aggregates. ↩️ (1)
+A state that is clung to is a faculty condition for a state that is clung to – faculties that are clung to are a faculty condition for the associated aggregates. (1) ↩️
 At the moment of rebirth, faculties that are clung to are a faculty condition for the associated aggregates and material form produced by past action; ↩️ the eye faculty is a condition for eye-consciousness…pe… the body faculty is a condition for body-consciousness…pe… the material faculty of life is a faculty condition for material form produced by past action. ↩️ (2)
 A state that is clung to is a condition for a state that is not clung to…pe… (three in the series based on a state that is clung to; the material faculty of life is only for the first; ↩️ in the others there is none). (3)
-A state that is not clung to is a faculty condition for a state that is not clung to – ↩️ faculties that are not clung to are a faculty condition for the associated aggregates and mind-produced material form. (1)
-A state that is clung to is a jhāna condition for a state that is clung to… ↩️ four; a path condition… four; an association condition… two. ^7-32-461
+A state that is not clung to is a faculty condition for a state that is not clung to – ↩️ faculties that are not clung to are a faculty condition for the associated aggregates and mind-produced material form. (1) ↩️
+A state that is clung to is a jhāna condition for a state that is clung to… four; a path condition… four; an association condition… two. ^7-32-461
 
 ####### *Dissociation Condition* ^7-3-1-9-351-12-0
 
@@ -30662,9 +30662,9 @@ Dependent on a state dissociated from clinging, a state associated with clinging
 
 ![[1-SOURCES/Text/pi-7.md#^7-33-47]]
 
-Dependent on a state associated with clinging and a state dissociated from clinging, a state associated with clinging arises through the root condition – ↩️ dependent on one aggregate accompanied by greed dissociated from wrong view, and on greed, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state associated with clinging and a state dissociated from clinging, a state associated with clinging arises through the root condition – ↩️ dependent on one aggregate accompanied by greed dissociated from wrong view, and on greed, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state associated with clinging and a state dissociated from clinging, a state dissociated from clinging arises through the root condition – ↩️ dependent on aggregates associated with clinging, and on the great elements, mind-produced material form arises; dependent on aggregates accompanied by greed dissociated from wrong view, ↩️ and on greed, mind-produced material form arises. (2)
-Dependent on a state associated with clinging and a state dissociated from clinging, ↩️ a state associated with clinging and a state dissociated from clinging arise through the root condition – dependent on one aggregate accompanied by greed dissociated from wrong view, ↩️ and on greed, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. (3) ^7-33-47
+Dependent on a state associated with clinging and a state dissociated from clinging, ↩️ a state associated with clinging and a state dissociated from clinging arise through the root condition – ↩️ dependent on one aggregate accompanied by greed dissociated from wrong view, and on greed, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. (3) ^7-33-47
 
 ####### *Object Condition* ^7-3-1-10-32-2-0
 
@@ -30713,7 +30713,7 @@ Not through the predominance condition… not through the proximity condition…
 
 ![[1-SOURCES/Text/pi-7.md#^7-33-53]]
 
-Dependent on a state associated with clinging, a state associated with clinging arises not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate associated with clinging, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state associated with clinging, a state associated with clinging arises not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate associated with clinging, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state associated with clinging, a state dissociated from clinging arises not through the pre-arising condition – ↩️ in the formless world, dependent on aggregates accompanied by greed dissociated from wrong view, greed arises; dependent on aggregates associated with clinging, mind-produced material form arises. ↩️ (2)
 Dependent on a state associated with clinging, a state associated with clinging and a state dissociated from clinging arise not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate accompanied by greed dissociated from wrong view, three aggregates and greed arise…pe… dependent on two aggregates…pe…. (3) ^7-33-53
 
@@ -30730,8 +30730,8 @@ Not through the post-arising condition… not through the repetition condition. 
 ![[1-SOURCES/Text/pi-7.md#^7-33-55]]
 
 Dependent on a state associated with clinging, a state associated with clinging arises not through the action condition – dependent on aggregates associated with clinging, ↩️ the associated volition arises. (1)
-Dependent on a state dissociated from clinging, a state dissociated from clinging arises not through the action condition – ↩️ dependent on aggregates dissociated from clinging, the associated volition arises; external… produced by nutriment… produced by temperature…pe…. (1)
-Dependent on a state dissociated from clinging, ↩️ a state associated with clinging arises not through the action condition – dependent on greed dissociated from wrong view, the associated volition arises. ↩️ (2)
+Dependent on a state dissociated from clinging, a state dissociated from clinging arises not through the action condition – ↩️ dependent on aggregates dissociated from clinging, the associated volition arises; external… produced by nutriment… produced by temperature…pe…. (1) ↩️
+Dependent on a state dissociated from clinging, a state associated with clinging arises not through the action condition – dependent on greed dissociated from wrong view, the associated volition arises. ↩️ (2)
 Dependent on a state associated with clinging and a state dissociated from clinging, a state associated with clinging arises not through the action condition – ↩️ dependent on aggregates accompanied by greed dissociated from wrong view, and on greed, the associated volition arises. (1) (Abbreviated.) ^7-33-55
 
 ###### Negative Method of the Conditions ^7-3-1-10-37-0
@@ -30861,7 +30861,7 @@ A state dissociated from clinging is an object condition for a state associated 
 
 ![[1-SOURCES/Text/pi-7.md#^7-33-68]]
 
-A state associated with clinging and a state dissociated from clinging are an object condition for a state associated with clinging – ↩️ with aggregates accompanied by greed dissociated from wrong view, and greed, as object, aggregates associated with clinging arise. ↩️ (The opening should be worked out.) With aggregates accompanied by greed dissociated from wrong view, and greed, as object, aggregates dissociated from clinging, and greed, ↩️ arise. (The opening should be worked out.) With aggregates accompanied by greed dissociated from wrong view, ↩️ and greed, as object, aggregates accompanied by greed dissociated from wrong view, and greed, arise. (3) ^7-33-68
+A state associated with clinging and a state dissociated from clinging are an object condition for a state associated with clinging – ↩️ with aggregates accompanied by greed dissociated from wrong view, and greed, as object, aggregates associated with clinging arise. ↩️ (The opening should be worked out.) With aggregates accompanied by greed dissociated from wrong view, and greed, as object, aggregates dissociated from clinging, and greed, arise. ↩️ (The opening should be worked out.) With aggregates accompanied by greed dissociated from wrong view, ↩️ and greed, as object, aggregates accompanied by greed dissociated from wrong view, and greed, arise. (3) ^7-33-68
 
 ####### *Predominance Condition* ^7-3-1-10-52-3-0
 
@@ -30927,8 +30927,8 @@ A state dissociated from clinging is a pre-arising condition for a state associa
 
 ![[1-SOURCES/Text/pi-7.md#^7-33-80]]
 
-A state associated with clinging is a post-arising condition for a state dissociated from clinging (abbreviated). (1)
-A state dissociated from clinging is a post-arising condition for a state dissociated from clinging (abbreviated). ↩️ (1)
+A state associated with clinging is a post-arising condition for a state dissociated from clinging (abbreviated). (1) ↩️
+A state dissociated from clinging is a post-arising condition for a state dissociated from clinging (abbreviated). (1)
 A state associated with clinging and a state dissociated from clinging are a post-arising condition for a state dissociated from clinging. ↩️ (Abbreviated.) (1)… A repetition condition. ^7-33-80
 
 ####### *Action and Result Conditions* ^7-3-1-10-52-9-0
@@ -30957,8 +30957,8 @@ A state associated with clinging is a nutriment condition for a state associated
 A state associated with clinging is a dissociation condition for a state dissociated from clinging – co-arising, post-arising (abbreviated). ↩️ (1)
 A state dissociated from clinging is a dissociation condition for a state dissociated from clinging – co-arising, pre-arising, ↩️ post-arising (abbreviated). (1)
 A state dissociated from clinging is a dissociation condition for a state associated with clinging. ↩️ Pre-arising – the physical base is a dissociation condition for aggregates associated with clinging. (2) ↩️
-A state dissociated from clinging is a dissociation condition for a state associated with clinging and a state dissociated from clinging. Pre-arising – ↩️ the physical base is a dissociation condition for aggregates accompanied by greed dissociated from wrong view, and for greed. (3)
-A state associated with clinging and a state dissociated from clinging are a dissociation condition for a state dissociated from clinging – ↩️ co-arising, post-arising. Co-arising – ↩️ aggregates accompanied by greed dissociated from wrong view, and greed, are a dissociation condition for mind-produced material form. Post-arising…pe…. ^7-33-84
+A state dissociated from clinging is a dissociation condition for a state associated with clinging and a state dissociated from clinging. Pre-arising – ↩️ the physical base is a dissociation condition for aggregates accompanied by greed dissociated from wrong view, and for greed. (3) ↩️
+A state associated with clinging and a state dissociated from clinging are a dissociation condition for a state dissociated from clinging – co-arising, post-arising. Co-arising – ↩️ aggregates accompanied by greed dissociated from wrong view, and greed, are a dissociation condition for mind-produced material form. Post-arising…pe…. ^7-33-84
 
 ####### *Presence Condition and the Rest* ^7-3-1-10-52-12-0
 
@@ -31227,10 +31227,10 @@ The clinging-and-associated-with-clinging pair is complete. ^7-33-115
 ![[1-SOURCES/Text/pi-7.md#^7-33-116]]
 
 Dependent on a state that is dissociated from clinging but subject to clinging, a state that is dissociated from clinging but subject to clinging arises through the root condition – ↩️ dependent on one aggregate that is dissociated from clinging but subject to clinging, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on one great element…pe… dependent on the great elements, mind-produced material form and material form produced by past action arise as derived material form. ↩️ (1)
-Dependent on a state that is dissociated from clinging and not subject to clinging, a state that is dissociated from clinging and not subject to clinging arises through the root condition – ↩️ dependent on one aggregate that is dissociated from clinging and not subject to clinging, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. (1)
+Dependent on a state that is dissociated from clinging and not subject to clinging, a state that is dissociated from clinging and not subject to clinging arises through the root condition – ↩️ dependent on one aggregate that is dissociated from clinging and not subject to clinging, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ (1)
 Dependent on a state that is dissociated from clinging and not subject to clinging, a state that is dissociated from clinging but subject to clinging arises through the root condition – ↩️ dependent on aggregates that are dissociated from clinging and not subject to clinging, mind-produced material form arises. (2)
 Dependent on a state that is dissociated from clinging and not subject to clinging, ↩️ both a state that is dissociated from clinging but subject to clinging and a state that is dissociated from clinging and not subject to clinging arise through the root condition – ↩️ dependent on one aggregate that is dissociated from clinging and not subject to clinging, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. ↩️ (3)
-Dependent on both a state that is dissociated from clinging but subject to clinging and a state that is dissociated from clinging and not subject to clinging, ↩️ a state that is dissociated from clinging but subject to clinging arises through the root condition – dependent on aggregates that are dissociated from clinging and not subject to clinging, and on the great elements, mind-produced material form arises. ↩️ (1)
+Dependent on both a state that is dissociated from clinging but subject to clinging and a state that is dissociated from clinging and not subject to clinging, a state that is dissociated from clinging but subject to clinging arises through the root condition – ↩️ dependent on aggregates that are dissociated from clinging and not subject to clinging, and on the great elements, mind-produced material form arises. ↩️ (1)
 Five for root, two for object…pe… five for non-disappearance.
 (This pair is the same as the mundane pair in the lesser intermediate pairs, without difference.) ↩️
 The dissociated-from-clinging-and-subject-to-clinging pair is complete.
@@ -31604,8 +31604,8 @@ The subject-to-defilement pair is complete. ^7-34-39
 
 Dependent on a defiled state, a defiled state arises through the root condition – dependent on one defiled aggregate, three aggregates arise…pe… ↩️ dependent on two aggregates…pe…. (1)
 Dependent on a defiled state, an undefiled state arises through the root condition – ↩️ dependent on defiled aggregates, mind-produced material form arises. (2)
-Dependent on a defiled state, ↩️ a defiled state and an undefiled state arise through the root condition – dependent on one defiled aggregate, ↩️ three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. (3)
-Dependent on an undefiled state, an undefiled state arises through the root condition – ↩️ dependent on one undefiled aggregate, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, ↩️ the aggregates arise; dependent on one great element…pe…. (1)
+Dependent on a defiled state, a defiled state and an undefiled state arise through the root condition – ↩️ dependent on one defiled aggregate, three aggregates and mind-produced material form arise…pe… ↩️ dependent on two aggregates…pe…. (3)
+Dependent on an undefiled state, an undefiled state arises through the root condition – ↩️ dependent on one undefiled aggregate, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, the aggregates arise; dependent on one great element…pe…. ↩️ (1)
 Dependent on a defiled state and an undefiled state, an undefiled state arises through the root condition – ↩️ dependent on defiled aggregates and the great elements, mind-produced material form arises (abbreviated). (1) ^7-34-40
 
 ####### *Positive Method of the Conditions* ^7-4-1-1-36-2-0
@@ -31658,7 +31658,7 @@ With an undefiled state as condition, a defiled state and an undefiled state ari
 
 ![[1-SOURCES/Text/pi-7.md#^7-34-45]]
 
-With a defiled state and an undefiled state as condition, a defiled state arises through the root condition – ↩️ with one defiled aggregate and the physical base as condition, ↩️ three aggregates arise…pe… with two aggregates as condition…pe…. (1)
+With a defiled state and an undefiled state as condition, a defiled state arises through the root condition – ↩️ with one defiled aggregate and the physical base as condition, three aggregates arise…pe… with two aggregates as condition…pe…. ↩️ (1)
 With a defiled state and an undefiled state as condition, an undefiled state arises through the root condition – ↩️ with defiled aggregates and the great elements as condition, mind-produced material form arises. (2)
 With a defiled state and an undefiled state as condition, ↩️ a defiled state and an undefiled state arise through the root condition – with one defiled aggregate and the physical base as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with defiled aggregates and the great elements as condition, mind-produced material form arises (abbreviated). (3) ^7-34-45
 
@@ -31767,8 +31767,8 @@ An undefiled state is a predominance condition for a defiled state. Object-predo
 
 ![[1-SOURCES/Text/pi-7.md#^7-34-56]]
 
-A defiled state is a proximity condition for a defiled state – ↩️ each preceding defiled aggregate is a proximity condition for each following defiled aggregate. (1)
-A defiled state is a proximity condition for an undefiled state – ↩️ defiled aggregates are a proximity condition for emergence. (2) ^7-34-56
+A defiled state is a proximity condition for a defiled state – ↩️ each preceding defiled aggregate is a proximity condition for each following defiled aggregate. (1) ↩️
+A defiled state is a proximity condition for an undefiled state – defiled aggregates are a proximity condition for emergence. (2) ^7-34-56
 
 ![[1-SOURCES/Text/pi-7.md#^7-34-57]]
 
@@ -32134,7 +32134,7 @@ The defilement cluster is complete. ^7-34-98
 Dependent on a state to be abandoned by seeing, a state to be abandoned by seeing arises through the root condition – ↩️ dependent on one aggregate to be abandoned by seeing, three aggregates arise…pe… dependent on two aggregates…pe…. (1)
 Dependent on a state to be abandoned by seeing, ↩️ a state that is not to be abandoned by seeing arises through the root condition – dependent on aggregates to be abandoned by seeing, mind-produced material form arises. ↩️ (2)
 Dependent on a state to be abandoned by seeing, both a state to be abandoned by seeing and a state that is not to be abandoned by seeing arise through the root condition – ↩️ dependent on one aggregate to be abandoned by seeing, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. ↩️ (3)
-Dependent on a state that is not to be abandoned by seeing, a state that is not to be abandoned by seeing arises through the root condition – ↩️ dependent on one aggregate that is not to be abandoned by seeing, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, ↩️ the aggregates arise; dependent on one great element…pe…. (1)
+Dependent on a state that is not to be abandoned by seeing, a state that is not to be abandoned by seeing arises through the root condition – ↩️ dependent on one aggregate that is not to be abandoned by seeing, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, the aggregates arise; dependent on one great element…pe…. ↩️ (1)
 Dependent on both a state to be abandoned by seeing and a state that is not to be abandoned by seeing, a state that is not to be abandoned by seeing arises through the root condition – ↩️ dependent on aggregates to be abandoned by seeing, and on the great elements, mind-produced material form arises (abbreviated). (1) ^7-35-1
 
 ###### Positive Method of the Conditions ^7-4-1-1-95-0
@@ -32190,9 +32190,9 @@ With a state that is not to be abandoned by seeing as condition, both a state to
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-7]]
 
-With both a state to be abandoned by seeing and a state that is not to be abandoned by seeing as condition, a state to be abandoned by seeing arises through the root condition – ↩️ with one aggregate to be abandoned by seeing, and the physical base, as condition, ↩️ three aggregates arise…pe… with two aggregates as condition…pe…. (1)
+With both a state to be abandoned by seeing and a state that is not to be abandoned by seeing as condition, a state to be abandoned by seeing arises through the root condition – ↩️ with one aggregate to be abandoned by seeing, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe…. ↩️ (1)
 With both a state to be abandoned by seeing and a state that is not to be abandoned by seeing as condition, a state that is not to be abandoned by seeing arises through the root condition – ↩️ with aggregates to be abandoned by seeing, and the great elements, as condition, mind-produced material form arises. (2) ↩️
-With both a state to be abandoned by seeing and a state that is not to be abandoned by seeing as condition, ↩️ both a state to be abandoned by seeing and a state that is not to be abandoned by seeing arise through the root condition – with one aggregate to be abandoned by seeing, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates to be abandoned by seeing, and the great elements, as condition, mind-produced material form arises. (3) ^7-35-7
+With both a state to be abandoned by seeing and a state that is not to be abandoned by seeing as condition, both a state to be abandoned by seeing and a state that is not to be abandoned by seeing arise through the root condition – ↩️ with one aggregate to be abandoned by seeing, and the physical base, as condition, three aggregates arise…pe… ↩️ with two aggregates as condition…pe… with aggregates to be abandoned by seeing, and the great elements, as condition, mind-produced material form arises. (3) ^7-35-7
 
 ###### Positive Method of the Conditions ^7-4-1-1-103-0
 
@@ -32324,8 +32324,8 @@ A state that is not to be abandoned by seeing is a pre-arising condition for a s
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-22]]
 
-A state to be abandoned by seeing is a post-arising condition for a state that is not to be abandoned by seeing (abbreviated). (1)
-A state that is not to be abandoned ↩️ by seeing is a post-arising condition for a state that is not to be abandoned by seeing (abbreviated)… a repetition condition… two. ^7-35-22
+A state to be abandoned by seeing is a post-arising condition for a state that is not to be abandoned by seeing (abbreviated). (1) ↩️
+A state that is not to be abandoned by seeing is a post-arising condition for a state that is not to be abandoned by seeing (abbreviated)… a repetition condition… two. ^7-35-22
 
 ####### *Action Condition* ^7-4-1-1-113-8-0
 
@@ -32357,7 +32357,7 @@ A state that is not to be abandoned by seeing is a dissociation condition for a 
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-27]]
 
-A state to be abandoned by seeing is a presence condition for a state to be abandoned by seeing (the same as dependence). ↩️ A state to be abandoned by seeing is a presence condition for a state that is not to be abandoned by seeing – co-arising, post-arising (abbreviated). ↩️ A state to be abandoned by seeing is a presence condition for both a state to be abandoned by seeing and a state that is not to be abandoned by seeing (the same as the dependence section). ↩️ (3)
+A state to be abandoned by seeing is a presence condition for a state to be abandoned by seeing (the same as dependence). ↩️ A state to be abandoned by seeing is a presence condition for a state that is not to be abandoned by seeing – co-arising, post-arising (abbreviated). ↩️ A state to be abandoned by seeing is a presence condition for both a state to be abandoned by seeing and a state that is not to be abandoned by seeing (the same as the dependence section). (3) ↩️
 A state that is not to be abandoned by seeing is a presence condition for a state that is not to be abandoned by seeing – ↩️ co-arising, pre-arising, post-arising, nutriment, faculty (abbreviated). A state that is not to be abandoned by seeing is a presence condition for a state to be abandoned by seeing. ↩️ Pre-arising – one sees the eye…pe… (abbreviated, the same as for the pre-arising condition). (2) ^7-35-27
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-28]]
@@ -32461,8 +32461,8 @@ A state that is not to be abandoned by development is an object condition for a 
 ![[1-SOURCES/Text/pi-7.md#^7-35-39]]
 
 A state to be abandoned by development is a predominance condition for a state to be abandoned by development – object-predominance, co-arising predominance. ↩️ Object-predominance – one enjoys lust to be abandoned by development and delights in it, giving weight to it; with weight given to it, lust to be abandoned by development arises. ↩️ Co-arising predominance – predominance to be abandoned by development is a predominance condition for the associated aggregates. ↩️ (1)
-A state to be abandoned by development is a predominance condition for a state that is not to be abandoned by development – object-predominance, co-arising predominance. ↩️ Object-predominance – one enjoys lust to be abandoned by development and delights in it, giving weight to it; with weight given to it, lust that is not to be abandoned by development arises, ↩️ a view arises. Co-arising predominance – predominance to be abandoned by development is a predominance condition for mind-produced material form. (2)
-A state to be abandoned by development is a predominance condition for both a state to be abandoned by development and a state that is not to be abandoned by development. ↩️ Co-arising predominance – ↩️ predominance to be abandoned by development is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-35-39
+A state to be abandoned by development is a predominance condition for a state that is not to be abandoned by development – object-predominance, co-arising predominance. ↩️ Object-predominance – one enjoys lust to be abandoned by development and delights in it, giving weight to it; with weight given to it, lust that is not to be abandoned by development arises, ↩️ a view arises. Co-arising predominance – predominance to be abandoned by development is a predominance condition for mind-produced material form. (2) ↩️
+A state to be abandoned by development is a predominance condition for both a state to be abandoned by development and a state that is not to be abandoned by development. Co-arising predominance – ↩️ predominance to be abandoned by development is a predominance condition for the associated aggregates and mind-produced material form. (3) ^7-35-39
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-40]]
 
@@ -32628,8 +32628,8 @@ With a state with no roots to be abandoned by seeing, as condition, a state with
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-60]]
 
-With both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing, as condition, a state whose roots are to be abandoned by seeing arises through the object condition – ↩️ with one aggregate whose roots are to be abandoned by seeing, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe… ↩️ with one aggregate accompanied by doubt, and delusion, as condition, three aggregates arise…pe… with two aggregates as condition…pe…. (1)
-With both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing, ↩️ as condition, a state with no roots to be abandoned by seeing arises through the object condition – ↩️ with aggregates accompanied by doubt, and the physical base, as condition, delusion accompanied by doubt arises. (2)
+With both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing, as condition, a state whose roots are to be abandoned by seeing arises through the object condition – ↩️ with one aggregate whose roots are to be abandoned by seeing, and the physical base, as condition, three aggregates arise…pe… with two aggregates as condition…pe… ↩️ with one aggregate accompanied by doubt, and delusion, as condition, three aggregates arise…pe… with two aggregates as condition…pe…. (1) ↩️
+With both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing, as condition, a state with no roots to be abandoned by seeing arises through the object condition – ↩️ with aggregates accompanied by doubt, and the physical base, as condition, delusion accompanied by doubt arises. (2)
 With both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing, ↩️ as condition, both a state whose roots are to be abandoned by seeing and a state with no roots to be abandoned by seeing arise through the object condition – ↩️ with one aggregate accompanied by doubt, and the physical base, as condition, three aggregates and delusion arise…pe… with two aggregates as condition…pe…. (3) ^7-35-60
 
 ###### Positive Method of the Conditions ^7-4-1-1-140-0
@@ -33390,7 +33390,7 @@ A state without rapture is an object condition for a state with rapture and a st
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-152]]
 
-A state with rapture and a state without rapture are an object condition for a state with rapture – with aggregates with rapture, ↩️ and rapture, as object, aggregates with rapture arise. (The opening should be worked out.) With aggregates with rapture, and rapture, as object, aggregates without rapture, and rapture, ↩️ arise.
+A state with rapture and a state without rapture are an object condition for a state with rapture – with aggregates with rapture, ↩️ and rapture, as object, aggregates with rapture arise. (The opening should be worked out.) With aggregates with rapture, and rapture, as object, aggregates without rapture, and rapture, arise. ↩️
 (The opening should be worked out.) With aggregates with rapture, and rapture, as object, aggregates with rapture, and rapture, arise. (3) ^7-35-152
 
 ####### *Predominance Condition* ^7-4-1-1-209-3-0
@@ -34040,7 +34040,7 @@ Dependent on a state that is not of the fine-material sphere, a state that is no
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-228]]
 
-Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state that is not of the fine-material sphere arises through the root condition – dependent on aggregates of the fine-material sphere, and on the great elements, ↩️ mind-produced material form arises; at the moment of rebirth, dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates…pe… dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises (abbreviated). (3) ^7-35-228
+Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere arises through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state that is not of the fine-material sphere arises through the root condition – dependent on aggregates of the fine-material sphere, ↩️ and on the great elements, mind-produced material form arises; at the moment of rebirth, dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise through the root condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… ↩️ dependent on two aggregates…pe… dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises (abbreviated). (3) ^7-35-228
 
 ###### Positive Method of the Conditions ^7-4-1-1-272-0
 
@@ -34072,13 +34072,13 @@ Dependent on a state that is not of the fine-material sphere, a state that is no
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-232]]
 
-Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere arises not through the predominance condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state that is not of the fine-material sphere arises not through the predominance condition – ↩️ dependent on resultant aggregates of the fine-material sphere, and on the great elements, mind-produced material form arises; at the moment of rebirth…pe…. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise not through the predominance condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe… ↩️ dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises. (3) Not through the proximity condition…pe… not through the strong-support condition. ^7-35-232
+Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere arises not through the predominance condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state that is not of the fine-material sphere arises not through the predominance condition – ↩️ dependent on resultant aggregates of the fine-material sphere, and on the great elements, mind-produced material form arises; at the moment of rebirth…pe…. ↩️ Dependent on a state of the fine-material sphere and a state that is not of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise not through the predominance condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, and on the physical base, three aggregates arise…pe… dependent on two aggregates…pe… ↩️ dependent on aggregates of the fine-material sphere, and on the great elements, material form produced by past action arises. (3) Not through the proximity condition…pe… not through the strong-support condition. ^7-35-232
 
 ####### *Not-Pre-Arising Condition and the Rest* ^7-4-1-1-275-3-0
 
 ![[1-SOURCES/Text/pi-7.md#^7-35-233]]
 
-Dependent on a state of the fine-material sphere, a state of the fine-material sphere arises not through the pre-arising condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, ↩️ three aggregates arise…pe… dependent on two aggregates…pe…. Dependent on a state of the fine-material sphere, a state that is not of the fine-material sphere arises not through the pre-arising condition – dependent on aggregates of the fine-material sphere, mind-produced material form arises; ↩️ at the moment of rebirth…pe…. Dependent on a state of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise not through the pre-arising condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, three aggregates and material form produced by past action arise…pe… dependent on two aggregates…pe…. ↩️ (3)
+Dependent on a state of the fine-material sphere, a state of the fine-material sphere arises not through the pre-arising condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ Dependent on a state of the fine-material sphere, a state that is not of the fine-material sphere arises not through the pre-arising condition – dependent on aggregates of the fine-material sphere, mind-produced material form arises; ↩️ at the moment of rebirth…pe…. Dependent on a state of the fine-material sphere, a state of the fine-material sphere and a state that is not of the fine-material sphere arise not through the pre-arising condition – ↩️ at the moment of rebirth, dependent on one aggregate of the fine-material sphere, three aggregates and material form produced by past action arise…pe… dependent on two aggregates…pe…. ↩️ (3)
 Dependent on a state that is not of the fine-material sphere, a state that is not of the fine-material sphere arises not through the pre-arising condition – ↩️ in the formless world, dependent on one aggregate that is not of the fine-material sphere, three aggregates arise…pe… dependent on two aggregates…pe… dependent on aggregates that are not of the fine-material sphere, mind-produced material form arises; ↩️ at the moment of rebirth…pe… (up to the non-percipient beings; there are all the other five questions; the positive method should be worked out) not through the post-arising condition… nine. ^7-35-233
 
 ####### *Not-Repetition Condition and the Rest* ^7-4-1-1-275-4-0
@@ -34622,7 +34622,7 @@ The included pair is complete. ^7-35-299
 ![[1-SOURCES/Text/pi-7.md#^7-35-300]]
 
 Dependent on a state leading out, a state leading out arises through the root condition – dependent on one aggregate leading out, three aggregates arise…pe… dependent on two aggregates…pe…. ↩️ Dependent on a state leading out, a state not leading out arises through the root condition – dependent on aggregates leading out, mind-produced material form arises. ↩️ Dependent on a state leading out, a state leading out and a state not leading out arise through the root condition – ↩️ dependent on one aggregate leading out, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe…. ↩️ (3)
-Dependent on a state not leading out, a state not leading out arises through the root condition – ↩️ dependent on one aggregate not leading out, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, ↩️ the aggregates arise; dependent on one great element…pe…. (1)
+Dependent on a state not leading out, a state not leading out arises through the root condition – ↩️ dependent on one aggregate not leading out, three aggregates and mind-produced material form arise…pe… dependent on two aggregates…pe… ↩️ at the moment of rebirth…pe… dependent on the aggregates, the physical base arises; dependent on the physical base, the aggregates arise; dependent on one great element…pe…. ↩️ (1)
 Dependent on a state leading out and a state not leading out, a state not leading out arises through the root condition – ↩️ dependent on aggregates leading out, and on the great elements, mind-produced material form arises. (1) ^7-35-300
 
 ###### Positive Method of the Conditions ^7-4-1-1-333-0
@@ -35910,8 +35910,8 @@ Not through the root condition: nine for object (abbreviated, the negative-posit
 ![[1-SOURCES/Text/pi-7.md#^7-36-121]]
 
 Dependent on a root state that produces results, a root state that produces results arises through the root condition. ↩️ Dependent on a root state that produces results, a non-root state that produces results arises through the root condition. ↩️ Dependent on a root state that produces results, both a root state that produces results, and a non-root state that produces results, arise through the root condition. ↩️ (3)
-Dependent on a non-root state that produces results, a non-root state that produces results arises through the root condition… three.
-Dependent on both a root state that produces results, ↩️ and a non-root state that produces results, a root state that produces results arises through the root condition… three (abbreviated). ^7-36-121
+Dependent on a non-root state that produces results, a non-root state that produces results arises through the root condition… three. ↩️
+Dependent on both a root state that produces results, and a non-root state that produces results, a root state that produces results arises through the root condition… three (abbreviated). ^7-36-121
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-122]]
 
@@ -36102,8 +36102,8 @@ The root pair and result triad are complete. ^7-36-151
 ![[1-SOURCES/Text/pi-7.md#^7-36-152]]
 
 Dependent on a root state that is clung to and subject to clinging, a root state that is clung to and subject to clinging arises through the root condition… three. ↩️
-Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises through the root condition… three.
-Dependent on both a root state that is clung to and subject to clinging and a non-root state that is clung to and subject to clinging, ↩️ a root state that is clung to and subject to clinging arises through the root condition… three (abbreviated). ^7-36-152
+Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises through the root condition… three. ↩️
+Dependent on both a root state that is clung to and subject to clinging and a non-root state that is clung to and subject to clinging, a root state that is clung to and subject to clinging arises through the root condition… three (abbreviated). ^7-36-152
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-153]]
 
@@ -36118,8 +36118,8 @@ Dependent on a non-root state that is clung to and subject to clinging, a non-ro
 ![[1-SOURCES/Text/pi-7.md#^7-36-155]]
 
 Dependent on a root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises not through the object condition. ↩️ (1)
-Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises not through the object condition. (1)
-Dependent on both a root state that is clung to and subject to clinging and a non-root state that is clung to and subject to clinging, ↩️ a non-root state that is clung to and subject to clinging arises not through the object condition. (1) ^7-36-155
+Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises not through the object condition. (1) ↩️
+Dependent on both a root state that is clung to and subject to clinging and a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises not through the object condition. (1) ^7-36-155
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-156]]
 
@@ -36480,8 +36480,8 @@ Not through the predominance condition: six for root (abbreviated). ↩️
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-206]]
 
-A root state that is undefiled and not subject to defilement is a root condition for a root state that is undefiled and not subject to defilement… three.
-A non-root ↩️ state that is undefiled and not subject to defilement is an object condition for a non-root state that is undefiled and not subject to defilement… three (abbreviated). ^7-36-206
+A root state that is undefiled and not subject to defilement is a root condition for a root state that is undefiled and not subject to defilement… three. ↩️
+A non-root state that is undefiled and not subject to defilement is an object condition for a non-root state that is undefiled and not subject to defilement… three (abbreviated). ^7-36-206
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-207]]
 
@@ -36514,8 +36514,8 @@ The root pair and defiled triad are complete. ^7-36-209
 ![[1-SOURCES/Text/pi-7.md#^7-36-210]]
 
 Dependent on a root state with thinking and holding the thought, a root state with thinking and holding the thought arises through the root condition. ↩️ Dependent on a root state with thinking and holding the thought, a non-root state with thinking and holding the thought arises through the root condition. ↩️ Dependent on a root state with thinking and holding the thought, both a root state with thinking and holding the thought, and a non-root state with thinking and holding the thought, arise through the root condition. (3) ↩️
-Dependent on a non-root state with thinking and holding the thought, a non-root state with thinking and holding the thought arises through the root condition… three.
-Dependent on both a root state with thinking and holding the thought, ↩️ and a non-root state with thinking and holding the thought, a root state with thinking and holding the thought arises through the root condition… three (abbreviated). ^7-36-210
+Dependent on a non-root state with thinking and holding the thought, a non-root state with thinking and holding the thought arises through the root condition… three. ↩️
+Dependent on both a root state with thinking and holding the thought, and a non-root state with thinking and holding the thought, a root state with thinking and holding the thought arises through the root condition… three (abbreviated). ^7-36-210
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-211]]
 
@@ -37023,7 +37023,7 @@ Nine for root, nine for object, nine for predominance…pe… nine for action, n
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-276]]
 
-Dependent on a non-root state that is to be abandoned neither by seeing nor by development, ↩️ a non-root state that is to be abandoned neither by seeing nor by development arises not through the root condition.
+Dependent on a non-root state that is to be abandoned neither by seeing nor by development, a non-root state that is to be abandoned neither by seeing nor by development arises not through the root condition. ↩️
 Dependent on a root state that is to be abandoned neither by seeing nor by development, ↩️ a non-root state that is to be abandoned neither by seeing nor by development arises not through the object condition. (1)
 Dependent on a non-root state that is to be abandoned neither by seeing nor by development, a non-root state that is to be abandoned neither by seeing nor by development arises not through the object condition. ↩️ (1)
 Dependent on both a root state that is to be abandoned neither by seeing nor by development and a non-root state that is to be abandoned neither by seeing nor by development, ↩️ a non-root state that is to be abandoned neither by seeing nor by development arises not through the object condition. (1)
@@ -37286,8 +37286,8 @@ Not through the root condition: one for object (abbreviated). ↩️
 A root state leading to accumulation is a root condition for a root state leading to accumulation… three. ↩️
 A root state leading to accumulation is an object condition for a root state leading to accumulation… nine. ↩️
 A root state leading to accumulation is a predominance condition for a root state leading to accumulation – object-predominance, co-arising predominance… three. ↩️
-A non-root state leading to accumulation is a predominance condition for a non-root state leading to accumulation – object-predominance, co-arising predominance… three.
-Both a root state leading to accumulation and a non-root state leading to accumulation are a predominance condition for a root state leading to accumulation – ↩️ object-predominance… three (abbreviated). ^7-36-310
+A non-root state leading to accumulation is a predominance condition for a non-root state leading to accumulation – object-predominance, co-arising predominance… three. ↩️
+Both a root state leading to accumulation and a non-root state leading to accumulation are a predominance condition for a root state leading to accumulation – object-predominance… three (abbreviated). ^7-36-310
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-311]]
 
@@ -37581,9 +37581,9 @@ Nine for root, nine for object, nine for predominance, nine for proximity, nine 
 ![[1-SOURCES/Text/pi-7.md#^7-36-348]]
 
 Dependent on a non-root state that is neither learner nor adept, a non-root state that is neither learner nor adept arises not through the root condition. ↩️ Dependent on a non-root state that is neither learner nor adept, a root state that is neither learner nor adept arises not through the root condition. ↩️ (2)
-Dependent on a root state that is neither learner nor adept, a non-root state that is neither learner nor adept arises not through the object condition. (1)
-Dependent on a non-root state that is neither learner nor adept, ↩️ a non-root state that is neither learner nor adept arises not through the object condition. (1)
-Dependent on both a root state that is neither learner nor adept and a non-root state that is neither learner nor adept, ↩️ a non-root state that is neither learner nor adept arises not through the object condition. (1) ^7-36-348
+Dependent on a root state that is neither learner nor adept, a non-root state that is neither learner nor adept arises not through the object condition. (1) ↩️
+Dependent on a non-root state that is neither learner nor adept, a non-root state that is neither learner nor adept arises not through the object condition. (1) ↩️
+Dependent on both a root state that is neither learner nor adept and a non-root state that is neither learner nor adept, a non-root state that is neither learner nor adept arises not through the object condition. (1) ^7-36-348
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-349]]
 
@@ -37606,8 +37606,8 @@ Not through the root condition: two for object (abbreviated). ↩️
 ![[1-SOURCES/Text/pi-7.md#^7-36-351]]
 
 A root state that is neither learner nor adept is a root condition for a root state that is neither learner nor adept… three. ↩️
-A root state that is neither learner nor adept is an object condition for a root state that is neither learner nor adept… nine.
-A root state that is neither learner nor adept is a predominance condition for a root state that is neither learner nor adept – ↩️ object-predominance, co-arising predominance… nine…pe…. ↩️
+A root state that is neither learner nor adept is an object condition for a root state that is neither learner nor adept… nine. ↩️
+A root state that is neither learner nor adept is a predominance condition for a root state that is neither learner nor adept – object-predominance, co-arising predominance… nine…pe…. ↩️
 A non-root state that is neither learner nor adept is a pre-arising condition for a non-root state that is neither learner nor adept (abbreviated). ^7-36-351
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-352]]
@@ -37901,8 +37901,8 @@ Not through the root condition: nine for object (abbreviated). ↩️
 ![[1-SOURCES/Text/pi-7.md#^7-36-389]]
 
 Dependent on a root state with an exalted object, a root state with an exalted object arises through the root condition… three. ↩️
-Dependent on a non-root state with an exalted object, a non-root state with an exalted object arises through the root condition… three.
-Dependent on a root state with an exalted object and a non-root state with an exalted object, ↩️ a root state with an exalted object arises through the root condition… three (abbreviated). ^7-36-389
+Dependent on a non-root state with an exalted object, a non-root state with an exalted object arises through the root condition… three. ↩️
+Dependent on a root state with an exalted object and a non-root state with an exalted object, a root state with an exalted object arises through the root condition… three (abbreviated). ^7-36-389
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-390]]
 
@@ -38885,8 +38885,8 @@ Not through the root condition: two for object (abbreviated). ↩️
 An internal root state is a root condition for an internal root state… three. ↩️
 An internal root state is an object condition for an internal root state… nine. ↩️
 An internal root state is a predominance condition for an internal root state – object-predominance, co-arising predominance… three. ↩️
-An internal non-root state is a predominance condition for an internal non-root state – object-predominance, co-arising predominance… three.
-An internal root state and an internal non-root state are a predominance condition for an internal root state – ↩️ object-predominance… three (abbreviated). ^7-36-513
+An internal non-root state is a predominance condition for an internal non-root state – object-predominance, co-arising predominance… three. ↩️
+An internal root state and an internal non-root state are a predominance condition for an internal root state – object-predominance… three (abbreviated). ^7-36-513
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-514]]
 
@@ -39066,8 +39066,8 @@ Not through the root condition: two for object (abbreviated). ↩️
 
 A root state with an external object is a root condition for a root state with an external object… three. ↩️
 A root state with an external object is an object condition for a root state with an external object… nine. ↩️
-A root state with an external object is a predominance condition for a root state with an external object – co-arising predominance… three.
-A non-root state with an external object is a predominance condition for a non-root state with an external object – ↩️ co-arising predominance… three (abbreviated). ^7-36-537
+A root state with an external object is a predominance condition for a root state with an external object – co-arising predominance… three. ↩️
+A non-root state with an external object is a predominance condition for a non-root state with an external object – co-arising predominance… three (abbreviated). ^7-36-537
 
 ![[1-SOURCES/Text/pi-7.md#^7-36-538]]
 
@@ -39507,8 +39507,8 @@ Not through the root condition: nine for object (abbreviated). ↩️
 ![[1-SOURCES/Text/pi-7.md#^7-37-39]]
 
 Dependent on an indeterminate state associated with roots, an indeterminate state associated with roots arises through the root condition… three. ↩️
-Dependent on an indeterminate state dissociated from roots, an indeterminate state dissociated from roots arises through the root condition… three.
-Dependent on an indeterminate state associated with roots and an indeterminate state dissociated from roots, ↩️ an indeterminate state associated with roots arises through the root condition… three (abbreviated). ^7-37-39
+Dependent on an indeterminate state dissociated from roots, an indeterminate state dissociated from roots arises through the root condition… three. ↩️
+Dependent on an indeterminate state associated with roots and an indeterminate state dissociated from roots, an indeterminate state associated with roots arises through the root condition… three (abbreviated). ^7-37-39
 
 ![[1-SOURCES/Text/pi-7.md#^7-37-40]]
 
@@ -41443,7 +41443,7 @@ Four for root, three for object, four for predominance…pe… seven for non-dis
 
 Seven for not-root, seven for not-object (abbreviated).
 Through the root condition: four for not-object (abbreviated).
-Not through the root condition: ↩️ three for object (abbreviated).
+Not through the root condition: three for object (abbreviated). ↩️
 (This should be counted in the same way as the positive, negative, positive-negative and negative-positive methods of the analysis section were ↩️ counted in the wholesome triad.)
 The knot cluster and wholesome triad are complete.
 (The flood cluster and the yoke cluster are both the same as the taint cluster and wholesome triad.) ^7-41-46
@@ -42128,8 +42128,8 @@ Nine for root, three for object…pe… nine for non-disappearance (abbreviated)
 ![[1-SOURCES/Text/pi-7.md#^7-44-43]]
 
 Dependent on a wholesome state arising from mind, a wholesome state arising from mind arises through the root condition. ↩️ Dependent on a wholesome state arising from mind, a wholesome state not arising from mind arises through the root condition. ↩️ Dependent on a wholesome state arising from mind, a wholesome state arising from mind and a wholesome state not arising from mind arise through the root condition. ↩️ (3)
-Dependent on a wholesome state not arising from mind, a wholesome state arising from mind arises through the root condition. (1)
-Dependent on a wholesome state arising from mind and a wholesome state not arising from mind, ↩️ a wholesome state arising from mind arises through the root condition. (1) (Abbreviated.) ^7-44-43
+Dependent on a wholesome state not arising from mind, a wholesome state arising from mind arises through the root condition. (1) ↩️
+Dependent on a wholesome state arising from mind and a wholesome state not arising from mind, a wholesome state arising from mind arises through the root condition. (1) (Abbreviated.) ^7-44-43
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-44]]
 
@@ -42188,8 +42188,8 @@ Three for root, nine for object, nine for predominance, nine for proximity (nine
 ![[1-SOURCES/Text/pi-7.md#^7-44-53]]
 
 Dependent on a wholesome state existing together with mind, a wholesome state existing together with mind arises through the root condition. ↩️ Dependent on a wholesome state existing together with mind, a wholesome state not existing together with mind arises through the root condition. ↩️ Dependent on a wholesome state existing together with mind, a wholesome state existing together with mind and a wholesome state not existing together with mind arise through the root condition. ↩️ (3)
-Dependent on a wholesome state not existing together with mind, a wholesome state existing together with mind arises through the root condition. (1)
-Dependent on a wholesome state existing together with mind and a wholesome state not existing together with mind, ↩️ a wholesome state existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-53
+Dependent on a wholesome state not existing together with mind, a wholesome state existing together with mind arises through the root condition. (1) ↩️
+Dependent on a wholesome state existing together with mind and a wholesome state not existing together with mind, a wholesome state existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-53
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-54]]
 
@@ -42198,8 +42198,8 @@ Five for root, five for object…pe… five for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-44-55]]
 
 Dependent on an unwholesome state existing together with mind, an unwholesome state existing together with mind arises through the root condition… three. ↩️
-Dependent on an unwholesome state not existing together with mind, an unwholesome state existing together with mind arises through the root condition. (1)
-Dependent on an unwholesome state existing together with mind and an unwholesome state not existing together with mind, ↩️ an unwholesome state existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-55
+Dependent on an unwholesome state not existing together with mind, an unwholesome state existing together with mind arises through the root condition. (1) ↩️
+Dependent on an unwholesome state existing together with mind and an unwholesome state not existing together with mind, an unwholesome state existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-55
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-56]]
 
@@ -42209,8 +42209,8 @@ Five for root, five for object…pe… five for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-44-57]]
 
 Dependent on an indeterminate state existing together with mind, an indeterminate state existing together with mind arises through the root condition… three. ↩️
-Dependent on an indeterminate state not existing together with mind, an indeterminate state not existing together with mind arises through the root condition… three.
-Dependent on an indeterminate state existing together with mind and an indeterminate state not existing together with mind, ↩️ an indeterminate state existing together with mind arises through the root condition… three (abbreviated). ^7-44-57
+Dependent on an indeterminate state not existing together with mind, an indeterminate state not existing together with mind arises through the root condition… three. ↩️
+Dependent on an indeterminate state existing together with mind and an indeterminate state not existing together with mind, an indeterminate state existing together with mind arises through the root condition… three (abbreviated). ^7-44-57
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-58]]
 
@@ -42316,7 +42316,7 @@ Not through the root condition: nine for object (abbreviated). ↩️
 ![[1-SOURCES/Text/pi-7.md#^7-44-73]]
 
 Dependent on a wholesome state joined with, arising from and existing together with mind, a wholesome state joined with, arising from and existing together with mind arises through the root condition… ↩️ three.
-Dependent on a wholesome state that is not at once joined with, arising from and existing together with mind, a wholesome state joined with, ↩️ arising from and existing together with mind arises through the root condition. (1)
+Dependent on a wholesome state that is not at once joined with, arising from and existing together with mind, a wholesome state joined with, arising from and existing together with mind arises through the root condition. (1) ↩️
 Dependent on a wholesome state joined with, ↩️ arising from and existing together with mind and a wholesome state that is not at once joined with, arising from and existing together with mind, a wholesome state joined with, arising from and existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-73
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-74]]
@@ -42327,7 +42327,7 @@ Five for root, five for object…pe… five for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-44-75]]
 
 Dependent on an unwholesome state joined with, arising from and existing together with mind, an unwholesome state joined with, arising from and existing together with mind arises through the root condition… ↩️ three.
-Dependent on an unwholesome state that is not at once joined with, arising from and existing together with mind, an unwholesome state joined with, ↩️ arising from and existing together with mind arises through the root condition. (1)
+Dependent on an unwholesome state that is not at once joined with, arising from and existing together with mind, an unwholesome state joined with, arising from and existing together with mind arises through the root condition. (1) ↩️
 Dependent on an unwholesome state joined with, ↩️ arising from and existing together with mind and an unwholesome state that is not at once joined with, arising from and existing together with mind, an unwholesome state joined with, arising from and existing together with mind arises through the root condition. (1) (Abbreviated.) ^7-44-75
 
 ![[1-SOURCES/Text/pi-7.md#^7-44-76]]
@@ -42614,8 +42614,8 @@ One for root, one for object…pe… one for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-45-16]]
 
 Dependent on an unwholesome state associated with clinging, an unwholesome state associated with clinging arises through the root condition… three. ↩️
-Dependent on an unwholesome state dissociated from clinging, an unwholesome state dissociated from clinging arises through the root condition… two.
-Dependent on an unwholesome state associated with clinging and an unwholesome state dissociated from clinging, ↩️ an unwholesome state associated with clinging arises through the root condition (abbreviated). ^7-45-16
+Dependent on an unwholesome state dissociated from clinging, an unwholesome state dissociated from clinging arises through the root condition… two. ↩️
+Dependent on an unwholesome state associated with clinging and an unwholesome state dissociated from clinging, an unwholesome state associated with clinging arises through the root condition (abbreviated). ^7-45-16
 
 ![[1-SOURCES/Text/pi-7.md#^7-45-17]]
 
@@ -42708,7 +42708,7 @@ Two for root, two for object…pe… two for non-disappearance (abbreviated. The
 
 ![[1-SOURCES/Text/pi-7.md#^7-45-30]]
 
-Dependent on an unwholesome state that is dissociated from clinging but subject to clinging, ↩️ an unwholesome state that is dissociated from clinging but subject to clinging arises through the root condition (one in every case).
+Dependent on an unwholesome state that is dissociated from clinging but subject to clinging, an unwholesome state that is dissociated from clinging but subject to clinging arises through the root condition (one in every case). ↩️
 Dependent on an indeterminate state that is dissociated from clinging but subject to clinging, an indeterminate state that is dissociated from clinging but subject to clinging arises through the root condition. ↩️ (1)
 Dependent on an indeterminate state that is dissociated from clinging and not subject to clinging, an indeterminate state that is dissociated from clinging and not subject to clinging arises through the root condition… ↩️ three.
 Dependent on both an indeterminate state that is dissociated from clinging but subject to clinging and an indeterminate state that is dissociated from clinging and not subject to clinging, ↩️ an indeterminate state that is dissociated from clinging but subject to clinging arises through the root condition. (1) (Abbreviated.) ^7-45-30
@@ -42871,7 +42871,7 @@ Nine for root, nine for object…pe… nine for non-disappearance (abbreviated, 
 
 ![[1-SOURCES/Text/pi-7.md#^7-46-23]]
 
-Dependent on an indeterminate state that is subject to defilement but is not a defilement, an indeterminate state that is subject to defilement but is not a defilement arises through the root condition ↩️ (abbreviated).
+Dependent on an indeterminate state that is subject to defilement but is not a defilement, an indeterminate state that is subject to defilement but is not a defilement arises through the root condition (abbreviated). ↩️
 One for root, one for object…pe… one for non-disappearance (abbreviated).
 (In the co-arising section…pe… and in the analysis section too there is one in every case.) ^7-46-23
 
@@ -43021,8 +43021,8 @@ Four for root, six for object, two for predominance (six in every case), six for
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-14]]
 
-Dependent on an unwholesome state whose roots are to be abandoned by seeing, an unwholesome state with no roots to be abandoned by seeing arises not through the root condition.
-Dependent on an unwholesome state with no roots to be abandoned by seeing, ↩️ an unwholesome state with no roots to be abandoned by seeing arises not through the root condition (abbreviated). ^7-47-14
+Dependent on an unwholesome state whose roots are to be abandoned by seeing, an unwholesome state with no roots to be abandoned by seeing arises not through the root condition. ↩️
+Dependent on an unwholesome state with no roots to be abandoned by seeing, an unwholesome state with no roots to be abandoned by seeing arises not through the root condition (abbreviated). ^7-47-14
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-15]]
 
@@ -43038,7 +43038,7 @@ Three for root, nine for object, three for predominance (one for seeing, two for
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-18]]
 
-Dependent on an indeterminate state with no roots to be abandoned by seeing, an indeterminate state with no roots to be abandoned by seeing arises through the root condition ↩️ (abbreviated).
+Dependent on an indeterminate state with no roots to be abandoned by seeing, an indeterminate state with no roots to be abandoned by seeing arises through the root condition (abbreviated). ↩️
 One for root, one for object…pe… one for non-disappearance (abbreviated).
 (In the co-arising section…pe… and in the analysis section too there is one in every case.) ^7-47-18
 
@@ -43056,8 +43056,8 @@ One for root, one for object…pe… one for non-disappearance (abbreviated).
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-20]]
 
-Dependent on an unwholesome state whose roots are to be abandoned by development, an unwholesome state whose roots are to be abandoned by development arises through the root condition. (1)
-Dependent on an unwholesome state with no roots to be abandoned by development, ↩️ an unwholesome state with no roots to be abandoned by development arises through the root condition… three (abbreviated). ^7-47-20
+Dependent on an unwholesome state whose roots are to be abandoned by development, an unwholesome state whose roots are to be abandoned by development arises through the root condition. (1) ↩️
+Dependent on an unwholesome state with no roots to be abandoned by development, an unwholesome state with no roots to be abandoned by development arises through the root condition… three (abbreviated). ^7-47-20
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-21]]
 
@@ -43065,7 +43065,7 @@ Four for root, six for object, two for predominance…pe… six for non-disappea
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-22]]
 
-Dependent on an indeterminate state with no roots to be abandoned by development, an indeterminate state with no roots to be abandoned by development arises through the root condition ↩️ (abbreviated).
+Dependent on an indeterminate state with no roots to be abandoned by development, an indeterminate state with no roots to be abandoned by development arises through the root condition (abbreviated). ↩️
 One for root, one for object…pe… one for non-disappearance (abbreviated).
 (In the co-arising section…pe… and in the analysis section too there is one in every case.) ^7-47-22
 
@@ -43357,8 +43357,8 @@ One for root, one for object…pe… one for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-47-67]]
 
 Dependent on an indeterminate state of the sense sphere, an indeterminate state of the sense sphere arises through the root condition… three. ↩️
-Dependent on an indeterminate state that is not of the sense sphere, an indeterminate state that is not of the sense sphere arises through the root condition… three.
-Dependent on an indeterminate state of the sense sphere and an indeterminate state that is not of the sense sphere, ↩️ an indeterminate state of the sense sphere arises through the root condition… three (abbreviated). ^7-47-67
+Dependent on an indeterminate state that is not of the sense sphere, an indeterminate state that is not of the sense sphere arises through the root condition… three. ↩️
+Dependent on an indeterminate state of the sense sphere and an indeterminate state that is not of the sense sphere, an indeterminate state of the sense sphere arises through the root condition… three (abbreviated). ^7-47-67
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-68]]
 
@@ -43403,8 +43403,8 @@ Two for root, four for object, three for predominance (one for a state of the fi
 
 Dependent on an unwholesome state that is not of the fine-material sphere, an unwholesome state that is not of the fine-material sphere arises through the root condition (one in every case). ↩️
 Dependent on an indeterminate state of the fine-material sphere, an indeterminate state of the fine-material sphere arises through the root condition… three. ↩️
-Dependent on an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition… three.
-Dependent on an indeterminate state of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, ↩️ an indeterminate state of the fine-material sphere arises through the root condition… three (abbreviated). ^7-47-75
+Dependent on an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition… three. ↩️
+Dependent on an indeterminate state of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, an indeterminate state of the fine-material sphere arises through the root condition… three (abbreviated). ^7-47-75
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-76]]
 
@@ -43439,8 +43439,8 @@ Two for root, three for object, three for predominance, three for proximity…pe
 
 Dependent on an unwholesome state that is not of the formless sphere, an unwholesome state that is not of the formless sphere arises through the root condition… one (one in every case, abbreviated). ↩️
 Dependent on an indeterminate state of the formless sphere, an indeterminate state of the formless sphere arises through the root condition… three. ↩️
-Dependent on an indeterminate state that is not of the formless sphere, an indeterminate state that is not of the formless sphere arises through the root condition. (1)
-Dependent on an indeterminate state of the formless sphere and an indeterminate state that is not of the formless sphere, ↩️ an indeterminate state that is not of the formless sphere arises through the root condition. (1) (Abbreviated.) ^7-47-81
+Dependent on an indeterminate state that is not of the formless sphere, an indeterminate state that is not of the formless sphere arises through the root condition. (1) ↩️
+Dependent on an indeterminate state of the formless sphere and an indeterminate state that is not of the formless sphere, an indeterminate state that is not of the formless sphere arises through the root condition. (1) (Abbreviated.) ^7-47-81
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-82]]
 
@@ -43480,8 +43480,8 @@ One for root, one for object…pe… one for non-disappearance (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-47-88]]
 
 Dependent on an indeterminate state included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. ↩️ (1)
-Dependent on an indeterminate state not included in the spheres of existence, an indeterminate state not included in the spheres of existence arises through the root condition… three.
-Dependent on an indeterminate state included in the spheres of existence and an indeterminate state not included in the spheres of existence, ↩️ an indeterminate state included in the spheres of existence arises through the root condition. (1) (Abbreviated.) ^7-47-88
+Dependent on an indeterminate state not included in the spheres of existence, an indeterminate state not included in the spheres of existence arises through the root condition… three. ↩️
+Dependent on an indeterminate state included in the spheres of existence and an indeterminate state not included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. (1) (Abbreviated.) ^7-47-88
 
 ![[1-SOURCES/Text/pi-7.md#^7-47-89]]
 
@@ -43625,8 +43625,8 @@ Two for root, two for object…pe… two for action, one for result…pe… two 
 
 ![[1-SOURCES/Text/pi-7.md#^7-48-3]]
 
-Dependent on a state with conflict that is associated with painful feeling, a state with conflict that is associated with painful feeling arises through the root condition. (1)
-Dependent on a state with conflict that is associated with painful feeling, ↩️ a state with conflict that is associated with painful feeling arises through the object condition. (1) (Abbreviated.) ^7-48-3
+Dependent on a state with conflict that is associated with painful feeling, a state with conflict that is associated with painful feeling arises through the root condition. (1) ↩️
+Dependent on a state with conflict that is associated with painful feeling, a state with conflict that is associated with painful feeling arises through the object condition. (1) (Abbreviated.) ^7-48-3
 
 ![[1-SOURCES/Text/pi-7.md#^7-48-4]]
 
@@ -44090,8 +44090,8 @@ One for root, one for predominance…pe… one for non-disappearance. (Abbreviat
 ![[1-SOURCES/Text/pi-7.md#^7-48-70]]
 
 Dependent on a state with conflict that is invisible and without impact, a state with conflict that is invisible and without impact arises through the root condition… three. ↩️
-Dependent on a state without conflict that is invisible and without impact, a state without conflict that is invisible and without impact arises through the root condition. (1)
-Dependent on both a state with conflict that is invisible and without impact, ↩️ and a state without conflict that is invisible and without impact, a state without conflict that is invisible and without impact arises through the root condition. ↩️ (1) (Abbreviated.)
+Dependent on a state without conflict that is invisible and without impact, a state without conflict that is invisible and without impact arises through the root condition. (1) ↩️
+Dependent on both a state with conflict that is invisible and without impact, and a state without conflict that is invisible and without impact, a state without conflict that is invisible and without impact arises through the root condition. ↩️ (1) (Abbreviated.)
 Five for root, two for object…pe… five for non-disappearance. (Abbreviated.) (The co-arising section…pe… and the association section should be expanded.) ^7-48-70
 
 ![[1-SOURCES/Text/pi-7.md#^7-48-71]]
@@ -44329,9 +44329,9 @@ Not through the predominance condition: three for root (abbreviated).
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-27]]
 
-A root state associated with pleasant feeling is a root condition for a root state associated with pleasant feeling. (1)
-A root state associated with painful feeling is a root condition for a root state associated with painful feeling. ↩️ (1)
-A root state associated with neither-painful-nor-pleasant feeling is a root condition for a root state associated with neither-painful-nor-pleasant feeling. ↩️ (1) ^7-49-27
+A root state associated with pleasant feeling is a root condition for a root state associated with pleasant feeling. (1) ↩️
+A root state associated with painful feeling is a root condition for a root state associated with painful feeling. (1) ↩️
+A root state associated with neither-painful-nor-pleasant feeling is a root condition for a root state associated with neither-painful-nor-pleasant feeling. (1) ^7-49-27
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-28]]
 
@@ -44412,8 +44412,8 @@ Not through the root condition: nine for object (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-49-37]]
 
 Dependent on a root state that is a result, a root state that is a result arises through the root condition. (1)
-Dependent on a root state that produces results, ↩️ a root state that produces results arises through the root condition. (1)
-Dependent on a root state that neither is a result nor produces results, ↩️ a root state that neither is a result nor produces results arises through the root condition. (1) (Abbreviated.) ^7-49-37
+Dependent on a root state that produces results, ↩️ a root state that produces results arises through the root condition. (1) ↩️
+Dependent on a root state that neither is a result nor produces results, a root state that neither is a result nor produces results arises through the root condition. (1) (Abbreviated.) ^7-49-37
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-38]]
 
@@ -44439,9 +44439,9 @@ A root state that neither is a result nor produces results is an object conditio
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-41]]
 
-A root state that is a result is a predominance condition for a root state that is a result. ↩️ A root state that is a result is a predominance condition for a root state that produces results. ↩️ A root state that is a result is a predominance condition for a root state that neither is a result nor produces results… three.
-A root state that produces results is a predominance condition for a root state that produces results… ↩️ two.
-A root state that neither is a result nor produces results is a predominance condition for a root state that neither is a result nor produces results. ↩️ (1) (Abbreviated.) ^7-49-41
+A root state that is a result is a predominance condition for a root state that is a result. ↩️ A root state that is a result is a predominance condition for a root state that produces results. ↩️ A root state that is a result is a predominance condition for a root state that neither is a result nor produces results… three. ↩️
+A root state that produces results is a predominance condition for a root state that produces results… two. ↩️
+A root state that neither is a result nor produces results is a predominance condition for a root state that neither is a result nor produces results. (1) (Abbreviated.) ^7-49-41
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-42]]
 
@@ -44483,9 +44483,9 @@ Nine for not-root, five for not-object, thirteen for not-predominance, five for 
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-47]]
 
-A non-root state that is a result is an object condition for a non-root state that is a result. ↩️ A non-root state that is a result is an object condition for a non-root state that produces results. ↩️ A non-root state that is a result is an object condition for a non-root state that neither is a result nor produces results. (3)
-A non-root state that produces results is an object condition for a non-root state that produces results… ↩️ three.
-A non-root state that neither is a result nor produces results is an object condition for a non-root state that neither is a result nor produces results… ↩️ three. ^7-49-47
+A non-root state that is a result is an object condition for a non-root state that is a result. ↩️ A non-root state that is a result is an object condition for a non-root state that produces results. ↩️ A non-root state that is a result is an object condition for a non-root state that neither is a result nor produces results. (3) ↩️
+A non-root state that produces results is an object condition for a non-root state that produces results… three. ↩️
+A non-root state that neither is a result nor produces results is an object condition for a non-root state that neither is a result nor produces results… three. ^7-49-47
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-48]]
 
@@ -44496,7 +44496,7 @@ A non-root state that neither is a result nor produces results is a predominance
 ![[1-SOURCES/Text/pi-7.md#^7-49-49]]
 
 A non-root state that is a result is a proximity condition for a non-root state that is a result… two.
-A non-root state that produces results is a proximity condition for a non-root state that produces results… ↩️ two.
+A non-root state that produces results is a proximity condition for a non-root state that produces results… two. ↩️
 A non-root state that neither is a result nor produces results is a proximity condition for a non-root state that neither is a result nor produces results… ↩️ three (abbreviated). ^7-49-49
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-50]]
@@ -44575,8 +44575,8 @@ Not through the root condition: five for object (abbreviated).
 Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is clung to and subject to clinging arises through the root condition. ↩️ Dependent on a non-root state that is clung to and subject to clinging, a non-root state that is not clung to but subject to clinging arises through the root condition. ↩️ Dependent on a non-root state that is clung to and subject to clinging, both a non-root state that is clung to and subject to clinging and a non-root state that is not clung to but subject to clinging arise through the root condition. ↩️ (3)
 Dependent on a non-root state that is not clung to but subject to clinging, a non-root state that is not clung to but subject to clinging arises through the root condition. ↩️ (1)
 Dependent on a non-root state that is neither clung to nor subject to clinging, a non-root state that is neither clung to nor subject to clinging arises through the root condition. ↩️ Dependent on a non-root state that is neither clung to nor subject to clinging, a non-root state that is not clung to but subject to clinging arises through the root condition. ↩️ Dependent on a non-root state that is neither clung to nor subject to clinging, ↩️ both a non-root state that is not clung to but subject to clinging and a non-root state that is neither clung to nor subject to clinging arise through the root condition. (3)
-Dependent on both a non-root state that is clung to and subject to clinging and a non-root state that is not clung to but subject to clinging, ↩️ a non-root state that is not clung to but subject to clinging arises through the root condition. (1)
-Dependent on both a non-root state that is not clung to but subject to clinging and a non-root state that is neither clung to nor subject to clinging, ↩️ a non-root state that is not clung to but subject to clinging arises through the root condition. (1) ^7-49-59
+Dependent on both a non-root state that is clung to and subject to clinging and a non-root state that is not clung to but subject to clinging, ↩️ a non-root state that is not clung to but subject to clinging arises through the root condition. (1) ↩️
+Dependent on both a non-root state that is not clung to but subject to clinging and a non-root state that is neither clung to nor subject to clinging, a non-root state that is not clung to but subject to clinging arises through the root condition. (1) ^7-49-59
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-60]]
 
@@ -44943,8 +44943,8 @@ Dependent on a non-root state accompanied by rapture and a non-root state accomp
 
 Dependent on a non-root state accompanied by rapture, a non-root state accompanied by rapture arises through the object condition… three. ↩️
 Dependent on a non-root state accompanied by happiness, a non-root state accompanied by happiness arises through the object condition… three. ↩️
-Dependent on a non-root state accompanied by equanimity, a non-root state accompanied by equanimity arises through the object condition… one.
-Dependent on a non-root state accompanied by rapture and a non-root state accompanied by happiness, ↩️ a non-root state accompanied by rapture arises through the object condition… three (abbreviated). ^7-49-108
+Dependent on a non-root state accompanied by equanimity, a non-root state accompanied by equanimity arises through the object condition… one. ↩️
+Dependent on a non-root state accompanied by rapture and a non-root state accompanied by happiness, a non-root state accompanied by rapture arises through the object condition… three (abbreviated). ^7-49-108
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-109]]
 
@@ -44997,8 +44997,8 @@ Not through the root condition: sixteen for object (abbreviated).
 ![[1-SOURCES/Text/pi-7.md#^7-49-114]]
 
 Dependent on a root state to be abandoned by seeing, a root state to be abandoned by seeing arises through the root condition. ↩️ (1)
-Dependent on a root state to be abandoned by development, a root state to be abandoned by development arises through the root condition. (1)
-Dependent on a root state that is to be abandoned neither by seeing nor by development, ↩️ a root state that is to be abandoned neither by seeing nor by development arises through the root condition (abbreviated). ^7-49-114
+Dependent on a root state to be abandoned by development, a root state to be abandoned by development arises through the root condition. (1) ↩️
+Dependent on a root state that is to be abandoned neither by seeing nor by development, a root state that is to be abandoned neither by seeing nor by development arises through the root condition (abbreviated). ^7-49-114
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-115]]
 
@@ -45842,7 +45842,7 @@ Both a non-root state with the path as its object and a non-root state under the
 A non-root state with the path as its object is a strong-support condition for a non-root state with the path as its object… three. ↩️
 A non-root state with the path as its root is a strong-support condition for a non-root state with the path as its root… five. ↩️
 A non-root state under the predominance of the path is a strong-support condition for a non-root state under the predominance of the path… five.
-Both a non-root state with the path as its object and a non-root state under the predominance of the path are a strong-support condition for a non-root state with the path as its object… ↩️ three.
+Both a non-root state with the path as its object and a non-root state under the predominance of the path are a strong-support condition for a non-root state with the path as its object… three. ↩️
 Both a non-root state with the path as its root and a non-root state under the predominance of the path are a strong-support condition for a non-root state with the path as its root… ↩️ five (abbreviated). ^7-49-203
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-204]]
@@ -46007,8 +46007,8 @@ A non-root state with a present object is an object condition for a non-root sta
 ![[1-SOURCES/Text/pi-7.md#^7-49-221]]
 
 Nine for object, seven for predominance…pe… three for non-disappearance (abbreviated).
-Nine for not-root, nine for not-object (abbreviated).
-Through the object condition: ↩️ nine for not-root (abbreviated).
+Nine for not-root, nine for not-object (abbreviated). ↩️
+Through the object condition: nine for not-root (abbreviated).
 Not through the root condition: nine for object (abbreviated).
 (This should be expanded in the same way as the analysis section in the wholesome triad.) ^7-49-221
 
@@ -46470,8 +46470,8 @@ Three for not-predominance…pe… ↩️ three for not-dissociation (abbreviate
 ![[1-SOURCES/Text/pi-7.md#^7-49-269]]
 
 A wholesome state that has roots but is not a root is an object condition for a wholesome state that has roots but is not a root… three. ↩️
-An unwholesome state that has roots but is not a root is an object condition for an unwholesome state that has roots but is not a root… three.
-An indeterminate state that has roots but is not a root is an object condition for an indeterminate state that has roots but is not a root… ↩️ three (abbreviated). ^7-49-269
+An unwholesome state that has roots but is not a root is an object condition for an unwholesome state that has roots but is not a root… three. ↩️
+An indeterminate state that has roots but is not a root is an object condition for an indeterminate state that has roots but is not a root… three (abbreviated). ^7-49-269
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-270]]
 
@@ -46509,8 +46509,8 @@ Not through the predominance condition: three for root (abbreviated).
 
 A wholesome state that is a root and also associated with roots is a root condition for a wholesome state that is a root and also associated with roots. ↩️ (1)
 An unwholesome state that is a root and also associated with roots is a root condition for an unwholesome state that is a root and also associated with roots. (1) ↩️
-An indeterminate state that is a root and also associated with roots is a root condition for an indeterminate state that is a root and also associated with roots. (1)
-A wholesome ↩️ state that is a root and also associated with roots is an object condition for a wholesome state that is a root and also associated with roots (abbreviated). ^7-49-273
+An indeterminate state that is a root and also associated with roots is a root condition for an indeterminate state that is a root and also associated with roots. (1) ↩️
+A wholesome state that is a root and also associated with roots is an object condition for a wholesome state that is a root and also associated with roots (abbreviated). ^7-49-273
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-274]]
 
@@ -46545,7 +46545,7 @@ Three for not-predominance (abbreviated). ↩️
 ![[1-SOURCES/Text/pi-7.md#^7-49-277]]
 
 A wholesome state that is associated with roots but is not a root is an object condition for a wholesome state that is associated with roots but is not a root… three. ↩️
-An unwholesome state that is associated with roots but is not a root is an object condition for an unwholesome state that is associated with roots but is not a root… ↩️ three.
+An unwholesome state that is associated with roots but is not a root is an object condition for an unwholesome state that is associated with roots but is not a root… three. ↩️
 An indeterminate state that is associated with roots but is not a root is an object condition for an indeterminate state that is associated with roots but is not a root… ↩️ three (abbreviated). ^7-49-277
 
 ![[1-SOURCES/Text/pi-7.md#^7-49-278]]
@@ -47228,8 +47228,8 @@ An indeterminate state that is dissociated from taints and free of taints is an 
 A wholesome state that is dissociated from taints and free of taints is a predominance condition for a wholesome state that is dissociated from taints and free of taints. ↩️ (1)
 An indeterminate state that is dissociated from taints and free of taints is a predominance condition for an indeterminate state that is dissociated from taints and free of taints. ↩️ (1)
 An indeterminate state that is dissociated from taints and free of taints is a predominance condition for a wholesome state that is dissociated from taints and free of taints. (1) ↩️
-A wholesome state that is dissociated from taints and free of taints is a proximity condition for an indeterminate state that is dissociated from taints and free of taints. (1)
-An indeterminate state that is dissociated from taints and free of taints is a proximity condition for an indeterminate state that is dissociated from taints and free of taints. ↩️ (1) (Abbreviated.) ^7-51-32
+A wholesome state that is dissociated from taints and free of taints is a proximity condition for an indeterminate state that is dissociated from taints and free of taints. (1) ↩️
+An indeterminate state that is dissociated from taints and free of taints is a proximity condition for an indeterminate state that is dissociated from taints and free of taints. (1) (Abbreviated.) ^7-51-32
 
 ![[1-SOURCES/Text/pi-7.md#^7-51-33]]
 
@@ -47651,8 +47651,8 @@ Nine for root, three for object…pe… nine for non-disappearance (abbreviated.
 
 ![[1-SOURCES/Text/pi-7.md#^7-53-24]]
 
-A wholesome state that is subject to defilement but is not a defilement is a root condition for a wholesome state that is subject to defilement but is not a defilement… three.
-An indeterminate ↩️ state that is subject to defilement but is not a defilement is a root condition for an indeterminate state that is subject to defilement but is not a defilement. (1) (Abbreviated.) ^7-53-24
+A wholesome state that is subject to defilement but is not a defilement is a root condition for a wholesome state that is subject to defilement but is not a defilement… three. ↩️
+An indeterminate state that is subject to defilement but is not a defilement is a root condition for an indeterminate state that is subject to defilement but is not a defilement. (1) (Abbreviated.) ^7-53-24
 
 ![[1-SOURCES/Text/pi-7.md#^7-53-25]]
 
@@ -48009,8 +48009,8 @@ Two for root…pe… two for non-disappearance (abbreviated).
 Dependent on a wholesome state that is not of the fine-material sphere, a wholesome state that is not of the fine-material sphere arises through the root condition… three. ↩️
 Dependent on an unwholesome state that is not of the fine-material sphere, an unwholesome state that is not of the fine-material sphere arises through the root condition… three. ↩️
 Dependent on an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition. (1) ↩️
-Dependent on both a wholesome state that is not of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition. (1)
-Dependent on both an unwholesome state that is not of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, ↩️ an indeterminate state that is not of the fine-material sphere arises through the root condition. (1) (Abbreviated.) ^7-54-36
+Dependent on both a wholesome state that is not of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition. (1) ↩️
+Dependent on both an unwholesome state that is not of the fine-material sphere and an indeterminate state that is not of the fine-material sphere, an indeterminate state that is not of the fine-material sphere arises through the root condition. (1) (Abbreviated.) ^7-54-36
 
 ![[1-SOURCES/Text/pi-7.md#^7-54-37]]
 
@@ -48051,8 +48051,8 @@ Dependent on a wholesome state that is not of the formless sphere, a wholesome s
 Dependent on a wholesome state included in the spheres of existence, a wholesome state included in the spheres of existence arises through the root condition… three. ↩️
 Dependent on an unwholesome state included in the spheres of existence, an unwholesome state included in the spheres of existence arises through the root condition… three. ↩️
 Dependent on an indeterminate state included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. ↩️ (1)
-Dependent on a wholesome state included in the spheres of existence and an indeterminate state included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. (1)
-Dependent on an unwholesome state included in the spheres of existence and an indeterminate state included in the spheres of existence, ↩️ an indeterminate state included in the spheres of existence arises through the root condition. (1) (Abbreviated.) ^7-54-41
+Dependent on a wholesome state included in the spheres of existence and an indeterminate state included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. (1) ↩️
+Dependent on an unwholesome state included in the spheres of existence and an indeterminate state included in the spheres of existence, an indeterminate state included in the spheres of existence arises through the root condition. (1) (Abbreviated.) ^7-54-41
 
 ![[1-SOURCES/Text/pi-7.md#^7-54-42]]
 
@@ -48289,9 +48289,9 @@ Thirteen for root, five for object…pe… thirteen for non-disappearance (abbre
 
 ![[1-SOURCES/Text/pi-7.md#^7-54-75]]
 
-A state without conflict that is a result is a root condition for a state without conflict that is a result… three.
-A state without conflict that produces results is a root condition for a state without conflict that produces results… ↩️ three.
-A state without conflict that neither is a result nor produces results is a root condition for a state without conflict that neither is a result nor produces results. ↩️ (1) (Abbreviated.) ^7-54-75
+A state without conflict that is a result is a root condition for a state without conflict that is a result… three. ↩️
+A state without conflict that produces results is a root condition for a state without conflict that produces results… three. ↩️
+A state without conflict that neither is a result nor produces results is a root condition for a state without conflict that neither is a result nor produces results. (1) (Abbreviated.) ^7-54-75
 
 ![[1-SOURCES/Text/pi-7.md#^7-54-76]]
 
@@ -48445,7 +48445,7 @@ Two for root…pe… two for non-disappearance (abbreviated).
 
 ![[1-SOURCES/Text/pi-7.md#^7-54-96]]
 
-Dependent on a state without conflict that is to be abandoned neither by seeing nor by development, a state without conflict that is to be abandoned neither by seeing nor by development arises through the root condition ↩️ (abbreviated).
+Dependent on a state without conflict that is to be abandoned neither by seeing nor by development, a state without conflict that is to be abandoned neither by seeing nor by development arises through the root condition (abbreviated). ↩️
 One for root…pe… one for non-disappearance (abbreviated).
 (In the co-arising section…pe… and in the analysis section too there is one in every case.) ^7-54-96
 
@@ -48792,8 +48792,8 @@ The fourth part is complete. ^7-54-134
 ![[1-SOURCES/Text/pi-7.md#^7-55-1]]
 
 Dependent on a wholesome state associated with pleasant feeling, a wholesome state associated with pleasant feeling arises through the root condition. (1) ↩️
-Dependent on an unwholesome state associated with pleasant feeling, an unwholesome state associated with pleasant feeling arises through the root condition. (1)
-Dependent on an indeterminate state associated with pleasant feeling, ↩️ an indeterminate state associated with pleasant feeling arises through the root condition. (1) (Abbreviated.) ^7-55-1
+Dependent on an unwholesome state associated with pleasant feeling, an unwholesome state associated with pleasant feeling arises through the root condition. (1) ↩️
+Dependent on an indeterminate state associated with pleasant feeling, an indeterminate state associated with pleasant feeling arises through the root condition. (1) (Abbreviated.) ^7-55-1
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-2]]
 
@@ -48803,8 +48803,8 @@ Three for root, three for object…pe… three for non-disappearance. (Abbreviat
 
 A wholesome state associated with pleasant feeling is a root condition for a wholesome state associated with pleasant feeling. ↩️ (1)
 An unwholesome state associated with pleasant feeling is a root condition for an unwholesome state associated with pleasant feeling. ↩️ (1)
-An indeterminate state associated with pleasant feeling is a root condition for an indeterminate state associated with pleasant feeling. (1)
-A wholesome state associated with pleasant feeling is an object condition for a wholesome state associated with pleasant feeling. ↩️ (Abbreviated.) ^7-55-3
+An indeterminate state associated with pleasant feeling is a root condition for an indeterminate state associated with pleasant feeling. (1) ↩️
+A wholesome state associated with pleasant feeling is an object condition for a wholesome state associated with pleasant feeling. (Abbreviated.) ^7-55-3
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-4]]
 
@@ -48859,9 +48859,9 @@ Three for root, three for object…pe… three for non-disappearance. (Abbreviat
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-11]]
 
-A wholesome state associated with neither-painful-nor-pleasant feeling is a root condition for a wholesome state associated with neither-painful-nor-pleasant feeling. ↩️ (1)
+A wholesome state associated with neither-painful-nor-pleasant feeling is a root condition for a wholesome state associated with neither-painful-nor-pleasant feeling. (1) ↩️
 An unwholesome state associated with neither-painful-nor-pleasant feeling is a root condition for an unwholesome state associated with neither-painful-nor-pleasant feeling. ↩️ (1)
-An indeterminate state associated with neither-painful-nor-pleasant feeling is a root condition for an indeterminate state associated with neither-painful-nor-pleasant feeling. ↩️ (1) (Abbreviated.) ^7-55-11
+An indeterminate state associated with neither-painful-nor-pleasant feeling is a root condition ↩️ for an indeterminate state associated with neither-painful-nor-pleasant feeling. (1) (Abbreviated.) ^7-55-11
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-12]]
 
@@ -49465,7 +49465,7 @@ One for root…pe… one for non-disappearance. (Abbreviated.)
 Dependent on a wholesome state that is invisible and without impact, a wholesome state that is invisible and without impact arises through the root condition. ↩️ Dependent on a wholesome state that is invisible and without impact, an indeterminate state that is invisible and without impact arises through the root condition. ↩️ Dependent on a wholesome state that is invisible and without impact, both a wholesome state that is invisible and without impact, and an indeterminate state that is invisible and without impact, arise through the root condition. ↩️ (3)
 Dependent on an unwholesome state that is invisible and without impact, an unwholesome state that is invisible and without impact arises through the root condition… three. ↩️
 Dependent on an indeterminate state that is invisible and without impact, an indeterminate state that is invisible and without impact arises through the root condition. ↩️ (1)
-Dependent on both a wholesome state that is invisible and without impact, and an indeterminate state that is invisible and without impact, ↩️ an indeterminate state that is invisible and without impact arises through the root condition. (1)
+Dependent on both a wholesome state that is invisible and without impact, and an indeterminate state that is invisible and without impact, an indeterminate state that is invisible and without impact arises through the root condition. (1) ↩️
 Dependent on both an unwholesome state that is invisible and without impact, and an indeterminate state that is invisible and without impact, an indeterminate state that is invisible and without impact arises through the root condition. ↩️ (1)
 Nine for root, three for object…pe… one for result…pe… nine for non-disappearance. (Abbreviated. ↩️ The co-arising section…pe… the association section and the analysis section should be expanded.)
 The wholesome triad and visible-and-with-impact triad are complete. ^7-55-85
@@ -49479,7 +49479,7 @@ The wholesome triad and visible-and-with-impact triad are complete. ^7-55-85
 ![[1-SOURCES/Text/pi-7.md#^7-55-86]]
 
 Dependent on a wholesome state associated with pleasant feeling, a wholesome state associated with pleasant feeling arises through the root condition. ↩️ (1)
-Dependent on a wholesome state associated with neither-painful-nor-pleasant feeling, a wholesome state associated with neither-painful-nor-pleasant feeling arises through the root condition. ↩️ (1)
+Dependent on a wholesome state associated with neither-painful-nor-pleasant feeling, a wholesome state associated with neither-painful-nor-pleasant feeling arises through the root condition. (1) ↩️
 Two for root…pe… two for non-disappearance. (Abbreviated.) (The co-arising section…pe… and the association section are the same as the dependence section.) ^7-55-86
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-87]]
@@ -49578,8 +49578,8 @@ Eleven for root. ^7-55-96
 ![[1-SOURCES/Text/pi-7.md#^7-55-97]]
 
 Dependent on an unwholesome state with thinking and holding the thought, an unwholesome state with thinking and holding the thought arises through the root condition… three. ↩️
-Dependent on an unwholesome state without thinking and with only holding the thought, an unwholesome state with thinking and holding the thought arises through the root condition. (1)
-Dependent on both an unwholesome state with thinking and holding the thought, ↩️ and an unwholesome state without thinking and with only holding the thought, an unwholesome state with thinking and holding the thought arises through the root condition. (1)
+Dependent on an unwholesome state without thinking and with only holding the thought, an unwholesome state with thinking and holding the thought arises through the root condition. (1) ↩️
+Dependent on both an unwholesome state with thinking and holding the thought, and an unwholesome state without thinking and with only holding the thought, an unwholesome state with thinking and holding the thought arises through the root condition. (1)
 Five for root. ^7-55-97
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-98]]
@@ -49626,8 +49626,8 @@ Dependent on a wholesome state that is to be abandoned neither by seeing nor by 
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-103]]
 
-Dependent on an unwholesome state to be abandoned by seeing, an unwholesome state to be abandoned by seeing arises through the root condition. (1)
-Dependent on an unwholesome state to be abandoned by development, ↩️ an unwholesome state to be abandoned by development arises through the root condition. (1) (Two in every case. There is an expansion in every case.) ^7-55-103
+Dependent on an unwholesome state to be abandoned by seeing, an unwholesome state to be abandoned by seeing arises through the root condition. (1) ↩️
+Dependent on an unwholesome state to be abandoned by development, an unwholesome state to be abandoned by development arises through the root condition. (1) (Two in every case. There is an expansion in every case.) ^7-55-103
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-104]]
 
@@ -49663,8 +49663,8 @@ Dependent on an indeterminate state with no roots to be abandoned by seeing or b
 
 Dependent on a wholesome state leading to accumulation, a wholesome state leading to accumulation arises through the root condition. (1) ↩️
 Dependent on a wholesome state leading to dispersal, a wholesome state leading to dispersal arises through the root condition. (1) (Two in every case. There is an expansion in every case.) ↩️
-Dependent on an unwholesome state leading to accumulation, an unwholesome state leading to accumulation arises through the root condition. (One in every case.)
-Dependent on an indeterminate state leading neither to accumulation nor to dispersal, ↩️ an indeterminate state leading neither to accumulation nor to dispersal arises through the root condition. (One in every case.) ^7-55-108
+Dependent on an unwholesome state leading to accumulation, an unwholesome state leading to accumulation arises through the root condition. (One in every case.) ↩️
+Dependent on an indeterminate state leading neither to accumulation nor to dispersal, an indeterminate state leading neither to accumulation nor to dispersal arises through the root condition. (One in every case.) ^7-55-108
 
 ##### 11-1. Learner Triad and Wholesome Triad ^7-5-1-70-0
 
@@ -49709,8 +49709,8 @@ Thirteen for root. ^7-55-111
 ![[1-SOURCES/Text/pi-7.md#^7-55-112]]
 
 Dependent on a wholesome state with a limited object, a wholesome state with a limited object arises through the root condition. ↩️ (1)
-Dependent on a wholesome state with an exalted object, a wholesome state with an exalted object arises through the root condition. (1)
-Dependent on a wholesome state with a measureless object, ↩️ a wholesome state with a measureless object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-112
+Dependent on a wholesome state with an exalted object, a wholesome state with an exalted object arises through the root condition. (1) ↩️
+Dependent on a wholesome state with a measureless object, a wholesome state with a measureless object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-112
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-113]]
 
@@ -49720,8 +49720,8 @@ Dependent on an unwholesome state with an exalted object, ↩️ an unwholesome 
 ![[1-SOURCES/Text/pi-7.md#^7-55-114]]
 
 Dependent on an indeterminate state with a limited object, an indeterminate state with a limited object arises through the root condition. ↩️ (1)
-Dependent on an indeterminate state with an exalted object, an indeterminate state with an exalted object arises through the root condition. (1)
-Dependent on an indeterminate state with a measureless object, ↩️ an indeterminate state with a measureless object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-114
+Dependent on an indeterminate state with an exalted object, an indeterminate state with an exalted object arises through the root condition. (1) ↩️
+Dependent on an indeterminate state with a measureless object, an indeterminate state with a measureless object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-114
 
 ##### 14-1. Inferior Triad and Wholesome Triad ^7-5-1-76-0
 
@@ -49818,14 +49818,14 @@ One for root. (There is an expansion in every case.) ^7-55-123
 ![[1-SOURCES/Text/pi-7.md#^7-55-124]]
 
 Dependent on a wholesome state with a past object, a wholesome state with a past object arises through the root condition. ↩️ (1)
-Dependent on a wholesome state with a future object, a wholesome state with a future object arises through the root condition. (1)
-Dependent on a wholesome state with a present object, ↩️ a wholesome state with a present object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-124
+Dependent on a wholesome state with a future object, a wholesome state with a future object arises through the root condition. (1) ↩️
+Dependent on a wholesome state with a present object, a wholesome state with a present object arises through the root condition. (1) (Three in every case. There is an expansion in every case.) ^7-55-124
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-125]]
 
 Dependent on an unwholesome state with a past object, an unwholesome state with a past object arises through the root condition. ↩️ (1)
-Dependent on an unwholesome state with a future object, an unwholesome state with a future object arises through the root condition. (1)
-Dependent on an unwholesome state with a present object, ↩️ an unwholesome state with a present object arises through the root condition. (1) (Three in every case; there is an expansion in every case.) ^7-55-125
+Dependent on an unwholesome state with a future object, an unwholesome state with a future object arises through the root condition. (1) ↩️
+Dependent on an unwholesome state with a present object, an unwholesome state with a present object arises through the root condition. (1) (Three in every case; there is an expansion in every case.) ^7-55-125
 
 ![[1-SOURCES/Text/pi-7.md#^7-55-126]]
 
@@ -50284,8 +50284,8 @@ Dependent on a non-root state not existing together with mind, a non-root state 
 
 ![[1-SOURCES/Text/pi-7.md#^7-56-51]]
 
-Dependent on a root state accompanying mind, a root state accompanying mind arises through the root condition. (Nine in every case.)
-Dependent on a non-root state not accompanying mind, ↩️ a non-root state not accompanying mind arises through the root condition. (One in every case; there is an expansion in every case.) ^7-56-51
+Dependent on a root state accompanying mind, a root state accompanying mind arises through the root condition. (Nine in every case.) ↩️
+Dependent on a non-root state not accompanying mind, a non-root state not accompanying mind arises through the root condition. (One in every case; there is an expansion in every case.) ^7-56-51
 
 ##### 1-62. Root Pair and Joined-with-and-Arising-from-Mind Pair ^7-5-2-36-0
 
@@ -50966,7 +50966,7 @@ Nine for root, nine for object…pe… nine for non-disappearance.
 
 Dependent on a state that is not a root and not dissociated from roots, a state that is not a root and not dissociated from roots arises through the root condition. ↩️ Dependent on a state that is not a root and not dissociated from roots, a state that is not a non-root and not dissociated from roots arises through the root condition. ↩️ Dependent on a state that is not a root and not dissociated from roots, both a state that is not a root and not dissociated from roots, and a state that is not a non-root and not dissociated from roots, arise through the root condition. ↩️ (3)
 Dependent on a state that is not a non-root and not dissociated from roots, a state that is not a non-root and not dissociated from roots arises through the root condition. ↩️ Dependent on a state that is not a non-root and not dissociated from roots, a state that is not a root and not dissociated from roots arises through the root condition. ↩️ Dependent on a state that is not a non-root and not dissociated from roots, both a state that is not a root and not dissociated from roots, and a state that is not a non-root and not dissociated from roots, arise through the root condition. ↩️ (3)
-Dependent on both a state that is not a root and not dissociated from roots, and a state that is not a non-root and not dissociated from roots, a state that is not a root and not dissociated from roots arises through the root condition… ↩️ three. (Abbreviated.)
+Dependent on both a state that is not a root and not dissociated from roots, and a state that is not a non-root and not dissociated from roots, a state that is not a root and not dissociated from roots arises through the root condition… three. ↩️ (Abbreviated.)
 Nine for root…pe… nine for non-disappearance. (There is an expansion in every case.) ^7-58-12
 
 ##### Not-a-Root-but-with-Roots Pair ^7-5-4-8-0
@@ -51187,7 +51187,7 @@ Nine for root, six for object…pe… nine for non-disappearance. (There is an e
 
 Dependent on a state that is not a fetter and not one that is not subject to fetters, a state that is not a fetter and not one that is not subject to fetters arises through the root condition. ↩️ Dependent on a state that is not a fetter and not one that is not subject to fetters, a state that is not a non-fetter and not one that is not subject to fetters arises through the root condition. ↩️ Dependent on a state that is not a fetter and not one that is not subject to fetters, ↩️ both a state that is not a fetter and not one that is not subject to fetters, and a state that is not a non-fetter and not one that is not subject to fetters, arise through the root condition. (3) ↩️
 Dependent on a state that is not a non-fetter and not one that is not subject to fetters, a state that is not a non-fetter and not one that is not subject to fetters arises through the root condition… three. ↩️
-Dependent on both a state that is not a fetter and not one that is not subject to fetters, and a state that is not a non-fetter and not one that is not subject to fetters, a state that is not a fetter and not one that is not subject to fetters arises through the root condition… ↩️ three. (Abbreviated.)
+Dependent on both a state that is not a fetter and not one that is not subject to fetters, and a state that is not a non-fetter and not one that is not subject to fetters, a state that is not a fetter and not one that is not subject to fetters arises through the root condition… three. ↩️ (Abbreviated.)
 Nine for root, nine for object…pe… nine for non-disappearance. (There is an expansion in every case.) ^7-58-37
 
 ##### Fetter-and-Associated-with-Fetters Pair ^7-5-4-26-0
@@ -51242,7 +51242,7 @@ Nine for root, six for object, nine for predominance…pe… nine for non-disapp
 
 Dependent on a state that is not a knot and not one that is not subject to knots, a state that is not a knot and not one that is not subject to knots arises through the root condition. ↩️ Dependent on a state that is not a knot and not one that is not subject to knots, a state that is not a non-knot and not one that is not subject to knots arises through the root condition. Dependent on a state that is not a knot and not one that is not subject to knots, ↩️ both a state that is not a knot and not one that is not subject to knots, and a state that is not a non-knot and not one that is not subject to knots, arise through the root condition. ↩️ (3)
 Dependent on a state that is not a non-knot and not one that is not subject to knots, a state that is not a non-knot and not one that is not subject to knots arises through the root condition. ↩️ Dependent on a state that is not a non-knot and not one that is not subject to knots, a state that is not a knot and not one that is not subject to knots arises through the root condition. Dependent on a state that is not a non-knot and not one that is not subject to knots, ↩️ both a state that is not a knot and not one that is not subject to knots, and a state that is not a non-knot and not one that is not subject to knots, arise through the root condition. ↩️ (3)
-Dependent on both a state that is not a knot and not one that is not subject to knots, and a state that is not a non-knot and not one that is not subject to knots, a state that is not a knot and not one that is not subject to knots arises through the root condition… ↩️ three. (Abbreviated.)
+Dependent on both a state that is not a knot and not one that is not subject to knots, and a state that is not a non-knot and not one that is not subject to knots, a state that is not a knot and not one that is not subject to knots arises through the root condition… three. ↩️ (Abbreviated.)
 Nine for root…pe… nine for non-disappearance. (There is an expansion in every case.) ^7-58-43
 
 ##### Knot-and-Associated-with-Knots Pair ^7-5-4-32-0
@@ -51395,7 +51395,7 @@ Nine for root…pe… nine for non-disappearance. (There is an expansion in ever
 ![[1-SOURCES/Text/pi-7.md#^7-58-65]]
 
 Dependent on a state that is not derived, a state that is not derived arises through the root condition. Dependent on a state that is not derived, a state that is not one that is not derived arises through the root condition. ↩️ Dependent on a state that is not derived, both a state that is not derived and a state that is not one that is not derived arise through the root condition. (3)
-Dependent on a state that is not one that is not derived, ↩️ a state that is not derived arises through the root condition. (1)
+Dependent on a state that is not one that is not derived, a state that is not derived arises through the root condition. (1) ↩️
 Dependent on both a state that is not derived and a state that is not one that is not derived, a state that is not derived arises through the root condition. (1) (Abbreviated.)
 Five for root. ^7-58-65
 
@@ -51501,8 +51501,8 @@ Five for root, two for object. ^7-58-76
 ![[1-SOURCES/Text/pi-7.md#^7-58-77]]
 
 Dependent on a state that is not to be abandoned by development, a state that is not to be abandoned by development arises through the root condition. ↩️ (1)
-Dependent on a state that is not one that is not to be abandoned by development, a state that is not one that is not to be abandoned by development arises through the root condition… three.
-Dependent on both a state that is not to be abandoned by development and a state that is not one that is not to be abandoned by development, ↩️ a state that is not to be abandoned by development arises through the root condition. (1) (Abbreviated.)
+Dependent on a state that is not one that is not to be abandoned by development, a state that is not one that is not to be abandoned by development arises through the root condition… three. ↩️
+Dependent on both a state that is not to be abandoned by development and a state that is not one that is not to be abandoned by development, a state that is not to be abandoned by development arises through the root condition. (1) (Abbreviated.)
 Five for root. ^7-58-77
 
 ##### Roots-Abandoned-by-Seeing Pair ^7-5-4-61-0
@@ -51564,8 +51564,8 @@ Nine for root. ^7-58-83
 ![[1-SOURCES/Text/pi-7.md#^7-58-84]]
 
 Dependent on a state not accompanied by happiness, a state not accompanied by happiness arises through the root condition… three. ↩️
-Dependent on a state that is not one that is not accompanied by happiness, a state that is not one that is not accompanied by happiness arises through the root condition… three.
-Dependent on both a state not accompanied by happiness and a state that is not one that is not accompanied by happiness, ↩️ a state not accompanied by happiness arises through the root condition… three. (Abbreviated.)
+Dependent on a state that is not one that is not accompanied by happiness, a state that is not one that is not accompanied by happiness arises through the root condition… three. ↩️
+Dependent on both a state not accompanied by happiness and a state that is not one that is not accompanied by happiness, a state not accompanied by happiness arises through the root condition… three. (Abbreviated.)
 Nine for root. ^7-58-84
 
 ##### Accompanied-by-Equanimity Pair ^7-5-4-68-0
@@ -51573,8 +51573,8 @@ Nine for root. ^7-58-84
 ![[1-SOURCES/Text/pi-7.md#^7-58-85]]
 
 Dependent on a state not accompanied by equanimity, a state not accompanied by equanimity arises through the root condition… three. ↩️
-Dependent on a state that is not one that is not accompanied by equanimity, a state that is not one that is not accompanied by equanimity arises through the root condition… three.
-Dependent on both a state not accompanied by equanimity and a state that is not one that is not accompanied by equanimity, ↩️ a state not accompanied by equanimity arises through the root condition… three. (Abbreviated.)
+Dependent on a state that is not one that is not accompanied by equanimity, a state that is not one that is not accompanied by equanimity arises through the root condition… three. ↩️
+Dependent on both a state not accompanied by equanimity and a state that is not one that is not accompanied by equanimity, a state not accompanied by equanimity arises through the root condition… three. (Abbreviated.)
 Nine for root. ^7-58-85
 
 ##### Sense-Sphere Pair ^7-5-4-69-0
@@ -52639,7 +52639,7 @@ Dependent on a state that is not one with conflict and not one that is visible a
 Dependent on a state that is not one with conflict and not one that is invisible and with impact, a state that is not one with conflict and not one that is invisible and with impact arises through the root condition. ↩️ Dependent on a state that is not one with conflict and not one that is invisible and with impact, a state that is not one with conflict and not one that is visible and with impact arises through the root condition…pe… six. ↩️
 Dependent on a state that is not one with conflict and not one that is invisible and without impact, a state that is not one with conflict and not one that is invisible and without impact arises through the root condition… six. ↩️
 Dependent on both a state that is not one with conflict and not one that is visible and with impact, ↩️ and a state that is not one with conflict and not one that is invisible and without impact, a state that is not one with conflict and not one that is visible and with impact arises through the root condition… six. ↩️
-Dependent on both a state that is not one with conflict and not one that is visible and with impact, and a state that is not one with conflict and not one that is invisible and with impact, a state that is not one with conflict and not one that is visible and with impact arises through the root condition… ↩️ six.
+Dependent on both a state that is not one with conflict and not one that is visible and with impact, and a state that is not one with conflict and not one that is invisible and with impact, a state that is not one with conflict and not one that is visible and with impact arises through the root condition… six. ↩️
 Thirty for root, nine for object…pe… thirty for non-disappearance. (There is an expansion in every case.) ^7-60-91
 
 ![[1-SOURCES/Text/pi-7.md#^7-60-92]]
@@ -52710,7 +52710,7 @@ Twenty-nine for root…pe… twenty-nine for non-disappearance. (This should be 
 ![[1-SOURCES/Text/pi-7.md#^7-61-8]]
 
 Dependent on a state that is not wholesome and not associated with neither-painful-nor-pleasant feeling, a state that is not wholesome and not associated with neither-painful-nor-pleasant feeling arises through the root condition… ↩️ five.
-Dependent on a state that is not unwholesome and not associated with neither-painful-nor-pleasant feeling, a state that is not unwholesome and not associated with neither-painful-nor-pleasant feeling arises through the root condition… ↩️ five.
+Dependent on a state that is not unwholesome and not associated with neither-painful-nor-pleasant feeling, a state that is not unwholesome and not associated with neither-painful-nor-pleasant feeling arises through the root condition… five. ↩️
 Dependent on a state that is not indeterminate and not associated with neither-painful-nor-pleasant feeling, ↩️ a state that is not indeterminate and not associated with neither-painful-nor-pleasant feeling arises through the root condition… six. ↩️
 Dependent on both a state that is not wholesome and not associated with neither-painful-nor-pleasant feeling, ↩️ and a state that is not indeterminate and not associated with neither-painful-nor-pleasant feeling, a state that is not wholesome and not associated with neither-painful-nor-pleasant feeling arises through the root condition… five. ↩️
 Dependent on both a state that is not unwholesome and not associated with neither-painful-nor-pleasant feeling, ↩️ and a state that is not indeterminate and not associated with neither-painful-nor-pleasant feeling, a state that is not wholesome and not associated with neither-painful-nor-pleasant feeling arises through the root condition… five. ↩️
@@ -52919,7 +52919,7 @@ Dependent on a state that is not indeterminate and not one that neither is a res
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-45]]
 
-Dependent on a state that is not wholesome ↩️ and not one that is clung to and subject to clinging[^f2]…pe… ↩️ dependent on a state that is not wholesome and not one that is not clung to but subject to clinging…pe… dependent on a state that is not wholesome and not one that is neither clung to nor subject to clinging…. ^7-61-45
+Dependent on a state that is not wholesome ↩️ and not one that is clung to and subject to clinging[^f4]…pe… ↩️ dependent on a state that is not wholesome and not one that is not clung to but subject to clinging…pe… dependent on a state that is not wholesome and not one that is neither clung to nor subject to clinging…. ^7-61-45
 
 ##### 5-1. Defiled Triad and Wholesome Triad ^7-5-7-17-0
 
@@ -53027,8 +53027,8 @@ Dependent on a state that is not one that neither is a result nor produces resul
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-68]]
 
-Dependent on a state that is not one that is clung to and subject to clinging and not one that is visible and with impact…pe….
-Dependent on a state that is not one that is not clung to but subject ↩️ to clinging and not one that is visible and with impact…pe….
+Dependent on a state that is not one that is clung to and subject to clinging and not one that is visible and with impact…pe…. ↩️
+Dependent on a state that is not one that is not clung to but subject to clinging and not one that is visible and with impact…pe….
 Dependent on a state that is neither clung to nor subject to clinging and not one that is visible and with impact… thirty for root. ^7-61-68
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-69]]
@@ -53039,8 +53039,8 @@ Dependent on a state that is not one that is undefiled and not subject to defile
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-70]]
 
-Dependent on a state that is not one with thinking and holding the thought and not one that is visible and with impact…pe….
-Dependent on a state ↩️ that is not one without thinking and with only holding the thought and not one that is visible and with impact….
+Dependent on a state that is not one with thinking and holding the thought and not one that is visible and with impact…pe…. ↩️
+Dependent on a state that is not one without thinking and with only holding the thought and not one that is visible and with impact….
 Dependent on a state that is not one without thinking and without holding the thought and not one that is visible and with impact…pe…. ^7-61-70
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-71]]
@@ -53114,8 +53114,8 @@ Thirty for root…pe… thirty for non-disappearance. (There is an expansion in 
 
 ![[1-SOURCES/Text/pi-7.md#^7-61-86]]
 
-Dependent on a state that is not one with an external object and not one that is visible and with impact, a state that is not one with an external object and not one that is visible and with impact arises through the root condition. ↩️ Dependent on a state that is not one with an external object and not one that is visible and with impact, ↩️ a state that is not one with an external object and not one that is invisible and with impact arises through the root condition. Dependent on a state that is not one with an external object and not one that is visible and with impact, ↩️ a state that is not one with an external object and not one that is invisible and without impact arises through the root condition…pe… six.
-Dependent on a state that is not one with an external object and not one that is invisible and with impact, ↩️ a state that is not one with an external object and not one that is invisible and with impact arises through the root condition… six. ↩️
+Dependent on a state that is not one with an external object and not one that is visible and with impact, a state that is not one with an external object and not one that is visible and with impact arises through the root condition. ↩️ Dependent on a state that is not one with an external object and not one that is visible and with impact, ↩️ a state that is not one with an external object and not one that is invisible and with impact arises through the root condition. Dependent on a state that is not one with an external object and not one that is visible and with impact, ↩️ a state that is not one with an external object and not one that is invisible and without impact arises through the root condition…pe… six. ↩️
+Dependent on a state that is not one with an external object and not one that is invisible and with impact, a state that is not one with an external object and not one that is invisible and with impact arises through the root condition… six. ↩️
 Dependent on a state that is not one with an external object and not one that is invisible and without impact, a state that is not one with an external object and not one that is invisible and without impact arises through the root condition… ↩️ six.
 Dependent on both a state that is not one with an external object and not one that is visible and with impact, ↩️ and a state that is not one with an external object and not one that is invisible and without impact, a state that is not one with an external object and not one that is visible and with impact arises through the root condition… six. ↩️
 Dependent on both a state that is not one with an external object and not one that is invisible and with impact, ↩️ and a state that is not one with an external object and not one that is invisible and without impact, a state that is not one with an external object and not one that is visible and with impact arises through the root condition… six. ↩️ (Abbreviated.)
@@ -53772,8 +53772,8 @@ Thirteen for root, fifteen for object, eleven for predominance. (The analysis se
 
 Dependent on a state that is defiled and subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition. ↩️ Dependent on a state that is defiled and subject to defilement, a state that is not one that is undefiled but subject to defilement arises through the root condition. ↩️ Dependent on a state that is defiled and subject to defilement, a state that is not one that is undefiled and not subject to defilement arises through the root condition. ↩️ Dependent on a state that is defiled and subject to defilement, both a state that is not one that is defiled and subject to defilement, and a state that is not one that is undefiled and not subject to defilement, arise through the root condition. ↩️ Dependent on a state that is defiled and subject to defilement, both a state that is not one that is undefiled but subject to defilement, and a state that is not one that is undefiled and not subject to defilement, arise through the root condition. ↩️ (5)
 Dependent on a state that is undefiled but subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled but subject to defilement, a state that is not one that is undefiled and not subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled but subject to defilement, both a state that is not one that is defiled and subject to defilement, and a state that is not one that is undefiled and not subject to defilement, arise through the root condition. ↩️ (3)
-Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is undefiled and not subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is undefiled but subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, ↩️ both a state that is not one that is defiled and subject to defilement, and a state that is not one that is undefiled and not subject to defilement, arise through the root condition. Dependent on a state that is undefiled and not subject to defilement, both a state that is not one that is defiled and subject to defilement and a state that is not one that is undefiled but subject to defilement arise through the root condition. ↩️ (5)
-Dependent on both a state that is undefiled but subject to defilement, ↩️ and a state that is undefiled and not subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition… three. ↩️
+Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is undefiled and not subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, a state that is not one that is undefiled but subject to defilement arises through the root condition. ↩️ Dependent on a state that is undefiled and not subject to defilement, ↩️ both a state that is not one that is defiled and subject to defilement, and a state that is not one that is undefiled and not subject to defilement, arise through the root condition. Dependent on a state that is undefiled and not subject to defilement, ↩️ both a state that is not one that is defiled and subject to defilement and a state that is not one that is undefiled but subject to defilement arise through the root condition. (5) ↩️
+Dependent on both a state that is undefiled but subject to defilement, and a state that is undefiled and not subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition… three. ↩️
 Dependent on both a state that is defiled and subject to defilement and a state that is undefiled but subject to defilement, a state that is not one that is defiled and subject to defilement arises through the root condition…pe… ↩️ three. (Abbreviated.)
 Nineteen for root, nine for object…pe… nineteen for non-disappearance. ↩️ (The co-arising section, the condition section, the support section, the joined section and the association section should all be expanded. In the analysis section it is not the same.) ^7-63-31
 
@@ -53832,8 +53832,8 @@ Twenty-eight for root, twenty-four for object…pe… twenty-eight for non-disap
 
 Dependent on a state to be abandoned by seeing, a state that is not to be abandoned by seeing arises through the root condition. ↩️ Dependent on a state to be abandoned by seeing, a state that is not to be abandoned by development arises through the root condition. ↩️ Dependent on a state to be abandoned by seeing, a state that is not one that is to be abandoned neither by seeing nor by development arises through the root condition. ↩️ Dependent on a state to be abandoned by seeing, both a state that is not to be abandoned by development and a state that is not one that is to be abandoned neither by seeing nor by development arise through the root condition. ↩️ Dependent on a state to be abandoned by seeing, both a state that is not to be abandoned by seeing and a state that is not to be abandoned by development arise through the root condition. ↩️ (5)
 Dependent on a state to be abandoned by development, a state that is not to be abandoned by development arises through the root condition… five. ↩️
-Dependent on a state that is to be abandoned neither by seeing nor by development, a state that is not to be abandoned by seeing arises through the root condition… three.
-Dependent on both a state to be abandoned by seeing and a state that is to be abandoned neither by seeing nor by development, a state that is not to be abandoned by seeing arises through the root condition… ↩️ three. ↩️
+Dependent on a state that is to be abandoned neither by seeing nor by development, a state that is not to be abandoned by seeing arises through the root condition… three. ↩️
+Dependent on both a state to be abandoned by seeing and a state that is to be abandoned neither by seeing nor by development, a state that is not to be abandoned by seeing arises through the root condition… three. ↩️
 Dependent on both a state to be abandoned by development and a state that is to be abandoned neither by seeing nor by development, a state that is not to be abandoned by seeing arises through the root condition… ↩️ three. (Abbreviated.)
 Nineteen for root…pe… nineteen for non-disappearance. (The co-arising section…pe… the association section and the analysis section should be expanded.) ^7-63-36
 
@@ -54146,7 +54146,7 @@ Nine for root. (There is an expansion in every case.) ^7-64-13
 ![[1-SOURCES/Text/pi-7.md#^7-64-14]]
 
 Dependent on a mundane state, a state that is not supramundane arises through the root condition. (1)
-Dependent on a supramundane state, a state that is not supramundane arises through the root condition. ↩️ Dependent on a supramundane state, a state that is not mundane arises through the root condition. (Dependent on a supramundane state, both a state that is not mundane ↩️ and a state that is not supramundane arise through the root condition.)[^f3] (3) ↩️
+Dependent on a supramundane state, a state that is not supramundane arises through the root condition. ↩️ Dependent on a supramundane state, a state that is not mundane arises through the root condition. (Dependent on a supramundane state, both a state that is not mundane ↩️ and a state that is not supramundane arise through the root condition.)[^f5] (3) ↩️
 Dependent on a mundane state and a supramundane state, a state that is not supramundane arises through the root condition. (1) (Abbreviated.)
 Five for root. (Five in every case.) ^7-64-14
 
@@ -54211,7 +54211,7 @@ Dependent on both a state that is a taint and also subject to taints, ↩️ and
 
 Dependent on a state that is a taint and also associated with taints, a state that is not a taint and not dissociated from taints arises through the root condition… three. ↩️
 Dependent on a state that is associated with taints but is not a taint, a state that is not a non-taint and not dissociated from taints arises through the root condition… three. ↩️
-Dependent on both a state that is a taint and also associated with taints, and a state that is dissociated from taints and is not a taint, a state that is not a taint and not dissociated from taints arises through the root condition… ↩️ three. (Abbreviated.) Nine for root. (Nine in every case). ^7-64-20
+Dependent on both a state that is a taint and also associated with taints, and a state that is dissociated from taints and is not a taint, a state that is not a taint and not dissociated from taints arises through the root condition… three. ↩️ (Abbreviated.) Nine for root. (Nine in every case). ^7-64-20
 
 ##### Dissociated-from-Taints-and-Subject-to-Taints Pair ^7-5-10-21-0
 
@@ -54298,7 +54298,7 @@ Dependent on a derived state and a state that is not derived, a state that is no
 ![[1-SOURCES/Text/pi-7.md#^7-64-32]]
 
 Dependent on a state that is clung to, a state that is not one that is clung to arises through the root condition… three.
-Dependent on a state that is not clung to, a state that is not one that is not clung to arises through the root condition. ↩️ (1)
+Dependent on a state that is not clung to, a state that is not one that is not clung to arises through the root condition. (1) ↩️
 Dependent on both a state that is clung to and a state that is not clung to, a state that is not one that is clung to arises through the root condition. ↩️ (1) (Abbreviated.)
 Five for root…pe… five for non-disappearance. (There is an expansion in every case.)
 The greater intermediate pairs are complete. ^7-64-32
@@ -54739,8 +54739,8 @@ An indeterminate state that is a root and also has roots is an object condition 
 ![[1-SOURCES/Text/pi-7.md#^7-65-35]]
 
 Dependent on a wholesome state that is not a root but has roots, a non-root state that is not wholesome and not one with roots arises through the root condition. One for root. ↩️
-Dependent on an unwholesome state that is not a root but has roots, a non-root state that is not unwholesome and not one with roots arises through the root condition. One for root.
-With an indeterminate state that is not a root and has no roots as condition, ↩️ a non-root state that is not indeterminate and not one without roots arises through the root condition. One for root.
+Dependent on an unwholesome state that is not a root but has roots, a non-root state that is not unwholesome and not one with roots arises through the root condition. One for root. ↩️
+With an indeterminate state that is not a root and has no roots as condition, a non-root state that is not indeterminate and not one without roots arises through the root condition. One for root.
 The root cluster is complete. ^7-65-35
 
 ##### 7-8-1. With-Conditions Pair and the Rest, with Wholesome Triad ^7-5-11-31-0
@@ -54782,8 +54782,8 @@ With a mundane indeterminate state as condition, a state that is not indetermina
 ![[1-SOURCES/Text/pi-7.md#^7-65-40]]
 
 Dependent on a wholesome state that can be known in some ways, a state that cannot be known in some ways and is not wholesome arises through the root condition… nine for root. ↩️
-Dependent on an unwholesome state that can be known in some ways, a state that cannot be known in some ways and is not unwholesome arises through the root condition… nine for root.
-With an indeterminate state that can be known in some ways as condition, ↩️ a state that cannot be known in some ways and is not indeterminate arises through the root condition… nine for root.
+Dependent on an unwholesome state that can be known in some ways, a state that cannot be known in some ways and is not unwholesome arises through the root condition… nine for root. ↩️
+With an indeterminate state that can be known in some ways as condition, a state that cannot be known in some ways and is not indeterminate arises through the root condition… nine for root.
 The lesser intermediate pairs are complete. ^7-65-40
 
 ##### 14-1. Taint Pair and Wholesome Triad ^7-5-11-36-0
@@ -55539,9 +55539,9 @@ Dependent on an indeterminate state arising from mind, ↩️ a state that is no
 
 ![[1-SOURCES/Text/pi-7.md#^7-66-39]]
 
-Dependent on a wholesome state not arising from mind, a state that is not wholesome and not one that does not arise from mind arises through the root condition… five.
-Dependent on an unwholesome state not arising from mind, ↩️ a state that is not unwholesome and not one that does not arise from mind arises through the root condition… five.
-Dependent on an indeterminate state not arising from mind, ↩️ a state that is not wholesome and not one that does not arise from mind arises through the root condition… three. Thirteen for root…pe… thirteen for non-disappearance. ^7-66-39
+Dependent on a wholesome state not arising from mind, a state that is not wholesome and not one that does not arise from mind arises through the root condition… five. ↩️
+Dependent on an unwholesome state not arising from mind, a state that is not unwholesome and not one that does not arise from mind arises through the root condition… five. ↩️
+Dependent on an indeterminate state not arising from mind, a state that is not wholesome and not one that does not arise from mind arises through the root condition… three. Thirteen for root…pe… thirteen for non-disappearance. ^7-66-39
 
 ##### 1-61. Wholesome Triad and Existing-Together-with-Mind Pair ^7-5-12-24-0
 
@@ -55740,7 +55740,7 @@ Dependent on a non-root state with thinking and holding the thought, a state tha
 ![[1-SOURCES/Text/pi-7.md#^7-66-73]]
 
 Dependent on a root state accompanied by rapture, a non-root state not accompanied by rapture arises through the root condition… twenty-eight for root. ↩️
-Dependent on a non-root state accompanied by rapture, a state that is not a non-root and not accompanied by equanimity arises through the root condition… eighteen for root[^d7]. ^7-66-73
+Dependent on a non-root state accompanied by rapture, a state that is not a non-root and not accompanied by equanimity arises through the root condition… eighteen for root[^f6]. ^7-66-73
 
 ##### 8-1. Abandoned-by-Seeing Triad and Root Pair ^7-5-12-35-0
 
@@ -55803,7 +55803,7 @@ Dependent on a non-root state fixed in wrongness, a state that is not a non-root
 ![[1-SOURCES/Text/pi-7.md#^7-66-82]]
 
 Dependent on a root state with the path as its object, a non-root state that is not one with the path as its object arises through the root condition… twenty-five for root. ↩️
-Dependent on a non-root state with the path as its object, a state that is not a non-root and not one with the path as its root arises through the root condition… thirteen for root[^d8]. ^7-66-82
+Dependent on a non-root state with the path as its object, a state that is not a non-root and not one with the path as its root arises through the root condition… thirteen for root[^f7]. ^7-66-82
 
 ##### 17-1. Arisen Triad and Root Pair ^7-5-12-44-0
 
@@ -55859,8 +55859,8 @@ Dependent on a state that is without roots and is invisible and without impact, 
 
 ![[1-SOURCES/Text/pi-7.md#^7-66-91]]
 
-Dependent on a state that is associated with roots and is invisible and without impact, a state that is not associated with roots and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is associated with roots and is invisible and without impact, a state that is not associated with roots and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is associated with roots and is invisible and without impact, both a state that is not associated with roots and not one that is visible and with impact, ↩️ and a state that is not associated with roots and not one that is invisible and with impact, arise through the root condition… six for root.
-Dependent on a state that is dissociated from roots and is invisible and without impact, ↩️ a state that is not dissociated from roots and not one that is visible and with impact arises through the root condition… three for root. ^7-66-91
+Dependent on a state that is associated with roots and is invisible and without impact, a state that is not associated with roots and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is associated with roots and is invisible and without impact, a state that is not associated with roots and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is associated with roots and is invisible and without impact, both a state that is not associated with roots and not one that is visible and with impact, ↩️ and a state that is not associated with roots and not one that is invisible and with impact, arise through the root condition… six for root. ↩️
+Dependent on a state that is dissociated from roots and is invisible and without impact, a state that is not dissociated from roots and not one that is visible and with impact arises through the root condition… three for root. ^7-66-91
 
 ##### 22-4. Visible-and-with-Impact Triad and Root-and-with-Roots Pair ^7-5-12-52-0
 
@@ -55945,8 +55945,8 @@ Dependent on a state that is free of taints and is invisible and without impact,
 
 ![[1-SOURCES/Text/pi-7.md#^7-66-103]]
 
-Dependent on a state that is associated with taints and is invisible and without impact, a state that is not associated with taints and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is associated with taints and is invisible and without impact, a state that is not associated with taints and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is associated with taints and is invisible and without impact, both a state that is not associated with taints and not one that is visible and with impact, ↩️ and a state that is not associated with taints and not one that is invisible and with impact, arise through the root condition… six for root.
-Dependent on a state that is dissociated from taints and is invisible and without impact, ↩️ a state that is not dissociated from taints and not one that is visible and with impact arises through the root condition… three for root. ^7-66-103
+Dependent on a state that is associated with taints and is invisible and without impact, a state that is not associated with taints and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is associated with taints and is invisible and without impact, a state that is not associated with taints and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is associated with taints and is invisible and without impact, both a state that is not associated with taints and not one that is visible and with impact, ↩️ and a state that is not associated with taints and not one that is invisible and with impact, arise through the root condition… six for root. ↩️
+Dependent on a state that is dissociated from taints and is invisible and without impact, a state that is not dissociated from taints and not one that is visible and with impact arises through the root condition… three for root. ^7-66-103
 
 ##### 22-17. Visible-and-with-Impact Triad and Taint-and-Subject-to-Taints Pair ^7-5-12-64-0
 
@@ -56145,8 +56145,8 @@ Dependent on a state that is without rapture and is invisible and without impact
 
 ![[1-SOURCES/Text/pi-7.md#^7-66-136]]
 
-Dependent on a state that is accompanied by rapture and is invisible and without impact, a state that is not accompanied by rapture and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is accompanied by rapture and is invisible and without impact, a state that is not accompanied by rapture and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is accompanied by rapture and is invisible and without impact, both a state that is not accompanied by rapture and not one that is visible and with impact, ↩️ and a state that is not accompanied by rapture and not one that is invisible and with impact, arise through the root condition… six for root.
-Dependent on a state that is not accompanied by rapture and is invisible and without impact, ↩️ a state that is not one that is not accompanied by rapture and not one that is visible and with impact arises through the root condition… three for root. ^7-66-136
+Dependent on a state that is accompanied by rapture and is invisible and without impact, a state that is not accompanied by rapture and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is accompanied by rapture and is invisible and without impact, a state that is not accompanied by rapture and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is accompanied by rapture and is invisible and without impact, both a state that is not accompanied by rapture and not one that is visible and with impact, ↩️ and a state that is not accompanied by rapture and not one that is invisible and with impact, arise through the root condition… six for root. ↩️
+Dependent on a state that is not accompanied by rapture and is invisible and without impact, a state that is not one that is not accompanied by rapture and not one that is visible and with impact arises through the root condition… three for root. ^7-66-136
 
 ##### 22-91. Visible-and-with-Impact Triad and Accompanied-by-Happiness Pair ^7-5-12-89-0
 
@@ -56159,8 +56159,8 @@ Dependent on a state that is not accompanied by happiness and is invisible and w
 
 ![[1-SOURCES/Text/pi-7.md#^7-66-138]]
 
-Dependent on a state that is accompanied by equanimity and is invisible and without impact, a state that is not accompanied by equanimity and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is accompanied by equanimity and is invisible and without impact, a state that is not accompanied by equanimity and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is accompanied by equanimity and is invisible and without impact, both a state that is not accompanied by equanimity and not one that is visible and with impact, ↩️ and a state that is not accompanied by equanimity and not one that is invisible and with impact, arise through the root condition… six for root.
-Dependent on a state that is not accompanied by equanimity and is invisible and without impact, ↩️ a state that is not one that is not accompanied by equanimity and not one that is visible and with impact arises through the root condition… three for root. ^7-66-138
+Dependent on a state that is accompanied by equanimity and is invisible and without impact, a state that is not accompanied by equanimity and not one that is invisible and without impact arises through the root condition. ↩️ Dependent on a state that is accompanied by equanimity and is invisible and without impact, a state that is not accompanied by equanimity and not one that is visible and with impact arises through the root condition…pe… ↩️ dependent on a state that is accompanied by equanimity and is invisible and without impact, both a state that is not accompanied by equanimity and not one that is visible and with impact, ↩️ and a state that is not accompanied by equanimity and not one that is invisible and with impact, arise through the root condition… six for root. ↩️
+Dependent on a state that is not accompanied by equanimity and is invisible and without impact, a state that is not one that is not accompanied by equanimity and not one that is visible and with impact arises through the root condition… three for root. ^7-66-138
 
 ##### 22-93. Visible-and-with-Impact Triad and Sense-Sphere Pair ^7-5-12-91-0
 
@@ -56259,7 +56259,7 @@ Not through the root condition: three for object. ↩️
 
 ![[1-SOURCES/Text/pi-7.md#^7-67-5]]
 
-A wholesome state associated with pleasant feeling is a root condition for a state that is not wholesome and not associated with pleasant ↩️ feeling…pe….
+A wholesome state associated with pleasant feeling is a root condition ↩️ for a state that is not wholesome and not associated with pleasant feeling…pe….
 Eighteen for object. (The analysis section should be expanded.) ^7-67-5
 
 ##### Unwholesome Item ^7-5-13-3-0
@@ -56365,8 +56365,8 @@ With an indeterminate state with no roots to be abandoned by seeing or by develo
 ![[1-SOURCES/Text/pi-7.md#^7-67-21]]
 
 Dependent on a wholesome state leading to accumulation, a state that is not wholesome and not one leading to accumulation arises through the root condition… six for root. ↩️
-Dependent on a wholesome state leading to dispersal, a state that is not wholesome and not one leading to dispersal arises through the root condition… three for root.
-With an indeterminate state leading neither to accumulation nor to dispersal as condition, ↩️ a state that is not indeterminate and not one leading neither to accumulation nor to dispersal arises through the root condition… five for root. ^7-67-21
+Dependent on a wholesome state leading to dispersal, a state that is not wholesome and not one leading to dispersal arises through the root condition… three for root. ↩️
+With an indeterminate state leading neither to accumulation nor to dispersal as condition, a state that is not indeterminate and not one leading neither to accumulation nor to dispersal arises through the root condition… five for root. ^7-67-21
 
 ##### 1-10. Wholesome Triad and Learner Triad ^7-5-13-13-0
 
@@ -56524,8 +56524,8 @@ Dependent on an unwholesome state with thinking and holding the thought, a state
 ![[1-SOURCES/Text/pi-7.md#^7-67-43]]
 
 Dependent on a wholesome state accompanied by rapture, a state that is not wholesome and not accompanied by rapture arises through the root condition… seven. ↩️
-Dependent on a wholesome state accompanied by happiness, a state that is not wholesome and not accompanied by happiness arises through the root condition… seven.
-Dependent on a wholesome state accompanied by equanimity, ↩️ a state that is not wholesome and not accompanied by equanimity arises through the root condition… seven. (The same as the feeling triad. Abbreviated.) ^7-67-43
+Dependent on a wholesome state accompanied by happiness, a state that is not wholesome and not accompanied by happiness arises through the root condition… seven. ↩️
+Dependent on a wholesome state accompanied by equanimity, a state that is not wholesome and not accompanied by equanimity arises through the root condition… seven. (The same as the feeling triad. Abbreviated.) ^7-67-43
 
 ##### 22-1. Visible-and-with-Impact Triad and Wholesome Triad ^7-5-13-30-0
 
@@ -56572,8 +56572,8 @@ Dependent on a state that is undefiled and not subject to defilement and is invi
 ![[1-SOURCES/Text/pi-7.md#^7-67-49]]
 
 Dependent on a state that has thinking and holding the thought and is invisible and without impact, a state that is not one with thinking and holding the thought and not one that is invisible and without impact arises through the root condition… ↩️ six for root.
-Dependent on a state that is without thinking and with only holding the thought and is invisible and without impact, ↩️ a state that is not one without thinking and with only holding the thought and not one that is invisible and without impact arises through the root condition… six for root.
-Dependent on a state that is without thinking and without holding the thought and is invisible and without impact, ↩️ a state that is not one without thinking and without holding the thought and not one that is visible and with impact arises through the root condition… three for root. ^7-67-49
+Dependent on a state that is without thinking and with only holding the thought and is invisible and without impact, ↩️ a state that is not one without thinking and with only holding the thought and not one that is invisible and without impact arises through the root condition… six for root. ↩️
+Dependent on a state that is without thinking and without holding the thought and is invisible and without impact, a state that is not one without thinking and without holding the thought and not one that is visible and with impact arises through the root condition… three for root. ^7-67-49
 
 ##### 22-21. Visible-and-with-Impact Triad and Internal-Object Triad ^7-5-13-36-0
 
@@ -57199,7 +57199,7 @@ Both a state that is not wholesome and a state that is not unwholesome are a roo
 ![[1-SOURCES/Text/pi-7.md#^7-69-8]]
 
 A state that is not wholesome is an object condition for a wholesome state… three.
-A state that is not unwholesome is an object condition for an unwholesome state… ↩️ three.
+A state that is not unwholesome is an object condition for an unwholesome state… three. ↩️
 A state that is not indeterminate is an object condition for an indeterminate state… three. ↩️
 Both a state that is not wholesome and a state that is not indeterminate are an object condition for a wholesome state. ↩️ Both a state that is not wholesome and a state that is not indeterminate are an object condition for an unwholesome state. ↩️ Both a state that is not wholesome and a state that is not indeterminate are an object condition for an indeterminate state. ↩️ Three.
 Both a state that is not unwholesome and a state that is not indeterminate are an object condition for a wholesome state. ↩️ Both a state that is not unwholesome and a state that is not indeterminate are an object condition for an unwholesome state. ↩️ Both a state that is not unwholesome and a state that is not indeterminate are an object condition for an indeterminate state. Three. ↩️
@@ -57328,7 +57328,7 @@ Dependent on a state not fixed in wrongness, a state fixed in rightness arises t
 
 ![[1-SOURCES/Text/pi-7.md#^7-69-24]]
 
-Dependent on a state that is not one with the path as its object, a state with the path as its root arises through the root condition… ten for root[^d9]. ^7-69-24
+Dependent on a state that is not one with the path as its object, a state with the path as its root arises through the root condition… ten for root[^f8]. ^7-69-24
 
 ##### Arisen Triad ^7-5-15-17-0
 
@@ -57426,8 +57426,8 @@ Dependent on a state that is not unconditioned, a conditioned state arises throu
 ![[1-SOURCES/Text/pi-7.md#^7-70-9]]
 
 Dependent on a state that is not visible, a visible state arises through the root condition. ↩️ Dependent on a state that is not visible, an invisible state arises through the root condition. Dependent on a state that is not visible, ↩️ a visible state and an invisible state arise through the root condition. Three for root.
-A state that is not visible is a root condition for a visible state… three.
-A state that is not visible is an object condition for an invisible state. ↩️ A state that is not invisible is an object condition for an invisible state. ^7-70-9
+A state that is not visible is a root condition for a visible state… three. ↩️
+A state that is not visible is an object condition for an invisible state. A state that is not invisible is an object condition for an invisible state. ^7-70-9
 
 ![[1-SOURCES/Text/pi-7.md#^7-70-10]]
 
@@ -57673,7 +57673,7 @@ Dependent on both a state that is not one with conflict and a state that is not 
 
 ![[1-SOURCES/Text/pi-7.md#^7-70-56]]
 
-Dependent on a state that is not one with conflict, a state without conflict arises not through the root condition. Dependent on a state that is not one without conflict, a state with conflict arises not through ↩️ the root condition (abbreviated).
+Dependent on a state that is not one with conflict, a state without conflict arises not through the root condition. Dependent on a state that is not one without conflict, a state with conflict arises not through the root condition (abbreviated). ↩️
 Two for not-root, three for not-object…pe… three for not-disappearance.
 (The co-arising section…pe… and the association section are the same as the dependence section.) ^7-70-56
 
@@ -57733,13 +57733,13 @@ With a state that is not wholesome and not associated with roots as condition…
 ![[1-SOURCES/Text/pi-7.md#^7-71-6]]
 
 A state that is not wholesome, not a root and not one without roots is an object condition for a wholesome state that is a root and also has roots. ↩️ A state that is not wholesome, not a root and not one without roots is an object condition for a wholesome state that has roots but is not a root. ↩️ A state that is not wholesome, ↩️ not a root and not one without roots is an object condition for both a wholesome state that is a root and also has roots, and a wholesome state that has roots but is not a root. Three.
-A state that is not wholesome, not a non-root and not one without roots is an object condition for a wholesome state that is a root and also has roots… ↩️ three.
+A state that is not wholesome, not a non-root and not one without roots is an object condition for a wholesome state that is a root and also has roots… three. ↩️
 Both a state that is not wholesome, not a root and not one without roots, and a state that is not wholesome, not a non-root and not one without roots, ↩️ are an object condition for a wholesome state that is a root and also has roots… three. (Nine questions in every case.) ^7-71-6
 
 ![[1-SOURCES/Text/pi-7.md#^7-71-7]]
 
 A state that is not unwholesome, not a root and not one without roots is an object condition for an unwholesome state that is a root and also has roots (abbreviated, ↩️ nine questions).
-A state that is not indeterminate, not a root and not one without roots is an object condition for an indeterminate state that is a root and also has roots… ↩️ three. (Nine questions.) ^7-71-7
+A state that is not indeterminate, not a root and not one without roots is an object condition for an indeterminate state that is a root and also has roots… three. ↩️ (Nine questions.) ^7-71-7
 
 ##### 5-1. Root-and-Associated-with-Roots Pair and Wholesome Triad ^7-5-17-3-0
 
@@ -58205,8 +58205,8 @@ Dependent on a state that is not one with roots and not one that is invisible an
 
 Dependent on a non-root state that is not one with roots and not one that is visible and with impact, a state that is not a root and has no roots and is visible and with impact arises through the root condition. ↩️ One for root.
 Dependent on a non-root state that is not one without roots and not one that is visible and with impact, a state that is not a root and has no roots and is visible and with impact arises through the root condition. ↩️ One. Three, with the combined one.
-Dependent on a non-root state that is not one with roots and not one that is invisible and with impact… only three.
-Dependent on a non-root state that is not one with roots and not one that is invisible and without impact, ↩️ a state that is not a root and has no roots and is invisible and without impact arises through the root condition. One for root. ^7-71-87
+Dependent on a non-root state that is not one with roots and not one that is invisible and with impact… only three. ↩️
+Dependent on a non-root state that is not one with roots and not one that is invisible and without impact, a state that is not a root and has no roots and is invisible and without impact arises through the root condition. One for root. ^7-71-87
 
 ##### 7-8-22. With-Conditions Pair and the Rest, with Visible-and-with-Impact Triad ^7-5-17-39-0
 
@@ -58248,8 +58248,8 @@ Dependent on a state that is not immaterial and not one that is invisible and wi
 ![[1-SOURCES/Text/pi-7.md#^7-71-92]]
 
 Dependent on a state that is not mundane and not one that is visible and with impact, a mundane state that is visible and with impact arises through the root condition. One. ↩️
-Dependent on a state that is not supramundane and not one that is visible and with impact, a mundane state that is visible and with impact arises through the root condition. One.
-(Three questions should be counted, ↩️ with the combined one.)
+Dependent on a state that is not supramundane and not one that is visible and with impact, a mundane state that is visible and with impact arises through the root condition. One. ↩️
+(Three questions should be counted, with the combined one.)
 Dependent on a state that is not mundane and not one that is invisible and with impact, a mundane state that is invisible and with impact… (only three questions should be worked out). ↩️
 Dependent on a state that is not supramundane and not one that is invisible and without impact, a mundane state that is invisible and without impact arises through the root condition. One for root. ^7-71-92
 
@@ -58286,8 +58286,8 @@ Dependent on a state that is not free of taints and not one that is invisible an
 
 Dependent on a state that is not associated with taints and not one that is visible and with impact, a state that is dissociated from taints and is visible and with impact arises through the root condition. ↩️ One.
 Dependent on a state that is not dissociated from taints and not one that is visible and with impact, a state that is dissociated from taints and is visible and with impact arises through the root condition. ↩️ One. Three, with the combined one.
-(In the series based on a state that is not associated with taints and not one that is invisible and with impact, only three.)
-Dependent on a state that is not associated with taints and not one that is invisible and without impact, ↩️ a state that is dissociated from taints and is invisible and without impact arises through the root condition. One for root. ^7-71-96
+(In the series based on a state that is not associated with taints and not one that is invisible and with impact, only three.) ↩️
+Dependent on a state that is not associated with taints and not one that is invisible and without impact, a state that is dissociated from taints and is invisible and without impact arises through the root condition. One for root. ^7-71-96
 
 ##### 17-22. Taint-and-Subject-to-Taints Pair and the Rest, with Visible-and-with-Impact Triad ^7-5-17-48-0
 
@@ -58340,13 +58340,13 @@ Dependent on a state that is not a misapprehension and not one that is visible a
 
 Dependent on a state that is not one with an object and not one that is visible and with impact, a state that is without an object and is visible and with impact arises through the root condition. One. ↩️
 Dependent on a state that is not one without an object and not one that is visible and with impact, a state that is without an object and is visible and with impact arises through the root condition. ↩️ One. Three, with the combined one.
-(Only three for a state that is invisible and with impact.)
-Dependent on a state that is not one with an object and not one that is invisible and without impact, ↩️ a state that is without an object and is invisible and without impact arises through the root condition. One for root. ^7-71-105
+(Only three for a state that is invisible and with impact.) ↩️
+Dependent on a state that is not one with an object and not one that is invisible and without impact, a state that is without an object and is invisible and without impact arises through the root condition. One for root. ^7-71-105
 
 ![[1-SOURCES/Text/pi-7.md#^7-71-106]]
 
-Dependent on a state that is not mind and not one that is visible and with impact, a state that is not mind and is visible and with impact arises through the root condition. One.
-Dependent on a state that is not one that is not mind and not one that is visible and with impact, ↩️ a state that is not mind and is visible and with impact arises through the root condition. One. Three, with the combined one. ^7-71-106
+Dependent on a state that is not mind and not one that is visible and with impact, a state that is not mind and is visible and with impact arises through the root condition. One. ↩️
+Dependent on a state that is not one that is not mind and not one that is visible and with impact, a state that is not mind and is visible and with impact arises through the root condition. One. Three, with the combined one. ^7-71-106
 
 ![[1-SOURCES/Text/pi-7.md#^7-71-107]]
 
@@ -58386,8 +58386,8 @@ Dependent on a state that is not at once joined with, arising from and accompany
 
 ![[1-SOURCES/Text/pi-7.md#^7-71-116]]
 
-Dependent on a state that is not internal and not one that is visible and with impact, an external state that is visible and with impact arises through the root condition. One.
-Dependent on a state that is not external and not one that is visible and with impact, ↩️ an external state that is visible and with impact arises through the root condition. One. Three, with the combined one. ^7-71-116
+Dependent on a state that is not internal and not one that is visible and with impact, an external state that is visible and with impact arises through the root condition. One. ↩️
+Dependent on a state that is not external and not one that is visible and with impact, an external state that is visible and with impact arises through the root condition. One. Three, with the combined one. ^7-71-116
 
 ![[1-SOURCES/Text/pi-7.md#^7-71-117]]
 
@@ -58565,8 +58565,8 @@ Dependent on a non-root state that is not wholesome and not one with roots, an i
 ![[1-SOURCES/Text/pi-7.md#^7-72-9]]
 
 Dependent on a non-root state that is not wholesome and not one without roots, an unwholesome state that is not a root and has no roots arises through the root condition. ↩️ (1)
-Dependent on a non-root state that is not unwholesome and not one without roots, an indeterminate state that is not a root and has no roots arises through the root condition. (1)
-Dependent on a non-root state that is not indeterminate and not one without roots, ↩️ an indeterminate state that is not a root and has no roots arises through the root condition. (1) (Three questions, with the combined one.)… Six for root. ^7-72-9
+Dependent on a non-root state that is not unwholesome and not one without roots, an indeterminate state that is not a root and has no roots arises through the root condition. (1) ↩️
+Dependent on a non-root state that is not indeterminate and not one without roots, an indeterminate state that is not a root and has no roots arises through the root condition. (1) (Three questions, with the combined one.)… Six for root. ^7-72-9
 
 ##### 1-7-13. Wholesome Triad and Lesser Intermediate Pairs ^7-5-18-5-0
 
@@ -58736,8 +58736,8 @@ Dependent on a state that is not a non-root and not associated with neither-pain
 
 Dependent on a non-root state that is not a result, a root state that is a result arises through the root condition. ↩️ Dependent on a non-root state that is not a result, a root state that produces results arises through the root condition. ↩️ Dependent on a non-root state that is not a result, a root state that neither is a result nor produces results arises through the root condition. ↩️ Three.
 Dependent on a non-root state that does not produce results, a root state that is a result arises through the root condition. ↩️ Dependent on a non-root state that does not produce results, a root state that neither is a result nor produces results arises through the root condition. Two. ↩️
-Dependent on a non-root state that is not one that neither is a result nor produces results, a root state that is a result arises through the root condition. ↩️ Dependent on a non-root state that is not one that neither is a result nor produces results, a root state that produces results arises through the root condition. Two.
-Dependent on both a non-root state that is not a result, ↩️ and a non-root state that is not one that neither is a result nor produces results, a root state that produces results arises through the root condition. One. ↩️
+Dependent on a non-root state that is not one that neither is a result nor produces results, a root state that is a result arises through the root condition. ↩️ Dependent on a non-root state that is not one that neither is a result nor produces results, a root state that produces results arises through the root condition. Two. ↩️
+Dependent on both a non-root state that is not a result, and a non-root state that is not one that neither is a result nor produces results, a root state that produces results arises through the root condition. One. ↩️
 Dependent on both a non-root state that does not produce results, and a non-root state that is not one that neither is a result nor produces results, ↩️ a root state that is a result arises through the root condition. One.
 Dependent on both a non-root state that is not a result, and a non-root state that does not produce results, a root state that is a result arises through the root condition. ↩️ Dependent on both a non-root state that is not a result, and a non-root state that does not produce results, a root state that neither is a result nor produces results arises through the root condition. ↩️ Two. (Abbreviated.) Eleven for root. ↩️
 Dependent on a state that is not a result and not a non-root, a non-root state that produces results arises through the root condition… eighteen for root. (Abbreviated.) ^7-72-38
@@ -59257,8 +59257,8 @@ Dependent on a state that is not wholesome and not one with no roots to be aband
 ![[1-SOURCES/Text/pi-7.md#^7-73-13]]
 
 With a state that is not wholesome and not one leading to accumulation as condition, a wholesome state leading to accumulation arises through the root condition… six for root. ↩️
-With a state that is not wholesome and not one leading to dispersal as condition, a wholesome state leading to dispersal arises through the root condition… three for root.
-Dependent on a state that is not wholesome and not one leading neither to accumulation nor to dispersal, ↩️ an indeterminate state leading neither to accumulation nor to dispersal arises through the root condition… five for root. ^7-73-13
+With a state that is not wholesome and not one leading to dispersal as condition, a wholesome state leading to dispersal arises through the root condition… three for root. ↩️
+Dependent on a state that is not wholesome and not one leading neither to accumulation nor to dispersal, an indeterminate state leading neither to accumulation nor to dispersal arises through the root condition… five for root. ^7-73-13
 
 ##### 1-10. Wholesome Triad and Learner Triad ^7-5-19-10-0
 
@@ -59455,8 +59455,8 @@ Dependent on a state that is not indeterminate and not limited, a limited indete
 ![[1-SOURCES/Text/pi-7.md#^7-73-40]]
 
 With a state that is not wholesome and not one with a limited object, as condition, a wholesome state with a limited object arises through the root condition… twenty-one for root. ↩️
-With a state that is not unwholesome and not one with a limited object, as condition, an unwholesome state with a limited object arises through the root condition… fourteen for root.
-A state that is not indeterminate and not one with a limited object is an object condition for an indeterminate state with a limited object. ↩️ (Abbreviated.)… Twenty-one for object. ^7-73-40
+With a state that is not unwholesome and not one with a limited object, as condition, an unwholesome state with a limited object arises through the root condition… fourteen for root. ↩️
+A state that is not indeterminate and not one with a limited object is an object condition for an indeterminate state with a limited object. (Abbreviated.)… Twenty-one for object. ^7-73-40
 
 ##### 14-1. Inferior Triad and Wholesome Triad ^7-5-19-32-0
 
@@ -59556,16 +59556,16 @@ With a state that is not one that is undefiled and not subject to defilement and
 ![[1-SOURCES/Text/pi-7.md#^7-73-53]]
 
 Dependent on a state that is not one with thinking and holding the thought and not one that is visible and with impact, ↩️ a state that has thinking and holding the thought and is invisible and without impact arises through the root condition… three for root.
-Dependent on a state that is not one without thinking and with only holding the thought and not one that is visible and with impact, a state that is without thinking and with only holding the thought and is invisible and without impact arises through the root condition… ↩️ three for root.
-Dependent on a state that is not one without thinking and without holding the thought and not one that is visible and with impact, ↩️ a state that is without thinking and without holding the thought and is visible and with impact arises through the root condition… twenty-one for root. ^7-73-53
+Dependent on a state that is not one without thinking and with only holding the thought and not one that is visible and with impact, ↩️ a state that is without thinking and with only holding the thought and is invisible and without impact arises through the root condition… three for root. ↩️
+Dependent on a state that is not one without thinking and without holding the thought and not one that is visible and with impact, a state that is without thinking and without holding the thought and is visible and with impact arises through the root condition… twenty-one for root. ^7-73-53
 
 ##### 22-7. Visible-and-with-Impact Triad and Rapture Triad ^7-5-19-45-0
 
 ![[1-SOURCES/Text/pi-7.md#^7-73-54]]
 
 Dependent on a state that is not accompanied by rapture and not one that is visible and with impact, a state that is accompanied by rapture and is invisible and without impact arises through the root condition… ↩️ three for root.
-Dependent on a state that is not accompanied by happiness and not one that is visible and with impact, a state that is accompanied by happiness and is invisible and without impact arises through the root condition… ↩️ three for root.
-Dependent on a state that is not accompanied by equanimity and not one that is visible and with impact, ↩️ a state that is accompanied by equanimity and is invisible and without impact arises through the root condition… three for root. ^7-73-54
+Dependent on a state that is not accompanied by happiness and not one that is visible and with impact, ↩️ a state that is accompanied by happiness and is invisible and without impact arises through the root condition… three for root. ↩️
+Dependent on a state that is not accompanied by equanimity and not one that is visible and with impact, a state that is accompanied by equanimity and is invisible and without impact arises through the root condition… three for root. ^7-73-54
 
 ##### 22-8. Visible-and-with-Impact Triad and Abandoned-by-Seeing Triad ^7-5-19-46-0
 
@@ -59612,8 +59612,8 @@ With a state that is not measureless and not one that is visible and with impact
 ![[1-SOURCES/Text/pi-7.md#^7-73-60]]
 
 Dependent on a state that is not one with a limited object and not one that is visible and with impact, a state that has a limited object and is invisible and without impact arises through the root condition… ↩️ three for root.
-With a state that is not one with an exalted object and not one that is visible and with impact, as condition, a state that has an exalted object and is invisible and without impact arises through the root condition… ↩️ three for root.
-With a state that is not one with a measureless object and not one that is visible and with impact, ↩️ as condition, a state that has a measureless object and is invisible and without impact arises through the root condition… three for root. ^7-73-60
+With a state that is not one with an exalted object and not one that is visible and with impact, as condition, ↩️ a state that has an exalted object and is invisible and without impact arises through the root condition… three for root. ↩️
+With a state that is not one with a measureless object and not one that is visible and with impact, as condition, a state that has a measureless object and is invisible and without impact arises through the root condition… three for root. ^7-73-60
 
 ##### 22-14. Visible-and-with-Impact Triad and Inferior Triad ^7-5-19-52-0
 
@@ -59679,8 +59679,8 @@ The conditional relations of the triads and triads in the negative-positive meth
 
 ![[1-SOURCES/Text/pi-7.md#^7-74-1]]
 
-Dependent on a non-root state that is not one with roots, a root state with roots arises through the root condition. ↩️ Dependent on a non-root state that is not one with roots, a state that is not a root but has roots arises through the root condition. ↩️ Dependent on a non-root state that is not one with roots, both a root state with roots and a state that is not a root but has roots arise through the root condition. Three.
-Dependent on a state that is not a non-root and not one with roots, ↩️ a state that is not a root but has roots arises through the root condition. One.
+Dependent on a non-root state that is not one with roots, a root state with roots arises through the root condition. ↩️ Dependent on a non-root state that is not one with roots, a state that is not a root but has roots arises through the root condition. ↩️ Dependent on a non-root state that is not one with roots, both a root state with roots and a state that is not a root but has roots arise through the root condition. Three. ↩️
+Dependent on a state that is not a non-root and not one with roots, a state that is not a root but has roots arises through the root condition. One.
 Four for root, four for object…pe… four for non-disappearance. ^7-74-1
 
 ![[1-SOURCES/Text/pi-7.md#^7-74-2]]
@@ -60131,8 +60131,8 @@ Dependent on a state that is not one with conflict and not one joined with mind,
 
 ![[1-SOURCES/Text/pi-7.md#^7-74-86]]
 
-Dependent on a state that is not one with conflict and not to be abandoned by seeing, a state with conflict that is to be abandoned by seeing arises through the root condition. One for root.
-Dependent on a state that is not one without conflict and not one that is not to be abandoned by seeing, ↩️ a state without conflict that is not to be abandoned by seeing arises through the root condition. One for root. (Abbreviated.) ^7-74-86
+Dependent on a state that is not one with conflict and not to be abandoned by seeing, a state with conflict that is to be abandoned by seeing arises through the root condition. One for root. ↩️
+Dependent on a state that is not one without conflict and not one that is not to be abandoned by seeing, a state without conflict that is not to be abandoned by seeing arises through the root condition. One for root. (Abbreviated.) ^7-74-86
 
 ![[1-SOURCES/Text/pi-7.md#^7-74-87]]
 
@@ -60184,15 +60184,17 @@ The conditional relations in the negative-positive method are complete.
 The Book of Conditional Relations is complete. ^7-74-92
 
 [^f1]: "States" here translates the Pāli word *dhamma*.
-[^f2]: Editor's note in the Pāli: from here up to the internal-object triad, the unwholesome and indeterminate items are not seen in any of the books; should they not be here too, as in the feeling triad and the visible-and-with-impact triad?
-[^f3]: Editor's note in the Pāli: this count should be examined; there is no such thing as a state that is not mundane and not supramundane.
+[^f2]: To be checked in the other triads.
+[^f3]: And so too in three places below.
+[^f4]: From here up to the internal-object triad, the unwholesome and indeterminate items are not seen in any of the books; should they not be here too, as in the feeling triad and the visible-and-with-impact triad?
+[^f5]: This count should be examined; there is no such thing as a state that is not mundane and not supramundane.
+[^f6]: Eight for root?
+[^f7]: Eight for root?
+[^f8]: Eight for root?
 
 [^d1]: chatters idly ༼Sri Lankan edition | Thai edition༽ speaks harshly, chatters idly
 [^d2]: should be counted ༼Thai edition༽ should be taken
 [^d3]: Wholesome and unwholesome action is a strong-support condition for a result ༼Thai edition༽ What is wholesome and unwholesome is a strong-support condition for the result of action
 [^d4]: that same jhāna ༼editor's suggestion༽ the first jhāna
-[^d5]: that same base ༼editor's suggestion༽ the base of neither perception nor non-perception (to be checked in the other triads)
-[^d6]: The base of infinite space ༼Thai edition༽ The functional state of the base of infinite space (and so too in three places below)
-[^d7]: eighteen for root ༼editor's suggestion༽ eight for root
-[^d8]: thirteen for root ༼editor's suggestion༽ eight for root
-[^d9]: ten for root ༼editor's suggestion༽ eight for root
+[^d5]: that same base ༼editor's suggestion༽ the base of neither perception nor non-perception
+[^d6]: The base of infinite space ༼Thai edition༽ The functional state of the base of infinite space

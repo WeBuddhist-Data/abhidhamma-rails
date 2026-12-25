@@ -759,7 +759,7 @@ appahīnā: {a defilement already given up: abandoned}
 pahīnavāre: {a defilement already given up: abandoned}
 appahīnoti: {a defilement already given up: abandoned}
 appahīnāti: {a defilement already given up: abandoned}
-bhaṅgā: {tendencies that have broken up: dissolved}
+bhaṅgā: {tendencies to be sorted into those that lie latent and those that do not: to be divided}
 arūpadhātuṃ: {the immaterial sphere as a place of tendencies: immaterial element}
 upapajjantassa: {entering a new existence (verb or participle): reborn}
 kāmadhātuṃ: {the sensual sphere as a place of tendencies: sense-pleasure element}
