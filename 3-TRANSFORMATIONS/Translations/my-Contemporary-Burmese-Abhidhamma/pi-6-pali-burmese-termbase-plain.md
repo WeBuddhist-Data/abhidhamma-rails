@@ -22,7 +22,7 @@ akusalā dhammā: {unwholesome phenomena (nominative pl.): အကုသိုလ
 aññamaññamūlakā: {each stemming from the other as a root: အချင်းချင်း အမြစ်ကို အခြေခံသော}
 abyākatā dhammā: {phenomena neither wholesome nor unwholesome (nominative pl.): အဗျာကတ တရား}
 kusalamūlamūlakā: {based on the root of a root that is skilful (nominative pl.): ကုသိုလ်၏ အမြစ်၏ အမြစ်ကို အခြေခံသော}
-nāmā: {mentality, the mental side, in the root chapter (nominative pl.): စိတ်ပိုင်း}
+nāmā: {mentality, the mental side, in the root chapter (nominative pl.): နာမ်}
 ekamūlamūlakā: {based on one root of a root in common (nominative pl.): တူညီသော အမြစ်၏ အမြစ်ကို အခြေခံသော}
 hetuvārādi: {a named division of a chapter: အကြောင်းအလိုက် ဖော်ပြချက် စသည်}
 niddeso: {detailed exposition, section heading (nominative): အကျယ် ဖော်ပြချက်}
@@ -136,7 +136,7 @@ abyākatamūlamūlakāti: {based on the root of a root that is neither skilful n
 abyākatamūlamūlakaṃ: {based on the root of a root that is neither skilful nor unskilful (neuter sg.): အဗျာကတ အမြစ်၏ အမြစ်ကို အခြေခံသော}
 nāmamūlāti: {a root belonging to the mental side: နာမ်၏ အမြစ်}
 nāmamūlāni: {a root belonging to the mental side: နာမ်၏ အမြစ်}
-nāmāti: {states on the mental side of existence: စိတ်ပိုင်း}
+nāmāti: {states on the mental side of existence: နာမ်}
 nāmasamuṭṭhānaṃ: {material form that arises from a stated state: နာမ်မှ ဖြစ်ပေါ်လာသော}
 nāmaṃ: {mentality, the mental side, the four immaterial aggregates and the unconditioned (nominative sg.): နာမ်}
 nāmañca: {mentality, the mental side of name-and-form (nominative sg.): နာမ်}
@@ -159,8 +159,8 @@ niddesavāro: {the detailed part of a section: အကျယ် ဖော်ပ�
 sammāsambuddhassa: {of the perfectly self-awakened Buddha (genitive sg.): အမှန်ကို ကိုယ်တိုင် အပြည့်အဝ သိမြင်တော်မူသော ဘုရားရှင်}
 nāmasambhavā: {the fourth of ten synonyms for a root: နာမ်၏ ဖြစ်တည်ရာ}
 namo: {homage, reverence (nominative sg.): ရှိခိုးသည်}
-nāmāhārā: {the seventh of ten synonyms for a root: စိတ်ပိုင်း၏ အာဟာရ}
-nāmārammaṇā: {the eighth of ten synonyms for a root: စိတ်ပိုင်း၏ အာရုံ}
+nāmāhārā: {the seventh of ten synonyms for a root: နာမ်၏ အာဟာရ}
+nāmārammaṇā: {the eighth of ten synonyms for a root: နာမ်၏ အာရုံ}
 nāmasamudayā: {the tenth of ten synonyms for a root: နာမ်၏ ဖြစ်ပေါ်ခြင်း}
 mūlayamakapāḷi: {title of the chapter on roots: အမြစ်များကို အတွဲလိုက် မေးဖြေခြင်း}
 nāmasamuṭṭhānā: {the sixth of ten synonyms for a root: နာမ်၏ ဖြစ်ပေါ်လာရာ}
@@ -272,7 +272,7 @@ nirujjhissati: {coming to an end (verb, present or future): ချုပ်င�
 nirujjhissatīti: {coming to an end (verb, present or future): ချုပ်ငြိမ်းလိမ့်မည်}
 yattha: {where, in which places (relative adverb): အကြင်နေရာ}
 yatthakaṃ: {a named division of a chapter: အကြင်နေရာ၌ အပိုင်း}
-vadanākkhandho: {the feeling group among the five: ခံစားမှု ခန္ဓာ}
+vadanākkhandho: {the feeling group among the five: ဝေဒနာက္ခန္ဓာ}
 uppādavāre: {the process or section of coming into being: ဖြစ်ပေါ်ခြင်းအလိုက် ဖော်ပြချက်}
 vedanākkhandhaṃ: {the aggregate of feeling (accusative sg.): ဝေဒနာက္ခန္ဓာ}
 rūpakkhandhaṃ: {the physical group among the five: ရူပက္ခန္ဓာ}
@@ -372,7 +372,7 @@ rasañca: {flavour, or figuratively the flavour of meaning: အရသာ}
 manāyatanañca: {sense base of thought: မနာယတန}
 avaseso: {the remaining, the rest (masculine sg.): ကြွင်းကျန်သော}
 āyatanañceva: {the twelve sense bases as a category: အာယတန}
-sotāyananti: {sense base of hearing: နား အာရုံခံ နယ်ပယ်}
+sotāyananti: {sense base of hearing: သောတာယတန}
 āyatananti: {the twelve sense bases as a category: အာယတန}
 cakkhuṃ: {the eye, the seeing organ (accusative sg.): မျက်စိ}
 manaṃ: {the mind (accusative): မနော}
@@ -660,14 +660,14 @@ saṅkhārayamakepi: {in the chapter of pairs on the formations too (locative, w
 pariññāvāraṃ: {the section on knowing thoroughly: ပိုင်းခြား သိခြင်းအလိုက် ဖော်ပြချက်}
 vacīsaṅkhāraṃ: {the verbal formation, applied and sustained thinking of the chapter on formations (accusative sg.): နှုတ်၏ သင်္ခါရ}
 anusayayamakaṃ: {title of the chapter of pairs on the tendencies: အနုသယများကို အတွဲလိုက် မေးဖြေခြင်း}
-bhavarāgānusayo: {latent lust for becoming (nominative): ဘဝရာဂ ကိန်းအောင်းခြင်း}
-kāmarāgānusayo: {latent disposition to sensual lust (nominative sg.): ကာမရာဂ ကိန်းအောင်းခြင်း}
-sattānusayā: {the seven dormant defilements as a category: ကိန်းအောင်းခြင်း ခုနစ်ပါး}
-paṭighānusayo: {the underlying tendency to aversion (nominative sg.): ပဋိဃ ကိန်းအောင်းခြင်း}
-mānānusayo: {latent disposition to conceit (nominative sg.): မာန ကိန်းအောင်းခြင်း}
-diṭṭhānusayo: {latent disposition to views (nominative sg.): ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
-vicikicchānusayo: {latent disposition to doubt (nominative sg.): ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
-avijjānusayo: {latent disposition to ignorance (nominative sg.): အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
+bhavarāgānusayo: {latent lust for becoming (nominative): ဘဝရာဂ အနုသယ}
+kāmarāgānusayo: {latent disposition to sensual lust (nominative sg.): ကာမရာဂ အနုသယ}
+sattānusayā: {the seven dormant defilements as a category: အနုသယ ခုနစ်ပါး}
+paṭighānusayo: {the underlying tendency to aversion (nominative sg.): ပဋိဃ အနုသယ}
+mānānusayo: {latent disposition to conceit (nominative sg.): မာန အနုသယ}
+diṭṭhānusayo: {latent disposition to views (nominative sg.): ဒိဋ္ဌိ အနုသယ}
+vicikicchānusayo: {latent disposition to doubt (nominative sg.): ဝိစိကိစ္ဆာ အနုသယ}
+avijjānusayo: {latent disposition to ignorance (nominative sg.): အဝိဇ္ဇာ အနုသယ}
 uppattiṭṭhānavāro: {heading: the section on the place of arising: ဖြစ်ပေါ်ရာ နေရာအလိုက် ဖော်ပြချက်}
 rūpadhātuyā: {in the fine-material realm (locative): သိမ်မွေ့သော ရုပ်ဘုံ}
 arūpadhātuyā: {in the immaterial realm (locative): အရူပဓာတ်}
@@ -685,8 +685,8 @@ anusayavāra: {heading: the section on the tendencies (stem): အနုသယအ
 paṭilomapuggalo: {subheading: reverse (negated) questions about persons: ပုဂ္ဂိုလ်အလိုက် အငြင်းပြ ပုံစံ}
 paṭilomaokāso: {subheading: reverse (negated) questions about places: နေရာအလိုက် အငြင်းပြ ပုံစံ}
 paṭilomapuggalokāsā: {questions about both an individual and a plane: ပုဂ္ဂိုလ်နှင့် နေရာအလိုက် အငြင်းပြ ပုံစံ}
-sānusayavāro: {heading: the section on those who have a tendency: ကိန်းအောင်းခြင်း ရှိသူအလိုက် ဖော်ပြချက်}
-sānusayavāra: {heading: the section on those who have a tendency (stem): ကိန်းအောင်းခြင်း ရှိသူအလိုက် ဖော်ပြချက်}
+sānusayavāro: {heading: the section on those who have a tendency: အနုသယ ရှိသူအလိုက် ဖော်ပြချက်}
+sānusayavāra: {heading: the section on those who have a tendency (stem): အနုသယ ရှိသူအလိုက် ဖော်ပြချက်}
 pajahanavāro: {the section about giving up: ပယ်ခြင်းအလိုက် ဖော်ပြချက်}
 pajahanavāra: {the section about giving up: ပယ်ခြင်းအလိုက် ဖော်ပြချက်}
 anusenti: {remaining dormant in the mind (verb): ကိန်းအောင်းသည်}
@@ -698,7 +698,7 @@ uppajjanavāro: {a named division of a chapter: ဖြစ်ပေါ်ခြ�
 dhātupucchāvāro: {heading: the section of questions on the spheres: ဘုံများအကြောင်း အမေး ဖော်ပြချက်}
 dhātuvisajjanāvāro: {heading: the section of answers on the planes: ဘုံများအကြောင်း အဖြေ ဖော်ပြချက်}
 tīsu vedanāsu: {two or three of the tones of feeling as a place: ဝေဒနာ သုံးပါး}
-kāmārāgānusayo: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
+kāmārāgānusayo: {dormant sense longing: ကာမရာဂ အနုသယ}
 puggalassa: {of the individual (genitive): ပုဂ္ဂိုလ်}
 anusayavāre: {in the section on the tendencies (locative): အနုသယအလိုက် ဖော်ပြချက်}
 nānuseti: {does not lie dormant (negated, 3rd sg. present): မကိန်းအောင်း}
@@ -706,37 +706,37 @@ nānusetīti: {does not lie dormant (negated, present, quoted with iti): မက�
 nānusenti: {do not lie dormant (negated, 3rd pl. present): မကိန်းအောင်း}
 nānusentīti: {do not lie dormant (negated, 3rd pl. present, quoted with iti): မကိန်းအောင်း}
 paṭilomaṃ: {the part of a section with negated questions: အငြင်းပြ ပုံစံ}
-bhavarāgānusayena: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
+bhavarāgānusayena: {dormant longing for continued being: ဘဝရာဂ အနုသယ}
 anāgāmī: {one who does not come back (nominative sg.): အနာဂါမ်}
 puthujjano: {a worldling, an unawakened individual (nominative sg.): ပုထုဇဉ်}
-paṭighānusayena: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
-mānānusayena: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-vicikicchānusayena: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
-avijjānusayena: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
-kāmarāgānusayena: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-diṭṭhānusayena: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
-sānusayo: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
-sānusayoti: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
-sānusayā: {being subject to a stated tendency: ကိန်းအောင်းခြင်း ရှိသူ}
+paṭighānusayena: {dormant ill will: ပဋိဃ အနုသယ}
+mānānusayena: {dormant pride: မာန အနုသယ}
+vicikicchānusayena: {dormant uncertainty: ဝိစိကိစ္ဆာ အနုသယ}
+avijjānusayena: {dormant not-knowing: အဝိဇ္ဇာ အနုသယ}
+kāmarāgānusayena: {dormant sense longing: ကာမရာဂ အနုသယ}
+diṭṭhānusayena: {dormant distorted views: ဒိဋ္ဌိ အနုသယ}
+sānusayo: {being subject to a stated tendency: အနုသယ ရှိသူ}
+sānusayoti: {being subject to a stated tendency: အနုသယ ရှိသူ}
+sānusayā: {being subject to a stated tendency: အနုသယ ရှိသူ}
 puggalo: {an individual, person (nominative sg.): ပုဂ္ဂိုလ်}
-sānusayavāre: {in the section on those who have a tendency (locative): ကိန်းအောင်းခြင်း ရှိသူအလိုက် ဖော်ပြချက်}
+sānusayavāre: {in the section on those who have a tendency (locative): အနုသယ ရှိသူအလိုက် ဖော်ပြချက်}
 niranusayo: {being without a stated tendency: အနုသယ မရှိသူ}
 niranusayoti: {being without a stated tendency: အနုသယ မရှိသူ}
 niranusayā: {being without a stated tendency: အနုသယ မရှိသူ}
-bhavarāgānusayaṃ: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
-paṭighānusayaṃ: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
-mānānusayaṃ: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-vicikicchānusayaṃ: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
-avijjānusayaṃ: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
-kāmarāgānusayaṃ: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-diṭṭhānusayaṃ: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
-kāmarāgānusayañca: {dormant sense longing: ကာမရာဂ ကိန်းအောင်းခြင်း}
-paṭighānusayañca: {dormant ill will: ပဋိဃ ကိန်းအောင်းခြင်း}
-mānānusayañca: {dormant pride: မာန ကိန်းအောင်းခြင်း}
-diṭṭhānusayañca: {dormant distorted views: ဒိဋ္ဌိ ကိန်းအောင်းခြင်း}
-vicikicchānusayañca: {dormant uncertainty: ဝိစိကိစ္ဆာ ကိန်းအောင်းခြင်း}
-bhavarāgānusayañca: {dormant longing for continued being: ဘဝရာဂ ကိန်းအောင်းခြင်း}
-avijjānusayañca: {dormant not-knowing: အဝိဇ္ဇာ ကိန်းအောင်းခြင်း}
+bhavarāgānusayaṃ: {dormant longing for continued being: ဘဝရာဂ အနုသယ}
+paṭighānusayaṃ: {dormant ill will: ပဋိဃ အနုသယ}
+mānānusayaṃ: {dormant pride: မာန အနုသယ}
+vicikicchānusayaṃ: {dormant uncertainty: ဝိစိကိစ္ဆာ အနုသယ}
+avijjānusayaṃ: {dormant not-knowing: အဝိဇ္ဇာ အနုသယ}
+kāmarāgānusayaṃ: {dormant sense longing: ကာမရာဂ အနုသယ}
+diṭṭhānusayaṃ: {dormant distorted views: ဒိဋ္ဌိ အနုသယ}
+kāmarāgānusayañca: {dormant sense longing: ကာမရာဂ အနုသယ}
+paṭighānusayañca: {dormant ill will: ပဋိဃ အနုသယ}
+mānānusayañca: {dormant pride: မာန အနုသယ}
+diṭṭhānusayañca: {dormant distorted views: ဒိဋ္ဌိ အနုသယ}
+vicikicchānusayañca: {dormant uncertainty: ဝိစိကိစ္ဆာ အနုသယ}
+bhavarāgānusayañca: {dormant longing for continued being: ဘဝရာဂ အနုသယ}
+avijjānusayañca: {dormant not-knowing: အဝိဇ္ဇာ အနုသယ}
 aṭṭhamako: {the person on the first path to awakening: အဋ္ဌမ}
 pajahanavāre: {the section about giving up: ပယ်ခြင်းအလိုက် ဖော်ပြချက်}
 nappajahati: {does not give up (negated, 3rd sg. present): မပယ်}
@@ -759,7 +759,7 @@ appahīnā: {not yet given up, of tendencies (participle, pl.): မပယ်ရ�
 pahīnavāre: {in the section on what has been given up (locative): ပယ်ပြီး ဖြစ်ခြင်းအလိုက် ဖော်ပြချက်}
 appahīnoti: {not yet given up, of a tendency, quoted with iti: မပယ်ရသေးသော}
 appahīnāti: {not yet given up, of tendencies, quoted with iti: မပယ်ရသေးသော}
-bhaṅgā: {tendencies that have broken up: ပြိုပျက်သော}
+bhaṅgā: {tendencies to be sorted into those that lie latent and those that do not (gerundive sense): ခွဲခြားရမည့်}
 arūpadhātuṃ: {the immaterial element or plane (accusative, also heading): အရူပဓာတ်}
 upapajjantassa: {entering a new existence (verb or participle): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
 kāmadhātuṃ: {the sensual element or plane (accusative): ကာမဓာတ်}
@@ -770,9 +770,9 @@ arūpadhātumūlakaṃ: {based on the immaterial plane, a cycle tag (neuter sg.)
 nakāmadhātumūlakaṃ: {based on what is not the sense-sphere plane, a cycle tag (neuter sg.): ကာမဓာတ် မဟုတ်သော ဘုံကို အခြေခံသော}
 narūpadhātumūlakaṃ: {based on what is not the fine-material plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံ မဟုတ်သော ဘုံကို အခြေခံသော}
 naarūpadhātumūlakaṃ: {based on what is not the immaterial plane, a cycle tag (neuter sg.): အရူပဓာတ် မဟုတ်သော ဘုံကို အခြေခံသော}
-nakāmanaarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the immaterial plane, a cycle tag (neuter sg.): ကာမဘုံလည်း မဟုတ် အရူပဓာတ်လည်း မဟုတ်သော ဘုံကို အခြေခံသော}
+nakāmanaarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the immaterial plane, a cycle tag (neuter sg.): ကာမဓာတ်လည်း မဟုတ် အရူပဓာတ်လည်း မဟုတ်သော ဘုံကို အခြေခံသော}
 narūpanaarūpadhātumūlakaṃ: {based on what is neither the fine-material nor the immaterial plane, a cycle tag (neuter sg.): သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ် အရူပဓာတ်လည်း မဟုတ်သော ဘုံကို အခြေခံသော}
-nakāmanarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the fine-material plane, a cycle tag (neuter sg.): ကာမဘုံလည်း မဟုတ် သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ်သော ဘုံကို အခြေခံသော}
+nakāmanarūpadhātumūlakaṃ: {based on what is neither the sense-sphere nor the fine-material plane, a cycle tag (neuter sg.): ကာမဓာတ်လည်း မဟုတ် သိမ်မွေ့သော ရုပ်ဘုံလည်း မဟုတ်သော ဘုံကို အခြေခံသော}
 upapatti: {rebirth, being reborn (compound member): ပြန်လည် ဖြစ်ပေါ်ခြင်း}
 upapajjamāno: {entering a new existence (verb or participle): ပြန်လည် ဖြစ်ပေါ်ဆဲသူ}
 upapajjati: {is reborn, arises (3rd sg. present): ပြန်လည် ဖြစ်ပေါ်သည်}

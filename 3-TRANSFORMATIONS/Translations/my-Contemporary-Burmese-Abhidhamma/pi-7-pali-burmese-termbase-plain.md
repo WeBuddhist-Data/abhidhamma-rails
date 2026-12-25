@@ -130,7 +130,7 @@ Sajhānaghaṭanā: {the combinations with the jhāna condition (heading): ဈ�
 Sajhāna: {with the jhāna condition, opening a combination heading (heading member): ဈာန်ဟူသော အကြောင်း … ပါဝင်သော}
 adhipati: {predominance, dominant factor (heading), here also the predominance condition by its bare name in the combination lists: အဓိပတိ; predominance condition, the named condition in the headings (stem): အဓိပတိဟူသော အကြောင်း}
 Saindriya: {with the faculty condition, opening a combination heading (heading member): ဣန္ဒြေဟူသော အကြောင်း … ပါဝင်သော}
-Sahetādhipati: {with the root and predominance conditions, opening a combination heading (heading member): အမြစ်ဟူသော အကြောင်း အကြီးအမှူးဟူသော အကြောင်း … ပါဝင်သော}
+Sahetādhipati: {with the root and predominance conditions, opening a combination heading (heading member): ဟိတ်ဟူသော အကြောင်း အကြီးအမှူးဟူသော အကြောင်း … ပါဝင်သော}
 Sampayuttaghaṭanā: {the combinations of the association condition (heading): ယှဉ်တွဲခြင်းဟူသော အကြောင်း၏ ပေါင်းစပ်ချက်}
 Vippayuttamissakaghaṭanā: {the mixed combinations of the dissociation condition (heading): ကင်းကွာခြင်းဟူသော အကြောင်း၏ ရောစပ် ပေါင်းစပ်ချက်}
 Atthimissakaghaṭanā: {the mixed combinations of the presence condition (heading): ရှိခြင်းဟူသော အကြောင်း၏ ရောစပ် ပေါင်းစပ်ချက်}
@@ -586,10 +586,10 @@ uppādenti: {cause to come into being (3rd pl. causative): ဖြစ်စေသ
 uppannaṃ: {come into being (neuter sg. participle): ဖြစ်ပေါ်ပြီးသော}
 samāpajjanti: {go into an attainment (3rd pl. present): ဝင်စားသည်}
 saṅkhāre: {mental formations, volitional activities (accusative pl.): သင်္ခါရ}
-atthappaṭisambhidāya: {for the analytical knowledge of meaning (feminine dative sg.): အကျိုးအနက်ကို ပဋိသမ္ဘိဒါဉာဏ်}
-dhammappaṭisambhidāya: {for the analytical knowledge of phenomena, of the teaching (feminine dative sg.): တရားကို ပဋိသမ္ဘိဒါဉာဏ်}
-niruttippaṭisambhidāya: {for the analytical knowledge of language, of expression in words (feminine dative sg.): စကားဖြင့် ဖော်ပြမှုကို ပဋိသမ္ဘိဒါဉာဏ်}
-paṭibhānappaṭisambhidāya: {for the analytical knowledge of ready wit, of quick discernment (feminine dative sg.): ဉာဏ်ပေါ်မှုကို ပဋိသမ္ဘိဒါဉာဏ်}
+atthappaṭisambhidāya: {for the analytical knowledge of meaning (feminine dative sg.): အကျိုးအနက်ဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+dhammappaṭisambhidāya: {for the analytical knowledge of phenomena, of the teaching (feminine dative sg.): တရားဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+niruttippaṭisambhidāya: {for the analytical knowledge of language, of expression in words (feminine dative sg.): စကားဖြင့် ဖော်ပြမှုဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+paṭibhānappaṭisambhidāya: {for the analytical knowledge of ready wit, of quick discernment (feminine dative sg.): ဉာဏ်ပေါ်မှုဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
 ṭhānāṭhānakosallassa: {for skill in what is possible and impossible (dative sg.): ဖြစ်နိုင်ခြင်းနှင့် မဖြစ်နိုင်ခြင်း၌ ကျွမ်းကျင်ခြင်း}
 mānaṃ: {conceit, pride (accusative sg.): မာန}
 jappeti: {nurses, fosters (3rd sg. present): ဖြစ်ပေါ်စေသည်}
@@ -681,7 +681,7 @@ Pañhāvārassa: {of the question section, the Pañhāvāra (genitive sg.): ပ�
 terasa: {the number thirteen (numeral): ဆယ့်သုံးခု}
 vippayutta: {dissociation condition, by its bare name in the combination lists (stem): ကင်းကွာခြင်း}
 magga: {the path (stem and heading): မဂ်}
-Hetādhipati: {root and predominance conditions together, in the combination counts (compound): အမြစ် အကြီးအမှူး}
+Hetādhipati: {root and predominance conditions together, in the combination counts (compound): ဟိတ် အကြီးအမှူး}
 Ārammaṇa: {object of the mind, what the mind takes up (compound member), here also the object condition by its bare name in the combination lists: အာရုံ; object condition, the named condition in the headings (stem): အာရုံဟူသော အကြောင်း}
 purejāta: {pre-arising condition, by its bare name in the combination lists, also the label of the object and base kinds of pre-arising (stem): ရှေးဦးစွာ ဖြစ်ပေါ်ခြင်း}
 āhāra: {nutriment condition, by its bare name in the combination lists (stem): အာဟာရ}
@@ -721,7 +721,7 @@ Hetuhetusampayuttadukaṃ: {the root-and-associated-with-roots dyad, 5th dyad of
 Nahetusahetukadukaṃ: {the not-a-root-but-with-roots dyad, 6th dyad of the matrix (heading): ဟိတ် မဟုတ်ခြင်းနှင့် ဟိတ် ရှိခြင်း နှစ်မျိုးတွဲ}
 Cūḷantaradukaṃ: {the minor intermediate dyads, 7th to 13th dyads of the matrix (heading): ကြားညှပ် နှစ်မျိုးတွဲ အစုငယ်}
 Sappaccayadukaṃ: {the with-conditions dyad, 7th dyad of the matrix (heading): အကြောင်း ရှိခြင်း နှစ်မျိုးတွဲ}
-Saṅkhatadukaṃ: {the conditioned dyad, 8th dyad of the matrix (heading): ပြုပြင်ဖန်တီးထားခြင်း နှစ်မျိုးတွဲ}
+Saṅkhatadukaṃ: {the conditioned dyad, 8th dyad of the matrix (heading): သင်္ခတ နှစ်မျိုးတွဲ}
 Sanidassanadukaṃ: {the visible dyad, 9th dyad of the matrix (heading): မြင်နိုင်ခြင်း နှစ်မျိုးတွဲ}
 Sappaṭighadukaṃ: {the impinging dyad, 10th dyad of the matrix (heading): ထိခိုက်မှု ရှိခြင်း နှစ်မျိုးတွဲ}
 Rūpīdukaṃ: {the material dyad, 11th dyad of the matrix (heading): ရုပ် ဖြစ်ခြင်း နှစ်မျိုးတွဲ}
@@ -886,7 +886,7 @@ Hetuhetusampayuttaduka: {the root-and-associated-with-roots dyad, 5th dyad of th
 Nahetusahetukaduka: {the not-a-root-but-with-roots dyad, 6th dyad of the matrix, member of a combined heading (heading member): ဟိတ် မဟုတ်ခြင်းနှင့် ဟိတ် ရှိခြင်း နှစ်မျိုးတွဲ}
 Kusalākusalapadaṃ: {the wholesome and unwholesome items, heading of the series that starts from them (heading): ကုသိုလ်နှင့် အကုသိုလ် ပုဒ်}
 Sappaccayaduka: {the with-conditions dyad, 7th dyad of the matrix, member of a combined heading (heading member): အကြောင်း ရှိခြင်း နှစ်မျိုးတွဲ}
-Saṅkhataduka: {the conditioned dyad, 8th dyad of the matrix, member of a combined heading (heading member): ပြုပြင်ဖန်တီးထားခြင်း နှစ်မျိုးတွဲ}
+Saṅkhataduka: {the conditioned dyad, 8th dyad of the matrix, member of a combined heading (heading member): သင်္ခတ နှစ်မျိုးတွဲ}
 Sanidassanaduka: {the visible dyad, 9th dyad of the matrix, member of a combined heading (heading member): မြင်နိုင်ခြင်း နှစ်မျိုးတွဲ}
 Sappaṭighaduka: {the impinging dyad, 10th dyad of the matrix, member of a combined heading (heading member): ထိခိုက်မှု ရှိခြင်း နှစ်မျိုးတွဲ}
 Rūpīduka: {the material dyad, 11th dyad of the matrix, member of a combined heading (heading member): ရုပ် ဖြစ်ခြင်း နှစ်မျိုးတွဲ}
@@ -1059,7 +1059,7 @@ Hetusahetukadukādi: {the root-and-with-roots dyad and the rest (heading): ဟ�
 Cūḷantaradukāni: {the minor intermediate dyads, the 7th to 13th dyads as a set (heading): ကြားညှပ် နှစ်မျိုးတွဲ အစုငယ်}
 saññojanādigocchakāni: {the fetter cluster and the clusters that follow it (heading): နှောင်ကြိုး စသည်တို့၏ အစု}
 mahantaradukāni: {the major intermediate dyads, the 55th to 68th dyads as a set (heading): ကြားညှပ် နှစ်မျိုးတွဲ အစုကြီး}
-hetvādidukāni: {the root dyad and the dyads that follow it (heading): အမြစ် စသည်တို့၏ နှစ်မျိုးတွဲ}
+hetvādidukāni: {the root dyad and the dyads that follow it (heading): ဟိတ် စသည်တို့၏ နှစ်မျိုးတွဲ}
 sahetukādidukāni: {the with-roots dyad and the dyads that follow it (heading): ဟိတ် ရှိခြင်း စသည်တို့၏ နှစ်မျိုးတွဲ}
 Dhammānulomapaccanīye: {in the positive-negative method by phenomena, division of the book (locative, heading): တရား အဟုတ်ပြ အငြင်းပြ ပုံစံ}
 Pītisahagataduka: {the accompanied-by-rapture dyad, 90th dyad of the matrix, member of a combined heading (heading member): ပီတိနှင့်အတူ ဖြစ်ခြင်း နှစ်မျိုးတွဲ}
@@ -1168,7 +1168,7 @@ cāgo: {giving up, relinquishment of craving (nominative sg.): စွန့်�
 paññā: {wisdom, discernment (nominative sg.): ပညာ}
 doso: {hatred, hostility (nominative sg.): ဒေါသ}
 māno: {conceit, measuring oneself against others (nominative sg.): မာန}
-vicākānaṃ: {resultant, a spelling slip for vipākānaṃ (genitive pl.): ကံ၏ အကျိုး ဖြစ်သော}
+vicākānaṃ: {resultant, a spelling slip for vipākānaṃ (genitive pl.): ဝိပါက် ဖြစ်သော}
 paripuṇṇā: {complete, in full, said of the questions or counts (nominative pl.): ပြည့်စုံသော}
 Avitakkavicāramattamūlakā: {starting from the item without initial but with sustained application, said of the questions (nominative pl.): ဝိတက် မရှိဘဲ ဝိစာရသာ ရှိသော … အခြေခံသော}
 pañcavīsa: {the number twenty-five (numeral): နှစ်ဆယ့်ငါးခု}
@@ -1205,7 +1205,7 @@ kātabbāni: {to be made or done, of cycles and lists (gerundive pl.): ပြု
 hetupaccaye: {in the root condition, in an editorial note (locative): ဟိတ်ဟူသော အကြောင်း}
 Dassanena: {by seeing, the first path's vision of the truths (instrumental): သစ္စာကို မြင်ခြင်း}
 pahātabbaṃ: {to be abandoned (neuter sg. participle): ပယ်ရမည့်}
-nabhāvanāya: {not by development, the negated instrumental in the triad and dyad items (instrumental): ဘာဝနာ ပွားများခြင်း … မဟုတ်သော}
+nabhāvanāya: {not by development, the negated instrumental in the triad and dyad items (instrumental): ဘာဝနာ … မဟုတ်သော}
 Bhāvanāya: {by meditative development, by the path of cultivation (instrumental): ဘာဝနာ}
 nevadassanena: {neither by seeing, in the triad neither by seeing nor by development (instrumental): သစ္စာကို မြင်ခြင်း … မဟုတ်}
 pahātabbo: {to be abandoned (masculine sg. gerundive): ပယ်ရမည့်}
@@ -1255,7 +1255,7 @@ Aññamaññapaccaye: {in the mutuality condition, in an editorial note (locativ
 ghaṭanā: {combinations, the combined conditions in the counts (nominative pl.): ပေါင်းစပ်ချက်}
 Paṭhamassa: {of the first, in paṭhamassa jhānassa and paṭhamassa maggassa (genitive sg.): ပထမ}
 kusalasamāpattiṃ: {a wholesome attainment, a wholesome meditative state (accusative sg.): ကုသိုလ် သမာပတ်}
-paṭibhānapaṭisambhidāya: {of the analytical knowledge of ready wit, discernment of expression (genitive or dative sg.): ဉာဏ်ပေါ်မှုကို ပဋိသမ္ဘိဒါဉာဏ်}
+paṭibhānapaṭisambhidāya: {of the analytical knowledge of ready wit, discernment of expression (genitive or dative sg.): ဉာဏ်ပေါ်မှုဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
 ācayagāmiyā: {of what leads to accumulation (feminine genitive or dative sg.): စုပုံခြင်းဆီသို့ ဦးတည်သော}
 ācayagāmīnaṃ: {of those leading to accumulation (genitive pl.): စုပုံခြင်းဆီသို့ ဦးတည်သော}
 apacayagāmīnaṃ: {of those leading to dismantling (genitive pl.): လျော့ပါးခြင်းဆီသို့ ဦးတည်သော}
@@ -1982,7 +1982,7 @@ nakāmāvacarassa: {of what does not belong to the sense sphere (genitive sg.): 
 paṭhamaṃ: {the first, in 'paṭhamaṃ jhānaṃ' (ordinal, neuter sg.): ပထမ}
 tatiyaṃ: {the third, in 'tatiyaṃ jhānaṃ' (ordinal, neuter sg.): တတိယ}
 catutthaṃ: {the fourth, in 'catutthaṃ jhānaṃ' (ordinal, neuter sg.): စတုတ္ထ}
-atthapaṭisambhidāya: {for analytical knowledge of meaning, first of the four analytical knowledges (dative-genitive): အကျိုးအနက်ကို ပဋိသမ္ဘိဒါဉာဏ်}
+atthapaṭisambhidāya: {for analytical knowledge of meaning, first of the four analytical knowledges (dative-genitive): အကျိုးအနက်ဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
 Rūpāvacaraṃ: {belonging to the fine-material sphere (neuter sg.): ရူပါဝစရ}
 narūpāvacaro: {not belonging to the fine-material sphere (masculine sg.): ရူပါဝစရ မဟုတ်သော}
 Narūpāvacaraṃ: {not belonging to the fine-material sphere (neuter sg.): ရူပါဝစရ မဟုတ်သော}
@@ -2004,12 +2004,12 @@ niyyānikādhipati: {predominance leading out to liberation, a liberating predom
 niyyāniko: {leading out to liberation (masculine sg.): လွတ်မြောက်ရာသို့ ပို့ဆောင်သော}
 aniyyānikassa: {of what does not lead out to liberation (genitive sg.): လွတ်မြောက်ရာသို့ မပို့ဆောင်သော}
 niyyānikassa: {of what leads out to liberation (genitive sg.): လွတ်မြောက်ရာသို့ ပို့ဆောင်သော}
-arūpadukasadisā: {like the immaterial-sphere dyad, the same as in that dyad (nominative pl.): ရုပ်မရှိသော ဘုံ နှစ်မျိုးတွဲနှင့် တူသည်}
+arūpadukasadisā: {like the immaterial-sphere dyad, the same as in that dyad (nominative pl.): အရူပါဝစရ နှစ်မျိုးတွဲနှင့် တူသည်}
 āmasanā: {mention, the wording of the items only (nominative): ရည်ညွှန်းပုံ}
 niyato: {fixed in its destiny, certain (masculine sg.): ကျိန်းသေသော}
 Pañcapi: {all five, with enclitic -pi (numeral): ငါးခု}
 niyatassa: {of one certain of destiny (genitive sg.): ကျိန်းသေသော}
-arūpadukasadisaṃ: {like the immaterial-sphere dyad, the same as in that dyad (neuter sg.): ရုပ်မရှိသော ဘုံ နှစ်မျိုးတွဲနှင့် တူသည်}
+arūpadukasadisaṃ: {like the immaterial-sphere dyad, the same as in that dyad (neuter sg.): အရူပါဝစရ နှစ်မျိုးတွဲနှင့် တူသည်}
 arūpāvacaradukasadisaṃ: {like the dyad 'belonging to the immaterial sphere', the same as in that dyad (neuter sg.): အရူပါဝစရ နှစ်မျိုးတွဲနှင့် တူသည်}
 Sauttaraṃ: {surpassable, having something higher (neuter sg.): ထိုထက် သာလွန်သည် ရှိသေးသော}
 Saraṇaṃ: {involving conflict, accompanied by strife (neuter sg. adjective): ပဋိပက္ခ ရှိသော}
@@ -2091,10 +2091,10 @@ nocittasaṃsaṭṭhasamuṭṭhānasahabhuṃ: {not intermixed with, originate
 nocittasaṃsaṭṭhasamuṭṭhānānuparivattiṃ: {not intermixed with, originated by and following after mind (neuter sg.): စိတ်နှင့် ရောနှော၍ စိတ်မှ ဖြစ်ပေါ်လာပြီး စိတ်နောက်သို့ လိုက်ပါသည် မဟုတ်သော}
 Nakusalaṃ: {not wholesome, the negated item 'na kusala' (neuter sg.): ကုသိုလ် မဟုတ်သော}
 naakusalo: {not unwholesome, the negated item 'na akusala' (masculine sg.): အကုသိုလ် မဟုတ်သော}
-naabyākato: {not indeterminate, the negated item 'na abyākata' (masculine sg.): အဗျာကတ ဖြစ်သည် မဟုတ်သော}
+naabyākato: {not indeterminate, the negated item 'na abyākata' (masculine sg.): အဗျာကတ မဟုတ်သော}
 Naakusalaṃ: {not unwholesome, the negated item 'na akusala' (neuter sg.): အကုသိုလ် မဟုတ်သော}
 nakusalo: {not wholesome, the negated item 'na kusala' (masculine sg.): ကုသိုလ် မဟုတ်သော}
-naabyākatañca: {and not indeterminate, the negated item, with enclitic -ñca (neuter sg.): အဗျာကတ ဖြစ်သည် မဟုတ်သော}
+naabyākatañca: {and not indeterminate, the negated item, with enclitic -ñca (neuter sg.): အဗျာကတ မဟုတ်သော}
 naakusalassa: {of what is not unwholesome, the negated item (genitive sg.): အကုသိုလ် မဟုတ်သော}
 chattiṃsa: {thirty-six (numeral): သုံးဆယ့်ခြောက်ခု}
 aṭṭhārasa: {the number eighteen (numeral): ဆယ့်ရှစ်ခု}
@@ -2133,7 +2133,7 @@ nasanidassanasappaṭigho: {not visible and impinging, the negated item (masculi
 Naanidassanaappaṭighaṃ: {not invisible and non-impinging, the negated item (neuter sg.): မမြင်နိုင် ထိခိုက်မှုလည်း မရှိသည် မဟုတ်သော}
 sahetukā: {having roots, accompanied by root conditions (nominative pl.): ဟိတ် ရှိသော}
 nahetuvippayutto: {not dissociated from the roots, the negated item (masculine sg.): ဟိတ်နှင့် ကင်းကွာသည် မဟုတ်သော}
-Naasaṅkhataṃ: {not unconditioned, the negated item 'na asaṅkhata' (neuter sg.): ပြုပြင်ဖန်တီးထားခြင်း မရှိသည် မဟုတ်သော}
+Naasaṅkhataṃ: {not unconditioned, the negated item 'na asaṅkhata' (neuter sg.): အသင်္ခတ မဟုတ်သော}
 naanidassano: {not invisible, the negated item 'na anidassana' (masculine sg.): မမြင်နိုင်သည် မဟုတ်သော}
 Nasappaṭighañca: {and not impinging, the negated item, with enclitic -ñca (neuter sg.): ထိခိုက်မှု ရှိသည် မဟုတ်သော}
 Narūpiṃ: {not material, the negated item 'na rūpī' (neuter sg.): ရုပ် မဟုတ်သော}
@@ -2245,9 +2245,9 @@ Ete: {these, in 'ete saṃkhittā' (nominative pl. pronoun): ဤတို့}
 namajjhimo: {not middling, the negated item 'na majjhima' (masculine sg.): အလယ်အလတ် မဟုတ်သော}
 atītasadisaṃ: {like the past, said of the future item (neuter sg.): အတိတ် တရားနှင့် တူသည်}
 nocittasaṃsaṭṭhasamuṭṭhānasahabhū: {not intermixed with, originated by and coexisting with mind (masculine sg.): စိတ်နှင့် ရောနှော၍ စိတ်မှ ဖြစ်ပေါ်လာပြီး စိတ်နှင့်အတူ တည်ရှိသည် မဟုတ်သော}
-naasaṅkhatassa: {of what is not unconditioned, the negated item 'na asaṅkhata' (genitive sg.): ပြုပြင်ဖန်တီးထားခြင်း မရှိသည် မဟုတ်သော}
+naasaṅkhatassa: {of what is not unconditioned, the negated item 'na asaṅkhata' (genitive sg.): အသင်္ခတ မဟုတ်သော}
 nasauttaro: {not surpassable, the negated item 'na sauttara' (masculine sg.): ထိုထက် သာလွန်သည် ရှိသေးသည် မဟုတ်သော}
-Naabyākataṃ: {not indeterminate, the negated item 'na abyākata' (neuter sg.): အဗျာကတ ဖြစ်သည် မဟုတ်သော}
+Naabyākataṃ: {not indeterminate, the negated item 'na abyākata' (neuter sg.): အဗျာကတ မဟုတ်သော}
 chabbīsati: {the number twenty-six, long form of chabbīsa (numeral): နှစ်ဆယ့်ခြောက်ခု}
 dvāvīsa: {the number twenty-two (numeral): နှစ်ဆယ့်နှစ်ခု}
 Naanuppanno: {not unarisen, the negated item 'na anuppanna' (masculine sg.): မဖြစ်ပေါ်သေးသည် မဟုတ်သော}
@@ -2262,7 +2262,7 @@ cittasaṃsaṭṭho: {intermixed with mind (masculine sg. participle): စိ�
 Nabāhiraṃ: {not external, the negated item 'na bāhira' (neuter sg.): ပြင်ပ မဟုတ်သော}
 Naajjhattikañca: {and not internal, the negated item, with enclitic -ñca (neuter sg.): အတွင်းပိုင်း မဟုတ်သော}
 Nasauttarañca: {and not surpassable, the negated item, with enclitic -ñca (neuter sg.): ထိုထက် သာလွန်သည် ရှိသေးသည် မဟုတ်သော}
-Naabyākate: {not indeterminate, the negated item (accusative pl. or locative): အဗျာကတ ဖြစ်သည် မဟုတ်သော}
+Naabyākate: {not indeterminate, the negated item (accusative pl. or locative): အဗျာကတ မဟုတ်သော}
 nanevasekkhanāsekkhaṃ: {not 'neither in training nor beyond training', the negated item (neuter sg.): သေက္ခပုဂ္ဂိုလ်၏လည်း မဟုတ် အသေက္ခပုဂ္ဂိုလ်၏လည်း မဟုတ်သည် မဟုတ်သော}
 nasammattaniyataṃ: {not fixed in the right direction, the negated item (neuter sg.): မှန်ကန်မှု၌ ကျိန်းသေသည် မဟုတ်သော}
 Ajjhattattiko: {the internal triad, twentieth triad of the matrix (heading): မိမိ၌ ရှိခြင်း သုံးမျိုးတွဲ}
