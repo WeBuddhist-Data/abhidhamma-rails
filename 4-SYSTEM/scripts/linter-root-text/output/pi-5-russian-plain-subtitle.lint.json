@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "source": "3-TRANSFORMATIONS/Translations/ru-Contemporary-Russian-Abhidhamma/pi-5-russian-plain-subtitle.md",
+  "validated_at": "2026-12-25T07:19:02.398231+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/pi-5-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "durchens: 52 from 52 durchen definition(s); footnotes: 201 from 201 footnote definition(s), placed by position",
+    "toc: 481 headers found"
+  ],
+  "warnings": [
+    "footnote definitions are not grouped as d1…dK then f1…fM",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "ru": "Предметы обсуждения - простой русский (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "ru",
+    "commentary_of": null,
+    "translation_of": "3gh4i9ULcqFfNHsgeDBpN",
+    "category_id": "MZUUxphQ0yFwLBon3Vng8",
+    "license": "public",
+    "contributions": [
+      {
+        "type": "ai",
+        "role": "translator",
+        "id": "Xz6QQW6yYdR111UgnnxJk"
+      }
+    ],
+    "tag_ids": null
+  }
+}
