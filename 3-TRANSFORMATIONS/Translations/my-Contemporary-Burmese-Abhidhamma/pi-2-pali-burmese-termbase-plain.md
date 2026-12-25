@@ -203,7 +203,7 @@ Rūpāvacara: {belonging to the fine-material sphere (heading and compound membe
 kusalaṃ: {wholesome, often standing for the wholesome mind (neuter sg.): ကုသိုလ်}
 Arūpāvacara: {belonging to the immaterial sphere (heading and compound member): အရူပါဝစရ}
 Lokuttara: {supramundane, beyond the world (heading and compound member): လောကုတ္တရာ}
-Rūpārūpāvacarakiriyā: {merely functional mind of the fine-material and immaterial spheres (heading): သိမ်မွေ့သော ရုပ်ဘုံနှင့် ရုပ်မရှိသော ဘုံတို့နှင့် ဆိုင်သော ကြိယာ ဖြစ်သော စိတ်}
+Rūpārūpāvacarakiriyā: {merely functional mind of the fine-material and immaterial spheres (heading): ရူပါဝစရ အရူပါဝစရ ကြိယာ}
 kiriyā: {merely functional, producing no result (stem and compound member): ကြိယာ ဖြစ်သော; doing, in akiriyā 'not doing' (noun): ပြုခြင်း}
 ārūpāvacara: {belonging to the immaterial sphere, after rūpa in a compound (compound member): ရုပ်မရှိသော ဘုံနှင့် ဆိုင်သော}
 vuccati vedanā: {'is called feeling', the closing formula: ဝေဒနာဟု ခေါ်သည်}
@@ -416,7 +416,7 @@ cariyā: {conduct, behaviour, in adhammacariyā (nominative sg.): အကျင�
 adhamma: {unrighteous, improper, in adhammarāga (compound member): မတရားသော}
 adhammacariyā: {unrighteous conduct (nominative sg.): တရားနှင့် မညီသော အကျင့်}
 nānatta: {diversity, variety, in nānattasaññā (compound member): အမျိုးမျိုး ကွဲပြားမှု}
-nānattasaññā: {perception of diversity (nominative sg.): အမျိုးမျိုး ကွဲပြားမှုဟု သညာ}
+nānattasaññā: {perception of diversity (nominative sg.): အမျိုးမျိုး ကွဲပြားမှုဟု မှတ်သော သညာ}
 uddhaccaṃ: {restlessness, agitation (nominative sg.): ဥဒ္ဓစ္စ}
 kosajjaṃ: {idleness, sloth (nominative sg.): ပျင်းရိမှု}
 asantuṭṭhitā: {not being content, dissatisfaction (nominative sg.): ရောင့်ရဲမှု မရှိခြင်း}
@@ -441,7 +441,7 @@ vikkhepo: {distraction, scattering of mind (nominative sg.): ပျံ့လွ�
 cetaso vikkhepo: {distraction of the mind (phrase): စိတ်၏ ပျံ့လွင့်ခြင်း}
 manasikāro: {attention, directing the mind (nominative sg.): မနသိကာရ}
 ayoniso: {unwisely, improperly (adverb): မသင့်လျော်စွာ}
-ayoniso manasikāro: {improper attention (phrase): မသင့်လျော်စွာ မနသိကာရ}
+ayoniso manasikāro: {improper attention (phrase): မသင့်လျော်သော မနသိကာရ}
 kummagga: {wrong road, a bad path (compound member): လမ်းမှား}
 kāmāsavo: {the taint of sensual desire (nominative sg.): ကာမ အာသဝ}
 āsavo: {a mental taint, canker (nominative sg.): အာသဝ}
@@ -1027,7 +1027,7 @@ rasaṃ: {taste, flavour as object (accusative sg.): အရသာ}
 sāyi: {tasted, has tasted (3rd sg. aorist): မြည်းခဲ့သည်}
 sāyati: {tastes, savours (3rd sg. present): မြည်းသည်}
 jivhādhātu: {the tongue element (nominative sg.): ဇိဝှါဓာတ်}
-jīvhindriya: {the controlling faculty of the tongue (compound member): လျှာ၏ ဣန္ဒြေ}
+jīvhindriya: {the controlling faculty of the tongue (compound member): ဇိဝှိန္ဒြေ}
 kāyadhātu: {the body element (nominative sg.): ကာယဓာတ်}
 kāyindriya: {the controlling faculty of the body (compound member): ကာယိန္ဒြေ}
 phusissati: {will touch, will make contact (3rd sg. future): ထိလိမ့်မည်}
@@ -1282,6 +1282,13 @@ bāhirā tejo: {external fire, outside one's own body (phrase): ပြင်ပ 
 bāhirā tejodhātu: {the external fire element (phrase): ပြင်ပ တေဇောဓာတ်}
 tejogataṃ: {of a fiery nature, what has the quality of fire (neuter sg.): မီး သဘော ရှိသော}
 sammā: {right, correct, prefixed to path factors (compound member), also the adverb rightly (sammāpaṭipannā): မှန်ကန်သော; perfectly, in sammāsambuddha (title line): အပြည့်အဝ; well, properly, thoroughly (adverb), in 'sammā pariṇāmaṃ gacchati' and 'sammā samucchinno': ကောင်းစွာ}
+sammāsaṅkappo: {right intention, second path factor (nominative sg.): သမ္မာသင်္ကပ္ပ}
+sammāvācā: {right speech, third path factor (nominative sg.): သမ္မာဝါစာ}
+sammākammanto: {right action, fourth path factor (nominative sg.): သမ္မာကမ္မန္တ}
+sammāājīvo: {right livelihood, fifth path factor (nominative sg.): သမ္မာအာဇီဝ}
+sammāvāyāmo: {right effort, sixth path factor (nominative sg.): သမ္မာဝါယာမ}
+sammāsati: {right mindfulness, seventh path factor (nominative sg.): သမ္မာသတိ}
+sammāsamādhi: {right concentration, eighth path factor (nominative sg.): သမ္မာသမာဓိ}
 tiṇaggi: {grass fire (compound): မြက် မီး}
 sannicaya: {heap, accumulation (compound member): ပုံ}
 usmā: {warmth, glow of the fire element (nominative sg.): အပူ}
@@ -1536,7 +1543,7 @@ appiyehi: {with the disliked, the unpleasant (instrumental pl.): မချစ်
 labhati: {obtains, gets (3rd sg. present): ရသည်}
 parideva: {lamentation, wailing (compound member): ငိုကြွေးခြင်း}
 piyehi: {from the loved, the dear (instrumental pl.): ချစ်သော အရာ}
-sokaparidevadukkhadomanassupāyāsāpi: {sorrow, lamentation, pain, sadness and despair too (nominative pl. compound): စိုးရိမ်ခြင်း ငိုကြွေးခြင်း ကိုယ်ဆင်းရဲခြင်း ဒေါမနဿ ပြင်းစွာ ပူပန်ခြင်း}
+sokaparidevadukkhadomanassupāyāsāpi: {sorrow, lamentation, pain, sadness and despair too (nominative pl. compound): စိုးရိမ်ခြင်း ငိုကြွေးခြင်း ဒုက္ခ ဒေါမနဿ ပြင်းစွာ ပူပန်ခြင်း}
 vippayogo: {separation, parting (nominative sg.): ကွေကွင်းရခြင်း}
 soka: {sorrow, grief (compound member): စိုးရိမ်ခြင်း}
 picchaṃ: {what one wants, in yaṃ picchaṃ na labhati (accusative sg.): အလိုရှိသည်}
@@ -1624,20 +1631,20 @@ iṭṭhā: {wished for, desired (nominative pl.): လိုလားဖွယ�
 maraṇa: {death, in maraṇabhaya 'fear of death' (compound member): မရဏ}
 upāyāsā: {despair, deep distress (nominative pl.): ပြင်းစွာ ပူပန်ခြင်း}
 pattabbaṃ: {to be obtained, attainable (neuter sg. participle): ရနိုင်သော}
-byādhi: {sickness, disease (compound member): နာခြင်း}
-sokaparidevadukkhadomanassupāyāsā: {sorrow, lamentation, pain, sadness and despair (nominative pl. compound): စိုးရိမ်ခြင်း ငိုကြွေးခြင်း ကိုယ်ဆင်းရဲခြင်း ဒေါမနဿ ပြင်းစွာ ပူပန်ခြင်း}
+byādhi: {sickness, disease (compound member): ဗျာဓိ}
+sokaparidevadukkhadomanassupāyāsā: {sorrow, lamentation, pain, sadness and despair (nominative pl. compound): စိုးရိမ်ခြင်း ငိုကြွေးခြင်း ဒုက္ခ ဒေါမနဿ ပြင်းစွာ ပူပန်ခြင်း}
 icchā: {wish, desire (nominative sg.): အလိုရှိခြင်း}
 icchāya: {by wishing, through desire (instrumental): အလိုရှိခြင်း}
-viññāṇupādānakkhandho: {the aggregate of consciousness subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ဝိညာဏ် ခန္ဓာ}
-vedanupādānakkhandho: {the aggregate of feeling subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ဝေဒနာ ခန္ဓာ}
-rūpupādānakkhandho: {the aggregate of material form subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ရုပ် ခန္ဓာ}
-saṅkhārupādānakkhandho: {the aggregate of mental formations subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော သင်္ခါရ ခန္ဓာ}
-saññupādānakkhandho: {the aggregate of perception subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော သညာ ခန္ဓာ}
+viññāṇupādānakkhandho: {the aggregate of consciousness subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ဝိညာဏက္ခန္ဓာ}
+vedanupādānakkhandho: {the aggregate of feeling subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ဝေဒနာက္ခန္ဓာ}
+rūpupādānakkhandho: {the aggregate of material form subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော ရူပက္ခန္ဓာ}
+saṅkhārupādānakkhandho: {the aggregate of mental formations subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော သင်္ခါရက္ခန္ဓာ}
+saññupādānakkhandho: {the aggregate of perception subject to clinging (nominative sg.): ဥပါဒါန်၏ အာရုံ ဖြစ်သော သညာက္ခန္ဓာ}
 kāyasamphasso: {body-contact, contact through the body (nominative sg.): ကာယသမ္ဖဿ}
 taṇhā uppajjamānā uppajjati: {'craving, when arising, arises there', the origin formula (phrase): တဏှာ … ဖြစ်ပေါ်လျှင် ဖြစ်ပေါ်သည်}
 vibhavataṇhā: {craving for non-existence (nominative sg.): ဝိဘဝတဏှာ}
 kāmataṇhā: {craving for sense pleasures (nominative sg.): ကာမတဏှာ}
-phoṭṭhabbataṇhā: {craving for tangible objects (nominative sg.): အထိအတွေ့ကို တဏှာ}
+phoṭṭhabbataṇhā: {craving for tangible objects (nominative sg.): အထိအတွေ့ကို တပ်မက်သော တဏှာ}
 nandi: {delight, relish, in nandirāga (compound member): နှစ်သက်မှု}
 ābhinandinī: {delighting here and there (feminine sg.): အလွန် နှစ်သက်တတ်သော}
 Sotasamphasso: {ear-contact, contact through hearing (nominative sg.): သောတသမ္ဖဿ}
@@ -2361,7 +2368,7 @@ sacchikiriyā: {realization, direct experiencing (nominative sg.): မျက်�
 ijjhanā: {succeeding, prospering, in the definition of iddhi (nominative sg.): ပြီးမြောက်ခြင်း}
 saṅkhyaṃ gacchati: {'is reckoned as', 'comes to be counted as' (phrase): အမည် ရသည်}
 Vīmaṃsaṃ: {investigation, inquiry as dominant factor (accusative sg.): စုံစမ်းဆင်ခြင်မှု}
-viññāṇakhandho: {the aggregate of consciousness, variant spelling (nominative sg.): ဝိညာဏ် ခန္ဓာ}
+viññāṇakhandho: {the aggregate of consciousness, variant spelling (nominative sg.): ဝိညာဏက္ခန္ဓာ}
 paggāho: {exertion, upholding of the mind (nominative sg.): စိတ်ကို မြှင့်တင်ခြင်း}
 pādānaṃ: {of the bases, in iddhipādānaṃ (genitive pl.): ပါဒ်}
 iddhipādānaṃ: {of the bases of power (genitive pl.): ဣဒ္ဓိပါဒ်}
@@ -2520,9 +2527,9 @@ nigghosaṃ: {clamour, din, in appanigghosaṃ 'free of din' (compound final): �
 natthi kiñcī: {'there is nothing', the phrase of the base of nothingness: ဘာမျှ မရှိသည်}
 saṅghāṭi: {the outer double robe, in saṅghāṭipattacīvara (compound member): ဒုကုဋ်}
 saññānaṃ: {of perceptions (genitive pl.): သညာ}
-nānattasaññānaṃ: {of perceptions of diversity (genitive pl.): အမျိုးမျိုး ကွဲပြားမှုဟု သညာ}
-rūpasaññānaṃ: {of perceptions of material form (genitive pl.): ရုပ်ဟု သညာ}
-paṭighasaññānaṃ: {of perceptions of sensory impingement (genitive pl.): ထိခိုက်မှုဟု သညာ}
+nānattasaññānaṃ: {of perceptions of diversity (genitive pl.): အမျိုးမျိုး ကွဲပြားမှုဟု မှတ်သော သညာ}
+rūpasaññānaṃ: {of perceptions of material form (genitive pl.): ရုပ်ဟု မှတ်သော သညာ}
+paṭighasaññānaṃ: {of perceptions of sensory impingement (genitive pl.): ထိခိုက်မှုဟု မှတ်သော သညာ}
 saññī: {perceiving, having perception (masculine sg.): မှတ်သိသော}
 akathaṃkathī: {free from perplexity, without doubts (nominative sg.): ‘အဘယ်သို့နည်း’ဟု မတွေးတောသော}
 sātaccaṃ: {continuity, persistent effort (nominative sg.): အစဉ်တစိုက် ဖြစ်ခြင်း}
@@ -2960,7 +2967,7 @@ sukhavihārissa: {of one who dwells in pleasure (genitive sg.): သာယာစ�
 atikkanto: {passed over, exceeded (nominative sg. participle): ကျော်လွန်သော}
 upapannassa: {of one reborn there (genitive sg.): ထိုဘုံ၌ ဖြစ်ပေါ်သော}
 vītikkanto: {gone beyond, transcended (nominative sg. participle): လွန်မြောက်သော}
-vuccanti paṭighasaññāyo: {'are called perceptions of impingement', the closing formula: ထိခိုက်မှုဟု သညာတို့ဟု ခေါ်သည်}
+vuccanti paṭighasaññāyo: {'are called perceptions of impingement', the closing formula: ထိခိုက်မှုဟု မှတ်သော သညာတို့ဟု ခေါ်သည်}
 Asamāpannassa: {of one who has not entered the attainment (genitive sg.): ဈာန် မဝင်စားသော}
 manasi karoti: {attends to, gives attention (3rd sg. present): နှလုံး သွင်းသည်}
 samaṅgissa: {of one endowed with, possessing (genitive sg.): ပြည့်စုံသော}
@@ -3098,10 +3105,10 @@ padānaṃ: {of the rules, in sikkhāpadānaṃ (genitive pl.): ပုဒ်}
 sikkhāpadānaṃ: {of the precepts, the training rules (genitive pl.): သိက္ခာပုဒ်}
 Kusalāyeva: {only wholesome, wholesome alone (nominative pl.): ကုသိုလ် … သာ}
 ābhilāpe: {in expression, verbal utterance (locative): ခေါ်ဆိုခြင်း}
-niruttipaṭisambhidā: {analytical knowledge of language (nominative sg.): စကားဖြင့် ဖော်ပြမှုကို ပဋိသမ္ဘိဒါဉာဏ်}
-atthapaṭisambhidā: {analytical knowledge of meaning (nominative sg.): အကျိုးအနက်ကို ပဋိသမ္ဘိဒါဉာဏ်}
-dhammapaṭisambhidā: {analytical knowledge of phenomena, of causes (nominative sg.): တရားကို ပဋိသမ္ဘိဒါဉာဏ်}
-paṭibhānapaṭisambhidā: {analytical knowledge of ready discernment (nominative sg.): ဉာဏ်ပေါ်မှုကို ပဋိသမ္ဘိဒါဉာဏ်}
+niruttipaṭisambhidā: {analytical knowledge of language (nominative sg.): စကားဖြင့် ဖော်ပြမှုဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+atthapaṭisambhidā: {analytical knowledge of meaning (nominative sg.): အကျိုးအနက်ဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+dhammapaṭisambhidā: {analytical knowledge of phenomena, of causes (nominative sg.): တရားဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
+paṭibhānapaṭisambhidā: {analytical knowledge of ready discernment (nominative sg.): ဉာဏ်ပေါ်မှုဆိုင်ရာ ပဋိသမ္ဘိဒါဉာဏ်}
 ñāṇesu: {in the knowledges (locative pl.): ဉာဏ်}
 nirutti: {expression, verbal explanation (nominative sg. and compound member): စကားဖြင့် ဖော်ပြမှု}
 Atthe: {in the meaning, regarding the meaning (locative): အကျိုးအနက်}
@@ -3144,7 +3151,7 @@ idamatthajotakānī: {illuminating this meaning (nominative pl.): ဤအကျ�
 paññatti: {designation, making known (nominative sg. and compound member): ပညတ်}
 niruttiyā: {by language, verbal expression (instrumental): စကားဖြင့် ဖော်ပြမှု}
 dhammānaṃ paññatti: {the designation of phenomena (phrase): တရားတို့၏ ပညတ်}
-nevasaññānāsaññāyatanasaññāsahagataṃ: {accompanied by the perception of the base of neither perception nor non-perception (neuter sg.): သညာ ရှိသည်လည်း မဟုတ် သညာ မရှိသည်လည်း မဟုတ်သော နယ်ပယ်ဟု သညာနှင့်အတူ ဖြစ်သော}
+nevasaññānāsaññāyatanasaññāsahagataṃ: {accompanied by the perception of the base of neither perception nor non-perception (neuter sg.): သညာ ရှိသည်လည်း မဟုတ် သညာ မရှိသည်လည်း မဟုတ်သော နယ်ပယ်ဟု မှတ်သော သညာနှင့်အတူ ဖြစ်သော}
 samuppannā: {come into being (nominative pl. participle): ဖြစ်ပေါ်လာသော}
 paṭiccasamuppannā: {arisen in dependence on conditions (nominative pl. participle): အကြောင်းတို့ကို မှီ၍ ဖြစ်ပေါ်လာသော}
 arūpino: {without material form (nominative pl.): ရုပ် မဟုတ်သော}
@@ -3520,7 +3527,7 @@ nibbidā: {disenchantment, turning away (nominative sg.): ငြီးငွေ�
 lābhiṃ: {one who has gained an attainment (accusative sg.): ရသော}
 ānañcāyatana: {the base of infinity, of infinite space (compound member): အဆုံး မရှိသော … နယ်ပယ်}
 tadanudhammatā sati: {mindfulness in conformity with that (phrase): ထိုဈာန်နှင့် လျော်ညီသော သတိ}
-Adukkhamasukha: {neither painful nor pleasant (compound member): မနာကျင် မသုခ}
+Adukkhamasukha: {neither painful nor pleasant (compound member): အဒုက္ခမသုခ}
 Nevasaññānāsaññāyatanasahagatā: {accompanied by the sphere of neither perception nor non-perception (feminine or pl.): သညာ ရှိသည်လည်း မဟုတ် သညာ မရှိသည်လည်း မဟုတ်သော နယ်ပယ်နှင့်အတူ ဖြစ်သော}
 saññāmanasikārā: {perceptions and acts of attention (nominative pl.): သညာနှင့် မနသိကာရ}
 tadanudhammatā sati santiṭṭhati: {'mindfulness in conformity with that stands firm' (phrase): ထိုဈာန်နှင့် လျော်ညီသော သတိ တည်တံ့သည်}
@@ -4264,7 +4271,7 @@ puttāsā: {hope for children, longing for sons (nominative sg.): သားသ�
 dutiyā: {the companion, craving as one's partner, in the greed list (feminine sg.): အဖော်}
 upakkileso: {corruption, defilement of the mind (nominative sg.): ညစ်နွမ်းစေတတ်သော အညစ်အကြေး}
 chadanaṃ: {covering, a roof over the mind, in the greed list (nominative sg.): ဖုံးအုပ်ခြင်း}
-nirodhataṇhā: {craving for cessation, bound up with the annihilation view (nominative sg.): ချုပ်ငြိမ်းခြင်းကို တဏှာ}
+nirodhataṇhā: {craving for cessation, bound up with the annihilation view (nominative sg.): ချုပ်ငြိမ်းခြင်းကို တပ်မက်သော တဏှာ}
 rūpataṇhā: {craving for the fine-material sphere (nominative sg.): ရူပတဏှာ}
 latā: {creeper, craving as a clinging vine (nominative sg.): နွယ်ပင်}
 piyassa: {of someone dear, a loved one (genitive sg.): ချစ်သော}
@@ -4310,10 +4317,10 @@ dhanāsā: {hope for wealth, longing for riches (nominative sg.): ဥစ္စ�
 āsā: {hope, expectation, as craving (nominative sg. and compound final): မျှော်လင့်ခြင်း}
 vihiṃsāvitakko: {thought of cruelty, harmful thinking (nominative sg.): ညှဉ်းပန်းမှုဆိုင်ရာ ဝိတက်}
 byāpādavitakko: {thought of ill will, malevolent thinking (nominative sg.): ဗျာပါဒဆိုင်ရာ ဝိတက်}
-Kāmavitakko: {thought of sensual pleasure, sensual thinking (nominative sg.): ကာမကို ဝိတက်}
+Kāmavitakko: {thought of sensual pleasure, sensual thinking (nominative sg.): ကာမဆိုင်ရာ ဝိတက်}
 paṭisaṃyuttā: {connected with, bound up with (feminine or pl. participle): စပ်ယှဉ်သော}
 Kāmapaṭisaṃyuttā: {connected with sensual pleasures (feminine or pl. participle): ကာမနှင့် စပ်ယှဉ်သော}
-Kāmasaññā: {perception tied to sensual pleasure (nominative sg.): ကာမကို သညာ}
+Kāmasaññā: {perception tied to sensual pleasure (nominative sg.): ကာမဆိုင်ရာ သညာ}
 Pāṇātipāto: {killing living beings, destruction of life (nominative sg.): သူ့အသက်ကို သတ်ခြင်း}
 Kāyaduccaritaṃ: {misconduct done by body (nominative sg.): ကိုယ်ဖြင့် ပြုသော ဒုစရိုက်}
 samphappalāpo: {idle chatter, frivolous talk (nominative sg.): အကျိုးမဲ့ ပြိန်ဖျင်းသော စကား}

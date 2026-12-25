@@ -234,7 +234,7 @@ upāyāso: {despair, deep trouble (nominative sg.): ပြင်းစွာ ပ
 padhānaṃ: {striving, right effort, as in sammappadhāna and yoniso padhānaṃ (nominative/accusative sg.): ကြိုးပမ်းအားထုတ်ခြင်း}
 upaṭṭhānaṃ: {one establishment of mindfulness (nominative sg.): ပဋ္ဌာန်}
 paridevo: {lamentation, wailing (nominative sg.): ငိုကြွေးခြင်း}
-dukkhaṃ: {pain, suffering (nominative/accusative sg.), here painful feeling, also attributive in dukkhaṃ vedanaṃ, the same meaning as bodily pain in the grief series soko paridevo dukkhaṃ domanassaṃ: ကိုယ်ဆင်းရဲခြင်း}
+dukkhaṃ: {pain, suffering (nominative/accusative sg.), here painful feeling, also attributive in dukkhaṃ vedanaṃ, the same meaning as bodily pain in the grief series soko paridevo dukkhaṃ domanassaṃ: ဒုက္ခ}
 domanassaṃ: {sadness, mental displeasure (nominative sg.): ဒေါမနဿ}
 Soko: {sorrow, grief (nominative sg.): စိုးရိမ်ခြင်း}
 Jhānaṃ: {meditative absorption (nominative/accusative sg.): ဈာန်}
@@ -437,7 +437,7 @@ upaṭṭhānena: {an establishment of mindfulness (instrumental sg.): ပဋ္
 appamaññāya: {a boundless state, divine abiding (instrumental sg.): အပ္ပမညာ}
 cetanāya: {of intention, volition (genitive sg.): စေတနာ}
 ariyena: {belonging to the noble ones, qualifying the path (instrumental sg.): အရိယာ}
-dukkhena: {bodily pain, in the grief series (instrumental sg.): ကိုယ်ဆင်းရဲခြင်း}
+dukkhena: {bodily pain, in the grief series (instrumental sg.): ဒုက္ခ}
 maggena: {the way to liberation (instrumental sg.): မဂ်}
 saññāya: {of perception, recognition (genitive sg.): သညာ}
 balehi: {the five strengths (instrumental pl.): ဗိုလ်}
@@ -546,7 +546,7 @@ samuṭṭhāna: {originated, produced (compound member): ဖြစ်ပေါ�
 su: {"well", intensifying prefix in subuddho: ကောင်းစွာ}
 raṇehi: {strife, defilement as battle (instrumental pl., in saraṇehi): ပဋိပက္ခ}
 pariyāpannehi: {included within a plane (instrumental pl. participle): ဘဝဘုံတို့၌ အကျုံးဝင်သော}
-maccu: {death, mortality (stem): သေခြင်း}
+maccu: {death, mortality (stem): မရဏ}
 saṃkiliṭṭhehi dhammehi: {states corrupted by defilements (instrumental pl. phrase): ကိလေသာဖြင့် ညစ်နွမ်းသော တရား}
 sahabhu: {coexisting with, arising together, in cittasahabhu (compound final): အတူ တည်ရှိသော}
 Bāhiraṃ: {external, outside oneself (neuter sg.): ပြင်ပ}
@@ -582,7 +582,7 @@ ekūnavīsati: {the number 19 (cardinal): ဆယ့်ကိုးပါး}
 chaṭṭho: {the sixth, of a liberation (masculine numeral): ဆဋ္ဌမ}
 Tevīsa: {the number 23 (cardinal): နှစ်ဆယ့်သုံးပါး}
 dhammā vippayuttā: {states standing apart (nominative pl. phrase): ကင်းကွာသော တရား}
-manasi: {mental advertence, in the summary verse (manasi for manasikāra): နှလုံးသွင်းခြင်း}
+manasi: {mental advertence, in the summary verse (manasi for manasikāra): မနသိကာရ}
 indriyato: {from among the faculties (ablative): ဣန္ဒြေ}
 antarā: {the intermediate sections of the Mātikā (summary verse): ကြားညှပ်}
 yuttā: {conjoined (participle, summary verse): ယှဉ်သော}
@@ -592,7 +592,7 @@ sattamo: {the seventh, of a liberation (masculine numeral): သတ္တမ}
 vicāraṇā: {sustained application of mind (summary verse form): ဝိစာရ}
 Samucchede: {in this systematic analysis (locative sg.): ပိုင်းဖြတ်ခြင်း}
 gocchake: {in the clusters of the Mātikā (locative sg.): အစု}
-mataṃ: {dying, in the summary verse compound jātijarāmataṃ: သေခြင်း}
+mataṃ: {dying, in the summary verse compound jātijarāmataṃ: မရဏ}
 aṭṭhamo: {the eighth, of a liberation (masculine numeral): အဋ္ဌမ}
 mogha: {void, yielding nothing (in moghapucchaka): အချည်းနှီး}
 sattacattālīsa: {the number 47 (cardinal): လေးဆယ့်ခုနစ်ပါး}

@@ -71,6 +71,13 @@ pāguññatā: {proficiency, competence (nominative sg.): ကျင့်သာ�
 cittapāguññatā: {proficiency of the mind (nominative sg.): စိတ် ကျင့်သားရခြင်း}
 pīti: {rapture, joyful interest (nominative sg.): ပီတိ}
 sammā: {right, correct, prefixed to path factors (compound member), also the adverb rightly (sammāpaṭipannā): မှန်ကန်သော; perfectly, in sammāsambuddha (title line): အပြည့်အဝ}
+sammāsaṅkappo: {right intention, second path factor (nominative sg.): သမ္မာသင်္ကပ္ပ}
+sammāvācā: {right speech, third path factor (nominative sg.): သမ္မာဝါစာ}
+sammākammanto: {right action, fourth path factor (nominative sg.): သမ္မာကမ္မန္တ}
+sammāājīvo: {right livelihood, fifth path factor (nominative sg.): သမ္မာအာဇီဝ}
+sammāvāyāmo: {right effort, sixth path factor (nominative sg.): သမ္မာဝါယာမ}
+sammāsati: {right mindfulness, seventh path factor (nominative sg.): သမ္မာသတိ}
+sammāsamādhi: {right concentration, eighth path factor (nominative sg.): သမ္မာသမာဓိ}
 kāma: {sensual pleasure, the sense sphere (compound member, as in kāmāvacara): ကာမ}
 kāmāvacaraṃ: {belonging to the sense sphere (neuter sg.): ကာမာဝစရ}
 gandha: {smell, odour as object (compound member): အနံ့}
@@ -1607,7 +1614,7 @@ ananubodho: {absence of understanding, not comprehending (nominative sg.): လ�
 asambodho: {absence of full understanding (nominative sg.): ကောင်းစွာ မနားလည်ခြင်း}
 asampajaññaṃ: {absence of clear comprehension (nominative sg.): ကောင်းစွာ ဆင်ခြင်သိမြင်ခြင်း မရှိခြင်း}
 paccavekkhaṇā: {reflecting back, reviewing (nominative sg.): ပြန်လည် ဆင်ခြင်ခြင်း}
-vipākato: {as resultant, under the heading of results of action, or from among the resultant minds (ablative): အကျိုး ဖြစ်သော စိတ်}
+vipākato: {as resultant, under the heading of results of action, or from among the resultant minds (ablative): ဝိပါက် ဖြစ်သော စိတ်}
 kiriya: {merely functional, producing no result (stem and compound member): ကြိယာ ဖြစ်သော}
 abyākatesu vā dhammesu: {or among phenomena neither wholesome nor unwholesome (locative pl.): အဗျာကတ တရား}
 Kusalānaṃ: {of wholesome (genitive pl.): ကုသိုလ်}
@@ -1994,7 +2001,7 @@ abhilāpo: {utterance, speaking of (nominative sg.): ခေါ်ဆိုခြ
 dhammā niruttipathā: {phenomena that are pathways of expression (nominative pl.): စကားဖြင့် ဖော်ပြမှု၏ လမ်းကြောင်း ဖြစ်သော တရား}
 dhammā paññattipathā: {phenomena that are pathways of designation (nominative pl.): ပညတ်၏ လမ်းကြောင်း ဖြစ်သော တရား}
 nāmaṃ: {mentality, the mental side, the four immaterial aggregates and the unconditioned (nominative sg.): နာမ်}
-vuccati rūpaṃ: {'is called matter', the closing formula: ရုပ်ပိုင်းဟု ခေါ်သည်}
+vuccati rūpaṃ: {'is called matter', the closing formula: ရုပ်ဟု ခေါ်သည်}
 vuccati bhavadiṭṭhi: {'is called the view of existence', the closing formula: ဘဝ ဆက်လက် တည်ရှိသည်ဟူသော ဒိဋ္ဌိဟု ခေါ်သည်}
 Bhavissati: {will exist, will continue (3rd sg. future): ဆက်လက် တည်ရှိသည်}
 attā: {self, soul (nominative sg.): အတ္တ}
@@ -2203,7 +2210,7 @@ diṭṭhissa: {view, in yathādiṭṭhissa (genitive sg.): ဒိဋ္ဌိ}
 maraṇa: {death, in maraṇabhaya 'fear of death' (compound member): မရဏ}
 bhayaṃ: {fear, dread (nominative sg.): ဘေး}
 Saṃvego: {a sense of urgency, being stirred (nominative sg.): သံဝေဂ ရခြင်း}
-byādhi: {sickness, disease (compound member): နာခြင်း}
+byādhi: {sickness, disease (compound member): ဗျာဓိ}
 Saṃvejaniyaṃ: {inspiring urgency, stirring (neuter sg. adjective): သံဝေဂ ရဖွယ်}
 ṭhānanti: {ground, occasion that stirs the mind (nominative sg.): အခြေအနေ}
 vepullāya: {for abundance, full growth, in the right-effort formula: ပြန့်ပြောရန်}
@@ -2252,7 +2259,7 @@ somanassasahagata: {accompanied by joy, compound final (stem): သောမန�
 cittuppādā: {the arising of mind, a mind-moment (nominative pl.): စိတ္တုပ္ပါဒ်}
 kiriyato: {from among the functional minds, or as functional, in the planes-of-arising lists (ablative): ကြိယာ ဖြစ်သော စိတ်}
 sahagatacitta: {the mind accompanied by X (compound final): အတူ ဖြစ်သော စိတ်}
-vipākato ca kiriyato: {from among, or as, the resultant and the functional minds: အကျိုး ဖြစ်သော စိတ်အနက်လည်းကောင်း ကြိယာ ဖြစ်သော စိတ်အနက်လည်းကောင်း}
+vipākato ca kiriyato: {from among, or as, the resultant and the functional minds: ဝိပါက် ဖြစ်သော စိတ်အနက်လည်းကောင်း ကြိယာ ဖြစ်သော စိတ်အနက်လည်းကောင်း}
 akusalato: {from among the unwholesome minds, in the planes-of-arising lists: အကုသိုလ်စိတ်}
 kusalato: {from among the wholesome minds, or as wholesome, in the planes-of-arising lists (ablative): ကုသိုလ်စိတ်}
 kusalato ca vipākato: {from among the wholesome and the resultant minds: ကုသိုလ်အဖြစ်လည်းကောင်း ဝိပါက်အဖြစ်လည်းကောင်း}
@@ -2469,7 +2476,7 @@ sākhalyañca: {courtesy, kindliness of manner (nominative sg.): စကား �
 sampajaññañca: {clear comprehension, alert understanding (nominative sg.): ကောင်းစွာ ဆင်ခြင်သိမြင်ခြင်း}
 muṭṭhasaccañca: {forgetfulness, lapse of mindfulness (nominative sg.): သတိလစ်ခြင်း}
 asampajaññañca: {absence of clear comprehension (nominative sg.): ကောင်းစွာ ဆင်ခြင်သိမြင်ခြင်း မရှိခြင်း}
-balañca: {power, strength as a mental force (nominative sg.): စွမ်းအား}
+balañca: {power, strength as a mental force (nominative sg.): ဗိုလ်}
 nimittañca: {sign, mark, in samathanimitta and paggāhanimitta (nominative sg.): နိမိတ်}
 saṃvejaniyesu: {inspiring urgency, stirring (locative): သံဝေဂ ရဖွယ်}
 ṭhānesu: {grounds, occasions that stir the mind (locative): အခြေအနေ}

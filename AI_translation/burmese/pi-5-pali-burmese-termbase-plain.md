@@ -407,9 +407,9 @@ assādeti: {savours, enjoys (3rd sg.): သာယာသည်}
 rāga: {lust, passion (compound member): ရာဂ}
 asāta: {disagreeable: မသာယာဖွယ်}
 taṇhā: {craving, thirst (nominative sg. and compound final): တဏှာ}
-Dhammataṇhā: {thirst for mind-objects (heading): တရားကို တဏှာ}
+Dhammataṇhā: {thirst for mind-objects (heading): တရားကို တပ်မက်သော တဏှာ}
 abyākatā: {neither wholesome nor unwholesome (nominative pl.): အဗျာကတ}
-Dhammataṇhā abyākatā: {heading thesis 'thirst for mind-objects is undeclared': တရားကို တဏှာ … အဗျာကတ}
+Dhammataṇhā abyākatā: {heading thesis 'thirst for mind-objects is undeclared': တရားကို တပ်မက်သော တဏှာ … အဗျာကတ}
 samudayo: {arising, origin (nominative sg.): ဖြစ်ပေါ်ခြင်း}
 dukkhasamudayo: {the origin of suffering, the second noble truth (nominative sg.): ဒုက္ခ ဖြစ်ပေါ်ခြင်း}
 bhagavatā: {by the Blessed One (instrumental): မြတ်စွာဘုရား}
@@ -772,6 +772,13 @@ vācaṃ: {speech, as a path factor (accusative sg.): စကား}
 diṭṭhiṃ: {view, as a path factor (accusative sg.): ဒိဋ္ဌိ}
 Micchādiṭṭhiṃ: {false opinion (accusative): မိစ္ဆာဒိဋ္ဌိ}
 sammā: {right, correct, prefixed to path factors (compound member), also the adverb rightly (sammāpaṭipannā): မှန်ကန်သော; perfectly, in sammāsambuddha (title line): အပြည့်အဝ; well, properly, thoroughly (adverb), in 'sammā pariṇāmaṃ gacchati' and 'sammā samucchinno': ကောင်းစွာ}
+sammāsaṅkappo: {right intention, second path factor (nominative sg.): သမ္မာသင်္ကပ္ပ}
+sammāvācā: {right speech, third path factor (nominative sg.): သမ္မာဝါစာ}
+sammākammanto: {right action, fourth path factor (nominative sg.): သမ္မာကမ္မန္တ}
+sammāājīvo: {right livelihood, fifth path factor (nominative sg.): သမ္မာအာဇီဝ}
+sammāvāyāmo: {right effort, sixth path factor (nominative sg.): သမ္မာဝါယာမ}
+sammāsati: {right mindfulness, seventh path factor (nominative sg.): သမ္မာသတိ}
+sammāsamādhi: {right concentration, eighth path factor (nominative sg.): သမ္မာသမာဓိ}
 khandhānaṃ: {of the aggregates, groups of phenomena (genitive pl.): ခန္ဓာ}
 puggalānaṃ: {of individuals, persons, in parapuggalānaṃ (genitive pl.): ပုဂ္ဂိုလ်}
 puggalānaṃ paññatti: {'designation of individuals', thesis phrase: ပုဂ္ဂိုလ်၏ ပညတ်}
@@ -1185,7 +1192,7 @@ pahīnā: {given up (nominative pl. participle): ပယ်ပြီးသော}
 bahutarā kilesā pahīnā: {more corruptions have been given up (phrase): ကိလေသာတို့ကို ပိုများစွာ ပယ်ပြီးသော}
 kilesā: {mental defilements (nominative pl.): ကိလေသာ}
 bojjha: {enlightenment, in bojjhaṅga: ဗောဇ္ဈင်}
-adhimattā bojjhaṅgabhāvanā: {the development of the enlightenment factors is stronger (phrase): ဗောဇ္ဈင်ကို ဘာဝနာသည် ပို၍ လွန်ကဲသော}
+adhimattā bojjhaṅgabhāvanā: {the development of the enlightenment factors is stronger (phrase): ဗောဇ္ဈင်ဘာဝနာသည် ပို၍ လွန်ကဲသော}
 bojjhaṅga: {the factors of awakening, chapter subject (heading member): ဗောဇ္ဈင်}
 adhimattā: {exceeding, stronger: ပို၍ လွန်ကဲသော}
 padhāna: {striving, exertion, in sammappadhāna and padhānasaṅkhāra (compound member): ကြိုးပမ်းအားထုတ်ခြင်း}
@@ -1706,7 +1713,7 @@ netti: {the guide-rope, in bhavanetti 'the cord to existence' (compound final): 
 vimuttiyā: {of release (genitive or instrumental): လွတ်မြောက်မှု}
 dīghāyuko: {long-lived (nominative adjective): အသက် ရှည်သော}
 Ariyassa: {of the holy one, or holy (genitive): အရိယာ}
-dukkhehi: {from physical pains (instrumental pl.): ကိုယ်ဆင်းရဲခြင်း}
+dukkhehi: {from physical pains (instrumental pl.): ဒုက္ခ}
 paṭivedhā: {from piercing through (ablative): ထိုးဖောက်၍ သိခြင်း}
 paṭividdhaṃ: {pierced through, comprehended (participle): ထိုးဖောက်၍ သိပြီးသော}
 yasassino: {famous ones, glorious (nominative pl.): ကျော်ကြားသော}
@@ -4090,7 +4097,7 @@ Tena hi sīlaṃ: {'then morality …', concluding formula (phrase): သို�
 anuparivattī: {following after, keeping pace with (compound end): နောက်သို့ လိုက်ပါသော}
 Sīlaṃ cittānuparivattī: {'morality follows the mind' (phrase): သီလသည် စိတ်နောက်သို့ လိုက်ပါသော}
 Sīlaṃ na cittānuparivattī: {'morality does not follow the mind' (phrase): သီလသည် စိတ်နောက်သို့ လိုက်ပါသော … မဟုတ်}
-sammāsamādhi cittānuparivattī: {'right concentration follows the mind' (phrase): မှန်ကန်သော သမာဓိသည် စိတ်နောက်သို့ လိုက်ပါသော}
+sammāsamādhi cittānuparivattī: {'right concentration follows the mind' (phrase): သမ္မာသမာဓိသည် စိတ်နောက်သို့ လိုက်ပါသော}
 Samādānahetukaṃ: {caused by taking up precepts, heading and thesis (nominative): ဆောက်တည်ခြင်းကြောင့် ဖြစ်သော}
 Samādānahetukaṃ vaḍḍhati: {'what is caused by undertaking increases' (phrase): ဆောက်တည်ခြင်းကြောင့် ဖြစ်သော … တိုးပွားသည်}
 asabbhi: {not of the good, ignoble (compound member): သူတော်ကောင်း မဟုတ်သူ}
@@ -4420,15 +4427,15 @@ anurodha: {compliance, attraction (compound member): လိုက်လျော
 mahā: {great, grand (compound member): မဟာ}
 virodhaṃ: {hostility, repulsion (accusative): ဆန့်ကျင်ခြင်း}
 abhivadati: {speaks in favour of, holds on to (3rd sg. present): ချီးမွမ်းသည်}
-gandhataṇhā: {thirst for odours (nominative): အနံ့ကို တဏှာ}
-Saddataṇhā: {thirst for audible objects (nominative): အသံကို တဏှာ}
-rasataṇhā: {thirst for flavours (nominative): အရသာကို တဏှာ}
-phoṭṭhabbataṇhā: {craving for tangible objects (nominative sg.): အထိအတွေ့ကို တဏှာ}
-Rūpataṇhā: {craving for visible forms (nominative sg.): အဆင်းအရောင်ကို တဏှာ}
-Dhammataṇhā akusalā: {'thirst for ideas is unskilful' (phrase): တရားကို တဏှာသည် အကုသိုလ်}
+gandhataṇhā: {thirst for odours (nominative): အနံ့ကို တပ်မက်သော တဏှာ}
+Saddataṇhā: {thirst for audible objects (nominative): အသံကို တပ်မက်သော တဏှာ}
+rasataṇhā: {thirst for flavours (nominative): အရသာကို တပ်မက်သော တဏှာ}
+phoṭṭhabbataṇhā: {craving for tangible objects (nominative sg.): အထိအတွေ့ကို တပ်မက်သော တဏှာ}
+Rūpataṇhā: {craving for visible forms (nominative sg.): အဆင်းအရောင်ကို တပ်မက်သော တဏှာ}
+Dhammataṇhā akusalā: {'thirst for ideas is unskilful' (phrase): တရားကို တပ်မက်သော တဏှာသည် အကုသိုလ်}
 taṇhā vuttā: {thirst is spoken of (phrase): တဏှာ … ဟောတော်မူသည်}
 lobho vutto: {covetousness is spoken of (phrase): လောဘ … ဟောတော်မူသည်}
-dhammataṇhā lobho: {'thirst for ideas is covetousness' (phrase): တရားကို တဏှာသည် လောဘ}
+dhammataṇhā lobho: {'thirst for ideas is covetousness' (phrase): တရားကို တပ်မက်သော တဏှာသည် လောဘ}
 abyākato: {neither wholesome nor unwholesome (masculine sg.): အဗျာကတ}
 abhinandinī: {taking delight in (feminine adjective): အလွန် နှစ်သက်တတ်သော}
 bhavikā: {connected with becoming (feminine adjective): ဘဝ}

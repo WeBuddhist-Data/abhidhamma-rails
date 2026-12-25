@@ -439,6 +439,7 @@ sammusanatā: {forgetting, state of forgetfulness (nominative sg.): မေ့လ
 dhāraṇatā: {keeping in mind, retaining (nominative sg.): စွဲမှတ်ထားခြင်း}
 assati: {absence of mindfulness, non-recollection (nominative sg.): သတိ မရှိခြင်း}
 sati: {mindfulness, alert presence of mind (nominative sg.): သတိ}
+sammāsati: {right mindfulness, last member of the mindfulness list (nominative sg.): သမ္မာသတိ}
 paṭissati: {recollection, recalling (nominative sg.): ပြန်လည် အောက်မေ့ခြင်း}
 anussati: {recollection, repeated remembering (nominative sg. and compound member): အဖန်ဖန် အောက်မေ့ခြင်း}
 saraṇatā: {remembering, bearing in mind (nominative sg.): မှတ်မိခြင်း}
@@ -518,6 +519,7 @@ kantāro: {wilderness, desert of views (nominative sg.): ကန္တာရ}
 pada: {rules, items, in sikkhāpada (compound final), here a grammatical item, in padasiddhi: ပုဒ်; word, the letter of a text, in padaparamo 'one for whom the words are the most' (compound member): စကားလုံး}
 ku: {bad, pejorative prefix in kummaggo: မှား}
 micchādiṭṭhi: {wrong view, false belief (nominative sg.): မိစ္ဆာဒိဋ္ဌိ}
+sammādiṭṭhi: {right view, in sammādiṭṭhi hoti (nominative sg.): သမ္မာဒိဋ္ဌိ}
 micchattaṃ: {wrongness, falsity (neuter sg.): မှားယွင်းမှု}
 saṃyojano: {bond, compound final (nominative): သံယောဇဉ် ရှိသော}
 ajjhatta: {internal, of the internal fetters, in ajjhattasaṃyojana (compound member): အတွင်းပိုင်း}
@@ -1831,7 +1833,7 @@ cetosamathassa: {of tranquillity of the heart (genitive): သမထ}
 phalassa: {of the fruition of the path (genitive): ဖိုလ်}
 adhipaññā: {superior understanding (compound member): လွန်ကဲသော ပညာ}
 vipassanāya: {clear seeing (genitive): ဝိပဿနာ}
-dhammavipassanāya: {clear seeing into phenomena (genitive): တရားတို့ကို ဝိပဿနာ}
+dhammavipassanāya: {clear seeing into phenomena (genitive): တရားတို့ကို ရှုမြင်သော ဝိပဿနာ}
 maggassa: {of the way (genitive): မဂ်}
 puggalo lābhī vipassanāya: {a person who has obtained clear seeing (phrase): ပုဂ္ဂိုလ် … ရရှိသော … ဝိပဿနာ}
 adhipaññādhamma: {phenomena seen by superior understanding (compound): လွန်ကဲသော ပညာဖြင့် တရား}
