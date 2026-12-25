@@ -445,8 +445,8 @@ Mūlāni yāni ekato uppajjanti nāmamūlāni ekamūlakāni ceva aññamaññam�
 ##### (4) Mūlamūlakanayo ^6-1-16-3-0
 
 (Ka) ye keci nāmā dhammā, sabbe te nāmamūlamūlakāti?
-Ahetukaṃ nāmaṃ na nāmamūlamūlakaṃ. Sahetukaṃ nāmaṃ nāmamūlamūlakaṃ.
-(Kha) ye vā ↩️ pana nāmamūlamūlakā, sabbe te dhammā nāmāti?
+Ahetukaṃ nāmaṃ na nāmamūlamūlakaṃ. Sahetukaṃ nāmaṃ nāmamūlamūlakaṃ. ↩️
+(Kha) ye vā pana nāmamūlamūlakā, sabbe te dhammā nāmāti?
 Nāmasamuṭṭhānaṃ rūpaṃ nāmamūlamūlakaṃ, na nāmaṃ. Nāmaṃ nāmamūlamūlakañceva nāmañca. ^6-1-95
 
 (Ka) ye keci nāmā dhammā, sabbe te nāmamūlena ekamūlamūlakāti?
@@ -1019,7 +1019,7 @@ Rūpaṃ ṭhapetvā avasesā khandhā na rūpaṃ, khandhā. ↩️ Rūpañca k
 (Kha) na khandhā na viññāṇakkhandhoti? Āmantā. ^6-2-45
 
 (Ka) na vedanā na khandhoti?
-Vedanaṃ ṭhapetvā avasesā khandhā na vedanā, khandhā. Vedanañca khandhe ca ṭhapetvā avasesā na ceva vedanā na ca ↩️ khandhā.
+Vedanaṃ ṭhapetvā avasesā khandhā na vedanā, khandhā. Vedanañca khandhe ca ṭhapetvā avasesā na ceva vedanā ↩️ na ca khandhā.
 (Kha) na khandhā na rūpakkhandhoti? Āmantā.
 (Ka) na vedanā na khandhoti?
 Vedanaṃ ṭhapetvā avasesā khandhā na vedanā, khandhā. ↩️ Vedanañca khandhe ca ṭhapetvā avasesā na ceva vedanā na ca khandhā.
@@ -1032,7 +1032,7 @@ Vedanaṃ ṭhapetvā avasesā khandhā na vedanā, khandhā. ↩️ Vedanañca 
 (Kha) na khandhā na viññāṇakkhandhoti? Āmantā. ^6-2-46
 
 (Ka) na saññā na khandhoti?
-Saññaṃ ṭhapetvā avasesā khandhā na saññā, khandhā. Saññañca khandhe ca ṭhapetvā avasesā na ceva saññā na ca ↩️ khandhā.
+Saññaṃ ṭhapetvā avasesā khandhā na saññā, khandhā. Saññañca khandhe ca ṭhapetvā avasesā na ceva saññā ↩️ na ca khandhā.
 (Kha) na khandhā na rūpakkhandhoti? Āmantā.
 (Ka) na saññā na khandhoti?
 Saññaṃ ṭhapetvā avasesā khandhā na saññā, khandhā. ↩️ Saññañca khandhe ca ṭhapetvā avasesā na ceva saññā na ca khandhā.
@@ -1468,7 +1468,7 @@ Asaññasattānaṃ tesaṃ tattha vedanākkhandho na nirujjhittha, no ca tesa�
 
 (Ka) yassa rūpakkhandho nirujjhissati tassa vedanākkhandho nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana vedanākkhandho nirujjhissati tassa rūpakkhandho nirujjhissatīti?
-Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vedanākkhandho nirujjhissati, ↩️ no ca tesaṃ rūpakkhandho nirujjhissati. Itaresaṃ tesaṃ vedanākkhandho ca nirujjhissati rūpakkhandho ca nirujjhissati. ^6-2-116
+Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vedanākkhandho nirujjhissati, ↩️ no ca tesaṃ rūpakkhandho nirujjhissati. Itaresaṃ tesaṃ vedanākkhandho ca nirujjhissati rūpakkhandho ca nirujjhissati. ^6-2-116
 
 ##### (Kha) anulomaokāso ^6-2-21-2-0
 
@@ -1487,7 +1487,7 @@ Arūpānaṃ tesaṃ tattha vedanākkhandho nirujjhissati, no ca tesaṃ tattha 
 ##### (Gha) paccanīkapuggalo ^6-2-21-4-0
 
 (Ka) yassa rūpakkhandho na nirujjhissati tassa vedanākkhandho na nirujjhissatīti?
-Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpakkhandho na nirujjhissati, ↩️ no ca tesaṃ vedanākkhandho na nirujjhissati. Parinibbantānaṃ tesaṃ rūpakkhandho ca na nirujjhissati vedanākkhandho ca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpakkhandho na nirujjhissati, ↩️ no ca tesaṃ vedanākkhandho na nirujjhissati. Parinibbantānaṃ tesaṃ rūpakkhandho ca na nirujjhissati vedanākkhandho ca na nirujjhissati. ↩️
 (Kha) yassa vā pana vedanākkhandho na nirujjhissati tassa rūpakkhandho na nirujjhissatīti? Āmantā. ^6-2-119
 
 ##### (Ṅa) paccanīkaokāso ^6-2-21-5-0
@@ -2387,7 +2387,7 @@ Manāyatanaṃ āyatanañceva manāyatanañca. Avasesā āyatanā na manāyatana
 ##### (Kha) paccanīkaṃ ^6-3-10-2-0
 
 (Ka) na cakkhu nāyatananti?
-Cakkhuṃ ṭhapetvā avasesā āyatanā na cakkhu, āyatanā. Cakkhuñca āyatanañca ṭhapetvā avasesā na ceva cakkhu na ca ↩️ āyatanā.
+Cakkhuṃ ṭhapetvā avasesā āyatanā na cakkhu, āyatanā. Cakkhuñca āyatanañca ṭhapetvā avasesā na ceva cakkhu ↩️ na ca āyatanā.
 (Kha) nāyatanā na sotāyatananti? Āmantā.
 Na cakkhu nāyatananti?
 Cakkhuṃ ṭhapetvā avasesā āyatanā na cakkhu, āyatanā. ↩️ Cakkhuñca āyatanañca ṭhapetvā avasesā na ceva cakkhu na ca āyatanā….
@@ -2419,21 +2419,21 @@ Sasotakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjat
 Sacakkhukānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ ghānāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ saghānakānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati ghānāyatanañca uppajjati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Saghānakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Saghānakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca uppajjati cakkhāyatanañca uppajjati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti?
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti?
 Sarūpakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ uppajjati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ rūpāyatanañca uppajjati cakkhāyatanañca uppajjati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa manāyatanaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana manāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti?
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa manāyatanaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana manāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti?
 Sacittakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanaṃ uppajjati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanañca uppajjati cakkhāyatanañca uppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ uppajjati tassa dhammāyatanaṃ uppajjatīti? Āmantā. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ uppajjati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Acakkhukānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca uppajjati cakkhāyatanañca uppajjati. (Cakkhāyatanamūlakaṃ) ^6-3-18
 
-(Ka) yassa ghānāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjatīti?
+(Ka) yassa ghānāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjatīti?
 Sarūpakānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ uppajjati, ↩️ no ca tesaṃ ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ rūpāyatanañca uppajjati ghānāyatanañca uppajjati. ↩️
-(Ka) yassa ghānāyatanaṃ uppajjati tassa manāyatanaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana manāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjatīti?
+(Ka) yassa ghānāyatanaṃ uppajjati tassa manāyatanaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana manāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjatīti?
 Sacittakānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ manāyatanaṃ uppajjati, ↩️ no ca tesaṃ ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ manāyatanañca uppajjati ghānāyatanañca uppajjati. ↩️
 (Ka) yassa ghānāyatanaṃ uppajjati tassa dhammāyatanaṃ uppajjatīti? Āmantā. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjatīti? ↩️
@@ -2480,13 +2480,13 @@ Rūpāvacare arūpāvacare tattha dhammāyatanaṃ uppajjati, ↩️ no ca tatth
 Asaññasatte tattha rūpāyatanaṃ uppajjati, ↩️ no ca tattha manāyatanaṃ uppajjati. Pañcavokāre tattha rūpāyatanañca uppajjati manāyatanañca uppajjati. ↩️
 (Kha) yattha vā pana manāyatanaṃ uppajjati tattha rūpāyatanaṃ uppajjatīti?
 Arūpe tattha manāyatanaṃ uppajjati, ↩️ no ca tattha rūpāyatanaṃ uppajjati. Pañcavokāre tattha manāyatanañca uppajjati rūpāyatanañca uppajjati. ↩️
-(Ka) yattha rūpāyatanaṃ uppajjati tattha dhammāyatanaṃ uppajjatīti? Āmantā.
-(Kha) yattha vā ↩️ pana dhammāyatanaṃ uppajjati tattha rūpāyatanaṃ uppajjatīti?
+(Ka) yattha rūpāyatanaṃ uppajjati tattha dhammāyatanaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yattha vā pana dhammāyatanaṃ uppajjati tattha rūpāyatanaṃ uppajjatīti?
 Arūpe tattha dhammāyatanaṃ uppajjati, no ca tattha rūpāyatanaṃ uppajjati. ↩️ Pañcavokāre asaññasatte tattha dhammāyatanañca uppajjati rūpāyatanañca uppajjati. (Rūpāyatanamūlakaṃ) ^6-3-24
 
 (Ka) yattha manāyatanaṃ uppajjati tattha dhammāyatanaṃ uppajjatīti? Āmantā. ↩️
 (Kha) yattha vā pana dhammāyatanaṃ uppajjati tattha manāyatanaṃ uppajjatīti?
-Asaññasatte tattha dhammāyatanaṃ uppajjati, no ca ↩️ tattha manāyatanaṃ uppajjati. Catuvokāre pañcavokāre tattha dhammāyatanañca uppajjati manāyatanañca uppajjati. (Manāyatanamūlakaṃ) ^6-3-25
+Asaññasatte tattha dhammāyatanaṃ uppajjati, ↩️ no ca tattha manāyatanaṃ uppajjati. Catuvokāre pañcavokāre tattha dhammāyatanañca uppajjati manāyatanañca uppajjati. (Manāyatanamūlakaṃ) ^6-3-25
 
 ##### (Ga) anulomapuggalokāsā ^6-3-12-3-0
 
@@ -2883,10 +2883,10 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha dhamm�
 
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha rūpāyatanaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ uppajjittha tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ uppajjittha, no ca ↩️ tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjittha ghānāyatanañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ uppajjittha, ↩️ no ca tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjittha ghānāyatanañca uppajjati. ↩️
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha manāyatanaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ uppajjittha tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manāyatanaṃ uppajjittha, no ↩️ ca tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha manāyatanañca uppajjittha ghānāyatanañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manāyatanaṃ uppajjittha, ↩️ no ca tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha manāyatanañca uppajjittha ghānāyatanañca uppajjati. ↩️
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha dhammāyatanaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ uppajjittha tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ uppajjittha, no ca tesaṃ tattha ghānāyatanaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanañca uppajjittha ghānāyatanañca uppajjati. (Ghānāyatanamūlakaṃ) ^6-3-76
@@ -2943,7 +2943,7 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkh�
 Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ nuppajjittha, no ca tesaṃ tattha cakkhāyatanaṃ nuppajjati. ↩️ Suddhāvāse parinibbantānaṃ tesaṃ tattha dhammāyatanañca nuppajjittha cakkhāyatanañca nuppajjati. (Cakkhāyatanamūlakaṃ) ^6-3-82
 
 (Ka) yassa yattha ghānāyatanaṃ nuppajjati tassa tattha rūpāyatanaṃ nuppajjitthāti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, no ca ↩️ tesaṃ tattha rūpāyatanaṃ nuppajjittha. Suddhāvāsānaṃ arūpānaṃ tesaṃ tattha ghānāyatanañca nuppajjati rūpāyatanañca nuppajjittha. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, ↩️ no ca tesaṃ tattha rūpāyatanaṃ nuppajjittha. Suddhāvāsānaṃ arūpānaṃ tesaṃ tattha ghānāyatanañca nuppajjati rūpāyatanañca nuppajjittha. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ nuppajjittha tassa tattha ghānāyatanaṃ nuppajjatīti? Āmantā. ↩️
 (Ka) yassa yattha ghānāyatanaṃ nuppajjati tassa tattha manāyatanaṃ nuppajjitthāti?
 Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ ↩️ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, no ca tesaṃ tattha manāyatanaṃ nuppajjittha. ↩️ Suddhāvāsānaṃ asaññasattānaṃ tesaṃ tattha ghānāyatanañca nuppajjati manāyatanañca nuppajjittha. ↩️
@@ -2971,15 +2971,15 @@ Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha dhammāyatanaṃ nuppajjittha, 
 ##### (Ka) anulomapuggalo ^6-3-16-1-0
 
 (Ka) yassa cakkhāyatanaṃ uppajjati tassa sotāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ sotāyatanaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati sotāyatanañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ sotāyatanaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati sotāyatanañca uppajjissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ uppajjissati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatanañca uppajjissati cakkhāyatanañca uppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ uppajjati tassa ghānāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, ↩️ no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati ↩️ ghānāyatanañca uppajjissati.
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, ↩️ no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati ↩️ ghānāyatanañca uppajjissati.
 (Kha) yassa vā pana ghānāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ uppajjissati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca uppajjissati cakkhāyatanañca uppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati rūpāyatanañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati rūpāyatanañca uppajjissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ uppajjissati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ uppajjissati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ rūpāyatanañca uppajjissati cakkhāyatanañca uppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ uppajjati tassa manāyatanaṃ uppajjissatīti? ↩️
@@ -2992,7 +2992,7 @@ Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ cakkhāyatana�
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ uppajjissati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca uppajjissati cakkhāyatanañca uppajjati. (Cakkhāyatanamūlakaṃ) ^6-3-86
 
 (Ka) yassa ghānāyatanaṃ uppajjati tassa rūpāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ uppajjati, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca uppajjati rūpāyatanañca uppajjissati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ uppajjati, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca uppajjati rūpāyatanañca uppajjissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ uppajjissati tassa ghānāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ uppajjissati, no ca tesaṃ ghānāyatanaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ rūpāyatanañca uppajjissati ghānāyatanañca uppajjati. ↩️
 (Ka) yassa ghānāyatanaṃ uppajjati tassa manāyatanaṃ uppajjissatīti? ↩️
@@ -3048,7 +3048,7 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha dhamm�
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha rūpāyatanaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānāyatanaṃ uppajjati, no ca tesaṃ tattha rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānāyatanañca uppajjati rūpāyatanañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ uppajjissati tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ uppajjissati, no ca ↩️ tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjissati ghānāyatanañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ uppajjissati, ↩️ no ca tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca uppajjissati ghānāyatanañca uppajjati. ↩️
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha manāyatanaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānāyatanaṃ uppajjati, no ca tesaṃ tattha manāyatanaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānāyatanañca uppajjati manāyatanañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ uppajjissati tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
@@ -3075,17 +3075,17 @@ Sabbesaṃ cavantānaṃ acittakānaṃ upapajjantānaṃ tesaṃ tattha dhammā
 ##### (Gha) paccanīkapuggalo ^6-3-16-4-0
 
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa sotāyatanaṃ nuppajjissatīti?
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ↩️ cakkhāyatanaṃ nuppajjati, no ca tesaṃ sotāyatanaṃ nuppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati sotāyatanañca nuppajjissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ↩️ cakkhāyatanaṃ nuppajjati, no ca tesaṃ sotāyatanaṃ nuppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati sotāyatanañca nuppajjissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ nuppajjissati tassa cakkhāyatanaṃ nuppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nuppajjissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotāyatanañca ↩️ nuppajjissati cakkhāyatanañca nuppajjati.
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nuppajjissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotāyatanañca ↩️ nuppajjissati cakkhāyatanañca nuppajjati.
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa ghānāyatanaṃ nuppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, no ca tesaṃ ghānāyatanaṃ nuppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati ghānāyatanañca nuppajjissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ nuppajjissati tassa cakkhāyatanaṃ nuppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ cakkhāyatanaṃ nuppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjissati cakkhāyatanañca nuppajjati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ cakkhāyatanaṃ nuppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjissati cakkhāyatanañca nuppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa rūpāyatanaṃ nuppajjissatīti?
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ↩️ cakkhāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ nuppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati rūpāyatanañca nuppajjissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ↩️ cakkhāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ nuppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati rūpāyatanañca nuppajjissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nuppajjissati tassa cakkhāyatanaṃ nuppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nuppajjissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanañca ↩️ nuppajjissati cakkhāyatanañca nuppajjati.
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nuppajjissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanañca ↩️ nuppajjissati cakkhāyatanañca nuppajjati.
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa manāyatanaṃ nuppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, no ca tesaṃ manāyatanaṃ nuppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ cakkhāyatanañca nuppajjati manāyatanañca nuppajjissati. ↩️
 (Kha) yassa vā pana manāyatanaṃ nuppajjissati tassa cakkhāyatanaṃ nuppajjatīti? ↩️
@@ -3096,9 +3096,9 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatana
 Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ dhammāyatanaṃ nuppajjissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. Pañcavokāre ↩️ parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ dhammāyatanañca nuppajjissati cakkhāyatanañca nuppajjati. (Cakkhāyatanamūlakaṃ) ^6-3-95
 
 (Ka) yassa ghānāyatanaṃ nuppajjati tassa rūpāyatanaṃ nuppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ nuppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjati rūpāyatanañca nuppajjissati. ↩️
+Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ nuppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjati rūpāyatanañca nuppajjissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nuppajjissati tassa ghānāyatanaṃ nuppajjatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ ghānāyatanaṃ nuppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanañca nuppajjissati ghānāyatanañca nuppajjati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ ghānāyatanaṃ nuppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanañca nuppajjissati ghānāyatanañca nuppajjati. ↩️
 Yassa ghānāyatanaṃ nuppajjati tassa manāyatanaṃ…pe… dhammāyatanaṃ nuppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjati, no ca tesaṃ dhammāyatanaṃ nuppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ ghānāyatanañca nuppajjati ↩️ dhammāyatanañca nuppajjissati.
 Yassa vā pana dhammāyatanaṃ nuppajjissati tassa ghānāyatanaṃ nuppajjatīti? ↩️
@@ -3185,7 +3185,7 @@ Yassa cakkhāyatanaṃ uppajjittha tassa manāyatanaṃ…pe… dhammāyatanaṃ
 Pacchimabhavikānaṃ tesaṃ cakkhāyatanaṃ uppajjittha, no ca tesaṃ dhammāyatanaṃ uppajjissati. Itaresaṃ tesaṃ cakkhāyatanañca ↩️ uppajjittha dhammāyatanañca uppajjissati. Yassa vā pana…pe… uppajjitthāti? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-104
 
 (Ka) yassa ghānāyatanaṃ uppajjittha tassa rūpāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ ghānāyatanaṃ uppajjittha, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca uppajjittha rūpāyatanañca uppajjissati.
+Pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ ghānāyatanaṃ uppajjittha, no ca tesaṃ rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca uppajjittha rūpāyatanañca uppajjissati.
 (Kha) yassa vā pana…pe… uppajjitthāti? ↩️ Āmantā.
 Yassa ghānāyatanaṃ uppajjittha tassa manāyatanaṃ…pe… dhammāyatanaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ tesaṃ ghānāyatanaṃ uppajjittha, no ca tesaṃ dhammāyatanaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca uppajjittha dhammāyatanañca uppajjissati.
@@ -3323,21 +3323,21 @@ Sasotakānaṃ acakkhukānaṃ cavantānaṃ tesaṃ sotāyatanaṃ nirujjhati, 
 Sacakkhukānaṃ aghānakānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca tesaṃ ghānāyatanaṃ nirujjhati. ↩️ Sacakkhukānaṃ saghānakānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati ghānāyatanañca nirujjhati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti? ↩️
 Saghānakānaṃ acakkhukānaṃ cavantānaṃ tesaṃ ghānāyatanaṃ nirujjhati, no ca tesaṃ cakkhāyatanaṃ nirujjhati. ↩️ Saghānakānaṃ sacakkhukānaṃ cavantānaṃ tesaṃ ghānāyatanañca nirujjhati cakkhāyatanañca nirujjhati. ↩️
-(Ka) yassa cakkhāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti?
+(Ka) yassa cakkhāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti?
 Sarūpakānaṃ acakkhukānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhati, ↩️ no ca tesaṃ cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhati cakkhāyatanañca nirujjhati. ↩️
-(Ka) yassa cakkhāyatanaṃ nirujjhati tassa manāyatanaṃ nirujjhatīti? Āmantā.
-(Kha) yassa vā ↩️ pana manāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti?
+(Ka) yassa cakkhāyatanaṃ nirujjhati tassa manāyatanaṃ nirujjhatīti? Āmantā. ↩️
+(Kha) yassa vā pana manāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti?
 Sacittakānaṃ acakkhukānaṃ cavantānaṃ tesaṃ manāyatanaṃ nirujjhati, ↩️ no ca tesaṃ cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ manāyatanañca nirujjhati cakkhāyatanañca nirujjhati. ↩️
 (Ka) yassa cakkhāyatanaṃ nirujjhati tassa dhammāyatanaṃ nirujjhatīti? Āmantā. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ nirujjhati tassa cakkhāyatanaṃ nirujjhatīti? ↩️
 Acakkhukānaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhati, no ca tesaṃ cakkhāyatanaṃ nirujjhati. ↩️ Sacakkhukānaṃ cavantānaṃ tesaṃ dhammāyatanañca nirujjhati cakkhāyatanañca nirujjhati. (Cakkhāyatanamūlakaṃ) ^6-3-120
 
-(Ka) yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti?
+(Ka) yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti?
 Sarūpakānaṃ aghānakānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhati ghānāyatanañca nirujjhati. ↩️
-(Ka) yassa ghānāyatanaṃ nirujjhati tassa manāyatanaṃ nirujjhatīti? Āmantā.
-(Kha) yassa vā ↩️ pana manāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti?
+(Ka) yassa ghānāyatanaṃ nirujjhati tassa manāyatanaṃ nirujjhatīti? Āmantā. ↩️
+(Kha) yassa vā pana manāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti?
 Sacittakānaṃ aghānakānaṃ cavantānaṃ tesaṃ manāyatanaṃ nirujjhati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ manāyatanañca nirujjhati ghānāyatanañca nirujjhati. ↩️
 (Ka) yassa ghānāyatanaṃ nirujjhati tassa dhammāyatanaṃ nirujjhatīti? Āmantā. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhatīti? ↩️
@@ -3427,24 +3427,24 @@ Yassa cakkhāyatanaṃ nirujjhittha tassa sotāyatanaṃ nirujjhitthāti?
 (Ka) yassa cakkhāyatanaṃ nirujjhissati tassa sotāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Ka) yassa cakkhāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhissatīti?
-Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca nirujjhissati ghānāyatanañca nirujjhissati. ↩️
+Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca nirujjhissati ghānāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissatīti? ↩️ Āmantā.
 (Ka) yassa cakkhāyatanaṃ nirujjhissati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 Yassa cakkhāyatanaṃ nirujjhissati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhissatīti?
-Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati cakkhāyatanañca nirujjhissati. (Cakkhāyatanamūlakaṃ) ^6-3-133
+Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati cakkhāyatanañca nirujjhissati. (Cakkhāyatanamūlakaṃ) ^6-3-133
 
 (Ka) yassa ghānāyatanaṃ nirujjhissati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhissatīti?
-Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati ghānāyatanañca nirujjhissati.
+Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati ghānāyatanañca nirujjhissati.
 Yassa ghānāyatanaṃ nirujjhissati tassa manāyatanaṃ…pe… ↩️ dhammāyatanaṃ nirujjhissatīti? Āmantā.
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhissatīti? ↩️
 Pacchimabhavikānaṃ rūpāvacaraṃ arūpāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati ghānāyatanañca nirujjhissati. (Ghānāyatanamūlakaṃ) ^6-3-134
 
 Yassa rūpāyatanaṃ nirujjhissati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa rūpāyatanaṃ nirujjhissatīti?
-Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati rūpāyatanañca nirujjhissati. ^6-3-135
+Pacchimabhavikānaṃ arūpaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati rūpāyatanañca nirujjhissati. ^6-3-135
 
 (Ka) yassa manāyatanaṃ nirujjhissati tassa dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ nirujjhissati tassa manāyatanaṃ nirujjhissatīti? Āmantā. ^6-3-136
@@ -3498,7 +3498,7 @@ Asaññasattānaṃ…pe… ↩️ catuvokārānaṃ pañcavokārānaṃ tesaṃ
 (Kha) yassa vā pana sotāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhissatīti? Āmantā. ↩️
 (Ka) yassa cakkhāyatanaṃ na nirujjhissati tassa ghānāyatanaṃ na nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhissatīti? ↩️
-Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na ↩️ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati cakkhāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ ↩️ na nirujjhissati, no ca tesaṃ cakkhāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati cakkhāyatanañca na nirujjhissati. ↩️
 (Ka) yassa cakkhāyatanaṃ na nirujjhissati tassa rūpāyatanaṃ na nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhissatīti? Āmantā. ↩️
 Yassa cakkhāyatanaṃ na nirujjhissati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti?
@@ -3506,7 +3506,7 @@ Pacchimabhavikānaṃ arūpaṃ ↩️ upapajjantānaṃ ye ca arūpaṃ upapajj
 Yassa vā pana dhammāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhissatīti? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-142
 
 (Ka) yassa ghānāyatanaṃ na nirujjhissati tassa rūpāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati rūpāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ na nirujjhissati tassa ghānāyatanaṃ na nirujjhissatīti? Āmantā. ↩️
 Yassa ghānāyatanaṃ na nirujjhissati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti? ↩️
 Pacchimabhavikānaṃ rūpāvacaraṃ arūpāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ ghānāyatanañca na nirujjhissati dhammāyatanañca na nirujjhissati. ↩️
@@ -3595,7 +3595,7 @@ Yattha cakkhāyatanaṃ nirujjhati…pe…. ^6-3-155
 (Ka) yassa yattha cakkhāyatanaṃ nirujjhati tassa tattha sotāyatanaṃ nirujjhitthāti? ↩️
 Suddhāvāse parinibbantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no ca tesaṃ tattha sotāyatanaṃ nirujjhittha. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ tattha cakkhāyatanañca nirujjhati sotāyatanañca nirujjhittha. ↩️
 (Kha) yassa vā pana yattha sotāyatanaṃ nirujjhittha tassa tattha cakkhāyatanaṃ nirujjhatīti? ↩️
-Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ tesaṃ tattha sotāyatanaṃ nirujjhittha, no ca ↩️ tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha sotāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
+Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ tesaṃ tattha sotāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha sotāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
 (Ka) yassa yattha cakkhāyatanaṃ nirujjhati tassa tattha ghānāyatanaṃ nirujjhitthāti? ↩️
 Rūpāvacarā cavantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no ca tesaṃ tattha ghānāyatanaṃ nirujjhittha. ↩️ Sacakkhukānaṃ kāmāvacarā cavantānaṃ tesaṃ tattha cakkhāyatanañca nirujjhati ghānāyatanañca nirujjhittha. ↩️
 (Kha) yassa vā pana yattha ghānāyatanaṃ nirujjhittha tassa tattha cakkhāyatanaṃ nirujjhatīti?
@@ -3603,11 +3603,11 @@ Kāmāvacaraṃ upapajjantānaṃ acakkhukānaṃ ↩️ kāmāvacarā cavantān
 (Ka) yassa yattha cakkhāyatanaṃ nirujjhati tassa tattha rūpāyatanaṃ nirujjhitthāti? ↩️
 Suddhāvāse parinibbantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no ca tesaṃ tattha rūpāyatanaṃ nirujjhittha. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ tattha cakkhāyatanañca nirujjhati rūpāyatanañca nirujjhittha. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ nirujjhittha tassa tattha cakkhāyatanaṃ nirujjhatīti? ↩️
-Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ asaññasattānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhittha, no ca ↩️ tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha rūpāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
+Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ asaññasattānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha rūpāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
 (Ka) yassa yattha cakkhāyatanaṃ nirujjhati tassa tattha manāyatanaṃ nirujjhitthāti? ↩️
 Suddhāvāse parinibbantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no ca tesaṃ tattha manāyatanaṃ nirujjhittha. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ tattha cakkhāyatanañca nirujjhati manāyatanañca nirujjhittha. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ nirujjhittha tassa tattha cakkhāyatanaṃ nirujjhatīti? ↩️
-Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ arūpānaṃ tesaṃ tattha manāyatanaṃ nirujjhittha, no ca ↩️ tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha manāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
+Pañcavokāraṃ upapajjantānaṃ acakkhukānaṃ kāmāvacarā cavantānaṃ arūpānaṃ tesaṃ tattha manāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ tattha cakkhāyatanaṃ nirujjhati. Sacakkhukānaṃ cavantānaṃ tesaṃ tattha manāyatanañca nirujjhittha cakkhāyatanañca nirujjhati. ↩️
 (Ka) yassa yattha cakkhāyatanaṃ nirujjhati tassa tattha dhammāyatanaṃ nirujjhitthāti? ↩️
 Suddhāvāse parinibbantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no ca tesaṃ tattha dhammāyatanaṃ nirujjhittha. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ tattha cakkhāyatanañca nirujjhati dhammāyatanañca nirujjhittha. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ nirujjhittha tassa tattha cakkhāyatanaṃ nirujjhatīti? ↩️
@@ -3615,7 +3615,7 @@ Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ tattha dhamm�
 
 (Ka) yassa yattha ghānāyatanaṃ nirujjhati tassa tattha rūpāyatanaṃ nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ nirujjhittha tassa tattha ghānāyatanaṃ nirujjhatīti? ↩️
-Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ kāmāvacarā cavantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhittha, no ca ↩️ tesaṃ tattha ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ tattha rūpāyatanañca nirujjhittha ghānāyatanañca nirujjhati. ↩️
+Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ kāmāvacarā cavantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ tattha ghānāyatanaṃ nirujjhati. Saghānakānaṃ cavantānaṃ tesaṃ tattha rūpāyatanañca nirujjhittha ghānāyatanañca nirujjhati. ↩️
 (Ka) yassa yattha ghānāyatanaṃ nirujjhati tassa tattha manāyatanaṃ nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ nirujjhittha tassa tattha ghānāyatanaṃ nirujjhatīti?
 Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ ↩️ kāmāvacarā cavantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manāyatanaṃ nirujjhittha, no ca tesaṃ tattha ghānāyatanaṃ nirujjhati. ↩️ Saghānakānaṃ cavantānaṃ tesaṃ tattha manāyatanañca nirujjhittha ghānāyatanañca nirujjhati. ↩️
@@ -3675,10 +3675,10 @@ Suddhāvāse parinibbantānaṃ tesaṃ tattha dhammāyatanaṃ na nirujjhittha,
 Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ ↩️ kāmāvacarā cavantānaṃ rūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhati, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhittha. ↩️ Suddhāvāsānaṃ arūpānaṃ tesaṃ tattha ghānāyatanañca na nirujjhati rūpāyatanañca na nirujjhittha. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ na nirujjhittha tassa tattha ghānāyatanaṃ na nirujjhatīti? ↩️ Āmantā.
 (Ka) yassa yattha ghānāyatanaṃ na nirujjhati tassa tattha manāyatanaṃ na nirujjhitthāti? ↩️
-Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ kāmāvacarā cavantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhati, ↩️ no ca tesaṃ tattha manāyatanaṃ na nirujjhittha. Suddhāvāsānaṃ asaññasattānaṃ tesaṃ tattha ghānāyatanañca na nirujjhati manāyatanañca na ↩️ nirujjhittha.
+Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ kāmāvacarā cavantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhati, ↩️ no ca tesaṃ tattha manāyatanaṃ na nirujjhittha. Suddhāvāsānaṃ asaññasattānaṃ tesaṃ tattha ghānāyatanañca na nirujjhati manāyatanañca ↩️ na nirujjhittha.
 (Kha) yassa vā pana yattha manāyatanaṃ na nirujjhittha tassa tattha ghānāyatanaṃ na nirujjhatīti? ↩️ Āmantā.
 (Ka) yassa yattha ghānāyatanaṃ na nirujjhati tassa tattha dhammāyatanaṃ na nirujjhitthāti? ↩️
-Sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhati, no ca ↩️ tesaṃ tattha dhammāyatanaṃ na nirujjhittha. Suddhāvāsānaṃ tesaṃ tattha ghānāyatanañca na nirujjhati dhammāyatanañca na nirujjhittha. ↩️
+Sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhati, ↩️ no ca tesaṃ tattha dhammāyatanaṃ na nirujjhittha. Suddhāvāsānaṃ tesaṃ tattha ghānāyatanañca na nirujjhati dhammāyatanañca na nirujjhittha. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ na nirujjhittha tassa tattha ghānāyatanaṃ na nirujjhatīti? Āmantā. (Ghānāyatanamūlakaṃ) ^6-3-163
 
 (Ka) yassa yattha rūpāyatanaṃ na nirujjhati tassa tattha manāyatanaṃ na nirujjhitthāti? ↩️
@@ -3700,14 +3700,14 @@ Suddhāvāse parinibbantānaṃ tesaṃ tattha dhammāyatanaṃ na nirujjhittha,
 ##### (Ka) anulomapuggalo ^6-3-23-1-0
 
 (Ka) yassa cakkhāyatanaṃ nirujjhati tassa sotāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca tesaṃ sotāyatanaṃ nirujjhissati. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati sotāyatanañca nirujjhissati. ↩️
+Pañcavokāre parinibbantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca tesaṃ sotāyatanaṃ nirujjhissati. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati sotāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhatīti? ↩️
 Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ sotāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ nirujjhati. ↩️ Sacakkhukānaṃ cavantānaṃ tesaṃ sotāyatanañca nirujjhissati cakkhāyatanañca nirujjhati. ↩️
 (Ka) yassa cakkhāyatanaṃ nirujjhati tassa ghānāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca ↩️ tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati ghānāyatanañca nirujjhissati. ↩️
+Pañcavokāre parinibbantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati ghānāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ…pe….
 (Ka) yassa cakkhāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhissatīti? ↩️
-Pañcavokāre parinibbantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca ↩️ tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati rūpāyatanañca nirujjhissati. ↩️
+Pañcavokāre parinibbantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, ↩️ no ca tesaṃ rūpāyatanaṃ nirujjhissati. Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati rūpāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ…pe….
 Yassa cakkhāyatanaṃ nirujjhati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? ↩️
 Pañcavokāre parinibbantānaṃ tesaṃ cakkhāyatanaṃ nirujjhati, no ca tesaṃ dhammāyatanaṃ nirujjhissati. ↩️ Itaresaṃ sacakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanañca nirujjhati dhammāyatanañca nirujjhissati. ↩️
@@ -3715,7 +3715,7 @@ Yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhatī
 Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ…pe… sacakkhukānaṃ cavantānaṃ tesaṃ…pe…. ^6-3-166
 
 (Ka) yassa ghānāyatanaṃ nirujjhati tassa rūpāyatanaṃ nirujjhissatīti?
-Kāmāvacare parinibbantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ nirujjhati, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ ghānāyatanañca nirujjhati rūpāyatanañca nirujjhissati. ↩️
+Kāmāvacare parinibbantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ nirujjhati, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ ghānāyatanañca nirujjhati rūpāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ nirujjhatīti? ↩️
 Sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, no ca tesaṃ ghānāyatanaṃ nirujjhati. ↩️ Saghānakānaṃ cavantānaṃ tesaṃ rūpāyatanañca nirujjhissati ghānāyatanañca nirujjhati. ↩️
 Yassa ghānāyatanaṃ nirujjhati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? ↩️
@@ -3728,7 +3728,7 @@ Yassa vā pana dhammāyatanaṃ nirujjhissati tassa rūpāyatanaṃ nirujjhatīt
 Sabbesaṃ upapajjantānaṃ arūpakānaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ rūpāyatanaṃ nirujjhati. ↩️ Sarūpakānaṃ cavantānaṃ tesaṃ dhammāyatanañca nirujjhissati rūpāyatanañca nirujjhati. ^6-3-168
 
 (Ka) yassa manāyatanaṃ nirujjhati tassa dhammāyatanaṃ nirujjhissatīti?
-Parinibbantānaṃ tesaṃ manāyatanaṃ nirujjhati, no ca ↩️ tesaṃ dhammāyatanaṃ nirujjhissati. Itaresaṃ sacittakānaṃ cavantānaṃ tesaṃ manāyatanañca nirujjhati dhammāyatanañca nirujjhissati. ↩️
+Parinibbantānaṃ tesaṃ manāyatanaṃ nirujjhati, ↩️ no ca tesaṃ dhammāyatanaṃ nirujjhissati. Itaresaṃ sacittakānaṃ cavantānaṃ tesaṃ manāyatanañca nirujjhati dhammāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana dhammāyatanaṃ nirujjhissati tassa manāyatanaṃ nirujjhatīti? ↩️
 Sabbesaṃ upapajjantānaṃ acittakānaṃ cavantānaṃ tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ manāyatanaṃ nirujjhati. ↩️ Sacittakānaṃ cavantānaṃ tesaṃ dhammāyatanañca nirujjhissati manāyatanañca nirujjhati. ^6-3-169
 
@@ -3757,8 +3757,8 @@ Pañcavokāre parinibbantānaṃ tesaṃ tattha cakkhāyatanaṃ nirujjhati, no 
 Sabbesaṃ upapajjantānaṃ ↩️ acakkhukānaṃ cavantānaṃ tesaṃ tattha dhammāyatanaṃ nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ nirujjhati. ↩️ Sacakkhukānaṃ cavantānaṃ tesaṃ tattha dhammāyatanañca nirujjhissati cakkhāyatanañca nirujjhati. (Cakkhāyatanamūlakaṃ) ^6-3-171
 
 (Ka) yassa yattha ghānāyatanaṃ nirujjhati tassa tattha rūpāyatanaṃ nirujjhissatīti? ↩️
-Kāmāvacare parinibbantānaṃ tesaṃ tattha ghānāyatanaṃ nirujjhati, no ca tesaṃ tattha rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ tattha ghānāyatanañca nirujjhati rūpāyatanañca nirujjhissati.
-(Kha) yassa vā ↩️ pana yattha rūpāyatanaṃ nirujjhissati tassa tattha ghānāyatanaṃ nirujjhatīti? Kāmāvacare parinibbāntānaṃ tesaṃ tattha…pe…. ↩️
+Kāmāvacare parinibbantānaṃ tesaṃ tattha ghānāyatanaṃ nirujjhati, no ca tesaṃ tattha rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ tattha ghānāyatanañca nirujjhati rūpāyatanañca nirujjhissati. ↩️
+(Kha) yassa vā pana yattha rūpāyatanaṃ nirujjhissati tassa tattha ghānāyatanaṃ nirujjhatīti? Kāmāvacare parinibbāntānaṃ tesaṃ tattha…pe…. ↩️
 Kāmāvacaraṃ upapajjantānaṃ aghānakānaṃ kāmāvacarā cavantānaṃ rūpāvacarānaṃ tesaṃ tattha…pe…. ↩️
 Yassa yattha ghānāyatanaṃ nirujjhati tassa tattha manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti?
 Kāmāvacare parinibbantānaṃ tesaṃ ↩️ tattha ghānāyatanaṃ nirujjhati, no ca tesaṃ tattha dhammāyatanaṃ nirujjhissati. Itaresaṃ saghānakānaṃ cavantānaṃ tesaṃ ↩️ tattha ghānāyatanañca nirujjhati dhammāyatanañca nirujjhissati.
@@ -3784,9 +3784,9 @@ Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatana
 (Kha) yassa vā pana sotāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhatīti? ↩️
 Pañcavokāre parinibbantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Arūpe pacchimabhavikānaṃ tesaṃ sotāyatanañca na nirujjhissati cakkhāyatanañca na nirujjhati. ↩️
 (Ka) yassa cakkhāyatanaṃ na nirujjhati tassa ghānāyatanaṃ na nirujjhissatīti? ↩️
-Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ na nirujjhati, no ca tesaṃ ghānāyatanaṃ na nirujjhissati. ↩️ Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ arūpe pacchimabhavikānaṃ tesaṃ cakkhāyatanañca na nirujjhati ghānāyatanañca na ↩️ nirujjhissati.
+Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ na nirujjhati, no ca tesaṃ ghānāyatanaṃ na nirujjhissati. ↩️ Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ arūpe pacchimabhavikānaṃ tesaṃ cakkhāyatanañca na nirujjhati ghānāyatanañca ↩️ na nirujjhissati.
 (Kha) yassa vā pana ghānāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhatīti?
-Pañcavokāre parinibbantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ arūpe pacchimabhavikānaṃ tesaṃ ghānāyatanañca ↩️ na nirujjhissati cakkhāyatanañca na nirujjhati.
+Pañcavokāre parinibbantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ na nirujjhati. Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ arūpe pacchimabhavikānaṃ tesaṃ ghānāyatanañca ↩️ na nirujjhissati cakkhāyatanañca na nirujjhati.
 (Ka) yassa cakkhāyatanaṃ na nirujjhati tassa rūpāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ upapajjantānaṃ acakkhukānaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ na nirujjhati, no ca tesaṃ rūpāyatanaṃ na nirujjhissati. ↩️ Arūpe pacchimabhavikānaṃ tesaṃ cakkhāyatanañca na nirujjhati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ na nirujjhatīti? ↩️
@@ -3799,7 +3799,7 @@ Pañcavokāre parinibbantānaṃ tesaṃ dhammāyatanaṃ na nirujjhissati, no c
 (Ka) yassa ghānāyatanaṃ na nirujjhati tassa rūpāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhati, no ca tesaṃ rūpāyatanaṃ na nirujjhissati. ↩️ Rūpāvacare parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ ghānāyatanañca na nirujjhati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ na nirujjhissati tassa ghānāyatanaṃ na nirujjhatīti?
-Kāmāvacare parinibbantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ na nirujjhissati, no ca tesaṃ ghānāyatanaṃ na nirujjhati. ↩️ Rūpāvacare parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ rūpāyatanañca na nirujjhissati ghānāyatanañca na nirujjhati. ↩️
+Kāmāvacare parinibbantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ rūpāyatanaṃ na nirujjhissati, no ca tesaṃ ghānāyatanaṃ na nirujjhati. ↩️ Rūpāvacare parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ rūpāyatanañca na nirujjhissati ghānāyatanañca na nirujjhati. ↩️
 Yassa ghānāyatanaṃ na nirujjhati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ upapajjantānaṃ aghānakānaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Rūpāvacare arūpāvacare parinibbantānaṃ tesaṃ ghānāyatanañca na nirujjhati dhammāyatanañca na nirujjhissati. ↩️
 Yassa vā pana dhammāyatanaṃ na nirujjhissati tassa ghānāyatanaṃ na nirujjhatīti? ↩️
@@ -3870,19 +3870,19 @@ Pañcavokāre parinibbantānaṃ tesaṃ tattha dhammāyatanaṃ na nirujjhissat
 ##### (Ka) anulomapuggalo ^6-3-24-1-0
 
 (Ka) yassa cakkhāyatanaṃ nirujjhittha tassa sotāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ sotāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha sotāyatanañca nirujjhissati. ↩️
+Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, ↩️ no ca tesaṃ sotāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha sotāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ nirujjhitthāti? ↩️ Āmantā.
 (Ka) yassa cakkhāyatanaṃ nirujjhittha tassa ghānāyatanaṃ nirujjhissatīti? ↩️
 Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, no ca tesaṃ ghānāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha ghānāyatanañca nirujjhissati.
 (Kha) yassa vā pana…pe…? Āmantā. ↩️
 (Ka) yassa cakkhāyatanaṃ nirujjhittha tassa rūpāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha rūpāyatanañca nirujjhissati.
+Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha rūpāyatanañca nirujjhissati.
 (Kha) yassa vā pana…pe…? ↩️ Āmantā.
 Yassa cakkhāyatanaṃ nirujjhittha tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? ↩️
 Parinibbantānaṃ tesaṃ cakkhāyatanaṃ nirujjhittha, no ca tesaṃ dhammāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ cakkhāyatanañca nirujjhittha dhammāyatanañca nirujjhissati. Yassa vā pana…pe…? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-184
 
 (Ka) yassa ghānāyatanaṃ nirujjhittha tassa rūpāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ nirujjhittha, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca nirujjhittha rūpāyatanañca nirujjhissati.
+Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ nirujjhittha, no ca tesaṃ rūpāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca nirujjhittha rūpāyatanañca nirujjhissati.
 (Kha) yassa vā pana…pe…? ↩️ Āmantā.
 Yassa ghānāyatanaṃ nirujjhittha tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? ↩️
 Parinibbantānaṃ tesaṃ ghānāyatanaṃ nirujjhittha, no ca tesaṃ dhammāyatanaṃ nirujjhissati. ↩️ Itaresaṃ tesaṃ ghānāyatanañca nirujjhittha dhammāyatanañca nirujjhissati.
@@ -3970,7 +3970,7 @@ Suddhāvāsaṃ upapajjantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyata
 (Kha) yassa vā pana yattha rūpāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ na nirujjhitthāti? ↩️
 Pañcavokāre parinibbantānaṃ tesaṃ tattha rūpāyatanaṃ na nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ na nirujjhittha. ↩️ Suddhāvāse parinibbantānaṃ arūpānaṃ tesaṃ tattha rūpāyatanañca na nirujjhissati cakkhāyatanañca na nirujjhittha. ↩️
 (Ka) yassa yattha cakkhāyatanaṃ na nirujjhittha tassa tattha manāyatanaṃ na nirujjhissatīti? ↩️
-Suddhāvāsaṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhittha, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. ↩️ Suddhāvāse parinibbantānaṃ arūpe parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhittha manāyatanañca na ↩️ nirujjhissati.
+Suddhāvāsaṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ na nirujjhittha, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. ↩️ Suddhāvāse parinibbantānaṃ arūpe parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca na nirujjhittha manāyatanañca ↩️ na nirujjhissati.
 (Kha) yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ na nirujjhitthāti? ↩️
 Pañcavokāre parinibbantānaṃ tesaṃ tattha manāyatanaṃ na nirujjhissati, no ca tesaṃ tattha cakkhāyatanaṃ na nirujjhittha. ↩️ Suddhāvāse parinibbantānaṃ arūpe parinibbantānaṃ asaññasattānaṃ tesaṃ tattha manāyatanañca na nirujjhissati, ↩️ cakkhāyatanañca na nirujjhittha.
 (Ka) yassa yattha cakkhāyatanaṃ na nirujjhittha tassa tattha dhammāyatanaṃ na nirujjhissatīti? ↩️
@@ -4012,8 +4012,8 @@ Nirodhavāro. ^6-3-198
 
 ##### (Ka) anulomapuggalo ^6-3-26-1-0
 
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa sotāyatanaṃ nirujjhatīti? No.
-(Kha) yassa vā ↩️ pana sotāyatanaṃ nirujjhati tassa cakkhāyatanaṃ uppajjatīti? No.
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa sotāyatanaṃ nirujjhatīti? No. ↩️
+(Kha) yassa vā pana sotāyatanaṃ nirujjhati tassa cakkhāyatanaṃ uppajjatīti? No.
 Yassa cakkhāyatanaṃ uppajjati tassa ghānāyatanaṃ…pe… rūpāyatanaṃ… ↩️ manāyatanaṃ… dhammāyatanaṃ nirujjhatīti? No.
 Yassa vā pana dhammāyatanaṃ nirujjhati tassa cakkhāyatanaṃ uppajjatīti? No …pe…. ^6-3-199
 
@@ -4103,23 +4103,23 @@ Yassa yattha cakkhāyatanaṃ nuppajjati…pe….
 
 ##### (Ka) anulomapuggalo ^6-3-28-1-0
 
-(Ka) yassa cakkhāyatanaṃ uppajjissati tassa sotāyatanaṃ nirujjhissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjissati. Itaresaṃ tesaṃ sotāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. ↩️
+(Ka) yassa cakkhāyatanaṃ uppajjissati tassa sotāyatanaṃ nirujjhissatīti? Āmantā. ↩️
+(Kha) yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti?
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjissati. Itaresaṃ tesaṃ sotāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. ↩️
 (Ka) yassa cakkhāyatanaṃ uppajjissati tassa ghānāyatanaṃ nirujjhissatīti? ↩️
 Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ uppajjissati, ↩️ no ca tesaṃ ghānāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca uppajjissati ghānāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ ↩️ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ uppajjissati. Itaresaṃ tesaṃ ghānāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjissati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjissati. Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. ↩️
+(Ka) yassa cakkhāyatanaṃ uppajjissati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti?
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ uppajjissati. Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. ↩️
 Yassa cakkhāyatanaṃ uppajjissati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. (Cakkhāyatanamūlakaṃ) ^6-3-211
+Pacchimabhavikānaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ dhammāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati cakkhāyatanañca uppajjissati. (Cakkhāyatanamūlakaṃ) ^6-3-211
 
 (Ka) yassa ghānāyatanaṃ uppajjissati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa ghānāyatanaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ ghānāyatanaṃ upapajjissati. Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati ghānāyatanañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ rūpāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ ghānāyatanaṃ upapajjissati. Itaresaṃ tesaṃ rūpāyatanañca nirujjhissati ghānāyatanañca uppajjissati. ↩️
 Yassa ghānāyatanaṃ uppajjissati tassa manāyatanaṃ…pe… dhammāyatanaṃ nirujjhissatīti? ↩️ Āmantā.
 Yassa vā pana dhammāyatanaṃ nirujjhissati tassa ghānāyatanaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ dhammāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ ghānāyatanaṃ uppajjissati. Itaresaṃ tesaṃ dhammāyatanañca nirujjhissati ghānāyatanañca uppajjissati. ^6-3-212
@@ -4165,7 +4165,7 @@ Pacchimabhavikānaṃ kāmāvacaraṃ ↩️ upapajjantānaṃ rūpāvacarāna�
 (Ka) yassa yattha rūpāyatanaṃ uppajjissati tassa tattha manāyatanaṃ nirujjhissatīti? ↩️
 Asaññasattānaṃ tesaṃ tattha rūpāyatanaṃ uppajjissati, no ca tesaṃ tattha manāyatanaṃ nirujjhissati. ↩️ Pañcavokārānaṃ tesaṃ tattha rūpāyatanañca uppajjissati manāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ nirujjhissati tassa tattha rūpāyatanaṃ uppajjissatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha manāyatanaṃ nirujjhissati, no ca ↩️ tesaṃ tattha rūpāyatanaṃ uppajjissati. Itaresaṃ pañcavokārānaṃ tesaṃ tattha manāyatanañca nirujjhissati rūpāyatanañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha manāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ tattha rūpāyatanaṃ uppajjissati. Itaresaṃ pañcavokārānaṃ tesaṃ tattha manāyatanañca nirujjhissati rūpāyatanañca uppajjissati. ↩️
 (Ka) yassa yattha rūpāyatanaṃ uppajjissati tassa tattha dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ nirujjhissati tassa tattha rūpāyatanaṃ uppajjissatīti?
 Pacchimabhavikānaṃ pañcavokāraṃ ↩️ upapajjantānaṃ arūpānaṃ tesaṃ tattha dhammāyatanaṃ nirujjhissati, no ca tesaṃ tattha rūpāyatanaṃ uppajjissati. ↩️ Itaresaṃ pañcavokārānaṃ asaññasattānaṃ tesaṃ tattha dhammāyatanañca nirujjhissati rūpāyatanañca uppajjissati. (Rūpāyatanamūlakaṃ) ^6-3-218
@@ -4177,28 +4177,28 @@ Pacchimabhavikānaṃ upapajjantānaṃ ↩️ asaññasattānaṃ tesaṃ tatth
 ##### (Gha) paccanīkapuggalo ^6-3-28-4-0
 
 (Ka) yassa cakkhāyatanaṃ nuppajjissati tassa sotāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ sotāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati sotāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ sotāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati sotāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ nuppajjissatīti? Āmantā. ↩️
 (Ka) yassa cakkhāyatanaṃ nuppajjissati tassa ghānāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ ghānāyatanaṃ na nirujjhissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati ghānāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ ghānāyatanaṃ na nirujjhissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati ghānāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ nuppajjissatīti? ↩️
-Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ nuppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati cakkhāyatanañca nuppajjissati. ↩️
+Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, ↩️ no ca tesaṃ cakkhāyatanaṃ nuppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati cakkhāyatanañca nuppajjissati. ↩️
 (Ka) yassa cakkhāyatanaṃ nuppajjissati tassa rūpāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati rūpāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjissati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ nuppajjissatīti? Āmantā. ↩️
 Yassa cakkhāyatanaṃ nuppajjissati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti? ↩️
 Pacchimabhavikānaṃ upapajjantānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ dhammāyatanaṃ na nirujjhissati. Parinibbantānaṃ tesaṃ cakkhāyatanañca nuppajjissati dhammāyatanañca na nirujjhissati. ↩️
 Yassa vā pana dhammāyatanaṃ…pe…? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-220
 
 (Ka) yassa ghānāyatanaṃ nuppajjissati tassa rūpāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjissati rūpāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjissati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ…pe…? Āmantā.
 Yassa ghānāyatanaṃ nuppajjissati tassa manāyatanaṃ…pe… ↩️ dhammāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghānāyatanaṃ nuppajjissati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ ghānāyatanañca nuppajjissati dhammāyatanañca na nirujjhissati.
+Pacchimabhavikānaṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghānāyatanaṃ nuppajjissati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ ghānāyatanañca nuppajjissati dhammāyatanañca na nirujjhissati.
 Yassa vā pana dhammāyatanaṃ…pe…? Āmantā. ^6-3-221
 
 Yassa rūpāyatanaṃ nuppajjissati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti?
-Pacchimabhavikānaṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ rūpāyatanaṃ nuppajjissati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ rūpāyatanañca nuppajjissati dhammāyatanañca na nirujjhissati.
+Pacchimabhavikānaṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ rūpāyatanaṃ nuppajjissati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ rūpāyatanañca nuppajjissati dhammāyatanañca na nirujjhissati.
 Yassa vā pana dhammāyatanaṃ…pe…? Āmantā. ^6-3-222
 
 (Ka) yassa manāyatanaṃ nuppajjissati tassa dhammāyatanaṃ na nirujjhissatīti? ↩️
@@ -4222,7 +4222,7 @@ Rūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ na nirujjhissati, no ca tesa�
 Pacchimabhavikānaṃ pañcavokāraṃ ↩️ upapajjantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjissati, no ca tesaṃ tattha rūpāyatanaṃ na nirujjhissati. ↩️ Pañcavokāre parinibbantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanañca nuppajjissati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha…pe…? Āmantā.
 (Ka) yassa yattha cakkhāyatanaṃ nuppajjissati tassa tattha manāyatanaṃ na nirujjhissatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjissati, no ca tesaṃ tattha manāyatanaṃ na ↩️ nirujjhissati. Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nuppajjissati manāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjissati, no ca tesaṃ tattha manāyatanaṃ ↩️ na nirujjhissati. Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nuppajjissati manāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha…pe…? Āmantā.
 (Ka) yassa yattha cakkhāyatanaṃ nuppajjissati tassa tattha dhammāyatanaṃ na nirujjhissatīti? ↩️
 Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ asaññasattānaṃ arūpānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ tattha dhammāyatanaṃ na nirujjhissati. Parinibbantānaṃ tesaṃ tattha cakkhāyatanañca nuppajjissati ↩️ dhammāyatanañca na nirujjhissati.
@@ -4239,7 +4239,7 @@ Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūp
 (Kha) yassa vā pana yattha…pe…? Āmantā. (Ghānāyatanamūlakaṃ) ^6-3-226
 
 (Ka) yassa yattha rūpāyatanaṃ nuppajjissati tassa tattha manāyatanaṃ na nirujjhissatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha rūpāyatanaṃ nuppajjissati, no ca ↩️ tesaṃ tattha manāyatanaṃ na nirujjhissati. Parinibbantānaṃ tesaṃ tattha rūpāyatanañca nuppajjissati manāyatanañca na nirujjhissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha rūpāyatanaṃ nuppajjissati, ↩️ no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. Parinibbantānaṃ tesaṃ tattha rūpāyatanañca nuppajjissati manāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha rūpāyatanaṃ nuppajjissatīti? ↩️
 Asaññasattānaṃ tesaṃ tattha manāyatanaṃ na nirujjhissati, no ca tesaṃ tattha rūpāyatanaṃ nuppajjissati. ↩️ Parinibbantānaṃ tesaṃ tattha manāyatanañca na nirujjhissati rūpāyatanañca nuppajjissati. ↩️
 (Ka) yassa yattha rūpāyatanaṃ nuppajjissati tassa tattha dhammāyatanaṃ na nirujjhissatīti? ↩️
@@ -4270,14 +4270,14 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotāyatana�
 Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ uppajjati, no ca tesaṃ ghānāyatanaṃ nirujjhissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanañca uppajjati ghānāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nirujjhissati, no ca tesaṃ cakkhāyatanaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānāyatanañca nirujjhissati cakkhāyatanañca uppajjati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ…pe… ↩️ sacakkhukānaṃ upapajjantānaṃ tesaṃ rūpāyatanañca nirujjhissati cakkhāyatanañca uppajjati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa manāyatanaṃ nirujjhissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana manāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa manāyatanaṃ nirujjhissatīti? Āmantā. ↩️
+(Kha) yassa vā pana manāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ…pe… ↩️ sacakkhukānaṃ upapajjantānaṃ tesaṃ manāyatanañca nirujjhissati cakkhāyatanañca uppajjati. ↩️
-(Ka) yassa cakkhāyatanaṃ uppajjati tassa dhammāyatanaṃ nirujjhissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
+(Ka) yassa cakkhāyatanaṃ uppajjati tassa dhammāyatanaṃ nirujjhissatīti? Āmantā. ↩️
+(Kha) yassa vā pana dhammāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjatīti?
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ…pe… ↩️ sacakkhukānaṃ upapajjantānaṃ tesaṃ dhammāyatanañca nirujjhissati cakkhāyatanañca uppajjati. ^6-3-230
 
 Yassa ghānāyatanaṃ uppajjati tassa rūpāyatanaṃ…pe… manāyatanaṃ… dhammāyatanaṃ nirujjhissatīti? ↩️ Āmantā.
@@ -4317,7 +4317,7 @@ Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha dhamm�
 
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha rūpāyatanaṃ nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana yattha rūpāyatanaṃ nirujjhissati tassa tattha ghānāyatanaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhissati, no ca ↩️ tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca nirujjhissati ghānāyatanañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha rūpāyatanaṃ nirujjhissati, ↩️ no ca tesaṃ tattha ghānāyatanaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha rūpāyatanañca nirujjhissati ghānāyatanañca uppajjati. ↩️
 (Ka) yassa yattha ghānāyatanaṃ uppajjati tassa tattha manāyatanaṃ nirujjhissatīti? Āmantā.
 (Kha) yassa vā pana yattha manāyatanaṃ…pe…? ↩️
 Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha manāyatanaṃ…pe… ↩️ saghānakānaṃ upapajjantānaṃ tesaṃ tattha manāyatanañca nirujjhissati ghānāyatanañca uppajjati. ↩️
@@ -4340,21 +4340,21 @@ Sabbesaṃ cavantānaṃ acittakānaṃ upapajjantānaṃ tesaṃ tattha dhammā
 ##### (Gha) paccanīkapuggalo ^6-3-30-4-0
 
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa sotāyatanaṃ na nirujjhissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, ↩️ no ca tesaṃ sotāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati sotāyatanañca na nirujjhissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, ↩️ no ca tesaṃ sotāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati sotāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ nuppajjatīti? ↩️ Āmantā.
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa ghānāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, no ca tesaṃ ghānāyatanaṃ na nirujjhissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati ghānāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana ghānāyatanaṃ na nirujjhissati tassa cakkhāyatanaṃ nuppajjatīti? ↩️
 Pacchimabhavikānaṃ rūpāvacaraṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ na nirujjhissati, no ca tesaṃ cakkhāyatanaṃ nuppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca na nirujjhissati cakkhāyatanañca nuppajjati. ↩️
 (Ka) yassa cakkhāyatanaṃ nuppajjati tassa rūpāyatanaṃ na nirujjhissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati rūpāyatanañca na nirujjhissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, ↩️ no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanañca nuppajjati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ…pe…? Āmantā.
 Yassa cakkhāyatanaṃ nuppajjati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhāyatanaṃ nuppajjati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ cakkhāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
 Yassa vā pana dhammāyatanaṃ…pe…? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-239
 
 (Ka) yassa ghānāyatanaṃ nuppajjati tassa rūpāyatanaṃ na nirujjhissatīti?
-Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ↩️ ghānāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjati rūpāyatanañca na nirujjhissati. ↩️
+Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ↩️ ghānāyatanaṃ nuppajjati, no ca tesaṃ rūpāyatanaṃ na nirujjhissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānāyatanañca nuppajjati rūpāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana rūpāyatanaṃ…pe…? Āmantā.
 Yassa ghānāyatanaṃ nuppajjati tassa manāyatanaṃ…pe… dhammāyatanaṃ na nirujjhissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānāyatanaṃ nuppajjati, no ca tesaṃ dhammāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ tesaṃ ghānāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
@@ -4388,7 +4388,7 @@ Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ a
 Pañcavokārā cavantānaṃ acakkhukānaṃ ↩️ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tasaṃ tattha cakkhāyatanaṃ nuppajjati, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha cakkhāyatanañca nuppajjati manāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ nuppajjatīti? ↩️ Āmantā.
 (Ka) yassa yattha cakkhāyatanaṃ nuppajjati tassa tattha dhammāyatanaṃ na nirujjhissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjati, no ca tesaṃ tattha dhammāyatanaṃ na ↩️ nirujjhissati. Parinibbantānaṃ tesaṃ tattha cakkhāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhāyatanaṃ nuppajjati, no ca tesaṃ tattha dhammāyatanaṃ ↩️ na nirujjhissati. Parinibbantānaṃ tesaṃ tattha cakkhāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ na nirujjhissati tassa tattha cakkhāyatanaṃ nuppajjatīti? Āmantā. (Cakkhāyatanamūlakaṃ) ^6-3-244
 
 (Ka) yassa yattha ghānāyatanaṃ nuppajjati tassa tattha rūpāyatanaṃ na nirujjhissatīti?
@@ -4398,7 +4398,7 @@ Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ ↩️ upapajjantān
 Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ ↩️ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, no ca tesaṃ tattha manāyatanaṃ na nirujjhissati. ↩️ Parinibbantānaṃ asaññasattānaṃ tesaṃ tattha ghānāyatanañca nuppajjati manāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha manāyatanaṃ na nirujjhissati tassa tattha ghānāyatanaṃ nuppajjatīti? ↩️ Āmantā.
 (Ka) yassa yattha ghānāyatanaṃ nuppajjati tassa tattha dhammāyatanaṃ na nirujjhissatīti? ↩️
-Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, no ca tesaṃ tattha dhammāyatanaṃ na ↩️ nirujjhissati. Parinibbantānaṃ tesaṃ tattha ghānāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
+Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānāyatanaṃ nuppajjati, no ca tesaṃ tattha dhammāyatanaṃ ↩️ na nirujjhissati. Parinibbantānaṃ tesaṃ tattha ghānāyatanañca nuppajjati dhammāyatanañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha dhammāyatanaṃ na nirujjhissati tassa tattha ghānāyatanaṃ nuppajjatīti? Āmantā. (Ghānāyatanamūlakaṃ) ^6-3-245
 
 (Ka) yassa yattha rūpāyatanaṃ nuppajjati tassa tattha manāyatanaṃ na nirujjhissatīti? ↩️
@@ -4418,7 +4418,7 @@ Sabbesaṃ cavantānaṃ acittakānaṃ upapajjantānaṃ tesaṃ tattha manāya
 ##### (Ka) anulomapuggalo ^6-3-31-1-0
 
 (Ka) yassa cakkhāyatanaṃ uppajjittha tassa sotāyatanaṃ nirujjhissatīti?
-Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ uppajjittha, ↩️ no ca tesaṃ sotāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca uppajjittha sotāyatanañca nirujjhissati. ↩️
+Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhāyatanaṃ uppajjittha, ↩️ no ca tesaṃ sotāyatanaṃ nirujjhissati. Itaresaṃ tesaṃ cakkhāyatanañca uppajjittha sotāyatanañca nirujjhissati. ↩️
 (Kha) yassa vā pana sotāyatanaṃ nirujjhissati tassa cakkhāyatanaṃ uppajjitthāti? Āmantā. ↩️
 (Yathā nirodhavāre atītānāgatā[^d12] pucchā yassakampi yatthakampi yassayatthakampi anulomampi paccanīkampi vibhattaṃ, ↩️ evaṃ uppādanirodhepi atītānāgatā pucchā vibhajitabbā.)
 Uppādanirodhavāro.
@@ -4428,8 +4428,8 @@ Pavattivāro niṭṭhito. ^6-3-248
 
 #### Paccuppannavāro ^6-3-33-0
 
-(Ka) yo cakkhāyatanaṃ parijānāti so sotāyatanaṃ parijānātīti? Āmantā.
-(Kha) yo vā ↩️ pana sotāyatanaṃ parijānāti so cakkhāyatanaṃ parijānātīti? Āmantā.
+(Ka) yo cakkhāyatanaṃ parijānāti so sotāyatanaṃ parijānātīti? Āmantā. ↩️
+(Kha) yo vā pana sotāyatanaṃ parijānāti so cakkhāyatanaṃ parijānātīti? Āmantā.
 (Ka) yo cakkhāyatanaṃ na parijānāti so sotāyatanaṃ na parijānātīti? ↩️ Āmantā.
 (Kha) yo vā pana sotāyatanaṃ na parijānāti so cakkhāyatanaṃ na parijānātīti? Āmantā. ^6-3-249
 
@@ -4449,8 +4449,8 @@ Pavattivāro niṭṭhito. ^6-3-248
 
 #### Paccuppannātītavāro ^6-3-36-0
 
-(Ka) yo cakkhāyatanaṃ parijānāti so sotāyatanaṃ parijānitthāti? No.
-(Kha) yo vā ↩️ pana sotāyatanaṃ parijānittha so cakkhāyatanaṃ parijānātīti? No.
+(Ka) yo cakkhāyatanaṃ parijānāti so sotāyatanaṃ parijānitthāti? No. ↩️
+(Kha) yo vā pana sotāyatanaṃ parijānittha so cakkhāyatanaṃ parijānātīti? No.
 (Ka) yo cakkhāyatanaṃ na parijānāti so sotāyatanaṃ na parijānitthāti? ↩️
 Arahā cakkhāyatanaṃ na parijānāti, no ca sotāyatanaṃ na parijānittha. ↩️ Aggamaggasamaṅgiñca arahantañca ṭhapetvā avasesā puggalā cakkhāyatanañca na parijānanti sotāyatanañca na parijānittha. ↩️
 (Kha) yo vā pana sotāyatanaṃ na parijānittha so cakkhāyatanaṃ na parijānātīti? ↩️
@@ -4652,7 +4652,7 @@ Dhammadhātuṃ ṭhapetvā avaseso dhammo, na dhammadhātu. Dhammadhātu dhammo
 Dibbacakkhu paññācakkhu na cakkhudhātu, cakkhu. ↩️ Cakkhuñca cakkhudhātuñca ṭhapetvā avasesaṃ na ceva cakkhu na ca cakkhudhātu.
 (Ka) na sotaṃ na sotadhātūti? Āmantā. ↩️
 (Kha) na sotadhātu na sotanti?
-Dibbasotaṃ taṇhāsotaṃ na sotadhātu, sotaṃ. Sotañca sotadhātuñca ṭhapetvā avasesaṃ na ceva sotaṃ na ca ↩️ sotadhātu.
+Dibbasotaṃ taṇhāsotaṃ na sotadhātu, sotaṃ. Sotañca sotadhātuñca ṭhapetvā avasesaṃ na ceva sotaṃ ↩️ na ca sotadhātu.
 (Ka) na ghānaṃ na ghānadhātūti? Āmantā.
 (Kha) na ghānadhātu na ghānanti? Āmantā.
 Na jivhā… (saṃkhittaṃ[^d15], ubhato āmantā). ↩️
@@ -4776,8 +4776,8 @@ Sasotakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotadhātu uppajjati, n
 Sacakkhukānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ cakkhudhātu uppajjati, ↩️ no ca tesaṃ ghānadhātu uppajjati. Sacakkhukānaṃ saghānakānaṃ upapajjantānaṃ tesaṃ cakkhudhātu ca ↩️ uppajjati ghānadhātu ca uppajjati.
 (Kha) yassa vā pana ghānadhātu uppajjati tassa cakkhudhātu uppajjatīti? ↩️
 Saghānakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānadhātu uppajjati, no ca tesaṃ cakkhudhātu uppajjati. ↩️ Saghānakānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānadhātu ca uppajjati cakkhudhātu ca uppajjati. ↩️
-(Ka) yassa cakkhudhātu uppajjati tassa rūpadhātu uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana rūpadhātu uppajjati tassa cakkhudhātu uppajjatīti?
+(Ka) yassa cakkhudhātu uppajjati tassa rūpadhātu uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana rūpadhātu uppajjati tassa cakkhudhātu uppajjatīti?
 Sarūpakānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ rūpadhātu uppajjati, ↩️ no ca tesaṃ cakkhudhātu uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ rūpadhātu ca uppajjati cakkhudhātu ca uppajjati. ↩️
 (Ka) yassa cakkhudhātu uppajjati tassa manoviññāṇadhātu uppajjatīti? Āmantā. ↩️
 (Kha) yassa vā pana manoviññāṇadhātu uppajjati tassa cakkhudhātu uppajjatīti? ↩️
@@ -5072,7 +5072,7 @@ Nirodhasaccaṃ saccañceva nirodhasaccañca. Avasesā saccā na nirodhasaccaṃ
 ##### (Kha) paccanīkaṃ ^6-5-10-2-0
 
 (Ka) na dukkhaṃ na saccanti?
-Dukkhaṃ ṭhapetvā avasesā saccā na dukkhaṃ, saccā. Dukkhañca saccañca ṭhapetvā avasesā na ceva dukkhaṃ na ca ↩️ saccā.
+Dukkhaṃ ṭhapetvā avasesā saccā na dukkhaṃ, saccā. Dukkhañca saccañca ṭhapetvā avasesā na ceva dukkhaṃ ↩️ na ca saccā.
 (Kha) na saccā na samudayasaccanti? Āmantā.
 Na dukkhaṃ na saccanti?
 Dukkhaṃ ṭhapetvā avasesā saccā na dukkhaṃ, saccā. ↩️ Dukkhañca saccañca ṭhapetvā avasesā na ceva dukkhaṃ na ca saccā.
@@ -5192,8 +5192,8 @@ Yattha dukkhasaccaṃ uppajjittha…pe….
 ##### (Ga) anulomapuggalokāsā ^6-5-13-3-0
 
 (Ka) yassa yattha dukkhasaccaṃ uppajjittha tassa tattha samudayasaccaṃ uppajjitthāti?
-Suddhāvāsānaṃ dutiye citte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, no ca tesaṃ tattha samudayasaccaṃ uppajjittha. ↩️ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha dukkhasaccañca uppajjittha samudayasaccañca uppajjittha.
-(Kha) yassa vā ↩️ pana yattha…pe… uppajjitthāti? Āmantā.
+Suddhāvāsānaṃ dutiye citte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, no ca tesaṃ tattha samudayasaccaṃ uppajjittha. ↩️ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha dukkhasaccañca uppajjittha samudayasaccañca uppajjittha. ↩️
+(Kha) yassa vā pana yattha…pe… uppajjitthāti? Āmantā.
 (Ka) yassa yattha dukkhasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjitthāti? ↩️
 Suddhāvāsānaṃ dutiye citte vattamāne anabhisametāvīnaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjittha. Abhisametāvīnaṃ tesaṃ tattha dukkhasaccañca ↩️ uppajjittha maggasaccañca uppajjittha.
 (Kha) yassa vā pana yattha…pe… uppajjitthāti? Āmantā. ^6-5-41
@@ -5255,11 +5255,11 @@ Yattha dukkhasaccaṃ uppajjissati…pe…. ^6-5-50
 Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti asaññasattānaṃ ↩️ tesaṃ tattha dukkhasaccaṃ uppajjissati, no ca tesaṃ tattha samudayasaccaṃ uppajjissati. ↩️ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha dukkhasaccañca uppajjissati samudayasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha samudayasaccaṃ uppajjissati…pe… uppajjissatīti? Āmantā. ↩️
 (Ka) yassa yattha dukkhasaccaṃ uppajjissati tassa tattha maggasaccaṃ uppajjissatīti?
-Aggamaggasamaṅgīnaṃ arahantānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjissati, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca uppajjissati maggasaccañca uppajjissati. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjissati, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti, ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca uppajjissati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha dukkhasaccaṃ uppajjissatīti? Āmantā. ^6-5-51
 
 (Ka) yassa yattha samudayasaccaṃ uppajjissati tassa tattha maggasaccaṃ uppajjissatīti?
-Āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha samudayasaccaṃ uppajjissati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca uppajjissati maggasaccañca uppajjissati. ↩️
+Āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha samudayasaccaṃ uppajjissati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca uppajjissati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha samudayasaccaṃ uppajjissatīti?
 Yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tesaṃ tattha maggasaccaṃ uppajjissati, no ca tesaṃ tattha samudayasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ tattha maggasaccañca uppajjissati samudayasaccañca uppajjissati. ^6-5-52
 
@@ -5293,14 +5293,14 @@ Aggamaggasamaṅgīnaṃ arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabh
 (Ka) yassa yattha samudayasaccaṃ nuppajjissati tassa tattha maggasaccaṃ nuppajjissatīti?
 Yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tesaṃ tattha samudayasaccaṃ nuppajjissati, no ca tesaṃ tattha maggasaccaṃ nuppajjissati. ↩️ Aggamaggasamaṅgīnaṃ arahantānaṃ asaññasattānaṃ tesaṃ tattha samudayasaccañca nuppajjissati maggasaccañca nuppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nuppajjissati tassa tattha samudayasaccaṃ nuppajjissatīti?
-Āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha maggasaccaṃ nuppajjissati, no ca tesaṃ tattha samudayasaccaṃ nuppajjissati. ↩️ Aggamaggasamaṅgīnaṃ arahantānaṃ asaññasattānaṃ tesaṃ tattha maggasaccañca nuppajjissati samudayasaccañca nuppajjissati. ^6-5-57
+Āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha maggasaccaṃ nuppajjissati, no ca tesaṃ tattha samudayasaccaṃ nuppajjissati. ↩️ Aggamaggasamaṅgīnaṃ arahantānaṃ asaññasattānaṃ tesaṃ tattha maggasaccañca nuppajjissati samudayasaccañca nuppajjissati. ^6-5-57
 
 #### (4) Paccuppannātītavāro ^6-5-15-0
 
 ##### (Ka) anulomapuggalo ^6-5-15-1-0
 
-(Ka) yassa dukkhasaccaṃ uppajjati tassa samudayasaccaṃ uppajjitthāti? Āmantā.
-(Kha) yassa vā ↩️ pana samudayasaccaṃ uppajjittha tassa dukkhasaccaṃ uppajjatīti?
+(Ka) yassa dukkhasaccaṃ uppajjati tassa samudayasaccaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yassa vā pana samudayasaccaṃ uppajjittha tassa dukkhasaccaṃ uppajjatīti?
 Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca ↩️ phalassa ca uppādakkhaṇe tesaṃ samudayasaccaṃ uppajjittha, no ca tesaṃ dukkhasaccaṃ uppajjati. ↩️ Sabbesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ samudayasaccañca uppajjittha dukkhasaccañca uppajjati. ↩️
 (Ka) yassa dukkhasaccaṃ uppajjati tassa maggasaccaṃ uppajjitthāti? ↩️ Anabhisametāvīnaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccaṃ uppajjati, no ca tesaṃ maggasaccaṃ uppajjittha. ↩️ Abhisametāvīnaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccañca uppajjati maggasaccañca uppajjittha. ↩️
 (Kha) yassa vā pana maggasaccaṃ uppajjittha tassa dukkhasaccaṃ uppajjatīti?
@@ -5309,7 +5309,7 @@ Abhisametāvīnaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe ↩️ arūp
 (Ka) yassa samudayasaccaṃ uppajjati tassa maggasaccaṃ uppajjitthāti? ↩️
 Anabhisametāvīnaṃ taṇhāya uppādakkhaṇe tesaṃ samudayasaccaṃ uppajjati, no ca tesaṃ maggasaccaṃ uppajjittha. ↩️ Abhisametāvīnaṃ taṇhāya uppādakkhaṇe tesaṃ samudayasaccañca uppajjati maggasaccañca uppajjittha. ↩️
 (Kha) yassa vā pana maggasaccaṃ uppajjittha tassa samudayasaccaṃ uppajjatīti? ↩️
-Abhisametāvīnaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne nirodhasamāpannānaṃ tesaṃ maggasaccaṃ uppajjittha, no ca ↩️ tesaṃ samudayasaccaṃ uppajjati. Abhisametāvīnaṃ taṇhāya uppādakkhaṇe tesaṃ maggasaccañca uppajjittha samudayasaccañca uppajjati. ^6-5-59
+Abhisametāvīnaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne nirodhasamāpannānaṃ tesaṃ maggasaccaṃ uppajjittha, ↩️ no ca tesaṃ samudayasaccaṃ uppajjati. Abhisametāvīnaṃ taṇhāya uppādakkhaṇe tesaṃ maggasaccañca uppajjittha samudayasaccañca uppajjati. ^6-5-59
 
 ##### (Kha) anulomaokāso ^6-5-15-2-0
 
@@ -5375,7 +5375,7 @@ Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe yassa citta
 (Kha) yassa vā pana samudayasaccaṃ uppajjissati tassa dukkhasaccaṃ uppajjatīti?
 Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe ↩️ arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ samudayasaccaṃ uppajjissati, no ca tesaṃ dukkhasaccaṃ uppajjati. ↩️ Sabbesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ samudayasaccañca uppajjissati dukkhasaccañca uppajjati. ↩️
 (Ka) yassa dukkhasaccaṃ uppajjati tassa maggasaccaṃ uppajjissatīti?
-Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccaṃ uppajjati, ↩️ no ca tesaṃ maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccañca uppajjati maggasaccañca uppajjissati. ↩️
+Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccaṃ uppajjati, ↩️ no ca tesaṃ maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ dukkhasaccañca uppajjati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana maggasaccaṃ uppajjissati tassa dukkhasaccaṃ uppajjatīti?
 Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa ↩️ cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca ↩️ phalassa ca uppādakkhaṇe tesaṃ maggasaccaṃ uppajjissati, no ca tesaṃ dukkhasaccaṃ uppajjati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ maggasaccañca uppajjissati dukkhasaccañca uppajjati. ^6-5-68
 
@@ -5395,12 +5395,12 @@ Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe yassa citta
 (Kha) yassa vā pana yattha samudayasaccaṃ uppajjissati tassa tattha dukkhasaccaṃ uppajjatīti? ↩️
 Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca ↩️ uppādakkhaṇe tesaṃ tattha samudayasaccaṃ uppajjissati, no ca tesaṃ tattha dukkhasaccaṃ uppajjati. ↩️ Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha samudayasaccañca uppajjissati ↩️ dukkhasaccañca uppajjati.
 (Ka) yassa yattha dukkhasaccaṃ uppajjati tassa tattha maggasaccaṃ uppajjissatīti? ↩️
-Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe asaññasattaṃ ↩️ upapajjantānaṃ tesaṃ tattha dukkhasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha dukkhasaccañca uppajjati maggasaccañca uppajjissati. ↩️
+Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe asaññasattaṃ ↩️ upapajjantānaṃ tesaṃ tattha dukkhasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha dukkhasaccañca uppajjati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha dukkhasaccaṃ uppajjatīti? ↩️
 Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca ↩️ uppādakkhaṇe tesaṃ tattha maggasaccaṃ uppajjissati, no ca tesaṃ tattha dukkhasaccaṃ uppajjati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe tesaṃ tattha maggasaccañca uppajjissati dukkhasaccañca uppajjati. ^6-5-71
 
 (Ka) yassa yattha samudayasaccaṃ uppajjati tassa tattha maggasaccaṃ uppajjissatīti?
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na ↩️ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccañca uppajjati maggasaccañca uppajjissati. ↩️
+Āpāyikānaṃ ye ca puthujjanā maggaṃ ↩️ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ uppajjissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccañca uppajjati maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha samudayasaccaṃ uppajjatīti? ↩️
 Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe ↩️ taṇhāvippayuttacitte vattamāne tesaṃ tattha maggasaccaṃ uppajjissati, no ca tesaṃ tattha samudayasaccaṃ uppajjati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccañca uppajjissati samudayasaccañca uppajjati. ^6-5-72
 
@@ -5431,14 +5431,14 @@ Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arū
 (Kha) yassa vā pana yattha samudayasaccaṃ nuppajjissati tassa tattha dukkhasaccaṃ nuppajjatīti? ↩️
 Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ tassa cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ nuppajjissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa ↩️ cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha samudayasaccañca nuppajjissati dukkhasaccañca nuppajjati. ↩️
 (Ka) yassa yattha dukkhasaccaṃ nuppajjati tassa tattha maggasaccaṃ nuppajjissatīti? ↩️
-Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ ↩️ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nuppajjati, ↩️ no ca tesaṃ tattha maggasaccaṃ nuppajjissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññattā cavantānaṃ arūpe aggamaggassa ca ↩️ phalassa ca uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccañca nuppajjati maggasaccañca nuppajjissati. ↩️
+Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ ↩️ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nuppajjati, ↩️ no ca tesaṃ tattha maggasaccaṃ nuppajjissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññattā cavantānaṃ arūpe aggamaggassa ca ↩️ phalassa ca uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccañca nuppajjati maggasaccañca nuppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nuppajjissati tassa tattha dukkhasaccaṃ nuppajjatīti? ↩️
-Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha maggasaccaṃ nuppajjissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccañca nuppajjissati dukkhasaccañca nuppajjati. ^6-5-76
+Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha maggasaccaṃ nuppajjissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccañca nuppajjissati dukkhasaccañca nuppajjati. ^6-5-76
 
 (Ka) yassa yattha samudayasaccaṃ nuppajjati tassa tattha maggasaccaṃ nuppajjissatīti? ↩️
 Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe ↩️ taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ nuppajjati, no ca tesaṃ tattha maggasaccaṃ nuppajjissati. ↩️ Aggamaggasamaṅgīnaṃ arahantānaṃ, āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe ↩️ taṇhāvippayuttacitte vattamāne asaññasattānaṃ tesaṃ tattha samudayasaccañca nuppajjati maggasaccañca nuppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nuppajjissati tassa tattha samudayasaccaṃ nuppajjatīti? ↩️
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ nuppajjissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ nuppajjati. Aggamaggasamaṅgīnaṃ arahantānaṃ āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca nuppajjissati samudayasaccañca nuppajjati. ^6-5-77
+Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ nuppajjissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ nuppajjati. Aggamaggasamaṅgīnaṃ arahantānaṃ āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca nuppajjissati samudayasaccañca nuppajjati. ^6-5-77
 
 #### (6) Atītānāgatavāro ^6-5-17-0
 
@@ -5465,14 +5465,14 @@ Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ pa
 (Kha) yassa vā pana yattha samudayasaccaṃ uppajjissati tassa tattha dukkhasaccaṃ uppajjitthāti? ↩️
 Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ uppajjissati, no ca tesaṃ tattha dukkhasaccaṃ uppajjittha. ↩️ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha samudayasaccañca uppajjissati dukkhasaccañca uppajjittha. ↩️
 (Ka) yassa yattha dukkhasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjissatīti?
-Aggamaggasamaṅgīnaṃ arahantānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye ↩️ caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca uppajjittha maggasaccañca uppajjissati. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ uppajjittha, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca uppajjittha maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha dukkhasaccaṃ uppajjitthāti? ↩️
 Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha maggasaccaṃ uppajjissati, no ca tesaṃ tattha dukkhasaccaṃ uppajjittha. Yassa cittassa anantarā ↩️ aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ tattha maggasaccañca uppajjissati dukkhasaccañca uppajjittha. ^6-5-81
 
 (Ka) yassa yattha samudayasaccaṃ uppajjittha tassa tattha maggasaccaṃ uppajjissatīti? ↩️
-Aggamaggasamaṅgīnaṃ arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ tesaṃ tattha samudayasaccaṃ uppajjittha, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye ↩️ caññe maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca uppajjittha maggasaccañca uppajjissati. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ tesaṃ tattha samudayasaccaṃ uppajjittha, ↩️ no ca tesaṃ tattha maggasaccaṃ uppajjissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca uppajjittha maggasaccañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ uppajjissati tassa tattha samudayasaccaṃ uppajjitthāti? ↩️
-Suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha maggasaccaṃ uppajjissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ uppajjittha. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye ↩️ caññe maggaṃ paṭilabhissanti tesaṃ tattha maggasaccañca uppajjissati samudayasaccañca uppajjittha. ^6-5-82
+Suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha maggasaccaṃ uppajjissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ uppajjittha. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha maggasaccañca uppajjissati samudayasaccañca uppajjittha. ^6-5-82
 
 ##### (Gha) paccanīkapuggalo ^6-5-17-4-0
 
@@ -5574,7 +5574,7 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭ
 (Ka) yassa samudayasaccaṃ nirujjhissati tassa maggasaccaṃ nirujjhissatīti? ↩️
 Ye puthujjanā maggaṃ na paṭilabhissanti tesaṃ samudayasaccaṃ nirujjhissati, no ca tesaṃ maggasaccaṃ nirujjhissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ samudayasaccañca nirujjhissati maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana maggasaccaṃ nirujjhissati tassa samudayasaccaṃ nirujjhissatīti? ↩️
-Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ maggasaccaṃ nirujjhissati, no ca ↩️ tesaṃ samudayasaccaṃ nirujjhissati. Ye maggaṃ paṭilabhissanti tesaṃ maggasaccañca nirujjhissati samudayasaccañca nirujjhissati. ^6-5-98
+Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ maggasaccaṃ nirujjhissati, ↩️ no ca tesaṃ samudayasaccaṃ nirujjhissati. Ye maggaṃ paṭilabhissanti tesaṃ maggasaccañca nirujjhissati samudayasaccañca nirujjhissati. ^6-5-98
 
 ##### (Kha) anulomaokāso ^6-5-21-2-0
 
@@ -5593,7 +5593,7 @@ Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ pa
 Aggamaggasamaṅgīnaṃ arahantānaṃ yassa ↩️ cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ samudayasaccaṃ na nirujjhissati, no ca tesaṃ dukkhasaccaṃ na nirujjhissati. ↩️ Pacchimacittassa bhaṅgakkhaṇe tesaṃ samudayasaccañca na nirujjhissati dukkhasaccañca na nirujjhissati. ↩️
 (Ka) yassa dukkhasaccaṃ na nirujjhissati tassa maggasaccaṃ na nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana maggasaccaṃ na nirujjhissati tassa dukkhasaccaṃ na nirujjhissatīti?
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ maggasaccaṃ na nirujjhissati, no ca tesaṃ dukkhasaccaṃ na nirujjhissati. ↩️ Pacchimacittassa bhaṅgakkhaṇe tesaṃ maggasaccañca na nirujjhissati dukkhasaccañca na nirujjhissati. ^6-5-101
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ maggasaccaṃ na nirujjhissati, no ca tesaṃ dukkhasaccaṃ na nirujjhissati. ↩️ Pacchimacittassa bhaṅgakkhaṇe tesaṃ maggasaccañca na nirujjhissati dukkhasaccañca na nirujjhissati. ^6-5-101
 
 (Ka) yassa samudayasaccaṃ na nirujjhissati tassa maggasaccaṃ na nirujjhissatīti?
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā ↩️ aggamaggaṃ paṭilabhissanti tesaṃ samudayasaccaṃ na nirujjhissati, no ca tesaṃ maggasaccaṃ na nirujjhissati. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ tesaṃ samudayasaccañca na nirujjhissati maggasaccañca na nirujjhissati. ↩️
@@ -5616,7 +5616,7 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭ
 (Ka) yassa yattha samudayasaccaṃ na nirujjhissati tassa tattha maggasaccaṃ na nirujjhissatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ ↩️ tattha samudayasaccaṃ na nirujjhissati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhissati maggasaccañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhissatīti?
-Āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha maggasaccaṃ na nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhissati. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca na nirujjhissati. ^6-5-105
+Āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ tattha maggasaccaṃ na nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ na nirujjhissati. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca na nirujjhissati. ^6-5-105
 
 #### (4) Paccuppannātītavāro ^6-5-22-0
 
@@ -5698,7 +5698,7 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa cit
 (Kha) yassa vā pana samudayasaccaṃ nirujjhissati tassa dukkhasaccaṃ nirujjhatīti?
 Sabbesaṃ upapajjantānaṃ pavatte cittassa ↩️ uppādakkhaṇe arūpe maggassa ca phalassa ca bhaṅgakkhaṇe tesaṃ samudayasaccaṃ nirujjhissati, no ca tesaṃ dukkhasaccaṃ nirujjhati. ↩️ Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ samudayasaccañca nirujjhissati dukkhasaccañca nirujjhati. ↩️
 (Ka) yassa dukkhasaccaṃ nirujjhati tassa maggasaccaṃ nirujjhissatīti?
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe ye ↩️ ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ dukkhasaccaṃ nirujjhati, ↩️ no ca tesaṃ maggasaccaṃ nirujjhissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ dukkhasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ dukkhasaccaṃ nirujjhati, ↩️ no ca tesaṃ maggasaccaṃ nirujjhissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ dukkhasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana maggasaccaṃ nirujjhissati tassa dukkhasaccaṃ nirujjhatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe maggassa ca ↩️ phalassa ca bhaṅgakkhaṇe tesaṃ maggasaccaṃ nirujjhissati, no ca tesaṃ dukkhasaccaṃ nirujjhati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ maggasaccañca nirujjhissati dukkhasaccañca nirujjhati. ^6-5-116
 
@@ -5718,12 +5718,12 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa cit
 (Kha) yassa vā pana yattha samudayasaccaṃ nirujjhissati tassa tattha dukkhasaccaṃ nirujjhatīti? ↩️
 Catuvokāraṃ pañcavokāraṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe maggassa ca phalassa ca ↩️ bhaṅgakkhaṇe tesaṃ tattha samudayasaccaṃ nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ nirujjhati. ↩️ Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha samudayasaccañca nirujjhissati ↩️ dukkhasaccañca nirujjhati.
 (Ka) yassa yattha dukkhasaccaṃ nirujjhati tassa tattha maggasaccaṃ nirujjhissatīti? ↩️
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccaṃ nirujjhati, no ca ↩️ tesaṃ tattha maggasaccaṃ nirujjhissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha dukkhasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha dukkhasaccaṃ nirujjhati, ↩️ no ca tesaṃ tattha maggasaccaṃ nirujjhissati. Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha dukkhasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nirujjhissati tassa tattha dukkhasaccaṃ nirujjhatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe maggassa ca ↩️ phalassa ca bhaṅgakkhaṇe tesaṃ tattha maggasaccaṃ nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ nirujjhati. ↩️ Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha maggasaccañca nirujjhissati dukkhasaccañca nirujjhati. ^6-5-119
 
 (Ka) yassa yattha samudayasaccaṃ nirujjhati tassa tattha maggasaccaṃ nirujjhissatīti?
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na ↩️ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha samudayasaccaṃ nirujjhati, no ca tesaṃ tattha maggasaccaṃ nirujjhissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha samudayasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
+Āpāyikānaṃ ye ca puthujjanā maggaṃ ↩️ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha samudayasaccaṃ nirujjhati, no ca tesaṃ tattha maggasaccaṃ nirujjhissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha samudayasaccañca nirujjhati maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nirujjhissati tassa tattha samudayasaccaṃ nirujjhatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya ↩️ uppādakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha maggasaccaṃ nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ nirujjhati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha maggasaccañca nirujjhissati samudayasaccañca nirujjhati. ^6-5-120
 
@@ -5756,12 +5756,12 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa cit
 (Ka) yassa yattha dukkhasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhissatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe ↩️ maggaṃ paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe maggassa ca phalassa ca ↩️ bhaṅgakkhaṇe tesaṃ tattha dukkhasaccaṃ na nirujjhati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. ↩️ Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ upapajjantānaṃ pavatte cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ arūpe aggamaggassa ca ↩️ phalassa ca bhaṅgakkhaṇe tesaṃ tattha dukkhasaccañca na nirujjhati maggasaccañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ na nirujjhatīti? ↩️
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ na nirujjhati. Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ bhaṅgakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha maggasaccañca na nirujjhissati dukkhasaccañca na nirujjhati. ^6-5-124
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ ↩️ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ na nirujjhati. Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ pavatte cittassa uppādakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ bhaṅgakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha maggasaccañca na nirujjhissati dukkhasaccañca na nirujjhati. ^6-5-124
 
 (Ka) yassa yattha samudayasaccaṃ na nirujjhati tassa tattha maggasaccaṃ na nirujjhissatīti? ↩️
-Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti ↩️ tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhati, ↩️ no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhati maggasaccañca na nirujjhissati. ↩️
+Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti ↩️ tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ na nirujjhati, ↩️ no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha samudayasaccañca na nirujjhati maggasaccañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ na nirujjhatīti? ↩️
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ na nirujjhati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca na nirujjhiti. ^6-5-125
+Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ na nirujjhati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca na nirujjhiti. ^6-5-125
 
 #### (6) Atītānāgatavāro ^6-5-24-0
 
@@ -5775,7 +5775,7 @@ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭ
 (Kha) yassa vā pana…pe…? Āmantā. ^6-5-126
 
 (Ka) yassa samudayasaccaṃ nirujjhittha tassa maggasaccaṃ nirujjhissatīti?
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ samudayasaccaṃ nirujjhittha, no ca tesaṃ maggasaccaṃ nirujjhissati. ↩️ Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti ↩️ tesaṃ samudayasaccañca nirujjhittha maggasaccañca nirujjhissati.
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ samudayasaccaṃ nirujjhittha, no ca tesaṃ maggasaccaṃ nirujjhissati. ↩️ Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti ↩️ tesaṃ samudayasaccañca nirujjhittha maggasaccañca nirujjhissati.
 (Kha) yassa vā pana…pe…? Āmantā. ^6-5-127
 
 ##### (Kha) anulomaokāso ^6-5-24-2-0
@@ -5789,12 +5789,12 @@ Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ pa
 (Kha) yassa vā pana yattha samudayasaccaṃ nirujjhissati tassa tattha dukkhasaccaṃ nirujjhitthāti? ↩️
 Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ nirujjhittha. ↩️ Itaresaṃ catuvokārānaṃ pañcavokārānaṃ tesaṃ tattha samudayasaccañca nirujjhissati dukkhasaccañca nirujjhittha. ↩️
 (Ka) yassa yattha dukkhasaccaṃ nirujjhittha tassa tattha maggasaccaṃ nirujjhissatīti?
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ nirujjhittha, ↩️ no ca tesaṃ tattha maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye ↩️ caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca nirujjhittha maggasaccañca nirujjhissati. ↩️
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ asaññasattānaṃ tesaṃ tattha dukkhasaccaṃ nirujjhittha, ↩️ no ca tesaṃ tattha maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha dukkhasaccañca nirujjhittha maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nirujjhissati tassa tattha dukkhasaccaṃ nirujjhitthāti? ↩️
 Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha maggasaccaṃ nirujjhissati, no ca tesaṃ tattha dukkhasaccaṃ nirujjhittha. ↩️ Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ tattha maggasaccañca nirujjhissati dukkhasaccañca nirujjhittha. ^6-5-129
 
 (Ka) yassa yattha samudayasaccaṃ nirujjhittha tassa tattha maggasaccaṃ nirujjhissatīti? ↩️
-Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ tesaṃ tattha samudayasaccaṃ nirujjhittha, ↩️ no ca tesaṃ tattha maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye ↩️ caññe maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca nirujjhittha maggasaccañca nirujjhissati. ↩️
+Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti āpāyikānaṃ tesaṃ tattha samudayasaccaṃ nirujjhittha, ↩️ no ca tesaṃ tattha maggasaccaṃ nirujjhissati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ ye caññe maggaṃ paṭilabhissanti tesaṃ tattha samudayasaccañca nirujjhittha maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nirujjhissati tassa tattha samudayasaccaṃ nirujjhitthāti. ↩️
 Suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha maggasaccaṃ nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ nirujjhittha. ↩️ Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ ↩️ paṭilabhissanti tesaṃ tattha maggasaccañca nirujjhissati samudayasaccañca nirujjhittha. ^6-5-130
 
@@ -5831,8 +5831,8 @@ Nirodhavāro. ^6-5-135
 
 ##### (Ka) anulomapuggalo ^6-5-26-1-0
 
-(Ka) yassa dukkhasaccaṃ uppajjati tassa samudayasaccaṃ nirujjhatīti? No.
-(Kha) yassa vā ↩️ pana samudayasaccaṃ nirujjhati tassa dukkhasaccaṃ uppajjatīti? No.
+(Ka) yassa dukkhasaccaṃ uppajjati tassa samudayasaccaṃ nirujjhatīti? No. ↩️
+(Kha) yassa vā pana samudayasaccaṃ nirujjhati tassa dukkhasaccaṃ uppajjatīti? No.
 (Ka) yassa dukkhasaccaṃ uppajjati tassa maggasaccaṃ nirujjhatīti? ↩️ No.
 (Kha) yassa vā pana maggasaccaṃ nirujjhati tassa dukkhasaccaṃ uppajjatīti? No. ^6-5-136
 
@@ -5912,7 +5912,7 @@ Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ pa
 
 (Ka) yassa dukkhasaccaṃ nuppajjissati tassa samudayasaccaṃ na nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana samudayasaccaṃ na nirujjhissati tassa dukkhasaccaṃ nuppajjissatīti? ↩️
-Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ samudayasaccaṃ na nirujjhissati, no ca ↩️ tesaṃ dukkhasaccaṃ nuppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ samudayasaccañca na nirujjhissati dukkhasaccañca nuppajjissati. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ samudayasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ dukkhasaccaṃ nuppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ samudayasaccañca na nirujjhissati dukkhasaccañca nuppajjissati. ↩️
 (Ka) yassa dukkhasaccaṃ nuppajjissati tassa maggasaccaṃ na nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana maggasaccaṃ na nirujjhissati tassa dukkhasaccaṃ nuppajjissatīti? ↩️
 Aggamaggassa bhaṅgakkhaṇe arahantānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ dukkhasaccaṃ nuppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ maggasaccañca na nirujjhissati dukkhasaccañca nuppajjissati. ^6-5-149
@@ -5973,7 +5973,7 @@ Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā magga�
 Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ ↩️ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha maggasaccaṃ nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ uppajjati. Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tassa cittassa uppādakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ upapajjantānaṃ ↩️ pavatte cittassa uppādakkhaṇe tesaṃ tattha maggasaccañca nirujjhissati dukkhasaccañca uppajjati. ^6-5-157
 
 (Ka) yassa yattha samudayasaccaṃ uppajjati tassa tattha maggasaccaṃ nirujjhissatīti?
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na ↩️ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ nirujjhissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccañca uppajjati maggasaccañca nirujjhissati. ↩️
+Āpāyikānaṃ ye ca puthujjanā maggaṃ ↩️ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccaṃ uppajjati, no ca tesaṃ tattha maggasaccaṃ nirujjhissati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha samudayasaccañca uppajjati maggasaccañca nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ nirujjhissati tassa tattha samudayasaccaṃ uppajjatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya ↩️ bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha maggasaccaṃ nirujjhissati, no ca tesaṃ tattha samudayasaccaṃ uppajjati. ↩️ Ye maggaṃ paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccañca nirujjhissati samudayasaccañca uppajjati. ^6-5-158
 
@@ -6004,14 +6004,14 @@ Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arū
 (Kha) yassa vā pana yattha samudayasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ nuppajjatīti? ↩️
 Aggamaggassa uppādakkhaṇe arahantānaṃ cittassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ↩️ tassa cittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha samudayasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe yassa ↩️ cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe arūpe aggamaggassa ca phalassa ca ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha samudayasaccañca na nirujjhissati dukkhasaccañca nuppajjati. ↩️
 (Ka) yassa yattha dukkhasaccaṃ nuppajjati tassa tattha maggasaccaṃ na nirujjhissatīti? ↩️
-Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ ↩️ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nuppajjati, ↩️ no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggaphalassa ↩️ uppādakkhaṇe asaññasattā[^d28] cavantānaṃ tesaṃ tattha dukkhasaccañca nuppajjati maggasaccañca na nirujjhissati. ↩️
+Yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe ye caññe maggaṃ paṭilabhissanti tesaṃ cavantānaṃ ↩️ pavatte cittassa bhaṅgakkhaṇe arūpe maggassa ca phalassa ca uppādakkhaṇe tesaṃ tattha dukkhasaccaṃ nuppajjati, ↩️ no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggaphalassa ↩️ uppādakkhaṇe asaññasattā[^d28] cavantānaṃ tesaṃ tattha dukkhasaccañca nuppajjati maggasaccañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha dukkhasaccaṃ nuppajjatīti? ↩️
-Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ ↩️ pavatte cittassa uppādakkhaṇe asaññasattaṃ[^d29] upapajjantānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggaphalassa ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccañca na nirujjhissati dukkhasaccañca nuppajjati. ^6-5-162
+Arahantānaṃ cittassa uppādakkhaṇe āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ upapajjantānaṃ ↩️ pavatte cittassa uppādakkhaṇe asaññasattaṃ[^d29] upapajjantānaṃ tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha dukkhasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ cittassa bhaṅgakkhaṇe āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe aggaphalassa ↩️ uppādakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha maggasaccañca na nirujjhissati dukkhasaccañca nuppajjati. ^6-5-162
 
 (Ka) yassa yattha samudayasaccaṃ nuppajjati tassa tattha maggasaccaṃ na nirujjhissatīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti ye caññe maggaṃ paṭilabhissanti tesaṃ taṇhāya ↩️ bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne tesaṃ tattha samudayasaccaṃ nuppajjati, no ca tesaṃ tattha maggasaccaṃ na nirujjhissati. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe ↩️ taṇhāvippayuttacitte vattamāne asaññasattānaṃ tesaṃ tattha samudayasaccañca nuppajjati maggasaccañca na nirujjhissati. ↩️
 (Kha) yassa vā pana yattha maggasaccaṃ na nirujjhissati tassa tattha samudayasaccaṃ nuppajjatīti? ↩️
-Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ye ca ↩️ puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca nuppajjati. ^6-5-163
+Āpāyikānaṃ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya uppādakkhaṇe tesaṃ tattha maggasaccaṃ na nirujjhissati, ↩️ no ca tesaṃ tattha samudayasaccaṃ nuppajjati. Aggamaggassa bhaṅgakkhaṇe arahantānaṃ āpāyikānaṃ ↩️ ye ca puthujjanā maggaṃ na paṭilabhissanti tesaṃ taṇhāya bhaṅgakkhaṇe taṇhāvippayuttacitte vattamāne ↩️ asaññasattānaṃ tesaṃ tattha maggasaccañca na nirujjhissati samudayasaccañca nuppajjati. ^6-5-163
 
 #### (6) Atītānāgatavāro ^6-5-31-0
 
@@ -6047,8 +6047,8 @@ Pavattivāro niṭṭhito. ^6-5-164
 
 #### Paccuppannātītavāro ^6-5-36-0
 
-(Ka) yo dukkhasaccaṃ parijānāti so samudayasaccaṃ pajahitthāti? No.
-(Kha) yo vā ↩️ pana samudayasaccaṃ pajahittha so dukkhasaccaṃ parijānātīti? No.
+(Ka) yo dukkhasaccaṃ parijānāti so samudayasaccaṃ pajahitthāti? No. ↩️
+(Kha) yo vā pana samudayasaccaṃ pajahittha so dukkhasaccaṃ parijānātīti? No.
 (Ka) yo dukkhasaccaṃ na parijānāti so samudayasaccaṃ nappajahitthāti? ↩️
 Arahā dukkhasaccaṃ na parijānāti, no ca samudayasaccaṃ nappajahittha. ↩️ Aggamaggasamaṅgiñca arahantañca ṭhapetvā avasesā puggalā dukkhasaccañca na parijānanti samudayasaccañca nappajahittha. ↩️
 (Kha) yo vā pana samudayasaccaṃ nappajahittha so dukkhasaccaṃ na parijānātīti? ↩️
@@ -6210,14 +6210,14 @@ Vacīsaṅkhāro saṅkhāro ceva vacīsaṅkhāro ca. Avasesā saṅkhārā na 
 ##### (Kha) paccanīkaṃ ^6-6-6-2-0
 
 (Ka) na kāyo na kāyasaṅkhāroti?
-Kāyasaṅkhāro na kāyo, kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo na ca ↩️ kāyasaṅkhāro.
+Kāyasaṅkhāro na kāyo, kāyasaṅkhāro. Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo ↩️ na ca kāyasaṅkhāro.
 (Kha) na saṅkhārā na vacīsaṅkhāroti? Āmantā.
 (Ka) na kāyo na kāyasaṅkhāroti?
 Kāyasaṅkhāro na kāyo, kāyasaṅkhāro. ↩️ Kāyañca kāyasaṅkhārañca ṭhapetvā avasesā na ceva kāyo na ca kāyasaṅkhāro.
 (Kha) na saṅkhārā na cittasaṅkhāroti? Āmantā. ^6-6-13
 
 (Ka) na vacī na vacīsaṅkhāroti?
-Vacīsaṅkhāro na vacī, vacīsaṅkhāro. Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī na ca ↩️ vacīsaṅkhāro.
+Vacīsaṅkhāro na vacī, vacīsaṅkhāro. Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī ↩️ na ca vacīsaṅkhāro.
 (Kha) na saṅkhārā na kāyasaṅkhāroti? Āmantā.
 (Ka) na vacī na vacīsaṅkhāroti?
 Vacīsaṅkhāro na vacī, vacīsaṅkhāro. ↩️ Vaciñca vacīsaṅkhārañca ṭhapetvā avasesā na ceva vacī na ca vacīsaṅkhāro.
@@ -6395,10 +6395,10 @@ Dutiyajjhānaṃ tatiyajjhānaṃ catutthajjhānaṃ samāpannānaṃ suddhāvā
 
 (Ka) yassa kāyasaṅkhāro uppajjissati tassa vacīsaṅkhāro uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana vacīsaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjissatīti? ↩️
-Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro uppajjissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca uppajjissati kāyasaṅkhāro ca uppajjissati. ↩️
+Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro uppajjissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca uppajjissati kāyasaṅkhāro ca uppajjissati. ↩️
 (Ka) yassa kāyasaṅkhāro uppajjissati tassa cittasaṅkhāro uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro uppajjissati tassa kāyasaṅkhāro uppajjissatīti? ↩️
-Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro uppajjissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca uppajjissati kāyasaṅkhāro ca uppajjissati. ^6-6-39
+Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro uppajjissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca uppajjissati kāyasaṅkhāro ca uppajjissati. ^6-6-39
 
 (Ka) yassa vacīsaṅkhāro uppajjissati tassa cittasaṅkhāro uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro uppajjissati tassa vacīsaṅkhāro uppajjissatīti? ↩️
@@ -6425,10 +6425,10 @@ Yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati dutiy
 ##### (Gha) paccanīkapuggalo ^6-6-11-4-0
 
 (Ka) yassa kāyasaṅkhāro nuppajjissati tassa vacīsaṅkhāro nuppajjissatīti? ↩️
-Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ vacīsaṅkhāro nuppajjissati. Pacchimacittasamaṅgīnaṃ yassa cittassa anantarā avitakkaavicāraṃ ↩️ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca nuppajjissati vacīsaṅkhāro ca nuppajjissati. ↩️
+Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ vacīsaṅkhāro nuppajjissati. Pacchimacittasamaṅgīnaṃ yassa cittassa anantarā avitakkaavicāraṃ ↩️ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca nuppajjissati vacīsaṅkhāro ca nuppajjissati. ↩️
 (Kha) yassa vā pana…pe…? Āmantā.
 (Ka) yassa kāyasaṅkhāro nuppajjissati tassa cittasaṅkhāro nuppajjissatīti? ↩️
-Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ cittasaṅkhāro nuppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ kāyasaṅkhāro ca ↩️ nuppajjissati cittasaṅkhāro ca nuppajjissati.
+Yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ cittasaṅkhāro nuppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ kāyasaṅkhāro ca ↩️ nuppajjissati cittasaṅkhāro ca nuppajjissati.
 (Kha) yassa vā pana cittasaṅkhāro…pe…? Āmantā. ^6-6-44
 
 (Ka) yassa vacīsaṅkhāro nuppajjissati tassa cittasaṅkhāro nuppajjissatīti?
@@ -6712,10 +6712,10 @@ Yassa vā pana yattha vacīsaṅkhāro na nirujjhati…pe…. ↩️
 
 (Ka) yassa kāyasaṅkhāro nirujjhissati tassa vacīsaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati kāyasaṅkhāro ca nirujjhissati. ↩️
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati kāyasaṅkhāro ca nirujjhissati. ↩️
 (Ka) yassa kāyasaṅkhāro nirujjhissati tassa cittasaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro nirujjhissati tassa kāyasaṅkhāro nirujjhissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe ↩️ yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati kāyasaṅkhāro ca nirujjhissati. ^6-6-88
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe ↩️ yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro nirujjhissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati kāyasaṅkhāro ca nirujjhissati. ^6-6-88
 
 (Ka) yassa vacīsaṅkhāro nirujjhissati tassa cittasaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro nirujjhissati tassa vacīsaṅkhāro nirujjhissatīti?
@@ -6745,7 +6745,7 @@ Avitakkaavicārapacchimacittassa uppādakkhaṇe yassa cittassa anantarā avitak
 Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ ↩️ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro na nirujjhissati, no ca tesaṃ vacīsaṅkhāro na nirujjhissati. ↩️ Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakkaavicārapacchimacittasamaṅgīnaṃ yassa cittassa anantarā avitakkaavicāraṃ ↩️ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca na nirujjhissati vacīsaṅkhāro ca na nirujjhissati.
 (Kha) yassa vā pana…pe…? Āmantā. ↩️
 (Ka) yassa kāyasaṅkhāro na nirujjhissati tassa cittasaṅkhāro na nirujjhissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro na nirujjhissati, ↩️ no ca tesaṃ cittasaṅkhāro na nirujjhissati. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca ↩️ na nirujjhissati cittasaṅkhāro ca na nirujjhissati.
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro na nirujjhissati, ↩️ no ca tesaṃ cittasaṅkhāro na nirujjhissati. Pacchimacittassa bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca ↩️ na nirujjhissati cittasaṅkhāro ca na nirujjhissati.
 (Kha) yassa vā pana…pe…? Āmantā. ^6-6-93
 
 (Ka) yassa vacīsaṅkhāro na nirujjhissati tassa cittasaṅkhāro na nirujjhissatīti? ↩️
@@ -6971,8 +6971,8 @@ Nirodhavāro. ^6-6-127
 
 ##### (Ka) anulomapuggalo ^6-6-23-1-0
 
-(Ka) yassa kāyasaṅkhāro uppajjati tassa vacīsaṅkhāro nirujjhatīti? No.
-(Kha) yassa vā ↩️ pana vacīsaṅkhāro nirujjhati tassa kāyasaṅkhāro uppajjatīti? No.
+(Ka) yassa kāyasaṅkhāro uppajjati tassa vacīsaṅkhāro nirujjhatīti? No. ↩️
+(Kha) yassa vā pana vacīsaṅkhāro nirujjhati tassa kāyasaṅkhāro uppajjatīti? No.
 (Ka) yassa kāyasaṅkhāro uppajjati tassa cittasaṅkhāro nirujjhatīti? ↩️ No.
 (Kha) yassa vā pana cittasaṅkhāro nirujjhati tassa kāyasaṅkhāro uppajjatīti? No. ^6-6-128
 
@@ -7026,10 +7026,10 @@ Yassa kāyasaṅkhāro uppajjittha tassa vacīsaṅkhāro nirujjhitthāti? Āman
 
 (Ka) yassa kāyasaṅkhāro uppajjissati tassa vacīsaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana vacīsaṅkhāro nirujjhissati tassa kāyasaṅkhāro uppajjissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati kāyasaṅkhāro ca uppajjissati. ↩️
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ vacīsaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ vacīsaṅkhāro ca nirujjhissati kāyasaṅkhāro ca uppajjissati. ↩️
 (Ka) yassa kāyasaṅkhāro uppajjissati tassa cittasaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro nirujjhissati tassa kāyasaṅkhāro uppajjissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati kāyasaṅkhāro ca uppajjissati. ^6-6-137
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cittasaṅkhāro nirujjhissati, ↩️ no ca tesaṃ kāyasaṅkhāro uppajjissati. Itaresaṃ tesaṃ cittasaṅkhāro ca nirujjhissati kāyasaṅkhāro ca uppajjissati. ^6-6-137
 
 (Ka) yassa vacīsaṅkhāro uppajjissati tassa cittasaṅkhāro nirujjhissatīti? Āmantā. ↩️
 (Kha) yassa vā pana cittasaṅkhāro nirujjhissati tassa vacīsaṅkhāro uppajjissatīti? ↩️
@@ -7056,7 +7056,7 @@ Pacchimacittassa uppādakkhaṇe yassa cittassa anantarā avitakkaavicāraṃ pa
 ##### (Gha) paccanīkapuggalo ^6-6-25-4-0
 
 (Ka) yassa kāyasaṅkhāro nuppajjissati tassa vacīsaṅkhāro na nirujjhissatīti?
-Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ vacīsaṅkhāro na nirujjhissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakkaavicārapacchimacittasamaṅgīnaṃ ↩️ yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca nuppajjissati vacīsaṅkhāro ca ↩️ na nirujjhissati.
+Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa ↩️ cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, ↩️ no ca tesaṃ vacīsaṅkhāro na nirujjhissati. Savitakkasavicārapacchimacittassa bhaṅgakkhaṇe avitakkaavicārapacchimacittasamaṅgīnaṃ ↩️ yassa cittassa anantarā avitakkaavicāraṃ pacchimacittaṃ uppajjissati tesaṃ kāyasaṅkhāro ca nuppajjissati vacīsaṅkhāro ca ↩️ na nirujjhissati.
 (Kha) yassa vā pana…pe…? Āmantā.
 (Ka) yassa kāyasaṅkhāro nuppajjissati tassa cittasaṅkhāro na nirujjhissatīti? ↩️
 Kāmāvacarānaṃ pacchimacittassa uppādakkhaṇe yassa cittassa anantarā kāmāvacarānaṃ pacchimacittaṃ ↩️ uppajjissati rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ kāyasaṅkhāro nuppajjissati, no ca tesaṃ cittasaṅkhāro na nirujjhissati. ↩️ Pacchimacittassa bhaṅgakkhaṇe tesaṃ kāyasaṅkhāro ca nuppajjissati cittasaṅkhāro ca na nirujjhissati.
@@ -7200,8 +7200,8 @@ Uppattiṭṭhānavāro. ^6-7-2
 
 ##### (Ka) anulomapuggalo ^6-7-2-1-0
 
-(Ka) yassa kāmarāgānusayo anuseti tassa paṭighānusayo anusetīti? Āmantā.
-(Kha) yassa vā ↩️ pana paṭighānusayo anuseti tassa kāmarāgānusayo anusetīti? Āmantā.
+(Ka) yassa kāmarāgānusayo anuseti tassa paṭighānusayo anusetīti? Āmantā. ↩️
+(Kha) yassa vā pana paṭighānusayo anuseti tassa kāmarāgānusayo anusetīti? Āmantā.
 (Ka) yassa kāmarāgānusayo anuseti tassa mānānusayo anusetīti? ↩️ Āmantā.
 (Kha) yassa vā pana mānānusayo anuseti tassa kāmarāgānusayo anusetīti?
 Anāgāmissa mānānusayo anuseti, ↩️ no ca tassa kāmarāgānusayo anuseti. Tiṇṇaṃ puggalānaṃ mānānusayo ca anuseti kāmarāgānusayo ca anuseti. ↩️
@@ -7279,16 +7279,16 @@ Anāgāmissa avijjānusayo ca mānānusayo ca ↩️ bhavarāgānusayo ca anusen
 
 ##### (Kha) anulomaokāso ^6-7-2-2-0
 
-(Ka) yattha kāmarāgānusayo anuseti tattha paṭighānusayo anusetīti? No.
-(Kha) yattha vā ↩️ pana paṭighānusayo anuseti tattha kāmarāgānusayo anusetīti? No.
+(Ka) yattha kāmarāgānusayo anuseti tattha paṭighānusayo anusetīti? No. ↩️
+(Kha) yattha vā pana paṭighānusayo anuseti tattha kāmarāgānusayo anusetīti? No.
 (Ka) yattha kāmarāgānusayo anuseti tattha mānānusayo anusetīti? ↩️ Āmantā.
 (Kha) yattha vā pana mānānusayo anuseti tattha kāmarāgānusayo anusetīti?
 Rūpadhātuyā arūpadhātuyā ettha mānānusayo anuseti, ↩️ no ca tattha kāmarāgānusayo anuseti. Kāmadhātuyā dvīsu vedanāsu ettha mānānusayo ca anuseti kāmarāgānusayo ca anuseti. ↩️
 Yattha kāmarāgānusayo anuseti tattha diṭṭhānusayo…pe… vicikicchānusayo anusetīti? ↩️ Āmantā.
 Yattha vā pana vicikicchānusayo anuseti tattha kāmarāgānusayo anusetīti? ↩️
 Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo anuseti, no ca tattha kāmarāgānusayo anuseti. ↩️ Kāmadhātuyā dvīsu vedanāsu ettha vicikicchānusayo ca anuseti kāmarāgānusayo ca anuseti. ↩️
-(Ka) yattha kāmarāgānusayo anuseti tattha bhavarāgānusayo anusetīti? No.
-(Kha) yattha vā ↩️ pana bhavarāgānusayo anuseti tattha kāmarāgānusayo anusetīti? No.
+(Ka) yattha kāmarāgānusayo anuseti tattha bhavarāgānusayo anusetīti? No. ↩️
+(Kha) yattha vā pana bhavarāgānusayo anuseti tattha kāmarāgānusayo anusetīti? No.
 (Ka) yattha kāmarāgānusayo anuseti tattha avijjānusayo anusetīti? ↩️ Āmantā.
 (Kha) yattha vā pana avijjānusayo anuseti tattha kāmarāgānusayo anusetīti? ↩️
 Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ettha avijjānusayo anuseti, no ca tattha kāmarāgānusayo anuseti. ↩️ Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca anuseti kāmarāgānusayo ca anuseti. ^6-7-14
@@ -7298,8 +7298,8 @@ Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ettha avijjānusayo anuseti, 
 Yattha paṭighānusayo anuseti tattha diṭṭhānusayo…pe… ↩️ vicikicchānusayo anusetīti? Āmantā.
 Yattha vā pana vicikicchānusayo anuseti tattha paṭighānusayo anusetīti? ↩️
 Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo anuseti, no ca tattha paṭighānusayo anuseti. ↩️ Dukkhāya vedanāya ettha vicikicchānusayo ca anuseti paṭighānusayo ca anuseti. ↩️
-(Ka) yattha paṭighānusayo anuseti tattha bhavarāgānusayo anusetīti? No.
-(Kha) yattha vā ↩️ pana bhavarāgānusayo anuseti tattha paṭighānusayo anusetīti? No.
+(Ka) yattha paṭighānusayo anuseti tattha bhavarāgānusayo anusetīti? No. ↩️
+(Kha) yattha vā pana bhavarāgānusayo anuseti tattha paṭighānusayo anusetīti? No.
 (Ka) yattha paṭighānusayo anuseti tattha avijjānusayo anusetīti? ↩️ Āmantā.
 (Kha) yattha vā pana avijjānusayo anuseti tattha paṭighānusayo anusetīti? ↩️
 Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha avijjānusayo anuseti, ↩️ no ca tattha paṭighānusayo anuseti. Dukkhāya vedanāya ettha avijjānusayo ca anuseti paṭighānusayo ca anuseti. ^6-7-15
@@ -7310,15 +7310,15 @@ Dukkhāya vedanāya ettha vicikicchānusayo anuseti, ↩️ no ca tattha mānān
 (Ka) yattha mānānusayo anuseti tattha bhavarāgānusayo anusetīti? ↩️
 Kāmadhātuyā dvīsu vedanāsu ettha mānānusayo anuseti, no ca tattha bhavarāgānusayo anuseti. Rūpadhātuyā arūpadhātuyā ettha mānānusayo ca ↩️ anuseti bhavarāgānusayo ca anuseti.
 (Kha) yattha vā pana bhavarāgānusayo anuseti tattha mānānusayo anusetīti? ↩️ Āmantā.
-(Ka) yattha mānānusayo anuseti tattha avijjānusayo anusetīti? Āmantā.
-(Kha) yattha vā ↩️ pana avijjānusayo anuseti tattha mānānusayo anusetīti?
+(Ka) yattha mānānusayo anuseti tattha avijjānusayo anusetīti? Āmantā. ↩️
+(Kha) yattha vā pana avijjānusayo anuseti tattha mānānusayo anusetīti?
 Dukkhāya vedanāya ettha avijjānusayo anuseti, no ca tattha mānānusayo anuseti. ↩️ Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha avijjānusayo ca anuseti mānānusayo ca anuseti. ^6-7-16
 
 (Ka) yattha diṭṭhānusayo anuseti tattha vicikicchānusayo anusetīti? Āmantā. ↩️
 (Kha) yattha vā pana vicikicchānusayo anuseti tattha diṭṭhānusayo anusetīti? Āmantā. ↩️
 (Ka) yattha diṭṭhānusayo anuseti tattha bhavarāgānusayo anusetīti?
-Kāmadhātuyā tīsu vedanāsu ettha diṭṭhānusayo anuseti, ↩️ no ca tattha bhavarāgānusayo anuseti. Rūpadhātuyā arūpadhātuyā ettha diṭṭhānusayo ca anuseti bhavarāgānusayo ca anuseti.
-(Kha) yattha vā ↩️ pana bhavarāgānusayo anuseti tattha diṭṭhānusayo anusetīti? Āmantā.
+Kāmadhātuyā tīsu vedanāsu ettha diṭṭhānusayo anuseti, ↩️ no ca tattha bhavarāgānusayo anuseti. Rūpadhātuyā arūpadhātuyā ettha diṭṭhānusayo ca anuseti bhavarāgānusayo ca anuseti. ↩️
+(Kha) yattha vā pana bhavarāgānusayo anuseti tattha diṭṭhānusayo anusetīti? Āmantā.
 (Ka) yattha diṭṭhānusayo anuseti tattha avijjānusayo anusetīti? ↩️ Āmantā.
 (Kha) yattha vā pana avijjānusayo anuseti tattha diṭṭhānusayo anusetīti? Āmantā. ^6-7-17
 
@@ -7406,7 +7406,7 @@ Puthujjanassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tas
 Anāgāmissa kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo anuseti, ↩️ no ca tassa tattha paṭighānusayo anuseti. Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā ↩️ arūpadhātuyā tesaṃ tattha avijjānusayo anuseti, no ca tesaṃ tattha paṭighānusayo anuseti. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca anuseti paṭighānusayo ca anuseti. ^6-7-26
 
 Yassa yattha mānānusayo anuseti tassa tattha diṭṭhānusayo …pe… vicikicchānusayo anusetīti? ↩️
-Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo anuseti, no ca ↩️ tesaṃ tattha vicikicchānusayo anuseti. Puthujjanassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo ca ↩️ anuseti vicikicchānusayo ca anuseti.
+Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo anuseti, ↩️ no ca tesaṃ tattha vicikicchānusayo anuseti. Puthujjanassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo ca ↩️ anuseti vicikicchānusayo ca anuseti.
 Yassa vā pana yattha vicikicchānusayo anuseti tassa tattha mānānusayo anusetīti? ↩️
 Puthujjanassa dukkhāya vedanāya tassa tattha vicikicchānusayo anuseti, no ca tassa tattha mānānusayo anuseti. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca anuseti mānānusayo ca anuseti. ↩️
 (Ka) yassa yattha mānānusayo anuseti tassa tattha bhavarāgānusayo anusetīti? ↩️
@@ -7468,7 +7468,7 @@ Anāgāmissa dukkhāya vedanāya tassa tattha avijjānusayo anuseti, no ca tassa
 Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha bhavarāgānusayo ca mānānusayo ca anusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha bhavarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca anusenti.
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti tassa tattha avijjānusayo anusetīti? Natthi. ↩️
 (Kha) yassa vā pana yattha avijjānusayo anuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca anusentīti?
-Anāgāmissa dukkhāya vedanāya tassa tattha avijjānusayo anuseti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca anusenti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca anusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca anusenti, ↩️ no ca tesaṃ tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca anusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti, no ca ↩️ tassa tattha kāmarāgānusayo ca paṭighānusayo ca anusenti. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca ↩️ kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti, no ca tassa tattha paṭighānusayo anuseti. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca anusenti, no ca tassa tattha kāmarāgānusayo ca mānānusayo ca anusenti. (Pañcakamūlakaṃ) ^6-7-34
+Anāgāmissa dukkhāya vedanāya tassa tattha avijjānusayo anuseti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca anusenti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca anusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca anusenti, ↩️ no ca tesaṃ tattha paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca anusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti, ↩️ no ca tassa tattha kāmarāgānusayo ca paṭighānusayo ca anusenti. Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca ↩️ kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca anusenti, no ca tassa tattha paṭighānusayo anuseti. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca anusenti, no ca tassa tattha kāmarāgānusayo ca mānānusayo ca anusenti. (Pañcakamūlakaṃ) ^6-7-34
 
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca bhavarāgānusayo ca anusenti tassa tattha avijjānusayo anusetīti? Natthi. ↩️
 (Kha) yassa vā pana yattha avijjānusayo anuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca bhavarāgānusayo ca anusentīti?
@@ -7668,7 +7668,7 @@ Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha paṭig
 (Kha) yassa vā pana yattha bhavarāgānusayo nānuseti tassa tattha paṭighānusayo nānusetīti? ↩️
 Tiṇṇaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha bhavarāgānusayo nānuseti, no ca tesaṃ tattha paṭighānusayo nānuseti. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu apariyāpanne tesaṃ tattha bhavarāgānusayo ca nānuseti paṭighānusayo ca nānuseti. ↩️ Arahato sabbattha bhavarāgānusayo ca nānuseti paṭighānusayo ca nānuseti. ↩️
 (Ka) yassa yattha paṭighānusayo nānuseti tassa tattha avijjānusayo nānusetīti? ↩️
-Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha paṭighānusayo nānuseti, no ca ↩️ tesaṃ tattha avijjānusayo nānuseti. Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha paṭighānusayo ca nānuseti avijjānusayo ca nānuseti. ↩️ Anāgāmissa kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha paṭighānusayo nānuseti, ↩️ no ca tassa tattha avijjānusayo nānuseti. Tasseva puggalassa apariyāpanne tassa tattha paṭighānusayo ca ↩️ nānuseti avijjānusayo ca nānuseti. Arahato sabbattha paṭighānusayo ca nānuseti avijjānusayo ca nānuseti. ↩️
+Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha paṭighānusayo nānuseti, ↩️ no ca tesaṃ tattha avijjānusayo nānuseti. Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha paṭighānusayo ca nānuseti avijjānusayo ca nānuseti. ↩️ Anāgāmissa kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha paṭighānusayo nānuseti, ↩️ no ca tassa tattha avijjānusayo nānuseti. Tasseva puggalassa apariyāpanne tassa tattha paṭighānusayo ca ↩️ nānuseti avijjānusayo ca nānuseti. Arahato sabbattha paṭighānusayo ca nānuseti avijjānusayo ca nānuseti. ↩️
 (Kha) yassa vā pana yattha avijjānusayo nānuseti tassa tattha paṭighānusayo nānusetīti? Āmantā. ^6-7-57
 
 Yassa yattha mānānusayo nānuseti tassa tattha diṭṭhānusayo…pe… vicikicchānusayo nānusetīti? ↩️
@@ -7719,12 +7719,12 @@ Dvinnaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca 
 (Kha) yassa vā pana yattha bhavarāgānusayo nānuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusentīti? ↩️
 Tiṇṇaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha bhavarāgānusayo ca kāmarāgānusayo ca mānānusayo ca nānusenti, ↩️ no ca tesaṃ tattha paṭighānusayo nānuseti. Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha bhavarāgānusayo ca ↩️ paṭighānusayo ca nānusenti, no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca nānusenti. ↩️ Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha bhavarāgānusayo ca nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusenti. ↩️ Anāgāmissa kāmadhātuyā dvīsu vedanāsu tassa tattha bhavarāgānusayo ca kāmarāgānusayo ca paṭighānusayo ca nānusenti, ↩️ no ca tassa tattha mānānusayo nānuseti. Tasseva puggalassa dukkhāya vedanāya apariyāpanne tassa tattha bhavarāgānusayo ca ↩️ nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusenti. Arahato sabbattha…pe…. ↩️
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusenti tassa tattha avijjānusayo nānusetīti? ↩️
-Anāgāmissa dukkhāya vedanāya tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusenti, ↩️ no ca tassa tattha avijjānusayo nānuseti. Tasseva puggalassa apariyāpanne tassa tattha kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca nānusenti avijjānusayo ca nānuseti. Arahato sabbattha…pe….
-(Kha) yassa vā ↩️ pana yattha avijjānusayo nānuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusentīti? Āmantā. (Tikamūlakaṃ) ^6-7-62
+Anāgāmissa dukkhāya vedanāya tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusenti, ↩️ no ca tassa tattha avijjānusayo nānuseti. Tasseva puggalassa apariyāpanne tassa tattha kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca nānusenti avijjānusayo ca nānuseti. Arahato sabbattha…pe…. ↩️
+(Kha) yassa vā pana yattha avijjānusayo nānuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca nānusentīti? Āmantā. (Tikamūlakaṃ) ^6-7-62
 
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti tassa tattha vicikicchānusayo nānusetīti? ↩️ Āmantā.
 (Kha) yassa vā pana yattha vicikicchānusayo nānuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca nānusentīti?
-Dvinnaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti, no ca tesaṃ tattha paṭighānusayo nānuseti. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca paṭighānusayo ca nānusenti, no ca ↩️ tesaṃ tattha kāmarāgānusayo ca mānānusayo ca nānusenti. Tesaññeva puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca nānusenti, no ca tesaṃ tattha mānānusayo nānuseti. ↩️ Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha vicikicchānusayo ca nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca ↩️ diṭṭhānusayo ca nānusenti. Anāgāmissa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca nānusenti, no ca tassa tattha mānānusayo nānuseti. ↩️ Tasseva puggalassa dukkhāya vedanāya apariyāpanne tassa tattha vicikicchānusayo ca nānuseti kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti. Arahato sabbattha vicikicchānusayo ca ↩️ nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti …pe…. (Catukkamūlakaṃ) ^6-7-63
+Dvinnaṃ puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti, no ca tesaṃ tattha paṭighānusayo nānuseti. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca paṭighānusayo ca nānusenti, ↩️ no ca tesaṃ tattha kāmarāgānusayo ca mānānusayo ca nānusenti. Tesaññeva puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca nānusenti, no ca tesaṃ tattha mānānusayo nānuseti. ↩️ Tesaññeva puggalānaṃ apariyāpanne tesaṃ tattha vicikicchānusayo ca nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca ↩️ diṭṭhānusayo ca nānusenti. Anāgāmissa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca ↩️ kāmarāgānusayo ca paṭighānusayo ca diṭṭhānusayo ca nānusenti, no ca tassa tattha mānānusayo nānuseti. ↩️ Tasseva puggalassa dukkhāya vedanāya apariyāpanne tassa tattha vicikicchānusayo ca nānuseti kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti. Arahato sabbattha vicikicchānusayo ca ↩️ nānuseti kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca nānusenti …pe…. (Catukkamūlakaṃ) ^6-7-63
 
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca nānusenti tassa tattha ↩️ bhavarāgānusayo nānusetīti? Āmantā.
 (Kha) yassa vā pana yattha bhavarāgānusayo nānuseti tassa tattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca nānusentīti?
@@ -7740,8 +7740,8 @@ Anusayavāro. ^6-7-65
 
 ##### (Ka) anulomapuggalo ^6-7-4-1-0
 
-(Ka) yo kāmarāgānusayena sānusayo so paṭighānusayena sānusayoti? Āmantā.
-(Kha) yo vā ↩️ pana paṭighānusayena sānusayo so kāmarāgānusayena sānusayoti? Āmantā.
+(Ka) yo kāmarāgānusayena sānusayo so paṭighānusayena sānusayoti? Āmantā. ↩️
+(Kha) yo vā pana paṭighānusayena sānusayo so kāmarāgānusayena sānusayoti? Āmantā.
 (Ka) yo kāmarāgānusayena sānusayo so mānānusayena sānusayoti? ↩️ Āmantā.
 (Kha) yo vā pana mānānusayena sānusayo so kāmarāgānusayena sānusayoti?
 Anāgāmī mānānusayena sānusayo, ↩️ no ca kāmarāgānusayena sānusayo. Tayo puggalā mānānusayena ca sānusayā kāmarāgānusayena ca sānusayā. ↩️
@@ -7808,8 +7808,8 @@ Anāgāmī avijjānusayena ca mānānusayena ca ↩️ bhavarāgānusayena ca s�
 
 ##### (Kha) anulomaokāso ^6-7-4-2-0
 
-(Ka) yato kāmarāgānusayena sānusayo tato paṭighānusayena sānusayoti? No.
-(Kha) yato vā ↩️ pana paṭighānusayena sānusayo tato kāmarāgānusayena sānusayoti? No.
+(Ka) yato kāmarāgānusayena sānusayo tato paṭighānusayena sānusayoti? No. ↩️
+(Kha) yato vā pana paṭighānusayena sānusayo tato kāmarāgānusayena sānusayoti? No.
 (Ka) yato kāmarāgānusayena sānusayo tato mānānusayena sānusayoti? ↩️ Āmantā.
 (Kha) yato vā pana mānānusayena sānusayo tato kāmarāgānusayena sānusayoti? ↩️
 Rūpadhātuyā arūpadhātuyā tato mānānusayena sānusayo, no ca tato kāmarāgānusayena sānusayo. ↩️ Kāmadhātuyā dvīsu vedanāsu tato mānānusayena ca sānusayo kāmarāgānusayena ca sānusayo. ↩️
@@ -7837,8 +7837,8 @@ Yato mānānusayena sānusayo tato diṭṭhānusayena…pe… vicikicchānusaye
 Yato vā pana vicikicchānusayena sānusayo tato mānānusayena sānusayoti?
 Dukkhāya vedanāya tato vicikicchānusayena sānusayo, ↩️ no ca tato mānānusayena sānusayo. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato vicikicchānusayena ca ↩️ sānusayo mānānusayena ca sānusayo.
 (Ka) yato mānānusayena sānusayo tato bhavarāgānusayena sānusayoti? ↩️
-Kāmadhātuyā dvīsu vedanāsu tato mānānusayena sānusayo, no ca tato bhavarāgānusayena sānusayo. ↩️ Rūpadhātuyā arūpadhātuyā tato mānānusayena ca sānusayo bhavarāgānusayena ca sānusayo.
-(Kha) yato vā ↩️ pana bhavarāgānusayena sānusayo tato mānānusayena sānusayoti? Āmantā.
+Kāmadhātuyā dvīsu vedanāsu tato mānānusayena sānusayo, no ca tato bhavarāgānusayena sānusayo. ↩️ Rūpadhātuyā arūpadhātuyā tato mānānusayena ca sānusayo bhavarāgānusayena ca sānusayo. ↩️
+(Kha) yato vā pana bhavarāgānusayena sānusayo tato mānānusayena sānusayoti? Āmantā.
 (Ka) yato mānānusayena sānusayo tato avijjānusayena sānusayoti? ↩️ Āmantā.
 (Kha) yato vā pana avijjānusayena sānusayo tato mānānusayena sānusayoti? ↩️
 Dukkhāya vedanāya tato avijjānusayena sānusayo, no ca tato mānānusayena sānusayo. ↩️ Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayena ca sānusayo mānānusayena ca sānusayo. ^6-7-79
@@ -7956,7 +7956,7 @@ Cattāro puggalā kāmadhātuyā tīsu vedanāsu te tato avijjānusayena sānusa
 Anāgāmī kāmadhātuyā dvīsu vedanāsu ↩️ rūpadhātuyā arūpadhātuyā so tato mānānusayena sānusayo, no ca so tato kāmarāgānusayena ca paṭighānusayena ca sānusayo. ↩️ Tayo puggalā rūpadhātuyā arūpadhātuyā te tato mānānusayena sānusayā, no ca te tato kāmarāgānusayena ca paṭighānusayena ca sānusayā. ↩️ Teva puggalā kāmadhātuyā dvīsu vedanāsu te tato mānānusayena ca kāmarāgānusayena ca sānusayā, no ca te tato paṭighānusayena sānusayā. ↩️
 Yo yato kāmarāgānusayena ca paṭighānusayena ca sānusayo so tato diṭṭhānusayena…pe… vicikicchānusayena sānusayoti? Natthi. ↩️
 Yo vā pana yato vicikicchānusayena sānusayo so tato kāmarāgānusayena ca paṭighānusayena ca sānusayoti? ↩️
-Puthujjano rūpadhātuyā arūpadhātuyā so tato vicikicchānusayena sānusayo, no ca so tato kāmarāgānusayena ca paṭighānusayena ca sānusayo. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayena ca kāmarāgānusayena ca sānusayo, ↩️ no ca so tato paṭighānusayena sānusayo. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayena ca paṭighānusayena ca sānusayo, no ca ↩️ so tato kāmarāgānusayena sānusayo.
+Puthujjano rūpadhātuyā arūpadhātuyā so tato vicikicchānusayena sānusayo, no ca so tato kāmarāgānusayena ca paṭighānusayena ca sānusayo. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayena ca kāmarāgānusayena ca sānusayo, ↩️ no ca so tato paṭighānusayena sānusayo. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayena ca paṭighānusayena ca sānusayo, ↩️ no ca so tato kāmarāgānusayena sānusayo.
 (Ka) yo yato kāmarāgānusayena ca paṭighānusayena ca sānusayo so tato bhavarāgānusayena sānusayoti? ↩️ Natthi.
 (Kha) yo vā pana yato bhavarāgānusayena sānusayo so tato kāmarāgānusayena ca paṭighānusayena ca sānusayoti? No. ↩️
 (Ka) yo yato kāmarāgānusayena ca paṭighānusayena ca sānusayo so tato avijjānusayena sānusayoti? Natthi. ↩️
@@ -8135,8 +8135,8 @@ Yato vā pana vicikicchānusayena niranusayo tato kāmarāgānusayena ca paṭig
 (Ka) yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo tato bhavarāgānusayena niranusayoti? Āmantā. ↩️
 (Kha) yato vā pana bhavarāgānusayena niranusayo tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? ↩️
 Dukkhāya vedanāya tato bhavarāgānusayena ca kāmarāgānusayena ca mānānusayena ca niranusayo, no ca tato paṭighānusayena niranusayo. ↩️ Kāmadhātuyā dvīsu vedanāsu tato bhavarāgānusayena ca paṭighānusayena ca niranusayo, no ca tato kāmarāgānusayena ca mānānusayena ca ↩️ niranusayo. Apariyāpanne tato bhavarāgānusayena ca niranusayo kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo. ↩️
-(Ka) yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo tato avijjānusayena niranusayoti? Āmantā.
-(Kha) yato vā ↩️ pana avijjānusayena niranusayo tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? Āmantā. (Tikamūlakaṃ) ^6-7-117
+(Ka) yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo tato avijjānusayena niranusayoti? Āmantā. ↩️
+(Kha) yato vā pana avijjānusayena niranusayo tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? Āmantā. (Tikamūlakaṃ) ^6-7-117
 
 (Ka) yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca diṭṭhānusayena ca niranusayo tato vicikicchānusayena niranusayoti? ↩️ Āmantā.
 (Kha) yato vā pana vicikicchānusayena niranusayo tato kāmarāgānusayena ca ↩️ paṭighānusayena ca mānānusayena ca diṭṭhānusayena ca niranusayoti? Āmantā …pe…. (Catukkamūlakaṃ) ^6-7-118
@@ -8235,8 +8235,8 @@ Dve puggalā dukkhāya vedanāya te tato vicikicchānusayena ca kāmarāgānusay
 (Kha) yo vā pana yato bhavarāgānusayena niranusayo so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? ↩️
 Tayo puggalā dukkhāya vedanāya te tato bhavarāgānusayena ca kāmarāgānusayena ca mānānusayena ca niranusayā, ↩️ no ca te tato paṭighānusayena niranusayā. Teva puggalā kāmadhātuyā dvīsu vedanāsu te tato bhavarāgānusayena ca ↩️ paṭighānusayena ca niranusayā, no ca te tato kāmarāgānusayena ca mānānusayena ca niranusayā. ↩️ Teva puggalā apariyāpanne te tato bhavarāgānusayena ca niranusayā kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayā. ↩️ Anāgāmī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayena ca kāmarāgānusayena ca paṭighānusayena ca niranusayo, ↩️ no ca so tato mānānusayena niranusayo. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato bhavarāgānusayena ca ↩️ niranusayo kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo. ↩️ Arahā sabbattha bhavarāgānusayena ca niranusayo kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo. ↩️
 (Ka) yo yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo so tato avijjānusayena niranusayoti?
-Anāgāmī dukkhāya ↩️ vedanāya so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo, no ca so tato avijjānusayena niranusayo. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo avijjānusayena ca niranusayo. ↩️ Arahā sabbattha kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo avijjānusayena ca niranusayo.
-(Kha) yo vā ↩️ pana yato avijjānusayena niranusayo so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? Āmantā. (Tikamūlakaṃ) ^6-7-128
+Anāgāmī dukkhāya ↩️ vedanāya so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo, no ca so tato avijjānusayena niranusayo. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo avijjānusayena ca niranusayo. ↩️ Arahā sabbattha kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayo avijjānusayena ca niranusayo. ↩️
+(Kha) yo vā pana yato avijjānusayena niranusayo so tato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca niranusayoti? Āmantā. (Tikamūlakaṃ) ^6-7-128
 
 (Ka) yo yato kāmarāgānusayena ca paṭighānusayena ca mānānusayena ca diṭṭhānusayena ca niranusayo so tato vicikicchānusayena ↩️ niranusayoti? Āmantā.
 (Kha) yo vā pana yato vicikicchānusayena niranusayo so tato kāmarāgānusayena ca paṭighānusayena ca ↩️ mānānusayena ca diṭṭhānusayena ca niranusayoti?
@@ -8310,8 +8310,8 @@ Yo vā pana avijjānusayaṃ pajahati so kāmarāgānusayañca paṭighānusaya�
 Yo kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahati so diṭṭhānusayaṃ…pe… vicikicchānusayaṃ pajahatīti? Natthi. ↩️
 Yo vā pana vicikicchānusayaṃ pajahati so kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahatīti?
 Tadekaṭṭhaṃ pajahati. ↩️
-Yo kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahati so bhavarāgānusayaṃ…pe… avijjānusayaṃ pajahatīti? Natthi.
-Yo vā ↩️ pana avijjānusayaṃ pajahati so kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahatīti?
+Yo kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahati so bhavarāgānusayaṃ…pe… avijjānusayaṃ pajahatīti? Natthi. ↩️
+Yo vā pana avijjānusayaṃ pajahati so kāmarāgānusayañca paṭighānusayañca mānānusayañca pajahatīti?
 Mānānusayaṃ pajahati. (Tikamūlakaṃ) ^6-7-139
 
 (Ka) yo kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca pajahati so vicikicchānusayaṃ pajahatīti? Natthi. ↩️
@@ -8328,16 +8328,16 @@ Mānānusayañca bhavarāgānusayañca pajahati. (Chakkamūlakaṃ) ^6-7-142
 
 ##### (Kha) anulomaokāso ^6-7-6-2-0
 
-(Ka) yato kāmarāgānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? No.
-(Kha) yato vā ↩️ pana paṭighānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? No.
+(Ka) yato kāmarāgānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? No. ↩️
+(Kha) yato vā pana paṭighānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? No.
 (Ka) yato kāmarāgānusayaṃ pajahati tato mānānusayaṃ pajahatīti? ↩️ Āmantā.
 (Kha) yato vā pana mānānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti?
 Rūpadhātuyā arūpadhātuyā tato mānānusayaṃ pajahati, ↩️ no ca tato kāmarāgānusayaṃ pajahati. Kāmadhātuyā dvīsu vedanāsu tato mānānusayañca pajahati kāmarāgānusayañca pajahati. ↩️
 Yato kāmarāgānusayaṃ pajahati tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ pajahatīti? ↩️ Āmantā.
 Yato vā pana vicikicchānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? ↩️
 Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā tato vicikicchānusayaṃ pajahati, no ca tato kāmarāgānusayaṃ pajahati. ↩️ Kāmadhātuyā dvīsu vedanāsu tato vicikicchānusayañca pajahati kāmarāgānusayañca pajahati. ↩️
-(Ka) yato kāmarāgānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti? No.
-(Kha) yato vā ↩️ pana bhavarāgānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? No.
+(Ka) yato kāmarāgānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti? No. ↩️
+(Kha) yato vā pana bhavarāgānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? No.
 (Ka) yato kāmarāgānusayaṃ pajahati tato avijjānusayaṃ pajahatīti? ↩️ Āmantā.
 (Kha) yato vā pana avijjānusayaṃ pajahati tato kāmarāgānusayaṃ pajahatīti? ↩️
 Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā tato avijjānusayaṃ pajahati, no ca tato kāmarāgānusayaṃ pajahati. ↩️ Kāmadhātuyā dvīsu vedanāsu tato avijjānusayañca pajahati kāmarāgānusayañca pajahati. ^6-7-143
@@ -8347,8 +8347,8 @@ Dukkhāya vedanāya rūpadhātuyā arūpadhātuyā tato avijjānusayaṃ pajahat
 Yato paṭighānusayaṃ pajahati tato diṭṭhānusayaṃ…pe… ↩️ vicikicchānusayaṃ pajahatīti? Āmantā.
 Yato vā pana vicikicchānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? ↩️
 Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato vicikicchānusayaṃ pajahati, no ca tato paṭighānusayaṃ pajahati. ↩️ Dukkhāya vedanāya tato vicikicchānusayañca pajahati paṭighānusayañca pajahati. ↩️
-(Ka) yato paṭighānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti? No.
-(Kha) yato vā ↩️ pana bhavarāgānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? No.
+(Ka) yato paṭighānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti? No. ↩️
+(Kha) yato vā pana bhavarāgānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? No.
 (Ka) yato paṭighānusayaṃ pajahati tato avijjānusayaṃ pajahatīti? ↩️ Āmantā.
 (Kha) yato vā pana avijjānusayaṃ pajahati tato paṭighānusayaṃ pajahatīti? ↩️
 Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayaṃ pajahati, no ca tato paṭighānusayaṃ pajahati. ↩️ Dukkhāya vedanāya tato avijjānusayañca pajahati paṭighānusayañca pajahati. ^6-7-144
@@ -8357,11 +8357,11 @@ Yato mānānusayaṃ pajahati tato diṭṭhānusayaṃ…pe… vicikicchānusay
 Yato vā pana vicikicchānusayaṃ pajahati tato mānānusayaṃ pajahatīti? ↩️
 Dukkhāya vedanāya tato vicikicchānusayaṃ pajahati, no ca tato mānānusayaṃ pajahati. ↩️ Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato vicikicchānusayañca pajahati mānānusayañca pajahati. ↩️
 (Ka) yato mānānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti?
-Kāmadhātuyā dvīsu vedanāsu tato mānānusayaṃ pajahati, ↩️ no ca tato bhavarāgānusayaṃ pajahati. Rūpadhātuyā arūpadhātuyā tato mānānusayañca pajahati bhavarāgānusayañca pajahati.
-(Kha) yato vā ↩️ pana bhavarāgānusayaṃ pajahati tato mānānusayaṃ pajahatīti? Āmantā.
+Kāmadhātuyā dvīsu vedanāsu tato mānānusayaṃ pajahati, ↩️ no ca tato bhavarāgānusayaṃ pajahati. Rūpadhātuyā arūpadhātuyā tato mānānusayañca pajahati bhavarāgānusayañca pajahati. ↩️
+(Kha) yato vā pana bhavarāgānusayaṃ pajahati tato mānānusayaṃ pajahatīti? Āmantā.
 (Ka) yato mānānusayaṃ pajahati tato avijjānusayaṃ pajahatīti? ↩️ Āmantā.
 (Kha) yato vā pana avijjānusayaṃ pajahati tato mānānusayaṃ pajahatīti?
-Dukkhāya vedanāya tato avijjānusayaṃ pajahati, no ca ↩️ tato mānānusayaṃ pajahati. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayañca pajahati mānānusayañca pajahati. ^6-7-145
+Dukkhāya vedanāya tato avijjānusayaṃ pajahati, ↩️ no ca tato mānānusayaṃ pajahati. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tato avijjānusayañca pajahati mānānusayañca pajahati. ^6-7-145
 
 (Ka) yato diṭṭhānusayaṃ pajahati tato vicikicchānusayaṃ pajahatīti? Āmantā. ↩️
 (Kha) yato vā pana vicikicchānusayaṃ pajahati tato diṭṭhānusayaṃ pajahatīti? Āmantā …pe…. ^6-7-146
@@ -8374,7 +8374,7 @@ Kāmadhātuyā tīsu vedanāsu tato vicikicchānusayaṃ pajahati, ↩️ no ca 
 
 (Ka) yato bhavarāgānusayaṃ pajahati tato avijjānusayaṃ pajahatīti? Āmantā. ↩️
 (Kha) yato vā pana avijjānusayaṃ pajahati tato bhavarāgānusayaṃ pajahatīti?
-Kāmadhātuyā tīsu vedanāsu tato avijjānusayaṃ pajahati no ca ↩️ tato bhavarāgānusayaṃ pajahati. Rūpadhātuyā arūpadhātuyā tato avijjānusayañca pajahati bhavarāgānusayañca pajahati. (Ekamūlakaṃ) ^6-7-148
+Kāmadhātuyā tīsu vedanāsu tato avijjānusayaṃ pajahati ↩️ no ca tato bhavarāgānusayaṃ pajahati. Rūpadhātuyā arūpadhātuyā tato avijjānusayañca pajahati bhavarāgānusayañca pajahati. (Ekamūlakaṃ) ^6-7-148
 
 (Ka) yato kāmarāgānusayañca paṭighānusayañca pajahati tato mānānusayaṃ pajahatīti? Natthi. ↩️
 (Kha) yato vā pana mānānusayaṃ pajahati tato kāmarāgānusayañca paṭighānusayañca pajahatīti? ↩️
@@ -8405,8 +8405,8 @@ Rūpadhātuyā arūpadhātuyā tato vicikicchānusayañca mānānusayañca diṭ
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca ↩️ pajahati tato bhavarāgānusayaṃ pajahatīti? Natthi.
 (Kha) yato vā pana bhavarāgānusayaṃ pajahati tato ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahatīti? ↩️
 Mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati.
-(Ka) yato kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati tato avijjānusayaṃ pajahatīti? Natthi.
-(Kha) yato vā ↩️ pana avijjānusayaṃ pajahati tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahatīti? ↩️
+(Ka) yato kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati tato avijjānusayaṃ pajahatīti? Natthi. ↩️
+(Kha) yato vā pana avijjānusayaṃ pajahati tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahatīti? ↩️
 Rūpadhātuyā arūpadhātuyā tato avijjānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati, ↩️ no ca tato kāmarāgānusayañca paṭighānusayañca pajahati. Kāmadhātuyā dvīsu vedanāsu tato avijjānusayañca ↩️ kāmarāgānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati, no ca tato paṭighānusayaṃ pajahati. ↩️ Dukkhāya vedanāya tato avijjānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati, ↩️ no ca tato kāmarāgānusayañca mānānusayañca pajahati. (Pañcakamūlakaṃ) ^6-7-152
 
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca pajahati ↩️ tato avijjānusayaṃ pajahatīti? Natthi.
@@ -8418,8 +8418,8 @@ Rūpadhātuyā arūpadhātuyā tato avijjānusayañca mānānusayañca diṭṭh
 (Ka) yo yato kāmarāgānusayaṃ pajahati so tato paṭighānusayaṃ pajahatīti? No. ↩️
 (Kha) yo vā pana yato paṭighānusayaṃ pajahati so tato kāmarāgānusayaṃ pajahatīti? No. ↩️
 (Ka) yo yato kāmarāgānusayaṃ pajahati so tato mānānusayaṃ pajahatīti?
-Tadekaṭṭhaṃ pajahati.
-(Kha) yo vā ↩️ pana yato mānānusayaṃ pajahati so tato kāmarāgānusayaṃ pajahatīti? No.
+Tadekaṭṭhaṃ pajahati. ↩️
+(Kha) yo vā pana yato mānānusayaṃ pajahati so tato kāmarāgānusayaṃ pajahatīti? No.
 Yo yato kāmarāgānusayaṃ pajahati so tato diṭṭhānusayaṃ…pe… ↩️ vicikicchānusayaṃ pajahatīti? No.
 Yo vā pana yato vicikicchānusayaṃ pajahati so tato kāmarāgānusayaṃ pajahatīti? ↩️
 Aṭṭhamako dukkhāya vedanāya rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ pajahati, no ca so tato kāmarāgānusayaṃ pajahati. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ pajahati kāmarāgānusayaṃ tadekaṭṭhaṃ pajahati. ↩️
@@ -8429,8 +8429,8 @@ Aṭṭhamako dukkhāya vedanāya rūpadhātuyā arūpadhātuyā so tato vicikic
 Tadekaṭṭhaṃ pajahati. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ pajahati so tato kāmarāgānusayaṃ pajahatīti? No. ^6-7-154
 
-(Ka) yo yato paṭighānusayaṃ pajahati so tato mānānusayaṃ pajahatīti? No.
-(Kha) yo vā ↩️ pana yato mānānusayaṃ pajahati so tato paṭighānusayaṃ pajahatīti? No.
+(Ka) yo yato paṭighānusayaṃ pajahati so tato mānānusayaṃ pajahatīti? No. ↩️
+(Kha) yo vā pana yato mānānusayaṃ pajahati so tato paṭighānusayaṃ pajahatīti? No.
 Yo yato paṭighānusayaṃ pajahati so tato diṭṭhānusayaṃ…pe… ↩️ vicikicchānusayaṃ pajahatīti? No.
 Yo vā pana yato vicikicchānusayaṃ pajahati so tato paṭighānusayaṃ pajahatīti? ↩️
 Aṭṭhamako kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ pajahati, ↩️ no ca so tato paṭighānusayaṃ pajahati. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayaṃ pajahati ↩️ paṭighānusayaṃ tadekaṭṭhaṃ pajahati.
@@ -8497,7 +8497,7 @@ Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ pajahati, ↩�
 
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca ↩️ vicikicchānusayañca bhavarāgānusayañca pajahati so tato avijjānusayaṃ pajahatīti? Natthi. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ pajahati so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca ↩️ vicikicchānusayañca bhavarāgānusayañca pajahatīti?
-Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ pajahati, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca pajahati. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca mānānusayañca pajahati, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca pajahati. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca bhavarāgānusayañca pajahati, no ca ↩️ so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati. (Chakkamūlakaṃ)
+Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ pajahati, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca pajahati. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca mānānusayañca pajahati, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca pajahati. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca bhavarāgānusayañca pajahati, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca pajahati. (Chakkamūlakaṃ)
 Pajahanavāre anulomaṃ. ^6-7-164
 
 #### Pajahanavāra ^6-7-7-0
@@ -8659,8 +8659,8 @@ Yato vā pana vicikicchānusayaṃ nappajahati tato kāmarāgānusayañca paṭi
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati tato bhavarāgānusayaṃ nappajahatīti? Āmantā. ↩️
 (Kha) yato vā pana bhavarāgānusayaṃ nappajahati tato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahatīti? ↩️
 Dukkhāya vedanāya tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca nappajahati, no ca tato paṭighānusayaṃ nappajahati. ↩️ Kāmadhātuyā dvīsu vedanāsu tato bhavarāgānusayañca paṭighānusayañca nappajahati, no ca tato kāmarāgānusayañca mānānusayañca ↩️ nappajahati. Apariyāpanne tato bhavarāgānusayañca nappajahati kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati. ↩️
-(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati tato avijjānusayaṃ nappajahatīti? Āmantā.
-(Kha) yato vā ↩️ pana avijjānusayaṃ nappajahati tato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahatīti? Āmantā. (Tikamūlakaṃ) ^6-7-183
+(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati tato avijjānusayaṃ nappajahatīti? Āmantā. ↩️
+(Kha) yato vā pana avijjānusayaṃ nappajahati tato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahatīti? Āmantā. (Tikamūlakaṃ) ^6-7-183
 
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca nappajahati tato vicikicchānusayaṃ nappajahatīti? ↩️ Āmantā.
 (Kha) yato vā pana vicikicchānusayaṃ nappajahati tato kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca nappajahatīti? Āmantā …pe…. (Catukkamūlakaṃ) ^6-7-184
@@ -8715,7 +8715,7 @@ Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuy�
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ nappajahati, no ca so tato paṭighānusayaṃ nappajahati. Sveva puggalo ↩️ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca nappajahati paṭighānusayañca nappajahati. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha avijjānusayañca nappajahanti paṭighānusayañca nappajahanti. ^6-7-188
 
 Yo yato mānānusayaṃ nappajahati so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ nappajahatīti? ↩️
-Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato mānānusayaṃ nappajahati, no ca ↩️ so tato vicikicchānusayaṃ nappajahati. Sveva puggalo apariyāpanne so tato mānānusayañca nappajahati vicikicchānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha mānānusayañca nappajahanti vicikicchānusayañca nappajahanti. ↩️
+Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato mānānusayaṃ nappajahati, ↩️ no ca so tato vicikicchānusayaṃ nappajahati. Sveva puggalo apariyāpanne so tato mānānusayañca nappajahati vicikicchānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha mānānusayañca nappajahanti vicikicchānusayañca nappajahanti. ↩️
 Yo vā pana yato vicikicchānusayaṃ nappajahati so tato mānānusayaṃ nappajahatīti?
 Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu ↩️ rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ nappajahati, no ca so tato mānānusayaṃ nappajahati. ↩️ Sveva puggalo dukkhāya vedanāya apariyāpanne so tato vicikicchānusayañca nappajahati mānānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca nappajahanti mānānusayañca nappajahanti. ↩️
 (Ka) yo yato mānānusayaṃ nappajahati so tato bhavarāgānusayaṃ nappajahatīti? Āmantā. ↩️
@@ -8733,7 +8733,7 @@ Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ 
 (Kha) yo vā pana yato bhavarāgānusayaṃ nappajahati so tato vicikicchānusayaṃ nappajahatīti?
 Aṭṭhamako kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato bhavarāgānusayaṃ nappajahati, no ca so tato vicikicchānusayaṃ nappajahati. ↩️ Sveva puggalo apariyāpanne so tato bhavarāgānusayañca nappajahati vicikicchānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca nappajahanti ↩️ vicikicchānusayañca nappajahanti.
 (Ka) yo yato vicikicchānusayaṃ nappajahati so tato avijjānusayaṃ nappajahatīti? ↩️
-Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ nappajahati, no ca ↩️ so tato avijjānusayaṃ nappajahati. Sveva puggalo apariyāpanne so tato vicikicchānusayañca nappajahati avijjānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca nappajahanti avijjānusayañca ↩️ nappajahanti.
+Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ nappajahati, ↩️ no ca so tato avijjānusayaṃ nappajahati. Sveva puggalo apariyāpanne so tato vicikicchānusayañca nappajahati avijjānusayañca nappajahati. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca nappajahanti avijjānusayañca ↩️ nappajahanti.
 (Kha) yo vā pana yato avijjānusayaṃ nappajahati so tato vicikicchānusayaṃ nappajahatīti?
 Aṭṭhamako kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato avijjānusayaṃ nappajahati, no ca so tato vicikicchānusayaṃ nappajahati. ↩️ Sveva puggalo apariyāpanne so tato avijjānusayañca nappajahati vicikicchānusayañca nappajahati. Aggamaggasamaṅgiñca aṭṭhamakañca ↩️ ṭhapetvā avasesā puggalā sabbattha avijjānusayañca nappajahanti vicikicchānusayañca nappajahanti. ^6-7-191
 
@@ -8752,11 +8752,11 @@ Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayañca kāma
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca nappajahati so tato bhavarāgānusayaṃ nappajahatīti? ↩️
 Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca nappajahati, ↩️ no ca so tato bhavarāgānusayaṃ nappajahati. Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato kāmarāgānusayañca ↩️ paṭighānusayañca nappajahati bhavarāgānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha kāmarāgānusayañca paṭighānusayañca nappajahanti bhavarāgānusayañca nappajahanti. ↩️
 (Kha) yo vā pana yato bhavarāgānusayaṃ nappajahati so tato kāmarāgānusayañca paṭighānusayañca nappajahatīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca nappajahati, no ca ↩️ so tato paṭighānusayaṃ nappajahati. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca nappajahati, ↩️ no ca so tato kāmarāgānusayaṃ nappajahati. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca ↩️ nappajahati kāmarāgānusayañca paṭighānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha bhavarāgānusayañca nappajahanti kāmarāgānusayañca paṭighānusayañca nappajahanti. ↩️
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca nappajahati, ↩️ no ca so tato paṭighānusayaṃ nappajahati. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca nappajahati, ↩️ no ca so tato kāmarāgānusayaṃ nappajahati. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca ↩️ nappajahati kāmarāgānusayañca paṭighānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha bhavarāgānusayañca nappajahanti kāmarāgānusayañca paṭighānusayañca nappajahanti. ↩️
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca nappajahati so tato avijjānusayaṃ nappajahatīti?
 Aggamaggasamaṅgī kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca nappajahati, no ca so tato avijjānusayaṃ nappajahati. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca nappajahati avijjānusayañca nappajahati. Dvinnaṃ ↩️ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca nappajahanti avijjānusayañca nappajahanti. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ nappajahati so tato kāmarāgānusayañca paṭighānusayañca nappajahatīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca nappajahati, no ca ↩️ so tato paṭighānusayaṃ nappajahati. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca nappajahati, ↩️ no ca so tato kāmarāgānusayaṃ nappajahati. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca ↩️ nappajahati kāmarāgānusayañca paṭighānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā ↩️ sabbattha avijjānusayañca nappajahanti kāmarāgānusayañca paṭighānusayañca nappajahanti. (Dukamūlakaṃ) ^6-7-193
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca nappajahati, ↩️ no ca so tato paṭighānusayaṃ nappajahati. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca nappajahati, ↩️ no ca so tato kāmarāgānusayaṃ nappajahati. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca ↩️ nappajahati kāmarāgānusayañca paṭighānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā ↩️ sabbattha avijjānusayañca nappajahanti kāmarāgānusayañca paṭighānusayañca nappajahanti. (Dukamūlakaṃ) ^6-7-193
 
 Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ nappajahatīti? ↩️
 Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahati, ↩️ no ca so tato vicikicchānusayaṃ nappajahati. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ nappajahati vicikicchānusayañca nappajahati. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca nappajahanti vicikicchānusayañca nappajahanti. ↩️
@@ -8963,8 +8963,8 @@ Aṭṭhamako dukkhāya vedanāya rūpadhātuyā arūpadhātuyā so tato vicikic
 Tadekaṭṭhaṃ parijānāti. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayaṃ parijānātīti? No. ^6-7-220
 
-(Ka) yo yato paṭighānusayaṃ parijānāti so tato mānānusayaṃ parijānātīti? No.
-(Kha) yo vā ↩️ pana yato mānānusayaṃ parijānāti so tato paṭighānusayaṃ parijānātīti? No.
+(Ka) yo yato paṭighānusayaṃ parijānāti so tato mānānusayaṃ parijānātīti? No. ↩️
+(Kha) yo vā pana yato mānānusayaṃ parijānāti so tato paṭighānusayaṃ parijānātīti? No.
 Yo yato paṭighānusayaṃ parijānāti so tato diṭṭhānusayaṃ…pe… ↩️ vicikicchānusayaṃ parijānātīti? No.
 Yo vā pana yato vicikicchānusayaṃ parijānāti so tato paṭighānusayaṃ parijānātīti? ↩️
 Aṭṭhamako kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ parijānāti, ↩️ no ca so tato paṭighānusayaṃ parijānāti. Sveva puggalo dukkhāya vedanāya so tato vicikicchānusayaṃ parijānāti, ↩️ paṭighānusayaṃ tadekaṭṭhaṃ parijānāti.
@@ -9031,7 +9031,7 @@ Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ parijānāti, �
 
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca ↩️ vicikicchānusayañca bhavarāgānusayañca parijānāti so tato avijjānusayaṃ parijānātīti? Natthi. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca ↩️ vicikicchānusayañca bhavarāgānusayañca parijānātīti?
-Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ parijānāti, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca mānānusayañca parijānāti, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca parijānāti. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca bhavarāgānusayañca parijānāti, no ca ↩️ so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti. (Chakkamūlakaṃ)
+Aggamaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ parijānāti, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca mānānusayañca parijānāti, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca bhavarāgānusayañca parijānāti. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā so tato avijjānusayañca mānānusayañca bhavarāgānusayañca parijānāti, ↩️ no ca so tato kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca parijānāti. (Chakkamūlakaṃ)
 Pariññāvāre anulomaṃ. ^6-7-230
 
 #### Pariññāvāra ^6-7-9-0
@@ -9107,7 +9107,7 @@ Anāgāmimaggasamaṅgī avijjānusayañca mānānusayañca na parijānāti, no 
 
 (Ka) yo kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti so vicikicchānusayaṃ na parijānātīti? Āmantā. ↩️
 (Kha) yo vā pana vicikicchānusayaṃ na parijānāti so kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī vicikicchānusayañca mānānusayañca diṭṭhānusayañca na parijānāti, no ca so kāmarāgānusayañca paṭighānusayañca na ↩️ parijānāti. Aggamaggasamaṅgī vicikicchānusayañca kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca na parijānāti, ↩️ no ca so mānānusayaṃ na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā vicikicchānusayañca na parijānanti ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānanti …pe…. (Catukkamūlakaṃ) ^6-7-239
+Anāgāmimaggasamaṅgī vicikicchānusayañca mānānusayañca diṭṭhānusayañca na parijānāti, no ca so kāmarāgānusayañca paṭighānusayañca ↩️ na parijānāti. Aggamaggasamaṅgī vicikicchānusayañca kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca na parijānāti, ↩️ no ca so mānānusayaṃ na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā vicikicchānusayañca na parijānanti ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānanti …pe…. (Catukkamūlakaṃ) ^6-7-239
 
 Yo kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti so bhavarāgānusayaṃ…pe… ↩️ avijjānusayaṃ na parijānātīti? Āmantā.
 Yo vā pana avijjānusayaṃ na parijānāti so kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānātīti? ↩️
@@ -9194,14 +9194,14 @@ Yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti
 Yato vā pana vicikicchānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? Āmantā. ↩️
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti tato bhavarāgānusayaṃ na parijānātīti? Āmantā. ↩️
 (Kha) yato vā pana bhavarāgānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? ↩️
-Dukkhāya vedanāya tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, no ca tato paṭighānusayaṃ na parijānāti. ↩️ Kāmadhātuyā dvīsu vedanāsu tato bhavarāgānusayañca paṭighānusayañca na parijānāti, no ca tato kāmarāgānusayañca mānānusayañca na ↩️ parijānāti. Apariyāpanne tato bhavarāgānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. ↩️
-(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti tato avijjānusayaṃ na parijānātīti? Āmantā.
-(Kha) yato vā ↩️ pana avijjānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? Āmantā. (Tikamūlakaṃ) ^6-7-249
+Dukkhāya vedanāya tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, no ca tato paṭighānusayaṃ na parijānāti. ↩️ Kāmadhātuyā dvīsu vedanāsu tato bhavarāgānusayañca paṭighānusayañca na parijānāti, no ca tato kāmarāgānusayañca mānānusayañca ↩️ na parijānāti. Apariyāpanne tato bhavarāgānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti. ↩️
+(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti tato avijjānusayaṃ na parijānātīti? Āmantā. ↩️
+(Kha) yato vā pana avijjānusayaṃ na parijānāti tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? Āmantā. (Tikamūlakaṃ) ^6-7-249
 
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti tato vicikicchānusayaṃ na parijānātīti? ↩️ Āmantā.
 (Kha) yato vā pana vicikicchānusayaṃ na parijānāti tato kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānātīti? Āmantā …pe…. (Catukkamūlakaṃ) ^6-7-250
 
-(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na ↩️ parijānāti tato bhavarāgānusayaṃ na parijānātīti? Āmantā.
+(Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca ↩️ na parijānāti tato bhavarāgānusayaṃ na parijānātīti? Āmantā.
 (Kha) yato vā pana bhavarāgānusayaṃ na parijānāti tato ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānātīti? ↩️
 Dukkhāya vedanāya tato bhavarāgānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, ↩️ no ca tato paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️ Kāmadhātuyā dvīsu vedanāsu tato bhavarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca tato kāmarāgānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. Apariyāpanne tato bhavarāgānusayañca ↩️ na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️
 (Ka) yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti tato ↩️ avijjānusayaṃ na parijānātīti? Āmantā.
@@ -9223,13 +9223,13 @@ Anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato mānānusayaṃ
 Yo yato kāmarāgānusayaṃ na parijānāti so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ na parijānātīti?
 Aṭṭhamako kāmadhātuyā tīsu vedanāsu ↩️ rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayañca na parijānāti vicikicchānusayañca na parijānāti. ↩️ Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti vicikicchānusayañca ↩️ na parijānanti.
 Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti kāmarāgānusayañca na ↩️ parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti ↩️ kāmarāgānusayañca na parijānanti.
+Anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayaṃ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti kāmarāgānusayañca ↩️ na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti ↩️ kāmarāgānusayañca na parijānanti.
 (Ka) yo yato kāmarāgānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? ↩️
 Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato kāmarāgānusayañca na parijānāti bhavarāgānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti bhavarāgānusayañca na parijānanti. ↩️
 (Kha) yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayaṃ na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya rūpadhātuyā arūpadhātuyā ↩️ apariyāpanne so tato bhavarāgānusayañca na parijānāti kāmarāgānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti kāmarāgānusayañca na parijānanti. ↩️
 (Ka) yo yato kāmarāgānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti? ↩️
-Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, no ca ↩️ so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti avijjānusayañca na parijānanti. ↩️
+Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayaṃ na parijānāti, ↩️ no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca na parijānanti avijjānusayañca na parijānanti. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so tato kāmarāgānusayaṃ na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato avijjānusayaṃ na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya rūpadhātuyā ↩️ arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti kāmarāgānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha avijjānusayañca na parijānanti kāmarāgānusayañca na parijānanti. ^6-7-253
 
@@ -9240,13 +9240,13 @@ Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato mānānusayaṃ na parijān
 Yo yato paṭighānusayaṃ na parijānāti so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ na parijānātīti?
 Aṭṭhamako kāmadhātuyā tīsu vedanāsu ↩️ rūpadhātuyā arūpadhātuyā so tato paṭighānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato paṭighānusayañca na parijānāti vicikicchānusayañca na parijānāti. ↩️ Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha paṭighānusayañca na parijānanti vicikicchānusayañca ↩️ na parijānanti.
 Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato paṭighānusayaṃ na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayaṃ na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti ↩️ paṭighānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na ↩️ parijānanti paṭighānusayañca na parijānanti.
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayaṃ na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti ↩️ paṭighānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca ↩️ na parijānanti paṭighānusayañca na parijānanti.
 (Ka) yo yato paṭighānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? ↩️
 Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato paṭighānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato paṭighānusayañca na parijānāti bhavarāgānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha paṭighānusayañca na parijānanti bhavarāgānusayañca na parijānanti. ↩️
 (Kha) yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato paṭighānusayaṃ na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayaṃ na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā ↩️ arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na parijānāti paṭighānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti paṭighānusayañca na parijānanti. ↩️
 (Ka) yo yato paṭighānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti? ↩️
-Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato paṭighānusayaṃ na parijānāti, no ca ↩️ so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato paṭighānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha paṭighānusayañca na parijānanti avijjānusayañca na parijānanti. ↩️
+Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato paṭighānusayaṃ na parijānāti, ↩️ no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato paṭighānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha paṭighānusayañca na parijānanti avijjānusayañca na parijānanti. ↩️
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so tato paṭighānusayaṃ na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayaṃ na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu rūpadhātuyā ↩️ arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti paṭighānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha avijjānusayañca na parijānanti paṭighānusayañca na parijānanti. ^6-7-254
 
@@ -9265,7 +9265,7 @@ Aggamaggasamaṅgī dukkhāya vedanāya so tato mānānusayaṃ na parijānāti,
 (Kha) yo vā pana yato vicikicchānusayaṃ na parijānāti so tato diṭṭhānusayaṃ na parijānātīti? Āmantā …pe…. ^6-7-256
 
 (Ka) yo yato vicikicchānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? ↩️
-Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā tīsu vedanāsu, apariyāpanne so tato vicikicchānusayañca na parijānāti bhavarāgānusayañca na parijānāti. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti bhavarāgānusayañca na ↩️ parijānanti.
+Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato vicikicchānusayaṃ na parijānāti, no ca so tato bhavarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā tīsu vedanāsu, apariyāpanne so tato vicikicchānusayañca na parijānāti bhavarāgānusayañca na parijānāti. ↩️ Aggamaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti bhavarāgānusayañca ↩️ na parijānanti.
 (Kha) yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato vicikicchānusayaṃ na parijānātīti?
 Aṭṭhamako kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato bhavarāgānusayaṃ na parijānāti, no ca so tato vicikicchānusayaṃ na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato bhavarāgānusayañca na parijānāti vicikicchānusayañca na parijānāti. Aggamaggasamaṅgiñca ↩️ aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti vicikicchānusayañca na parijānanti. ↩️
 (Ka) yo yato vicikicchānusayaṃ na parijānāti so tato avijjānusayaṃ na parijānātīti?
@@ -9278,24 +9278,24 @@ Aggamaggasamaṅgī kāmadhātuyā tīsu vedanāsu so tato bhavarāgānusayaṃ 
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? Āmantā. (Ekamūlakaṃ) ^6-7-258
 
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato mānānusayaṃ na parijānātīti?
-Aggamaggasamaṅgī kāmadhātuyā dvīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. ↩️ Sveva puggalo dukkhāya vedanāya apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti mānānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti mānānusayañca na ↩️ parijānanti.
+Aggamaggasamaṅgī kāmadhātuyā dvīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. ↩️ Sveva puggalo dukkhāya vedanāya apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti mānānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti mānānusayañca ↩️ na parijānanti.
 (Kha) yo vā pana yato mānānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato mānānusayañca kāmarāgānusayañca na parijānāti, no ca ↩️ so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato mānānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato ↩️ mānānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā ↩️ avasesā puggalā sabbattha mānānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato mānānusayañca kāmarāgānusayañca na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato mānānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato ↩️ mānānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā ↩️ avasesā puggalā sabbattha mānānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
 Yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ na parijānātīti? ↩️
-Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na ↩️ parijānāti vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā ↩️ puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti vicikicchānusayañca na parijānanti. ↩️
+Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca ↩️ na parijānāti vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā ↩️ puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti vicikicchānusayañca na parijānanti. ↩️
 Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca na parijānātīti?
-Anāgāmimaggasamaṅgī ↩️ dukkhāya vedanāya so tato vicikicchānusayañca kāmarāgānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na ↩️ parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā ↩️ puggalā sabbattha vicikicchānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
+Anāgāmimaggasamaṅgī ↩️ dukkhāya vedanāya so tato vicikicchānusayañca kāmarāgānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca ↩️ na parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Anāgāmimaggasamaṅgiñca aṭṭhamakañca ṭhapetvā avasesā ↩️ puggalā sabbattha vicikicchānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? ↩️
 Aggamaggasamaṅgī rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato bhavarāgānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā tīsu vedanāsu apariyāpanne so tato kāmarāgānusayañca ↩️ paṭighānusayañca na parijānāti bhavarāgānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti bhavarāgānusayañca na parijānanti. ↩️
 (Kha) yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na ↩️ parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na ↩️ parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha bhavarāgānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca kāmarāgānusayañca na parijānāti, no ca so tato paṭighānusayaṃ ↩️ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca ↩️ na parijānāti kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā ↩️ puggalā sabbattha bhavarāgānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. ↩️
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti?
-Aggamaggasamaṅgī kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti avijjānusayañca na ↩️ parijānanti.
+Aggamaggasamaṅgī kāmadhātuyā tīsu ↩️ vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca na parijānanti avijjānusayañca ↩️ na parijānanti.
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca na parijānātīti? ↩️
-Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca na parijānāti, no ca ↩️ so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti ↩️ kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā ↩️ sabbattha avijjānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. (Dukamūlakaṃ) ^6-7-259
+Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti ↩️ kāmarāgānusayañca paṭighānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā ↩️ sabbattha avijjānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca na parijānanti. (Dukamūlakaṃ) ^6-7-259
 
 Yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti so tato diṭṭhānusayaṃ…pe… vicikicchānusayaṃ na parijānātīti? ↩️
-Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, ↩️ no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na ↩️ parijānāti vicikicchānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti vicikicchānusayañca na parijānanti. ↩️
+Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti, ↩️ no ca so tato vicikicchānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ na parijānāti vicikicchānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti vicikicchānusayañca na parijānanti. ↩️
 Yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca ↩️ paṭighānusayañca mānānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato vicikicchānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca na parijānāti. Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato ↩️ vicikicchānusayañca kāmarāgānusayañca paṭighānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. ↩️ Sveva puggalo dukkhāya vedanāya apariyāpanne so tato vicikicchānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha ↩️ vicikicchānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti. ↩️
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānāti so tato bhavarāgānusayaṃ na parijānātīti? Āmantā. ↩️
@@ -9306,7 +9306,7 @@ Aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighā
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānātīti? ↩️
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca mānānusayañca na parijānāti, ↩️ no ca so tato paṭighānusayaṃ na parijānāti. Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca ↩️ paṭighānusayañca mānānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca na parijānāti kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca na parijānāti. Dvinnaṃ maggasamaṅgīnaṃ ṭhapetvā avasesā puggalā sabbattha ↩️ avijjānusayañca na parijānanti kāmarāgānusayañca paṭighānusayañca mānānusayañca na parijānanti. (Tikamūlakaṃ) ^6-7-260
 
-(Ka) yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti so tato vicikicchānusayaṃ na ↩️ parijānātīti? Āmantā.
+(Ka) yo yato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti so tato vicikicchānusayaṃ ↩️ na parijānātīti? Āmantā.
 (Kha) yo vā pana yato vicikicchānusayaṃ na parijānāti so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ diṭṭhānusayañca na parijānātīti?
 Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayañca ↩️ kāmarāgānusayañca mānānusayañca diṭṭhānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato vicikicchānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti, ↩️ no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato ↩️ vicikicchānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti. ↩️ Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato vicikicchānusayañca kāmarāgānusayañca ↩️ paṭighānusayañca diṭṭhānusayañca na parijānāti, no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so ↩️ tato vicikicchānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha vicikicchānusayañca na parijānanti ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca na parijānanti …pe…. (Catukkamūlakaṃ) ^6-7-261
 
@@ -9314,7 +9314,7 @@ Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato vicikicchānusayañca ↩�
 (Kha) yo vā pana yato bhavarāgānusayaṃ na parijānāti so tato ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānātīti? ↩️
 Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato bhavarāgānusayañca kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca na parijānāti, no ca so tato diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato bhavarāgānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ diṭṭhānusayañca vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato bhavarāgānusayañca ↩️ kāmarāgānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato bhavarāgānusayañca paṭighānusayañca mānānusayañca ↩️ diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. ↩️ Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato bhavarāgānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. Aggamaggasamaṅgī kāmadhātuyā dvīsu vedanāsu so tato ↩️ bhavarāgānusayañca kāmarāgānusayañca paṭighānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, ↩️ no ca so tato mānānusayaṃ na parijānāti. Sveva puggalo dukkhāya vedanāya apariyāpanne so tato bhavarāgānusayañca na parijānāti ↩️ kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha bhavarāgānusayañca na parijānanti kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānanti.
 (Ka) yo yato kāmarāgānusayañca paṭighānusayañca ↩️ mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti so tato avijjānusayaṃ na parijānātīti? ↩️
-Aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na ↩️ parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ diṭṭhānusayañca vicikicchānusayañca na parijānanti avijjānusayañca na parijānanti.
+Aggamaggasamaṅgī dukkhāya vedanāya so tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca ↩️ na parijānāti, no ca so tato avijjānusayaṃ na parijānāti. Sveva puggalo apariyāpanne so tato kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti avijjānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha kāmarāgānusayañca paṭighānusayañca mānānusayañca ↩️ diṭṭhānusayañca vicikicchānusayañca na parijānanti avijjānusayañca na parijānanti.
 (Kha) yo vā pana yato avijjānusayaṃ na parijānāti so ↩️ tato kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānātīti? ↩️
 Aṭṭhamako kāmadhātuyā tīsu vedanāsu rūpadhātuyā arūpadhātuyā so tato avijjānusayañca kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca na parijānāti, no ca so tato diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️ Sveva puggalo apariyāpanne so tato avijjānusayañca na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca ↩️ vicikicchānusayañca na parijānāti. Anāgāmimaggasamaṅgī dukkhāya vedanāya so tato avijjānusayañca kāmarāgānusayañca ↩️ mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti, no ca so tato paṭighānusayaṃ na parijānāti. ↩️ Sveva puggalo kāmadhātuyā dvīsu vedanāsu so tato avijjānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca ↩️ na parijānāti, no ca so tato kāmarāgānusayaṃ na parijānāti. Sveva puggalo rūpadhātuyā arūpadhātuyā apariyāpanne so tato avijjānusayañca ↩️ na parijānāti kāmarāgānusayañca paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānāti. ↩️ Dvinnaṃ maggasamaṅgīnañca aṭṭhamakañca ṭhapetvā avasesā puggalā sabbattha avijjānusayañca na parijānanti kāmarāgānusayañca ↩️ paṭighānusayañca mānānusayañca diṭṭhānusayañca vicikicchānusayañca na parijānanti. (Pañcakamūlakaṃ) ^6-7-262
 
@@ -9329,8 +9329,8 @@ Pariññāvāro. ^6-7-263
 
 ##### (Ka) anulomapuggalo ^6-7-10-1-0
 
-(Ka) yassa kāmarāgānusayo pahīno tassa paṭighānusayo pahīnoti? Āmantā.
-(Kha) yassa vā ↩️ pana paṭighānusayo pahīno tassa kāmarāgānusayo pahīnoti? Āmantā.
+(Ka) yassa kāmarāgānusayo pahīno tassa paṭighānusayo pahīnoti? Āmantā. ↩️
+(Kha) yassa vā pana paṭighānusayo pahīno tassa kāmarāgānusayo pahīnoti? Āmantā.
 (Ka) yassa kāmarāgānusayo pahīno tassa mānānusayo pahīnoti? ↩️
 Anāgāmissa kāmarāgānusayo pahīno, no ca tassa mānānusayo pahīno. Arahato kāmarāgānusayo ca pahīno mānānusayo ca pahīno. ↩️
 (Kha) yassa vā pana mānānusayo pahīno tassa kāmarāgānusayo pahīnoti? Āmantā.
@@ -9351,8 +9351,8 @@ Yassa paṭighānusayo pahīno tassa bhavarāgānusayo…pe… ↩️ avijjānus
 Anāgāmissa paṭighānusayo pahīno, no ca tassa avijjānusayo pahīno. ↩️ Arahato paṭighānusayo ca pahīno avijjānusayo ca pahīno.
 Yassa vā pana avijjānusayo pahīno tassa paṭighānusayo pahīnoti? Āmantā. ^6-7-265
 
-Yassa mānānusayo pahīno tassa diṭṭhānusayo…pe… vicikicchānusayo pahīnoti? Āmantā.
-Yassa vā ↩️ pana vicikicchānusayo pahīno tassa mānānusayo pahīnoti?
+Yassa mānānusayo pahīno tassa diṭṭhānusayo…pe… vicikicchānusayo pahīnoti? Āmantā. ↩️
+Yassa vā pana vicikicchānusayo pahīno tassa mānānusayo pahīnoti?
 Tiṇṇaṃ puggalānaṃ vicikicchānusayo pahīno, no ca tesaṃ mānānusayo pahīno. ↩️ Arahato vicikicchānusayo ca pahīno mānānusayo ca pahīno.
 Yassa mānānusayo pahīno tassa bhavarāgānusayo…pe… ↩️ avijjānusayo pahīnoti? Āmantā.
 Yassa vā pana avijjānusayo pahīno tassa mānānusayo pahīnoti? Āmantā. ^6-7-266
@@ -9560,8 +9560,8 @@ Arahato rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo pahīno; kāmar
 Yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha diṭṭhānusayo…pe… vicikicchānusayo pahīnoti? Natthi. ↩️
 Yassa vā pana yattha vicikicchānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti? ↩️
 Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo pahīno, no ca tesaṃ tattha kāmarāgānusayo pahīno; ↩️ paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo pahīno, ↩️ no ca tesaṃ tattha paṭighānusayo pahīno; kāmarāgānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha vicikicchānusayo pahīno; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha vicikicchānusayo ca kāmarāgānusayo ca pahīnā; ↩️ paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha vicikicchānusayo ca ↩️ paṭighānusayo ca pahīnā; kāmarāgānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️
-(Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha bhavarāgānusayo pahīnoti? Natthi.
-(Kha) yassa vā ↩️ pana yattha bhavarāgānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti?
+(Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha bhavarāgānusayo pahīnoti? Natthi. ↩️
+(Kha) yassa vā pana yattha bhavarāgānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti?
 Na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca pahīnā tassa tattha avijjānusayo pahīnoti? Natthi. ↩️
 (Kha) yassa vā pana yattha avijjānusayo pahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca pahīnāti? ↩️
@@ -9597,8 +9597,8 @@ Pahīnavāre anulomaṃ. ^6-7-296
 
 ##### (Gha) paṭilomapuggalo ^6-7-11-1-0
 
-(Ka) yassa kāmarāgānusayo appahīno tassa paṭighānusayo appahīnoti? Āmantā.
-(Kha) yassa vā ↩️ pana paṭighānusayo appahīno tassa kāmarāgānusayo appahīnoti? Āmantā.
+(Ka) yassa kāmarāgānusayo appahīno tassa paṭighānusayo appahīnoti? Āmantā. ↩️
+(Kha) yassa vā pana paṭighānusayo appahīno tassa kāmarāgānusayo appahīnoti? Āmantā.
 (Ka) yassa kāmarāgānusayo appahīno tassa mānānusayo appahīnoti? ↩️ Āmantā.
 (Kha) yassa vā pana mānānusayo appahīno tassa kāmarāgānusayo appahīnoti?
 Anāgāmissa mānānusayo appahīno, ↩️ no ca tassa kāmarāgānusayo appahīno. Tiṇṇaṃ puggalānaṃ mānānusayo ca appahīno kāmarāgānusayo ca appahīno. ↩️
@@ -9702,8 +9702,8 @@ Yattha mānānusayo appahīno tattha diṭṭhānusayo…pe… vicikicchānusayo
 Yattha vā pana vicikicchānusayo appahīno tattha mānānusayo appahīnoti?
 Dukkhāya vedanāya ettha vicikicchānusayo appahīno; ↩️ mānānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca ↩️ appahīno mānānusayo ca appahīno.
 (Ka) yattha mānānusayo appahīno tattha bhavarāgānusayo appahīnoti? ↩️
-Kāmadhātuyā dvīsu vedanāsu ettha mānānusayo appahīno; bhavarāgānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Rūpadhātuyā arūpadhātuyā ettha mānānusayo ca appahīno bhavarāgānusayo ca appahīno.
-(Kha) yattha vā ↩️ pana bhavarāgānusayo appahīno tattha mānānusayo appahīnoti? Āmantā.
+Kāmadhātuyā dvīsu vedanāsu ettha mānānusayo appahīno; bhavarāgānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Rūpadhātuyā arūpadhātuyā ettha mānānusayo ca appahīno bhavarāgānusayo ca appahīno. ↩️
+(Kha) yattha vā pana bhavarāgānusayo appahīno tattha mānānusayo appahīnoti? Āmantā.
 (Ka) yattha mānānusayo appahīno tattha avijjānusayo appahīnoti? ↩️ Āmantā.
 (Kha) yattha vā pana avijjānusayo appahīno tattha mānānusayo appahīnoti? ↩️
 Dukkhāya vedanāya ettha avijjānusayo appahīno; mānānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā ettha avijjānusayo ca appahīno mānānusayo ca appahīno. ^6-7-310
@@ -9751,8 +9751,8 @@ Rūpadhātuyā arūpadhātuyā ettha vicikicchānusayo ca mānānusayo ca diṭ�
 (Ka) yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca ↩️ appahīnā tattha bhavarāgānusayo appahīnoti? Natthi.
 (Kha) yattha vā pana bhavarāgānusayo appahīno tattha kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnāti?
 Mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca ↩️ appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā.
-(Ka) yattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā tattha avijjānusayo appahīnoti? Natthi.
-(Kha) yattha vā ↩️ pana avijjānusayo appahīno tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnāti? ↩️
+(Ka) yattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā tattha avijjānusayo appahīnoti? Natthi. ↩️
+(Kha) yattha vā pana avijjānusayo appahīno tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnāti? ↩️
 Rūpadhātuyā arūpadhātuyā ettha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. Kāmadhātuyā dvīsu vedanāsu ettha avijjānusayo ca ↩️ kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Dukkhāya vedanāya ettha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. (Pañcakamūlakaṃ) ^6-7-317
 
 (Ka) yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca ↩️ appahīnā tattha avijjānusayo appahīnoti? Natthi.
@@ -9797,7 +9797,7 @@ Na vattabbo "pahīno"ti vā "appahīno"ti vā.
 Anāgāmissa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo appahīno; ↩️ paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, ↩️ no ca tassa tattha paṭighānusayo appahīno. Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā ↩️ arūpadhātuyā tesaṃ tattha avijjānusayo appahīno; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca appahīno paṭighānusayo ca appahīno. ^6-7-320
 
 Yassa yattha mānānusayo appahīno tassa tattha diṭṭhānusayo…pe… vicikicchānusayo appahīnoti? ↩️
-Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, no ca ↩️ tesaṃ tattha vicikicchānusayo appahīno. Puthujjanassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo ca ↩️ appahīno vicikicchānusayo ca appahīno.
+Tiṇṇaṃ puggalānaṃ kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tesaṃ tattha mānānusayo appahīno, ↩️ no ca tesaṃ tattha vicikicchānusayo appahīno. Puthujjanassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha mānānusayo ca ↩️ appahīno vicikicchānusayo ca appahīno.
 Yassa vā pana yattha vicikicchānusayo appahīno tassa tattha mānānusayo appahīnoti? ↩️
 Puthujjanassa dukkhāya vedanāya tassa tattha vicikicchānusayo appahīno; mānānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca ↩️ appahīno mānānusayo ca appahīno.
 (Ka) yassa yattha mānānusayo appahīno tassa tattha bhavarāgānusayo appahīnoti? ↩️
@@ -9854,11 +9854,11 @@ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha vicikicchānusayo ca m
 Tiṇṇaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha bhavarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha bhavarāgānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā.
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca ↩️ mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā tassa tattha avijjānusayo appahīnoti? Natthi. ↩️
 (Kha) yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnāti?
-Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca ↩️ tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, ↩️ no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. (Pañcakamūlakaṃ) ^6-7-328
+Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca appahīnā, ↩️ no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, ↩️ no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo na vattabbo "pahīno"ti vā "appahīno"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca diṭṭhānusayo ca vicikicchānusayo ca appahīnā; ↩️ kāmarāgānusayo ca mānānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. (Pañcakamūlakaṃ) ^6-7-328
 
 (Ka) yassa yattha kāmarāgānusayo ca paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca ↩️ appahīnā tassa tattha avijjānusayo appahīnoti? Natthi.
 (Kha) yassa vā pana yattha avijjānusayo appahīno tassa tattha kāmarāgānusayo ca ↩️ paṭighānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca bhavarāgānusayo ca appahīnāti? ↩️
-Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca ↩️ tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, no ca ↩️ tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca ↩️ bhavarāgānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca ↩️ na vattabbā "pahīnā"ti vā "appahīnā"ti vā. (Chakkamūlakaṃ)
+Anāgāmissa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, ↩️ no ca tassa tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca mānānusayo ca appahīnā, no ca tassa tattha kāmarāgānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo appahīno, no ca tassa tattha paṭighānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Dvinnaṃ puggalānaṃ rūpadhātuyā arūpadhātuyā tesaṃ tattha avijjānusayo ca mānānusayo ca bhavarāgānusayo ca appahīnā, ↩️ no ca tesaṃ tattha diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ kāmadhātuyā dvīsu vedanāsu tesaṃ tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca appahīnā, no ca tesaṃ tattha ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tesaññeva puggalānaṃ dukkhāya vedanāya tesaṃ tattha avijjānusayo ca paṭighānusayo ca appahīnā, no ca tesaṃ tattha diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Puthujjanassa rūpadhātuyā arūpadhātuyā tassa tattha avijjānusayo ca mānānusayo ca diṭṭhānusayo ca vicikicchānusayo ca ↩️ bhavarāgānusayo ca appahīnā; kāmarāgānusayo ca paṭighānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa kāmadhātuyā dvīsu vedanāsu tassa tattha avijjānusayo ca kāmarāgānusayo ca mānānusayo ca diṭṭhānusayo ca ↩️ vicikicchānusayo ca appahīnā; paṭighānusayo ca bhavarāgānusayo ca na vattabbā "pahīnā"ti vā "appahīnā"ti vā. ↩️ Tasseva puggalassa dukkhāya vedanāya tassa tattha avijjānusayo ca paṭighānusayo ca ↩️ diṭṭhānusayo ca vicikicchānusayo ca appahīnā; kāmarāgānusayo ca mānānusayo ca bhavarāgānusayo ca ↩️ na vattabbā "pahīnā"ti vā "appahīnā"ti vā. (Chakkamūlakaṃ)
 Pahīnavāre paṭilomaṃ.
 Pahīnavāro. ^6-7-329
 
@@ -9948,7 +9948,7 @@ Na kāmadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na arūpadhātu�
 
 Na rūpadhātuyā na arūpadhātuyā cutassa kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti; ↩️ anusayā bhaṅgā natthi. Na rūpadhātuyā na arūpadhātuyā cutassa rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na rūpadhātuyā na arūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️
 Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na rūpadhātuyā na arūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na rūpadhātuyā na arūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️
-Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. Na rūpadhātuyā na arūpadhātuyā cutassa na ↩️ rūpadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. (Narūpanaarūpadhātumūlakaṃ) ^6-7-348
+Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. Na rūpadhātuyā na arūpadhātuyā cutassa ↩️ na rūpadhātuṃ na arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, kassaci pañca anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na rūpadhātuyā na arūpadhātuyā cutassa na kāmadhātuṃ na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. (Narūpanaarūpadhātumūlakaṃ) ^6-7-348
 
 Na kāmadhātuyā na rūpadhātuyā cutassa kāmadhātuṃ upapajjantassa satteva anusayā anusenti; ↩️ anusayā bhaṅgā natthi. Na kāmadhātuyā na rūpadhātuyā cutassa rūpadhātuyā upapattināma natthi, ↩️ heṭṭhā upapajjamāno kāmadhātuṃyeva upapajjati, satteva anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na kāmadhātuyā na rūpadhātuyā cutassa arūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️
 Na kāmadhātuyā na rūpadhātuyā cutassa na kāmadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na kāmadhātuyā na rūpadhātuyā cutassa na rūpadhātuṃ upapajjantassa kassaci satta anusayā anusenti, ↩️ kassaci pañca anusayā anusenti, kassaci tayo anusayā anusenti; anusayā bhaṅgā natthi. ↩️ Na kāmadhātuyā na rūpadhātuyā cutassa na arūpadhātuṃ upapajjantassa satteva anusayā anusenti; ↩️ anusayā bhaṅgā natthi.
@@ -10208,7 +10208,7 @@ Namo tassa bhagavato arahato sammāsambuddhassa ^6-7-349
 ##### (11) Atītānāgatavāro ^6-8-5-11-0
 
 (Ka) yaṃ cittaṃ uppajjittha no ca taṃ cittaṃ uppannaṃ, taṃ cittaṃ uppajjissati?
-(Kha) yaṃ vā pana cittaṃ uppajjissati no ca ↩️ taṃ cittaṃ uppannaṃ, taṃ cittaṃ uppajjittha?
+(Kha) yaṃ vā pana cittaṃ uppajjissati ↩️ no ca taṃ cittaṃ uppannaṃ, taṃ cittaṃ uppajjittha?
 (Ka) yaṃ cittaṃ na uppajjittha no ca taṃ cittaṃ na uppannaṃ, taṃ cittaṃ na uppajjissati? ↩️
 (Kha) yaṃ vā pana cittaṃ na uppajjissati no ca taṃ cittaṃ na uppannaṃ, taṃ cittaṃ na uppajjittha? ^6-8-37
 
@@ -10228,7 +10228,7 @@ Namo tassa bhagavato arahato sammāsambuddhassa ^6-7-349
 
 ##### (14) Atikkantakālavāro ^6-8-5-14-0
 
-(Ka) yaṃ cittaṃ uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ ↩️ cittaṃ?
+(Ka) yaṃ cittaṃ uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ ↩️ taṃ cittaṃ?
 (Kha) yaṃ vā pana cittaṃ nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, uppajjamānaṃ khaṇaṃ khaṇaṃ ↩️ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ?
 (Ka) yaṃ cittaṃ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, ↩️ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ?
 (Kha) yaṃ vā pana cittaṃ na nirujjhamānaṃ khaṇaṃ ↩️ khaṇaṃ vītikkantaṃ atikkantakālaṃ, na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittaṃ? ^6-8-40
@@ -10287,8 +10287,8 @@ Namo tassa bhagavato arahato sammāsambuddhassa ^6-7-349
 (Ka) yassa yaṃ cittaṃ na nirujjhati tassa taṃ cittaṃ na nirujjhissati? ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na nirujjhati? ^6-8-48
 
-(Ka) yassa yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ nirujjhissati?
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ nirujjhittha?
+(Ka) yassa yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ nirujjhissati? ↩️
+(Kha) yassa vā pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ nirujjhittha?
 (Ka) yassa yaṃ cittaṃ na nirujjhittha tassa taṃ cittaṃ na nirujjhissati? ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na nirujjhittha? ^6-8-49
 
@@ -10304,8 +10304,8 @@ Namo tassa bhagavato arahato sammāsambuddhassa ^6-7-349
 (Ka) yassa yaṃ cittaṃ na uppajjati tassa taṃ cittaṃ na nirujjhissati? ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na uppajjati? ^6-8-51
 
-(Ka) yassa yaṃ cittaṃ uppajjittha tassa taṃ cittaṃ nirujjhissati?
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ uppajjittha?
+(Ka) yassa yaṃ cittaṃ uppajjittha tassa taṃ cittaṃ nirujjhissati? ↩️
+(Kha) yassa vā pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ uppajjittha?
 (Ka) yassa yaṃ cittaṃ na uppajjittha tassa taṃ cittaṃ na nirujjhissati? ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na uppajjittha? ^6-8-52
 
@@ -10409,7 +10409,7 @@ Cittassa bhaṅgakkhaṇe tesaṃ cittaṃ na uppajjati, ↩️ no ca tesaṃ ci
 (Kha) yassa vā pana cittaṃ uppannaṃ tassa cittaṃ nirujjhatīti? ↩️
 Cittassa uppādakkhaṇe tesaṃ cittaṃ uppannaṃ, no ca tesaṃ cittaṃ nirujjhati. ↩️ Cittassa bhaṅgakkhaṇe tesaṃ cittaṃ uppannañceva nirujjhati ca.
 (Ka) yassa cittaṃ na nirujjhati tassa cittaṃ na uppannanti? ↩️
-Cittassa uppādakkhaṇe tesaṃ cittaṃ na nirujjhati, no ca tesaṃ cittaṃ na uppannaṃ. Nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ na ↩️ ceva nirujjhati na ca uppannaṃ.
+Cittassa uppādakkhaṇe tesaṃ cittaṃ na nirujjhati, no ca tesaṃ cittaṃ na uppannaṃ. Nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ ↩️ na ceva nirujjhati na ca uppannaṃ.
 (Kha) yassa vā pana cittaṃ na uppannaṃ tassa cittaṃ na nirujjhatīti? Āmantā. ^6-8-65
 
 ##### (4) Uppādavāro ^6-8-10-4-0
@@ -10430,8 +10430,8 @@ Cittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ ci
 Pacchimacittassa uppādakkhaṇe tesaṃ cittaṃ na uppajjissati, ↩️ no ca tesaṃ cittaṃ na uppajjati. Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ na ceva uppajjissati na ca uppajjati. ^6-8-67
 
 (Ka) yassa cittaṃ uppajjittha tassa cittaṃ uppajjissatīti?
-Pacchimacittasamaṅgīnaṃ tesaṃ cittaṃ uppajjittha, ↩️ no ca tesaṃ cittaṃ uppajjissati. Itaresaṃ tesaṃ cittaṃ uppajjittha ceva uppajjissati ca.
-(Kha) yassa vā ↩️ pana cittaṃ uppajjissati tassa cittaṃ uppajjitthāti? Āmantā.
+Pacchimacittasamaṅgīnaṃ tesaṃ cittaṃ uppajjittha, ↩️ no ca tesaṃ cittaṃ uppajjissati. Itaresaṃ tesaṃ cittaṃ uppajjittha ceva uppajjissati ca. ↩️
+(Kha) yassa vā pana cittaṃ uppajjissati tassa cittaṃ uppajjitthāti? Āmantā.
 (Ka) yassa cittaṃ na uppajjittha tassa cittaṃ na uppajjissatīti? ↩️ Natthi.
 (Kha) yassa vā pana cittaṃ na uppajjissati tassa cittaṃ na uppajjitthāti? Uppajjittha. ^6-8-68
 
@@ -10451,8 +10451,8 @@ Cittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cit
 (Kha) yassa vā pana cittaṃ na nirujjhissati tassa cittaṃ na nirujjhatīti? Nirujjhati. ^6-8-70
 
 (Ka) yassa cittaṃ nirujjhittha tassa cittaṃ nirujjhissatīti?
-Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ nirujjhittha, ↩️ no ca tesaṃ cittaṃ nirujjhissati. Itaresaṃ tesaṃ cittaṃ nirujjhittha ceva nirujjhissati ca.
-(Kha) yassa vā ↩️ pana cittaṃ nirujjhissati tassa cittaṃ nirujjhitthāti? Āmantā.
+Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ nirujjhittha, ↩️ no ca tesaṃ cittaṃ nirujjhissati. Itaresaṃ tesaṃ cittaṃ nirujjhittha ceva nirujjhissati ca. ↩️
+(Kha) yassa vā pana cittaṃ nirujjhissati tassa cittaṃ nirujjhitthāti? Āmantā.
 (Ka) yassa cittaṃ na nirujjhittha tassa cittaṃ na nirujjhissatīti? ↩️ Natthi.
 (Kha) yassa vā pana cittaṃ na nirujjhissati tassa cittaṃ na nirujjhitthāti? Nirujjhittha. ^6-8-71
 
@@ -10472,8 +10472,8 @@ Cittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ ci
 (Kha) yassa vā pana cittaṃ na nirujjhissati tassa cittaṃ na uppajjatīti? Āmantā. ^6-8-73
 
 (Ka) yassa cittaṃ uppajjittha tassa cittaṃ nirujjhissatīti?
-Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ uppajjittha, ↩️ no ca tesaṃ cittaṃ nirujjhissati. Itaresaṃ tesaṃ cittaṃ uppajjittha ceva nirujjhissati ca.
-(Kha) yassa vā ↩️ pana cittaṃ nirujjhissati tassa cittaṃ uppajjitthāti? Āmantā.
+Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ uppajjittha, ↩️ no ca tesaṃ cittaṃ nirujjhissati. Itaresaṃ tesaṃ cittaṃ uppajjittha ceva nirujjhissati ca. ↩️
+(Kha) yassa vā pana cittaṃ nirujjhissati tassa cittaṃ uppajjitthāti? Āmantā.
 (Ka) yassa cittaṃ na uppajjittha tassa cittaṃ na nirujjhissatīti? ↩️ Natthi.
 (Kha) yassa vā pana cittaṃ na nirujjhissati tassa cittaṃ na uppajjitthāti? Uppajjittha. ^6-8-74
 
@@ -10483,7 +10483,7 @@ Pacchimacittassa bhaṅgakkhaṇe tesaṃ cittaṃ uppajjittha, ↩️ no ca tes
 (Kha) yassa vā pana cittaṃ na nirujjhati tassa cittaṃ uppajjatīti? ↩️
 Nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ na nirujjhati, no ca tesaṃ cittaṃ uppajjati. ↩️ Cittassa uppādakkhaṇe tesaṃ cittaṃ na nirujjhati ceva uppajjati ca.
 (Ka) yassa cittaṃ na uppajjati tassa cittaṃ nirujjhatīti? ↩️
-Nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ na uppajjati, no ca tesaṃ cittaṃ nirujjhati. Cittassa bhaṅgakkhaṇe tesaṃ cittaṃ na ↩️ uppajjati ceva nirujjhati ca.
+Nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ cittaṃ na uppajjati, no ca tesaṃ cittaṃ nirujjhati. Cittassa bhaṅgakkhaṇe tesaṃ cittaṃ ↩️ na uppajjati ceva nirujjhati ca.
 (Kha) yassa vā pana cittaṃ nirujjhati tassa cittaṃ na uppajjatīti? Āmantā. ^6-8-75
 
 ##### (8) Uppajjamānuppannavāro ^6-8-10-8-0
@@ -10552,7 +10552,7 @@ Atītaṃ cittaṃ.
 (Ka) yassa cittaṃ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, ↩️ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ tassa cittanti?
 Uppādakkhaṇe anāgataṃ cittaṃ. ↩️
 (Kha) yassa vā pana cittaṃ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, ↩️ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ tassa cittanti?
-Bhaṅgakkhaṇe cittaṃ bhaṅgakkhaṇaṃ avītikkantaṃ no ca ↩️ uppādakkhaṇaṃ avītikkantaṃ, uppādakkhaṇe anāgatañca cittaṃ bhaṅgakkhaṇañca avītikkantaṃ uppādakkhaṇañca avītikkantaṃ. ^6-8-83
+Bhaṅgakkhaṇe cittaṃ bhaṅgakkhaṇaṃ avītikkantaṃ ↩️ no ca uppādakkhaṇaṃ avītikkantaṃ, uppādakkhaṇe anāgatañca cittaṃ bhaṅgakkhaṇañca avītikkantaṃ uppādakkhaṇañca avītikkantaṃ. ^6-8-83
 
 #### Suddhacittasāmañña ^6-8-11-0
 
@@ -10729,7 +10729,7 @@ Atītaṃ cittaṃ.
 (Ka) yaṃ cittaṃ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, ↩️ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittanti?
 Uppādakkhaṇe anāgataṃ cittaṃ. ↩️
 (Kha) yaṃ vā pana cittaṃ na nirujjhamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ, ↩️ na uppajjamānaṃ khaṇaṃ khaṇaṃ vītikkantaṃ atikkantakālaṃ taṃ cittanti?
-Bhaṅgakkhaṇe cittaṃ bhaṅgakkhaṇaṃ avītikkantaṃ no ca ↩️ uppādakkhaṇaṃ avītikkantaṃ, uppādakkhaṇe anāgatañca cittaṃ bhaṅgakkhaṇañca avītikkantaṃ uppādakkhaṇañca avītikkantaṃ. ^6-8-104
+Bhaṅgakkhaṇe cittaṃ bhaṅgakkhaṇaṃ avītikkantaṃ ↩️ no ca uppādakkhaṇaṃ avītikkantaṃ, uppādakkhaṇe anāgatañca cittaṃ bhaṅgakkhaṇañca avītikkantaṃ uppādakkhaṇañca avītikkantaṃ. ^6-8-104
 
 #### Suddhacittasāmañña ^6-8-13-0
 
@@ -10769,15 +10769,15 @@ Atītaṃ cittaṃ na uppajjati, ↩️ no ca tassa taṃ cittaṃ na uppajjitth
 (Kha) yassa vā pana yaṃ cittaṃ na uppajjittha tassa taṃ cittaṃ na uppajjatīti?
 Uppādakkhaṇe cittaṃ na uppajjittha, ↩️ no ca tassa taṃ cittaṃ na uppajjati. Bhaṅgakkhaṇe anāgatañca cittaṃ na ceva uppajjittha na ca uppajjati. ^6-8-108
 
-(Ka) yassa yaṃ cittaṃ uppajjati tassa taṃ cittaṃ uppajjissatīti? No.
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ uppajjissati tassa taṃ cittaṃ uppajjatīti? No.
+(Ka) yassa yaṃ cittaṃ uppajjati tassa taṃ cittaṃ uppajjissatīti? No. ↩️
+(Kha) yassa vā pana yaṃ cittaṃ uppajjissati tassa taṃ cittaṃ uppajjatīti? No.
 (Ka) yassa yaṃ cittaṃ na uppajjati tassa taṃ cittaṃ na uppajjissatīti? ↩️
 Anāgataṃ cittaṃ na uppajjati, no ca tassa taṃ cittaṃ na uppajjissati. Bhaṅgakkhaṇe atītañca cittaṃ na ceva uppajjati na ca uppajjissati. ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na uppajjissati tassa taṃ cittaṃ na uppajjatīti?
 Uppādakkhaṇe cittaṃ na uppajjissati, ↩️ no ca tassa taṃ cittaṃ na uppajjati. Bhaṅgakkhaṇe atītañca cittaṃ na ceva uppajjissati na ca uppajjati. ^6-8-109
 
-(Ka) yassa yaṃ cittaṃ uppajjittha tassa taṃ cittaṃ uppajjissatīti? No.
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ uppajjissati tassa taṃ cittaṃ uppajjitthāti? No.
+(Ka) yassa yaṃ cittaṃ uppajjittha tassa taṃ cittaṃ uppajjissatīti? No. ↩️
+(Kha) yassa vā pana yaṃ cittaṃ uppajjissati tassa taṃ cittaṃ uppajjitthāti? No.
 (Ka) yassa yaṃ cittaṃ na uppajjittha tassa taṃ cittaṃ na uppajjissatīti? ↩️
 Anāgataṃ cittaṃ na uppajjittha, no ca tassa taṃ cittaṃ na uppajjissati. Paccuppannaṃ cittaṃ na ceva uppajjittha na ca uppajjissati. ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na uppajjissati tassa taṃ cittaṃ na uppajjitthāti?
@@ -10785,15 +10785,15 @@ Atītaṃ cittaṃ na uppajjissati, ↩️ no ca tassa taṃ cittaṃ na uppajji
 
 ##### (5) Nirodhavāro ^6-8-14-5-0
 
-(Ka) yassa yaṃ cittaṃ nirujjhati tassa taṃ cittaṃ nirujjhitthāti? No.
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ nirujjhatīti? No.
+(Ka) yassa yaṃ cittaṃ nirujjhati tassa taṃ cittaṃ nirujjhitthāti? No. ↩️
+(Kha) yassa vā pana yaṃ cittaṃ nirujjhittha tassa taṃ cittaṃ nirujjhatīti? No.
 (Ka) yassa yaṃ cittaṃ na nirujjhati tassa taṃ cittaṃ na nirujjhitthāti? ↩️
 Atītaṃ cittaṃ na nirujjhati, no ca tassa taṃ cittaṃ na nirujjhittha. Uppādakkhaṇe anāgatañca cittaṃ na ceva nirujjhati na ca nirujjhittha. ↩️
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhittha tassa taṃ cittaṃ na nirujjhatīti?
 Bhaṅgakkhaṇe cittaṃ na nirujjhittha, ↩️ no ca tassa taṃ cittaṃ na nirujjhati. Uppādakkhaṇe anāgatañca cittaṃ na ceva nirujjhittha na ca nirujjhati. ^6-8-111
 
-(Ka) yassa yaṃ cittaṃ nirujjhati tassa taṃ cittaṃ nirujjhissatīti? No.
-(Kha) yassa vā ↩️ pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ nirujjhatīti? No.
+(Ka) yassa yaṃ cittaṃ nirujjhati tassa taṃ cittaṃ nirujjhissatīti? No. ↩️
+(Kha) yassa vā pana yaṃ cittaṃ nirujjhissati tassa taṃ cittaṃ nirujjhatīti? No.
 (Ka) yassa yaṃ cittaṃ na nirujjhati tassa taṃ cittaṃ na nirujjhissatīti? ↩️
 Uppādakkhaṇe anāgatañca cittaṃ na nirujjhati, no ca tassa taṃ cittaṃ na nirujjhissati. ↩️ Atītaṃ cittaṃ na ceva nirujjhati na ca nirujjhissati.
 (Kha) yassa vā pana yaṃ cittaṃ na nirujjhissati tassa taṃ cittaṃ na nirujjhatīti? ↩️
@@ -11057,14 +11057,14 @@ Akusalā dhammā dhammā ceva akusalā dhammā ca. Avasesā dhammā na akusalā 
 ##### (Kha) paccanīkaṃ ^6-9-9-2-0
 
 (Ka) na kusalā na dhammāti?
-Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā na ca ↩️ dhammā.
+Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā ↩️ na ca dhammā.
 (Kha) na dhammā na akusalā dhammāti? Āmantā.
 (Ka) na kusalā na dhammāti?
 Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. ↩️ Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā na ca dhammā.
 (Kha) na dhammā na abyākatā dhammāti? Āmantā. ^6-9-30
 
 (Ka) na akusalā na dhammāti?
-Akusalaṃ ṭhapetvā avasesā dhammā na akusalā, dhammā. Akusalañca dhamme ca ṭhapetvā avasesā na ceva akusalā na ca ↩️ dhammā.
+Akusalaṃ ṭhapetvā avasesā dhammā na akusalā, dhammā. Akusalañca dhamme ca ṭhapetvā avasesā na ceva akusalā ↩️ na ca dhammā.
 (Kha) na dhammā na akusalā dhammāti? Āmantā.
 (Ka) na akusalā na dhammāti?
 Akusalaṃ ṭhapetvā avasesā dhammā na akusalā, dhammā. ↩️ Akusalañca dhamme ca ṭhapetvā avasesā na ceva akusalā na ca dhammā.
@@ -11096,7 +11096,7 @@ Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe te
 (Ka) yassa akusalā dhammā uppajjanti tassa abyākatā dhammā uppajjantīti?
 Arūpe akusalānaṃ uppādakkhaṇe tesaṃ akusalā dhammā uppajjanti, ↩️ no ca tesaṃ abyākatā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ akusalā ca dhammā uppajjanti abyākatā ca ↩️ dhammā uppajjanti.
 (Kha) yassa vā pana abyākatā dhammā uppajjanti tassa akusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe tesaṃ abyākatā dhammā uppajjanti, no ca ↩️ tesaṃ akusalā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjanti akusalā ca dhammā uppajjanti. ^6-9-34
+Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe tesaṃ abyākatā dhammā uppajjanti, ↩️ no ca tesaṃ akusalā dhammā uppajjanti. Pañcavokāre akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjanti akusalā ca dhammā uppajjanti. ^6-9-34
 
 ##### (Kha) anulomaokāso ^6-9-12-2-0
 
@@ -11335,10 +11335,10 @@ Yattha kusalā dhammā uppajjanti tattha akusalā dhammā uppajjitthāti?…Pe�
 
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā uppajjittha tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā uppajjittha, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā uppajjittha kusalā ca dhammā uppajjanti. ↩️
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā uppajjittha, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā uppajjittha kusalā ca dhammā uppajjanti. ↩️
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha abyākatā dhammā uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā uppajjittha tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjittha, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā uppajjittha kusalā ca dhammā uppajjanti. ^6-9-72
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha abyākatā dhammā uppajjittha, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā uppajjittha kusalā ca dhammā uppajjanti. ^6-9-72
 
 (Ka) yassa yattha akusalā dhammā uppajjanti tassa tattha abyākatā dhammā uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā uppajjittha tassa tattha akusalā dhammā uppajjantīti? ↩️
@@ -11396,7 +11396,7 @@ Yattha kusalā dhammā uppajjanti tattha akusalā dhammā uppajjissantīti?…Pe
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā uppajjissantīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa ↩️ uppādakkhaṇe tesaṃ tattha kusalā dhammā uppajjanti, no ca tesaṃ tattha akusalā dhammā uppajjissanti. ↩️ Itaresaṃ kusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā ca dhammā uppajjanti akusalā ca dhammā uppajjissanti. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā uppajjissanti tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā uppajjissanti, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā uppajjissanti kusalā ca dhammā uppajjanti. ↩️
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā uppajjissanti, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā uppajjissanti kusalā ca dhammā uppajjanti. ↩️
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha abyākatā dhammā uppajjissantīti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā uppajjissanti tassa tattha kusalā dhammā uppajjantīti? ↩️
 Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ ↩️ tesaṃ tattha abyākatā dhammā uppajjissanti, no ca tesaṃ tattha kusalā dhammā uppajjanti. ↩️ Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā uppajjissanti kusalā ca dhammā uppajjanti. ^6-9-82
@@ -11491,7 +11491,7 @@ Yattha kusalā dhammā na uppajjittha tattha akusalā dhammā na uppajjissantīt
 (Ka) yassa yattha kusalā dhammā na uppajjittha tassa tattha akusalā dhammā na uppajjissantīti? ↩️
 Suddhāvāsānaṃ dutiye citte vattamāne tesaṃ tattha kusalā dhammā na uppajjittha, no ca tesaṃ tattha akusalā dhammā na uppajjissanti. ↩️ Asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjittha akusalā ca dhammā na uppajjissanti. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā na uppajjissanti tassa tattha kusalā dhammā na uppajjitthāti? ↩️
-Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na uppajjissanti, no ca ↩️ tesaṃ tattha kusalā dhammā na uppajjittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na uppajjissanti kusalā ca dhammā na uppajjittha. ↩️
+Aggamaggasamaṅgīnaṃ arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tesaṃ tattha akusalā dhammā na uppajjissanti, ↩️ no ca tesaṃ tattha kusalā dhammā na uppajjittha. Asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na uppajjissanti kusalā ca dhammā na uppajjittha. ↩️
 (Ka) yassa yattha kusalā dhammā na uppajjittha tassa tattha abyākatā dhammā na uppajjissantīti? Uppajjissanti. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā na uppajjissanti tassa tattha kusalā dhammā na uppajjitthāti? Uppajjittha. ^6-9-97
 
@@ -11510,7 +11510,7 @@ Uppādavāro. ^6-9-98
 (Ka) yassa kusalā dhammā nirujjhanti tassa abyākatā dhammā nirujjhantīti? ↩️
 Arūpe kusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā dhammā nirujjhanti, no ca tesaṃ abyākatā dhammā nirujjhanti. ↩️ Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā ca dhammā nirujjhanti abyākatā ca dhammā nirujjhanti. ↩️
 (Kha) yassa vā pana abyākatā dhammā nirujjhanti tassa kusalā dhammā nirujjhantīti? ↩️
-Sabbesaṃ cavantānaṃ pavatte kusalavippayuttacittassa bhaṅgakkhaṇe tesaṃ abyākatā dhammā nirujjhanti, no ca ↩️ tesaṃ kusalā dhammā nirujjhanti. Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ abyākatā ca dhammā nirujjhanti kusalā ca dhammā nirujjhanti. ^6-9-99
+Sabbesaṃ cavantānaṃ pavatte kusalavippayuttacittassa bhaṅgakkhaṇe tesaṃ abyākatā dhammā nirujjhanti, ↩️ no ca tesaṃ kusalā dhammā nirujjhanti. Pañcavokāre kusalānaṃ bhaṅgakkhaṇe tesaṃ abyākatā ca dhammā nirujjhanti kusalā ca dhammā nirujjhanti. ^6-9-99
 
 (Ka) yassa akusalā dhammā nirujjhanti tassa abyākatā dhammā nirujjhantīti? ↩️
 Arūpe akusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā dhammā nirujjhanti, no ca tesaṃ abyākatā dhammā nirujjhanti. ↩️ Pañcavokāre akusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā ca dhammā nirujjhanti abyākatā ca dhammā nirujjhanti. ↩️
@@ -11738,7 +11738,7 @@ Yattha kusalā dhammā nirujjhanti tattha akusalā dhammā nirujjhitthāti?…Pe
 
 (Ka) yassa yattha kusalā dhammā nirujjhanti tassa tattha akusalā dhammā nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā nirujjhittha tassa tattha kusalā dhammā nirujjhantīti? ↩️
-Sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe tesaṃ tattha akusalā dhammā nirujjhittha, no ca ↩️ tesaṃ tattha kusalā dhammā nirujjhanti. Kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhittha kusalā ca dhammā nirujjhanti. ↩️
+Sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe tesaṃ tattha akusalā dhammā nirujjhittha, ↩️ no ca tesaṃ tattha kusalā dhammā nirujjhanti. Kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhittha kusalā ca dhammā nirujjhanti. ↩️
 (Ka) yassa yattha kusalā dhammā nirujjhanti tassa tattha abyākatā dhammā nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā nirujjhittha tassa tattha kusalā dhammā nirujjhantīti? ↩️
 Sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe asaññasattānaṃ ↩️ tesaṃ tattha abyākatā dhammā nirujjhittha, no ca tesaṃ tattha kusalā dhammā nirujjhanti. ↩️ Kusalānaṃ bhaṅgakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhittha kusalā ca dhammā nirujjhanti. ^6-9-136
@@ -11813,7 +11813,7 @@ Sabbesaṃ cittassa uppādakkhaṇe akusalavippayuttacittassa bhaṅgakkhaṇe a
 (Ka) yassa kusalā dhammā na nirujjhanti tassa akusalā dhammā na nirujjhissantīti?
 Sabbesaṃ cittassa uppādakkhaṇe ↩️ kusalavippayuttacittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ kusalā dhammā na nirujjhanti, ↩️ no ca tesaṃ akusalā dhammā na nirujjhissanti. Aggamaggassa uppādakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ kusalā ca dhammā na nirujjhanti akusalā ca dhammā na nirujjhissanti. ↩️
 (Kha) yassa vā pana akusalā dhammā na nirujjhissanti tassa kusalā dhammā na nirujjhantīti? ↩️
-Aggamaggassa bhaṅgakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ akusalā dhammā na ↩️ nirujjhissanti, no ca tesaṃ kusalā dhammā na nirujjhanti. Aggamaggassa uppādakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ akusalā ca dhammā na nirujjhissanti kusalā ca dhammā na nirujjhanti. ↩️
+Aggamaggassa bhaṅgakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa bhaṅgakkhaṇe tesaṃ akusalā dhammā ↩️ na nirujjhissanti, no ca tesaṃ kusalā dhammā na nirujjhanti. Aggamaggassa uppādakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ ↩️ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ akusalā ca dhammā na nirujjhissanti kusalā ca dhammā na nirujjhanti. ↩️
 (Ka) yassa kusalā dhammā na nirujjhanti tassa abyākatā dhammā na nirujjhissantīti? ↩️
 Sabbesaṃ cittassa uppādakkhaṇe kusalavippayuttacittassa bhaṅgakkhaṇe nirodhasamāpannānaṃ ↩️ asaññasattānaṃ tesaṃ kusalā dhammā na nirujjhanti, no ca tesaṃ abyākatā dhammā na nirujjhissanti. ↩️ Pacchimacittassa bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na nirujjhanti abyākatā ca dhammā na nirujjhissanti. ↩️
 (Kha) yassa vā pana abyākatā dhammā na nirujjhissanti tassa kusalā dhammā na nirujjhantīti? Āmantā. ^6-9-148
@@ -11945,12 +11945,12 @@ Akusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā dhammā na uppajjanti, ↩️ no 
 (Kha) yassa vā pana akusalā dhammā na nirujjhanti tassa kusalā dhammā na uppajjantīti? ↩️
 Kusalānaṃ uppādakkhaṇe tesaṃ akusalā dhammā na nirujjhanti, no ca tesaṃ kusalā dhammā na uppajjanti. ↩️ Akusalavippayuttacittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ akusalā ca ↩️ dhammā na nirujjhanti kusalā ca dhammā na uppajjanti.
 (Ka) yassa kusalā dhammā na uppajjanti tassa abyākatā dhammā na nirujjhantīti? ↩️
-Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā ca dhammā na ↩️ uppajjanti abyākatā ca dhammā na nirujjhanti.
+Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ kusalā ca dhammā ↩️ na uppajjanti abyākatā ca dhammā na nirujjhanti.
 (Kha) yassa vā pana abyākatā dhammā na nirujjhanti tassa kusalā dhammā na uppajjantīti? ↩️
 Kusalānaṃ uppādakkhaṇe tesaṃ abyākatā dhammā na nirujjhanti, no ca tesaṃ kusalā dhammā na uppajjanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ ↩️ bhaṅgakkhaṇe tesaṃ abyākatā ca dhammā na nirujjhanti kusalā ca dhammā na uppajjanti. ^6-9-169
 
 (Ka) yassa akusalā dhammā na uppajjanti tassa abyākatā dhammā na nirujjhantīti? ↩️
-Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ akusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā ca dhammā na ↩️ uppajjanti abyākatā ca dhammā na nirujjhanti.
+Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ akusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na nirujjhanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ akusalā ca dhammā ↩️ na uppajjanti abyākatā ca dhammā na nirujjhanti.
 (Kha) yassa vā pana abyākatā dhammā na nirujjhanti tassa akusalā dhammā na uppajjantīti? ↩️
 Akusalānaṃ uppādakkhaṇe tesaṃ abyākatā dhammā na nirujjhanti, no ca tesaṃ akusalā dhammā na uppajjanti. ↩️ Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe arūpe kusalākusalānaṃ ↩️ bhaṅgakkhaṇe tesaṃ abyākatā ca dhammā na nirujjhanti akusalā ca dhammā na uppajjanti. ^6-9-170
 
@@ -11969,7 +11969,7 @@ Akusalānaṃ uppādakkhaṇe tesaṃ abyākatā dhammā na nirujjhanti, no ca t
 (Ka) yassa yattha kusalā dhammā na uppajjanti tassa tattha akusalā dhammā na nirujjhantīti? ↩️
 Akusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha akusalā dhammā na nirujjhanti. ↩️ Kusalavippayuttacittassa uppādakkhaṇe akusalavippayuttacittassa bhaṅgakkhaṇe ↩️ asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti akusalā ca dhammā na nirujjhanti. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā na nirujjhanti tassa tattha kusalā dhammā na uppajjantīti? ↩️
-Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. ↩️ Akusalavippayuttacittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na ↩️ nirujjhanti kusalā ca dhammā na uppajjanti.
+Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. ↩️ Akusalavippayuttacittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha akusalā ca dhammā ↩️ na nirujjhanti kusalā ca dhammā na uppajjanti.
 (Ka) yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhantīti? ↩️
 Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, ↩️ no ca tesaṃ tattha abyākatā dhammā na nirujjhanti. Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe arūpe ↩️ kusalākusalānaṃ bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā na uppajjanti abyākatā ca dhammā na nirujjhanti. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā na nirujjhanti tassa tattha kusalā dhammā na uppajjantīti? ↩️
@@ -12149,10 +12149,10 @@ Yattha kusalā dhammā uppajjanti tattha akusalā dhammā nirujjhitthāti?…Pe�
 
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā nirujjhittha tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā nirujjhittha, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhittha kusalā ca dhammā uppajjanti. ↩️
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā nirujjhittha, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhittha kusalā ca dhammā uppajjanti. ↩️
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha abyākatā dhammā nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā nirujjhittha tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhittha, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhittha kusalā ca dhammā uppajjanti. ^6-9-202
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha abyākatā dhammā nirujjhittha, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhittha kusalā ca dhammā uppajjanti. ^6-9-202
 
 (Ka) yassa yattha akusalā dhammā uppajjanti tassa tattha abyākatā dhammā nirujjhitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā nirujjhittha tassa tattha akusalā dhammā uppajjantīti? ↩️
@@ -12210,7 +12210,7 @@ Yattha kusalā dhammā uppajjanti tattha akusalā dhammā nirujjhissantīti?…P
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha akusalā dhammā nirujjhissantīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa ↩️ uppādakkhaṇe tesaṃ tattha kusalā dhammā uppajjanti, no ca tesaṃ tattha akusalā dhammā nirujjhissanti. ↩️ Itaresaṃ kusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā ca dhammā uppajjanti akusalā ca dhammā nirujjhissanti. ↩️
 (Kha) yassa vā pana yattha akusalā dhammā nirujjhissanti tassa tattha kusalā dhammā uppajjantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā nirujjhissanti, no ca ↩️ tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhissanti kusalā ca dhammā uppajjanti. ↩️
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā nirujjhissanti, ↩️ no ca tesaṃ tattha kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā nirujjhissanti kusalā ca dhammā uppajjanti. ↩️
 (Ka) yassa yattha kusalā dhammā uppajjanti tassa tattha abyākatā dhammā nirujjhissantīti? Āmantā. ↩️
 (Kha) yassa vā pana yattha abyākatā dhammā nirujjhissanti tassa tattha kusalā dhammā uppajjantīti? ↩️
 Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ ↩️ tesaṃ tattha abyākatā dhammā nirujjhissanti, no ca tesaṃ tattha kusalā dhammā uppajjanti. ↩️ Kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā nirujjhissanti kusalā ca dhammā uppajjanti. ^6-9-212
@@ -12244,7 +12244,7 @@ Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe te
 (Kha) yassa vā pana yattha akusalā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjantīti? ↩️
 Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa ↩️ uppādakkhaṇe tesaṃ tattha akusalā dhammā na nirujjhissanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. ↩️ Aggamaggassa bhaṅgakkhaṇe arahantānaṃ yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa ↩️ bhaṅgakkhaṇe asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na nirujjhissanti kusalā ca dhammā na uppajjanti. ↩️
 (Ka) yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhissantīti? ↩️
-Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha kusalā dhammā na uppajjanti, no ca ↩️ tesaṃ tattha abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā na uppajjanti abyākatā ca ↩️ dhammā na nirujjhissanti.
+Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha kusalā dhammā na uppajjanti, ↩️ no ca tesaṃ tattha abyākatā dhammā na nirujjhissanti. Pacchimacittassa bhaṅgakkhaṇe tesaṃ tattha kusalā ca dhammā na uppajjanti abyākatā ca ↩️ dhammā na nirujjhissanti.
 (Kha) yassa vā pana yattha abyākatā dhammā na nirujjhissanti tassa tattha kusalā dhammā na uppajjantīti? Āmantā. ^6-9-217
 
 (Ka) yassa yattha akusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na nirujjhissantīti? ↩️
@@ -12316,8 +12316,8 @@ Pavattivāro niṭṭhito. ^6-9-228
 
 #### Bhāvanāvāro ^6-9-32-0
 
-(Ka) yo kusalaṃ dhammaṃ bhāveti so akusalaṃ dhammaṃ pajahatīti? Āmantā.
-(Kha) yo vā ↩️ pana akusalaṃ dhammaṃ pajahati so kusalaṃ dhammaṃ bhāvetīti? Āmantā.
+(Ka) yo kusalaṃ dhammaṃ bhāveti so akusalaṃ dhammaṃ pajahatīti? Āmantā. ↩️
+(Kha) yo vā pana akusalaṃ dhammaṃ pajahati so kusalaṃ dhammaṃ bhāvetīti? Āmantā.
 (Ka) yo kusalaṃ dhammaṃ na bhāveti so akusalaṃ dhammaṃ nappajahatīti? ↩️ Āmantā.
 (Kha) yo vā pana akusalaṃ dhammaṃ nappajahati so kusalaṃ dhammaṃ na bhāvetīti? Āmantā…pe…. ↩️
 Bhāvanāvāro.
@@ -13350,7 +13350,7 @@ Cakkhundriyaṃ indriyañceva cakkhundriyañca. ↩️ Avasesā indriyā na cakk
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-123
 
 (Ka) na itthī na itthindriyanti?
-Itthindriyaṃ na itthī, itthindriyaṃ. Itthiñca itthindriyañca ṭhapetvā avasesā na ceva itthī na ca ↩️ itthindriyaṃ.
+Itthindriyaṃ na itthī, itthindriyaṃ. Itthiñca itthindriyañca ṭhapetvā avasesā na ceva itthī ↩️ na ca itthindriyaṃ.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na itthī na itthindriyanti?
 Itthindriyaṃ na itthī, itthindriyaṃ. ↩️ Itthiñca itthindriyañca ṭhapetvā avasesā na ceva itthī na ca itthindriyaṃ.
@@ -13756,7 +13756,7 @@ Cakkhuṃ ṭhapetvā avasesā indriyā na cakkhu, indriyā. ↩️ Cakkhuñca i
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-164
 
 (Ka) na sotaṃ na indriyanti?
-Sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ na ca ↩️ indriyā.
+Sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ ↩️ na ca indriyā.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na sotaṃ na indriyanti?
 Sotaṃ ṭhapetvā avasesā indriyā na sotaṃ, indriyā. ↩️ Sotañca indriye ca ṭhapetvā avasesā na ceva sotaṃ na ca indriyā.
@@ -13770,7 +13770,7 @@ Ghānaṃ ṭhapetvā avasesā indriyā na ghānaṃ, indriyā. ↩️ Ghānañc
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-166
 
 (Ka) na jivhā na indriyanti?
-Jivhaṃ ṭhapetvā avasesā indriyā na jivhā, indriyā. Jivhañca indriye ca ṭhapetvā avasesā na ceva jivhā na ca ↩️ indriyā.
+Jivhaṃ ṭhapetvā avasesā indriyā na jivhā, indriyā. Jivhañca indriye ca ṭhapetvā avasesā na ceva jivhā ↩️ na ca indriyā.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na jivhā na indriyanti?
 Jivhaṃ ṭhapetvā avasesā indriyā na jivhā, indriyā. ↩️ Jivhañca indriye ca ṭhapetvā avasesā na ceva jivhā na ca indriyā.
@@ -13788,7 +13788,7 @@ Manaṃ ṭhapetvā avasesā indriyā na mano, indriyā. Manañca indriye ca ṭ
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-169
 
 (Ka) na itthī na indriyanti?
-Itthiṃ ṭhapetvā avasesā indriyā na itthī, indriyā. Itthiñca indriye ca ṭhapetvā avasesā na ceva itthī na ca ↩️ indriyā.
+Itthiṃ ṭhapetvā avasesā indriyā na itthī, indriyā. Itthiñca indriye ca ṭhapetvā avasesā na ceva itthī ↩️ na ca indriyā.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na itthī na indriyanti?
 Itthiṃ ṭhapetvā avasesā indriyā na itthī, indriyā. ↩️ Itthiñca indriye ca ṭhapetvā avasesā na ceva itthī na ca indriyā.
@@ -13871,7 +13871,7 @@ Samādhiṃ ṭhapetvā avasesā indriyā na samādhi, indriyā. ↩️ Samādhi
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-181
 
 (Ka) na paññā na indriyanti?
-Paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā na ca ↩️ indriyā.
+Paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā ↩️ na ca indriyā.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na paññā na indriyanti?
 Paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. ↩️ Paññañca indriye ca ṭhapetvā avasesā na ceva paññā na ca indriyā.
@@ -13885,7 +13885,7 @@ Anaññātaññassāmītiṃ ṭhapetvā avasesā indriyā na anaññātaññass
 (Kha) na indriyā na aññātāvindriyanti? Āmantā. ^6-10-183
 
 (Ka) na aññaṃ na indriyanti?
-Aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ na ca ↩️ indriyā.
+Aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ ↩️ na ca indriyā.
 (Kha) na indriyā na cakkhundriyanti? Āmantā …pe….
 (Ka) na aññaṃ na indriyanti?
 Aññaṃ ṭhapetvā avasesā indriyā na aññaṃ, indriyā. ↩️ Aññañca indriye ca ṭhapetvā avasesā na ceva aññaṃ na ca indriyā.
@@ -13923,8 +13923,8 @@ Itthīnaṃ acakkhukānaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati,
 Sacakkhukānaṃ na purisānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ purisindriyaṃ uppajjati. ↩️ Sacakkhukānaṃ purisānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati purisindriyañca uppajjati. ↩️
 (Kha) yassa vā pana purisindriyaṃ uppajjati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Purisānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Purisānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati cakkhundriyañca uppajjati. ↩️
-(Ka) yassa cakkhundriyaṃ uppajjati tassa jīvitindriyaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana jīvitindriyaṃ uppajjati tassa cakkhundriyaṃ uppajjatīti?
+(Ka) yassa cakkhundriyaṃ uppajjati tassa jīvitindriyaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana jīvitindriyaṃ uppajjati tassa cakkhundriyaṃ uppajjatīti?
 Acakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjati, ↩️ no ca tesaṃ cakkhundriyaṃ uppajjati. Sacakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjati cakkhundriyañca uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjati tassa somanassindriyaṃ uppajjatīti? ↩️
 Sacakkhukānaṃ vinā somanassena upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ uppajjati. ↩️ Sacakkhukānaṃ somanassena upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati somanassindriyañca uppajjati. ↩️
@@ -13976,8 +13976,8 @@ Saghānakānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ ghānindriya
 (Kha) yassa vā pana manindriyaṃ uppajjati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sacittakānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjati ghānindriyañca uppajjati. (Ghānindriyamūlakaṃ) ^6-10-187
 
-(Ka) yassa itthindriyaṃ uppajjati tassa purisindriyaṃ uppajjatīti? No.
-(Kha) yassa vā ↩️ pana purisindriyaṃ uppajjati tassa itthindriyaṃ uppajjatīti? No.
+(Ka) yassa itthindriyaṃ uppajjati tassa purisindriyaṃ uppajjatīti? No. ↩️
+(Kha) yassa vā pana purisindriyaṃ uppajjati tassa itthindriyaṃ uppajjatīti? No.
 (Ka) yassa itthindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjatīti? ↩️ Āmantā.
 (Kha) yassa vā pana jīvitindriyaṃ uppajjati tassa itthindriyaṃ uppajjatīti? ↩️
 Na itthīnaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjati. ↩️ Itthīnaṃ upapajjantīnaṃ tāsaṃ jīvitindriyañca uppajjati itthindriyañca uppajjati. ↩️
@@ -14001,8 +14001,8 @@ Itthīnaṃ ñāṇavippayuttānaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ u
 (Kha) yassa vā pana manindriyaṃ uppajjati tassa itthindriyaṃ uppajjatīti? ↩️
 Sacittakānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjati. ↩️ Itthīnaṃ upapajjantīnaṃ tāsaṃ manindriyañca uppajjati itthindriyañca uppajjati. (Itthindriyamūlakaṃ) ^6-10-188
 
-(Ka) yassa purisindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjatīti? Āmantā.
-(Kha) yassa vā ↩️ pana jīvitindriyaṃ uppajjati tassa purisindriyaṃ uppajjatīti?
+(Ka) yassa purisindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yassa vā pana jīvitindriyaṃ uppajjati tassa purisindriyaṃ uppajjatīti?
 Na purisānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjati, ↩️ no ca tesaṃ purisindriyaṃ uppajjati. Purisānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjati purisindriyañca uppajjati. ↩️
 (Ka) yassa purisindriyaṃ uppajjati tassa somanassindriyaṃ uppajjatīti? ↩️
 Purisānaṃ vinā somanassena upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ uppajjati. ↩️ Purisānaṃ somanassena upapajjantānaṃ tesaṃ purisindriyañca uppajjati somanassindriyañca uppajjati. ↩️
@@ -14107,8 +14107,8 @@ Rūpāvacare arūpāvacare tattha jīvitindriyaṃ uppajjati, ↩️ no ca tatth
 (Ka) yattha ghānindriyaṃ uppajjati tattha somanassindriyaṃ uppajjatīti? Āmantā. ↩️
 (Kha) yattha vā pana somanassindriyaṃ uppajjati tattha ghānindriyaṃ uppajjatīti?
 Rūpāvacare tattha somanassindriyaṃ uppajjati, ↩️ no ca tattha ghānindriyaṃ uppajjati. Kāmāvacare tattha somanassindriyañca uppajjati ghānindriyañca uppajjati. ↩️
-(Ka) yattha ghānindriyaṃ uppajjati tattha upekkhindriyaṃ uppajjatīti? Āmantā.
-(Kha) yattha vā ↩️ pana upekkhindriyaṃ uppajjati tattha ghānindriyaṃ uppajjatīti?
+(Ka) yattha ghānindriyaṃ uppajjati tattha upekkhindriyaṃ uppajjatīti? Āmantā. ↩️
+(Kha) yattha vā pana upekkhindriyaṃ uppajjati tattha ghānindriyaṃ uppajjatīti?
 Rūpāvacare arūpāvacare tattha upekkhindriyaṃ uppajjati, ↩️ no ca tattha ghānindriyaṃ uppajjati. Kāmāvacare tattha upekkhindriyañca uppajjati ghānindriyañca uppajjati. ↩️
 Yattha ghānindriyaṃ uppajjati tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjatīti? Āmantā. ↩️
 Yattha vā pana manindriyaṃ uppajjati tattha ghānindriyaṃ uppajjatīti?
@@ -14588,7 +14588,7 @@ Acakkhukānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, n
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Vinā somanassena sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Sabbesaṃ cavantānaṃ vinā somanassena acakkhukānaṃ ↩️ upapajjantānaṃ tesaṃ tattha somanassindriyañca na uppajjati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti? ↩️
-Acakkhukānaṃ upekkhāya upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ acakkhukānaṃ vinā upekkhāya upapajjantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati upekkhindriyañca na ↩️ uppajjati.
+Acakkhukānaṃ upekkhāya upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ acakkhukānaṃ vinā upekkhāya upapajjantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati upekkhindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Vinā upekkhāya sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ vinā upekkhāya acakkhukānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca na uppajjati ↩️ cakkhundriyañca na uppajjati.
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjatīti? ↩️
@@ -14596,7 +14596,7 @@ Acakkhukānaṃ sahetukānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ 
 (Kha) yassa vā pana yattha saddhindriyaṃ na uppajjati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Ahetukānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ na uppajjati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ahetukānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyañca na uppajjati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha paññindriyaṃ na uppajjatīti? ↩️
-Acakkhukānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ acakkhukānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati paññindriyañca na ↩️ uppajjati.
+Acakkhukānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ acakkhukānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati paññindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha paññindriyaṃ na uppajjati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Ñāṇavippayuttānaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ tattha paññindriyaṃ na uppajjati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ñāṇavippayuttānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ tattha paññindriyañca na uppajjati ↩️ cakkhundriyañca na uppajjati.
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha manindriyaṃ na uppajjatīti? ↩️
@@ -14615,7 +14615,7 @@ Na purisānaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha purisindriya�
 Aghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjati, no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ tesaṃ tattha ghānindriyañca na uppajjati jīvitindriyañca na uppajjati. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ na uppajjati tassa tattha ghānindriyaṃ na uppajjatīti? ↩️ Āmantā.
 (Ka) yassa yattha ghānindriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjatīti? ↩️
-Aghānakānaṃ somanassena upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ aghānakānaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha ghānindriyañca na uppajjati somanassindriyañca na ↩️ uppajjati.
+Aghānakānaṃ somanassena upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ aghānakānaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha ghānindriyañca na uppajjati somanassindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjati tassa tattha ghānindriyaṃ na uppajjatīti? ↩️
 Vinā somanassena saghānakānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjati, no ca tesaṃ tattha ghānindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ vinā somanassena aghānakānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyañca na uppajjati ↩️ ghānindriyañca na uppajjati.
 (Ka) yassa yattha ghānindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti? ↩️
@@ -14627,7 +14627,7 @@ Aghānakānaṃ sahetukānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ 
 (Kha) yassa vā pana yattha saddhindriyaṃ na uppajjati tassa tattha ghānindriyaṃ na uppajjatīti? ↩️
 Ahetukānaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ na uppajjati, no ca tesaṃ tattha ghānindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ahetukānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyañca na uppajjati ghānindriyañca na uppajjati. ↩️
 (Ka) yassa yattha ghānindriyaṃ na uppajjati tassa tattha paññindriyaṃ na uppajjatīti? ↩️
-Aghānakānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ aghānakānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca na uppajjati paññindriyañca na ↩️ uppajjati.
+Aghānakānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ aghānakānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca na uppajjati paññindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha paññindriyaṃ na uppajjati tassa tattha ghānindriyaṃ na uppajjatīti? ↩️
 Ñāṇavippayuttānaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha paññindriyaṃ na uppajjati, no ca tesaṃ tattha ghānindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ñāṇavippayuttānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha paññindriyañca na uppajjati ↩️ ghānindriyañca na uppajjati.
 (Ka) yassa yattha ghānindriyaṃ na uppajjati tassa tattha manindriyaṃ na uppajjatīti? ↩️
@@ -14642,7 +14642,7 @@ Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha purisindriyaṃ na uppajjati, no c
 Na itthīnaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ tesaṃ tattha itthindriyañca na uppajjati jīvitindriyañca na uppajjati. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ na uppajjati tassa tattha itthindriyaṃ na uppajjatīti? ↩️ Āmantā.
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjatīti? ↩️
-Na itthīnaṃ somanassena upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na itthīnaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha itthindriyañca na uppajjati somanassindriyañca na ↩️ uppajjati.
+Na itthīnaṃ somanassena upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na itthīnaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha itthindriyañca na uppajjati somanassindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjati tassa tattha itthindriyaṃ na uppajjatīti? ↩️
 Vinā somanassena itthīnaṃ upapajjantīnaṃ tāsaṃ tattha somanassindriyaṃ na uppajjati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ vinā somanassena na itthīnaṃ upapajjantānaṃ tesaṃ tattha somanassindriyañca na uppajjati ↩️ itthindriyañca na uppajjati.
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti? ↩️
@@ -14654,7 +14654,7 @@ Na itthīnaṃ sahetukānaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ na
 (Kha) yassa vā pana yattha saddhindriyaṃ na uppajjati tassa tattha itthindriyaṃ na uppajjatīti? ↩️
 Ahetukānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha saddhindriyaṃ na uppajjati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ahetukānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ tattha saddhindriyañca na uppajjati itthindriyañca na uppajjati. ↩️
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha paññindriyaṃ na uppajjatīti? ↩️
-Na itthīnaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na itthīnaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha itthindriyañca na uppajjati paññindriyañca na ↩️ uppajjati.
+Na itthīnaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na itthīnaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha itthindriyañca na uppajjati paññindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha paññindriyaṃ na uppajjati tassa tattha itthindriyaṃ na uppajjatīti? ↩️
 Ñāṇavippayuttānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha paññindriyaṃ na uppajjati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ñāṇavippayuttānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ tattha paññindriyañca na uppajjati ↩️ itthindriyañca na uppajjati.
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha manindriyaṃ na uppajjatīti? ↩️
@@ -14665,11 +14665,11 @@ Na itthīnaṃ sacittakānaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ n
 Na purisānaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ tesaṃ tattha purisindriyañca na uppajjati jīvitindriyañca na uppajjati. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjatīti? ↩️ Āmantā.
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjatīti? ↩️
-Na purisānaṃ somanassena upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati somanassindriyañca na ↩️ uppajjati.
+Na purisānaṃ somanassena upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ vinā somanassena upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati somanassindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjatīti? ↩️
 Vinā somanassena purisānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjati, no ca tesaṃ tattha purisindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ vinā somanassena na purisānaṃ upapajjantānaṃ tesaṃ tattha somanassindriyañca na uppajjati purisindriyañca ↩️ na uppajjati.
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti? ↩️
-Na purisānaṃ upekkhāya upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ vinā upekkhāya upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati upekkhindriyañca na ↩️ uppajjati.
+Na purisānaṃ upekkhāya upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ vinā upekkhāya upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati upekkhindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjatīti? ↩️
 Vinā upekkhāya purisānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjati, no ca tesaṃ tattha purisindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ vinā upekkhāya na purisānaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyañca na uppajjati ↩️ purisindriyañca na uppajjati.
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjatīti? ↩️
@@ -14677,7 +14677,7 @@ Na purisānaṃ sahetukānaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ 
 (Kha) yassa vā pana yattha saddhindriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjatīti? ↩️
 Ahetukānaṃ purisānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyaṃ na uppajjati, no ca tesaṃ tattha purisindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ahetukānaṃ na purisānaṃ upapajjantānaṃ tesaṃ tattha saddhindriyañca na uppajjati purisindriyañca na uppajjati. ↩️
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha paññindriyaṃ na uppajjatīti? ↩️
-Na purisānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati paññindriyañca na ↩️ uppajjati.
+Na purisānaṃ ñāṇasampayuttānaṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha paññindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ na purisānaṃ ñāṇavippayuttānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca na uppajjati paññindriyañca ↩️ na uppajjati.
 (Kha) yassa vā pana yattha paññindriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjatīti? ↩️
 Ñāṇavippayuttānaṃ purisānaṃ upapajjantānaṃ tesaṃ tattha paññindriyaṃ na uppajjati, no ca tesaṃ tattha purisindriyaṃ na uppajjati. ↩️ Sabbesaṃ cavantānaṃ ñāṇavippayuttānaṃ na purisānaṃ upapajjantānaṃ tesaṃ tattha paññindriyañca na uppajjati ↩️ purisindriyañca na uppajjati.
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha manindriyaṃ na uppajjatīti? ↩️
@@ -14719,7 +14719,7 @@ Vinā somanassena sacittakānaṃ upapajjantānaṃ pavatte somanassavippayuttac
 (Ka) yassa yattha upekkhindriyaṃ na uppajjati tassa tattha saddhindriyaṃ na uppajjatīti?
 Vinā upekkhāya sahetukānaṃ upapajjantānaṃ ↩️ pavatte upekkhāvippayuttasaddhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha upekkhindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha saddhindriyaṃ na uppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe upekkhāvippayuttasaddhāvippayuttacittassa ↩️ uppādakkhaṇe asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjati saddhindriyañca na uppajjati. ↩️
 (Kha) yassa vā pana yattha saddhindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti? ↩️
-Ahetukānaṃ upekkhāya upapajjantānaṃ pavatte saddhāvippayuttaupekkhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha saddhindriyaṃ na ↩️ uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe saddhāvippayuttaupekkhāvippayuttacittassa ↩️ uppādakkhaṇe asaññasattānaṃ tesaṃ tattha saddhindriyañca na uppajjati upekkhindriyañca na uppajjati. ↩️
+Ahetukānaṃ upekkhāya upapajjantānaṃ pavatte saddhāvippayuttaupekkhāsampayuttacittassa uppādakkhaṇe tesaṃ tattha saddhindriyaṃ ↩️ na uppajjati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe saddhāvippayuttaupekkhāvippayuttacittassa ↩️ uppādakkhaṇe asaññasattānaṃ tesaṃ tattha saddhindriyañca na uppajjati upekkhindriyañca na uppajjati. ↩️
 (Ka) yassa yattha upekkhindriyaṃ na uppajjati tassa tattha paññindriyaṃ na uppajjatīti?
 Vinā upekkhāya ñāṇasampayuttānaṃ ↩️ upapajjantānaṃ pavatte upekkhāvippayuttañāṇasampayuttacittassa uppādakkhaṇe tesaṃ tattha upekkhindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha paññindriyaṃ na uppajjati. Sabbesaṃ cittassa bhaṅgakkhaṇe upekkhāvippayuttañāṇavippayuttacittassa ↩️ uppādakkhaṇe asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjati paññindriyañca na uppajjati. ↩️
 (Kha) yassa vā pana yattha paññindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjatīti?
@@ -14745,8 +14745,8 @@ Ahetukānaṃ sacittakānaṃ upapajjantānaṃ pavatte ↩️ saddhāvippayutta
 
 (Ka) yassa cakkhundriyaṃ uppajjittha tassa sotindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana sotindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjitthāti? Āmantā. ↩️
-(Ka) yassa cakkhundriyaṃ uppajjittha tassa ghānindriyaṃ uppajjitthāti? Āmantā.
-(Kha) yassa vā ↩️ pana ghānindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjitthāti? Āmantā.
+(Ka) yassa cakkhundriyaṃ uppajjittha tassa ghānindriyaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yassa vā pana ghānindriyaṃ uppajjittha tassa cakkhundriyaṃ uppajjitthāti? Āmantā.
 Yassa cakkhundriyaṃ uppajjittha tassa itthindriyaṃ…pe… ↩️ purisindriyaṃ uppajjitthāti? Āmantā.
 Yassa vā pana purisindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti? ↩️ Āmantā.
 (Ka) yassa cakkhundriyaṃ uppajjittha tassa jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
@@ -14771,8 +14771,8 @@ Rūpāvacare tattha cakkhundriyaṃ uppajjittha, ↩️ no ca tattha ghānindriy
 Yattha cakkhundriyaṃ uppajjittha tattha itthindriyaṃ…pe… purisindriyaṃ uppajjitthāti?
 Rūpāvacare tattha cakkhundriyaṃ uppajjittha, ↩️ no ca tattha purisindriyaṃ uppajjittha. Kāmāvacare tattha cakkhundriyañca uppajjittha purisindriyañca uppajjittha. ↩️
 (Kha) yattha vā pana purisindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti? Āmantā. ↩️
-(Ka) yattha cakkhundriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā.
-(Kha) yattha vā ↩️ pana jīvitindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti?
+(Ka) yattha cakkhundriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yattha vā pana jīvitindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti?
 Asaññasatte arūpe tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tattha cakkhundriyaṃ uppajjittha. Pañcavokāre tattha jīvitindriyañca uppajjittha cakkhundriyañca uppajjittha. ↩️
 (Ka) yattha cakkhundriyaṃ uppajjittha tattha somanassindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yattha vā pana somanassindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti? ↩️ Āmantā.
@@ -14781,18 +14781,18 @@ Asaññasatte arūpe tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tattha ca
 Arūpe tattha upekkhindriyaṃ uppajjittha, ↩️ no ca tattha cakkhundriyaṃ uppajjittha. Pañcavokāre tattha upekkhindriyañca uppajjittha cakkhundriyañca uppajjittha. ↩️
 Yattha cakkhundriyaṃ uppajjittha tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjitthāti? Āmantā. ↩️
 Yattha vā pana manindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti?
-Arūpe tattha manindriyaṃ uppajjittha, no ca ↩️ tattha cakkhundriyaṃ uppajjittha. Pañcavokāre tattha manindriyañca uppajjittha cakkhundriyañca uppajjittha. (Cakkhundriyamūlakaṃ) ^6-10-242
+Arūpe tattha manindriyaṃ uppajjittha, ↩️ no ca tattha cakkhundriyaṃ uppajjittha. Pañcavokāre tattha manindriyañca uppajjittha cakkhundriyañca uppajjittha. (Cakkhundriyamūlakaṃ) ^6-10-242
 
 Yattha ghānindriyaṃ uppajjittha tattha itthindriyaṃ…pe… purisindriyaṃ uppajjitthāti? ↩️ Āmantā.
 Yattha vā pana purisindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti? Āmantā. ↩️
-(Ka) yattha ghānindriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā.
-(Kha) yattha vā ↩️ pana jīvitindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti?
+(Ka) yattha ghānindriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yattha vā pana jīvitindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti?
 Rūpāvacare arūpāvacare tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tattha ghānindriyaṃ uppajjittha. Kāmāvacare tattha jīvitindriyañca uppajjittha ghānindriyañca uppajjittha. ↩️
 (Ka) yattha ghānindriyaṃ uppajjittha tattha somanassindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yattha vā pana somanassindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti?
 Rūpāvacare tattha somanassindriyaṃ uppajjittha, ↩️ no ca tattha ghānindriyaṃ uppajjittha. Kāmāvacare tattha somanassindriyañca uppajjittha ghānindriyañca uppajjittha. ↩️
-(Ka) yattha ghānindriyaṃ uppajjittha tattha upekkhindriyaṃ uppajjitthāti? Āmantā.
-(Kha) yattha vā ↩️ pana upekkhindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti?
+(Ka) yattha ghānindriyaṃ uppajjittha tattha upekkhindriyaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yattha vā pana upekkhindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti?
 Rūpāvacare arūpāvacare tattha upekkhindriyaṃ uppajjittha, ↩️ no ca tattha ghānindriyaṃ uppajjittha. Kāmāvacare tattha upekkhindriyañca uppajjittha ghānindriyañca uppajjittha. ↩️
 (Ka) yattha ghānindriyaṃ uppajjittha tattha saddhindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yattha vā pana saddhindriyaṃ uppajjittha tattha ghānindriyaṃ uppajjitthāti? ↩️
@@ -14803,8 +14803,8 @@ Rūpāvacare arūpāvacare tattha manindriyaṃ uppajjittha, no ca tattha ghāni
 (Ka) yattha itthindriyaṃ uppajjittha tattha purisindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yattha vā pana purisindriyaṃ uppajjittha tattha itthindriyaṃ uppajjitthāti? Āmantā …pe…. ^6-10-244
 
-(Ka) yattha purisindriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā.
-(Kha) yattha vā ↩️ pana jīvitindriyaṃ uppajjittha tattha purisindriyaṃ uppajjitthāti?
+(Ka) yattha purisindriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
+(Kha) yattha vā pana jīvitindriyaṃ uppajjittha tattha purisindriyaṃ uppajjitthāti?
 Rūpāvacare arūpāvacare tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tattha purisindriyaṃ uppajjittha. Kāmāvacare tattha jīvitindriyañca uppajjittha purisindriyañca uppajjittha. ↩️
 (Ka) yattha purisindriyaṃ uppajjittha tattha somanassindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yattha vā pana somanassindriyaṃ uppajjittha tattha purisindriyaṃ uppajjitthāti? ↩️
@@ -14814,7 +14814,7 @@ Yattha vā pana manindriyaṃ uppajjittha tattha purisindriyaṃ uppajjitthāti?
 Rūpāvacare arūpāvacare tattha manindriyaṃ uppajjittha, no ca tattha purisindriyaṃ uppajjittha. ↩️ Kāmāvacare tattha manindriyañca uppajjittha purisindriyañca uppajjittha. (Purisindriyamūlakaṃ) ^6-10-245
 
 (Ka) yattha jīvitindriyaṃ uppajjittha tattha somanassindriyaṃ uppajjitthāti?
-Asaññasatte tattha jīvitindriyaṃ uppajjittha, no ca ↩️ tattha somanassindriyaṃ uppajjittha. Catuvokāre pañcavokāre tattha jīvitindriyañca uppajjittha somanassindriyañca uppajjittha. ↩️
+Asaññasatte tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tattha somanassindriyaṃ uppajjittha. Catuvokāre pañcavokāre tattha jīvitindriyañca uppajjittha somanassindriyañca uppajjittha. ↩️
 (Kha) yattha vā pana somanassindriyaṃ uppajjittha tattha jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
 Yattha jīvitindriyaṃ uppajjittha tattha upekkhindriyaṃ…pe… saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjitthāti? ↩️
 Asaññasatte tattha jīvitindriyaṃ uppajjittha, no ca tattha manindriyaṃ uppajjittha. ↩️ Catuvokāre pañcavokāre tattha jīvitindriyañca uppajjittha manindriyañca uppajjittha. ↩️
@@ -15090,7 +15090,7 @@ Yassa vā pana yattha manindriyaṃ na uppajjittha tassa tattha saddhindriyaṃ 
 Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ cakkhundriyañca uppajjissati ghānindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana ghānindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjissatīti? Āmantā. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
-Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ cakkhundriyañca uppajjissati itthindriyañca uppajjissati. ↩️
+Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ cakkhundriyañca uppajjissati itthindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana itthindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjissatīti? Āmantā. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
 Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cakkhundriyaṃ uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ uppajjissati. Itaresaṃ tesaṃ cakkhundriyañca uppajjissati purisindriyañca uppajjissati. ↩️
@@ -15134,31 +15134,31 @@ Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ mani
 Yā itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ itthindriyaṃ uppajjissati, ↩️ no ca tāsaṃ purisindriyaṃ uppajjissati. Itaresaṃ tesaṃ itthindriyañca uppajjissati purisindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana purisindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti? ↩️
 Ye purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ purisindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ purisindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
-(Ka) yassa itthindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana jīvitindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
-Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ jīvitindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ jīvitindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
+(Ka) yassa itthindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjissatīti? Āmantā. ↩️
+(Kha) yassa vā pana jīvitindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
+Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ jīvitindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ jīvitindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
 (Ka) yassa itthindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjissatīti? ↩️
-Yā itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tāsaṃ itthindriyaṃ uppajjissati, ↩️ no ca tāsaṃ somanassindriyaṃ uppajjissati. Itaresaṃ tesaṃ itthindriyañca uppajjissati somanassindriyañca uppajjissati.
-(Kha) yassa vā ↩️ pana somanassindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
-Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ somanassindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
+Yā itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tāsaṃ itthindriyaṃ uppajjissati, ↩️ no ca tāsaṃ somanassindriyaṃ uppajjissati. Itaresaṃ tesaṃ itthindriyañca uppajjissati somanassindriyañca uppajjissati. ↩️
+(Kha) yassa vā pana somanassindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
+Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ somanassindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
 (Ka) yassa itthindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajjissatīti? ↩️
-Yā itthiyo eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tāsaṃ itthindriyaṃ uppajjissati, ↩️ no ca tāsaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ tesaṃ itthindriyañca uppajjissati upekkhindriyañca uppajjissati.
-(Kha) yassa vā ↩️ pana upekkhindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
-Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upekkhindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ upekkhindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
-Yassa itthindriyaṃ uppajjissati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? Āmantā.
-Yassa vā ↩️ pana manindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
-Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ manindriyañca uppajjissati itthindriyañca uppajjissati. (Itthindriyamūlakaṃ) ^6-10-283
+Yā itthiyo eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tāsaṃ itthindriyaṃ uppajjissati, ↩️ no ca tāsaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ tesaṃ itthindriyañca uppajjissati upekkhindriyañca uppajjissati. ↩️
+(Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
+Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upekkhindriyaṃ uppajjissati, ↩️ no ca tesaṃ itthindriyaṃ uppajjissati. Itaresaṃ tesaṃ upekkhindriyañca uppajjissati itthindriyañca uppajjissati. ↩️
+Yassa itthindriyaṃ uppajjissati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? Āmantā. ↩️
+Yassa vā pana manindriyaṃ uppajjissati tassa itthindriyaṃ uppajjissatīti?
+Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ tesaṃ manindriyañca uppajjissati itthindriyañca uppajjissati. (Itthindriyamūlakaṃ) ^6-10-283
 
-(Ka) yassa purisindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjissatīti? Āmantā.
-(Kha) yassa vā ↩️ pana jīvitindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
+(Ka) yassa purisindriyaṃ uppajjissati tassa jīvitindriyaṃ uppajjissatīti? Āmantā. ↩️
+(Kha) yassa vā pana jīvitindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
 Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ jīvitindriyaṃ uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ uppajjissati. Itaresaṃ tesaṃ jīvitindriyañca uppajjissati purisindriyañca uppajjissati. ↩️
 (Ka) yassa purisindriyaṃ uppajjissati tassa somanassindriyaṃ uppajjissatīti? ↩️
 Ye purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ purisindriyaṃ uppajjissati, ↩️ no ca tesaṃ somanassindriyaṃ uppajjissati. Itaresaṃ tesaṃ purisindriyañca uppajjissati somanassindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
 Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti yā ↩️ ca itthiyo eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ uppajjissati. Itaresaṃ tesaṃ somanassindriyañca uppajjissati purisindriyañca uppajjissati. ↩️
 (Ka) yassa purisindriyaṃ uppajjissati tassa upekkhindriyaṃ uppajjissatīti? ↩️
-Ye purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ purisindriyaṃ uppajjissati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ tesaṃ purisindriyañca uppajjissati upekkhindriyañca uppajjissati.
-(Kha) yassa vā ↩️ pana upekkhindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
+Ye purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ purisindriyaṃ uppajjissati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ tesaṃ purisindriyañca uppajjissati upekkhindriyañca uppajjissati. ↩️
+(Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti?
 Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upekkhindriyaṃ uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ uppajjissati. Itaresaṃ tesaṃ upekkhindriyañca uppajjissati purisindriyañca uppajjissati. ↩️
 Yassa purisindriyaṃ uppajjissati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ↩️ Āmantā.
 Yassa vā pana manindriyaṃ uppajjissati tassa purisindriyaṃ uppajjissatīti? ↩️
@@ -15391,7 +15391,7 @@ Ye arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ na uppajjis
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjissatīti? Āmantā. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjissatīti? ↩️
-Ye sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ somanassindriyañca na ↩️ uppajjissati cakkhundriyañca na uppajjissati.
+Ye sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ somanassindriyañca ↩️ na uppajjissati cakkhundriyañca na uppajjissati.
 (Ka) yassa cakkhundriyaṃ na uppajjissati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
 Ye arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ na uppajjissati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Pacchimabhavikānaṃ tesaṃ cakkhundriyañca na uppajjissati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjissatīti? ↩️
@@ -15402,15 +15402,15 @@ Ye arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cakkhundriyaṃ na uppajjis
 
 (Ka) yassa ghānindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana itthindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjissatīti?
-Ye purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati ghānindriyañca na uppajjissati. ↩️
+Ye purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati ghānindriyañca na uppajjissati. ↩️
 (Ka) yassa ghānindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjissatīti? Āmantā. ↩️
 (Kha) yassa vā pana purisindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjissatīti?
-Yā itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ purisindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ purisindriyañca na uppajjissati ghānindriyañca na uppajjissati. ↩️
+Yā itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ purisindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ purisindriyañca na uppajjissati ghānindriyañca na uppajjissati. ↩️
 (Ka) yassa ghānindriyaṃ na uppajjissati tassa jīvitindriyaṃ na uppajjissatīti? ↩️
 Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghānindriyaṃ na uppajjissati, ↩️ no ca tesaṃ jīvitindriyaṃ na uppajjissati. Pacchimabhavikānaṃ tesaṃ ghānindriyañca na uppajjissati jīvitindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjissatīti? ↩️ Āmantā.
 (Ka) yassa ghānindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjissatīti? ↩️
-Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghānindriyaṃ na uppajjissati, no ca tesaṃ somanassindriyaṃ na upapajjissati. ↩️ Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ ghānindriyañca na uppajjissati somanassindriyañca na ↩️ uppajjissati.
+Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghānindriyaṃ na uppajjissati, no ca tesaṃ somanassindriyaṃ na upapajjissati. ↩️ Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ ghānindriyañca na uppajjissati somanassindriyañca ↩️ na uppajjissati.
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjissatīti? ↩️
 Ye saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ somanassindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjissati. ↩️ Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ somanassindriyañca na uppajjissati ↩️ ghānindriyañca na uppajjissati.
 (Ka) yassa ghānindriyaṃ na uppajjissati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
@@ -15422,16 +15422,16 @@ Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ ghā
 (Kha) yassa vā pana manindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjissatīti? Āmantā. (Ghānindriyamūlakaṃ) ^6-10-309
 
 (Ka) yassa itthindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjissatīti?
-Ye purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, no ca tesaṃ purisindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati purisindriyañca na uppajjissati. ↩️
+Ye purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, no ca tesaṃ purisindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati purisindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana purisindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjissatīti?
-Yā itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tāsaṃ purisindriyaṃ na uppajjissati, no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ purisindriyañca na uppajjissati itthindriyañca na uppajjissati. ↩️
+Yā itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tāsaṃ purisindriyaṃ na uppajjissati, no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ purisindriyañca na uppajjissati itthindriyañca na uppajjissati. ↩️
 (Ka) yassa itthindriyaṃ na uppajjissati tassa jīvitindriyaṃ na uppajjissatīti?
 Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā ↩️ parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ jīvitindriyaṃ na uppajjissati. Pacchimabhavikānaṃ tesaṃ itthindriyañca na uppajjissati jīvitindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjissatīti? Āmantā. ↩️
 (Ka) yassa itthindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjissatīti?
-Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ somanassindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati ↩️ somanassindriyañca na uppajjissati.
+Ye rūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ somanassindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ itthindriyañca na uppajjissati ↩️ somanassindriyañca na uppajjissati.
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjissatīti? ↩️
-Yā itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tāsaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ somanassindriyañca na uppajjissati ↩️ itthindriyañca na uppajjissati.
+Yā itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tāsaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjissati. Pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ somanassindriyañca na uppajjissati ↩️ itthindriyañca na uppajjissati.
 (Ka) yassa itthindriyaṃ na uppajjissati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
 Ye rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya ↩️ upapajjitvā parinibbāyissanti tesaṃ itthindriyaṃ na uppajjissati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Pacchimabhavikānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā ↩️ parinibbāyissanti tesaṃ itthindriyañca na uppajjissati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjissatīti? ↩️
@@ -15469,7 +15469,7 @@ Yassa cittassa anantarā ↩️ upekkhāsampayuttapacchimacittaṃ uppajjissati 
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjissatīti?
 Yassa cittassa anantarā ↩️ somanassasampayuttapacchimacittaṃ uppajjissati tesaṃ upekkhindriyaṃ na uppajjissati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Pacchimacittasamaṅgīnaṃ tesaṃ upekkhindriyañca na uppajjissati somanassindriyañca na uppajjissati. ↩️
 Yassa somanassindriyaṃ na uppajjissati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
-Yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tesaṃ somanassindriyaṃ na uppajjissati, no ca ↩️ tesaṃ manindriyaṃ na uppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ somanassindriyañca na uppajjissati manindriyañca na uppajjissati. ↩️
+Yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ manindriyaṃ na uppajjissati. Pacchimacittasamaṅgīnaṃ tesaṃ somanassindriyañca na uppajjissati manindriyañca na uppajjissati. ↩️
 Yassa vā pana manindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjissatīti? Āmantā. (Somanassindriyamūlakaṃ) ^6-10-313
 
 Yassa upekkhindriyaṃ na uppajjissati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
@@ -15609,7 +15609,7 @@ Rūpāvacarānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā somanas
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjissatīti? ↩️
 Yā itthiyo eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tāsaṃ ↩️ tattha somanassindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjissati. ↩️ Pañcavokāre pacchimabhavikānaṃ asaññasattānaṃ arūpānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya ↩️ upapajjitvā parinibbāyissanti tesaṃ tattha somanassindriyañca na uppajjissati itthindriyañca na uppajjissati. ↩️
 (Ka) yassa yattha itthindriyaṃ na uppajjissati tassa tattha upekkhindriyaṃ na uppajjissatīti?
-Rūpāvacarānaṃ arūpāvacarānaṃ ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pacchimabhavikānaṃ asaññasattānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ tattha itthindriyañca na uppajjissati upekkhindriyañca na uppajjissati. ↩️
+Rūpāvacarānaṃ arūpāvacarānaṃ ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pacchimabhavikānaṃ asaññasattānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ tattha itthindriyañca na uppajjissati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjissatīti? ↩️
 Yā itthiyo eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā parinibbāyissanti ↩️ tāsaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjissati. ↩️ Pacchimabhavikānaṃ asaññasattānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā somanassena upapajjitvā ↩️ parinibbāyissanti tesaṃ tattha upekkhindriyañca na uppajjissati itthindriyañca na uppajjissati. ↩️
 Yassa yattha itthindriyaṃ na uppajjissati tassa tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
@@ -15644,7 +15644,7 @@ Asaññasattānaṃ tesaṃ tattha manindriyaṃ na uppajjissati, no ca tesaṃ 
 (Ka) yassa yattha somanassindriyaṃ na uppajjissati tassa tattha upekkhindriyaṃ na uppajjissatīti? ↩️
 Yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ uppajjissati tesaṃ tattha ↩️ somanassindriyaṃ na uppajjissati, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. ↩️ Pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha somanassindriyañca na uppajjissati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha somanassindriyaṃ na uppajjissatīti? ↩️
-Yassa cittassa anantarā somanassasampayuttapacchimacittaṃ uppajjissati tesaṃ tattha upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha somanassindriyaṃ na uppajjissati. Pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha upekkhindriyañca na ↩️ uppajjissati somanassindriyañca na uppajjissati.
+Yassa cittassa anantarā somanassasampayuttapacchimacittaṃ uppajjissati tesaṃ tattha upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha somanassindriyaṃ na uppajjissati. Pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha upekkhindriyañca ↩️ na uppajjissati somanassindriyañca na uppajjissati.
 Yassa yattha somanassindriyaṃ na uppajjissati tassa tattha saddhindriyaṃ…pe… ↩️ paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti?
 Yassa cittassa anantarā upekkhāsampayuttapacchimacittaṃ ↩️ uppajjissati tesaṃ tattha somanassindriyaṃ na uppajjissati, no ca tesaṃ tattha manindriyaṃ na uppajjissati. ↩️ Pacchimacittasamaṅgīnaṃ asaññasattānaṃ tesaṃ tattha somanassindriyañca na uppajjissati manindriyañca na uppajjissati. ↩️
 Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha somanassindriyaṃ na uppajjissatīti? Āmantā. (Somanassindriyamūlakaṃ) ^6-10-331
@@ -15784,7 +15784,7 @@ Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ ↩️ upapajjantā
 
 Yassa yattha ghānindriyaṃ uppajjati tassa tattha itthindriyaṃ…pe… purisindriyaṃ uppajjitthāti? ↩️ Āmantā.
 Yassa vā pana yattha purisindriyaṃ uppajjittha tassa tattha ghānindriyaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, no ca ↩️ tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjittha ghānindriyañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjittha, ↩️ no ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha purisindriyañca uppajjittha ghānindriyañca uppajjati. ↩️
 (Ka) yassa yattha ghānindriyaṃ uppajjati tassa tattha jīvitindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ uppajjittha tassa tattha ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyaṃ uppajjittha, no ca tesaṃ tattha ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ tattha jīvitindriyañca uppajjittha ghānindriyañca uppajjati. ↩️
@@ -15805,7 +15805,7 @@ Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ tes
 Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha jīvitindriyaṃ uppajjittha, ↩️ no ca tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha jīvitindriyañca uppajjittha itthindriyañca uppajjati. ↩️
 (Ka) yassa yattha itthindriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjitthāti? Āmantā. ↩️
 (Kha) yassa vā pana yattha somanassindriyaṃ uppajjittha tassa tattha itthindriyaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjittha, no ca ↩️ tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha somanassindriyañca uppajjittha itthindriyañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjittha, ↩️ no ca tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha somanassindriyañca uppajjittha itthindriyañca uppajjati. ↩️
 Yassa yattha itthindriyaṃ uppajjati tassa tattha upekkhindriyaṃ…pe… saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjitthāti? ↩️ Āmantā.
 Yassa vā pana yattha manindriyaṃ uppajjittha tassa tattha itthindriyaṃ uppajjatīti? ↩️
 Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ ↩️ tesaṃ tattha manindriyaṃ uppajjittha, no ca tesaṃ tattha itthindriyaṃ uppajjati. ↩️ Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha manindriyañca uppajjittha itthindriyañca uppajjati. (Itthindriyamūlakaṃ) ^6-10-347
@@ -15942,7 +15942,7 @@ Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rū
 Yassa vā pana yattha manindriyaṃ na uppajjittha tassa tattha itthindriyaṃ na uppajjatīti? Āmantā. (Itthindriyamūlakaṃ) ^6-10-359
 
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha jīvitindriyaṃ na uppajjitthāti? ↩️
-Kāmāvacarā cavantānaṃ na purisānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjittha. Suddhāvāsānaṃ tesaṃ tattha purisindriyañca na uppajjati jīvitindriyañca na ↩️ uppajjittha.
+Kāmāvacarā cavantānaṃ na purisānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjittha. Suddhāvāsānaṃ tesaṃ tattha purisindriyañca na uppajjati jīvitindriyañca ↩️ na uppajjittha.
 (Kha) yassa vā pana yattha jīvitindriyaṃ na uppajjittha tassa tattha purisindriyaṃ na uppajjatīti? Āmantā. ↩️
 (Ka) yassa yattha purisindriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjitthāti?
 Kāmāvacarā cavantānaṃ na purisānaṃ ↩️ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha purisindriyaṃ na uppajjati, no ca tesaṃ tattha somanassindriyaṃ na uppajjittha. ↩️ Suddhāvāsānaṃ asaññasattānaṃ arūpānaṃ tesaṃ tattha purisindriyañca na uppajjati somanassindriyañca na uppajjittha. ↩️
@@ -15956,7 +15956,7 @@ Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesa
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjittha tassa tattha jīvitindriyaṃ na uppajjatīti? ↩️
 Suddhāvāsānaṃ upapatticittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjittha. Suddhāvāsānaṃ upapatticittassa bhaṅgakkhaṇe ↩️ asaññasattā cavantānaṃ tesaṃ tattha somanassindriyañca na uppajjittha jīvitindriyañca na uppajjati. ↩️
 Yassa yattha jīvitindriyaṃ na uppajjati tassa tattha upekkhindriyaṃ…pe… saddhindriyaṃ…pe… ↩️ paññindriyaṃ…pe… manindriyaṃ na uppajjitthāti?
-Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa ↩️ bhaṅgakkhaṇe tesaṃ tattha jīvitindriyaṃ na uppajjati, no ca tesaṃ tattha manindriyaṃ na uppajjittha. ↩️ Suddhāvāsānaṃ upapatticittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha jīvitindriyañca na uppajjati manindriyañca na ↩️ uppajjittha.
+Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa ↩️ bhaṅgakkhaṇe tesaṃ tattha jīvitindriyaṃ na uppajjati, no ca tesaṃ tattha manindriyaṃ na uppajjittha. ↩️ Suddhāvāsānaṃ upapatticittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha jīvitindriyañca na uppajjati manindriyañca ↩️ na uppajjittha.
 Yassa vā pana yattha manindriyaṃ na uppajjittha tassa tattha jīvitindriyaṃ na uppajjatīti? ↩️
 Suddhāvāsaṃ upapajjantānaṃ asaññasattaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ na uppajjittha, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. Suddhāvāsānaṃ upapatticittassa bhaṅgakkhaṇe asaññasattā ↩️ cavantānaṃ tesaṃ tattha manindriyañca na uppajjittha jīvitindriyañca na uppajjati. (Jīvitindriyamūlakaṃ) ^6-10-361
 
@@ -15988,15 +15988,15 @@ Suddhāvāsaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ na uppajjittha, n
 ##### (Ka) anulomapuggalo ^6-10-16-1-0
 
 (Ka) yassa cakkhundriyaṃ uppajjati tassa sotindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ sotindriyaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati sotindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ sotindriyaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati sotindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana sotindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ sotindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ sotindriyañca uppajjissati cakkhundriyañca uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjati tassa ghānindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, ↩️ no ca tesaṃ ghānindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati ↩️ ghānindriyañca uppajjissati.
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, ↩️ no ca tesaṃ ghānindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati ↩️ ghānindriyañca uppajjissati.
 (Kha) yassa vā pana ghānindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjissati cakkhundriyañca uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjati tassa itthindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati itthindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati itthindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana itthindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ itthindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ itthindriyañca uppajjissati cakkhundriyañca uppajjati.
 Yassa cakkhundriyaṃ uppajjati tassa ↩️ purisindriyaṃ uppajjissatīti? (Sadisaṃ )
@@ -16005,11 +16005,11 @@ Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ
 (Kha) yassa vā pana jīvitindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjissati cakkhundriyañca uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati somanassindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati somanassindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati cakkhundriyañca uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ sacakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
 (Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ upekkhindriyañca uppajjissati cakkhundriyañca uppajjati. ↩️
 Yassa cakkhundriyaṃ uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ↩️
@@ -16018,11 +16018,11 @@ Yassa vā pana manindriyaṃ uppajjissati tassa cakkhundriyaṃ uppajjatīti? �
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ manindriyaṃ uppajjissati, no ca tesaṃ cakkhundriyaṃ uppajjati. ↩️ Sacakkhukānaṃ upapajjantānaṃ tesaṃ manindriyañca uppajjissati cakkhundriyañca uppajjati. (Cakkhundriyamūlakaṃ) ^6-10-366
 
 (Ka) yassa ghānindriyaṃ uppajjati tassa itthindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati itthindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ itthindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati itthindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana itthindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ itthindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ itthindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ uppajjati tassa purisindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ purisindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati purisindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ purisindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati purisindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana purisindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ uppajjati tassa jīvitindriyaṃ uppajjissatīti? ↩️
@@ -16030,11 +16030,11 @@ Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ ghānindriyaṃ 
 (Kha) yassa vā pana jīvitindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati somanassindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati somanassindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca ↩️ saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
 (Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa ghānindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ ghānindriyaṃ uppajjati. ↩️ Saghānakānaṃ upapajjantānaṃ tesaṃ upekkhindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 Yassa ghānindriyaṃ uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ↩️
@@ -16055,7 +16055,7 @@ Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca ↩️ itthiyo upekkh
 (Kha) yassa vā pana somanassindriyaṃ uppajjissati tassa itthindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjati. ↩️ Itthīnaṃ upapajjantīnaṃ tāsaṃ somanassindriyañca uppajjissati itthindriyañca uppajjati. ↩️
 (Ka) yassa itthindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca ↩️ itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, no ca ↩️ tāsaṃ upekkhindriyaṃ uppajjissati. Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ itthindriyañca uppajjati upekkhindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca ↩️ itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ itthindriyaṃ uppajjati, ↩️ no ca tāsaṃ upekkhindriyaṃ uppajjissati. Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ itthindriyañca uppajjati upekkhindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa itthindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ itthindriyaṃ uppajjati. ↩️ Itthīnaṃ upapajjantīnaṃ tāsaṃ upekkhindriyañca uppajjissati itthindriyañca uppajjati. ↩️
 Yassa itthindriyaṃ uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ↩️
@@ -16068,11 +16068,11 @@ Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ upp
 (Kha) yassa vā pana jīvitindriyaṃ uppajjissati tassa purisindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati. ↩️ Purisānaṃ upapajjantānaṃ tesaṃ jīvitindriyañca uppajjissati purisindriyañca uppajjati. ↩️
 (Ka) yassa purisindriyaṃ uppajjati tassa somanassindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ye ca ↩️ purisā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati somanassindriyañca uppajjissati. ↩️
+Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ↩️ ye ca purisā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, no ca tesaṃ somanassindriyaṃ ↩️ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati somanassindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ uppajjissati, tassa purisindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati. ↩️ Purisānaṃ upapajjantānaṃ tesaṃ somanassindriyañca uppajjissati purisindriyañca uppajjati. ↩️
 (Ka) yassa purisindriyaṃ uppajjati tassa upekkhindriyaṃ uppajjissatīti?
-Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ye ca ↩️ purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
+Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ↩️ ye ca purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ uppajjissati. Itaresaṃ purisānaṃ upapajjantānaṃ tesaṃ purisindriyañca uppajjati ↩️ upekkhindriyañca uppajjissati.
 (Kha) yassa vā pana upekkhindriyaṃ uppajjissati tassa purisindriyaṃ uppajjatīti? ↩️
 Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ uppajjissati, no ca tesaṃ purisindriyaṃ uppajjati. ↩️ Purisānaṃ upapajjantānaṃ tesaṃ upekkhindriyañca uppajjissati purisindriyañca uppajjati. ↩️
 Yassa purisindriyaṃ uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ uppajjissatīti? ↩️
@@ -16159,7 +16159,7 @@ Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ ↩️ upapajjantā
 (Ka) yassa yattha ghānindriyaṃ uppajjati tassa tattha itthindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti ↩️ tesaṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ uppajjati, no ca tesaṃ tattha itthindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjati itthindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha itthindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ uppajjissati, no ca ↩️ tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha itthindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ uppajjissati, ↩️ no ca tesaṃ tattha ghānindriyaṃ uppajjati. Saghānakānaṃ upapajjantānaṃ tesaṃ tattha itthindriyañca uppajjissati ghānindriyañca uppajjati. ↩️
 (Ka) yassa yattha ghānindriyaṃ uppajjati tassa tattha purisindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti ↩️ tāsaṃ upapajjantīnaṃ tesaṃ tattha ghānindriyaṃ uppajjati, no ca tesaṃ tattha purisindriyaṃ uppajjissati. ↩️ Itaresaṃ saghānakānaṃ upapajjantānaṃ tesaṃ tattha ghānindriyañca uppajjati purisindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha purisindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjatīti?
@@ -16184,7 +16184,7 @@ Kāmāvacarā cavantānaṃ aghānakānaṃ kāmāvacaraṃ ↩️ upapajjantān
 (Ka) yassa yattha itthindriyaṃ uppajjati tassa tattha purisindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti ↩️ tāsaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyaṃ uppajjati, no ca tāsaṃ tattha purisindriyaṃ uppajjissati. ↩️ Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyañca uppajjati purisindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha purisindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjissati, no ca ↩️ tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha purisindriyañca uppajjissati itthindriyañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha purisindriyaṃ uppajjissati, ↩️ no ca tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha purisindriyañca uppajjissati itthindriyañca uppajjati. ↩️
 (Ka) yassa yattha itthindriyaṃ uppajjati tassa tattha jīvitindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyaṃ uppajjati, no ca tāsaṃ tattha jīvitindriyaṃ uppajjissati. ↩️ Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyañca uppajjati jīvitindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjatīti? ↩️
@@ -16192,7 +16192,7 @@ Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rū
 (Ka) yassa yattha itthindriyaṃ uppajjati tassa tattha somanassindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo upekkhāya upapajjitvā parinibbāyissanti tāsaṃ ↩️ upapajjantīnaṃ tāsaṃ tattha itthindriyaṃ uppajjati, no ca tāsaṃ tattha somanassindriyaṃ uppajjissati. ↩️ Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyañca uppajjati somanassindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha somanassindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjatīti? ↩️
-Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjissati, no ca ↩️ tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha somanassindriyañca uppajjissati itthindriyañca uppajjati. ↩️
+Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha somanassindriyaṃ uppajjissati, ↩️ no ca tesaṃ tattha itthindriyaṃ uppajjati. Itthīnaṃ upapajjantīnaṃ tāsaṃ tattha somanassindriyañca uppajjissati itthindriyañca uppajjati. ↩️
 (Ka) yassa yattha itthindriyaṃ uppajjati tassa tattha upekkhindriyaṃ uppajjissatīti? ↩️
 Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo somanassena upapajjitvā parinibbāyissanti ↩️ tāsaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyaṃ uppajjati, no ca tāsaṃ tattha upekkhindriyaṃ uppajjissati. ↩️ Itarāsaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha itthindriyañca uppajjati upekkhindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha upekkhindriyaṃ uppajjissati tassa tattha itthindriyaṃ uppajjatīti? ↩️
@@ -16259,33 +16259,33 @@ Sabbesaṃ cittassa bhaṅgakkhaṇe ñāṇavippayuttacittassa uppādakkhaṇe 
 ##### (Gha) paccanīkapuggalo ^6-10-16-4-0
 
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa sotindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ sotindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati sotindriyañca na uppajjissati.
-(Kha) yassa vā ↩️ pana sotindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotindriyañca ↩️ na uppajjissati cakkhundriyañca na uppajjati.
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ sotindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati sotindriyañca na uppajjissati. ↩️
+(Kha) yassa vā pana sotindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti?
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ sotindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca arūpaṃ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ sotindriyañca ↩️ na uppajjissati cakkhundriyañca na uppajjati.
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa ghānindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ ghānindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati ghānindriyañca na uppajjissati.
-(Kha) yassa vā ↩️ pana ghānindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ ↩️ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ ghānindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati ghānindriyañca na uppajjissati. ↩️
+(Kha) yassa vā pana ghānindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti?
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ ↩️ upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa itthindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ itthindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati ↩️ itthindriyañca na uppajjissati.
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ itthindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati ↩️ itthindriyañca na uppajjissati.
 (Kha) yassa vā pana itthindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjissanti, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjissanti, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa purisindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ purisindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati purisindriyañca ↩️ na uppajjissati.
 (Kha) yassa vā pana purisindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa jīvitindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ jīvitindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ cakkhundriyañca na uppajjati jīvitindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ somanassindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ somanassindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ↩️ somanassindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ ↩️ somanassindriyaṃ na uppajjissati, no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa cakkhundriyaṃ na uppajjati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ cakkhundriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ↩️ ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ cakkhundriyaṃ na uppajjati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 Yassa cakkhundriyaṃ na uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ acakkhukānaṃ upapajjantānaṃ tesaṃ cakkhundriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ tesaṃ cakkhundriyañca na uppajjati manindriyañca na uppajjissati. ↩️
 Yassa vā pana manindriyaṃ na uppajjissati tassa cakkhundriyaṃ na uppajjatīti? ↩️
@@ -16294,23 +16294,23 @@ Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ tesaṃ manindriyaṃ n
 (Ka) yassa ghānindriyaṃ na uppajjati tassa itthindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ itthindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati ↩️ itthindriyañca na uppajjissati.
 (Kha) yassa vā pana itthindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ na uppajjati tassa purisindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ purisindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati ↩️ purisindriyañca na uppajjissati.
 (Kha) yassa vā pana purisindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ na uppajjati tassa jīvitindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ jīvitindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ ghānindriyañca na uppajjati ↩️ jīvitindriyañca na uppajjissati.
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ na uppajjissati, no ca tesaṃ ghānindriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati ↩️ ghānindriyañca na uppajjati.
 (Ka) yassa ghānindriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
 (Ka) yassa ghānindriyaṃ na uppajjati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ ghānindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ye ↩️ ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ ↩️ ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ ghānindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati ghānindriyañca na uppajjati. ↩️
 Yassa ghānindriyaṃ na uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ aghānakānaṃ upapajjantānaṃ tesaṃ ghānindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ ghānindriyañca na uppajjati ↩️ manindriyañca na uppajjissati.
 Yassa vā pana manindriyaṃ na uppajjissati tassa ghānindriyaṃ na uppajjatīti? ↩️
@@ -16319,19 +16319,19 @@ Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ manindriyaṃ na
 (Ka) yassa itthindriyaṃ na uppajjati tassa purisindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati, no ca tesaṃ purisindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti ↩️ yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjati ↩️ purisindriyañca na uppajjissati.
 (Kha) yassa vā pana purisindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca ↩️ itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ purisindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca rūpāvacaraṃ arūpāvacaraṃ upapajjitvā parinibbāyissanti yā ca itthiyo eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
 (Ka) yassa itthindriyaṃ na uppajjati tassa jīvitindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati, no ca tesaṃ jīvitindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ itthindriyañca na uppajjati ↩️ jīvitindriyañca na uppajjissati.
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ jīvitindriyaṃ na uppajjissati, no ca tāsaṃ itthindriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati ↩️ itthindriyañca na uppajjati.
 (Ka) yassa itthindriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ↩️ ca itthiyo upekkhāya upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ↩️ ca itthiyo upekkhāya upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
 (Ka) yassa itthindriyaṃ na uppajjati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ itthindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca ↩️ itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca ↩️ itthiyo somanassena upapajjitvā parinibbāyissanti tāsaṃ upapajjantīnaṃ tāsaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tāsaṃ itthindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati itthindriyañca na uppajjati. ↩️
 Yassa itthindriyaṃ na uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ na itthīnaṃ upapajjantānaṃ tesaṃ itthindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ itthindriyañca na uppajjati ↩️ manindriyañca na uppajjissati.
 Yassa vā pana manindriyaṃ na uppajjissati tassa itthindriyaṃ na uppajjatīti? ↩️
@@ -16342,14 +16342,14 @@ Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriya�
 (Kha) yassa vā pana jīvitindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ tesaṃ jīvitindriyaṃ na uppajjissati, no ca tesaṃ purisindriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ jīvitindriyañca na uppajjissati ↩️ purisindriyañca na uppajjati.
 (Ka) yassa purisindriyaṃ na uppajjati tassa somanassindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjati, no ca tesaṃ somanassindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana somanassindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjatīti?
 Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ↩️ ye ca purisā upekkhāya upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ na uppajjati.
-Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati purisindriyañca na uppajjati. ↩️
+Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca upekkhāya upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ somanassindriyañca na uppajjissati purisindriyañca na uppajjati. ↩️
 (Ka) yassa purisindriyaṃ na uppajjati tassa upekkhindriyaṃ na uppajjissatīti? ↩️
-Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
+Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjati, no ca tesaṃ upekkhindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ purisindriyañca na uppajjati upekkhindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjatīti?
-Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ye ↩️ ca purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ye ca ↩️ somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati purisindriyañca na uppajjati. ↩️
+Pacchimabhavikānaṃ purisānaṃ upapajjantānaṃ ↩️ ye ca purisā somanassena upapajjitvā parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ purisindriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ ye ca somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ upekkhindriyañca na uppajjissati purisindriyañca na uppajjati. ↩️
 Yassa purisindriyaṃ na uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
 Sabbesaṃ cavantānaṃ na purisānaṃ upapajjantānaṃ tesaṃ purisindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ purisindriyañca na uppajjati ↩️ manindriyañca na uppajjissati.
 Yassa vā pana manindriyaṃ na uppajjissati tassa purisindriyaṃ na uppajjatīti? ↩️
@@ -16373,7 +16373,7 @@ Sabbesaṃ cittassa bhaṅgakkhaṇe somanassavippayuttacittassa uppādakkhaṇe
 (Kha) yassa vā pana upekkhindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjatīti? ↩️
 Somanassasampayuttapacchimacittassa uppādakkhaṇe yassa cittassa anantarā somanassasampayuttapacchimacittaṃ uppajjissati tassa ↩️ cittassa uppādakkhaṇe tesaṃ upekkhindriyaṃ na uppajjissati, no ca tesaṃ somanassindriyaṃ na uppajjati. ↩️ Somanassasampayuttapacchimacittassa bhaṅgakkhaṇe upekkhāsampayuttapacchimacittasamaṅgīnaṃ yassa cittassa anantarā ↩️ somanassasampayuttapacchimacittaṃ uppajjissati tassa cittassa bhaṅgakkhaṇe tesaṃ upekkhindriyañca na uppajjissati ↩️ somanassindriyañca na uppajjati.
 Yassa somanassindriyaṃ na uppajjati tassa saddhindriyaṃ…pe… paññindriyaṃ…pe… ↩️ manindriyaṃ na uppajjissatīti?
-Sabbesaṃ cittassa bhaṅgakkhaṇe somanassavippayuttacittassa uppādakkhaṇe ↩️ nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ somanassindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Somanassasampayuttapacchimacittassa bhaṅgakkhaṇe upekkhāsampayuttapacchimacittasamaṅgīnaṃ tesaṃ somanassindriyañca na ↩️ uppajjati manindriyañca na uppajjissati.
+Sabbesaṃ cittassa bhaṅgakkhaṇe somanassavippayuttacittassa uppādakkhaṇe ↩️ nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ somanassindriyaṃ na uppajjati, no ca tesaṃ manindriyaṃ na uppajjissati. ↩️ Somanassasampayuttapacchimacittassa bhaṅgakkhaṇe upekkhāsampayuttapacchimacittasamaṅgīnaṃ tesaṃ somanassindriyañca ↩️ na uppajjati manindriyañca na uppajjissati.
 Yassa vā pana manindriyaṃ na uppajjissati tassa somanassindriyaṃ na uppajjatīti? ↩️
 Somanassasampayuttapacchimacittassa uppādakkhaṇe tesaṃ manindriyaṃ na uppajjissati, no ca tesaṃ somanassindriyaṃ na uppajjati. ↩️ Somanassasampayuttapacchimacittassa bhaṅgakkhaṇe upekkhāsampayuttapacchimacittasamaṅgīnaṃ ↩️ tesaṃ manindriyañca na uppajjissati somanassindriyañca na uppajjati. (Somanassindriyamūlakaṃ) ^6-10-390
 
@@ -16407,7 +16407,7 @@ Kāmāvacarā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ te
 (Kha) yassa vā pana yattha ghānindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacaraṃ upapajjantānaṃ tesaṃ tattha ghānindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ ↩️ asaññasattānaṃ arūpānaṃ tesaṃ tattha ghānindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha itthindriyaṃ na uppajjissatīti? ↩️
-Kāmāvacarā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha itthindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati ↩️ itthindriyañca na uppajjissati.
+Kāmāvacarā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha itthindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati ↩️ itthindriyañca na uppajjissati.
 (Kha) yassa vā pana yattha itthindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacaraṃ upapajjantānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ upapajjantānaṃ tesaṃ tattha itthindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacarā cavantānaṃ asaññasattānaṃ arūpānaṃ ye ca purisā eteneva bhāvena katici bhave dassetvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha itthindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha purisindriyaṃ na uppajjissatīti? ↩️
@@ -16423,7 +16423,7 @@ Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ t
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti tesaṃ ↩️ upapajjantānaṃ tesaṃ tattha somanassindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Pañcavokāre parinibbantānaṃ asaññasattānaṃ arūpānaṃ ye ca sacakkhukā upekkhāya upapajjitvā parinibbāyissanti ↩️ tesaṃ cavantānaṃ tesaṃ tattha somanassindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 (Ka) yassa yattha cakkhundriyaṃ na uppajjati tassa tattha upekkhindriyaṃ na uppajjissatīti? ↩️
-Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ asaññasattānaṃ ye ca ↩️ sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati upekkhindriyañca na ↩️ uppajjissati.
+Pañcavokārā cavantānaṃ acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tesaṃ tattha cakkhundriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ asaññasattānaṃ ↩️ ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha cakkhundriyañca na uppajjati upekkhindriyañca ↩️ na uppajjissati.
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha cakkhundriyaṃ na uppajjatīti? ↩️
 Pacchimabhavikānaṃ pañcavokāraṃ upapajjantānaṃ ye ca sacakkhukā somanassena upapajjitvā parinibbāyissanti tesaṃ ↩️ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ na uppajjati. ↩️ Pañcavokāre parinibbantānaṃ arūpe pacchimabhavikānaṃ asaññasattānaṃ ye ca sacakkhukā somanassena upapajjitvā ↩️ parinibbāyissanti tesaṃ cavantānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati cakkhundriyañca na uppajjati. ↩️
 Yassa yattha cakkhundriyaṃ na uppajjati tassa tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
@@ -16463,7 +16463,7 @@ Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ yā ca itthiyo eteneva bhāv
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha jīvitindriyaṃ na uppajjissatīti? ↩️
 Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare ↩️ pacchimabhavikānaṃ tesaṃ tattha itthindriyañca na uppajjati jīvitindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana yattha jīvitindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatīti? ↩️
-Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha jīvitindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ tattha jīvitindriyañca na uppajjissati itthindriyañca na ↩️ uppajjati.
+Pacchimabhavikānaṃ itthīnaṃ upapajjantīnaṃ tāsaṃ tattha jīvitindriyaṃ na uppajjissati, no ca tāsaṃ tattha itthindriyaṃ na uppajjati. ↩️ Kāmāvacare parinibbantānaṃ rūpāvacare arūpāvacare pacchimabhavikānaṃ tesaṃ tattha jīvitindriyañca na uppajjissati itthindriyañca ↩️ na uppajjati.
 (Ka) yassa yattha itthindriyaṃ na uppajjati tassa tattha somanassindriyaṃ na uppajjissatīti? ↩️
 Kāmāvacarā cavantānaṃ na itthīnaṃ kāmāvacaraṃ upapajjantānaṃ rūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha somanassindriyaṃ na uppajjissati. Kāmāvacare parinibbantānaṃ rūpāvacare ↩️ pacchimabhavikānaṃ asaññasattānaṃ arūpānaṃ yā ca itthiyo upekkhāya upapajjitvā parinibbāyissanti ↩️ tāsaṃ cavantīnaṃ tesaṃ tattha itthindriyañca na uppajjati somanassindriyañca na uppajjissati. ↩️
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjatīti? ↩️
@@ -16503,7 +16503,7 @@ Catuvokārā pañcavokārā cavantānaṃ pavatte ↩️ cittassa bhaṅgakkha�
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha jīvitindriyaṃ na uppajjatīti? ↩️
 Pacchimacittassa uppādakkhaṇe yassa cittassa anantarā somanassasampayuttapacchimacittaṃ uppajjissati tassa cittassa uppādakkhaṇe ↩️ asaññasattaṃ upapajjantānaṃ tesaṃ tattha upekkhindriyaṃ na uppajjissati, no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. ↩️ Pacchimacittassa bhaṅgakkhaṇe yassa cittassa anantarā somanassasampayuttapacchimacittaṃ uppajjissati tassa cittassa ↩️ bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati jīvitindriyañca na uppajjati. ↩️
 Yassa yattha jīvitindriyaṃ na uppajjati tassa tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
-Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha jīvitindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha manindriyaṃ na uppajjissati. Pacchimacittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha jīvitindriyañca na ↩️ uppajjati manindriyañca na uppajjissati.
+Catuvokārā pañcavokārā cavantānaṃ pavatte cittassa bhaṅgakkhaṇe tesaṃ tattha jīvitindriyaṃ na uppajjati, ↩️ no ca tesaṃ tattha manindriyaṃ na uppajjissati. Pacchimacittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ tesaṃ tattha jīvitindriyañca ↩️ na uppajjati manindriyañca na uppajjissati.
 Yassa vā pana yattha manindriyaṃ na uppajjissati tassa tattha jīvitindriyaṃ na uppajjatīti? ↩️
 Pacchimacittassa uppādakkhaṇe asaññasattaṃ upapajjantānaṃ tesaṃ tattha manindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha jīvitindriyaṃ na uppajjati. Pacchimacittassa bhaṅgakkhaṇe asaññasattā cavantānaṃ ↩️ tesaṃ tattha manindriyañca na uppajjissati jīvitindriyañca na uppajjati. (Jīvitindriyamūlakaṃ) ^6-10-399
 
@@ -16672,7 +16672,7 @@ Yassa vā pana yattha manindriyaṃ uppajjissati tassa tattha cakkhundriyaṃ up
 Arūpānaṃ tesaṃ tattha manindriyaṃ uppajjissati, no ca tesaṃ tattha cakkhundriyaṃ uppajjittha. ↩️ Pañcavokārānaṃ tesaṃ tattha manindriyañca uppajjissati cakkhundriyañca uppajjittha. (Cakkhundriyamūlakaṃ) ^6-10-414
 
 (Ka) yassa yattha ghānindriyaṃ uppajjittha tassa tattha itthindriyaṃ uppajjissatīti?
-Kāmāvacare pacchimabhavikānaṃ ye ca ↩️ purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ tattha ghānindriyaṃ uppajjittha, no ca ↩️ tesaṃ tattha itthindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha ghānindriyañca uppajjittha itthindriyañca uppajjissati. ↩️
+Kāmāvacare pacchimabhavikānaṃ ↩️ ye ca purisā eteneva bhāvena katici bhave dassetvā parinibbāyissanti tesaṃ tattha ghānindriyaṃ uppajjittha, ↩️ no ca tesaṃ tattha itthindriyaṃ uppajjissati. Itaresaṃ kāmāvacarānaṃ tesaṃ tattha ghānindriyañca uppajjittha itthindriyañca uppajjissati. ↩️
 (Kha) yassa vā pana yattha itthindriyaṃ uppajjissati tassa tattha ghānindriyaṃ uppajjitthāti? ↩️ Āmantā.
 (Ka) yassa yattha ghānindriyaṃ uppajjittha tassa tattha purisindriyaṃ uppajjissatīti? ↩️
 Kāmāvacare pacchimabhavikānaṃ yā ca itthiyo eteneva bhāvena katici bhave dassetvā parinibbāyissanti ↩️ tesaṃ tattha ghānindriyaṃ uppajjittha, no ca tesaṃ tattha purisindriyaṃ uppajjissati. ↩️ Itaresaṃ kāmāvacarānaṃ tesaṃ tattha ghānindriyañca uppajjittha purisindriyañca uppajjissati. ↩️
@@ -16833,7 +16833,7 @@ Rūpāvacarānaṃ tesaṃ tattha ghānindriyaṃ na uppajjittha, no ca tesaṃ 
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha ghānindriyaṃ na uppajjitthāti? ↩️
 Kāmāvacare pacchimabhavikānaṃ ye ca saghānakā upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha ghānindriyaṃ na uppajjittha. Rūpāvacare pacchimabhavikānaṃ asaññasattānaṃ ↩️ arūpānaṃ tesaṃ tattha somanassindriyañca na uppajjissati ghānindriyañca na uppajjittha. ↩️
 (Ka) yassa yattha ghānindriyaṃ na uppajjittha tassa tattha upekkhindriyaṃ na uppajjissatīti? ↩️
-Rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānindriyaṃ na uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. ↩️ Rūpāvacare arūpāvacare pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha ghānindriyañca na uppajjittha upekkhindriyañca na ↩️ uppajjissati.
+Rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha ghānindriyaṃ na uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. ↩️ Rūpāvacare arūpāvacare pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha ghānindriyañca na uppajjittha upekkhindriyañca ↩️ na uppajjissati.
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha ghānindriyaṃ na uppajjitthāti? ↩️
 Kāmāvacare pacchimabhavikānaṃ ye ca saghānakā somanassena upapajjitvā parinibbāyissanti tesaṃ tattha upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha ghānindriyaṃ na uppajjittha. Rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati ghānindriyañca na uppajjittha. ↩️
 Yassa yattha ghānindriyaṃ na uppajjittha tassa tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
@@ -16853,7 +16853,7 @@ Rūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjittha, no ca tesaṃ t
 (Kha) yassa vā pana yattha somanassindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjitthāti? ↩️
 Kāmāvacare pacchimabhavikānaṃ yā ca itthiyo upekkhāya upapajjitvā parinibbāyissanti tesaṃ tattha somanassindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha itthindriyaṃ na uppajjittha. Rūpāvacare pacchimabhavikānaṃ asaññasattānaṃ ↩️ arūpānaṃ tesaṃ tattha somanassindriyañca na uppajjissati itthindriyañca na uppajjittha. ↩️
 (Ka) yassa yattha itthindriyaṃ na uppajjittha tassa tattha upekkhindriyaṃ na uppajjissatīti? ↩️
-Rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. ↩️ Rūpāvacare arūpāvacare pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha itthindriyañca na uppajjittha upekkhindriyañca na ↩️ uppajjissati.
+Rūpāvacarānaṃ arūpāvacarānaṃ tesaṃ tattha itthindriyaṃ na uppajjittha, no ca tesaṃ tattha upekkhindriyaṃ na uppajjissati. ↩️ Rūpāvacare arūpāvacare pacchimabhavikānaṃ asaññasattānaṃ tesaṃ tattha itthindriyañca na uppajjittha upekkhindriyañca ↩️ na uppajjissati.
 (Kha) yassa vā pana yattha upekkhindriyaṃ na uppajjissati tassa tattha itthindriyaṃ na uppajjitthāti? ↩️
 Kāmāvacare pacchimabhavikānaṃ yā ca itthiyo somanassena upapajjitvā parinibbāyissanti tesaṃ tattha upekkhindriyaṃ na uppajjissati, ↩️ no ca tesaṃ tattha itthindriyaṃ na uppajjittha. Rūpāvacare arūpāvacare pacchimabhavikānaṃ ↩️ asaññasattānaṃ tesaṃ tattha upekkhindriyañca na uppajjissati itthindriyañca na uppajjittha. ↩️
 Yassa yattha itthindriyaṃ na uppajjittha tassa tattha saddhindriyaṃ…pe… paññindriyaṃ…pe… manindriyaṃ na uppajjissatīti? ↩️
@@ -16914,12 +16914,12 @@ Pavattivāro niṭṭhito. ^6-10-434
 
 ##### (Ka) anulomaṃ ^6-10-19-1-0
 
-(Ka) yo cakkhundriyaṃ parijānāti so sotindriyaṃ parijānātīti? Āmantā.
-(Kha) yo vā ↩️ pana sotindriyaṃ parijānāti so cakkhundriyaṃ parijānātīti? Āmantā.
+(Ka) yo cakkhundriyaṃ parijānāti so sotindriyaṃ parijānātīti? Āmantā. ↩️
+(Kha) yo vā pana sotindriyaṃ parijānāti so cakkhundriyaṃ parijānātīti? Āmantā.
 (Ka) yo cakkhundriyaṃ parijānāti so domanassindriyaṃ pajahatīti? ↩️ No.
 (Kha) yo vā pana domanassindriyaṃ pajahati so cakkhundriyaṃ parijānātīti? No. ↩️
-(Ka) yo cakkhundriyaṃ parijānāti so anaññātaññassāmītindriyaṃ bhāvetīti? No.
-(Kha) yo vā ↩️ pana anaññātaññassāmītindriyaṃ bhāveti so cakkhundriyaṃ parijānātīti? No.
+(Ka) yo cakkhundriyaṃ parijānāti so anaññātaññassāmītindriyaṃ bhāvetīti? No. ↩️
+(Kha) yo vā pana anaññātaññassāmītindriyaṃ bhāveti so cakkhundriyaṃ parijānātīti? No.
 (Ka) yo cakkhundriyaṃ parijānāti so aññindriyaṃ bhāvetīti? ↩️ Āmantā.
 (Kha) yo vā pana aññindriyaṃ bhāveti so cakkhundriyaṃ parijānātīti?
 Dve puggalā aññindriyaṃ bhāventi, ↩️ no ca cakkhundriyaṃ parijānanti. Aggamaggasamaṅgī aññindriyañca bhāveti cakkhundriyañca parijānāti. ↩️
@@ -17016,8 +17016,8 @@ Tayo puggalā domanassindriyaṃ pajahittha, ↩️ no ca aññātāvindriyaṃ 
 Cha puggalā anaññātaññassāmītindriyaṃ bhāvittha, ↩️ no ca aññindriyaṃ bhāvittha. Arahā anaññātaññassāmītindriyañca bhāvittha aññindriyañca bhāvittha. ↩️
 (Kha) yo vā pana aññindriyaṃ bhāvittha so anaññātaññassāmītindriyaṃ bhāvitthāti? Āmantā. ↩️
 (Ka) yo anaññātaññassāmītindriyaṃ bhāvittha so aññātāvindriyaṃ sacchikaritthāti? ↩️
-Satta puggalā anaññātaññassāmītindriyaṃ bhāvittha, no ca aññātāvindriyaṃ sacchikarittha. ↩️ Arahā anaññātaññassāmītindriyañca bhāvittha aññātāvindriyañca sacchikarittha.
-(Kha) yo vā ↩️ pana aññātāvindriyaṃ sacchikarittha so anaññātaññassāmītindriyaṃ bhāvitthāti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-445
+Satta puggalā anaññātaññassāmītindriyaṃ bhāvittha, no ca aññātāvindriyaṃ sacchikarittha. ↩️ Arahā anaññātaññassāmītindriyañca bhāvittha aññātāvindriyañca sacchikarittha. ↩️
+(Kha) yo vā pana aññātāvindriyaṃ sacchikarittha so anaññātaññassāmītindriyaṃ bhāvitthāti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-445
 
 (Ka) yo aññindriyaṃ bhāvittha so aññātāvindriyaṃ sacchikaritthāti?
 Yo aggaphalaṃ sacchikaroti so aññindriyaṃ bhāvittha, ↩️ no ca aññātāvindriyaṃ sacchikarittha. Yo aggaphalaṃ sacchākāsi so aññindriyañca bhāvittha aññātāvindriyañca sacchikarittha. ↩️
@@ -17079,7 +17079,7 @@ Cattāro puggalā domanassindriyaṃ pajahissanti, no ca anaññātaññassāmī
 (Kha) yo vā pana anaññātaññassāmītindriyaṃ bhāvessati so domanassindriyaṃ pajahissatīti? ↩️ Āmantā.
 (Ka) yo domanassindriyaṃ pajahissati so aññindriyaṃ bhāvessatīti? Āmantā. ↩️
 (Kha) yo vā pana aññindriyaṃ bhāvessati so domanassindriyaṃ pajahissatīti?
-Dve puggalā aññindriyaṃ bhāvessanti no ca ↩️ domanassindriyaṃ pajahissanti, pañca puggalā aññindriyañca bhavissanti domanassindriyañca pajahissanti. ↩️
+Dve puggalā aññindriyaṃ bhāvessanti ↩️ no ca domanassindriyaṃ pajahissanti, pañca puggalā aññindriyañca bhavissanti domanassindriyañca pajahissanti. ↩️
 (Ka) yo domanassindriyaṃ pajahissati so aññātāvindriyaṃ sacchikarissatīti? Āmantā. ↩️
 (Kha) yo vā pana aññātāvindriyaṃ sacchikarissati so domanassindriyaṃ pajahissatīti? ↩️
 Tayo puggalā aññātāvindriyaṃ sacchikarissanti, no ca domanassindriyaṃ pajahissanti. ↩️ Pañca puggalā aññātāvindriyañca sacchikarissanti domanassindriyañca pajahissanti. (Domanassindriyamūlakaṃ) ^6-10-452
@@ -17123,8 +17123,8 @@ Tayo puggalā domanassindriyaṃ nappajahissanti, ↩️ no ca aññātāvindriy
 Cha puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, ↩️ no ca aññindriyaṃ na bhāvessanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāvessanti aññindriyañca na bhāvessanti. ↩️
 (Kha) yo vā pana aññindriyaṃ na bhāvessati so anaññātaññassāmītindriyaṃ na bhāvessatīti? Āmantā. ↩️
 (Ka) yo anaññātaññassāmītindriyaṃ na bhāvessati so aññātāvindriyaṃ na sacchikarissatīti? ↩️
-Satta puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Dve puggalā anaññātaññassāmītindriyañca na bhāvessanti aññātāvindriyañca na sacchikarissanti.
-(Kha) yo vā ↩️ pana aññātāvindriyaṃ na sacchikarissati so anaññātaññassāmītindriyaṃ na bhāvessatīti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-457
+Satta puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Dve puggalā anaññātaññassāmītindriyañca na bhāvessanti aññātāvindriyañca na sacchikarissanti. ↩️
+(Kha) yo vā pana aññātāvindriyaṃ na sacchikarissati so anaññātaññassāmītindriyaṃ na bhāvessatīti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-457
 
 (Ka) yo aññindriyaṃ na bhāvessati so aññātāvindriyaṃ na sacchikarissatīti?
 Aggamaggasamaṅgī aññindriyaṃ na bhāvessati, ↩️ no ca aññātāvindriyaṃ na sacchikarissati. Dve puggalā aññindriyañca na bhāvessanti aññātāvindriyañca na sacchikarissanti. ↩️
@@ -17216,7 +17216,7 @@ Tayo maggasamaṅgino aññātāvindriyaṃ na sacchikarittha, ↩️ no ca añ�
 (Kha) yo vā pana aññindriyaṃ bhāvessati so cakkhundriyaṃ parijānātīti? ↩️ No.
 (Ka) yo cakkhundriyaṃ parijānāti so aññātāvindriyaṃ sacchikarissatīti? Āmantā. ↩️
 (Kha) yo vā pana aññātāvindriyaṃ sacchikarissati so cakkhundriyaṃ parijānātīti?
-Satta puggalā aññātāvindriyaṃ sacchikarissanti, no ca ↩️ cakkhundriyaṃ parijānanti. Aggamaggasamaṅgī aññātāvindriyañca sacchikarissati cakkhundriyañca parijānāti. (Cakkhundriyamūlakaṃ) ^6-10-467
+Satta puggalā aññātāvindriyaṃ sacchikarissanti, ↩️ no ca cakkhundriyaṃ parijānanti. Aggamaggasamaṅgī aññātāvindriyañca sacchikarissati cakkhundriyañca parijānāti. (Cakkhundriyamūlakaṃ) ^6-10-467
 
 (Ka) yo domanassindriyaṃ pajahati so anaññātaññassāmītindriyaṃ bhāvessatīti? No. ↩️
 (Kha) yo vā pana anaññātaññassāmītindriyaṃ bhāvessati so domanassindriyaṃ pajahatīti? No.
@@ -17271,8 +17271,8 @@ Satta puggalā domanassindriyaṃ nappajahanti, ↩️ no ca aññātāvindriya�
 Cha puggalā anaññātaññassāmītindriyaṃ na bhāventi, ↩️ no ca aññindriyaṃ na bhāvessanti. Tayo puggalā anaññātaññassāmītindriyañca na bhāventi aññindriyañca na bhāvessanti. ↩️
 (Kha) yo vā pana aññindriyaṃ na bhāvessati so anaññātaññassāmītindriyaṃ na bhāvetīti? Āmantā. ↩️
 (Ka) yo anaññātaññassāmītindriyaṃ na bhāveti so aññātāvindriyaṃ na sacchikarissatīti? ↩️
-Satta puggalā anaññātaññassāmītindriyaṃ na bhāventi, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Dve puggalā anaññātaññassāmītindriyañca na bhāventi aññātāvindriyañca na sacchikarissanti.
-(Kha) yo vā ↩️ pana aññātāvindriyaṃ na sacchikarissati so anaññātaññassāmītindriyaṃ na bhāvetīti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-473
+Satta puggalā anaññātaññassāmītindriyaṃ na bhāventi, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Dve puggalā anaññātaññassāmītindriyañca na bhāventi aññātāvindriyañca na sacchikarissanti. ↩️
+(Kha) yo vā pana aññātāvindriyaṃ na sacchikarissati so anaññātaññassāmītindriyaṃ na bhāvetīti? Āmantā. (Anaññātaññassāmītindriyamūlakaṃ) ^6-10-473
 
 (Ka) yo aññindriyaṃ na bhāveti so aññātāvindriyaṃ na sacchikarissatīti?
 Pañca puggalā aññindriyaṃ na bhāventi, ↩️ no ca aññātāvindriyaṃ na sacchikarissanti. Dve puggalā aññindriyañca na bhāventi aññātāvindriyañca na sacchikarissanti. ↩️
@@ -17305,7 +17305,7 @@ Cha puggalā aññātāvindriyaṃ sacchikarissanti, no ca domanassindriyaṃ pa
 (Ka) yo anaññātaññassāmītindriyaṃ bhāvittha so aññindriyaṃ bhāvessatīti?
 Dve puggalā anaññātaññassāmītindriyaṃ bhāvittha, ↩️ no ca aññindriyaṃ bhāvessanti. Pañca puggalā anaññātaññassāmītindriyañca bhāvittha aññindriyañca bhāvessanti. ↩️
 (Kha) yo vā pana aññindriyaṃ bhāvessati. So anaññātaññassāmītindriyaṃ bhāvitthāti?
-Dve puggalā aññindriyaṃ bhāvessanti no ca ↩️ anaññātaññassāmītindriyaṃ bhāvittha. Tayo puggalā aññindriyañca bhāvessanti anaññātaññassāmītindriyañca bhāvittha. ↩️
+Dve puggalā aññindriyaṃ bhāvessanti ↩️ no ca anaññātaññassāmītindriyaṃ bhāvittha. Tayo puggalā aññindriyañca bhāvessanti anaññātaññassāmītindriyañca bhāvittha. ↩️
 (Ka) yo anaññātaññassāmītindriyaṃ bhāvittha so aññātāvindriyaṃ sacchikarissatīti?
 Arahā anaññātaññassāmītindriyaṃ bhāvittha, ↩️ no ca aññātāvindriyaṃ sacchikarissati. Cha puggalā anaññātaññassāmītindriyañca bhāvittha aññātāvindriyañca sacchikarissanti. ↩️
 (Kha) yo vā pana aññātāvindriyaṃ sacchikarissati so anaññātaññassāmītindriyaṃ bhāvitthāti? ↩️
@@ -17331,14 +17331,14 @@ Arahā aññindriyaṃ na bhāvessati, ↩️ no ca cakkhundriyaṃ na parijāni
 (Ka) yo cakkhundriyaṃ na parijānittha so aññātāvindriyaṃ na sacchikarissatīti? ↩️
 Aṭṭha puggalā cakkhundriyaṃ na parijānittha, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Ye puthujjanā maggaṃ na paṭilabhissanti te cakkhundriyañca na parijānittha aññātāvindriyañca na sacchikarissanti. ↩️
 (Kha) yo vā pana aññātāvindriyaṃ na sacchikarissati so cakkhundriyaṃ na parijānitthāti? ↩️
-Arahā aññātāvindriyaṃ na sacchikarissati, no ca cakkhundriyaṃ na parijānittha. Ye puthujjanā maggaṃ na ↩️ paṭilabhissanti te aññātāvindriyañca na sacchikarissanti cakkhundriyañca na parijānittha. (Cakkhundriyamūlakaṃ) ^6-10-479
+Arahā aññātāvindriyaṃ na sacchikarissati, no ca cakkhundriyaṃ na parijānittha. Ye puthujjanā maggaṃ ↩️ na paṭilabhissanti te aññātāvindriyañca na sacchikarissanti cakkhundriyañca na parijānittha. (Cakkhundriyamūlakaṃ) ^6-10-479
 
 (Ka) yo domanassindriyaṃ nappajahittha so anaññātaññassāmītindriyaṃ na bhāvessatīti? ↩️
 Ye puthujjanā maggaṃ paṭilabhissanti te domanassindriyaṃ nappajahittha, no ca anaññātaññassāmītindriyaṃ na bhāvessanti. ↩️ Cha puggalā domanassindriyañca nappajahittha anaññātaññassāmītindriyañca na bhāvessanti. ↩️
 (Kha) yo vā pana anaññātaññassāmītindriyaṃ na bhāvessati so domanassindriyaṃ nappajahitthāti? ↩️
 Tayo puggalā anaññātaññassāmītindriyaṃ na bhāvessanti, no ca domanassindriyaṃ nappajahittha. ↩️ Cha puggalā anaññātaññassāmītindriyañca na bhāvessanti domanassindriyañca nappajahittha. ↩️
 (Ka) yo domanassindriyaṃ nappajahittha so aññindriyaṃ na bhāvessatīti?
-Cha puggalā domanassindriyaṃ nappajahittha, no ca ↩️ aññindriyaṃ na bhāvessanti. Ye puthujjanā maggaṃ na paṭilabhissanti te domanassindriyañca nappajahittha aññindriyañca na bhāvessanti. ↩️
+Cha puggalā domanassindriyaṃ nappajahittha, ↩️ no ca aññindriyaṃ na bhāvessanti. Ye puthujjanā maggaṃ na paṭilabhissanti te domanassindriyañca nappajahittha aññindriyañca na bhāvessanti. ↩️
 (Kha) yo vā pana aññindriyaṃ na bhāvessati so domanassindriyaṃ nappajahitthāti? ↩️
 Dve puggalā aññindriyaṃ na bhāvessanti, no ca domanassindriyaṃ nappajahittha. ↩️ Ye puthujjanā maggaṃ na paṭilabhissanti te aññindriyañca na bhāvessanti domanassindriyañca nappajahittha. ↩️
 (Ka) yo domanassindriyaṃ nappajjahittha so aññātāvindriyaṃ na sacchikarissatīti? ↩️
@@ -17358,7 +17358,7 @@ Arahā aññātāvindriyaṃ na sacchikarissati, no ca anaññātaññassāmīti
 (Ka) yo aññindriyaṃ na bhāvittha so aññātāvindriyaṃ na sacchikarissatīti? ↩️
 Aṭṭha puggalā aññindriyaṃ na bhāvittha, no ca aññātāvindriyaṃ na sacchikarissanti. ↩️ Ye puthujjanā maggaṃ na paṭilabhissanti te aññindriyañca na bhāvittha aññātāvindriyañca na sacchikarissanti. ↩️
 (Kha) yo vā pana aññātāvindriyaṃ na sacchikarissati so aññindriyaṃ na bhāvitthāti?
-Arahā aññātāvindriyaṃ na sacchikarissati, no ca ↩️ aññindriyaṃ na bhāvittha. Ye puthujjanā maggaṃ na paṭilabhissanti te aññātāvindriyañca na sacchikarissanti aññindriyañca na bhāvittha. ↩️ (Aññindriyamūlakaṃ).
+Arahā aññātāvindriyaṃ na sacchikarissati, ↩️ no ca aññindriyaṃ na bhāvittha. Ye puthujjanā maggaṃ na paṭilabhissanti te aññātāvindriyañca na sacchikarissanti aññindriyañca na bhāvittha. ↩️ (Aññindriyamūlakaṃ).
 Pariññāvāro.
 Indriyayamakaṃ niṭṭhitaṃ.
 Yamakapakaraṇaṃ niṭṭhitaṃ. ^6-10-482
