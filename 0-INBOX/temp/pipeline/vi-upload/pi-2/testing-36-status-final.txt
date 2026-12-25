@@ -1,3 +1,0 @@
-
-2 notes on testing:
-  ok                        2
