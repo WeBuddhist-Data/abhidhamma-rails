@@ -54,15 +54,15 @@ Use the language's approved names. If the language has none yet, propose them an
 
 | In the source | English | Vietnamese | Russian | Hindi | Marathi | Burmese |
 |---|---|---|---|---|---|---|
-| sī. | Sri Lankan edition | bản Tích Lan | шри-ланкийское издание | *to decide* | *to decide* | သီရိလင်္ကာမူ |
-| syā. | Thai edition | bản Thái Lan | тайское издание | *to decide* | *to decide* | ထိုင်းမူ |
-| ka. / kaṃ. | Cambodian edition | bản Campuchia | камбоджийское издание | *to decide* | *to decide* | ကမ္ဘောဒီးယားမူ |
-| pī. | Pali Text Society edition | bản PTS | издание PTS | *to decide* | *to decide* | ပါဠိစာပေအသင်းမူ |
-| bahūsu | many editions | nhiều bản | многие издания | *to decide* | *to decide* | မူအများ |
-| sabbattha | all editions | tất cả các bản | все издания | *to decide* | *to decide* | မူအားလုံး |
-| ? | editor's suggestion | đề nghị của người biên tập | предложение редактора | *to decide* | *to decide* | တည်းဖြတ်သူ၏ အကြံပြုချက် |
+| sī. | Sri Lankan edition | bản Tích Lan | шри-ланкийское издание | श्रीलंकाई संस्करण | श्रीलंकन आवृत्ती | သီရိလင်္ကာမူ |
+| syā. | Thai edition | bản Thái Lan | тайское издание | थाई संस्करण | थाई आवृत्ती | ထိုင်းမူ |
+| ka. / kaṃ. | Cambodian edition | bản Campuchia | камбоджийское издание | कंबोडियाई संस्करण | कंबोडियन आवृत्ती | ကမ္ဘောဒီးယားမူ |
+| pī. | Pali Text Society edition | bản PTS | издание PTS | पालि टेक्स्ट सोसाइटी संस्करण | पालि टेक्स्ट सोसायटी आवृत्ती | ပါဠိစာပေအသင်းမူ |
+| bahūsu | many editions | nhiều bản | многие издания | अनेक संस्करण | अनेक आवृत्त्या | မူအများ |
+| sabbattha | all editions | tất cả các bản | все издания | सभी संस्करण | सर्व आवृत्त्या | မူအားလုံး |
+| ? | editor's suggestion | đề nghị của người biên tập | предложение редактора | संपादक का सुझाव | संपादकाची सूचना | တည်းဖြတ်သူ၏ အကြံပြုချက် |
 
-Approved: English, Vietnamese (2026-12-04), Russian (2026-12-05), Burmese (2026-12-07). When the user approves another language's names, write them into this table and into section 2 of the record.
+Approved: English, Vietnamese (2026-12-04), Russian (2026-12-05), Burmese (2026-12-07), Hindi and Marathi (2026-12-08; sī., syā., ka. as used in the pi-1 and pi-2 track copies since 2026-12-02). When the user approves another language's names, write them into this table and into section 2 of the record.
 
 ### Not part of this step: list them, don't change them
 

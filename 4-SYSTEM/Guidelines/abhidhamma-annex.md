@@ -162,6 +162,22 @@ The default for every Pāli source is `-pi`. Other tags appear only in `1-SOURCE
 
 ---
 
+## 7. Subtitle markers — this vault's settings and findings
+
+The `subtitle-markers` skill is shared through `rails-template`; what belongs to this vault is here.
+
+- **Files:** root `1-SOURCES/Text/pi-<N>.md` (N = 1–7); AI tracks `3-TRANSFORMATIONS/Translations/<track>/pi-<N>-<language>-plain.md`; source translations `1-SOURCES/Translations/<Language>/<lang>-<N>-<translator>.md`; scratch `0-INBOX/temp/pipeline/pi-<N>-subtitle-markers/`.
+- **Window: 90–120** (decided 2026-12-10). The player check is still to be done: `0-INBOX/temp/pipeline/subtitle-markers-review/check-list.md` lists English pieces of 120–210 columns to try on screen.
+- **Width ratio** (9 units in 10, `measure_width.py`): Russian 1.67–1.77 and English 1.66 against the Pāḷi on pi-1/pi-2, everything else lower. With a screen of 180 columns, 90–120 lets about 12% of English and 18% of Russian pi-2 pieces run wider than the screen.
+- **Language profiles** `bn`, `km`, `th`, `vi` were tuned here. The Vietnamese profile reads its compound counts from the Tịnh Sự translation (`vi-*-tinh_su.md`), only to place cuts in that file.
+- **Known source defects** (report, don't fix here):
+  - Thai and Vietnamese pi-4 have stretches attached to the wrong Pāḷi; e.g. Vietnamese `^4-141` (covering `^4-140`–`^4-141`) is about the person of good qualities while the Pāḷi is about the person of bad qualities.
+  - Bengali pi-7 `7-14-25` and `7-22-22` are cut off at the block ID.
+- **Known marker errors, not yet fixed** (found 2026-12-10): the Thai cut falls after a question line («…เป็นไฉน») where the Pāḷi keeps the question with its answer: th-1 1 unit, th-2 369 cuts in 179 units, th-4 4. The subtitle copies in the library show them.
+- **Merged units** (one translation unit covering several Pāḷi segments): only in the source translations, 2,850 in all, most in pi-7 (Khmer 771, Vietnamese 772, Thai 604).
+
+---
+
 ## 8. Translation pipeline — this vault's settings
 
 The `translation-pipeline` and `keyword-extractor` skills work for any root language; what belongs to this vault is here.
