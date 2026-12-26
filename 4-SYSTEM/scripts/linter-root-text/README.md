@@ -30,6 +30,7 @@ The `text_input` block in the output is what gets submitted to the API to create
 | `lint_text_input.py` | Entry point — reads source file, runs validation, writes output |
 | `build.py` | Builds the `text_input` payload from validated data |
 | `validate.py` | Field-level validation rules |
+| `transliteration.py` | Rules for `file_type: transliteration` (script, transliteration_of, block IDs against the root) |
 | `lookup.py` | Person lookups via API / BDRC — no longer used by anything |
 | `constants.py` | API endpoints, allowed values, field lists |
 | `languages.py` | Auto-generated language code/name mappings |
@@ -49,6 +50,28 @@ Run from the project root (`abhidhamma-rails/`):
 
 ```bash
 python3 4-SYSTEM\scripts\linter-root-text\lint_text_input.py "1-SOURCES\Text\pi-1.md"
+```
+
+## Transliterations
+
+`file_type: transliteration` is the root text written in another script (phonetics, romanisation, Sanskrit in Tibetan script …). It is an edition of the root text, matched to it segment by segment through the block IDs, so it has no text-level fields of its own (title, category, license and tags are the root text's). Checked in `transliteration.py`:
+
+| Field | Rule |
+|---|---|
+| `script` | Required, in place of `language`. An ISO 15924 code: `Latn`, `Cyrl`, `Hant`, `Hans`, `Tibt`, `Deva` … A label such as "English phonetics" is an ERROR; a well-formed code not in the built-in list is a WARN |
+| `transliteration_of` | Required. The vault path of the root text, e.g. `"1-SOURCES/Text/<folder>/<file>.md"`. It must exist and have `file_type` `root-text` or `edition` |
+| `phonetics_for` | Optional (e.g. `french`): who the phonetics are written for, a reference for the frontend. It is not the text's language: not checked, not converted, sent as written |
+| `language` | Not used: a WARN asks to remove it |
+| `source` | Required URL, as for an edition |
+
+The body gets the edition checks (block IDs, `<small>`, annotation spans, footnotes, characters), and every block ID must exist in the root text, in the root's order. No table-of-contents check: the transliteration uses the root's. The frontmatter is never patched. The output has a `transliteration` block (`script`, `transliteration_of`, `phonetics_for`, and the root's `text_id` / `edition_id` when its frontmatter has them) instead of `text_input`.
+
+```yaml
+file_type: transliteration
+script: Latn
+phonetics_for: english
+transliteration_of: "1-SOURCES/Text/<folder>/<root-text>-bo.md"
+source: https://example.org
 ```
 
 ## Source file format

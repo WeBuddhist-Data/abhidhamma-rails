@@ -11,6 +11,8 @@ Runs these functions from the source `.md` and its lint JSON:
 3. **build_toc** — builds a nested table of contents from the source headings, writes `toc.json`
 4. **build_alignment** — for `translation` and `commentary` files only, extracts segment-to-segment alignment from Obsidian transclusion links (`![[...#^ref]]`), writes `alignment.json`
 
+For `file_type: transliteration` (see the linter README): no `text.json` and no `toc.json` (the text and its table of contents are the root's). It writes `transliteration.json` (`script`, `phonetics_for`, `transliteration_of`, and the root's `text_id` / `edition_id` when known) and the edition as usual, with `"type": "transliteration"`, `"script"` and `"phonetics_for"` in the edition `metadata` (the library stores `phonetics_for` as given; `library-upload` leaves out any field an environment does not accept, and says so). `phonetics_for` goes as written, for the frontend: it is not the text's language. Segments keep the block IDs, which are the root text's, so each one matches the root segment with the same `reference`. The transclusions above each block are only there for the editor (to show the Tibetan beside the transliteration): they are dropped from the content and never uploaded, and no `alignment.json` is written.
+
 ## Output
 
 ```
@@ -49,6 +51,7 @@ python3 4-SYSTEM\scripts\parser-root-text\parser.py "1-SOURCES\Text\pi-1.md" "4-
 
 ## Notes
 
+- **No file when there are no durchens**: a text without durchen notes gets no `durchens.json`, and one left from an earlier run is deleted, so a file that loses its notes does not leave a stale payload
 - Run the linter first — the parser reads `translation_of` and other resolved fields from the lint JSON
 - Author/translator contributions without a resolvable id are dropped with a warning; missing contributions are allowed
 - Missing `alt_titles` is allowed (warning only)

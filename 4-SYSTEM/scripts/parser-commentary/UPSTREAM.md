@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| Generic version | https://github.com/WeBuddhist/rails-template, `4-SYSTEM/scripts/` at commit `b5e0c2e` (2026-11-19) |
+| Generic version | https://github.com/WeBuddhist/rails-template, `4-SYSTEM/scripts/` at commit `473e701` (2026-12-25) |
 | Common base | https://github.com/WeBuddhist/21-taras-rails, commit `9586df9` (2026-09-17), the copy both this vault and the template grew from |
-| Merged | 2026-11-20, three-way (base → this vault, base → template) |
+| Merged | 2026-11-20, three-way (base → this vault, base → template); 2026-12-26, three-way from `b5e0c2e` to `473e701` |
 
 This vault's linter and parser are **not** byte-identical to the template's: they carry the
 Abhidhamma specifics below. To take later template updates, merge again three-way with the
-template's previous commit as the base (`b5e0c2e`), never copy the template files over these.
+template's previous commit as the base (`473e701`), never copy the template files over these.
 `durchen.py` is the template's, byte-identical (shared by the four tools).
 
 ## Abhidhamma specifics (kept)
@@ -34,3 +34,5 @@ template's previous commit as the base (`b5e0c2e`), never copy the template file
 - Odd spaces and invisible characters reported; space-like characters normalised in the edition.
 - A block of 2+ lines with no gap is typed `verse`.
 - `translation_of` / `category_id` written back from `root_text` when missing.
+- No `durchens.json` when a text has no durchens; one left from an earlier run is removed (parsers).
+- `file_type: transliteration` and annotation spans `<span class="ann-TYPE">` (root-text linter and parser; not used by a text here so far).

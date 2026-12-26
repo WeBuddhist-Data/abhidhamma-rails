@@ -62,6 +62,7 @@ python3 4-SYSTEM\scripts\parser-commentary\parser.py "1-SOURCES\Commentaries\pi-
 
 ## Notes
 
+- **No file when there are no durchens**: a text without durchen notes gets no `durchens.json`, and one left from an earlier run is deleted, so a file that loses its notes does not leave a stale payload
 - Run the linter first — the parser reads `commentary_of` and other resolved fields from the lint JSON
 - Author contributions without a resolvable id are dropped with a warning; missing contributions are allowed
 - Missing `alt_titles` is allowed (warning only)
