@@ -1,201 +1,201 @@
-#### Các quan hệ điều kiện theo bộ ba trong chiều nghịch theo hiện tượng ^7-5-3-0
+#### Vị trí tam đề trong đối lập theo pháp ^7-5-3-0
 
-##### Bộ ba về thiện ^7-5-3-1-0
+##### Tam đề thiện ^7-5-3-1-0
 
-##### 1-6. Mục về sự tùy thuộc và các mục khác ^7-5-3-2-0
+##### 1-6. Phần liên quan và các phần khác ^7-5-3-2-0
 
-###### Bộ bốn về điều kiện ^7-5-3-2-1-0
+###### Bộ bốn về duyên ^7-5-3-2-1-0
 
-###### Điều kiện gốc rễ và điều kiện đối tượng ^7-5-3-2-2-0
+###### Nhân duyên và cảnh duyên ^7-5-3-2-2-0
 
-Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối bất thiện hay không xác định về mặt đạo đức mà có ba khối bất thiện hay không xác định về mặt đạo đức và vật chất do tâm sinh ra… tùy thuộc vào hai khối mà có hai khối và vật chất do tâm sinh ra. Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có năm. ^7-57-1
+Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại thiện sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất thiện hay vô ký mà có ba uẩn bất thiện hay vô ký và sắc tâm… tùy thuộc vào hai uẩn mà có hai uẩn và sắc tâm. Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có năm. ^7-57-1
 
-Tùy thuộc vào hiện tượng không phải loại bất thiện mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện mà hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện mà hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có năm. ^7-57-2
+Tùy thuộc vào pháp không phải loại bất thiện mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện mà pháp không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện mà pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện mà pháp không phải loại bất thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có năm. ^7-57-2
 
-Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có sáu. ^7-57-3
+Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại bất thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô ký mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có sáu. ^7-57-3
 
-Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có năm. ^7-57-4
+Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại vô ký mà pháp không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại vô ký mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại vô ký mà pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại vô ký mà pháp không phải loại thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại vô ký mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có năm. ^7-57-4
 
-Tùy thuộc vào hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có năm. ^7-57-5
+Tùy thuộc vào pháp không phải loại bất thiện và pháp không phải loại vô ký mà pháp không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện và pháp không phải loại vô ký mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện và pháp không phải loại vô ký mà pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện và pháp không phải loại vô ký mà pháp không phải loại bất thiện và pháp không phải loại vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại bất thiện và pháp không phải loại vô ký mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có năm. ^7-57-5
 
-Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện mà hiện tượng không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện mà hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện mà hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng không phải loại thiện mà hiện tượng không phải loại thiện sinh khởi do điều kiện đối tượng. (Đã được tóm lược.) ^7-57-6
+Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại bất thiện mà pháp không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại bất thiện mà pháp không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại thiện và pháp không phải loại bất thiện mà pháp không phải loại thiện và pháp không phải loại bất thiện sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp không phải loại thiện mà pháp không phải loại thiện sinh khởi do cảnh duyên. (Đã được tóm lược.) ^7-57-6
 
-Trường hợp điều kiện gốc rễ có hai mươi chín, trường hợp điều kiện đối tượng có hai mươi bốn… trường hợp điều kiện chưa mất đi có hai mươi chín.
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-57-7
+Trường hợp nhân duyên có hai mươi chín, trường hợp cảnh duyên có hai mươi bốn… trường hợp bất ly duyên có hai mươi chín.
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng giống như phần liên quan.) ^7-57-7
 
-##### Bộ ba về thiện ^7-5-3-3-0
+##### Tam đề thiện ^7-5-3-3-0
 
-##### Mục hỏi đáp ^7-5-3-4-0
+##### Phần vấn đề ^7-5-3-4-0
 
-###### Bộ bốn về điều kiện ^7-5-3-4-1-0
+###### Bộ bốn về duyên ^7-5-3-4-1-0
 
-###### Điều kiện gốc rễ, điều kiện đối tượng và các điều kiện khác ^7-5-3-4-2-0
+###### Nhân duyên, cảnh duyên và các duyên khác ^7-5-3-4-2-0
 
-Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thiện… Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại bất thiện. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại không xác định về mặt đạo đức. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện. Có sáu.
-Hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại bất thiện… Có sáu.
-Hiện tượng không phải loại không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại không xác định về mặt đạo đức… Có sáu.
-Hiện tượng không phải loại thiện và hiện tượng không phải loại không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện… Có sáu.
-Hiện tượng không phải loại bất thiện và hiện tượng không phải loại không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện… Có sáu.
-Hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện… Có sáu. ^7-57-8
+Pháp không phải loại thiện làm duyên bằng nhân duyên cho pháp không phải loại thiện… Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại thiện. Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại bất thiện. Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại vô ký. Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại thiện và pháp không phải loại vô ký. Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại bất thiện và pháp không phải loại vô ký. Pháp không phải loại thiện làm duyên bằng cảnh duyên cho pháp không phải loại thiện và pháp không phải loại bất thiện. Có sáu.
+Pháp không phải loại bất thiện làm duyên bằng cảnh duyên cho pháp không phải loại bất thiện… Có sáu.
+Pháp không phải loại vô ký làm duyên bằng cảnh duyên cho pháp không phải loại vô ký… Có sáu.
+Pháp không phải loại thiện và pháp không phải loại vô ký làm duyên bằng cảnh duyên cho pháp không phải loại thiện… Có sáu.
+Pháp không phải loại bất thiện và pháp không phải loại vô ký làm duyên bằng cảnh duyên cho pháp không phải loại thiện… Có sáu.
+Pháp không phải loại thiện và pháp không phải loại bất thiện làm duyên bằng cảnh duyên cho pháp không phải loại thiện… Có sáu. ^7-57-8
 
-Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện chủ đạo… làm điều kiện bằng điều kiện kế cận… làm điều kiện bằng điều kiện kế cận liền ngay… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện lẫn nhau… làm điều kiện bằng điều kiện nương tựa… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện. Hiện tượng không phải loại thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại bất thiện… hiện tượng không phải loại thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện. Có sáu.
-Hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại bất thiện. Hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện… hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện. Có sáu.
-Hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện. Hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại bất thiện… hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải loại thiện và hiện tượng không phải loại bất thiện. Có sáu. (Đã được tóm lược.) ^7-57-9
+Pháp không phải loại thiện làm duyên bằng trưởng duyên… làm duyên bằng vô gián duyên… làm duyên bằng đẳng vô gián duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng hỗ tương duyên… làm duyên bằng y chỉ duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện. Pháp không phải loại thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại bất thiện… pháp không phải loại thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện và pháp không phải loại bất thiện. Có sáu.
+Pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại bất thiện. Pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện… pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện và pháp không phải loại bất thiện. Có sáu.
+Pháp không phải loại thiện và pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện. Pháp không phải loại thiện và pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại bất thiện… pháp không phải loại thiện và pháp không phải loại bất thiện làm duyên bằng tiền sinh duyên cho pháp không phải loại thiện và pháp không phải loại bất thiện. Có sáu. (Đã được tóm lược.) ^7-57-9
 
-Trường hợp điều kiện gốc rễ có hai mươi chín, trường hợp điều kiện đối tượng có ba mươi sáu, trường hợp điều kiện chủ đạo có ba mươi lăm, trường hợp điều kiện kế cận có ba mươi bốn, trường hợp điều kiện kế cận liền ngay có ba mươi bốn, trường hợp điều kiện cùng sinh có hai mươi chín, trường hợp điều kiện lẫn nhau có hai mươi bốn, trường hợp điều kiện nương tựa có ba mươi bốn, trường hợp điều kiện nương tựa mạnh mẽ có ba mươi sáu, trường hợp điều kiện sinh trước có mười tám, trường hợp điều kiện sinh sau có mười tám, trường hợp điều kiện thực hành có hai mươi bốn, trường hợp điều kiện nghiệp có hai mươi chín, trường hợp điều kiện quả của nghiệp có chín, trường hợp điều kiện dưỡng chất có hai mươi chín… trường hợp điều kiện chưa mất đi có ba mươi bốn.
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.) ^7-57-10
+Trường hợp nhân duyên có hai mươi chín, trường hợp cảnh duyên có ba mươi sáu, trường hợp trưởng duyên có ba mươi lăm, trường hợp vô gián duyên có ba mươi bốn, trường hợp đẳng vô gián duyên có ba mươi bốn, trường hợp đồng sinh duyên có hai mươi chín, trường hợp hỗ tương duyên có hai mươi bốn, trường hợp y chỉ duyên có ba mươi bốn, trường hợp cận y duyên có ba mươi sáu, trường hợp tiền sinh duyên có mười tám, trường hợp hậu sinh duyên có mười tám, trường hợp trùng dụng duyên có hai mươi bốn, trường hợp nghiệp duyên có hai mươi chín, trường hợp dị thục quả duyên có chín, trường hợp thực duyên có hai mươi chín… trường hợp bất ly duyên có ba mươi bốn.
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.) ^7-57-10
 
-##### Bộ ba về cảm giác ^7-5-3-5-0
+##### Tam đề thọ ^7-5-3-5-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-5-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-5-1-0
 
-Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác khó chịu và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, hiện tượng không phải loại gắn liền với cảm giác khó chịu và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ. (7)
-Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác khó chịu mà hiện tượng không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu mà hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ… có bảy. (Đã được tóm lược.) ^7-57-11
+Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với lạc thọ và pháp không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với khổ thọ và pháp không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với lạc thọ và pháp không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại tương ưng với lạc thọ mà pháp không phải loại tương ưng với lạc thọ, pháp không phải loại tương ưng với khổ thọ và pháp không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên. (7)
+Tùy thuộc vào pháp không phải loại tương ưng với khổ thọ mà pháp không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp không phải loại tương ưng với phi khổ phi lạc thọ mà pháp không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên… có bảy. (Đã được tóm lược.) ^7-57-11
 
-##### Bộ ba về quả của nghiệp ^7-5-3-6-0
+##### Tam đề dị thục quả ^7-5-3-6-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-6-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-6-1-0
 
-Tùy thuộc vào hiện tượng không phải loại quả của nghiệp mà hiện tượng không phải loại quả của nghiệp sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại có khả năng sinh ra quả mà hiện tượng không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả mà hiện tượng không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) ^7-57-12
+Tùy thuộc vào pháp không phải loại dị thục quả mà pháp không phải loại dị thục quả sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại dị thục nhân mà pháp không phải loại dị thục nhân sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại phi dị thục quả phi dị thục nhân mà pháp không phải loại phi dị thục quả phi dị thục nhân sinh khởi do nhân duyên. (Đã được tóm lược.) ^7-57-12
 
-##### Bộ ba về những gì do nghiệp tạo ra ^7-5-3-7-0
+##### Tam đề do thủ cảnh thủ ^7-5-3-7-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-7-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-7-1-0
 
-Tùy thuộc vào hiện tượng không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu mà hiện tượng không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu mà hiện tượng không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu mà hiện tượng không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) ^7-57-13
+Tùy thuộc vào pháp không phải loại do thủ cảnh thủ mà pháp không phải loại do thủ cảnh thủ sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại phi do thủ cảnh thủ mà pháp không phải loại phi do thủ cảnh thủ sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại phi do thủ phi cảnh thủ mà pháp không phải loại phi do thủ phi cảnh thủ sinh khởi do nhân duyên. (Đã được tóm lược.) ^7-57-13
 
-##### Bộ ba về những gì bị phiền não làm vẩn đục ^7-5-3-8-0
+##### Tam đề phiền toái cảnh phiền não ^7-5-3-8-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-8-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-8-1-0
 
-Tùy thuộc vào hiện tượng không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não mà hiện tượng không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não mà hiện tượng không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não mà hiện tượng không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) ^7-57-14
+Tùy thuộc vào pháp không phải loại phiền toái cảnh phiền não mà pháp không phải loại phiền toái cảnh phiền não sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại phi phiền toái cảnh phiền não mà pháp không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại phi phiền toái phi cảnh phiền não mà pháp không phải loại phi phiền toái phi cảnh phiền não sinh khởi do nhân duyên. (Đã được tóm lược.) ^7-57-14
 
-##### Bộ ba về sự hướng tâm ^7-5-3-9-0
+##### Tam đề tầm ^7-5-3-9-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-9-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-9-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có sự hướng tâm và sự duy trì tâm mà hiện tượng không phải loại có sự hướng tâm và sự duy trì tâm sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không có sự hướng tâm chỉ có sự duy trì tâm mà hiện tượng không phải loại không có sự hướng tâm chỉ có sự duy trì tâm sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại không có sự hướng tâm cũng không có sự duy trì tâm mà hiện tượng không phải loại không có sự hướng tâm cũng không có sự duy trì tâm sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) ^7-57-15
+Tùy thuộc vào pháp không phải loại hữu tầm hữu tứ mà pháp không phải loại hữu tầm hữu tứ sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại vô tầm hữu tứ mà pháp không phải loại vô tầm hữu tứ sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại vô tầm vô tứ mà pháp không phải loại vô tầm vô tứ sinh khởi do nhân duyên. (Đã được tóm lược.) ^7-57-15
 
-##### Bộ ba về sự hân hoan ^7-5-3-10-0
+##### Tam đề hỷ ^7-5-3-10-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-10-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-10-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có sự hân hoan đi kèm mà hiện tượng không phải loại có sự hân hoan đi kèm sinh khởi do điều kiện gốc rễ…
-Tùy thuộc vào hiện tượng không phải loại có hạnh phúc đi kèm… tùy thuộc vào hiện tượng không phải loại có sự bình thản đi kèm… (đã được tóm lược). ^7-57-16
+Tùy thuộc vào pháp không phải loại câu hành với hỷ mà pháp không phải loại câu hành với hỷ sinh khởi do nhân duyên…
+Tùy thuộc vào pháp không phải loại câu hành với lạc… tùy thuộc vào pháp không phải loại câu hành với xả… (đã được tóm lược). ^7-57-16
 
-##### Bộ ba về những gì cần dứt bỏ bằng sự thấy chân lý ^7-5-3-11-0
+##### Tam đề sơ đạo đoạn trừ ^7-5-3-11-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-11-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-11-1-0
 
-Tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự thấy chân lý… tùy thuộc vào hiện tượng không phải loại cần dứt bỏ bằng sự tu tập… tùy thuộc vào hiện tượng không phải loại không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập… (đã được tóm lược). ^7-57-17
+Tùy thuộc vào pháp không phải loại sơ đạo đoạn trừ… tùy thuộc vào pháp không phải loại ba đạo cao đoạn trừ… tùy thuộc vào pháp không phải loại không phải sơ đạo đoạn trừ cũng không phải ba đạo cao đoạn trừ… (đã được tóm lược). ^7-57-17
 
-##### Bộ ba về những gì có gốc rễ cần dứt bỏ bằng sự thấy chân lý ^7-5-3-12-0
+##### Tam đề có nhân sơ đạo đoạn trừ ^7-5-3-12-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-12-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-12-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có gốc rễ cần dứt bỏ bằng sự thấy chân lý… tùy thuộc vào hiện tượng không phải loại có gốc rễ cần dứt bỏ bằng sự tu tập… tùy thuộc vào hiện tượng không phải loại không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập… (đã được tóm lược). ^7-57-18
+Tùy thuộc vào pháp không phải loại có nhân sơ đạo đoạn trừ… tùy thuộc vào pháp không phải loại có nhân ba đạo cao đoạn trừ… tùy thuộc vào pháp không phải loại không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ… (đã được tóm lược). ^7-57-18
 
-##### Bộ ba về những gì dẫn đến sự tích lũy ^7-5-3-13-0
+##### Tam đề nhân sinh tử ^7-5-3-13-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-13-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-13-1-0
 
-Tùy thuộc vào hiện tượng không phải loại dẫn đến sự tích lũy… tùy thuộc vào hiện tượng không phải loại dẫn đến sự giảm trừ… tùy thuộc vào hiện tượng không phải loại không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… (đã được tóm lược). ^7-57-19
+Tùy thuộc vào pháp không phải loại nhân sinh tử… tùy thuộc vào pháp không phải loại nhân đến Niết-bàn… tùy thuộc vào pháp không phải loại phi nhân sinh tử phi nhân đến Niết-bàn… (đã được tóm lược). ^7-57-19
 
-##### Bộ ba về những gì thuộc về người còn đang tu học ^7-5-3-14-0
+##### Tam đề hữu học ^7-5-3-14-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-14-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-14-1-0
 
-Tùy thuộc vào hiện tượng không phải loại thuộc về người còn đang tu học… tùy thuộc vào hiện tượng không phải loại thuộc về người đã hoàn tất tu học… tùy thuộc vào hiện tượng không phải loại không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học… (đã được tóm lược). ^7-57-20
+Tùy thuộc vào pháp không phải loại hữu học… tùy thuộc vào pháp không phải loại vô học… tùy thuộc vào pháp không phải loại phi hữu học phi vô học… (đã được tóm lược). ^7-57-20
 
-##### Bộ ba về những gì hạn hẹp ^7-5-3-15-0
+##### Tam đề hy thiểu ^7-5-3-15-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-15-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-15-1-0
 
-Tùy thuộc vào hiện tượng không phải loại hạn hẹp… tùy thuộc vào hiện tượng không phải loại rộng lớn… tùy thuộc vào hiện tượng không phải loại không thể đo lường… (đã được tóm lược). ^7-57-21
+Tùy thuộc vào pháp không phải loại hy thiểu… tùy thuộc vào pháp không phải loại đáo đại… tùy thuộc vào pháp không phải loại vô lượng… (đã được tóm lược). ^7-57-21
 
-##### Bộ ba về những gì có đối tượng hạn hẹp ^7-5-3-16-0
+##### Tam đề có cảnh hy thiểu ^7-5-3-16-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-16-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-16-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có đối tượng hạn hẹp… tùy thuộc vào hiện tượng không phải loại có đối tượng rộng lớn… tùy thuộc vào hiện tượng không phải loại có đối tượng không thể đo lường… (đã được tóm lược). ^7-57-22
+Tùy thuộc vào pháp không phải loại có cảnh hy thiểu… tùy thuộc vào pháp không phải loại có cảnh đáo đại… tùy thuộc vào pháp không phải loại có cảnh vô lượng… (đã được tóm lược). ^7-57-22
 
-##### Bộ ba về những gì thấp kém ^7-5-3-17-0
+##### Tam đề ty hạ ^7-5-3-17-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-17-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-17-1-0
 
-Tùy thuộc vào hiện tượng không phải loại thấp kém… tùy thuộc vào hiện tượng không phải loại trung bình… tùy thuộc vào hiện tượng không phải loại ưu việt… (đã được tóm lược). ^7-57-23
+Tùy thuộc vào pháp không phải loại ty hạ… tùy thuộc vào pháp không phải loại trung bình… tùy thuộc vào pháp không phải loại tinh lương… (đã được tóm lược). ^7-57-23
 
-##### Bộ ba về những gì cố định theo hướng sai lầm ^7-5-3-18-0
+##### Tam đề tà cho quả nhất định ^7-5-3-18-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-18-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-18-1-0
 
-Tùy thuộc vào hiện tượng không phải loại cố định theo hướng sai lầm… tùy thuộc vào hiện tượng không phải loại cố định theo hướng đúng đắn… tùy thuộc vào hiện tượng không phải loại không cố định… (đã được tóm lược). ^7-57-24
+Tùy thuộc vào pháp không phải loại tà cho quả nhất định… tùy thuộc vào pháp không phải loại chánh cho quả nhất định… tùy thuộc vào pháp không phải loại bất định… (đã được tóm lược). ^7-57-24
 
-##### Bộ ba về những gì lấy con đường làm đối tượng ^7-5-3-19-0
+##### Tam đề có cảnh là đạo ^7-5-3-19-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-19-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-19-1-0
 
-Tùy thuộc vào hiện tượng không phải loại lấy con đường làm đối tượng… tùy thuộc vào hiện tượng không phải loại lấy con đường làm gốc rễ… tùy thuộc vào hiện tượng không phải loại lấy con đường làm yếu tố chủ đạo… (đã được tóm lược). ^7-57-25
+Tùy thuộc vào pháp không phải loại có cảnh là đạo… tùy thuộc vào pháp không phải loại lấy đạo làm nhân… tùy thuộc vào pháp không phải loại lấy đạo làm trưởng… (đã được tóm lược). ^7-57-25
 
-##### Bộ ba về những gì đã sinh khởi ^7-5-3-20-0
+##### Tam đề sinh tồn ^7-5-3-20-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-20-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-20-1-0
 
-Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi mà hiện tượng không phải loại chưa sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi mà hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi mà hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại chưa sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại chưa sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi mà hiện tượng không phải loại chưa sinh khởi và hiện tượng không phải loại sẽ sinh khởi sinh khởi do điều kiện gốc rễ. (3) (Đã được tóm lược.) ^7-57-26
+Tùy thuộc vào pháp không phải loại chưa sinh khởi mà pháp không phải loại chưa sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại chưa sinh khởi mà pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại chưa sinh khởi mà pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp không phải loại sẽ sinh khởi mà pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại sẽ sinh khởi mà pháp không phải loại chưa sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại sẽ sinh khởi mà pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi mà pháp không phải loại chưa sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi mà pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi mà pháp không phải loại chưa sinh khởi và pháp không phải loại sẽ sinh khởi sinh khởi do nhân duyên. (3) (Đã được tóm lược.) ^7-57-26
 
-##### Bộ ba về những gì thuộc quá khứ ^7-5-3-21-0
+##### Tam đề quá khứ ^7-5-3-21-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-21-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-21-1-0
 
-Tùy thuộc vào hiện tượng không phải loại thuộc quá khứ mà hiện tượng không phải loại thuộc quá khứ sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.)
-Hiện tượng không phải loại thuộc quá khứ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ. Hiện tượng không phải loại thuộc quá khứ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc tương lai. Hiện tượng không phải loại thuộc quá khứ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai. (3)
-Hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc tương lai. Hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ. Hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai. (3)
-Hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ. Hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc tương lai. Hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thuộc quá khứ và hiện tượng không phải loại thuộc tương lai. (3) (Đã được tóm lược.) ^7-57-27
+Tùy thuộc vào pháp không phải loại quá khứ mà pháp không phải loại quá khứ sinh khởi do nhân duyên. (Đã được tóm lược.)
+Pháp không phải loại quá khứ làm duyên bằng nhân duyên cho pháp không phải loại quá khứ. Pháp không phải loại quá khứ làm duyên bằng nhân duyên cho pháp không phải loại vị lai. Pháp không phải loại quá khứ làm duyên bằng nhân duyên cho pháp không phải loại quá khứ và pháp không phải loại vị lai. (3)
+Pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại vị lai. Pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại quá khứ. Pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại quá khứ và pháp không phải loại vị lai. (3)
+Pháp không phải loại quá khứ và pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại quá khứ. Pháp không phải loại quá khứ và pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại vị lai. Pháp không phải loại quá khứ và pháp không phải loại vị lai làm duyên bằng nhân duyên cho pháp không phải loại quá khứ và pháp không phải loại vị lai. (3) (Đã được tóm lược.) ^7-57-27
 
-##### Bộ ba về những gì có đối tượng thuộc quá khứ ^7-5-3-22-0
+##### Tam đề có cảnh quá khứ ^7-5-3-22-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-22-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-22-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có đối tượng thuộc quá khứ… tùy thuộc vào hiện tượng không phải loại có đối tượng thuộc tương lai… tùy thuộc vào hiện tượng không phải loại có đối tượng thuộc hiện tại… (đã được tóm lược). ^7-57-28
+Tùy thuộc vào pháp không phải loại có cảnh quá khứ… tùy thuộc vào pháp không phải loại có cảnh vị lai… tùy thuộc vào pháp không phải loại có cảnh hiện tại… (đã được tóm lược). ^7-57-28
 
-##### Bộ ba về những gì ở nơi bản thân ^7-5-3-23-0
+##### Tam đề nội phần ^7-5-3-23-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-23-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-23-1-0
 
-Tùy thuộc vào hiện tượng không phải loại ở nơi bản thân mà hiện tượng không phải loại ở nơi bản thân sinh khởi do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng không phải loại ở bên ngoài bản thân mà hiện tượng không phải loại ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) ^7-57-29
+Tùy thuộc vào pháp không phải loại nội phần mà pháp không phải loại nội phần sinh khởi do nhân duyên.
+Tùy thuộc vào pháp không phải loại ngoại phần mà pháp không phải loại ngoại phần sinh khởi do nhân duyên. (Đã được tóm lược.) ^7-57-29
 
-##### Bộ ba về những gì có đối tượng ở nơi bản thân ^7-5-3-24-0
+##### Tam đề có cảnh nội phần ^7-5-3-24-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-24-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-24-1-0
 
-Tùy thuộc vào hiện tượng không phải loại có đối tượng ở nơi bản thân mà hiện tượng không phải loại có đối tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại có đối tượng ở nơi bản thân mà hiện tượng không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. (2)
-Tùy thuộc vào hiện tượng không phải loại có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại có đối tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ. (2) (Đã được tóm lược.) ^7-57-30
+Tùy thuộc vào pháp không phải loại có cảnh nội phần mà pháp không phải loại có cảnh nội phần sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại có cảnh nội phần mà pháp không phải loại có cảnh ngoại phần sinh khởi do nhân duyên. (2)
+Tùy thuộc vào pháp không phải loại có cảnh ngoại phần mà pháp không phải loại có cảnh ngoại phần sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại có cảnh ngoại phần mà pháp không phải loại có cảnh nội phần sinh khởi do nhân duyên. (2) (Đã được tóm lược.) ^7-57-30
 
-##### Bộ ba về những gì thấy được và có tính va chạm ^7-5-3-25-0
+##### Tam đề hữu kiến hữu đối chiếu ^7-5-3-25-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-5-3-25-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-5-3-25-1-0
 
-Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại không thấy được nhưng có tính va chạm và hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. (6) ^7-57-31
+Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại vô kiến hữu đối chiếu và pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. (6) ^7-57-31
 
-Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại không thấy được nhưng có tính va chạm và hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. (6) ^7-57-32
+Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại vô kiến hữu đối chiếu và pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. (6) ^7-57-32
 
-Tùy thuộc vào hiện tượng không phải loại không thấy được và không có tính va chạm mà hiện tượng không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được và không có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không thấy được và không có tính va chạm mà hiện tượng không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ… Có sáu.
-Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được và không có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm sinh khởi do điều kiện gốc rễ… Có sáu.
-Tùy thuộc vào hiện tượng không phải loại thấy được và có tính va chạm và hiện tượng không phải loại không thấy được nhưng có tính va chạm mà hiện tượng không phải loại thấy được và có tính va chạm sinh khởi do điều kiện gốc rễ… Có sáu. (Đã được tóm lược.) ^7-57-33
+Tùy thuộc vào pháp không phải loại vô kiến vô đối chiếu mà pháp không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến vô đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô kiến vô đối chiếu mà pháp không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên… Có sáu.
+Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến vô đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu sinh khởi do nhân duyên… Có sáu.
+Tùy thuộc vào pháp không phải loại hữu kiến hữu đối chiếu và pháp không phải loại vô kiến hữu đối chiếu mà pháp không phải loại hữu kiến hữu đối chiếu sinh khởi do nhân duyên… Có sáu. (Đã được tóm lược.) ^7-57-33
 
-Trường hợp điều kiện gốc rễ có ba mươi… trường hợp điều kiện chưa mất đi có ba mươi.
-(Cũng như mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn, mục về sự gắn liền và mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
-Các quan hệ điều kiện theo bộ ba trong chiều nghịch theo hiện tượng đã hoàn tất. ^7-57-34
+Trường hợp nhân duyên có ba mươi… trường hợp bất ly duyên có ba mươi.
+(Cũng như phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp, phần tương ưng và phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.)
+Vị trí tam đề trong đối lập theo pháp đã hoàn tất. ^7-57-34

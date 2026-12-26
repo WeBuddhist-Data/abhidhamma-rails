@@ -1,110 +1,110 @@
-###### Bộ ba về những gì đã sinh khởi ^7-2-1-1-12-0
+###### Tam đề sinh tồn ^7-2-1-1-12-0
 
-####### *Mục hỏi đáp* ^7-2-1-1-12-1-0
+####### *Phần vấn đề* ^7-2-1-1-12-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-12-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-12-2-0
 
-####### *Mục phân tích* ^7-2-1-1-12-3-0
+####### *Phần phân tích* ^7-2-1-1-12-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-12-3-1-0
+######## *Nhân duyên* ^7-2-1-1-12-3-1-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện gốc rễ cho hiện tượng đã sinh khởi – các gốc rễ đã sinh khởi làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các gốc rễ đã sinh khởi làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-18-1
+Pháp sinh tồn làm duyên bằng nhân duyên cho pháp sinh tồn – các nhân đã sinh khởi làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh, các nhân đã sinh khởi làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc nghiệp. (1) ^7-18-1
 
-######## *Điều kiện đối tượng* ^7-2-1-1-12-3-2-0
+######## *Cảnh duyên* ^7-2-1-1-12-3-2-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiện tượng đã sinh khởi – nhìn thấy rõ mắt đã sinh khởi là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi, quan điểm sinh khởi, sự hoài nghi… sự xao động… nỗi buồn sinh khởi. Nhìn thấy rõ tai đã sinh khởi… mũi… lưỡi… thân… các hình sắc… các âm thanh… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối đã sinh khởi là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối đã sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho sự hướng đến. (1) ^7-18-2
+Pháp sinh tồn làm duyên bằng cảnh duyên cho pháp sinh tồn – nhìn thấy rõ nhãn đã sinh khởi là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi, kiến sinh khởi, hoài nghi… trạo cử… ưu sinh khởi. Nhìn thấy rõ nhĩ đã sinh khởi… tỷ… thiệt… thân… các sắc… các thanh… các hương… các vị… các xúc… vật… các uẩn đã sinh khởi là vô thường, là khổ, là vô ngã… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn đã sinh khởi làm duyên bằng cảnh duyên cho thần túc thông, cho khai môn. (1) ^7-18-2
 
-Hiện tượng chưa sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiện tượng đã sinh khởi – nhìn thấy rõ các hình sắc chưa sinh khởi… các âm thanh… các mùi… các vị… các vật xúc chạm… các khối chưa sinh khởi là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi. Các khối chưa sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về phần tương lai, cho sự hướng đến. (1) ^7-18-3
+Pháp phi sinh tồn làm duyên bằng cảnh duyên cho pháp sinh tồn – nhìn thấy rõ các sắc chưa sinh khởi… các thanh… các hương… các vị… các xúc… các uẩn chưa sinh khởi là vô thường, là khổ, là vô ngã… ưu sinh khởi. Các uẩn chưa sinh khởi làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho vị lai thông, cho khai môn. (1) ^7-18-3
 
-Hiện tượng sẽ sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiện tượng đã sinh khởi – nhìn thấy rõ mắt sẽ sinh khởi… thân… các hình sắc… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối sẽ sinh khởi là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi. Các khối sẽ sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về phần tương lai, cho sự hướng đến. (1) ^7-18-4
+Pháp sẽ sinh làm duyên bằng cảnh duyên cho pháp sinh tồn – nhìn thấy rõ nhãn sẽ sinh khởi… thân… các sắc… các hương… các vị… các xúc… vật… các uẩn sẽ sinh khởi là vô thường, là khổ, là vô ngã… ưu sinh khởi. Các uẩn sẽ sinh khởi làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho vị lai thông, cho khai môn. (1) ^7-18-4
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-12-3-3-0
+######## *Trưởng duyên* ^7-2-1-1-12-3-3-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện chủ đạo cho hiện tượng đã sinh khởi – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – lấy mắt đã sinh khởi làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Lấy tai đã sinh khởi… mũi… lưỡi… thân… các hình sắc… các âm thanh… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối đã sinh khởi làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi… Chủ đạo theo sự cùng sinh – yếu tố chủ đạo đã sinh khởi làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng chưa sinh khởi làm điều kiện bằng điều kiện chủ đạo cho hiện tượng đã sinh khởi. Chủ đạo theo đối tượng – lấy các hình sắc chưa sinh khởi… các âm thanh… các mùi… các vị… các vật xúc chạm… các khối chưa sinh khởi làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (1)
-Hiện tượng sẽ sinh khởi làm điều kiện bằng điều kiện chủ đạo cho hiện tượng đã sinh khởi. Chủ đạo theo đối tượng – lấy mắt sẽ sinh khởi… thân… các hình sắc… các vật xúc chạm… chỗ dựa… các khối sẽ sinh khởi làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (1) ^7-18-5
+Pháp sinh tồn làm duyên bằng trưởng duyên cho pháp sinh tồn – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – lấy nhãn đã sinh khởi làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Lấy nhĩ đã sinh khởi… tỷ… thiệt… thân… các sắc… các thanh… các hương… các vị… các xúc… vật… các uẩn đã sinh khởi làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi… Đồng sinh trưởng – trưởng đã sinh khởi làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp phi sinh tồn làm duyên bằng trưởng duyên cho pháp sinh tồn. Cảnh trưởng – lấy các sắc chưa sinh khởi… các thanh… các hương… các vị… các xúc… các uẩn chưa sinh khởi làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (1)
+Pháp sẽ sinh làm duyên bằng trưởng duyên cho pháp sinh tồn. Cảnh trưởng – lấy nhãn sẽ sinh khởi… thân… các sắc… các xúc… vật… các uẩn sẽ sinh khởi làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (1) ^7-18-5
 
-######## *Điều kiện cùng sinh* ^7-2-1-1-12-3-4-0
+######## *Đồng sinh duyên* ^7-2-1-1-12-3-4-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện cùng sinh cho hiện tượng đã sinh khởi – một khối đã sinh khởi làm điều kiện bằng điều kiện cùng sinh cho ba khối và cho vật chất do tâm sinh ra… hai khối làm điều kiện bằng điều kiện cùng sinh cho hai khối và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, một khối đã sinh khởi làm điều kiện bằng điều kiện cùng sinh cho ba khối và cho vật chất do nghiệp đã tạo sinh ra… hai khối làm điều kiện bằng điều kiện cùng sinh cho hai khối và cho vật chất do nghiệp đã tạo sinh ra. Các khối làm điều kiện bằng điều kiện cùng sinh cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện cùng sinh cho các khối. Một yếu tố cơ bản làm điều kiện bằng điều kiện cùng sinh cho ba yếu tố cơ bản… hai yếu tố cơ bản… các yếu tố cơ bản làm điều kiện bằng điều kiện cùng sinh cho vật chất do tâm sinh ra, cho vật chất do nghiệp đã tạo sinh ra, cho vật chất phái sinh. Thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… hai yếu tố cơ bản… các yếu tố cơ bản làm điều kiện bằng điều kiện cùng sinh cho vật chất do nghiệp đã tạo sinh ra, cho vật chất phái sinh. (1) ^7-18-6
+Pháp sinh tồn làm duyên bằng đồng sinh duyên cho pháp sinh tồn – một uẩn đã sinh khởi làm duyên bằng đồng sinh duyên cho ba uẩn và cho sắc tâm… hai uẩn làm duyên bằng đồng sinh duyên cho hai uẩn và cho sắc tâm. Sát-na tục sinh, một uẩn đã sinh khởi làm duyên bằng đồng sinh duyên cho ba uẩn và cho sắc nghiệp… hai uẩn làm duyên bằng đồng sinh duyên cho hai uẩn và cho sắc nghiệp. Các uẩn làm duyên bằng đồng sinh duyên cho vật. Vật làm duyên bằng đồng sinh duyên cho các uẩn. Một đại hiển làm duyên bằng đồng sinh duyên cho ba đại hiển… hai đại hiển… các đại hiển làm duyên bằng đồng sinh duyên cho sắc tâm, cho sắc nghiệp, cho sắc y sinh. Ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… hai đại hiển… các đại hiển làm duyên bằng đồng sinh duyên cho sắc nghiệp, cho sắc y sinh. (1) ^7-18-6
 
-######## *Điều kiện lẫn nhau* ^7-2-1-1-12-3-5-0
+######## *Hỗ tương duyên* ^7-2-1-1-12-3-5-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện lẫn nhau cho hiện tượng đã sinh khởi – một khối đã sinh khởi làm điều kiện bằng điều kiện lẫn nhau cho ba khối… hai khối… khoảnh khắc kết nối tái sinh, một khối đã sinh khởi làm điều kiện bằng điều kiện lẫn nhau cho ba khối và cho chỗ dựa. Hai khối… các khối làm điều kiện bằng điều kiện lẫn nhau cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện lẫn nhau cho các khối. Một yếu tố cơ bản… một yếu tố cơ bản thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng làm điều kiện bằng điều kiện lẫn nhau cho ba yếu tố cơ bản… hai yếu tố cơ bản… (1) ^7-18-7
+Pháp sinh tồn làm duyên bằng hỗ tương duyên cho pháp sinh tồn – một uẩn đã sinh khởi làm duyên bằng hỗ tương duyên cho ba uẩn… hai uẩn… sát-na tục sinh, một uẩn đã sinh khởi làm duyên bằng hỗ tương duyên cho ba uẩn và cho vật. Hai uẩn… các uẩn làm duyên bằng hỗ tương duyên cho vật. Vật làm duyên bằng hỗ tương duyên cho các uẩn. Một đại hiển… một đại hiển ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng làm duyên bằng hỗ tương duyên cho ba đại hiển… hai đại hiển… (1) ^7-18-7
 
-######## *Điều kiện nương tựa* ^7-2-1-1-12-3-6-0
+######## *Y chỉ duyên* ^7-2-1-1-12-3-6-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện nương tựa cho hiện tượng đã sinh khởi – một khối đã sinh khởi làm điều kiện bằng điều kiện nương tựa cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối cho chỗ dựa… chỗ dựa cho các khối… một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… các yếu tố cơ bản cho vật chất do tâm sinh ra, cho vật chất do nghiệp đã tạo sinh ra, cho vật chất phái sinh, lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện nương tựa cho các khối đã sinh khởi. (1) ^7-18-8
+Pháp sinh tồn làm duyên bằng y chỉ duyên cho pháp sinh tồn – một uẩn đã sinh khởi làm duyên bằng y chỉ duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn cho vật… vật cho các uẩn… một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… các đại hiển cho sắc tâm, cho sắc nghiệp, cho sắc y sinh, nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng y chỉ duyên cho các uẩn đã sinh khởi. (1) ^7-18-8
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-12-3-7-0
+######## *Cận y duyên* ^7-2-1-1-12-3-7-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng đã sinh khởi – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… nương tựa mạnh mẽ tự nhiên – nương tựa vào thời tiết đã sinh khởi mà làm phát sinh tầng thiền, sự thấu suốt… con đường… sự hiểu biết trực tiếp… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Nương tựa vào thức ăn đã sinh khởi… chỗ ở mà làm phát sinh tầng thiền, sự thấu suốt… con đường… sự hiểu biết trực tiếp… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Thời tiết đã sinh khởi… thức ăn… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin đã sinh khởi… cho trí tuệ, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho con đường, cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng chưa sinh khởi làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng đã sinh khởi – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – trong khi mong ước sự thành tựu về vẻ đẹp chưa sinh khởi mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. Trong khi mong ước sự thành tựu về âm thanh chưa sinh khởi… sự thành tựu về mùi… sự thành tựu về vị… sự thành tựu về vật xúc chạm… các khối chưa sinh khởi mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. Sự thành tựu về vẻ đẹp chưa sinh khởi… các khối chưa sinh khởi làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin đã sinh khởi… cho trí tuệ, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho con đường, cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng sẽ sinh khởi làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng đã sinh khởi – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – trong khi mong ước sự thành tựu về mắt sẽ sinh khởi mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. Trong khi mong ước sự thành tựu về tai sẽ sinh khởi… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về mùi… sự thành tựu về vị… sự thành tựu về vật xúc chạm… các khối sẽ sinh khởi mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. Sự thành tựu về mắt sẽ sinh khởi… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về vật xúc chạm… các khối sẽ sinh khởi làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin đã sinh khởi… cho trí tuệ, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho con đường, cho thành tựu thiền thuộc thành quả. (1) ^7-18-9
+Pháp sinh tồn làm duyên bằng cận y duyên cho pháp sinh tồn – cảnh cận y, thường cận y… thường cận y – nương tựa vào thời tiết đã sinh khởi mà làm phát sinh thiền, quán… đạo… sự hiểu biết trực tiếp… làm phát sinh nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Nương tựa vào thức ăn đã sinh khởi… sàng tọa mà làm phát sinh thiền, quán… đạo… sự hiểu biết trực tiếp… làm phát sinh nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Thời tiết đã sinh khởi… thức ăn… sàng tọa làm duyên bằng cận y duyên cho tín đã sinh khởi… cho tuệ, cho lạc nơi thân, cho khổ nơi thân, cho đạo, cho nhập thiền quả. (1)
+Pháp phi sinh tồn làm duyên bằng cận y duyên cho pháp sinh tồn – cảnh cận y, thường cận y… Thường cận y – trong khi mong ước sự thành tựu về vẻ đẹp chưa sinh khởi mà bố thí, thọ trì giới, thực hành bát quan trai. Trong khi mong ước sự thành tựu về thanh chưa sinh khởi… sự thành tựu về hương… sự thành tựu về vị… sự thành tựu về xúc… các uẩn chưa sinh khởi mà bố thí, thọ trì giới, thực hành bát quan trai. Sự thành tựu về vẻ đẹp chưa sinh khởi… các uẩn chưa sinh khởi làm duyên bằng cận y duyên cho tín đã sinh khởi… cho tuệ, cho lạc nơi thân, cho khổ nơi thân, cho đạo, cho nhập thiền quả. (1)
+Pháp sẽ sinh làm duyên bằng cận y duyên cho pháp sinh tồn – cảnh cận y, thường cận y… Thường cận y – trong khi mong ước sự thành tựu về nhãn sẽ sinh khởi mà bố thí, thọ trì giới, thực hành bát quan trai. Trong khi mong ước sự thành tựu về nhĩ sẽ sinh khởi… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về hương… sự thành tựu về vị… sự thành tựu về xúc… các uẩn sẽ sinh khởi mà bố thí, thọ trì giới, thực hành bát quan trai. Sự thành tựu về nhãn sẽ sinh khởi… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về xúc… các uẩn sẽ sinh khởi làm duyên bằng cận y duyên cho tín đã sinh khởi… cho tuệ, cho lạc nơi thân, cho khổ nơi thân, cho đạo, cho nhập thiền quả. (1) ^7-18-9
 
-######## *Điều kiện sinh trước* ^7-2-1-1-12-3-8-0
+######## *Tiền sinh duyên* ^7-2-1-1-12-3-8-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện sinh trước cho hiện tượng đã sinh khởi – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối đã sinh khởi. (1) ^7-18-10
+Pháp sinh tồn làm duyên bằng tiền sinh duyên cho pháp sinh tồn – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… vật làm duyên bằng tiền sinh duyên cho các uẩn đã sinh khởi. (1) ^7-18-10
 
-######## *Điều kiện sinh sau* ^7-2-1-1-12-3-9-0
+######## *Hậu sinh duyên* ^7-2-1-1-12-3-9-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện sinh sau cho hiện tượng đã sinh khởi – các khối đã sinh khởi sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-18-11
+Pháp sinh tồn làm duyên bằng hậu sinh duyên cho pháp sinh tồn – các uẩn đã sinh khởi sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-18-11
 
-######## *Điều kiện nghiệp* ^7-2-1-1-12-3-10-0
+######## *Nghiệp duyên* ^7-2-1-1-12-3-10-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện nghiệp cho hiện tượng đã sinh khởi – chủ ý đã sinh khởi làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, chủ ý đã sinh khởi làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-18-12
+Pháp sinh tồn làm duyên bằng nghiệp duyên cho pháp sinh tồn – tư đã sinh khởi làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh, tư đã sinh khởi làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc nghiệp. (1) ^7-18-12
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-12-3-11-0
+######## *Dị thục quả duyên* ^7-2-1-1-12-3-11-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng đã sinh khởi – một khối là quả của nghiệp, đã sinh khởi làm điều kiện bằng điều kiện quả của nghiệp cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, một khối đã sinh khởi cho ba khối và cho vật chất do nghiệp đã tạo sinh ra… hai khối… các khối làm điều kiện bằng điều kiện quả của nghiệp cho chỗ dựa. (1) ^7-18-13
+Pháp sinh tồn làm duyên bằng dị thục quả duyên cho pháp sinh tồn – một uẩn là dị thục quả, đã sinh khởi làm duyên bằng dị thục quả duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh, một uẩn đã sinh khởi cho ba uẩn và cho sắc nghiệp… hai uẩn… các uẩn làm duyên bằng dị thục quả duyên cho vật. (1) ^7-18-13
 
-######## *Điều kiện dưỡng chất* ^7-2-1-1-12-3-12-0
+######## *Thực duyên* ^7-2-1-1-12-3-12-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng đã sinh khởi – các dưỡng chất đã sinh khởi làm điều kiện bằng điều kiện dưỡng chất cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện dưỡng chất cho thân này. (1) ^7-18-14
+Pháp sinh tồn làm duyên bằng thực duyên cho pháp sinh tồn – các thực đã sinh khởi làm duyên bằng thực duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… đoàn thực làm duyên bằng thực duyên cho thân này. (1) ^7-18-14
 
-######## *Điều kiện năng lực* ^7-2-1-1-12-3-13-0
+######## *Quyền duyên* ^7-2-1-1-12-3-13-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện năng lực cho hiện tượng đã sinh khởi – các năng lực đã sinh khởi làm điều kiện bằng điều kiện năng lực cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… năng lực mắt cho thức qua mắt… năng lực thân cho thức qua thân… năng lực sống thuộc vật chất làm điều kiện bằng điều kiện năng lực cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-18-15
+Pháp sinh tồn làm duyên bằng quyền duyên cho pháp sinh tồn – các quyền đã sinh khởi làm duyên bằng quyền duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… nhãn quyền cho nhãn thức… thân quyền cho thân thức… mạng quyền sắc làm duyên bằng quyền duyên cho sắc nghiệp. (1) ^7-18-15
 
-######## *Điều kiện tầng thiền và các điều kiện khác* ^7-2-1-1-12-3-14-0
+######## *Thiền duyên và các duyên khác* ^7-2-1-1-12-3-14-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền… làm điều kiện bằng điều kiện không gắn liền cho hiện tượng đã sinh khởi – cùng sinh, sinh trước, sinh sau. Cùng sinh – các khối đã sinh khởi làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các khối đã sinh khởi làm điều kiện bằng điều kiện không gắn liền cho vật chất do nghiệp đã tạo sinh ra. Các khối làm điều kiện bằng điều kiện không gắn liền cho chỗ dựa, chỗ dựa cho các khối. Sinh trước – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối đã sinh khởi. Sinh ra sau – các khối đã sinh khởi làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1) ^7-18-16
+Pháp sinh tồn làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên… làm duyên bằng bất tương ưng duyên cho pháp sinh tồn – đồng sinh, tiền sinh, hậu sinh. Đồng sinh – các uẩn đã sinh khởi làm duyên bằng bất tương ưng duyên cho sắc tâm. Sát-na tục sinh, các uẩn đã sinh khởi làm duyên bằng bất tương ưng duyên cho sắc nghiệp. Các uẩn làm duyên bằng bất tương ưng duyên cho vật, vật cho các uẩn. Tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng bất tương ưng duyên cho các uẩn đã sinh khởi. Hậu sinh – các uẩn đã sinh khởi làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1) ^7-18-16
 
-######## *Điều kiện hiện diện* ^7-2-1-1-12-3-15-0
+######## *Hiện hữu duyên* ^7-2-1-1-12-3-15-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện hiện diện cho hiện tượng đã sinh khởi – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối đã sinh khởi làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… Sinh trước – nhìn thấy rõ mắt là vô thường… nhìn thấy rõ chỗ dựa là vô thường… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện hiện diện cho thức qua thân. Lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối đã sinh khởi. Sinh ra sau – các khối đã sinh khởi làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-18-17
+Pháp sinh tồn làm duyên bằng hiện hữu duyên cho pháp sinh tồn – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn đã sinh khởi làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… Tiền sinh – nhìn thấy rõ nhãn là vô thường… nhìn thấy rõ vật là vô thường… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng hiện hữu duyên cho thân thức. Nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng hiện hữu duyên cho các uẩn đã sinh khởi. Hậu sinh – các uẩn đã sinh khởi làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (1) ^7-18-17
 
-######## *Điều kiện chưa mất đi* ^7-2-1-1-12-3-16-0
+######## *Bất ly duyên* ^7-2-1-1-12-3-16-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện chưa mất đi cho hiện tượng đã sinh khởi… ^7-18-18
+Pháp sinh tồn làm duyên bằng bất ly duyên cho pháp sinh tồn… ^7-18-18
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-12-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-12-4-0
 
-####### *Mục đếm số* ^7-2-1-1-12-5-0
+####### *Phần đếm số* ^7-2-1-1-12-5-0
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện cùng sinh có một, trường hợp điều kiện lẫn nhau có một, trường hợp điều kiện nương tựa có một, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có một, trường hợp điều kiện sinh sau, trường hợp điều kiện nghiệp, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều thuận. ^7-18-19
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba, trường hợp đồng sinh duyên có một, trường hợp hỗ tương duyên có một, trường hợp y chỉ duyên có một, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có một, trường hợp hậu sinh duyên, trường hợp nghiệp duyên, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp bất ly duyên có một (nên đếm như vậy).
+Thuận tùng. ^7-18-19
 
-######## *Phần trích xuất cho chiều nghịch* ^7-2-1-1-12-5-1-0
+######## *Phần trích xuất cho đối lập* ^7-2-1-1-12-5-1-0
 
-Hiện tượng đã sinh khởi làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng đã sinh khởi. (1)
-Hiện tượng chưa sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiện tượng đã sinh khởi, làm điều kiện bằng điều kiện nương tựa mạnh mẽ. (1)
-Hiện tượng sẽ sinh khởi làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng đã sinh khởi. (1) ^7-18-20
+Pháp sinh tồn làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp sinh tồn. (1)
+Pháp phi sinh tồn làm duyên bằng cảnh duyên cho pháp sinh tồn, làm duyên bằng cận y duyên. (1)
+Pháp sẽ sinh làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp sinh tồn. (1) ^7-18-20
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-12-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-12-6-0
 
-####### *Mục đếm số* ^7-2-1-1-12-7-0
+####### *Phần đếm số* ^7-2-1-1-12-7-0
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có ba… trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện hiện diện có hai, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba, trường hợp không do điều kiện chưa mất đi có hai (nên đếm như vậy).
-Chiều nghịch. ^7-18-21
+Trường hợp phi nhân duyên có ba, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có ba… trường hợp phi bất tương ưng duyên có ba, trường hợp phi hiện hữu duyên có hai, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba, trường hợp phi bất ly duyên có hai (nên đếm như vậy).
+Đối lập. ^7-18-21
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-12-8-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-12-8-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có một… trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có một.
-Chiều thuận rồi nghịch. ^7-18-22
+Do nhân duyên, trường hợp phi cảnh duyên có một… trường hợp phi vô hữu duyên, trường hợp phi ly duyên có một.
+Thuận tùng đối lập. ^7-18-22
 
-####### *Chiều nghịch rồi thuận* ^7-2-1-1-12-9-0
+####### *Đối lập thuận tùng* ^7-2-1-1-12-9-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện cùng sinh có một, trường hợp điều kiện lẫn nhau có một, trường hợp điều kiện nương tựa có một, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có một, trường hợp điều kiện sinh sau có một, trường hợp điều kiện nghiệp, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện chưa mất đi có một.
-Chiều nghịch rồi thuận.
-Bộ ba về những gì đã sinh khởi đã hoàn tất. ^7-18-23
+Do phi nhân duyên, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba, trường hợp đồng sinh duyên có một, trường hợp hỗ tương duyên có một, trường hợp y chỉ duyên có một, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có một, trường hợp hậu sinh duyên có một, trường hợp nghiệp duyên, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp bất ly duyên có một.
+Đối lập thuận tùng.
+Tam đề sinh tồn đã hoàn tất. ^7-18-23

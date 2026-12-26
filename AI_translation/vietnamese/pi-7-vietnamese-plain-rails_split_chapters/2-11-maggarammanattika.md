@@ -1,316 +1,316 @@
-###### Bộ ba về những gì lấy con đường làm đối tượng ^7-2-1-1-11-0
+###### Tam đề có cảnh là đạo ^7-2-1-1-11-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-11-1-0
+####### *Phần liên quan* ^7-2-1-1-11-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-11-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-11-2-0
 
-####### *Mục phân tích* ^7-2-1-1-11-3-0
+####### *Phần phân tích* ^7-2-1-1-11-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-11-3-1-0
+######## *Nhân duyên* ^7-2-1-1-11-3-1-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối lấy con đường làm yếu tố chủ đạo, tùy thuộc vào ba khối mà có một khối. Hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-1
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do nhân duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn lấy đạo làm trưởng, tùy thuộc vào ba uẩn mà có một uẩn. Hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-1
 
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm gốc rễ mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm gốc rễ mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm gốc rễ mà có ba khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-2
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm nhân mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm nhân mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm nhân mà có ba uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-2
 
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm gốc rễ… hai khối… (3)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (4)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo… hai khối… (5) ^7-17-3
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (2)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn lấy đạo làm nhân… hai uẩn… (3)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (4)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng… hai uẩn… (5) ^7-17-3
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-4
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-4
 
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm gốc rễ… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-5
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có ba uẩn lấy đạo làm nhân… hai uẩn… (1)
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do nhân duyên – tùy thuộc vào một uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có ba uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-5
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-11-3-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-11-3-2-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi do điều kiện đối tượng… do điều kiện chủ đạo… do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh… do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành… do điều kiện nghiệp… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-17-6
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do cảnh duyên… do trưởng duyên… do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên… do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên… do nghiệp duyên… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-17-6
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-11-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-11-4-0
 
-####### *Mục đếm số* ^7-2-1-1-11-5-0
+####### *Phần đếm số* ^7-2-1-1-11-5-0
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng, trường hợp điều kiện chủ đạo, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận. ^7-17-7
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên, trường hợp trưởng duyên, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng. ^7-17-7
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-11-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-11-6-0
 
-####### *Mục phân tích* ^7-2-1-1-11-7-0
+####### *Phần phân tích* ^7-2-1-1-11-7-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-11-7-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-11-7-1-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, lấy con đường làm đối tượng mà có ba khối… hai khối… (1) ^7-17-8
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, có cảnh là đạo mà có ba uẩn… hai uẩn… (1) ^7-17-8
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-11-7-2-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-11-7-2-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-9
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-9
 
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có yếu tố chủ đạo lấy con đường làm gốc rễ. (1)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo. (2)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-10
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có trưởng lấy đạo làm nhân. (1)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có trưởng lấy đạo làm trưởng. (2)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (3) ^7-17-10
 
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo. Tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo lấy con đường làm gốc rễ. (3)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (4)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (5) ^7-17-11
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm trưởng mà có trưởng lấy đạo làm trưởng. Tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (2)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm trưởng mà có trưởng lấy đạo làm nhân. (3)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (4)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn lấy đạo làm trưởng mà có trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (5) ^7-17-11
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-12
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-12
 
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo lấy con đường làm gốc rễ. (1)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo. (2)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo mà có yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-13
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có trưởng lấy đạo làm nhân. (1)
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có trưởng lấy đạo làm trưởng. (2)
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng mà có trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (3) ^7-17-13
 
-######## *Phần không do điều kiện sinh trước và các mục khác* ^7-2-1-1-11-7-3-0
+######## *Phần phi tiền sinh duyên và các mục khác* ^7-2-1-1-11-7-3-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện sinh trước… không do điều kiện sinh sau (cả hai đều đầy đủ). ^7-17-14
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi tiền sinh duyên… do phi hậu sinh duyên (cả hai đều đầy đủ). ^7-17-14
 
-######## *Phần không do điều kiện thực hành* ^7-2-1-1-11-7-4-0
+######## *Phần phi trùng dụng duyên* ^7-2-1-1-11-7-4-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm đối tượng mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-15
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn có cảnh là đạo mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-15
 
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-16
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (2)
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-16
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm đối tượng… hai khối… (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối lấy con đường làm yếu tố chủ đạo… hai khối… (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo mà có ba khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo… hai khối… (3) ^7-17-17
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn có cảnh là đạo… hai uẩn… (1)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn lấy đạo làm trưởng… hai uẩn… (2)
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng mà có ba uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng… hai uẩn… (3) ^7-17-17
 
-######## *Phần không do điều kiện nghiệp* ^7-2-1-1-11-7-5-0
+######## *Phần phi nghiệp duyên* ^7-2-1-1-11-7-5-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm đối tượng mà có chủ ý lấy con đường làm đối tượng. (1)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm đối tượng mà có chủ ý lấy con đường làm yếu tố chủ đạo. (2)
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm đối tượng mà có chủ ý vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-18
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn có cảnh là đạo mà có tư có cảnh là đạo. (1)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp lấy đạo làm trưởng sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn có cảnh là đạo mà có tư lấy đạo làm trưởng. (2)
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo và pháp lấy đạo làm trưởng sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn có cảnh là đạo mà có tư vừa có cảnh là đạo vừa lấy đạo làm trưởng. (3) ^7-17-18
 
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có chủ ý lấy con đường làm gốc rễ. (1)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có chủ ý lấy con đường làm yếu tố chủ đạo. (2)
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ mà hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm gốc rễ mà có chủ ý vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-19
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có tư lấy đạo làm nhân. (1)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm trưởng sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có tư lấy đạo làm trưởng. (2)
+Tùy thuộc vào pháp lấy đạo làm nhân mà pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn lấy đạo làm nhân mà có tư vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (3) ^7-17-19
 
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm yếu tố chủ đạo sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối lấy con đường làm yếu tố chủ đạo mà có chủ ý lấy con đường làm yếu tố chủ đạo (năm câu hỏi).
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện nghiệp (ở kết hợp thứ nhất có ba).
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo mà hiện tượng lấy con đường làm gốc rễ sinh khởi không do điều kiện nghiệp (ở kết hợp thứ hai có ba câu hỏi). ^7-17-20
+Tùy thuộc vào pháp lấy đạo làm trưởng mà pháp lấy đạo làm trưởng sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn lấy đạo làm trưởng mà có tư lấy đạo làm trưởng (năm câu hỏi).
+Tùy thuộc vào pháp có cảnh là đạo và pháp lấy đạo làm trưởng mà pháp có cảnh là đạo sinh khởi do phi nghiệp duyên (ở kết hợp thứ nhất có ba).
+Tùy thuộc vào pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng mà pháp lấy đạo làm nhân sinh khởi do phi nghiệp duyên (ở kết hợp thứ hai có ba câu hỏi). ^7-17-20
 
-######## *Phần không do điều kiện quả của nghiệp* ^7-2-1-1-11-7-6-0
+######## *Phần phi dị thục quả duyên* ^7-2-1-1-11-7-6-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện quả của nghiệp (đầy đủ). ^7-17-21
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi dị thục quả duyên (đầy đủ). ^7-17-21
 
-######## *Phần không do điều kiện con đường* ^7-2-1-1-11-7-7-0
+######## *Phần phi đạo duyên* ^7-2-1-1-11-7-7-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện con đường – tùy thuộc vào một khối không có gốc rễ, lấy con đường làm đối tượng mà có ba khối… hai khối… (1) ^7-17-22
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi đạo duyên – tùy thuộc vào một uẩn vô nhân, có cảnh là đạo mà có ba uẩn… hai uẩn… (1) ^7-17-22
 
-######## *Phần không do điều kiện không gắn liền* ^7-2-1-1-11-7-8-0
+######## *Phần phi bất tương ưng duyên* ^7-2-1-1-11-7-8-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng mà hiện tượng lấy con đường làm đối tượng sinh khởi không do điều kiện không gắn liền (đầy đủ, nên được xác định là “ở cõi không hình sắc”). ^7-17-23
+Tùy thuộc vào pháp có cảnh là đạo mà pháp có cảnh là đạo sinh khởi do phi bất tương ưng duyên (đầy đủ, nên được xác định là “ở vô sắc giới”). ^7-17-23
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-11-8-0
+####### *Đối lập theo duyên* ^7-2-1-1-11-8-0
 
-####### *Mục đếm số* ^7-2-1-1-11-9-0
+####### *Phần đếm số* ^7-2-1-1-11-9-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có mười bảy, trường hợp không do điều kiện sinh trước có mười bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có mười bảy, trường hợp không do điều kiện quả của nghiệp có mười bảy, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có mười bảy (nên đếm như vậy).
-Chiều nghịch. ^7-17-24
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có mười bảy, trường hợp phi tiền sinh duyên có mười bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có mười bảy, trường hợp phi dị thục quả duyên có mười bảy, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có mười bảy (nên đếm như vậy).
+Đối lập. ^7-17-24
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-11-10-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-11-10-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-11-10-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-11-10-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện chủ đạo có mười bảy, trường hợp không do điều kiện sinh trước có mười bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có mười bảy, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện không gắn liền có mười bảy (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-17-25
+Do nhân duyên, trường hợp phi trưởng duyên có mười bảy, trường hợp phi tiền sinh duyên có mười bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có mười bảy, trường hợp phi dị thục quả duyên, trường hợp phi bất tương ưng duyên có mười bảy (nên đếm như vậy).
+Thuận tùng đối lập. ^7-17-25
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-11-11-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-11-11-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-11-11-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-11-11-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận có một, trường hợp điều kiện kế cận liền ngay có một… trường hợp điều kiện tầng thiền, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều thuận theo điều kiện.
-Mục về sự tùy thuộc. ^7-17-26
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên có một, trường hợp đẳng vô gián duyên có một… trường hợp thiền duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có một (nên đếm như vậy).
+Thuận tùng theo duyên.
+Phần liên quan. ^7-17-26
 
-####### *2-6. Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền* ^7-2-1-1-11-12-0
+####### *2-6. Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng* ^7-2-1-1-11-12-0
 
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-U315
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng giống như phần liên quan.) ^7-U315
 
-####### *Mục hỏi đáp* ^7-2-1-1-11-13-0
+####### *Phần vấn đề* ^7-2-1-1-11-13-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-11-14-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-11-14-0
 
-####### *Mục phân tích* ^7-2-1-1-11-15-0
+####### *Phần phân tích* ^7-2-1-1-11-15-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-11-15-1-0
+######## *Nhân duyên* ^7-2-1-1-11-15-1-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm đối tượng – các gốc rễ lấy con đường làm đối tượng làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (1)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm yếu tố chủ đạo – các gốc rễ lấy con đường làm đối tượng làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền, lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo (theo cách này, mười bảy câu hỏi nên được làm). ^7-17-27
+Pháp có cảnh là đạo làm duyên bằng nhân duyên cho pháp có cảnh là đạo – các nhân có cảnh là đạo làm duyên bằng nhân duyên cho các uẩn tương ưng. (1)
+Pháp có cảnh là đạo làm duyên bằng nhân duyên cho pháp lấy đạo làm trưởng – các nhân có cảnh là đạo làm duyên bằng nhân duyên cho các uẩn tương ưng, lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo làm duyên bằng nhân duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng (theo cách này, mười bảy câu hỏi nên được làm). ^7-17-27
 
-######## *Điều kiện đối tượng* ^7-2-1-1-11-15-2-0
+######## *Cảnh duyên* ^7-2-1-1-11-15-2-0
 
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng – các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm lấy con đường làm gốc rễ, các khối lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (2)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (3) ^7-17-28
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên cho pháp có cảnh là đạo – các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, bằng tha tâm thông mà biết tâm của người có được tâm lấy đạo làm nhân, các uẩn lấy đạo làm nhân làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1)
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên cho pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (2)
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (3) ^7-17-28
 
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (1)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng – các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm lấy con đường làm yếu tố chủ đạo, các khối lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (2)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (3) ^7-17-29
+Pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (1)
+Pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp có cảnh là đạo – các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, bằng tha tâm thông mà biết tâm của người có được tâm lấy đạo làm trưởng, các uẩn lấy đạo làm trưởng làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (2)
+Pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (3) ^7-17-29
 
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng – các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo, các khối vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (2)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (3) ^7-17-30
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp có cảnh là đạo – các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, bằng tha tâm thông mà biết tâm của người có được tâm vừa lấy đạo làm nhân vừa lấy đạo làm trưởng, các uẩn vừa lấy đạo làm nhân vừa lấy đạo làm trưởng làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (2)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (3) ^7-17-30
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-11-15-3-0
+######## *Trưởng duyên* ^7-2-1-1-11-15-3-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm đối tượng làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-31
+Pháp có cảnh là đạo làm duyên bằng trưởng duyên cho pháp có cảnh là đạo. Đồng sinh trưởng – trưởng có cảnh là đạo làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp có cảnh là đạo làm duyên bằng trưởng duyên cho pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng có cảnh là đạo làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo làm duyên bằng trưởng duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng có cảnh là đạo làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa có cảnh là đạo vừa lấy đạo làm trưởng. (3) ^7-17-31
 
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (2)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm yếu tố chủ đạo – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm yếu tố chủ đạo. (3)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (4)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm gốc rễ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (5) ^7-17-32
+Pháp lấy đạo làm nhân làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân. Đồng sinh trưởng – trưởng lấy đạo làm nhân làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp lấy đạo làm nhân làm duyên bằng trưởng duyên cho pháp có cảnh là đạo. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (2)
+Pháp lấy đạo làm nhân làm duyên bằng trưởng duyên cho pháp lấy đạo làm trưởng – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng lấy đạo làm nhân làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm trưởng. (3)
+Pháp lấy đạo làm nhân làm duyên bằng trưởng duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (4)
+Pháp lấy đạo làm nhân làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng lấy đạo làm nhân làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (5) ^7-17-32
 
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm yếu tố chủ đạo – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm đối tượng. (2)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm gốc rễ. (3)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo. (4)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (5) ^7-17-33
+Pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm trưởng – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, có cảnh là đạo. (2)
+Pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân. Đồng sinh trưởng – trưởng lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm nhân. (3)
+Pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa có cảnh là đạo vừa lấy đạo làm trưởng. (4)
+Pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (5) ^7-17-33
 
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm đối tượng. (1)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-34
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo. Đồng sinh trưởng – trưởng vừa có cảnh là đạo vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, có cảnh là đạo. (1)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng vừa có cảnh là đạo vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng vừa có cảnh là đạo vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa có cảnh là đạo vừa lấy đạo làm trưởng. (3) ^7-17-34
 
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (1)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm gốc rễ. (2)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm yếu tố chủ đạo – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, lấy con đường làm yếu tố chủ đạo. (3)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (4)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, vừa lấy con đường làm gốc rễ vừa lấy con đường làm yếu tố chủ đạo. (5) ^7-17-35
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (1)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân. Đồng sinh trưởng – trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm nhân. (2)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm trưởng – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, lấy đạo làm trưởng. (3)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (4)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng trưởng duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Đồng sinh trưởng – trưởng vừa lấy đạo làm nhân vừa lấy đạo làm trưởng làm duyên bằng trưởng duyên cho các uẩn tương ưng, vừa lấy đạo làm nhân vừa lấy đạo làm trưởng. (5) ^7-17-35
 
-######## *Điều kiện kế cận* ^7-2-1-1-11-15-4-0
+######## *Vô gián duyên* ^7-2-1-1-11-15-4-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng – các khối lấy con đường làm đối tượng trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm đối tượng sau, sau nữa. Sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm đối tượng. (1)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm yếu tố chủ đạo – các khối lấy con đường làm đối tượng trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm yếu tố chủ đạo sau, sau nữa. Sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các khối lấy con đường làm đối tượng trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo sau, sau nữa. Sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo. (3) ^7-17-36
+Pháp có cảnh là đạo làm duyên bằng vô gián duyên cho pháp có cảnh là đạo – các uẩn có cảnh là đạo trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn có cảnh là đạo sau, sau nữa. Khai môn làm duyên bằng vô gián duyên cho các uẩn có cảnh là đạo. (1)
+Pháp có cảnh là đạo làm duyên bằng vô gián duyên cho pháp lấy đạo làm trưởng – các uẩn có cảnh là đạo trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn lấy đạo làm trưởng sau, sau nữa. Khai môn làm duyên bằng vô gián duyên cho các uẩn lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo làm duyên bằng vô gián duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các uẩn có cảnh là đạo trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng sau, sau nữa. Khai môn làm duyên bằng vô gián duyên cho các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng. (3) ^7-17-36
 
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm yếu tố chủ đạo – các khối lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm yếu tố chủ đạo sau, sau nữa. (1)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng – các khối lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm đối tượng sau, sau nữa. (2)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các khối lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo sau, sau nữa. (3) ^7-17-37
+Pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp lấy đạo làm trưởng – các uẩn lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn lấy đạo làm trưởng sau, sau nữa. (1)
+Pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp có cảnh là đạo – các uẩn lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn có cảnh là đạo sau, sau nữa. (2)
+Pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các uẩn lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng sau, sau nữa. (3) ^7-17-37
 
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng – các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm đối tượng sau, sau nữa. (1)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm yếu tố chủ đạo – các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối lấy con đường làm yếu tố chủ đạo sau, sau nữa. (2)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện kế cận cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối vừa lấy con đường làm đối tượng vừa lấy con đường làm yếu tố chủ đạo sau, sau nữa. (3) ^7-17-38
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp có cảnh là đạo – các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn có cảnh là đạo sau, sau nữa. (1)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp lấy đạo làm trưởng – các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn lấy đạo làm trưởng sau, sau nữa. (2)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng vô gián duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn vừa có cảnh là đạo vừa lấy đạo làm trưởng sau, sau nữa. (3) ^7-17-38
 
-######## *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-2-1-1-11-15-5-0
+######## *Đẳng vô gián duyên và các duyên khác* ^7-2-1-1-11-15-5-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng lấy con đường làm đối tượng… (giống như điều kiện kế cận) làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện lẫn nhau… làm điều kiện bằng điều kiện nương tựa… (ở cả ba, mười bảy câu hỏi nên được làm). ^7-17-39
+Pháp có cảnh là đạo làm duyên bằng đẳng vô gián duyên cho pháp có cảnh là đạo… (giống như vô gián duyên) làm duyên bằng đồng sinh duyên… làm duyên bằng hỗ tương duyên… làm duyên bằng y chỉ duyên… (ở cả ba, mười bảy câu hỏi nên được làm). ^7-17-39
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-11-15-6-0
+######## *Cận y duyên* ^7-2-1-1-11-15-6-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (1)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (2)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (3) ^7-17-40
+Pháp có cảnh là đạo làm duyên bằng cận y duyên cho pháp có cảnh là đạo – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (1)
+Pháp có cảnh là đạo làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (2)
+Pháp có cảnh là đạo làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (3) ^7-17-40
 
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (1)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. Nương tựa mạnh mẽ theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (2)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (3)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Nương tựa mạnh mẽ theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (4)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (5) ^7-17-41
+Pháp lấy đạo làm nhân làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. Thường cận y – đạo thứ nhất làm duyên bằng cận y duyên cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (1)
+Pháp lấy đạo làm nhân làm duyên bằng cận y duyên cho pháp có cảnh là đạo. Cảnh cận y – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (2)
+Pháp lấy đạo làm nhân làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng – cảnh cận y, thường cận y… Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (3)
+Pháp lấy đạo làm nhân làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Cảnh cận y – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (4)
+Pháp lấy đạo làm nhân làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (5) ^7-17-41
 
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư; sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (1)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (2)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (3)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (4)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (5) ^7-17-42
+Pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư; sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (1)
+Pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (2)
+Pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (3)
+Pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (4)
+Pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (5) ^7-17-42
 
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (1)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (2)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự quán xét làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự quán xét. (3) ^7-17-43
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (1)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (2)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng – vô gián cận y, thường cận y… Thường cận y – sự phản khán làm duyên bằng cận y duyên cho sự phản khán. (3) ^7-17-43
 
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. Nương tựa mạnh mẽ theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (1)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (2)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (3)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. Nương tựa mạnh mẽ theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (4)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (5) ^7-17-44
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo. Cảnh cận y – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (1)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (2)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng – cảnh cận y, thường cận y… Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (3)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. Cảnh cận y – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (4)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (5) ^7-17-44
 
-######## *Điều kiện thực hành* ^7-2-1-1-11-15-7-0
+######## *Trùng dụng duyên* ^7-2-1-1-11-15-7-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện thực hành cho hiện tượng lấy con đường làm đối tượng – các khối lấy con đường làm đối tượng trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối lấy con đường làm đối tượng sau, sau nữa.
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện thực hành cho hiện tượng lấy con đường làm yếu tố chủ đạo (giống như điều kiện kế cận. Chín câu hỏi nên được làm, sự hướng đến không nên được làm). ^7-17-45
+Pháp có cảnh là đạo làm duyên bằng trùng dụng duyên cho pháp có cảnh là đạo – các uẩn có cảnh là đạo trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn có cảnh là đạo sau, sau nữa.
+Pháp có cảnh là đạo làm duyên bằng trùng dụng duyên cho pháp lấy đạo làm trưởng (giống như vô gián duyên. Chín câu hỏi nên được làm, khai môn không nên được làm). ^7-17-45
 
-######## *Điều kiện nghiệp và các điều kiện khác* ^7-2-1-1-11-15-8-0
+######## *Nghiệp duyên và các duyên khác* ^7-2-1-1-11-15-8-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện nghiệp cho hiện tượng lấy con đường làm đối tượng – cùng sinh… (không có khác thời điểm, mười bảy câu hỏi nên được làm). ^7-17-46
+Pháp có cảnh là đạo làm duyên bằng nghiệp duyên cho pháp có cảnh là đạo – đồng sinh… (không có dị thời, mười bảy câu hỏi nên được làm). ^7-17-46
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-11-15-9-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-11-15-9-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng lấy con đường làm đối tượng… làm điều kiện bằng điều kiện năng lực… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền… làm điều kiện bằng điều kiện hiện diện (bảy điều kiện này có mười bảy câu hỏi, giống như điều kiện gốc rễ)… làm điều kiện bằng điều kiện vắng mặt… làm điều kiện bằng điều kiện đã mất đi (giống như điều kiện kế cận)… làm điều kiện bằng điều kiện chưa mất đi (mười bảy câu hỏi). ^7-17-47
+Pháp có cảnh là đạo làm duyên bằng thực duyên cho pháp có cảnh là đạo… làm duyên bằng quyền duyên… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên… làm duyên bằng hiện hữu duyên (bảy duyên này có mười bảy câu hỏi, giống như nhân duyên)… làm duyên bằng vô hữu duyên… làm duyên bằng ly duyên (giống như vô gián duyên)… làm duyên bằng bất ly duyên (mười bảy câu hỏi). ^7-17-47
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-11-16-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-11-16-0
 
-####### *Mục đếm số* ^7-2-1-1-11-17-0
+####### *Phần đếm số* ^7-2-1-1-11-17-0
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có hai mươi mốt, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có mười bảy, trường hợp điều kiện lẫn nhau có mười bảy, trường hợp điều kiện nương tựa có mười bảy, trường hợp điều kiện nương tựa mạnh mẽ có hai mươi mốt, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có mười bảy, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền có mười bảy, trường hợp điều kiện hiện diện có mười bảy, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận. ^7-17-48
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có hai mươi mốt, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có mười bảy, trường hợp hỗ tương duyên có mười bảy, trường hợp y chỉ duyên có mười bảy, trường hợp cận y duyên có hai mươi mốt, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có mười bảy, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên có mười bảy, trường hợp hiện hữu duyên có mười bảy, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng. ^7-17-48
 
-######## *Phần trích xuất cho chiều nghịch* ^7-2-1-1-11-17-1-0
+######## *Phần trích xuất cho đối lập* ^7-2-1-1-11-17-1-0
 
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. (1)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. (3) ^7-17-49
+Pháp có cảnh là đạo làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo. (1)
+Pháp có cảnh là đạo làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. (3) ^7-17-49
 
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. (1)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. (2)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo. (3)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. (4)
-Hiện tượng lấy con đường làm gốc rễ làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. (5) ^7-17-50
+Pháp lấy đạo làm nhân làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. (1)
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo. (2)
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng. (3)
+Pháp lấy đạo làm nhân làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. (4)
+Pháp lấy đạo làm nhân làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. (5) ^7-17-50
 
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo. (1)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. (2)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. (3)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. (4)
-Hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. (5) ^7-17-51
+Pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng. (1)
+Pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo. (2)
+Pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. (3)
+Pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. (4)
+Pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. (5) ^7-17-51
 
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. (1)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo. (2)
-Hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. (3) ^7-17-52
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo. (1)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng. (2)
+Pháp có cảnh là đạo và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. (3) ^7-17-52
 
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng. (1)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ. (2)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm yếu tố chủ đạo. (3)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm đối tượng và hiện tượng lấy con đường làm yếu tố chủ đạo. (4)
-Hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng lấy con đường làm gốc rễ và hiện tượng lấy con đường làm yếu tố chủ đạo. (5) ^7-17-53
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp có cảnh là đạo. (1)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân. (2)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm trưởng. (3)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng cận y duyên cho pháp có cảnh là đạo và pháp lấy đạo làm trưởng. (4)
+Pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp lấy đạo làm nhân và pháp lấy đạo làm trưởng. (5) ^7-17-53
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-11-18-0
+####### *Đối lập theo duyên* ^7-2-1-1-11-18-0
 
-####### *Mục đếm số* ^7-2-1-1-11-19-0
+####### *Phần đếm số* ^7-2-1-1-11-19-0
 
 ######## *Đơn thuần* ^7-2-1-1-11-19-1-0
 
-Trường hợp không do điều kiện gốc rễ có hai mươi mốt, trường hợp không do điều kiện đối tượng có mười bảy (khi lấy phần không do điều kiện đối tượng thì đối tượng tự nhiên và đối tượng nương tựa mạnh mẽ, cả hai đều bị cắt bỏ), trường hợp không do điều kiện chủ đạo có hai mươi mốt, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện cùng sinh, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa, trường hợp không do điều kiện nương tựa mạnh mẽ, trường hợp không do điều kiện sinh trước, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường, trường hợp không do điều kiện gắn liền, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện hiện diện, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi, trường hợp không do điều kiện chưa mất đi có hai mươi mốt (nên đếm như vậy).
-Chiều nghịch. ^7-17-54
+Trường hợp phi nhân duyên có hai mươi mốt, trường hợp phi cảnh duyên có mười bảy (khi lấy phần phi cảnh duyên thì cảnh thường và cảnh cận y, cả hai đều bị cắt bỏ), trường hợp phi trưởng duyên có hai mươi mốt, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi đồng sinh duyên, trường hợp phi hỗ tương duyên, trường hợp phi y chỉ duyên, trường hợp phi cận y duyên, trường hợp phi tiền sinh duyên, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên, trường hợp phi tương ưng duyên, trường hợp phi bất tương ưng duyên, trường hợp phi hiện hữu duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên, trường hợp phi bất ly duyên có hai mươi mốt (nên đếm như vậy).
+Đối lập. ^7-17-54
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-11-20-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-11-20-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-11-20-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-11-20-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có mười bảy, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện nương tựa mạnh mẽ, trường hợp không do điều kiện sinh trước, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-17-55
+Do nhân duyên, trường hợp phi cảnh duyên có mười bảy, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi cận y duyên, trường hợp phi tiền sinh duyên, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên, trường hợp phi bất tương ưng duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng đối lập. ^7-17-55
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-11-21-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-11-21-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-11-21-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-11-21-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có hai mươi mốt, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có mười bảy, trường hợp điều kiện lẫn nhau có mười bảy, trường hợp điều kiện nương tựa có mười bảy, trường hợp điều kiện nương tựa mạnh mẽ có hai mươi mốt, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có mười bảy, trường hợp điều kiện dưỡng chất có mười bảy, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền có mười bảy, trường hợp điều kiện hiện diện có mười bảy, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Bộ ba về những gì lấy con đường làm đối tượng đã hoàn tất. ^7-17-56
+Do phi nhân duyên, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có hai mươi mốt, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có mười bảy, trường hợp hỗ tương duyên có mười bảy, trường hợp y chỉ duyên có mười bảy, trường hợp cận y duyên có hai mươi mốt, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có mười bảy, trường hợp thực duyên có mười bảy, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên có mười bảy, trường hợp hiện hữu duyên có mười bảy, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Đối lập thuận tùng.
+Tam đề có cảnh là đạo đã hoàn tất. ^7-17-56

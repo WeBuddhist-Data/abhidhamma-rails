@@ -1,0 +1,568 @@
+{
+  "footnotes": [
+    {
+      "position": 63,
+      "text": "Ở đây, “nhân duyên” không có nghĩa là duyên số hay mối duyên giữa người với người, mà là một cách làm duyên: tham, sân, si hay không tham, không sân, không si làm duyên như gốc rễ cho các pháp cùng có mặt với chúng."
+    },
+    {
+      "position": 75,
+      "text": "“Cảnh duyên” là cách một pháp làm duyên bằng cách làm đối tượng cho tâm biết."
+    },
+    {
+      "position": 89,
+      "text": "“Trưởng duyên” là cách một pháp làm duyên bằng cách đứng đầu, chi phối, như ý muốn mạnh hay sự tinh tấn khi làm một việc, hoặc một đối tượng được hết sức coi trọng."
+    },
+    {
+      "position": 104,
+      "text": "“Vô gián duyên” là cách một tâm vừa diệt làm duyên cho tâm kế tiếp sinh khởi ngay sau nó, không có khoảng cách."
+    },
+    {
+      "position": 124,
+      "text": "“Đẳng vô gián duyên” cũng là cách một tâm vừa diệt làm duyên cho tâm kế tiếp, nhấn mạnh rằng tâm sau sinh khởi liền ngay và đúng thứ tự."
+    },
+    {
+      "position": 141,
+      "text": "“Đồng sinh duyên” là cách một pháp làm duyên cho những pháp cùng sinh khởi với nó."
+    },
+    {
+      "position": 156,
+      "text": "“Hỗ tương duyên” là cách các pháp làm duyên qua lại cho nhau, cùng nâng đỡ nhau."
+    },
+    {
+      "position": 169,
+      "text": "“Y chỉ duyên” là cách một pháp làm duyên bằng cách làm chỗ dựa cho pháp khác, như đất làm chỗ dựa cho cây."
+    },
+    {
+      "position": 182,
+      "text": "“Cận y duyên” là cách một pháp làm duyên như một chỗ dựa mạnh, một lý do quyết định cho pháp khác sinh khởi."
+    },
+    {
+      "position": 199,
+      "text": "“Tiền sinh duyên” là cách một pháp đã sinh khởi trước và vẫn còn đó làm duyên cho pháp sinh sau, như mắt và màu sắc làm duyên cho cái thấy."
+    },
+    {
+      "position": 215,
+      "text": "“Hậu sinh duyên” là cách các pháp tâm sinh sau làm duyên nâng đỡ cho thân đã sinh trước."
+    },
+    {
+      "position": 232,
+      "text": "“Trùng dụng duyên” là cách một pháp làm duyên bằng sự lặp đi lặp lại, làm cho pháp sau quen thuộc và mạnh hơn."
+    },
+    {
+      "position": 246,
+      "text": "Ở đây, “nghiệp duyên” không có nghĩa là mối duyên nợ từ đời trước, mà là cách tư, tức ý muốn tạo nghiệp, làm duyên cho các pháp cùng có mặt, hoặc về sau cho quả của nghiệp đã làm."
+    },
+    {
+      "position": 265,
+      "text": "“Dị thục quả duyên” là cách các pháp là quả của nghiệp làm duyên cho nhau."
+    },
+    {
+      "position": 277,
+      "text": "Ở đây, “thực” không chỉ là thức ăn, mà là những gì nuôi dưỡng: “thực duyên” là cách một pháp làm duyên bằng cách nuôi dưỡng, duy trì pháp khác."
+    },
+    {
+      "position": 290,
+      "text": "“Quyền duyên” là cách một pháp làm duyên bằng cách làm chủ trong phạm vi của nó, như mắt làm chủ việc thấy."
+    },
+    {
+      "position": 303,
+      "text": "“Thiền duyên” là cách các chi phần của thiền, như tầm, tứ, hỷ, làm duyên bằng cách giúp tâm chăm chú sâu vào đối tượng."
+    },
+    {
+      "position": 314,
+      "text": "“Đạo duyên” là cách các yếu tố của con đường, như chánh kiến hay tà kiến, làm duyên bằng cách dẫn các pháp cùng có mặt đi về một hướng."
+    },
+    {
+      "position": 330,
+      "text": "“Tương ưng duyên” là cách các pháp tâm làm duyên cho nhau nhờ đi liền với nhau: cùng sinh, cùng diệt, cùng một đối tượng."
+    },
+    {
+      "position": 351,
+      "text": "“Bất tương ưng duyên” là cách những pháp không đi liền với nhau, như sắc và các pháp phi sắc, làm duyên cho nhau."
+    },
+    {
+      "position": 367,
+      "text": "“Hiện hữu duyên” là cách một pháp làm duyên nhờ đang có mặt."
+    },
+    {
+      "position": 381,
+      "text": "“Vô hữu duyên” là cách một tâm vừa chấm dứt làm duyên cho tâm kế tiếp, bằng chính việc nó không còn nữa, nhường chỗ."
+    },
+    {
+      "position": 391,
+      "text": "“Ly duyên” là cách một tâm vừa mất đi làm duyên cho tâm kế tiếp, bằng việc nó đã rời đi."
+    },
+    {
+      "position": 405,
+      "text": "“Bất ly duyên” là cách một pháp làm duyên nhờ chưa rời đi, tức vẫn còn có mặt."
+    },
+    {
+      "position": 427,
+      "text": "Ở đây, “nhân” không chỉ có nghĩa là nguyên nhân nói chung, mà là gốc rễ của tâm: tham, sân, si, hoặc không tham, không sân, không si."
+    },
+    {
+      "position": 437,
+      "text": "Ở đây, “duyên” không có nghĩa là duyên số hay nét duyên dáng, mà là điều kiện giúp cho một pháp sinh khởi. “Hữu duyên” là có điều kiện như thế."
+    },
+    {
+      "position": 466,
+      "text": "Ở đây, “pháp” không có nghĩa là luật pháp hay phương pháp, mà là bất cứ hiện tượng nào của thân hay của tâm, vật chất hay phi vật chất. Ở vài chỗ, “pháp” cũng có nghĩa là lời dạy của Đức Phật."
+    },
+    {
+      "position": 476,
+      "text": "Ở đây, “tương ưng” không có nghĩa là “tương ứng”, mà là đi liền với nhau: cùng sinh khởi, cùng diệt và cùng nhận một đối tượng."
+    },
+    {
+      "position": 496,
+      "text": "Ở đây, “sắc” không có nghĩa là màu sắc hay sắc đẹp, mà là vật chất. Ở nhiều chỗ khác, “sắc” là đối tượng của mắt, tức những gì mắt thấy được."
+    },
+    {
+      "position": 530,
+      "text": "Ở đây, “xứ” không có nghĩa là xứ sở, mà là nơi kinh nghiệm sinh khởi, tức một giác quan hay đối tượng của nó, như mắt hay màu sắc."
+    },
+    {
+      "position": 570,
+      "text": "Ở đây, “thức” là sự biết đối tượng, như mắt thấy hay tai nghe."
+    },
+    {
+      "position": 575,
+      "text": "Ở đây, “giới” không có nghĩa là giới luật hay ranh giới, mà là yếu tố căn bản, mang tính chất riêng của nó."
+    },
+    {
+      "position": 868,
+      "text": "Ở đây, “xúc” là đối tượng mà thân cảm nhận được, như cứng, mềm, nóng, lạnh."
+    },
+    {
+      "position": 1116,
+      "text": "“Ý thức” ở đây không mang nghĩa thông thường là sự nhận thức hay ý thức trách nhiệm, mà là thức sinh khởi nơi ý, biết các đối tượng của ý."
+    },
+    {
+      "position": 1183,
+      "text": "Ở đây, “cảnh” không có nghĩa là phong cảnh, mà là đối tượng mà tâm nhận biết, như một màu sắc hay một âm thanh. “Cảnh thủ” là pháp có thể làm đối tượng cho sự bám chặt (thủ)."
+    },
+    {
+      "position": 1239,
+      "text": "Những yếu tố sinh khởi cùng với tâm và đi cùng với tâm, như thọ."
+    },
+    {
+      "position": 3097,
+      "text": "Ở đây, “thiện” không chỉ có nghĩa là hiền lành, tốt bụng, mà là lành mạnh về mặt đạo đức, không có lỗi và đem lại quả tốt."
+    },
+    {
+      "position": 3255,
+      "text": "Không thiện cũng không bất thiện."
+    },
+    {
+      "position": 3287,
+      "text": "Ngược với thiện: có hại về mặt đạo đức, có lỗi và đem lại quả xấu."
+    },
+    {
+      "position": 6031,
+      "text": "“Uẩn” có nghĩa là nhóm, khối. Có năm uẩn: sắc, thọ, tưởng, hành và thức."
+    },
+    {
+      "position": 6092,
+      "text": "Bốn yếu tố vật chất căn bản: đất, nước, lửa và gió."
+    },
+    {
+      "position": 6156,
+      "text": "Ở đây, “danh” không có nghĩa là tên gọi hay danh tiếng, mà là phần phi vật chất, đối lại với “sắc” là phần vật chất."
+    },
+    {
+      "position": 6270,
+      "text": "“Sắc tâm” là sắc do tâm sinh ra."
+    },
+    {
+      "position": 6330,
+      "text": "Ở đây, “y sinh” không liên quan đến ngành y, mà có nghĩa là nương vào bốn yếu tố vật chất căn bản (đất, nước, lửa, gió) mà có."
+    },
+    {
+      "position": 10166,
+      "text": "Tâm chỉ làm công việc của nó: không phải là nghiệp, cũng không phải là quả của nghiệp."
+    },
+    {
+      "position": 10351,
+      "text": "“Dị thục quả” là quả của nghiệp đã làm trước đây."
+    },
+    {
+      "position": 10369,
+      "text": "“Sắc nghiệp” là sắc do nghiệp sinh ra."
+    },
+    {
+      "position": 10372,
+      "text": "Ở đây, “tư” không có nghĩa là riêng tư, mà là sự cố ý, ý muốn thúc đẩy việc làm và tạo nên nghiệp."
+    },
+    {
+      "position": 10719,
+      "text": "Ở đây, “quyền” không có nghĩa là quyền lợi hay quyền hành, mà là năng lực làm chủ trong phạm vi của nó, như các giác quan mắt, tai. Trong hai mươi hai quyền có “nữ quyền”: đây không phải là quyền của phụ nữ, mà là năng lực làm nên tính nữ."
+    },
+    {
+      "position": 11342,
+      "text": "Ở đây, “thiền” không chỉ là việc ngồi thiền nói chung, mà là trạng thái tâm lắng sâu, an trú vững vàng trên một đối tượng."
+    },
+    {
+      "position": 11451,
+      "text": "“Chi” là yếu tố: “đạo chi” là các yếu tố của con đường, như chánh kiến hay tà kiến."
+    },
+    {
+      "position": 15001,
+      "text": "Phần giải thích chi tiết."
+    },
+    {
+      "position": 23716,
+      "text": "Ở đây, “vị trí” không có nghĩa là chỗ đứng hay địa điểm, mà là các mối quan hệ duyên giữa các pháp; “vị trí tam đề” là phần xét các mối quan hệ ấy theo các tam đề."
+    },
+    {
+      "position": 23723,
+      "text": "“Nhị đề” là các đề mục nhóm hai, “tam đề” là các đề mục nhóm ba, dùng để phân loại các pháp."
+    },
+    {
+      "position": 23861,
+      "text": "Ở đây, “thuận tùng” không có nghĩa là vâng theo, mà là cách trình bày theo chiều thuận, xét các pháp sinh khởi do một duyên; “đối lập” là chiều ngược lại, xét các pháp sinh khởi không do duyên ấy."
+    },
+    {
+      "position": 30138,
+      "text": "“Sát-na tục sinh” là sát-na tâm đầu tiên của một đời sống mới, nối đời này với đời trước."
+    },
+    {
+      "position": 52241,
+      "text": "“Câu hành với” có nghĩa là cùng đi với, cùng có mặt với."
+    },
+    {
+      "position": 52280,
+      "text": "Sự xao động, bất an của tâm."
+    },
+    {
+      "position": 52289,
+      "text": "Ở đây, “si” không có nghĩa là si mê một người, mà là sự mê mờ, không thấy rõ sự thật; “vô si” là không có sự mê mờ ấy."
+    },
+    {
+      "position": 58554,
+      "text": "Thuộc về cõi phi vật chất."
+    },
+    {
+      "position": 256526,
+      "text": "Ở đây, “phản khán” là xem xét lại, nhìn lại điều mình đã làm hay đã đạt được."
+    },
+    {
+      "position": 256643,
+      "text": "“Người hữu học” là bậc thánh còn đang tu học, ở đạo hoặc quả; “người vô học” là bậc thánh đã tu học xong, tức A-la-hán."
+    },
+    {
+      "position": 256664,
+      "text": "Ở đây, “chuyển tộc” không có nghĩa là đổi dòng họ, mà là sự chuyển từ hàng phàm phu sang hàng thánh: người có những pháp mà ngay sau đó trạng thái thánh khởi lên."
+    },
+    {
+      "position": 256682,
+      "text": "Sự trong sạch, ngược với sự vẩn đục."
+    },
+    {
+      "position": 256725,
+      "text": "Ở đây, “đạo” không có nghĩa là tôn giáo, mà là con đường giác ngộ của bậc thánh, gồm bốn chặng."
+    },
+    {
+      "position": 256782,
+      "text": "Người thường, chưa đạt đến bậc thánh."
+    },
+    {
+      "position": 256931,
+      "text": "Xứ của không gian vô tận: tầng thiền vô sắc thứ nhất, lấy không gian vô tận làm đối tượng."
+    },
+    {
+      "position": 256993,
+      "text": "Xứ của thức vô tận: tầng thiền vô sắc thứ hai, lấy thức vô tận làm đối tượng."
+    },
+    {
+      "position": 257022,
+      "text": "Xứ của “không có gì cả”: tầng thiền vô sắc thứ ba."
+    },
+    {
+      "position": 257095,
+      "text": "Xứ của “không có tưởng cũng không phải không có tưởng”: tầng thiền vô sắc thứ tư, trong đó tưởng vi tế đến mức không thể nói là có, cũng không thể nói là không có."
+    },
+    {
+      "position": 257154,
+      "text": "Đây là năm năng lực hiểu biết vượt trên người thường: “thần túc thông” là các thần thông biến hóa; “tha tâm thông” là biết tâm người khác; “túc mạng thông” là nhớ các đời sống trước; “tùy nghiệp thông” là thấy chúng sinh đi theo nghiệp của mình; “vị lai thông” là biết những điều sẽ đến."
+    },
+    {
+      "position": 257409,
+      "text": "Ở đây, “ái” không có nghĩa là tình yêu, mà là lòng khao khát, thèm muốn."
+    },
+    {
+      "position": 259617,
+      "text": "Ở đây, “phiền não” không có nghĩa là buồn phiền, mà là những điều làm nhơ bẩn tâm, như tham, sân, si."
+    },
+    {
+      "position": 266573,
+      "text": "“Thuận thứ” là những sát-na tâm ngay trước chuyển tộc hay dũ tịnh, thuận theo và mở đường cho đạo."
+    },
+    {
+      "position": 266806,
+      "text": "“Nhập thiền quả” là sự an trú trong quả của bậc thánh, lấy Niết-bàn làm đối tượng."
+    },
+    {
+      "position": 266899,
+      "text": "Sự chứng nhập trong đó tưởng và thọ tạm thời chấm dứt."
+    },
+    {
+      "position": 278055,
+      "text": "Cận y duyên có ba loại: “cảnh cận y” là một đối tượng được hết sức coi trọng; “vô gián cận y” là tâm vừa diệt làm chỗ dựa mạnh cho tâm kế tiếp; “thường cận y” là những gì đã quen thuộc, đã được tích lũy từ trước, như tín, giới, thời tiết, thức ăn hay một người."
+    },
+    {
+      "position": 278875,
+      "text": "Ở đây, “quán” không có nghĩa là quán xá, mà là sự thấy rõ các pháp đúng như bản chất thật của chúng."
+    },
+    {
+      "position": 279523,
+      "text": "Ở đây, “tứ” là số bốn: “tứ thiền” là tầng thiền thứ tư, khác với “tứ” trong “hữu tầm hữu tứ”."
+    },
+    {
+      "position": 281878,
+      "text": "Ở đây, “hành” không có nghĩa là hành động hay củ hành, mà là các yếu tố tâm tạo tác, như tư (ý muốn làm)."
+    },
+    {
+      "position": 282740,
+      "text": "Sự tự cao, so sánh mình với người khác."
+    },
+    {
+      "position": 282897,
+      "text": "Ở đây, “sân” không có nghĩa là cái sân, mà là sự giận dữ, ghét bỏ; “vô sân” là không có sự giận ghét ấy."
+    },
+    {
+      "position": 283626,
+      "text": "Ở đây, “lạc” không có nghĩa là lạc đường, mà là sự dễ chịu, an vui."
+    },
+    {
+      "position": 284675,
+      "text": "“Vọng ngữ” là nói dối; “lưỡng thiệt” là nói lời chia rẽ; “ác khẩu” là nói lời thô ác; “ỷ ngữ” là nói chuyện vô ích."
+    },
+    {
+      "position": 285413,
+      "text": "“Tham ác” là sự tham muốn chiếm lấy của người khác; “vô tham ác” là không có sự tham muốn ấy."
+    },
+    {
+      "position": 285426,
+      "text": "“Sân độc” là ý muốn điều xấu cho người khác; “vô sân độc” là không có ý muốn ấy."
+    },
+    {
+      "position": 298490,
+      "text": "Thức ăn được ăn từng miếng, tức thức ăn vật chất."
+    },
+    {
+      "position": 656023,
+      "text": "Ở đây, “thọ” không có nghĩa là sống lâu, mà là cảm giác đi kèm mỗi kinh nghiệm: dễ chịu, khó chịu, hay không dễ chịu cũng không khó chịu."
+    },
+    {
+      "position": 726180,
+      "text": "“Pháp dị thục nhân” là pháp có thể đem lại dị thục quả."
+    },
+    {
+      "position": 821423,
+      "text": "Ở đây, “thủ” không có nghĩa là giữ gìn hay phòng thủ, mà là sự bám chặt. “Do thủ” là do nghiệp sinh ra, tức là quả của nghiệp đã làm với sự bám chặt ấy."
+    },
+    {
+      "position": 911023,
+      "text": "Ở đây, “phiền toái” không có nghĩa là rắc rối, mà là bị phiền não làm cho nhơ bẩn."
+    },
+    {
+      "position": 950856,
+      "text": "Ở đây, “tầm” không có nghĩa là tầm mức hay tìm kiếm, mà là việc đưa tâm đến và đặt tâm lên đối tượng."
+    },
+    {
+      "position": 950863,
+      "text": "Ở đây, “tứ” không có nghĩa là số bốn, mà là việc tâm dừng lại trên đối tượng và tiếp tục xem xét nó."
+    },
+    {
+      "position": 1003985,
+      "text": "“Phần liên quan” là phần thứ nhất trong bảy phần xét mỗi duyên (liên quan, đồng sinh, ỷ trượng, y chỉ, hòa hợp, tương ưng, vấn đề): sáu phần đầu nói lại cùng một sự tùy thuộc theo những cách khác nhau, “ỷ trượng” là nương cậy; “phần vấn đề” là phần xét từng duyên qua các câu hỏi."
+    },
+    {
+      "position": 1006045,
+      "text": "Ở đây, “bình nhật” không có nghĩa là ngày thường, mà là trong quá trình của một đời sống, sau lúc tái sinh và trước lúc chết."
+    },
+    {
+      "position": 1008178,
+      "text": "“Có tâm làm sở sinh” là do tâm làm cho sinh ra."
+    },
+    {
+      "position": 1131668,
+      "text": "Ở đây, “hỷ” là niềm phấn khởi, hân hoan làm cho tâm tươi tỉnh."
+    },
+    {
+      "position": 1133663,
+      "text": "Ở đây, “xả” không có nghĩa là xả bỏ hay thải ra, mà là cảm giác không dễ chịu cũng không khó chịu, hoặc sự quân bình của tâm."
+    },
+    {
+      "position": 1179868,
+      "text": "Con đường giác ngộ của bậc thánh gồm bốn chặng: “sơ đạo” là chặng đầu tiên; “ba đạo cao” là ba chặng sau."
+    },
+    {
+      "position": 1487930,
+      "text": "“Hy thiểu” có nghĩa là nhỏ hẹp, có tầm mức thấp."
+    },
+    {
+      "position": 1488321,
+      "text": "“Đáo đại” có nghĩa là đã trở nên lớn, tức tâm đã được mở rộng nhờ thiền."
+    },
+    {
+      "position": 1489175,
+      "text": "Ở đây, “các pháp vô lượng” là các pháp không có giới hạn, cao hơn các pháp hy thiểu và đáo đại."
+    },
+    {
+      "position": 1538846,
+      "text": "Nên xem trong các tam đề khác."
+    },
+    {
+      "position": 1579786,
+      "text": "“Ty hạ” có nghĩa là thấp kém."
+    },
+    {
+      "position": 1580506,
+      "text": "“Tinh lương” có nghĩa là cao quý, tốt đẹp nhất."
+    },
+    {
+      "position": 1654817,
+      "text": "Ở đây, “sinh tồn” không có nghĩa là sống sót, mà là đã sinh khởi và đang có mặt."
+    },
+    {
+      "position": 1725541,
+      "text": "“Mẫu đề” là bảng đề mục, làm khuôn cho các phần giải thích về sau."
+    },
+    {
+      "position": 1747368,
+      "text": "Ở đây, “đối chiếu” không có nghĩa là so sánh, mà là sự va chạm. “Hữu đối chiếu” là có va chạm, như mắt với màu sắc hay tai với âm thanh; “vô đối chiếu” là không có va chạm như thế."
+    },
+    {
+      "position": 1747751,
+      "text": "Ở đây, “hữu kiến” có nghĩa là thấy được bằng mắt; “vô kiến” là không thấy được bằng mắt."
+    },
+    {
+      "position": 1770465,
+      "text": "“Ngũ uẩn hữu”, “tứ uẩn hữu” và “nhất uẩn hữu” là sự hiện hữu có năm uẩn, có bốn uẩn, hay chỉ có một uẩn."
+    },
+    {
+      "position": 1814758,
+      "text": "Cũng vậy ở ba chỗ tiếp theo."
+    },
+    {
+      "position": 1948439,
+      "text": "“Hữu vi” là do các duyên tạo thành; “vô vi” là không do duyên nào tạo thành, tức Niết-bàn."
+    },
+    {
+      "position": 2018232,
+      "text": "“Hiệp thế” là thuộc về thế gian, tức vòng sinh tử."
+    },
+    {
+      "position": 2018532,
+      "text": "“Siêu thế” là vượt khỏi thế gian: Niết-bàn, cùng với các đạo và quả của bậc thánh."
+    },
+    {
+      "position": 2044192,
+      "text": "Ở đây, “lậu” không có nghĩa là buôn lậu, mà là những ô nhiễm rỉ ra trong tâm, làm tâm nhơ bẩn."
+    },
+    {
+      "position": 2133125,
+      "text": "Những sợi dây trói buộc chúng sinh vào vòng sinh tử."
+    },
+    {
+      "position": 2133283,
+      "text": "Ở đây, “giới cấm” không có nghĩa là giới luật nhà Phật, mà là các quy tắc và nghi thức bên ngoài: “giới cấm thủ” là sự bám chặt vào quan điểm cho rằng chỉ cần giữ các quy tắc và nghi thức ấy là được thanh tịnh."
+    },
+    {
+      "position": 2133448,
+      "text": "Sự bực tức, chống đối trong tâm."
+    },
+    {
+      "position": 2133541,
+      "text": "Sự keo kiệt, không muốn chia sẻ những gì của mình với người khác."
+    },
+    {
+      "position": 2133660,
+      "text": "Ở đây, “hữu” là sự hiện hữu, tức sự có mặt hay tái sinh trong một cõi. “Hữu ái” là sự khao khát được hiện hữu, được tiếp tục sống."
+    },
+    {
+      "position": 2202883,
+      "text": "Sự trói buộc, như những nút thắt buộc chặt chúng sinh."
+    },
+    {
+      "position": 2203138,
+      "text": "Ở đây, “đế” có nghĩa là sự thật."
+    },
+    {
+      "position": 2282317,
+      "text": "Dòng nước lũ, cuốn chúng sinh trôi đi trong vòng sinh tử."
+    },
+    {
+      "position": 2282386,
+      "text": "Ở đây, “ách” không có nghĩa là tai ách, mà là cái ách buộc lên cổ trâu bò: những gì buộc chặt chúng sinh vào vòng sinh tử."
+    },
+    {
+      "position": 2282544,
+      "text": "Ở đây, “cái” không phải là từ chỉ đồ vật, mà có nghĩa là sự che lấp: những chướng ngại che lấp tâm, ngăn cản các điều tốt và sự an định của tâm."
+    },
+    {
+      "position": 2282626,
+      "text": "Sự uể oải, nặng nề của tâm."
+    },
+    {
+      "position": 2282636,
+      "text": "Sự đờ đẫn, lờ đờ như buồn ngủ."
+    },
+    {
+      "position": 2282936,
+      "text": "Ở đây, “hối” là sự hối tiếc, lo lắng về việc đã làm hay chưa làm."
+    },
+    {
+      "position": 2343056,
+      "text": "Ở đây, “khinh thị” không có nghĩa là coi thường người khác, mà là sự bám giữ một quan điểm sai lầm, cho đó là đúng."
+    },
+    {
+      "position": 2555838,
+      "text": "Ở đây, “đồng sinh tồn với tâm” không có nghĩa là cùng sống sót với tâm, mà là cùng sinh khởi và cùng có mặt với tâm."
+    },
+    {
+      "position": 2582553,
+      "text": "Đi theo tâm: cùng sinh khởi và cùng diệt với tâm."
+    },
+    {
+      "position": 2807122,
+      "text": "“Tàm” là sự hổ thẹn trong lòng khi nghĩ đến việc làm xấu; “vô tàm” là không có sự hổ thẹn ấy."
+    },
+    {
+      "position": 2807129,
+      "text": "Ở đây, “quý” không có nghĩa là quý giá, mà là sự ghê sợ hậu quả của việc làm xấu, khiến ta tránh xa điều xấu; “vô quý” là không có sự ghê sợ ấy."
+    },
+    {
+      "position": 3024326,
+      "text": "Thuộc về cõi dục, tức thế giới của các thú vui giác quan."
+    },
+    {
+      "position": 3051623,
+      "text": "Thuộc về cõi vật chất vi tế."
+    },
+    {
+      "position": 3133930,
+      "text": "“Hữu tranh” là có sự xung đột, tức có phiền não gây xung đột; “vô tranh” là không có như thế."
+    },
+    {
+      "position": 4156394,
+      "text": "Từ đây trở đi cho đến tam đề có cảnh nội phần, trong mọi bản không có các từ bất thiện và vô ký; lẽ ra chúng cũng phải có, như trong tam đề thọ và tam đề hữu kiến hữu đối chiếu."
+    },
+    {
+      "position": 4262094,
+      "text": "Số đếm này nên được xem xét: không có pháp nào gọi là vừa không phải loại hiệp thế vừa không phải loại siêu thế."
+    },
+    {
+      "position": 4389412,
+      "text": "Phải chăng trường hợp nhân duyên có tám?"
+    },
+    {
+      "position": 4392540,
+      "text": "Phải chăng trường hợp nhân duyên có tám?"
+    },
+    {
+      "position": 4512612,
+      "text": "Phải chăng trường hợp nhân duyên có tám?"
+    }
+  ]
+}

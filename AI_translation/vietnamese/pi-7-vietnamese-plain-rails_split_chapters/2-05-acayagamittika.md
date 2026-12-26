@@ -1,516 +1,516 @@
-###### Bộ ba về những gì dẫn đến sự tích lũy ^7-2-1-1-5-0
+###### Tam đề nhân sinh tử ^7-2-1-1-5-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-5-1-0
+####### *Phần liên quan* ^7-2-1-1-5-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-2-0
 
-####### *Mục phân tích* ^7-2-1-1-5-3-0
+####### *Phần phân tích* ^7-2-1-1-5-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-5-3-1-0
+######## *Nhân duyên* ^7-2-1-1-5-3-1-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối dẫn đến sự tích lũy mà có ba khối… tùy thuộc vào hai khối mà có hai khối. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối dẫn đến sự tích lũy mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối dẫn đến sự tích lũy mà có ba khối và vật chất do tâm sinh ra… tùy thuộc vào hai khối mà có hai khối và vật chất do tâm sinh ra. (3) ^7-11-1
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do nhân duyên – tùy thuộc vào một uẩn nhân sinh tử mà có ba uẩn… tùy thuộc vào hai uẩn mà có hai uẩn. (1)
+Tùy thuộc vào pháp nhân sinh tử mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào các uẩn nhân sinh tử mà có sắc tâm. (2)
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào một uẩn nhân sinh tử mà có ba uẩn và sắc tâm… tùy thuộc vào hai uẩn mà có hai uẩn và sắc tâm. (3) ^7-11-1
 
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối dẫn đến sự giảm trừ mà có ba khối… tùy thuộc vào hai khối mà có hai khối. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối dẫn đến sự giảm trừ mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối dẫn đến sự giảm trừ mà có ba khối và vật chất do tâm sinh ra… tùy thuộc vào hai khối mà có hai khối và vật chất do tâm sinh ra. (3) ^7-11-2
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào một uẩn nhân đến Niết-bàn mà có ba uẩn… tùy thuộc vào hai uẩn mà có hai uẩn. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn mà có sắc tâm. (2)
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào một uẩn nhân đến Niết-bàn mà có ba uẩn và sắc tâm… tùy thuộc vào hai uẩn mà có hai uẩn và sắc tâm. (3) ^7-11-2
 
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối và vật chất do nghiệp đã tạo sinh ra… hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào hai yếu tố cơ bản mà có hai yếu tố cơ bản; tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối dẫn đến sự tích lũy và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối dẫn đến sự giảm trừ và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-11-3
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào một uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn và sắc nghiệp… hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào hai đại hiển mà có hai đại hiển; tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1)
+Tùy thuộc vào pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào các uẩn nhân sinh tử và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn và các đại hiển mà có sắc tâm. (1) ^7-11-3
 
-######## *Điều kiện đối tượng* ^7-2-1-1-5-3-2-0
+######## *Cảnh duyên* ^7-2-1-1-5-3-2-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối dẫn đến sự tích lũy mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối dẫn đến sự giảm trừ mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối… tùy thuộc vào hai khối mà có hai khối. Khoảnh khắc kết nối tái sinh… tùy thuộc vào chỗ dựa mà có các khối. (1) ^7-11-4
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do cảnh duyên – tùy thuộc vào một uẩn nhân sinh tử mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do cảnh duyên – tùy thuộc vào một uẩn nhân đến Niết-bàn mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do cảnh duyên – tùy thuộc vào một uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn… tùy thuộc vào hai uẩn mà có hai uẩn. Sát-na tục sinh… tùy thuộc vào vật mà có các uẩn. (1) ^7-11-4
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-5-3-3-0
+######## *Trưởng duyên* ^7-2-1-1-5-3-3-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện chủ đạo… có ba.
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện chủ đạo… có ba.
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… có một (không có sự kết nối tái sinh); tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện chủ đạo – tùy thuộc vào các khối dẫn đến sự tích lũy và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện chủ đạo – tùy thuộc vào các khối dẫn đến sự giảm trừ và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-11-5
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do trưởng duyên… có ba.
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do trưởng duyên… có ba.
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn… có một (không có tục sinh); tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc y sinh. (1)
+Tùy thuộc vào pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do trưởng duyên – tùy thuộc vào các uẩn nhân sinh tử và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do trưởng duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn và các đại hiển mà có sắc tâm. (1) ^7-11-5
 
-######## *Điều kiện kế cận và các điều kiện khác* ^7-2-1-1-5-3-4-0
+######## *Vô gián duyên và các duyên khác* ^7-2-1-1-5-3-4-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh (tất cả các yếu tố cơ bản cũng nên được làm)… do điều kiện lẫn nhau (cũng không có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh)… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành… do điều kiện nghiệp… do điều kiện quả của nghiệp… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi… ^7-11-6
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên (tất cả các đại hiển cũng nên được làm)… do hỗ tương duyên (cũng không có sắc tâm, sắc nghiệp, sắc y sinh)… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên… do nghiệp duyên… do dị thục quả duyên… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên… ^7-11-6
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-4-0
 
-####### *Mục đếm số* ^7-2-1-1-5-5-0
+####### *Phần đếm số* ^7-2-1-1-5-5-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-5-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có ba, trường hợp điều kiện kế cận liền ngay có ba, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có chín, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín, trường hợp điều kiện năng lực có chín, trường hợp điều kiện tầng thiền có chín, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có chín, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có ba, trường hợp điều kiện đã mất đi có ba, trường hợp điều kiện chưa mất đi có chín (nên đếm như vậy).
-Chiều thuận. ^7-11-7
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có ba, trường hợp đẳng vô gián duyên có ba, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có chín, trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín, trường hợp quyền duyên có chín, trường hợp thiền duyên có chín, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có chín, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có ba, trường hợp ly duyên có ba, trường hợp bất ly duyên có chín (nên đếm như vậy).
+Thuận tùng. ^7-11-7
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-6-0
 
-####### *Mục phân tích* ^7-2-1-1-5-7-0
+####### *Phần phân tích* ^7-2-1-1-5-7-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-5-7-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-5-7-1-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện gốc rễ – tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… (1) ^7-11-8
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi nhân duyên – tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… (1) ^7-11-8
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-5-7-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-5-7-2-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối dẫn đến sự tích lũy mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối dẫn đến sự giảm trừ mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa… một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối dẫn đến sự tích lũy và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối dẫn đến sự giảm trừ và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-11-9
+Tùy thuộc vào pháp nhân sinh tử mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn nhân sinh tử mà có sắc tâm. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn mà có sắc tâm. (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có sắc tâm. Sát-na tục sinh… tùy thuộc vào các uẩn mà có vật… một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn nhân sinh tử và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn và các đại hiển mà có sắc tâm. (1) ^7-11-9
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-5-7-3-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-5-7-3-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện chủ đạo… có ba.
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối dẫn đến sự giảm trừ mà có yếu tố chủ đạo dẫn đến sự giảm trừ. (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối dẫn đến sự tích lũy và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-11-10
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi trưởng duyên… có ba.
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn mà có trưởng nhân đến Niết-bàn. (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn nhân sinh tử và các đại hiển mà có sắc tâm. (1) ^7-11-10
 
-######## *Phần không do điều kiện kế cận và các mục khác* ^7-2-1-1-5-7-4-0
+######## *Phần phi vô gián duyên và các mục khác* ^7-2-1-1-5-7-4-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ… không do điều kiện sinh trước (bảy câu hỏi giống như bộ ba về thiện)… không do điều kiện sinh sau. ^7-11-11
+Tùy thuộc vào pháp nhân sinh tử mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên… do phi tiền sinh duyên (bảy câu hỏi giống như tam đề thiện)… do phi hậu sinh duyên. ^7-11-11
 
-######## *Phần không do điều kiện thực hành* ^7-2-1-1-5-7-5-0
+######## *Phần phi trùng dụng duyên* ^7-2-1-1-5-7-5-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện thực hành… có ba.
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – tùy thuộc vào các khối dẫn đến sự giảm trừ mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành (một câu hỏi, tất cả các yếu tố cơ bản nên được làm).
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – tùy thuộc vào các khối dẫn đến sự tích lũy và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – tùy thuộc vào các khối dẫn đến sự giảm trừ và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-11-12
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi trùng dụng duyên… có ba.
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn mà có sắc tâm. (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên (một câu hỏi, tất cả các đại hiển nên được làm).
+Tùy thuộc vào pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – tùy thuộc vào các uẩn nhân sinh tử và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn và các đại hiển mà có sắc tâm. (1) ^7-11-12
 
-######## *Phần không do điều kiện nghiệp* ^7-2-1-1-5-7-6-0
+######## *Phần phi nghiệp duyên* ^7-2-1-1-5-7-6-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối dẫn đến sự tích lũy mà có chủ ý dẫn đến sự tích lũy. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối dẫn đến sự giảm trừ mà có chủ ý dẫn đến sự giảm trừ. (1)
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có chủ ý không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ; thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản… (1) ^7-11-13
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn nhân sinh tử mà có tư nhân sinh tử. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn nhân đến Niết-bàn mà có tư nhân đến Niết-bàn. (1)
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có tư phi nhân sinh tử phi nhân đến Niết-bàn; ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển… (1) ^7-11-13
 
-######## *Phần không do điều kiện quả của nghiệp và các mục khác* ^7-2-1-1-5-7-7-0
+######## *Phần phi dị thục quả duyên và các mục khác* ^7-2-1-1-5-7-7-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện quả của nghiệp (đầy đủ, không có sự kết nối tái sinh)… không do điều kiện dưỡng chất… không do điều kiện năng lực… không do điều kiện tầng thiền… không do điều kiện con đường… không do điều kiện gắn liền… không do điều kiện không gắn liền (có ba)… không do điều kiện vắng mặt… không do điều kiện đã mất đi. ^7-11-14
+Tùy thuộc vào pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi dị thục quả duyên (đầy đủ, không có tục sinh)… do phi thực duyên… do phi quyền duyên… do phi thiền duyên… do phi đạo duyên… do phi tương ưng duyên… do phi bất tương ưng duyên (có ba)… do phi vô hữu duyên… do phi ly duyên. ^7-11-14
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-8-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-8-0
 
-####### *Mục đếm số* ^7-2-1-1-5-9-0
+####### *Phần đếm số* ^7-2-1-1-5-9-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-9-1-0
 
-Trường hợp không do điều kiện gốc rễ có hai, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có sáu, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có bảy, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-11-15
+Trường hợp phi nhân duyên có hai, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có sáu, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có bảy, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-11-15
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-5-10-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-5-10-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-5-10-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-5-10-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có sáu, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có bảy, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-11-16
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có sáu, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có bảy, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-11-16
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-5-11-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-5-11-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-5-11-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-5-11-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện kế cận có hai, trường hợp điều kiện kế cận liền ngay có hai, trường hợp điều kiện cùng sinh có hai, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp có hai, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có hai, trường hợp điều kiện năng lực có hai, trường hợp điều kiện tầng thiền có hai, trường hợp điều kiện con đường có một, trường hợp điều kiện gắn liền có hai, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có hai (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự tùy thuộc. ^7-11-17
+Do phi nhân duyên, trường hợp cảnh duyên có hai, trường hợp vô gián duyên có hai, trường hợp đẳng vô gián duyên có hai, trường hợp đồng sinh duyên có hai, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên có hai, trường hợp dị thục quả duyên có một, trường hợp thực duyên có hai, trường hợp quyền duyên có hai, trường hợp thiền duyên có hai, trường hợp đạo duyên có một, trường hợp tương ưng duyên có hai, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có hai (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần liên quan. ^7-11-17
 
-####### *Mục về sự cùng sinh* ^7-2-1-1-5-12-0
+####### *Phần đồng sinh* ^7-2-1-1-5-12-0
 
-(Mục về sự cùng sinh giống như mục về sự tùy thuộc.) ^7-U301
+(Phần đồng sinh giống như phần liên quan.) ^7-U301
 
-####### *Mục về sự làm điều kiện* ^7-2-1-1-5-13-0
+####### *Phần ỷ trượng* ^7-2-1-1-5-13-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-14-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-14-0
 
-####### *Mục phân tích* ^7-2-1-1-5-15-0
+####### *Phần phân tích* ^7-2-1-1-5-15-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-5-15-1-0
+######## *Nhân duyên* ^7-2-1-1-5-15-1-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ – lấy một khối dẫn đến sự tích lũy làm điều kiện mà có ba khối… lấy hai khối làm điều kiện mà có hai khối. (1)
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy các khối dẫn đến sự tích lũy làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy một khối dẫn đến sự tích lũy làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… (3)
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ… có ba. ^7-11-18
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do nhân duyên – lấy một uẩn nhân sinh tử làm duyên mà có ba uẩn… lấy hai uẩn làm duyên mà có hai uẩn. (1)
+Lấy pháp nhân sinh tử làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy các uẩn nhân sinh tử làm duyên mà có sắc tâm. (2)
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy một uẩn nhân sinh tử làm duyên mà có ba uẩn và sắc tâm… hai uẩn… (3)
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn… có ba. ^7-11-18
 
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối; lấy một yếu tố cơ bản làm điều kiện… lấy chỗ dựa làm điều kiện mà có các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy. (2)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự giảm trừ. (3)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (4)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự giảm trừ, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (5) ^7-11-19
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy một uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn; lấy một đại hiển làm duyên… lấy vật làm duyên mà có các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử. (2)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn nhân đến Niết-bàn. (3)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử, lấy các đại hiển làm duyên mà có sắc tâm. (4)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn nhân đến Niết-bàn, lấy các đại hiển làm duyên mà có sắc tâm. (5) ^7-11-19
 
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ… có ba. ^7-11-20
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do nhân duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn… có ba. ^7-11-20
 
-######## *Điều kiện đối tượng* ^7-2-1-1-5-15-2-0
+######## *Cảnh duyên* ^7-2-1-1-5-15-2-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện đối tượng – lấy một khối dẫn đến sự tích lũy làm điều kiện… (1)
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ… có một.
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện đối tượng… lấy một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… lấy chỗ dựa làm điều kiện mà có các khối, lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy. (2)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự giảm trừ. (3)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện đối tượng – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện đối tượng – lấy một khối dẫn đến sự giảm trừ và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1) ^7-11-21
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do cảnh duyên – lấy một uẩn nhân sinh tử làm duyên… (1)
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn… có một.
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do cảnh duyên… lấy một uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà có ba uẩn… hai uẩn… sát-na tục sinh… lấy vật làm duyên mà có các uẩn, lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử. (2)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn nhân đến Niết-bàn. (3)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do cảnh duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do cảnh duyên – lấy một uẩn nhân đến Niết-bàn và vật làm duyên mà có ba uẩn… hai uẩn… (1) ^7-11-21
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-5-15-3-0
+######## *Trưởng duyên* ^7-2-1-1-5-15-3-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện chủ đạo… có ba.
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ… có ba.
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… có một… lấy chỗ dựa làm điều kiện mà có các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ.
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy… (ở đây các kết hợp cũng giống như điều kiện gốc rễ). ^7-11-22
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do trưởng duyên… có ba.
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn… có ba.
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn… có một… lấy vật làm duyên mà có các uẩn phi nhân sinh tử phi nhân đến Niết-bàn.
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử… (ở đây các kết hợp cũng giống như nhân duyên). ^7-11-22
 
-######## *Điều kiện kế cận và các điều kiện khác* ^7-2-1-1-5-15-4-0
+######## *Vô gián duyên và các duyên khác* ^7-2-1-1-5-15-4-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh… có ba.
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ… có ba.
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện cùng sinh – lấy một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… một yếu tố cơ bản ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện… (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện cùng sinh (đã được tóm lược, tất cả các kết hợp nên được làm). ^7-11-23
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên… có ba.
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn… có ba.
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do đồng sinh duyên – lấy một uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… một đại hiển ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên… (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do đồng sinh duyên (đã được tóm lược, tất cả các kết hợp nên được làm). ^7-11-23
 
-######## *Điều kiện lẫn nhau và các điều kiện khác* ^7-2-1-1-5-15-5-0
+######## *Hỗ tương duyên và các duyên khác* ^7-2-1-1-5-15-5-0
 
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành… do điều kiện nghiệp… do điều kiện quả của nghiệp… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-11-24
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên… do nghiệp duyên… do dị thục quả duyên… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-11-24
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-16-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-16-0
 
-####### *Mục đếm số* ^7-2-1-1-5-17-0
+####### *Phần đếm số* ^7-2-1-1-5-17-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-17-1-0
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười bảy, trường hợp điều kiện kế cận có bảy, trường hợp điều kiện kế cận liền ngay có bảy, trường hợp điều kiện cùng sinh có mười bảy, trường hợp điều kiện lẫn nhau có bảy, trường hợp điều kiện nương tựa có mười bảy, trường hợp điều kiện nương tựa mạnh mẽ có bảy, trường hợp điều kiện sinh trước có bảy, trường hợp điều kiện thực hành có bảy, trường hợp điều kiện nghiệp có mười bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có mười bảy, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có mười bảy, trường hợp điều kiện gắn liền có bảy, trường hợp điều kiện không gắn liền có mười bảy, trường hợp điều kiện hiện diện có mười bảy, trường hợp điều kiện vắng mặt có bảy, trường hợp điều kiện đã mất đi có bảy, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận. ^7-11-25
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười bảy, trường hợp vô gián duyên có bảy, trường hợp đẳng vô gián duyên có bảy, trường hợp đồng sinh duyên có mười bảy, trường hợp hỗ tương duyên có bảy, trường hợp y chỉ duyên có mười bảy, trường hợp cận y duyên có bảy, trường hợp tiền sinh duyên có bảy, trường hợp trùng dụng duyên có bảy, trường hợp nghiệp duyên có mười bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có mười bảy, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có mười bảy, trường hợp tương ưng duyên có bảy, trường hợp bất tương ưng duyên có mười bảy, trường hợp hiện hữu duyên có mười bảy, trường hợp vô hữu duyên có bảy, trường hợp ly duyên có bảy, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng. ^7-11-25
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-18-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-18-0
 
-####### *Mục phân tích* ^7-2-1-1-5-19-0
+####### *Phần phân tích* ^7-2-1-1-5-19-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-5-19-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-5-19-1-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện gốc rễ – lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… một yếu tố cơ bản ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (2)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện gốc rễ – lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-11-26
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… một đại hiển ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi nhân duyên – lấy vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (2)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-11-26
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-5-19-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-5-19-2-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện đối tượng (đã được tóm lược. Giống như mục về sự tùy thuộc). ^7-11-27
+Lấy pháp nhân sinh tử làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi cảnh duyên (đã được tóm lược. Giống như phần liên quan). ^7-11-27
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-5-19-3-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-5-19-3-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện chủ đạo… có ba.
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy các khối dẫn đến sự giảm trừ làm điều kiện mà có yếu tố chủ đạo dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo… ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy. (2)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có yếu tố chủ đạo dẫn đến sự giảm trừ. (3)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (4) ^7-11-28
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do phi trưởng duyên… có ba.
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy các uẩn nhân đến Niết-bàn làm duyên mà có trưởng nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên… ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử. (2)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có trưởng nhân đến Niết-bàn. (3)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử, lấy các đại hiển làm duyên mà có sắc tâm. (4) ^7-11-28
 
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện chủ đạo – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện chủ đạo – lấy các khối dẫn đến sự giảm trừ và chỗ dựa làm điều kiện mà có yếu tố chủ đạo dẫn đến sự giảm trừ. (1) ^7-11-29
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi trưởng duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi trưởng duyên – lấy các uẩn nhân đến Niết-bàn và vật làm duyên mà có trưởng nhân đến Niết-bàn. (1) ^7-11-29
 
-######## *Phần không do điều kiện kế cận và các mục khác* ^7-2-1-1-5-19-4-0
+######## *Phần phi vô gián duyên và các mục khác* ^7-2-1-1-5-19-4-0
 
-Không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ… không do điều kiện sinh trước (giống như mục về sự tùy thuộc, bảy câu hỏi)… không do điều kiện sinh sau (đầy đủ). ^7-11-30
+Do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên… do phi tiền sinh duyên (giống như phần liên quan, bảy câu hỏi)… do phi hậu sinh duyên (đầy đủ). ^7-11-30
 
-######## *Phần không do điều kiện thực hành* ^7-2-1-1-5-19-5-0
+######## *Phần phi trùng dụng duyên* ^7-2-1-1-5-19-5-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện thực hành… có ba.
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – lấy các khối dẫn đến sự giảm trừ làm điều kiện mà có vật chất do tâm sinh ra. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện thực hành – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy. (2)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – lấy chỗ dựa làm điều kiện mà có các khối dẫn đến sự tích lũy, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện thực hành – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – lấy một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – lấy các khối dẫn đến sự giảm trừ và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (1) ^7-11-31
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do phi trùng dụng duyên… có ba.
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – lấy các uẩn nhân đến Niết-bàn làm duyên mà có sắc tâm. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi trùng dụng duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử. (2)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – lấy vật làm duyên mà có các uẩn nhân sinh tử, lấy các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi trùng dụng duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – lấy một uẩn nhân sinh tử và vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn nhân sinh tử và các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – lấy các uẩn nhân đến Niết-bàn và các đại hiển làm duyên mà có sắc tâm. (1) ^7-11-31
 
-######## *Phần không do điều kiện nghiệp* ^7-2-1-1-5-19-6-0
+######## *Phần phi nghiệp duyên* ^7-2-1-1-5-19-6-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện nghiệp – lấy các khối dẫn đến sự tích lũy làm điều kiện mà có chủ ý dẫn đến sự tích lũy. (1)
-Lấy hiện tượng dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – lấy các khối dẫn đến sự giảm trừ làm điều kiện mà có chủ ý dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – lấy các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà có chủ ý không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ; thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… lấy chỗ dựa làm điều kiện mà có chủ ý không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện nghiệp – lấy chỗ dựa làm điều kiện mà có chủ ý dẫn đến sự tích lũy. (2)
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – lấy chỗ dựa làm điều kiện mà có chủ ý dẫn đến sự giảm trừ. (3)
-Lấy hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện nghiệp – lấy các khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện mà có chủ ý dẫn đến sự tích lũy. (1)
-Lấy hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng dẫn đến sự giảm trừ sinh khởi không do điều kiện nghiệp – lấy các khối dẫn đến sự giảm trừ và chỗ dựa làm điều kiện mà có chủ ý dẫn đến sự giảm trừ. (1) ^7-11-32
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do phi nghiệp duyên – lấy các uẩn nhân sinh tử làm duyên mà có tư nhân sinh tử. (1)
+Lấy pháp nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – lấy các uẩn nhân đến Niết-bàn làm duyên mà có tư nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – lấy các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà có tư phi nhân sinh tử phi nhân đến Niết-bàn; ngoại… do thực sinh ra… do thời tiết sinh ra… lấy vật làm duyên mà có tư phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi nghiệp duyên – lấy vật làm duyên mà có tư nhân sinh tử. (2)
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – lấy vật làm duyên mà có tư nhân đến Niết-bàn. (3)
+Lấy pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân sinh tử sinh khởi do phi nghiệp duyên – lấy các uẩn nhân sinh tử và vật làm duyên mà có tư nhân sinh tử. (1)
+Lấy pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp nhân đến Niết-bàn sinh khởi do phi nghiệp duyên – lấy các uẩn nhân đến Niết-bàn và vật làm duyên mà có tư nhân đến Niết-bàn. (1) ^7-11-32
 
-######## *Phần không do điều kiện quả của nghiệp và các mục khác* ^7-2-1-1-5-19-7-0
+######## *Phần phi dị thục quả duyên và các mục khác* ^7-2-1-1-5-19-7-0
 
-Lấy hiện tượng dẫn đến sự tích lũy làm điều kiện mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện quả của nghiệp (nên được làm đầy đủ, không có vào khoảnh khắc kết nối tái sinh).
-Lấy hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện dưỡng chất – thuộc phần bên ngoài… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… không do điều kiện năng lực – thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… lấy các yếu tố cơ bản ở chúng sinh Vô Tưởng… làm điều kiện mà có năng lực sống thuộc vật chất… không do điều kiện tầng thiền – năm loại thức… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân… không do điều kiện con đường – không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… một yếu tố cơ bản ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… không do điều kiện gắn liền… không do điều kiện không gắn liền (giống như mục về sự tùy thuộc, có ba)… không do điều kiện vắng mặt… không do điều kiện đã mất đi. ^7-11-33
+Lấy pháp nhân sinh tử làm duyên mà pháp nhân sinh tử sinh khởi do phi dị thục quả duyên (nên được làm đầy đủ, không có vào sát-na tục sinh).
+Lấy pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi thực duyên – ngoại… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… do phi quyền duyên – ngoại… do thực sinh ra… do thời tiết sinh ra… lấy các đại hiển ở chúng sinh Vô Tưởng… làm duyên mà có mạng quyền sắc… do phi thiền duyên – năm loại thức… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức… do phi đạo duyên – vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn… một đại hiển ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn… do phi tương ưng duyên… do phi bất tương ưng duyên (giống như phần liên quan, có ba)… do phi vô hữu duyên… do phi ly duyên. ^7-11-33
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-20-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-20-0
 
-####### *Mục đếm số* ^7-2-1-1-5-21-0
+####### *Phần đếm số* ^7-2-1-1-5-21-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-21-1-0
 
-Trường hợp không do điều kiện gốc rễ có bốn, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có mười hai, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có mười một, trường hợp không do điều kiện nghiệp có bảy, trường hợp không do điều kiện quả của nghiệp có mười bảy, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-11-34
+Trường hợp phi nhân duyên có bốn, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có mười hai, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có mười một, trường hợp phi nghiệp duyên có bảy, trường hợp phi dị thục quả duyên có mười bảy, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-11-34
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-5-22-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-5-22-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-5-22-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-5-22-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có mười hai, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có mười một, trường hợp không do điều kiện nghiệp có bảy, trường hợp không do điều kiện quả của nghiệp có mười bảy, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-11-35
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có mười hai, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có mười một, trường hợp phi nghiệp duyên có bảy, trường hợp phi dị thục quả duyên có mười bảy, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-11-35
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-5-23-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-5-23-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-5-23-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-5-23-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp có bốn, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bốn, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền có bốn, trường hợp điều kiện con đường có ba, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi có bốn, trường hợp điều kiện chưa mất đi có bốn (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự làm điều kiện. ^7-11-36
+Do phi nhân duyên, trường hợp cảnh duyên có bốn, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên có bốn, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bốn, trường hợp quyền duyên, trường hợp thiền duyên có bốn, trường hợp đạo duyên có ba, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên có bốn, trường hợp bất ly duyên có bốn (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần ỷ trượng. ^7-11-36
 
-####### *Mục về sự nương tựa* ^7-2-1-1-5-24-0
+####### *Phần y chỉ* ^7-2-1-1-5-24-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện). ^7-U302
+(Phần y chỉ giống như phần ỷ trượng). ^7-U302
 
-####### *Mục về sự hòa lẫn* ^7-2-1-1-5-25-0
+####### *Phần hòa hợp* ^7-2-1-1-5-25-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-26-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-26-0
 
-####### *Mục phân tích* ^7-2-1-1-5-27-0
+####### *Phần phân tích* ^7-2-1-1-5-27-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-5-27-1-0
+######## *Nhân duyên* ^7-2-1-1-5-27-1-0
 
-Hòa lẫn với hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối dẫn đến sự tích lũy mà có ba khối… hòa lẫn với hai khối mà có hai khối. (1)
-Hòa lẫn với hiện tượng dẫn đến sự giảm trừ mà hiện tượng dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối dẫn đến sự giảm trừ mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1) ^7-11-37
+Hòa với pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do nhân duyên – hòa với một uẩn nhân sinh tử mà có ba uẩn… hòa với hai uẩn mà có hai uẩn. (1)
+Hòa với pháp nhân đến Niết-bàn mà pháp nhân đến Niết-bàn sinh khởi do nhân duyên – hòa với một uẩn nhân đến Niết-bàn mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên – hòa với một uẩn phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn… hai uẩn… sát-na tục sinh… (1) ^7-11-37
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-5-27-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-5-27-2-0
 
-Hòa lẫn với hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi do điều kiện đối tượng… do điều kiện chủ đạo… do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh… do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành… do điều kiện nghiệp… do điều kiện quả của nghiệp… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-11-38
+Hòa với pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do cảnh duyên… do trưởng duyên… do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên… do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên… do nghiệp duyên… do dị thục quả duyên… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-11-38
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-28-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-28-0
 
-####### *Mục đếm số* ^7-2-1-1-5-29-0
+####### *Phần đếm số* ^7-2-1-1-5-29-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-29-1-0
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng, trường hợp điều kiện chủ đạo, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, ở mọi chỗ đều có ba, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có ba, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có ba (nên đếm như vậy).
-Chiều thuận. ^7-11-39
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên, trường hợp trưởng duyên, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, ở mọi chỗ đều có ba, trường hợp dị thục quả duyên có một, trường hợp thực duyên có ba, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có ba (nên đếm như vậy).
+Thuận tùng. ^7-11-39
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-30-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-30-0
 
-####### *Mục phân tích* ^7-2-1-1-5-31-0
+####### *Phần phân tích* ^7-2-1-1-5-31-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-5-31-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-5-31-1-0
 
-Hòa lẫn với hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện gốc rễ – hòa lẫn với các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1)
-Hòa lẫn với hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện gốc rễ – hòa lẫn với một khối không có gốc rễ, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (1) ^7-11-40
+Hòa với pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi nhân duyên – hòa với các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1)
+Hòa với pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi nhân duyên – hòa với một uẩn vô nhân, phi nhân sinh tử phi nhân đến Niết-bàn mà có ba uẩn… hai uẩn… sát-na tục sinh vô nhân… (1) ^7-11-40
 
-######## *Phần không do điều kiện chủ đạo và các mục khác* ^7-2-1-1-5-31-2-0
+######## *Phần phi trưởng duyên và các mục khác* ^7-2-1-1-5-31-2-0
 
-Hòa lẫn với hiện tượng dẫn đến sự tích lũy mà hiện tượng dẫn đến sự tích lũy sinh khởi không do điều kiện chủ đạo… không do điều kiện sinh trước… không do điều kiện sinh sau… không do điều kiện thực hành… hòa lẫn với một khối dẫn đến sự tích lũy mà có ba khối… hai khối…
-Hòa lẫn với hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi không do điều kiện thực hành – hòa lẫn với một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ… khoảnh khắc kết nối tái sinh… không do điều kiện nghiệp… không do điều kiện quả của nghiệp… không do điều kiện tầng thiền… không do điều kiện con đường… không do điều kiện không gắn liền. ^7-11-41
+Hòa với pháp nhân sinh tử mà pháp nhân sinh tử sinh khởi do phi trưởng duyên… do phi tiền sinh duyên… do phi hậu sinh duyên… do phi trùng dụng duyên… hòa với một uẩn nhân sinh tử mà có ba uẩn… hai uẩn…
+Hòa với pháp phi nhân sinh tử phi nhân đến Niết-bàn mà pháp phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do phi trùng dụng duyên – hòa với một uẩn phi nhân sinh tử phi nhân đến Niết-bàn… sát-na tục sinh… do phi nghiệp duyên… do phi dị thục quả duyên… do phi thiền duyên… do phi đạo duyên… do phi bất tương ưng duyên. ^7-11-41
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-32-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-32-0
 
-####### *Mục đếm số* ^7-2-1-1-5-33-0
+####### *Phần đếm số* ^7-2-1-1-5-33-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-33-1-0
 
-Trường hợp không do điều kiện gốc rễ có hai, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có ba, trường hợp không do điều kiện sinh sau có ba, trường hợp không do điều kiện thực hành có hai, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có ba, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có ba (nên đếm như vậy).
-Chiều nghịch. ^7-11-42
+Trường hợp phi nhân duyên có hai, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có ba, trường hợp phi hậu sinh duyên có ba, trường hợp phi trùng dụng duyên có hai, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có ba, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có ba (nên đếm như vậy).
+Đối lập. ^7-11-42
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-5-34-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-5-34-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có ba, trường hợp không do điều kiện sinh sau có ba, trường hợp không do điều kiện thực hành có hai, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có ba, trường hợp không do điều kiện không gắn liền có ba (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-11-43
+Do nhân duyên, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có ba, trường hợp phi hậu sinh duyên có ba, trường hợp phi trùng dụng duyên có hai, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có ba, trường hợp phi bất tương ưng duyên có ba (nên đếm như vậy).
+Thuận tùng đối lập. ^7-11-43
 
-######## *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-5-34-1-0
+######## *Đối lập thuận tùng theo duyên* ^7-2-1-1-5-34-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, ở mọi chỗ đều có hai, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có hai, trường hợp điều kiện năng lực có hai, trường hợp điều kiện tầng thiền có hai, trường hợp điều kiện con đường có một, trường hợp điều kiện gắn liền có hai, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có hai (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự hòa lẫn. ^7-11-44
+Do phi nhân duyên, trường hợp cảnh duyên có hai, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, ở mọi chỗ đều có hai, trường hợp dị thục quả duyên có một, trường hợp thực duyên có hai, trường hợp quyền duyên có hai, trường hợp thiền duyên có hai, trường hợp đạo duyên có một, trường hợp tương ưng duyên có hai, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có hai (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần hòa hợp. ^7-11-44
 
-####### *Mục về sự gắn liền* ^7-2-1-1-5-35-0
+####### *Phần tương ưng* ^7-2-1-1-5-35-0
 
-(Mục về sự gắn liền giống như mục về sự hòa lẫn.) ^7-U303
+(Phần tương ưng giống như phần hòa hợp.) ^7-U303
 
-####### *Mục hỏi đáp* ^7-2-1-1-5-36-0
+####### *Phần vấn đề* ^7-2-1-1-5-36-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-37-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-37-0
 
-####### *Mục phân tích* ^7-2-1-1-5-38-0
+####### *Phần phân tích* ^7-2-1-1-5-38-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-5-38-1-0
+######## *Nhân duyên* ^7-2-1-1-5-38-1-0
 
-Hiện tượng dẫn đến sự tích lũy [dị bản (Sī., Syā.): ācayagāmi, ở các chỗ sau cũng vậy] làm điều kiện bằng điều kiện gốc rễ cho hiện tượng dẫn đến sự tích lũy – các gốc rễ dẫn đến sự tích lũy làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các gốc rễ dẫn đến sự tích lũy làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện gốc rễ cho hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các gốc rễ dẫn đến sự tích lũy làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng dẫn đến sự giảm trừ… có ba.
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các gốc rễ không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các gốc rễ không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-11-45
+Pháp nhân sinh tử [dị bản (Sī., Syā.): ācayagāmi, ở các chỗ sau cũng vậy] làm duyên bằng nhân duyên cho pháp nhân sinh tử – các nhân là nhân sinh tử làm duyên bằng nhân duyên cho các uẩn tương ưng. (1)
+Pháp nhân sinh tử làm duyên bằng nhân duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các nhân là nhân sinh tử làm duyên bằng nhân duyên cho sắc tâm. (2)
+Pháp nhân sinh tử làm duyên bằng nhân duyên cho pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn – các nhân là nhân sinh tử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp nhân đến Niết-bàn làm duyên bằng nhân duyên cho pháp nhân đến Niết-bàn… có ba.
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nhân duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các nhân phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh, các nhân phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc nghiệp. (1) ^7-11-45
 
-######## *Điều kiện đối tượng* ^7-2-1-1-5-38-2-0
+######## *Cảnh duyên* ^7-2-1-1-5-38-2-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng cho hiện tượng dẫn đến sự tích lũy – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì quán xét việc ấy, quán xét những việc đã khéo làm trước đây, sau khi xuất khỏi tầng thiền thì quán xét tầng thiền. Những người còn đang tu học quán xét các phiền não đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Những người còn đang tu học hay những người phàm phu nhìn thấy rõ các khối dẫn đến sự tích lũy là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi, quan điểm… sự hoài nghi… sự xao động… nỗi buồn sinh khởi, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm dẫn đến sự tích lũy, tâm thiện thuộc lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho tâm thiện thuộc lĩnh vực thức vô tận. Tâm thiện thuộc lĩnh vực không có gì cả cho tâm thiện thuộc lĩnh vực không phải tri giác cũng không phải không tri giác… các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – bậc A-la-hán quán xét các phiền não đã được dứt bỏ, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ các khối dẫn đến sự tích lũy là vô thường, là khổ đau, là cái không phải tự ngã; bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm dẫn đến sự tích lũy. Những người còn đang tu học hay những người phàm phu nhìn thấy rõ các khối dẫn đến sự tích lũy là vô thường, là khổ đau, là cái không phải tự ngã, khi điều thiện đã chấm dứt, quả của nghiệp sinh khởi theo cách lấy cùng đối tượng ấy, thỏa thích, vui thích các khối dẫn đến sự tích lũy, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, khi điều bất thiện đã chấm dứt, quả của nghiệp sinh khởi theo cách lấy cùng đối tượng ấy, tâm thiện thuộc lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho tâm là quả của nghiệp thuộc lĩnh vực thức vô tận và cho tâm mang tính chức năng. Tâm thiện thuộc lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho tâm là quả của nghiệp thuộc lĩnh vực không phải tri giác cũng không phải không tri giác và cho tâm mang tính chức năng. Các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (2) ^7-11-46
+Pháp nhân sinh tử làm duyên bằng cảnh duyên cho pháp nhân sinh tử – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì phản khán việc ấy, phản khán những việc đã khéo làm trước đây, sau khi xuất khỏi thiền thì phản khán thiền. Những người hữu học phản khán các phiền não đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Những người hữu học hay những phàm phu nhìn thấy rõ các uẩn nhân sinh tử là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi, kiến… hoài nghi… trạo cử… ưu sinh khởi, bằng tha tâm thông mà biết tâm của người có được tâm nhân sinh tử, tâm thiện thuộc không vô biên xứ làm duyên bằng cảnh duyên cho tâm thiện thuộc thức vô biên xứ. Tâm thiện thuộc vô sở hữu xứ cho tâm thiện thuộc phi tưởng phi phi tưởng xứ… các uẩn nhân sinh tử làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông. (1)
+Pháp nhân sinh tử làm duyên bằng cảnh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – bậc A-la-hán phản khán các phiền não đã được đoạn trừ, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ các uẩn nhân sinh tử là vô thường, là khổ, là vô ngã; bằng tha tâm thông mà biết tâm của người có được tâm nhân sinh tử. Những người hữu học hay những phàm phu nhìn thấy rõ các uẩn nhân sinh tử là vô thường, là khổ, là vô ngã, khi điều thiện đã chấm dứt, dị thục quả sinh khởi theo cách lấy cùng cảnh ấy, thỏa thích, hân hoan các uẩn nhân sinh tử, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, khi điều bất thiện đã chấm dứt, dị thục quả sinh khởi theo cách lấy cùng cảnh ấy, tâm thiện thuộc không vô biên xứ làm duyên bằng cảnh duyên cho tâm là dị thục quả thuộc thức vô biên xứ và cho tâm duy tác. Tâm thiện thuộc vô sở hữu xứ làm duyên bằng cảnh duyên cho tâm là dị thục quả thuộc phi tưởng phi phi tưởng xứ và cho tâm duy tác. Các uẩn nhân sinh tử làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (2) ^7-11-46
 
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiện tượng dẫn đến sự tích lũy – những người còn đang tu học sau khi xuất khỏi con đường thì quán xét con đường, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm dẫn đến sự giảm trừ, các khối dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – bậc A-la-hán sau khi xuất khỏi con đường thì quán xét con đường, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm dẫn đến sự giảm trừ, các khối dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (2) ^7-11-47
+Pháp nhân đến Niết-bàn làm duyên bằng cảnh duyên cho pháp nhân sinh tử – những người hữu học sau khi xuất khỏi đạo thì phản khán đạo, bằng tha tâm thông mà biết tâm của người có được tâm nhân đến Niết-bàn, các uẩn nhân đến Niết-bàn làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng cảnh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – bậc A-la-hán sau khi xuất khỏi đạo thì phản khán đạo, bằng tha tâm thông mà biết tâm của người có được tâm nhân đến Niết-bàn, các uẩn nhân đến Niết-bàn làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (2) ^7-11-47
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – bậc A-la-hán quán xét thành quả, quán xét Niết-bàn, Niết-bàn làm điều kiện bằng điều kiện đối tượng cho thành quả, cho sự hướng đến. Bậc A-la-hán nhìn thấy rõ mắt là vô thường, là khổ đau, là cái không phải tự ngã, nhìn thấy rõ tai… chỗ dựa… các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ là vô thường, là khổ đau, là cái không phải tự ngã, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, tâm mang tính chức năng thuộc lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho tâm mang tính chức năng thuộc lĩnh vực thức vô tận. Tâm mang tính chức năng thuộc lĩnh vực không có gì cả cho tâm mang tính chức năng thuộc lĩnh vực không phải tri giác cũng không phải không tri giác… lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiện tượng dẫn đến sự tích lũy – những người còn đang tu học quán xét thành quả, quán xét Niết-bàn, Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch. Những người còn đang tu học hay những người phàm phu nhìn thấy rõ mắt là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Nhìn thấy rõ tai… chỗ dựa… các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi, quan điểm sinh khởi, sự hoài nghi… sự xao động… nỗi buồn… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng cho hiện tượng dẫn đến sự giảm trừ – Niết-bàn làm điều kiện bằng điều kiện đối tượng cho con đường. (3) ^7-11-48
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – bậc A-la-hán phản khán quả, phản khán Niết-bàn, Niết-bàn làm duyên bằng cảnh duyên cho quả, cho khai môn. Bậc A-la-hán nhìn thấy rõ nhãn là vô thường, là khổ, là vô ngã, nhìn thấy rõ nhĩ… vật… các uẩn phi nhân sinh tử phi nhân đến Niết-bàn là vô thường, là khổ, là vô ngã, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm phi nhân sinh tử phi nhân đến Niết-bàn, tâm duy tác thuộc không vô biên xứ làm duyên bằng cảnh duyên cho tâm duy tác thuộc thức vô biên xứ. Tâm duy tác thuộc vô sở hữu xứ cho tâm duy tác thuộc phi tưởng phi phi tưởng xứ… sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên cho pháp nhân sinh tử – những người hữu học phản khán quả, phản khán Niết-bàn, Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh. Những người hữu học hay những phàm phu nhìn thấy rõ nhãn là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Nhìn thấy rõ nhĩ… vật… các uẩn phi nhân sinh tử phi nhân đến Niết-bàn là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái sinh khởi, kiến sinh khởi, hoài nghi… trạo cử… ưu… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm phi nhân sinh tử phi nhân đến Niết-bàn, các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho vị lai thông. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên cho pháp nhân đến Niết-bàn – Niết-bàn làm duyên bằng cảnh duyên cho đạo. (3) ^7-11-48
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-5-38-3-0
+######## *Trưởng duyên* ^7-2-1-1-5-38-3-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự tích lũy – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà quán xét, lấy những việc đã khéo làm trước đây làm điều trân trọng mà quán xét, sau khi xuất khỏi tầng thiền thì lấy tầng thiền làm điều trân trọng mà quán xét, lấy các khối dẫn đến sự tích lũy làm điều trân trọng mà thỏa thích, vui thích; lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự tích lũy làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-11-49
+Pháp nhân sinh tử làm duyên bằng trưởng duyên cho pháp nhân sinh tử – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà phản khán, lấy những việc đã khéo làm trước đây làm điều tôn trọng mà phản khán, sau khi xuất khỏi thiền thì lấy thiền làm điều tôn trọng mà phản khán, lấy các uẩn nhân sinh tử làm điều tôn trọng mà thỏa thích, hân hoan; lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng nhân sinh tử làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp nhân sinh tử làm duyên bằng trưởng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn. Đồng sinh trưởng – trưởng nhân sinh tử làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp nhân sinh tử làm duyên bằng trưởng duyên cho pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn. Đồng sinh trưởng – trưởng nhân sinh tử làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-11-49
 
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự giảm trừ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự tích lũy. Chủ đạo theo đối tượng – những người còn đang tu học sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. (2)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bậc A-la-hán sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (3)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (4) ^7-11-50
+Pháp nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp nhân đến Niết-bàn. Đồng sinh trưởng – trưởng nhân đến Niết-bàn làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp nhân sinh tử. Cảnh trưởng – những người hữu học sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. (2)
+Pháp nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bậc A-la-hán sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng nhân đến Niết-bàn làm duyên bằng trưởng duyên cho sắc tâm. (3)
+Pháp nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn. Đồng sinh trưởng – trưởng nhân đến Niết-bàn làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (4) ^7-11-50
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bậc A-la-hán lấy thành quả làm điều trân trọng mà quán xét, lấy Niết-bàn làm điều trân trọng mà quán xét, Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho thành quả. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự tích lũy. Chủ đạo theo đối tượng – những người còn đang tu học lấy thành quả làm điều trân trọng mà quán xét, lấy Niết-bàn làm điều trân trọng mà quán xét, Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch. Lấy mắt làm điều trân trọng mà thỏa thích… lấy chỗ dựa… các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều trân trọng mà thỏa thích, vui thích; lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng dẫn đến sự giảm trừ. Chủ đạo theo đối tượng – Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho con đường. (3) ^7-11-51
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bậc A-la-hán lấy quả làm điều tôn trọng mà phản khán, lấy Niết-bàn làm điều tôn trọng mà phản khán, Niết-bàn làm duyên bằng trưởng duyên cho quả. Đồng sinh trưởng – trưởng phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp nhân sinh tử. Cảnh trưởng – những người hữu học lấy quả làm điều tôn trọng mà phản khán, lấy Niết-bàn làm điều tôn trọng mà phản khán, Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh. Lấy nhãn làm điều tôn trọng mà thỏa thích… lấy vật… các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm điều tôn trọng mà thỏa thích, hân hoan; lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng trưởng duyên cho pháp nhân đến Niết-bàn. Cảnh trưởng – Niết-bàn làm duyên bằng trưởng duyên cho đạo. (3) ^7-11-51
 
-######## *Điều kiện kế cận* ^7-2-1-1-5-38-4-0
+######## *Vô gián duyên* ^7-2-1-1-5-38-4-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện kế cận cho hiện tượng dẫn đến sự tích lũy – các khối dẫn đến sự tích lũy trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối dẫn đến sự tích lũy sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo làm điều kiện bằng điều kiện kế cận cho sự trong sạch. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện kế cận cho hiện tượng dẫn đến sự giảm trừ – sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện kế cận cho con đường. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện kế cận cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. Sự thuận theo của những người còn đang tu học làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả, tâm thiện thuộc lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt cho thành tựu thiền thuộc thành quả. (3)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện kế cận cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – con đường làm điều kiện bằng điều kiện kế cận cho thành quả. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện kế cận cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sau, sau nữa. Dòng sống tiềm tàng cho sự hướng đến… tâm mang tính chức năng cho sự xuất khỏi… sự thuận theo của bậc A-la-hán cho thành tựu thiền thuộc thành quả… tâm mang tính chức năng thuộc lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện kế cận cho hiện tượng dẫn đến sự tích lũy – sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối dẫn đến sự tích lũy. (2) ^7-11-52
+Pháp nhân sinh tử làm duyên bằng vô gián duyên cho pháp nhân sinh tử – các uẩn nhân sinh tử trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn nhân sinh tử sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ làm duyên bằng vô gián duyên cho dũ tịnh. (1)
+Pháp nhân sinh tử làm duyên bằng vô gián duyên cho pháp nhân đến Niết-bàn – chuyển tộc cho đạo… dũ tịnh làm duyên bằng vô gián duyên cho đạo. (2)
+Pháp nhân sinh tử làm duyên bằng vô gián duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn nhân sinh tử làm duyên bằng vô gián duyên cho sự xuất khỏi. Thuận thứ của những người hữu học làm duyên bằng vô gián duyên cho nhập thiền quả, tâm thiện thuộc phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt cho nhập thiền quả. (3)
+Pháp nhân đến Niết-bàn làm duyên bằng vô gián duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đạo làm duyên bằng vô gián duyên cho quả. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng vô gián duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn phi nhân sinh tử phi nhân đến Niết-bàn sau, sau nữa. Hữu phần cho khai môn… tâm duy tác cho sự xuất khỏi… thuận thứ của bậc A-la-hán cho nhập thiền quả… tâm duy tác thuộc phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt làm duyên bằng vô gián duyên cho nhập thiền quả. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng vô gián duyên cho pháp nhân sinh tử – khai môn làm duyên bằng vô gián duyên cho các uẩn nhân sinh tử. (2) ^7-11-52
 
-######## *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-2-1-1-5-38-5-0
+######## *Đẳng vô gián duyên và các duyên khác* ^7-2-1-1-5-38-5-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng dẫn đến sự tích lũy… (giống như điều kiện kế cận). (Trong điều kiện cùng sinh, chín câu hỏi giống như mục về sự cùng sinh trong mục về sự tùy thuộc. Trong điều kiện lẫn nhau, giống như điều kiện lẫn nhau trong mục về sự tùy thuộc, có ba. Trong điều kiện nương tựa, giống như mục về sự nương tựa trong mục về sự làm điều kiện. Vì cả bốn đều không có sự kết hợp riêng. Mười ba câu hỏi.) ^7-11-53
+Pháp nhân sinh tử làm duyên bằng đẳng vô gián duyên cho pháp nhân sinh tử… (giống như vô gián duyên). (Trong đồng sinh duyên, chín câu hỏi giống như phần đồng sinh trong phần liên quan. Trong hỗ tương duyên, giống như hỗ tương duyên trong phần liên quan, có ba. Trong y chỉ duyên, giống như phần y chỉ trong phần ỷ trượng. Vì cả bốn đều không có sự kết hợp riêng. Mười ba câu hỏi.) ^7-11-53
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-5-38-6-0
+######## *Cận y duyên* ^7-2-1-1-5-38-6-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự tích lũy – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin dẫn đến sự tích lũy mà bố thí, giới hạnh… ngày trai giới… làm phát sinh tầng thiền… sự thấu suốt… sự hiểu biết trực tiếp… thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm, nương tựa vào giới hạnh dẫn đến sự tích lũy… sự học hỏi… sự xả bỏ… trí tuệ… sự tham đắm… sự sân hận… sự si mê… sự kiêu mạn… quan điểm… sự mong ước mà bố thí. Giới hạnh… ngày trai giới… tầng thiền… sự thấu suốt… sự hiểu biết trực tiếp… thành tựu thiền… sát hại sinh mạng… chia rẽ Tăng đoàn. Niềm tin dẫn đến sự tích lũy… trí tuệ, sự tham đắm… sự mong ước làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin dẫn đến sự tích lũy… cho trí tuệ, cho sự tham đắm… cho sự mong ước. Công việc chuẩn bị của tầng thiền thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho tầng thiền thứ nhất… Công việc chuẩn bị của lĩnh vực không phải tri giác cũng không phải không tri giác làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho lĩnh vực không phải tri giác cũng không phải không tri giác. Tầng thiền thứ nhất cho tầng thiền thứ hai… lĩnh vực không có gì cả làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho lĩnh vực không phải tri giác cũng không phải không tri giác. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự giảm trừ – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – công việc chuẩn bị của con đường thứ nhất cho con đường thứ nhất… công việc chuẩn bị của con đường thứ tư làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin dẫn đến sự tích lũy mà làm khổ, hành hạ chính mình, trải qua khổ đau bắt nguồn từ sự tìm cầu. Nương tựa vào giới hạnh dẫn đến sự tích lũy… trí tuệ. Nương tựa vào sự tham đắm… sự mong ước mà làm khổ, hành hạ chính mình, trải qua khổ đau bắt nguồn từ sự tìm cầu. Niềm tin dẫn đến sự tích lũy… trí tuệ. Sự tham đắm… sự mong ước làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho thành tựu thiền thuộc thành quả. Nghiệp thiện và bất thiện làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho quả của nghiệp. (3) ^7-11-54
+Pháp nhân sinh tử làm duyên bằng cận y duyên cho pháp nhân sinh tử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín nhân sinh tử mà bố thí, giới… bát quan trai… làm phát sinh thiền… quán… sự hiểu biết trực tiếp… nhập thiền, nuôi dưỡng mạn, chấp giữ kiến, nương tựa vào giới nhân sinh tử… văn… xả thí… tuệ… ái… sân… si… mạn… kiến… sự mong ước mà bố thí. Giới… bát quan trai… thiền… quán… sự hiểu biết trực tiếp… nhập thiền… sát sinh… chia rẽ Tăng đoàn. Tín nhân sinh tử… tuệ, ái… sự mong ước làm duyên bằng cận y duyên cho tín nhân sinh tử… cho tuệ, cho ái… cho sự mong ước. Công việc chuẩn bị của sơ thiền làm duyên bằng cận y duyên cho sơ thiền… Công việc chuẩn bị của phi tưởng phi phi tưởng xứ làm duyên bằng cận y duyên cho phi tưởng phi phi tưởng xứ. Sơ thiền cho nhị thiền… vô sở hữu xứ làm duyên bằng cận y duyên cho phi tưởng phi phi tưởng xứ. (1)
+Pháp nhân sinh tử làm duyên bằng cận y duyên cho pháp nhân đến Niết-bàn – vô gián cận y, thường cận y… Thường cận y – công việc chuẩn bị của đạo thứ nhất cho đạo thứ nhất… công việc chuẩn bị của đạo thứ tư làm duyên bằng cận y duyên cho đạo thứ tư. (2)
+Pháp nhân sinh tử làm duyên bằng cận y duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín nhân sinh tử mà làm khổ, hành hạ chính mình, trải qua khổ bắt nguồn từ sự tìm cầu. Nương tựa vào giới nhân sinh tử… tuệ. Nương tựa vào ái… sự mong ước mà làm khổ, hành hạ chính mình, trải qua khổ bắt nguồn từ sự tìm cầu. Tín nhân sinh tử… tuệ. Ái… sự mong ước làm duyên bằng cận y duyên cho lạc nơi thân, cho khổ nơi thân, cho nhập thiền quả. Nghiệp thiện và bất thiện làm duyên bằng cận y duyên cho dị thục quả. (3) ^7-11-54
 
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự giảm trừ. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự tích lũy – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – những người còn đang tu học nương tựa vào con đường mà làm phát sinh thành tựu thiền thiện chưa sinh khởi, nhập vào thành tựu thiền đã sinh khởi, nhìn thấy rõ các tạo tác là vô thường, là khổ đau, là cái không phải tự ngã, đối với những người còn đang tu học, con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiểu biết thông suốt về ý nghĩa… cho hiểu biết thông suốt về tài ứng đáp, cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. (2)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – bậc A-la-hán nương tựa vào con đường mà làm phát sinh thành tựu thiền mang tính chức năng chưa sinh khởi, nhập vào thành tựu thiền đã sinh khởi… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành tựu thiền thuộc thành quả. (3) ^7-11-55
+Pháp nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp nhân đến Niết-bàn. Thường cận y – đạo thứ nhất cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp nhân sinh tử – cảnh cận y, thường cận y… Thường cận y – những người hữu học nương tựa vào đạo mà làm phát sinh nhập thiền thiện chưa sinh khởi, nhập thiền đã sinh khởi, nhìn thấy rõ các hành là vô thường, là khổ, là vô ngã, đối với những người hữu học, đạo làm duyên bằng cận y duyên cho nghĩa vô ngại giải… cho biện vô ngại giải, cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. (2)
+Pháp nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – bậc A-la-hán nương tựa vào đạo mà làm phát sinh nhập thiền duy tác chưa sinh khởi, nhập thiền đã sinh khởi… làm duyên bằng cận y duyên cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Đạo làm duyên bằng cận y duyên cho nhập thiền quả. (3) ^7-11-55
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào sự dễ chịu nơi thân mà làm khổ, hành hạ chính mình, trải qua khổ đau bắt nguồn từ sự tìm cầu. Nương tựa vào sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở mà làm khổ, hành hạ chính mình… sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho thành tựu thiền thuộc thành quả. Bậc A-la-hán nương tựa vào sự dễ chịu nơi thân mà làm phát sinh thành tựu thiền mang tính chức năng chưa sinh khởi… nhìn thấy rõ. Nương tựa vào sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở… nhìn thấy rõ. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự tích lũy – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào sự dễ chịu nơi thân mà bố thí… làm phát sinh thành tựu thiền, sát hại sinh mạng… chia rẽ Tăng đoàn. Nương tựa vào sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở mà bố thí… chia rẽ Tăng đoàn, sự dễ chịu nơi thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin dẫn đến sự tích lũy… cho trí tuệ, cho sự tham đắm… cho sự mong ước. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự giảm trừ – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào sự dễ chịu nơi thân mà làm phát sinh con đường. Nương tựa vào sự khó chịu nơi thân… chỗ ở mà làm phát sinh con đường, sự dễ chịu nơi thân, sự khó chịu nơi thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường. (3) ^7-11-56
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào lạc nơi thân mà làm khổ, hành hạ chính mình, trải qua khổ bắt nguồn từ sự tìm cầu. Nương tựa vào khổ nơi thân… thời tiết… thức ăn… sàng tọa mà làm khổ, hành hạ chính mình… lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa làm duyên bằng cận y duyên cho lạc nơi thân, cho khổ nơi thân, cho nhập thiền quả. Bậc A-la-hán nương tựa vào lạc nơi thân mà làm phát sinh nhập thiền duy tác chưa sinh khởi… nhìn thấy rõ. Nương tựa vào khổ nơi thân… thời tiết… thức ăn… sàng tọa… nhìn thấy rõ. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp nhân sinh tử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào lạc nơi thân mà bố thí… làm phát sinh nhập thiền, sát sinh… chia rẽ Tăng đoàn. Nương tựa vào khổ nơi thân… thời tiết… thức ăn… sàng tọa mà bố thí… chia rẽ Tăng đoàn, lạc nơi thân… sàng tọa làm duyên bằng cận y duyên cho tín nhân sinh tử… cho tuệ, cho ái… cho sự mong ước. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cận y duyên cho pháp nhân đến Niết-bàn – cảnh cận y, thường cận y… Thường cận y – nương tựa vào lạc nơi thân mà làm phát sinh đạo. Nương tựa vào khổ nơi thân… sàng tọa mà làm phát sinh đạo, lạc nơi thân, khổ nơi thân… sàng tọa làm duyên bằng cận y duyên cho đạo. (3) ^7-11-56
 
-######## *Điều kiện sinh trước* ^7-2-1-1-5-38-7-0
+######## *Tiền sinh duyên* ^7-2-1-1-5-38-7-0
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện sinh trước cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – bậc A-la-hán nhìn thấy rõ mắt… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện sinh trước cho hiện tượng dẫn đến sự tích lũy – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – những người còn đang tu học hay những người phàm phu nhìn thấy rõ mắt… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối dẫn đến sự tích lũy. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện sinh trước cho hiện tượng dẫn đến sự giảm trừ. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối dẫn đến sự giảm trừ. (3) ^7-11-57
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng tiền sinh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – bậc A-la-hán nhìn thấy rõ nhãn… vật là vô thường, là khổ, là vô ngã, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng tiền sinh duyên cho pháp nhân sinh tử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – những người hữu học hay những phàm phu nhìn thấy rõ nhãn… vật là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn nhân sinh tử. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng tiền sinh duyên cho pháp nhân đến Niết-bàn. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn nhân đến Niết-bàn. (3) ^7-11-57
 
-######## *Điều kiện sinh sau* ^7-2-1-1-5-38-8-0
+######## *Hậu sinh duyên* ^7-2-1-1-5-38-8-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện sinh sau cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối dẫn đến sự tích lũy sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện sinh sau cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối dẫn đến sự giảm trừ sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện sinh sau cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. ^7-11-58
+Pháp nhân sinh tử làm duyên bằng hậu sinh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn nhân sinh tử sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng hậu sinh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn nhân đến Niết-bàn sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hậu sinh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. ^7-11-58
 
-######## *Điều kiện thực hành* ^7-2-1-1-5-38-9-0
+######## *Trùng dụng duyên* ^7-2-1-1-5-38-9-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện thực hành cho hiện tượng dẫn đến sự tích lũy – các khối dẫn đến sự tích lũy trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối dẫn đến sự tích lũy sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo làm điều kiện bằng điều kiện thực hành cho sự trong sạch. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện thực hành cho hiện tượng dẫn đến sự giảm trừ – sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện thực hành cho con đường. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện thực hành cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sau, sau nữa. (1) ^7-11-59
+Pháp nhân sinh tử làm duyên bằng trùng dụng duyên cho pháp nhân sinh tử – các uẩn nhân sinh tử trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn nhân sinh tử sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ làm duyên bằng trùng dụng duyên cho dũ tịnh. (1)
+Pháp nhân sinh tử làm duyên bằng trùng dụng duyên cho pháp nhân đến Niết-bàn – chuyển tộc cho đạo… dũ tịnh làm duyên bằng trùng dụng duyên cho đạo. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng trùng dụng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn phi nhân sinh tử phi nhân đến Niết-bàn sau, sau nữa. (1) ^7-11-59
 
-######## *Điều kiện nghiệp* ^7-2-1-1-5-38-10-0
+######## *Nghiệp duyên* ^7-2-1-1-5-38-10-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho hiện tượng dẫn đến sự tích lũy – chủ ý dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, khác thời điểm. Cùng sinh – chủ ý dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – chủ ý dẫn đến sự tích lũy làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-11-60
+Pháp nhân sinh tử làm duyên bằng nghiệp duyên cho pháp nhân sinh tử – tư nhân sinh tử làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp nhân sinh tử làm duyên bằng nghiệp duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, dị thời. Đồng sinh – tư nhân sinh tử làm duyên bằng nghiệp duyên cho sắc tâm. Dị thời – tư nhân sinh tử làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (2)
+Pháp nhân sinh tử làm duyên bằng nghiệp duyên cho pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn – tư nhân sinh tử làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-11-60
 
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho hiện tượng dẫn đến sự giảm trừ – chủ ý dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, khác thời điểm. Cùng sinh – chủ ý dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp. (2)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – chủ ý dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – chủ ý không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, chủ ý không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-11-61
+Pháp nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho pháp nhân đến Niết-bàn – tư nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, dị thời. Đồng sinh – tư nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho sắc tâm. Dị thời – tư nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả. (2)
+Pháp nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn – tư nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – tư phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh, tư phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc nghiệp. (1) ^7-11-61
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-5-38-11-0
+######## *Dị thục quả duyên* ^7-2-1-1-5-38-11-0
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – một khối là quả của nghiệp, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho ba khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện quả của nghiệp cho chỗ dựa. (1) ^7-11-62
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng dị thục quả duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – một uẩn là dị thục quả, phi nhân sinh tử phi nhân đến Niết-bàn cho ba uẩn… sát-na tục sinh… các uẩn làm duyên bằng dị thục quả duyên cho vật. (1) ^7-11-62
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-5-38-12-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-5-38-12-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền cho hiện tượng dẫn đến sự tích lũy. ^7-11-63
+Pháp nhân sinh tử làm duyên bằng thực duyên… làm duyên bằng quyền duyên… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên cho pháp nhân sinh tử. ^7-11-63
 
-######## *Điều kiện không gắn liền* ^7-2-1-1-5-38-13-0
+######## *Bất tương ưng duyên* ^7-2-1-1-5-38-13-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh sau. Cùng sinh – các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Sinh ra sau – các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh sau. Cùng sinh – các khối dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Sinh ra sau – các khối dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh trước, sinh sau. Cùng sinh – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho vật chất do nghiệp đã tạo sinh ra. Các khối làm điều kiện bằng điều kiện không gắn liền cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối. Sinh trước – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. Sinh ra sau – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho thân này đã sinh ra trước… (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho hiện tượng dẫn đến sự tích lũy. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối dẫn đến sự tích lũy. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện không gắn liền cho hiện tượng dẫn đến sự giảm trừ. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối dẫn đến sự giảm trừ. (3) ^7-11-64
+Pháp nhân sinh tử làm duyên bằng bất tương ưng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, hậu sinh. Đồng sinh – các uẩn nhân sinh tử làm duyên bằng bất tương ưng duyên cho sắc tâm. Hậu sinh – các uẩn nhân sinh tử làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, hậu sinh. Đồng sinh – các uẩn nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho sắc tâm. Hậu sinh – các uẩn nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, tiền sinh, hậu sinh. Đồng sinh – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho sắc tâm. Sát-na tục sinh, các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho sắc nghiệp. Các uẩn làm duyên bằng bất tương ưng duyên cho vật. Vật làm duyên bằng bất tương ưng duyên cho các uẩn. Tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng bất tương ưng duyên cho các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. Hậu sinh – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn cho thân này đã sinh ra trước… (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho pháp nhân sinh tử. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn nhân sinh tử. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng bất tương ưng duyên cho pháp nhân đến Niết-bàn. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn nhân đến Niết-bàn. (3) ^7-11-64
 
-######## *Điều kiện hiện diện và các điều kiện khác* ^7-2-1-1-5-38-14-0
+######## *Hiện hữu duyên và các duyên khác* ^7-2-1-1-5-38-14-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự tích lũy – một khối dẫn đến sự tích lũy cho ba khối… (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh sau. Cùng sinh – các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – một khối dẫn đến sự tích lũy làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… (3)
-Hiện tượng dẫn đến sự giảm trừ… có ba (nên được làm theo phương pháp của hiện tượng dẫn đến sự tích lũy). ^7-11-65
+Pháp nhân sinh tử làm duyên bằng hiện hữu duyên cho pháp nhân sinh tử – một uẩn nhân sinh tử cho ba uẩn… (1)
+Pháp nhân sinh tử làm duyên bằng hiện hữu duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, hậu sinh. Đồng sinh – các uẩn nhân sinh tử làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn nhân sinh tử làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. (2)
+Pháp nhân sinh tử làm duyên bằng hiện hữu duyên cho pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn – một uẩn nhân sinh tử làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… (3)
+Pháp nhân đến Niết-bàn… có ba (nên được làm theo phương pháp của pháp nhân sinh tử). ^7-11-65
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện hiện diện cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối. Một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… Sinh trước – bậc A-la-hán nhìn thấy rõ mắt… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. Sinh ra sau – các khối không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Thức ăn trong vai trò dưỡng chất cho thân này… năng lực sống thuộc vật chất cho vật chất do nghiệp đã tạo sinh ra… (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự tích lũy. Sinh trước – những người còn đang tu học hay những người phàm phu nhìn thấy rõ mắt là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm… nỗi buồn sinh khởi, nhìn thấy rõ tai… chỗ dựa là vô thường… thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối dẫn đến sự tích lũy. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự giảm trừ. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối dẫn đến sự giảm trừ. (3) ^7-11-66
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn làm duyên bằng hiện hữu duyên cho vật. Vật làm duyên bằng hiện hữu duyên cho các uẩn. Một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… Tiền sinh – bậc A-la-hán nhìn thấy rõ nhãn… vật là vô thường, là khổ, là vô ngã, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng hiện hữu duyên cho các uẩn phi nhân sinh tử phi nhân đến Niết-bàn. Hậu sinh – các uẩn phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Đoàn thực cho thân này… mạng quyền sắc cho sắc nghiệp… (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp nhân sinh tử. Tiền sinh – những người hữu học hay những phàm phu nhìn thấy rõ nhãn là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái… ưu sinh khởi, nhìn thấy rõ nhĩ… vật là vô thường… thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, vật làm duyên bằng hiện hữu duyên cho các uẩn nhân sinh tử. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp nhân đến Niết-bàn. Tiền sinh – vật làm duyên bằng hiện hữu duyên cho các uẩn nhân đến Niết-bàn. (3) ^7-11-66
 
-Hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự tích lũy: cùng sinh, sinh trước. Cùng sinh – một khối dẫn đến sự tích lũy và chỗ dựa làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối… (1)
-Hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ – cùng sinh, sinh sau, dưỡng chất, năng lực. Cùng sinh – các khối dẫn đến sự tích lũy và các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối dẫn đến sự tích lũy và thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – các khối dẫn đến sự tích lũy và năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện hiện diện cho hiện tượng dẫn đến sự giảm trừ (hai mục nên được làm theo phương pháp đã được chỉ ra), làm điều kiện bằng điều kiện vắng mặt, làm điều kiện bằng điều kiện đã mất đi, làm điều kiện bằng điều kiện chưa mất đi. ^7-11-67
+Pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp nhân sinh tử: đồng sinh, tiền sinh. Đồng sinh – một uẩn nhân sinh tử và vật làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn… (1)
+Pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn – đồng sinh, hậu sinh, thực, quyền. Đồng sinh – các uẩn nhân sinh tử và các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn nhân sinh tử và đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – các uẩn nhân sinh tử và mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (2)
+Pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng hiện hữu duyên cho pháp nhân đến Niết-bàn (hai mục nên được làm theo phương pháp đã được chỉ ra), làm duyên bằng vô hữu duyên, làm duyên bằng ly duyên, làm duyên bằng bất ly duyên. ^7-11-67
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-5-39-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-5-39-0
 
-####### *Mục đếm số* ^7-2-1-1-5-40-0
+####### *Phần đếm số* ^7-2-1-1-5-40-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-40-1-0
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười, trường hợp điều kiện kế cận có sáu, trường hợp điều kiện kế cận liền ngay có sáu, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bảy, trường hợp điều kiện năng lực có bảy, trường hợp điều kiện tầng thiền có bảy, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có sáu, trường hợp điều kiện đã mất đi có sáu, trường hợp điều kiện chưa mất đi có mười ba.
-Chiều thuận. ^7-11-68
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười, trường hợp vô gián duyên có sáu, trường hợp đẳng vô gián duyên có sáu, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có chín, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bảy, trường hợp quyền duyên có bảy, trường hợp thiền duyên có bảy, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có sáu, trường hợp ly duyên có sáu, trường hợp bất ly duyên có mười ba.
+Thuận tùng. ^7-11-68
 
-######## *Phần trích xuất cho chiều nghịch* ^7-2-1-1-5-40-2-0
+######## *Phần trích xuất cho đối lập* ^7-2-1-1-5-40-2-0
 
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự tích lũy. (1)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự giảm trừ. (2)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (3)
-Hiện tượng dẫn đến sự tích lũy làm điều kiện bằng điều kiện cùng sinh cho hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (4) ^7-11-69
+Pháp nhân sinh tử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp nhân sinh tử. (1)
+Pháp nhân sinh tử làm duyên bằng cận y duyên cho pháp nhân đến Niết-bàn. (2)
+Pháp nhân sinh tử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn. (3)
+Pháp nhân sinh tử làm duyên bằng đồng sinh duyên cho pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn. (4) ^7-11-69
 
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự giảm trừ. (1)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng dẫn đến sự tích lũy. (2)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (3)
-Hiện tượng dẫn đến sự giảm trừ làm điều kiện bằng điều kiện cùng sinh cho hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (4) ^7-11-70
+Pháp nhân đến Niết-bàn làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp nhân đến Niết-bàn. (1)
+Pháp nhân đến Niết-bàn làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp nhân sinh tử. (2)
+Pháp nhân đến Niết-bàn làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn. (3)
+Pháp nhân đến Niết-bàn làm duyên bằng đồng sinh duyên cho pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn. (4) ^7-11-70
 
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ. (1)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng dẫn đến sự tích lũy. (2)
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng dẫn đến sự giảm trừ. (3) ^7-11-71
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn. (1)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp nhân sinh tử. (2)
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp nhân đến Niết-bàn. (3) ^7-11-71
 
-Hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho hiện tượng dẫn đến sự tích lũy: cùng sinh, sinh trước. (1)
-Hiện tượng dẫn đến sự tích lũy và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ: cùng sinh, sinh sau, dưỡng chất, năng lực. (2)
-Hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho hiện tượng dẫn đến sự giảm trừ: cùng sinh, sinh trước. (1)
-Hiện tượng dẫn đến sự giảm trừ và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ: cùng sinh, sinh sau, dưỡng chất, năng lực. (2) ^7-11-72
+Pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn cho pháp nhân sinh tử: đồng sinh, tiền sinh. (1)
+Pháp nhân sinh tử và pháp phi nhân sinh tử phi nhân đến Niết-bàn cho pháp phi nhân sinh tử phi nhân đến Niết-bàn: đồng sinh, hậu sinh, thực, quyền. (2)
+Pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn cho pháp nhân đến Niết-bàn: đồng sinh, tiền sinh. (1)
+Pháp nhân đến Niết-bàn và pháp phi nhân sinh tử phi nhân đến Niết-bàn cho pháp phi nhân sinh tử phi nhân đến Niết-bàn: đồng sinh, hậu sinh, thực, quyền. (2) ^7-11-72
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-5-41-0
+####### *Đối lập theo duyên* ^7-2-1-1-5-41-0
 
-####### *Mục đếm số* ^7-2-1-1-5-42-0
+####### *Phần đếm số* ^7-2-1-1-5-42-0
 
 ######## *Đơn thuần* ^7-2-1-1-5-42-1-0
 
-Trường hợp không do điều kiện gốc rễ có mười lăm, trường hợp không do điều kiện đối tượng, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay có mười lăm, trường hợp không do điều kiện cùng sinh có mười một, trường hợp không do điều kiện lẫn nhau có mười một, trường hợp không do điều kiện nương tựa có mười một, trường hợp không do điều kiện nương tựa mạnh mẽ có mười bốn, trường hợp không do điều kiện sinh trước có mười ba, trường hợp không do điều kiện sinh sau có mười lăm, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có mười lăm, trường hợp không do điều kiện gắn liền có mười một, trường hợp không do điều kiện không gắn liền có chín, trường hợp không do điều kiện hiện diện có chín, trường hợp không do điều kiện vắng mặt có mười lăm, trường hợp không do điều kiện đã mất đi có mười lăm, trường hợp không do điều kiện chưa mất đi có chín (nên đếm như vậy).
-Chiều nghịch. ^7-11-73
+Trường hợp phi nhân duyên có mười lăm, trường hợp phi cảnh duyên, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên có mười lăm, trường hợp phi đồng sinh duyên có mười một, trường hợp phi hỗ tương duyên có mười một, trường hợp phi y chỉ duyên có mười một, trường hợp phi cận y duyên có mười bốn, trường hợp phi tiền sinh duyên có mười ba, trường hợp phi hậu sinh duyên có mười lăm, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có mười lăm, trường hợp phi tương ưng duyên có mười một, trường hợp phi bất tương ưng duyên có chín, trường hợp phi hiện hữu duyên có chín, trường hợp phi vô hữu duyên có mười lăm, trường hợp phi ly duyên có mười lăm, trường hợp phi bất ly duyên có chín (nên đếm như vậy).
+Đối lập. ^7-11-73
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-5-43-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-5-43-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-5-43-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-5-43-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bảy, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay có bảy, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có bảy, trường hợp không do điều kiện sinh trước, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có bảy, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có bảy, trường hợp không do điều kiện đã mất đi có bảy (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-11-74
+Do nhân duyên, trường hợp phi cảnh duyên có bảy, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên có bảy, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có bảy, trường hợp phi tiền sinh duyên, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có bảy, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có bảy, trường hợp phi ly duyên có bảy (nên đếm như vậy).
+Thuận tùng đối lập. ^7-11-74
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-5-44-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-5-44-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-5-44-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-5-44-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười, trường hợp điều kiện kế cận có sáu, trường hợp điều kiện kế cận liền ngay có sáu, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bảy, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có sáu, trường hợp điều kiện đã mất đi có sáu, trường hợp điều kiện chưa mất đi có mười ba (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Bộ ba về những gì dẫn đến sự tích lũy đã hoàn tất. ^7-11-75
+Do phi nhân duyên, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười, trường hợp vô gián duyên có sáu, trường hợp đẳng vô gián duyên có sáu, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có chín, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bảy, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có sáu, trường hợp ly duyên có sáu, trường hợp bất ly duyên có mười ba (nên đếm như vậy).
+Đối lập thuận tùng.
+Tam đề nhân sinh tử đã hoàn tất. ^7-11-75

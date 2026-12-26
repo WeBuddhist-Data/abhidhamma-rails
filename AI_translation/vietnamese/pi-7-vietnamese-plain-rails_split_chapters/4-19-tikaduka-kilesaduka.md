@@ -1,164 +1,164 @@
-##### 1-75. Bộ ba về thiện với bộ đôi về phiền não ^7-4-3-5-0
+##### 1-75. Tam đề thiện với nhị đề phiền não ^7-4-3-5-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-1-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-5-1-1-0
+####### *Bộ bốn về duyên* ^7-4-3-5-1-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, là phiền não mà hiện tượng bất thiện, là phiền não sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-1
+Tùy thuộc vào pháp bất thiện, là phiền não mà pháp bất thiện, là phiền não sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-1
 
-Tùy thuộc vào hiện tượng thiện, không phải là phiền não mà hiện tượng thiện, không phải là phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng bất thiện, không phải là phiền não mà hiện tượng bất thiện, không phải là phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, không phải là phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, không phải là phiền não và hiện tượng không xác định về mặt đạo đức, không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, không phải là phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng bất thiện, không phải là phiền não và hiện tượng không xác định về mặt đạo đức, không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, không phải là phiền não sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-53-2
+Tùy thuộc vào pháp thiện, không phải là phiền não mà pháp thiện, không phải là phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất thiện, không phải là phiền não mà pháp bất thiện, không phải là phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, không phải là phiền não mà pháp vô ký, không phải là phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, không phải là phiền não và pháp vô ký, không phải là phiền não mà pháp vô ký, không phải là phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất thiện, không phải là phiền não và pháp vô ký, không phải là phiền não mà pháp vô ký, không phải là phiền não sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-53-2
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-3
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-3
 
-Hiện tượng thiện, không phải là phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không phải là phiền não… có ba.
-Hiện tượng không xác định về mặt đạo đức, không phải là phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không phải là phiền não. (1) (Đã được tóm lược.) ^7-53-4
+Pháp thiện, không phải là phiền não làm duyên bằng nhân duyên cho pháp thiện, không phải là phiền não… có ba.
+Pháp vô ký, không phải là phiền não làm duyên bằng nhân duyên cho pháp vô ký, không phải là phiền não. (1) (Đã được tóm lược.) ^7-53-4
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-5
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có mười ba (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-5
 
-###### 1-76. Bộ ba về thiện với bộ đôi về những gì là đối tượng của phiền não ^7-4-3-5-2-0
+###### 1-76. Tam đề thiện với nhị đề cảnh phiền não ^7-4-3-5-2-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-3-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-3-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-5-3-1-0
+####### *Bộ bốn về duyên* ^7-4-3-5-3-1-0
 
-Tùy thuộc vào hiện tượng thiện, là đối tượng của phiền não mà hiện tượng thiện, là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng bất thiện, là đối tượng của phiền não mà hiện tượng bất thiện, là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, là đối tượng của phiền não và hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng bất thiện, là đối tượng của phiền não và hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1) ^7-53-6
+Tùy thuộc vào pháp thiện, là cảnh phiền não mà pháp thiện, là cảnh phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất thiện, là cảnh phiền não mà pháp bất thiện, là cảnh phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, là cảnh phiền não mà pháp vô ký, là cảnh phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, là cảnh phiền não và pháp vô ký, là cảnh phiền não mà pháp vô ký, là cảnh phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất thiện, là cảnh phiền não và pháp vô ký, là cảnh phiền não mà pháp vô ký, là cảnh phiền não sinh khởi do nhân duyên. (1) ^7-53-6
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng nên được trình bày chi tiết). ^7-53-7
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có chín (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng nên được trình bày chi tiết). ^7-53-7
 
-Hiện tượng thiện, là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng bất thiện, là đối tượng của phiền não… có ba.
-Hiện tượng bất thiện, là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng bất thiện, là đối tượng của phiền não… có ba.
-Hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não. (1) (Đã được tóm lược.) ^7-53-8
+Pháp thiện, là cảnh phiền não làm duyên bằng nhân duyên cho pháp bất thiện, là cảnh phiền não… có ba.
+Pháp bất thiện, là cảnh phiền não làm duyên bằng nhân duyên cho pháp bất thiện, là cảnh phiền não… có ba.
+Pháp vô ký, là cảnh phiền não làm duyên bằng nhân duyên cho pháp vô ký, là cảnh phiền não. (1) (Đã được tóm lược.) ^7-53-8
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-9
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có mười ba (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-9
 
-Tùy thuộc vào hiện tượng thiện, không phải là đối tượng của phiền não mà hiện tượng thiện, không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-53-10
+Tùy thuộc vào pháp thiện, phi cảnh phiền não mà pháp thiện, phi cảnh phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp vô ký, phi cảnh phiền não mà pháp vô ký, phi cảnh phiền não sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-53-10
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-11
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-11
 
-Hiện tượng thiện, không phải là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không phải là đối tượng của phiền não. (1)
-Hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não. (1)
-Hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não làm điều kiện bằng điều kiện đối tượng cho hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não. Hiện tượng không xác định về mặt đạo đức, không phải là đối tượng của phiền não làm điều kiện bằng điều kiện đối tượng cho hiện tượng thiện, không phải là đối tượng của phiền não. (2) (Đã được tóm lược.) ^7-53-12
+Pháp thiện, phi cảnh phiền não làm duyên bằng nhân duyên cho pháp thiện, phi cảnh phiền não. (1)
+Pháp vô ký, phi cảnh phiền não làm duyên bằng nhân duyên cho pháp vô ký, phi cảnh phiền não. (1)
+Pháp vô ký, phi cảnh phiền não làm duyên bằng cảnh duyên cho pháp vô ký, phi cảnh phiền não. Pháp vô ký, phi cảnh phiền não làm duyên bằng cảnh duyên cho pháp thiện, phi cảnh phiền não. (2) (Đã được tóm lược.) ^7-53-12
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận có hai… trường hợp điều kiện nương tựa mạnh mẽ có bốn… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-13
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có ba, trường hợp vô gián duyên có hai… trường hợp cận y duyên có bốn… trường hợp bất ly duyên có hai (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-13
 
-###### 1-77. Bộ ba về thiện với bộ đôi về những gì bị phiền não làm vẩn đục ^7-4-3-5-4-0
+###### 1-77. Tam đề thiện với nhị đề phiền toái ^7-4-3-5-4-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-5-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-5-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-3-5-5-1-0
+####### *Nhân duyên và cảnh duyên* ^7-4-3-5-5-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, bị phiền não làm vẩn đục mà hiện tượng bất thiện, bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-14
+Tùy thuộc vào pháp bất thiện, phiền toái mà pháp bất thiện, phiền toái sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-14
 
-Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục mà hiện tượng thiện, không bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục mà hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục mà hiện tượng thiện, không bị phiền não làm vẩn đục và hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục mà hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục và hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục mà hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ. (2) ^7-53-15
+Tùy thuộc vào pháp thiện, phi phiền toái mà pháp thiện, phi phiền toái sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, phi phiền toái mà pháp vô ký, phi phiền toái sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, phi phiền toái mà pháp thiện, phi phiền toái và pháp vô ký, phi phiền toái sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp vô ký, phi phiền toái mà pháp vô ký, phi phiền toái sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, phi phiền toái và pháp vô ký, phi phiền toái mà pháp vô ký, phi phiền toái sinh khởi do nhân duyên. (2) ^7-53-15
 
-Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục mà hiện tượng thiện, không bị phiền não làm vẩn đục sinh khởi do điều kiện đối tượng. (1)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục mà hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục sinh khởi do điều kiện đối tượng. (1) (Đã được tóm lược.) ^7-53-16
+Tùy thuộc vào pháp thiện, phi phiền toái mà pháp thiện, phi phiền toái sinh khởi do cảnh duyên. (1)
+Tùy thuộc vào pháp vô ký, phi phiền toái mà pháp vô ký, phi phiền toái sinh khởi do cảnh duyên. (1) (Đã được tóm lược.) ^7-53-16
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-17
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-17
 
-Hiện tượng thiện, không bị phiền não làm vẩn đục làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không bị phiền não làm vẩn đục… có ba.
-Hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục. (1)
-Hiện tượng thiện, không bị phiền não làm vẩn đục làm điều kiện bằng điều kiện đối tượng cho hiện tượng thiện, không bị phiền não làm vẩn đục… có hai.
-Hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục làm điều kiện bằng điều kiện đối tượng cho hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục… có hai (đã được tóm lược). ^7-53-18
+Pháp thiện, phi phiền toái làm duyên bằng nhân duyên cho pháp thiện, phi phiền toái… có ba.
+Pháp vô ký, phi phiền toái làm duyên bằng nhân duyên cho pháp vô ký, phi phiền toái. (1)
+Pháp thiện, phi phiền toái làm duyên bằng cảnh duyên cho pháp thiện, phi phiền toái… có hai.
+Pháp vô ký, phi phiền toái làm duyên bằng cảnh duyên cho pháp vô ký, phi phiền toái… có hai (đã được tóm lược). ^7-53-18
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có năm, trường hợp điều kiện kế cận có bốn… trường hợp điều kiện nương tựa mạnh mẽ có bốn… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-19
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có năm, trường hợp vô gián duyên có bốn… trường hợp cận y duyên có bốn… trường hợp bất ly duyên có bảy (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-19
 
-###### 1-78. Bộ ba về thiện với bộ đôi về những gì gắn liền với phiền não ^7-4-3-5-6-0
+###### 1-78. Tam đề thiện với nhị đề tương ưng với phiền não ^7-4-3-5-6-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-7-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-7-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-5-7-1-0
+####### *Nhân duyên* ^7-4-3-5-7-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, gắn liền với phiền não mà hiện tượng bất thiện, gắn liền với phiền não sinh khởi do điều kiện gốc rễ (giống như bộ đôi về những gì bị phiền não làm vẩn đục). ^7-53-20
+Tùy thuộc vào pháp bất thiện, tương ưng với phiền não mà pháp bất thiện, tương ưng với phiền não sinh khởi do nhân duyên (giống như nhị đề phiền toái). ^7-53-20
 
-###### 1-79. Bộ ba về thiện với bộ đôi về những gì vừa là phiền não vừa là đối tượng của phiền não ^7-4-3-5-8-0
+###### 1-79. Tam đề thiện với nhị đề vừa là phiền não vừa là cảnh phiền não ^7-4-3-5-8-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-9-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-9-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-5-9-1-0
+####### *Nhân duyên* ^7-4-3-5-9-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, vừa là phiền não vừa là đối tượng của phiền não mà hiện tượng bất thiện, vừa là phiền não vừa là đối tượng của phiền não sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-21
+Tùy thuộc vào pháp bất thiện, vừa là phiền não vừa là cảnh phiền não mà pháp bất thiện, vừa là phiền não vừa là cảnh phiền não sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-21
 
-Tùy thuộc vào hiện tượng thiện, là đối tượng của phiền não nhưng không phải là phiền não mà hiện tượng thiện, là đối tượng của phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng bất thiện, là đối tượng của phiền não nhưng không phải là phiền não mà hiện tượng bất thiện, là đối tượng của phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng thiện, là đối tượng của phiền não nhưng không phải là phiền não và hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng bất thiện, là đối tượng của phiền não nhưng không phải là phiền não và hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não mà hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-53-22
+Tùy thuộc vào pháp thiện, là cảnh phiền não nhưng không phải là phiền não mà pháp thiện, là cảnh phiền não nhưng không phải là phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất thiện, là cảnh phiền não nhưng không phải là phiền não mà pháp bất thiện, là cảnh phiền não nhưng không phải là phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, là cảnh phiền não nhưng không phải là phiền não mà pháp vô ký, là cảnh phiền não nhưng không phải là phiền não sinh khởi do nhân duyên.
+Tùy thuộc vào pháp thiện, là cảnh phiền não nhưng không phải là phiền não và pháp vô ký, là cảnh phiền não nhưng không phải là phiền não mà pháp vô ký, là cảnh phiền não nhưng không phải là phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất thiện, là cảnh phiền não nhưng không phải là phiền não và pháp vô ký, là cảnh phiền não nhưng không phải là phiền não mà pháp vô ký, là cảnh phiền não nhưng không phải là phiền não sinh khởi do nhân duyên (đã được tóm lược). ^7-53-22
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-23
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có chín (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-23
 
-Hiện tượng thiện, là đối tượng của phiền não nhưng không phải là phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, là đối tượng của phiền não nhưng không phải là phiền não… có ba.
-Hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, là đối tượng của phiền não nhưng không phải là phiền não. (1) (Đã được tóm lược.) ^7-53-24
+Pháp thiện, là cảnh phiền não nhưng không phải là phiền não làm duyên bằng nhân duyên cho pháp thiện, là cảnh phiền não nhưng không phải là phiền não… có ba.
+Pháp vô ký, là cảnh phiền não nhưng không phải là phiền não làm duyên bằng nhân duyên cho pháp vô ký, là cảnh phiền não nhưng không phải là phiền não. (1) (Đã được tóm lược.) ^7-53-24
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-25
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có mười ba (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-25
 
-###### 1-80. Bộ ba về thiện với bộ đôi về những gì vừa là phiền não vừa bị phiền não làm vẩn đục ^7-4-3-5-10-0
+###### 1-80. Tam đề thiện với nhị đề vừa là phiền não vừa phiền toái ^7-4-3-5-10-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-11-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-11-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-5-11-1-0
+####### *Nhân duyên* ^7-4-3-5-11-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, vừa là phiền não vừa bị phiền não làm vẩn đục mà hiện tượng bất thiện, vừa là phiền não vừa bị phiền não làm vẩn đục sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một). ^7-53-26
+Tùy thuộc vào pháp bất thiện, vừa là phiền não vừa phiền toái mà pháp bất thiện, vừa là phiền não vừa phiền toái sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một). ^7-53-26
 
-Tùy thuộc vào hiện tượng bất thiện, bị phiền não làm vẩn đục nhưng không phải là phiền não mà hiện tượng bất thiện, bị phiền não làm vẩn đục nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ.
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-27
+Tùy thuộc vào pháp bất thiện, phiền toái nhưng không phải là phiền não mà pháp bất thiện, phiền toái nhưng không phải là phiền não sinh khởi do nhân duyên.
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-27
 
-###### 1-81. Bộ ba về thiện với bộ đôi về những gì vừa là phiền não vừa gắn liền với phiền não ^7-4-3-5-12-0
+###### 1-81. Tam đề thiện với nhị đề vừa là phiền não vừa tương ưng với phiền não ^7-4-3-5-12-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-13-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-13-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-5-13-1-0
+####### *Nhân duyên* ^7-4-3-5-13-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, vừa là phiền não vừa gắn liền với phiền não mà hiện tượng bất thiện, vừa là phiền não vừa gắn liền với phiền não sinh khởi do điều kiện gốc rễ.
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-28
+Tùy thuộc vào pháp bất thiện, vừa là phiền não vừa tương ưng với phiền não mà pháp bất thiện, vừa là phiền não vừa tương ưng với phiền não sinh khởi do nhân duyên.
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-28
 
-Tùy thuộc vào hiện tượng bất thiện, gắn liền với phiền não nhưng không phải là phiền não mà hiện tượng bất thiện, gắn liền với phiền não nhưng không phải là phiền não sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-53-29
+Tùy thuộc vào pháp bất thiện, tương ưng với phiền não nhưng không phải là phiền não mà pháp bất thiện, tương ưng với phiền não nhưng không phải là phiền não sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-53-29
 
-###### 1-82. Bộ ba về thiện với bộ đôi về những gì không gắn liền với phiền não nhưng là đối tượng của phiền não ^7-4-3-5-14-0
+###### 1-82. Tam đề thiện với nhị đề bất tương ưng với phiền não nhưng là cảnh phiền não ^7-4-3-5-14-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-5-15-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-5-15-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-5-15-1-0
+####### *Nhân duyên* ^7-4-3-5-15-1-0
 
-Tùy thuộc vào hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não mà hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não mà hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não và hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não và hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-53-30
+Tùy thuộc vào pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não mà pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não mà pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não mà pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não và pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não mà pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não và pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não mà pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-53-30
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-31
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có năm (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-31
 
-Hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không gắn liền với phiền não nhưng là đối tượng của phiền não… có ba.
-Hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não nhưng là đối tượng của phiền não. (1) (Đã được tóm lược.) ^7-53-32
+Pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não làm duyên bằng nhân duyên cho pháp thiện, bất tương ưng với phiền não nhưng là cảnh phiền não… có ba.
+Pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não làm duyên bằng nhân duyên cho pháp vô ký, bất tương ưng với phiền não nhưng là cảnh phiền não. (1) (Đã được tóm lược.) ^7-53-32
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có bốn… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-53-33
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có bốn… trường hợp bất ly duyên có bảy (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-53-33
 
-Tùy thuộc vào hiện tượng thiện, không gắn liền với phiền não và không phải là đối tượng của phiền não mà hiện tượng thiện, không gắn liền với phiền não và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não và không phải là đối tượng của phiền não mà hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ.
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-53-34
+Tùy thuộc vào pháp thiện, bất tương ưng với phiền não và phi cảnh phiền não mà pháp thiện, bất tương ưng với phiền não và phi cảnh phiền não sinh khởi do nhân duyên.
+Tùy thuộc vào pháp vô ký, bất tương ưng với phiền não và phi cảnh phiền não mà pháp vô ký, bất tương ưng với phiền não và phi cảnh phiền não sinh khởi do nhân duyên.
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-53-34
 
-Hiện tượng thiện, không gắn liền với phiền não và không phải là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không gắn liền với phiền não và không phải là đối tượng của phiền não. (1)
-Hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não và không phải là đối tượng của phiền não làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không gắn liền với phiền não và không phải là đối tượng của phiền não. (1) (Đã được tóm lược.) ^7-53-35
+Pháp thiện, bất tương ưng với phiền não và phi cảnh phiền não làm duyên bằng nhân duyên cho pháp thiện, bất tương ưng với phiền não và phi cảnh phiền não. (1)
+Pháp vô ký, bất tương ưng với phiền não và phi cảnh phiền não làm duyên bằng nhân duyên cho pháp vô ký, bất tương ưng với phiền não và phi cảnh phiền não. (1) (Đã được tóm lược.) ^7-53-35
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận có hai… trường hợp điều kiện nương tựa mạnh mẽ có bốn… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy).
-Bộ ba về thiện với nhóm về phiền não đã hoàn tất. ^7-53-36
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có ba, trường hợp vô gián duyên có hai… trường hợp cận y duyên có bốn… trường hợp bất ly duyên có hai (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy).
+Tam đề thiện với chùm phiền não đã hoàn tất. ^7-53-36

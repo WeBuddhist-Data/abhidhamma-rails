@@ -1,23 +1,23 @@
-###### Bộ ba về những gì thấp kém ^7-2-1-1-9-0
+###### Tam đề ty hạ ^7-2-1-1-9-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-9-1-0
+####### *Phần liên quan* ^7-2-1-1-9-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-9-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-9-2-0
 
-####### *Mục phân tích* ^7-2-1-1-9-3-0
+####### *Phần phân tích* ^7-2-1-1-9-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-9-3-1-0
+######## *Nhân duyên* ^7-2-1-1-9-3-1-0
 
-Tùy thuộc vào hiện tượng thấp kém mà hiện tượng thấp kém sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối thấp kém mà có ba khối… tùy thuộc vào hai khối mà có hai khối. (1)
-Tùy thuộc vào hiện tượng thấp kém mà hiện tượng trung bình sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thấp kém mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng thấp kém mà hiện tượng thấp kém và hiện tượng trung bình sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối thấp kém mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-15-1
+Tùy thuộc vào pháp ty hạ mà pháp ty hạ sinh khởi do nhân duyên – tùy thuộc vào một uẩn ty hạ mà có ba uẩn… tùy thuộc vào hai uẩn mà có hai uẩn. (1)
+Tùy thuộc vào pháp ty hạ mà pháp trung bình sinh khởi do nhân duyên – tùy thuộc vào các uẩn ty hạ mà có sắc tâm. (2)
+Tùy thuộc vào pháp ty hạ mà pháp ty hạ và pháp trung bình sinh khởi do nhân duyên – tùy thuộc vào một uẩn ty hạ mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-15-1
 
-Tùy thuộc vào hiện tượng trung bình mà hiện tượng trung bình sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối trung bình mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; một yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1) ^7-15-2
+Tùy thuộc vào pháp trung bình mà pháp trung bình sinh khởi do nhân duyên – tùy thuộc vào một uẩn trung bình mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; một đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1) ^7-15-2
 
-Tùy thuộc vào hiện tượng ưu việt mà hiện tượng ưu việt sinh khởi do điều kiện gốc rễ… có ba. ^7-15-3
+Tùy thuộc vào pháp tinh lương mà pháp tinh lương sinh khởi do nhân duyên… có ba. ^7-15-3
 
-Tùy thuộc vào hiện tượng trung bình và hiện tượng ưu việt mà hiện tượng trung bình sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối ưu việt và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-15-4
+Tùy thuộc vào pháp trung bình và pháp tinh lương mà pháp trung bình sinh khởi do nhân duyên – tùy thuộc vào các uẩn tinh lương và các đại hiển mà có sắc tâm. (1) ^7-15-4
 
-Tùy thuộc vào hiện tượng thấp kém và hiện tượng trung bình mà hiện tượng trung bình sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thấp kém và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-(Bộ ba về những gì thấp kém nên được trình bày chi tiết đầy đủ, giống như bộ ba về những gì bị phiền não làm vẩn đục.)
-Bộ ba về những gì thấp kém đã hoàn tất. ^7-15-5
+Tùy thuộc vào pháp ty hạ và pháp trung bình mà pháp trung bình sinh khởi do nhân duyên – tùy thuộc vào các uẩn ty hạ và các đại hiển mà có sắc tâm. (1)
+(Tam đề ty hạ nên được trình bày chi tiết đầy đủ, giống như tam đề phiền toái cảnh phiền não.)
+Tam đề ty hạ đã hoàn tất. ^7-15-5

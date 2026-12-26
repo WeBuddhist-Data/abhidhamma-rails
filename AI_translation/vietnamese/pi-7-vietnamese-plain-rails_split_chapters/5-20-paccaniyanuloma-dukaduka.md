@@ -1,325 +1,325 @@
-#### Các quan hệ điều kiện theo bộ đôi với bộ đôi trong chiều nghịch rồi thuận theo hiện tượng ^7-5-20-0
+#### Vị trí nhị đề nhị đề trong đối lập thuận tùng theo pháp ^7-5-20-0
 
-##### 1-1. Bộ đôi về gốc rễ với bộ đôi về những gì có gốc rễ ^7-5-20-1-0
+##### 1-1. Nhị đề nhân với nhị đề có nhân ^7-5-20-1-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có gốc rễ mà hiện tượng là gốc rễ, có gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có gốc rễ mà hiện tượng không phải là gốc rễ, có gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có gốc rễ mà hiện tượng là gốc rễ, có gốc rễ và hiện tượng không phải là gốc rễ, có gốc rễ sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại có gốc rễ mà hiện tượng không phải là gốc rễ, có gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có bốn… trường hợp điều kiện chưa mất đi có bốn. ^7-74-1
+Tùy thuộc vào pháp không phải loại nhân, không phải loại có nhân mà pháp là nhân, có nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại nhân, không phải loại có nhân mà pháp không phải là nhân, có nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại nhân, không phải loại có nhân mà pháp là nhân, có nhân và pháp không phải là nhân, có nhân sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại có nhân mà pháp không phải là nhân, có nhân sinh khởi do nhân duyên. Có một.
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có bốn… trường hợp bất ly duyên có bốn. ^7-74-1
 
-Hiện tượng không phải loại không phải là gốc rễ, không phải loại không có gốc rễ làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là gốc rễ, không có gốc rễ.
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có sáu… trường hợp điều kiện chưa mất đi có năm. (Mục hỏi đáp nên được trình bày chi tiết.) ^7-74-2
+Pháp không phải loại không phải là nhân, không phải loại vô nhân làm duyên bằng nhân duyên cho pháp không phải là nhân, vô nhân.
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có sáu… trường hợp bất ly duyên có năm. (Phần vấn đề nên được trình bày chi tiết.) ^7-74-2
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có gốc rễ mà hiện tượng không phải là gốc rễ, không có gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại không có gốc rễ mà hiện tượng không phải là gốc rễ, không có gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có gốc rễ và hiện tượng không phải loại không phải là gốc rễ, không phải loại không có gốc rễ mà hiện tượng không phải là gốc rễ, không có gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có ba. ^7-74-3
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vô nhân mà pháp không phải là nhân, vô nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại vô nhân mà pháp không phải là nhân, vô nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vô nhân và pháp không phải loại không phải là nhân, không phải loại vô nhân mà pháp không phải là nhân, vô nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có ba. ^7-74-3
 
-##### 1-2-5. Bộ đôi về gốc rễ với bộ đôi về những gì gắn liền với gốc rễ và các mục khác ^7-5-20-2-0
+##### 1-2-5. Nhị đề nhân với nhị đề tương ưng với nhân và các mục khác ^7-5-20-2-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại gắn liền với gốc rễ mà hiện tượng là gốc rễ, gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có bốn.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không gắn liền với gốc rễ mà hiện tượng không phải là gốc rễ, không gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-4
+Tùy thuộc vào pháp không phải loại nhân, không phải loại tương ưng với nhân mà pháp là nhân, tương ưng với nhân sinh khởi do nhân duyên… trường hợp nhân duyên có bốn.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại bất tương ưng với nhân mà pháp không phải là nhân, bất tương ưng với nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-4
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại gốc rễ vừa không phải loại không có gốc rễ mà hiện tượng là gốc rễ, vừa là gốc rễ vừa có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, vừa không phải loại không có gốc rễ vừa không phải loại không phải là gốc rễ mà hiện tượng không phải là gốc rễ, có gốc rễ nhưng không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-5
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại nhân vừa không phải loại vô nhân mà pháp là nhân, vừa là nhân vừa có nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại không phải là nhân, vừa không phải loại vô nhân vừa không phải loại không phải là nhân mà pháp không phải là nhân, có nhân nhưng không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-5
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại gốc rễ vừa không phải loại không gắn liền với gốc rễ mà hiện tượng là gốc rễ, vừa là gốc rễ vừa gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, vừa không phải loại không gắn liền với gốc rễ vừa không phải loại không phải là gốc rễ mà hiện tượng không phải là gốc rễ, gắn liền với gốc rễ nhưng không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-6
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại nhân vừa không phải loại bất tương ưng với nhân mà pháp là nhân, vừa là nhân vừa tương ưng với nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại không phải là nhân, vừa không phải loại bất tương ưng với nhân vừa không phải loại không phải là nhân mà pháp không phải là nhân, tương ưng với nhân nhưng không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-6
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải là gốc rễ, không phải loại có gốc rễ mà hiện tượng không phải là gốc rễ, không phải là gốc rễ nhưng có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải là gốc rễ, không phải loại không có gốc rễ mà hiện tượng không phải là gốc rễ, không phải là gốc rễ và không có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-7
+Tùy thuộc vào pháp không phải loại nhân, không phải là nhân, không phải loại có nhân mà pháp không phải là nhân, không phải là nhân nhưng có nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại nhân, không phải là nhân, không phải loại vô nhân mà pháp không phải là nhân, không phải là nhân và vô nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-7
 
-##### 1-6-12. Bộ đôi về gốc rễ với các bộ đôi xen giữa nhỏ ^7-5-20-3-0
+##### 1-6-12. Nhị đề nhân với các nhị đề đỉnh ^7-5-20-3-0
 
-Hiện tượng không phải loại gốc rễ, không phải loại có điều kiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng là gốc rễ, có điều kiện… trường hợp điều kiện đối tượng có ba. (Phần về những gì do điều kiện tạo thành giống như phần về những gì có điều kiện.) ^7-74-8
+Pháp không phải loại nhân, không phải loại hữu duyên làm duyên bằng cảnh duyên cho pháp là nhân, hữu duyên… trường hợp cảnh duyên có ba. (Phần về những gì hữu vi giống như phần về những gì hữu duyên.) ^7-74-8
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại thấy được mà hiện tượng không phải là gốc rễ, thấy được sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Hiện tượng không phải loại gốc rễ, không phải loại không thấy được làm điều kiện bằng điều kiện đối tượng cho hiện tượng là gốc rễ, không thấy được… trường hợp điều kiện đối tượng có ba. ^7-74-9
+Tùy thuộc vào pháp không phải loại nhân, không phải loại hữu kiến mà pháp không phải là nhân, hữu kiến sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Pháp không phải loại nhân, không phải loại vô kiến làm duyên bằng cảnh duyên cho pháp là nhân, vô kiến… trường hợp cảnh duyên có ba. ^7-74-9
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có tính va chạm mà hiện tượng không phải là gốc rễ, có tính va chạm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có tính va chạm mà hiện tượng không phải là gốc rễ, không có tính va chạm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-10
+Tùy thuộc vào pháp không phải loại nhân, không phải loại hữu đối chiếu mà pháp không phải là nhân, hữu đối chiếu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vô đối chiếu mà pháp không phải là nhân, vô đối chiếu sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-10
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại thuộc vật chất mà hiện tượng là gốc rễ, thuộc vật chất sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại phi vật chất mà hiện tượng là gốc rễ, phi vật chất sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-11
+Tùy thuộc vào pháp không phải loại nhân, không phải loại sắc mà pháp là nhân, sắc sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại phi sắc mà pháp là nhân, phi sắc sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-11
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại thuộc thế gian mà hiện tượng không phải là gốc rễ, thuộc thế gian sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại thuộc thế gian mà hiện tượng không phải là gốc rễ, thuộc thế gian sinh khởi do điều kiện gốc rễ (khi tính gộp có ba.)
-Lấy hiện tượng không phải loại gốc rễ, không phải loại vượt thế gian làm điều kiện mà hiện tượng là gốc rễ, vượt thế gian sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-12
+Tùy thuộc vào pháp không phải loại nhân, không phải loại hiệp thế mà pháp không phải là nhân, hiệp thế sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại hiệp thế mà pháp không phải là nhân, hiệp thế sinh khởi do nhân duyên (khi tính gộp có ba.)
+Lấy pháp không phải loại nhân, không phải loại siêu thế làm duyên mà pháp là nhân, siêu thế sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-12
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có thể được một loại thức nào đó nhận biết mà hiện tượng là gốc rễ, có thể được một loại thức nào đó nhận biết sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không thể được một loại thức nào đó nhận biết mà hiện tượng là gốc rễ, không thể được một loại thức nào đó nhận biết sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-74-13
+Tùy thuộc vào pháp không phải loại nhân, không phải loại có tâm biết được mà pháp là nhân, có tâm biết được sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không có tâm biết được mà pháp là nhân, không có tâm biết được sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-74-13
 
-##### 1-13-18. Bộ đôi về gốc rễ với nhóm về ô nhiễm ^7-5-20-4-0
+##### 1-13-18. Nhị đề nhân với chùm lậu ^7-5-20-4-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại ô nhiễm mà hiện tượng là gốc rễ, là ô nhiễm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại ô nhiễm mà hiện tượng không phải là gốc rễ, là ô nhiễm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại ô nhiễm mà hiện tượng là gốc rễ, là ô nhiễm và hiện tượng không phải là gốc rễ, là ô nhiễm sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại ô nhiễm mà hiện tượng là gốc rễ, là ô nhiễm sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại ô nhiễm và hiện tượng không phải loại không phải là gốc rễ, không phải loại ô nhiễm mà hiện tượng là gốc rễ, là ô nhiễm sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có năm.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải là ô nhiễm mà hiện tượng không phải là gốc rễ, không phải là ô nhiễm sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại không phải là ô nhiễm mà hiện tượng không phải là gốc rễ, không phải là ô nhiễm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại không phải là ô nhiễm mà hiện tượng là gốc rễ, không phải là ô nhiễm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại không phải là ô nhiễm mà hiện tượng là gốc rễ, không phải là ô nhiễm và hiện tượng không phải là gốc rễ, không phải là ô nhiễm sinh khởi do điều kiện gốc rễ, có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải là ô nhiễm và hiện tượng không phải loại không phải là gốc rễ, không phải loại không phải là ô nhiễm mà hiện tượng không phải là gốc rễ, không phải là ô nhiễm sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có năm. ^7-74-14
+Tùy thuộc vào pháp không phải loại nhân, không phải loại lậu mà pháp là nhân, là lậu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại nhân, không phải loại lậu mà pháp không phải là nhân, là lậu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại nhân, không phải loại lậu mà pháp là nhân, là lậu và pháp không phải là nhân, là lậu sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại lậu mà pháp là nhân, là lậu sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại lậu và pháp không phải loại không phải là nhân, không phải loại lậu mà pháp là nhân, là lậu sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có năm.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải là lậu mà pháp không phải là nhân, không phải là lậu sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại không phải là lậu mà pháp không phải là nhân, không phải là lậu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại không phải là lậu mà pháp là nhân, không phải là lậu sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại không phải là lậu mà pháp là nhân, không phải là lậu và pháp không phải là nhân, không phải là lậu sinh khởi do nhân duyên, có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải là lậu và pháp không phải loại không phải là nhân, không phải loại không phải là lậu mà pháp không phải là nhân, không phải là lậu sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có năm. ^7-74-14
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại đối tượng của ô nhiễm mà hiện tượng không phải là gốc rễ, là đối tượng của ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không phải loại gốc rễ, không phải loại không phải là đối tượng của ô nhiễm làm điều kiện mà hiện tượng là gốc rễ, không phải là đối tượng của ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-15
+Tùy thuộc vào pháp không phải loại nhân, không phải loại cảnh lậu mà pháp không phải là nhân, là cảnh lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp không phải loại nhân, không phải loại phi cảnh lậu làm duyên mà pháp là nhân, phi cảnh lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-15
 
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại gắn liền với ô nhiễm mà hiện tượng không phải là gốc rễ, gắn liền với ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không gắn liền với ô nhiễm mà hiện tượng là gốc rễ, không gắn liền với ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-74-16
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại tương ưng với lậu mà pháp không phải là nhân, tương ưng với lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại bất tương ưng với lậu mà pháp là nhân, bất tương ưng với lậu sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-74-16
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại ô nhiễm vừa không phải loại không phải là đối tượng của ô nhiễm mà hiện tượng là gốc rễ, vừa là ô nhiễm vừa là đối tượng của ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại không phải là đối tượng của ô nhiễm vừa không phải loại không phải là ô nhiễm mà hiện tượng không phải là gốc rễ, là đối tượng của ô nhiễm nhưng không phải là ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-74-17
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại lậu vừa không phải loại phi cảnh lậu mà pháp là nhân, vừa là lậu vừa là cảnh lậu sinh khởi do nhân duyên… trường hợp nhân duyên có năm.
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại phi cảnh lậu vừa không phải loại không phải là lậu mà pháp không phải là nhân, là cảnh lậu nhưng không phải là lậu sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-74-17
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại ô nhiễm vừa không phải loại không gắn liền với ô nhiễm mà hiện tượng là gốc rễ, vừa là ô nhiễm vừa gắn liền với ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, vừa không phải loại không gắn liền với ô nhiễm vừa không phải loại không phải là ô nhiễm mà hiện tượng không phải là gốc rễ, gắn liền với ô nhiễm nhưng không phải là ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-18
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại lậu vừa không phải loại bất tương ưng với lậu mà pháp là nhân, vừa là lậu vừa tương ưng với lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, vừa không phải loại bất tương ưng với lậu vừa không phải loại không phải là lậu mà pháp không phải là nhân, tương ưng với lậu nhưng không phải là lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-18
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không gắn liền với ô nhiễm, không phải loại đối tượng của ô nhiễm mà hiện tượng không phải là gốc rễ, không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không phải loại gốc rễ, không gắn liền với ô nhiễm, không phải loại không phải là đối tượng của ô nhiễm làm điều kiện mà hiện tượng là gốc rễ, không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-19
+Tùy thuộc vào pháp không phải loại nhân, bất tương ưng với lậu, không phải loại cảnh lậu mà pháp không phải là nhân, bất tương ưng với lậu nhưng là cảnh lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp không phải loại nhân, bất tương ưng với lậu, không phải loại phi cảnh lậu làm duyên mà pháp là nhân, bất tương ưng với lậu và phi cảnh lậu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-19
 
-##### 1-19. Bộ đôi về gốc rễ với nhóm về xiềng xích và các mục khác ^7-5-20-5-0
+##### 1-19. Nhị đề nhân với chùm kiết sử và các mục khác ^7-5-20-5-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại xiềng xích mà hiện tượng là gốc rễ, là xiềng xích sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-20
+Tùy thuộc vào pháp không phải loại nhân, không phải loại kiết sử mà pháp là nhân, là kiết sử sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-20
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại nút thắt mà hiện tượng là gốc rễ, là nút thắt sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-74-21
+Tùy thuộc vào pháp không phải loại nhân, không phải loại phược mà pháp là nhân, là phược sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-74-21
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại dòng lũ mà hiện tượng là gốc rễ, là dòng lũ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-74-22
+Tùy thuộc vào pháp không phải loại nhân, không phải loại bộc lưu mà pháp là nhân, là bộc lưu sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-74-22
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại ách mà hiện tượng là gốc rễ, là ách sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-74-23
+Tùy thuộc vào pháp không phải loại nhân, không phải loại ách mà pháp là nhân, là ách sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-74-23
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại chướng ngại mà hiện tượng là gốc rễ, là chướng ngại sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-24
+Tùy thuộc vào pháp không phải loại nhân, không phải loại cái mà pháp là nhân, là cái sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-24
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại sự hiểu sai lệch mà hiện tượng không phải là gốc rễ, là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-25
+Tùy thuộc vào pháp không phải loại nhân, không phải loại khinh thị mà pháp không phải là nhân, là khinh thị sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-25
 
-##### 1-54. Bộ đôi về gốc rễ với bộ đôi xen giữa lớn ^7-5-20-6-0
+##### 1-54. Nhị đề nhân với nhị đề đại ^7-5-20-6-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có đối tượng mà hiện tượng là gốc rễ, có đối tượng sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có đối tượng mà hiện tượng không phải là gốc rễ, không có đối tượng sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-26
+Tùy thuộc vào pháp không phải loại nhân, không phải loại hữu cảnh mà pháp là nhân, hữu cảnh sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vô cảnh mà pháp không phải là nhân, vô cảnh sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-26
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại tâm mà hiện tượng không phải là gốc rễ, là tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải là tâm mà hiện tượng là gốc rễ, không phải là tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-27
+Tùy thuộc vào pháp không phải loại nhân, không phải loại tâm mà pháp không phải là nhân, là tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải là tâm mà pháp là nhân, không phải là tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-27
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại yếu tố đồng hành với tâm mà hiện tượng là gốc rễ, là yếu tố đồng hành với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải là yếu tố đồng hành với tâm mà hiện tượng không phải là gốc rễ, không phải là yếu tố đồng hành với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-28
+Tùy thuộc vào pháp không phải loại nhân, không phải loại tâm sở mà pháp là nhân, là tâm sở sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải là tâm sở mà pháp không phải là nhân, không phải là tâm sở sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-28
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại gắn liền với tâm mà hiện tượng là gốc rễ, gắn liền với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không gắn liền với tâm mà hiện tượng không phải là gốc rễ, không gắn liền với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-29
+Tùy thuộc vào pháp không phải loại nhân, không phải loại tương ưng với tâm mà pháp là nhân, tương ưng với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại bất tương ưng với tâm mà pháp không phải là nhân, bất tương ưng với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-29
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại hòa lẫn với tâm mà hiện tượng là gốc rễ, hòa lẫn với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không hòa lẫn với tâm mà hiện tượng không phải là gốc rễ, không hòa lẫn với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-30
+Tùy thuộc vào pháp không phải loại nhân, không phải loại hòa với tâm mà pháp là nhân, hòa với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại phi hòa với tâm mà pháp không phải là nhân, phi hòa với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-30
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại do tâm sinh ra mà hiện tượng là gốc rễ, do tâm sinh ra sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không do tâm sinh ra mà hiện tượng là gốc rễ, không do tâm sinh ra sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-31
+Tùy thuộc vào pháp không phải loại nhân, không phải loại có tâm làm sở sinh mà pháp là nhân, có tâm làm sở sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không có tâm làm sở sinh mà pháp là nhân, không có tâm làm sở sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-31
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại cùng tồn tại với tâm mà hiện tượng là gốc rễ, cùng tồn tại với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không cùng tồn tại với tâm mà hiện tượng không phải là gốc rễ, không cùng tồn tại với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-32
+Tùy thuộc vào pháp không phải loại nhân, không phải loại đồng sinh tồn với tâm mà pháp là nhân, đồng sinh tồn với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không đồng sinh tồn với tâm mà pháp không phải là nhân, không đồng sinh tồn với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-32
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại vận hành theo tâm mà hiện tượng là gốc rễ, vận hành theo tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không vận hành theo tâm mà hiện tượng không phải là gốc rễ, không vận hành theo tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-33
+Tùy thuộc vào pháp không phải loại nhân, không phải loại tùng tâm thông lưu mà pháp là nhân, tùng tâm thông lưu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không tùng tâm thông lưu mà pháp không phải là nhân, không tùng tâm thông lưu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-33
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra mà hiện tượng là gốc rễ, vừa hòa lẫn với tâm vừa do tâm sinh ra sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải vừa hòa lẫn với tâm vừa do tâm sinh ra mà hiện tượng không phải là gốc rễ, không phải vừa hòa lẫn với tâm vừa do tâm sinh ra sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-34
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vừa hòa với tâm vừa có tâm làm sở sinh mà pháp là nhân, vừa hòa với tâm vừa có tâm làm sở sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải vừa hòa với tâm vừa có tâm làm sở sinh mà pháp không phải là nhân, không phải vừa hòa với tâm vừa có tâm làm sở sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-34
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm mà hiện tượng là gốc rễ, vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm mà hiện tượng không phải là gốc rễ, không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa cùng tồn tại với tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-35
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm mà pháp là nhân, vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm mà pháp không phải là nhân, không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa đồng sinh tồn với tâm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-35
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm mà hiện tượng là gốc rễ, vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm mà hiện tượng không phải là gốc rễ, không phải vừa hòa lẫn với tâm vừa do tâm sinh ra vừa vận hành theo tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-36
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu mà pháp là nhân, vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu mà pháp không phải là nhân, không phải vừa hòa với tâm vừa có tâm làm sở sinh vừa tùng tâm thông lưu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-36
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại thuộc phần bên trong mà hiện tượng không phải là gốc rễ, thuộc phần bên trong sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại thuộc phần bên ngoài mà hiện tượng là gốc rễ, thuộc phần bên ngoài sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-37
+Tùy thuộc vào pháp không phải loại nhân, không phải loại nội mà pháp không phải là nhân, nội sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại ngoại mà pháp là nhân, ngoại sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-37
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại phái sinh mà hiện tượng không phải là gốc rễ, phái sinh sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không phải là phái sinh mà hiện tượng là gốc rễ, không phải là phái sinh sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-38
+Tùy thuộc vào pháp không phải loại nhân, không phải loại y sinh mà pháp không phải là nhân, y sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải là y sinh mà pháp là nhân, không phải là y sinh sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-38
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không do nghiệp tạo ra mà hiện tượng không phải là gốc rễ, không do nghiệp tạo ra sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-39
+Tùy thuộc vào pháp không phải loại nhân, không phải loại phi do thủ mà pháp không phải là nhân, phi do thủ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-39
 
-##### 1-68. Bộ đôi về gốc rễ với nhóm về sự bám víu ^7-5-20-7-0
+##### 1-68. Nhị đề nhân với chùm thủ ^7-5-20-7-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại sự bám víu mà hiện tượng là gốc rễ, là sự bám víu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-74-40
+Tùy thuộc vào pháp không phải loại nhân, không phải loại thủ mà pháp là nhân, là thủ sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-74-40
 
-##### 1-74. Bộ đôi về gốc rễ với nhóm về phiền não ^7-5-20-8-0
+##### 1-74. Nhị đề nhân với chùm phiền não ^7-5-20-8-0
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại phiền não mà hiện tượng là gốc rễ, là phiền não sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-41
+Tùy thuộc vào pháp không phải loại nhân, không phải loại phiền não mà pháp là nhân, là phiền não sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-41
 
-##### 1-82. Bộ đôi về gốc rễ với bộ đôi cuối ^7-5-20-9-0
+##### 1-82. Nhị đề nhân với nhị đề yêu bối ^7-5-20-9-0
 
-Lấy hiện tượng không phải loại gốc rễ, không phải loại cần dứt bỏ bằng sự thấy chân lý làm điều kiện mà hiện tượng là gốc rễ, cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải là gốc rễ, không cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-42
+Lấy pháp không phải loại nhân, không phải loại sơ đạo đoạn trừ làm duyên mà pháp là nhân, sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải sơ đạo đoạn trừ mà pháp không phải là nhân, không phải sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-42
 
-Lấy hiện tượng không phải loại gốc rễ, không phải loại cần dứt bỏ bằng sự tu tập làm điều kiện mà hiện tượng là gốc rễ, cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không cần dứt bỏ bằng sự tu tập mà hiện tượng không phải là gốc rễ, không cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-43
+Lấy pháp không phải loại nhân, không phải loại ba đạo cao đoạn trừ làm duyên mà pháp là nhân, ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không phải ba đạo cao đoạn trừ mà pháp không phải là nhân, không phải ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-43
 
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại có gốc rễ cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải là gốc rễ, có gốc rễ cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải là gốc rễ, không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-44
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại có nhân sơ đạo đoạn trừ mà pháp không phải là nhân, có nhân sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không có nhân nào sơ đạo đoạn trừ mà pháp không phải là nhân, không có nhân nào sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-44
 
-Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại có gốc rễ cần dứt bỏ bằng sự tu tập mà hiện tượng không phải là gốc rễ, có gốc rễ cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có gốc rễ nào cần dứt bỏ bằng sự tu tập mà hiện tượng không phải là gốc rễ, không có gốc rễ nào cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-45
+Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại có nhân ba đạo cao đoạn trừ mà pháp không phải là nhân, có nhân ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại không có nhân nào ba đạo cao đoạn trừ mà pháp không phải là nhân, không có nhân nào ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-45
 
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại có sự hướng tâm mà hiện tượng là gốc rễ, có sự hướng tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. (Ở mọi chỗ đều đã được tóm lược.) ^7-74-46
+Tùy thuộc vào pháp không phải loại nhân, không phải loại có tầm mà pháp là nhân, có tầm sinh khởi do nhân duyên… trường hợp nhân duyên có ba. (Ở mọi chỗ đều đã được tóm lược.) ^7-74-46
 
-Lấy hiện tượng không phải loại gốc rễ, không phải loại có xung đột làm điều kiện mà hiện tượng là gốc rễ, có xung đột sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có xung đột mà hiện tượng không phải là gốc rễ, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không phải là gốc rễ, không phải loại không có xung đột mà hiện tượng không phải là gốc rễ, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại gốc rễ, không phải loại không có xung đột và hiện tượng không phải loại không phải là gốc rễ, không phải loại không có xung đột mà hiện tượng không phải là gốc rễ, không có xung đột sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba. ^7-74-47
+Lấy pháp không phải loại nhân, không phải loại hữu tranh làm duyên mà pháp là nhân, hữu tranh sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại nhân, không phải loại vô tranh mà pháp không phải là nhân, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại không phải là nhân, không phải loại vô tranh mà pháp không phải là nhân, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại nhân, không phải loại vô tranh và pháp không phải loại không phải là nhân, không phải loại vô tranh mà pháp không phải là nhân, vô tranh sinh khởi do nhân duyên. Trường hợp nhân duyên có ba. ^7-74-47
 
-##### 2-1. Bộ đôi về những gì có gốc rễ và các mục khác với bộ đôi về gốc rễ ^7-5-20-10-0
+##### 2-1. Nhị đề có nhân và các mục khác với nhị đề nhân ^7-5-20-10-0
 
-Tùy thuộc vào hiện tượng không phải loại có gốc rễ, không phải loại gốc rễ mà hiện tượng có gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có gốc rễ, không phải loại gốc rễ mà hiện tượng có gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại có gốc rễ, không phải loại gốc rễ và hiện tượng không phải loại không có gốc rễ, không phải loại gốc rễ mà hiện tượng có gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại có gốc rễ, không phải loại không phải là gốc rễ mà hiện tượng có gốc rễ, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không phải loại không có gốc rễ, không phải loại không phải là gốc rễ mà hiện tượng không có gốc rễ, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… có ba. Trường hợp điều kiện gốc rễ có sáu. ^7-74-48
+Tùy thuộc vào pháp không phải loại có nhân, không phải loại nhân mà pháp có nhân, là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô nhân, không phải loại nhân mà pháp có nhân, là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại có nhân, không phải loại nhân và pháp không phải loại vô nhân, không phải loại nhân mà pháp có nhân, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại có nhân, không phải loại không phải là nhân mà pháp có nhân, không phải là nhân sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp không phải loại vô nhân, không phải loại không phải là nhân mà pháp vô nhân, không phải là nhân sinh khởi do nhân duyên… có ba. Trường hợp nhân duyên có sáu. ^7-74-48
 
-Tùy thuộc vào hiện tượng không phải loại gắn liền với gốc rễ, không phải loại gốc rễ mà hiện tượng gắn liền với gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ… có ba. (Giống như bộ đôi về những gì có gốc rễ.) ^7-74-49
+Tùy thuộc vào pháp không phải loại tương ưng với nhân, không phải loại nhân mà pháp tương ưng với nhân, là nhân sinh khởi do nhân duyên… có ba. (Giống như nhị đề có nhân.) ^7-74-49
 
-Tùy thuộc vào hiện tượng vừa không phải loại gốc rễ vừa không phải loại không có gốc rễ, không phải loại gốc rễ mà hiện tượng vừa là gốc rễ vừa có gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng vừa không phải loại không có gốc rễ vừa không phải loại không phải là gốc rễ, không phải loại không phải là gốc rễ mà hiện tượng có gốc rễ nhưng không phải là gốc rễ, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-50
+Tùy thuộc vào pháp vừa không phải loại nhân vừa không phải loại vô nhân, không phải loại nhân mà pháp vừa là nhân vừa có nhân, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp vừa không phải loại vô nhân vừa không phải loại không phải là nhân, không phải loại không phải là nhân mà pháp có nhân nhưng không phải là nhân, không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-50
 
-Tùy thuộc vào hiện tượng vừa không phải loại gốc rễ vừa không phải loại không gắn liền với gốc rễ, không phải loại gốc rễ mà hiện tượng vừa là gốc rễ vừa gắn liền với gốc rễ, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng vừa không phải loại không gắn liền với gốc rễ vừa không phải loại không phải là gốc rễ, không phải loại không phải là gốc rễ mà hiện tượng gắn liền với gốc rễ nhưng không phải là gốc rễ, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. (Không thể có bộ đôi sau cùng.) ^7-74-51
+Tùy thuộc vào pháp vừa không phải loại nhân vừa không phải loại bất tương ưng với nhân, không phải loại nhân mà pháp vừa là nhân vừa tương ưng với nhân, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp vừa không phải loại bất tương ưng với nhân vừa không phải loại không phải là nhân, không phải loại không phải là nhân mà pháp tương ưng với nhân nhưng không phải là nhân, không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. (Không thể có nhị đề sau cùng.) ^7-74-51
 
-##### 7-13-1. Các bộ đôi xen giữa nhỏ với bộ đôi về gốc rễ ^7-5-20-11-0
+##### 7-13-1. Các nhị đề đỉnh với nhị đề nhân ^7-5-20-11-0
 
-Tùy thuộc vào hiện tượng không phải loại không có điều kiện, không phải loại gốc rễ mà hiện tượng có điều kiện, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại không có điều kiện, không phải loại không phải là gốc rễ mà hiện tượng có điều kiện, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. (Phần về những gì do điều kiện tạo thành giống như phần về những gì có điều kiện.) ^7-74-52
+Tùy thuộc vào pháp không phải loại vô duyên, không phải loại nhân mà pháp hữu duyên, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại vô duyên, không phải loại không phải là nhân mà pháp hữu duyên, không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một. (Phần về những gì hữu vi giống như phần về những gì hữu duyên.) ^7-74-52
 
-Tùy thuộc vào hiện tượng không phải loại thấy được, không phải loại gốc rễ mà hiện tượng không thấy được, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại thấy được, không phải loại không phải là gốc rễ mà hiện tượng thấy được, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba. ^7-74-53
+Tùy thuộc vào pháp không phải loại hữu kiến, không phải loại nhân mà pháp vô kiến, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại hữu kiến, không phải loại không phải là nhân mà pháp hữu kiến, không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có ba. ^7-74-53
 
-Tùy thuộc vào hiện tượng không phải loại có tính va chạm, không phải loại gốc rễ mà hiện tượng không có tính va chạm, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại có tính va chạm, không phải loại không phải là gốc rễ mà hiện tượng có tính va chạm, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-54
+Tùy thuộc vào pháp không phải loại hữu đối chiếu, không phải loại nhân mà pháp vô đối chiếu, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại hữu đối chiếu, không phải loại không phải là nhân mà pháp hữu đối chiếu, không phải là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-54
 
-Tùy thuộc vào hiện tượng không phải loại thuộc vật chất, không phải loại gốc rễ mà hiện tượng phi vật chất, là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại thuộc vật chất, không phải loại không phải là gốc rễ mà hiện tượng phi vật chất, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… khi tính gộp có ba. ^7-74-55
+Tùy thuộc vào pháp không phải loại sắc, không phải loại nhân mà pháp phi sắc, là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại sắc, không phải loại không phải là nhân mà pháp phi sắc, không phải là nhân sinh khởi do nhân duyên… khi tính gộp có ba. ^7-74-55
 
-Tùy thuộc vào hiện tượng không phải loại thuộc thế gian, không phải loại gốc rễ mà hiện tượng vượt thế gian, là gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại vượt thế gian, không phải loại gốc rễ mà hiện tượng thuộc thế gian, là gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có hai.
-Tùy thuộc vào hiện tượng không phải loại thuộc thế gian, không phải loại không phải là gốc rễ mà hiện tượng thuộc thế gian, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không phải loại vượt thế gian, không phải loại không phải là gốc rễ mà hiện tượng thuộc thế gian, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có bốn. ^7-74-56
+Tùy thuộc vào pháp không phải loại hiệp thế, không phải loại nhân mà pháp siêu thế, là nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại siêu thế, không phải loại nhân mà pháp hiệp thế, là nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có hai.
+Tùy thuộc vào pháp không phải loại hiệp thế, không phải loại không phải là nhân mà pháp hiệp thế, không phải là nhân sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp không phải loại siêu thế, không phải loại không phải là nhân mà pháp hiệp thế, không phải là nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có bốn. ^7-74-56
 
-Tùy thuộc vào hiện tượng không phải loại có thể được một loại thức nào đó nhận biết, không phải loại gốc rễ mà hiện tượng có thể được một loại thức nào đó nhận biết, là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng không phải loại không thể được một loại thức nào đó nhận biết, không phải loại không phải là gốc rễ mà hiện tượng không thể được một loại thức nào đó nhận biết, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-74-57
+Tùy thuộc vào pháp không phải loại có tâm biết được, không phải loại nhân mà pháp có tâm biết được, là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp không phải loại không có tâm biết được, không phải loại không phải là nhân mà pháp không có tâm biết được, không phải là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-74-57
 
-##### 14-1. Nhóm về ô nhiễm với bộ đôi về gốc rễ ^7-5-20-12-0
+##### 14-1. Chùm lậu với nhị đề nhân ^7-5-20-12-0
 
-Tùy thuộc vào hiện tượng không phải loại ô nhiễm, không phải loại gốc rễ mà hiện tượng là ô nhiễm, là gốc rễ sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không phải loại không phải là ô nhiễm, không phải loại gốc rễ mà hiện tượng là ô nhiễm, là gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại ô nhiễm, không phải loại gốc rễ và hiện tượng không phải loại không phải là ô nhiễm, không phải loại gốc rễ mà hiện tượng là ô nhiễm, là gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có năm.
-Tùy thuộc vào hiện tượng không phải loại ô nhiễm, không phải loại không phải là gốc rễ mà hiện tượng không phải là ô nhiễm, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại không phải là ô nhiễm, không phải loại không phải là gốc rễ mà hiện tượng không phải là ô nhiễm, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không phải loại ô nhiễm, không phải loại không phải là gốc rễ và hiện tượng không phải loại không phải là ô nhiễm, không phải loại không phải là gốc rễ mà hiện tượng không phải là ô nhiễm, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có năm. ^7-74-58
+Tùy thuộc vào pháp không phải loại lậu, không phải loại nhân mà pháp là lậu, là nhân sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp không phải loại không phải là lậu, không phải loại nhân mà pháp là lậu, là nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại lậu, không phải loại nhân và pháp không phải loại không phải là lậu, không phải loại nhân mà pháp là lậu, là nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có năm.
+Tùy thuộc vào pháp không phải loại lậu, không phải loại không phải là nhân mà pháp không phải là lậu, không phải là nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại không phải là lậu, không phải loại không phải là nhân mà pháp không phải là lậu, không phải là nhân sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp không phải loại lậu, không phải loại không phải là nhân và pháp không phải loại không phải là lậu, không phải loại không phải là nhân mà pháp không phải là lậu, không phải là nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có năm. ^7-74-58
 
-##### 55-1. Bộ đôi xen giữa lớn với bộ đôi về gốc rễ ^7-5-20-13-0
+##### 55-1. Nhị đề đại với nhị đề nhân ^7-5-20-13-0
 
-Tùy thuộc vào hiện tượng không phải loại có đối tượng, không phải loại gốc rễ mà hiện tượng có đối tượng, là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không phải loại không có đối tượng, không phải loại không phải là gốc rễ mà hiện tượng có đối tượng, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. (Đã được tóm lược.) ^7-74-59
+Tùy thuộc vào pháp không phải loại hữu cảnh, không phải loại nhân mà pháp hữu cảnh, là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp không phải loại vô cảnh, không phải loại không phải là nhân mà pháp hữu cảnh, không phải là nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba. (Đã được tóm lược.) ^7-74-59
 
-##### 100-1. Bộ đôi về những gì có xung đột với bộ đôi về gốc rễ ^7-5-20-14-0
+##### 100-1. Nhị đề hữu tranh với nhị đề nhân ^7-5-20-14-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại gốc rễ mà hiện tượng không có xung đột, là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại gốc rễ mà hiện tượng có xung đột, là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai.
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại không phải là gốc rễ mà hiện tượng không có xung đột, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không phải là gốc rễ mà hiện tượng không có xung đột, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không phải là gốc rễ mà hiện tượng có xung đột, không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không phải là gốc rễ mà hiện tượng có xung đột, không phải là gốc rễ và hiện tượng không có xung đột, không phải là gốc rễ sinh khởi do điều kiện gốc rễ… có ba. (Đã được tóm lược.) ^7-74-60
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại nhân mà pháp vô tranh, là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại nhân mà pháp hữu tranh, là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai.
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại không phải là nhân mà pháp vô tranh, không phải là nhân sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại không phải là nhân mà pháp vô tranh, không phải là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại không phải là nhân mà pháp hữu tranh, không phải là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại không phải là nhân mà pháp hữu tranh, không phải là nhân và pháp vô tranh, không phải là nhân sinh khởi do nhân duyên… có ba. (Đã được tóm lược.) ^7-74-60
 
-##### 100-2. Bộ đôi về những gì có xung đột với bộ đôi về những gì có gốc rễ ^7-5-20-15-0
+##### 100-2. Nhị đề hữu tranh với nhị đề có nhân ^7-5-20-15-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại có gốc rễ mà hiện tượng không có xung đột, có gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại có gốc rễ mà hiện tượng có xung đột, có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-61
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại có nhân mà pháp vô tranh, có nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại có nhân mà pháp hữu tranh, có nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-61
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại không có gốc rễ mà hiện tượng không có xung đột, không có gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không có gốc rễ mà hiện tượng không có xung đột, không có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-62
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại vô nhân mà pháp vô tranh, vô nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại vô nhân mà pháp vô tranh, vô nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-62
 
-##### 100-3. Bộ đôi về những gì có xung đột với bộ đôi về những gì gắn liền với gốc rễ ^7-5-20-16-0
+##### 100-3. Nhị đề hữu tranh với nhị đề tương ưng với nhân ^7-5-20-16-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại gắn liền với gốc rễ mà hiện tượng không có xung đột, gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại gắn liền với gốc rễ mà hiện tượng có xung đột, gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-63
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại tương ưng với nhân mà pháp vô tranh, tương ưng với nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại tương ưng với nhân mà pháp hữu tranh, tương ưng với nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-63
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại không gắn liền với gốc rễ mà hiện tượng không có xung đột, không gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không gắn liền với gốc rễ mà hiện tượng không có xung đột, không gắn liền với gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-64
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại bất tương ưng với nhân mà pháp vô tranh, bất tương ưng với nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại bất tương ưng với nhân mà pháp vô tranh, bất tương ưng với nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-64
 
-##### 100-4. Bộ đôi về những gì có xung đột với bộ đôi về những gì vừa là gốc rễ vừa có gốc rễ và các mục khác ^7-5-20-17-0
+##### 100-4. Nhị đề hữu tranh với nhị đề vừa là nhân vừa có nhân và các mục khác ^7-5-20-17-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, vừa không phải loại gốc rễ vừa không phải loại không có gốc rễ mà hiện tượng không có xung đột, vừa là gốc rễ vừa có gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, vừa không phải loại gốc rễ vừa không phải loại không có gốc rễ mà hiện tượng có xung đột, vừa là gốc rễ vừa có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai.
-Tùy thuộc vào hiện tượng không phải loại có xung đột, vừa không phải loại không có gốc rễ vừa không phải loại không phải là gốc rễ mà hiện tượng không có xung đột, có gốc rễ nhưng không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, vừa không phải loại không có gốc rễ vừa không phải loại không phải là gốc rễ mà hiện tượng có xung đột, có gốc rễ nhưng không phải là gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. (Bộ đôi về những gì vừa là gốc rễ vừa gắn liền với gốc rễ đã được tóm lược.) ^7-74-65
+Tùy thuộc vào pháp không phải loại hữu tranh, vừa không phải loại nhân vừa không phải loại vô nhân mà pháp vô tranh, vừa là nhân vừa có nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, vừa không phải loại nhân vừa không phải loại vô nhân mà pháp hữu tranh, vừa là nhân vừa có nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai.
+Tùy thuộc vào pháp không phải loại hữu tranh, vừa không phải loại vô nhân vừa không phải loại không phải là nhân mà pháp vô tranh, có nhân nhưng không phải là nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, vừa không phải loại vô nhân vừa không phải loại không phải là nhân mà pháp hữu tranh, có nhân nhưng không phải là nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. (Nhị đề vừa là nhân vừa tương ưng với nhân đã được tóm lược.) ^7-74-65
 
-##### 100-6. Bộ đôi về những gì có xung đột với bộ đôi về những gì không phải là gốc rễ nhưng có gốc rễ ^7-5-20-18-0
+##### 100-6. Nhị đề hữu tranh với nhị đề không phải là nhân nhưng có nhân ^7-5-20-18-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải là gốc rễ, không phải loại có gốc rễ mà hiện tượng không có xung đột, không phải là gốc rễ nhưng có gốc rễ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải là gốc rễ, không phải loại không có gốc rễ mà hiện tượng không có xung đột, không phải là gốc rễ và không có gốc rễ sinh khởi do điều kiện gốc rễ. Có một.
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải là gốc rễ, không phải loại không có gốc rễ mà hiện tượng không có xung đột, không phải là gốc rễ và không có gốc rễ sinh khởi do điều kiện gốc rễ. Có một. Trường hợp điều kiện gốc rễ có hai. ^7-74-66
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải là nhân, không phải loại có nhân mà pháp vô tranh, không phải là nhân nhưng có nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải là nhân, không phải loại vô nhân mà pháp vô tranh, không phải là nhân và vô nhân sinh khởi do nhân duyên. Có một.
+Tùy thuộc vào pháp không phải loại vô tranh, không phải là nhân, không phải loại vô nhân mà pháp vô tranh, không phải là nhân và vô nhân sinh khởi do nhân duyên. Có một. Trường hợp nhân duyên có hai. ^7-74-66
 
-##### 100-7. Bộ đôi về những gì có xung đột với bộ đôi xen giữa nhỏ ^7-5-20-19-0
+##### 100-7. Nhị đề hữu tranh với nhị đề đỉnh ^7-5-20-19-0
 
-Hiện tượng không phải loại có xung đột, không phải loại có điều kiện làm điều kiện bằng điều kiện đối tượng cho hiện tượng không có xung đột, có điều kiện. Trường hợp điều kiện đối tượng có một. ^7-74-67
+Pháp không phải loại hữu tranh, không phải loại hữu duyên làm duyên bằng cảnh duyên cho pháp vô tranh, hữu duyên. Trường hợp cảnh duyên có một. ^7-74-67
 
-Hiện tượng không phải loại có xung đột, không phải loại do điều kiện tạo thành… (đã được tóm lược). ^7-74-68
+Pháp không phải loại hữu tranh, không phải loại hữu vi… (đã được tóm lược). ^7-74-68
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại thấy được mà hiện tượng không có xung đột, thấy được sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Hiện tượng không phải loại có xung đột, không phải loại không thấy được làm điều kiện bằng điều kiện đối tượng cho hiện tượng có xung đột, không thấy được. Hiện tượng không phải loại có xung đột, không phải loại không thấy được làm điều kiện bằng điều kiện đối tượng cho hiện tượng không có xung đột, không thấy được. Trường hợp điều kiện đối tượng có hai. ^7-74-69
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hữu kiến mà pháp vô tranh, hữu kiến sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Pháp không phải loại hữu tranh, không phải loại vô kiến làm duyên bằng cảnh duyên cho pháp hữu tranh, vô kiến. Pháp không phải loại hữu tranh, không phải loại vô kiến làm duyên bằng cảnh duyên cho pháp vô tranh, vô kiến. Trường hợp cảnh duyên có hai. ^7-74-69
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại có tính va chạm mà hiện tượng không có xung đột, có tính va chạm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-74-70
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hữu đối chiếu mà pháp vô tranh, hữu đối chiếu sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-74-70
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại thuộc vật chất mà hiện tượng không có xung đột, thuộc vật chất sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại thuộc vật chất mà hiện tượng không có xung đột, thuộc vật chất sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai.
-Lấy hiện tượng không phải loại có xung đột, không phải loại phi vật chất làm điều kiện mà hiện tượng có xung đột, phi vật chất sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không phải loại có xung đột, không phải loại phi vật chất làm điều kiện mà hiện tượng không có xung đột, phi vật chất sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-71
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại sắc mà pháp vô tranh, sắc sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại sắc mà pháp vô tranh, sắc sinh khởi do nhân duyên. Trường hợp nhân duyên có hai.
+Lấy pháp không phải loại hữu tranh, không phải loại phi sắc làm duyên mà pháp hữu tranh, phi sắc sinh khởi do nhân duyên. Lấy pháp không phải loại hữu tranh, không phải loại phi sắc làm duyên mà pháp vô tranh, phi sắc sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-71
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại thuộc thế gian mà hiện tượng không có xung đột, thuộc thế gian sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Lấy hiện tượng không phải loại có xung đột, không phải loại vượt thế gian làm điều kiện mà hiện tượng không có xung đột, vượt thế gian sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-72
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hiệp thế mà pháp vô tranh, hiệp thế sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Lấy pháp không phải loại hữu tranh, không phải loại siêu thế làm duyên mà pháp vô tranh, siêu thế sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-72
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại có thể được một loại thức nào đó nhận biết mà hiện tượng không có xung đột, có thể được một loại thức nào đó nhận biết sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm.
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại không thể được một loại thức nào đó nhận biết mà hiện tượng không có xung đột, không thể được một loại thức nào đó nhận biết sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-74-73
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại có tâm biết được mà pháp vô tranh, có tâm biết được sinh khởi do nhân duyên… trường hợp nhân duyên có năm.
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại không có tâm biết được mà pháp vô tranh, không có tâm biết được sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-74-73
 
-##### 100-14-54. Bộ đôi về những gì có xung đột với nhóm về ô nhiễm và các mục khác ^7-5-20-20-0
+##### 100-14-54. Nhị đề hữu tranh với chùm lậu và các mục khác ^7-5-20-20-0
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại ô nhiễm mà hiện tượng có xung đột, là ô nhiễm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-74
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại lậu mà pháp hữu tranh, là lậu sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-74
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại xiềng xích mà hiện tượng có xung đột, là xiềng xích sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-75
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại kiết sử mà pháp hữu tranh, là kiết sử sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-75
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại nút thắt mà hiện tượng có xung đột, là nút thắt sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-76
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại phược mà pháp hữu tranh, là phược sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-76
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại dòng lũ mà hiện tượng có xung đột, là dòng lũ sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-77
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại bộc lưu mà pháp hữu tranh, là bộc lưu sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-77
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại ách mà hiện tượng có xung đột, là ách sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-78
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại ách mà pháp hữu tranh, là ách sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-78
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại chướng ngại mà hiện tượng có xung đột, là chướng ngại sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-79
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại cái mà pháp hữu tranh, là cái sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-79
 
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại sự hiểu sai lệch mà hiện tượng có xung đột, là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. ^7-74-80
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại khinh thị mà pháp hữu tranh, là khinh thị sinh khởi do nhân duyên. Trường hợp nhân duyên có một. ^7-74-80
 
-##### 100-55-82. Bộ đôi về những gì có xung đột với bộ đôi xen giữa lớn và các mục khác ^7-5-20-21-0
+##### 100-55-82. Nhị đề hữu tranh với nhị đề đại và các mục khác ^7-5-20-21-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại có đối tượng mà hiện tượng không có xung đột, có đối tượng sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại không có đối tượng mà hiện tượng không có xung đột, không có đối tượng sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không có đối tượng mà hiện tượng không có xung đột, không có đối tượng sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-81
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hữu cảnh mà pháp vô tranh, hữu cảnh sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại vô cảnh mà pháp vô tranh, vô cảnh sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại vô cảnh mà pháp vô tranh, vô cảnh sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-81
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại tâm mà hiện tượng không có xung đột, là tâm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại tâm mà hiện tượng có xung đột, là tâm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. (Đã được tóm lược.) ^7-74-82
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại tâm mà pháp vô tranh, là tâm sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại tâm mà pháp hữu tranh, là tâm sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. (Đã được tóm lược.) ^7-74-82
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại yếu tố đồng hành với tâm mà hiện tượng không có xung đột, là yếu tố đồng hành với tâm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại yếu tố đồng hành với tâm mà hiện tượng có xung đột, là yếu tố đồng hành với tâm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-83
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại tâm sở mà pháp vô tranh, là tâm sở sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại tâm sở mà pháp hữu tranh, là tâm sở sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-83
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại gắn liền với tâm mà hiện tượng không có xung đột, gắn liền với tâm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại gắn liền với tâm mà hiện tượng có xung đột, gắn liền với tâm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-84
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại tương ưng với tâm mà pháp vô tranh, tương ưng với tâm sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại tương ưng với tâm mà pháp hữu tranh, tương ưng với tâm sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-84
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại hòa lẫn với tâm mà hiện tượng không có xung đột, hòa lẫn với tâm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại hòa lẫn với tâm mà hiện tượng có xung đột, hòa lẫn với tâm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có hai. ^7-74-85
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hòa với tâm mà pháp vô tranh, hòa với tâm sinh khởi do nhân duyên. Tùy thuộc vào pháp không phải loại vô tranh, không phải loại hòa với tâm mà pháp hữu tranh, hòa với tâm sinh khởi do nhân duyên. Trường hợp nhân duyên có hai. ^7-74-85
 
-##### 100-83. Bộ đôi về những gì có xung đột với bộ đôi cuối ^7-5-20-22-0
+##### 100-83. Nhị đề hữu tranh với nhị đề yêu bối ^7-5-20-22-0
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại cần dứt bỏ bằng sự thấy chân lý mà hiện tượng có xung đột, cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-Tùy thuộc vào hiện tượng không phải loại không có xung đột, không phải loại không cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không có xung đột, không cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một. (Đã được tóm lược.) ^7-74-86
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại sơ đạo đoạn trừ mà pháp hữu tranh, sơ đạo đoạn trừ sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+Tùy thuộc vào pháp không phải loại vô tranh, không phải loại không phải sơ đạo đoạn trừ mà pháp vô tranh, không phải sơ đạo đoạn trừ sinh khởi do nhân duyên. Trường hợp nhân duyên có một. (Đã được tóm lược.) ^7-74-86
 
-Tùy thuộc vào hiện tượng không phải loại có xung đột, không phải loại còn có điều cao hơn mà hiện tượng không có xung đột, còn có điều cao hơn sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một.
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-74-87
+Tùy thuộc vào pháp không phải loại hữu tranh, không phải loại hữu thượng mà pháp vô tranh, hữu thượng sinh khởi do nhân duyên. Trường hợp nhân duyên có một.
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng giống như phần liên quan.) ^7-74-87
 
-##### Mục hỏi đáp ^7-5-20-23-0
+##### Phần vấn đề ^7-5-20-23-0
 
-###### Điều kiện gốc rễ và điều kiện đối tượng ^7-5-20-23-1-0
+###### Nhân duyên và cảnh duyên ^7-5-20-23-1-0
 
-Hiện tượng không phải loại có xung đột, không phải loại còn có điều cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không có xung đột, còn có điều cao hơn. Có một.
-Hiện tượng không phải loại có xung đột, không phải loại còn có điều cao hơn làm điều kiện bằng điều kiện đối tượng cho hiện tượng không có xung đột, còn có điều cao hơn. Có một. Trường hợp điều kiện gốc rễ có một. ^7-74-88
+Pháp không phải loại hữu tranh, không phải loại hữu thượng làm duyên bằng nhân duyên cho pháp vô tranh, hữu thượng. Có một.
+Pháp không phải loại hữu tranh, không phải loại hữu thượng làm duyên bằng cảnh duyên cho pháp vô tranh, hữu thượng. Có một. Trường hợp nhân duyên có một. ^7-74-88
 
-###### Phần trích xuất cho chiều nghịch ^7-5-20-23-2-0
+###### Phần trích xuất cho đối lập ^7-5-20-23-2-0
 
-Hiện tượng không phải loại có xung đột, không phải loại còn có điều cao hơn làm điều kiện bằng điều kiện đối tượng cho hiện tượng không có xung đột, còn có điều cao hơn… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau… (đã được tóm lược.) Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có một.
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có một. (Đã được tóm lược.)
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một. (Đã được tóm lược.)
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-74-89
+Pháp không phải loại hữu tranh, không phải loại hữu thượng làm duyên bằng cảnh duyên cho pháp vô tranh, hữu thượng… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên… (đã được tóm lược.) Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có một.
+Do nhân duyên, trường hợp phi cảnh duyên có một. (Đã được tóm lược.)
+Do phi nhân duyên, trường hợp cảnh duyên có một. (Đã được tóm lược.)
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-74-89
 
-##### Thuật ngữ không có điều gì cao hơn ^7-5-20-24-0
+##### Thuật ngữ vô thượng ^7-5-20-24-0
 
-###### Điều kiện gốc rễ và điều kiện kế cận ^7-5-20-24-1-0
+###### Nhân duyên và vô gián duyên ^7-5-20-24-1-0
 
-Lấy hiện tượng không phải loại có xung đột, không phải loại không có điều gì cao hơn làm điều kiện mà hiện tượng không có xung đột, không có điều gì cao hơn sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một. ^7-74-90
+Lấy pháp không phải loại hữu tranh, không phải loại vô thượng làm duyên mà pháp vô tranh, vô thượng sinh khởi do nhân duyên. Trường hợp nhân duyên có một… trường hợp bất ly duyên có một. ^7-74-90
 
-Hiện tượng không phải loại có xung đột, không phải loại không có điều gì cao hơn làm điều kiện bằng điều kiện kế cận cho hiện tượng không có xung đột, không có điều gì cao hơn. Trường hợp điều kiện kế cận có một, trường hợp điều kiện kế cận liền ngay có một, trường hợp điều kiện nương tựa mạnh mẽ có hai, trường hợp điều kiện sinh trước có một, trường hợp điều kiện thực hành có một, trường hợp điều kiện không gắn liền có một, trường hợp điều kiện hiện diện có một, trường hợp điều kiện vắng mặt có một, trường hợp điều kiện đã mất đi có một, trường hợp điều kiện chưa mất đi có một. ^7-74-91
+Pháp không phải loại hữu tranh, không phải loại vô thượng làm duyên bằng vô gián duyên cho pháp vô tranh, vô thượng. Trường hợp vô gián duyên có một, trường hợp đẳng vô gián duyên có một, trường hợp cận y duyên có hai, trường hợp tiền sinh duyên có một, trường hợp trùng dụng duyên có một, trường hợp bất tương ưng duyên có một, trường hợp hiện hữu duyên có một, trường hợp vô hữu duyên có một, trường hợp ly duyên có một, trường hợp bất ly duyên có một. ^7-74-91
 
-###### Phần trích xuất cho chiều nghịch ^7-5-20-24-2-0
+###### Phần trích xuất cho đối lập ^7-5-20-24-2-0
 
-Hiện tượng không phải loại có xung đột, không phải loại không có điều gì cao hơn làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng không có xung đột, không có điều gì cao hơn.
-Hiện tượng không phải loại không có xung đột, không phải loại không có điều gì cao hơn làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không có xung đột, không có điều gì cao hơn. Trường hợp không do điều kiện gốc rễ có hai, trường hợp không do điều kiện đối tượng có hai… trường hợp không do điều kiện nương tựa mạnh mẽ có một, trường hợp không do điều kiện sinh trước có hai… trường hợp không do điều kiện chưa mất đi có hai.
-Do điều kiện nương tựa mạnh mẽ, trường hợp không do điều kiện gốc rễ có hai. (Đã được tóm lược.)
-Không do điều kiện gốc rễ, trường hợp điều kiện nương tựa mạnh mẽ có hai, trường hợp điều kiện sinh trước có một… trường hợp điều kiện hiện diện có một… trường hợp điều kiện chưa mất đi có một. (Đã được tóm lược.)
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.)
-Bắt đầu từ các quan hệ điều kiện theo bộ đôi với bộ ba trong chiều thuận cho đến cuối cùng, “Các quan hệ điều kiện” gồm chừng ba mươi phần tụng đọc.
-Các quan hệ điều kiện theo bộ đôi với bộ đôi trong chiều nghịch rồi thuận theo hiện tượng đã hoàn tất.
-Các quan hệ điều kiện trong chiều nghịch rồi thuận đã hoàn tất.
-Bộ “Các quan hệ điều kiện” đã hoàn tất. ^7-74-92
+Pháp không phải loại hữu tranh, không phải loại vô thượng làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp vô tranh, vô thượng.
+Pháp không phải loại vô tranh, không phải loại vô thượng làm duyên bằng cận y duyên cho pháp vô tranh, vô thượng. Trường hợp phi nhân duyên có hai, trường hợp phi cảnh duyên có hai… trường hợp phi cận y duyên có một, trường hợp phi tiền sinh duyên có hai… trường hợp phi bất ly duyên có hai.
+Do cận y duyên, trường hợp phi nhân duyên có hai. (Đã được tóm lược.)
+Do phi nhân duyên, trường hợp cận y duyên có hai, trường hợp tiền sinh duyên có một… trường hợp hiện hữu duyên có một… trường hợp bất ly duyên có một. (Đã được tóm lược.)
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.)
+Bắt đầu từ vị trí nhị đề tam đề trong thuận tùng cho đến cuối cùng, Bộ Vị Trí gồm chừng ba mươi phần tụng đọc.
+Vị trí nhị đề nhị đề trong đối lập thuận tùng theo pháp đã hoàn tất.
+Vị trí đối lập thuận tùng đã hoàn tất.
+Bộ Vị Trí đã hoàn tất. ^7-74-92

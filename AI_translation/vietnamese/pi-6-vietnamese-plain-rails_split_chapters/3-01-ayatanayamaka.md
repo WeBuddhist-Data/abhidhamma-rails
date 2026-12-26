@@ -1,693 +1,693 @@
-### Các cặp câu hỏi về các lĩnh vực nhận biết ^6-3-0
+### Xứ song ^6-3-0
 
-#### Mục về sự định danh ^6-3-1-0
+#### Phần chế định ^6-3-1-0
 
-##### (a) Phần nêu đề mục ^6-3-1-1-0
+##### (a) Phần xiển thuật ^6-3-1-1-0
 
-Mười hai lĩnh vực nhận biết – lĩnh vực mắt, lĩnh vực tai, lĩnh vực mũi, lĩnh vực lưỡi, lĩnh vực thân, lĩnh vực hình sắc, lĩnh vực âm thanh, lĩnh vực mùi, lĩnh vực vị, lĩnh vực vật xúc chạm, lĩnh vực ý, lĩnh vực đối tượng của ý. ^6-3-1
+Mười hai xứ – nhãn xứ, nhĩ xứ, tỷ xứ, thiệt xứ, thân xứ, sắc xứ, thanh xứ, hương xứ, vị xứ, xúc xứ, ý xứ, pháp xứ. ^6-3-1
 
-#### Mục về sự làm sáng tỏ thuật ngữ ^6-3-2-0
+#### Phần câu lọc ^6-3-2-0
 
-##### (a) Chiều thuận ^6-3-2-1-0
+##### (a) Thuận tùng ^6-3-2-1-0
 
-(a) Mắt có phải là lĩnh vực mắt không?
-(b) Lĩnh vực mắt có phải là mắt không?
-(a) Tai có phải là lĩnh vực tai không?
-(b) Lĩnh vực tai có phải là tai không?
-(a) Mũi có phải là lĩnh vực mũi không?
-(b) Lĩnh vực mũi có phải là mũi không?
-(a) Lưỡi có phải là lĩnh vực lưỡi không?
-(b) Lĩnh vực lưỡi có phải là lưỡi không?
-(a) Thân có phải là lĩnh vực thân không?
-(b) Lĩnh vực thân có phải là thân không?
-(a) Vật chất có phải là lĩnh vực hình sắc không?
-(b) Lĩnh vực hình sắc có phải là vật chất không?
-(a) Âm thanh có phải là lĩnh vực âm thanh không?
-(b) Lĩnh vực âm thanh có phải là âm thanh không?
-(a) Mùi có phải là lĩnh vực mùi không?
-(b) Lĩnh vực mùi có phải là mùi không?
-(a) Vị có phải là lĩnh vực vị không?
-(b) Lĩnh vực vị có phải là vị không?
-(a) Vật xúc chạm có phải là lĩnh vực vật xúc chạm không?
-(b) Lĩnh vực vật xúc chạm có phải là vật xúc chạm không?
-(a) Ý có phải là lĩnh vực ý không?
-(b) Lĩnh vực ý có phải là ý không?
-(a) Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-(b) Lĩnh vực đối tượng của ý có phải là hiện tượng không? ^6-3-2
+(a) Nhãn có phải là nhãn xứ không?
+(b) Nhãn xứ có phải là nhãn không?
+(a) Nhĩ có phải là nhĩ xứ không?
+(b) Nhĩ xứ có phải là nhĩ không?
+(a) Tỷ có phải là tỷ xứ không?
+(b) Tỷ xứ có phải là tỷ không?
+(a) Thiệt có phải là thiệt xứ không?
+(b) Thiệt xứ có phải là thiệt không?
+(a) Thân có phải là thân xứ không?
+(b) Thân xứ có phải là thân không?
+(a) Sắc có phải là sắc xứ không?
+(b) Sắc xứ có phải là sắc không?
+(a) Thanh có phải là thanh xứ không?
+(b) Thanh xứ có phải là thanh không?
+(a) Hương có phải là hương xứ không?
+(b) Hương xứ có phải là hương không?
+(a) Vị có phải là vị xứ không?
+(b) Vị xứ có phải là vị không?
+(a) Xúc có phải là xúc xứ không?
+(b) Xúc xứ có phải là xúc không?
+(a) Ý có phải là ý xứ không?
+(b) Ý xứ có phải là ý không?
+(a) Pháp có phải là pháp xứ không?
+(b) Pháp xứ có phải là pháp không? ^6-3-2
 
-##### (b) Chiều nghịch ^6-3-2-2-0
+##### (b) Đối lập ^6-3-2-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không?
-(b) Những gì không phải là lĩnh vực mắt thì không phải là mắt, có phải không?
-(a) Những gì không phải là tai thì không phải là lĩnh vực tai, có phải không?
-(b) Những gì không phải là lĩnh vực tai thì không phải là tai, có phải không?
-(a) Những gì không phải là mũi thì không phải là lĩnh vực mũi, có phải không?
-(b) Những gì không phải là lĩnh vực mũi thì không phải là mũi, có phải không?
-(a) Những gì không phải là lưỡi thì không phải là lĩnh vực lưỡi, có phải không?
-(b) Những gì không phải là lĩnh vực lưỡi thì không phải là lưỡi, có phải không?
-(a) Những gì không phải là thân thì không phải là lĩnh vực thân, có phải không?
-(b) Những gì không phải là lĩnh vực thân thì không phải là thân, có phải không?
-(a) Những gì không phải là vật chất thì không phải là lĩnh vực hình sắc, có phải không?
-(b) Những gì không phải là lĩnh vực hình sắc thì không phải là vật chất, có phải không?
-(a) Những gì không phải là âm thanh thì không phải là lĩnh vực âm thanh, có phải không?
-(b) Những gì không phải là lĩnh vực âm thanh thì không phải là âm thanh, có phải không?
-(a) Những gì không phải là mùi thì không phải là lĩnh vực mùi, có phải không?
-(b) Những gì không phải là lĩnh vực mùi thì không phải là mùi, có phải không?
-(a) Những gì không phải là vị thì không phải là lĩnh vực vị, có phải không?
-(b) Những gì không phải là lĩnh vực vị thì không phải là vị, có phải không?
-(a) Những gì không phải là vật xúc chạm thì không phải là lĩnh vực vật xúc chạm, có phải không?
-(b) Những gì không phải là lĩnh vực vật xúc chạm thì không phải là vật xúc chạm, có phải không?
-(a) Những gì không phải là ý thì không phải là lĩnh vực ý, có phải không?
-(b) Những gì không phải là lĩnh vực ý thì không phải là ý, có phải không?
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(b) Những gì không phải là lĩnh vực đối tượng của ý thì không phải là hiện tượng, có phải không? ^6-3-3
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không?
+(b) Những gì không phải là nhãn xứ thì không phải là nhãn, có phải không?
+(a) Những gì không phải là nhĩ thì không phải là nhĩ xứ, có phải không?
+(b) Những gì không phải là nhĩ xứ thì không phải là nhĩ, có phải không?
+(a) Những gì không phải là tỷ thì không phải là tỷ xứ, có phải không?
+(b) Những gì không phải là tỷ xứ thì không phải là tỷ, có phải không?
+(a) Những gì không phải là thiệt thì không phải là thiệt xứ, có phải không?
+(b) Những gì không phải là thiệt xứ thì không phải là thiệt, có phải không?
+(a) Những gì không phải là thân thì không phải là thân xứ, có phải không?
+(b) Những gì không phải là thân xứ thì không phải là thân, có phải không?
+(a) Những gì không phải là sắc thì không phải là sắc xứ, có phải không?
+(b) Những gì không phải là sắc xứ thì không phải là sắc, có phải không?
+(a) Những gì không phải là thanh thì không phải là thanh xứ, có phải không?
+(b) Những gì không phải là thanh xứ thì không phải là thanh, có phải không?
+(a) Những gì không phải là hương thì không phải là hương xứ, có phải không?
+(b) Những gì không phải là hương xứ thì không phải là hương, có phải không?
+(a) Những gì không phải là vị thì không phải là vị xứ, có phải không?
+(b) Những gì không phải là vị xứ thì không phải là vị, có phải không?
+(a) Những gì không phải là xúc thì không phải là xúc xứ, có phải không?
+(b) Những gì không phải là xúc xứ thì không phải là xúc, có phải không?
+(a) Những gì không phải là ý thì không phải là ý xứ, có phải không?
+(b) Những gì không phải là ý xứ thì không phải là ý, có phải không?
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không?
+(b) Những gì không phải là pháp xứ thì không phải là pháp, có phải không? ^6-3-3
 
-#### Mục về vòng luân chuyển dựa trên sự làm sáng tỏ thuật ngữ ^6-3-3-0
+#### Phần câu lọc căn luân ^6-3-3-0
 
-##### (a) Chiều thuận ^6-3-3-1-0
+##### (a) Thuận tùng ^6-3-3-1-0
 
-(a) Mắt có phải là lĩnh vực mắt không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực tai không?
-(a) Mắt có phải là lĩnh vực mắt không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mũi không?
-(a) Mắt có phải là lĩnh vực mắt không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực lưỡi không?…
-(a) Mắt có phải là lĩnh vực mắt không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?
-(a) Tai có phải là lĩnh vực tai không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?
-(a) Tai có phải là lĩnh vực tai không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mũi không?…
-(a) Tai có phải là lĩnh vực tai không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?
-(a) Mũi có phải là lĩnh vực mũi không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?…
-(a) Mũi có phải là lĩnh vực mũi không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?…
-(a) Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?
-(a) Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực tai không?…
-(a) Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực ý không?
+(a) Nhãn có phải là nhãn xứ không?
+(b) Các xứ có phải là nhĩ xứ không?
+(a) Nhãn có phải là nhãn xứ không?
+(b) Các xứ có phải là tỷ xứ không?
+(a) Nhãn có phải là nhãn xứ không?
+(b) Các xứ có phải là thiệt xứ không?…
+(a) Nhãn có phải là nhãn xứ không?
+(b) Các xứ có phải là pháp xứ không?
+(a) Nhĩ có phải là nhĩ xứ không?
+(b) Các xứ có phải là nhãn xứ không?
+(a) Nhĩ có phải là nhĩ xứ không?
+(b) Các xứ có phải là tỷ xứ không?…
+(a) Nhĩ có phải là nhĩ xứ không?
+(b) Các xứ có phải là pháp xứ không?
+(a) Tỷ có phải là tỷ xứ không?
+(b) Các xứ có phải là nhãn xứ không?…
+(a) Tỷ có phải là tỷ xứ không?
+(b) Các xứ có phải là pháp xứ không?…
+(a) Pháp có phải là pháp xứ không?
+(b) Các xứ có phải là nhãn xứ không?
+(a) Pháp có phải là pháp xứ không?
+(b) Các xứ có phải là nhĩ xứ không?…
+(a) Pháp có phải là pháp xứ không?
+(b) Các xứ có phải là ý xứ không?
 (Vòng luân chuyển nên được nối kết) ^6-3-4
 
-##### (b) Chiều nghịch ^6-3-3-2-0
+##### (b) Đối lập ^6-3-3-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không?
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mũi, có phải không?…
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(a) Những gì không phải là tai thì không phải là lĩnh vực tai, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không?…
-(a) Những gì không phải là tai thì không phải là lĩnh vực tai, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(a) Những gì không phải là mũi thì không phải là lĩnh vực mũi, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không?…
-(a) Những gì không phải là mũi thì không phải là lĩnh vực mũi, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không?…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không?
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không?…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực ý, có phải không?
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không?
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là tỷ xứ, có phải không?…
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp xứ, có phải không?
+(a) Những gì không phải là nhĩ thì không phải là nhĩ xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không?…
+(a) Những gì không phải là nhĩ thì không phải là nhĩ xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp xứ, có phải không?
+(a) Những gì không phải là tỷ thì không phải là tỷ xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không?…
+(a) Những gì không phải là tỷ thì không phải là tỷ xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp xứ, có phải không?…
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không?
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không?…
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là ý xứ, có phải không?
 (Vòng luân chuyển nên được nối kết) ^6-3-5
 
-#### Mục về các lĩnh vực nhận biết thuần túy ^6-3-4-0
+#### Phần thuần xứ ^6-3-4-0
 
-##### (a) Chiều thuận ^6-3-4-1-0
+##### (a) Thuận tùng ^6-3-4-1-0
 
-(a) Mắt có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mắt không?
-(a) Tai có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là tai không?
-(a) Mũi có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mũi không?
-(a) Lưỡi có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là lưỡi không?
-(a) Thân có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là thân không?
-(a) Vật chất có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là vật chất không?
-(a) Âm thanh có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là âm thanh không?
-(a) Mùi có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mùi không?
-(a) Vị có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là vị không?
-(a) Vật xúc chạm có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là vật xúc chạm không?
-(a) Ý có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là ý không?
-(a) Hiện tượng có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là hiện tượng không? ^6-3-6
+(a) Nhãn có phải là xứ không?
+(b) Các xứ có phải là nhãn không?
+(a) Nhĩ có phải là xứ không?
+(b) Các xứ có phải là nhĩ không?
+(a) Tỷ có phải là xứ không?
+(b) Các xứ có phải là tỷ không?
+(a) Thiệt có phải là xứ không?
+(b) Các xứ có phải là thiệt không?
+(a) Thân có phải là xứ không?
+(b) Các xứ có phải là thân không?
+(a) Sắc có phải là xứ không?
+(b) Các xứ có phải là sắc không?
+(a) Thanh có phải là xứ không?
+(b) Các xứ có phải là thanh không?
+(a) Hương có phải là xứ không?
+(b) Các xứ có phải là hương không?
+(a) Vị có phải là xứ không?
+(b) Các xứ có phải là vị không?
+(a) Xúc có phải là xứ không?
+(b) Các xứ có phải là xúc không?
+(a) Ý có phải là xứ không?
+(b) Các xứ có phải là ý không?
+(a) Pháp có phải là xứ không?
+(b) Các xứ có phải là pháp không? ^6-3-6
 
-##### (b) Chiều nghịch ^6-3-4-2-0
+##### (b) Đối lập ^6-3-4-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mắt, có phải không?
-(a) Những gì không phải là tai thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là tai, có phải không?
-(a) Những gì không phải là mũi thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mũi, có phải không?
-(a) Những gì không phải là lưỡi thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lưỡi, có phải không?
-(a) Những gì không phải là thân thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là thân, có phải không?
-(a) Những gì không phải là vật chất thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là vật chất, có phải không?
-(a) Những gì không phải là âm thanh thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là âm thanh, có phải không?
-(a) Những gì không phải là mùi thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mùi, có phải không?
-(a) Những gì không phải là vị thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là vị, có phải không?
-(a) Những gì không phải là vật xúc chạm thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là vật xúc chạm, có phải không?
-(a) Những gì không phải là ý thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là ý, có phải không?
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là hiện tượng, có phải không? ^6-3-7
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn, có phải không?
+(a) Những gì không phải là nhĩ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhĩ, có phải không?
+(a) Những gì không phải là tỷ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là tỷ, có phải không?
+(a) Những gì không phải là thiệt thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là thiệt, có phải không?
+(a) Những gì không phải là thân thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là thân, có phải không?
+(a) Những gì không phải là sắc thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là sắc, có phải không?
+(a) Những gì không phải là thanh thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là thanh, có phải không?
+(a) Những gì không phải là hương thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là hương, có phải không?
+(a) Những gì không phải là vị thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là vị, có phải không?
+(a) Những gì không phải là xúc thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là xúc, có phải không?
+(a) Những gì không phải là ý thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là ý, có phải không?
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp, có phải không? ^6-3-7
 
-#### Mục về vòng luân chuyển dựa trên các lĩnh vực nhận biết thuần túy ^6-3-5-0
+#### Phần thuần xứ căn luân ^6-3-5-0
 
-##### (a) Chiều thuận ^6-3-5-1-0
+##### (a) Thuận tùng ^6-3-5-1-0
 
-(a) Mắt có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là tai không?…
-(a) Mắt có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là hiện tượng không?
-(a) Tai có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mắt không?…
-(a) Tai có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là hiện tượng không?
-(a) Mũi có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mắt không?…
-(a) Mũi có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là hiện tượng không?…
-(a) Hiện tượng có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là mắt không?
-(a) Hiện tượng có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là tai không?…
-(a) Hiện tượng có phải là lĩnh vực nhận biết không?
-(b) Các lĩnh vực nhận biết có phải là ý không?
+(a) Nhãn có phải là xứ không?
+(b) Các xứ có phải là nhĩ không?…
+(a) Nhãn có phải là xứ không?
+(b) Các xứ có phải là pháp không?
+(a) Nhĩ có phải là xứ không?
+(b) Các xứ có phải là nhãn không?…
+(a) Nhĩ có phải là xứ không?
+(b) Các xứ có phải là pháp không?
+(a) Tỷ có phải là xứ không?
+(b) Các xứ có phải là nhãn không?…
+(a) Tỷ có phải là xứ không?
+(b) Các xứ có phải là pháp không?…
+(a) Pháp có phải là xứ không?
+(b) Các xứ có phải là nhãn không?
+(a) Pháp có phải là xứ không?
+(b) Các xứ có phải là nhĩ không?…
+(a) Pháp có phải là xứ không?
+(b) Các xứ có phải là ý không?
 (Vòng luân chuyển nên được nối kết) ^6-3-8
 
-##### (b) Chiều nghịch ^6-3-5-2-0
+##### (b) Đối lập ^6-3-5-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là tai, có phải không?
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mũi, có phải không?…
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là hiện tượng, có phải không?
-(a) Những gì không phải là tai thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mắt, có phải không?…
-(a) Những gì không phải là tai thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là hiện tượng, có phải không?
-(a) Những gì không phải là mũi thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mắt, có phải không?…
-(a) Những gì không phải là mũi thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là hiện tượng, có phải không?…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là mắt, có phải không?
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là tai, có phải không?…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không?
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là ý, có phải không?
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhĩ, có phải không?
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là tỷ, có phải không?…
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp, có phải không?
+(a) Những gì không phải là nhĩ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn, có phải không?…
+(a) Những gì không phải là nhĩ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp, có phải không?
+(a) Những gì không phải là tỷ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn, có phải không?…
+(a) Những gì không phải là tỷ thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là pháp, có phải không?…
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhãn, có phải không?
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là nhĩ, có phải không?…
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không?
+(b) Những gì không phải là xứ thì không phải là ý, có phải không?
 (Vòng luân chuyển nên được nối kết)
-Mục nêu đề mục về sự định danh. ^6-3-9
+Phần xiển thuật về chế định. ^6-3-9
 
-##### (b) Phần giải thích ^6-3-5-3-0
+##### (b) Phần xiển minh ^6-3-5-3-0
 
-#### Phần giải thích của mục về sự định danh ^6-3-6-0
+#### Phần xiển minh của phần chế định ^6-3-6-0
 
-#### Mục về sự làm sáng tỏ thuật ngữ ^6-3-7-0
+#### Phần câu lọc ^6-3-7-0
 
-##### (a) Chiều thuận ^6-3-7-1-0
+##### (a) Thuận tùng ^6-3-7-1-0
 
-(a) Mắt có phải là lĩnh vực mắt không?
-Mắt hiểu theo nghĩa thiên nhãn, mắt trí tuệ thì là mắt, nhưng không phải là lĩnh vực mắt. Lĩnh vực mắt vừa là mắt vừa là lĩnh vực mắt.
-(b) Lĩnh vực mắt có phải là mắt không? Đúng vậy.
-(a) Tai có phải là lĩnh vực tai không?
-Tai hiểu theo nghĩa thiên nhĩ, dòng chảy của khao khát thì là tai, nhưng không phải là lĩnh vực tai. Lĩnh vực tai vừa là tai vừa là lĩnh vực tai.
-(b) Lĩnh vực tai có phải là tai không? Đúng vậy.
-(a) Mũi có phải là lĩnh vực mũi không? Đúng vậy.
-(b) Lĩnh vực mũi có phải là mũi không? Đúng vậy.
-(a) Lưỡi có phải là lĩnh vực lưỡi không? Đúng vậy.
-(b) Lĩnh vực lưỡi có phải là lưỡi không? Đúng vậy.
-(a) Thân có phải là lĩnh vực thân không?
-Ngoại trừ lĩnh vực thân, những gì còn lại là thân, nhưng không phải là lĩnh vực thân. Lĩnh vực thân vừa là thân vừa là lĩnh vực thân.
-(b) Lĩnh vực thân có phải là thân không? Đúng vậy.
-(a) Vật chất có phải là lĩnh vực hình sắc không?
-Ngoại trừ lĩnh vực hình sắc, những gì còn lại là vật chất, nhưng không phải là lĩnh vực hình sắc. Lĩnh vực hình sắc vừa là vật chất vừa là lĩnh vực hình sắc.
-(b) Lĩnh vực hình sắc có phải là vật chất không? Đúng vậy.
-(a) Âm thanh có phải là lĩnh vực âm thanh không? Đúng vậy.
-(b) Lĩnh vực âm thanh có phải là âm thanh không? Đúng vậy.
-(a) Mùi có phải là lĩnh vực mùi không?
-Mùi hiểu theo nghĩa hương của giới hạnh, hương của định tâm, hương của trí tuệ thì là mùi, nhưng không phải là lĩnh vực mùi. Lĩnh vực mùi vừa là mùi vừa là lĩnh vực mùi.
-(b) Lĩnh vực mùi có phải là mùi không? Đúng vậy.
-(a) Vị có phải là lĩnh vực vị không?
-Vị hiểu theo nghĩa vị của ý nghĩa, vị của Giáo Pháp, vị của sự giải thoát thì là vị, nhưng không phải là lĩnh vực vị. Lĩnh vực vị vừa là vị vừa là lĩnh vực vị.
-(b) Lĩnh vực vị có phải là vị không? Đúng vậy.
-(a) Vật xúc chạm có phải là lĩnh vực vật xúc chạm không? Đúng vậy.
-(b) Lĩnh vực vật xúc chạm có phải là vật xúc chạm không? Đúng vậy.
-(a) Ý có phải là lĩnh vực ý không? Đúng vậy.
-(b) Lĩnh vực ý có phải là ý không? Đúng vậy.
-(a) Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-Ngoại trừ lĩnh vực đối tượng của ý, những gì còn lại là hiện tượng, nhưng không phải là lĩnh vực đối tượng của ý. Lĩnh vực đối tượng của ý vừa là hiện tượng vừa là lĩnh vực đối tượng của ý.
-(b) Lĩnh vực đối tượng của ý có phải là hiện tượng không? Đúng vậy. ^6-3-10
+(a) Nhãn có phải là nhãn xứ không?
+Nhãn hiểu theo nghĩa thiên nhãn, tuệ nhãn thì là nhãn, nhưng không phải là nhãn xứ. Nhãn xứ vừa là nhãn vừa là nhãn xứ.
+(b) Nhãn xứ có phải là nhãn không? Đúng vậy.
+(a) Nhĩ có phải là nhĩ xứ không?
+Nhĩ hiểu theo nghĩa thiên nhĩ, ái lưu thì là nhĩ, nhưng không phải là nhĩ xứ. Nhĩ xứ vừa là nhĩ vừa là nhĩ xứ.
+(b) Nhĩ xứ có phải là nhĩ không? Đúng vậy.
+(a) Tỷ có phải là tỷ xứ không? Đúng vậy.
+(b) Tỷ xứ có phải là tỷ không? Đúng vậy.
+(a) Thiệt có phải là thiệt xứ không? Đúng vậy.
+(b) Thiệt xứ có phải là thiệt không? Đúng vậy.
+(a) Thân có phải là thân xứ không?
+Ngoại trừ thân xứ, những gì còn lại là thân, nhưng không phải là thân xứ. Thân xứ vừa là thân vừa là thân xứ.
+(b) Thân xứ có phải là thân không? Đúng vậy.
+(a) Sắc có phải là sắc xứ không?
+Ngoại trừ sắc xứ, những gì còn lại là sắc, nhưng không phải là sắc xứ. Sắc xứ vừa là sắc vừa là sắc xứ.
+(b) Sắc xứ có phải là sắc không? Đúng vậy.
+(a) Thanh có phải là thanh xứ không? Đúng vậy.
+(b) Thanh xứ có phải là thanh không? Đúng vậy.
+(a) Hương có phải là hương xứ không?
+Hương hiểu theo nghĩa giới hương, định hương, tuệ hương thì là hương, nhưng không phải là hương xứ. Hương xứ vừa là hương vừa là hương xứ.
+(b) Hương xứ có phải là hương không? Đúng vậy.
+(a) Vị có phải là vị xứ không?
+Vị hiểu theo nghĩa vị của ý nghĩa, vị của Giáo Pháp, vị của giải thoát thì là vị, nhưng không phải là vị xứ. Vị xứ vừa là vị vừa là vị xứ.
+(b) Vị xứ có phải là vị không? Đúng vậy.
+(a) Xúc có phải là xúc xứ không? Đúng vậy.
+(b) Xúc xứ có phải là xúc không? Đúng vậy.
+(a) Ý có phải là ý xứ không? Đúng vậy.
+(b) Ý xứ có phải là ý không? Đúng vậy.
+(a) Pháp có phải là pháp xứ không?
+Ngoại trừ pháp xứ, những gì còn lại là pháp, nhưng không phải là pháp xứ. Pháp xứ vừa là pháp vừa là pháp xứ.
+(b) Pháp xứ có phải là pháp không? Đúng vậy. ^6-3-10
 
-##### (b) Chiều nghịch ^6-3-7-2-0
+##### (b) Đối lập ^6-3-7-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực mắt thì không phải là mắt, có phải không?
-Mắt hiểu theo nghĩa thiên nhãn, mắt trí tuệ thì không phải là lĩnh vực mắt, mà là mắt. Ngoại trừ mắt và lĩnh vực mắt, những gì còn lại [dị bản (Syā., Pī.): avasesā] không phải là mắt, cũng không phải là lĩnh vực mắt.
-(a) Những gì không phải là tai thì không phải là lĩnh vực tai, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực tai thì không phải là tai, có phải không?
-Tai hiểu theo nghĩa thiên nhĩ, dòng chảy của khao khát thì không phải là lĩnh vực tai, mà là tai. Ngoại trừ tai và lĩnh vực tai, những gì còn lại không phải là tai, cũng không phải là lĩnh vực tai.
-(a) Những gì không phải là mũi thì không phải là lĩnh vực mũi, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực mũi thì không phải là mũi, có phải không? Đúng vậy.
-(a) Những gì không phải là lưỡi thì không phải là lĩnh vực lưỡi, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực lưỡi thì không phải là lưỡi, có phải không? Đúng vậy.
-(a) Những gì không phải là thân thì không phải là lĩnh vực thân, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực thân thì không phải là thân, có phải không?
-Ngoại trừ lĩnh vực thân, những gì còn lại không phải là lĩnh vực thân, mà là thân. Ngoại trừ thân và lĩnh vực thân, những gì còn lại [dị bản (Syā.): avaseso] không phải là thân, cũng không phải là lĩnh vực thân.
-(a) Những gì không phải là vật chất thì không phải là lĩnh vực hình sắc, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực hình sắc thì không phải là vật chất, có phải không?
-Ngoại trừ lĩnh vực hình sắc, những gì còn lại không phải là lĩnh vực hình sắc, mà là vật chất. Ngoại trừ vật chất và lĩnh vực hình sắc, những gì còn lại không phải là vật chất, cũng không phải là lĩnh vực hình sắc.
-(a) Những gì không phải là âm thanh thì không phải là lĩnh vực âm thanh, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực âm thanh thì không phải là âm thanh, có phải không? Đúng vậy.
-(a) Những gì không phải là mùi thì không phải là lĩnh vực mùi, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực mùi thì không phải là mùi, có phải không?
-Mùi hiểu theo nghĩa hương của giới hạnh, hương của định tâm, hương của trí tuệ thì không phải là lĩnh vực mùi, mà là mùi. Ngoại trừ mùi và lĩnh vực mùi, những gì còn lại [dị bản (Syā.): avasesā] không phải là mùi, cũng không phải là lĩnh vực mùi.
-(a) Những gì không phải là vị thì không phải là lĩnh vực vị, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực vị thì không phải là vị, có phải không?
-Vị hiểu theo nghĩa vị của ý nghĩa, vị của Giáo Pháp, vị của sự giải thoát thì không phải là lĩnh vực vị, mà là vị. Ngoại trừ vị và lĩnh vực vị, những gì còn lại không phải là vị, cũng không phải là lĩnh vực vị.
-(a) Những gì không phải là vật xúc chạm thì không phải là lĩnh vực vật xúc chạm, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực vật xúc chạm thì không phải là vật xúc chạm, có phải không? Đúng vậy.
-(a) Những gì không phải là ý thì không phải là lĩnh vực ý, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực ý thì không phải là ý, có phải không? Đúng vậy.
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực đối tượng của ý thì không phải là hiện tượng, có phải không?
-Ngoại trừ lĩnh vực đối tượng của ý, những gì còn lại không phải là lĩnh vực đối tượng của ý, mà là hiện tượng. Ngoại trừ hiện tượng và lĩnh vực đối tượng của ý, những gì còn lại không phải là hiện tượng, cũng không phải là lĩnh vực đối tượng của ý. ^6-3-11
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là nhãn xứ thì không phải là nhãn, có phải không?
+Nhãn hiểu theo nghĩa thiên nhãn, tuệ nhãn thì không phải là nhãn xứ, mà là nhãn. Ngoại trừ nhãn và nhãn xứ, những gì còn lại [dị bản (Syā., Pī.): avasesā] không phải là nhãn, cũng không phải là nhãn xứ.
+(a) Những gì không phải là nhĩ thì không phải là nhĩ xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là nhĩ xứ thì không phải là nhĩ, có phải không?
+Nhĩ hiểu theo nghĩa thiên nhĩ, ái lưu thì không phải là nhĩ xứ, mà là nhĩ. Ngoại trừ nhĩ và nhĩ xứ, những gì còn lại không phải là nhĩ, cũng không phải là nhĩ xứ.
+(a) Những gì không phải là tỷ thì không phải là tỷ xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là tỷ xứ thì không phải là tỷ, có phải không? Đúng vậy.
+(a) Những gì không phải là thiệt thì không phải là thiệt xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là thiệt xứ thì không phải là thiệt, có phải không? Đúng vậy.
+(a) Những gì không phải là thân thì không phải là thân xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là thân xứ thì không phải là thân, có phải không?
+Ngoại trừ thân xứ, những gì còn lại không phải là thân xứ, mà là thân. Ngoại trừ thân và thân xứ, những gì còn lại [dị bản (Syā.): avaseso] không phải là thân, cũng không phải là thân xứ.
+(a) Những gì không phải là sắc thì không phải là sắc xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là sắc xứ thì không phải là sắc, có phải không?
+Ngoại trừ sắc xứ, những gì còn lại không phải là sắc xứ, mà là sắc. Ngoại trừ sắc và sắc xứ, những gì còn lại không phải là sắc, cũng không phải là sắc xứ.
+(a) Những gì không phải là thanh thì không phải là thanh xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là thanh xứ thì không phải là thanh, có phải không? Đúng vậy.
+(a) Những gì không phải là hương thì không phải là hương xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là hương xứ thì không phải là hương, có phải không?
+Hương hiểu theo nghĩa giới hương, định hương, tuệ hương thì không phải là hương xứ, mà là hương. Ngoại trừ hương và hương xứ, những gì còn lại [dị bản (Syā.): avasesā] không phải là hương, cũng không phải là hương xứ.
+(a) Những gì không phải là vị thì không phải là vị xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là vị xứ thì không phải là vị, có phải không?
+Vị hiểu theo nghĩa vị của ý nghĩa, vị của Giáo Pháp, vị của giải thoát thì không phải là vị xứ, mà là vị. Ngoại trừ vị và vị xứ, những gì còn lại không phải là vị, cũng không phải là vị xứ.
+(a) Những gì không phải là xúc thì không phải là xúc xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xúc xứ thì không phải là xúc, có phải không? Đúng vậy.
+(a) Những gì không phải là ý thì không phải là ý xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là ý xứ thì không phải là ý, có phải không? Đúng vậy.
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là pháp xứ thì không phải là pháp, có phải không?
+Ngoại trừ pháp xứ, những gì còn lại không phải là pháp xứ, mà là pháp. Ngoại trừ pháp và pháp xứ, những gì còn lại không phải là pháp, cũng không phải là pháp xứ. ^6-3-11
 
-#### Mục về vòng luân chuyển dựa trên sự làm sáng tỏ thuật ngữ ^6-3-8-0
+#### Phần câu lọc căn luân ^6-3-8-0
 
-##### (a) Chiều thuận ^6-3-8-1-0
+##### (a) Thuận tùng ^6-3-8-1-0
 
-(a) Mắt có phải là lĩnh vực mắt không?
-Mắt hiểu theo nghĩa thiên nhãn, mắt trí tuệ thì là mắt, nhưng không phải là lĩnh vực mắt. Lĩnh vực mắt vừa là mắt vừa là lĩnh vực mắt…
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực tai không?
-Lĩnh vực tai vừa là lĩnh vực nhận biết vừa là lĩnh vực tai. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực tai.
-Mắt có phải là lĩnh vực mắt không?
-Mắt hiểu theo nghĩa thiên nhãn, mắt trí tuệ thì là mắt, nhưng không phải là lĩnh vực mắt. Lĩnh vực mắt vừa là mắt vừa là lĩnh vực mắt…
-Các lĩnh vực nhận biết có phải là lĩnh vực mũi không… các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?
-Lĩnh vực đối tượng của ý vừa là lĩnh vực nhận biết vừa là lĩnh vực đối tượng của ý. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực đối tượng của ý.
-Tai có phải là lĩnh vực tai không?… các lĩnh vực nhận biết còn lại không phải là lĩnh vực đối tượng của ý…
-Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-Ngoại trừ lĩnh vực đối tượng của ý, những gì còn lại là hiện tượng, nhưng không phải là lĩnh vực đối tượng của ý. Lĩnh vực đối tượng của ý vừa là hiện tượng vừa là lĩnh vực đối tượng của ý…
-Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?
-Lĩnh vực mắt vừa là lĩnh vực nhận biết vừa là lĩnh vực mắt. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực mắt.
-Hiện tượng có phải là lĩnh vực đối tượng của ý không?
-Ngoại trừ lĩnh vực đối tượng của ý, những gì còn lại là hiện tượng, nhưng không phải là lĩnh vực đối tượng của ý. Lĩnh vực đối tượng của ý vừa là hiện tượng vừa là lĩnh vực đối tượng của ý.
-Các lĩnh vực nhận biết có phải là lĩnh vực tai không… các lĩnh vực nhận biết có phải là lĩnh vực ý không?
-Lĩnh vực ý vừa là lĩnh vực nhận biết vừa là lĩnh vực ý. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực ý.
+(a) Nhãn có phải là nhãn xứ không?
+Nhãn hiểu theo nghĩa thiên nhãn, tuệ nhãn thì là nhãn, nhưng không phải là nhãn xứ. Nhãn xứ vừa là nhãn vừa là nhãn xứ…
+(b) Các xứ có phải là nhĩ xứ không?
+Nhĩ xứ vừa là xứ vừa là nhĩ xứ. Các xứ còn lại không phải là nhĩ xứ.
+Nhãn có phải là nhãn xứ không?
+Nhãn hiểu theo nghĩa thiên nhãn, tuệ nhãn thì là nhãn, nhưng không phải là nhãn xứ. Nhãn xứ vừa là nhãn vừa là nhãn xứ…
+Các xứ có phải là tỷ xứ không… các xứ có phải là pháp xứ không?
+Pháp xứ vừa là xứ vừa là pháp xứ. Các xứ còn lại không phải là pháp xứ.
+Nhĩ có phải là nhĩ xứ không?… các xứ còn lại không phải là pháp xứ…
+Pháp có phải là pháp xứ không?
+Ngoại trừ pháp xứ, những gì còn lại là pháp, nhưng không phải là pháp xứ. Pháp xứ vừa là pháp vừa là pháp xứ…
+Các xứ có phải là nhãn xứ không?
+Nhãn xứ vừa là xứ vừa là nhãn xứ. Các xứ còn lại không phải là nhãn xứ.
+Pháp có phải là pháp xứ không?
+Ngoại trừ pháp xứ, những gì còn lại là pháp, nhưng không phải là pháp xứ. Pháp xứ vừa là pháp vừa là pháp xứ.
+Các xứ có phải là nhĩ xứ không… các xứ có phải là ý xứ không?
+Ý xứ vừa là xứ vừa là ý xứ. Các xứ còn lại không phải là ý xứ.
 (Vòng luân chuyển dựa trên từng thuật ngữ một nên được nối kết mà không mê lầm). ^6-3-12
 
-##### (b) Chiều nghịch ^6-3-8-2-0
+##### (b) Đối lập ^6-3-8-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không? Đúng vậy.
-(a) Những gì không phải là mắt thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mũi, có phải không? Đúng vậy…
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-Những gì không phải là tai thì không phải là lĩnh vực tai, có phải không? Đúng vậy.
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không… những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-Những gì không phải là mũi thì không phải là lĩnh vực mũi, có phải không… những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không?
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không? Đúng vậy.
+(a) Những gì không phải là nhãn thì không phải là nhãn xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là tỷ xứ, có phải không? Đúng vậy…
+Những gì không phải là xứ thì không phải là pháp xứ, có phải không? Đúng vậy.
+Những gì không phải là nhĩ thì không phải là nhĩ xứ, có phải không? Đúng vậy.
+Những gì không phải là xứ thì không phải là nhãn xứ, có phải không… những gì không phải là xứ thì không phải là pháp xứ, có phải không? Đúng vậy.
+Những gì không phải là tỷ thì không phải là tỷ xứ, có phải không… những gì không phải là xứ thì không phải là pháp xứ, có phải không?
 Đúng vậy…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-Những gì không phải là hiện tượng thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không… những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực ý, có phải không? Đúng vậy.
+(a) Những gì không phải là pháp thì không phải là pháp xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không? Đúng vậy.
+Những gì không phải là pháp thì không phải là pháp xứ, có phải không? Đúng vậy.
+Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không… những gì không phải là xứ thì không phải là ý xứ, có phải không? Đúng vậy.
 (Khi nối kết vòng luân chuyển, ở mọi chỗ nên trả lời là “Đúng vậy”). ^6-3-13
 
-#### Mục về các lĩnh vực nhận biết thuần túy ^6-3-9-0
+#### Phần thuần xứ ^6-3-9-0
 
-##### (a) Chiều thuận ^6-3-9-1-0
+##### (a) Thuận tùng ^6-3-9-1-0
 
-(a) Mắt có phải là lĩnh vực nhận biết không? Đúng vậy.
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?
-Lĩnh vực mắt vừa là lĩnh vực nhận biết vừa là lĩnh vực mắt. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực mắt.
-Tai có phải là lĩnh vực nhận biết không?
-Đúng vậy… mũi… lưỡi… thân… vật chất… âm thanh… mùi… vị… vật xúc chạm… ý… hiện tượng có phải là lĩnh vực nhận biết không?
+(a) Nhãn có phải là xứ không? Đúng vậy.
+(b) Các xứ có phải là nhãn xứ không?
+Nhãn xứ vừa là xứ vừa là nhãn xứ. Các xứ còn lại không phải là nhãn xứ.
+Nhĩ có phải là xứ không?
+Đúng vậy… tỷ… thiệt… thân… sắc… thanh… hương… vị… xúc… ý… pháp có phải là xứ không?
 Đúng vậy.
-Các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?
-Lĩnh vực đối tượng của ý vừa là lĩnh vực nhận biết vừa là lĩnh vực đối tượng của ý. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực đối tượng của ý. ^6-3-14
+Các xứ có phải là pháp xứ không?
+Pháp xứ vừa là xứ vừa là pháp xứ. Các xứ còn lại không phải là pháp xứ. ^6-3-14
 
-##### (b) Chiều nghịch ^6-3-9-2-0
+##### (b) Đối lập ^6-3-9-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ mắt, các lĩnh vực nhận biết còn lại không phải là mắt, mà là lĩnh vực nhận biết. Ngoại trừ mắt và lĩnh vực nhận biết, những gì còn lại không phải là mắt, cũng không phải là lĩnh vực nhận biết.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-Những gì không phải là tai thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ tai… ngoại trừ mũi… ngoại trừ lưỡi… cũng không phải là lĩnh vực nhận biết.
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực lưỡi, có phải không? Đúng vậy.
-(a) Những gì không phải là thân thì không phải là lĩnh vực nhận biết, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực thân, có phải không? Đúng vậy.
-Những gì không phải là vật chất thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ vật chất… ngoại trừ âm thanh… ngoại trừ mùi… ngoại trừ vị… ngoại trừ vật xúc chạm… cũng không phải là lĩnh vực nhận biết. Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực vật xúc chạm, có phải không? Đúng vậy.
-(a) Những gì không phải là ý thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ ý, các lĩnh vực nhận biết còn lại không phải là ý, mà là lĩnh vực nhận biết. Ngoại trừ ý và lĩnh vực nhận biết, những gì còn lại không phải là ý, cũng không phải là lĩnh vực nhận biết.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực ý, có phải không? Đúng vậy.
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy. ^6-3-15
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+Ngoại trừ nhãn, các xứ còn lại không phải là nhãn, mà là xứ. Ngoại trừ nhãn và xứ, những gì còn lại không phải là nhãn, cũng không phải là xứ.
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không? Đúng vậy.
+Những gì không phải là nhĩ thì không phải là xứ, có phải không?
+Ngoại trừ nhĩ… ngoại trừ tỷ… ngoại trừ thiệt… cũng không phải là xứ.
+Những gì không phải là xứ thì không phải là thiệt xứ, có phải không? Đúng vậy.
+(a) Những gì không phải là thân thì không phải là xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là thân xứ, có phải không? Đúng vậy.
+Những gì không phải là sắc thì không phải là xứ, có phải không?
+Ngoại trừ sắc… ngoại trừ thanh… ngoại trừ hương… ngoại trừ vị… ngoại trừ xúc… cũng không phải là xứ. Những gì không phải là xứ thì không phải là xúc xứ, có phải không? Đúng vậy.
+(a) Những gì không phải là ý thì không phải là xứ, có phải không?
+Ngoại trừ ý, các xứ còn lại không phải là ý, mà là xứ. Ngoại trừ ý và xứ, những gì còn lại không phải là ý, cũng không phải là xứ.
+(b) Những gì không phải là xứ thì không phải là ý xứ, có phải không? Đúng vậy.
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là pháp xứ, có phải không? Đúng vậy. ^6-3-15
 
-#### Mục về vòng luân chuyển dựa trên các lĩnh vực nhận biết thuần túy ^6-3-10-0
+#### Phần thuần xứ căn luân ^6-3-10-0
 
-##### (a) Chiều thuận ^6-3-10-1-0
+##### (a) Thuận tùng ^6-3-10-1-0
 
-(a) Mắt có phải là lĩnh vực nhận biết không? Đúng vậy.
-(b) Các lĩnh vực nhận biết có phải là lĩnh vực tai không?
-Lĩnh vực tai vừa là lĩnh vực nhận biết vừa là lĩnh vực tai. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực tai.
-Mắt có phải là lĩnh vực nhận biết không? Đúng vậy.
-Các lĩnh vực nhận biết có phải là lĩnh vực mũi không… các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?
-Lĩnh vực đối tượng của ý vừa là lĩnh vực nhận biết vừa là lĩnh vực đối tượng của ý. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực đối tượng của ý.
-Tai có phải là lĩnh vực nhận biết không? Đúng vậy.
-Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?… không phải là lĩnh vực mắt… Các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không?… không phải là lĩnh vực đối tượng của ý.
-Mũi có phải là lĩnh vực nhận biết không? Đúng vậy.
-Các lĩnh vực nhận biết có phải là lĩnh vực mắt không?… các lĩnh vực nhận biết có phải là lĩnh vực đối tượng của ý không? … không phải là lĩnh vực đối tượng của ý…
-Hiện tượng có phải là lĩnh vực nhận biết không? Đúng vậy.
-Các lĩnh vực nhận biết có phải là lĩnh vực mắt không… các lĩnh vực nhận biết có phải là lĩnh vực ý không?
-Lĩnh vực ý vừa là lĩnh vực nhận biết vừa là lĩnh vực ý. Các lĩnh vực nhận biết còn lại không phải là lĩnh vực ý.
+(a) Nhãn có phải là xứ không? Đúng vậy.
+(b) Các xứ có phải là nhĩ xứ không?
+Nhĩ xứ vừa là xứ vừa là nhĩ xứ. Các xứ còn lại không phải là nhĩ xứ.
+Nhãn có phải là xứ không? Đúng vậy.
+Các xứ có phải là tỷ xứ không… các xứ có phải là pháp xứ không?
+Pháp xứ vừa là xứ vừa là pháp xứ. Các xứ còn lại không phải là pháp xứ.
+Nhĩ có phải là xứ không? Đúng vậy.
+Các xứ có phải là nhãn xứ không?… không phải là nhãn xứ… Các xứ có phải là pháp xứ không?… không phải là pháp xứ.
+Tỷ có phải là xứ không? Đúng vậy.
+Các xứ có phải là nhãn xứ không?… các xứ có phải là pháp xứ không? … không phải là pháp xứ…
+Pháp có phải là xứ không? Đúng vậy.
+Các xứ có phải là nhãn xứ không… các xứ có phải là ý xứ không?
+Ý xứ vừa là xứ vừa là ý xứ. Các xứ còn lại không phải là ý xứ.
 (Vòng luân chuyển nên được nối kết) ^6-3-16
 
-##### (b) Chiều nghịch ^6-3-10-2-0
+##### (b) Đối lập ^6-3-10-2-0
 
-(a) Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ mắt, các lĩnh vực nhận biết còn lại không phải là mắt, mà là lĩnh vực nhận biết. Ngoại trừ mắt và lĩnh vực nhận biết, những gì còn lại không phải là mắt, cũng không phải là lĩnh vực nhận biết.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không? Đúng vậy.
-Những gì không phải là mắt thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ mắt, các lĩnh vực nhận biết còn lại không phải là mắt, mà là lĩnh vực nhận biết. Ngoại trừ mắt và lĩnh vực nhận biết, những gì còn lại không phải là mắt, cũng không phải là lĩnh vực nhận biết…
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mũi, có phải không… những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không?
+(a) Những gì không phải là nhãn thì không phải là xứ, có phải không?
+Ngoại trừ nhãn, các xứ còn lại không phải là nhãn, mà là xứ. Ngoại trừ nhãn và xứ, những gì còn lại không phải là nhãn, cũng không phải là xứ.
+(b) Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không? Đúng vậy.
+Những gì không phải là nhãn thì không phải là xứ, có phải không?
+Ngoại trừ nhãn, các xứ còn lại không phải là nhãn, mà là xứ. Ngoại trừ nhãn và xứ, những gì còn lại không phải là nhãn, cũng không phải là xứ…
+Những gì không phải là xứ thì không phải là tỷ xứ, có phải không… những gì không phải là xứ thì không phải là pháp xứ, có phải không?
 Đúng vậy.
-Những gì không phải là tai thì không phải là lĩnh vực nhận biết, có phải không?
-Ngoại trừ tai… ngoại trừ mũi… ngoại trừ lưỡi… cũng không phải là lĩnh vực nhận biết. Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy.
-Những gì không phải là thân thì không phải là lĩnh vực nhận biết, có phải không? Đúng vậy.
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không? Đúng vậy… Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực đối tượng của ý, có phải không? Đúng vậy…
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực mắt, có phải không? Đúng vậy.
-(a) Những gì không phải là hiện tượng thì không phải là lĩnh vực nhận biết, có phải không? Đúng vậy.
-(b) Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực tai, có phải không? Đúng vậy…
-Những gì không phải là lĩnh vực nhận biết thì không phải là lĩnh vực ý, có phải không? Đúng vậy.
+Những gì không phải là nhĩ thì không phải là xứ, có phải không?
+Ngoại trừ nhĩ… ngoại trừ tỷ… ngoại trừ thiệt… cũng không phải là xứ. Những gì không phải là xứ thì không phải là pháp xứ, có phải không? Đúng vậy.
+Những gì không phải là thân thì không phải là xứ, có phải không? Đúng vậy.
+Những gì không phải là xứ thì không phải là nhãn xứ, có phải không? Đúng vậy… Những gì không phải là xứ thì không phải là pháp xứ, có phải không? Đúng vậy…
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là nhãn xứ, có phải không? Đúng vậy.
+(a) Những gì không phải là pháp thì không phải là xứ, có phải không? Đúng vậy.
+(b) Những gì không phải là xứ thì không phải là nhĩ xứ, có phải không? Đúng vậy…
+Những gì không phải là xứ thì không phải là ý xứ, có phải không? Đúng vậy.
 (Vòng luân chuyển nên được nối kết)
-Mục giải thích về sự định danh. ^6-3-17
+Phần xiển minh về chế định. ^6-3-17
 
-#### Mục về sự diễn tiến 1. mục về sự sinh khởi ^6-3-11-0
+#### Phần hành vi 1. phần sinh ^6-3-11-0
 
-#### (1) Mục về hiện tại ^6-3-12-0
+#### (1) Phần hiện tại ^6-3-12-0
 
-##### (a) Chiều thuận theo người ^6-3-12-1-0
+##### (a) Thuận tùng theo người ^6-3-12-1-0
 
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực tai sinh khởi không?
-Ở những người đang tái sinh mà có mắt, không có tai, thì ở những người ấy lĩnh vực mắt sinh khởi, nhưng ở những người ấy lĩnh vực tai không sinh khởi. Ở những người đang tái sinh mà có mắt, có tai, thì ở những người ấy lĩnh vực mắt sinh khởi, lĩnh vực tai cũng sinh khởi.
-(b) Còn ở người nào mà lĩnh vực tai sinh khởi, thì ở người ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà có tai, không có mắt, thì ở những người ấy lĩnh vực tai sinh khởi, nhưng ở những người ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có tai, có mắt, thì ở những người ấy lĩnh vực tai sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực mũi sinh khởi không?
-Ở những người đang tái sinh mà có mắt, không có mũi, thì ở những người ấy lĩnh vực mắt sinh khởi, nhưng ở những người ấy lĩnh vực mũi không sinh khởi. Ở những người đang tái sinh mà có mắt, có mũi, thì ở những người ấy lĩnh vực mắt sinh khởi, lĩnh vực mũi cũng sinh khởi.
-(b) Còn ở người nào mà lĩnh vực mũi sinh khởi, thì ở người ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà có mũi, không có mắt, thì ở những người ấy lĩnh vực mũi sinh khởi, nhưng ở những người ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có mũi, có mắt, thì ở những người ấy lĩnh vực mũi sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực hình sắc sinh khởi, thì ở người ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà có vật chất, không có mắt, thì ở những người ấy lĩnh vực hình sắc sinh khởi, nhưng ở những người ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực hình sắc sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực ý sinh khởi, thì ở người ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà có tâm, không có mắt, thì ở những người ấy lĩnh vực ý sinh khởi, nhưng ở những người ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực ý sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở người ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở những người ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực mắt cũng sinh khởi. (Phần dựa trên lĩnh vực mắt) ^6-3-18
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải nhĩ xứ sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, không có nhĩ, thì ở những người ấy nhãn xứ sinh khởi, nhưng ở những người ấy nhĩ xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, có nhĩ, thì ở những người ấy nhãn xứ sinh khởi, nhĩ xứ cũng sinh khởi.
+(b) Còn ở người nào mà nhĩ xứ sinh khởi, thì ở người ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà có nhĩ, không có nhãn, thì ở những người ấy nhĩ xứ sinh khởi, nhưng ở những người ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có nhĩ, có nhãn, thì ở những người ấy nhĩ xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải tỷ xứ sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, không có tỷ, thì ở những người ấy nhãn xứ sinh khởi, nhưng ở những người ấy tỷ xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, có tỷ, thì ở những người ấy nhãn xứ sinh khởi, tỷ xứ cũng sinh khởi.
+(b) Còn ở người nào mà tỷ xứ sinh khởi, thì ở người ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà có tỷ, không có nhãn, thì ở những người ấy tỷ xứ sinh khởi, nhưng ở những người ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có tỷ, có nhãn, thì ở những người ấy tỷ xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải sắc xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà sắc xứ sinh khởi, thì ở người ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà có sắc, không có nhãn, thì ở những người ấy sắc xứ sinh khởi, nhưng ở những người ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, thì ở những người ấy sắc xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải ý xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà ý xứ sinh khởi, thì ở người ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà có tâm, không có nhãn, thì ở những người ấy ý xứ sinh khởi, nhưng ở những người ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, thì ở những người ấy ý xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà pháp xứ sinh khởi, thì ở người ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, thì ở những người ấy pháp xứ sinh khởi, nhưng ở những người ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, thì ở những người ấy pháp xứ sinh khởi, nhãn xứ cũng sinh khởi. (Phần dựa trên nhãn xứ) ^6-3-18
 
-(a) Ở người nào mà lĩnh vực mũi sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực hình sắc sinh khởi, thì ở người ấy có phải lĩnh vực mũi sinh khởi không?
-Ở những người đang tái sinh mà có vật chất, không có mũi, thì ở những người ấy lĩnh vực hình sắc sinh khởi, nhưng ở những người ấy lĩnh vực mũi không sinh khởi. Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực hình sắc sinh khởi, lĩnh vực mũi cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mũi sinh khởi, thì ở người ấy có phải lĩnh vực ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực ý sinh khởi, thì ở người ấy có phải lĩnh vực mũi sinh khởi không?
-Ở những người đang tái sinh mà có tâm, không có mũi, thì ở những người ấy lĩnh vực ý sinh khởi, nhưng ở những người ấy lĩnh vực mũi không sinh khởi. Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực ý sinh khởi, lĩnh vực mũi cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực mũi sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở người ấy có phải lĩnh vực mũi sinh khởi không?
-Ở những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở những người ấy lĩnh vực mũi không sinh khởi. Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực mũi cũng sinh khởi. (Phần dựa trên lĩnh vực mũi) ^6-3-19
+(a) Ở người nào mà tỷ xứ sinh khởi, thì ở người ấy có phải sắc xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà sắc xứ sinh khởi, thì ở người ấy có phải tỷ xứ sinh khởi không?
+Ở những người đang tái sinh mà có sắc, không có tỷ, thì ở những người ấy sắc xứ sinh khởi, nhưng ở những người ấy tỷ xứ không sinh khởi. Ở những người đang tái sinh mà có tỷ, thì ở những người ấy sắc xứ sinh khởi, tỷ xứ cũng sinh khởi.
+(a) Ở người nào mà tỷ xứ sinh khởi, thì ở người ấy có phải ý xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà ý xứ sinh khởi, thì ở người ấy có phải tỷ xứ sinh khởi không?
+Ở những người đang tái sinh mà có tâm, không có tỷ, thì ở những người ấy ý xứ sinh khởi, nhưng ở những người ấy tỷ xứ không sinh khởi. Ở những người đang tái sinh mà có tỷ, thì ở những người ấy ý xứ sinh khởi, tỷ xứ cũng sinh khởi.
+(a) Ở người nào mà tỷ xứ sinh khởi, thì ở người ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà pháp xứ sinh khởi, thì ở người ấy có phải tỷ xứ sinh khởi không?
+Ở những người đang tái sinh mà không có tỷ, thì ở những người ấy pháp xứ sinh khởi, nhưng ở những người ấy tỷ xứ không sinh khởi. Ở những người đang tái sinh mà có tỷ, thì ở những người ấy pháp xứ sinh khởi, tỷ xứ cũng sinh khởi. (Phần dựa trên tỷ xứ) ^6-3-19
 
-(a) Ở người nào mà lĩnh vực hình sắc sinh khởi, thì ở người ấy có phải lĩnh vực ý sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực hình sắc sinh khởi, nhưng ở những người ấy lĩnh vực ý không sinh khởi. Ở những người đang tái sinh mà có vật chất, có tâm, thì ở những người ấy lĩnh vực hình sắc sinh khởi, lĩnh vực ý cũng sinh khởi.
-(b) Còn ở người nào mà lĩnh vực ý sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc sinh khởi không?
-Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực ý sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc không sinh khởi. Ở những người đang tái sinh mà có tâm, có vật chất, thì ở những người ấy lĩnh vực ý sinh khởi, lĩnh vực hình sắc cũng sinh khởi.
-(a) Ở người nào mà lĩnh vực hình sắc sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc sinh khởi không?
-Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc không sinh khởi. Ở những người đang tái sinh mà có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực hình sắc cũng sinh khởi. (Phần dựa trên lĩnh vực hình sắc) ^6-3-20
+(a) Ở người nào mà sắc xứ sinh khởi, thì ở người ấy có phải ý xứ sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy sắc xứ sinh khởi, nhưng ở những người ấy ý xứ không sinh khởi. Ở những người đang tái sinh mà có sắc, có tâm, thì ở những người ấy sắc xứ sinh khởi, ý xứ cũng sinh khởi.
+(b) Còn ở người nào mà ý xứ sinh khởi, thì ở người ấy có phải sắc xứ sinh khởi không?
+Ở những người đang tái sinh mà không có sắc, thì ở những người ấy ý xứ sinh khởi, nhưng ở những người ấy sắc xứ không sinh khởi. Ở những người đang tái sinh mà có tâm, có sắc, thì ở những người ấy ý xứ sinh khởi, sắc xứ cũng sinh khởi.
+(a) Ở người nào mà sắc xứ sinh khởi, thì ở người ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà pháp xứ sinh khởi, thì ở người ấy có phải sắc xứ sinh khởi không?
+Ở những người đang tái sinh mà không có sắc, thì ở những người ấy pháp xứ sinh khởi, nhưng ở những người ấy sắc xứ không sinh khởi. Ở những người đang tái sinh mà có sắc, thì ở những người ấy pháp xứ sinh khởi, sắc xứ cũng sinh khởi. (Phần dựa trên sắc xứ) ^6-3-20
 
-(a) Ở người nào mà lĩnh vực ý sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở người ấy có phải lĩnh vực ý sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở những người ấy lĩnh vực ý không sinh khởi. Ở những người đang tái sinh mà có tâm, thì ở những người ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực ý cũng sinh khởi. (Phần dựa trên lĩnh vực ý) ^6-3-21
+(a) Ở người nào mà ý xứ sinh khởi, thì ở người ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà pháp xứ sinh khởi, thì ở người ấy có phải ý xứ sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy pháp xứ sinh khởi, nhưng ở những người ấy ý xứ không sinh khởi. Ở những người đang tái sinh mà có tâm, thì ở những người ấy pháp xứ sinh khởi, ý xứ cũng sinh khởi. (Phần dựa trên ý xứ) ^6-3-21
 
-##### (b) Chiều thuận theo nơi chốn ^6-3-12-2-0
+##### (b) Thuận tùng theo cõi ^6-3-12-2-0
 
-(a) Ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở nơi ấy có phải lĩnh vực tai sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực tai sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi sinh khởi không?
-Ở cõi hình sắc, thì ở nơi ấy lĩnh vực mắt sinh khởi, nhưng ở nơi ấy lĩnh vực mũi không sinh khởi. Ở cõi dục lạc, thì ở nơi ấy lĩnh vực mắt sinh khởi, lĩnh vực mũi cũng sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực mũi sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực hình sắc sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt sinh khởi không?
-Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, nhưng ở nơi ấy lĩnh vực mắt không sinh khởi. Ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở nơi ấy có phải lĩnh vực ý sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực ý sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt sinh khởi không?
-Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực ý sinh khởi, nhưng ở nơi ấy lĩnh vực mắt không sinh khởi. Ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực ý sinh khởi, lĩnh vực mắt cũng sinh khởi.
-(a) Ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt sinh khởi không?
-Ở cõi Vô Tưởng, ở cõi không hình sắc, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở nơi ấy lĩnh vực mắt không sinh khởi. Ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực mắt cũng sinh khởi. (Phần dựa trên lĩnh vực mắt) ^6-3-22
+(a) Ở nơi nào mà nhãn xứ sinh khởi, thì ở nơi ấy có phải nhĩ xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà nhĩ xứ sinh khởi, thì ở nơi ấy có phải nhãn xứ sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà nhãn xứ sinh khởi, thì ở nơi ấy có phải tỷ xứ sinh khởi không?
+Ở sắc giới, thì ở nơi ấy nhãn xứ sinh khởi, nhưng ở nơi ấy tỷ xứ không sinh khởi. Ở dục giới, thì ở nơi ấy nhãn xứ sinh khởi, tỷ xứ cũng sinh khởi.
+(b) Còn ở nơi nào mà tỷ xứ sinh khởi, thì ở nơi ấy có phải nhãn xứ sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà nhãn xứ sinh khởi, thì ở nơi ấy có phải sắc xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà sắc xứ sinh khởi, thì ở nơi ấy có phải nhãn xứ sinh khởi không?
+Ở cõi Vô Tưởng, thì ở nơi ấy sắc xứ sinh khởi, nhưng ở nơi ấy nhãn xứ không sinh khởi. Ở cõi ngũ uẩn hữu, thì ở nơi ấy sắc xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở nơi nào mà nhãn xứ sinh khởi, thì ở nơi ấy có phải ý xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà ý xứ sinh khởi, thì ở nơi ấy có phải nhãn xứ sinh khởi không?
+Ở vô sắc giới, thì ở nơi ấy ý xứ sinh khởi, nhưng ở nơi ấy nhãn xứ không sinh khởi. Ở cõi ngũ uẩn hữu, thì ở nơi ấy ý xứ sinh khởi, nhãn xứ cũng sinh khởi.
+(a) Ở nơi nào mà nhãn xứ sinh khởi, thì ở nơi ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà pháp xứ sinh khởi, thì ở nơi ấy có phải nhãn xứ sinh khởi không?
+Ở cõi Vô Tưởng, ở vô sắc giới, thì ở nơi ấy pháp xứ sinh khởi, nhưng ở nơi ấy nhãn xứ không sinh khởi. Ở cõi ngũ uẩn hữu, thì ở nơi ấy pháp xứ sinh khởi, nhãn xứ cũng sinh khởi. (Phần dựa trên nhãn xứ) ^6-3-22
 
-(a) Ở nơi nào mà lĩnh vực mũi sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực hình sắc sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi sinh khởi không?
-Ở cõi hình sắc, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, nhưng ở nơi ấy lĩnh vực mũi không sinh khởi. Ở cõi dục lạc, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, lĩnh vực mũi cũng sinh khởi.
-(Ở nơi nào mà lĩnh vực mũi sinh khởi, thì các câu hỏi về lĩnh vực ý và về lĩnh vực đối tượng của ý được trình bày giống hệt nhau, không có gì khác, còn ở phần sau thì có sự tóm lược các mục [dị bản (Syā.): uparivāre saṅkhepo; (Sī., Ka.): uparivāre saṅkhepaṃ], nên hiểu như vậy.)
-(a) Ở nơi nào mà lĩnh vực mũi sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi sinh khởi không?
-Ở cõi hình sắc, ở cõi không hình sắc, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở nơi ấy lĩnh vực mũi không sinh khởi. Ở cõi dục lạc, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực mũi cũng sinh khởi. (Phần dựa trên lĩnh vực mũi) ^6-3-23
+(a) Ở nơi nào mà tỷ xứ sinh khởi, thì ở nơi ấy có phải sắc xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà sắc xứ sinh khởi, thì ở nơi ấy có phải tỷ xứ sinh khởi không?
+Ở sắc giới, thì ở nơi ấy sắc xứ sinh khởi, nhưng ở nơi ấy tỷ xứ không sinh khởi. Ở dục giới, thì ở nơi ấy sắc xứ sinh khởi, tỷ xứ cũng sinh khởi.
+(Ở nơi nào mà tỷ xứ sinh khởi, thì các câu hỏi về ý xứ và về pháp xứ được trình bày giống hệt nhau, không có gì khác, còn ở phần sau thì có sự tóm lược các phần [dị bản (Syā.): uparivāre saṅkhepo; (Sī., Ka.): uparivāre saṅkhepaṃ], nên hiểu như vậy.)
+(a) Ở nơi nào mà tỷ xứ sinh khởi, thì ở nơi ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà pháp xứ sinh khởi, thì ở nơi ấy có phải tỷ xứ sinh khởi không?
+Ở sắc giới, ở vô sắc giới, thì ở nơi ấy pháp xứ sinh khởi, nhưng ở nơi ấy tỷ xứ không sinh khởi. Ở dục giới, thì ở nơi ấy pháp xứ sinh khởi, tỷ xứ cũng sinh khởi. (Phần dựa trên tỷ xứ) ^6-3-23
 
-(a) Ở nơi nào mà lĩnh vực hình sắc sinh khởi, thì ở nơi ấy có phải lĩnh vực ý sinh khởi không?
-Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, nhưng ở nơi ấy lĩnh vực ý không sinh khởi. Ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực hình sắc sinh khởi, lĩnh vực ý cũng sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực ý sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc sinh khởi không?
-Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực ý sinh khởi, nhưng ở nơi ấy lĩnh vực hình sắc không sinh khởi. Ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực ý sinh khởi, lĩnh vực hình sắc cũng sinh khởi.
-(a) Ở nơi nào mà lĩnh vực hình sắc sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc sinh khởi không?
-Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở nơi ấy lĩnh vực hình sắc không sinh khởi. Ở cõi gồm năm khối, ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực hình sắc cũng sinh khởi. (Phần dựa trên lĩnh vực hình sắc) ^6-3-24
+(a) Ở nơi nào mà sắc xứ sinh khởi, thì ở nơi ấy có phải ý xứ sinh khởi không?
+Ở cõi Vô Tưởng, thì ở nơi ấy sắc xứ sinh khởi, nhưng ở nơi ấy ý xứ không sinh khởi. Ở cõi ngũ uẩn hữu, thì ở nơi ấy sắc xứ sinh khởi, ý xứ cũng sinh khởi.
+(b) Còn ở nơi nào mà ý xứ sinh khởi, thì ở nơi ấy có phải sắc xứ sinh khởi không?
+Ở vô sắc giới, thì ở nơi ấy ý xứ sinh khởi, nhưng ở nơi ấy sắc xứ không sinh khởi. Ở cõi ngũ uẩn hữu, thì ở nơi ấy ý xứ sinh khởi, sắc xứ cũng sinh khởi.
+(a) Ở nơi nào mà sắc xứ sinh khởi, thì ở nơi ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà pháp xứ sinh khởi, thì ở nơi ấy có phải sắc xứ sinh khởi không?
+Ở vô sắc giới, thì ở nơi ấy pháp xứ sinh khởi, nhưng ở nơi ấy sắc xứ không sinh khởi. Ở cõi ngũ uẩn hữu, ở cõi Vô Tưởng, thì ở nơi ấy pháp xứ sinh khởi, sắc xứ cũng sinh khởi. (Phần dựa trên sắc xứ) ^6-3-24
 
-(a) Ở nơi nào mà lĩnh vực ý sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở nơi ấy có phải lĩnh vực ý sinh khởi không?
-Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở nơi ấy lĩnh vực ý không sinh khởi. Ở cõi gồm bốn khối, ở cõi gồm năm khối, thì ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực ý cũng sinh khởi. (Phần dựa trên lĩnh vực ý) ^6-3-25
+(a) Ở nơi nào mà ý xứ sinh khởi, thì ở nơi ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà pháp xứ sinh khởi, thì ở nơi ấy có phải ý xứ sinh khởi không?
+Ở cõi Vô Tưởng, thì ở nơi ấy pháp xứ sinh khởi, nhưng ở nơi ấy ý xứ không sinh khởi. Ở cõi tứ uẩn hữu, ở cõi ngũ uẩn hữu, thì ở nơi ấy pháp xứ sinh khởi, ý xứ cũng sinh khởi. (Phần dựa trên ý xứ) ^6-3-25
 
-##### (c) Chiều thuận theo người và nơi chốn ^6-3-12-3-0
+##### (c) Thuận tùng theo người và cõi ^6-3-12-3-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai sinh khởi không?
-Ở những người đang tái sinh mà có mắt, không có tai, thì ở những người ấy, ở nơi ấy lĩnh vực mắt sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai không sinh khởi. Ở những người đang tái sinh mà có mắt, có tai, thì ở những người ấy, ở nơi ấy lĩnh vực mắt sinh khởi, lĩnh vực tai cũng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt sinh khởi không?
-Ở những người đang tái sinh mà có tai, không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt không sinh khởi. Ở những người đang tái sinh mà có tai, có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai sinh khởi, lĩnh vực mắt cũng sinh khởi (tóm lược, giống như phần về người [dị bản (Sī.): yassakampi sadisaṃ; (Syā.): yassekasadisaṃ]). ^6-3-26
+(a) Ở người nào, ở nơi nào mà nhãn xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải nhĩ xứ sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, không có nhĩ, thì ở những người ấy, ở nơi ấy nhãn xứ sinh khởi, nhưng ở những người ấy, ở nơi ấy nhĩ xứ không sinh khởi. Ở những người đang tái sinh mà có nhãn, có nhĩ, thì ở những người ấy, ở nơi ấy nhãn xứ sinh khởi, nhĩ xứ cũng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ sinh khởi không?
+Ở những người đang tái sinh mà có nhĩ, không có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ không sinh khởi. Ở những người đang tái sinh mà có nhĩ, có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ sinh khởi, nhãn xứ cũng sinh khởi (tóm lược, giống như phần về người [dị bản (Sī.): yassakampi sadisaṃ; (Syā.): yassekasadisaṃ]). ^6-3-26
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý không sinh khởi. Ở những người đang tái sinh mà có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sinh khởi, lĩnh vực ý cũng sinh khởi. ^6-3-27
+(a) Ở người nào, ở nơi nào mà ý xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy, ở nơi ấy pháp xứ sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ không sinh khởi. Ở những người đang tái sinh mà có tâm, thì ở những người ấy, ở nơi ấy pháp xứ sinh khởi, ý xứ cũng sinh khởi. ^6-3-27
 
-##### (d) Chiều nghịch theo người ^6-3-12-4-0
+##### (d) Đối lập theo người ^6-3-12-4-0
 
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực tai không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, có tai, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực tai vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có mắt, không có tai, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực tai cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực tai không sinh khởi, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà không có tai, có mắt, thì ở những người ấy lĩnh vực tai không sinh khởi, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có tai, không có mắt, thì ở những người ấy lĩnh vực tai không sinh khởi, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, có mũi, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực mũi vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có mắt, không có mũi, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực mũi cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà không có mũi, có mắt, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có mũi, không có mắt, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, có vật chất, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực hình sắc cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực ý không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, có tâm, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực ý không sinh khởi, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực đối tượng của ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực mắt) ^6-3-28
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải nhĩ xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, có nhĩ, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy nhĩ xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có nhãn, không có nhĩ, thì ở những người ấy nhãn xứ không sinh khởi, nhĩ xứ cũng không sinh khởi.
+(b) Còn ở người nào mà nhĩ xứ không sinh khởi, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhĩ, có nhãn, thì ở những người ấy nhĩ xứ không sinh khởi, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có nhĩ, không có nhãn, thì ở những người ấy nhĩ xứ không sinh khởi, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải tỷ xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, có tỷ, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy tỷ xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có nhãn, không có tỷ, thì ở những người ấy nhãn xứ không sinh khởi, tỷ xứ cũng không sinh khởi.
+(b) Còn ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tỷ, có nhãn, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có tỷ, không có nhãn, thì ở những người ấy tỷ xứ không sinh khởi, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải sắc xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, có sắc, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy sắc xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có sắc, thì ở những người ấy nhãn xứ không sinh khởi, sắc xứ cũng không sinh khởi.
+(b) Còn ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải nhãn xứ không sinh khởi không? Đúng vậy.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải ý xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, có tâm, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có tâm, thì ở những người ấy nhãn xứ không sinh khởi, ý xứ cũng không sinh khởi.
+(b) Còn ở người nào mà ý xứ không sinh khởi, thì ở người ấy có phải nhãn xứ không sinh khởi không? Đúng vậy.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải pháp xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy nhãn xứ không sinh khởi, pháp xứ cũng không sinh khởi.
+(b) Còn ở người nào mà pháp xứ không sinh khởi, thì ở người ấy có phải nhãn xứ không sinh khởi không? Đúng vậy. (Phần dựa trên nhãn xứ) ^6-3-28
 
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở những người đang tái sinh mà không có mũi, có vật chất, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực hình sắc cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực ý không sinh khởi không?
-Ở những người đang tái sinh mà không có mũi, có tâm, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực ý không sinh khởi, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không sinh khởi không?
-Ở những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực đối tượng của ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực mũi) ^6-3-29
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải sắc xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tỷ, có sắc, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy sắc xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có sắc, thì ở những người ấy tỷ xứ không sinh khởi, sắc xứ cũng không sinh khởi.
+(b) Còn ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải tỷ xứ không sinh khởi không? Đúng vậy.
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải ý xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tỷ, có tâm, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có tâm, thì ở những người ấy tỷ xứ không sinh khởi, ý xứ cũng không sinh khởi.
+(b) Còn ở người nào mà ý xứ không sinh khởi, thì ở người ấy có phải tỷ xứ không sinh khởi không? Đúng vậy.
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải pháp xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tỷ, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy tỷ xứ không sinh khởi, pháp xứ cũng không sinh khởi.
+(b) Còn ở người nào mà pháp xứ không sinh khởi, thì ở người ấy có phải tỷ xứ không sinh khởi không? Đúng vậy. (Phần dựa trên tỷ xứ) ^6-3-29
 
-(a) Ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực ý không sinh khởi không?
-Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, lĩnh vực ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực ý không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực ý không sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực ý không sinh khởi, lĩnh vực hình sắc cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không sinh khởi không?
-Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, lĩnh vực đối tượng của ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực hình sắc) ^6-3-30
+(a) Ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải ý xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có sắc, thì ở những người ấy sắc xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy sắc xứ không sinh khởi, ý xứ cũng không sinh khởi.
+(b) Còn ở người nào mà ý xứ không sinh khởi, thì ở người ấy có phải sắc xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy ý xứ không sinh khởi, nhưng ở những người ấy sắc xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy ý xứ không sinh khởi, sắc xứ cũng không sinh khởi.
+(a) Ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải pháp xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có sắc, thì ở những người ấy sắc xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy sắc xứ không sinh khởi, pháp xứ cũng không sinh khởi.
+(b) Còn ở người nào mà pháp xứ không sinh khởi, thì ở người ấy có phải sắc xứ không sinh khởi không? Đúng vậy. (Phần dựa trên sắc xứ) ^6-3-30
 
-(a) Ở người nào mà lĩnh vực ý không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực ý không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực ý không sinh khởi, lĩnh vực đối tượng của ý cũng không sinh khởi.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở người ấy có phải lĩnh vực ý không sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực ý) ^6-3-31
+(a) Ở người nào mà ý xứ không sinh khởi, thì ở người ấy có phải pháp xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy ý xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy ý xứ không sinh khởi, pháp xứ cũng không sinh khởi.
+(b) Còn ở người nào mà pháp xứ không sinh khởi, thì ở người ấy có phải ý xứ không sinh khởi không? Đúng vậy. (Phần dựa trên ý xứ) ^6-3-31
 
-##### (đ) Chiều nghịch theo nơi chốn ^6-3-12-5-0
+##### (đ) Đối lập theo cõi ^6-3-12-5-0
 
-(a) Ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở nơi ấy có phải lĩnh vực tai không sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực tai không sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy.
-(b) Còn ở nơi nào mà lĩnh vực mũi không sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở cõi hình sắc, thì ở nơi ấy lĩnh vực mũi không sinh khởi, nhưng ở nơi ấy lĩnh vực mắt vẫn sinh khởi. Ở cõi Vô Tưởng, ở cõi không hình sắc, thì ở nơi ấy lĩnh vực mũi không sinh khởi, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực mắt không sinh khởi, nhưng ở nơi ấy lĩnh vực hình sắc vẫn sinh khởi. Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực mắt không sinh khởi, lĩnh vực hình sắc cũng không sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực hình sắc không sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở nơi ấy có phải lĩnh vực ý không sinh khởi không?
-Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực mắt không sinh khởi, nhưng ở nơi ấy lĩnh vực ý vẫn sinh khởi. Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực mắt không sinh khởi, lĩnh vực ý cũng không sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt không sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý không sinh khởi không? Có sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực mắt không sinh khởi không? Không có. (Phần dựa trên lĩnh vực mắt) ^6-3-32
+(a) Ở nơi nào mà nhãn xứ không sinh khởi, thì ở nơi ấy có phải nhĩ xứ không sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà nhĩ xứ không sinh khởi, thì ở nơi ấy có phải nhãn xứ không sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà nhãn xứ không sinh khởi, thì ở nơi ấy có phải tỷ xứ không sinh khởi không? Đúng vậy.
+(b) Còn ở nơi nào mà tỷ xứ không sinh khởi, thì ở nơi ấy có phải nhãn xứ không sinh khởi không?
+Ở sắc giới, thì ở nơi ấy tỷ xứ không sinh khởi, nhưng ở nơi ấy nhãn xứ vẫn sinh khởi. Ở cõi Vô Tưởng, ở vô sắc giới, thì ở nơi ấy tỷ xứ không sinh khởi, nhãn xứ cũng không sinh khởi.
+(a) Ở nơi nào mà nhãn xứ không sinh khởi, thì ở nơi ấy có phải sắc xứ không sinh khởi không?
+Ở cõi Vô Tưởng, thì ở nơi ấy nhãn xứ không sinh khởi, nhưng ở nơi ấy sắc xứ vẫn sinh khởi. Ở vô sắc giới, thì ở nơi ấy nhãn xứ không sinh khởi, sắc xứ cũng không sinh khởi.
+(b) Còn ở nơi nào mà sắc xứ không sinh khởi, thì ở nơi ấy có phải nhãn xứ không sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà nhãn xứ không sinh khởi, thì ở nơi ấy có phải ý xứ không sinh khởi không?
+Ở vô sắc giới, thì ở nơi ấy nhãn xứ không sinh khởi, nhưng ở nơi ấy ý xứ vẫn sinh khởi. Ở cõi Vô Tưởng, thì ở nơi ấy nhãn xứ không sinh khởi, ý xứ cũng không sinh khởi.
+(b) Còn ở nơi nào mà ý xứ không sinh khởi, thì ở nơi ấy có phải nhãn xứ không sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà nhãn xứ không sinh khởi, thì ở nơi ấy có phải pháp xứ không sinh khởi không? Có sinh khởi.
+(b) Còn ở nơi nào mà pháp xứ không sinh khởi, thì ở nơi ấy có phải nhãn xứ không sinh khởi không? Không có. (Phần dựa trên nhãn xứ) ^6-3-32
 
-(a) Ở nơi nào mà lĩnh vực mũi không sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở cõi hình sắc, thì ở nơi ấy lĩnh vực mũi không sinh khởi, nhưng ở nơi ấy lĩnh vực hình sắc vẫn sinh khởi. Ở cõi không hình sắc, thì ở nơi ấy lĩnh vực mũi không sinh khởi, lĩnh vực hình sắc cũng không sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực hình sắc không sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mũi không sinh khởi, thì ở nơi ấy có phải lĩnh vực ý không sinh khởi không?
-Ở cõi hình sắc, ở cõi không hình sắc, thì ở nơi ấy lĩnh vực mũi không sinh khởi, nhưng ở nơi ấy lĩnh vực ý vẫn sinh khởi. Ở cõi Vô Tưởng, thì ở nơi ấy lĩnh vực mũi không sinh khởi, lĩnh vực ý cũng không sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi không sinh khởi không? Đúng vậy.
-(a) Ở nơi nào mà lĩnh vực mũi không sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý không sinh khởi không? Có sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực mũi không sinh khởi không? Không có. (Phần dựa trên lĩnh vực mũi) ^6-3-33
+(a) Ở nơi nào mà tỷ xứ không sinh khởi, thì ở nơi ấy có phải sắc xứ không sinh khởi không?
+Ở sắc giới, thì ở nơi ấy tỷ xứ không sinh khởi, nhưng ở nơi ấy sắc xứ vẫn sinh khởi. Ở vô sắc giới, thì ở nơi ấy tỷ xứ không sinh khởi, sắc xứ cũng không sinh khởi.
+(b) Còn ở nơi nào mà sắc xứ không sinh khởi, thì ở nơi ấy có phải tỷ xứ không sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà tỷ xứ không sinh khởi, thì ở nơi ấy có phải ý xứ không sinh khởi không?
+Ở sắc giới, ở vô sắc giới, thì ở nơi ấy tỷ xứ không sinh khởi, nhưng ở nơi ấy ý xứ vẫn sinh khởi. Ở cõi Vô Tưởng, thì ở nơi ấy tỷ xứ không sinh khởi, ý xứ cũng không sinh khởi.
+(b) Còn ở nơi nào mà ý xứ không sinh khởi, thì ở nơi ấy có phải tỷ xứ không sinh khởi không? Đúng vậy.
+(a) Ở nơi nào mà tỷ xứ không sinh khởi, thì ở nơi ấy có phải pháp xứ không sinh khởi không? Có sinh khởi.
+(b) Còn ở nơi nào mà pháp xứ không sinh khởi, thì ở nơi ấy có phải tỷ xứ không sinh khởi không? Không có. (Phần dựa trên tỷ xứ) ^6-3-33
 
-(a) Ở nơi nào mà lĩnh vực hình sắc không sinh khởi, thì ở nơi ấy có phải lĩnh vực ý không sinh khởi không? Có sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc không sinh khởi không? Có sinh khởi.
-(a) Ở nơi nào mà lĩnh vực hình sắc không sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý không sinh khởi không? Có sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực hình sắc không sinh khởi không? Không có. (Phần dựa trên lĩnh vực hình sắc) ^6-3-34
+(a) Ở nơi nào mà sắc xứ không sinh khởi, thì ở nơi ấy có phải ý xứ không sinh khởi không? Có sinh khởi.
+(b) Còn ở nơi nào mà ý xứ không sinh khởi, thì ở nơi ấy có phải sắc xứ không sinh khởi không? Có sinh khởi.
+(a) Ở nơi nào mà sắc xứ không sinh khởi, thì ở nơi ấy có phải pháp xứ không sinh khởi không? Có sinh khởi.
+(b) Còn ở nơi nào mà pháp xứ không sinh khởi, thì ở nơi ấy có phải sắc xứ không sinh khởi không? Không có. (Phần dựa trên sắc xứ) ^6-3-34
 
-(a) Ở nơi nào mà lĩnh vực ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực đối tượng của ý không sinh khởi không? Có sinh khởi.
-(b) Còn ở nơi nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở nơi ấy có phải lĩnh vực ý không sinh khởi không? Không có. (Phần dựa trên lĩnh vực ý) ^6-3-35
+(a) Ở nơi nào mà ý xứ không sinh khởi, thì ở nơi ấy có phải pháp xứ không sinh khởi không? Có sinh khởi.
+(b) Còn ở nơi nào mà pháp xứ không sinh khởi, thì ở nơi ấy có phải ý xứ không sinh khởi không? Không có. (Phần dựa trên ý xứ) ^6-3-35
 
-##### (e) Chiều nghịch theo người và nơi chốn ^6-3-12-6-0
+##### (e) Đối lập theo người và cõi ^6-3-12-6-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai không sinh khởi không?
-Ở những người đang tái sinh mà không có mắt, có tai, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có mắt, không có tai, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không sinh khởi, lĩnh vực tai cũng không sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai không sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà không có tai, có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai không sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn sinh khởi. Ở tất cả những người đang chết đi và những người đang tái sinh mà không có tai, không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai không sinh khởi, lĩnh vực mắt cũng không sinh khởi… ^6-3-36
+(a) Ở người nào, ở nơi nào mà nhãn xứ không sinh khởi, thì ở người ấy, ở nơi ấy có phải nhĩ xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhãn, có nhĩ, thì ở những người ấy, ở nơi ấy nhãn xứ không sinh khởi, nhưng ở những người ấy, ở nơi ấy nhĩ xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có nhãn, không có nhĩ, thì ở những người ấy, ở nơi ấy nhãn xứ không sinh khởi, nhĩ xứ cũng không sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ không sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có nhĩ, có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ không sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn sinh khởi. Ở tất cả những người đang tử và những người đang tái sinh mà không có nhĩ, không có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ không sinh khởi, nhãn xứ cũng không sinh khởi… ^6-3-36
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý không sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý không sinh khởi không?
-Ở những người đang tái sinh mà không có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực ý không sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sinh khởi. Ở tất cả những người đang chết đi, thì ở những người ấy, ở nơi ấy lĩnh vực ý không sinh khởi, lĩnh vực đối tượng của ý cũng không sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý không sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý không sinh khởi không? Đúng vậy. ^6-3-37
+(a) Ở người nào, ở nơi nào mà ý xứ không sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ không sinh khởi không?
+Ở những người đang tái sinh mà không có tâm, thì ở những người ấy, ở nơi ấy ý xứ không sinh khởi, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sinh khởi. Ở tất cả những người đang tử, thì ở những người ấy, ở nơi ấy ý xứ không sinh khởi, pháp xứ cũng không sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ không sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ không sinh khởi không? Đúng vậy. ^6-3-37
 
-#### (2) Mục về quá khứ ^6-3-13-0
+#### (2) Phần quá khứ ^6-3-13-0
 
-##### (a) Chiều thuận theo người ^6-3-13-1-0
+##### (a) Thuận tùng theo người ^6-3-13-1-0
 
-(a) Ở người nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy có phải lĩnh vực tai đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực tai đã sinh khởi, thì ở người ấy có phải lĩnh vực mắt đã sinh khởi không? Đúng vậy.
-Ở người nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy có phải lĩnh vực mũi… lĩnh vực hình sắc… lĩnh vực ý… lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-Còn ở người nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy có phải lĩnh vực mắt đã sinh khởi không? Đúng vậy. ^6-3-38
+(a) Ở người nào mà nhãn xứ đã sinh khởi, thì ở người ấy có phải nhĩ xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào mà nhĩ xứ đã sinh khởi, thì ở người ấy có phải nhãn xứ đã sinh khởi không? Đúng vậy.
+Ở người nào mà nhãn xứ đã sinh khởi, thì ở người ấy có phải tỷ xứ… sắc xứ… ý xứ… pháp xứ đã sinh khởi không? Đúng vậy.
+Còn ở người nào mà pháp xứ đã sinh khởi, thì ở người ấy có phải nhãn xứ đã sinh khởi không? Đúng vậy. ^6-3-38
 
-Ở người nào mà lĩnh vực mũi… lĩnh vực hình sắc… lĩnh vực ý đã sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-Còn ở người nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy có phải lĩnh vực ý đã sinh khởi không? Đúng vậy. ^6-3-39
+Ở người nào mà tỷ xứ… sắc xứ… ý xứ đã sinh khởi, thì ở người ấy có phải pháp xứ đã sinh khởi không? Đúng vậy.
+Còn ở người nào mà pháp xứ đã sinh khởi, thì ở người ấy có phải ý xứ đã sinh khởi không? Đúng vậy. ^6-3-39
 
-##### (b) Chiều thuận theo nơi chốn ^6-3-13-2-0
+##### (b) Thuận tùng theo cõi ^6-3-13-2-0
 
-(a) Ở nơi nào mà lĩnh vực mắt đã sinh khởi… (phần về nơi chốn ở hiện tại, ở quá khứ, ở tương lai, ở hiện tại và quá khứ, ở hiện tại và tương lai, ở quá khứ và tương lai, ở mọi chỗ đều giống nhau, nên thêm vào tên gọi “sinh khởi”, “đã sinh khởi”). ^6-3-40
+(a) Ở nơi nào mà nhãn xứ đã sinh khởi… (phần về cõi ở hiện tại, ở quá khứ, ở vị lai, ở hiện tại và quá khứ, ở hiện tại và vị lai, ở quá khứ và vị lai, ở mọi chỗ đều giống nhau, nên thêm vào tên gọi “sinh khởi”, “đã sinh khởi”). ^6-3-40
 
-##### (c) Chiều thuận theo người và nơi chốn ^6-3-13-3-0
+##### (c) Thuận tùng theo người và cõi ^6-3-13-3-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã sinh khởi không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã sinh khởi, lĩnh vực mũi cũng đã sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, lĩnh vực mắt cũng đã sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, lĩnh vực mắt cũng đã sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã sinh khởi không?
-Ở chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, lĩnh vực mắt cũng đã sinh khởi. (Phần dựa trên lĩnh vực mắt) ^6-3-41
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhĩ xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã sinh khởi không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy nhãn xứ đã sinh khởi, tỷ xứ cũng đã sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, nhãn xứ cũng đã sinh khởi.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà ý xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, nhãn xứ cũng đã sinh khởi.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã sinh khởi không?
+Ở chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, nhãn xứ cũng đã sinh khởi. (Phần dựa trên nhãn xứ) ^6-3-41
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã sinh khởi không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, lĩnh vực mũi cũng đã sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã sinh khởi không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, lĩnh vực mũi cũng đã sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã sinh khởi không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, lĩnh vực mũi cũng đã sinh khởi. (Phần dựa trên lĩnh vực mũi) ^6-3-42
+(a) Ở người nào, ở nơi nào mà tỷ xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã sinh khởi không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, tỷ xứ cũng đã sinh khởi.
+(a) Ở người nào, ở nơi nào mà tỷ xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà ý xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã sinh khởi không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, tỷ xứ cũng đã sinh khởi.
+(a) Ở người nào, ở nơi nào mà tỷ xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã sinh khởi không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, tỷ xứ cũng đã sinh khởi. (Phần dựa trên tỷ xứ) ^6-3-42
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý đã sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã sinh khởi, lĩnh vực ý cũng đã sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã sinh khởi, lĩnh vực hình sắc cũng đã sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi. Ở chúng sinh trong cõi gồm năm khối và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, lĩnh vực hình sắc cũng đã sinh khởi. (Phần dựa trên lĩnh vực hình sắc). ^6-3-43
+(a) Ở người nào, ở nơi nào mà sắc xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ đã sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ đã sinh khởi, ý xứ cũng đã sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà ý xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ đã sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ đã sinh khởi, sắc xứ cũng đã sinh khởi.
+(a) Ở người nào, ở nơi nào mà sắc xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ đã sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi. Ở chúng sinh trong cõi ngũ uẩn hữu và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, sắc xứ cũng đã sinh khởi. (Phần dựa trên sắc xứ). ^6-3-43
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý đã sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý đã sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý đã sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi. Ở chúng sinh trong cõi gồm bốn khối và cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã sinh khởi, lĩnh vực ý cũng đã sinh khởi. (Phần dựa trên lĩnh vực ý) ^6-3-44
+(a) Ở người nào, ở nơi nào mà ý xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ đã sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ đã sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ đã sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi. Ở chúng sinh trong cõi tứ uẩn hữu và cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ đã sinh khởi, ý xứ cũng đã sinh khởi. (Phần dựa trên ý xứ) ^6-3-44
 
-##### (d) Chiều nghịch theo người ^6-3-13-4-0
+##### (d) Đối lập theo người ^6-3-13-4-0
 
-(a) Ở người nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy có phải lĩnh vực tai chưa từng sinh khởi không? Không có.
-(b) Còn ở người nào mà lĩnh vực tai chưa từng sinh khởi, thì ở người ấy có phải lĩnh vực mắt chưa từng sinh khởi không? Không có. (Tóm lược). ^6-3-45
+(a) Ở người nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy có phải nhĩ xứ chưa từng sinh khởi không? Không có.
+(b) Còn ở người nào mà nhĩ xứ chưa từng sinh khởi, thì ở người ấy có phải nhãn xứ chưa từng sinh khởi không? Không có. (Tóm lược). ^6-3-45
 
-(a) Ở người nào mà lĩnh vực ý chưa từng sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý chưa từng sinh khởi không? Không có.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý chưa từng sinh khởi, thì ở người ấy có phải lĩnh vực ý chưa từng sinh khởi không? Không có… ^6-3-46
+(a) Ở người nào mà ý xứ chưa từng sinh khởi, thì ở người ấy có phải pháp xứ chưa từng sinh khởi không? Không có.
+(b) Còn ở người nào mà pháp xứ chưa từng sinh khởi, thì ở người ấy có phải ý xứ chưa từng sinh khởi không? Không có… ^6-3-46
 
-##### (đ) Chiều nghịch theo nơi chốn ^6-3-13-5-0
+##### (đ) Đối lập theo cõi ^6-3-13-5-0
 
-Ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi… ^6-3-47
+Ở nơi nào mà nhãn xứ chưa từng sinh khởi… ^6-3-47
 
-##### (e) Chiều nghịch theo người và nơi chốn ^6-3-13-6-0
+##### (e) Đối lập theo người và cõi ^6-3-13-6-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai chưa từng sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng sinh khởi không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng sinh khởi không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, lĩnh vực mắt cũng chưa từng sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, lĩnh vực hình sắc cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chưa từng sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, lĩnh vực ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý chưa từng sinh khởi không?
-Ở chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng sinh khởi, lĩnh vực đối tượng của ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực mắt) ^6-3-48
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhĩ xứ chưa từng sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng sinh khởi không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng sinh khởi không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, nhãn xứ cũng chưa từng sinh khởi.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy sắc xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, sắc xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ chưa từng sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, ý xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà ý xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ chưa từng sinh khởi không?
+Ở chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy pháp xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng sinh khởi, pháp xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên nhãn xứ) ^6-3-48
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng sinh khởi không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, lĩnh vực hình sắc cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chưa từng sinh khởi không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, lĩnh vực ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng sinh khởi không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý chưa từng sinh khởi không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng sinh khởi, lĩnh vực đối tượng của ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực mũi) ^6-3-49
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng sinh khởi không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy sắc xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, sắc xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ chưa từng sinh khởi không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, ý xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà ý xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng sinh khởi không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ chưa từng sinh khởi không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy pháp xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng sinh khởi, pháp xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên tỷ xứ) ^6-3-49
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chưa từng sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi, lĩnh vực ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi, lĩnh vực hình sắc cũng chưa từng sinh khởi.
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý chưa từng sinh khởi không?
-Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng sinh khởi, lĩnh vực đối tượng của ý cũng chưa từng sinh khởi.
-(a) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực hình sắc) ^6-3-50
+(a) Ở người nào, ở nơi nào mà sắc xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ chưa từng sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy ý xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi, ý xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà ý xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy sắc xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi, sắc xứ cũng chưa từng sinh khởi.
+(a) Ở người nào, ở nơi nào mà sắc xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ chưa từng sinh khởi không?
+Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy pháp xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng sinh khởi, pháp xứ cũng chưa từng sinh khởi.
+(a) Còn ở người nào, ở nơi nào mà pháp xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên sắc xứ) ^6-3-50
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý chưa từng sinh khởi không?
-Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng sinh khởi, lĩnh vực đối tượng của ý cũng chưa từng sinh khởi.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên lĩnh vực ý) ^6-3-51
+(a) Ở người nào, ở nơi nào mà ý xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ chưa từng sinh khởi không?
+Ở chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi, nhưng ở những người ấy, ở nơi ấy pháp xứ đã từng sinh khởi. Ở chúng sinh trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy ý xứ chưa từng sinh khởi, pháp xứ cũng chưa từng sinh khởi.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ chưa từng sinh khởi, thì ở người ấy, ở nơi ấy có phải ý xứ chưa từng sinh khởi không? Đúng vậy. (Phần dựa trên ý xứ) ^6-3-51

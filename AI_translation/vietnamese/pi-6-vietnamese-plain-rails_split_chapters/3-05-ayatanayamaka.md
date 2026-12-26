@@ -1,403 +1,403 @@
-#### (5) Mục về hiện tại và tương lai ^6-3-23-0
+#### (5) Phần hiện tại và vị lai ^6-3-23-0
 
-##### (a) Chiều thuận theo người ^6-3-23-1-0
+##### (a) Thuận tùng theo người ^6-3-23-1-0
 
-(a) Ở người nào mà lĩnh vực mắt chấm dứt, thì ở người ấy có phải lĩnh vực tai sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy lĩnh vực tai sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy lĩnh vực mắt chấm dứt, lĩnh vực tai cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực tai sẽ chấm dứt, thì ở người ấy có phải lĩnh vực mắt chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy lĩnh vực tai sẽ chấm dứt, nhưng ở những người ấy lĩnh vực mắt không chấm dứt. Ở những người đang chết đi mà có mắt, thì ở những người ấy lĩnh vực tai sẽ chấm dứt, lĩnh vực mắt cũng chấm dứt.
-(a) Ở người nào mà lĩnh vực mắt chấm dứt, thì ở người ấy có phải lĩnh vực mũi sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi hình sắc và cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy lĩnh vực mũi sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy lĩnh vực mắt chấm dứt, lĩnh vực mũi cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực mũi…
-(a) Ở người nào mà lĩnh vực mắt chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy lĩnh vực mắt chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc…
-Ở người nào mà lĩnh vực mắt chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy lĩnh vực mắt chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy có phải lĩnh vực mắt chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy… ở những người đang chết đi mà có mắt, thì ở những người ấy… ^6-3-166
+(a) Ở người nào mà nhãn xứ chấm dứt, thì ở người ấy có phải nhĩ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ chấm dứt, nhưng ở những người ấy nhĩ xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy nhãn xứ chấm dứt, nhĩ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà nhĩ xứ sẽ chấm dứt, thì ở người ấy có phải nhãn xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy nhĩ xứ sẽ chấm dứt, nhưng ở những người ấy nhãn xứ không chấm dứt. Ở những người đang tử mà có nhãn, thì ở những người ấy nhĩ xứ sẽ chấm dứt, nhãn xứ cũng chấm dứt.
+(a) Ở người nào mà nhãn xứ chấm dứt, thì ở người ấy có phải tỷ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào sắc giới và vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ chấm dứt, nhưng ở những người ấy tỷ xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy nhãn xứ chấm dứt, tỷ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà tỷ xứ…
+(a) Ở người nào mà nhãn xứ chấm dứt, thì ở người ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ chấm dứt, nhưng ở những người ấy sắc xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy nhãn xứ chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà sắc xứ…
+Ở người nào mà nhãn xứ chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy nhãn xứ chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy nhãn xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+Còn ở người nào mà pháp xứ sẽ chấm dứt, thì ở người ấy có phải nhãn xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy… ở những người đang tử mà có nhãn, thì ở những người ấy… ^6-3-166
 
-(a) Ở người nào mà lĩnh vực mũi chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mũi chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác đang chết đi mà có mũi, thì ở những người ấy lĩnh vực mũi chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc sẽ chấm dứt, thì ở người ấy có phải lĩnh vực mũi chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mũi, thì ở những người ấy lĩnh vực hình sắc sẽ chấm dứt, nhưng ở những người ấy lĩnh vực mũi không chấm dứt. Ở những người đang chết đi mà có mũi, thì ở những người ấy lĩnh vực hình sắc sẽ chấm dứt, lĩnh vực mũi cũng chấm dứt.
-Ở người nào mà lĩnh vực mũi chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy lĩnh vực mũi chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có mũi, thì ở những người ấy lĩnh vực mũi chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý… ^6-3-167
+(a) Ở người nào mà tỷ xứ chấm dứt, thì ở người ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy tỷ xứ chấm dứt, nhưng ở những người ấy sắc xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tỷ, thì ở những người ấy tỷ xứ chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà sắc xứ sẽ chấm dứt, thì ở người ấy có phải tỷ xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tỷ, thì ở những người ấy sắc xứ sẽ chấm dứt, nhưng ở những người ấy tỷ xứ không chấm dứt. Ở những người đang tử mà có tỷ, thì ở những người ấy sắc xứ sẽ chấm dứt, tỷ xứ cũng chấm dứt.
+Ở người nào mà tỷ xứ chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy tỷ xứ chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tỷ, thì ở những người ấy tỷ xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+Còn ở người nào mà pháp xứ… ^6-3-167
 
-Ở người nào mà lĩnh vực hình sắc chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy lĩnh vực hình sắc chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có vật chất, thì ở những người ấy lĩnh vực hình sắc chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc không chấm dứt. Ở những người đang chết đi mà có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực hình sắc cũng chấm dứt. ^6-3-168
+Ở người nào mà sắc xứ chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy sắc xứ chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có sắc, thì ở những người ấy sắc xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+Còn ở người nào mà pháp xứ sẽ chấm dứt, thì ở người ấy có phải sắc xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có sắc, thì ở những người ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy sắc xứ không chấm dứt. Ở những người đang tử mà có sắc, thì ở những người ấy pháp xứ sẽ chấm dứt, sắc xứ cũng chấm dứt. ^6-3-168
 
-(a) Ở người nào mà lĩnh vực ý chấm dứt, thì ở người ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực ý chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có tâm, thì ở những người ấy lĩnh vực ý chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy có phải lĩnh vực ý chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có tâm, thì ở những người ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy lĩnh vực ý không chấm dứt. Ở những người đang chết đi mà có tâm, thì ở những người ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực ý cũng chấm dứt. ^6-3-169
+(a) Ở người nào mà ý xứ chấm dứt, thì ở người ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy ý xứ chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tâm, thì ở những người ấy ý xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà pháp xứ sẽ chấm dứt, thì ở người ấy có phải ý xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tâm, thì ở những người ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy ý xứ không chấm dứt. Ở những người đang tử mà có tâm, thì ở những người ấy pháp xứ sẽ chấm dứt, ý xứ cũng chấm dứt. ^6-3-169
 
-##### (b) Chiều thuận theo nơi chốn ^6-3-23-2-0
+##### (b) Thuận tùng theo cõi ^6-3-23-2-0
 
-Ở nơi nào mà lĩnh vực mắt chấm dứt… ^6-3-170
+Ở nơi nào mà nhãn xứ chấm dứt… ^6-3-170
 
-##### (c) Chiều thuận theo người và nơi chốn ^6-3-23-3-0
+##### (c) Thuận tùng theo người và cõi ^6-3-23-3-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, lĩnh vực tai cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chấm dứt không?
-Ở những người đang tái sinh vào cõi gồm năm khối và những người đang chết đi khỏi cõi dục lạc mà không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt. Ở những người đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ chấm dứt, lĩnh vực mắt cũng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và những người đang chết đi khỏi cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt. Ở những người khác đang chết đi khỏi cõi dục lạc mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, lĩnh vực mũi cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi… (như ở hiện tại và quá khứ cũng đã được trình bày chi tiết theo ba cách, phần này cũng nên được trình bày chi tiết như vậy).
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc…
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, lĩnh vực ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý…
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt. Ở những người đang chết đi mà có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực mắt cũng chấm dứt. (Phần dựa trên lĩnh vực mắt) ^6-3-171
+(a) Ở người nào, ở nơi nào mà nhãn xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhĩ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhĩ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chấm dứt không?
+Ở những người đang tái sinh vào cõi ngũ uẩn hữu và những người đang tử khỏi dục giới mà không có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt. Ở những người đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ chấm dứt, nhãn xứ cũng chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới và những người đang tử khỏi sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt. Ở những người khác đang tử khỏi dục giới mà có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, tỷ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ… (như ở hiện tại và quá khứ cũng đã được trình bày chi tiết theo ba cách, phần này cũng nên được trình bày chi tiết như vậy).
+(a) Ở người nào, ở nơi nào mà nhãn xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ…
+(a) Ở người nào, ở nơi nào mà nhãn xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, ý xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ…
+(a) Ở người nào, ở nơi nào mà nhãn xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt. Ở những người đang tử mà có nhãn, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhãn xứ cũng chấm dứt. (Phần dựa trên nhãn xứ) ^6-3-171
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác đang chết đi mà có mũi, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chấm dứt không? Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy…
-Ở những người đang tái sinh vào cõi dục lạc, những người đang chết đi khỏi cõi dục lạc mà không có mũi, và chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy…
-Ở người nào, ở nơi nào mà lĩnh vực mũi chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có mũi, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý… ^6-3-172
+(a) Ở người nào, ở nơi nào mà tỷ xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tỷ, thì ở những người ấy, ở nơi ấy tỷ xứ chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ chấm dứt không? Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy…
+Ở những người đang tái sinh vào dục giới, những người đang tử khỏi dục giới mà không có tỷ, và chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy…
+Ở người nào, ở nơi nào mà tỷ xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tỷ, thì ở những người ấy, ở nơi ấy tỷ xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+Còn ở người nào, ở nơi nào mà pháp xứ… ^6-3-172
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi khỏi cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt. Ở những người khác đang chết đi khỏi cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chấm dứt, lĩnh vực ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý…
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có vật chất, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có vật chất, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc không chấm dứt. Ở những người đang chết đi mà có vật chất, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực hình sắc cũng chấm dứt. ^6-3-173
+(a) Ở người nào, ở nơi nào mà sắc xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử khỏi cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt. Ở những người khác đang tử khỏi cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ chấm dứt, ý xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ…
+(a) Ở người nào, ở nơi nào mà sắc xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có sắc, thì ở những người ấy, ở nơi ấy sắc xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có sắc, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ không chấm dứt. Ở những người đang tử mà có sắc, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, sắc xứ cũng chấm dứt. ^6-3-173
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy, ở nơi ấy lĩnh vực ý chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác đang chết đi mà có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực ý chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý không chấm dứt. Ở những người đang chết đi mà có tâm, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực ý cũng chấm dứt. ^6-3-174
+(a) Ở người nào, ở nơi nào mà ý xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy, ở nơi ấy ý xứ chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở những người khác đang tử mà có tâm, thì ở những người ấy, ở nơi ấy ý xứ chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tâm, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ không chấm dứt. Ở những người đang tử mà có tâm, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, ý xứ cũng chấm dứt. ^6-3-174
 
-##### (d) Chiều nghịch theo người ^6-3-23-4-0
+##### (d) Đối lập theo người ^6-3-23-4-0
 
-(a) Ở người nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy có phải lĩnh vực tai sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy lĩnh vực tai vẫn sẽ chấm dứt. Ở những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực mắt không chấm dứt, lĩnh vực tai cũng sẽ không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực tai sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực tai sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn chấm dứt. Ở những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực tai sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy có phải lĩnh vực mũi sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn sẽ chấm dứt. Ở những người thuộc kiếp sống cuối cùng đang tái sinh vào cõi hình sắc và những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực mắt không chấm dứt, lĩnh vực mũi cũng sẽ không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực mũi sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi hình sắc và cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mũi sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn chấm dứt. Ở những người thuộc kiếp sống cuối cùng đang tái sinh vào cõi hình sắc và những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực mũi sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực mắt không chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn chấm dứt. Ở những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-Ở người nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy lĩnh vực mắt không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt. ^6-3-175
+(a) Ở người nào mà nhãn xứ không chấm dứt, thì ở người ấy có phải nhĩ xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy nhãn xứ không chấm dứt, nhưng ở những người ấy nhĩ xứ vẫn sẽ chấm dứt. Ở những người kiếp chót trong vô sắc giới, thì ở những người ấy nhãn xứ không chấm dứt, nhĩ xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào mà nhĩ xứ sẽ không chấm dứt, thì ở người ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy nhĩ xứ sẽ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn chấm dứt. Ở những người kiếp chót trong vô sắc giới, thì ở những người ấy nhĩ xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào mà nhãn xứ không chấm dứt, thì ở người ấy có phải tỷ xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy nhãn xứ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn sẽ chấm dứt. Ở những người kiếp chót đang tái sinh vào sắc giới và những người kiếp chót trong vô sắc giới, thì ở những người ấy nhãn xứ không chấm dứt, tỷ xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào mà tỷ xứ sẽ không chấm dứt, thì ở người ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào sắc giới và vô sắc giới sẽ viên tịch, thì ở những người ấy tỷ xứ sẽ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn chấm dứt. Ở những người kiếp chót đang tái sinh vào sắc giới và những người kiếp chót trong vô sắc giới, thì ở những người ấy tỷ xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào mà nhãn xứ không chấm dứt, thì ở người ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy nhãn xứ không chấm dứt, nhưng ở những người ấy sắc xứ vẫn sẽ chấm dứt. Ở những người kiếp chót trong vô sắc giới, thì ở những người ấy nhãn xứ không chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn chấm dứt. Ở những người kiếp chót trong vô sắc giới, thì ở những người ấy sắc xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+Ở người nào mà nhãn xứ không chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy nhãn xứ không chấm dứt, nhưng ở những người ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy nhãn xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+Còn ở người nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy pháp xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt. ^6-3-175
 
-(a) Ở người nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mũi, thì ở những người ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực mũi không chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và những người thuộc kiếp sống cuối cùng trong cõi không hình sắc, thì ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mũi cũng không chấm dứt.
-Ở người nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mũi, thì ở những người ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy lĩnh vực mũi không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mũi cũng không chấm dứt. ^6-3-176
+(a) Ở người nào mà tỷ xứ không chấm dứt, thì ở người ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tỷ, thì ở những người ấy tỷ xứ không chấm dứt, nhưng ở những người ấy sắc xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và những người kiếp chót trong vô sắc giới, thì ở những người ấy tỷ xứ không chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn chấm dứt. Ở những người đang viên tịch trong sắc giới và những người kiếp chót trong vô sắc giới, thì ở những người ấy sắc xứ sẽ không chấm dứt, tỷ xứ cũng không chấm dứt.
+Ở người nào mà tỷ xứ không chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tỷ, thì ở những người ấy tỷ xứ không chấm dứt, nhưng ở những người ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy tỷ xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+Còn ở người nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy pháp xứ sẽ không chấm dứt, tỷ xứ cũng không chấm dứt. ^6-3-176
 
-Ở người nào mà lĩnh vực hình sắc không chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có vật chất, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực hình sắc cũng không chấm dứt. ^6-3-177
+Ở người nào mà sắc xứ không chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có sắc, thì ở những người ấy sắc xứ không chấm dứt, nhưng ở những người ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy sắc xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+Còn ở người nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy có phải sắc xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy sắc xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy pháp xứ sẽ không chấm dứt, sắc xứ cũng không chấm dứt. ^6-3-177
 
-(a) Ở người nào mà lĩnh vực ý không chấm dứt, thì ở người ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không? Sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực ý không chấm dứt không? Có chấm dứt. ^6-3-178
+(a) Ở người nào mà ý xứ không chấm dứt, thì ở người ấy có phải pháp xứ sẽ không chấm dứt không? Sẽ chấm dứt.
+(b) Còn ở người nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy có phải ý xứ không chấm dứt không? Có chấm dứt. ^6-3-178
 
-##### (đ) Chiều nghịch theo nơi chốn ^6-3-23-5-0
+##### (đ) Đối lập theo cõi ^6-3-23-5-0
 
-Ở nơi nào mà lĩnh vực mắt không chấm dứt… ^6-3-179
+Ở nơi nào mà nhãn xứ không chấm dứt… ^6-3-179
 
-##### (e) Chiều nghịch theo người và nơi chốn ^6-3-23-6-0
+##### (e) Đối lập theo người và cõi ^6-3-23-6-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi gồm năm khối và những người đang chết đi khỏi cõi dục lạc mà không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai vẫn sẽ chấm dứt. Ở chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, lĩnh vực tai cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn chấm dứt. Ở chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi dục lạc và những người đang chết đi khỏi cõi dục lạc mà không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi vẫn sẽ chấm dứt. Ở những người đang tái sinh vào cõi hình sắc, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, lĩnh vực mũi cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và những người đang chết đi khỏi cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn chấm dứt. Ở những người đang tái sinh vào cõi hình sắc, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi gồm năm khối, những người đang chết đi khỏi cõi dục lạc mà không có mắt, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn chấm dứt. Ở chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi gồm năm khối, những người đang chết đi khỏi cõi dục lạc mà không có mắt, và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mắt, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mắt cũng không chấm dứt. (Phần dựa trên lĩnh vực mắt) ^6-3-180
+(a) Ở người nào, ở nơi nào mà nhãn xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhĩ xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi ngũ uẩn hữu và những người đang tử khỏi dục giới mà không có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhĩ xứ vẫn sẽ chấm dứt. Ở chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhĩ xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn chấm dứt. Ở chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào dục giới và những người đang tử khỏi dục giới mà không có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ vẫn sẽ chấm dứt. Ở những người đang tái sinh vào sắc giới, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, tỷ xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới và những người đang tử khỏi sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn chấm dứt. Ở những người đang tái sinh vào sắc giới, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi ngũ uẩn hữu, những người đang tử khỏi dục giới mà không có nhãn, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn sẽ chấm dứt. Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn chấm dứt. Ở chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi ngũ uẩn hữu, những người đang tử khỏi dục giới mà không có nhãn, và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có nhãn, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhãn xứ cũng không chấm dứt. (Phần dựa trên nhãn xứ) ^6-3-180
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi dục lạc, những người đang chết đi khỏi cõi dục lạc mà không có mũi, và chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mũi cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi dục lạc, những người đang chết đi khỏi cõi dục lạc mà không có mũi, chúng sinh trong cõi hình sắc và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực mũi cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có mũi, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mũi cũng không chấm dứt. (Phần dựa trên lĩnh vực mũi) ^6-3-181
+(a) Ở người nào, ở nơi nào mà tỷ xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào dục giới, những người đang tử khỏi dục giới mà không có tỷ, và chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ vẫn chấm dứt. Ở những người đang viên tịch trong sắc giới và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, tỷ xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà tỷ xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào dục giới, những người đang tử khỏi dục giới mà không có tỷ, chúng sinh trong sắc giới và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ vẫn chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, tỷ xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà tỷ xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có tỷ, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ vẫn chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, tỷ xứ cũng không chấm dứt. (Phần dựa trên tỷ xứ) ^6-3-181
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi gồm năm khối và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và những người đang tái sinh vào cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc không chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và những người đang chết đi khỏi cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và những người đang tái sinh vào cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực hình sắc cũng không chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở tất cả những người đang tái sinh và những người đang chết đi mà không có vật chất, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc không chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc không chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực hình sắc cũng không chấm dứt. (Phần dựa trên lĩnh vực hình sắc) ^6-3-182
+(a) Ở người nào, ở nơi nào mà sắc xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi ngũ uẩn hữu và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới và những người đang tái sinh vào cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ không chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và những người đang tử khỏi cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới và những người đang tái sinh vào cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, sắc xứ cũng không chấm dứt.
+(a) Ở người nào, ở nơi nào mà sắc xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở tất cả những người đang tái sinh và những người đang tử mà không có sắc, thì ở những người ấy, ở nơi ấy sắc xứ không chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ không chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ không chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn chấm dứt. Ở những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, sắc xứ cũng không chấm dứt. (Phần dựa trên sắc xứ) ^6-3-182
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không? Sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý không chấm dứt không? Có chấm dứt. ^6-3-183
+(a) Ở người nào, ở nơi nào mà ý xứ không chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không? Sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ không chấm dứt không? Có chấm dứt. ^6-3-183
 
-#### (6) Mục về quá khứ và tương lai ^6-3-24-0
+#### (6) Phần quá khứ và vị lai ^6-3-24-0
 
-##### (a) Chiều thuận theo người ^6-3-24-1-0
+##### (a) Thuận tùng theo người ^6-3-24-1-0
 
-(a) Ở người nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy có phải lĩnh vực tai sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, những người thuộc kiếp sống cuối cùng trong cõi không hình sắc và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy lĩnh vực tai sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mắt đã chấm dứt, lĩnh vực tai cũng sẽ chấm dứt.
-(b) Còn ở người nào mà lĩnh vực tai sẽ chấm dứt, thì ở người ấy có phải lĩnh vực mắt đã chấm dứt không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy có phải lĩnh vực mũi sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, những người thuộc kiếp sống cuối cùng trong cõi hình sắc và cõi không hình sắc, và những người đang chết đi mà sau khi tái sinh vào cõi hình sắc và cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy lĩnh vực mũi sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mắt đã chấm dứt, lĩnh vực mũi cũng sẽ chấm dứt.
+(a) Ở người nào mà nhãn xứ đã chấm dứt, thì ở người ấy có phải nhĩ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, những người kiếp chót trong vô sắc giới và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy nhĩ xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy nhãn xứ đã chấm dứt, nhĩ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào mà nhĩ xứ sẽ chấm dứt, thì ở người ấy có phải nhãn xứ đã chấm dứt không? Đúng vậy.
+(a) Ở người nào mà nhãn xứ đã chấm dứt, thì ở người ấy có phải tỷ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, những người kiếp chót trong sắc giới và vô sắc giới, và những người đang tử mà sau khi tái sinh vào sắc giới và vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy tỷ xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy nhãn xứ đã chấm dứt, tỷ xứ cũng sẽ chấm dứt.
 (b) Còn ở người nào mà… không? Đúng vậy.
-(a) Ở người nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, những người thuộc kiếp sống cuối cùng trong cõi không hình sắc và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mắt đã chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
+(a) Ở người nào mà nhãn xứ đã chấm dứt, thì ở người ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, những người kiếp chót trong vô sắc giới và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy sắc xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy nhãn xứ đã chấm dứt, sắc xứ cũng sẽ chấm dứt.
 (b) Còn ở người nào mà… không? Đúng vậy.
-Ở người nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mắt đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt. Còn ở người nào mà… không? Đúng vậy. (Phần dựa trên lĩnh vực mắt) ^6-3-184
+Ở người nào mà nhãn xứ đã chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy nhãn xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt. Còn ở người nào mà… không? Đúng vậy. (Phần dựa trên nhãn xứ) ^6-3-184
 
-(a) Ở người nào mà lĩnh vực mũi đã chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, những người thuộc kiếp sống cuối cùng trong cõi không hình sắc và những người đang chết đi mà sau khi tái sinh vào cõi không hình sắc sẽ nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mũi đã chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mũi đã chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
+(a) Ở người nào mà tỷ xứ đã chấm dứt, thì ở người ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, những người kiếp chót trong vô sắc giới và những người đang tử mà sau khi tái sinh vào vô sắc giới sẽ viên tịch, thì ở những người ấy tỷ xứ đã chấm dứt, nhưng ở những người ấy sắc xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy tỷ xứ đã chấm dứt, sắc xứ cũng sẽ chấm dứt.
 (b) Còn ở người nào mà… không? Đúng vậy.
-Ở người nào mà lĩnh vực mũi đã chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực mũi đã chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực mũi đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
+Ở người nào mà tỷ xứ đã chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy tỷ xứ đã chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy tỷ xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
 Còn ở người nào mà… không? Đúng vậy. ^6-3-185
 
-Ở người nào mà lĩnh vực hình sắc đã chấm dứt, thì ở người ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực hình sắc đã chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực hình sắc đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
+Ở người nào mà sắc xứ đã chấm dứt, thì ở người ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy sắc xứ đã chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy sắc xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
 (b) Còn ở người nào mà… không? Đúng vậy. ^6-3-186
 
-(a) Ở người nào mà lĩnh vực ý đã chấm dứt, thì ở người ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy lĩnh vực ý đã chấm dứt, nhưng ở những người ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở những người khác, thì ở những người ấy lĩnh vực ý đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
+(a) Ở người nào mà ý xứ đã chấm dứt, thì ở người ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy ý xứ đã chấm dứt, nhưng ở những người ấy pháp xứ sẽ không chấm dứt. Ở những người khác, thì ở những người ấy ý xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
 (b) Còn ở người nào mà… không? Đúng vậy. ^6-3-187
 
-##### (b) Chiều thuận theo nơi chốn ^6-3-24-2-0
+##### (b) Thuận tùng theo cõi ^6-3-24-2-0
 
-Ở nơi nào mà lĩnh vực mắt đã chấm dứt… ^6-3-188
+Ở nơi nào mà nhãn xứ đã chấm dứt… ^6-3-188
 
-##### (c) Chiều thuận theo người và nơi chốn ^6-3-24-3-0
+##### (c) Thuận tùng theo người và cõi ^6-3-24-3-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, lĩnh vực tai cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ chấm dứt, lĩnh vực mắt cũng đã chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt. Ở chúng sinh khác trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, lĩnh vực mũi cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã chấm dứt không? Đúng vậy.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ chấm dứt, lĩnh vực mắt cũng đã chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, lĩnh vực ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ chấm dứt, lĩnh vực mắt cũng đã chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực mắt đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực mắt cũng đã chấm dứt. (Phần dựa trên lĩnh vực mắt) ^6-3-189
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải nhĩ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhĩ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ chấm dứt, nhãn xứ cũng đã chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới và chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt. Ở chúng sinh khác trong dục giới, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, tỷ xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã chấm dứt không? Đúng vậy.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ sẽ chấm dứt, nhãn xứ cũng đã chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, ý xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ sẽ chấm dứt, nhãn xứ cũng đã chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhãn xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhãn xứ cũng đã chấm dứt. (Phần dựa trên nhãn xứ) ^6-3-189
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt. Ở chúng sinh khác trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi đã chấm dứt, lĩnh vực hình sắc cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã chấm dứt không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ chấm dứt, lĩnh vực mũi cũng đã chấm dứt.
-Ở người nào, ở nơi nào mà lĩnh vực mũi đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý… lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi đã chấm dứt không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt. Ở chúng sinh trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực mũi cũng đã chấm dứt. (Phần dựa trên lĩnh vực mũi) ^6-3-190
+(a) Ở người nào, ở nơi nào mà tỷ xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt. Ở chúng sinh khác trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ đã chấm dứt, sắc xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã chấm dứt không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ chấm dứt, tỷ xứ cũng đã chấm dứt.
+Ở người nào, ở nơi nào mà tỷ xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ… pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở chúng sinh khác trong dục giới, thì ở những người ấy, ở nơi ấy tỷ xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
+Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ đã chấm dứt không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt. Ở chúng sinh trong dục giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, tỷ xứ cũng đã chấm dứt. (Phần dựa trên tỷ xứ) ^6-3-190
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã chấm dứt, lĩnh vực ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ chấm dứt, lĩnh vực hình sắc cũng đã chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối và cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm năm khối và cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực hình sắc cũng đã chấm dứt. (Phần dựa trên lĩnh vực hình sắc) ^6-3-191
+(a) Ở người nào, ở nơi nào mà sắc xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ đã chấm dứt, ý xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ sẽ chấm dứt, sắc xứ cũng đã chấm dứt.
+(a) Ở người nào, ở nơi nào mà sắc xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu và cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy sắc xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi ngũ uẩn hữu và cõi Vô Tưởng, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, sắc xứ cũng đã chấm dứt. (Phần dựa trên sắc xứ) ^6-3-191
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý đã chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt. Ở chúng sinh khác trong cõi gồm bốn khối và cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý đã chấm dứt, lĩnh vực đối tượng của ý cũng sẽ chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý đã chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng chấm dứt. Ở chúng sinh khác trong cõi gồm bốn khối và cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ chấm dứt, lĩnh vực ý cũng đã chấm dứt. ^6-3-192
+(a) Ở người nào, ở nơi nào mà ý xứ đã chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy, ở nơi ấy ý xứ đã chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt. Ở chúng sinh khác trong cõi tứ uẩn hữu và cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ đã chấm dứt, pháp xứ cũng sẽ chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ đã chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ chưa từng chấm dứt. Ở chúng sinh khác trong cõi tứ uẩn hữu và cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ chấm dứt, ý xứ cũng đã chấm dứt. ^6-3-192
 
-##### (d) Chiều nghịch theo người ^6-3-24-4-0
+##### (d) Đối lập theo người ^6-3-24-4-0
 
-(a) Ở người nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy có phải lĩnh vực tai sẽ không chấm dứt không? Không có.
-(b) Còn ở người nào mà lĩnh vực tai sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực mắt chưa từng chấm dứt không? Đã chấm dứt.
-Ở người nào mà lĩnh vực mắt… lĩnh vực mũi… lĩnh vực hình sắc… lĩnh vực ý chưa từng chấm dứt, thì ở người ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không? Không có.
-Còn ở người nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy có phải lĩnh vực ý chưa từng chấm dứt không? Đã chấm dứt. ^6-3-193
+(a) Ở người nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy có phải nhĩ xứ sẽ không chấm dứt không? Không có.
+(b) Còn ở người nào mà nhĩ xứ sẽ không chấm dứt, thì ở người ấy có phải nhãn xứ chưa từng chấm dứt không? Đã chấm dứt.
+Ở người nào mà nhãn xứ… tỷ xứ… sắc xứ… ý xứ chưa từng chấm dứt, thì ở người ấy có phải pháp xứ sẽ không chấm dứt không? Không có.
+Còn ở người nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy có phải ý xứ chưa từng chấm dứt không? Đã chấm dứt. ^6-3-193
 
-##### (đ) Chiều nghịch theo nơi chốn ^6-3-24-5-0
+##### (đ) Đối lập theo cõi ^6-3-24-5-0
 
-Ở người nào mà lĩnh vực mắt chưa từng chấm dứt… ^6-3-194
+Ở người nào mà nhãn xứ chưa từng chấm dứt… ^6-3-194
 
-##### (e) Chiều nghịch theo người và nơi chốn ^6-3-24-6-0
+##### (e) Đối lập theo người và cõi ^6-3-24-6-0
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực tai vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, lĩnh vực tai cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực tai sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực tai sẽ không chấm dứt, lĩnh vực mắt cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi sẽ không chấm dứt không? Đúng vậy.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực mũi sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc và chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng chấm dứt. Ở chúng sinh trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi sẽ không chấm dứt, lĩnh vực mắt cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mắt cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực mắt cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mắt chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mắt chưa từng chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mắt đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mắt cũng chưa từng chấm dứt. (Phần dựa trên lĩnh vực mắt) ^6-3-195
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải nhĩ xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy nhĩ xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, nhĩ xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà nhĩ xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhĩ xứ sẽ không chấm dứt, nhãn xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ sẽ không chấm dứt không? Đúng vậy.
+(b) Còn ở người nào, ở nơi nào mà tỷ xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong dục giới và chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng chấm dứt. Ở chúng sinh trong cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ sẽ không chấm dứt, nhãn xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhãn xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, những người đang viên tịch trong vô sắc giới và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, những người đang viên tịch trong vô sắc giới và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhãn xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà nhãn xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư, chúng sinh Vô Tưởng và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy nhãn xứ chưa từng chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy nhãn xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhãn xứ cũng chưa từng chấm dứt. (Phần dựa trên nhãn xứ) ^6-3-195
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc sẽ không chấm dứt không?
-Ở chúng sinh trong cõi hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, lĩnh vực hình sắc cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực hình sắc sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc sẽ không chấm dứt, lĩnh vực mũi cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực mũi cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực mũi chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở chúng sinh trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực mũi chưa từng chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mũi chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi dục lạc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực mũi đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi hình sắc và cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực mũi cũng chưa từng chấm dứt. (Phần dựa trên lĩnh vực mũi) ^6-3-196
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ sẽ không chấm dứt không?
+Ở chúng sinh trong sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, sắc xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà sắc xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ đã từng chấm dứt. Ở những người đang viên tịch trong sắc giới và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ sẽ không chấm dứt, tỷ xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ đã từng chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, tỷ xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà tỷ xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở chúng sinh trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy tỷ xứ chưa từng chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải tỷ xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong dục giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy tỷ xứ đã từng chấm dứt. Ở những người đang viên tịch trong sắc giới và vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, tỷ xứ cũng chưa từng chấm dứt. (Phần dựa trên tỷ xứ) ^6-3-196
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt, lĩnh vực ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực ý sẽ không chấm dứt, lĩnh vực hình sắc cũng chưa từng chấm dứt.
-(a) Ở người nào, ở nơi nào mà lĩnh vực hình sắc chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực hình sắc chưa từng chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực hình sắc chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn trong cõi gồm năm khối, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực hình sắc đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư và những người đang nhập Niết-bàn trọn vẹn trong cõi không hình sắc, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực hình sắc cũng chưa từng chấm dứt. (Phần dựa trên lĩnh vực hình sắc) ^6-3-197
+(a) Ở người nào, ở nơi nào mà sắc xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt, ý xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà ý xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy ý xứ sẽ không chấm dứt, sắc xứ cũng chưa từng chấm dứt.
+(a) Ở người nào, ở nơi nào mà sắc xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy sắc xứ chưa từng chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải sắc xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch trong cõi ngũ uẩn hữu, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy sắc xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư và những người đang viên tịch trong vô sắc giới, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, sắc xứ cũng chưa từng chấm dứt. (Phần dựa trên sắc xứ) ^6-3-197
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý sẽ không chấm dứt không?
-Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý vẫn sẽ chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực ý chưa từng chấm dứt, lĩnh vực đối tượng của ý cũng sẽ không chấm dứt.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý chưa từng chấm dứt không?
-Ở những người đang nhập Niết-bàn trọn vẹn, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy lĩnh vực ý đã từng chấm dứt. Ở những người đang nhập Niết-bàn trọn vẹn trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy lĩnh vực đối tượng của ý sẽ không chấm dứt, lĩnh vực ý cũng chưa từng chấm dứt.
-Mục về sự chấm dứt. ^6-3-198
+(a) Ở người nào, ở nơi nào mà ý xứ chưa từng chấm dứt, thì ở người ấy, ở nơi ấy có phải pháp xứ sẽ không chấm dứt không?
+Ở những người đang tái sinh vào cõi Tịnh Cư và chúng sinh Vô Tưởng, thì ở những người ấy, ở nơi ấy ý xứ chưa từng chấm dứt, nhưng ở những người ấy, ở nơi ấy pháp xứ vẫn sẽ chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy ý xứ chưa từng chấm dứt, pháp xứ cũng sẽ không chấm dứt.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ sẽ không chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ chưa từng chấm dứt không?
+Ở những người đang viên tịch, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, nhưng ở những người ấy, ở nơi ấy ý xứ đã từng chấm dứt. Ở những người đang viên tịch trong cõi Tịnh Cư, thì ở những người ấy, ở nơi ấy pháp xứ sẽ không chấm dứt, ý xứ cũng chưa từng chấm dứt.
+Phần diệt. ^6-3-198
 
-#### Sự diễn tiến 3. mục về sự sinh khởi và sự chấm dứt ^6-3-25-0
+#### Hành vi 3. phần sinh diệt ^6-3-25-0
 
-#### (1) Mục về hiện tại ^6-3-26-0
+#### (1) Phần hiện tại ^6-3-26-0
 
-##### (a) Chiều thuận theo người ^6-3-26-1-0
+##### (a) Thuận tùng theo người ^6-3-26-1-0
 
-(a) Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực tai chấm dứt không? Không.
-(b) Còn ở người nào mà lĩnh vực tai chấm dứt, thì ở người ấy có phải lĩnh vực mắt sinh khởi không? Không.
-Ở người nào mà lĩnh vực mắt sinh khởi, thì ở người ấy có phải lĩnh vực mũi… lĩnh vực hình sắc… lĩnh vực ý… lĩnh vực đối tượng của ý chấm dứt không? Không.
-Còn ở người nào mà lĩnh vực đối tượng của ý chấm dứt, thì ở người ấy có phải lĩnh vực mắt sinh khởi không? Không … ^6-3-199
+(a) Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải nhĩ xứ chấm dứt không? Không.
+(b) Còn ở người nào mà nhĩ xứ chấm dứt, thì ở người ấy có phải nhãn xứ sinh khởi không? Không.
+Ở người nào mà nhãn xứ sinh khởi, thì ở người ấy có phải tỷ xứ… sắc xứ… ý xứ… pháp xứ chấm dứt không? Không.
+Còn ở người nào mà pháp xứ chấm dứt, thì ở người ấy có phải nhãn xứ sinh khởi không? Không … ^6-3-199
 
-(a) Ở người nào mà lĩnh vực ý sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý chấm dứt không? Không.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý chấm dứt, thì ở người ấy có phải lĩnh vực ý sinh khởi không? Không. ^6-3-200
+(a) Ở người nào mà ý xứ sinh khởi, thì ở người ấy có phải pháp xứ chấm dứt không? Không.
+(b) Còn ở người nào mà pháp xứ chấm dứt, thì ở người ấy có phải ý xứ sinh khởi không? Không. ^6-3-200
 
-##### (b) Chiều thuận theo nơi chốn ^6-3-26-2-0
+##### (b) Thuận tùng theo cõi ^6-3-26-2-0
 
-Ở nơi nào mà lĩnh vực mắt sinh khởi… (ở phần về nơi chốn không nên trả lời là “Không”, phần về nơi chốn nên được làm cho giống như các phần về nơi chốn khác, phần về nơi chốn ở cả ba mục đều giống nhau). ^6-3-201
+Ở nơi nào mà nhãn xứ sinh khởi… (ở phần về cõi không nên trả lời là “Không”, phần về cõi nên được làm cho giống như các phần về cõi khác, phần về cõi ở cả ba phần đều giống nhau). ^6-3-201
 
-##### (c) Chiều thuận theo người và nơi chốn ^6-3-26-3-0
+##### (c) Thuận tùng theo người và cõi ^6-3-26-3-0
 
-Ở người nào, ở nơi nào mà lĩnh vực mắt sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực tai chấm dứt không? Không.
-Còn ở người nào, ở nơi nào mà lĩnh vực tai chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực mắt sinh khởi không? Không … ^6-3-202
+Ở người nào, ở nơi nào mà nhãn xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải nhĩ xứ chấm dứt không? Không.
+Còn ở người nào, ở nơi nào mà nhĩ xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải nhãn xứ sinh khởi không? Không … ^6-3-202
 
-(a) Ở người nào, ở nơi nào mà lĩnh vực ý sinh khởi, thì ở người ấy, ở nơi ấy có phải lĩnh vực đối tượng của ý chấm dứt không? Không.
-(b) Còn ở người nào, ở nơi nào mà lĩnh vực đối tượng của ý chấm dứt, thì ở người ấy, ở nơi ấy có phải lĩnh vực ý sinh khởi không? Không. ^6-3-203
+(a) Ở người nào, ở nơi nào mà ý xứ sinh khởi, thì ở người ấy, ở nơi ấy có phải pháp xứ chấm dứt không? Không.
+(b) Còn ở người nào, ở nơi nào mà pháp xứ chấm dứt, thì ở người ấy, ở nơi ấy có phải ý xứ sinh khởi không? Không. ^6-3-203
 
-##### (d) Chiều nghịch theo người ^6-3-26-4-0
+##### (d) Đối lập theo người ^6-3-26-4-0
 
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực tai không chấm dứt không?
-Ở những người đang chết đi mà có tai, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực tai vẫn chấm dứt. Ở những người đang tái sinh mà không có mắt, và những người đang chết đi mà không có tai, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực tai cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực tai không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực tai không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở những người đang chết đi mà không có tai, và những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực tai không chấm dứt, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực mũi không chấm dứt không?
-Ở những người đang chết đi mà có mũi, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực mũi vẫn chấm dứt. Ở những người đang tái sinh mà không có mắt, và những người đang chết đi mà không có mũi, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực mũi cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực mũi không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực mũi không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở những người đang chết đi mà không có mũi, và những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực mũi không chấm dứt, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không chấm dứt không?
-Ở những người đang chết đi mà có vật chất, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc vẫn chấm dứt. Ở những người đang tái sinh mà không có mắt, và những người đang chết đi mà không có vật chất, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực hình sắc cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở những người đang chết đi mà không có vật chất, và những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực ý không chấm dứt không?
-Ở những người đang chết đi mà có tâm, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn chấm dứt. Ở những người đang tái sinh mà không có mắt, và những người đang chết đi mà không có tâm, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực ý không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực ý không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở những người đang chết đi mà không có tâm, và những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực ý không chấm dứt, lĩnh vực mắt cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mắt không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không chấm dứt không?
-Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực mắt không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn chấm dứt. Ở những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực mắt không sinh khởi, lĩnh vực đối tượng của ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không chấm dứt, thì ở người ấy có phải lĩnh vực mắt không sinh khởi không?
-Ở những người đang tái sinh mà có mắt, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, nhưng ở những người ấy lĩnh vực mắt vẫn sinh khởi. Ở những người đang tái sinh mà không có mắt, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, lĩnh vực mắt cũng không sinh khởi. (Phần dựa trên lĩnh vực mắt) ^6-3-204
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải nhĩ xứ không chấm dứt không?
+Ở những người đang tử mà có nhĩ, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy nhĩ xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có nhãn, và những người đang tử mà không có nhĩ, thì ở những người ấy nhãn xứ không sinh khởi, nhĩ xứ cũng không chấm dứt.
+(b) Còn ở người nào mà nhĩ xứ không chấm dứt, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, thì ở những người ấy nhĩ xứ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở những người đang tử mà không có nhĩ, và những người đang tái sinh mà không có nhãn, thì ở những người ấy nhĩ xứ không chấm dứt, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải tỷ xứ không chấm dứt không?
+Ở những người đang tử mà có tỷ, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy tỷ xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có nhãn, và những người đang tử mà không có tỷ, thì ở những người ấy nhãn xứ không sinh khởi, tỷ xứ cũng không chấm dứt.
+(b) Còn ở người nào mà tỷ xứ không chấm dứt, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, thì ở những người ấy tỷ xứ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở những người đang tử mà không có tỷ, và những người đang tái sinh mà không có nhãn, thì ở những người ấy tỷ xứ không chấm dứt, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải sắc xứ không chấm dứt không?
+Ở những người đang tử mà có sắc, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy sắc xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có nhãn, và những người đang tử mà không có sắc, thì ở những người ấy nhãn xứ không sinh khởi, sắc xứ cũng không chấm dứt.
+(b) Còn ở người nào mà sắc xứ không chấm dứt, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, thì ở những người ấy sắc xứ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở những người đang tử mà không có sắc, và những người đang tái sinh mà không có nhãn, thì ở những người ấy sắc xứ không chấm dứt, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải ý xứ không chấm dứt không?
+Ở những người đang tử mà có tâm, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có nhãn, và những người đang tử mà không có tâm, thì ở những người ấy nhãn xứ không sinh khởi, ý xứ cũng không chấm dứt.
+(b) Còn ở người nào mà ý xứ không chấm dứt, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, thì ở những người ấy ý xứ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở những người đang tử mà không có tâm, và những người đang tái sinh mà không có nhãn, thì ở những người ấy ý xứ không chấm dứt, nhãn xứ cũng không sinh khởi.
+(a) Ở người nào mà nhãn xứ không sinh khởi, thì ở người ấy có phải pháp xứ không chấm dứt không?
+Ở tất cả những người đang tử, thì ở những người ấy nhãn xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có nhãn, thì ở những người ấy nhãn xứ không sinh khởi, pháp xứ cũng không chấm dứt.
+(b) Còn ở người nào mà pháp xứ không chấm dứt, thì ở người ấy có phải nhãn xứ không sinh khởi không?
+Ở những người đang tái sinh mà có nhãn, thì ở những người ấy pháp xứ không chấm dứt, nhưng ở những người ấy nhãn xứ vẫn sinh khởi. Ở những người đang tái sinh mà không có nhãn, thì ở những người ấy pháp xứ không chấm dứt, nhãn xứ cũng không sinh khởi. (Phần dựa trên nhãn xứ) ^6-3-204
 
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực hình sắc không chấm dứt không?
-Ở những người đang chết đi mà có vật chất, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực hình sắc vẫn chấm dứt. Ở những người đang tái sinh mà không có mũi, và những người đang chết đi mà không có vật chất, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực hình sắc cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực hình sắc không chấm dứt, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không?
-Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn sinh khởi. Ở những người đang chết đi mà không có vật chất, và những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực hình sắc không chấm dứt, lĩnh vực mũi cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực ý không chấm dứt không?
-Ở những người đang chết đi mà có tâm, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn chấm dứt. Ở những người đang tái sinh mà không có mũi, và những người đang chết đi mà không có tâm, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực ý không chấm dứt, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không?
-Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực ý không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn sinh khởi. Ở những người đang chết đi mà không có tâm, và những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực ý không chấm dứt, lĩnh vực mũi cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực mũi không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không chấm dứt không?
-Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực mũi không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn chấm dứt. Ở những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực mũi không sinh khởi, lĩnh vực đối tượng của ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không chấm dứt, thì ở người ấy có phải lĩnh vực mũi không sinh khởi không?
-Ở những người đang tái sinh mà có mũi, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, nhưng ở những người ấy lĩnh vực mũi vẫn sinh khởi. Ở những người đang tái sinh mà không có mũi, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, lĩnh vực mũi cũng không sinh khởi. (Phần dựa trên lĩnh vực mũi) ^6-3-205
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải sắc xứ không chấm dứt không?
+Ở những người đang tử mà có sắc, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy sắc xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có tỷ, và những người đang tử mà không có sắc, thì ở những người ấy tỷ xứ không sinh khởi, sắc xứ cũng không chấm dứt.
+(b) Còn ở người nào mà sắc xứ không chấm dứt, thì ở người ấy có phải tỷ xứ không sinh khởi không?
+Ở những người đang tái sinh mà có tỷ, thì ở những người ấy sắc xứ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn sinh khởi. Ở những người đang tử mà không có sắc, và những người đang tái sinh mà không có tỷ, thì ở những người ấy sắc xứ không chấm dứt, tỷ xứ cũng không sinh khởi.
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải ý xứ không chấm dứt không?
+Ở những người đang tử mà có tâm, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có tỷ, và những người đang tử mà không có tâm, thì ở những người ấy tỷ xứ không sinh khởi, ý xứ cũng không chấm dứt.
+(b) Còn ở người nào mà ý xứ không chấm dứt, thì ở người ấy có phải tỷ xứ không sinh khởi không?
+Ở những người đang tái sinh mà có tỷ, thì ở những người ấy ý xứ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn sinh khởi. Ở những người đang tử mà không có tâm, và những người đang tái sinh mà không có tỷ, thì ở những người ấy ý xứ không chấm dứt, tỷ xứ cũng không sinh khởi.
+(a) Ở người nào mà tỷ xứ không sinh khởi, thì ở người ấy có phải pháp xứ không chấm dứt không?
+Ở tất cả những người đang tử, thì ở những người ấy tỷ xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có tỷ, thì ở những người ấy tỷ xứ không sinh khởi, pháp xứ cũng không chấm dứt.
+(b) Còn ở người nào mà pháp xứ không chấm dứt, thì ở người ấy có phải tỷ xứ không sinh khởi không?
+Ở những người đang tái sinh mà có tỷ, thì ở những người ấy pháp xứ không chấm dứt, nhưng ở những người ấy tỷ xứ vẫn sinh khởi. Ở những người đang tái sinh mà không có tỷ, thì ở những người ấy pháp xứ không chấm dứt, tỷ xứ cũng không sinh khởi. (Phần dựa trên tỷ xứ) ^6-3-205
 
-(a) Ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực ý không chấm dứt không?
-Ở những người đang chết đi mà có tâm, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, nhưng ở những người ấy lĩnh vực ý vẫn chấm dứt. Ở những người đang tái sinh mà không có vật chất, và những người đang chết đi mà không có tâm, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, lĩnh vực ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực ý không chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở những người đang tái sinh mà có vật chất, thì ở những người ấy lĩnh vực ý không chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc vẫn sinh khởi. Ở những người đang chết đi mà không có tâm, và những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực ý không chấm dứt, lĩnh vực hình sắc cũng không sinh khởi.
-(a) Ở người nào mà lĩnh vực hình sắc không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không chấm dứt không?
-Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn chấm dứt. Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực hình sắc không sinh khởi, lĩnh vực đối tượng của ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không chấm dứt, thì ở người ấy có phải lĩnh vực hình sắc không sinh khởi không?
-Ở những người đang tái sinh mà có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, nhưng ở những người ấy lĩnh vực hình sắc vẫn sinh khởi. Ở những người đang tái sinh mà không có vật chất, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, lĩnh vực hình sắc cũng không sinh khởi. (Phần dựa trên lĩnh vực hình sắc) ^6-3-206
+(a) Ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải ý xứ không chấm dứt không?
+Ở những người đang tử mà có tâm, thì ở những người ấy sắc xứ không sinh khởi, nhưng ở những người ấy ý xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có sắc, và những người đang tử mà không có tâm, thì ở những người ấy sắc xứ không sinh khởi, ý xứ cũng không chấm dứt.
+(b) Còn ở người nào mà ý xứ không chấm dứt, thì ở người ấy có phải sắc xứ không sinh khởi không?
+Ở những người đang tái sinh mà có sắc, thì ở những người ấy ý xứ không chấm dứt, nhưng ở những người ấy sắc xứ vẫn sinh khởi. Ở những người đang tử mà không có tâm, và những người đang tái sinh mà không có sắc, thì ở những người ấy ý xứ không chấm dứt, sắc xứ cũng không sinh khởi.
+(a) Ở người nào mà sắc xứ không sinh khởi, thì ở người ấy có phải pháp xứ không chấm dứt không?
+Ở tất cả những người đang tử, thì ở những người ấy sắc xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có sắc, thì ở những người ấy sắc xứ không sinh khởi, pháp xứ cũng không chấm dứt.
+(b) Còn ở người nào mà pháp xứ không chấm dứt, thì ở người ấy có phải sắc xứ không sinh khởi không?
+Ở những người đang tái sinh mà có sắc, thì ở những người ấy pháp xứ không chấm dứt, nhưng ở những người ấy sắc xứ vẫn sinh khởi. Ở những người đang tái sinh mà không có sắc, thì ở những người ấy pháp xứ không chấm dứt, sắc xứ cũng không sinh khởi. (Phần dựa trên sắc xứ) ^6-3-206
 
-(a) Ở người nào mà lĩnh vực ý không sinh khởi, thì ở người ấy có phải lĩnh vực đối tượng của ý không chấm dứt không?
-Ở tất cả những người đang chết đi, thì ở những người ấy lĩnh vực ý không sinh khởi, nhưng ở những người ấy lĩnh vực đối tượng của ý vẫn chấm dứt. Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực ý không sinh khởi, lĩnh vực đối tượng của ý cũng không chấm dứt.
-(b) Còn ở người nào mà lĩnh vực đối tượng của ý không chấm dứt, thì ở người ấy có phải lĩnh vực ý không sinh khởi không?
-Ở những người đang tái sinh mà có tâm, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, nhưng ở những người ấy lĩnh vực ý vẫn sinh khởi. Ở những người đang tái sinh mà không có tâm, thì ở những người ấy lĩnh vực đối tượng của ý không chấm dứt, lĩnh vực ý cũng không sinh khởi. ^6-3-207
+(a) Ở người nào mà ý xứ không sinh khởi, thì ở người ấy có phải pháp xứ không chấm dứt không?
+Ở tất cả những người đang tử, thì ở những người ấy ý xứ không sinh khởi, nhưng ở những người ấy pháp xứ vẫn chấm dứt. Ở những người đang tái sinh mà không có tâm, thì ở những người ấy ý xứ không sinh khởi, pháp xứ cũng không chấm dứt.
+(b) Còn ở người nào mà pháp xứ không chấm dứt, thì ở người ấy có phải ý xứ không sinh khởi không?
+Ở những người đang tái sinh mà có tâm, thì ở những người ấy pháp xứ không chấm dứt, nhưng ở những người ấy ý xứ vẫn sinh khởi. Ở những người đang tái sinh mà không có tâm, thì ở những người ấy pháp xứ không chấm dứt, ý xứ cũng không sinh khởi. ^6-3-207
 
-##### (đ) Chiều nghịch theo nơi chốn ^6-3-26-5-0
+##### (đ) Đối lập theo cõi ^6-3-26-5-0
 
-Ở nơi nào mà lĩnh vực mắt không sinh khởi… ^6-3-208
+Ở nơi nào mà nhãn xứ không sinh khởi… ^6-3-208
 
-##### (e) Chiều nghịch theo người và nơi chốn ^6-3-26-6-0
+##### (e) Đối lập theo người và cõi ^6-3-26-6-0
 
-Ở người nào, ở nơi nào mà lĩnh vực mắt không sinh khởi…
-(Cả phần về người lẫn phần về người và nơi chốn đều giống nhau). ^6-3-209
+Ở người nào, ở nơi nào mà nhãn xứ không sinh khởi…
+(Cả phần về người lẫn phần về người và cõi đều giống nhau). ^6-3-209
 
-#### (2) Mục về quá khứ ^6-3-27-0
+#### (2) Phần quá khứ ^6-3-27-0
 
-##### (a) Chiều thuận theo người ^6-3-27-1-0
+##### (a) Thuận tùng theo người ^6-3-27-1-0
 
-(a) Ở người nào mà lĩnh vực mắt đã sinh khởi, thì ở người ấy có phải lĩnh vực tai đã chấm dứt không? Đúng vậy.
-(b) Còn ở người nào mà lĩnh vực tai đã chấm dứt, thì ở người ấy có phải lĩnh vực mắt đã sinh khởi không? Đúng vậy …
-(Các câu hỏi về quá khứ ở sự sinh khởi, ở sự chấm dứt, ở sự sinh khởi và sự chấm dứt, cả chiều thuận lẫn chiều nghịch đều giống nhau). ^6-3-210
+(a) Ở người nào mà nhãn xứ đã sinh khởi, thì ở người ấy có phải nhĩ xứ đã chấm dứt không? Đúng vậy.
+(b) Còn ở người nào mà nhĩ xứ đã chấm dứt, thì ở người ấy có phải nhãn xứ đã sinh khởi không? Đúng vậy …
+(Các câu hỏi về quá khứ ở sự sinh, ở sự diệt, ở sự sinh diệt, cả thuận tùng lẫn đối lập đều giống nhau). ^6-3-210

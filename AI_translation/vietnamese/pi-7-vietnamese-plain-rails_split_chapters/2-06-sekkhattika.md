@@ -1,483 +1,483 @@
-###### Bộ ba về những gì thuộc về người còn đang tu học ^7-2-1-1-6-0
+###### Tam đề hữu học ^7-2-1-1-6-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-6-1-0
+####### *Phần liên quan* ^7-2-1-1-6-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-2-0
 
-####### *Mục phân tích* ^7-2-1-1-6-3-0
+####### *Phần phân tích* ^7-2-1-1-6-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-6-3-1-0
+######## *Nhân duyên* ^7-2-1-1-6-3-1-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học [dị bản (Sī.): nevasekhānāsekho; (Syā., Ka.): nevasekkhānāsekkho] sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thuộc về người còn đang tu học mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-12-1
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do nhân duyên – tùy thuộc vào một uẩn hữu học mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp hữu học mà pháp phi hữu học phi vô học [dị bản (Sī.): nevasekhānāsekho; (Syā., Ka.): nevasekkhānāsekkho] sinh khởi do nhân duyên – tùy thuộc vào các uẩn hữu học mà có sắc tâm. (2)
+Tùy thuộc vào pháp hữu học mà pháp hữu học và pháp phi hữu học phi vô học sinh khởi do nhân duyên – tùy thuộc vào một uẩn hữu học mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-12-1
 
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối thuộc về người đã hoàn tất tu học mà có ba khối… (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học… tùy thuộc vào một khối thuộc về người đã hoàn tất tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-12-2
+Tùy thuộc vào pháp vô học mà pháp vô học sinh khởi do nhân duyên – tùy thuộc vào một uẩn vô học mà có ba uẩn… (1)
+Tùy thuộc vào pháp vô học mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – tùy thuộc vào các uẩn vô học mà có sắc tâm. (2)
+Tùy thuộc vào pháp vô học mà pháp vô học và pháp phi hữu học phi vô học… tùy thuộc vào một uẩn vô học mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-12-2
 
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào hai yếu tố cơ bản mà có hai yếu tố cơ bản, tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thuộc về người còn đang tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-12-3
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – tùy thuộc vào một uẩn phi hữu học phi vô học mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào hai đại hiển mà có hai đại hiển, tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1)
+Tùy thuộc vào pháp hữu học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – tùy thuộc vào các uẩn hữu học và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp vô học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – tùy thuộc vào các uẩn vô học và các đại hiển mà có sắc tâm. (1) ^7-12-3
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-6-3-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-6-3-2-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện đối tượng… do điều kiện chủ đạo (không có sự kết nối tái sinh)… do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh (tất cả các yếu tố cơ bản nên được làm)… do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành – tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối… hai khối…
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện thực hành – tùy thuộc vào một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối… hai khối… do điều kiện nghiệp, do điều kiện quả của nghiệp – tùy thuộc vào một khối là quả của nghiệp, thuộc về người còn đang tu học mà có ba khối… hai khối… (có ba, đầy đủ).
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện quả của nghiệp – tùy thuộc vào một khối thuộc về người đã hoàn tất tu học… có ba.
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện quả của nghiệp – tùy thuộc vào một khối là quả của nghiệp, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, một yếu tố cơ bản… (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện quả của nghiệp – tùy thuộc vào các khối là quả của nghiệp, thuộc về người còn đang tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện quả của nghiệp – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-12-4
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do cảnh duyên… do trưởng duyên (không có tục sinh)… do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên (tất cả các đại hiển nên được làm)… do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên – tùy thuộc vào một uẩn hữu học mà có ba uẩn… hai uẩn…
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do trùng dụng duyên – tùy thuộc vào một uẩn phi hữu học phi vô học mà có ba uẩn… hai uẩn… do nghiệp duyên, do dị thục quả duyên – tùy thuộc vào một uẩn là dị thục quả, hữu học mà có ba uẩn… hai uẩn… (có ba, đầy đủ).
+Tùy thuộc vào pháp vô học mà pháp vô học sinh khởi do dị thục quả duyên – tùy thuộc vào một uẩn vô học… có ba.
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do dị thục quả duyên – tùy thuộc vào một uẩn là dị thục quả, phi hữu học phi vô học mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, một đại hiển… (1)
+Tùy thuộc vào pháp hữu học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do dị thục quả duyên – tùy thuộc vào các uẩn là dị thục quả, hữu học và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp vô học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do dị thục quả duyên – tùy thuộc vào các uẩn vô học và các đại hiển mà có sắc tâm. (1) ^7-12-4
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-6-3-3-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-6-3-3-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-12-5
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-12-5
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-4-0
 
-####### *Mục đếm số* ^7-2-1-1-6-5-0
+####### *Phần đếm số* ^7-2-1-1-6-5-0
 
 ######## *Đơn thuần* ^7-2-1-1-6-5-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có ba, trường hợp điều kiện kế cận liền ngay có ba, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có chín, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có chín, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có ba, trường hợp điều kiện đã mất đi có ba, trường hợp điều kiện chưa mất đi có chín (nên đếm như vậy).
-Chiều thuận. ^7-12-6
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có ba, trường hợp đẳng vô gián duyên có ba, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có ba, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có chín, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có chín, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có ba, trường hợp ly duyên có ba, trường hợp bất ly duyên có chín (nên đếm như vậy).
+Thuận tùng. ^7-12-6
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-6-0
 
-####### *Mục phân tích* ^7-2-1-1-6-7-0
+####### *Phần phân tích* ^7-2-1-1-6-7-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-6-7-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-6-7-1-0
 
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-12-7
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, phi hữu học phi vô học mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-12-7
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-6-7-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-6-7-2-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối thuộc về người còn đang tu học mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có vật chất do tâm sinh ra… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa… một yếu tố cơ bản… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối thuộc về người còn đang tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-12-8
+Tùy thuộc vào pháp hữu học mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn hữu học mà có sắc tâm. (1)
+Tùy thuộc vào pháp vô học mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn vô học mà có sắc tâm. (1)
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn phi hữu học phi vô học mà có sắc tâm… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật… một đại hiển… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp hữu học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn hữu học và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp vô học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn vô học và các đại hiển mà có sắc tâm. (1) ^7-12-8
 
-######## *Phần không do điều kiện chủ đạo và các mục khác* ^7-2-1-1-6-7-3-0
+######## *Phần phi trưởng duyên và các mục khác* ^7-2-1-1-6-7-3-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối thuộc về người còn đang tu học mà có yếu tố chủ đạo thuộc về người còn đang tu học. (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối thuộc về người đã hoàn tất tu học mà có yếu tố chủ đạo thuộc về người đã hoàn tất tu học. (1)
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo… (đầy đủ, cả sự kết nối tái sinh, cả các yếu tố cơ bản, tất cả) không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ… không do điều kiện sinh trước… có bảy (giống như bộ ba về thiện)… không do điều kiện sinh sau… không do điều kiện thực hành. Tùy thuộc vào một khối là quả của nghiệp, thuộc về người còn đang tu học mà có ba khối… hai khối… (1) ^7-12-9
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn hữu học mà có trưởng hữu học. (1)
+Tùy thuộc vào pháp vô học mà pháp vô học sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn vô học mà có trưởng vô học. (1)
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi trưởng duyên… (đầy đủ, cả tục sinh, cả các đại hiển, tất cả) do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên… do phi tiền sinh duyên… có bảy (giống như tam đề thiện)… do phi hậu sinh duyên… do phi trùng dụng duyên. Tùy thuộc vào một uẩn là dị thục quả, hữu học mà có ba uẩn… hai uẩn… (1) ^7-12-9
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện thực hành – tùy thuộc vào các khối thuộc về người còn đang tu học mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện thực hành – tùy thuộc vào một khối là quả của nghiệp, thuộc về người còn đang tu học mà có ba khối và vật chất do tâm sinh ra… hai khối… (3)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học… có ba.
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện thực hành… hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học (có một, đầy đủ, hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, các kết hợp đầy đủ, cả hai cũng nên được làm. Chín) không do điều kiện nghiệp – tùy thuộc vào các khối thuộc về người còn đang tu học mà có chủ ý thuộc về người còn đang tu học.
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có chủ ý không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học; thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản… ^7-12-10
+Tùy thuộc vào pháp hữu học mà pháp phi hữu học phi vô học sinh khởi do phi trùng dụng duyên – tùy thuộc vào các uẩn hữu học mà có sắc tâm. (2)
+Tùy thuộc vào pháp hữu học mà pháp hữu học và pháp phi hữu học phi vô học sinh khởi do phi trùng dụng duyên – tùy thuộc vào một uẩn là dị thục quả, hữu học mà có ba uẩn và sắc tâm… hai uẩn… (3)
+Tùy thuộc vào pháp vô học mà pháp vô học… có ba.
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi trùng dụng duyên… pháp phi hữu học phi vô học (có một, đầy đủ, pháp hữu học và pháp phi hữu học phi vô học, các kết hợp đầy đủ, cả hai cũng nên được làm. Chín) do phi nghiệp duyên – tùy thuộc vào các uẩn hữu học mà có tư hữu học.
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn phi hữu học phi vô học mà có tư phi hữu học phi vô học; ngoại… do thực sinh ra… do thời tiết sinh ra… một đại hiển… ^7-12-10
 
-######## *Phần không do điều kiện quả của nghiệp* ^7-2-1-1-6-7-4-0
+######## *Phần phi dị thục quả duyên* ^7-2-1-1-6-7-4-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện quả của nghiệp – tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối… (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện quả của nghiệp – tùy thuộc vào các khối thuộc về người còn đang tu học mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện quả của nghiệp – tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối và vật chất do tâm sinh ra… (3) ^7-12-11
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do phi dị thục quả duyên – tùy thuộc vào một uẩn hữu học mà có ba uẩn… (1)
+Tùy thuộc vào pháp hữu học mà pháp phi hữu học phi vô học sinh khởi do phi dị thục quả duyên – tùy thuộc vào các uẩn hữu học mà có sắc tâm. (2)
+Tùy thuộc vào pháp hữu học mà pháp hữu học và pháp phi hữu học phi vô học sinh khởi do phi dị thục quả duyên – tùy thuộc vào một uẩn hữu học mà có ba uẩn và sắc tâm… (3) ^7-12-11
 
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện quả của nghiệp (đầy đủ, không có sự kết nối tái sinh).
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện quả của nghiệp – tùy thuộc vào các khối thuộc về người còn đang tu học và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-12-12
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi dị thục quả duyên (đầy đủ, không có tục sinh).
+Tùy thuộc vào pháp hữu học và pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi dị thục quả duyên – tùy thuộc vào các uẩn hữu học và các đại hiển mà có sắc tâm. (1) ^7-12-12
 
-######## *Phần không do điều kiện dưỡng chất và các mục khác* ^7-2-1-1-6-7-5-0
+######## *Phần phi thực duyên và các mục khác* ^7-2-1-1-6-7-5-0
 
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện dưỡng chất… không do điều kiện năng lực… không do điều kiện tầng thiền… không do điều kiện con đường. ^7-12-13
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi thực duyên… do phi quyền duyên… do phi thiền duyên… do phi đạo duyên. ^7-12-13
 
-######## *Phần không do điều kiện gắn liền* ^7-2-1-1-6-7-6-0
+######## *Phần phi tương ưng duyên* ^7-2-1-1-6-7-6-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện gắn liền… (giống như phần không do điều kiện đối tượng). ^7-12-14
+Tùy thuộc vào pháp hữu học mà pháp phi hữu học phi vô học sinh khởi do phi tương ưng duyên… (giống như phần phi cảnh duyên). ^7-12-14
 
-######## *Phần không do điều kiện không gắn liền và các mục khác* ^7-2-1-1-6-7-7-0
+######## *Phần phi bất tương ưng duyên và các mục khác* ^7-2-1-1-6-7-7-0
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện không gắn liền. Ở cõi không hình sắc, tùy thuộc vào một khối thuộc về người còn đang tu học mà có ba khối… (1)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện không gắn liền – ở cõi không hình sắc, tùy thuộc vào một khối thuộc về người đã hoàn tất tu học mà có ba khối… (1)
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện không gắn liền – ở cõi không hình sắc, tùy thuộc vào một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… không do điều kiện vắng mặt… không do điều kiện đã mất đi. ^7-U304
+Tùy thuộc vào pháp hữu học mà pháp hữu học sinh khởi do phi bất tương ưng duyên. Ở vô sắc giới, tùy thuộc vào một uẩn hữu học mà có ba uẩn… (1)
+Tùy thuộc vào pháp vô học mà pháp vô học sinh khởi do phi bất tương ưng duyên – ở vô sắc giới, tùy thuộc vào một uẩn vô học mà có ba uẩn… (1)
+Tùy thuộc vào pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi bất tương ưng duyên – ở vô sắc giới, tùy thuộc vào một uẩn phi hữu học phi vô học mà có ba uẩn… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… do phi vô hữu duyên… do phi ly duyên. ^7-U304
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-8-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-8-0
 
-####### *Mục đếm số* ^7-2-1-1-6-9-0
+####### *Phần đếm số* ^7-2-1-1-6-9-0
 
 ######## *Đơn thuần* ^7-2-1-1-6-9-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-12-15
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có năm, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-12-15
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-6-10-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-6-10-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-6-10-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-6-10-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-12-16
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có năm, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-12-16
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-6-11-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-6-11-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-6-11-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-6-11-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự tùy thuộc. ^7-12-17
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần liên quan. ^7-12-17
 
-####### *Mục về sự cùng sinh* ^7-2-1-1-6-12-0
+####### *Phần đồng sinh* ^7-2-1-1-6-12-0
 
-(Mục về sự cùng sinh giống như mục về sự tùy thuộc.) ^7-U305
+(Phần đồng sinh giống như phần liên quan.) ^7-U305
 
-####### *Mục về sự làm điều kiện* ^7-2-1-1-6-13-0
+####### *Phần ỷ trượng* ^7-2-1-1-6-13-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-14-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-14-0
 
-####### *Mục phân tích* ^7-2-1-1-6-15-0
+####### *Phần phân tích* ^7-2-1-1-6-15-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-6-15-1-0
+######## *Nhân duyên* ^7-2-1-1-6-15-1-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ… có ba (giống như mục về sự tùy thuộc).
-Lấy hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ… có ba (giống như mục về sự tùy thuộc). ^7-12-18
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do nhân duyên… có ba (giống như phần liên quan).
+Lấy pháp vô học làm duyên mà pháp vô học sinh khởi do nhân duyên… có ba (giống như phần liên quan). ^7-12-18
 
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ (đầy đủ), lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh, lấy chỗ dựa làm điều kiện mà có các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người còn đang tu học. (2)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người đã hoàn tất tu học. (3)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người còn đang tu học, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (4)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người đã hoàn tất tu học, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (5) ^7-12-19
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do nhân duyên (đầy đủ), lấy các đại hiển làm duyên mà có sắc tâm, sắc nghiệp, sắc y sinh, lấy vật làm duyên mà có các uẩn phi hữu học phi vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn hữu học. (2)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp vô học sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn vô học. (3)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học và pháp phi hữu học phi vô học sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn hữu học, lấy các đại hiển làm duyên mà có sắc tâm. (4)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp vô học và pháp phi hữu học phi vô học sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn vô học, lấy các đại hiển làm duyên mà có sắc tâm. (5) ^7-12-19
 
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ – lấy một khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có ba khối… hai khối. (1)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – lấy các khối thuộc về người còn đang tu học và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – lấy một khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có ba khối… hai khối. Lấy các khối thuộc về người còn đang tu học và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện… có ba (giống như hiện tượng thuộc về người còn đang tu học). ^7-12-20
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do nhân duyên – lấy một uẩn hữu học và vật làm duyên mà có ba uẩn… hai uẩn. (1)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – lấy các uẩn hữu học và các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học và pháp phi hữu học phi vô học sinh khởi do nhân duyên – lấy một uẩn hữu học và vật làm duyên mà có ba uẩn… hai uẩn. Lấy các uẩn hữu học và các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp vô học và pháp phi hữu học phi vô học làm duyên… có ba (giống như pháp hữu học). ^7-12-20
 
-######## *Điều kiện đối tượng* ^7-2-1-1-6-15-2-0
+######## *Cảnh duyên* ^7-2-1-1-6-15-2-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện đối tượng… có một.
-Lấy hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học… có một.
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện đối tượng… có một, lấy chỗ dựa làm điều kiện mà có các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người còn đang tu học. (2)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người đã hoàn tất tu học. (3)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện đối tượng – lấy một khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có ba khối… hai khối. (1)
-Lấy hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện đối tượng – lấy một khối thuộc về người đã hoàn tất tu học và chỗ dựa làm điều kiện mà có ba khối… hai khối. (1) ^7-12-21
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do cảnh duyên… có một.
+Lấy pháp vô học làm duyên mà pháp vô học… có một.
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do cảnh duyên… có một, lấy vật làm duyên mà có các uẩn phi hữu học phi vô học, lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn phi hữu học phi vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn hữu học. (2)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp vô học sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn vô học. (3)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do cảnh duyên – lấy một uẩn hữu học và vật làm duyên mà có ba uẩn… hai uẩn. (1)
+Lấy pháp vô học và pháp phi hữu học phi vô học làm duyên mà pháp vô học sinh khởi do cảnh duyên – lấy một uẩn vô học và vật làm duyên mà có ba uẩn… hai uẩn. (1) ^7-12-21
 
-######## *Điều kiện chủ đạo và các điều kiện khác* ^7-2-1-1-6-15-3-0
+######## *Trưởng duyên và các duyên khác* ^7-2-1-1-6-15-3-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện chủ đạo… do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh… do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành – lấy một khối thuộc về người còn đang tu học làm điều kiện mà có ba khối…
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện thực hành – lấy một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện… lấy chỗ dựa làm điều kiện mà có các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện thực hành – lấy chỗ dựa làm điều kiện mà có các khối thuộc về người còn đang tu học. (2)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện thực hành – lấy một khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có ba khối… hai khối. (1) ^7-12-22
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do trưởng duyên… do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên… do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên – lấy một uẩn hữu học làm duyên mà có ba uẩn…
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do trùng dụng duyên – lấy một uẩn phi hữu học phi vô học làm duyên… lấy vật làm duyên mà có các uẩn phi hữu học phi vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do trùng dụng duyên – lấy vật làm duyên mà có các uẩn hữu học. (2)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do trùng dụng duyên – lấy một uẩn hữu học và vật làm duyên mà có ba uẩn… hai uẩn. (1) ^7-12-22
 
-######## *Điều kiện nghiệp và các điều kiện khác* ^7-2-1-1-6-15-4-0
+######## *Nghiệp duyên và các duyên khác* ^7-2-1-1-6-15-4-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện nghiệp… do điều kiện quả của nghiệp – một khối là quả của nghiệp, thuộc về người còn đang tu học… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-12-23
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do nghiệp duyên… do dị thục quả duyên – một uẩn là dị thục quả, hữu học… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-12-23
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-16-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-16-0
 
-####### *Mục đếm số* ^7-2-1-1-6-17-0
+####### *Phần đếm số* ^7-2-1-1-6-17-0
 
 ######## *Đơn thuần* ^7-2-1-1-6-17-1-0
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười bảy, trường hợp điều kiện kế cận có bảy, trường hợp điều kiện kế cận liền ngay có bảy, trường hợp điều kiện cùng sinh có mười bảy, trường hợp điều kiện lẫn nhau có bảy, trường hợp điều kiện nương tựa có mười bảy, trường hợp điều kiện nương tựa mạnh mẽ có bảy, trường hợp điều kiện sinh trước có bảy, trường hợp điều kiện thực hành có bốn, trường hợp điều kiện nghiệp có mười bảy, trường hợp điều kiện quả của nghiệp có mười bảy, trường hợp điều kiện dưỡng chất có mười bảy, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có mười bảy, trường hợp điều kiện gắn liền có bảy, trường hợp điều kiện không gắn liền có mười bảy, trường hợp điều kiện hiện diện có mười bảy, trường hợp điều kiện vắng mặt có bảy, trường hợp điều kiện đã mất đi có bảy, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận. ^7-12-24
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười bảy, trường hợp vô gián duyên có bảy, trường hợp đẳng vô gián duyên có bảy, trường hợp đồng sinh duyên có mười bảy, trường hợp hỗ tương duyên có bảy, trường hợp y chỉ duyên có mười bảy, trường hợp cận y duyên có bảy, trường hợp tiền sinh duyên có bảy, trường hợp trùng dụng duyên có bốn, trường hợp nghiệp duyên có mười bảy, trường hợp dị thục quả duyên có mười bảy, trường hợp thực duyên có mười bảy, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có mười bảy, trường hợp tương ưng duyên có bảy, trường hợp bất tương ưng duyên có mười bảy, trường hợp hiện hữu duyên có mười bảy, trường hợp vô hữu duyên có bảy, trường hợp ly duyên có bảy, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng. ^7-12-24
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-18-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-18-0
 
-####### *Mục phân tích* ^7-2-1-1-6-19-0
+####### *Phần phân tích* ^7-2-1-1-6-19-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-6-19-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-6-19-1-0
 
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối. Khoảnh khắc kết nối tái sinh không có gốc rễ… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối, lấy một yếu tố cơ bản làm điều kiện… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-12-25
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, phi hữu học phi vô học làm duyên mà có ba uẩn và sắc tâm… hai uẩn. Sát-na tục sinh vô nhân… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn, lấy một đại hiển làm duyên… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn vô nhân, phi hữu học phi vô học, lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-12-25
 
-######## *Phần không do điều kiện đối tượng và các mục khác* ^7-2-1-1-6-19-2-0
+######## *Phần phi cảnh duyên và các mục khác* ^7-2-1-1-6-19-2-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện đối tượng… (1)
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện chủ đạo – lấy các khối thuộc về người còn đang tu học làm điều kiện mà có yếu tố chủ đạo thuộc về người còn đang tu học. (1)
-Lấy hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo – lấy các khối thuộc về người đã hoàn tất tu học làm điều kiện mà có yếu tố chủ đạo thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo (đầy đủ) ở chúng sinh Vô Tưởng… lĩnh vực mắt… lấy chỗ dựa làm điều kiện mà có các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có yếu tố chủ đạo thuộc về người còn đang tu học. (2)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có yếu tố chủ đạo thuộc về người đã hoàn tất tu học. (3)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện chủ đạo – lấy các khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có yếu tố chủ đạo thuộc về người còn đang tu học. (1)
-Lấy hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo – lấy các khối thuộc về người đã hoàn tất tu học và chỗ dựa làm điều kiện mà có yếu tố chủ đạo thuộc về người đã hoàn tất tu học. (1) ^7-12-26
+Lấy pháp hữu học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi cảnh duyên… (1)
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do phi trưởng duyên – lấy các uẩn hữu học làm duyên mà có trưởng hữu học. (1)
+Lấy pháp vô học làm duyên mà pháp vô học sinh khởi do phi trưởng duyên – lấy các uẩn vô học làm duyên mà có trưởng vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi trưởng duyên (đầy đủ) ở chúng sinh Vô Tưởng… nhãn xứ… lấy vật làm duyên mà có các uẩn phi hữu học phi vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có trưởng hữu học. (2)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp vô học sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có trưởng vô học. (3)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do phi trưởng duyên – lấy các uẩn hữu học và vật làm duyên mà có trưởng hữu học. (1)
+Lấy pháp vô học và pháp phi hữu học phi vô học làm duyên mà pháp vô học sinh khởi do phi trưởng duyên – lấy các uẩn vô học và vật làm duyên mà có trưởng vô học. (1) ^7-12-26
 
-######## *Phần không do điều kiện kế cận và các mục khác* ^7-2-1-1-6-19-3-0
+######## *Phần phi vô gián duyên và các mục khác* ^7-2-1-1-6-19-3-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ… không do điều kiện sinh trước… không do điều kiện sinh sau (có bảy)… không do điều kiện thực hành… không do điều kiện nghiệp – lấy các khối thuộc về người còn đang tu học làm điều kiện mà có chủ ý thuộc về người còn đang tu học.
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện nghiệp – lấy các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà có chủ ý không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… lấy chỗ dựa làm điều kiện mà có chủ ý không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện nghiệp – lấy chỗ dựa làm điều kiện mà có chủ ý thuộc về người còn đang tu học. (2)
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện nghiệp – lấy các khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện mà có chủ ý thuộc về người còn đang tu học. (1) ^7-12-27
+Lấy pháp hữu học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên… do phi tiền sinh duyên… do phi hậu sinh duyên (có bảy)… do phi trùng dụng duyên… do phi nghiệp duyên – lấy các uẩn hữu học làm duyên mà có tư hữu học.
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi nghiệp duyên – lấy các uẩn phi hữu học phi vô học làm duyên mà có tư phi hữu học phi vô học. Ngoại… do thực sinh ra… do thời tiết sinh ra… lấy vật làm duyên mà có tư phi hữu học phi vô học. (1)
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do phi nghiệp duyên – lấy vật làm duyên mà có tư hữu học. (2)
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do phi nghiệp duyên – lấy các uẩn hữu học và vật làm duyên mà có tư hữu học. (1) ^7-12-27
 
-######## *Phần không do điều kiện quả của nghiệp* ^7-2-1-1-6-19-4-0
+######## *Phần phi dị thục quả duyên* ^7-2-1-1-6-19-4-0
 
-Lấy hiện tượng thuộc về người còn đang tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện quả của nghiệp (trong chuỗi khởi đầu bằng hiện tượng thuộc về người còn đang tu học có ba).
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện quả của nghiệp (trong chuỗi khởi đầu bằng hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học có ba).
-Lấy hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện quả của nghiệp (trong các kết hợp với hiện tượng thuộc về người còn đang tu học có ba). ^7-12-28
+Lấy pháp hữu học làm duyên mà pháp hữu học sinh khởi do phi dị thục quả duyên (trong chuỗi khởi đầu bằng pháp hữu học có ba).
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi dị thục quả duyên (trong chuỗi khởi đầu bằng pháp phi hữu học phi vô học có ba).
+Lấy pháp hữu học và pháp phi hữu học phi vô học làm duyên mà pháp hữu học sinh khởi do phi dị thục quả duyên (trong các kết hợp với pháp hữu học có ba). ^7-12-28
 
-######## *Phần không do điều kiện dưỡng chất và các mục khác* ^7-2-1-1-6-19-5-0
+######## *Phần phi thực duyên và các mục khác* ^7-2-1-1-6-19-5-0
 
-Lấy hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện dưỡng chất… không do điều kiện năng lực… không do điều kiện tầng thiền… không do điều kiện con đường… không do điều kiện gắn liền… không do điều kiện không gắn liền… không do điều kiện vắng mặt… không do điều kiện đã mất đi… ^7-12-29
+Lấy pháp phi hữu học phi vô học làm duyên mà pháp phi hữu học phi vô học sinh khởi do phi thực duyên… do phi quyền duyên… do phi thiền duyên… do phi đạo duyên… do phi tương ưng duyên… do phi bất tương ưng duyên… do phi vô hữu duyên… do phi ly duyên… ^7-12-29
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-20-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-20-0
 
-####### *Mục đếm số* ^7-2-1-1-6-21-0
+####### *Phần đếm số* ^7-2-1-1-6-21-0
 
 ######## *Đơn thuần* ^7-2-1-1-6-21-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có mười bảy, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-12-30
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có mười bảy, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-12-30
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-6-22-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-6-22-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-6-22-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-6-22-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có mười bảy, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-12-31
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có mười bảy, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-12-31
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-6-23-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-6-23-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau có một… trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự làm điều kiện. ^7-12-32
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên có một… trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần ỷ trượng. ^7-12-32
 
-####### *Mục về sự nương tựa* ^7-2-1-1-6-24-0
+####### *Phần y chỉ* ^7-2-1-1-6-24-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện.) ^7-U306
+(Phần y chỉ giống như phần ỷ trượng.) ^7-U306
 
-####### *Mục về sự hòa lẫn* ^7-2-1-1-6-25-0
+####### *Phần hòa hợp* ^7-2-1-1-6-25-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-26-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-26-0
 
-####### *Mục phân tích* ^7-2-1-1-6-27-0
+####### *Phần phân tích* ^7-2-1-1-6-27-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-6-27-1-0
+######## *Nhân duyên* ^7-2-1-1-6-27-1-0
 
-Hòa lẫn với hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối thuộc về người còn đang tu học mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối thuộc về người đã hoàn tất tu học mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1) ^7-12-33
+Hòa với pháp hữu học mà pháp hữu học sinh khởi do nhân duyên – hòa với một uẩn hữu học mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp vô học mà pháp vô học sinh khởi do nhân duyên – hòa với một uẩn vô học mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do nhân duyên – hòa với một uẩn phi hữu học phi vô học mà có ba uẩn… hai uẩn… sát-na tục sinh… (1) ^7-12-33
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-6-27-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-6-27-2-0
 
-Hòa lẫn với hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi do điều kiện đối tượng… do điều kiện chủ đạo… do điều kiện sinh trước… do điều kiện thực hành (hai mục nên được làm)… do điều kiện chưa mất đi. ^7-12-34
+Hòa với pháp hữu học mà pháp hữu học sinh khởi do cảnh duyên… do trưởng duyên… do tiền sinh duyên… do trùng dụng duyên (hai mục nên được làm)… do bất ly duyên. ^7-12-34
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-28-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-28-0
 
-####### *Mục đếm số* ^7-2-1-1-6-29-0
+####### *Phần đếm số* ^7-2-1-1-6-29-0
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có ba… trường hợp điều kiện chưa mất đi có ba (nên đếm như vậy).
-Chiều thuận. ^7-12-35
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên có ba, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có ba… trường hợp bất ly duyên có ba (nên đếm như vậy).
+Thuận tùng. ^7-12-35
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-30-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-30-0
 
-####### *Mục phân tích* ^7-2-1-1-6-31-0
+####### *Phần phân tích* ^7-2-1-1-6-31-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-6-31-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-6-31-1-0
 
-Hòa lẫn với hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện gốc rễ – hòa lẫn với một khối không có gốc rễ, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… hòa lẫn với các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-12-36
+Hòa với pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi nhân duyên – hòa với một uẩn vô nhân, phi hữu học phi vô học mà có ba uẩn… hai uẩn… sát-na tục sinh vô nhân… hòa với các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-12-36
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-6-31-2-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-6-31-2-0
 
-Hòa lẫn với hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện chủ đạo – hòa lẫn với các khối thuộc về người còn đang tu học mà có yếu tố chủ đạo thuộc về người còn đang tu học. (1)
-Hòa lẫn với hiện tượng thuộc về người đã hoàn tất tu học mà hiện tượng thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo – hòa lẫn với các khối thuộc về người đã hoàn tất tu học mà có yếu tố chủ đạo thuộc về người đã hoàn tất tu học. (1)
-Hòa lẫn với hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi không do điều kiện chủ đạo (đầy đủ, có một). ^7-12-37
+Hòa với pháp hữu học mà pháp hữu học sinh khởi do phi trưởng duyên – hòa với các uẩn hữu học mà có trưởng hữu học. (1)
+Hòa với pháp vô học mà pháp vô học sinh khởi do phi trưởng duyên – hòa với các uẩn vô học mà có trưởng vô học. (1)
+Hòa với pháp phi hữu học phi vô học mà pháp phi hữu học phi vô học sinh khởi do phi trưởng duyên (đầy đủ, có một). ^7-12-37
 
-######## *Phần không do điều kiện sinh trước và các mục khác* ^7-2-1-1-6-31-3-0
+######## *Phần phi tiền sinh duyên và các mục khác* ^7-2-1-1-6-31-3-0
 
-Hòa lẫn với hiện tượng thuộc về người còn đang tu học mà hiện tượng thuộc về người còn đang tu học sinh khởi không do điều kiện sinh trước… không do điều kiện sinh sau… không do điều kiện thực hành… không do điều kiện nghiệp (hai mục nên được làm)… không do điều kiện quả của nghiệp (hai mục nên được làm)… không do điều kiện tầng thiền… không do điều kiện con đường… không do điều kiện không gắn liền… ^7-12-38
+Hòa với pháp hữu học mà pháp hữu học sinh khởi do phi tiền sinh duyên… do phi hậu sinh duyên… do phi trùng dụng duyên… do phi nghiệp duyên (hai mục nên được làm)… do phi dị thục quả duyên (hai mục nên được làm)… do phi thiền duyên… do phi đạo duyên… do phi bất tương ưng duyên… ^7-12-38
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-32-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-32-0
 
-####### *Mục đếm số* ^7-2-1-1-6-33-0
+####### *Phần đếm số* ^7-2-1-1-6-33-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có ba, trường hợp không do điều kiện sinh sau có ba, trường hợp không do điều kiện thực hành có ba, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có hai, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có ba (nên đếm như vậy).
-Chiều nghịch. ^7-12-39
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có ba, trường hợp phi hậu sinh duyên có ba, trường hợp phi trùng dụng duyên có ba, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có hai, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có ba (nên đếm như vậy).
+Đối lập. ^7-12-39
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-6-34-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-6-34-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có ba, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành có ba, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có hai, trường hợp không do điều kiện không gắn liền có ba (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-12-40
+Do nhân duyên, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có ba, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên có ba, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có hai, trường hợp phi bất tương ưng duyên có ba (nên đếm như vậy).
+Thuận tùng đối lập. ^7-12-40
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-6-35-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-6-35-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền, trường hợp điều kiện hiện diện, trường hợp điều kiện vắng mặt, trường hợp điều kiện đã mất đi, trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự hòa lẫn. ^7-12-41
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên, trường hợp cận y duyên, trường hợp tiền sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên, trường hợp hiện hữu duyên, trường hợp vô hữu duyên, trường hợp ly duyên, trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần hòa hợp. ^7-12-41
 
-####### *Mục về sự gắn liền* ^7-2-1-1-6-36-0
+####### *Phần tương ưng* ^7-2-1-1-6-36-0
 
-(Mục về sự gắn liền giống như mục về sự hòa lẫn.) ^7-U307
+(Phần tương ưng giống như phần hòa hợp.) ^7-U307
 
-####### *Mục hỏi đáp* ^7-2-1-1-6-37-0
+####### *Phần vấn đề* ^7-2-1-1-6-37-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-38-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-38-0
 
-####### *Mục phân tích* ^7-2-1-1-6-39-0
+####### *Phần phân tích* ^7-2-1-1-6-39-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-6-39-1-0
+######## *Nhân duyên* ^7-2-1-1-6-39-1-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc về người còn đang tu học – các gốc rễ thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các gốc rễ thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các gốc rễ thuộc về người còn đang tu học làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng thuộc về người đã hoàn tất tu học cho hiện tượng thuộc về người đã hoàn tất tu học (có ba).
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các gốc rễ không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… (1) ^7-12-42
+Pháp hữu học làm duyên bằng nhân duyên cho pháp hữu học – các nhân hữu học làm duyên bằng nhân duyên cho các uẩn tương ưng. (1)
+Pháp hữu học làm duyên bằng nhân duyên cho pháp phi hữu học phi vô học – các nhân hữu học làm duyên bằng nhân duyên cho sắc tâm. (2)
+Pháp hữu học làm duyên bằng nhân duyên cho pháp hữu học và pháp phi hữu học phi vô học – các nhân hữu học làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp vô học cho pháp vô học (có ba).
+Pháp phi hữu học phi vô học làm duyên bằng nhân duyên cho pháp phi hữu học phi vô học – các nhân phi hữu học phi vô học làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… (1) ^7-12-42
 
-######## *Điều kiện đối tượng* ^7-2-1-1-6-39-2-0
+######## *Cảnh duyên* ^7-2-1-1-6-39-2-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện đối tượng cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả thuộc về người còn đang tu học, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm thuộc về người còn đang tu học, các khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – bậc A-la-hán quán xét thành quả thuộc về người đã hoàn tất tu học, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm thuộc về người đã hoàn tất tu học, các khối thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1) ^7-12-43
+Pháp hữu học làm duyên bằng cảnh duyên cho pháp phi hữu học phi vô học – các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả hữu học, bằng tha tâm thông mà biết tâm của người có được tâm hữu học, các uẩn hữu học làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1)
+Pháp vô học làm duyên bằng cảnh duyên cho pháp phi hữu học phi vô học – bậc A-la-hán phản khán quả vô học, bằng tha tâm thông mà biết tâm của người có được tâm vô học, các uẩn vô học làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1) ^7-12-43
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì quán xét việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền thì quán xét tầng thiền, các bậc thánh quán xét Niết-bàn. Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho sự hướng đến. Các bậc thánh quán xét các phiền não đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ mắt là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, nhìn thấy rõ tai… chỗ dựa, các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho lĩnh vực không phải tri giác cũng không phải không tri giác. Lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiện tượng thuộc về người còn đang tu học – Niết-bàn làm điều kiện bằng điều kiện đối tượng cho con đường, cho thành quả thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng cho hiện tượng thuộc về người đã hoàn tất tu học – Niết-bàn làm điều kiện bằng điều kiện đối tượng cho thành quả thuộc về người đã hoàn tất tu học. (3) ^7-12-44
+Pháp phi hữu học phi vô học làm duyên bằng cảnh duyên cho pháp phi hữu học phi vô học – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì phản khán việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền thì phản khán thiền, các bậc thánh phản khán Niết-bàn. Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho khai môn. Các bậc thánh phản khán các phiền não đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ nhãn là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, nhìn thấy rõ nhĩ… vật, các uẩn phi hữu học phi vô học là vô thường, là khổ, là vô ngã, thỏa thích… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm phi hữu học phi vô học, không vô biên xứ cho thức vô biên xứ… vô sở hữu xứ làm duyên bằng cảnh duyên cho phi tưởng phi phi tưởng xứ. Sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn phi hữu học phi vô học làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp phi hữu học phi vô học làm duyên bằng cảnh duyên cho pháp hữu học – Niết-bàn làm duyên bằng cảnh duyên cho đạo, cho quả hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng cảnh duyên cho pháp vô học – Niết-bàn làm duyên bằng cảnh duyên cho quả vô học. (3) ^7-12-44
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-6-39-3-0
+######## *Trưởng duyên* ^7-2-1-1-6-39-3-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người còn đang tu học. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét, lấy thành quả thuộc về người còn đang tu học làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người còn đang tu học làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-12-45
+Pháp hữu học làm duyên bằng trưởng duyên cho pháp hữu học. Đồng sinh trưởng – trưởng hữu học làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp hữu học làm duyên bằng trưởng duyên cho pháp phi hữu học phi vô học. Cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán, lấy quả hữu học làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng hữu học làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp hữu học làm duyên bằng trưởng duyên cho pháp hữu học và pháp phi hữu học phi vô học. Đồng sinh trưởng – trưởng hữu học làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-12-45
 
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người đã hoàn tất tu học. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bậc A-la-hán lấy thành quả thuộc về người đã hoàn tất tu học làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-12-46
+Pháp vô học làm duyên bằng trưởng duyên cho pháp vô học. Đồng sinh trưởng – trưởng vô học làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp vô học làm duyên bằng trưởng duyên cho pháp phi hữu học phi vô học – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bậc A-la-hán lấy quả vô học làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng vô học làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp vô học làm duyên bằng trưởng duyên cho pháp vô học và pháp phi hữu học phi vô học. Đồng sinh trưởng – trưởng vô học làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-12-46
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà quán xét, lấy những việc đã khéo làm trước đây làm điều trân trọng mà quán xét, sau khi xuất khỏi tầng thiền thì lấy tầng thiền làm điều trân trọng mà quán xét, các bậc thánh lấy Niết-bàn làm điều trân trọng mà quán xét, Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch. Lấy mắt làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Lấy tai… chỗ dựa, các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người còn đang tu học. Chủ đạo theo đối tượng – Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho con đường, cho thành quả thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc về người đã hoàn tất tu học. Chủ đạo theo đối tượng – Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho thành quả thuộc về người đã hoàn tất tu học. (3) ^7-12-47
+Pháp phi hữu học phi vô học làm duyên bằng trưởng duyên cho pháp phi hữu học phi vô học – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà phản khán, lấy những việc đã khéo làm trước đây làm điều tôn trọng mà phản khán, sau khi xuất khỏi thiền thì lấy thiền làm điều tôn trọng mà phản khán, các bậc thánh lấy Niết-bàn làm điều tôn trọng mà phản khán, Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh. Lấy nhãn làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Lấy nhĩ… vật, các uẩn phi hữu học phi vô học làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng phi hữu học phi vô học làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp phi hữu học phi vô học làm duyên bằng trưởng duyên cho pháp hữu học. Cảnh trưởng – Niết-bàn làm duyên bằng trưởng duyên cho đạo, cho quả hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng trưởng duyên cho pháp vô học. Cảnh trưởng – Niết-bàn làm duyên bằng trưởng duyên cho quả vô học. (3) ^7-12-47
 
-######## *Điều kiện kế cận* ^7-2-1-1-6-39-4-0
+######## *Vô gián duyên* ^7-2-1-1-6-39-4-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc về người còn đang tu học – các khối thuộc về người còn đang tu học trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối thuộc về người còn đang tu học sau, sau nữa. Con đường cho thành quả thuộc về người còn đang tu học… thành quả thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận cho thành quả thuộc về người còn đang tu học. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc về người đã hoàn tất tu học – con đường làm điều kiện bằng điều kiện kế cận cho thành quả thuộc về người đã hoàn tất tu học. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – thành quả thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (3) ^7-12-48
+Pháp hữu học làm duyên bằng vô gián duyên cho pháp hữu học – các uẩn hữu học trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn hữu học sau, sau nữa. Đạo cho quả hữu học… quả hữu học làm duyên bằng vô gián duyên cho quả hữu học. (1)
+Pháp hữu học làm duyên bằng vô gián duyên cho pháp vô học – đạo làm duyên bằng vô gián duyên cho quả vô học. (2)
+Pháp hữu học làm duyên bằng vô gián duyên cho pháp phi hữu học phi vô học – quả hữu học làm duyên bằng vô gián duyên cho sự xuất khỏi. (3) ^7-12-48
 
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc về người đã hoàn tất tu học – các khối thuộc về người đã hoàn tất tu học trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối thuộc về người đã hoàn tất tu học sau, sau nữa. Thành quả thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho thành quả thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – thành quả thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (2) ^7-12-49
+Pháp vô học làm duyên bằng vô gián duyên cho pháp vô học – các uẩn vô học trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn vô học sau, sau nữa. Quả vô học làm duyên bằng vô gián duyên cho quả vô học. (1)
+Pháp vô học làm duyên bằng vô gián duyên cho pháp phi hữu học phi vô học – quả vô học làm duyên bằng vô gián duyên cho sự xuất khỏi. (2) ^7-12-49
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học trước, trước nữa cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sau, sau nữa… sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo cho sự trong sạch… sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc về người còn đang tu học – sự chuyển đổi dòng dõi cho con đường… sự trong sạch cho con đường… sự thuận theo cho thành tựu thiền thuộc thành quả thuộc về người còn đang tu học… tâm thiện thuộc lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc về người đã hoàn tất tu học – sự thuận theo cho thành tựu thiền thuộc thành quả thuộc về người đã hoàn tất tu học… tâm mang tính chức năng thuộc lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả thuộc về người đã hoàn tất tu học. (3) ^7-12-50
+Pháp phi hữu học phi vô học làm duyên bằng vô gián duyên cho pháp phi hữu học phi vô học – các uẩn phi hữu học phi vô học trước, trước nữa cho các uẩn phi hữu học phi vô học sau, sau nữa… thuận thứ cho chuyển tộc… thuận thứ cho dũ tịnh… khai môn làm duyên bằng vô gián duyên cho các uẩn phi hữu học phi vô học. (1)
+Pháp phi hữu học phi vô học làm duyên bằng vô gián duyên cho pháp hữu học – chuyển tộc cho đạo… dũ tịnh cho đạo… thuận thứ cho nhập thiền quả hữu học… tâm thiện thuộc phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt làm duyên bằng vô gián duyên cho nhập thiền quả hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng vô gián duyên cho pháp vô học – thuận thứ cho nhập thiền quả vô học… tâm duy tác thuộc phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt làm duyên bằng vô gián duyên cho nhập thiền quả vô học. (3) ^7-12-50
 
-######## *Điều kiện kế cận liền ngay* ^7-2-1-1-6-39-5-0
+######## *Đẳng vô gián duyên* ^7-2-1-1-6-39-5-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng thuộc về người còn đang tu học… (giống như điều kiện kế cận, tám câu hỏi). ^7-12-51
+Pháp hữu học làm duyên bằng đẳng vô gián duyên cho pháp hữu học… (giống như vô gián duyên, tám câu hỏi). ^7-12-51
 
-######## *Điều kiện cùng sinh và các điều kiện khác* ^7-2-1-1-6-39-6-0
+######## *Đồng sinh duyên và các duyên khác* ^7-2-1-1-6-39-6-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện cùng sinh cho hiện tượng thuộc về người còn đang tu học… (giống như điều kiện cùng sinh trong mục về sự tùy thuộc, chín câu hỏi) làm điều kiện bằng điều kiện lẫn nhau (giống như điều kiện lẫn nhau trong mục về sự tùy thuộc, có ba. Trong điều kiện nương tựa, giống như điều kiện nương tựa trong bộ ba về thiện, mười ba câu hỏi). ^7-12-52
+Pháp hữu học làm duyên bằng đồng sinh duyên cho pháp hữu học… (giống như đồng sinh duyên trong phần liên quan, chín câu hỏi) làm duyên bằng hỗ tương duyên (giống như hỗ tương duyên trong phần liên quan, có ba. Trong y chỉ duyên, giống như y chỉ duyên trong tam đề thiện, mười ba câu hỏi). ^7-12-52
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-6-39-7-0
+######## *Cận y duyên* ^7-2-1-1-6-39-7-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người còn đang tu học – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ hai. Con đường thứ hai làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ ba. Con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. Con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành tựu thiền thuộc thành quả thuộc về người còn đang tu học. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người đã hoàn tất tu học – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành tựu thiền thuộc thành quả thuộc về người đã hoàn tất tu học. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các bậc thánh nương tựa vào con đường mà làm phát sinh thành tựu thiền thiện chưa sinh khởi, nhập vào thành tựu thiền đã sinh khởi, nhìn thấy rõ các tạo tác là vô thường… đối với các bậc thánh, con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiểu biết thông suốt về ý nghĩa… cho hiểu biết thông suốt về tài ứng đáp… cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Thành tựu thiền thuộc thành quả thuộc về người còn đang tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự dễ chịu nơi thân. (3) ^7-12-53
+Pháp hữu học làm duyên bằng cận y duyên cho pháp hữu học – vô gián cận y, thường cận y… Thường cận y – đạo thứ nhất làm duyên bằng cận y duyên cho đạo thứ hai. Đạo thứ hai làm duyên bằng cận y duyên cho đạo thứ ba. Đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. Đạo làm duyên bằng cận y duyên cho nhập thiền quả hữu học. (1)
+Pháp hữu học làm duyên bằng cận y duyên cho pháp vô học – vô gián cận y, thường cận y… Thường cận y – đạo làm duyên bằng cận y duyên cho nhập thiền quả vô học. (2)
+Pháp hữu học làm duyên bằng cận y duyên cho pháp phi hữu học phi vô học – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – các bậc thánh nương tựa vào đạo mà làm phát sinh nhập thiền thiện chưa sinh khởi, nhập thiền đã sinh khởi, nhìn thấy rõ các hành là vô thường… đối với các bậc thánh, đạo làm duyên bằng cận y duyên cho nghĩa vô ngại giải… cho biện vô ngại giải… cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Nhập thiền quả hữu học làm duyên bằng cận y duyên cho lạc nơi thân. (3) ^7-12-53
 
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người đã hoàn tất tu học. Nương tựa mạnh mẽ theo sự kế cận – các khối thuộc về người đã hoàn tất tu học trước, trước nữa cho các khối thuộc về người đã hoàn tất tu học sau, sau nữa… thành quả thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành quả thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – thành tựu thiền thuộc thành quả thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự dễ chịu nơi thân. (2) ^7-12-54
+Pháp vô học làm duyên bằng cận y duyên cho pháp vô học. Vô gián cận y – các uẩn vô học trước, trước nữa cho các uẩn vô học sau, sau nữa… quả vô học làm duyên bằng cận y duyên cho quả vô học. (1)
+Pháp vô học làm duyên bằng cận y duyên cho pháp phi hữu học phi vô học – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nhập thiền quả vô học làm duyên bằng cận y duyên cho lạc nơi thân. (2) ^7-12-54
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học mà bố thí. Giới hạnh… ngày trai giới… làm phát sinh tầng thiền… sự thấu suốt… sự hiểu biết trực tiếp… thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Nương tựa vào giới hạnh không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học… trí tuệ… sự tham đắm… sự mong ước… sự dễ chịu nơi thân… thời tiết… thức ăn… chỗ ở mà bố thí, giới hạnh… làm phát sinh thành tựu thiền, sát hại sinh mạng… chia rẽ Tăng đoàn. Niềm tin không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học… trí tuệ, sự tham đắm… sự mong ước, sự dễ chịu nơi thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học… cho trí tuệ, cho sự tham đắm… cho sự mong ước, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân. Công việc chuẩn bị của tầng thiền thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho tầng thiền thứ nhất… công việc chuẩn bị của lĩnh vực không phải tri giác cũng không phải không tri giác cho lĩnh vực không phải tri giác cũng không phải không tri giác… tầng thiền thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho tầng thiền thứ hai… lĩnh vực không có gì cả làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho lĩnh vực không phải tri giác cũng không phải không tri giác. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người còn đang tu học – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – công việc chuẩn bị của con đường thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ nhất… công việc chuẩn bị của con đường thứ tư làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người đã hoàn tất tu học – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành tựu thiền thuộc thành quả thuộc về người đã hoàn tất tu học. (3) ^7-12-55
+Pháp phi hữu học phi vô học làm duyên bằng cận y duyên cho pháp phi hữu học phi vô học – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín phi hữu học phi vô học mà bố thí. Giới… bát quan trai… làm phát sinh thiền… quán… sự hiểu biết trực tiếp… nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Nương tựa vào giới phi hữu học phi vô học… tuệ… ái… sự mong ước… lạc nơi thân… thời tiết… thức ăn… sàng tọa mà bố thí, giới… làm phát sinh nhập thiền, sát sinh… chia rẽ Tăng đoàn. Tín phi hữu học phi vô học… tuệ, ái… sự mong ước, lạc nơi thân… sàng tọa làm duyên bằng cận y duyên cho tín phi hữu học phi vô học… cho tuệ, cho ái… cho sự mong ước, cho lạc nơi thân, cho khổ nơi thân. Công việc chuẩn bị của sơ thiền làm duyên bằng cận y duyên cho sơ thiền… công việc chuẩn bị của phi tưởng phi phi tưởng xứ cho phi tưởng phi phi tưởng xứ… sơ thiền làm duyên bằng cận y duyên cho nhị thiền… vô sở hữu xứ làm duyên bằng cận y duyên cho phi tưởng phi phi tưởng xứ. (1)
+Pháp phi hữu học phi vô học làm duyên bằng cận y duyên cho pháp hữu học – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – công việc chuẩn bị của đạo thứ nhất làm duyên bằng cận y duyên cho đạo thứ nhất… công việc chuẩn bị của đạo thứ tư làm duyên bằng cận y duyên cho đạo thứ tư. (2)
+Pháp phi hữu học phi vô học làm duyên bằng cận y duyên cho pháp vô học – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa làm duyên bằng cận y duyên cho nhập thiền quả vô học. (3) ^7-12-55
 
-######## *Điều kiện sinh trước* ^7-2-1-1-6-39-8-0
+######## *Tiền sinh duyên* ^7-2-1-1-6-39-8-0
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện sinh trước cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt là vô thường… thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Nhìn thấy rõ tai… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân làm điều kiện bằng điều kiện sinh trước cho thức qua thân, chỗ dựa cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện sinh trước cho hiện tượng thuộc về người còn đang tu học. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện sinh trước cho hiện tượng thuộc về người đã hoàn tất tu học. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối thuộc về người đã hoàn tất tu học. (3) ^7-12-56
+Pháp phi hữu học phi vô học làm duyên bằng tiền sinh duyên cho pháp phi hữu học phi vô học – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn là vô thường… thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Nhìn thấy rõ nhĩ… vật là vô thường, là khổ, là vô ngã… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ làm duyên bằng tiền sinh duyên cho thân thức, vật cho các uẩn phi hữu học phi vô học. (1)
+Pháp phi hữu học phi vô học làm duyên bằng tiền sinh duyên cho pháp hữu học. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng tiền sinh duyên cho pháp vô học. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn vô học. (3) ^7-12-56
 
-######## *Điều kiện sinh sau* ^7-2-1-1-6-39-9-0
+######## *Hậu sinh duyên* ^7-2-1-1-6-39-9-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện sinh sau cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các khối thuộc về người còn đang tu học sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện sinh sau cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các khối thuộc về người đã hoàn tất tu học sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện sinh sau cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-12-57
+Pháp hữu học làm duyên bằng hậu sinh duyên cho pháp phi hữu học phi vô học – các uẩn hữu học sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp vô học làm duyên bằng hậu sinh duyên cho pháp phi hữu học phi vô học – các uẩn vô học sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp phi hữu học phi vô học làm duyên bằng hậu sinh duyên cho pháp phi hữu học phi vô học – các uẩn phi hữu học phi vô học sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-12-57
 
-######## *Điều kiện thực hành* ^7-2-1-1-6-39-10-0
+######## *Trùng dụng duyên* ^7-2-1-1-6-39-10-0
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện thực hành cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo làm điều kiện bằng điều kiện thực hành cho sự trong sạch. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện thực hành cho hiện tượng thuộc về người còn đang tu học – sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện thực hành cho con đường. (2) ^7-12-58
+Pháp phi hữu học phi vô học làm duyên bằng trùng dụng duyên cho pháp phi hữu học phi vô học – các uẩn phi hữu học phi vô học trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn phi hữu học phi vô học sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ làm duyên bằng trùng dụng duyên cho dũ tịnh. (1)
+Pháp phi hữu học phi vô học làm duyên bằng trùng dụng duyên cho pháp hữu học – chuyển tộc cho đạo… dũ tịnh làm duyên bằng trùng dụng duyên cho đạo. (2) ^7-12-58
 
-######## *Điều kiện nghiệp* ^7-2-1-1-6-39-11-0
+######## *Nghiệp duyên* ^7-2-1-1-6-39-11-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc về người còn đang tu học – cùng sinh, khác thời điểm. Cùng sinh – chủ ý thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. Khác thời điểm – chủ ý thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp, thuộc về người còn đang tu học. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc về người đã hoàn tất tu học. Khác thời điểm – chủ ý thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho các khối thuộc về người đã hoàn tất tu học. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Cùng sinh – chủ ý thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. (3)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – chủ ý thuộc về người còn đang tu học làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (4) ^7-12-59
+Pháp hữu học làm duyên bằng nghiệp duyên cho pháp hữu học – đồng sinh, dị thời. Đồng sinh – tư hữu học làm duyên bằng nghiệp duyên cho các uẩn tương ưng. Dị thời – tư hữu học làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả, hữu học. (1)
+Pháp hữu học làm duyên bằng nghiệp duyên cho pháp vô học. Dị thời – tư hữu học làm duyên bằng nghiệp duyên cho các uẩn vô học. (2)
+Pháp hữu học làm duyên bằng nghiệp duyên cho pháp phi hữu học phi vô học. Đồng sinh – tư hữu học làm duyên bằng nghiệp duyên cho sắc tâm. (3)
+Pháp hữu học làm duyên bằng nghiệp duyên cho pháp hữu học và pháp phi hữu học phi vô học – tư hữu học làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (4) ^7-12-59
 
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc về người đã hoàn tất tu học – chủ ý thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – chủ ý thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. (2)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – chủ ý thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-12-60
+Pháp vô học làm duyên bằng nghiệp duyên cho pháp vô học – tư vô học làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp vô học làm duyên bằng nghiệp duyên cho pháp phi hữu học phi vô học – tư vô học làm duyên bằng nghiệp duyên cho sắc tâm. (2)
+Pháp vô học làm duyên bằng nghiệp duyên cho pháp vô học và pháp phi hữu học phi vô học – tư vô học làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-12-60
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, khác thời điểm. Cùng sinh – chủ ý không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… Khác thời điểm – chủ ý không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-12-61
+Pháp phi hữu học phi vô học làm duyên bằng nghiệp duyên cho pháp phi hữu học phi vô học – đồng sinh, dị thời. Đồng sinh – tư phi hữu học phi vô học làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… Dị thời – tư phi hữu học phi vô học làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả, phi hữu học phi vô học và cho sắc nghiệp. (1) ^7-12-61
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-6-39-12-0
+######## *Dị thục quả duyên* ^7-2-1-1-6-39-12-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng thuộc về người còn đang tu học – một khối là quả của nghiệp, thuộc về người còn đang tu học cho ba khối… (trong chuỗi khởi đầu bằng hiện tượng thuộc về người còn đang tu học có ba).
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng thuộc về người đã hoàn tất tu học – một khối thuộc về người đã hoàn tất tu học cho ba khối… (trong chuỗi khởi đầu bằng hiện tượng thuộc về người đã hoàn tất tu học có ba).
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – một khối là quả của nghiệp, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học cho ba khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện quả của nghiệp cho chỗ dựa. (1) ^7-12-62
+Pháp hữu học làm duyên bằng dị thục quả duyên cho pháp hữu học – một uẩn là dị thục quả, hữu học cho ba uẩn… (trong chuỗi khởi đầu bằng pháp hữu học có ba).
+Pháp vô học làm duyên bằng dị thục quả duyên cho pháp vô học – một uẩn vô học cho ba uẩn… (trong chuỗi khởi đầu bằng pháp vô học có ba).
+Pháp phi hữu học phi vô học làm duyên bằng dị thục quả duyên cho pháp phi hữu học phi vô học – một uẩn là dị thục quả, phi hữu học phi vô học cho ba uẩn… sát-na tục sinh… các uẩn làm duyên bằng dị thục quả duyên cho vật. (1) ^7-12-62
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-6-39-13-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-6-39-13-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền cho hiện tượng thuộc về người còn đang tu học… ^7-12-63
+Pháp hữu học làm duyên bằng thực duyên… làm duyên bằng quyền duyên… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên cho pháp hữu học… ^7-12-63
 
-######## *Điều kiện không gắn liền* ^7-2-1-1-6-39-14-0
+######## *Bất tương ưng duyên* ^7-2-1-1-6-39-14-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh sau. Cùng sinh – các khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Sinh ra sau – các khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước (1).
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh sau (giống như hiện tượng thuộc về người còn đang tu học).
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh trước, sinh sau. Cùng sinh – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho vật chất do nghiệp đã tạo sinh ra. Các khối làm điều kiện bằng điều kiện không gắn liền cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối. Sinh trước – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân làm điều kiện bằng điều kiện không gắn liền cho thức qua thân, chỗ dựa cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Sinh ra sau – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho hiện tượng thuộc về người còn đang tu học. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện không gắn liền cho hiện tượng thuộc về người đã hoàn tất tu học. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối thuộc về người đã hoàn tất tu học. (3) ^7-12-64
+Pháp hữu học làm duyên bằng bất tương ưng duyên cho pháp phi hữu học phi vô học – đồng sinh, hậu sinh. Đồng sinh – các uẩn hữu học làm duyên bằng bất tương ưng duyên cho sắc tâm. Hậu sinh – các uẩn hữu học làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước (1).
+Pháp vô học làm duyên bằng bất tương ưng duyên cho pháp phi hữu học phi vô học – đồng sinh, hậu sinh (giống như pháp hữu học).
+Pháp phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho pháp phi hữu học phi vô học – đồng sinh, tiền sinh, hậu sinh. Đồng sinh – các uẩn phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho sắc tâm. Sát-na tục sinh, các uẩn phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho sắc nghiệp. Các uẩn làm duyên bằng bất tương ưng duyên cho vật. Vật làm duyên bằng bất tương ưng duyên cho các uẩn. Tiền sinh – nhãn xứ cho nhãn thức… thân xứ làm duyên bằng bất tương ưng duyên cho thân thức, vật cho các uẩn phi hữu học phi vô học. Hậu sinh – các uẩn phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho pháp hữu học. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng bất tương ưng duyên cho pháp vô học. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn vô học. (3) ^7-12-64
 
-######## *Điều kiện hiện diện* ^7-2-1-1-6-39-15-0
+######## *Hiện hữu duyên* ^7-2-1-1-6-39-15-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người còn đang tu học – một khối thuộc về người còn đang tu học cho ba khối… (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh sau. Cùng sinh – các khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – một khối thuộc về người còn đang tu học làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… (3)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người đã hoàn tất tu học… có ba (giống như hiện tượng thuộc về người còn đang tu học). ^7-12-65
+Pháp hữu học làm duyên bằng hiện hữu duyên cho pháp hữu học – một uẩn hữu học cho ba uẩn… (1)
+Pháp hữu học làm duyên bằng hiện hữu duyên cho pháp phi hữu học phi vô học – đồng sinh, hậu sinh. Đồng sinh – các uẩn hữu học làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn hữu học làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. (2)
+Pháp hữu học làm duyên bằng hiện hữu duyên cho pháp hữu học và pháp phi hữu học phi vô học – một uẩn hữu học làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… (3)
+Pháp vô học làm duyên bằng hiện hữu duyên cho pháp vô học… có ba (giống như pháp hữu học). ^7-12-65
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện hiện diện cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối, một yếu tố cơ bản… thuộc phần bên ngoài… ở chúng sinh Vô Tưởng… Sinh trước – nhìn thấy rõ mắt là vô thường, là khổ đau, là cái không phải tự ngã; thỏa thích, vui thích; lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Nhìn thấy rõ tai… chỗ dựa là vô thường… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. Sinh ra sau – các khối không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người còn đang tu học. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người đã hoàn tất tu học. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối thuộc về người đã hoàn tất tu học. (3) ^7-12-66
+Pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp phi hữu học phi vô học – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn làm duyên bằng hiện hữu duyên cho vật. Vật làm duyên bằng hiện hữu duyên cho các uẩn, một đại hiển… ngoại… ở chúng sinh Vô Tưởng… Tiền sinh – nhìn thấy rõ nhãn là vô thường, là khổ, là vô ngã; thỏa thích, hân hoan; lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Nhìn thấy rõ nhĩ… vật là vô thường… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng hiện hữu duyên cho các uẩn phi hữu học phi vô học. Hậu sinh – các uẩn phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (1)
+Pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp hữu học. Tiền sinh – vật làm duyên bằng hiện hữu duyên cho các uẩn hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp vô học. Tiền sinh – vật làm duyên bằng hiện hữu duyên cho các uẩn vô học. (3) ^7-12-66
 
-Hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người còn đang tu học – cùng sinh, sinh trước. Cùng sinh – một khối thuộc về người còn đang tu học và chỗ dựa làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối… (1)
-Hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học – cùng sinh, sinh sau, dưỡng chất, năng lực. Cùng sinh – các khối thuộc về người còn đang tu học và các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối thuộc về người còn đang tu học và thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – các khối thuộc về người còn đang tu học và năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc về người đã hoàn tất tu học… (hai câu hỏi nên được làm, giống như hiện tượng thuộc về người còn đang tu học). ^7-12-67
+Pháp hữu học và pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp hữu học – đồng sinh, tiền sinh. Đồng sinh – một uẩn hữu học và vật làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn… (1)
+Pháp hữu học và pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp phi hữu học phi vô học – đồng sinh, hậu sinh, thực, quyền. Đồng sinh – các uẩn hữu học và các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn hữu học và đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – các uẩn hữu học và mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (2)
+Pháp vô học và pháp phi hữu học phi vô học làm duyên bằng hiện hữu duyên cho pháp vô học… (hai câu hỏi nên được làm, giống như pháp hữu học). ^7-12-67
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-6-40-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-6-40-0
 
-####### *Mục đếm số* ^7-2-1-1-6-41-0
+####### *Phần đếm số* ^7-2-1-1-6-41-0
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có tám, trường hợp điều kiện kế cận liền ngay có tám, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có tám, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có tám, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có tám, trường hợp điều kiện đã mất đi có tám, trường hợp điều kiện chưa mất đi có mười ba (nên đếm như vậy).
-Chiều thuận. ^7-12-68
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có tám, trường hợp đẳng vô gián duyên có tám, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có tám, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có tám, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có tám, trường hợp ly duyên có tám, trường hợp bất ly duyên có mười ba (nên đếm như vậy).
+Thuận tùng. ^7-12-68
 
-####### *Phần trích xuất cho chiều nghịch* ^7-2-1-1-6-42-0
+####### *Phần trích xuất cho đối lập* ^7-2-1-1-6-42-0
 
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người còn đang tu học. (1)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người đã hoàn tất tu học. (2)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (3)
-Hiện tượng thuộc về người còn đang tu học làm điều kiện bằng điều kiện cùng sinh cho hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (4) ^7-12-69
+Pháp hữu học làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp hữu học. (1)
+Pháp hữu học làm duyên bằng cận y duyên cho pháp vô học. (2)
+Pháp hữu học làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp phi hữu học phi vô học. (3)
+Pháp hữu học làm duyên bằng đồng sinh duyên cho pháp hữu học và pháp phi hữu học phi vô học. (4) ^7-12-69
 
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (2)
-Hiện tượng thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện cùng sinh cho hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (3) ^7-12-70
+Pháp vô học làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp vô học. (1)
+Pháp vô học làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp phi hữu học phi vô học. (2)
+Pháp vô học làm duyên bằng đồng sinh duyên cho pháp vô học và pháp phi hữu học phi vô học. (3) ^7-12-70
 
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học. (1)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng thuộc về người còn đang tu học. (2)
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng thuộc về người đã hoàn tất tu học. (3) ^7-12-71
+Pháp phi hữu học phi vô học làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp phi hữu học phi vô học. (1)
+Pháp phi hữu học phi vô học làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp hữu học. (2)
+Pháp phi hữu học phi vô học làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp vô học. (3) ^7-12-71
 
-Hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học cho hiện tượng thuộc về người còn đang tu học: cùng sinh, sinh trước. (1)
-Hiện tượng thuộc về người còn đang tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học: cùng sinh, sinh sau, dưỡng chất, năng lực. (2)
-Hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học cho hiện tượng thuộc về người đã hoàn tất tu học: cùng sinh, sinh trước. (1)
-Hiện tượng thuộc về người đã hoàn tất tu học và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học: cùng sinh, sinh sau, dưỡng chất, năng lực. (2) ^7-12-72
+Pháp hữu học và pháp phi hữu học phi vô học cho pháp hữu học: đồng sinh, tiền sinh. (1)
+Pháp hữu học và pháp phi hữu học phi vô học cho pháp phi hữu học phi vô học: đồng sinh, hậu sinh, thực, quyền. (2)
+Pháp vô học và pháp phi hữu học phi vô học cho pháp vô học: đồng sinh, tiền sinh. (1)
+Pháp vô học và pháp phi hữu học phi vô học cho pháp phi hữu học phi vô học: đồng sinh, hậu sinh, thực, quyền. (2) ^7-12-72
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-6-43-0
+####### *Đối lập theo duyên* ^7-2-1-1-6-43-0
 
-####### *Mục đếm số* ^7-2-1-1-6-44-0
+####### *Phần đếm số* ^7-2-1-1-6-44-0
 
-Trường hợp không do điều kiện gốc rễ có mười bốn, trường hợp không do điều kiện đối tượng, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay có mười bốn, trường hợp không do điều kiện cùng sinh có mười, trường hợp không do điều kiện lẫn nhau có mười, trường hợp không do điều kiện nương tựa có mười, trường hợp không do điều kiện nương tựa mạnh mẽ có mười ba, trường hợp không do điều kiện sinh trước có mười hai, trường hợp không do điều kiện sinh sau có mười bốn, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp có mười bốn, trường hợp không do điều kiện quả của nghiệp có mười hai, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có mười bốn, trường hợp không do điều kiện gắn liền có mười, trường hợp không do điều kiện không gắn liền có tám, trường hợp không do điều kiện hiện diện có tám, trường hợp không do điều kiện vắng mặt có mười bốn, trường hợp không do điều kiện đã mất đi có mười bốn, trường hợp không do điều kiện chưa mất đi có tám (nên đếm như vậy).
-Chiều nghịch. ^7-12-73
+Trường hợp phi nhân duyên có mười bốn, trường hợp phi cảnh duyên, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên có mười bốn, trường hợp phi đồng sinh duyên có mười, trường hợp phi hỗ tương duyên có mười, trường hợp phi y chỉ duyên có mười, trường hợp phi cận y duyên có mười ba, trường hợp phi tiền sinh duyên có mười hai, trường hợp phi hậu sinh duyên có mười bốn, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên có mười bốn, trường hợp phi dị thục quả duyên có mười hai, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có mười bốn, trường hợp phi tương ưng duyên có mười, trường hợp phi bất tương ưng duyên có tám, trường hợp phi hiện hữu duyên có tám, trường hợp phi vô hữu duyên có mười bốn, trường hợp phi ly duyên có mười bốn, trường hợp phi bất ly duyên có tám (nên đếm như vậy).
+Đối lập. ^7-12-73
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-6-45-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-6-45-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-6-45-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-6-45-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bảy, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có bảy, trường hợp không do điều kiện kế cận liền ngay có bảy, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ, trường hợp không do điều kiện sinh trước, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành, trường hợp không do điều kiện nghiệp có bảy, trường hợp không do điều kiện quả của nghiệp có bốn, trường hợp không do điều kiện dưỡng chất, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có bảy, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có bảy, trường hợp không do điều kiện đã mất đi có bảy (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-12-74
+Do nhân duyên, trường hợp phi cảnh duyên có bảy, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có bảy, trường hợp phi đẳng vô gián duyên có bảy, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên, trường hợp phi tiền sinh duyên, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên, trường hợp phi nghiệp duyên có bảy, trường hợp phi dị thục quả duyên có bốn, trường hợp phi thực duyên, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có bảy, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có bảy, trường hợp phi ly duyên có bảy (nên đếm như vậy).
+Thuận tùng đối lập. ^7-12-74
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-6-46-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-6-46-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-6-46-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-6-46-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có tám, trường hợp điều kiện kế cận liền ngay có tám, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có tám, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có tám, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có tám, trường hợp điều kiện đã mất đi có tám, trường hợp điều kiện chưa mất đi có mười ba (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục hỏi đáp.
-Bộ ba về những gì thuộc về người còn đang tu học đã hoàn tất. ^7-12-75
+Do phi nhân duyên, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có tám, trường hợp đẳng vô gián duyên có tám, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có tám, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có tám, trường hợp dị thục quả duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có tám, trường hợp ly duyên có tám, trường hợp bất ly duyên có mười ba (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần vấn đề.
+Tam đề hữu học đã hoàn tất. ^7-12-75

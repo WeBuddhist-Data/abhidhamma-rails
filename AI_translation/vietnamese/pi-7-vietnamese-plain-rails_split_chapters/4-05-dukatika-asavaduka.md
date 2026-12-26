@@ -1,286 +1,286 @@
-##### 14-1. Bộ đôi về ô nhiễm với bộ ba về thiện ^7-4-2-4-0
+##### 14-1. Nhị đề lậu với tam đề thiện ^7-4-2-4-0
 
 ###### Thuật ngữ thiện ^7-4-2-4-1-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-2-4-2-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-2-4-2-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-2-1-0
+####### *Nhân duyên* ^7-4-2-4-2-1-0
 
-Tùy thuộc vào hiện tượng không phải là ô nhiễm, thiện mà hiện tượng không phải là ô nhiễm, thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-1
+Tùy thuộc vào pháp không phải là lậu, thiện mà pháp không phải là lậu, thiện sinh khởi do nhân duyên (đã được tóm lược). ^7-39-1
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện nghiệp có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-39-2
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp nghiệp duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-39-2
 
 ###### Thuật ngữ bất thiện ^7-4-2-4-3-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-3-1-0
+####### *Nhân duyên* ^7-4-2-4-3-1-0
 
-Tùy thuộc vào hiện tượng là ô nhiễm, bất thiện mà hiện tượng là ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-3
+Tùy thuộc vào pháp là lậu, bất thiện mà pháp là lậu, bất thiện sinh khởi do nhân duyên (đã được tóm lược). ^7-39-3
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược).
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có chín… trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện không gắn liền có chín (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-39-4
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược).
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có chín… trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi bất tương ưng duyên có chín (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-39-4
 
-Hiện tượng là ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là ô nhiễm, bất thiện. ^7-39-5
+Pháp là lậu, bất thiện làm duyên bằng nhân duyên cho pháp là lậu, bất thiện. ^7-39-5
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (trong ba câu hỏi ở giữa có thể có chủ đạo theo sự cùng sinh), trường hợp điều kiện kế cận có chín… trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có ba… trường hợp điều kiện tầng thiền có ba, trường hợp điều kiện con đường có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). ^7-39-6
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (trong ba câu hỏi ở giữa có thể có đồng sinh trưởng), trường hợp vô gián duyên có chín… trường hợp cận y duyên có chín, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có ba… trường hợp thiền duyên có ba, trường hợp đạo duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược). ^7-39-6
 
-###### Thuật ngữ không xác định về mặt đạo đức ^7-4-2-4-4-0
+###### Thuật ngữ vô ký ^7-4-2-4-4-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-4-1-0
+####### *Nhân duyên* ^7-4-2-4-4-1-0
 
-Tùy thuộc vào hiện tượng không phải là ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không phải là ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-7
+Tùy thuộc vào pháp không phải là lậu, vô ký mà pháp không phải là lậu, vô ký sinh khởi do nhân duyên (đã được tóm lược). ^7-39-7
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một. (Đã được tóm lược. Trong mục về sự cùng sinh, trong mục về sự làm điều kiện cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.)
-Bộ đôi về ô nhiễm với bộ ba về thiện đã hoàn tất. ^7-39-8
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một. (Đã được tóm lược. Trong phần đồng sinh, trong phần ỷ trượng cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.)
+Nhị đề lậu với tam đề thiện đã hoàn tất. ^7-39-8
 
-###### 15-1. Bộ đôi về những gì là đối tượng của ô nhiễm với bộ ba về thiện ^7-4-2-4-5-0
+###### 15-1. Nhị đề cảnh lậu với tam đề thiện ^7-4-2-4-5-0
 
 ###### Thuật ngữ thiện ^7-4-2-4-6-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-6-1-0
+####### *Nhân duyên* ^7-4-2-4-6-1-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm, thiện mà hiện tượng là đối tượng của ô nhiễm, thiện sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không phải là đối tượng của ô nhiễm, thiện mà hiện tượng không phải là đối tượng của ô nhiễm, thiện sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-39-9
+Tùy thuộc vào pháp là cảnh lậu, thiện mà pháp là cảnh lậu, thiện sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp phi cảnh lậu, thiện mà pháp phi cảnh lậu, thiện sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-39-9
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược, chiều thuận). ^7-39-10
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược, thuận tùng). ^7-39-10
 
-Trường hợp không do điều kiện chủ đạo có hai… trường hợp không do điều kiện thực hành có một… trường hợp không do điều kiện không gắn liền có hai (đã được tóm lược. Chiều nghịch. Trong mục về sự cùng sinh cũng… trong mục về sự gắn liền cũng ở mọi chỗ đều có hai). ^7-39-11
+Trường hợp phi trưởng duyên có hai… trường hợp phi trùng dụng duyên có một… trường hợp phi bất tương ưng duyên có hai (đã được tóm lược. Đối lập. Trong phần đồng sinh cũng… trong phần tương ưng cũng ở mọi chỗ đều có hai). ^7-39-11
 
-###### Mục hỏi đáp ^7-4-2-4-7-0
+###### Phần vấn đề ^7-4-2-4-7-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-7-1-0
+####### *Nhân duyên* ^7-4-2-4-7-1-0
 
-Hiện tượng là đối tượng của ô nhiễm, thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là đối tượng của ô nhiễm, thiện. (1)
-Hiện tượng không phải là đối tượng của ô nhiễm, thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là đối tượng của ô nhiễm, thiện. (1) (Đã được tóm lược.) ^7-39-12
+Pháp là cảnh lậu, thiện làm duyên bằng nhân duyên cho pháp là cảnh lậu, thiện. (1)
+Pháp phi cảnh lậu, thiện làm duyên bằng nhân duyên cho pháp phi cảnh lậu, thiện. (1) (Đã được tóm lược.) ^7-39-12
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận có hai… trường hợp điều kiện nương tựa có hai, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện thực hành có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.) ^7-39-13
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có ba, trường hợp vô gián duyên có hai… trường hợp y chỉ duyên có hai, trường hợp cận y duyên có bốn, trường hợp trùng dụng duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.) ^7-39-13
 
 ###### Thuật ngữ bất thiện ^7-4-2-4-8-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-8-1-0
+####### *Nhân duyên* ^7-4-2-4-8-1-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm, bất thiện mà hiện tượng là đối tượng của ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-14
+Tùy thuộc vào pháp là cảnh lậu, bất thiện mà pháp là cảnh lậu, bất thiện sinh khởi do nhân duyên (đã được tóm lược). ^7-39-14
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-39-15
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-39-15
 
-###### Thuật ngữ không xác định về mặt đạo đức ^7-4-2-4-9-0
+###### Thuật ngữ vô ký ^7-4-2-4-9-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-9-1-0
+####### *Nhân duyên* ^7-4-2-4-9-1-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức và hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức và hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-39-16
+Tùy thuộc vào pháp là cảnh lậu, vô ký mà pháp là cảnh lậu, vô ký sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp phi cảnh lậu, vô ký mà pháp phi cảnh lậu, vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp phi cảnh lậu, vô ký mà pháp là cảnh lậu, vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp phi cảnh lậu, vô ký mà pháp là cảnh lậu, vô ký và pháp phi cảnh lậu, vô ký sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp là cảnh lậu, vô ký và pháp phi cảnh lậu, vô ký mà pháp là cảnh lậu, vô ký sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-39-16
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có năm… trường hợp điều kiện thực hành có một… trường hợp điều kiện quả của nghiệp có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược).
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có hai, trường hợp không do điều kiện sinh trước có bốn, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp… trường hợp không do điều kiện con đường có một… trường hợp không do điều kiện không gắn liền có hai… trường hợp không do điều kiện đã mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-39-17
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có năm… trường hợp trùng dụng duyên có một… trường hợp dị thục quả duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược).
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có hai, trường hợp phi tiền sinh duyên có bốn, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên… trường hợp phi đạo duyên có một… trường hợp phi bất tương ưng duyên có hai… trường hợp phi ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-39-17
 
-###### Mục hỏi đáp ^7-4-2-4-10-0
+###### Phần vấn đề ^7-4-2-4-10-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-10-1-0
+####### *Nhân duyên* ^7-4-2-4-10-1-0
 
-Hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là đối tượng của ô nhiễm, không xác định về mặt đạo đức. (1)
-Hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức. (1) (Đã được tóm lược.) ^7-39-18
+Pháp là cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp là cảnh lậu, vô ký. (1)
+Pháp phi cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp phi cảnh lậu, vô ký. (1) (Đã được tóm lược.) ^7-39-18
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay có bốn, trường hợp điều kiện cùng sinh có năm, trường hợp điều kiện lẫn nhau có hai, trường hợp điều kiện nương tựa có bảy, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện sinh trước, trường hợp điều kiện sinh sau có hai, trường hợp điều kiện thực hành có một, trường hợp điều kiện nghiệp… trường hợp điều kiện con đường có bốn, trường hợp điều kiện gắn liền có hai, trường hợp điều kiện không gắn liền có ba… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
-Bộ đôi về những gì là đối tượng của ô nhiễm với bộ ba về thiện đã hoàn tất. ^7-39-19
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có ba, trường hợp trưởng duyên, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên có bốn, trường hợp đồng sinh duyên có năm, trường hợp hỗ tương duyên có hai, trường hợp y chỉ duyên có bảy, trường hợp cận y duyên có bốn, trường hợp tiền sinh duyên, trường hợp hậu sinh duyên có hai, trường hợp trùng dụng duyên có một, trường hợp nghiệp duyên… trường hợp đạo duyên có bốn, trường hợp tương ưng duyên có hai, trường hợp bất tương ưng duyên có ba… trường hợp bất ly duyên có bảy (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.)
+Nhị đề cảnh lậu với tam đề thiện đã hoàn tất. ^7-39-19
 
-###### 16-1. Bộ đôi về những gì gắn liền với ô nhiễm cùng với bộ ba về thiện ^7-4-2-4-11-0
+###### 16-1. Nhị đề tương ưng với lậu cùng với tam đề thiện ^7-4-2-4-11-0
 
 ###### Thuật ngữ thiện ^7-4-2-4-12-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-2-4-13-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-2-4-13-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-13-1-0
+####### *Nhân duyên* ^7-4-2-4-13-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm, thiện mà hiện tượng không gắn liền với ô nhiễm, thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-20
+Tùy thuộc vào pháp bất tương ưng với lậu, thiện mà pháp bất tương ưng với lậu, thiện sinh khởi do nhân duyên (đã được tóm lược). ^7-39-20
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược. Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một). ^7-39-21
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược. Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một). ^7-39-21
 
 ###### Thuật ngữ bất thiện ^7-4-2-4-14-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-14-1-0
+####### *Nhân duyên* ^7-4-2-4-14-1-0
 
-Tùy thuộc vào hiện tượng gắn liền với ô nhiễm, bất thiện mà hiện tượng gắn liền với ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm, bất thiện mà hiện tượng gắn liền với ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng gắn liền với ô nhiễm, bất thiện và hiện tượng không gắn liền với ô nhiễm, bất thiện mà hiện tượng gắn liền với ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ. (1) ^7-39-22
+Tùy thuộc vào pháp tương ưng với lậu, bất thiện mà pháp tương ưng với lậu, bất thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất tương ưng với lậu, bất thiện mà pháp tương ưng với lậu, bất thiện sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp tương ưng với lậu, bất thiện và pháp bất tương ưng với lậu, bất thiện mà pháp tương ưng với lậu, bất thiện sinh khởi do nhân duyên. (1) ^7-39-22
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Trong mục về sự cùng sinh cũng… trong mục về sự gắn liền cũng ở mọi chỗ đều có năm.)
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có năm, trường hợp không do điều kiện sinh trước có năm… trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện không gắn liền có năm (đã được tóm lược). ^7-39-23
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược. Trong phần đồng sinh cũng… trong phần tương ưng cũng ở mọi chỗ đều có năm.)
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có năm, trường hợp phi tiền sinh duyên có năm… trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có năm, trường hợp phi bất tương ưng duyên có năm (đã được tóm lược). ^7-39-23
 
-Hiện tượng gắn liền với ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với ô nhiễm, bất thiện… có ba.
-Hiện tượng không gắn liền với ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với ô nhiễm, bất thiện. (1)
-Hiện tượng gắn liền với ô nhiễm, bất thiện và hiện tượng không gắn liền với ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với ô nhiễm, bất thiện. (1) (Đã được tóm lược.) ^7-39-24
+Pháp tương ưng với lậu, bất thiện làm duyên bằng nhân duyên cho pháp tương ưng với lậu, bất thiện… có ba.
+Pháp bất tương ưng với lậu, bất thiện làm duyên bằng nhân duyên cho pháp tương ưng với lậu, bất thiện. (1)
+Pháp tương ưng với lậu, bất thiện và pháp bất tương ưng với lậu, bất thiện làm duyên bằng nhân duyên cho pháp tương ưng với lậu, bất thiện. (1) (Đã được tóm lược.) ^7-39-24
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có một, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa có năm, trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có ba, trường hợp điều kiện gắn liền có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.) ^7-39-25
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có một, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên có năm, trường hợp cận y duyên, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có ba, trường hợp tương ưng duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.) ^7-39-25
 
-###### Thuật ngữ không xác định về mặt đạo đức ^7-4-2-4-15-0
+###### Thuật ngữ vô ký ^7-4-2-4-15-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-15-1-0
+####### *Nhân duyên* ^7-4-2-4-15-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-26
+Tùy thuộc vào pháp bất tương ưng với lậu, vô ký mà pháp bất tương ưng với lậu, vô ký sinh khởi do nhân duyên (đã được tóm lược). ^7-39-26
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có một, trường hợp không do điều kiện chủ đạo có một… trường hợp không do điều kiện đã mất đi có một (đã được tóm lược. Trong mục về sự cùng sinh cũng… trong mục về sự gắn liền cũng ở mọi chỗ đều có một). ^7-39-27
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có một, trường hợp phi trưởng duyên có một… trường hợp phi ly duyên có một (đã được tóm lược. Trong phần đồng sinh cũng… trong phần tương ưng cũng ở mọi chỗ đều có một). ^7-39-27
 
-Hiện tượng không gắn liền với ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với ô nhiễm, không xác định về mặt đạo đức (đã được tóm lược). ^7-39-28
+Pháp bất tương ưng với lậu, vô ký làm duyên bằng nhân duyên cho pháp bất tương ưng với lậu, vô ký (đã được tóm lược). ^7-39-28
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
-Bộ đôi về những gì gắn liền với ô nhiễm cùng với bộ ba về thiện đã hoàn tất. ^7-39-29
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.)
+Nhị đề tương ưng với lậu cùng với tam đề thiện đã hoàn tất. ^7-39-29
 
-###### 17-1. Bộ đôi về những gì vừa là ô nhiễm vừa là đối tượng của ô nhiễm với bộ ba về thiện ^7-4-2-4-16-0
+###### 17-1. Nhị đề vừa là lậu vừa là cảnh lậu với tam đề thiện ^7-4-2-4-16-0
 
 ###### Thuật ngữ thiện ^7-4-2-4-17-0
 
-###### 1-6. Mục về sự tùy thuộc và các mục khác ^7-4-2-4-18-0
+###### 1-6. Phần liên quan và các phần khác ^7-4-2-4-18-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-18-1-0
+####### *Nhân duyên* ^7-4-2-4-18-1-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, thiện mà hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-30
+Tùy thuộc vào pháp là cảnh lậu nhưng không phải là lậu, thiện mà pháp là cảnh lậu nhưng không phải là lậu, thiện sinh khởi do nhân duyên (đã được tóm lược). ^7-39-30
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-39-31
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-39-31
 
 ###### Thuật ngữ bất thiện ^7-4-2-4-19-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-19-1-0
+####### *Nhân duyên* ^7-4-2-4-19-1-0
 
-Tùy thuộc vào hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, bất thiện mà hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện và hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba (đã được tóm lược). ^7-39-32
+Tùy thuộc vào pháp vừa là lậu vừa là cảnh lậu, bất thiện mà pháp vừa là lậu vừa là cảnh lậu, bất thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp là cảnh lậu nhưng không phải là lậu, bất thiện mà pháp là cảnh lậu nhưng không phải là lậu, bất thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vừa là lậu vừa là cảnh lậu, bất thiện và pháp là cảnh lậu nhưng không phải là lậu, bất thiện mà pháp vừa là lậu vừa là cảnh lậu, bất thiện sinh khởi do nhân duyên… có ba (đã được tóm lược). ^7-39-32
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). ^7-39-33
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược). ^7-39-33
 
-####### *Chiều nghịch* ^7-4-2-4-19-2-0
+####### *Đối lập* ^7-4-2-4-19-2-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-4-2-4-19-3-0
+####### *Phần phi nhân duyên* ^7-4-2-4-19-3-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện sinh khởi không do điều kiện gốc rễ (đã được tóm lược). ^7-39-34
+Tùy thuộc vào pháp là cảnh lậu nhưng không phải là lậu, bất thiện mà pháp vừa là lậu vừa là cảnh lậu, bất thiện sinh khởi do phi nhân duyên (đã được tóm lược). ^7-39-34
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện sinh trước có chín, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện không gắn liền có chín (đã được tóm lược).
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng nên được trình bày chi tiết.) ^7-39-35
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có chín, trường hợp phi tiền sinh duyên có chín, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi bất tương ưng duyên có chín (đã được tóm lược).
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng nên được trình bày chi tiết.) ^7-39-35
 
-###### Mục hỏi đáp ^7-4-2-4-20-0
+###### Phần vấn đề ^7-4-2-4-20-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-20-1-0
+####### *Nhân duyên* ^7-4-2-4-20-1-0
 
-Hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện (đã được tóm lược). ^7-39-36
+Pháp vừa là lậu vừa là cảnh lậu, bất thiện làm duyên bằng nhân duyên cho pháp vừa là lậu vừa là cảnh lậu, bất thiện (đã được tóm lược). ^7-39-36
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp, trường hợp điều kiện dưỡng chất, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền có ba, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). ^7-39-37
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín… trường hợp cận y duyên, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên, trường hợp thực duyên, trường hợp quyền duyên, trường hợp thiền duyên có ba, trường hợp đạo duyên, trường hợp tương ưng duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược). ^7-39-37
 
-####### *Phần trích xuất cho chiều nghịch* ^7-4-2-4-20-2-0
+####### *Phần trích xuất cho đối lập* ^7-4-2-4-20-2-0
 
-Hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng vừa là ô nhiễm vừa là đối tượng của ô nhiễm, bất thiện (đã được tóm lược). ^7-39-38
+Pháp vừa là lậu vừa là cảnh lậu, bất thiện làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp vừa là lậu vừa là cảnh lậu, bất thiện (đã được tóm lược). ^7-39-38
 
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (đã được tóm lược).
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bảy (đã được tóm lược).
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.) ^7-39-39
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (đã được tóm lược).
+Do nhân duyên, trường hợp phi cảnh duyên có bảy (đã được tóm lược).
+Do phi nhân duyên, trường hợp cảnh duyên có chín (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.) ^7-39-39
 
-####### *Thuật ngữ không xác định về mặt đạo đức* ^7-4-2-4-20-3-0
+####### *Thuật ngữ vô ký* ^7-4-2-4-20-3-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-20-4-0
+####### *Nhân duyên* ^7-4-2-4-20-4-0
 
-Tùy thuộc vào hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, không xác định về mặt đạo đức mà hiện tượng là đối tượng của ô nhiễm nhưng không phải là ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-39-40
+Tùy thuộc vào pháp là cảnh lậu nhưng không phải là lậu, vô ký mà pháp là cảnh lậu nhưng không phải là lậu, vô ký sinh khởi do nhân duyên (đã được tóm lược). ^7-39-40
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.)
-Bộ đôi về những gì vừa là ô nhiễm vừa là đối tượng của ô nhiễm với bộ ba về thiện đã hoàn tất. ^7-39-41
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.)
+Nhị đề vừa là lậu vừa là cảnh lậu với tam đề thiện đã hoàn tất. ^7-39-41
 
-###### 18-1. Bộ đôi về những gì vừa là ô nhiễm vừa gắn liền với ô nhiễm cùng với bộ ba về thiện ^7-4-2-4-21-0
+###### 18-1. Nhị đề vừa là lậu vừa tương ưng với lậu cùng với tam đề thiện ^7-4-2-4-21-0
 
-###### 1-6. Mục về sự tùy thuộc và các mục khác ^7-4-2-4-22-0
+###### 1-6. Phần liên quan và các phần khác ^7-4-2-4-22-0
 
 ###### Thuật ngữ bất thiện ^7-4-2-4-23-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-23-1-0
+####### *Nhân duyên* ^7-4-2-4-23-1-0
 
-Tùy thuộc vào hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng gắn liền với ô nhiễm nhưng không phải là ô nhiễm, bất thiện mà hiện tượng gắn liền với ô nhiễm nhưng không phải là ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện và hiện tượng gắn liền với ô nhiễm nhưng không phải là ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện sinh khởi do điều kiện gốc rễ… có ba (đã được tóm lược). ^7-39-42
+Tùy thuộc vào pháp vừa là lậu vừa tương ưng với lậu, bất thiện mà pháp vừa là lậu vừa tương ưng với lậu, bất thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp tương ưng với lậu nhưng không phải là lậu, bất thiện mà pháp tương ưng với lậu nhưng không phải là lậu, bất thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vừa là lậu vừa tương ưng với lậu, bất thiện và pháp tương ưng với lậu nhưng không phải là lậu, bất thiện mà pháp vừa là lậu vừa tương ưng với lậu, bất thiện sinh khởi do nhân duyên… có ba (đã được tóm lược). ^7-39-42
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). ^7-39-43
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược). ^7-39-43
 
-####### *Chiều nghịch* ^7-4-2-4-23-2-0
+####### *Đối lập* ^7-4-2-4-23-2-0
 
-####### *Phần không do điều kiện chủ đạo* ^7-4-2-4-23-3-0
+####### *Phần phi trưởng duyên* ^7-4-2-4-23-3-0
 
-Tùy thuộc vào hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện mà hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện sinh khởi không do điều kiện chủ đạo. ^7-39-44
+Tùy thuộc vào pháp vừa là lậu vừa tương ưng với lậu, bất thiện mà pháp vừa là lậu vừa tương ưng với lậu, bất thiện sinh khởi do phi trưởng duyên. ^7-39-44
 
-Trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện sinh trước có chín, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện không gắn liền có chín (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục về sự gắn liền cũng ở mọi chỗ đều có chín.) ^7-39-45
+Trường hợp phi trưởng duyên có chín, trường hợp phi tiền sinh duyên có chín, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi bất tương ưng duyên có chín (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần tương ưng cũng ở mọi chỗ đều có chín.) ^7-39-45
 
-###### Mục hỏi đáp ^7-4-2-4-24-0
+###### Phần vấn đề ^7-4-2-4-24-0
 
-####### *Bộ bốn về điều kiện* ^7-4-2-4-24-1-0
+####### *Bộ bốn về duyên* ^7-4-2-4-24-1-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-24-2-0
+####### *Nhân duyên* ^7-4-2-4-24-2-0
 
-Hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là ô nhiễm vừa gắn liền với ô nhiễm, bất thiện (đã được tóm lược). ^7-39-46
+Pháp vừa là lậu vừa tương ưng với lậu, bất thiện làm duyên bằng nhân duyên cho pháp vừa là lậu vừa tương ưng với lậu, bất thiện (đã được tóm lược). ^7-39-46
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược).
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (đã được tóm lược).
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bốn (đã được tóm lược).
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
-Bộ đôi về những gì vừa là ô nhiễm vừa gắn liền với ô nhiễm cùng với bộ ba về thiện đã hoàn tất. ^7-39-47
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược).
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (đã được tóm lược).
+Do nhân duyên, trường hợp phi cảnh duyên có bốn (đã được tóm lược).
+Do phi nhân duyên, trường hợp cảnh duyên có chín (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.)
+Nhị đề vừa là lậu vừa tương ưng với lậu cùng với tam đề thiện đã hoàn tất. ^7-39-47
 
-###### 19-1. Bộ đôi về những gì không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm cùng với bộ ba về thiện ^7-4-2-4-25-0
+###### 19-1. Nhị đề bất tương ưng với lậu nhưng là cảnh lậu cùng với tam đề thiện ^7-4-2-4-25-0
 
 ###### Thuật ngữ thiện ^7-4-2-4-26-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-26-1-0
+####### *Nhân duyên* ^7-4-2-4-26-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, thiện mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, thiện mà hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, thiện sinh khởi do điều kiện gốc rễ. (2) (Đã được tóm lược.) ^7-39-48
+Tùy thuộc vào pháp bất tương ưng với lậu nhưng là cảnh lậu, thiện mà pháp bất tương ưng với lậu nhưng là cảnh lậu, thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp bất tương ưng với lậu và phi cảnh lậu, thiện mà pháp bất tương ưng với lậu và phi cảnh lậu, thiện sinh khởi do nhân duyên. (2) (Đã được tóm lược.) ^7-39-48
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Mục về sự cùng sinh… mục hỏi đáp cũng nên được trình bày chi tiết.) ^7-39-49
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Phần đồng sinh… phần vấn đề cũng nên được trình bày chi tiết.) ^7-39-49
 
-###### Thuật ngữ không xác định về mặt đạo đức ^7-4-2-4-27-0
+###### Thuật ngữ vô ký ^7-4-2-4-27-0
 
-####### *Điều kiện gốc rễ* ^7-4-2-4-27-1-0
+####### *Nhân duyên* ^7-4-2-4-27-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức và hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức và hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-39-50
+Tùy thuộc vào pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký mà pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất tương ưng với lậu và phi cảnh lậu, vô ký mà pháp bất tương ưng với lậu và phi cảnh lậu, vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp bất tương ưng với lậu và phi cảnh lậu, vô ký mà pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký sinh khởi do nhân duyên. Tùy thuộc vào pháp bất tương ưng với lậu và phi cảnh lậu, vô ký mà pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký và pháp bất tương ưng với lậu và phi cảnh lậu, vô ký sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký và pháp bất tương ưng với lậu và phi cảnh lậu, vô ký mà pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-39-50
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có năm… trường hợp điều kiện thực hành có một, trường hợp điều kiện nghiệp có năm, trường hợp điều kiện quả của nghiệp có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược). ^7-39-51
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có năm… trường hợp trùng dụng duyên có một, trường hợp nghiệp duyên có năm, trường hợp dị thục quả duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược). ^7-39-51
 
-####### *Chiều nghịch* ^7-4-2-4-27-2-0
+####### *Đối lập* ^7-4-2-4-27-2-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-4-2-4-27-3-0
+####### *Phần phi nhân duyên* ^7-4-2-4-27-3-0
 
-Tùy thuộc vào hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức mà hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức sinh khởi không do điều kiện gốc rễ (đã được tóm lược). ^7-39-52
+Tùy thuộc vào pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký mà pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký sinh khởi do phi nhân duyên (đã được tóm lược). ^7-39-52
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có hai… trường hợp không do điều kiện sinh trước có bốn, trường hợp không do điều kiện sinh sau, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp… trường hợp không do điều kiện con đường có một… trường hợp không do điều kiện không gắn liền có hai… trường hợp không do điều kiện đã mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng nên được trình bày chi tiết giống như mục về sự tùy thuộc.) ^7-39-53
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có hai… trường hợp phi tiền sinh duyên có bốn, trường hợp phi hậu sinh duyên, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên… trường hợp phi đạo duyên có một… trường hợp phi bất tương ưng duyên có hai… trường hợp phi ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng nên được trình bày chi tiết giống như phần liên quan.) ^7-39-53
 
-###### Mục hỏi đáp ^7-4-2-4-28-0
+###### Phần vấn đề ^7-4-2-4-28-0
 
-####### *Bộ bốn về điều kiện* ^7-4-2-4-28-1-0
+####### *Bộ bốn về duyên* ^7-4-2-4-28-1-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-2-4-28-2-0
+####### *Nhân duyên và cảnh duyên* ^7-4-2-4-28-2-0
 
-Hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức.
-Hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức. Hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức. Hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức và hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức. (3)
-Hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức. (1)
-Hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức. Hiện tượng không gắn liền với ô nhiễm và không phải là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức. (2) (Đã được tóm lược.) ^7-39-54
+Pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký.
+Pháp bất tương ưng với lậu và phi cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp bất tương ưng với lậu và phi cảnh lậu, vô ký. Pháp bất tương ưng với lậu và phi cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký. Pháp bất tương ưng với lậu và phi cảnh lậu, vô ký làm duyên bằng nhân duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký và pháp bất tương ưng với lậu và phi cảnh lậu, vô ký. (3)
+Pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký làm duyên bằng cảnh duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký. (1)
+Pháp bất tương ưng với lậu và phi cảnh lậu, vô ký làm duyên bằng cảnh duyên cho pháp bất tương ưng với lậu và phi cảnh lậu, vô ký. Pháp bất tương ưng với lậu và phi cảnh lậu, vô ký làm duyên bằng cảnh duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký. (2) (Đã được tóm lược.) ^7-39-54
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có bốn, trường hợp điều kiện kế cận có bốn, trường hợp điều kiện kế cận liền ngay có bốn, trường hợp điều kiện cùng sinh có năm, trường hợp điều kiện lẫn nhau có hai, trường hợp điều kiện nương tựa có bảy, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện sinh trước có hai, trường hợp điều kiện thực hành có một, trường hợp điều kiện nghiệp có bốn, trường hợp điều kiện quả của nghiệp có bốn, trường hợp điều kiện dưỡng chất có bốn… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược). ^7-39-55
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có bốn, trường hợp vô gián duyên có bốn, trường hợp đẳng vô gián duyên có bốn, trường hợp đồng sinh duyên có năm, trường hợp hỗ tương duyên có hai, trường hợp y chỉ duyên có bảy, trường hợp cận y duyên có bốn, trường hợp tiền sinh duyên có hai, trường hợp trùng dụng duyên có một, trường hợp nghiệp duyên có bốn, trường hợp dị thục quả duyên có bốn, trường hợp thực duyên có bốn… trường hợp bất ly duyên có bảy (đã được tóm lược). ^7-39-55
 
-####### *Phần trích xuất cho chiều nghịch* ^7-4-2-4-28-3-0
+####### *Phần trích xuất cho đối lập* ^7-4-2-4-28-3-0
 
-Hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm, không xác định về mặt đạo đức (đã được tóm lược). ^7-39-56
+Pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp bất tương ưng với lậu nhưng là cảnh lậu, vô ký (đã được tóm lược). ^7-39-56
 
-Trường hợp không do điều kiện gốc rễ có bảy, trường hợp không do điều kiện đối tượng có bảy (đã được tóm lược).
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bốn (đã được tóm lược).
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có ba (đã được tóm lược).
-(Cũng như chiều thuận, chiều nghịch, chiều thuận rồi nghịch và chiều nghịch rồi thuận của mục hỏi đáp đã được đếm trong bộ ba về thiện, nên đếm như vậy.)
-Bộ đôi về những gì không gắn liền với ô nhiễm nhưng là đối tượng của ô nhiễm cùng với bộ ba về thiện đã hoàn tất.
-Nhóm về ô nhiễm đã hoàn tất. ^7-39-57
+Trường hợp phi nhân duyên có bảy, trường hợp phi cảnh duyên có bảy (đã được tóm lược).
+Do nhân duyên, trường hợp phi cảnh duyên có bốn (đã được tóm lược).
+Do phi nhân duyên, trường hợp cảnh duyên có ba (đã được tóm lược).
+(Cũng như thuận tùng, đối lập, thuận tùng đối lập và đối lập thuận tùng của phần vấn đề đã được đếm trong tam đề thiện, nên đếm như vậy.)
+Nhị đề bất tương ưng với lậu nhưng là cảnh lậu cùng với tam đề thiện đã hoàn tất.
+Chùm lậu đã hoàn tất. ^7-39-57

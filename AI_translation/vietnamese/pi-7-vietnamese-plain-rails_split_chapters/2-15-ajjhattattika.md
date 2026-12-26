@@ -1,310 +1,310 @@
-###### Bộ ba về những gì ở nơi bản thân ^7-2-1-1-15-0
+###### Tam đề nội phần ^7-2-1-1-15-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-15-1-0
+####### *Phần liên quan* ^7-2-1-1-15-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-2-0
 
-####### *Mục phân tích* ^7-2-1-1-15-3-0
+####### *Phần phân tích* ^7-2-1-1-15-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-15-3-1-0
+######## *Nhân duyên* ^7-2-1-1-15-3-1-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do nghiệp đã tạo sinh ra… hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối và vật chất do nghiệp đã tạo sinh ra… tùy thuộc vào hai khối mà có hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1) ^7-21-1
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do nhân duyên – tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc nghiệp… hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do nhân duyên – tùy thuộc vào một uẩn ngoại phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn ngoại phần mà có ba uẩn và sắc nghiệp… tùy thuộc vào hai uẩn mà có hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1) ^7-21-1
 
-######## *Điều kiện đối tượng* ^7-2-1-1-15-3-2-0
+######## *Cảnh duyên* ^7-2-1-1-15-3-2-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối ở nơi bản thân mà có ba khối… tùy thuộc vào hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở nơi bản thân mà có ba khối… tùy thuộc vào chỗ dựa mà có các khối. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào chỗ dựa mà có các khối. (1) ^7-21-2
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do cảnh duyên – tùy thuộc vào một uẩn nội phần mà có ba uẩn… tùy thuộc vào hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn nội phần mà có ba uẩn… tùy thuộc vào vật mà có các uẩn. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do cảnh duyên – tùy thuộc vào một uẩn ngoại phần mà có ba uẩn… hai uẩn… sát-na tục sinh… tùy thuộc vào vật mà có các uẩn. (1) ^7-21-2
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-15-3-3-0
+######## *Trưởng duyên* ^7-2-1-1-15-3-3-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi do điều kiện chủ đạo – tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… tùy thuộc vào một yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện chủ đạo – tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… tùy thuộc vào một yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất phái sinh. (1) ^7-21-3
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do trưởng duyên – tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc tâm… hai uẩn… tùy thuộc vào một đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc y sinh. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do trưởng duyên – tùy thuộc vào một uẩn ngoại phần mà có ba uẩn và sắc tâm… hai uẩn… tùy thuộc vào một đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc y sinh. (1) ^7-21-3
 
-######## *Điều kiện kế cận và các điều kiện khác* ^7-2-1-1-15-3-4-0
+######## *Vô gián duyên và các duyên khác* ^7-2-1-1-15-3-4-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi do điều kiện kế cận, do điều kiện kế cận liền ngay, do điều kiện cùng sinh – tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do nghiệp đã tạo sinh ra… hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. Tùy thuộc vào một yếu tố cơ bản do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các yếu tố cơ bản mà có vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện cùng sinh – tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở bên ngoài bản thân mà có ba khối và vật chất do nghiệp đã tạo sinh ra… hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. Tùy thuộc vào một yếu tố cơ bản thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các yếu tố cơ bản mà có vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1) ^7-21-4
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do vô gián duyên, do đẳng vô gián duyên, do đồng sinh duyên – tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc nghiệp… hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển mà có ba đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. Tùy thuộc vào một đại hiển do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các đại hiển mà có sắc nghiệp, sắc y sinh. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do đồng sinh duyên – tùy thuộc vào một uẩn ngoại phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn ngoại phần mà có ba uẩn và sắc nghiệp… hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. Tùy thuộc vào một đại hiển ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các đại hiển mà có sắc nghiệp, sắc y sinh. (1) ^7-21-4
 
-######## *Điều kiện lẫn nhau và các điều kiện khác* ^7-2-1-1-15-3-5-0
+######## *Hỗ tương duyên và các duyên khác* ^7-2-1-1-15-3-5-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện nương tựa mạnh mẽ… do điều kiện sinh trước… do điều kiện thực hành (trong trường hợp điều kiện sinh trước và trường hợp điều kiện thực hành cũng không có sự kết nối tái sinh)… do điều kiện nghiệp… do điều kiện quả của nghiệp… do điều kiện dưỡng chất… do điều kiện năng lực… do điều kiện tầng thiền… do điều kiện con đường… do điều kiện gắn liền… do điều kiện không gắn liền… do điều kiện hiện diện… do điều kiện vắng mặt… do điều kiện đã mất đi… do điều kiện chưa mất đi. ^7-21-5
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do hỗ tương duyên… do y chỉ duyên… do cận y duyên… do tiền sinh duyên… do trùng dụng duyên (trong trường hợp tiền sinh duyên và trường hợp trùng dụng duyên cũng không có tục sinh)… do nghiệp duyên… do dị thục quả duyên… do thực duyên… do quyền duyên… do thiền duyên… do đạo duyên… do tương ưng duyên… do bất tương ưng duyên… do hiện hữu duyên… do vô hữu duyên… do ly duyên… do bất ly duyên. ^7-21-5
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-4-0
 
-####### *Mục đếm số* ^7-2-1-1-15-5-0
+####### *Phần đếm số* ^7-2-1-1-15-5-0
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai.
-Chiều thuận. ^7-21-6
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có hai.
+Thuận tùng. ^7-21-6
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-15-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-15-6-0
 
-####### *Mục phân tích* ^7-2-1-1-15-7-0
+####### *Phần phân tích* ^7-2-1-1-15-7-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-15-7-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-15-7-1-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, ở nơi bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Một yếu tố cơ bản… do dưỡng chất sinh ra… do thời tiết sinh ra… một yếu tố cơ bản ở chúng sinh Vô Tưởng… tùy thuộc vào các yếu tố cơ bản mà có vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. Tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, ở bên ngoài bản thân mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản… tùy thuộc vào một yếu tố cơ bản thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-21-7
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, nội phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Một đại hiển… do thực sinh ra… do thời tiết sinh ra… một đại hiển ở chúng sinh Vô Tưởng… tùy thuộc vào các đại hiển mà có sắc nghiệp, sắc y sinh. Tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, ngoại phần mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển… tùy thuộc vào một đại hiển ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-21-7
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-15-7-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-15-7-2-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối ở nơi bản thân mà có vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, tùy thuộc vào các khối ở nơi bản thân mà có vật chất do nghiệp đã tạo sinh ra. Tùy thuộc vào các khối mà có chỗ dựa… tùy thuộc vào một yếu tố cơ bản… tùy thuộc vào một yếu tố cơ bản do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối ở bên ngoài bản thân mà có vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, tùy thuộc vào các khối ở bên ngoài bản thân mà có vật chất do nghiệp đã tạo sinh ra. Tùy thuộc vào các khối mà có chỗ dựa… một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1) ^7-21-8
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn nội phần mà có sắc tâm. Sát-na tục sinh, tùy thuộc vào các uẩn nội phần mà có sắc nghiệp. Tùy thuộc vào các uẩn mà có vật… tùy thuộc vào một đại hiển… tùy thuộc vào một đại hiển do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn ngoại phần mà có sắc tâm. Sát-na tục sinh, tùy thuộc vào các uẩn ngoại phần mà có sắc nghiệp. Tùy thuộc vào các uẩn mà có vật… một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1) ^7-21-8
 
-######## *Phần không do điều kiện chủ đạo và các mục khác* ^7-2-1-1-15-7-3-0
+######## *Phần phi trưởng duyên và các mục khác* ^7-2-1-1-15-7-3-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện chủ đạo… (giống như điều kiện cùng sinh trong chiều thuận, không có sự khác biệt) không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ, không do điều kiện sinh trước – ở cõi không hình sắc, tùy thuộc vào một khối ở nơi bản thân… tùy thuộc vào các khối ở nơi bản thân mà có vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối ở nơi bản thân mà có ba khối và vật chất do nghiệp đã tạo sinh ra… hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối. Tùy thuộc vào một yếu tố cơ bản… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… ^7-21-9
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi trưởng duyên… (giống như đồng sinh duyên trong thuận tùng, không có sự khác biệt) do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên, do phi tiền sinh duyên – ở vô sắc giới, tùy thuộc vào một uẩn nội phần… tùy thuộc vào các uẩn nội phần mà có sắc tâm. Sát-na tục sinh, tùy thuộc vào một uẩn nội phần mà có ba uẩn và sắc nghiệp… hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn. Tùy thuộc vào một đại hiển… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… ^7-21-9
 
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện sinh trước – ở cõi không hình sắc, tùy thuộc vào một khối ở bên ngoài bản thân… hai khối… tùy thuộc vào các khối ở bên ngoài bản thân mà có vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh (đầy đủ), một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… ^7-21-10
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi tiền sinh duyên – ở vô sắc giới, tùy thuộc vào một uẩn ngoại phần… hai uẩn… tùy thuộc vào các uẩn ngoại phần mà có sắc tâm. Sát-na tục sinh (đầy đủ), một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… ^7-21-10
 
-######## *Phần không do điều kiện sinh sau và các mục khác* ^7-2-1-1-15-7-4-0
+######## *Phần phi hậu sinh duyên và các mục khác* ^7-2-1-1-15-7-4-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện sinh sau, không do điều kiện thực hành, không do điều kiện nghiệp – tùy thuộc vào các khối ở nơi bản thân mà có chủ ý ở nơi bản thân. Do dưỡng chất sinh ra… do thời tiết sinh ra… (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện nghiệp – tùy thuộc vào các khối ở bên ngoài bản thân mà có chủ ý ở bên ngoài bản thân. Thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… (1) ^7-21-11
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi hậu sinh duyên, do phi trùng dụng duyên, do phi nghiệp duyên – tùy thuộc vào các uẩn nội phần mà có tư nội phần. Do thực sinh ra… do thời tiết sinh ra… (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi nghiệp duyên – tùy thuộc vào các uẩn ngoại phần mà có tư ngoại phần. Ngoại… do thực sinh ra… do thời tiết sinh ra… (1) ^7-21-11
 
-######## *Phần không do điều kiện quả của nghiệp và các mục khác* ^7-2-1-1-15-7-5-0
+######## *Phần phi dị thục quả duyên và các mục khác* ^7-2-1-1-15-7-5-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện quả của nghiệp (không có sự kết nối tái sinh), không do điều kiện dưỡng chất – do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện dưỡng chất – thuộc phần bên ngoài… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện năng lực – do dưỡng chất sinh ra… do thời tiết sinh ra… tùy thuộc vào các yếu tố cơ bản ở chúng sinh Vô Tưởng… mà có năng lực sống thuộc vật chất. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện năng lực – thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… tùy thuộc vào các yếu tố cơ bản ở chúng sinh Vô Tưởng… mà có năng lực sống thuộc vật chất. (1) ^7-21-12
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi dị thục quả duyên (không có tục sinh), do phi thực duyên – do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi thực duyên – ngoại… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi quyền duyên – do thực sinh ra… do thời tiết sinh ra… tùy thuộc vào các đại hiển ở chúng sinh Vô Tưởng… mà có mạng quyền sắc. (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi quyền duyên – ngoại… do thực sinh ra… do thời tiết sinh ra… tùy thuộc vào các đại hiển ở chúng sinh Vô Tưởng… mà có mạng quyền sắc. (1) ^7-21-12
 
-######## *Phần không do điều kiện tầng thiền* ^7-2-1-1-15-7-6-0
+######## *Phần phi thiền duyên* ^7-2-1-1-15-7-6-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện tầng thiền – có năm loại thức đi kèm… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện tầng thiền – có năm loại thức đi kèm… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1) ^7-21-13
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi thiền duyên – câu hành với năm loại thức… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi thiền duyên – câu hành với năm loại thức… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1) ^7-21-13
 
-######## *Phần không do điều kiện con đường và các mục khác* ^7-2-1-1-15-7-7-0
+######## *Phần phi đạo duyên và các mục khác* ^7-2-1-1-15-7-7-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện con đường… (giống như phần không do điều kiện gốc rễ. Không có sự si mê) không do điều kiện gắn liền… không do điều kiện không gắn liền – ở cõi không hình sắc… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện không gắn liền – ở cõi không hình sắc… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… không do điều kiện vắng mặt, không do điều kiện đã mất đi. ^7-21-14
+Tùy thuộc vào pháp nội phần mà pháp nội phần sinh khởi do phi đạo duyên… (giống như phần phi nhân duyên. Không có si) do phi tương ưng duyên… do phi bất tương ưng duyên – ở vô sắc giới… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… (1)
+Tùy thuộc vào pháp ngoại phần mà pháp ngoại phần sinh khởi do phi bất tương ưng duyên – ở vô sắc giới… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… do phi vô hữu duyên, do phi ly duyên. ^7-21-14
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-15-8-0
+####### *Đối lập theo duyên* ^7-2-1-1-15-8-0
 
-####### *Mục đếm số* ^7-2-1-1-15-9-0
+####### *Phần đếm số* ^7-2-1-1-15-9-0
 
-Trường hợp không do điều kiện gốc rễ có hai, trường hợp không do điều kiện đối tượng có hai, trường hợp không do điều kiện chủ đạo có hai, trường hợp không do điều kiện kế cận có hai, trường hợp không do điều kiện kế cận liền ngay có hai (đã được tóm lược, ở mọi chỗ đều có hai), trường hợp không do điều kiện đã mất đi có hai (nên đếm như vậy).
-Chiều nghịch. ^7-21-15
+Trường hợp phi nhân duyên có hai, trường hợp phi cảnh duyên có hai, trường hợp phi trưởng duyên có hai, trường hợp phi vô gián duyên có hai, trường hợp phi đẳng vô gián duyên có hai (đã được tóm lược, ở mọi chỗ đều có hai), trường hợp phi ly duyên có hai (nên đếm như vậy).
+Đối lập. ^7-21-15
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-15-10-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-15-10-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có hai… trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện gắn liền, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có hai (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-21-16
+Do nhân duyên, trường hợp phi cảnh duyên có hai… trường hợp phi dị thục quả duyên, trường hợp phi tương ưng duyên, trường hợp phi bất tương ưng duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có hai (nên đếm như vậy).
+Thuận tùng đối lập. ^7-21-16
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-15-11-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-15-11-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện kế cận có hai… trường hợp điều kiện con đường có hai… trường hợp điều kiện chưa mất đi có hai (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự tùy thuộc. ^7-21-17
+Do phi nhân duyên, trường hợp cảnh duyên có hai, trường hợp vô gián duyên có hai… trường hợp đạo duyên có hai… trường hợp bất ly duyên có hai (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần liên quan. ^7-21-17
 
-####### *Mục về sự cùng sinh* ^7-2-1-1-15-12-0
+####### *Phần đồng sinh* ^7-2-1-1-15-12-0
 
-(Mục về sự cùng sinh giống như mục về sự tùy thuộc.) ^7-U317
+(Phần đồng sinh giống như phần liên quan.) ^7-U317
 
-####### *Mục về sự làm điều kiện* ^7-2-1-1-15-13-0
+####### *Phần ỷ trượng* ^7-2-1-1-15-13-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-14-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-14-0
 
-####### *Mục phân tích* ^7-2-1-1-15-15-0
+####### *Phần phân tích* ^7-2-1-1-15-15-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-15-15-1-0
+######## *Nhân duyên* ^7-2-1-1-15-15-1-0
 
-Lấy hiện tượng ở nơi bản thân làm điều kiện mà hiện tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ – lấy một khối ở nơi bản thân làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh (đầy đủ). Một yếu tố cơ bản… lấy chỗ dựa làm điều kiện mà có các khối ở nơi bản thân. (1)
-Lấy hiện tượng ở bên ngoài bản thân làm điều kiện mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ – lấy một khối ở bên ngoài bản thân làm điều kiện mà có ba khối… khoảnh khắc kết nối tái sinh… một yếu tố cơ bản… lấy chỗ dựa làm điều kiện mà có các khối ở bên ngoài bản thân. (1) ^7-21-18
+Lấy pháp nội phần làm duyên mà pháp nội phần sinh khởi do nhân duyên – lấy một uẩn nội phần làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh (đầy đủ). Một đại hiển… lấy vật làm duyên mà có các uẩn nội phần. (1)
+Lấy pháp ngoại phần làm duyên mà pháp ngoại phần sinh khởi do nhân duyên – lấy một uẩn ngoại phần làm duyên mà có ba uẩn… sát-na tục sinh… một đại hiển… lấy vật làm duyên mà có các uẩn ngoại phần. (1) ^7-21-18
 
-######## *Điều kiện đối tượng* ^7-2-1-1-15-15-2-0
+######## *Cảnh duyên* ^7-2-1-1-15-15-2-0
 
-Lấy hiện tượng ở nơi bản thân làm điều kiện mà hiện tượng ở nơi bản thân sinh khởi do điều kiện đối tượng (giống như mục về sự tùy thuộc), lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân… lấy chỗ dựa làm điều kiện mà có các khối ở nơi bản thân. (1)
-Lấy hiện tượng ở bên ngoài bản thân làm điều kiện mà hiện tượng ở bên ngoài bản thân sinh khởi do điều kiện đối tượng (giống như mục về sự tùy thuộc), lĩnh vực mắt… lĩnh vực thân… lấy chỗ dựa làm điều kiện mà có các khối ở bên ngoài bản thân. (1) ^7-21-19
+Lấy pháp nội phần làm duyên mà pháp nội phần sinh khởi do cảnh duyên (giống như phần liên quan), lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức… lấy vật làm duyên mà có các uẩn nội phần. (1)
+Lấy pháp ngoại phần làm duyên mà pháp ngoại phần sinh khởi do cảnh duyên (giống như phần liên quan), nhãn xứ… thân xứ… lấy vật làm duyên mà có các uẩn ngoại phần. (1) ^7-21-19
 
-######## *Điều kiện chủ đạo và các điều kiện khác* ^7-2-1-1-15-15-3-0
+######## *Trưởng duyên và các duyên khác* ^7-2-1-1-15-15-3-0
 
-Lấy hiện tượng ở nơi bản thân làm điều kiện mà hiện tượng ở nơi bản thân sinh khởi do điều kiện chủ đạo… (thêm chỗ dựa, giống như mục về sự tùy thuộc) do điều kiện kế cận… do điều kiện kế cận liền ngay… do điều kiện cùng sinh… (trong mục về sự cùng sinh thì đầy đủ) lấy các yếu tố cơ bản làm điều kiện… (sau các yếu tố cơ bản và các khối, năm lĩnh vực nhận biết và chỗ dựa nên được làm) do điều kiện lẫn nhau… do điều kiện nương tựa… do điều kiện chưa mất đi. ^7-21-20
+Lấy pháp nội phần làm duyên mà pháp nội phần sinh khởi do trưởng duyên… (thêm vật, giống như phần liên quan) do vô gián duyên… do đẳng vô gián duyên… do đồng sinh duyên… (trong phần đồng sinh thì đầy đủ) lấy các đại hiển làm duyên… (sau các đại hiển và các uẩn, năm xứ và vật nên được làm) do hỗ tương duyên… do y chỉ duyên… do bất ly duyên. ^7-21-20
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-16-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-16-0
 
-####### *Mục đếm số* ^7-2-1-1-15-17-0
+####### *Phần đếm số* ^7-2-1-1-15-17-0
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng… trường hợp điều kiện chưa mất đi có hai.
-Chiều thuận. ^7-21-21
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên… trường hợp bất ly duyên có hai.
+Thuận tùng. ^7-21-21
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-15-18-0
+####### *Đối lập theo duyên* ^7-2-1-1-15-18-0
 
-####### *Mục phân tích* ^7-2-1-1-15-19-0
+####### *Phần phân tích* ^7-2-1-1-15-19-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-15-19-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-15-19-1-0
 
-Lấy hiện tượng ở nơi bản thân làm điều kiện mà hiện tượng ở nơi bản thân sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, ở nơi bản thân làm điều kiện mà có ba khối… khoảnh khắc kết nối tái sinh không có gốc rễ… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối. Một yếu tố cơ bản… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… lĩnh vực mắt… lĩnh vực thân… lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, ở nơi bản thân. Lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1)
-Lấy hiện tượng ở bên ngoài bản thân làm điều kiện mà hiện tượng ở bên ngoài bản thân sinh khởi không do điều kiện gốc rễ (đời sống và sự kết nối tái sinh cũng như các yếu tố cơ bản cũng nên được làm) – lĩnh vực mắt… lĩnh vực thân… lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, ở bên ngoài bản thân. Lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-21-22
+Lấy pháp nội phần làm duyên mà pháp nội phần sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, nội phần làm duyên mà có ba uẩn… sát-na tục sinh vô nhân… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn. Một đại hiển… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… nhãn xứ… thân xứ… lấy vật làm duyên mà có các uẩn vô nhân, nội phần. Lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1)
+Lấy pháp ngoại phần làm duyên mà pháp ngoại phần sinh khởi do phi nhân duyên (bình nhật và tục sinh cũng như các đại hiển cũng nên được làm) – nhãn xứ… thân xứ… lấy vật làm duyên mà có các uẩn vô nhân, ngoại phần. Lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-21-22
 
-######## *Phần không do điều kiện đối tượng và các mục khác* ^7-2-1-1-15-19-2-0
+######## *Phần phi cảnh duyên và các mục khác* ^7-2-1-1-15-19-2-0
 
-Không do điều kiện đối tượng… không do điều kiện chủ đạo (giống như điều kiện cùng sinh)… không do điều kiện kế cận… không do điều kiện kế cận liền ngay… không do điều kiện lẫn nhau… không do điều kiện nương tựa mạnh mẽ… không do điều kiện sinh trước (giống như mục về sự tùy thuộc)… không do điều kiện sinh sau… không do điều kiện thực hành… không do điều kiện nghiệp… không do điều kiện không gắn liền (giống như điều kiện không gắn liền trong chiều nghịch của mục về sự tùy thuộc)… không do điều kiện vắng mặt… không do điều kiện đã mất đi… ^7-21-23
+Do phi cảnh duyên… do phi trưởng duyên (giống như đồng sinh duyên)… do phi vô gián duyên… do phi đẳng vô gián duyên… do phi hỗ tương duyên… do phi cận y duyên… do phi tiền sinh duyên (giống như phần liên quan)… do phi hậu sinh duyên… do phi trùng dụng duyên… do phi nghiệp duyên… do phi bất tương ưng duyên (giống như bất tương ưng duyên trong đối lập của phần liên quan)… do phi vô hữu duyên… do phi ly duyên… ^7-21-23
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-15-20-0
+####### *Đối lập theo duyên* ^7-2-1-1-15-20-0
 
-####### *Mục đếm số* ^7-2-1-1-15-21-0
+####### *Phần đếm số* ^7-2-1-1-15-21-0
 
-Trường hợp không do điều kiện gốc rễ có hai, trường hợp không do điều kiện đối tượng có hai… trường hợp không do điều kiện đã mất đi có hai.
-Chiều nghịch. ^7-21-24
+Trường hợp phi nhân duyên có hai, trường hợp phi cảnh duyên có hai… trường hợp phi ly duyên có hai.
+Đối lập. ^7-21-24
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-15-22-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-15-22-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có hai, trường hợp không do điều kiện chủ đạo có hai… trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện gắn liền, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có hai.
-Chiều thuận rồi nghịch. ^7-21-25
+Do nhân duyên, trường hợp phi cảnh duyên có hai, trường hợp phi trưởng duyên có hai… trường hợp phi dị thục quả duyên, trường hợp phi tương ưng duyên, trường hợp phi bất tương ưng duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có hai.
+Thuận tùng đối lập. ^7-21-25
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-15-23-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-15-23-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai.
-Chiều nghịch rồi thuận. ^7-21-26
+Do phi nhân duyên, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có hai.
+Đối lập thuận tùng. ^7-21-26
 
-######## *Mục về sự làm điều kiện* ^7-2-1-1-15-23-1-0
+######## *Phần ỷ trượng* ^7-2-1-1-15-23-1-0
 
-######## *4-6. Mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền* ^7-2-1-1-15-23-2-0
+######## *4-6. Phần y chỉ, phần hòa hợp và phần tương ưng* ^7-2-1-1-15-23-2-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện. Mục về sự hòa lẫn và mục về sự gắn liền cũng nên được trình bày chi tiết.) ^7-U318
+(Phần y chỉ giống như phần ỷ trượng. Phần hòa hợp và phần tương ưng cũng nên được trình bày chi tiết.) ^7-U318
 
-####### *Mục hỏi đáp* ^7-2-1-1-15-24-0
+####### *Phần vấn đề* ^7-2-1-1-15-24-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-25-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-25-0
 
-####### *Mục phân tích* ^7-2-1-1-15-26-0
+####### *Phần phân tích* ^7-2-1-1-15-26-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-15-26-1-0
+######## *Nhân duyên* ^7-2-1-1-15-26-1-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện gốc rễ cho hiện tượng ở nơi bản thân – các gốc rễ ở nơi bản thân làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện gốc rễ cho hiện tượng ở bên ngoài bản thân – các gốc rễ ở bên ngoài bản thân làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… (1) ^7-21-27
+Pháp nội phần làm duyên bằng nhân duyên cho pháp nội phần – các nhân nội phần làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… (1)
+Pháp ngoại phần làm duyên bằng nhân duyên cho pháp ngoại phần – các nhân ngoại phần làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… (1) ^7-21-27
 
-######## *Điều kiện đối tượng* ^7-2-1-1-15-26-2-0
+######## *Cảnh duyên* ^7-2-1-1-15-26-2-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng ở nơi bản thân – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì quán xét việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả, quán xét các phiền não đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ mắt ở nơi bản thân… thân… các hình sắc… các vật xúc chạm… chỗ dựa… các khối ở nơi bản thân là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho lĩnh vực thức vô tận. Lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho lĩnh vực không phải tri giác cũng không phải không tri giác. Lĩnh vực hình sắc… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện đối tượng cho thức qua thân. Các khối ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng ở bên ngoài bản thân – người khác nhìn thấy rõ mắt ở nơi bản thân… chỗ dựa… các khối ở nơi bản thân là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm ở nơi bản thân. Lĩnh vực hình sắc ở nơi bản thân cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho thức qua thân ở bên ngoài bản thân. Các khối ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (2) ^7-21-28
+Pháp nội phần làm duyên bằng cảnh duyên cho pháp nội phần – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì phản khán việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả, phản khán các phiền não đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ nhãn nội phần… thân… các sắc… các xúc… vật… các uẩn nội phần là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, không vô biên xứ làm duyên bằng cảnh duyên cho thức vô biên xứ. Vô sở hữu xứ làm duyên bằng cảnh duyên cho phi tưởng phi phi tưởng xứ. Sắc xứ… xúc xứ làm duyên bằng cảnh duyên cho thân thức. Các uẩn nội phần làm duyên bằng cảnh duyên cho thần túc thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp nội phần làm duyên bằng cảnh duyên cho pháp ngoại phần – người khác nhìn thấy rõ nhãn nội phần… vật… các uẩn nội phần là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Bằng tha tâm thông mà biết tâm của người có được tâm nội phần. Sắc xứ nội phần cho nhãn thức ngoại phần… xúc xứ nội phần làm duyên bằng cảnh duyên cho thân thức ngoại phần. Các uẩn nội phần làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (2) ^7-21-28
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng ở bên ngoài bản thân – người khác sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì quán xét việc ấy, quán xét những việc đã khéo làm trước đây, sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả… quán xét Niết-bàn. Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến. Các bậc thánh quán xét các phiền não đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây… người khác nhìn thấy rõ mắt ở bên ngoài bản thân… chỗ dựa… các khối ở bên ngoài bản thân là vô thường… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm ở bên ngoài bản thân… lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho lĩnh vực thức vô tận. Lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho lĩnh vực không phải tri giác cũng không phải không tri giác. Lĩnh vực hình sắc ở bên ngoài bản thân cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân cho thức qua thân ở bên ngoài bản thân… các khối ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng ở nơi bản thân – các bậc thánh quán xét Niết-bàn. Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến. Nhìn thấy rõ mắt ở bên ngoài bản thân… chỗ dựa… các khối ở bên ngoài bản thân là vô thường… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm ở bên ngoài bản thân. Lĩnh vực hình sắc ở bên ngoài bản thân cho thức qua mắt ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân cho thức qua thân ở nơi bản thân… các khối ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (2) ^7-21-29
+Pháp ngoại phần làm duyên bằng cảnh duyên cho pháp ngoại phần – người khác sau khi bố thí, thọ trì giới, thực hành bát quan trai thì phản khán việc ấy, phản khán những việc đã khéo làm trước đây, sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả… phản khán Niết-bàn. Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn. Các bậc thánh phản khán các phiền não đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây… người khác nhìn thấy rõ nhãn ngoại phần… vật… các uẩn ngoại phần là vô thường… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Bằng tha tâm thông mà biết tâm của người có được tâm ngoại phần… không vô biên xứ làm duyên bằng cảnh duyên cho thức vô biên xứ. Vô sở hữu xứ làm duyên bằng cảnh duyên cho phi tưởng phi phi tưởng xứ. Sắc xứ ngoại phần cho nhãn thức ngoại phần… xúc xứ ngoại phần cho thân thức ngoại phần… các uẩn ngoại phần làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp ngoại phần làm duyên bằng cảnh duyên cho pháp nội phần – các bậc thánh phản khán Niết-bàn. Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn. Nhìn thấy rõ nhãn ngoại phần… vật… các uẩn ngoại phần là vô thường… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Bằng tha tâm thông mà biết tâm của người có được tâm ngoại phần. Sắc xứ ngoại phần cho nhãn thức nội phần… xúc xứ ngoại phần cho thân thức nội phần… các uẩn ngoại phần làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (2) ^7-21-29
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-15-26-3-0
+######## *Trưởng duyên* ^7-2-1-1-15-26-3-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện chủ đạo cho hiện tượng ở nơi bản thân – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới, lấy việc ấy làm điều trân trọng mà quán xét, lấy những việc đã khéo làm trước đây làm điều trân trọng… sau khi xuất khỏi tầng thiền thì lấy tầng thiền làm điều trân trọng… các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng… lấy thành quả làm điều trân trọng mà quán xét. Lấy mắt ở nơi bản thân… chỗ dựa… các khối ở nơi bản thân làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo ở nơi bản thân làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện chủ đạo cho hiện tượng ở bên ngoài bản thân. Chủ đạo theo đối tượng – người khác lấy mắt ở nơi bản thân… chỗ dựa… các khối ở nơi bản thân làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (2) ^7-21-30
+Pháp nội phần làm duyên bằng trưởng duyên cho pháp nội phần – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, thọ trì giới, thực hành bát quan trai, lấy việc ấy làm điều tôn trọng mà phản khán, lấy những việc đã khéo làm trước đây làm điều tôn trọng… sau khi xuất khỏi thiền thì lấy thiền làm điều tôn trọng… các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng… lấy quả làm điều tôn trọng mà phản khán. Lấy nhãn nội phần… vật… các uẩn nội phần làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng nội phần làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp nội phần làm duyên bằng trưởng duyên cho pháp ngoại phần. Cảnh trưởng – người khác lấy nhãn nội phần… vật… các uẩn nội phần làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (2) ^7-21-30
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện chủ đạo cho hiện tượng ở bên ngoài bản thân – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – người khác sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới, lấy việc ấy làm điều trân trọng mà quán xét, lấy những việc đã khéo làm trước đây làm điều trân trọng… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng… lấy thành quả làm điều trân trọng… lấy Niết-bàn làm điều trân trọng mà quán xét. Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả. Lấy mắt ở bên ngoài bản thân… chỗ dựa… các khối ở bên ngoài bản thân làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo ở bên ngoài bản thân làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện chủ đạo cho hiện tượng ở nơi bản thân. Chủ đạo theo đối tượng – các bậc thánh lấy Niết-bàn làm điều trân trọng mà quán xét. Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả. Lấy mắt ở bên ngoài bản thân… chỗ dựa… các khối ở bên ngoài bản thân làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm… quan điểm sinh khởi. (2) ^7-21-31
+Pháp ngoại phần làm duyên bằng trưởng duyên cho pháp ngoại phần – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – người khác sau khi bố thí, thọ trì giới, thực hành bát quan trai, lấy việc ấy làm điều tôn trọng mà phản khán, lấy những việc đã khéo làm trước đây làm điều tôn trọng… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng… lấy quả làm điều tôn trọng… lấy Niết-bàn làm điều tôn trọng mà phản khán. Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả. Lấy nhãn ngoại phần… vật… các uẩn ngoại phần làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng ngoại phần làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp ngoại phần làm duyên bằng trưởng duyên cho pháp nội phần. Cảnh trưởng – các bậc thánh lấy Niết-bàn làm điều tôn trọng mà phản khán. Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả. Lấy nhãn ngoại phần… vật… các uẩn ngoại phần làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái… kiến sinh khởi. (2) ^7-21-31
 
-######## *Điều kiện kế cận* ^7-2-1-1-15-26-4-0
+######## *Vô gián duyên* ^7-2-1-1-15-26-4-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện kế cận cho hiện tượng ở nơi bản thân – các khối ở nơi bản thân trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối ở nơi bản thân sau, sau nữa. Sự thuận theo làm điều kiện bằng điều kiện kế cận cho sự chuyển đổi dòng dõi, sự thuận theo cho sự trong sạch, sự chuyển đổi dòng dõi cho con đường, sự trong sạch cho con đường, con đường cho thành quả, thành quả cho thành quả, sự thuận theo cho thành tựu thiền thuộc thành quả, lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện kế cận cho hiện tượng ở bên ngoài bản thân (“trước, trước nữa ở bên ngoài bản thân” là điểm khác biệt, vẫn là hướng đi ấy). (1) ^7-21-32
+Pháp nội phần làm duyên bằng vô gián duyên cho pháp nội phần – các uẩn nội phần trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn nội phần sau, sau nữa. Thuận thứ làm duyên bằng vô gián duyên cho chuyển tộc, thuận thứ cho dũ tịnh, chuyển tộc cho đạo, dũ tịnh cho đạo, đạo cho quả, quả cho quả, thuận thứ cho nhập thiền quả, phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt cho nhập thiền quả. (1)
+Pháp ngoại phần làm duyên bằng vô gián duyên cho pháp ngoại phần (“trước, trước nữa ngoại phần” là điểm khác biệt, vẫn là hướng đi ấy). (1) ^7-21-32
 
-######## *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-2-1-1-15-26-5-0
+######## *Đẳng vô gián duyên và các duyên khác* ^7-2-1-1-15-26-5-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng ở nơi bản thân… (giống như điều kiện kế cận)… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện lẫn nhau… làm điều kiện bằng điều kiện nương tựa. ^7-21-33
+Pháp nội phần làm duyên bằng đẳng vô gián duyên cho pháp nội phần… (giống như vô gián duyên)… làm duyên bằng đồng sinh duyên… làm duyên bằng hỗ tương duyên… làm duyên bằng y chỉ duyên. ^7-21-33
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-15-26-6-0
+######## *Cận y duyên* ^7-2-1-1-15-26-6-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng ở nơi bản thân – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin ở nơi bản thân mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới… làm phát sinh tầng thiền… sự thấu suốt… con đường… sự hiểu biết trực tiếp… thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Nương tựa vào giới hạnh ở nơi bản thân… trí tuệ… sự tham đắm… sự mong ước… sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở mà bố thí… làm phát sinh thành tựu thiền, sát hại sinh mạng… chia rẽ Tăng đoàn. Niềm tin ở nơi bản thân… trí tuệ, sự tham đắm… sự mong ước, sự dễ chịu nơi thân… sự khó chịu nơi thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin ở nơi bản thân… cho trí tuệ, cho sự tham đắm… cho sự mong ước, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho con đường, cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng ở bên ngoài bản thân – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – người khác nương tựa vào niềm tin ở nơi bản thân mà bố thí… nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Người khác nương tựa vào giới hạnh ở nơi bản thân… chỗ ở mà bố thí, sát hại sinh mạng… chia rẽ Tăng đoàn. Niềm tin ở nơi bản thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin ở bên ngoài bản thân… cho con đường, cho thành tựu thiền thuộc thành quả. (2) ^7-21-34
+Pháp nội phần làm duyên bằng cận y duyên cho pháp nội phần – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín nội phần mà bố thí, thọ trì giới, thực hành bát quan trai… làm phát sinh thiền… quán… đạo… sự hiểu biết trực tiếp… nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Nương tựa vào giới nội phần… tuệ… ái… sự mong ước… lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa mà bố thí… làm phát sinh nhập thiền, sát sinh… chia rẽ Tăng đoàn. Tín nội phần… tuệ, ái… sự mong ước, lạc nơi thân… khổ nơi thân… sàng tọa làm duyên bằng cận y duyên cho tín nội phần… cho tuệ, cho ái… cho sự mong ước, cho lạc nơi thân, cho khổ nơi thân, cho đạo, cho nhập thiền quả. (1)
+Pháp nội phần làm duyên bằng cận y duyên cho pháp ngoại phần – cảnh cận y, thường cận y… Thường cận y – người khác nương tựa vào tín nội phần mà bố thí… nuôi dưỡng mạn, chấp giữ kiến. Người khác nương tựa vào giới nội phần… sàng tọa mà bố thí, sát sinh… chia rẽ Tăng đoàn. Tín nội phần… sàng tọa làm duyên bằng cận y duyên cho tín ngoại phần… cho đạo, cho nhập thiền quả. (2) ^7-21-34
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng ở bên ngoài bản thân – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – người khác nương tựa vào niềm tin ở bên ngoài bản thân… sự mong ước, sự dễ chịu nơi thân… chỗ ở mà bố thí… chia rẽ Tăng đoàn. Niềm tin ở bên ngoài bản thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin ở bên ngoài bản thân… cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng ở nơi bản thân – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin ở bên ngoài bản thân… chỗ ở mà bố thí… chia rẽ Tăng đoàn. Niềm tin ở bên ngoài bản thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin ở nơi bản thân… cho thành tựu thiền thuộc thành quả. (2) ^7-21-35
+Pháp ngoại phần làm duyên bằng cận y duyên cho pháp ngoại phần – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – người khác nương tựa vào tín ngoại phần… sự mong ước, lạc nơi thân… sàng tọa mà bố thí… chia rẽ Tăng đoàn. Tín ngoại phần… sàng tọa làm duyên bằng cận y duyên cho tín ngoại phần… cho nhập thiền quả. (1)
+Pháp ngoại phần làm duyên bằng cận y duyên cho pháp nội phần – cảnh cận y, thường cận y… Thường cận y – nương tựa vào tín ngoại phần… sàng tọa mà bố thí… chia rẽ Tăng đoàn. Tín ngoại phần… sàng tọa làm duyên bằng cận y duyên cho tín nội phần… cho nhập thiền quả. (2) ^7-21-35
 
-######## *Điều kiện sinh trước* ^7-2-1-1-15-26-7-0
+######## *Tiền sinh duyên* ^7-2-1-1-15-26-7-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở nơi bản thân – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt ở nơi bản thân… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở bên ngoài bản thân. Sinh trước theo đối tượng – người khác nhìn thấy rõ mắt ở nơi bản thân… chỗ dựa là vô thường… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Lĩnh vực hình sắc ở nơi bản thân cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân làm điều kiện bằng điều kiện sinh trước cho thức qua thân ở bên ngoài bản thân. (2) ^7-21-36
+Pháp nội phần làm duyên bằng tiền sinh duyên cho pháp nội phần – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn nội phần… vật là vô thường, là khổ, là vô ngã… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn nội phần. (1)
+Pháp nội phần làm duyên bằng tiền sinh duyên cho pháp ngoại phần. Cảnh tiền sinh – người khác nhìn thấy rõ nhãn nội phần… vật là vô thường… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Sắc xứ nội phần cho nhãn thức ngoại phần… xúc xứ nội phần làm duyên bằng tiền sinh duyên cho thân thức ngoại phần. (2) ^7-21-36
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở bên ngoài bản thân – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – người khác nhìn thấy rõ mắt ở bên ngoài bản thân… chỗ dựa là vô thường… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Lĩnh vực hình sắc ở bên ngoài bản thân cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân cho thức qua thân ở bên ngoài bản thân… Sinh trước theo chỗ dựa – lĩnh vực mắt ở bên ngoài bản thân… lĩnh vực thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối ở bên ngoài bản thân. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở nơi bản thân. Sinh trước theo đối tượng – nhìn thấy rõ mắt ở bên ngoài bản thân… chỗ dựa là vô thường… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Lĩnh vực hình sắc ở bên ngoài bản thân cho thức qua mắt ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho thức qua thân ở nơi bản thân. (2) ^7-21-37
+Pháp ngoại phần làm duyên bằng tiền sinh duyên cho pháp ngoại phần – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – người khác nhìn thấy rõ nhãn ngoại phần… vật là vô thường… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Sắc xứ ngoại phần cho nhãn thức ngoại phần… xúc xứ ngoại phần cho thân thức ngoại phần… Vật tiền sinh – nhãn xứ ngoại phần… thân xứ… vật làm duyên bằng tiền sinh duyên cho các uẩn ngoại phần. (1)
+Pháp ngoại phần làm duyên bằng tiền sinh duyên cho pháp nội phần. Cảnh tiền sinh – nhìn thấy rõ nhãn ngoại phần… vật là vô thường… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Sắc xứ ngoại phần cho nhãn thức nội phần… xúc xứ ngoại phần làm duyên bằng tiền sinh duyên cho thân thức nội phần. (2) ^7-21-37
 
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở nơi bản thân – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Lĩnh vực hình sắc ở bên ngoài bản thân và lĩnh vực mắt ở nơi bản thân làm điều kiện bằng điều kiện sinh trước cho thức qua mắt ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân và lĩnh vực thân ở nơi bản thân cho thức qua thân ở nơi bản thân… lĩnh vực hình sắc ở bên ngoài bản thân và chỗ dựa ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân và chỗ dựa ở nơi bản thân làm điều kiện bằng điều kiện sinh trước cho các khối ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho hiện tượng ở bên ngoài bản thân – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Lĩnh vực hình sắc ở nơi bản thân và lĩnh vực mắt ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân và lĩnh vực thân ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho thức qua thân ở bên ngoài bản thân. Lĩnh vực hình sắc ở nơi bản thân và chỗ dựa ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân và chỗ dựa ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh trước cho các khối ở bên ngoài bản thân. (2) ^7-21-38
+Pháp nội phần và pháp ngoại phần làm duyên bằng tiền sinh duyên cho pháp nội phần – cảnh tiền sinh, vật tiền sinh. Sắc xứ ngoại phần và nhãn xứ nội phần làm duyên bằng tiền sinh duyên cho nhãn thức nội phần… xúc xứ ngoại phần và thân xứ nội phần cho thân thức nội phần… sắc xứ ngoại phần và vật nội phần… xúc xứ ngoại phần và vật nội phần làm duyên bằng tiền sinh duyên cho các uẩn nội phần. (1)
+Pháp nội phần và pháp ngoại phần làm duyên bằng tiền sinh duyên cho pháp ngoại phần – cảnh tiền sinh, vật tiền sinh. Sắc xứ nội phần và nhãn xứ ngoại phần làm duyên bằng tiền sinh duyên cho nhãn thức ngoại phần… xúc xứ nội phần và thân xứ ngoại phần làm duyên bằng tiền sinh duyên cho thân thức ngoại phần. Sắc xứ nội phần và vật ngoại phần… xúc xứ nội phần và vật ngoại phần làm duyên bằng tiền sinh duyên cho các uẩn ngoại phần. (2) ^7-21-38
 
-######## *Điều kiện sinh sau* ^7-2-1-1-15-26-8-0
+######## *Hậu sinh duyên* ^7-2-1-1-15-26-8-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện sinh sau cho hiện tượng ở nơi bản thân – các khối ở nơi bản thân sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện sinh sau cho hiện tượng ở bên ngoài bản thân – các khối ở bên ngoài bản thân sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-21-39
+Pháp nội phần làm duyên bằng hậu sinh duyên cho pháp nội phần – các uẩn nội phần sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp ngoại phần làm duyên bằng hậu sinh duyên cho pháp ngoại phần – các uẩn ngoại phần sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-21-39
 
-######## *Điều kiện thực hành* ^7-2-1-1-15-26-9-0
+######## *Trùng dụng duyên* ^7-2-1-1-15-26-9-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện thực hành cho hiện tượng ở nơi bản thân – các khối ở nơi bản thân trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối ở nơi bản thân sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo cho sự trong sạch… sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện thực hành cho con đường. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện thực hành cho hiện tượng ở bên ngoài bản thân – trước, trước nữa… (giống hệt như thuật ngữ ở nơi bản thân). ^7-21-40
+Pháp nội phần làm duyên bằng trùng dụng duyên cho pháp nội phần – các uẩn nội phần trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn nội phần sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ cho dũ tịnh… chuyển tộc cho đạo… dũ tịnh làm duyên bằng trùng dụng duyên cho đạo. (1)
+Pháp ngoại phần làm duyên bằng trùng dụng duyên cho pháp ngoại phần – trước, trước nữa… (giống hệt như thuật ngữ nội phần). ^7-21-40
 
-######## *Điều kiện nghiệp* ^7-2-1-1-15-26-10-0
+######## *Nghiệp duyên* ^7-2-1-1-15-26-10-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện nghiệp cho hiện tượng ở nơi bản thân – cùng sinh, khác thời điểm. Cùng sinh – chủ ý ở nơi bản thân làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý ở nơi bản thân làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp, ở nơi bản thân và cho vật chất do nghiệp đã tạo sinh ra. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện nghiệp cho hiện tượng ở bên ngoài bản thân – cùng sinh, khác thời điểm. Cùng sinh – chủ ý ở bên ngoài bản thân làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý ở bên ngoài bản thân làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp, ở bên ngoài bản thân và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-21-41
+Pháp nội phần làm duyên bằng nghiệp duyên cho pháp nội phần – đồng sinh, dị thời. Đồng sinh – tư nội phần làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Dị thời – tư nội phần làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả, nội phần và cho sắc nghiệp. (1)
+Pháp ngoại phần làm duyên bằng nghiệp duyên cho pháp ngoại phần – đồng sinh, dị thời. Đồng sinh – tư ngoại phần làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Dị thời – tư ngoại phần làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả, ngoại phần và cho sắc nghiệp. (1) ^7-21-41
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-15-26-11-0
+######## *Dị thục quả duyên* ^7-2-1-1-15-26-11-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng ở nơi bản thân… (đầy đủ, giống như mục về sự tùy thuộc). ^7-21-42
+Pháp nội phần làm duyên bằng dị thục quả duyên cho pháp nội phần… (đầy đủ, giống như phần liên quan). ^7-21-42
 
-######## *Điều kiện dưỡng chất* ^7-2-1-1-15-26-12-0
+######## *Thực duyên* ^7-2-1-1-15-26-12-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở nơi bản thân – các dưỡng chất ở nơi bản thân làm điều kiện bằng điều kiện dưỡng chất cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… thức ăn ở nơi bản thân trong vai trò dưỡng chất làm điều kiện bằng điều kiện dưỡng chất cho thân ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở bên ngoài bản thân – thức ăn ở nơi bản thân trong vai trò dưỡng chất làm điều kiện bằng điều kiện dưỡng chất cho thân ở bên ngoài bản thân. (2)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở bên ngoài bản thân (đời sống và sự kết nối tái sinh) thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho thân ở bên ngoài bản thân. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở nơi bản thân – thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho thân ở nơi bản thân. (2) ^7-21-43
+Pháp nội phần làm duyên bằng thực duyên cho pháp nội phần – các thực nội phần làm duyên bằng thực duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… đoàn thực nội phần làm duyên bằng thực duyên cho thân nội phần. (1)
+Pháp nội phần làm duyên bằng thực duyên cho pháp ngoại phần – đoàn thực nội phần làm duyên bằng thực duyên cho thân ngoại phần. (2)
+Pháp ngoại phần làm duyên bằng thực duyên cho pháp ngoại phần (bình nhật và tục sinh) đoàn thực ngoại phần làm duyên bằng thực duyên cho thân ngoại phần. (1)
+Pháp ngoại phần làm duyên bằng thực duyên cho pháp nội phần – đoàn thực ngoại phần làm duyên bằng thực duyên cho thân nội phần. (2) ^7-21-43
 
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở nơi bản thân – thức ăn ở nơi bản thân trong vai trò dưỡng chất và thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho thân ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở bên ngoài bản thân – thức ăn ở nơi bản thân trong vai trò dưỡng chất và thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện dưỡng chất cho thân ở bên ngoài bản thân. (2) ^7-21-44
+Pháp nội phần và pháp ngoại phần làm duyên bằng thực duyên cho pháp nội phần – đoàn thực nội phần và đoàn thực ngoại phần làm duyên bằng thực duyên cho thân nội phần. (1)
+Pháp nội phần và pháp ngoại phần làm duyên bằng thực duyên cho pháp ngoại phần – đoàn thực nội phần và đoàn thực ngoại phần làm duyên bằng thực duyên cho thân ngoại phần. (2) ^7-21-44
 
-######## *Điều kiện năng lực và các điều kiện khác* ^7-2-1-1-15-26-13-0
+######## *Quyền duyên và các duyên khác* ^7-2-1-1-15-26-13-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện năng lực cho hiện tượng ở nơi bản thân, các năng lực thuộc phần bên trong (năng lực sống thuộc vật chất cũng nên được trình bày chi tiết)… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền… làm điều kiện bằng điều kiện không gắn liền – cùng sinh, sinh trước, sinh sau (các thuật ngữ của ma trận nên được trình bày chi tiết trong khi rà soát lần lượt).
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện không gắn liền cho hiện tượng ở bên ngoài bản thân – cùng sinh, sinh trước, sinh sau (đã được tóm lược). ^7-21-45
+Pháp nội phần làm duyên bằng quyền duyên cho pháp nội phần, các quyền nội (mạng quyền sắc cũng nên được trình bày chi tiết)… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên… làm duyên bằng bất tương ưng duyên – đồng sinh, tiền sinh, hậu sinh (các thuật ngữ của mẫu đề nên được trình bày chi tiết trong khi rà soát lần lượt).
+Pháp ngoại phần làm duyên bằng bất tương ưng duyên cho pháp ngoại phần – đồng sinh, tiền sinh, hậu sinh (đã được tóm lược). ^7-21-45
 
-######## *Điều kiện hiện diện* ^7-2-1-1-15-26-14-0
+######## *Hiện hữu duyên* ^7-2-1-1-15-26-14-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở nơi bản thân – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối ở nơi bản thân cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối cho chỗ dựa… chỗ dựa cho các khối… một yếu tố cơ bản… một yếu tố cơ bản ở chúng sinh Vô Tưởng cho ba yếu tố cơ bản… Sinh trước – mắt… chỗ dựa (giống như điều kiện sinh trước), chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối ở nơi bản thân. Sinh ra sau – các khối ở nơi bản thân làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Thức ăn ở nơi bản thân trong vai trò dưỡng chất cho thân ở nơi bản thân… năng lực sống thuộc vật chất cho vật chất do nghiệp đã tạo sinh ra… (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở bên ngoài bản thân – sinh trước, dưỡng chất. Sinh trước – người khác nhìn thấy rõ mắt ở nơi bản thân… chỗ dựa là vô thường… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc ở nơi bản thân… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện hiện diện cho thức qua thân ở bên ngoài bản thân. Thức ăn ở nơi bản thân trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân ở bên ngoài bản thân. (2) ^7-21-46
+Pháp nội phần làm duyên bằng hiện hữu duyên cho pháp nội phần – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn nội phần cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn cho vật… vật cho các uẩn… một đại hiển… một đại hiển ở chúng sinh Vô Tưởng cho ba đại hiển… Tiền sinh – nhãn… vật (giống như tiền sinh duyên), vật làm duyên bằng hiện hữu duyên cho các uẩn nội phần. Hậu sinh – các uẩn nội phần làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Đoàn thực nội phần cho thân nội phần… mạng quyền sắc cho sắc nghiệp… (1)
+Pháp nội phần làm duyên bằng hiện hữu duyên cho pháp ngoại phần – tiền sinh, thực. Tiền sinh – người khác nhìn thấy rõ nhãn nội phần… vật là vô thường… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ nội phần… xúc xứ làm duyên bằng hiện hữu duyên cho thân thức ngoại phần. Đoàn thực nội phần làm duyên bằng hiện hữu duyên cho thân ngoại phần. (2) ^7-21-46
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở bên ngoài bản thân – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (ở bên ngoài bản thân thì không có sự khác biệt, các thuật ngữ của ma trận nên được trình bày chi tiết). (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở nơi bản thân – sinh trước, dưỡng chất. Sinh trước – mắt ở bên ngoài bản thân… chỗ dựa… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc ở bên ngoài bản thân… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện hiện diện cho thức qua thân ở nơi bản thân. Thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho thân ở nơi bản thân. (2) ^7-21-47
+Pháp ngoại phần làm duyên bằng hiện hữu duyên cho pháp ngoại phần – đồng sinh, tiền sinh, hậu sinh, thực, quyền (ngoại phần thì không có sự khác biệt, các thuật ngữ của mẫu đề nên được trình bày chi tiết). (1)
+Pháp ngoại phần làm duyên bằng hiện hữu duyên cho pháp nội phần – tiền sinh, thực. Tiền sinh – nhãn ngoại phần… vật… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ ngoại phần… xúc xứ làm duyên bằng hiện hữu duyên cho thân thức nội phần. Đoàn thực ngoại phần làm duyên bằng hiện hữu duyên cho thân nội phần. (2) ^7-21-47
 
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở nơi bản thân – sinh trước, dưỡng chất. Sinh trước – lĩnh vực hình sắc ở bên ngoài bản thân và mắt ở nơi bản thân cho thức qua mắt ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân và lĩnh vực thân ở nơi bản thân làm điều kiện bằng điều kiện hiện diện cho thức qua thân ở nơi bản thân. Lĩnh vực hình sắc ở bên ngoài bản thân và chỗ dựa ở nơi bản thân… lĩnh vực vật xúc chạm ở bên ngoài bản thân và chỗ dựa ở nơi bản thân làm điều kiện bằng điều kiện hiện diện cho các khối ở nơi bản thân. Dưỡng chất – thức ăn ở nơi bản thân trong vai trò dưỡng chất và thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho thân ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho hiện tượng ở bên ngoài bản thân – sinh trước, dưỡng chất. Sinh trước – lĩnh vực hình sắc ở nơi bản thân và lĩnh vực mắt ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho thức qua mắt ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân và lĩnh vực thân ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho thức qua thân ở bên ngoài bản thân. Lĩnh vực hình sắc ở nơi bản thân và chỗ dựa ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho các khối ở bên ngoài bản thân… lĩnh vực vật xúc chạm ở nơi bản thân và chỗ dựa ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho các khối ở bên ngoài bản thân. Dưỡng chất – thức ăn ở nơi bản thân trong vai trò dưỡng chất và thức ăn trong vai trò dưỡng chất ở bên ngoài bản thân làm điều kiện bằng điều kiện hiện diện cho thân ở bên ngoài bản thân. (2) ^7-21-48
+Pháp nội phần và pháp ngoại phần làm duyên bằng hiện hữu duyên cho pháp nội phần – tiền sinh, thực. Tiền sinh – sắc xứ ngoại phần và nhãn nội phần cho nhãn thức nội phần… xúc xứ ngoại phần và thân xứ nội phần làm duyên bằng hiện hữu duyên cho thân thức nội phần. Sắc xứ ngoại phần và vật nội phần… xúc xứ ngoại phần và vật nội phần làm duyên bằng hiện hữu duyên cho các uẩn nội phần. Thực – đoàn thực nội phần và đoàn thực ngoại phần làm duyên bằng hiện hữu duyên cho thân nội phần. (1)
+Pháp nội phần và pháp ngoại phần làm duyên bằng hiện hữu duyên cho pháp ngoại phần – tiền sinh, thực. Tiền sinh – sắc xứ nội phần và nhãn xứ ngoại phần làm duyên bằng hiện hữu duyên cho nhãn thức ngoại phần… xúc xứ nội phần và thân xứ ngoại phần làm duyên bằng hiện hữu duyên cho thân thức ngoại phần. Sắc xứ nội phần và vật ngoại phần làm duyên bằng hiện hữu duyên cho các uẩn ngoại phần… xúc xứ nội phần và vật ngoại phần làm duyên bằng hiện hữu duyên cho các uẩn ngoại phần. Thực – đoàn thực nội phần và đoàn thực ngoại phần làm duyên bằng hiện hữu duyên cho thân ngoại phần. (2) ^7-21-48
 
-######## *Điều kiện vắng mặt, điều kiện đã mất đi và điều kiện chưa mất đi* ^7-2-1-1-15-26-15-0
+######## *Vô hữu duyên, ly duyên và bất ly duyên* ^7-2-1-1-15-26-15-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện vắng mặt… làm điều kiện bằng điều kiện đã mất đi… làm điều kiện bằng điều kiện chưa mất đi cho hiện tượng ở nơi bản thân. ^7-21-49
+Pháp nội phần làm duyên bằng vô hữu duyên… làm duyên bằng ly duyên… làm duyên bằng bất ly duyên cho pháp nội phần. ^7-21-49
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-15-27-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-15-27-0
 
-####### *Mục đếm số* ^7-2-1-1-15-28-0
+####### *Phần đếm số* ^7-2-1-1-15-28-0
 
 ######## *Đơn thuần* ^7-2-1-1-15-28-1-0
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có bốn, trường hợp điều kiện kế cận có hai, trường hợp điều kiện kế cận liền ngay có hai, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa có hai, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện sinh trước có sáu, trường hợp điều kiện sinh sau, trường hợp điều kiện thực hành, trường hợp điều kiện nghiệp, trường hợp điều kiện quả của nghiệp có hai, trường hợp điều kiện dưỡng chất có sáu, trường hợp điều kiện năng lực có hai, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường, trường hợp điều kiện gắn liền, trường hợp điều kiện không gắn liền có hai, trường hợp điều kiện hiện diện có sáu, trường hợp điều kiện vắng mặt có hai, trường hợp điều kiện đã mất đi có hai, trường hợp điều kiện chưa mất đi có sáu (nên đếm như vậy).
-Chiều thuận. ^7-21-50
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có bốn, trường hợp vô gián duyên có hai, trường hợp đẳng vô gián duyên có hai, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên có hai, trường hợp cận y duyên có bốn, trường hợp tiền sinh duyên có sáu, trường hợp hậu sinh duyên, trường hợp trùng dụng duyên, trường hợp nghiệp duyên, trường hợp dị thục quả duyên có hai, trường hợp thực duyên có sáu, trường hợp quyền duyên có hai, trường hợp thiền duyên, trường hợp đạo duyên, trường hợp tương ưng duyên, trường hợp bất tương ưng duyên có hai, trường hợp hiện hữu duyên có sáu, trường hợp vô hữu duyên có hai, trường hợp ly duyên có hai, trường hợp bất ly duyên có sáu (nên đếm như vậy).
+Thuận tùng. ^7-21-50
 
-######## *Phần trích xuất cho chiều nghịch* ^7-2-1-1-15-28-2-0
+######## *Phần trích xuất cho đối lập* ^7-2-1-1-15-28-2-0
 
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng ở nơi bản thân. (1)
-Hiện tượng ở nơi bản thân làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở bên ngoài bản thân. (2) ^7-21-51
+Pháp nội phần làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp nội phần. (1)
+Pháp nội phần làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng thực duyên cho pháp ngoại phần. (2) ^7-21-51
 
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng ở bên ngoài bản thân. (1)
-Hiện tượng ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng ở nơi bản thân. (2) ^7-21-52
+Pháp ngoại phần làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp ngoại phần. (1)
+Pháp ngoại phần làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng thực duyên cho pháp nội phần. (2) ^7-21-52
 
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân cho hiện tượng ở nơi bản thân: sinh trước, dưỡng chất. (1)
-Hiện tượng ở nơi bản thân và hiện tượng ở bên ngoài bản thân cho hiện tượng ở bên ngoài bản thân: sinh trước, dưỡng chất. (2) ^7-21-53
+Pháp nội phần và pháp ngoại phần cho pháp nội phần: tiền sinh, thực. (1)
+Pháp nội phần và pháp ngoại phần cho pháp ngoại phần: tiền sinh, thực. (2) ^7-21-53
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-15-29-0
+####### *Đối lập theo duyên* ^7-2-1-1-15-29-0
 
-####### *Mục đếm số* ^7-2-1-1-15-30-0
+####### *Phần đếm số* ^7-2-1-1-15-30-0
 
-Trường hợp không do điều kiện gốc rễ có sáu, trường hợp không do điều kiện đối tượng có sáu, trường hợp không do điều kiện chủ đạo có sáu (đã được tóm lược, ở mọi chỗ nên được làm thành sáu), trường hợp không do điều kiện không gắn liền có sáu, trường hợp không do điều kiện hiện diện có bốn, trường hợp không do điều kiện vắng mặt có sáu, trường hợp không do điều kiện đã mất đi có sáu, trường hợp không do điều kiện chưa mất đi có bốn (nên đếm như vậy)
-Chiều nghịch. ^7-21-54
+Trường hợp phi nhân duyên có sáu, trường hợp phi cảnh duyên có sáu, trường hợp phi trưởng duyên có sáu (đã được tóm lược, ở mọi chỗ nên được làm thành sáu), trường hợp phi bất tương ưng duyên có sáu, trường hợp phi hiện hữu duyên có bốn, trường hợp phi vô hữu duyên có sáu, trường hợp phi ly duyên có sáu, trường hợp phi bất ly duyên có bốn (nên đếm như vậy)
+Đối lập. ^7-21-54
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-15-31-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-15-31-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-15-31-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-15-31-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có hai, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có hai (đã được tóm lược, ở mọi chỗ đều có hai), trường hợp không do điều kiện gắn liền, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có hai (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-21-55
+Do nhân duyên, trường hợp phi cảnh duyên có hai, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có hai (đã được tóm lược, ở mọi chỗ đều có hai), trường hợp phi tương ưng duyên, trường hợp phi bất tương ưng duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có hai (nên đếm như vậy).
+Thuận tùng đối lập. ^7-21-55
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-15-32-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-15-32-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có bốn (các thuật ngữ của chiều thuận nên đếm), trường hợp điều kiện chưa mất đi có sáu (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục hỏi đáp.
-Bộ ba về những gì ở nơi bản thân đã hoàn tất. ^7-21-56
+Do phi nhân duyên, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có bốn (các thuật ngữ của thuận tùng nên đếm), trường hợp bất ly duyên có sáu (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần vấn đề.
+Tam đề nội phần đã hoàn tất. ^7-21-56

@@ -1,405 +1,405 @@
-###### Bộ ba về những gì cố định theo hướng sai lầm ^7-2-1-1-10-0
+###### Tam đề tà cho quả nhất định ^7-2-1-1-10-0
 
-####### *Mục về sự tùy thuộc* ^7-2-1-1-10-1-0
+####### *Phần liên quan* ^7-2-1-1-10-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-2-0
 
-####### *Mục phân tích* ^7-2-1-1-10-3-0
+####### *Phần phân tích* ^7-2-1-1-10-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-10-3-1-0
+######## *Nhân duyên* ^7-2-1-1-10-3-1-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối cố định theo hướng sai lầm mà có ba khối… hai khối. (1)
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối cố định theo hướng sai lầm mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối cố định theo hướng sai lầm mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-16-1
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do nhân duyên – tùy thuộc vào một uẩn tà cho quả nhất định mà có ba uẩn… hai uẩn. (1)
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp bất định sinh khởi do nhân duyên – tùy thuộc vào các uẩn tà cho quả nhất định mà có sắc tâm. (2)
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp tà cho quả nhất định và pháp bất định sinh khởi do nhân duyên – tùy thuộc vào một uẩn tà cho quả nhất định mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-16-1
 
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ… có ba. ^7-16-2
+Tùy thuộc vào pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do nhân duyên… có ba. ^7-16-2
 
-Tùy thuộc vào hiện tượng không cố định mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không cố định mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối không cố định mà có ba khối và vật chất do nghiệp đã tạo sinh ra, hai khối… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; tùy thuộc vào một yếu tố cơ bản mà có ba yếu tố cơ bản… hai yếu tố cơ bản. Tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1) ^7-16-3
+Tùy thuộc vào pháp bất định mà pháp bất định sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất định mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn bất định mà có ba uẩn và sắc nghiệp, hai uẩn… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; tùy thuộc vào một đại hiển mà có ba đại hiển… hai đại hiển. Tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1) ^7-16-3
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối cố định theo hướng sai lầm và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối cố định theo hướng đúng đắn và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-16-4
+Tùy thuộc vào pháp tà cho quả nhất định và pháp bất định mà pháp bất định sinh khởi do nhân duyên – tùy thuộc vào các uẩn tà cho quả nhất định và các đại hiển mà có sắc tâm. (1)
+Tùy thuộc vào pháp chánh cho quả nhất định và pháp bất định mà pháp bất định sinh khởi do nhân duyên – tùy thuộc vào các uẩn chánh cho quả nhất định và các đại hiển mà có sắc tâm. (1) ^7-16-4
 
-######## *Điều kiện đối tượng* ^7-2-1-1-10-3-2-0
+######## *Cảnh duyên* ^7-2-1-1-10-3-2-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối cố định theo hướng sai lầm mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối cố định theo hướng đúng đắn mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng không cố định mà hiện tượng không cố định sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh, tùy thuộc vào một khối không cố định mà có ba khối… hai khối… tùy thuộc vào chỗ dựa mà có các khối (tất cả các điều kiện nên được trình bày chi tiết theo cách này. Đã được tóm lược). ^7-16-5
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do cảnh duyên – tùy thuộc vào một uẩn tà cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do cảnh duyên – tùy thuộc vào một uẩn chánh cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp bất định mà pháp bất định sinh khởi do cảnh duyên – tùy thuộc vào một uẩn bất định mà có ba uẩn… hai uẩn… sát-na tục sinh, tùy thuộc vào một uẩn bất định mà có ba uẩn… hai uẩn… tùy thuộc vào vật mà có các uẩn (tất cả các duyên nên được trình bày chi tiết theo cách này. Đã được tóm lược). ^7-16-5
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-4-0
 
-####### *Mục đếm số* ^7-2-1-1-10-5-0
+####### *Phần đếm số* ^7-2-1-1-10-5-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có ba, trường hợp điều kiện kế cận liền ngay có ba, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có chín, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín, trường hợp điều kiện năng lực có chín, trường hợp điều kiện tầng thiền có chín, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có chín, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có ba, trường hợp điều kiện đã mất đi có ba, trường hợp điều kiện chưa mất đi có chín (nên đếm như vậy).
-Chiều thuận. ^7-16-6
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có ba, trường hợp đẳng vô gián duyên có ba, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có chín, trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín, trường hợp quyền duyên có chín, trường hợp thiền duyên có chín, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có chín, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có ba, trường hợp ly duyên có ba, trường hợp bất ly duyên có chín (nên đếm như vậy).
+Thuận tùng. ^7-16-6
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-6-0
 
-####### *Mục phân tích* ^7-2-1-1-10-7-0
+####### *Phần phân tích* ^7-2-1-1-10-7-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-10-7-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-10-7-1-0
 
-Tùy thuộc vào hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không cố định mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… tùy thuộc vào một yếu tố cơ bản… thuộc phần bên ngoài… do dưỡng chất sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-16-7
+Tùy thuộc vào pháp bất định mà pháp bất định sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, bất định mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… tùy thuộc vào một đại hiển… ngoại… do thực sinh ra… do thời tiết sinh ra… ở chúng sinh Vô Tưởng… tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-16-7
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-10-7-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-10-7-2-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng không cố định sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối cố định theo hướng sai lầm mà có vật chất do tâm sinh ra (đã được tóm lược). ^7-16-8
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp bất định sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn tà cho quả nhất định mà có sắc tâm (đã được tóm lược). ^7-16-8
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-10-7-3-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-10-7-3-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối cố định theo hướng sai lầm mà có yếu tố chủ đạo cố định theo hướng sai lầm. (1)
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện chủ đạo – tùy thuộc vào các khối cố định theo hướng đúng đắn mà có yếu tố chủ đạo cố định theo hướng đúng đắn. (1)
-Tùy thuộc vào hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện chủ đạo – tùy thuộc vào một khối không cố định mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối; một yếu tố cơ bản… ở chúng sinh Vô Tưởng… (1) ^7-16-9
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn tà cho quả nhất định mà có trưởng tà cho quả nhất định. (1)
+Tùy thuộc vào pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do phi trưởng duyên – tùy thuộc vào các uẩn chánh cho quả nhất định mà có trưởng chánh cho quả nhất định. (1)
+Tùy thuộc vào pháp bất định mà pháp bất định sinh khởi do phi trưởng duyên – tùy thuộc vào một uẩn bất định mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn; một đại hiển… ở chúng sinh Vô Tưởng… (1) ^7-16-9
 
-######## *Phần không do điều kiện kế cận* ^7-2-1-1-10-7-4-0
+######## *Phần phi vô gián duyên* ^7-2-1-1-10-7-4-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm mà hiện tượng không cố định sinh khởi không do điều kiện kế cận (đã được tóm lược, tất cả các điều kiện nên được trình bày chi tiết). ^7-16-10
+Tùy thuộc vào pháp tà cho quả nhất định mà pháp bất định sinh khởi do phi vô gián duyên (đã được tóm lược, tất cả các duyên nên được trình bày chi tiết). ^7-16-10
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-8-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-8-0
 
-####### *Mục đếm số* ^7-2-1-1-10-9-0
+####### *Phần đếm số* ^7-2-1-1-10-9-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-16-11
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-16-11
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-10-10-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-10-10-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-10-10-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-10-10-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-16-12
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-16-12
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-10-11-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-10-11-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-10-11-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-10-11-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận có một, trường hợp điều kiện kế cận liền ngay có một, trường hợp điều kiện cùng sinh có một… trường hợp điều kiện đã mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự tùy thuộc. ^7-16-13
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên có một, trường hợp đẳng vô gián duyên có một, trường hợp đồng sinh duyên có một… trường hợp ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần liên quan. ^7-16-13
 
-####### *Mục về sự cùng sinh* ^7-2-1-1-10-12-0
+####### *Phần đồng sinh* ^7-2-1-1-10-12-0
 
-(Mục về sự cùng sinh giống như mục về sự tùy thuộc.) ^7-U312
+(Phần đồng sinh giống như phần liên quan.) ^7-U312
 
-####### *Mục về sự làm điều kiện* ^7-2-1-1-10-13-0
+####### *Phần ỷ trượng* ^7-2-1-1-10-13-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-14-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-14-0
 
-####### *Mục phân tích* ^7-2-1-1-10-15-0
+####### *Phần phân tích* ^7-2-1-1-10-15-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-10-15-1-0
+######## *Nhân duyên* ^7-2-1-1-10-15-1-0
 
-Lấy hiện tượng cố định theo hướng sai lầm làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ… có ba.
-Lấy hiện tượng cố định theo hướng đúng đắn làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ… có ba. ^7-16-14
+Lấy pháp tà cho quả nhất định làm duyên mà pháp tà cho quả nhất định sinh khởi do nhân duyên… có ba.
+Lấy pháp chánh cho quả nhất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do nhân duyên… có ba. ^7-16-14
 
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – lấy một khối không cố định làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối; lấy một yếu tố cơ bản làm điều kiện… lấy chỗ dựa làm điều kiện mà có các khối không cố định. (1)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối cố định theo hướng sai lầm. (2)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối cố định theo hướng đúng đắn. (3)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối cố định theo hướng sai lầm, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (4)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối cố định theo hướng đúng đắn, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (5) ^7-16-15
+Lấy pháp bất định làm duyên mà pháp bất định sinh khởi do nhân duyên – lấy một uẩn bất định làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn; lấy một đại hiển làm duyên… lấy vật làm duyên mà có các uẩn bất định. (1)
+Lấy pháp bất định làm duyên mà pháp tà cho quả nhất định sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tà cho quả nhất định. (2)
+Lấy pháp bất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn chánh cho quả nhất định. (3)
+Lấy pháp bất định làm duyên mà pháp tà cho quả nhất định và pháp bất định sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tà cho quả nhất định, lấy các đại hiển làm duyên mà có sắc tâm. (4)
+Lấy pháp bất định làm duyên mà pháp chánh cho quả nhất định và pháp bất định sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn chánh cho quả nhất định, lấy các đại hiển làm duyên mà có sắc tâm. (5) ^7-16-15
 
-Lấy hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ – lấy một khối cố định theo hướng sai lầm và chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – lấy các khối cố định theo hướng sai lầm và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định sinh khởi do điều kiện gốc rễ – lấy một khối cố định theo hướng sai lầm và chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối cố định theo hướng sai lầm và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3)
-Lấy hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ (ba câu hỏi, giống như hiện tượng cố định theo hướng sai lầm). ^7-16-16
+Lấy pháp tà cho quả nhất định và pháp bất định làm duyên mà pháp tà cho quả nhất định sinh khởi do nhân duyên – lấy một uẩn tà cho quả nhất định và vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp tà cho quả nhất định và pháp bất định làm duyên mà pháp bất định sinh khởi do nhân duyên – lấy các uẩn tà cho quả nhất định và các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp tà cho quả nhất định và pháp bất định làm duyên mà pháp tà cho quả nhất định và pháp bất định sinh khởi do nhân duyên – lấy một uẩn tà cho quả nhất định và vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn tà cho quả nhất định và các đại hiển làm duyên mà có sắc tâm. (3)
+Lấy pháp chánh cho quả nhất định và pháp bất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do nhân duyên (ba câu hỏi, giống như pháp tà cho quả nhất định). ^7-16-16
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-10-15-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-10-15-2-0
 
-Lấy hiện tượng cố định theo hướng sai lầm làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện đối tượng… (đã được tóm lược, nên được phân tích giống như mục về sự làm điều kiện trong bộ ba về thiện)… do điều kiện chưa mất đi. ^7-16-17
+Lấy pháp tà cho quả nhất định làm duyên mà pháp tà cho quả nhất định sinh khởi do cảnh duyên… (đã được tóm lược, nên được phân tích giống như phần ỷ trượng trong tam đề thiện)… do bất ly duyên. ^7-16-17
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-16-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-16-0
 
-######## *Mục đếm số* ^7-2-1-1-10-16-1-0
+######## *Phần đếm số* ^7-2-1-1-10-16-1-0
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười bảy, trường hợp điều kiện kế cận có bảy, trường hợp điều kiện kế cận liền ngay có bảy, trường hợp điều kiện cùng sinh có mười bảy, trường hợp điều kiện lẫn nhau có bảy, trường hợp điều kiện nương tựa có mười bảy, trường hợp điều kiện nương tựa mạnh mẽ có bảy, trường hợp điều kiện sinh trước có bảy, trường hợp điều kiện thực hành có bảy, trường hợp điều kiện nghiệp có mười bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có mười bảy, trường hợp điều kiện năng lực có mười bảy, trường hợp điều kiện tầng thiền có mười bảy, trường hợp điều kiện con đường có mười bảy, trường hợp điều kiện gắn liền có bảy, trường hợp điều kiện không gắn liền có mười bảy, trường hợp điều kiện hiện diện có mười bảy, trường hợp điều kiện vắng mặt có bảy, trường hợp điều kiện đã mất đi có bảy, trường hợp điều kiện chưa mất đi có mười bảy (nên đếm như vậy).
-Chiều thuận. ^7-16-18
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười bảy, trường hợp vô gián duyên có bảy, trường hợp đẳng vô gián duyên có bảy, trường hợp đồng sinh duyên có mười bảy, trường hợp hỗ tương duyên có bảy, trường hợp y chỉ duyên có mười bảy, trường hợp cận y duyên có bảy, trường hợp tiền sinh duyên có bảy, trường hợp trùng dụng duyên có bảy, trường hợp nghiệp duyên có mười bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có mười bảy, trường hợp quyền duyên có mười bảy, trường hợp thiền duyên có mười bảy, trường hợp đạo duyên có mười bảy, trường hợp tương ưng duyên có bảy, trường hợp bất tương ưng duyên có mười bảy, trường hợp hiện hữu duyên có mười bảy, trường hợp vô hữu duyên có bảy, trường hợp ly duyên có bảy, trường hợp bất ly duyên có mười bảy (nên đếm như vậy).
+Thuận tùng. ^7-16-18
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-17-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-17-0
 
-####### *Mục phân tích* ^7-2-1-1-10-18-0
+####### *Phần phân tích* ^7-2-1-1-10-18-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-10-18-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-10-18-1-0
 
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng không cố định sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, không cố định làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối. Một yếu tố cơ bản… ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không cố định. Lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-16-19
+Lấy pháp bất định làm duyên mà pháp bất định sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, bất định làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn. Một đại hiển… ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn vô nhân, bất định. Lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-16-19
 
-######## *Phần không do điều kiện đối tượng* ^7-2-1-1-10-18-2-0
+######## *Phần phi cảnh duyên* ^7-2-1-1-10-18-2-0
 
-Lấy hiện tượng cố định theo hướng sai lầm làm điều kiện mà hiện tượng không cố định sinh khởi không do điều kiện đối tượng – lấy các khối cố định theo hướng sai lầm làm điều kiện mà có vật chất do tâm sinh ra (giống như bộ ba về thiện, năm câu nên được làm). ^7-16-20
+Lấy pháp tà cho quả nhất định làm duyên mà pháp bất định sinh khởi do phi cảnh duyên – lấy các uẩn tà cho quả nhất định làm duyên mà có sắc tâm (giống như tam đề thiện, năm câu nên được làm). ^7-16-20
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-10-18-3-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-10-18-3-0
 
-Lấy hiện tượng cố định theo hướng sai lầm làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện chủ đạo – lấy các khối cố định theo hướng sai lầm làm điều kiện mà có yếu tố chủ đạo cố định theo hướng sai lầm. (1)
-Lấy hiện tượng cố định theo hướng đúng đắn làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện chủ đạo – lấy các khối cố định theo hướng đúng đắn làm điều kiện mà có yếu tố chủ đạo cố định theo hướng đúng đắn. (1)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng không cố định sinh khởi không do điều kiện chủ đạo – lấy một khối không cố định làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… ở chúng sinh Vô Tưởng… lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân. Lấy chỗ dựa làm điều kiện mà có các khối không cố định. (1)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có yếu tố chủ đạo cố định theo hướng sai lầm. (2)
-Lấy hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện chủ đạo – lấy chỗ dựa làm điều kiện mà có yếu tố chủ đạo cố định theo hướng đúng đắn. (3)
-Lấy hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện chủ đạo – lấy các khối cố định theo hướng sai lầm và chỗ dựa làm điều kiện mà có yếu tố chủ đạo cố định theo hướng sai lầm. (1)
-Lấy hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định làm điều kiện mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện chủ đạo – lấy các khối cố định theo hướng đúng đắn và chỗ dựa làm điều kiện mà có yếu tố chủ đạo cố định theo hướng đúng đắn. (1) ^7-16-21
+Lấy pháp tà cho quả nhất định làm duyên mà pháp tà cho quả nhất định sinh khởi do phi trưởng duyên – lấy các uẩn tà cho quả nhất định làm duyên mà có trưởng tà cho quả nhất định. (1)
+Lấy pháp chánh cho quả nhất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do phi trưởng duyên – lấy các uẩn chánh cho quả nhất định làm duyên mà có trưởng chánh cho quả nhất định. (1)
+Lấy pháp bất định làm duyên mà pháp bất định sinh khởi do phi trưởng duyên – lấy một uẩn bất định làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… ở chúng sinh Vô Tưởng… lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức. Lấy vật làm duyên mà có các uẩn bất định. (1)
+Lấy pháp bất định làm duyên mà pháp tà cho quả nhất định sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có trưởng tà cho quả nhất định. (2)
+Lấy pháp bất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do phi trưởng duyên – lấy vật làm duyên mà có trưởng chánh cho quả nhất định. (3)
+Lấy pháp tà cho quả nhất định và pháp bất định làm duyên mà pháp tà cho quả nhất định sinh khởi do phi trưởng duyên – lấy các uẩn tà cho quả nhất định và vật làm duyên mà có trưởng tà cho quả nhất định. (1)
+Lấy pháp chánh cho quả nhất định và pháp bất định làm duyên mà pháp chánh cho quả nhất định sinh khởi do phi trưởng duyên – lấy các uẩn chánh cho quả nhất định và vật làm duyên mà có trưởng chánh cho quả nhất định. (1) ^7-16-21
 
-######## *Phần không do điều kiện kế cận và các mục khác* ^7-2-1-1-10-18-4-0
+######## *Phần phi vô gián duyên và các mục khác* ^7-2-1-1-10-18-4-0
 
-Lấy hiện tượng cố định theo hướng sai lầm làm điều kiện mà hiện tượng không cố định sinh khởi không do điều kiện kế cận… không do điều kiện vắng mặt… không do điều kiện đã mất đi. ^7-16-22
+Lấy pháp tà cho quả nhất định làm duyên mà pháp bất định sinh khởi do phi vô gián duyên… do phi vô hữu duyên… do phi ly duyên. ^7-16-22
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-19-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-19-0
 
-####### *Mục đếm số* ^7-2-1-1-10-20-0
+####### *Phần đếm số* ^7-2-1-1-10-20-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có bảy, trường hợp không do điều kiện quả của nghiệp có mười bảy, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực, trường hợp không do điều kiện tầng thiền, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều nghịch. ^7-16-23
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có bảy, trường hợp phi dị thục quả duyên có mười bảy, trường hợp phi thực duyên có một, trường hợp phi quyền duyên, trường hợp phi thiền duyên, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Đối lập. ^7-16-23
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-10-21-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-10-21-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-10-21-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-10-21-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có năm, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có năm, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ có năm, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có mười bảy, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có bảy, trường hợp không do điều kiện quả của nghiệp có mười bảy, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có năm, trường hợp không do điều kiện đã mất đi có năm (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-16-24
+Do nhân duyên, trường hợp phi cảnh duyên có năm, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có năm, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên có năm, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có mười bảy, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có bảy, trường hợp phi dị thục quả duyên có mười bảy, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có năm, trường hợp phi ly duyên có năm (nên đếm như vậy).
+Thuận tùng đối lập. ^7-16-24
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-10-22-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-10-22-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-10-22-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-10-22-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận có một (đã được tóm lược), trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự làm điều kiện. ^7-16-25
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên có một (đã được tóm lược), trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần ỷ trượng. ^7-16-25
 
-####### *Mục về sự nương tựa* ^7-2-1-1-10-23-0
+####### *Phần y chỉ* ^7-2-1-1-10-23-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện). ^7-U313
+(Phần y chỉ giống như phần ỷ trượng). ^7-U313
 
-####### *Mục về sự hòa lẫn* ^7-2-1-1-10-24-0
+####### *Phần hòa hợp* ^7-2-1-1-10-24-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-25-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-25-0
 
-####### *Mục phân tích* ^7-2-1-1-10-26-0
+####### *Phần phân tích* ^7-2-1-1-10-26-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-10-26-1-0
+######## *Nhân duyên* ^7-2-1-1-10-26-1-0
 
-Hòa lẫn với hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối cố định theo hướng sai lầm mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối cố định theo hướng đúng đắn mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1) ^7-16-26
+Hòa với pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do nhân duyên – hòa với một uẩn tà cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do nhân duyên – hòa với một uẩn chánh cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp bất định mà pháp bất định sinh khởi do nhân duyên – hòa với một uẩn bất định mà có ba uẩn… hai uẩn… sát-na tục sinh… (1) ^7-16-26
 
-######## *Điều kiện đối tượng và các điều kiện khác* ^7-2-1-1-10-26-2-0
+######## *Cảnh duyên và các duyên khác* ^7-2-1-1-10-26-2-0
 
-Hòa lẫn với hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi do điều kiện đối tượng… do điều kiện chưa mất đi. ^7-16-27
+Hòa với pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do cảnh duyên… do bất ly duyên. ^7-16-27
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-27-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-27-0
 
-####### *Mục đếm số* ^7-2-1-1-10-28-0
+####### *Phần đếm số* ^7-2-1-1-10-28-0
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện nghiệp có ba, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có ba… trường hợp điều kiện chưa mất đi có ba (nên đếm như vậy).
-Chiều thuận. ^7-16-28
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có ba… trường hợp nghiệp duyên có ba, trường hợp dị thục quả duyên có một, trường hợp thực duyên có ba… trường hợp bất ly duyên có ba (nên đếm như vậy).
+Thuận tùng. ^7-16-28
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-29-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-29-0
 
-####### *Mục phân tích* ^7-2-1-1-10-30-0
+####### *Phần phân tích* ^7-2-1-1-10-30-0
 
-######## *Phần không do điều kiện gốc rễ* ^7-2-1-1-10-30-1-0
+######## *Phần phi nhân duyên* ^7-2-1-1-10-30-1-0
 
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện gốc rễ – hòa lẫn với một khối không có gốc rễ, không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (1) ^7-16-29
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi nhân duyên – hòa với một uẩn vô nhân, bất định mà có ba uẩn… hai uẩn… sát-na tục sinh vô nhân… (1) ^7-16-29
 
-######## *Phần không do điều kiện chủ đạo* ^7-2-1-1-10-30-2-0
+######## *Phần phi trưởng duyên* ^7-2-1-1-10-30-2-0
 
-Hòa lẫn với hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện chủ đạo – hòa lẫn với các khối cố định theo hướng sai lầm mà có yếu tố chủ đạo cố định theo hướng sai lầm. (1)
-Hòa lẫn với hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện chủ đạo – hòa lẫn với các khối cố định theo hướng đúng đắn mà có yếu tố chủ đạo cố định theo hướng đúng đắn. (1)
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện chủ đạo – hòa lẫn với một khối không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1) ^7-16-30
+Hòa với pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do phi trưởng duyên – hòa với các uẩn tà cho quả nhất định mà có trưởng tà cho quả nhất định. (1)
+Hòa với pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do phi trưởng duyên – hòa với các uẩn chánh cho quả nhất định mà có trưởng chánh cho quả nhất định. (1)
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi trưởng duyên – hòa với một uẩn bất định mà có ba uẩn… hai uẩn… sát-na tục sinh… (1) ^7-16-30
 
-######## *Phần không do điều kiện sinh trước và các mục khác* ^7-2-1-1-10-30-3-0
+######## *Phần phi tiền sinh duyên và các mục khác* ^7-2-1-1-10-30-3-0
 
-Hòa lẫn với hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện sinh trước – ở cõi không hình sắc, hòa lẫn với một khối cố định theo hướng đúng đắn mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện sinh trước – ở cõi không hình sắc, hòa lẫn với một khối không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1)
-Hòa lẫn với hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện sinh sau (đầy đủ). ^7-16-31
+Hòa với pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do phi tiền sinh duyên – ở vô sắc giới, hòa với một uẩn chánh cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi tiền sinh duyên – ở vô sắc giới, hòa với một uẩn bất định mà có ba uẩn… hai uẩn… sát-na tục sinh… (1)
+Hòa với pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do phi hậu sinh duyên (đầy đủ). ^7-16-31
 
-######## *Phần không do điều kiện thực hành và các mục khác* ^7-2-1-1-10-30-4-0
+######## *Phần phi trùng dụng duyên và các mục khác* ^7-2-1-1-10-30-4-0
 
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện thực hành – hòa lẫn với một khối không cố định mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1)
-Hòa lẫn với hiện tượng cố định theo hướng sai lầm mà hiện tượng cố định theo hướng sai lầm sinh khởi không do điều kiện nghiệp, không do điều kiện quả của nghiệp (đã được tóm lược).
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện tầng thiền – năm loại thức… không do điều kiện con đường – không có gốc rễ, không cố định…
-Hòa lẫn với hiện tượng cố định theo hướng đúng đắn mà hiện tượng cố định theo hướng đúng đắn sinh khởi không do điều kiện không gắn liền – ở cõi không hình sắc, hòa lẫn với một khối cố định theo hướng đúng đắn mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không cố định mà hiện tượng không cố định sinh khởi không do điều kiện không gắn liền – ở cõi không hình sắc, hòa lẫn với một khối không cố định mà có ba khối… hai khối… (1) ^7-16-32
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi trùng dụng duyên – hòa với một uẩn bất định mà có ba uẩn… hai uẩn… sát-na tục sinh… (1)
+Hòa với pháp tà cho quả nhất định mà pháp tà cho quả nhất định sinh khởi do phi nghiệp duyên, do phi dị thục quả duyên (đã được tóm lược).
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi thiền duyên – năm loại thức… do phi đạo duyên – vô nhân, bất định…
+Hòa với pháp chánh cho quả nhất định mà pháp chánh cho quả nhất định sinh khởi do phi bất tương ưng duyên – ở vô sắc giới, hòa với một uẩn chánh cho quả nhất định mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp bất định mà pháp bất định sinh khởi do phi bất tương ưng duyên – ở vô sắc giới, hòa với một uẩn bất định mà có ba uẩn… hai uẩn… (1) ^7-16-32
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-31-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-31-0
 
-####### *Mục đếm số* ^7-2-1-1-10-32-0
+####### *Phần đếm số* ^7-2-1-1-10-32-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có hai, trường hợp không do điều kiện sinh sau có ba, trường hợp không do điều kiện thực hành có một, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có ba, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có hai (nên đếm như vậy).
-Chiều nghịch. ^7-16-33
+Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có hai, trường hợp phi hậu sinh duyên có ba, trường hợp phi trùng dụng duyên có một, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có ba, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có hai (nên đếm như vậy).
+Đối lập. ^7-16-33
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-10-33-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-10-33-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện sinh trước có hai, trường hợp không do điều kiện sinh sau có ba, trường hợp không do điều kiện thực hành có một, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có ba, trường hợp không do điều kiện không gắn liền có hai (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-16-34
+Do nhân duyên, trường hợp phi trưởng duyên có ba, trường hợp phi tiền sinh duyên có hai, trường hợp phi hậu sinh duyên có ba, trường hợp phi trùng dụng duyên có một, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có ba, trường hợp phi bất tương ưng duyên có hai (nên đếm như vậy).
+Thuận tùng đối lập. ^7-16-34
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-10-34-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-10-34-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận có một (đã được tóm lược), trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục về sự hòa lẫn. ^7-16-35
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên có một (đã được tóm lược), trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần hòa hợp. ^7-16-35
 
-####### *Mục về sự gắn liền* ^7-2-1-1-10-35-0
+####### *Phần tương ưng* ^7-2-1-1-10-35-0
 
-(Mục về sự gắn liền giống như mục về sự hòa lẫn). ^7-U314
+(Phần tương ưng giống như phần hòa hợp). ^7-U314
 
-####### *Mục hỏi đáp* ^7-2-1-1-10-36-0
+####### *Phần vấn đề* ^7-2-1-1-10-36-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-37-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-37-0
 
-####### *Mục phân tích* ^7-2-1-1-10-38-0
+####### *Phần phân tích* ^7-2-1-1-10-38-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-10-38-1-0
+######## *Nhân duyên* ^7-2-1-1-10-38-1-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho hiện tượng cố định theo hướng sai lầm – các gốc rễ cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không cố định – các gốc rễ cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra. (2)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định – các gốc rễ cố định theo hướng sai lầm làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng cố định theo hướng đúng đắn… có ba.
-Hiện tượng không cố định làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không cố định – các gốc rễ không cố định làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… (1) ^7-16-36
+Pháp tà cho quả nhất định làm duyên bằng nhân duyên cho pháp tà cho quả nhất định – các nhân tà cho quả nhất định làm duyên bằng nhân duyên cho các uẩn tương ưng. (1)
+Pháp tà cho quả nhất định làm duyên bằng nhân duyên cho pháp bất định – các nhân tà cho quả nhất định làm duyên bằng nhân duyên cho sắc tâm. (2)
+Pháp tà cho quả nhất định làm duyên bằng nhân duyên cho pháp tà cho quả nhất định và pháp bất định – các nhân tà cho quả nhất định làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp chánh cho quả nhất định làm duyên bằng nhân duyên cho pháp chánh cho quả nhất định… có ba.
+Pháp bất định làm duyên bằng nhân duyên cho pháp bất định – các nhân bất định làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… (1) ^7-16-36
 
-######## *Điều kiện đối tượng* ^7-2-1-1-10-38-2-0
+######## *Cảnh duyên* ^7-2-1-1-10-38-2-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện đối tượng cho hiện tượng không cố định – các bậc thánh quán xét các phiền não cố định theo hướng sai lầm đã được dứt bỏ, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ các khối cố định theo hướng sai lầm là vô thường… Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm cố định theo hướng sai lầm. Các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện đối tượng cho hiện tượng không cố định – các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm cố định theo hướng đúng đắn. Các khối cố định theo hướng đúng đắn làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về phần tương lai, cho sự hướng đến. (1) ^7-16-37
+Pháp tà cho quả nhất định làm duyên bằng cảnh duyên cho pháp bất định – các bậc thánh phản khán các phiền não tà cho quả nhất định đã được đoạn trừ, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ các uẩn tà cho quả nhất định là vô thường… Bằng tha tâm thông mà biết tâm của người có được tâm tà cho quả nhất định. Các uẩn tà cho quả nhất định làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp chánh cho quả nhất định làm duyên bằng cảnh duyên cho pháp bất định – các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo. Bằng tha tâm thông mà biết tâm của người có được tâm chánh cho quả nhất định. Các uẩn chánh cho quả nhất định làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho vị lai thông, cho khai môn. (1) ^7-16-37
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện đối tượng cho hiện tượng không cố định – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì quán xét việc ấy, quán xét những việc đã khéo làm trước đây, sau khi xuất khỏi tầng thiền thì quán xét tầng thiền, các bậc thánh quán xét thành quả, quán xét Niết-bàn, Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho thành quả, cho sự hướng đến. Các bậc thánh quán xét các phiền não không cố định đã được dứt bỏ, quán xét các phiền não đã bị đè nén. Biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ mắt… chỗ dựa… các khối không cố định là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm không cố định sinh khởi… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không cố định, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho lĩnh vực không phải tri giác cũng không phải không tri giác. Lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện đối tượng cho thức qua thân. Các khối không cố định làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện đối tượng cho hiện tượng cố định theo hướng sai lầm – năng lực sống thuộc vật chất làm điều kiện bằng điều kiện đối tượng cho nghiệp giết mẹ… cho nghiệp giết cha… cho nghiệp giết bậc A-la-hán… cho nghiệp làm chảy máu Như Lai. Nơi người hiểu sai lệch về chỗ dựa nào mà các khối cố định theo hướng sai lầm sinh khởi, chỗ dựa ấy làm điều kiện bằng điều kiện đối tượng cho các khối cố định theo hướng sai lầm. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện đối tượng cho hiện tượng cố định theo hướng đúng đắn – Niết-bàn làm điều kiện bằng điều kiện đối tượng cho con đường. (3) ^7-16-38
+Pháp bất định làm duyên bằng cảnh duyên cho pháp bất định – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì phản khán việc ấy, phản khán những việc đã khéo làm trước đây, sau khi xuất khỏi thiền thì phản khán thiền, các bậc thánh phản khán quả, phản khán Niết-bàn, Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho quả, cho khai môn. Các bậc thánh phản khán các phiền não bất định đã được đoạn trừ, phản khán các phiền não đã bị đè nén. Biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ nhãn… vật… các uẩn bất định là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái bất định sinh khởi… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm bất định, không vô biên xứ cho thức vô biên xứ… vô sở hữu xứ làm duyên bằng cảnh duyên cho phi tưởng phi phi tưởng xứ. Sắc xứ cho nhãn thức… xúc xứ làm duyên bằng cảnh duyên cho thân thức. Các uẩn bất định làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp bất định làm duyên bằng cảnh duyên cho pháp tà cho quả nhất định – mạng quyền sắc làm duyên bằng cảnh duyên cho nghiệp sát mẫu… cho nghiệp sát phụ… cho nghiệp sát A-la-hán… cho nghiệp xuất Phật thân huyết. Nơi người hiểu sai lệch về vật nào mà các uẩn tà cho quả nhất định sinh khởi, vật ấy làm duyên bằng cảnh duyên cho các uẩn tà cho quả nhất định. (2)
+Pháp bất định làm duyên bằng cảnh duyên cho pháp chánh cho quả nhất định – Niết-bàn làm duyên bằng cảnh duyên cho đạo. (3) ^7-16-38
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-10-38-3-0
+######## *Trưởng duyên* ^7-2-1-1-10-38-3-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho hiện tượng cố định theo hướng sai lầm. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không cố định. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng sai lầm làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-16-39
+Pháp tà cho quả nhất định làm duyên bằng trưởng duyên cho pháp tà cho quả nhất định. Đồng sinh trưởng – trưởng tà cho quả nhất định làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp tà cho quả nhất định làm duyên bằng trưởng duyên cho pháp bất định. Đồng sinh trưởng – trưởng tà cho quả nhất định làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp tà cho quả nhất định làm duyên bằng trưởng duyên cho pháp tà cho quả nhất định và pháp bất định. Đồng sinh trưởng – trưởng tà cho quả nhất định làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-16-39
 
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho hiện tượng cố định theo hướng đúng đắn. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không cố định – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo cố định theo hướng đúng đắn làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-16-40
+Pháp chánh cho quả nhất định làm duyên bằng trưởng duyên cho pháp chánh cho quả nhất định. Đồng sinh trưởng – trưởng chánh cho quả nhất định làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp chánh cho quả nhất định làm duyên bằng trưởng duyên cho pháp bất định – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán. Đồng sinh trưởng – trưởng chánh cho quả nhất định làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp chánh cho quả nhất định làm duyên bằng trưởng duyên cho pháp chánh cho quả nhất định và pháp bất định. Đồng sinh trưởng – trưởng chánh cho quả nhất định làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-16-40
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không cố định – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà quán xét, lấy những việc đã khéo làm trước đây làm điều trân trọng mà quán xét, sau khi xuất khỏi tầng thiền… các bậc thánh lấy thành quả làm điều trân trọng mà quán xét, lấy Niết-bàn làm điều trân trọng mà quán xét, Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho thành quả. Lấy mắt… chỗ dựa… các khối không cố định làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm không cố định sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không cố định làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện chủ đạo cho hiện tượng cố định theo hướng đúng đắn. Chủ đạo theo đối tượng – Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho con đường. (2) ^7-16-41
+Pháp bất định làm duyên bằng trưởng duyên cho pháp bất định – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, thọ trì giới, thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà phản khán, lấy những việc đã khéo làm trước đây làm điều tôn trọng mà phản khán, sau khi xuất khỏi thiền… các bậc thánh lấy quả làm điều tôn trọng mà phản khán, lấy Niết-bàn làm điều tôn trọng mà phản khán, Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho quả. Lấy nhãn… vật… các uẩn bất định làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái bất định sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng bất định làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp bất định làm duyên bằng trưởng duyên cho pháp chánh cho quả nhất định. Cảnh trưởng – Niết-bàn làm duyên bằng trưởng duyên cho đạo. (2) ^7-16-41
 
-######## *Điều kiện kế cận* ^7-2-1-1-10-38-4-0
+######## *Vô gián duyên* ^7-2-1-1-10-38-4-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện kế cận cho hiện tượng không cố định – các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện kế cận cho hiện tượng không cố định – con đường làm điều kiện bằng điều kiện kế cận cho thành quả. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện kế cận cho hiện tượng không cố định – các khối không cố định trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối không cố định sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo cho sự trong sạch… thành quả cho thành quả… sự thuận theo cho thành tựu thiền thuộc thành quả… lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1) ^7-16-42
+Pháp tà cho quả nhất định làm duyên bằng vô gián duyên cho pháp bất định – các uẩn tà cho quả nhất định làm duyên bằng vô gián duyên cho sự xuất khỏi. (1)
+Pháp chánh cho quả nhất định làm duyên bằng vô gián duyên cho pháp bất định – đạo làm duyên bằng vô gián duyên cho quả. (1)
+Pháp bất định làm duyên bằng vô gián duyên cho pháp bất định – các uẩn bất định trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn bất định sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ cho dũ tịnh… quả cho quả… thuận thứ cho nhập thiền quả… phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt làm duyên bằng vô gián duyên cho nhập thiền quả. (1) ^7-16-42
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện kế cận cho hiện tượng cố định theo hướng sai lầm – nỗi buồn không cố định làm điều kiện bằng điều kiện kế cận cho nỗi buồn cố định theo hướng sai lầm. Quan điểm sai lầm không cố định làm điều kiện bằng điều kiện kế cận cho quan điểm sai lầm cố định. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện kế cận cho hiện tượng cố định theo hướng đúng đắn – sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện kế cận cho con đường. (3) ^7-16-43
+Pháp bất định làm duyên bằng vô gián duyên cho pháp tà cho quả nhất định – ưu bất định làm duyên bằng vô gián duyên cho ưu tà cho quả nhất định. Tà kiến bất định làm duyên bằng vô gián duyên cho tà kiến nhất định. (2)
+Pháp bất định làm duyên bằng vô gián duyên cho pháp chánh cho quả nhất định – chuyển tộc cho đạo… dũ tịnh làm duyên bằng vô gián duyên cho đạo. (3) ^7-16-43
 
-######## *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-2-1-1-10-38-5-0
+######## *Đẳng vô gián duyên và các duyên khác* ^7-2-1-1-10-38-5-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng không cố định (giống như điều kiện kế cận)… làm điều kiện bằng điều kiện cùng sinh (giống như mục về sự tùy thuộc, chín câu hỏi)… làm điều kiện bằng điều kiện lẫn nhau (giống như mục về sự tùy thuộc, ba câu hỏi)… làm điều kiện bằng điều kiện nương tựa (giống như bộ ba về thiện, mười ba câu hỏi). ^7-16-44
+Pháp tà cho quả nhất định làm duyên bằng đẳng vô gián duyên cho pháp bất định (giống như vô gián duyên)… làm duyên bằng đồng sinh duyên (giống như phần liên quan, chín câu hỏi)… làm duyên bằng hỗ tương duyên (giống như phần liên quan, ba câu hỏi)… làm duyên bằng y chỉ duyên (giống như tam đề thiện, mười ba câu hỏi). ^7-16-44
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-10-38-6-0
+######## *Cận y duyên* ^7-2-1-1-10-38-6-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng sai lầm. Nương tựa mạnh mẽ tự nhiên – nghiệp giết mẹ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho nghiệp giết mẹ. Nghiệp giết mẹ… nghiệp giết cha… nghiệp giết bậc A-la-hán… nghiệp làm chảy máu Như Lai… nghiệp chia rẽ Tăng đoàn… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho quan điểm sai lầm cố định (vòng xoay nên được làm). Quan điểm sai lầm cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho quan điểm sai lầm cố định. Quan điểm sai lầm cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho nghiệp giết mẹ… cho nghiệp chia rẽ Tăng đoàn. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không cố định – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sau khi tước đoạt mạng sống của mẹ, nhằm hóa giải việc ấy mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. Sau khi tước đoạt mạng sống của cha… sau khi tước đoạt mạng sống của bậc A-la-hán… sau khi làm cho máu Như Lai chảy với tâm độc ác… sau khi chia rẽ Tăng đoàn, nhằm hóa giải việc ấy mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới. (2) ^7-16-45
+Pháp tà cho quả nhất định làm duyên bằng cận y duyên cho pháp tà cho quả nhất định. Thường cận y – nghiệp sát mẫu làm duyên bằng cận y duyên cho nghiệp sát mẫu. Nghiệp sát mẫu… nghiệp sát phụ… nghiệp sát A-la-hán… nghiệp xuất Phật thân huyết… nghiệp phá hòa hợp tăng… làm duyên bằng cận y duyên cho tà kiến nhất định (vòng xoay nên được làm). Tà kiến nhất định làm duyên bằng cận y duyên cho tà kiến nhất định. Tà kiến nhất định làm duyên bằng cận y duyên cho nghiệp sát mẫu… cho nghiệp phá hòa hợp tăng. (1)
+Pháp tà cho quả nhất định làm duyên bằng cận y duyên cho pháp bất định – vô gián cận y, thường cận y… Thường cận y – sau khi tước đoạt mạng sống của mẹ, nhằm hóa giải việc ấy mà bố thí, thọ trì giới, thực hành bát quan trai. Sau khi tước đoạt mạng sống của cha… sau khi tước đoạt mạng sống của bậc A-la-hán… sau khi làm cho máu Như Lai chảy với tâm độc ác… sau khi chia rẽ Tăng đoàn, nhằm hóa giải việc ấy mà bố thí, thọ trì giới, thực hành bát quan trai. (2) ^7-16-45
 
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng đúng đắn. Nương tựa mạnh mẽ tự nhiên – con đường thứ nhất làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ hai… con đường thứ ba làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không cố định – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các bậc thánh nương tựa vào con đường mà làm phát sinh thành tựu thiền chưa sinh khởi, nhập vào thành tựu thiền đã sinh khởi, nhìn thấy rõ các tạo tác là vô thường, là khổ đau, là cái không phải tự ngã. Đối với các bậc thánh, con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiểu biết thông suốt về ý nghĩa… cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Con đường làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho thành tựu thiền thuộc thành quả. (2) ^7-16-46
+Pháp chánh cho quả nhất định làm duyên bằng cận y duyên cho pháp chánh cho quả nhất định. Thường cận y – đạo thứ nhất làm duyên bằng cận y duyên cho đạo thứ hai… đạo thứ ba làm duyên bằng cận y duyên cho đạo thứ tư. (1)
+Pháp chánh cho quả nhất định làm duyên bằng cận y duyên cho pháp bất định – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – các bậc thánh nương tựa vào đạo mà làm phát sinh nhập thiền chưa sinh khởi, nhập thiền đã sinh khởi, nhìn thấy rõ các hành là vô thường, là khổ, là vô ngã. Đối với các bậc thánh, đạo làm duyên bằng cận y duyên cho nghĩa vô ngại giải… cho sự thông thạo về điều có thể xảy ra và điều không thể xảy ra. Đạo làm duyên bằng cận y duyên cho nhập thiền quả. (2) ^7-16-46
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không cố định – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin không cố định mà bố thí, thọ trì giới hạnh, ngày trai giới… làm phát sinh tầng thiền, sự thấu suốt… sự hiểu biết trực tiếp… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Nương tựa vào giới hạnh không cố định… sự học hỏi… sự xả bỏ… trí tuệ… sự tham đắm… sự mong ước… sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở mà bố thí… cướp phá thị trấn. Niềm tin không cố định… trí tuệ, sự tham đắm… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin không cố định… cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho thành tựu thiền thuộc thành quả. Công việc chuẩn bị của tầng thiền thứ nhất cho chính điều ấy… công việc chuẩn bị của lĩnh vực không phải tri giác cũng không phải không tri giác cho chính điều ấy… tầng thiền thứ nhất cho tầng thiền thứ hai… lĩnh vực không có gì cả cho lĩnh vực không phải tri giác cũng không phải không tri giác… việc sát hại sinh mạng làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho việc sát hại sinh mạng (vòng xoay nên được làm). (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng sai lầm – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào sự tham đắm không cố định mà tước đoạt mạng sống của mẹ… chia rẽ Tăng đoàn. Nương tựa vào sự sân hận không cố định… sự mong ước… sự dễ chịu nơi thân… chỗ ở mà tước đoạt mạng sống của mẹ… chia rẽ Tăng đoàn. Sự tham đắm không cố định… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho nghiệp giết mẹ… cho nghiệp giết cha… cho nghiệp giết bậc A-la-hán… cho nghiệp làm chảy máu Như Lai… cho nghiệp chia rẽ Tăng đoàn… cho quan điểm sai lầm cố định. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng đúng đắn – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – công việc chuẩn bị của con đường thứ nhất cho con đường thứ nhất… công việc chuẩn bị của con đường thứ tư làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho con đường thứ tư. (3) ^7-16-47
+Pháp bất định làm duyên bằng cận y duyên cho pháp bất định – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín bất định mà bố thí, thọ trì giới, bát quan trai… làm phát sinh thiền, quán… sự hiểu biết trực tiếp… làm phát sinh nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Nương tựa vào giới bất định… văn… xả thí… tuệ… ái… sự mong ước… lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa mà bố thí… cướp phá thị trấn. Tín bất định… tuệ, ái… sàng tọa làm duyên bằng cận y duyên cho tín bất định… cho lạc nơi thân, cho khổ nơi thân, cho nhập thiền quả. Công việc chuẩn bị của sơ thiền cho chính điều ấy… công việc chuẩn bị của phi tưởng phi phi tưởng xứ cho chính điều ấy… sơ thiền cho nhị thiền… vô sở hữu xứ cho phi tưởng phi phi tưởng xứ… sát sinh làm duyên bằng cận y duyên cho sát sinh (vòng xoay nên được làm). (1)
+Pháp bất định làm duyên bằng cận y duyên cho pháp tà cho quả nhất định – vô gián cận y, thường cận y… Thường cận y – nương tựa vào ái bất định mà tước đoạt mạng sống của mẹ… chia rẽ Tăng đoàn. Nương tựa vào sân bất định… sự mong ước… lạc nơi thân… sàng tọa mà tước đoạt mạng sống của mẹ… chia rẽ Tăng đoàn. Ái bất định… sàng tọa làm duyên bằng cận y duyên cho nghiệp sát mẫu… cho nghiệp sát phụ… cho nghiệp sát A-la-hán… cho nghiệp xuất Phật thân huyết… cho nghiệp phá hòa hợp tăng… cho tà kiến nhất định. (2)
+Pháp bất định làm duyên bằng cận y duyên cho pháp chánh cho quả nhất định – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – công việc chuẩn bị của đạo thứ nhất cho đạo thứ nhất… công việc chuẩn bị của đạo thứ tư làm duyên bằng cận y duyên cho đạo thứ tư. (3) ^7-16-47
 
-######## *Điều kiện sinh trước* ^7-2-1-1-10-38-7-0
+######## *Tiền sinh duyên* ^7-2-1-1-10-38-7-0
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện sinh trước cho hiện tượng không cố định – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm không cố định sinh khởi… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không cố định. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện sinh trước cho hiện tượng cố định theo hướng sai lầm – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – năng lực sống thuộc vật chất làm điều kiện bằng điều kiện sinh trước cho nghiệp giết mẹ… cho nghiệp giết cha… cho nghiệp giết bậc A-la-hán… cho nghiệp làm chảy máu Như Lai. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối cố định theo hướng sai lầm. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện sinh trước cho hiện tượng cố định theo hướng đúng đắn. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối cố định theo hướng đúng đắn. (3) ^7-16-48
+Pháp bất định làm duyên bằng tiền sinh duyên cho pháp bất định – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái bất định sinh khởi… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn bất định. (1)
+Pháp bất định làm duyên bằng tiền sinh duyên cho pháp tà cho quả nhất định – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – mạng quyền sắc làm duyên bằng tiền sinh duyên cho nghiệp sát mẫu… cho nghiệp sát phụ… cho nghiệp sát A-la-hán… cho nghiệp xuất Phật thân huyết. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn tà cho quả nhất định. (2)
+Pháp bất định làm duyên bằng tiền sinh duyên cho pháp chánh cho quả nhất định. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn chánh cho quả nhất định. (3) ^7-16-48
 
-######## *Điều kiện sinh sau* ^7-2-1-1-10-38-8-0
+######## *Hậu sinh duyên* ^7-2-1-1-10-38-8-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện sinh sau cho hiện tượng không cố định – các khối cố định theo hướng sai lầm sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện sinh sau cho hiện tượng không cố định. Các khối cố định theo hướng đúng đắn sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện sinh sau cho hiện tượng không cố định – các khối không cố định sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-16-49
+Pháp tà cho quả nhất định làm duyên bằng hậu sinh duyên cho pháp bất định – các uẩn tà cho quả nhất định sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp chánh cho quả nhất định làm duyên bằng hậu sinh duyên cho pháp bất định. Các uẩn chánh cho quả nhất định sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp bất định làm duyên bằng hậu sinh duyên cho pháp bất định – các uẩn bất định sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-16-49
 
-######## *Điều kiện thực hành* ^7-2-1-1-10-38-9-0
+######## *Trùng dụng duyên* ^7-2-1-1-10-38-9-0
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện thực hành cho hiện tượng không cố định – các khối không cố định trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối không cố định sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo làm điều kiện bằng điều kiện thực hành cho sự trong sạch. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện thực hành cho hiện tượng cố định theo hướng sai lầm – nỗi buồn không cố định làm điều kiện bằng điều kiện thực hành cho nỗi buồn cố định theo hướng sai lầm. Quan điểm sai lầm không cố định làm điều kiện bằng điều kiện thực hành cho quan điểm sai lầm cố định. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện thực hành cho hiện tượng cố định theo hướng đúng đắn – sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện thực hành cho con đường. (3) ^7-16-50
+Pháp bất định làm duyên bằng trùng dụng duyên cho pháp bất định – các uẩn bất định trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn bất định sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ làm duyên bằng trùng dụng duyên cho dũ tịnh. (1)
+Pháp bất định làm duyên bằng trùng dụng duyên cho pháp tà cho quả nhất định – ưu bất định làm duyên bằng trùng dụng duyên cho ưu tà cho quả nhất định. Tà kiến bất định làm duyên bằng trùng dụng duyên cho tà kiến nhất định. (2)
+Pháp bất định làm duyên bằng trùng dụng duyên cho pháp chánh cho quả nhất định – chuyển tộc cho đạo… dũ tịnh làm duyên bằng trùng dụng duyên cho đạo. (3) ^7-16-50
 
-######## *Điều kiện nghiệp* ^7-2-1-1-10-38-10-0
+######## *Nghiệp duyên* ^7-2-1-1-10-38-10-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho hiện tượng cố định theo hướng sai lầm – chủ ý cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho hiện tượng không cố định – cùng sinh, khác thời điểm. Cùng sinh – chủ ý cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định – chủ ý cố định theo hướng sai lầm làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-16-51
+Pháp tà cho quả nhất định làm duyên bằng nghiệp duyên cho pháp tà cho quả nhất định – tư tà cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp tà cho quả nhất định làm duyên bằng nghiệp duyên cho pháp bất định – đồng sinh, dị thời. Đồng sinh – tư tà cho quả nhất định làm duyên bằng nghiệp duyên cho sắc tâm. Dị thời – tư tà cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (2)
+Pháp tà cho quả nhất định làm duyên bằng nghiệp duyên cho pháp tà cho quả nhất định và pháp bất định – tư tà cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-16-51
 
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho hiện tượng cố định theo hướng đúng đắn – chủ ý cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho hiện tượng không cố định – cùng sinh, khác thời điểm. Cùng sinh – chủ ý cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp. (2)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định – chủ ý cố định theo hướng đúng đắn làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng không cố định làm điều kiện bằng điều kiện nghiệp cho hiện tượng không cố định – cùng sinh, khác thời điểm. Cùng sinh – chủ ý không cố định làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… Khác thời điểm – chủ ý không cố định làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-16-52
+Pháp chánh cho quả nhất định làm duyên bằng nghiệp duyên cho pháp chánh cho quả nhất định – tư chánh cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp chánh cho quả nhất định làm duyên bằng nghiệp duyên cho pháp bất định – đồng sinh, dị thời. Đồng sinh – tư chánh cho quả nhất định làm duyên bằng nghiệp duyên cho sắc tâm. Dị thời – tư chánh cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả. (2)
+Pháp chánh cho quả nhất định làm duyên bằng nghiệp duyên cho pháp chánh cho quả nhất định và pháp bất định – tư chánh cho quả nhất định làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp bất định làm duyên bằng nghiệp duyên cho pháp bất định – đồng sinh, dị thời. Đồng sinh – tư bất định làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… Dị thời – tư bất định làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (1) ^7-16-52
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-10-38-11-0
+######## *Dị thục quả duyên* ^7-2-1-1-10-38-11-0
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng không cố định – một khối là quả của nghiệp, không cố định làm điều kiện bằng điều kiện quả của nghiệp cho ba khối và cho vật chất do tâm sinh ra… khoảnh khắc kết nối tái sinh… các khối cho chỗ dựa… ^7-16-53
+Pháp bất định làm duyên bằng dị thục quả duyên cho pháp bất định – một uẩn là dị thục quả, bất định làm duyên bằng dị thục quả duyên cho ba uẩn và cho sắc tâm… sát-na tục sinh… các uẩn cho vật… ^7-16-53
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-10-38-12-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-10-38-12-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền cho hiện tượng cố định theo hướng sai lầm. ^7-16-54
+Pháp tà cho quả nhất định làm duyên bằng thực duyên… làm duyên bằng quyền duyên… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên cho pháp tà cho quả nhất định. ^7-16-54
 
-######## *Điều kiện không gắn liền* ^7-2-1-1-10-38-13-0
+######## *Bất tương ưng duyên* ^7-2-1-1-10-38-13-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không cố định – cùng sinh, sinh sau. Cùng sinh – các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Sinh ra sau – các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không cố định – cùng sinh, sinh sau. Cùng sinh – các khối cố định theo hướng đúng đắn làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Sinh ra sau – các khối cố định theo hướng đúng đắn làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không cố định – cùng sinh, sinh trước, sinh sau. Cùng sinh – các khối không cố định làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện không gắn liền cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối. Sinh trước – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối không cố định. Sinh ra sau – các khối không cố định làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện không gắn liền cho hiện tượng cố định theo hướng sai lầm. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối cố định theo hướng sai lầm. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện không gắn liền cho hiện tượng cố định theo hướng đúng đắn. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối cố định theo hướng đúng đắn. (3) ^7-16-55
+Pháp tà cho quả nhất định làm duyên bằng bất tương ưng duyên cho pháp bất định – đồng sinh, hậu sinh. Đồng sinh – các uẩn tà cho quả nhất định làm duyên bằng bất tương ưng duyên cho sắc tâm. Hậu sinh – các uẩn tà cho quả nhất định làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp chánh cho quả nhất định làm duyên bằng bất tương ưng duyên cho pháp bất định – đồng sinh, hậu sinh. Đồng sinh – các uẩn chánh cho quả nhất định làm duyên bằng bất tương ưng duyên cho sắc tâm. Hậu sinh – các uẩn chánh cho quả nhất định làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp bất định làm duyên bằng bất tương ưng duyên cho pháp bất định – đồng sinh, tiền sinh, hậu sinh. Đồng sinh – các uẩn bất định làm duyên bằng bất tương ưng duyên cho sắc tâm. Sát-na tục sinh… các uẩn làm duyên bằng bất tương ưng duyên cho vật. Vật làm duyên bằng bất tương ưng duyên cho các uẩn. Tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng bất tương ưng duyên cho các uẩn bất định. Hậu sinh – các uẩn bất định làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1)
+Pháp bất định làm duyên bằng bất tương ưng duyên cho pháp tà cho quả nhất định. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn tà cho quả nhất định. (2)
+Pháp bất định làm duyên bằng bất tương ưng duyên cho pháp chánh cho quả nhất định. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn chánh cho quả nhất định. (3) ^7-16-55
 
-######## *Điều kiện hiện diện* ^7-2-1-1-10-38-14-0
+######## *Hiện hữu duyên* ^7-2-1-1-10-38-14-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng sai lầm – một khối cố định theo hướng sai lầm cho ba khối… hai khối làm điều kiện bằng điều kiện hiện diện cho hai khối. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho hiện tượng không cố định – cùng sinh, sinh sau. Cùng sinh – các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. (2)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định – một khối cố định theo hướng sai lầm làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… (3)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng đúng đắn… (ba câu hỏi).
-Hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng không cố định – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối không cố định làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện hiện diện cho chỗ dựa. Chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối. Một yếu tố cơ bản… một yếu tố cơ bản ở chúng sinh Vô Tưởng… Sinh trước – nhìn thấy rõ mắt… chỗ dựa là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối không cố định. Sinh ra sau – các khối không cố định làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng sai lầm. Sinh trước – năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho nghiệp giết mẹ… cho nghiệp làm chảy máu Như Lai. Chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối cố định theo hướng sai lầm. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng đúng đắn. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối cố định theo hướng đúng đắn. (3) ^7-16-56
+Pháp tà cho quả nhất định làm duyên bằng hiện hữu duyên cho pháp tà cho quả nhất định – một uẩn tà cho quả nhất định cho ba uẩn… hai uẩn làm duyên bằng hiện hữu duyên cho hai uẩn. (1)
+Pháp tà cho quả nhất định làm duyên bằng hiện hữu duyên cho pháp bất định – đồng sinh, hậu sinh. Đồng sinh – các uẩn tà cho quả nhất định làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn tà cho quả nhất định làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. (2)
+Pháp tà cho quả nhất định làm duyên bằng hiện hữu duyên cho pháp tà cho quả nhất định và pháp bất định – một uẩn tà cho quả nhất định làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… (3)
+Pháp chánh cho quả nhất định làm duyên bằng hiện hữu duyên cho pháp chánh cho quả nhất định… (ba câu hỏi).
+Pháp bất định làm duyên bằng hiện hữu duyên cho pháp bất định – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn bất định làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn làm duyên bằng hiện hữu duyên cho vật. Vật làm duyên bằng hiện hữu duyên cho các uẩn. Một đại hiển… một đại hiển ở chúng sinh Vô Tưởng… Tiền sinh – nhìn thấy rõ nhãn… vật là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng hiện hữu duyên cho các uẩn bất định. Hậu sinh – các uẩn bất định làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (1)
+Pháp bất định làm duyên bằng hiện hữu duyên cho pháp tà cho quả nhất định. Tiền sinh – mạng quyền sắc làm duyên bằng hiện hữu duyên cho nghiệp sát mẫu… cho nghiệp xuất Phật thân huyết. Vật làm duyên bằng hiện hữu duyên cho các uẩn tà cho quả nhất định. (2)
+Pháp bất định làm duyên bằng hiện hữu duyên cho pháp chánh cho quả nhất định. Tiền sinh – vật làm duyên bằng hiện hữu duyên cho các uẩn chánh cho quả nhất định. (3) ^7-16-56
 
-Hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng sai lầm – cùng sinh, sinh trước. Cùng sinh – một khối cố định theo hướng sai lầm và chỗ dựa cho ba khối… hai khối và… (1)
-Hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng không cố định – cùng sinh, sinh sau, dưỡng chất, năng lực. Cùng sinh – các khối cố định theo hướng sai lầm và các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối cố định theo hướng sai lầm và thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – các khối cố định theo hướng sai lầm và năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định làm điều kiện bằng điều kiện hiện diện cho hiện tượng cố định theo hướng đúng đắn… (hai câu hỏi giống như hiện tượng cố định theo hướng sai lầm). ^7-16-57
+Pháp tà cho quả nhất định và pháp bất định làm duyên bằng hiện hữu duyên cho pháp tà cho quả nhất định – đồng sinh, tiền sinh. Đồng sinh – một uẩn tà cho quả nhất định và vật cho ba uẩn… hai uẩn và… (1)
+Pháp tà cho quả nhất định và pháp bất định làm duyên bằng hiện hữu duyên cho pháp bất định – đồng sinh, hậu sinh, thực, quyền. Đồng sinh – các uẩn tà cho quả nhất định và các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn tà cho quả nhất định và đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – các uẩn tà cho quả nhất định và mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (2)
+Pháp chánh cho quả nhất định và pháp bất định làm duyên bằng hiện hữu duyên cho pháp chánh cho quả nhất định… (hai câu hỏi giống như pháp tà cho quả nhất định). ^7-16-57
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-10-39-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-10-39-0
 
-####### *Mục đếm số* ^7-2-1-1-10-40-0
+####### *Phần đếm số* ^7-2-1-1-10-40-0
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có tám, trường hợp điều kiện kế cận có năm, trường hợp điều kiện kế cận liền ngay có năm, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có bảy, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bảy, trường hợp điều kiện năng lực có bảy, trường hợp điều kiện tầng thiền có bảy, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có năm, trường hợp điều kiện đã mất đi có năm, trường hợp điều kiện chưa mất đi có mười ba (nên đếm như vậy).
-Chiều thuận. ^7-16-58
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có tám, trường hợp vô gián duyên có năm, trường hợp đẳng vô gián duyên có năm, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có bảy, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bảy, trường hợp quyền duyên có bảy, trường hợp thiền duyên có bảy, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có năm, trường hợp ly duyên có năm, trường hợp bất ly duyên có mười ba (nên đếm như vậy).
+Thuận tùng. ^7-16-58
 
-####### *Phần trích xuất cho chiều nghịch* ^7-2-1-1-10-41-0
+####### *Phần trích xuất cho đối lập* ^7-2-1-1-10-41-0
 
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng sai lầm. (1)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp cho hiện tượng không cố định. (2)
-Hiện tượng cố định theo hướng sai lầm làm điều kiện bằng điều kiện cùng sinh cho hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định. (3)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng cố định theo hướng đúng đắn. (1)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không cố định. (2)
-Hiện tượng cố định theo hướng đúng đắn làm điều kiện bằng điều kiện cùng sinh cho hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định. (3) ^7-16-59
+Pháp tà cho quả nhất định làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tà cho quả nhất định. (1)
+Pháp tà cho quả nhất định làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên cho pháp bất định. (2)
+Pháp tà cho quả nhất định làm duyên bằng đồng sinh duyên cho pháp tà cho quả nhất định và pháp bất định. (3)
+Pháp chánh cho quả nhất định làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp chánh cho quả nhất định. (1)
+Pháp chánh cho quả nhất định làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp bất định. (2)
+Pháp chánh cho quả nhất định làm duyên bằng đồng sinh duyên cho pháp chánh cho quả nhất định và pháp bất định. (3) ^7-16-59
 
-Hiện tượng không cố định làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không cố định. (1)
-Hiện tượng không cố định làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng cố định theo hướng sai lầm. (2)
-Hiện tượng không cố định làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng cố định theo hướng đúng đắn. (3)
-Hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định cho hiện tượng cố định theo hướng sai lầm: cùng sinh, sinh trước. (1)
-Hiện tượng cố định theo hướng sai lầm và hiện tượng không cố định cho hiện tượng không cố định: cùng sinh, sinh sau, dưỡng chất, năng lực. (2)
-Hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định cho hiện tượng cố định theo hướng đúng đắn: cùng sinh, sinh trước. (1)
-Hiện tượng cố định theo hướng đúng đắn và hiện tượng không cố định cho hiện tượng không cố định: cùng sinh, sinh sau, dưỡng chất, năng lực. (2) ^7-16-60
+Pháp bất định làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp bất định. (1)
+Pháp bất định làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp tà cho quả nhất định. (2)
+Pháp bất định làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp chánh cho quả nhất định. (3)
+Pháp tà cho quả nhất định và pháp bất định cho pháp tà cho quả nhất định: đồng sinh, tiền sinh. (1)
+Pháp tà cho quả nhất định và pháp bất định cho pháp bất định: đồng sinh, hậu sinh, thực, quyền. (2)
+Pháp chánh cho quả nhất định và pháp bất định cho pháp chánh cho quả nhất định: đồng sinh, tiền sinh. (1)
+Pháp chánh cho quả nhất định và pháp bất định cho pháp bất định: đồng sinh, hậu sinh, thực, quyền. (2) ^7-16-60
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-10-42-0
+####### *Đối lập theo duyên* ^7-2-1-1-10-42-0
 
-####### *Mục đếm số* ^7-2-1-1-10-43-0
+####### *Phần đếm số* ^7-2-1-1-10-43-0
 
-Trường hợp không do điều kiện gốc rễ có mười ba, trường hợp không do điều kiện đối tượng, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay có mười ba, trường hợp không do điều kiện cùng sinh có chín, trường hợp không do điều kiện lẫn nhau có chín, trường hợp không do điều kiện nương tựa có chín, trường hợp không do điều kiện nương tựa mạnh mẽ có mười ba, trường hợp không do điều kiện sinh trước có mười một, trường hợp không do điều kiện sinh sau có mười ba, trường hợp không do điều kiện thực hành có mười ba, trường hợp không do điều kiện nghiệp, trường hợp không do điều kiện quả của nghiệp, trường hợp không do điều kiện dưỡng chất có mười ba… trường hợp không do điều kiện con đường có mười ba, trường hợp không do điều kiện gắn liền có chín, trường hợp không do điều kiện không gắn liền có bảy, trường hợp không do điều kiện hiện diện có bảy, trường hợp không do điều kiện vắng mặt có mười ba, trường hợp không do điều kiện đã mất đi có mười ba, trường hợp không do điều kiện chưa mất đi có bảy (nên đếm như vậy).
-Chiều nghịch. ^7-16-61
+Trường hợp phi nhân duyên có mười ba, trường hợp phi cảnh duyên, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên có mười ba, trường hợp phi đồng sinh duyên có chín, trường hợp phi hỗ tương duyên có chín, trường hợp phi y chỉ duyên có chín, trường hợp phi cận y duyên có mười ba, trường hợp phi tiền sinh duyên có mười một, trường hợp phi hậu sinh duyên có mười ba, trường hợp phi trùng dụng duyên có mười ba, trường hợp phi nghiệp duyên, trường hợp phi dị thục quả duyên, trường hợp phi thực duyên có mười ba… trường hợp phi đạo duyên có mười ba, trường hợp phi tương ưng duyên có chín, trường hợp phi bất tương ưng duyên có bảy, trường hợp phi hiện hữu duyên có bảy, trường hợp phi vô hữu duyên có mười ba, trường hợp phi ly duyên có mười ba, trường hợp phi bất ly duyên có bảy (nên đếm như vậy).
+Đối lập. ^7-16-61
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-10-44-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-10-44-0
 
-######## *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-2-1-1-10-44-1-0
+######## *Bộ đôi khởi đầu bằng nhân duyên* ^7-2-1-1-10-44-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bảy, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có bảy, trường hợp không do điều kiện kế cận liền ngay có bảy, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có bảy… trường hợp không do điều kiện con đường có bảy, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có bảy, trường hợp không do điều kiện đã mất đi có bảy (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-16-62
+Do nhân duyên, trường hợp phi cảnh duyên có bảy, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có bảy, trường hợp phi đẳng vô gián duyên có bảy, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có bảy… trường hợp phi đạo duyên có bảy, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có bảy, trường hợp phi ly duyên có bảy (nên đếm như vậy).
+Thuận tùng đối lập. ^7-16-62
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-10-45-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-10-45-0
 
-######## *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-2-1-1-10-45-1-0
+######## *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-2-1-1-10-45-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có tám, trường hợp điều kiện kế cận có năm, trường hợp điều kiện kế cận liền ngay có năm, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có ba, trường hợp điều kiện nương tựa có mười ba, trường hợp điều kiện nương tựa mạnh mẽ có bảy, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có ba, trường hợp điều kiện nghiệp có bảy, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bảy, trường hợp điều kiện năng lực, trường hợp điều kiện tầng thiền, trường hợp điều kiện con đường có bảy, trường hợp điều kiện gắn liền có ba, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có mười ba, trường hợp điều kiện vắng mặt có năm, trường hợp điều kiện đã mất đi có năm, trường hợp điều kiện chưa mất đi có mười ba (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Bộ ba về những gì cố định theo hướng sai lầm đã hoàn tất. ^7-16-63
+Do phi nhân duyên, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có tám, trường hợp vô gián duyên có năm, trường hợp đẳng vô gián duyên có năm, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có ba, trường hợp y chỉ duyên có mười ba, trường hợp cận y duyên có bảy, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có ba, trường hợp nghiệp duyên có bảy, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bảy, trường hợp quyền duyên, trường hợp thiền duyên, trường hợp đạo duyên có bảy, trường hợp tương ưng duyên có ba, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có mười ba, trường hợp vô hữu duyên có năm, trường hợp ly duyên có năm, trường hợp bất ly duyên có mười ba (nên đếm như vậy).
+Đối lập thuận tùng.
+Tam đề tà cho quả nhất định đã hoàn tất. ^7-16-63

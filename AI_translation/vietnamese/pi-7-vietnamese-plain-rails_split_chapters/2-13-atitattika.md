@@ -1,107 +1,107 @@
-###### Bộ ba về những gì thuộc quá khứ ^7-2-1-1-13-0
+###### Tam đề quá khứ ^7-2-1-1-13-0
 
-####### *Mục hỏi đáp* ^7-2-1-1-13-1-0
+####### *Phần vấn đề* ^7-2-1-1-13-1-0
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-13-2-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-13-2-0
 
-####### *Mục phân tích* ^7-2-1-1-13-3-0
+####### *Phần phân tích* ^7-2-1-1-13-3-0
 
-######## *Điều kiện gốc rễ* ^7-2-1-1-13-3-1-0
+######## *Nhân duyên* ^7-2-1-1-13-3-1-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc hiện tại – các gốc rễ thuộc hiện tại làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh… (1) ^7-19-1
+Pháp hiện tại làm duyên bằng nhân duyên cho pháp hiện tại – các nhân hiện tại làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh… (1) ^7-19-1
 
-######## *Điều kiện đối tượng* ^7-2-1-1-13-3-2-0
+######## *Cảnh duyên* ^7-2-1-1-13-3-2-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện đối tượng cho hiện tượng thuộc hiện tại – sau khi bố thí, thọ trì giới hạnh, thực hành ngày trai giới… quán xét, quán xét những việc đã khéo làm trước đây, sau khi xuất khỏi tầng thiền thì quán xét tầng thiền. Các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả, quán xét các phiền não đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ mắt thuộc quá khứ là vô thường, là khổ đau, là cái không phải tự ngã… nỗi buồn sinh khởi. Nhìn thấy rõ tai thuộc quá khứ… mũi… lưỡi… thân… các hình sắc… các âm thanh… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối thuộc quá khứ là vô thường, là khổ đau, là cái không phải tự ngã, thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi, quan điểm sinh khởi, sự hoài nghi… sự xao động… nỗi buồn sinh khởi, lĩnh vực không gian vô tận làm điều kiện bằng điều kiện đối tượng cho lĩnh vực thức vô tận. Lĩnh vực không có gì cả làm điều kiện bằng điều kiện đối tượng cho lĩnh vực không phải tri giác cũng không phải không tri giác. Các khối thuộc quá khứ làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho sự hướng đến. (1) ^7-19-2
+Pháp quá khứ làm duyên bằng cảnh duyên cho pháp hiện tại – sau khi bố thí, thọ trì giới, thực hành bát quan trai… phản khán, phản khán những việc đã khéo làm trước đây, sau khi xuất khỏi thiền thì phản khán thiền. Các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả, phản khán các phiền não đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây. Nhìn thấy rõ nhãn quá khứ là vô thường, là khổ, là vô ngã… ưu sinh khởi. Nhìn thấy rõ nhĩ quá khứ… tỷ… thiệt… thân… các sắc… các thanh… các hương… các vị… các xúc… vật… các uẩn quá khứ là vô thường, là khổ, là vô ngã, thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái sinh khởi, kiến sinh khởi, hoài nghi… trạo cử… ưu sinh khởi, không vô biên xứ làm duyên bằng cảnh duyên cho thức vô biên xứ. Vô sở hữu xứ làm duyên bằng cảnh duyên cho phi tưởng phi phi tưởng xứ. Các uẩn quá khứ làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho khai môn. (1) ^7-19-2
 
-Hiện tượng thuộc tương lai làm điều kiện bằng điều kiện đối tượng cho hiện tượng thuộc hiện tại – nhìn thấy rõ mắt thuộc tương lai… chỗ dựa… các khối thuộc tương lai là vô thường… nỗi buồn sinh khởi. Các khối thuộc tương lai làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện đối tượng cho hiện tượng thuộc hiện tại – nhìn thấy rõ mắt thuộc hiện tại… thân… các hình sắc… các âm thanh… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối thuộc hiện tại là vô thường… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối thuộc hiện tại làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho sự hướng đến. (1) ^7-19-3
+Pháp vị lai làm duyên bằng cảnh duyên cho pháp hiện tại – nhìn thấy rõ nhãn vị lai… vật… các uẩn vị lai là vô thường… ưu sinh khởi. Các uẩn vị lai làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho vị lai thông, cho khai môn. (1)
+Pháp hiện tại làm duyên bằng cảnh duyên cho pháp hiện tại – nhìn thấy rõ nhãn hiện tại… thân… các sắc… các thanh… các hương… các vị… các xúc… vật… các uẩn hiện tại là vô thường… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn hiện tại làm duyên bằng cảnh duyên cho thần túc thông, cho khai môn. (1) ^7-19-3
 
-######## *Điều kiện chủ đạo* ^7-2-1-1-13-3-3-0
+######## *Trưởng duyên* ^7-2-1-1-13-3-3-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc hiện tại. Chủ đạo theo đối tượng – sau khi bố thí, thọ trì giới hạnh… lấy những việc đã khéo làm trước đây làm điều trân trọng mà quán xét, sau khi xuất khỏi tầng thiền thì lấy tầng thiền làm điều trân trọng mà quán xét. Các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng mà quán xét, lấy thành quả làm điều trân trọng mà quán xét. Lấy mắt thuộc quá khứ… thân… các hình sắc… các âm thanh… các mùi… các vị… các vật xúc chạm… chỗ dựa… các khối thuộc quá khứ làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (1) Hiện tượng thuộc tương lai làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc hiện tại. Chủ đạo theo đối tượng – lấy mắt thuộc tương lai… chỗ dựa… các khối thuộc tương lai làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (1)
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện chủ đạo cho hiện tượng thuộc hiện tại – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – lấy mắt thuộc hiện tại… chỗ dựa… các khối thuộc hiện tại làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo thuộc hiện tại làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1) ^7-19-4
+Pháp quá khứ làm duyên bằng trưởng duyên cho pháp hiện tại. Cảnh trưởng – sau khi bố thí, thọ trì giới… lấy những việc đã khéo làm trước đây làm điều tôn trọng mà phản khán, sau khi xuất khỏi thiền thì lấy thiền làm điều tôn trọng mà phản khán. Các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng mà phản khán, lấy quả làm điều tôn trọng mà phản khán. Lấy nhãn quá khứ… thân… các sắc… các thanh… các hương… các vị… các xúc… vật… các uẩn quá khứ làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (1) Pháp vị lai làm duyên bằng trưởng duyên cho pháp hiện tại. Cảnh trưởng – lấy nhãn vị lai… vật… các uẩn vị lai làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (1)
+Pháp hiện tại làm duyên bằng trưởng duyên cho pháp hiện tại – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – lấy nhãn hiện tại… vật… các uẩn hiện tại làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng hiện tại làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1) ^7-19-4
 
-######## *Điều kiện kế cận* ^7-2-1-1-13-3-4-0
+######## *Vô gián duyên* ^7-2-1-1-13-3-4-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện kế cận cho hiện tượng thuộc hiện tại – các khối thuộc quá khứ trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối thuộc hiện tại sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo cho sự trong sạch… sự chuyển đổi dòng dõi cho con đường… sự trong sạch cho con đường… con đường cho thành quả… thành quả cho thành quả… sự thuận theo cho thành tựu thiền thuộc thành quả… lĩnh vực không phải tri giác cũng không phải không tri giác của người đang xuất khỏi sự chấm dứt làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1) ^7-19-5
+Pháp quá khứ làm duyên bằng vô gián duyên cho pháp hiện tại – các uẩn quá khứ trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn hiện tại sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ cho dũ tịnh… chuyển tộc cho đạo… dũ tịnh cho đạo… đạo cho quả… quả cho quả… thuận thứ cho nhập thiền quả… phi tưởng phi phi tưởng xứ của người đang xuất thiền diệt làm duyên bằng vô gián duyên cho nhập thiền quả. (1) ^7-19-5
 
-######## *Điều kiện kế cận liền ngay* ^7-2-1-1-13-3-5-0
+######## *Đẳng vô gián duyên* ^7-2-1-1-13-3-5-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng thuộc hiện tại (giống như điều kiện kế cận). (1) ^7-19-6
+Pháp quá khứ làm duyên bằng đẳng vô gián duyên cho pháp hiện tại (giống như vô gián duyên). (1) ^7-19-6
 
-######## *Điều kiện cùng sinh và các điều kiện khác* ^7-2-1-1-13-3-6-0
+######## *Đồng sinh duyên và các duyên khác* ^7-2-1-1-13-3-6-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện lẫn nhau… làm điều kiện bằng điều kiện nương tựa cho hiện tượng thuộc hiện tại (đã được tóm lược). (1) ^7-19-7
+Pháp hiện tại làm duyên bằng đồng sinh duyên… làm duyên bằng hỗ tương duyên… làm duyên bằng y chỉ duyên cho pháp hiện tại (đã được tóm lược). (1) ^7-19-7
 
-######## *Điều kiện nương tựa mạnh mẽ* ^7-2-1-1-13-3-7-0
+######## *Cận y duyên* ^7-2-1-1-13-3-7-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc hiện tại – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin thuộc quá khứ mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới, làm phát sinh tầng thiền, sự thấu suốt… con đường… sự hiểu biết trực tiếp… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm. Nương tựa vào giới hạnh thuộc quá khứ… trí tuệ… sự tham đắm… sự mong ước… sự dễ chịu nơi thân… sự khó chịu nơi thân mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới… làm phát sinh thành tựu thiền, sát hại sinh mạng… chia rẽ Tăng đoàn. Niềm tin thuộc quá khứ… trí tuệ, sự tham đắm… sự mong ước, sự dễ chịu nơi thân… sự khó chịu nơi thân… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin thuộc hiện tại… cho trí tuệ, cho sự tham đắm… cho sự mong ước… cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng thuộc tương lai làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc hiện tại – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – trong khi mong ước sự thành tựu về mắt thuộc tương lai… sự thành tựu về tai… sự thành tựu về mũi, sự thành tựu về lưỡi… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về âm thanh… sự thành tựu về mùi… sự thành tựu về vị… sự thành tựu về vật xúc chạm… trong khi mong ước… trong khi mong ước các khối thuộc tương lai mà bố thí, thọ trì giới hạnh, thực hành ngày trai giới… sự thành tựu về mắt thuộc tương lai… sự thành tựu về vẻ đẹp… sự thành tựu về vật xúc chạm… các khối thuộc tương lai làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin thuộc hiện tại… cho trí tuệ, cho sự dễ chịu nơi thân, cho sự khó chịu nơi thân, cho con đường, cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc hiện tại – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào thời tiết thuộc hiện tại mà làm phát sinh tầng thiền, sự thấu suốt… nương tựa vào thức ăn, chỗ ở thuộc hiện tại mà làm phát sinh tầng thiền… làm phát sinh thành tựu thiền. Thời tiết thuộc hiện tại… thức ăn… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin thuộc hiện tại… cho trí tuệ, cho sự dễ chịu nơi thân… cho thành tựu thiền thuộc thành quả. (1) ^7-19-8
+Pháp quá khứ làm duyên bằng cận y duyên cho pháp hiện tại – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín quá khứ mà bố thí, thọ trì giới, thực hành bát quan trai, làm phát sinh thiền, quán… đạo… sự hiểu biết trực tiếp… làm phát sinh nhập thiền, nuôi dưỡng mạn, chấp giữ kiến. Nương tựa vào giới quá khứ… tuệ… ái… sự mong ước… lạc nơi thân… khổ nơi thân mà bố thí, thọ trì giới, thực hành bát quan trai… làm phát sinh nhập thiền, sát sinh… chia rẽ Tăng đoàn. Tín quá khứ… tuệ, ái… sự mong ước, lạc nơi thân… khổ nơi thân… làm duyên bằng cận y duyên cho tín hiện tại… cho tuệ, cho ái… cho sự mong ước… cho nhập thiền quả. (1)
+Pháp vị lai làm duyên bằng cận y duyên cho pháp hiện tại – cảnh cận y, thường cận y… Thường cận y – trong khi mong ước sự thành tựu về nhãn vị lai… sự thành tựu về nhĩ… sự thành tựu về tỷ, sự thành tựu về thiệt… sự thành tựu về thân… sự thành tựu về vẻ đẹp… sự thành tựu về thanh… sự thành tựu về hương… sự thành tựu về vị… sự thành tựu về xúc… trong khi mong ước… trong khi mong ước các uẩn vị lai mà bố thí, thọ trì giới, thực hành bát quan trai… sự thành tựu về nhãn vị lai… sự thành tựu về vẻ đẹp… sự thành tựu về xúc… các uẩn vị lai làm duyên bằng cận y duyên cho tín hiện tại… cho tuệ, cho lạc nơi thân, cho khổ nơi thân, cho đạo, cho nhập thiền quả. (1)
+Pháp hiện tại làm duyên bằng cận y duyên cho pháp hiện tại – cảnh cận y, thường cận y… Thường cận y – nương tựa vào thời tiết hiện tại mà làm phát sinh thiền, quán… nương tựa vào thức ăn, sàng tọa hiện tại mà làm phát sinh thiền… làm phát sinh nhập thiền. Thời tiết hiện tại… thức ăn… sàng tọa làm duyên bằng cận y duyên cho tín hiện tại… cho tuệ, cho lạc nơi thân… cho nhập thiền quả. (1) ^7-19-8
 
-######## *Điều kiện sinh trước* ^7-2-1-1-13-3-8-0
+######## *Tiền sinh duyên* ^7-2-1-1-13-3-8-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện sinh trước cho hiện tượng thuộc hiện tại – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… nỗi buồn sinh khởi, bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối thuộc hiện tại. (1) ^7-19-9
+Pháp hiện tại làm duyên bằng tiền sinh duyên cho pháp hiện tại – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… ưu sinh khởi, bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn hiện tại. (1) ^7-19-9
 
-######## *Điều kiện sinh sau* ^7-2-1-1-13-3-9-0
+######## *Hậu sinh duyên* ^7-2-1-1-13-3-9-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện sinh sau cho hiện tượng thuộc hiện tại – các khối thuộc hiện tại sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-19-10
+Pháp hiện tại làm duyên bằng hậu sinh duyên cho pháp hiện tại – các uẩn hiện tại sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-19-10
 
-######## *Điều kiện thực hành* ^7-2-1-1-13-3-10-0
+######## *Trùng dụng duyên* ^7-2-1-1-13-3-10-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện thực hành cho hiện tượng thuộc hiện tại – các khối thuộc quá khứ trước, trước nữa làm điều kiện bằng điều kiện thực hành cho các khối thuộc hiện tại sau, sau nữa. Sự thuận theo cho sự chuyển đổi dòng dõi… sự thuận theo cho sự trong sạch… sự chuyển đổi dòng dõi cho con đường… sự trong sạch làm điều kiện bằng điều kiện thực hành cho con đường. (1) ^7-19-11
+Pháp quá khứ làm duyên bằng trùng dụng duyên cho pháp hiện tại – các uẩn quá khứ trước, trước nữa làm duyên bằng trùng dụng duyên cho các uẩn hiện tại sau, sau nữa. Thuận thứ cho chuyển tộc… thuận thứ cho dũ tịnh… chuyển tộc cho đạo… dũ tịnh làm duyên bằng trùng dụng duyên cho đạo. (1) ^7-19-11
 
-######## *Điều kiện nghiệp* ^7-2-1-1-13-3-11-0
+######## *Nghiệp duyên* ^7-2-1-1-13-3-11-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc hiện tại. Khác thời điểm – chủ ý thuộc quá khứ làm điều kiện bằng điều kiện nghiệp cho các khối thuộc hiện tại, là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (1)
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc hiện tại – chủ ý thuộc hiện tại làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, chủ ý thuộc hiện tại làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-19-12
+Pháp quá khứ làm duyên bằng nghiệp duyên cho pháp hiện tại. Dị thời – tư quá khứ làm duyên bằng nghiệp duyên cho các uẩn hiện tại, là dị thục quả và cho sắc nghiệp. (1)
+Pháp hiện tại làm duyên bằng nghiệp duyên cho pháp hiện tại – tư hiện tại làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. Sát-na tục sinh, tư hiện tại làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc nghiệp. (1) ^7-19-12
 
-######## *Điều kiện quả của nghiệp* ^7-2-1-1-13-3-12-0
+######## *Dị thục quả duyên* ^7-2-1-1-13-3-12-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng thuộc hiện tại – một khối là quả của nghiệp, thuộc hiện tại làm điều kiện bằng điều kiện quả của nghiệp cho ba khối và cho vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… các khối làm điều kiện bằng điều kiện quả của nghiệp cho chỗ dựa. (1) ^7-19-13
+Pháp hiện tại làm duyên bằng dị thục quả duyên cho pháp hiện tại – một uẩn là dị thục quả, hiện tại làm duyên bằng dị thục quả duyên cho ba uẩn và cho sắc tâm… hai uẩn… sát-na tục sinh… các uẩn làm duyên bằng dị thục quả duyên cho vật. (1) ^7-19-13
 
-######## *Điều kiện dưỡng chất và các điều kiện khác* ^7-2-1-1-13-3-13-0
+######## *Thực duyên và các duyên khác* ^7-2-1-1-13-3-13-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực… làm điều kiện bằng điều kiện tầng thiền… làm điều kiện bằng điều kiện con đường… làm điều kiện bằng điều kiện gắn liền… làm điều kiện bằng điều kiện không gắn liền cho hiện tượng thuộc hiện tại – cùng sinh, sinh trước, sinh sau. Cùng sinh – các khối thuộc hiện tại làm điều kiện bằng điều kiện không gắn liền cho vật chất do tâm sinh ra. Khoảnh khắc kết nối tái sinh, các khối thuộc hiện tại làm điều kiện bằng điều kiện không gắn liền cho vật chất do nghiệp đã tạo sinh ra, các khối làm điều kiện bằng điều kiện không gắn liền cho chỗ dựa, chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối. Sinh trước – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối thuộc hiện tại. Sinh ra sau – các khối thuộc hiện tại làm điều kiện bằng điều kiện không gắn liền cho thân này đã sinh ra trước. (1) ^7-19-14
+Pháp hiện tại làm duyên bằng thực duyên… làm duyên bằng quyền duyên… làm duyên bằng thiền duyên… làm duyên bằng đạo duyên… làm duyên bằng tương ưng duyên… làm duyên bằng bất tương ưng duyên cho pháp hiện tại – đồng sinh, tiền sinh, hậu sinh. Đồng sinh – các uẩn hiện tại làm duyên bằng bất tương ưng duyên cho sắc tâm. Sát-na tục sinh, các uẩn hiện tại làm duyên bằng bất tương ưng duyên cho sắc nghiệp, các uẩn làm duyên bằng bất tương ưng duyên cho vật, vật làm duyên bằng bất tương ưng duyên cho các uẩn. Tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng bất tương ưng duyên cho các uẩn hiện tại. Hậu sinh – các uẩn hiện tại làm duyên bằng bất tương ưng duyên cho thân này đã sinh ra trước. (1) ^7-19-14
 
-######## *Điều kiện hiện diện* ^7-2-1-1-13-3-14-0
+######## *Hiện hữu duyên* ^7-2-1-1-13-3-14-0
 
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện hiện diện cho hiện tượng thuộc hiện tại (giống như điều kiện hiện diện trong bộ ba về những gì đã sinh khởi). (1) ^7-19-15
+Pháp hiện tại làm duyên bằng hiện hữu duyên cho pháp hiện tại (giống như hiện hữu duyên trong tam đề sinh tồn). (1) ^7-19-15
 
-######## *Điều kiện vắng mặt, điều kiện đã mất đi và điều kiện chưa mất đi* ^7-2-1-1-13-3-15-0
+######## *Vô hữu duyên, ly duyên và bất ly duyên* ^7-2-1-1-13-3-15-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện vắng mặt… làm điều kiện bằng điều kiện đã mất đi cho hiện tượng thuộc hiện tại.
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện chưa mất đi cho hiện tượng thuộc hiện tại… ^7-19-16
+Pháp quá khứ làm duyên bằng vô hữu duyên… làm duyên bằng ly duyên cho pháp hiện tại.
+Pháp hiện tại làm duyên bằng bất ly duyên cho pháp hiện tại… ^7-19-16
 
-####### *Chiều thuận theo điều kiện* ^7-2-1-1-13-4-0
+####### *Thuận tùng theo duyên* ^7-2-1-1-13-4-0
 
-####### *Mục đếm số* ^7-2-1-1-13-5-0
+####### *Phần đếm số* ^7-2-1-1-13-5-0
 
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận có một, trường hợp điều kiện kế cận liền ngay có một, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa có một, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước, trường hợp điều kiện sinh sau, trường hợp điều kiện thực hành có một, trường hợp điều kiện nghiệp có hai, trường hợp điều kiện quả của nghiệp, trường hợp điều kiện dưỡng chất có một… trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều thuận. ^7-19-17
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba, trường hợp vô gián duyên có một, trường hợp đẳng vô gián duyên có một, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên có một, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên, trường hợp hậu sinh duyên, trường hợp trùng dụng duyên có một, trường hợp nghiệp duyên có hai, trường hợp dị thục quả duyên, trường hợp thực duyên có một… trường hợp bất ly duyên có một (nên đếm như vậy).
+Thuận tùng. ^7-19-17
 
-######## *Phần trích xuất cho chiều nghịch* ^7-2-1-1-13-5-1-0
+######## *Phần trích xuất cho đối lập* ^7-2-1-1-13-5-1-0
 
-Hiện tượng thuộc quá khứ làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện nghiệp cho hiện tượng thuộc hiện tại. (1)
-Hiện tượng thuộc tương lai làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng thuộc hiện tại. (1)
-Hiện tượng thuộc hiện tại làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng thuộc hiện tại. (1) ^7-19-18
+Pháp quá khứ làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng nghiệp duyên cho pháp hiện tại. (1)
+Pháp vị lai làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp hiện tại. (1)
+Pháp hiện tại làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp hiện tại. (1) ^7-19-18
 
-####### *Chiều nghịch theo điều kiện* ^7-2-1-1-13-6-0
+####### *Đối lập theo duyên* ^7-2-1-1-13-6-0
 
-####### *Mục đếm số* ^7-2-1-1-13-7-0
+####### *Phần đếm số* ^7-2-1-1-13-7-0
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận có ba… trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện hiện diện có hai, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba, trường hợp không do điều kiện chưa mất đi có hai (nên đếm như vậy).
-Chiều nghịch. ^7-19-19
+Trường hợp phi nhân duyên có ba, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên có ba… trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có ba, trường hợp phi hiện hữu duyên có hai, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba, trường hợp phi bất ly duyên có hai (nên đếm như vậy).
+Đối lập. ^7-19-19
 
-####### *Chiều thuận rồi nghịch theo điều kiện* ^7-2-1-1-13-8-0
+####### *Thuận tùng đối lập theo duyên* ^7-2-1-1-13-8-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có một, trường hợp không do điều kiện chủ đạo, trường hợp không do điều kiện kế cận, trường hợp không do điều kiện kế cận liền ngay, trường hợp không do điều kiện lẫn nhau, trường hợp không do điều kiện nương tựa mạnh mẽ… trường hợp không do điều kiện gắn liền, trường hợp không do điều kiện không gắn liền, trường hợp không do điều kiện vắng mặt, trường hợp không do điều kiện đã mất đi có một (nên đếm như vậy).
-Chiều thuận rồi nghịch. ^7-19-20
+Do nhân duyên, trường hợp phi cảnh duyên có một, trường hợp phi trưởng duyên, trường hợp phi vô gián duyên, trường hợp phi đẳng vô gián duyên, trường hợp phi hỗ tương duyên, trường hợp phi cận y duyên… trường hợp phi tương ưng duyên, trường hợp phi bất tương ưng duyên, trường hợp phi vô hữu duyên, trường hợp phi ly duyên có một (nên đếm như vậy).
+Thuận tùng đối lập. ^7-19-20
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-2-1-1-13-9-0
+####### *Đối lập thuận tùng theo duyên* ^7-2-1-1-13-9-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận, trường hợp điều kiện kế cận liền ngay, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa có một, trường hợp điều kiện nương tựa mạnh mẽ có ba, trường hợp điều kiện sinh trước có một, trường hợp điều kiện sinh sau, trường hợp điều kiện thực hành có một… trường hợp điều kiện nghiệp có hai, trường hợp điều kiện quả của nghiệp có một (ở các thuật ngữ này chỉ có một), trường hợp điều kiện chưa mất đi có một (nên đếm như vậy).
-Chiều nghịch rồi thuận.
-Mục hỏi đáp.
-Bộ ba về những gì thuộc quá khứ đã hoàn tất. ^7-19-21
+Do phi nhân duyên, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba, trường hợp vô gián duyên, trường hợp đẳng vô gián duyên, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên có một, trường hợp cận y duyên có ba, trường hợp tiền sinh duyên có một, trường hợp hậu sinh duyên, trường hợp trùng dụng duyên có một… trường hợp nghiệp duyên có hai, trường hợp dị thục quả duyên có một (ở các thuật ngữ này chỉ có một), trường hợp bất ly duyên có một (nên đếm như vậy).
+Đối lập thuận tùng.
+Phần vấn đề.
+Tam đề quá khứ đã hoàn tất. ^7-19-21

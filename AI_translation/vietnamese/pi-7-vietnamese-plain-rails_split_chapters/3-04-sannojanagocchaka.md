@@ -1,744 +1,744 @@
-##### Nhóm về xiềng xích ^7-3-1-4-0
+##### Chùm kiết sử ^7-3-1-4-0
 
-###### Bộ đôi về xiềng xích ^7-3-1-4-1-0
+###### Nhị đề kiết sử ^7-3-1-4-1-0
 
-###### Mục về sự tùy thuộc ^7-3-1-4-2-0
+###### Phần liên quan ^7-3-1-4-2-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-3-0
+###### Thuận tùng theo duyên ^7-3-1-4-3-0
 
-###### Mục phân tích ^7-3-1-4-4-0
+###### Phần phân tích ^7-3-1-4-4-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-4-1-0
+####### *Nhân duyên* ^7-3-1-4-4-1-0
 
-Tùy thuộc vào hiện tượng là xiềng xích mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh, tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích hiểu sai lệch về giới hạnh và nghi thức, xiềng xích vô minh, tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích kiêu mạn, xiềng xích vô minh, tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích vô minh, tùy thuộc vào xiềng xích ác cảm mà có xiềng xích ganh tị, xiềng xích vô minh, tùy thuộc vào xiềng xích ác cảm mà có xiềng xích keo kiệt, xiềng xích vô minh, tùy thuộc vào xiềng xích ác cảm mà có xiềng xích vô minh, tùy thuộc vào xiềng xích kiêu mạn mà có xiềng xích tham đắm hiện hữu, xiềng xích vô minh, tùy thuộc vào xiềng xích tham đắm hiện hữu mà có xiềng xích vô minh, tùy thuộc vào xiềng xích hoài nghi mà có xiềng xích vô minh. (1)
-Tùy thuộc vào hiện tượng là xiềng xích mà hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các xiềng xích mà có các khối gắn liền và vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng là xiềng xích mà hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh, các khối gắn liền và vật chất do tâm sinh ra (nên kết thành vòng xoay). (3) ^7-27-1
+Tùy thuộc vào pháp là kiết sử mà pháp là kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử, tùy thuộc vào dục ái kiết sử mà có giới cấm thủ kiết sử, vô minh kiết sử, tùy thuộc vào dục ái kiết sử mà có mạn kiết sử, vô minh kiết sử, tùy thuộc vào dục ái kiết sử mà có vô minh kiết sử, tùy thuộc vào phẫn nhuế kiết sử mà có tật đố kiết sử, vô minh kiết sử, tùy thuộc vào phẫn nhuế kiết sử mà có lận sắt kiết sử, vô minh kiết sử, tùy thuộc vào phẫn nhuế kiết sử mà có vô minh kiết sử, tùy thuộc vào mạn kiết sử mà có hữu ái kiết sử, vô minh kiết sử, tùy thuộc vào hữu ái kiết sử mà có vô minh kiết sử, tùy thuộc vào hoài nghi kiết sử mà có vô minh kiết sử. (1)
+Tùy thuộc vào pháp là kiết sử mà pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào các kiết sử mà có các uẩn tương ưng và sắc tâm. (2)
+Tùy thuộc vào pháp là kiết sử mà pháp là kiết sử và pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử, các uẩn tương ưng và sắc tâm (nên kết thành vòng xoay). (3) ^7-27-1
 
-Tùy thuộc vào hiện tượng không phải là xiềng xích mà hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, một yếu tố cơ bản… tùy thuộc vào các yếu tố cơ bản mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh. (1)
-Tùy thuộc vào hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối không phải là xiềng xích mà có các xiềng xích. (2)
-Tùy thuộc vào hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là xiềng xích mà có ba khối, các xiềng xích và vật chất do tâm sinh ra… hai khối… (3) ^7-27-2
+Tùy thuộc vào pháp không phải là kiết sử mà pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là kiết sử mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, một đại hiển… tùy thuộc vào các đại hiển mà có sắc tâm, sắc nghiệp, sắc y sinh. (1)
+Tùy thuộc vào pháp không phải là kiết sử mà pháp là kiết sử sinh khởi do nhân duyên – tùy thuộc vào các uẩn không phải là kiết sử mà có các kiết sử. (2)
+Tùy thuộc vào pháp không phải là kiết sử mà pháp là kiết sử và pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là kiết sử mà có ba uẩn, các kiết sử và sắc tâm… hai uẩn… (3) ^7-27-2
 
-Tùy thuộc vào hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc và các khối gắn liền mà có xiềng xích quan điểm, xiềng xích vô minh (nên kết thành vòng xoay). (1)
-Tùy thuộc vào hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích mà hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là xiềng xích, cùng với các xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối và… (2)
-Tùy thuộc vào hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là xiềng xích, cùng với xiềng xích tham đắm dục lạc mà có ba khối, xiềng xích quan điểm, xiềng xích vô minh và vật chất do tâm sinh ra… (nên kết thành vòng xoay). (3)
-(Trong điều kiện đối tượng không có vật chất. Điều kiện chủ đạo giống như điều kiện gốc rễ, không có xiềng xích hoài nghi.) Do điều kiện kế cận… do điều kiện chưa mất đi. ^7-27-3
+Tùy thuộc vào pháp là kiết sử và pháp không phải là kiết sử mà pháp là kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử và các uẩn tương ưng mà có kiến kiết sử, vô minh kiết sử (nên kết thành vòng xoay). (1)
+Tùy thuộc vào pháp là kiết sử và pháp không phải là kiết sử mà pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là kiết sử, cùng với các kiết sử mà có ba uẩn và sắc tâm… hai uẩn và… (2)
+Tùy thuộc vào pháp là kiết sử và pháp không phải là kiết sử mà pháp là kiết sử và pháp không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là kiết sử, cùng với dục ái kiết sử mà có ba uẩn, kiến kiết sử, vô minh kiết sử và sắc tâm… (nên kết thành vòng xoay). (3)
+(Trong cảnh duyên không có sắc. Trưởng duyên giống như nhân duyên, không có hoài nghi kiết sử.) Do vô gián duyên… do bất ly duyên. ^7-27-3
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-5-0
+###### Thuận tùng theo duyên ^7-3-1-4-5-0
 
-###### Mục đếm số ^7-3-1-4-6-0
+###### Phần đếm số ^7-3-1-4-6-0
 
 ####### *Đơn thuần* ^7-3-1-4-6-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có chín (ở mọi chỗ đều có chín), trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín… trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-4
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có chín (ở mọi chỗ đều có chín), trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín… trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-4
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-7-0
+###### Đối lập theo duyên ^7-3-1-4-7-0
 
-###### Mục phân tích ^7-3-1-4-8-0
+###### Phần phân tích ^7-3-1-4-8-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-4-8-1-0
+####### *Phần phi nhân duyên* ^7-3-1-4-8-1-0
 
-Tùy thuộc vào hiện tượng là xiềng xích mà hiện tượng là xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào xiềng xích hoài nghi mà có xiềng xích vô minh. (1)
-Tùy thuộc vào hiện tượng không phải là xiềng xích mà hiện tượng không phải là xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không phải là xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… (cho đến chúng sinh Vô Tưởng). (1)
-Tùy thuộc vào hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có xiềng xích vô minh. (2)
-Tùy thuộc vào hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích mà hiện tượng là xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào xiềng xích hoài nghi và các khối gắn liền mà có xiềng xích vô minh. (3)
-(Đã được tóm lược. Giống như nhóm về ô nhiễm. Tất cả các phần không do điều kiện đối tượng cũng nên được trích xuất.) ^7-27-5
+Tùy thuộc vào pháp là kiết sử mà pháp là kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào hoài nghi kiết sử mà có vô minh kiết sử. (1)
+Tùy thuộc vào pháp không phải là kiết sử mà pháp không phải là kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, không phải là kiết sử mà có ba uẩn và sắc tâm… hai uẩn… (cho đến chúng sinh Vô Tưởng). (1)
+Tùy thuộc vào pháp không phải là kiết sử mà pháp là kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có vô minh kiết sử. (2)
+Tùy thuộc vào pháp là kiết sử và pháp không phải là kiết sử mà pháp là kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào hoài nghi kiết sử và các uẩn tương ưng mà có vô minh kiết sử. (3)
+(Đã được tóm lược. Giống như chùm lậu. Tất cả các phần phi cảnh duyên cũng nên được trích xuất.) ^7-27-5
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-9-0
+###### Đối lập theo duyên ^7-3-1-4-9-0
 
-###### Mục đếm số ^7-3-1-4-10-0
+###### Phần đếm số ^7-3-1-4-10-0
 
 ####### *Đơn thuần* ^7-3-1-4-10-1-0
 
-Trường hợp không do điều kiện gốc rễ có bốn, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có chín, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có chín, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba.
-Chiều nghịch. ^7-27-6
+Trường hợp phi nhân duyên có bốn, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có chín, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có chín, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba.
+Đối lập. ^7-27-6
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-11-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-11-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-11-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-11-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín (tất cả nên đếm như vậy). ^7-27-7
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín (tất cả nên đếm như vậy). ^7-27-7
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-4-12-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-4-12-0
 
-####### *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-3-1-4-12-1-0
+####### *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-3-1-4-12-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có bốn (ở mọi chỗ đều có bốn) trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bốn… trường hợp điều kiện con đường có ba, trường hợp điều kiện gắn liền có bốn… trường hợp điều kiện chưa mất đi có bốn.
-Chiều nghịch rồi thuận. ^7-27-8
+Do phi nhân duyên, trường hợp cảnh duyên có bốn (ở mọi chỗ đều có bốn) trường hợp dị thục quả duyên có một, trường hợp thực duyên có bốn… trường hợp đạo duyên có ba, trường hợp tương ưng duyên có bốn… trường hợp bất ly duyên có bốn.
+Đối lập thuận tùng. ^7-27-8
 
-###### Mục về sự cùng sinh ^7-3-1-4-13-0
+###### Phần đồng sinh ^7-3-1-4-13-0
 
-Cùng sinh với hiện tượng là xiềng xích mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ (giống như mục về sự tùy thuộc). ^7-27-9
+Đồng sinh với pháp là kiết sử mà pháp là kiết sử sinh khởi do nhân duyên (giống như phần liên quan). ^7-27-9
 
-###### Mục về sự làm điều kiện ^7-3-1-4-14-0
+###### Phần ỷ trượng ^7-3-1-4-14-0
 
-###### 1-4. Chiều thuận theo điều kiện và các mục khác ^7-3-1-4-15-0
+###### 1-4. Thuận tùng theo duyên và các mục khác ^7-3-1-4-15-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-15-1-0
+####### *Nhân duyên* ^7-3-1-4-15-1-0
 
-Lấy hiện tượng là xiềng xích làm điều kiện mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ… có ba (giống như mục về sự tùy thuộc).
-Lấy hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối không phải là xiềng xích làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… lấy các khối làm điều kiện mà có chỗ dựa, lấy chỗ dựa làm điều kiện mà có các khối, một yếu tố cơ bản… lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, vật chất do nghiệp đã tạo sinh ra, vật chất phái sinh, lấy chỗ dựa làm điều kiện mà có các khối không phải là xiềng xích. (1)
-Lấy hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – lấy các khối không phải là xiềng xích làm điều kiện mà có các xiềng xích, lấy chỗ dựa làm điều kiện mà có các xiềng xích. (2)
-Lấy hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối không phải là xiềng xích làm điều kiện mà có ba khối, xiềng xích và vật chất do tâm sinh ra… hai khối… lấy chỗ dựa làm điều kiện mà có các xiềng xích, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy chỗ dựa làm điều kiện mà có các xiềng xích và các khối gắn liền. (3) ^7-27-10
+Lấy pháp là kiết sử làm duyên mà pháp là kiết sử sinh khởi do nhân duyên… có ba (giống như phần liên quan).
+Lấy pháp không phải là kiết sử làm duyên mà pháp không phải là kiết sử sinh khởi do nhân duyên – lấy một uẩn không phải là kiết sử làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… lấy các uẩn làm duyên mà có vật, lấy vật làm duyên mà có các uẩn, một đại hiển… lấy các đại hiển làm duyên mà có sắc tâm, sắc nghiệp, sắc y sinh, lấy vật làm duyên mà có các uẩn không phải là kiết sử. (1)
+Lấy pháp không phải là kiết sử làm duyên mà pháp là kiết sử sinh khởi do nhân duyên – lấy các uẩn không phải là kiết sử làm duyên mà có các kiết sử, lấy vật làm duyên mà có các kiết sử. (2)
+Lấy pháp không phải là kiết sử làm duyên mà pháp là kiết sử và pháp không phải là kiết sử sinh khởi do nhân duyên – lấy một uẩn không phải là kiết sử làm duyên mà có ba uẩn, kiết sử và sắc tâm… hai uẩn… lấy vật làm duyên mà có các kiết sử, lấy các đại hiển làm duyên mà có sắc tâm, lấy vật làm duyên mà có các kiết sử và các uẩn tương ưng. (3) ^7-27-10
 
-Lấy hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – lấy xiềng xích tham đắm dục lạc và các khối gắn liền làm điều kiện mà có xiềng xích quan điểm, xiềng xích vô minh, lấy xiềng xích tham đắm dục lạc và chỗ dựa làm điều kiện mà có xiềng xích quan điểm, xiềng xích vô minh (vòng xoay) (1)
-Lấy hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối không phải là xiềng xích, cùng với các xiềng xích làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… (vòng xoay). Lấy các xiềng xích và chỗ dựa làm điều kiện mà có các khối không phải là xiềng xích. (2)
-Lấy hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện mà hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối không phải là xiềng xích, cùng với xiềng xích tham đắm dục lạc làm điều kiện mà có ba khối, xiềng xích quan điểm, xiềng xích vô minh và vật chất do tâm sinh ra, hai khối… (vòng xoay). Lấy xiềng xích tham đắm dục lạc và chỗ dựa làm điều kiện mà có xiềng xích quan điểm, xiềng xích vô minh và các khối gắn liền (vòng xoay. Đã được tóm lược). (3) ^7-27-11
+Lấy pháp là kiết sử và pháp không phải là kiết sử làm duyên mà pháp là kiết sử sinh khởi do nhân duyên – lấy dục ái kiết sử và các uẩn tương ưng làm duyên mà có kiến kiết sử, vô minh kiết sử, lấy dục ái kiết sử và vật làm duyên mà có kiến kiết sử, vô minh kiết sử (vòng xoay) (1)
+Lấy pháp là kiết sử và pháp không phải là kiết sử làm duyên mà pháp không phải là kiết sử sinh khởi do nhân duyên – lấy một uẩn không phải là kiết sử, cùng với các kiết sử làm duyên mà có ba uẩn và sắc tâm… hai uẩn… (vòng xoay). Lấy các kiết sử và vật làm duyên mà có các uẩn không phải là kiết sử. (2)
+Lấy pháp là kiết sử và pháp không phải là kiết sử làm duyên mà pháp là kiết sử và pháp không phải là kiết sử sinh khởi do nhân duyên – lấy một uẩn không phải là kiết sử, cùng với dục ái kiết sử làm duyên mà có ba uẩn, kiến kiết sử, vô minh kiết sử và sắc tâm, hai uẩn… (vòng xoay). Lấy dục ái kiết sử và vật làm duyên mà có kiến kiết sử, vô minh kiết sử và các uẩn tương ưng (vòng xoay. Đã được tóm lược). (3) ^7-27-11
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín (ở mọi chỗ đều có chín), trường hợp điều kiện quả của nghiệp có một… trường hợp điều kiện chưa mất đi có chín. ^7-27-12
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín (ở mọi chỗ đều có chín), trường hợp dị thục quả duyên có một… trường hợp bất ly duyên có chín. ^7-27-12
 
-Trường hợp không do điều kiện gốc rễ có bốn (chỗ dựa có thể có ở chỗ nào thì nên đưa vào ở chỗ ấy), trường hợp không do điều kiện đối tượng có ba… trường hợp không do điều kiện đã mất đi có ba. ^7-27-13
+Trường hợp phi nhân duyên có bốn (vật có thể có ở chỗ nào thì nên đưa vào ở chỗ ấy), trường hợp phi cảnh duyên có ba… trường hợp phi ly duyên có ba. ^7-27-13
 
-###### Mục về sự nương tựa ^7-3-1-4-16-0
+###### Phần y chỉ ^7-3-1-4-16-0
 
-(Hai cách đếm còn lại và mục về sự nương tựa cũng nên được làm như vậy.) ^7-U353
+(Hai cách đếm còn lại và phần y chỉ cũng nên được làm như vậy.) ^7-U353
 
-###### Mục về sự hòa lẫn ^7-3-1-4-17-0
+###### Phần hòa hợp ^7-3-1-4-17-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-18-0
+###### Thuận tùng theo duyên ^7-3-1-4-18-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-18-1-0
+####### *Nhân duyên* ^7-3-1-4-18-1-0
 
-Hòa lẫn với hiện tượng là xiềng xích mà hiện tượng là xiềng xích sinh khởi do điều kiện gốc rễ – hòa lẫn với xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh (như vậy có chín câu hỏi. Chỉ phần phi vật chất nên được làm). ^7-27-14
+Hòa với pháp là kiết sử mà pháp là kiết sử sinh khởi do nhân duyên – hòa với dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử (như vậy có chín câu hỏi. Chỉ phần phi sắc nên được làm). ^7-27-14
 
-###### Mục về sự gắn liền ^7-3-1-4-19-0
+###### Phần tương ưng ^7-3-1-4-19-0
 
-(Mục về sự hòa lẫn và mục về sự gắn liền cũng nên được làm như vậy.) ^7-U354
+(Phần hòa hợp và phần tương ưng cũng nên được làm như vậy.) ^7-U354
 
-###### Mục hỏi đáp ^7-3-1-4-20-0
+###### Phần vấn đề ^7-3-1-4-20-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-21-0
+###### Thuận tùng theo duyên ^7-3-1-4-21-0
 
-###### Mục phân tích ^7-3-1-4-22-0
+###### Phần phân tích ^7-3-1-4-22-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-22-1-0
+####### *Nhân duyên* ^7-3-1-4-22-1-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là xiềng xích – các gốc rễ là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các xiềng xích gắn liền. (1)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là xiềng xích – các gốc rễ là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (2)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – các gốc rễ là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền, cho các xiềng xích và cho vật chất do tâm sinh ra. (3) ^7-27-15
+Pháp là kiết sử làm duyên bằng nhân duyên cho pháp là kiết sử – các nhân là kiết sử làm duyên bằng nhân duyên cho các kiết sử tương ưng. (1)
+Pháp là kiết sử làm duyên bằng nhân duyên cho pháp không phải là kiết sử – các nhân là kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (2)
+Pháp là kiết sử làm duyên bằng nhân duyên cho pháp là kiết sử và pháp không phải là kiết sử – các nhân là kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng, cho các kiết sử và cho sắc tâm. (3) ^7-27-15
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là xiềng xích – các gốc rễ không phải là xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (1) ^7-27-16
+Pháp không phải là kiết sử làm duyên bằng nhân duyên cho pháp không phải là kiết sử – các nhân không phải là kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… (1) ^7-27-16
 
-####### *Điều kiện đối tượng* ^7-3-1-4-22-2-0
+####### *Cảnh duyên* ^7-3-1-4-22-2-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng là xiềng xích – lấy các xiềng xích làm đối tượng mà các xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các xiềng xích làm đối tượng mà các khối không phải là xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các xiềng xích làm đối tượng mà các xiềng xích và các khối gắn liền sinh khởi. (3) ^7-27-17
+Pháp là kiết sử làm duyên bằng cảnh duyên cho pháp là kiết sử – lấy các kiết sử làm cảnh mà các kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các kiết sử làm cảnh mà các uẩn không phải là kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các kiết sử làm cảnh mà các kiết sử và các uẩn tương ưng sinh khởi. (3) ^7-27-17
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải là xiềng xích – sau khi bố thí, giới hạnh… thực hành ngày trai giới thì quán xét việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả… Niết-bàn, Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến; các bậc thánh quán xét các phiền não không phải là xiềng xích đã được dứt bỏ… quán xét các phiền não đã bị đè nén… trước đây… nhìn thấy rõ mắt… chỗ dựa, các khối không phải là xiềng xích là vô thường… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không phải là xiềng xích, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực không có gì cả cho lĩnh vực không phải tri giác cũng không phải không tri giác… lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng là xiềng xích – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối không phải là xiềng xích, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – sau khi bố thí, giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối không phải là xiềng xích, lấy điều ấy làm đối tượng mà các xiềng xích và các khối gắn liền với xiềng xích sinh khởi. (3)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng là xiềng xích… có ba (chỉ nên được làm theo cách “lấy làm đối tượng”). ^7-27-18
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên cho pháp không phải là kiết sử – sau khi bố thí, giới… thực hành bát quan trai thì phản khán việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả… Niết-bàn, Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn; các bậc thánh phản khán các phiền não không phải là kiết sử đã được đoạn trừ… phản khán các phiền não đã bị đè nén… trước đây… nhìn thấy rõ nhãn… vật, các uẩn không phải là kiết sử là vô thường… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm không phải là kiết sử, không vô biên xứ cho thức vô biên xứ… vô sở hữu xứ cho phi tưởng phi phi tưởng xứ… sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn không phải là kiết sử làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên cho pháp là kiết sử – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn không phải là kiết sử, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. (2)
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên cho pháp là kiết sử và pháp không phải là kiết sử – sau khi bố thí, giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn không phải là kiết sử, lấy điều ấy làm cảnh mà các kiết sử và các uẩn tương ưng với kiết sử sinh khởi. (3)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng cảnh duyên cho pháp là kiết sử… có ba (chỉ nên được làm theo cách “lấy làm cảnh”). ^7-27-18
 
-####### *Điều kiện chủ đạo* ^7-3-1-4-22-3-0
+####### *Trưởng duyên* ^7-3-1-4-22-3-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là xiềng xích. Chủ đạo theo đối tượng – lấy xiềng xích làm điều trân trọng… có ba (với các đối tượng được trân trọng).
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không phải là xiềng xích – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, giới hạnh… có ba (ở cả ba, chủ đạo theo đối tượng và chủ đạo theo sự cùng sinh cũng nên được làm, cả ba đều nên được phân tích).
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là xiềng xích. Chủ đạo theo đối tượng – lấy các xiềng xích và các khối gắn liền làm điều trân trọng… có ba. ^7-27-19
+Pháp là kiết sử làm duyên bằng trưởng duyên cho pháp là kiết sử. Cảnh trưởng – lấy kiết sử làm điều tôn trọng… có ba (với các cảnh được tôn trọng).
+Pháp không phải là kiết sử làm duyên bằng trưởng duyên cho pháp không phải là kiết sử – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, giới… có ba (ở cả ba, cảnh trưởng và đồng sinh trưởng cũng nên được làm, cả ba đều nên được phân tích).
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng trưởng duyên cho pháp là kiết sử. Cảnh trưởng – lấy các kiết sử và các uẩn tương ưng làm điều tôn trọng… có ba. ^7-27-19
 
-####### *Điều kiện kế cận* ^7-3-1-4-22-4-0
+####### *Vô gián duyên* ^7-3-1-4-22-4-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng là xiềng xích – các xiềng xích trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các xiềng xích sau, sau nữa… có ba.
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng không phải là xiềng xích – các khối không phải là xiềng xích trước, trước nữa cho những gì sau… làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng là xiềng xích – các khối không phải là xiềng xích trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các xiềng xích sau, sau nữa; sự hướng đến làm điều kiện bằng điều kiện kế cận cho các xiềng xích (cả hai cũng nên được làm như vậy). (3)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng là xiềng xích… có ba. ^7-27-20
+Pháp là kiết sử làm duyên bằng vô gián duyên cho pháp là kiết sử – các kiết sử trước, trước nữa làm duyên bằng vô gián duyên cho các kiết sử sau, sau nữa… có ba.
+Pháp không phải là kiết sử làm duyên bằng vô gián duyên cho pháp không phải là kiết sử – các uẩn không phải là kiết sử trước, trước nữa cho những gì sau… làm duyên bằng vô gián duyên cho nhập thiền quả. (1)
+Pháp không phải là kiết sử làm duyên bằng vô gián duyên cho pháp là kiết sử – các uẩn không phải là kiết sử trước, trước nữa làm duyên bằng vô gián duyên cho các kiết sử sau, sau nữa; khai môn làm duyên bằng vô gián duyên cho các kiết sử (cả hai cũng nên được làm như vậy). (3)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng vô gián duyên cho pháp là kiết sử… có ba. ^7-27-20
 
-####### *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-3-1-4-22-5-0
+####### *Đẳng vô gián duyên và các duyên khác* ^7-3-1-4-22-5-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng là xiềng xích… có chín… làm điều kiện bằng điều kiện cùng sinh… có chín… làm điều kiện bằng điều kiện lẫn nhau… có chín… làm điều kiện bằng điều kiện nương tựa… có chín. ^7-27-21
+Pháp là kiết sử làm duyên bằng đẳng vô gián duyên cho pháp là kiết sử… có chín… làm duyên bằng đồng sinh duyên… có chín… làm duyên bằng hỗ tương duyên… có chín… làm duyên bằng y chỉ duyên… có chín. ^7-27-21
 
-####### *Điều kiện nương tựa mạnh mẽ* ^7-3-1-4-22-6-0
+####### *Cận y duyên* ^7-3-1-4-22-6-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các xiềng xích (cả ba cũng như vậy). ^7-27-22
+Pháp là kiết sử làm duyên bằng cận y duyên cho pháp là kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – các kiết sử làm duyên bằng cận y duyên cho các kiết sử (cả ba cũng như vậy). ^7-27-22
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không phải là xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà bố thí… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm; nương tựa vào giới hạnh… trí tuệ, sự tham đắm… sự mong ước… chỗ ở mà bố thí… chia rẽ Tăng đoàn; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin… cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm; nương tựa vào giới hạnh… chỗ ở mà sát hại sinh mạng… chia rẽ Tăng đoàn; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự tham đắm… cho sự mong ước. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm; nương tựa vào giới hạnh… chỗ ở mà sát hại sinh mạng… chia rẽ Tăng đoàn; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các xiềng xích và cho các khối gắn liền. (3)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích… có ba. ^7-27-23
+Pháp không phải là kiết sử làm duyên bằng cận y duyên cho pháp không phải là kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà bố thí… làm phát sinh nhập thiền, nuôi dưỡng mạn, chấp giữ kiến; nương tựa vào giới… tuệ, ái… sự mong ước… sàng tọa mà bố thí… chia rẽ Tăng đoàn; tín… sàng tọa làm duyên bằng cận y duyên cho tín… cho nhập thiền quả. (1)
+Pháp không phải là kiết sử làm duyên bằng cận y duyên cho pháp là kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà nuôi dưỡng mạn, chấp giữ kiến; nương tựa vào giới… sàng tọa mà sát sinh… chia rẽ Tăng đoàn; tín… sàng tọa làm duyên bằng cận y duyên cho ái… cho sự mong ước. (2)
+Pháp không phải là kiết sử làm duyên bằng cận y duyên cho pháp là kiết sử và pháp không phải là kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà nuôi dưỡng mạn, chấp giữ kiến; nương tựa vào giới… sàng tọa mà sát sinh… chia rẽ Tăng đoàn; tín… sàng tọa làm duyên bằng cận y duyên cho các kiết sử và cho các uẩn tương ưng. (3)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng cận y duyên cho pháp là kiết sử… có ba. ^7-27-23
 
-####### *Điều kiện sinh trước* ^7-3-1-4-22-7-0
+####### *Tiền sinh duyên* ^7-3-1-4-22-7-0
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải là xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không phải là xiềng xích. (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng là xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các xiềng xích. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà các xiềng xích và các khối gắn liền sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các xiềng xích và cho các khối gắn liền. (3) ^7-27-24
+Pháp không phải là kiết sử làm duyên bằng tiền sinh duyên cho pháp không phải là kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn không phải là kiết sử. (1)
+Pháp không phải là kiết sử làm duyên bằng tiền sinh duyên cho pháp là kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các kiết sử. (2)
+Pháp không phải là kiết sử làm duyên bằng tiền sinh duyên cho pháp là kiết sử và pháp không phải là kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà các kiết sử và các uẩn tương ưng sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các kiết sử và cho các uẩn tương ưng. (3) ^7-27-24
 
-####### *Điều kiện sinh sau* ^7-3-1-4-22-8-0
+####### *Hậu sinh duyên* ^7-3-1-4-22-8-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là xiềng xích… có một.
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là xiềng xích… (1)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là xiềng xích… (1) ^7-27-25
+Pháp là kiết sử làm duyên bằng hậu sinh duyên cho pháp không phải là kiết sử… có một.
+Pháp không phải là kiết sử làm duyên bằng hậu sinh duyên cho pháp không phải là kiết sử… (1)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng hậu sinh duyên cho pháp không phải là kiết sử… (1) ^7-27-25
 
-####### *Điều kiện thực hành* ^7-3-1-4-22-9-0
+####### *Trùng dụng duyên* ^7-3-1-4-22-9-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện thực hành cho hiện tượng là xiềng xích… có chín. ^7-27-26
+Pháp là kiết sử làm duyên bằng trùng dụng duyên cho pháp là kiết sử… có chín. ^7-27-26
 
-####### *Điều kiện nghiệp và các điều kiện khác* ^7-3-1-4-22-10-0
+####### *Nghiệp duyên và các duyên khác* ^7-3-1-4-22-10-0
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng không phải là xiềng xích… có ba… làm điều kiện bằng điều kiện quả của nghiệp… có một… làm điều kiện bằng điều kiện dưỡng chất… có ba… làm điều kiện bằng điều kiện năng lực… có ba… làm điều kiện bằng điều kiện tầng thiền… có ba… làm điều kiện bằng điều kiện con đường… có chín… làm điều kiện bằng điều kiện gắn liền… có chín. ^7-27-27
+Pháp không phải là kiết sử làm duyên bằng nghiệp duyên cho pháp không phải là kiết sử… có ba… làm duyên bằng dị thục quả duyên… có một… làm duyên bằng thực duyên… có ba… làm duyên bằng quyền duyên… có ba… làm duyên bằng thiền duyên… có ba… làm duyên bằng đạo duyên… có chín… làm duyên bằng tương ưng duyên… có chín. ^7-27-27
 
-####### *Điều kiện không gắn liền* ^7-3-1-4-22-11-0
+####### *Bất tương ưng duyên* ^7-3-1-4-22-11-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là xiềng xích – cùng sinh, sinh sau (nên được phân tích). (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là xiềng xích – cùng sinh, sinh trước, sinh sau (nên được phân tích). (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng là xiềng xích. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các xiềng xích. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các xiềng xích và cho các khối gắn liền. (3)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là xiềng xích – cùng sinh, sinh sau (nên được phân tích). (1) ^7-27-28
+Pháp là kiết sử làm duyên bằng bất tương ưng duyên cho pháp không phải là kiết sử – đồng sinh, hậu sinh (nên được phân tích). (1)
+Pháp không phải là kiết sử làm duyên bằng bất tương ưng duyên cho pháp không phải là kiết sử – đồng sinh, tiền sinh, hậu sinh (nên được phân tích). (1)
+Pháp không phải là kiết sử làm duyên bằng bất tương ưng duyên cho pháp là kiết sử. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các kiết sử. (2)
+Pháp không phải là kiết sử làm duyên bằng bất tương ưng duyên cho pháp là kiết sử và pháp không phải là kiết sử. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các kiết sử và cho các uẩn tương ưng. (3)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng bất tương ưng duyên cho pháp không phải là kiết sử – đồng sinh, hậu sinh (nên được phân tích). (1) ^7-27-28
 
-####### *Điều kiện hiện diện* ^7-3-1-4-22-12-0
+####### *Hiện hữu duyên* ^7-3-1-4-22-12-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích… có một (giống như mục về sự tùy thuộc). (1)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là xiềng xích – cùng sinh, sinh sau (đã được tóm lược). (2)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích (giống như mục về sự tùy thuộc). (3) ^7-27-29
+Pháp là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử… có một (giống như phần liên quan). (1)
+Pháp là kiết sử làm duyên bằng hiện hữu duyên cho pháp không phải là kiết sử – đồng sinh, hậu sinh (đã được tóm lược). (2)
+Pháp là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử và pháp không phải là kiết sử (giống như phần liên quan). (3) ^7-27-29
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là xiềng xích – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (đã được tóm lược). (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích – cùng sinh, sinh trước. Cùng sinh – các khối không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho các xiềng xích gắn liền. Sinh trước – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các xiềng xích. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – cùng sinh, sinh trước. Cùng sinh – một khối không phải là xiềng xích… (đã được tóm lược, giống như phần về ô nhiễm). (3) ^7-27-30
+Pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp không phải là kiết sử – đồng sinh, tiền sinh, hậu sinh, thực, quyền (đã được tóm lược). (1)
+Pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử – đồng sinh, tiền sinh. Đồng sinh – các uẩn không phải là kiết sử làm duyên bằng hiện hữu duyên cho các kiết sử tương ưng. Tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, vật làm duyên bằng hiện hữu duyên cho các kiết sử. (2)
+Pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử và pháp không phải là kiết sử – đồng sinh, tiền sinh. Đồng sinh – một uẩn không phải là kiết sử… (đã được tóm lược, giống như phần về lậu). (3) ^7-27-30
 
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích – cùng sinh, sinh trước (giống như phần về ô nhiễm). (1)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là xiềng xích – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (nên được phân tích giống như phần về ô nhiễm). (2)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích – cùng sinh, sinh trước (nên được phân tích giống như phần về ô nhiễm). (3) ^7-27-31
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử – đồng sinh, tiền sinh (giống như phần về lậu). (1)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp không phải là kiết sử – đồng sinh, tiền sinh, hậu sinh, thực, quyền (nên được phân tích giống như phần về lậu). (2)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng hiện hữu duyên cho pháp là kiết sử và pháp không phải là kiết sử – đồng sinh, tiền sinh (nên được phân tích giống như phần về lậu). (3) ^7-27-31
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-23-0
+###### Thuận tùng theo duyên ^7-3-1-4-23-0
 
-###### Mục đếm số ^7-3-1-4-24-0
+###### Phần đếm số ^7-3-1-4-24-0
 
 ####### *Đơn thuần* ^7-3-1-4-24-1-0
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có chín, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có ba, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có ba, trường hợp điều kiện năng lực có ba, trường hợp điều kiện tầng thiền có ba, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có chín, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-32
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có chín, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có chín, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có ba, trường hợp dị thục quả duyên có một, trường hợp thực duyên có ba, trường hợp quyền duyên có ba, trường hợp thiền duyên có ba, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có chín, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-32
 
-####### *Phần trích xuất cho chiều nghịch* ^7-3-1-4-24-2-0
+####### *Phần trích xuất cho đối lập* ^7-3-1-4-24-2-0
 
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích. (1)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là xiềng xích. (2)
-Hiện tượng là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích. (3) ^7-27-33
+Pháp là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp là kiết sử. (1)
+Pháp là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp không phải là kiết sử. (2)
+Pháp là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp là kiết sử và pháp không phải là kiết sử. (3) ^7-27-33
 
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không phải là xiềng xích. (1)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng là xiềng xích. (2)
-Hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích. (3) ^7-27-34
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp không phải là kiết sử. (1)
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp là kiết sử. (2)
+Pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp là kiết sử và pháp không phải là kiết sử. (3) ^7-27-34
 
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích. (1)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là xiềng xích. (2)
-Hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là xiềng xích và hiện tượng không phải là xiềng xích. (3) ^7-27-35
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp là kiết sử. (1)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp không phải là kiết sử. (2)
+Pháp là kiết sử và pháp không phải là kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp là kiết sử và pháp không phải là kiết sử. (3) ^7-27-35
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-25-0
+###### Đối lập theo duyên ^7-3-1-4-25-0
 
-####### *Mục đếm số* ^7-3-1-4-25-1-0
+####### *Phần đếm số* ^7-3-1-4-25-1-0
 
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (ở mọi chỗ đều có chín), trường hợp không do điều kiện chưa mất đi có chín. ^7-27-36
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (ở mọi chỗ đều có chín), trường hợp phi bất ly duyên có chín. ^7-27-36
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-26-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-26-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-26-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-26-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bốn… trường hợp không do điều kiện kế cận liền ngay có bốn, trường hợp không do điều kiện lẫn nhau có hai, trường hợp không do điều kiện nương tựa mạnh mẽ có bốn… trường hợp không do điều kiện con đường có bốn, trường hợp không do điều kiện gắn liền có hai, trường hợp không do điều kiện không gắn liền có bốn, trường hợp không do điều kiện vắng mặt có bốn, trường hợp không do điều kiện đã mất đi có bốn. ^7-27-37
+Do nhân duyên, trường hợp phi cảnh duyên có bốn… trường hợp phi đẳng vô gián duyên có bốn, trường hợp phi hỗ tương duyên có hai, trường hợp phi cận y duyên có bốn… trường hợp phi đạo duyên có bốn, trường hợp phi tương ưng duyên có hai, trường hợp phi bất tương ưng duyên có bốn, trường hợp phi vô hữu duyên có bốn, trường hợp phi ly duyên có bốn. ^7-27-37
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-4-27-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-4-27-0
 
-####### *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-3-1-4-27-1-0
+####### *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-3-1-4-27-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (ma trận của chiều thuận), trường hợp điều kiện chưa mất đi có chín.
-Bộ đôi về xiềng xích đã hoàn tất. ^7-27-38
+Do phi nhân duyên, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (mẫu đề của thuận tùng), trường hợp bất ly duyên có chín.
+Nhị đề kiết sử đã hoàn tất. ^7-27-38
 
-###### Bộ đôi về những gì là đối tượng của xiềng xích ^7-3-1-4-28-0
+###### Nhị đề cảnh kiết sử ^7-3-1-4-28-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-3-1-4-29-0
+###### 1-7. Phần liên quan và các phần khác ^7-3-1-4-29-0
 
-Tùy thuộc vào hiện tượng là đối tượng của xiềng xích mà hiện tượng là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối là đối tượng của xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, một yếu tố cơ bản…
-(Giống như bộ đôi về thế gian trong bộ đôi xen giữa nhỏ, không có sự khác biệt.)
-Bộ đôi về những gì là đối tượng của xiềng xích đã hoàn tất. ^7-27-39
+Tùy thuộc vào pháp là cảnh kiết sử mà pháp là cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh kiết sử mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, một đại hiển…
+(Giống như nhị đề hiệp thế trong nhị đề đỉnh, không có sự khác biệt.)
+Nhị đề cảnh kiết sử đã hoàn tất. ^7-27-39
 
-###### Bộ đôi về những gì gắn liền với xiềng xích ^7-3-1-4-30-0
+###### Nhị đề tương ưng với kiết sử ^7-3-1-4-30-0
 
-###### Mục về sự tùy thuộc ^7-3-1-4-31-0
+###### Phần liên quan ^7-3-1-4-31-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-32-0
+###### Thuận tùng theo duyên ^7-3-1-4-32-0
 
-###### Mục phân tích ^7-3-1-4-33-0
+###### Phần phân tích ^7-3-1-4-33-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-33-1-0
+####### *Nhân duyên* ^7-3-1-4-33-1-0
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối gắn liền với xiềng xích mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-27-40
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào các uẩn tương ưng với kiết sử mà có sắc tâm. (2)
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-27-40
 
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không gắn liền với xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… tùy thuộc vào sự si mê có sự xao động đi kèm mà có vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… một yếu tố cơ bản… (1)
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào sự si mê có sự xao động đi kèm mà có các khối gắn liền. (2)
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào sự si mê có sự xao động đi kèm mà có các khối gắn liền và vật chất do tâm sinh ra. (3) ^7-27-41
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất tương ưng với kiết sử mà có ba uẩn và sắc tâm… hai uẩn… tùy thuộc vào si câu hành với trạo cử mà có sắc tâm; sát-na tục sinh… một đại hiển… (1)
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào si câu hành với trạo cử mà có các uẩn tương ưng. (2)
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào si câu hành với trạo cử mà có các uẩn tương ưng và sắc tâm. (3) ^7-27-41
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối có sự xao động đi kèm, cùng với sự si mê mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối gắn liền với xiềng xích, cùng với các yếu tố cơ bản mà có vật chất do tâm sinh ra, tùy thuộc vào các khối có sự xao động đi kèm, cùng với sự si mê mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối có sự xao động đi kèm, cùng với sự si mê mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-27-42
+Tùy thuộc vào pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn câu hành với trạo cử, cùng với si mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào các uẩn tương ưng với kiết sử, cùng với các đại hiển mà có sắc tâm, tùy thuộc vào các uẩn câu hành với trạo cử, cùng với si mà có sắc tâm. (2)
+Tùy thuộc vào pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn câu hành với trạo cử, cùng với si mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-27-42
 
-####### *Điều kiện đối tượng* ^7-3-1-4-33-2-0
+####### *Cảnh duyên* ^7-3-1-4-33-2-0
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – một khối gắn liền với xiềng xích… hai khối… (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – tùy thuộc vào các khối có sự xao động đi kèm mà có sự si mê có sự xao động đi kèm. (2)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối có sự xao động đi kèm mà có ba khối và sự si mê… hai khối… (3) ^7-27-43
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên – một uẩn tương ưng với kiết sử… hai uẩn… (1)
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – tùy thuộc vào các uẩn câu hành với trạo cử mà có si câu hành với trạo cử. (2)
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – tùy thuộc vào một uẩn câu hành với trạo cử mà có ba uẩn và si… hai uẩn… (3) ^7-27-43
 
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối không gắn liền với xiềng xích mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào chỗ dựa mà có các khối. (1)
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – tùy thuộc vào sự si mê có sự xao động đi kèm mà có các khối gắn liền. (2)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – tùy thuộc vào một khối có sự xao động đi kèm, cùng với sự si mê mà có ba khối… hai khối… (1) ^7-27-44
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – tùy thuộc vào một uẩn bất tương ưng với kiết sử mà có ba uẩn… hai uẩn… sát-na tục sinh… tùy thuộc vào vật mà có các uẩn. (1)
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên – tùy thuộc vào si câu hành với trạo cử mà có các uẩn tương ưng. (2)
+Tùy thuộc vào pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên – tùy thuộc vào một uẩn câu hành với trạo cử, cùng với si mà có ba uẩn… hai uẩn… (1) ^7-27-44
 
-####### *Điều kiện chủ đạo* ^7-3-1-4-33-3-0
+####### *Trưởng duyên* ^7-3-1-4-33-3-0
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện chủ đạo… có ba.
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện chủ đạo… có một.
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện chủ đạo – tùy thuộc vào các khối gắn liền với xiềng xích, cùng với các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) (Đã được tóm lược.) ^7-27-45
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do trưởng duyên… có ba.
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do trưởng duyên… có một.
+Tùy thuộc vào pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do trưởng duyên – tùy thuộc vào các uẩn tương ưng với kiết sử, cùng với các đại hiển mà có sắc tâm. (1) (Đã được tóm lược.) ^7-27-45
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-34-0
+###### Thuận tùng theo duyên ^7-3-1-4-34-0
 
-###### Mục đếm số ^7-3-1-4-35-0
+###### Phần đếm số ^7-3-1-4-35-0
 
 ####### *Đơn thuần* ^7-3-1-4-35-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có sáu, trường hợp điều kiện chủ đạo có năm, trường hợp điều kiện kế cận có sáu, trường hợp điều kiện kế cận liền ngay có sáu, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có sáu, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có sáu, trường hợp điều kiện sinh trước có sáu, trường hợp điều kiện thực hành có sáu, trường hợp điều kiện nghiệp có chín, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín, trường hợp điều kiện năng lực có chín, trường hợp điều kiện tầng thiền có chín, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có sáu, trường hợp điều kiện không gắn liền có chín, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có sáu, trường hợp điều kiện đã mất đi có sáu, trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-46
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có sáu, trường hợp trưởng duyên có năm, trường hợp vô gián duyên có sáu, trường hợp đẳng vô gián duyên có sáu, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có sáu, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có sáu, trường hợp tiền sinh duyên có sáu, trường hợp trùng dụng duyên có sáu, trường hợp nghiệp duyên có chín, trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín, trường hợp quyền duyên có chín, trường hợp thiền duyên có chín, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có sáu, trường hợp bất tương ưng duyên có chín, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có sáu, trường hợp ly duyên có sáu, trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-46
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-36-0
+###### Đối lập theo duyên ^7-3-1-4-36-0
 
-###### Mục phân tích ^7-3-1-4-37-0
+###### Phần phân tích ^7-3-1-4-37-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-4-37-1-0
+####### *Phần phi nhân duyên* ^7-3-1-4-37-1-0
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào các khối có sự hoài nghi đi kèm mà có sự si mê có sự hoài nghi đi kèm. (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào các khối có sự xao động đi kèm mà có sự si mê có sự xao động đi kèm. (2)
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – một khối không có gốc rễ, không gắn liền với xiềng xích… (cho đến chúng sinh Vô Tưởng, đã được tóm lược). (1) ^7-27-47
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào các uẩn câu hành với hoài nghi mà có si câu hành với hoài nghi. (1)
+Tùy thuộc vào pháp tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào các uẩn câu hành với trạo cử mà có si câu hành với trạo cử. (2)
+Tùy thuộc vào pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do phi nhân duyên – một uẩn vô nhân, bất tương ưng với kiết sử… (cho đến chúng sinh Vô Tưởng, đã được tóm lược). (1) ^7-27-47
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-38-0
+###### Đối lập theo duyên ^7-3-1-4-38-0
 
-###### Mục đếm số ^7-3-1-4-39-0
+###### Phần đếm số ^7-3-1-4-39-0
 
 ####### *Đơn thuần* ^7-3-1-4-39-1-0
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có sáu, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba.
-Chiều nghịch. ^7-27-48
+Trường hợp phi nhân duyên có ba, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có sáu, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba.
+Đối lập. ^7-27-48
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-40-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-40-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-40-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-40-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín… trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có bốn, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-27-49
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín… trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có bốn, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-27-49
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-4-41-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-4-41-0
 
-####### *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-3-1-4-41-1-0
+####### *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-3-1-4-41-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có ba… trường hợp điều kiện con đường có hai… trường hợp điều kiện chưa mất đi có ba. ^7-27-50
+Do phi nhân duyên, trường hợp cảnh duyên có ba… trường hợp dị thục quả duyên có một, trường hợp thực duyên có ba… trường hợp đạo duyên có hai… trường hợp bất ly duyên có ba. ^7-27-50
 
-###### Mục về sự cùng sinh ^7-3-1-4-42-0
+###### Phần đồng sinh ^7-3-1-4-42-0
 
-(Mục về sự cùng sinh giống như mục về sự tùy thuộc.) ^7-U355
+(Phần đồng sinh giống như phần liên quan.) ^7-U355
 
-###### Mục về sự làm điều kiện ^7-3-1-4-43-0
+###### Phần ỷ trượng ^7-3-1-4-43-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-44-0
+###### Thuận tùng theo duyên ^7-3-1-4-44-0
 
-###### Mục phân tích ^7-3-1-4-45-0
+###### Phần phân tích ^7-3-1-4-45-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-45-1-0
+####### *Nhân duyên* ^7-3-1-4-45-1-0
 
-Lấy hiện tượng gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ… có ba (giống như mục về sự tùy thuộc).
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ (cho đến sự kết nối tái sinh), một yếu tố cơ bản… lấy chỗ dựa làm điều kiện mà có các khối không gắn liền với xiềng xích, lấy chỗ dựa làm điều kiện mà có sự si mê có sự xao động đi kèm. (1)
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối gắn liền với xiềng xích, lấy sự si mê có sự xao động đi kèm làm điều kiện mà có các khối gắn liền. (2)
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối gắn liền với xiềng xích, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy sự si mê có sự xao động đi kèm làm điều kiện mà có các khối gắn liền và vật chất do tâm sinh ra. (3) ^7-27-51
+Lấy pháp tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do nhân duyên… có ba (giống như phần liên quan).
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên (cho đến tục sinh), một đại hiển… lấy vật làm duyên mà có các uẩn bất tương ưng với kiết sử, lấy vật làm duyên mà có si câu hành với trạo cử. (1)
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tương ưng với kiết sử, lấy si câu hành với trạo cử làm duyên mà có các uẩn tương ưng. (2)
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tương ưng với kiết sử, lấy các đại hiển làm duyên mà có sắc tâm, lấy si câu hành với trạo cử làm duyên mà có các uẩn tương ưng và sắc tâm. (3) ^7-27-51
 
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối gắn liền với xiềng xích, cùng với chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy một khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – lấy các khối gắn liền với xiềng xích, cùng với các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – lấy một khối gắn liền với xiềng xích, cùng với chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối gắn liền với xiềng xích, cùng với các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy một khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-27-52
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – lấy một uẩn tương ưng với kiết sử, cùng với vật làm duyên mà có ba uẩn… hai uẩn… lấy một uẩn câu hành với trạo cử, cùng với si làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – lấy các uẩn tương ưng với kiết sử, cùng với các đại hiển làm duyên mà có sắc tâm, lấy các uẩn câu hành với trạo cử, cùng với si làm duyên mà có sắc tâm. (2)
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – lấy một uẩn tương ưng với kiết sử, cùng với vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn tương ưng với kiết sử, cùng với các đại hiển làm duyên mà có sắc tâm, lấy một uẩn câu hành với trạo cử, cùng với si làm duyên mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-27-52
 
-####### *Điều kiện đối tượng* ^7-3-1-4-45-2-0
+####### *Cảnh duyên* ^7-3-1-4-45-2-0
 
-Lấy hiện tượng gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng… có ba (giống như mục về sự tùy thuộc).
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng (cho đến sự kết nối tái sinh), lấy chỗ dựa làm điều kiện mà có các khối không gắn liền với xiềng xích, lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không gắn liền với xiềng xích, lấy chỗ dựa làm điều kiện mà có sự si mê có sự xao động đi kèm. (1)
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối gắn liền với xiềng xích, lấy sự si mê có sự xao động đi kèm làm điều kiện mà có các khối gắn liền. (2)
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – lấy chỗ dựa làm điều kiện mà có các khối có sự xao động đi kèm, cùng với sự si mê. (3) ^7-27-53
+Lấy pháp tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên… có ba (giống như phần liên quan).
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên (cho đến tục sinh), lấy vật làm duyên mà có các uẩn bất tương ưng với kiết sử, lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn bất tương ưng với kiết sử, lấy vật làm duyên mà có si câu hành với trạo cử. (1)
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn tương ưng với kiết sử, lấy si câu hành với trạo cử làm duyên mà có các uẩn tương ưng. (2)
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – lấy vật làm duyên mà có các uẩn câu hành với trạo cử, cùng với si. (3) ^7-27-53
 
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – lấy một khối gắn liền với xiềng xích, cùng với chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy một khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – lấy các khối có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự xao động đi kèm. (2)
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện đối tượng – lấy một khối có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có ba khối và sự si mê… hai khối… (3) ^7-27-54
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do cảnh duyên – lấy một uẩn tương ưng với kiết sử, cùng với vật làm duyên mà có ba uẩn… hai uẩn… lấy một uẩn câu hành với trạo cử, cùng với si làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – lấy các uẩn câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với trạo cử. (2)
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử sinh khởi do cảnh duyên – lấy một uẩn câu hành với trạo cử, cùng với vật làm duyên mà có ba uẩn và si… hai uẩn… (3) ^7-27-54
 
-####### *Điều kiện chủ đạo và các điều kiện khác* ^7-3-1-4-45-3-0
+####### *Trưởng duyên và các duyên khác* ^7-3-1-4-45-3-0
 
-Lấy hiện tượng gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện chủ đạo… do điều kiện chưa mất đi… ^7-27-55
+Lấy pháp tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do trưởng duyên… do bất ly duyên… ^7-27-55
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-46-0
+###### Thuận tùng theo duyên ^7-3-1-4-46-0
 
-###### Mục đếm số ^7-3-1-4-47-0
+###### Phần đếm số ^7-3-1-4-47-0
 
 ####### *Đơn thuần* ^7-3-1-4-47-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (ở mọi chỗ đều có chín), trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín… trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-56
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (ở mọi chỗ đều có chín), trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín… trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-56
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-48-0
+###### Đối lập theo duyên ^7-3-1-4-48-0
 
-###### Mục phân tích ^7-3-1-4-49-0
+###### Phần phân tích ^7-3-1-4-49-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-4-49-1-0
+####### *Phần phi nhân duyên* ^7-3-1-4-49-1-0
 
-Lấy hiện tượng gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – lấy các khối có sự hoài nghi đi kèm làm điều kiện mà có sự si mê có sự hoài nghi đi kèm. (1)
-Lấy hiện tượng gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – lấy các khối có sự xao động đi kèm làm điều kiện mà có sự si mê có sự xao động đi kèm. (2) ^7-27-57
+Lấy pháp tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với hoài nghi làm duyên mà có si câu hành với hoài nghi. (1)
+Lấy pháp tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với trạo cử làm duyên mà có si câu hành với trạo cử. (2) ^7-27-57
 
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – một khối không có gốc rễ, không gắn liền với xiềng xích… (cho đến chúng sinh Vô Tưởng), lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không gắn liền với xiềng xích, cùng với sự si mê có sự xao động đi kèm. (1)
-Lấy hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm. (2) ^7-27-58
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do phi nhân duyên – một uẩn vô nhân, bất tương ưng với kiết sử… (cho đến chúng sinh Vô Tưởng), lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn vô nhân, bất tương ưng với kiết sử, cùng với si câu hành với trạo cử. (1)
+Lấy pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do phi nhân duyên – lấy vật làm duyên mà có si câu hành với hoài nghi. (2) ^7-27-58
 
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – lấy các khối có sự hoài nghi đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm. (1)
-Lấy hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện mà hiện tượng không gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – lấy các khối có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự xao động đi kèm (đã được tóm lược). (2) ^7-27-59
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp tương ưng với kiết sử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với hoài nghi, cùng với vật làm duyên mà có si câu hành với hoài nghi. (1)
+Lấy pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên mà pháp bất tương ưng với kiết sử sinh khởi do phi nhân duyên – lấy các uẩn câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với trạo cử (đã được tóm lược). (2) ^7-27-59
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-50-0
+###### Đối lập theo duyên ^7-3-1-4-50-0
 
-###### Mục đếm số ^7-3-1-4-51-0
+###### Phần đếm số ^7-3-1-4-51-0
 
 ####### *Đơn thuần* ^7-3-1-4-51-1-0
 
-Trường hợp không do điều kiện gốc rễ có sáu, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có bảy, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có sáu, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-27-60
+Trường hợp phi nhân duyên có sáu, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có bảy, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có sáu, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-27-60
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-52-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-52-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-52-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-52-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín (đã được tóm lược, nên được làm như vậy). ^7-27-61
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín (đã được tóm lược, nên được làm như vậy). ^7-27-61
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-4-53-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-4-53-0
 
-####### *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-3-1-4-53-1-0
+####### *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-3-1-4-53-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có sáu (ở mọi chỗ đều có sáu), trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có sáu… trường hợp điều kiện con đường có sáu… trường hợp điều kiện chưa mất đi có sáu. ^7-27-62
+Do phi nhân duyên, trường hợp cảnh duyên có sáu (ở mọi chỗ đều có sáu), trường hợp dị thục quả duyên có một, trường hợp thực duyên có sáu… trường hợp đạo duyên có sáu… trường hợp bất ly duyên có sáu. ^7-27-62
 
-###### Mục về sự nương tựa ^7-3-1-4-54-0
+###### Phần y chỉ ^7-3-1-4-54-0
 
-(Mục về sự nương tựa cũng giống như mục về sự làm điều kiện.) ^7-U356
+(Phần y chỉ cũng giống như phần ỷ trượng.) ^7-U356
 
-###### Mục về sự hòa lẫn ^7-3-1-4-55-0
+###### Phần hòa hợp ^7-3-1-4-55-0
 
-####### *1-4. Chiều thuận theo điều kiện và các mục khác* ^7-3-1-4-55-1-0
+####### *1-4. Thuận tùng theo duyên và các mục khác* ^7-3-1-4-55-1-0
 
-Hòa lẫn với hiện tượng gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối gắn liền với xiềng xích mà có ba khối… hai khối… (1)
-Hòa lẫn với hiện tượng không gắn liền với xiềng xích mà hiện tượng không gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối không gắn liền với xiềng xích mà có ba khối… hai khối… khoảnh khắc kết nối tái sinh… (1)
-Hòa lẫn với hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – hòa lẫn với sự si mê có sự xao động đi kèm mà có các khối gắn liền. (2)
-Hòa lẫn với hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – hòa lẫn với một khối có sự xao động đi kèm, cùng với sự si mê mà có ba khối… hai khối… (1) (Đã được tóm lược.) ^7-27-63
+Hòa với pháp tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – hòa với một uẩn tương ưng với kiết sử mà có ba uẩn… hai uẩn… (1)
+Hòa với pháp bất tương ưng với kiết sử mà pháp bất tương ưng với kiết sử sinh khởi do nhân duyên – hòa với một uẩn bất tương ưng với kiết sử mà có ba uẩn… hai uẩn… sát-na tục sinh… (1)
+Hòa với pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – hòa với si câu hành với trạo cử mà có các uẩn tương ưng. (2)
+Hòa với pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử mà pháp tương ưng với kiết sử sinh khởi do nhân duyên – hòa với một uẩn câu hành với trạo cử, cùng với si mà có ba uẩn… hai uẩn… (1) (Đã được tóm lược.) ^7-27-63
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có sáu, trường hợp điều kiện chủ đạo có hai, trường hợp điều kiện kế cận có sáu, trường hợp điều kiện kế cận liền ngay có sáu… trường hợp điều kiện chưa mất đi có sáu. ^7-27-64
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có sáu, trường hợp trưởng duyên có hai, trường hợp vô gián duyên có sáu, trường hợp đẳng vô gián duyên có sáu… trường hợp bất ly duyên có sáu. ^7-27-64
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện chủ đạo có sáu, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có sáu, trường hợp không do điều kiện thực hành có sáu, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có sáu, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có sáu. ^7-27-65
+Trường hợp phi nhân duyên có ba, trường hợp phi trưởng duyên có sáu, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có sáu, trường hợp phi trùng dụng duyên có sáu, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có sáu, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có sáu. ^7-27-65
 
-###### Mục về sự gắn liền ^7-3-1-4-56-0
+###### Phần tương ưng ^7-3-1-4-56-0
 
-(Hai cách đếm còn lại và mục về sự gắn liền cũng nên được làm.) ^7-U357
+(Hai cách đếm còn lại và phần tương ưng cũng nên được làm.) ^7-U357
 
-###### Mục hỏi đáp ^7-3-1-4-57-0
+###### Phần vấn đề ^7-3-1-4-57-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-58-0
+###### Thuận tùng theo duyên ^7-3-1-4-58-0
 
-###### Mục phân tích ^7-3-1-4-59-0
+###### Phần phân tích ^7-3-1-4-59-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-59-1-0
+####### *Nhân duyên* ^7-3-1-4-59-1-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với xiềng xích – các gốc rễ gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với xiềng xích – các gốc rễ gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – các gốc rễ gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-27-66
+Pháp tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp tương ưng với kiết sử – các nhân tương ưng với kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng. (1)
+Pháp tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp bất tương ưng với kiết sử – các nhân tương ưng với kiết sử làm duyên bằng nhân duyên cho sắc tâm. (2)
+Pháp tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – các nhân tương ưng với kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-27-66
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với xiềng xích – các gốc rễ không gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra, sự si mê có sự xao động đi kèm làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với xiềng xích – sự si mê có sự xao động đi kèm làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – sự si mê có sự xao động đi kèm làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-27-67
+Pháp bất tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp bất tương ưng với kiết sử – các nhân bất tương ưng với kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm, si câu hành với trạo cử làm duyên bằng nhân duyên cho sắc tâm; sát-na tục sinh… (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp tương ưng với kiết sử – si câu hành với trạo cử làm duyên bằng nhân duyên cho các uẩn tương ưng. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – si câu hành với trạo cử làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-27-67
 
-####### *Điều kiện đối tượng* ^7-3-1-4-59-2-0
+####### *Cảnh duyên* ^7-3-1-4-59-2-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với xiềng xích – lấy các khối gắn liền với xiềng xích làm đối tượng mà các khối gắn liền với xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các khối gắn liền với xiềng xích làm đối tượng mà các khối không gắn liền với xiềng xích, cùng với sự si mê sinh khởi. (Phần khởi đầu nên được làm) lấy các khối gắn liền với xiềng xích làm đối tượng mà các khối có sự xao động đi kèm, cùng với sự si mê sinh khởi. (3) ^7-27-68
+Pháp tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp tương ưng với kiết sử – lấy các uẩn tương ưng với kiết sử làm cảnh mà các uẩn tương ưng với kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các uẩn tương ưng với kiết sử làm cảnh mà các uẩn bất tương ưng với kiết sử, cùng với si sinh khởi. (Phần khởi đầu nên được làm) lấy các uẩn tương ưng với kiết sử làm cảnh mà các uẩn câu hành với trạo cử, cùng với si sinh khởi. (3) ^7-27-68
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với xiềng xích – sau khi bố thí, giới hạnh… thực hành ngày trai giới thì quán xét việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả, quán xét Niết-bàn, Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến; các bậc thánh quán xét các phiền não không gắn liền với xiềng xích đã được dứt bỏ, quán xét các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây, mắt… chỗ dựa, các khối không gắn liền với xiềng xích, cùng với sự si mê là vô thường… nhìn thấy rõ… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không gắn liền với xiềng xích, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực hình sắc… lĩnh vực vật xúc chạm… các khối không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến và cho sự si mê. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với xiềng xích – sau khi bố thí, giới hạnh… ngày trai giới… những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền thì thỏa thích, vui thích tầng thiền… mắt… chỗ dựa, các khối không gắn liền với xiềng xích, cùng với sự si mê, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – lấy mắt… chỗ dựa, các khối không gắn liền với xiềng xích, cùng với sự si mê làm đối tượng mà các khối có sự xao động đi kèm, cùng với sự si mê sinh khởi. (3) ^7-27-69
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp bất tương ưng với kiết sử – sau khi bố thí, giới… thực hành bát quan trai thì phản khán việc ấy, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả, phản khán Niết-bàn, Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn; các bậc thánh phản khán các phiền não bất tương ưng với kiết sử đã được đoạn trừ, phản khán các phiền não đã bị đè nén, biết các phiền não đã từng quen khởi lên trước đây, nhãn… vật, các uẩn bất tương ưng với kiết sử, cùng với si là vô thường… nhìn thấy rõ… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, bằng tha tâm thông mà biết tâm của người có được tâm bất tương ưng với kiết sử, không vô biên xứ cho thức vô biên xứ… sắc xứ… xúc xứ… các uẩn bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn và cho si. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp tương ưng với kiết sử – sau khi bố thí, giới… bát quan trai… những việc đã khéo làm trước đây… sau khi xuất khỏi thiền thì thỏa thích, hân hoan thiền… nhãn… vật, các uẩn bất tương ưng với kiết sử, cùng với si, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – lấy nhãn… vật, các uẩn bất tương ưng với kiết sử, cùng với si làm cảnh mà các uẩn câu hành với trạo cử, cùng với si sinh khởi. (3) ^7-27-69
 
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với xiềng xích – lấy các khối có sự xao động đi kèm, cùng với sự si mê làm đối tượng mà các khối gắn liền với xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các khối có sự xao động đi kèm, cùng với sự si mê làm đối tượng mà các khối không gắn liền với xiềng xích, cùng với sự si mê sinh khởi. (Phần khởi đầu nên được làm) lấy các khối có sự xao động đi kèm, cùng với sự si mê làm đối tượng mà các khối có sự xao động đi kèm, cùng với sự si mê sinh khởi. (3) ^7-27-70
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp tương ưng với kiết sử – lấy các uẩn câu hành với trạo cử, cùng với si làm cảnh mà các uẩn tương ưng với kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các uẩn câu hành với trạo cử, cùng với si làm cảnh mà các uẩn bất tương ưng với kiết sử, cùng với si sinh khởi. (Phần khởi đầu nên được làm) lấy các uẩn câu hành với trạo cử, cùng với si làm cảnh mà các uẩn câu hành với trạo cử, cùng với si sinh khởi. (3) ^7-27-70
 
-####### *Điều kiện chủ đạo* ^7-3-1-4-59-3-0
+####### *Trưởng duyên* ^7-3-1-4-59-3-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với xiềng xích – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – lấy sự tham đắm… quan điểm làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không gắn liền với xiềng xích. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-27-71
+Pháp tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp tương ưng với kiết sử – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – lấy ái… kiến làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. Đồng sinh trưởng – trưởng tương ưng với kiết sử làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp bất tương ưng với kiết sử. Đồng sinh trưởng – trưởng tương ưng với kiết sử làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử. Đồng sinh trưởng – trưởng tương ưng với kiết sử làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-27-71
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không gắn liền với xiềng xích – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – sau khi bố thí, giới hạnh… thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà quán xét, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường… thành quả… Niết-bàn… Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với xiềng xích. Chủ đạo theo đối tượng – sau khi bố thí, giới hạnh… thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà thỏa thích, vui thích, lấy việc ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi, những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… lấy mắt… chỗ dựa, các khối không gắn liền với xiềng xích làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi, quan điểm sinh khởi. (2) ^7-27-72
+Pháp bất tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp bất tương ưng với kiết sử – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – sau khi bố thí, giới… thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà phản khán, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo… quả… Niết-bàn… Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả. Đồng sinh trưởng – trưởng bất tương ưng với kiết sử làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp tương ưng với kiết sử. Cảnh trưởng – sau khi bố thí, giới… thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà thỏa thích, hân hoan, lấy việc ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi, những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… lấy nhãn… vật, các uẩn bất tương ưng với kiết sử làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi, kiến sinh khởi. (2) ^7-27-72
 
-####### *Điều kiện kế cận* ^7-3-1-4-59-4-0
+####### *Vô gián duyên* ^7-3-1-4-59-4-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích – các khối gắn liền với xiềng xích trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối gắn liền với xiềng xích sau, sau nữa. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng không gắn liền với xiềng xích – các khối có sự xao động đi kèm trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự si mê có sự xao động đi kèm sau, sau nữa; các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – các khối có sự xao động đi kèm trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm sau, sau nữa và cho sự si mê. (3) ^7-27-73
+Pháp tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử – các uẩn tương ưng với kiết sử trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn tương ưng với kiết sử sau, sau nữa. (1)
+Pháp tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp bất tương ưng với kiết sử – các uẩn câu hành với trạo cử trước, trước nữa làm duyên bằng vô gián duyên cho si câu hành với trạo cử sau, sau nữa; các uẩn tương ưng với kiết sử làm duyên bằng vô gián duyên cho sự xuất khỏi. (2)
+Pháp tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – các uẩn câu hành với trạo cử trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử sau, sau nữa và cho si. (3) ^7-27-73
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng không gắn liền với xiềng xích – sự si mê có sự xao động đi kèm trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự si mê có sự xao động đi kèm sau, sau nữa; các khối không gắn liền với xiềng xích trước, trước nữa cho những gì sau… làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích – sự si mê có sự xao động đi kèm trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm sau, sau nữa; sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối gắn liền với xiềng xích. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – sự si mê có sự xao động đi kèm trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm sau, sau nữa và cho sự si mê; sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-74
+Pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp bất tương ưng với kiết sử – si câu hành với trạo cử trước, trước nữa làm duyên bằng vô gián duyên cho si câu hành với trạo cử sau, sau nữa; các uẩn bất tương ưng với kiết sử trước, trước nữa cho những gì sau… làm duyên bằng vô gián duyên cho nhập thiền quả. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử – si câu hành với trạo cử trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử sau, sau nữa; khai môn làm duyên bằng vô gián duyên cho các uẩn tương ưng với kiết sử. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – si câu hành với trạo cử trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử sau, sau nữa và cho si; khai môn làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-74
 
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích – các khối có sự xao động đi kèm trước, trước nữa và sự si mê làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm sau, sau nữa. (1)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng không gắn liền với xiềng xích – các khối có sự xao động đi kèm trước, trước nữa và sự si mê làm điều kiện bằng điều kiện kế cận cho sự si mê có sự xao động đi kèm sau, sau nữa; các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (2)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – các khối có sự xao động đi kèm trước, trước nữa và sự si mê làm điều kiện bằng điều kiện kế cận cho các khối có sự xao động đi kèm sau, sau nữa và cho sự si mê. (3) ^7-27-75
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử – các uẩn câu hành với trạo cử trước, trước nữa và si làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử sau, sau nữa. (1)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp bất tương ưng với kiết sử – các uẩn câu hành với trạo cử trước, trước nữa và si làm duyên bằng vô gián duyên cho si câu hành với trạo cử sau, sau nữa; các uẩn câu hành với trạo cử, cùng với si làm duyên bằng vô gián duyên cho sự xuất khỏi. (2)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – các uẩn câu hành với trạo cử trước, trước nữa và si làm duyên bằng vô gián duyên cho các uẩn câu hành với trạo cử sau, sau nữa và cho si. (3) ^7-27-75
 
-####### *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-3-1-4-59-5-0
+####### *Đẳng vô gián duyên và các duyên khác* ^7-3-1-4-59-5-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng gắn liền với xiềng xích… có chín… làm điều kiện bằng điều kiện cùng sinh… có chín… làm điều kiện bằng điều kiện lẫn nhau… có sáu… làm điều kiện bằng điều kiện nương tựa… có chín. ^7-27-76
+Pháp tương ưng với kiết sử làm duyên bằng đẳng vô gián duyên cho pháp tương ưng với kiết sử… có chín… làm duyên bằng đồng sinh duyên… có chín… làm duyên bằng hỗ tương duyên… có sáu… làm duyên bằng y chỉ duyên… có chín. ^7-27-76
 
-####### *Điều kiện nương tựa mạnh mẽ* ^7-3-1-4-59-6-0
+####### *Cận y duyên* ^7-3-1-4-59-6-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối gắn liền với xiềng xích. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối không gắn liền với xiềng xích và cho sự si mê. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-77
+Pháp tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – các uẩn tương ưng với kiết sử làm duyên bằng cận y duyên cho các uẩn tương ưng với kiết sử. (1)
+Pháp tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp bất tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – các uẩn tương ưng với kiết sử làm duyên bằng cận y duyên cho các uẩn bất tương ưng với kiết sử và cho si. (2)
+Pháp tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – các uẩn tương ưng với kiết sử làm duyên bằng cận y duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-77
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà bố thí… làm phát sinh thành tựu thiền; nương tựa vào giới hạnh… trí tuệ… sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở, sự si mê mà bố thí… làm phát sinh thành tựu thiền; niềm tin… chỗ ở và sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin… cho thành tựu thiền thuộc thành quả và cho sự si mê. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà nuôi dưỡng sự kiêu mạn, chấp giữ quan điểm; nương tựa vào giới hạnh… trí tuệ… sự dễ chịu nơi thân… sự khó chịu nơi thân… thời tiết… thức ăn… chỗ ở, sự si mê mà sát hại sinh mạng… chia rẽ Tăng đoàn; niềm tin… chỗ ở, sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự tham đắm… cho sự mong ước. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – niềm tin… trí tuệ… sự dễ chịu nơi thân… chỗ ở và sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-78
+Pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp bất tương ưng với kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà bố thí… làm phát sinh nhập thiền; nương tựa vào giới… tuệ… lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa, si mà bố thí… làm phát sinh nhập thiền; tín… sàng tọa và si làm duyên bằng cận y duyên cho tín… cho nhập thiền quả và cho si. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà nuôi dưỡng mạn, chấp giữ kiến; nương tựa vào giới… tuệ… lạc nơi thân… khổ nơi thân… thời tiết… thức ăn… sàng tọa, si mà sát sinh… chia rẽ Tăng đoàn; tín… sàng tọa, si làm duyên bằng cận y duyên cho ái… cho sự mong ước. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – tín… tuệ… lạc nơi thân… sàng tọa và si làm duyên bằng cận y duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-78
 
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối gắn liền với xiềng xích. (1)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối không gắn liền với xiềng xích và cho sự si mê. (2)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-79
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – các uẩn câu hành với trạo cử, cùng với si làm duyên bằng cận y duyên cho các uẩn tương ưng với kiết sử. (1)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp bất tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – các uẩn câu hành với trạo cử, cùng với si làm duyên bằng cận y duyên cho các uẩn bất tương ưng với kiết sử và cho si. (2)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – vô gián cận y, thường cận y… Thường cận y – các uẩn câu hành với trạo cử, cùng với si làm duyên bằng cận y duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-79
 
-####### *Điều kiện sinh trước* ^7-3-1-4-59-7-0
+####### *Tiền sinh duyên* ^7-3-1-4-59-7-0
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng không gắn liền với xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh, lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không gắn liền với xiềng xích và cho sự si mê. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối gắn liền với xiềng xích. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – lấy mắt… chỗ dựa làm đối tượng mà các khối có sự xao động đi kèm, cùng với sự si mê sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-80
+Pháp bất tương ưng với kiết sử làm duyên bằng tiền sinh duyên cho pháp bất tương ưng với kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh, sắc xứ cho nhãn thức… xúc xứ cho thân thức… Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn bất tương ưng với kiết sử và cho si. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng tiền sinh duyên cho pháp tương ưng với kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn tương ưng với kiết sử. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng tiền sinh duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – lấy nhãn… vật làm cảnh mà các uẩn câu hành với trạo cử, cùng với si sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-80
 
-####### *Điều kiện sinh sau* ^7-3-1-4-59-8-0
+####### *Hậu sinh duyên* ^7-3-1-4-59-8-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với xiềng xích – các khối gắn liền với xiềng xích sinh ra sau làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với xiềng xích – các khối không gắn liền với xiềng xích sinh ra sau, cùng với sự si mê làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với xiềng xích – các khối có sự xao động đi kèm sinh ra sau, cùng với sự si mê làm điều kiện bằng điều kiện sinh sau cho thân này đã sinh ra trước. (1) ^7-27-81
+Pháp tương ưng với kiết sử làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với kiết sử – các uẩn tương ưng với kiết sử sinh ra sau làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với kiết sử – các uẩn bất tương ưng với kiết sử sinh ra sau, cùng với si làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với kiết sử – các uẩn câu hành với trạo cử sinh ra sau, cùng với si làm duyên bằng hậu sinh duyên cho thân này đã sinh ra trước. (1) ^7-27-81
 
-####### *Điều kiện thực hành* ^7-3-1-4-59-9-0
+####### *Trùng dụng duyên* ^7-3-1-4-59-9-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện thực hành cho hiện tượng gắn liền với xiềng xích… có chín (sự hướng đến và sự xuất khỏi cũng không có). ^7-27-82
+Pháp tương ưng với kiết sử làm duyên bằng trùng dụng duyên cho pháp tương ưng với kiết sử… có chín (khai môn và sự xuất khỏi cũng không có). ^7-27-82
 
-####### *Điều kiện nghiệp* ^7-3-1-4-59-10-0
+####### *Nghiệp duyên* ^7-3-1-4-59-10-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng gắn liền với xiềng xích – chủ ý gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền với xiềng xích. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với xiềng xích – cùng sinh, khác thời điểm. Cùng sinh – chủ ý gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra; chủ ý có sự xao động đi kèm làm điều kiện bằng điều kiện nghiệp cho sự si mê và cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – chủ ý gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra; chủ ý có sự xao động đi kèm làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền, cho sự si mê và cho vật chất do tâm sinh ra. (3)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với xiềng xích – cùng sinh, khác thời điểm. Cùng sinh – chủ ý không gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… Khác thời điểm – chủ ý không gắn liền với xiềng xích làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. ^7-27-83
+Pháp tương ưng với kiết sử làm duyên bằng nghiệp duyên cho pháp tương ưng với kiết sử – tư tương ưng với kiết sử làm duyên bằng nghiệp duyên cho các uẩn tương ưng với kiết sử. (1)
+Pháp tương ưng với kiết sử làm duyên bằng nghiệp duyên cho pháp bất tương ưng với kiết sử – đồng sinh, dị thời. Đồng sinh – tư tương ưng với kiết sử làm duyên bằng nghiệp duyên cho sắc tâm; tư câu hành với trạo cử làm duyên bằng nghiệp duyên cho si và cho sắc tâm. Dị thời – tư tương ưng với kiết sử làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (2)
+Pháp tương ưng với kiết sử làm duyên bằng nghiệp duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – tư tương ưng với kiết sử làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm; tư câu hành với trạo cử làm duyên bằng nghiệp duyên cho các uẩn tương ưng, cho si và cho sắc tâm. (3)
+Pháp bất tương ưng với kiết sử làm duyên bằng nghiệp duyên cho pháp bất tương ưng với kiết sử – đồng sinh, dị thời. Đồng sinh – tư bất tương ưng với kiết sử làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… Dị thời – tư bất tương ưng với kiết sử làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. ^7-27-83
 
-####### *Điều kiện quả của nghiệp* ^7-3-1-4-59-11-0
+####### *Dị thục quả duyên* ^7-3-1-4-59-11-0
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng không gắn liền với xiềng xích… có một. ^7-27-84
+Pháp bất tương ưng với kiết sử làm duyên bằng dị thục quả duyên cho pháp bất tương ưng với kiết sử… có một. ^7-27-84
 
-####### *Điều kiện dưỡng chất và các điều kiện khác* ^7-3-1-4-59-12-0
+####### *Thực duyên và các duyên khác* ^7-3-1-4-59-12-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện dưỡng chất cho hiện tượng gắn liền với xiềng xích… có bốn… làm điều kiện bằng điều kiện năng lực… có bốn… làm điều kiện bằng điều kiện tầng thiền… có bốn… làm điều kiện bằng điều kiện con đường… có bốn… làm điều kiện bằng điều kiện gắn liền… có sáu. ^7-27-85
+Pháp tương ưng với kiết sử làm duyên bằng thực duyên cho pháp tương ưng với kiết sử… có bốn… làm duyên bằng quyền duyên… có bốn… làm duyên bằng thiền duyên… có bốn… làm duyên bằng đạo duyên… có bốn… làm duyên bằng tương ưng duyên… có sáu. ^7-27-85
 
-####### *Điều kiện không gắn liền* ^7-3-1-4-59-13-0
+####### *Bất tương ưng duyên* ^7-3-1-4-59-13-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh sau (đã được tóm lược). (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh trước, sinh sau (đã được tóm lược). (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng gắn liền với xiềng xích. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối gắn liền với xiềng xích. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối có sự xao động đi kèm và cho sự si mê. (3)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh sau (đã được tóm lược). (1) ^7-27-86
+Pháp tương ưng với kiết sử làm duyên bằng bất tương ưng duyên cho pháp bất tương ưng với kiết sử – đồng sinh, hậu sinh (đã được tóm lược). (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng bất tương ưng duyên cho pháp bất tương ưng với kiết sử – đồng sinh, tiền sinh, hậu sinh (đã được tóm lược). (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng bất tương ưng duyên cho pháp tương ưng với kiết sử. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn tương ưng với kiết sử. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng bất tương ưng duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn câu hành với trạo cử và cho si. (3)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng bất tương ưng duyên cho pháp bất tương ưng với kiết sử – đồng sinh, hậu sinh (đã được tóm lược). (1) ^7-27-86
 
-####### *Điều kiện hiện diện và các điều kiện khác* ^7-3-1-4-59-14-0
+####### *Hiện hữu duyên và các duyên khác* ^7-3-1-4-59-14-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích… có một (giống như mục về sự tùy thuộc). (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh sau. Cùng sinh – các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra; các khối có sự xao động đi kèm làm điều kiện bằng điều kiện hiện diện cho sự si mê và cho vật chất do tâm sinh ra. Sinh ra sau – các khối gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – một khối gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… một khối có sự xao động đi kèm làm điều kiện bằng điều kiện hiện diện cho ba khối, cho sự si mê và cho vật chất do tâm sinh ra… (3) ^7-27-87
+Pháp tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử… có một (giống như phần liên quan). (1)
+Pháp tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với kiết sử – đồng sinh, hậu sinh. Đồng sinh – các uẩn tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho sắc tâm; các uẩn câu hành với trạo cử làm duyên bằng hiện hữu duyên cho si và cho sắc tâm. Hậu sinh – các uẩn tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. (2)
+Pháp tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – một uẩn tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… một uẩn câu hành với trạo cử làm duyên bằng hiện hữu duyên cho ba uẩn, cho si và cho sắc tâm… (3) ^7-27-87
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (đã được tóm lược. Nên được trình bày chi tiết). (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích – cùng sinh, sinh trước. Cùng sinh – sự si mê có sự xao động đi kèm làm điều kiện bằng điều kiện hiện diện cho các khối gắn liền. Sinh trước – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm sinh khởi… nỗi buồn sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối gắn liền với xiềng xích. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh trước. Cùng sinh – sự si mê có sự xao động đi kèm làm điều kiện bằng điều kiện hiện diện cho các khối gắn liền và cho vật chất do tâm sinh ra. Sinh trước – lấy mắt… chỗ dựa làm đối tượng mà các khối có sự xao động đi kèm, cùng với sự si mê sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối có sự xao động đi kèm và cho sự si mê. (3) ^7-27-88
+Pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với kiết sử – đồng sinh, tiền sinh, hậu sinh, thực, quyền (đã được tóm lược. Nên được trình bày chi tiết). (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử – đồng sinh, tiền sinh. Đồng sinh – si câu hành với trạo cử làm duyên bằng hiện hữu duyên cho các uẩn tương ưng. Tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái sinh khởi… ưu sinh khởi, vật làm duyên bằng hiện hữu duyên cho các uẩn tương ưng với kiết sử. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – đồng sinh, tiền sinh. Đồng sinh – si câu hành với trạo cử làm duyên bằng hiện hữu duyên cho các uẩn tương ưng và cho sắc tâm. Tiền sinh – lấy nhãn… vật làm cảnh mà các uẩn câu hành với trạo cử, cùng với si sinh khởi, vật làm duyên bằng hiện hữu duyên cho các uẩn câu hành với trạo cử và cho si. (3) ^7-27-88
 
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích – cùng sinh, sinh trước. Cùng sinh – một khối gắn liền với xiềng xích, cùng với chỗ dựa làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối và… một khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối và… (1)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – các khối gắn liền với xiềng xích, cùng với sự si mê và các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra; các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra; các khối có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện bằng điều kiện hiện diện cho sự si mê. Sinh ra sau – các khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Sinh ra sau – các khối gắn liền với xiềng xích, cùng với thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – các khối gắn liền với xiềng xích, cùng với năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (2)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích – cùng sinh, sinh trước. Cùng sinh – một khối có sự xao động đi kèm, cùng với sự si mê làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối và… Cùng sinh – một khối có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện bằng điều kiện hiện diện cho ba khối và cho sự si mê… hai khối… (3)
-Làm điều kiện bằng điều kiện vắng mặt… làm điều kiện bằng điều kiện đã mất đi… làm điều kiện bằng điều kiện chưa mất đi. ^7-27-89
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử – đồng sinh, tiền sinh. Đồng sinh – một uẩn tương ưng với kiết sử, cùng với vật làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn và… một uẩn câu hành với trạo cử, cùng với si làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn và… (1)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với kiết sử – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – các uẩn tương ưng với kiết sử, cùng với si và các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm; các uẩn câu hành với trạo cử, cùng với si làm duyên bằng hiện hữu duyên cho sắc tâm; các uẩn câu hành với trạo cử, cùng với vật làm duyên bằng hiện hữu duyên cho si. Hậu sinh – các uẩn câu hành với trạo cử, cùng với si làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Hậu sinh – các uẩn tương ưng với kiết sử, cùng với đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – các uẩn tương ưng với kiết sử, cùng với mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (2)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng hiện hữu duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử – đồng sinh, tiền sinh. Đồng sinh – một uẩn câu hành với trạo cử, cùng với si làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn và… Đồng sinh – một uẩn câu hành với trạo cử, cùng với vật làm duyên bằng hiện hữu duyên cho ba uẩn và cho si… hai uẩn… (3)
+Làm duyên bằng vô hữu duyên… làm duyên bằng ly duyên… làm duyên bằng bất ly duyên. ^7-27-89
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-60-0
+###### Thuận tùng theo duyên ^7-3-1-4-60-0
 
-###### Mục đếm số ^7-3-1-4-61-0
+###### Phần đếm số ^7-3-1-4-61-0
 
 ####### *Đơn thuần* ^7-3-1-4-61-1-0
 
-Trường hợp điều kiện gốc rễ có sáu, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có năm, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có sáu, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có bốn, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bốn, trường hợp điều kiện năng lực có bốn, trường hợp điều kiện tầng thiền có bốn, trường hợp điều kiện con đường có bốn, trường hợp điều kiện gắn liền có sáu, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-90
+Trường hợp nhân duyên có sáu, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có năm, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có sáu, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có chín, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có bốn, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bốn, trường hợp quyền duyên có bốn, trường hợp thiền duyên có bốn, trường hợp đạo duyên có bốn, trường hợp tương ưng duyên có sáu, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-90
 
-####### *Phần trích xuất cho chiều nghịch* ^7-3-1-4-61-2-0
+####### *Phần trích xuất cho đối lập* ^7-3-1-4-61-2-0
 
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích. (1)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với xiềng xích. (2)
-Hiện tượng gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích. (3) ^7-27-91
+Pháp tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử. (1)
+Pháp tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên cho pháp bất tương ưng với kiết sử. (2)
+Pháp tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử. (3) ^7-27-91
 
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với xiềng xích, làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực. (1)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với xiềng xích. (2)
-Hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích. (3) ^7-27-92
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp bất tương ưng với kiết sử, làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên. (1)
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp tương ưng với kiết sử. (2)
+Pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử. (3) ^7-27-92
 
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích. (1)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với xiềng xích. (2)
-Hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với xiềng xích và hiện tượng không gắn liền với xiềng xích. (3) ^7-27-93
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử. (1)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với kiết sử. (2)
+Pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tương ưng với kiết sử và pháp bất tương ưng với kiết sử. (3) ^7-27-93
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-62-0
+###### Đối lập theo duyên ^7-3-1-4-62-0
 
-####### *Mục đếm số* ^7-3-1-4-62-1-0
+####### *Phần đếm số* ^7-3-1-4-62-1-0
 
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (ở mọi chỗ đều có chín), trường hợp không do điều kiện đã mất đi có chín, trường hợp không do điều kiện chưa mất đi có chín. ^7-27-94
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (ở mọi chỗ đều có chín), trường hợp phi ly duyên có chín, trường hợp phi bất ly duyên có chín. ^7-27-94
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-63-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-63-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-63-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-63-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có sáu… trường hợp không do điều kiện kế cận liền ngay có sáu, trường hợp không do điều kiện lẫn nhau có hai, trường hợp không do điều kiện nương tựa mạnh mẽ có sáu… trường hợp không do điều kiện con đường có sáu, trường hợp không do điều kiện gắn liền có hai, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có sáu, trường hợp không do điều kiện đã mất đi có sáu. ^7-27-95
+Do nhân duyên, trường hợp phi cảnh duyên có sáu… trường hợp phi đẳng vô gián duyên có sáu, trường hợp phi hỗ tương duyên có hai, trường hợp phi cận y duyên có sáu… trường hợp phi đạo duyên có sáu, trường hợp phi tương ưng duyên có hai, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có sáu, trường hợp phi ly duyên có sáu. ^7-27-95
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-3-1-4-63-2-0
+####### *Đối lập thuận tùng theo duyên* ^7-3-1-4-63-2-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có năm (các thuật ngữ của chiều thuận nên đếm), trường hợp điều kiện chưa mất đi có chín.
-Bộ đôi về những gì gắn liền với xiềng xích đã hoàn tất. ^7-27-96
+Do phi nhân duyên, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có năm (các thuật ngữ của thuận tùng nên đếm), trường hợp bất ly duyên có chín.
+Nhị đề tương ưng với kiết sử đã hoàn tất. ^7-27-96
 
-###### Bộ đôi về những gì vừa là xiềng xích vừa là đối tượng của xiềng xích ^7-3-1-4-64-0
+###### Nhị đề vừa là kiết sử vừa là cảnh kiết sử ^7-3-1-4-64-0
 
-###### Mục về sự tùy thuộc ^7-3-1-4-65-0
+###### Phần liên quan ^7-3-1-4-65-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-66-0
+###### Thuận tùng theo duyên ^7-3-1-4-66-0
 
-###### Mục phân tích ^7-3-1-4-67-0
+###### Phần phân tích ^7-3-1-4-67-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-67-1-0
+####### *Nhân duyên* ^7-3-1-4-67-1-0
 
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh (vòng xoay). (1)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích mà hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các xiềng xích mà có các khối gắn liền và vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh, các khối gắn liền và vật chất do tâm sinh ra (vòng xoay). (3) ^7-27-97
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử (vòng xoay). (1)
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử mà pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào các kiết sử mà có các uẩn tương ưng và sắc tâm. (2)
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử, các uẩn tương ưng và sắc tâm (vòng xoay). (3) ^7-27-97
 
-Tùy thuộc vào hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối là đối tượng của xiềng xích nhưng không phải là xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến các yếu tố cơ bản). (1)
-Tùy thuộc vào hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối là đối tượng của xiềng xích nhưng không phải là xiềng xích mà có các xiềng xích. (2)
-Tùy thuộc vào hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối là đối tượng của xiềng xích nhưng không phải là xiềng xích mà có ba khối, các xiềng xích và vật chất do tâm sinh ra… hai khối… (3) ^7-27-98
+Tùy thuộc vào pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh kiết sử nhưng không phải là kiết sử mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến các đại hiển). (1)
+Tùy thuộc vào pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào các uẩn là cảnh kiết sử nhưng không phải là kiết sử mà có các kiết sử. (2)
+Tùy thuộc vào pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh kiết sử nhưng không phải là kiết sử mà có ba uẩn, các kiết sử và sắc tâm… hai uẩn… (3) ^7-27-98
 
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc và các khối gắn liền mà có xiềng xích quan điểm, xiềng xích vô minh (vòng xoay). (1)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối là đối tượng của xiềng xích nhưng không phải là xiềng xích, cùng với các xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… (2)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa là đối tượng của xiềng xích và hiện tượng là đối tượng của xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối là đối tượng của xiềng xích nhưng không phải là xiềng xích, cùng với xiềng xích tham đắm dục lạc mà có ba khối, xiềng xích quan điểm, xiềng xích vô minh và vật chất do tâm sinh ra… hai khối và… (nên kết thành vòng xoay). (3)
-(Giống như bộ đôi thứ nhất trong nhóm về xiềng xích.)
-(Bộ đôi này cũng nên được trình bày chi tiết như vậy, không có sự khác biệt, trừ điều vượt thế gian ra).
-Bộ đôi về những gì vừa là xiềng xích vừa là đối tượng của xiềng xích đã hoàn tất. ^7-27-99
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử và các uẩn tương ưng mà có kiến kiết sử, vô minh kiết sử (vòng xoay). (1)
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh kiết sử nhưng không phải là kiết sử, cùng với các kiết sử mà có ba uẩn và sắc tâm… hai uẩn… (2)
+Tùy thuộc vào pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa là cảnh kiết sử và pháp là cảnh kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh kiết sử nhưng không phải là kiết sử, cùng với dục ái kiết sử mà có ba uẩn, kiến kiết sử, vô minh kiết sử và sắc tâm… hai uẩn và… (nên kết thành vòng xoay). (3)
+(Giống như nhị đề thứ nhất trong chùm kiết sử.)
+(Nhị đề này cũng nên được trình bày chi tiết như vậy, không có sự khác biệt, trừ điều siêu thế ra).
+Nhị đề vừa là kiết sử vừa là cảnh kiết sử đã hoàn tất. ^7-27-99
 
-###### Bộ đôi về những gì vừa là xiềng xích vừa gắn liền với xiềng xích ^7-3-1-4-68-0
+###### Nhị đề vừa là kiết sử vừa tương ưng với kiết sử ^7-3-1-4-68-0
 
-###### Mục về sự tùy thuộc ^7-3-1-4-69-0
+###### Phần liên quan ^7-3-1-4-69-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-70-0
+###### Thuận tùng theo duyên ^7-3-1-4-70-0
 
-###### Mục phân tích ^7-3-1-4-71-0
+###### Phần phân tích ^7-3-1-4-71-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-71-1-0
+####### *Nhân duyên* ^7-3-1-4-71-1-0
 
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh (vòng xoay). (1)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích mà hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các xiềng xích mà có các khối gắn liền. (2)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc mà có xiềng xích quan điểm, xiềng xích vô minh và các khối gắn liền (vòng xoay). (3) ^7-27-100
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử (vòng xoay). (1)
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử mà pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào các kiết sử mà có các uẩn tương ưng. (2)
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử mà có kiến kiết sử, vô minh kiết sử và các uẩn tương ưng (vòng xoay). (3) ^7-27-100
 
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích nhưng không phải là xiềng xích mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối gắn liền với xiềng xích nhưng không phải là xiềng xích mà có các xiềng xích. (2)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích nhưng không phải là xiềng xích mà có ba khối và các xiềng xích… hai khối… (3) ^7-27-101
+Tùy thuộc vào pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử nhưng không phải là kiết sử mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào các uẩn tương ưng với kiết sử nhưng không phải là kiết sử mà có các kiết sử. (2)
+Tùy thuộc vào pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử nhưng không phải là kiết sử mà có ba uẩn và các kiết sử… hai uẩn… (3) ^7-27-101
 
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào xiềng xích tham đắm dục lạc và các khối gắn liền mà có xiềng xích quan điểm, xiềng xích vô minh (vòng xoay). (1)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích nhưng không phải là xiềng xích, cùng với các xiềng xích mà có ba khối… hai khối và… (2)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với xiềng xích nhưng không phải là xiềng xích, cùng với xiềng xích tham đắm dục lạc mà có ba khối, xiềng xích quan điểm, xiềng xích vô minh… hai khối và… (vòng xoay). (3) ^7-27-102
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do nhân duyên – tùy thuộc vào dục ái kiết sử và các uẩn tương ưng mà có kiến kiết sử, vô minh kiết sử (vòng xoay). (1)
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử nhưng không phải là kiết sử, cùng với các kiết sử mà có ba uẩn… hai uẩn và… (2)
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với kiết sử nhưng không phải là kiết sử, cùng với dục ái kiết sử mà có ba uẩn, kiến kiết sử, vô minh kiết sử… hai uẩn và… (vòng xoay). (3) ^7-27-102
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-72-0
+###### Thuận tùng theo duyên ^7-3-1-4-72-0
 
-###### Mục đếm số ^7-3-1-4-73-0
+###### Phần đếm số ^7-3-1-4-73-0
 
 ####### *Đơn thuần* ^7-3-1-4-73-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (ở mọi chỗ đều có chín), trường hợp điều kiện nghiệp có chín, trường hợp điều kiện dưỡng chất có chín… trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-103
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (ở mọi chỗ đều có chín), trường hợp nghiệp duyên có chín, trường hợp thực duyên có chín… trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-103
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-74-0
+###### Đối lập theo duyên ^7-3-1-4-74-0
 
-###### Mục phân tích ^7-3-1-4-75-0
+###### Phần phân tích ^7-3-1-4-75-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-4-75-1-0
+####### *Phần phi nhân duyên* ^7-3-1-4-75-1-0
 
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào xiềng xích hoài nghi mà có xiềng xích vô minh. (1)
-Tùy thuộc vào hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào các khối có sự hoài nghi đi kèm mà có sự si mê có sự hoài nghi đi kèm. (1)
-Tùy thuộc vào hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích mà hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích sinh khởi không do điều kiện gốc rễ – tùy thuộc vào xiềng xích hoài nghi và các khối gắn liền mà có xiềng xích vô minh. (1) ^7-27-104
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào hoài nghi kiết sử mà có vô minh kiết sử. (1)
+Tùy thuộc vào pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào các uẩn câu hành với hoài nghi mà có si câu hành với hoài nghi. (1)
+Tùy thuộc vào pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử mà pháp vừa là kiết sử vừa tương ưng với kiết sử sinh khởi do phi nhân duyên – tùy thuộc vào hoài nghi kiết sử và các uẩn tương ưng mà có vô minh kiết sử. (1) ^7-27-104
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-76-0
+###### Đối lập theo duyên ^7-3-1-4-76-0
 
-###### Mục đếm số ^7-3-1-4-77-0
+###### Phần đếm số ^7-3-1-4-77-0
 
 ####### *Đơn thuần* ^7-3-1-4-77-1-0
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện sinh trước có chín, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện không gắn liền có chín. ^7-27-105
+Trường hợp phi nhân duyên có ba, trường hợp phi trưởng duyên có chín, trường hợp phi tiền sinh duyên có chín, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có chín, trường hợp phi bất tương ưng duyên có chín. ^7-27-105
 
-###### 2-6. Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền ^7-3-1-4-78-0
+###### 2-6. Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng ^7-3-1-4-78-0
 
-(Hai cách đếm còn lại và mục về sự cùng sinh cũng nên được làm như vậy. Mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-U358
+(Hai cách đếm còn lại và phần đồng sinh cũng nên được làm như vậy. Phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng giống như phần liên quan.) ^7-U358
 
-###### Mục hỏi đáp ^7-3-1-4-79-0
+###### Phần vấn đề ^7-3-1-4-79-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-80-0
+###### Thuận tùng theo duyên ^7-3-1-4-80-0
 
-###### Mục phân tích ^7-3-1-4-81-0
+###### Phần phân tích ^7-3-1-4-81-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-4-81-1-0
+####### *Nhân duyên* ^7-3-1-4-81-1-0
 
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích – xiềng xích tham đắm dục lạc làm điều kiện bằng điều kiện gốc rễ cho xiềng xích quan điểm, cho xiềng xích vô minh (vòng xoay). (1)
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích – các gốc rễ vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (2)
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích – xiềng xích tham đắm dục lạc làm điều kiện bằng điều kiện gốc rễ cho xiềng xích quan điểm, cho xiềng xích vô minh và cho các khối gắn liền (vòng xoay). (3) ^7-27-106
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử – dục ái kiết sử làm duyên bằng nhân duyên cho kiến kiết sử, cho vô minh kiết sử (vòng xoay). (1)
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp tương ưng với kiết sử nhưng không phải là kiết sử – các nhân vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng nhân duyên cho các uẩn tương ưng. (2)
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng nhân duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử – dục ái kiết sử làm duyên bằng nhân duyên cho kiến kiết sử, cho vô minh kiết sử và cho các uẩn tương ưng (vòng xoay). (3) ^7-27-106
 
-####### *Điều kiện đối tượng* ^7-3-1-4-81-2-0
+####### *Cảnh duyên* ^7-3-1-4-81-2-0
 
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích – lấy các xiềng xích làm đối tượng mà các xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các xiềng xích làm đối tượng mà các khối gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi. (Phần khởi đầu nên được làm) lấy các xiềng xích làm đối tượng mà các xiềng xích và các khối gắn liền với xiềng xích sinh khởi. (1)
-Hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích – lấy các khối gắn liền với xiềng xích nhưng không phải là xiềng xích làm đối tượng mà các khối gắn liền với xiềng xích nhưng không phải là xiềng xích sinh khởi. (1)
-Hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích – lấy các khối gắn liền với xiềng xích nhưng không phải là xiềng xích làm đối tượng mà các xiềng xích sinh khởi. (2)
-Hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích – lấy các khối gắn liền với xiềng xích nhưng không phải là xiềng xích làm đối tượng mà các xiềng xích và các khối gắn liền với xiềng xích sinh khởi. (3)
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích… có ba. ^7-27-107
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng cảnh duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử – lấy các kiết sử làm cảnh mà các kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các kiết sử làm cảnh mà các uẩn tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi. (Phần khởi đầu nên được làm) lấy các kiết sử làm cảnh mà các kiết sử và các uẩn tương ưng với kiết sử sinh khởi. (1)
+Pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng cảnh duyên cho pháp tương ưng với kiết sử nhưng không phải là kiết sử – lấy các uẩn tương ưng với kiết sử nhưng không phải là kiết sử làm cảnh mà các uẩn tương ưng với kiết sử nhưng không phải là kiết sử sinh khởi. (1)
+Pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng cảnh duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử – lấy các uẩn tương ưng với kiết sử nhưng không phải là kiết sử làm cảnh mà các kiết sử sinh khởi. (2)
+Pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng cảnh duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử – lấy các uẩn tương ưng với kiết sử nhưng không phải là kiết sử làm cảnh mà các kiết sử và các uẩn tương ưng với kiết sử sinh khởi. (3)
+Pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng cảnh duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử… có ba. ^7-27-107
 
-####### *Điều kiện chủ đạo* ^7-3-1-4-81-3-0
+####### *Trưởng duyên* ^7-3-1-4-81-3-0
 
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích – chủ đạo theo đối tượng… có ba.
-Hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh… có ba (trong cả ba câu hỏi này, chủ đạo theo đối tượng và chủ đạo theo sự cùng sinh cũng nên được làm).
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích và hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện chủ đạo cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích – chủ đạo theo đối tượng… có ba. ^7-27-108
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng trưởng duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử – cảnh trưởng… có ba.
+Pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng trưởng duyên cho pháp tương ưng với kiết sử nhưng không phải là kiết sử – cảnh trưởng, đồng sinh trưởng… có ba (trong cả ba câu hỏi này, cảnh trưởng và đồng sinh trưởng cũng nên được làm).
+Pháp vừa là kiết sử vừa tương ưng với kiết sử và pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng trưởng duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử – cảnh trưởng… có ba. ^7-27-108
 
-####### *Điều kiện kế cận và các điều kiện khác* ^7-3-1-4-81-4-0
+####### *Vô gián duyên và các duyên khác* ^7-3-1-4-81-4-0
 
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện kế cận cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích… có chín (không có sự khác biệt, không có sự phân tích. Giống như điều kiện đối tượng)… làm điều kiện bằng điều kiện kế cận liền ngay… có chín… làm điều kiện bằng điều kiện cùng sinh… có chín… làm điều kiện bằng điều kiện lẫn nhau… có chín… làm điều kiện bằng điều kiện nương tựa… có chín… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… có chín (nên được làm theo cách của điều kiện đối tượng)… làm điều kiện bằng điều kiện thực hành… có chín. ^7-27-109
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng vô gián duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử… có chín (không có sự khác biệt, không có sự phân tích. Giống như cảnh duyên)… làm duyên bằng đẳng vô gián duyên… có chín… làm duyên bằng đồng sinh duyên… có chín… làm duyên bằng hỗ tương duyên… có chín… làm duyên bằng y chỉ duyên… có chín… làm duyên bằng cận y duyên… có chín (nên được làm theo cách của cảnh duyên)… làm duyên bằng trùng dụng duyên… có chín. ^7-27-109
 
-####### *Điều kiện nghiệp và các điều kiện khác* ^7-3-1-4-81-5-0
+####### *Nghiệp duyên và các duyên khác* ^7-3-1-4-81-5-0
 
-Hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích làm điều kiện bằng điều kiện nghiệp cho hiện tượng gắn liền với xiềng xích nhưng không phải là xiềng xích… có ba… làm điều kiện bằng điều kiện dưỡng chất… có ba… làm điều kiện bằng điều kiện năng lực… có ba… làm điều kiện bằng điều kiện tầng thiền… có ba… làm điều kiện bằng điều kiện con đường… có chín… làm điều kiện bằng điều kiện gắn liền… có chín… làm điều kiện bằng điều kiện hiện diện… có chín… làm điều kiện bằng điều kiện vắng mặt… có chín… làm điều kiện bằng điều kiện đã mất đi… có chín… làm điều kiện bằng điều kiện chưa mất đi… có chín. ^7-27-110
+Pháp tương ưng với kiết sử nhưng không phải là kiết sử làm duyên bằng nghiệp duyên cho pháp tương ưng với kiết sử nhưng không phải là kiết sử… có ba… làm duyên bằng thực duyên… có ba… làm duyên bằng quyền duyên… có ba… làm duyên bằng thiền duyên… có ba… làm duyên bằng đạo duyên… có chín… làm duyên bằng tương ưng duyên… có chín… làm duyên bằng hiện hữu duyên… có chín… làm duyên bằng vô hữu duyên… có chín… làm duyên bằng ly duyên… có chín… làm duyên bằng bất ly duyên… có chín. ^7-27-110
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-82-0
+###### Thuận tùng theo duyên ^7-3-1-4-82-0
 
-###### Mục đếm số ^7-3-1-4-83-0
+###### Phần đếm số ^7-3-1-4-83-0
 
 ####### *Đơn thuần* ^7-3-1-4-83-1-0
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có chín, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có ba, trường hợp điều kiện dưỡng chất có ba, trường hợp điều kiện năng lực có ba, trường hợp điều kiện tầng thiền có ba, trường hợp điều kiện con đường có chín, trường hợp điều kiện gắn liền có chín, trường hợp điều kiện hiện diện có chín, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-27-111
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có chín, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có chín, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có ba, trường hợp thực duyên có ba, trường hợp quyền duyên có ba, trường hợp thiền duyên có ba, trường hợp đạo duyên có chín, trường hợp tương ưng duyên có chín, trường hợp hiện hữu duyên có chín, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-27-111
 
-####### *Phần trích xuất cho chiều nghịch* ^7-3-1-4-83-2-0
+####### *Phần trích xuất cho đối lập* ^7-3-1-4-83-2-0
 
-Hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng vừa là xiềng xích vừa gắn liền với xiềng xích… (Đã được tóm lược. Chín câu hỏi nên được làm như vậy. Chỉ nên được hoán đổi trong ba thuật ngữ, không có khác thời điểm.) ^7-27-112
+Pháp vừa là kiết sử vừa tương ưng với kiết sử làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp vừa là kiết sử vừa tương ưng với kiết sử… (Đã được tóm lược. Chín câu hỏi nên được làm như vậy. Chỉ nên được hoán đổi trong ba thuật ngữ, không có dị thời.) ^7-27-112
 
-###### Chiều nghịch theo điều kiện ^7-3-1-4-84-0
+###### Đối lập theo duyên ^7-3-1-4-84-0
 
-####### *Mục đếm số* ^7-3-1-4-84-1-0
+####### *Phần đếm số* ^7-3-1-4-84-1-0
 
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (ở mọi chỗ đều có chín), trường hợp không do điều kiện chưa mất đi có chín. ^7-27-113
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (ở mọi chỗ đều có chín), trường hợp phi bất ly duyên có chín. ^7-27-113
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-4-85-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-4-85-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-4-85-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-4-85-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba… trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có ba… trường hợp không do điều kiện con đường có ba, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-27-114
+Do nhân duyên, trường hợp phi cảnh duyên có ba… trường hợp phi đẳng vô gián duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có ba… trường hợp phi đạo duyên có ba, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-27-114
 
-####### *Chiều nghịch rồi thuận theo điều kiện* ^7-3-1-4-85-2-0
+####### *Đối lập thuận tùng theo duyên* ^7-3-1-4-85-2-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (các thuật ngữ của chiều thuận nên được làm)… trường hợp điều kiện chưa mất đi có chín.
-Bộ đôi về những gì vừa là xiềng xích vừa gắn liền với xiềng xích đã hoàn tất. ^7-27-115
+Do phi nhân duyên, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (các thuật ngữ của thuận tùng nên được làm)… trường hợp bất ly duyên có chín.
+Nhị đề vừa là kiết sử vừa tương ưng với kiết sử đã hoàn tất. ^7-27-115
 
-###### Bộ đôi về những gì không gắn liền với xiềng xích nhưng là đối tượng của xiềng xích ^7-3-1-4-86-0
+###### Nhị đề bất tương ưng với kiết sử nhưng là cảnh kiết sử ^7-3-1-4-86-0
 
-###### Mục về sự tùy thuộc ^7-3-1-4-87-0
+###### Phần liên quan ^7-3-1-4-87-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-4-88-0
+###### Thuận tùng theo duyên ^7-3-1-4-88-0
 
-####### *Mục phân tích* ^7-3-1-4-88-1-0
+####### *Phần phân tích* ^7-3-1-4-88-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích nhưng là đối tượng của xiềng xích mà hiện tượng không gắn liền với xiềng xích nhưng là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không gắn liền với xiềng xích nhưng là đối tượng của xiềng xích mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến chúng sinh Vô Tưởng, các yếu tố cơ bản).
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích và không phải là đối tượng của xiềng xích mà hiện tượng không gắn liền với xiềng xích và không phải là đối tượng của xiềng xích sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không gắn liền với xiềng xích và không phải là đối tượng của xiềng xích mà có ba khối… hai khối…
-Tùy thuộc vào hiện tượng không gắn liền với xiềng xích và không phải là đối tượng của xiềng xích… (hai câu hỏi nên được làm).
-(Bộ đôi này giống như bộ đôi về thế gian trong bộ đôi xen giữa nhỏ, không có sự khác biệt.)
-Bộ đôi về những gì không gắn liền với xiềng xích nhưng là đối tượng của xiềng xích đã hoàn tất.
-Nhóm về xiềng xích đã hoàn tất. ^7-27-116
+Tùy thuộc vào pháp bất tương ưng với kiết sử nhưng là cảnh kiết sử mà pháp bất tương ưng với kiết sử nhưng là cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất tương ưng với kiết sử nhưng là cảnh kiết sử mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến chúng sinh Vô Tưởng, các đại hiển).
+Tùy thuộc vào pháp bất tương ưng với kiết sử và phi cảnh kiết sử mà pháp bất tương ưng với kiết sử và phi cảnh kiết sử sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất tương ưng với kiết sử và phi cảnh kiết sử mà có ba uẩn… hai uẩn…
+Tùy thuộc vào pháp bất tương ưng với kiết sử và phi cảnh kiết sử… (hai câu hỏi nên được làm).
+(Nhị đề này giống như nhị đề hiệp thế trong nhị đề đỉnh, không có sự khác biệt.)
+Nhị đề bất tương ưng với kiết sử nhưng là cảnh kiết sử đã hoàn tất.
+Chùm kiết sử đã hoàn tất. ^7-27-116

@@ -1,257 +1,257 @@
-#### Các quan hệ điều kiện theo bộ ba với bộ ba trong chiều thuận rồi nghịch theo hiện tượng ^7-5-13-0
+#### Vị trí tam đề tam đề trong thuận tùng đối lập theo pháp ^7-5-13-0
 
-##### 1-1. Bộ ba về thiện với bộ ba về cảm giác ^7-5-13-1-0
+##### 1-1. Tam đề thiện với tam đề thọ ^7-5-13-1-0
 
-Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Có năm.
-Tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Có năm.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ. Có ba. (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có mười ba, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có mười ba. ^7-67-1
+Tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên… tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ và pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Có năm.
+Tùy thuộc vào pháp bất thiện, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên… tùy thuộc vào pháp bất thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ và pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Có năm.
+Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ và pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên. Có ba. (Đã được tóm lược.)
+Trường hợp nhân duyên có mười ba, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có mười ba. ^7-67-1
 
-##### Chiều nghịch ^7-5-13-2-0
+##### Đối lập ^7-5-13-2-0
 
-###### Phần không do điều kiện gốc rễ, phần không do điều kiện đối tượng và các mục khác ^7-5-13-2-1-0
+###### Phần phi nhân duyên, phần phi cảnh duyên và các mục khác ^7-5-13-2-1-0
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện gốc rễ… có ba. ^7-67-2
+Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi nhân duyên… có ba. ^7-67-2
 
-Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Có ba.
-Tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác dễ chịu sinh khởi không do điều kiện đối tượng. Có ba. ^7-67-3
+Tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Tùy thuộc vào pháp thiện, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ và pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Có ba.
+Tùy thuộc vào pháp bất thiện, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên… có ba.
+Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Tùy thuộc vào pháp vô ký, tương ưng với lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với lạc thọ và pháp không phải loại bất thiện, không phải loại tương ưng với lạc thọ sinh khởi do phi cảnh duyên. Có ba. ^7-67-3
 
-Trường hợp không do điều kiện gốc rễ có ba, trường hợp không do điều kiện đối tượng có chín, trường hợp không do điều kiện chủ đạo có mười ba… trường hợp không do điều kiện đã mất đi có chín.
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có chín.
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có ba.
-(Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-67-4
+Trường hợp phi nhân duyên có ba, trường hợp phi cảnh duyên có chín, trường hợp phi trưởng duyên có mười ba… trường hợp phi ly duyên có chín.
+Do nhân duyên, trường hợp phi cảnh duyên có chín.
+Do phi nhân duyên, trường hợp cảnh duyên có ba.
+(Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng cũng giống như phần liên quan.) ^7-67-4
 
-Hiện tượng thiện, gắn liền với cảm giác dễ chịu làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác dễ chịu…
-Trường hợp điều kiện đối tượng có mười tám. (Mục hỏi đáp cũng nên được trình bày chi tiết.) ^7-67-5
+Pháp thiện, tương ưng với lạc thọ làm duyên bằng nhân duyên cho pháp không phải loại thiện, không phải loại tương ưng với lạc thọ…
+Trường hợp cảnh duyên có mười tám. (Phần vấn đề cũng nên được trình bày chi tiết.) ^7-67-5
 
 ##### Thuật ngữ bất thiện ^7-5-13-3-0
 
-###### Điều kiện gốc rễ ^7-5-13-3-1-0
+###### Nhân duyên ^7-5-13-3-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng bất thiện, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác khó chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có sáu… trường hợp điều kiện chưa mất đi có tám. ^7-67-6
+Tùy thuộc vào pháp bất thiện, tương ưng với khổ thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, tương ưng với khổ thọ mà pháp không phải loại thiện, không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên… tùy thuộc vào pháp bất thiện, tương ưng với khổ thọ mà pháp không phải loại thiện, không phải loại tương ưng với khổ thọ và pháp không phải loại bất thiện, không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên. Trường hợp nhân duyên có năm, trường hợp cảnh duyên có sáu… trường hợp bất ly duyên có tám. ^7-67-6
 
-##### Thuật ngữ không xác định về mặt đạo đức ^7-5-13-4-0
+##### Thuật ngữ vô ký ^7-5-13-4-0
 
-###### Chiều nghịch ^7-5-13-4-1-0
+###### Đối lập ^7-5-13-4-1-0
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi không do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi không do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác khó chịu và hiện tượng không phải loại bất thiện, không phải loại gắn liền với cảm giác khó chịu sinh khởi không do điều kiện gốc rễ.
-Trường hợp không do điều kiện gốc rễ có ba. (Mục về sự cùng sinh… mục hỏi đáp cũng nên được trình bày chi tiết.) ^7-67-7
+Tùy thuộc vào pháp vô ký, tương ưng với khổ thọ mà pháp không phải loại thiện, không phải loại tương ưng với khổ thọ sinh khởi do phi nhân duyên. Tùy thuộc vào pháp vô ký, tương ưng với khổ thọ mà pháp không phải loại bất thiện, không phải loại tương ưng với khổ thọ sinh khởi do phi nhân duyên. Tùy thuộc vào pháp vô ký, tương ưng với khổ thọ mà pháp không phải loại thiện, không phải loại tương ưng với khổ thọ và pháp không phải loại bất thiện, không phải loại tương ưng với khổ thọ sinh khởi do phi nhân duyên.
+Trường hợp phi nhân duyên có ba. (Phần đồng sinh… phần vấn đề cũng nên được trình bày chi tiết.) ^7-67-7
 
-Tùy thuộc vào hiện tượng thiện, gắn liền với cảm giác không khó chịu cũng không dễ chịu mà hiện tượng không phải loại thiện, không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ. (Đã được tóm lược.) Trường hợp điều kiện gốc rễ có mười ba. (Ở mọi chỗ đều được trình bày chi tiết). ^7-67-8
+Tùy thuộc vào pháp thiện, tương ưng với phi khổ phi lạc thọ mà pháp không phải loại thiện, không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên. (Đã được tóm lược.) Trường hợp nhân duyên có mười ba. (Ở mọi chỗ đều được trình bày chi tiết). ^7-67-8
 
-##### 1-2. Bộ ba về thiện với bộ ba về quả của nghiệp ^7-5-13-5-0
+##### 1-2. Tam đề thiện với tam đề dị thục quả ^7-5-13-5-0
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, là quả của nghiệp mà hiện tượng không phải loại thiện, không phải loại quả của nghiệp sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-9
+Tùy thuộc vào pháp vô ký, là dị thục quả mà pháp không phải loại thiện, không phải loại dị thục quả sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-9
 
-Tùy thuộc vào hiện tượng thiện, có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, có khả năng sinh ra quả mà hiện tượng không phải loại bất thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại có khả năng sinh ra quả và hiện tượng không phải loại bất thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng bất thiện, có khả năng sinh ra quả mà hiện tượng không phải loại bất thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại có khả năng sinh ra quả và hiện tượng không phải loại bất thiện, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. (3)… trường hợp điều kiện gốc rễ có sáu. ^7-67-10
+Tùy thuộc vào pháp thiện, dị thục nhân mà pháp không phải loại thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, dị thục nhân mà pháp không phải loại bất thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, dị thục nhân mà pháp không phải loại thiện, không phải loại dị thục nhân và pháp không phải loại bất thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp bất thiện, dị thục nhân mà pháp không phải loại bất thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, dị thục nhân mà pháp không phải loại thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, dị thục nhân mà pháp không phải loại thiện, không phải loại dị thục nhân và pháp không phải loại bất thiện, không phải loại dị thục nhân sinh khởi do nhân duyên. (3)… trường hợp nhân duyên có sáu. ^7-67-10
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không phải là quả của nghiệp cũng không có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không phải là quả của nghiệp cũng không có khả năng sinh ra quả mà hiện tượng không phải loại bất thiện, không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không phải là quả của nghiệp cũng không có khả năng sinh ra quả mà hiện tượng không phải loại thiện, không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả và hiện tượng không phải loại bất thiện, không phải là quả của nghiệp cũng không có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba. ^7-67-11
+Tùy thuộc vào pháp vô ký, phi dị thục quả phi dị thục nhân mà pháp không phải loại thiện, không phải loại phi dị thục quả phi dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, phi dị thục quả phi dị thục nhân mà pháp không phải loại bất thiện, không phải loại phi dị thục quả phi dị thục nhân sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, phi dị thục quả phi dị thục nhân mà pháp không phải loại thiện, không phải loại phi dị thục quả phi dị thục nhân và pháp không phải loại bất thiện, phi dị thục quả phi dị thục nhân sinh khởi do nhân duyên. Trường hợp nhân duyên có ba. ^7-67-11
 
-##### 1-3. Bộ ba về thiện với bộ ba về những gì do nghiệp tạo ra ^7-5-13-6-0
+##### 1-3. Tam đề thiện với tam đề do thủ cảnh thủ ^7-5-13-6-0
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, do nghiệp tạo ra và là đối tượng của sự bám víu mà hiện tượng không phải loại thiện, không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, do nghiệp tạo ra và là đối tượng của sự bám víu mà hiện tượng không phải loại bất thiện, không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, do nghiệp tạo ra và là đối tượng của sự bám víu mà hiện tượng không phải loại thiện, không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu và hiện tượng không phải loại bất thiện, không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba. ^7-67-12
+Tùy thuộc vào pháp vô ký, do thủ cảnh thủ mà pháp không phải loại thiện, không phải loại do thủ cảnh thủ sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, do thủ cảnh thủ mà pháp không phải loại bất thiện, không phải loại do thủ cảnh thủ sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, do thủ cảnh thủ mà pháp không phải loại thiện, không phải loại do thủ cảnh thủ và pháp không phải loại bất thiện, không phải loại do thủ cảnh thủ sinh khởi do nhân duyên. Trường hợp nhân duyên có ba. ^7-67-12
 
-Hiện tượng thiện, không do nghiệp tạo ra nhưng là đối tượng của sự bám víu làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện, không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu. Hiện tượng thiện, không do nghiệp tạo ra nhưng là đối tượng của sự bám víu làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại bất thiện, không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu. Hiện tượng thiện, không do nghiệp tạo ra nhưng là đối tượng của sự bám víu làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện, không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu và hiện tượng không phải loại bất thiện, không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu. Có ba.
-Ở thuật ngữ bất thiện có ba. Thuật ngữ không xác định về mặt đạo đức ở thuật ngữ không do nghiệp tạo ra nhưng là đối tượng của sự bám víu chỉ có ba… ^7-67-13
+Pháp thiện, phi do thủ cảnh thủ làm duyên bằng cảnh duyên cho pháp không phải loại thiện, không phải loại phi do thủ cảnh thủ. Pháp thiện, phi do thủ cảnh thủ làm duyên bằng cảnh duyên cho pháp không phải loại bất thiện, không phải loại phi do thủ cảnh thủ. Pháp thiện, phi do thủ cảnh thủ làm duyên bằng cảnh duyên cho pháp không phải loại thiện, không phải loại phi do thủ cảnh thủ và pháp không phải loại bất thiện, không phải loại phi do thủ cảnh thủ. Có ba.
+Ở thuật ngữ bất thiện có ba. Thuật ngữ vô ký ở thuật ngữ phi do thủ cảnh thủ chỉ có ba… ^7-67-13
 
-Tùy thuộc vào hiện tượng thiện, không do nghiệp tạo ra và không phải là đối tượng của sự bám víu mà hiện tượng không phải loại thiện, không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không do nghiệp tạo ra và không phải là đối tượng của sự bám víu mà hiện tượng không phải loại thiện, không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ… có ba… trường hợp điều kiện gốc rễ có sáu. ^7-67-14
+Tùy thuộc vào pháp thiện, phi do thủ phi cảnh thủ mà pháp không phải loại thiện, không phải loại phi do thủ phi cảnh thủ sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, phi do thủ phi cảnh thủ mà pháp không phải loại thiện, không phải loại phi do thủ phi cảnh thủ sinh khởi do nhân duyên… có ba… trường hợp nhân duyên có sáu. ^7-67-14
 
-##### 1-4. Bộ ba về thiện với bộ ba về những gì bị phiền não làm vẩn đục ^7-5-13-7-0
+##### 1-4. Tam đề thiện với tam đề phiền toái cảnh phiền não ^7-5-13-7-0
 
-Tùy thuộc vào hiện tượng bất thiện, bị phiền não làm vẩn đục và là đối tượng của phiền não mà hiện tượng không phải loại bất thiện, không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại bất thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não và hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại bất thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não và hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não và hiện tượng không phải loại bất thiện, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có sáu. ^7-67-15
+Tùy thuộc vào pháp bất thiện, phiền toái cảnh phiền não mà pháp không phải loại bất thiện, không phải loại phiền toái cảnh phiền não sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại vô ký, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại thiện, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại bất thiện, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại thiện, không phải loại phi phiền toái cảnh phiền não và pháp không phải loại vô ký, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại bất thiện, không phải loại phi phiền toái cảnh phiền não và pháp không phải loại vô ký, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Lấy pháp vô ký, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại thiện, không phải loại phi phiền toái cảnh phiền não và pháp không phải loại bất thiện, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên. Trường hợp nhân duyên có sáu. ^7-67-15
 
-Tùy thuộc vào hiện tượng thiện, không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não mà hiện tượng không phải loại thiện, không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não mà hiện tượng không phải loại thiện, không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… có ba… trường hợp điều kiện gốc rễ có sáu. ^7-67-16
+Tùy thuộc vào pháp thiện, phi phiền toái phi cảnh phiền não mà pháp không phải loại thiện, không phải loại phi phiền toái phi cảnh phiền não sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, phi phiền toái phi cảnh phiền não mà pháp không phải loại thiện, không phải loại phi phiền toái phi cảnh phiền não sinh khởi do nhân duyên… có ba… trường hợp nhân duyên có sáu. ^7-67-16
 
-##### 1-5. Bộ ba về thiện với bộ ba về sự hướng tâm ^7-5-13-8-0
+##### 1-5. Tam đề thiện với tam đề tầm ^7-5-13-8-0
 
-Tùy thuộc vào hiện tượng thiện, có sự hướng tâm và sự duy trì tâm mà hiện tượng không phải loại thiện, không phải loại có sự hướng tâm và sự duy trì tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có mười ba. (Ở thuật ngữ thiện có năm, ở thuật ngữ bất thiện có năm, ở thuật ngữ không xác định về mặt đạo đức có ba.)
-Tùy thuộc vào hiện tượng thiện, không có sự hướng tâm chỉ có sự duy trì tâm mà hiện tượng không phải loại thiện, không phải loại không có sự hướng tâm chỉ có sự duy trì tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có mười ba.
-Tùy thuộc vào hiện tượng thiện, không có sự hướng tâm cũng không có sự duy trì tâm mà hiện tượng không phải loại thiện, không phải loại không có sự hướng tâm cũng không có sự duy trì tâm sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không có sự hướng tâm cũng không có sự duy trì tâm mà hiện tượng không phải loại thiện, không phải loại không có sự hướng tâm cũng không có sự duy trì tâm sinh khởi do điều kiện gốc rễ… có ba… trường hợp điều kiện gốc rễ có sáu. ^7-67-17
+Tùy thuộc vào pháp thiện, hữu tầm hữu tứ mà pháp không phải loại thiện, không phải loại hữu tầm hữu tứ sinh khởi do nhân duyên… trường hợp nhân duyên có mười ba. (Ở thuật ngữ thiện có năm, ở thuật ngữ bất thiện có năm, ở thuật ngữ vô ký có ba.)
+Tùy thuộc vào pháp thiện, vô tầm hữu tứ mà pháp không phải loại thiện, không phải loại vô tầm hữu tứ sinh khởi do nhân duyên… trường hợp nhân duyên có mười ba.
+Tùy thuộc vào pháp thiện, vô tầm vô tứ mà pháp không phải loại thiện, không phải loại vô tầm vô tứ sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, vô tầm vô tứ mà pháp không phải loại thiện, không phải loại vô tầm vô tứ sinh khởi do nhân duyên… có ba… trường hợp nhân duyên có sáu. ^7-67-17
 
-##### 1-6. Bộ ba về thiện với bộ ba về sự hân hoan ^7-5-13-9-0
+##### 1-6. Tam đề thiện với tam đề hỷ ^7-5-13-9-0
 
-Tùy thuộc vào hiện tượng thiện, có sự hân hoan đi kèm mà hiện tượng không phải loại thiện, không phải loại có sự hân hoan đi kèm sinh khởi do điều kiện gốc rễ… có năm… trường hợp điều kiện gốc rễ có mười ba.
-Tùy thuộc vào hiện tượng thiện, có hạnh phúc đi kèm mà hiện tượng không phải loại thiện, không phải loại có hạnh phúc đi kèm sinh khởi do điều kiện gốc rễ… có năm… trường hợp điều kiện gốc rễ có mười ba.
-Tùy thuộc vào hiện tượng thiện, có sự bình thản đi kèm mà hiện tượng không phải loại thiện, không phải loại có sự bình thản đi kèm sinh khởi do điều kiện gốc rễ… có năm… trường hợp điều kiện gốc rễ có mười ba. ^7-67-18
+Tùy thuộc vào pháp thiện, câu hành với hỷ mà pháp không phải loại thiện, không phải loại câu hành với hỷ sinh khởi do nhân duyên… có năm… trường hợp nhân duyên có mười ba.
+Tùy thuộc vào pháp thiện, câu hành với lạc mà pháp không phải loại thiện, không phải loại câu hành với lạc sinh khởi do nhân duyên… có năm… trường hợp nhân duyên có mười ba.
+Tùy thuộc vào pháp thiện, câu hành với xả mà pháp không phải loại thiện, không phải loại câu hành với xả sinh khởi do nhân duyên… có năm… trường hợp nhân duyên có mười ba. ^7-67-18
 
-##### 1-7. Bộ ba về thiện với bộ ba về những gì cần dứt bỏ bằng sự thấy chân lý ^7-5-13-10-0
+##### 1-7. Tam đề thiện với tam đề sơ đạo đoạn trừ ^7-5-13-10-0
 
-Tùy thuộc vào hiện tượng bất thiện, cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại bất thiện, không phải loại cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng bất thiện, cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại bất thiện, không phải loại cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-19
+Tùy thuộc vào pháp bất thiện, sơ đạo đoạn trừ mà pháp không phải loại bất thiện, không phải loại sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp bất thiện, ba đạo cao đoạn trừ mà pháp không phải loại bất thiện, không phải loại ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, không phải sơ đạo đoạn trừ cũng không phải ba đạo cao đoạn trừ làm duyên mà pháp không phải loại vô ký, không phải loại không phải sơ đạo đoạn trừ cũng không phải ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-19
 
-##### 1-8. Bộ ba về thiện với bộ ba về những gì có gốc rễ cần dứt bỏ bằng sự thấy chân lý ^7-5-13-11-0
+##### 1-8. Tam đề thiện với tam đề có nhân sơ đạo đoạn trừ ^7-5-13-11-0
 
-Tùy thuộc vào hiện tượng bất thiện, có gốc rễ cần dứt bỏ bằng sự thấy chân lý mà hiện tượng không phải loại bất thiện, không phải loại có gốc rễ cần dứt bỏ bằng sự thấy chân lý sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng bất thiện, có gốc rễ cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại bất thiện, không phải loại có gốc rễ cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng bất thiện, không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập mà hiện tượng không phải loại thiện, không phải loại không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-20
+Tùy thuộc vào pháp bất thiện, có nhân sơ đạo đoạn trừ mà pháp không phải loại bất thiện, không phải loại có nhân sơ đạo đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp bất thiện, có nhân ba đạo cao đoạn trừ mà pháp không phải loại bất thiện, không phải loại có nhân ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp bất thiện, không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ mà pháp không phải loại thiện, không phải loại không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ làm duyên mà pháp không phải loại vô ký, không phải loại không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-20
 
-##### 1-9. Bộ ba về thiện với bộ ba về những gì dẫn đến sự tích lũy ^7-5-13-12-0
+##### 1-9. Tam đề thiện với tam đề nhân sinh tử ^7-5-13-12-0
 
-Tùy thuộc vào hiện tượng thiện, dẫn đến sự tích lũy mà hiện tượng không phải loại thiện, không phải loại dẫn đến sự tích lũy sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng thiện, dẫn đến sự giảm trừ mà hiện tượng không phải loại thiện, không phải loại dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-67-21
+Tùy thuộc vào pháp thiện, nhân sinh tử mà pháp không phải loại thiện, không phải loại nhân sinh tử sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp thiện, nhân đến Niết-bàn mà pháp không phải loại thiện, không phải loại nhân đến Niết-bàn sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, phi nhân sinh tử phi nhân đến Niết-bàn làm duyên mà pháp không phải loại vô ký, không phải loại phi nhân sinh tử phi nhân đến Niết-bàn sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-67-21
 
-##### 1-10. Bộ ba về thiện với bộ ba về những gì thuộc về người còn đang tu học ^7-5-13-13-0
+##### 1-10. Tam đề thiện với tam đề hữu học ^7-5-13-13-0
 
-Tùy thuộc vào hiện tượng thiện, thuộc về người còn đang tu học mà hiện tượng không phải loại thiện, không phải loại thuộc về người còn đang tu học sinh khởi do điều kiện gốc rễ. (Hai chuỗi khởi đầu.)… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, thuộc về người đã hoàn tất tu học mà hiện tượng không phải loại thiện, không phải loại thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-67-22
+Tùy thuộc vào pháp thiện, hữu học mà pháp không phải loại thiện, không phải loại hữu học sinh khởi do nhân duyên. (Hai chuỗi khởi đầu.)… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô ký, vô học mà pháp không phải loại thiện, không phải loại vô học sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, phi hữu học phi vô học làm duyên mà pháp không phải loại vô ký, không phải loại phi hữu học phi vô học sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-67-22
 
-##### 1-11. Bộ ba về thiện với bộ ba về những gì hạn hẹp ^7-5-13-14-0
+##### 1-11. Tam đề thiện với tam đề hy thiểu ^7-5-13-14-0
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, hạn hẹp mà hiện tượng không phải loại thiện, không phải loại hạn hẹp sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng thiện, rộng lớn mà hiện tượng không phải loại thiện, không phải loại rộng lớn sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng thiện, không thể đo lường mà hiện tượng không phải loại thiện, không phải loại không thể đo lường sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-23
+Tùy thuộc vào pháp vô ký, hy thiểu mà pháp không phải loại thiện, không phải loại hy thiểu sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp thiện, đáo đại mà pháp không phải loại thiện, không phải loại đáo đại sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp thiện, vô lượng mà pháp không phải loại thiện, không phải loại vô lượng sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-23
 
-##### 1-12. Bộ ba về thiện với bộ ba về những gì có đối tượng hạn hẹp ^7-5-13-15-0
+##### 1-12. Tam đề thiện với tam đề có cảnh hy thiểu ^7-5-13-15-0
 
-Tùy thuộc vào hiện tượng thiện, có đối tượng hạn hẹp mà hiện tượng không phải loại thiện, không phải loại có đối tượng hạn hẹp sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng thiện, có đối tượng rộng lớn mà hiện tượng không phải loại thiện, không phải loại có đối tượng rộng lớn sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng thiện, có đối tượng không thể đo lường mà hiện tượng không phải loại thiện, không phải loại có đối tượng không thể đo lường sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-24
+Tùy thuộc vào pháp thiện, có cảnh hy thiểu mà pháp không phải loại thiện, không phải loại có cảnh hy thiểu sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp thiện, có cảnh đáo đại mà pháp không phải loại thiện, không phải loại có cảnh đáo đại sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp thiện, có cảnh vô lượng mà pháp không phải loại thiện, không phải loại có cảnh vô lượng sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-24
 
-##### 1-13. Bộ ba về thiện với bộ ba về những gì thấp kém ^7-5-13-16-0
+##### 1-13. Tam đề thiện với tam đề ty hạ ^7-5-13-16-0
 
-Tùy thuộc vào hiện tượng bất thiện, thấp kém mà hiện tượng không phải loại bất thiện, không phải loại thấp kém sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, trung bình làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại trung bình sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng thiện, ưu việt mà hiện tượng không phải loại thiện, không phải loại ưu việt sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-25
+Tùy thuộc vào pháp bất thiện, ty hạ mà pháp không phải loại bất thiện, không phải loại ty hạ sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, trung bình làm duyên mà pháp không phải loại vô ký, không phải loại trung bình sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp thiện, tinh lương mà pháp không phải loại thiện, không phải loại tinh lương sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-25
 
-##### 1-14. Bộ ba về thiện với bộ ba về những gì cố định theo hướng sai lầm ^7-5-13-17-0
+##### 1-14. Tam đề thiện với tam đề tà cho quả nhất định ^7-5-13-17-0
 
-Tùy thuộc vào hiện tượng bất thiện, cố định theo hướng sai lầm mà hiện tượng không phải loại bất thiện, không phải loại cố định theo hướng sai lầm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng thiện, cố định theo hướng đúng đắn mà hiện tượng không phải loại thiện, không phải loại cố định theo hướng đúng đắn sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không xác định về mặt đạo đức, không cố định làm điều kiện mà hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại không cố định sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-67-26
+Tùy thuộc vào pháp bất thiện, tà cho quả nhất định mà pháp không phải loại bất thiện, không phải loại tà cho quả nhất định sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp thiện, chánh cho quả nhất định mà pháp không phải loại thiện, không phải loại chánh cho quả nhất định sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp vô ký, bất định làm duyên mà pháp không phải loại vô ký, không phải loại bất định sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-67-26
 
-##### 1-15. Bộ ba về thiện với bộ ba về những gì lấy con đường làm đối tượng ^7-5-13-18-0
+##### 1-15. Tam đề thiện với tam đề có cảnh là đạo ^7-5-13-18-0
 
-Tùy thuộc vào hiện tượng thiện, lấy con đường làm đối tượng mà hiện tượng không phải loại thiện, không phải loại lấy con đường làm đối tượng sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng thiện, lấy con đường làm gốc rễ mà hiện tượng không phải loại thiện, không phải loại lấy con đường làm gốc rễ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng thiện, lấy con đường làm yếu tố chủ đạo mà hiện tượng không phải loại thiện, không phải loại lấy con đường làm yếu tố chủ đạo sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-27
+Tùy thuộc vào pháp thiện, có cảnh là đạo mà pháp không phải loại thiện, không phải loại có cảnh là đạo sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp thiện, lấy đạo làm nhân mà pháp không phải loại thiện, không phải loại lấy đạo làm nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp thiện, lấy đạo làm trưởng mà pháp không phải loại thiện, không phải loại lấy đạo làm trưởng sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-27
 
-##### 1-16. Bộ ba về thiện với bộ ba về những gì đã sinh khởi ^7-5-13-19-0
+##### 1-16. Tam đề thiện với tam đề sinh tồn ^7-5-13-19-0
 
-Hiện tượng thiện, chưa sinh khởi làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện, không phải loại chưa sinh khởi… trường hợp điều kiện đối tượng có mười tám. (Thuật ngữ sẽ sinh khởi giống như thuật ngữ chưa sinh khởi.) ^7-67-28
+Pháp thiện, chưa sinh khởi làm duyên bằng cảnh duyên cho pháp không phải loại thiện, không phải loại chưa sinh khởi… trường hợp cảnh duyên có mười tám. (Thuật ngữ sẽ sinh khởi giống như thuật ngữ chưa sinh khởi.) ^7-67-28
 
-##### 1-17. Bộ ba về thiện với bộ ba về những gì thuộc quá khứ ^7-5-13-20-0
+##### 1-17. Tam đề thiện với tam đề quá khứ ^7-5-13-20-0
 
-Hiện tượng thiện, thuộc quá khứ làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thiện, không phải loại thuộc quá khứ.
-Trường hợp điều kiện đối tượng có mười tám. (Thuật ngữ thuộc tương lai giống như thuật ngữ thuộc quá khứ.) ^7-67-29
+Pháp thiện, quá khứ làm duyên bằng cảnh duyên cho pháp không phải loại thiện, không phải loại quá khứ.
+Trường hợp cảnh duyên có mười tám. (Thuật ngữ vị lai giống như thuật ngữ quá khứ.) ^7-67-29
 
-##### 1-18. Bộ ba về thiện với bộ ba về những gì có đối tượng thuộc quá khứ ^7-5-13-21-0
+##### 1-18. Tam đề thiện với tam đề có cảnh quá khứ ^7-5-13-21-0
 
-Tùy thuộc vào hiện tượng thiện, có đối tượng thuộc quá khứ mà hiện tượng không phải loại thiện, không phải loại có đối tượng thuộc quá khứ sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng thiện, có đối tượng thuộc tương lai mà hiện tượng không phải loại thiện, không phải loại có đối tượng thuộc tương lai sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng thiện, có đối tượng thuộc hiện tại mà hiện tượng không phải loại thiện, không phải loại có đối tượng thuộc hiện tại sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-67-30
+Tùy thuộc vào pháp thiện, có cảnh quá khứ mà pháp không phải loại thiện, không phải loại có cảnh quá khứ sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp thiện, có cảnh vị lai mà pháp không phải loại thiện, không phải loại có cảnh vị lai sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp thiện, có cảnh hiện tại mà pháp không phải loại thiện, không phải loại có cảnh hiện tại sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-67-30
 
-##### 1-19-20. Bộ ba về thiện với cặp bộ ba về những gì ở nơi bản thân ^7-5-13-22-0
+##### 1-19-20. Tam đề thiện với cặp tam đề nội phần ^7-5-13-22-0
 
-Hiện tượng thiện, ở nơi bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại ở nơi bản thân, không phải loại thiện. (Đã được tóm lược.)… trường hợp điều kiện đối tượng có mười tám.
-Hiện tượng thiện, ở bên ngoài bản thân làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại ở bên ngoài bản thân, không phải loại thiện. (Đã được tóm lược.)… trường hợp điều kiện đối tượng có mười tám. ^7-67-31
+Pháp thiện, nội phần làm duyên bằng cảnh duyên cho pháp không phải loại nội phần, không phải loại thiện. (Đã được tóm lược.)… trường hợp cảnh duyên có mười tám.
+Pháp thiện, ngoại phần làm duyên bằng cảnh duyên cho pháp không phải loại ngoại phần, không phải loại thiện. (Đã được tóm lược.)… trường hợp cảnh duyên có mười tám. ^7-67-31
 
-Tùy thuộc vào hiện tượng thiện, có đối tượng ở nơi bản thân mà hiện tượng không phải loại thiện, không phải loại có đối tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín.
-Tùy thuộc vào hiện tượng thiện, có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại thiện, không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-67-32
+Tùy thuộc vào pháp thiện, có cảnh nội phần mà pháp không phải loại thiện, không phải loại có cảnh nội phần sinh khởi do nhân duyên… trường hợp nhân duyên có chín.
+Tùy thuộc vào pháp thiện, có cảnh ngoại phần mà pháp không phải loại thiện, không phải loại có cảnh ngoại phần sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-67-32
 
-##### 1-21. Bộ ba về thiện với bộ ba về những gì thấy được và có tính va chạm ^7-5-13-23-0
+##### 1-21. Tam đề thiện với tam đề hữu kiến hữu đối chiếu ^7-5-13-23-0
 
-Hiện tượng không xác định về mặt đạo đức, thấy được và có tính va chạm làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại không xác định về mặt đạo đức, không phải loại thấy được và có tính va chạm… trường hợp điều kiện đối tượng có sáu. (Cả ba nên được làm cho rõ.) ^7-67-33
+Pháp vô ký, hữu kiến hữu đối chiếu làm duyên bằng cảnh duyên cho pháp không phải loại vô ký, không phải loại hữu kiến hữu đối chiếu… trường hợp cảnh duyên có sáu. (Cả ba nên được làm cho rõ.) ^7-67-33
 
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được nhưng có tính va chạm mà hiện tượng thiện, không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được nhưng có tính va chạm mà hiện tượng không phải loại bất thiện, không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được nhưng có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được nhưng có tính va chạm và hiện tượng không phải loại bất thiện, không phải loại không thấy được nhưng có tính va chạm sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có ba. ^7-67-34
+Tùy thuộc vào pháp vô ký, vô kiến hữu đối chiếu mà pháp thiện, không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, vô kiến hữu đối chiếu mà pháp không phải loại bất thiện, không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, vô kiến hữu đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến hữu đối chiếu và pháp không phải loại bất thiện, không phải loại vô kiến hữu đối chiếu sinh khởi do nhân duyên. Trường hợp nhân duyên có ba. ^7-67-34
 
-Tùy thuộc vào hiện tượng thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm và hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng bất thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng bất thiện, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm và hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được và không có tính va chạm mà hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm và hiện tượng không phải loại bất thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ. Có ba.
-Tùy thuộc vào hiện tượng thiện, không thấy được và không có tính va chạm và hiện tượng không xác định về mặt đạo đức, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng bất thiện, không thấy được và không có tính va chạm và hiện tượng không xác định về mặt đạo đức, không thấy được và không có tính va chạm mà hiện tượng không phải loại thiện, không phải loại không thấy được và không có tính va chạm sinh khởi do điều kiện gốc rễ… có ba… trường hợp điều kiện gốc rễ có mười lăm. ^7-67-35
+Tùy thuộc vào pháp thiện, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, vô kiến vô đối chiếu mà pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp thiện, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu và pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp bất thiện, vô kiến vô đối chiếu mà pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp bất thiện, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu và pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp vô ký, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, vô kiến vô đối chiếu mà pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Tùy thuộc vào pháp vô ký, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu và pháp không phải loại bất thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên. Có ba.
+Tùy thuộc vào pháp thiện, vô kiến vô đối chiếu và pháp vô ký, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất thiện, vô kiến vô đối chiếu và pháp vô ký, vô kiến vô đối chiếu mà pháp không phải loại thiện, không phải loại vô kiến vô đối chiếu sinh khởi do nhân duyên… có ba… trường hợp nhân duyên có mười lăm. ^7-67-35
 
-##### 2-1. Bộ ba về cảm giác với bộ ba về thiện ^7-5-13-24-0
+##### 2-1. Tam đề thọ với tam đề thiện ^7-5-13-24-0
 
-Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác khó chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại thiện và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác khó chịu, không phải loại thiện và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại thiện và hiện tượng không phải loại gắn liền với cảm giác khó chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại thiện, hiện tượng không phải loại gắn liền với cảm giác khó chịu, không phải loại thiện và hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ. Có bảy.
-Tùy thuộc vào hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, thiện mà hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ… có bảy… trường hợp điều kiện gốc rễ có mười bốn. ^7-67-36
+Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với lạc thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với khổ thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với lạc thọ, không phải loại thiện và pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với khổ thọ, không phải loại thiện và pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với lạc thọ, không phải loại thiện và pháp không phải loại tương ưng với khổ thọ, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp tương ưng với lạc thọ, thiện mà pháp không phải loại tương ưng với lạc thọ, không phải loại thiện, pháp không phải loại tương ưng với khổ thọ, không phải loại thiện và pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại thiện sinh khởi do nhân duyên. Có bảy.
+Tùy thuộc vào pháp tương ưng với phi khổ phi lạc thọ, thiện mà pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại thiện sinh khởi do nhân duyên… có bảy… trường hợp nhân duyên có mười bốn. ^7-67-36
 
-Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, bất thiện mà hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại thiện sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng gắn liền với cảm giác khó chịu, bất thiện mà hiện tượng không phải loại gắn liền với cảm giác khó chịu, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, bất thiện mà hiện tượng không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… có bảy. (Hai mươi mốt câu hỏi.) ^7-67-37
+Tùy thuộc vào pháp tương ưng với lạc thọ, bất thiện mà pháp không phải loại tương ưng với lạc thọ, không phải loại thiện sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp tương ưng với khổ thọ, bất thiện mà pháp không phải loại tương ưng với khổ thọ, không phải loại bất thiện sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp tương ưng với phi khổ phi lạc thọ, bất thiện mà pháp không phải loại tương ưng với phi khổ phi lạc thọ, không phải loại bất thiện sinh khởi do nhân duyên… có bảy. (Hai mươi mốt câu hỏi.) ^7-67-37
 
-Hiện tượng gắn liền với cảm giác dễ chịu, không xác định về mặt đạo đức làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại gắn liền với cảm giác dễ chịu, không phải loại không xác định về mặt đạo đức. (Đã được tóm lược.)
-Trường hợp điều kiện đối tượng có hai mươi mốt. (Chuỗi khởi đầu bằng thuật ngữ gắn liền với cảm giác khó chịu, không xác định về mặt đạo đức và chuỗi khởi đầu bằng thuật ngữ gắn liền với cảm giác không khó chịu cũng không dễ chịu, không xác định về mặt đạo đức cũng nên được làm.) ^7-67-38
+Pháp tương ưng với lạc thọ, vô ký làm duyên bằng cảnh duyên cho pháp không phải loại tương ưng với lạc thọ, không phải loại vô ký. (Đã được tóm lược.)
+Trường hợp cảnh duyên có hai mươi mốt. (Chuỗi khởi đầu bằng thuật ngữ tương ưng với khổ thọ, vô ký và chuỗi khởi đầu bằng thuật ngữ tương ưng với phi khổ phi lạc thọ, vô ký cũng nên được làm.) ^7-67-38
 
-##### 3-1. Bộ ba về quả của nghiệp với bộ ba về thiện ^7-5-13-25-0
+##### 3-1. Tam đề dị thục quả với tam đề thiện ^7-5-13-25-0
 
-Tùy thuộc vào hiện tượng có khả năng sinh ra quả, thiện mà hiện tượng không phải loại có khả năng sinh ra quả, không phải loại thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng có khả năng sinh ra quả, bất thiện mà hiện tượng không phải loại có khả năng sinh ra quả, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-39
+Tùy thuộc vào pháp dị thục nhân, thiện mà pháp không phải loại dị thục nhân, không phải loại thiện sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp dị thục nhân, bất thiện mà pháp không phải loại dị thục nhân, không phải loại bất thiện sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp phi dị thục quả phi dị thục nhân, vô ký làm duyên mà pháp không phải loại phi dị thục quả phi dị thục nhân, không phải loại vô ký sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-39
 
-##### 4-1. Bộ ba về những gì do nghiệp tạo ra cùng với bộ ba về thiện ^7-5-13-26-0
+##### 4-1. Tam đề do thủ cảnh thủ cùng với tam đề thiện ^7-5-13-26-0
 
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, thiện mà hiện tượng không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu, không phải loại thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, thiện mà hiện tượng không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không phải loại thiện sinh khởi do điều kiện gốc rễ… có ba, trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, bất thiện mà hiện tượng không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Lấy hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có năm. ^7-67-40
+Tùy thuộc vào pháp phi do thủ cảnh thủ, thiện mà pháp không phải loại do thủ cảnh thủ, không phải loại thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi do thủ phi cảnh thủ, thiện mà pháp không phải loại phi do thủ phi cảnh thủ, không phải loại thiện sinh khởi do nhân duyên… có ba, trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp phi do thủ cảnh thủ, bất thiện mà pháp không phải loại do thủ cảnh thủ, không phải loại bất thiện sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Lấy pháp do thủ cảnh thủ, vô ký làm duyên mà pháp không phải loại do thủ cảnh thủ, không phải loại vô ký sinh khởi do nhân duyên… trường hợp nhân duyên có năm. ^7-67-40
 
-##### 5-1. Bộ ba về những gì bị phiền não làm vẩn đục cùng với bộ ba về thiện ^7-5-13-27-0
+##### 5-1. Tam đề phiền toái cảnh phiền não cùng với tam đề thiện ^7-5-13-27-0
 
-Tùy thuộc vào hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, thiện mà hiện tượng không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não, không phải loại thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, thiện mà hiện tượng không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không phải loại thiện sinh khởi do điều kiện gốc rễ… có ba… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng bị phiền não làm vẩn đục và là đối tượng của phiền não, bất thiện mà hiện tượng không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… có ba.
-Lấy hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ… (đã được tóm lược.) Trường hợp điều kiện gốc rễ có sáu… trường hợp điều kiện chưa mất đi có sáu. ^7-67-41
+Tùy thuộc vào pháp phi phiền toái cảnh phiền não, thiện mà pháp không phải loại phiền toái cảnh phiền não, không phải loại thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi phiền toái phi cảnh phiền não, thiện mà pháp không phải loại phi phiền toái phi cảnh phiền não, không phải loại thiện sinh khởi do nhân duyên… có ba… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp phiền toái cảnh phiền não, bất thiện mà pháp không phải loại phiền toái cảnh phiền não, không phải loại bất thiện sinh khởi do nhân duyên… có ba.
+Lấy pháp phi phiền toái cảnh phiền não, vô ký làm duyên mà pháp không phải loại phi phiền toái cảnh phiền não, không phải loại vô ký sinh khởi do nhân duyên… (đã được tóm lược.) Trường hợp nhân duyên có sáu… trường hợp bất ly duyên có sáu. ^7-67-41
 
-##### 6-1. Bộ ba về sự hướng tâm với bộ ba về thiện ^7-5-13-28-0
+##### 6-1. Tam đề tầm với tam đề thiện ^7-5-13-28-0
 
-Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, thiện mà hiện tượng không phải loại có sự hướng tâm và sự duy trì tâm, không phải loại thiện sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, thiện mà hiện tượng không phải loại không có sự hướng tâm chỉ có sự duy trì tâm, không phải loại thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có mười lăm.
-Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, bất thiện mà hiện tượng không phải loại có sự hướng tâm và sự duy trì tâm, không phải loại bất thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có chín. ^7-67-42
+Tùy thuộc vào pháp hữu tầm hữu tứ, thiện mà pháp không phải loại hữu tầm hữu tứ, không phải loại thiện sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô tầm hữu tứ, thiện mà pháp không phải loại vô tầm hữu tứ, không phải loại thiện sinh khởi do nhân duyên… trường hợp nhân duyên có mười lăm.
+Tùy thuộc vào pháp hữu tầm hữu tứ, bất thiện mà pháp không phải loại hữu tầm hữu tứ, không phải loại bất thiện sinh khởi do nhân duyên… trường hợp nhân duyên có chín. ^7-67-42
 
-##### 7-1. Bộ ba về sự hân hoan với bộ ba về thiện ^7-5-13-29-0
+##### 7-1. Tam đề hỷ với tam đề thiện ^7-5-13-29-0
 
-Tùy thuộc vào hiện tượng có sự hân hoan đi kèm, thiện mà hiện tượng không phải loại có sự hân hoan đi kèm, không phải loại thiện sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng có hạnh phúc đi kèm, thiện mà hiện tượng không phải loại có hạnh phúc đi kèm, không phải loại thiện sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng có sự bình thản đi kèm, thiện mà hiện tượng không phải loại có sự bình thản đi kèm, không phải loại thiện sinh khởi do điều kiện gốc rễ… có bảy. (Giống như bộ ba về cảm giác. Đã được tóm lược.) ^7-67-43
+Tùy thuộc vào pháp câu hành với hỷ, thiện mà pháp không phải loại câu hành với hỷ, không phải loại thiện sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp câu hành với lạc, thiện mà pháp không phải loại câu hành với lạc, không phải loại thiện sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp câu hành với xả, thiện mà pháp không phải loại câu hành với xả, không phải loại thiện sinh khởi do nhân duyên… có bảy. (Giống như tam đề thọ. Đã được tóm lược.) ^7-67-43
 
-##### 22-1. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về thiện ^7-5-13-30-0
+##### 22-1. Tam đề hữu kiến hữu đối chiếu với tam đề thiện ^7-5-13-30-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, thiện mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, thiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại thiện sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, thiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại thiện và hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại thiện sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, bất thiện mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại bất thiện sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, bất thiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại thiện sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, bất thiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại thiện và hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại bất thiện sinh khởi do điều kiện gốc rễ (đã được tóm lược.) Trường hợp điều kiện gốc rễ có sáu… trường hợp điều kiện chưa mất đi có sáu.
-Lấy hiện tượng không thấy được và không có tính va chạm, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không thấy được và không có tính va chạm, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ. Lấy hiện tượng không thấy được và không có tính va chạm, không xác định về mặt đạo đức làm điều kiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không xác định về mặt đạo đức và hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại không xác định về mặt đạo đức sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba… trường hợp điều kiện chưa mất đi có ba. ^7-67-44
+Tùy thuộc vào pháp vô kiến vô đối chiếu, thiện mà pháp không phải loại vô kiến vô đối chiếu, không phải loại thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp vô kiến vô đối chiếu, thiện mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại thiện sinh khởi do nhân duyên… tùy thuộc vào pháp vô kiến vô đối chiếu, thiện mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại thiện và pháp không phải loại vô kiến hữu đối chiếu, không phải loại thiện sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, bất thiện mà pháp không phải loại vô kiến vô đối chiếu, không phải loại bất thiện sinh khởi do nhân duyên. Tùy thuộc vào pháp vô kiến vô đối chiếu, bất thiện mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại thiện sinh khởi do nhân duyên… tùy thuộc vào pháp vô kiến vô đối chiếu, bất thiện mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại thiện và pháp không phải loại vô kiến hữu đối chiếu, không phải loại bất thiện sinh khởi do nhân duyên (đã được tóm lược.) Trường hợp nhân duyên có sáu… trường hợp bất ly duyên có sáu.
+Lấy pháp vô kiến vô đối chiếu, vô ký làm duyên mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại vô ký sinh khởi do nhân duyên. Lấy pháp vô kiến vô đối chiếu, vô ký làm duyên mà pháp không phải loại vô kiến hữu đối chiếu, không phải loại vô ký sinh khởi do nhân duyên. Lấy pháp vô kiến vô đối chiếu, vô ký làm duyên mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại vô ký và pháp không phải loại vô kiến hữu đối chiếu, không phải loại vô ký sinh khởi do nhân duyên… trường hợp nhân duyên có ba… trường hợp bất ly duyên có ba. ^7-67-44
 
-##### 22-2. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về cảm giác ^7-5-13-31-0
+##### 22-2. Tam đề hữu kiến hữu đối chiếu với tam đề thọ ^7-5-13-31-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, gắn liền với cảm giác dễ chịu mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại gắn liền với cảm giác dễ chịu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, gắn liền với cảm giác khó chịu mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại gắn liền với cảm giác khó chịu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, gắn liền với cảm giác không khó chịu cũng không dễ chịu mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại gắn liền với cảm giác không khó chịu cũng không dễ chịu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-45
+Tùy thuộc vào pháp vô kiến vô đối chiếu, tương ưng với lạc thọ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại tương ưng với lạc thọ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, tương ưng với khổ thọ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại tương ưng với khổ thọ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, tương ưng với phi khổ phi lạc thọ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại tương ưng với phi khổ phi lạc thọ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-45
 
-##### 22-3. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về quả của nghiệp ^7-5-13-32-0
+##### 22-3. Tam đề hữu kiến hữu đối chiếu với tam đề dị thục quả ^7-5-13-32-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, là quả của nghiệp mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại quả của nghiệp sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có khả năng sinh ra quả mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không phải là quả của nghiệp cũng không có khả năng sinh ra quả mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không phải là quả của nghiệp cũng không có khả năng sinh ra quả sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-46
+Tùy thuộc vào pháp vô kiến vô đối chiếu, là dị thục quả mà pháp không phải loại vô kiến vô đối chiếu, không phải loại dị thục quả sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, dị thục nhân mà pháp không phải loại vô kiến vô đối chiếu, không phải loại dị thục nhân sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, phi dị thục quả phi dị thục nhân mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại phi dị thục quả phi dị thục nhân sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-46
 
-##### 22-4. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về những gì do nghiệp tạo ra ^7-5-13-33-0
+##### 22-4. Tam đề hữu kiến hữu đối chiếu với tam đề do thủ cảnh thủ ^7-5-13-33-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, do nghiệp tạo ra và là đối tượng của sự bám víu mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại do nghiệp tạo ra và là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Hiện tượng thấy được và có tính va chạm, không do nghiệp tạo ra nhưng là đối tượng của sự bám víu làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không do nghiệp tạo ra nhưng là đối tượng của sự bám víu… (đã được tóm lược.) Trường hợp điều kiện đối tượng có chín, trường hợp điều kiện kế cận có ba… trường hợp điều kiện nương tựa mạnh mẽ, trường hợp điều kiện sinh trước có chín… trường hợp điều kiện chưa mất đi có chín.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không do nghiệp tạo ra và không phải là đối tượng của sự bám víu mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại không do nghiệp tạo ra và không phải là đối tượng của sự bám víu sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-47
+Tùy thuộc vào pháp vô kiến vô đối chiếu, do thủ cảnh thủ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại do thủ cảnh thủ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Pháp hữu kiến hữu đối chiếu, phi do thủ cảnh thủ làm duyên bằng cảnh duyên cho pháp không phải loại hữu kiến hữu đối chiếu, không phải loại phi do thủ cảnh thủ… (đã được tóm lược.) Trường hợp cảnh duyên có chín, trường hợp vô gián duyên có ba… trường hợp cận y duyên, trường hợp tiền sinh duyên có chín… trường hợp bất ly duyên có chín.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, phi do thủ phi cảnh thủ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại phi do thủ phi cảnh thủ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-47
 
-##### 22-5. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về những gì bị phiền não làm vẩn đục ^7-5-13-34-0
+##### 22-5. Tam đề hữu kiến hữu đối chiếu với tam đề phiền toái cảnh phiền não ^7-5-13-34-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, bị phiền não làm vẩn đục và là đối tượng của phiền não mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại bị phiền não làm vẩn đục và là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Lấy hiện tượng không thấy được và không có tính va chạm, không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não làm điều kiện mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu. ^7-67-48
+Tùy thuộc vào pháp vô kiến vô đối chiếu, phiền toái cảnh phiền não mà pháp không phải loại vô kiến vô đối chiếu, không phải loại phiền toái cảnh phiền não sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Lấy pháp vô kiến vô đối chiếu, phi phiền toái cảnh phiền não làm duyên mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại phi phiền toái cảnh phiền não sinh khởi do nhân duyên… trường hợp nhân duyên có ba.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, phi phiền toái phi cảnh phiền não mà pháp không phải loại vô kiến vô đối chiếu, không phải loại phi phiền toái phi cảnh phiền não sinh khởi do nhân duyên… trường hợp nhân duyên có sáu. ^7-67-48
 
-##### 22-6-20. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về sự hướng tâm và các mục khác ^7-5-13-35-0
+##### 22-6-20. Tam đề hữu kiến hữu đối chiếu với tam đề tầm và các mục khác ^7-5-13-35-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có sự hướng tâm và sự duy trì tâm mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại có sự hướng tâm và sự duy trì tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không có sự hướng tâm chỉ có sự duy trì tâm mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại không có sự hướng tâm chỉ có sự duy trì tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không có sự hướng tâm cũng không có sự duy trì tâm mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại không có sự hướng tâm cũng không có sự duy trì tâm sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có ba. ^7-67-49
+Tùy thuộc vào pháp vô kiến vô đối chiếu, hữu tầm hữu tứ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại hữu tầm hữu tứ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, vô tầm hữu tứ mà pháp không phải loại vô kiến vô đối chiếu, không phải loại vô tầm hữu tứ sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, vô tầm vô tứ mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại vô tầm vô tứ sinh khởi do nhân duyên… trường hợp nhân duyên có ba. ^7-67-49
 
-##### 22-21. Bộ ba về những gì thấy được và có tính va chạm với bộ ba về những gì có đối tượng ở nơi bản thân ^7-5-13-36-0
+##### 22-21. Tam đề hữu kiến hữu đối chiếu với tam đề có cảnh nội phần ^7-5-13-36-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có đối tượng ở nơi bản thân mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại có đối tượng ở nơi bản thân sinh khởi do điều kiện gốc rễ… trường hợp điều kiện gốc rễ có sáu.
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại không thấy được và không có tính va chạm, không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ… tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có đối tượng ở bên ngoài bản thân mà hiện tượng không phải loại thấy được và có tính va chạm, không phải loại có đối tượng ở bên ngoài bản thân và hiện tượng không phải loại không thấy được nhưng có tính va chạm, không phải loại có đối tượng ở bên ngoài bản thân sinh khởi do điều kiện gốc rễ. Trường hợp điều kiện gốc rễ có sáu… trường hợp điều kiện chưa mất đi có sáu. (Mục hỏi đáp nên được trình bày chi tiết.)
-Các quan hệ điều kiện theo bộ ba với bộ ba trong chiều thuận rồi nghịch theo hiện tượng đã hoàn tất. ^7-67-50
+Tùy thuộc vào pháp vô kiến vô đối chiếu, có cảnh nội phần mà pháp không phải loại vô kiến vô đối chiếu, không phải loại có cảnh nội phần sinh khởi do nhân duyên… trường hợp nhân duyên có sáu.
+Tùy thuộc vào pháp vô kiến vô đối chiếu, có cảnh ngoại phần mà pháp không phải loại vô kiến vô đối chiếu, không phải loại có cảnh ngoại phần sinh khởi do nhân duyên. Tùy thuộc vào pháp vô kiến vô đối chiếu, có cảnh ngoại phần mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại có cảnh ngoại phần sinh khởi do nhân duyên. Tùy thuộc vào pháp vô kiến vô đối chiếu, có cảnh ngoại phần mà pháp không phải loại vô kiến hữu đối chiếu, không phải loại có cảnh ngoại phần sinh khởi do nhân duyên… tùy thuộc vào pháp vô kiến vô đối chiếu, có cảnh ngoại phần mà pháp không phải loại hữu kiến hữu đối chiếu, không phải loại có cảnh ngoại phần và pháp không phải loại vô kiến hữu đối chiếu, không phải loại có cảnh ngoại phần sinh khởi do nhân duyên. Trường hợp nhân duyên có sáu… trường hợp bất ly duyên có sáu. (Phần vấn đề nên được trình bày chi tiết.)
+Vị trí tam đề tam đề trong thuận tùng đối lập theo pháp đã hoàn tất. ^7-67-50

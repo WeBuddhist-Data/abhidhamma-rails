@@ -1,480 +1,480 @@
-##### 1-99. Bộ ba về thiện với bộ đôi về những gì còn có điều cao hơn ^7-4-3-7-0
+##### 1-99. Tam đề thiện với nhị đề hữu thượng ^7-4-3-7-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-1-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-1-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-1-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-1-1-0
 
-Tùy thuộc vào hiện tượng thiện, còn có điều cao hơn mà hiện tượng thiện, còn có điều cao hơn sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng bất thiện, còn có điều cao hơn mà hiện tượng bất thiện, còn có điều cao hơn sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn mà hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, còn có điều cao hơn và hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn mà hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng bất thiện, còn có điều cao hơn và hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn mà hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-53
+Tùy thuộc vào pháp thiện, hữu thượng mà pháp thiện, hữu thượng sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp bất thiện, hữu thượng mà pháp bất thiện, hữu thượng sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, hữu thượng mà pháp vô ký, hữu thượng sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, hữu thượng và pháp vô ký, hữu thượng mà pháp vô ký, hữu thượng sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất thiện, hữu thượng và pháp vô ký, hữu thượng mà pháp vô ký, hữu thượng sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-53
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-54
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có chín (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-54
 
-Hiện tượng thiện, còn có điều cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, còn có điều cao hơn… có ba.
-Hiện tượng bất thiện, còn có điều cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng bất thiện, còn có điều cao hơn… có ba.
-Hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, còn có điều cao hơn. (1) (Đã được tóm lược.) ^7-54-55
+Pháp thiện, hữu thượng làm duyên bằng nhân duyên cho pháp thiện, hữu thượng… có ba.
+Pháp bất thiện, hữu thượng làm duyên bằng nhân duyên cho pháp bất thiện, hữu thượng… có ba.
+Pháp vô ký, hữu thượng làm duyên bằng nhân duyên cho pháp vô ký, hữu thượng. (1) (Đã được tóm lược.) ^7-54-55
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược). ^7-54-56
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có mười ba (đã được tóm lược). ^7-54-56
 
-###### Thuật ngữ không có điều gì cao hơn ^7-4-3-7-2-0
+###### Thuật ngữ vô thượng ^7-4-3-7-2-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-3-7-2-1-0
+####### *Nhân duyên và cảnh duyên* ^7-4-3-7-2-1-0
 
-Tùy thuộc vào hiện tượng thiện, không có điều gì cao hơn mà hiện tượng thiện, không có điều gì cao hơn sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn mà hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-57
+Tùy thuộc vào pháp thiện, vô thượng mà pháp thiện, vô thượng sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp vô ký, vô thượng mà pháp vô ký, vô thượng sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-57
 
-Hiện tượng thiện, không có điều gì cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không có điều gì cao hơn. (1)
-Hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn. (1)
-Hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn làm điều kiện bằng điều kiện đối tượng cho hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn. (1)
-Hiện tượng không xác định về mặt đạo đức, không có điều gì cao hơn làm điều kiện bằng điều kiện đối tượng cho hiện tượng thiện, không có điều gì cao hơn. (1) (Đã được tóm lược.) ^7-54-58
+Pháp thiện, vô thượng làm duyên bằng nhân duyên cho pháp thiện, vô thượng. (1)
+Pháp vô ký, vô thượng làm duyên bằng nhân duyên cho pháp vô ký, vô thượng. (1)
+Pháp vô ký, vô thượng làm duyên bằng cảnh duyên cho pháp vô ký, vô thượng. (1)
+Pháp vô ký, vô thượng làm duyên bằng cảnh duyên cho pháp thiện, vô thượng. (1) (Đã được tóm lược.) ^7-54-58
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có ba, trường hợp điều kiện kế cận có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-59
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có ba, trường hợp vô gián duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-59
 
-###### 1-100. Bộ ba về thiện với bộ đôi về những gì có xung đột ^7-4-3-7-3-0
+###### 1-100. Tam đề thiện với nhị đề hữu tranh ^7-4-3-7-3-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-4-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-4-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-4-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-4-1-0
 
-Tùy thuộc vào hiện tượng bất thiện, có xung đột mà hiện tượng bất thiện, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-60
+Tùy thuộc vào pháp bất thiện, hữu tranh mà pháp bất thiện, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-60
 
-Tùy thuộc vào hiện tượng thiện, không có xung đột mà hiện tượng thiện, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không có xung đột mà hiện tượng không xác định về mặt đạo đức, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, không có xung đột và hiện tượng không xác định về mặt đạo đức, không có xung đột mà hiện tượng không xác định về mặt đạo đức, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thiện, không có xung đột mà hiện tượng thiện, không có xung đột sinh khởi do điều kiện đối tượng. (1)
-Tùy thuộc vào hiện tượng không xác định về mặt đạo đức, không có xung đột mà hiện tượng không xác định về mặt đạo đức, không có xung đột sinh khởi do điều kiện đối tượng. (1) (Đã được tóm lược.) ^7-54-61
+Tùy thuộc vào pháp thiện, vô tranh mà pháp thiện, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô ký, vô tranh mà pháp vô ký, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, vô tranh và pháp vô ký, vô tranh mà pháp vô ký, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp thiện, vô tranh mà pháp thiện, vô tranh sinh khởi do cảnh duyên. (1)
+Tùy thuộc vào pháp vô ký, vô tranh mà pháp vô ký, vô tranh sinh khởi do cảnh duyên. (1) (Đã được tóm lược.) ^7-54-61
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-62
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có năm (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-62
 
-Hiện tượng thiện, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thiện, không có xung đột… có ba.
-Hiện tượng không xác định về mặt đạo đức, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không xác định về mặt đạo đức, không có xung đột. (1) (Đã được tóm lược.) ^7-54-63
+Pháp thiện, vô tranh làm duyên bằng nhân duyên cho pháp thiện, vô tranh… có ba.
+Pháp vô ký, vô tranh làm duyên bằng nhân duyên cho pháp vô ký, vô tranh. (1) (Đã được tóm lược.) ^7-54-63
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có bốn… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.)
-Bộ ba về thiện với bộ đôi cuối đã hoàn tất. ^7-54-64
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có bốn… trường hợp bất ly duyên có bảy (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.)
+Tam đề thiện với nhị đề yêu bối đã hoàn tất. ^7-54-64
 
-###### 2-100. Bộ ba về cảm giác với bộ đôi về những gì có xung đột ^7-4-3-7-5-0
+###### 2-100. Tam đề thọ với nhị đề hữu tranh ^7-4-3-7-5-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-6-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-6-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-6-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-6-1-0
 
-Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, có xung đột mà hiện tượng gắn liền với cảm giác dễ chịu, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng gắn liền với cảm giác khó chịu, có xung đột mà hiện tượng gắn liền với cảm giác khó chịu, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, có xung đột mà hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-65
+Tùy thuộc vào pháp tương ưng với lạc thọ, hữu tranh mà pháp tương ưng với lạc thọ, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp tương ưng với khổ thọ, hữu tranh mà pháp tương ưng với khổ thọ, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp tương ưng với phi khổ phi lạc thọ, hữu tranh mà pháp tương ưng với phi khổ phi lạc thọ, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-65
 
-Trường hợp điều kiện gốc rễ có ba… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-54-66
+Trường hợp nhân duyên có ba… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng giống như phần liên quan.) ^7-54-66
 
-Hiện tượng gắn liền với cảm giác dễ chịu, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với cảm giác dễ chịu, có xung đột. (1)
-Hiện tượng gắn liền với cảm giác khó chịu, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với cảm giác khó chịu, có xung đột. (1)
-Hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, có xung đột. (1) (Đã được tóm lược.) ^7-54-67
+Pháp tương ưng với lạc thọ, hữu tranh làm duyên bằng nhân duyên cho pháp tương ưng với lạc thọ, hữu tranh. (1)
+Pháp tương ưng với khổ thọ, hữu tranh làm duyên bằng nhân duyên cho pháp tương ưng với khổ thọ, hữu tranh. (1)
+Pháp tương ưng với phi khổ phi lạc thọ, hữu tranh làm duyên bằng nhân duyên cho pháp tương ưng với phi khổ phi lạc thọ, hữu tranh. (1) (Đã được tóm lược.) ^7-54-67
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-54-68
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có ba (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-54-68
 
-####### *Thuật ngữ không có xung đột* ^7-4-3-7-6-2-0
+####### *Thuật ngữ vô tranh* ^7-4-3-7-6-2-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-6-3-0
+####### *Nhân duyên* ^7-4-3-7-6-3-0
 
-Tùy thuộc vào hiện tượng gắn liền với cảm giác dễ chịu, không có xung đột mà hiện tượng gắn liền với cảm giác dễ chịu, không có xung đột sinh khởi do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, không có xung đột mà hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, không có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-69
+Tùy thuộc vào pháp tương ưng với lạc thọ, vô tranh mà pháp tương ưng với lạc thọ, vô tranh sinh khởi do nhân duyên.
+Tùy thuộc vào pháp tương ưng với phi khổ phi lạc thọ, vô tranh mà pháp tương ưng với phi khổ phi lạc thọ, vô tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-69
 
-Hiện tượng gắn liền với cảm giác dễ chịu, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với cảm giác dễ chịu, không có xung đột. (1)
-Hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với cảm giác không khó chịu cũng không dễ chịu, không có xung đột. (1) (Đã được tóm lược.) ^7-54-70
+Pháp tương ưng với lạc thọ, vô tranh làm duyên bằng nhân duyên cho pháp tương ưng với lạc thọ, vô tranh. (1)
+Pháp tương ưng với phi khổ phi lạc thọ, vô tranh làm duyên bằng nhân duyên cho pháp tương ưng với phi khổ phi lạc thọ, vô tranh. (1) (Đã được tóm lược.) ^7-54-70
 
-Trường hợp điều kiện gốc rễ có hai, trường hợp điều kiện đối tượng có sáu… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-71
+Trường hợp nhân duyên có hai, trường hợp cảnh duyên có sáu… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-71
 
-###### 3-100. Bộ ba về quả của nghiệp với bộ đôi về những gì có xung đột ^7-4-3-7-7-0
+###### 3-100. Tam đề dị thục quả với nhị đề hữu tranh ^7-4-3-7-7-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-8-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-8-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-8-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-8-1-0
 
-Tùy thuộc vào hiện tượng có khả năng sinh ra quả, có xung đột mà hiện tượng có khả năng sinh ra quả, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-72
+Tùy thuộc vào pháp dị thục nhân, hữu tranh mà pháp dị thục nhân, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-72
 
-Tùy thuộc vào hiện tượng là quả của nghiệp, không có xung đột mà hiện tượng là quả của nghiệp, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng có khả năng sinh ra quả, không có xung đột mà hiện tượng có khả năng sinh ra quả, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột mà hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng là quả của nghiệp, không có xung đột và hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột mà hiện tượng là quả của nghiệp, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng có khả năng sinh ra quả, không có xung đột và hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột mà hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-73
+Tùy thuộc vào pháp là dị thục quả, vô tranh mà pháp là dị thục quả, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp dị thục nhân, vô tranh mà pháp dị thục nhân, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi dị thục quả phi dị thục nhân, vô tranh mà pháp phi dị thục quả phi dị thục nhân, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp là dị thục quả, vô tranh và pháp phi dị thục quả phi dị thục nhân, vô tranh mà pháp là dị thục quả, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp dị thục nhân, vô tranh và pháp phi dị thục quả phi dị thục nhân, vô tranh mà pháp phi dị thục quả phi dị thục nhân, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-73
 
-Trường hợp điều kiện gốc rễ có mười ba, trường hợp điều kiện đối tượng có năm… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-74
+Trường hợp nhân duyên có mười ba, trường hợp cảnh duyên có năm… trường hợp bất ly duyên có mười ba (đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-74
 
-Hiện tượng là quả của nghiệp, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là quả của nghiệp, không có xung đột… có ba.
-Hiện tượng có khả năng sinh ra quả, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có khả năng sinh ra quả, không có xung đột… có ba.
-Hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là quả của nghiệp cũng không có khả năng sinh ra quả, không có xung đột. (1) (Đã được tóm lược.) ^7-54-75
+Pháp là dị thục quả, vô tranh làm duyên bằng nhân duyên cho pháp là dị thục quả, vô tranh… có ba.
+Pháp dị thục nhân, vô tranh làm duyên bằng nhân duyên cho pháp dị thục nhân, vô tranh… có ba.
+Pháp phi dị thục quả phi dị thục nhân, vô tranh làm duyên bằng nhân duyên cho pháp phi dị thục quả phi dị thục nhân, vô tranh. (1) (Đã được tóm lược.) ^7-54-75
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-76
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có mười ba (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-76
 
-###### 4-100. Bộ ba về những gì do nghiệp tạo ra cùng với bộ đôi về những gì có xung đột ^7-4-3-7-9-0
+###### 4-100. Tam đề do thủ cảnh thủ cùng với nhị đề hữu tranh ^7-4-3-7-9-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-10-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-10-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-10-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-10-1-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-10-2-0
+####### *Nhân duyên* ^7-4-3-7-10-2-0
 
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, có xung đột mà hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một). ^7-54-77
+Tùy thuộc vào pháp phi do thủ cảnh thủ, hữu tranh mà pháp phi do thủ cảnh thủ, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một). ^7-54-77
 
-Tùy thuộc vào hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không có xung đột mà hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột mà hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không có xung đột mà hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không có xung đột và hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột mà hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột và hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không có xung đột mà hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-78
+Tùy thuộc vào pháp do thủ cảnh thủ, vô tranh mà pháp do thủ cảnh thủ, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi do thủ cảnh thủ, vô tranh mà pháp phi do thủ cảnh thủ, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp phi do thủ phi cảnh thủ, vô tranh mà pháp phi do thủ phi cảnh thủ, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp do thủ cảnh thủ, vô tranh và pháp phi do thủ cảnh thủ, vô tranh mà pháp phi do thủ cảnh thủ, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp phi do thủ cảnh thủ, vô tranh và pháp phi do thủ phi cảnh thủ, vô tranh mà pháp phi do thủ cảnh thủ, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-78
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). (Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-79
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có chín (đã được tóm lược). (Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-79
 
-Hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng do nghiệp tạo ra và là đối tượng của sự bám víu, không có xung đột… có ba.
-Hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không do nghiệp tạo ra nhưng là đối tượng của sự bám víu, không có xung đột. (1)
-Hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không do nghiệp tạo ra và không phải là đối tượng của sự bám víu, không có xung đột… có ba (đã được tóm lược). ^7-54-80
+Pháp do thủ cảnh thủ, vô tranh làm duyên bằng nhân duyên cho pháp do thủ cảnh thủ, vô tranh… có ba.
+Pháp phi do thủ cảnh thủ, vô tranh làm duyên bằng nhân duyên cho pháp phi do thủ cảnh thủ, vô tranh. (1)
+Pháp phi do thủ phi cảnh thủ, vô tranh làm duyên bằng nhân duyên cho pháp phi do thủ phi cảnh thủ, vô tranh… có ba (đã được tóm lược). ^7-54-80
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có sáu… trường hợp điều kiện chưa mất đi có hai mươi ba.
-(Đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-81
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có sáu… trường hợp bất ly duyên có hai mươi ba.
+(Đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-81
 
-###### 5-100. Bộ ba về những gì bị phiền não làm vẩn đục cùng với bộ đôi về những gì có xung đột ^7-4-3-7-11-0
+###### 5-100. Tam đề phiền toái cảnh phiền não cùng với nhị đề hữu tranh ^7-4-3-7-11-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-12-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-12-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-12-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-12-1-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-12-2-0
+####### *Nhân duyên* ^7-4-3-7-12-2-0
 
-Tùy thuộc vào hiện tượng bị phiền não làm vẩn đục và là đối tượng của phiền não, có xung đột mà hiện tượng bị phiền não làm vẩn đục và là đối tượng của phiền não, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-82
+Tùy thuộc vào pháp phiền toái cảnh phiền não, hữu tranh mà pháp phiền toái cảnh phiền não, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-82
 
-Tùy thuộc vào hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột mà hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không có xung đột mà hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột và hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không có xung đột mà hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-83
+Tùy thuộc vào pháp phi phiền toái cảnh phiền não, vô tranh mà pháp phi phiền toái cảnh phiền não, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp phi phiền toái phi cảnh phiền não, vô tranh mà pháp phi phiền toái phi cảnh phiền não, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi phiền toái cảnh phiền não, vô tranh và pháp phi phiền toái phi cảnh phiền não, vô tranh mà pháp phi phiền toái cảnh phiền não, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-83
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược). (Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-84
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có năm (đã được tóm lược). (Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-84
 
-Hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không bị phiền não làm vẩn đục nhưng là đối tượng của phiền não, không có xung đột. (1)
-Hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không bị phiền não làm vẩn đục và không phải là đối tượng của phiền não, không có xung đột… có ba (đã được tóm lược). ^7-54-85
+Pháp phi phiền toái cảnh phiền não, vô tranh làm duyên bằng nhân duyên cho pháp phi phiền toái cảnh phiền não, vô tranh. (1)
+Pháp phi phiền toái phi cảnh phiền não, vô tranh làm duyên bằng nhân duyên cho pháp phi phiền toái phi cảnh phiền não, vô tranh… có ba (đã được tóm lược). ^7-54-85
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có bảy (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-86
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có bảy (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-86
 
-###### 6-100. Bộ ba về sự hướng tâm với bộ đôi về những gì có xung đột ^7-4-3-7-13-0
+###### 6-100. Tam đề tầm với nhị đề hữu tranh ^7-4-3-7-13-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-14-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-14-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-14-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-14-1-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-14-2-0
+####### *Nhân duyên* ^7-4-3-7-14-2-0
 
-Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột mà hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột mà hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột mà hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột và hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, có xung đột sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, có xung đột mà hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột và hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, có xung đột mà hiện tượng có sự hướng tâm và sự duy trì tâm, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-87
+Tùy thuộc vào pháp hữu tầm hữu tứ, hữu tranh mà pháp hữu tầm hữu tứ, hữu tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp hữu tầm hữu tứ, hữu tranh mà pháp vô tầm hữu tứ, hữu tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp hữu tầm hữu tứ, hữu tranh mà pháp hữu tầm hữu tứ, hữu tranh và pháp vô tầm hữu tứ, hữu tranh sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp vô tầm hữu tứ, hữu tranh mà pháp hữu tầm hữu tứ, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp hữu tầm hữu tứ, hữu tranh và pháp vô tầm hữu tứ, hữu tranh mà pháp hữu tầm hữu tứ, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-87
 
-Trường hợp điều kiện gốc rễ có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-88
+Trường hợp nhân duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-88
 
-Tùy thuộc vào hiện tượng có sự hướng tâm và sự duy trì tâm, không có xung đột mà hiện tượng có sự hướng tâm và sự duy trì tâm, không có xung đột sinh khởi do điều kiện gốc rễ… có bảy.
-Tùy thuộc vào hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, không có xung đột mà hiện tượng không có sự hướng tâm chỉ có sự duy trì tâm, không có xung đột sinh khởi do điều kiện gốc rễ… có năm.
-Tùy thuộc vào hiện tượng không có sự hướng tâm cũng không có sự duy trì tâm, không có xung đột mà hiện tượng không có sự hướng tâm cũng không có sự duy trì tâm, không có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-54-89
+Tùy thuộc vào pháp hữu tầm hữu tứ, vô tranh mà pháp hữu tầm hữu tứ, vô tranh sinh khởi do nhân duyên… có bảy.
+Tùy thuộc vào pháp vô tầm hữu tứ, vô tranh mà pháp vô tầm hữu tứ, vô tranh sinh khởi do nhân duyên… có năm.
+Tùy thuộc vào pháp vô tầm vô tứ, vô tranh mà pháp vô tầm vô tứ, vô tranh sinh khởi do nhân duyên (đã được tóm lược). ^7-54-89
 
-Trường hợp điều kiện gốc rễ có ba mươi bảy… trường hợp điều kiện chưa mất đi có ba mươi bảy (đã được tóm lược). (Mục về sự cùng sinh… mục hỏi đáp cũng nên được trình bày chi tiết). ^7-54-90
+Trường hợp nhân duyên có ba mươi bảy… trường hợp bất ly duyên có ba mươi bảy (đã được tóm lược). (Phần đồng sinh… phần vấn đề cũng nên được trình bày chi tiết). ^7-54-90
 
-###### 7-100. Bộ ba về sự hân hoan với bộ đôi về những gì có xung đột ^7-4-3-7-15-0
+###### 7-100. Tam đề hỷ với nhị đề hữu tranh ^7-4-3-7-15-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-16-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-16-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-16-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-16-1-0
 
-Tùy thuộc vào hiện tượng có sự hân hoan đi kèm, có xung đột mà hiện tượng có sự hân hoan đi kèm, có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng có hạnh phúc đi kèm, có xung đột mà hiện tượng có hạnh phúc đi kèm, có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng có sự bình thản đi kèm, có xung đột mà hiện tượng có sự bình thản đi kèm, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có sự hân hoan đi kèm, có xung đột và hiện tượng có hạnh phúc đi kèm, có xung đột mà hiện tượng có sự hân hoan đi kèm, có xung đột sinh khởi do điều kiện gốc rễ… có ba (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có mười… trường hợp điều kiện chưa mất đi có mười (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-54-91
+Tùy thuộc vào pháp câu hành với hỷ, hữu tranh mà pháp câu hành với hỷ, hữu tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp câu hành với lạc, hữu tranh mà pháp câu hành với lạc, hữu tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp câu hành với xả, hữu tranh mà pháp câu hành với xả, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp câu hành với hỷ, hữu tranh và pháp câu hành với lạc, hữu tranh mà pháp câu hành với hỷ, hữu tranh sinh khởi do nhân duyên… có ba (đã được tóm lược).
+Trường hợp nhân duyên có mười… trường hợp bất ly duyên có mười (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng giống như phần liên quan.) ^7-54-91
 
-Hiện tượng có sự hân hoan đi kèm, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có sự hân hoan đi kèm, có xung đột… có ba.
-Hiện tượng có hạnh phúc đi kèm, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có hạnh phúc đi kèm, có xung đột… có ba.
-Hiện tượng có sự bình thản đi kèm, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có sự bình thản đi kèm, có xung đột. (1)
-Hiện tượng có sự hân hoan đi kèm, có xung đột và hiện tượng có hạnh phúc đi kèm, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có sự hân hoan đi kèm, có xung đột… có ba (đã được tóm lược). ^7-54-92
+Pháp câu hành với hỷ, hữu tranh làm duyên bằng nhân duyên cho pháp câu hành với hỷ, hữu tranh… có ba.
+Pháp câu hành với lạc, hữu tranh làm duyên bằng nhân duyên cho pháp câu hành với lạc, hữu tranh… có ba.
+Pháp câu hành với xả, hữu tranh làm duyên bằng nhân duyên cho pháp câu hành với xả, hữu tranh. (1)
+Pháp câu hành với hỷ, hữu tranh và pháp câu hành với lạc, hữu tranh làm duyên bằng nhân duyên cho pháp câu hành với hỷ, hữu tranh… có ba (đã được tóm lược). ^7-54-92
 
-Trường hợp điều kiện gốc rễ có mười, trường hợp điều kiện đối tượng có mười sáu… trường hợp điều kiện chưa mất đi có mười (đã được tóm lược). (Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-54-93
+Trường hợp nhân duyên có mười, trường hợp cảnh duyên có mười sáu… trường hợp bất ly duyên có mười (đã được tóm lược). (Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-54-93
 
-Tùy thuộc vào hiện tượng có sự hân hoan đi kèm, không có xung đột mà hiện tượng có sự hân hoan đi kèm, không có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có mười… trường hợp điều kiện chưa mất đi có mười (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng chỉ có chừng ấy câu hỏi.) ^7-54-94
+Tùy thuộc vào pháp câu hành với hỷ, vô tranh mà pháp câu hành với hỷ, vô tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có mười… trường hợp bất ly duyên có mười (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng chỉ có chừng ấy câu hỏi.) ^7-54-94
 
-###### 8-100. Bộ ba về những gì cần dứt bỏ bằng sự thấy chân lý với bộ đôi về những gì có xung đột ^7-4-3-7-17-0
+###### 8-100. Tam đề sơ đạo đoạn trừ với nhị đề hữu tranh ^7-4-3-7-17-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-18-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-18-0
 
-####### *Bộ bốn về điều kiện* ^7-4-3-7-18-1-0
+####### *Bộ bốn về duyên* ^7-4-3-7-18-1-0
 
-Tùy thuộc vào hiện tượng cần dứt bỏ bằng sự thấy chân lý, có xung đột mà hiện tượng cần dứt bỏ bằng sự thấy chân lý, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng cần dứt bỏ bằng sự tu tập, có xung đột mà hiện tượng cần dứt bỏ bằng sự tu tập, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-95
+Tùy thuộc vào pháp sơ đạo đoạn trừ, hữu tranh mà pháp sơ đạo đoạn trừ, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp ba đạo cao đoạn trừ, hữu tranh mà pháp ba đạo cao đoạn trừ, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-95
 
-Tùy thuộc vào hiện tượng không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập, không có xung đột mà hiện tượng không cần dứt bỏ bằng sự thấy chân lý cũng không cần dứt bỏ bằng sự tu tập, không có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-96
+Tùy thuộc vào pháp không phải sơ đạo đoạn trừ cũng không phải ba đạo cao đoạn trừ, vô tranh mà pháp không phải sơ đạo đoạn trừ cũng không phải ba đạo cao đoạn trừ, vô tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-96
 
-###### 9-100. Bộ ba về những gì có gốc rễ cần dứt bỏ bằng sự thấy chân lý với bộ đôi về những gì có xung đột ^7-4-3-7-19-0
+###### 9-100. Tam đề có nhân sơ đạo đoạn trừ với nhị đề hữu tranh ^7-4-3-7-19-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-20-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-20-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-20-1-0
+####### *Nhân duyên* ^7-4-3-7-20-1-0
 
-Tùy thuộc vào hiện tượng có gốc rễ cần dứt bỏ bằng sự thấy chân lý, có xung đột… tùy thuộc vào hiện tượng có gốc rễ cần dứt bỏ bằng sự tu tập, có xung đột… tùy thuộc vào hiện tượng không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập, có xung đột mà hiện tượng không có gốc rễ nào cần dứt bỏ bằng sự thấy chân lý cũng không có gốc rễ nào cần dứt bỏ bằng sự tu tập, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-54-97
+Tùy thuộc vào pháp có nhân sơ đạo đoạn trừ, hữu tranh… tùy thuộc vào pháp có nhân ba đạo cao đoạn trừ, hữu tranh… tùy thuộc vào pháp không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ, hữu tranh mà pháp không có nhân nào sơ đạo đoạn trừ cũng không có nhân nào ba đạo cao đoạn trừ, hữu tranh sinh khởi do nhân duyên (đã được tóm lược). ^7-54-97
 
-###### 10-100. Bộ ba về những gì dẫn đến sự tích lũy với bộ đôi về những gì có xung đột ^7-4-3-7-21-0
+###### 10-100. Tam đề nhân sinh tử với nhị đề hữu tranh ^7-4-3-7-21-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-22-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-22-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-3-7-22-1-0
+####### *Nhân duyên và cảnh duyên* ^7-4-3-7-22-1-0
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy, có xung đột mà hiện tượng dẫn đến sự tích lũy, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-98
+Tùy thuộc vào pháp nhân sinh tử, hữu tranh mà pháp nhân sinh tử, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-98
 
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy, không có xung đột mà hiện tượng dẫn đến sự tích lũy, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ, không có xung đột mà hiện tượng dẫn đến sự giảm trừ, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự tích lũy, không có xung đột và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng dẫn đến sự giảm trừ, không có xung đột và hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột mà hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-99
+Tùy thuộc vào pháp nhân sinh tử, vô tranh mà pháp nhân sinh tử, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp nhân đến Niết-bàn, vô tranh mà pháp nhân đến Niết-bàn, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh mà pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp nhân sinh tử, vô tranh và pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh mà pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp nhân đến Niết-bàn, vô tranh và pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh mà pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-99
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có chín… trường hợp điều kiện chưa mất đi có chín (đã được tóm lược). (Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-100
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có chín… trường hợp bất ly duyên có chín (đã được tóm lược). (Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-100
 
-Hiện tượng dẫn đến sự tích lũy, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng dẫn đến sự tích lũy, không có xung đột… có ba.
-Hiện tượng dẫn đến sự giảm trừ, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng dẫn đến sự giảm trừ, không có xung đột… có ba.
-Hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không dẫn đến sự tích lũy cũng không dẫn đến sự giảm trừ, không có xung đột. (1)
-Hiện tượng dẫn đến sự tích lũy, không có xung đột làm điều kiện bằng điều kiện đối tượng cho hiện tượng dẫn đến sự tích lũy, không có xung đột (đã được tóm lược). ^7-54-101
+Pháp nhân sinh tử, vô tranh làm duyên bằng nhân duyên cho pháp nhân sinh tử, vô tranh… có ba.
+Pháp nhân đến Niết-bàn, vô tranh làm duyên bằng nhân duyên cho pháp nhân đến Niết-bàn, vô tranh… có ba.
+Pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh làm duyên bằng nhân duyên cho pháp phi nhân sinh tử phi nhân đến Niết-bàn, vô tranh. (1)
+Pháp nhân sinh tử, vô tranh làm duyên bằng cảnh duyên cho pháp nhân sinh tử, vô tranh (đã được tóm lược). ^7-54-101
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có bảy, trường hợp điều kiện chủ đạo có mười, trường hợp điều kiện kế cận có sáu… trường hợp điều kiện chưa mất đi có mười ba. (Đã được tóm lược.)
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-102
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có bảy, trường hợp trưởng duyên có mười, trường hợp vô gián duyên có sáu… trường hợp bất ly duyên có mười ba. (Đã được tóm lược.)
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-102
 
-###### 11-100. Bộ ba về những gì thuộc về người còn đang tu học với bộ đôi về những gì có xung đột ^7-4-3-7-23-0
+###### 11-100. Tam đề hữu học với nhị đề hữu tranh ^7-4-3-7-23-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-24-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-24-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-24-1-0
+####### *Nhân duyên* ^7-4-3-7-24-1-0
 
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, có xung đột mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-103
+Tùy thuộc vào pháp phi hữu học phi vô học, hữu tranh mà pháp phi hữu học phi vô học, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-103
 
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học, không có xung đột mà hiện tượng thuộc về người còn đang tu học, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thuộc về người còn đang tu học, không có xung đột mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng thuộc về người còn đang tu học, không có xung đột mà hiện tượng thuộc về người còn đang tu học, không có xung đột và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học, không có xung đột mà hiện tượng thuộc về người đã hoàn tất tu học, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng thuộc về người còn đang tu học, không có xung đột và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột… do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng thuộc về người đã hoàn tất tu học, không có xung đột và hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột mà hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-104
+Tùy thuộc vào pháp hữu học, vô tranh mà pháp hữu học, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp hữu học, vô tranh mà pháp phi hữu học phi vô học, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp hữu học, vô tranh mà pháp hữu học, vô tranh và pháp phi hữu học phi vô học, vô tranh sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp vô học, vô tranh mà pháp vô học, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp phi hữu học phi vô học, vô tranh mà pháp phi hữu học phi vô học, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp hữu học, vô tranh và pháp phi hữu học phi vô học, vô tranh… do nhân duyên.
+Tùy thuộc vào pháp vô học, vô tranh và pháp phi hữu học phi vô học, vô tranh mà pháp phi hữu học phi vô học, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-104
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có chín.
-(Đã được tóm lược. Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-54-105
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có chín.
+(Đã được tóm lược. Phần đồng sinh… phần tương ưng cũng giống như phần liên quan.) ^7-54-105
 
-Hiện tượng thuộc về người còn đang tu học, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc về người còn đang tu học, không có xung đột… có ba.
-Hiện tượng thuộc về người đã hoàn tất tu học, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc về người đã hoàn tất tu học, không có xung đột… có ba.
-Hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không thuộc về người còn đang tu học cũng không thuộc về người đã hoàn tất tu học, không có xung đột. (1) (Đã được tóm lược.) ^7-54-106
+Pháp hữu học, vô tranh làm duyên bằng nhân duyên cho pháp hữu học, vô tranh… có ba.
+Pháp vô học, vô tranh làm duyên bằng nhân duyên cho pháp vô học, vô tranh… có ba.
+Pháp phi hữu học phi vô học, vô tranh làm duyên bằng nhân duyên cho pháp phi hữu học phi vô học, vô tranh. (1) (Đã được tóm lược.) ^7-54-106
 
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có tám… trường hợp điều kiện chưa mất đi có mười ba (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-107
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có tám… trường hợp bất ly duyên có mười ba (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-107
 
-###### 11-100. Bộ ba về những gì hạn hẹp với bộ đôi về những gì có xung đột ^7-4-3-7-25-0
+###### 11-100. Tam đề hy thiểu với nhị đề hữu tranh ^7-4-3-7-25-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-26-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-26-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-26-1-0
+####### *Nhân duyên* ^7-4-3-7-26-1-0
 
-Tùy thuộc vào hiện tượng hạn hẹp, có xung đột mà hiện tượng hạn hẹp, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng ở mọi chỗ đều có một.) ^7-54-108
+Tùy thuộc vào pháp hy thiểu, hữu tranh mà pháp hy thiểu, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng ở mọi chỗ đều có một.) ^7-54-108
 
-Tùy thuộc vào hiện tượng hạn hẹp, không có xung đột mà hiện tượng hạn hẹp, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng rộng lớn, không có xung đột mà hiện tượng rộng lớn, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng không thể đo lường, không có xung đột mà hiện tượng không thể đo lường, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng hạn hẹp, không có xung đột và hiện tượng rộng lớn, không có xung đột mà hiện tượng hạn hẹp, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng hạn hẹp, không có xung đột và hiện tượng không thể đo lường, không có xung đột mà hiện tượng hạn hẹp, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.) ^7-54-109
+Tùy thuộc vào pháp hy thiểu, vô tranh mà pháp hy thiểu, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp đáo đại, vô tranh mà pháp đáo đại, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp vô lượng, vô tranh mà pháp vô lượng, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp hy thiểu, vô tranh và pháp đáo đại, vô tranh mà pháp hy thiểu, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp hy thiểu, vô tranh và pháp vô lượng, vô tranh mà pháp hy thiểu, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.) ^7-54-109
 
-Trường hợp điều kiện gốc rễ có mười ba, trường hợp điều kiện đối tượng có năm… trường hợp điều kiện chưa mất đi có mười ba.
-(Đã được tóm lược. Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-110
+Trường hợp nhân duyên có mười ba, trường hợp cảnh duyên có năm… trường hợp bất ly duyên có mười ba.
+(Đã được tóm lược. Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-110
 
-###### 13-100. Bộ ba về những gì có đối tượng hạn hẹp với bộ đôi về những gì có xung đột ^7-4-3-7-27-0
+###### 13-100. Tam đề có cảnh hy thiểu với nhị đề hữu tranh ^7-4-3-7-27-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-28-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-28-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-28-1-0
+####### *Nhân duyên* ^7-4-3-7-28-1-0
 
-Tùy thuộc vào hiện tượng có đối tượng hạn hẹp, có xung đột mà hiện tượng có đối tượng hạn hẹp, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng rộng lớn, có xung đột mà hiện tượng có đối tượng rộng lớn, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-111
+Tùy thuộc vào pháp có cảnh hy thiểu, hữu tranh mà pháp có cảnh hy thiểu, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh đáo đại, hữu tranh mà pháp có cảnh đáo đại, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-111
 
-Tùy thuộc vào hiện tượng có đối tượng hạn hẹp, không có xung đột mà hiện tượng có đối tượng hạn hẹp, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng rộng lớn, không có xung đột mà hiện tượng có đối tượng rộng lớn, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng không thể đo lường, không có xung đột mà hiện tượng có đối tượng không thể đo lường, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có ba… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-112
+Tùy thuộc vào pháp có cảnh hy thiểu, vô tranh mà pháp có cảnh hy thiểu, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh đáo đại, vô tranh mà pháp có cảnh đáo đại, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh vô lượng, vô tranh mà pháp có cảnh vô lượng, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có ba… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-112
 
-###### 14-100. Bộ ba về những gì thấp kém với bộ đôi về những gì có xung đột ^7-4-3-7-29-0
+###### 14-100. Tam đề ty hạ với nhị đề hữu tranh ^7-4-3-7-29-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-30-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-30-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-30-1-0
+####### *Nhân duyên* ^7-4-3-7-30-1-0
 
-Tùy thuộc vào hiện tượng thấp kém, có xung đột mà hiện tượng thấp kém, có xung đột sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược). ^7-54-113
+Tùy thuộc vào pháp ty hạ, hữu tranh mà pháp ty hạ, hữu tranh sinh khởi do nhân duyên (đã được tóm lược).
+Trường hợp nhân duyên có một… trường hợp bất ly duyên có một (đã được tóm lược). ^7-54-113
 
-Tùy thuộc vào hiện tượng trung bình, không có xung đột mà hiện tượng trung bình, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng ưu việt, không có xung đột mà hiện tượng ưu việt, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng trung bình, không có xung đột và hiện tượng ưu việt, không có xung đột mà hiện tượng trung bình, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có năm… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-114
+Tùy thuộc vào pháp trung bình, vô tranh mà pháp trung bình, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp tinh lương, vô tranh mà pháp tinh lương, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp trung bình, vô tranh và pháp tinh lương, vô tranh mà pháp trung bình, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có năm… trường hợp bất ly duyên có năm (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-114
 
-###### 15-100. Bộ ba về những gì cố định theo hướng sai lầm với bộ đôi về những gì có xung đột ^7-4-3-7-31-0
+###### 15-100. Tam đề tà cho quả nhất định với nhị đề hữu tranh ^7-4-3-7-31-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-32-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-32-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-32-1-0
+####### *Nhân duyên* ^7-4-3-7-32-1-0
 
-Tùy thuộc vào hiện tượng cố định theo hướng sai lầm, có xung đột mà hiện tượng cố định theo hướng sai lầm, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng không cố định, có xung đột mà hiện tượng không cố định, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-115
+Tùy thuộc vào pháp tà cho quả nhất định, hữu tranh mà pháp tà cho quả nhất định, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp bất định, hữu tranh mà pháp bất định, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-115
 
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn, không có xung đột mà hiện tượng cố định theo hướng đúng đắn, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn, không có xung đột mà hiện tượng không cố định, không có xung đột sinh khởi do điều kiện gốc rễ. Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn, không có xung đột mà hiện tượng cố định theo hướng đúng đắn, không có xung đột và hiện tượng không cố định, không có xung đột sinh khởi do điều kiện gốc rễ. (3)
-Tùy thuộc vào hiện tượng không cố định, không có xung đột mà hiện tượng không cố định, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng cố định theo hướng đúng đắn, không có xung đột và hiện tượng không cố định, không có xung đột mà hiện tượng không cố định, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai… trường hợp điều kiện chưa mất đi có năm (đã được tóm lược). (Mục về sự cùng sinh… mục hỏi đáp cũng nên được trình bày chi tiết.) ^7-54-116
+Tùy thuộc vào pháp chánh cho quả nhất định, vô tranh mà pháp chánh cho quả nhất định, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp chánh cho quả nhất định, vô tranh mà pháp bất định, vô tranh sinh khởi do nhân duyên. Tùy thuộc vào pháp chánh cho quả nhất định, vô tranh mà pháp chánh cho quả nhất định, vô tranh và pháp bất định, vô tranh sinh khởi do nhân duyên. (3)
+Tùy thuộc vào pháp bất định, vô tranh mà pháp bất định, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp chánh cho quả nhất định, vô tranh và pháp bất định, vô tranh mà pháp bất định, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai… trường hợp bất ly duyên có năm (đã được tóm lược). (Phần đồng sinh… phần vấn đề cũng nên được trình bày chi tiết.) ^7-54-116
 
-###### 16-100. Bộ ba về những gì lấy con đường làm đối tượng với bộ đôi về những gì có xung đột ^7-4-3-7-33-0
+###### 16-100. Tam đề có cảnh là đạo với nhị đề hữu tranh ^7-4-3-7-33-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-34-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-34-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-34-1-0
+####### *Nhân duyên* ^7-4-3-7-34-1-0
 
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng, không có xung đột mà hiện tượng lấy con đường làm đối tượng, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ, không có xung đột mà hiện tượng lấy con đường làm gốc rễ, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột mà hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột sinh khởi do điều kiện gốc rễ… có năm.
-Tùy thuộc vào hiện tượng lấy con đường làm đối tượng, không có xung đột và hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột mà hiện tượng lấy con đường làm đối tượng, không có xung đột sinh khởi do điều kiện gốc rễ… có ba.
-Tùy thuộc vào hiện tượng lấy con đường làm gốc rễ, không có xung đột và hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột mà hiện tượng lấy con đường làm gốc rễ, không có xung đột sinh khởi do điều kiện gốc rễ… có ba (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có mười bảy… trường hợp điều kiện chưa mất đi có mười bảy (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-54-117
+Tùy thuộc vào pháp có cảnh là đạo, vô tranh mà pháp có cảnh là đạo, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp lấy đạo làm nhân, vô tranh mà pháp lấy đạo làm nhân, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp lấy đạo làm trưởng, vô tranh mà pháp lấy đạo làm trưởng, vô tranh sinh khởi do nhân duyên… có năm.
+Tùy thuộc vào pháp có cảnh là đạo, vô tranh và pháp lấy đạo làm trưởng, vô tranh mà pháp có cảnh là đạo, vô tranh sinh khởi do nhân duyên… có ba.
+Tùy thuộc vào pháp lấy đạo làm nhân, vô tranh và pháp lấy đạo làm trưởng, vô tranh mà pháp lấy đạo làm nhân, vô tranh sinh khởi do nhân duyên… có ba (đã được tóm lược).
+Trường hợp nhân duyên có mười bảy… trường hợp bất ly duyên có mười bảy (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng giống như phần liên quan.) ^7-54-117
 
-Hiện tượng lấy con đường làm đối tượng, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm đối tượng, không có xung đột… có ba.
-Hiện tượng lấy con đường làm gốc rễ, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm gốc rễ, không có xung đột… có ba.
-Hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột… có năm.
-Hiện tượng lấy con đường làm đối tượng, không có xung đột và hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm đối tượng, không có xung đột… có ba.
-Hiện tượng lấy con đường làm gốc rễ, không có xung đột và hiện tượng lấy con đường làm yếu tố chủ đạo, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng lấy con đường làm gốc rễ, không có xung đột… có ba (đã được tóm lược). ^7-54-118
+Pháp có cảnh là đạo, vô tranh làm duyên bằng nhân duyên cho pháp có cảnh là đạo, vô tranh… có ba.
+Pháp lấy đạo làm nhân, vô tranh làm duyên bằng nhân duyên cho pháp lấy đạo làm nhân, vô tranh… có ba.
+Pháp lấy đạo làm trưởng, vô tranh làm duyên bằng nhân duyên cho pháp lấy đạo làm trưởng, vô tranh… có năm.
+Pháp có cảnh là đạo, vô tranh và pháp lấy đạo làm trưởng, vô tranh làm duyên bằng nhân duyên cho pháp có cảnh là đạo, vô tranh… có ba.
+Pháp lấy đạo làm nhân, vô tranh và pháp lấy đạo làm trưởng, vô tranh làm duyên bằng nhân duyên cho pháp lấy đạo làm nhân, vô tranh… có ba (đã được tóm lược). ^7-54-118
 
-Trường hợp điều kiện gốc rễ có mười bảy, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có mười bảy (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-119
+Trường hợp nhân duyên có mười bảy, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có mười bảy (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-119
 
-###### 17-100. Bộ ba về những gì đã sinh khởi cùng với bộ đôi về những gì có xung đột ^7-4-3-7-35-0
+###### 17-100. Tam đề sinh tồn cùng với nhị đề hữu tranh ^7-4-3-7-35-0
 
-###### Mục hỏi đáp ^7-4-3-7-36-0
+###### Phần vấn đề ^7-4-3-7-36-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-3-7-36-1-0
+####### *Nhân duyên và cảnh duyên* ^7-4-3-7-36-1-0
 
-Hiện tượng đã sinh khởi, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng đã sinh khởi, có xung đột (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có hai, trường hợp điều kiện cùng sinh, trường hợp điều kiện lẫn nhau, trường hợp điều kiện nương tựa có một, trường hợp điều kiện nương tựa mạnh mẽ có hai, trường hợp điều kiện nghiệp… trường hợp điều kiện gắn liền có một… trường hợp điều kiện chưa mất đi có một (đã được tóm lược). ^7-54-120
+Pháp sinh tồn, hữu tranh làm duyên bằng nhân duyên cho pháp sinh tồn, hữu tranh (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có hai, trường hợp đồng sinh duyên, trường hợp hỗ tương duyên, trường hợp y chỉ duyên có một, trường hợp cận y duyên có hai, trường hợp nghiệp duyên… trường hợp tương ưng duyên có một… trường hợp bất ly duyên có một (đã được tóm lược). ^7-54-120
 
-Hiện tượng đã sinh khởi, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng đã sinh khởi, không có xung đột (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba… trường hợp điều kiện nương tựa mạnh mẽ có ba… trường hợp điều kiện chưa mất đi có một (đã được tóm lược). ^7-54-121
+Pháp sinh tồn, vô tranh làm duyên bằng nhân duyên cho pháp sinh tồn, vô tranh (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba… trường hợp cận y duyên có ba… trường hợp bất ly duyên có một (đã được tóm lược). ^7-54-121
 
-###### 18-100. Bộ ba về những gì thuộc quá khứ với bộ đôi về những gì có xung đột ^7-4-3-7-37-0
+###### 18-100. Tam đề quá khứ với nhị đề hữu tranh ^7-4-3-7-37-0
 
-###### Mục hỏi đáp ^7-4-3-7-38-0
+###### Phần vấn đề ^7-4-3-7-38-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-38-1-0
+####### *Nhân duyên* ^7-4-3-7-38-1-0
 
-Hiện tượng thuộc hiện tại, có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc hiện tại, có xung đột (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có ba, trường hợp điều kiện chủ đạo có ba… trường hợp điều kiện nương tựa mạnh mẽ có ba… trường hợp điều kiện chưa mất đi có một (đã được tóm lược). ^7-54-122
+Pháp hiện tại, hữu tranh làm duyên bằng nhân duyên cho pháp hiện tại, hữu tranh (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có ba, trường hợp trưởng duyên có ba… trường hợp cận y duyên có ba… trường hợp bất ly duyên có một (đã được tóm lược). ^7-54-122
 
-Hiện tượng thuộc hiện tại, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng thuộc hiện tại, không có xung đột (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có một, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có một (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.) ^7-54-123
+Pháp hiện tại, vô tranh làm duyên bằng nhân duyên cho pháp hiện tại, vô tranh (đã được tóm lược).
+Trường hợp nhân duyên có một, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có một (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.) ^7-54-123
 
-###### 19-100. Bộ ba về những gì có đối tượng thuộc quá khứ với bộ đôi về những gì có xung đột ^7-4-3-7-39-0
+###### 19-100. Tam đề có cảnh quá khứ với nhị đề hữu tranh ^7-4-3-7-39-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-40-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-40-0
 
-####### *Điều kiện gốc rễ và điều kiện đối tượng* ^7-4-3-7-40-1-0
+####### *Nhân duyên và cảnh duyên* ^7-4-3-7-40-1-0
 
-Tùy thuộc vào hiện tượng có đối tượng thuộc quá khứ, có xung đột mà hiện tượng có đối tượng thuộc quá khứ, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng thuộc tương lai, có xung đột mà hiện tượng có đối tượng thuộc tương lai, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng thuộc hiện tại, có xung đột mà hiện tượng có đối tượng thuộc hiện tại, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có ba… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh… mục hỏi đáp cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-54-124
+Tùy thuộc vào pháp có cảnh quá khứ, hữu tranh mà pháp có cảnh quá khứ, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh vị lai, hữu tranh mà pháp có cảnh vị lai, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh hiện tại, hữu tranh mà pháp có cảnh hiện tại, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có ba… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh… phần vấn đề cũng nên được trình bày chi tiết ở mọi chỗ.) ^7-54-124
 
-Tùy thuộc vào hiện tượng có đối tượng thuộc quá khứ, không có xung đột mà hiện tượng có đối tượng thuộc quá khứ, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng thuộc tương lai, không có xung đột mà hiện tượng có đối tượng thuộc tương lai, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng thuộc hiện tại, không có xung đột mà hiện tượng có đối tượng thuộc hiện tại, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có ba… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược).
-(Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc.) ^7-54-125
+Tùy thuộc vào pháp có cảnh quá khứ, vô tranh mà pháp có cảnh quá khứ, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh vị lai, vô tranh mà pháp có cảnh vị lai, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh hiện tại, vô tranh mà pháp có cảnh hiện tại, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có ba… trường hợp bất ly duyên có ba (đã được tóm lược).
+(Phần đồng sinh… phần tương ưng cũng giống như phần liên quan.) ^7-54-125
 
-Hiện tượng có đối tượng thuộc quá khứ, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có đối tượng thuộc quá khứ, không có xung đột. (1)
-Hiện tượng có đối tượng thuộc tương lai, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có đối tượng thuộc tương lai, không có xung đột. (1)
-Hiện tượng có đối tượng thuộc hiện tại, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng có đối tượng thuộc hiện tại, không có xung đột. (1)
-Hiện tượng có đối tượng thuộc quá khứ, không có xung đột làm điều kiện bằng điều kiện đối tượng cho hiện tượng có đối tượng thuộc quá khứ, không có xung đột. (Đã được tóm lược.) ^7-54-126
+Pháp có cảnh quá khứ, vô tranh làm duyên bằng nhân duyên cho pháp có cảnh quá khứ, vô tranh. (1)
+Pháp có cảnh vị lai, vô tranh làm duyên bằng nhân duyên cho pháp có cảnh vị lai, vô tranh. (1)
+Pháp có cảnh hiện tại, vô tranh làm duyên bằng nhân duyên cho pháp có cảnh hiện tại, vô tranh. (1)
+Pháp có cảnh quá khứ, vô tranh làm duyên bằng cảnh duyên cho pháp có cảnh quá khứ, vô tranh. (Đã được tóm lược.) ^7-54-126
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có chín… trường hợp điều kiện chưa mất đi có ba (đã được tóm lược. Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy). ^7-54-127
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có chín… trường hợp bất ly duyên có ba (đã được tóm lược. Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy). ^7-54-127
 
-###### 20-100. Bộ ba về những gì ở nơi bản thân với bộ đôi về những gì có xung đột ^7-4-3-7-41-0
+###### 20-100. Tam đề nội phần với nhị đề hữu tranh ^7-4-3-7-41-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-42-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-42-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-42-1-0
+####### *Nhân duyên* ^7-4-3-7-42-1-0
 
-Tùy thuộc vào hiện tượng ở nơi bản thân, có xung đột mà hiện tượng ở nơi bản thân, có xung đột sinh khởi do điều kiện gốc rễ.
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân, có xung đột mà hiện tượng ở bên ngoài bản thân, có xung đột sinh khởi do điều kiện gốc rễ.
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-128
+Tùy thuộc vào pháp nội phần, hữu tranh mà pháp nội phần, hữu tranh sinh khởi do nhân duyên.
+Tùy thuộc vào pháp ngoại phần, hữu tranh mà pháp ngoại phần, hữu tranh sinh khởi do nhân duyên.
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-128
 
-Tùy thuộc vào hiện tượng ở nơi bản thân, không có xung đột mà hiện tượng ở nơi bản thân, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng ở bên ngoài bản thân, không có xung đột mà hiện tượng ở bên ngoài bản thân, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-129
+Tùy thuộc vào pháp nội phần, vô tranh mà pháp nội phần, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp ngoại phần, vô tranh mà pháp ngoại phần, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-129
 
-###### 21-100. Bộ ba về những gì có đối tượng ở nơi bản thân với bộ đôi về những gì có xung đột ^7-4-3-7-43-0
+###### 21-100. Tam đề có cảnh nội phần với nhị đề hữu tranh ^7-4-3-7-43-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-44-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-44-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-44-1-0
+####### *Nhân duyên* ^7-4-3-7-44-1-0
 
-Tùy thuộc vào hiện tượng có đối tượng ở nơi bản thân, có xung đột mà hiện tượng có đối tượng ở nơi bản thân, có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng ở bên ngoài bản thân, có xung đột mà hiện tượng có đối tượng ở bên ngoài bản thân, có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-130
+Tùy thuộc vào pháp có cảnh nội phần, hữu tranh mà pháp có cảnh nội phần, hữu tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh ngoại phần, hữu tranh mà pháp có cảnh ngoại phần, hữu tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-130
 
-Tùy thuộc vào hiện tượng có đối tượng ở nơi bản thân, không có xung đột mà hiện tượng có đối tượng ở nơi bản thân, không có xung đột sinh khởi do điều kiện gốc rễ. (1)
-Tùy thuộc vào hiện tượng có đối tượng ở bên ngoài bản thân, không có xung đột mà hiện tượng có đối tượng ở bên ngoài bản thân, không có xung đột sinh khởi do điều kiện gốc rễ. (1) (Đã được tóm lược.)
-Trường hợp điều kiện gốc rễ có hai… trường hợp điều kiện chưa mất đi có hai (đã được tóm lược).
-(Trong mục về sự cùng sinh cũng… trong mục hỏi đáp cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-131
+Tùy thuộc vào pháp có cảnh nội phần, vô tranh mà pháp có cảnh nội phần, vô tranh sinh khởi do nhân duyên. (1)
+Tùy thuộc vào pháp có cảnh ngoại phần, vô tranh mà pháp có cảnh ngoại phần, vô tranh sinh khởi do nhân duyên. (1) (Đã được tóm lược.)
+Trường hợp nhân duyên có hai… trường hợp bất ly duyên có hai (đã được tóm lược).
+(Trong phần đồng sinh cũng… trong phần vấn đề cũng được trình bày chi tiết ở mọi chỗ.) ^7-54-131
 
-###### 22-100. Bộ ba về những gì thấy được và có tính va chạm với bộ đôi về những gì có xung đột ^7-4-3-7-45-0
+###### 22-100. Tam đề hữu kiến hữu đối chiếu với nhị đề hữu tranh ^7-4-3-7-45-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-4-3-7-46-0
+###### 1-7. Phần liên quan và các phần khác ^7-4-3-7-46-0
 
-####### *Điều kiện gốc rễ* ^7-4-3-7-46-1-0
+####### *Nhân duyên* ^7-4-3-7-46-1-0
 
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, có xung đột mà hiện tượng không thấy được và không có tính va chạm, có xung đột sinh khởi do điều kiện gốc rễ (ở mọi chỗ đều có một).
-Tùy thuộc vào hiện tượng không thấy được và không có tính va chạm, không có xung đột mà hiện tượng không thấy được và không có tính va chạm, không có xung đột sinh khởi do điều kiện gốc rễ… có bảy (đã được tóm lược). ^7-54-132
+Tùy thuộc vào pháp vô kiến vô đối chiếu, hữu tranh mà pháp vô kiến vô đối chiếu, hữu tranh sinh khởi do nhân duyên (ở mọi chỗ đều có một).
+Tùy thuộc vào pháp vô kiến vô đối chiếu, vô tranh mà pháp vô kiến vô đối chiếu, vô tranh sinh khởi do nhân duyên… có bảy (đã được tóm lược). ^7-54-132
 
-Trường hợp điều kiện gốc rễ có hai mươi mốt… trường hợp điều kiện chưa mất đi có hai mươi mốt (đã được tóm lược). (Mục về sự cùng sinh… mục về sự gắn liền cũng giống như mục về sự tùy thuộc). ^7-54-133
+Trường hợp nhân duyên có hai mươi mốt… trường hợp bất ly duyên có hai mươi mốt (đã được tóm lược). (Phần đồng sinh… phần tương ưng cũng giống như phần liên quan). ^7-54-133
 
-Hiện tượng không thấy được và không có tính va chạm, không có xung đột làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không thấy được và không có tính va chạm, không có xung đột (đã được tóm lược).
-Trường hợp điều kiện gốc rễ có bảy, trường hợp điều kiện đối tượng có ba… trường hợp điều kiện chưa mất đi có hai mươi lăm (đã được tóm lược).
-(Cũng như mục hỏi đáp trong bộ ba về thiện, nên được trình bày chi tiết như vậy.)
-Bộ ba về những gì thấy được và có tính va chạm với bộ đôi về những gì có xung đột đã hoàn tất.
-Các quan hệ điều kiện theo bộ ba với bộ đôi trong chiều thuận theo hiện tượng đã hoàn tất.
+Pháp vô kiến vô đối chiếu, vô tranh làm duyên bằng nhân duyên cho pháp vô kiến vô đối chiếu, vô tranh (đã được tóm lược).
+Trường hợp nhân duyên có bảy, trường hợp cảnh duyên có ba… trường hợp bất ly duyên có hai mươi lăm (đã được tóm lược).
+(Cũng như phần vấn đề trong tam đề thiện, nên được trình bày chi tiết như vậy.)
+Tam đề hữu kiến hữu đối chiếu với nhị đề hữu tranh đã hoàn tất.
+Vị trí tam đề nhị đề trong thuận tùng theo pháp đã hoàn tất.
 Phần thứ tư đã hoàn tất. ^7-54-134

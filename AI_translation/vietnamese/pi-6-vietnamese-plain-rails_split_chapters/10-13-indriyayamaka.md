@@ -1,452 +1,452 @@
-#### Mục về hiện tại ^6-10-19-0
-
-##### (a) Chiều thuận ^6-10-19-1-0
-
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải hiểu biết trọn vẹn năng lực tai không? Đúng vậy.
-(b) Còn người nào mà hiểu biết trọn vẹn năng lực tai, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không.
-(b) Còn người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không?
-Hai hạng người tu tập năng lực hiểu biết trọn vẹn, nhưng không hiểu biết trọn vẹn năng lực mắt. Người có được con đường tối thượng tu tập năng lực hiểu biết trọn vẹn, cũng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không. (Phần dựa trên năng lực mắt) ^6-10-435
-
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không?
-Hai hạng người tu tập năng lực hiểu biết trọn vẹn, nhưng không dứt bỏ năng lực nỗi buồn. Người có được con đường không trở lại tu tập năng lực hiểu biết trọn vẹn, cũng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không. (Phần dựa trên năng lực nỗi buồn) ^6-10-436
-
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không.
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-437
-
-(a) Người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không? Không. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-438
-
-##### (b) Chiều nghịch ^6-10-19-2-0
-
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn dứt bỏ năng lực nỗi buồn. Ngoại trừ hai người có được con đường, những hạng người còn lại không hiểu biết trọn vẹn năng lực mắt, cũng không dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng không dứt bỏ năng lực nỗi buồn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Ngoại trừ hai người có được con đường, những hạng người còn lại không dứt bỏ năng lực nỗi buồn, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Ngoại trừ hai người có được con đường, những hạng người còn lại không hiểu biết trọn vẹn năng lực mắt, cũng không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Ngoại trừ hai người có được con đường, những hạng người còn lại không tu tập năng lực biết được điều chưa từng biết, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn tu tập năng lực hiểu biết trọn vẹn. Ngoại trừ ba người có được con đường, những hạng người còn lại không hiểu biết trọn vẹn năng lực mắt, cũng không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Ngoại trừ người có được con đường tối thượng và bậc A-la-hán, những hạng người còn lại không hiểu biết trọn vẹn năng lực mắt, cũng không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Ngoại trừ người có được con đường tối thượng và bậc A-la-hán, những hạng người còn lại không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-439
-
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám không dứt bỏ năng lực nỗi buồn, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Ngoại trừ hai người có được con đường, những hạng người còn lại không dứt bỏ năng lực nỗi buồn, cũng không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn dứt bỏ năng lực nỗi buồn. Ngoại trừ hai người có được con đường, những hạng người còn lại không tu tập năng lực biết được điều chưa từng biết, cũng không dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người không dứt bỏ năng lực nỗi buồn, nhưng vẫn tu tập năng lực hiểu biết trọn vẹn. Ngoại trừ ba người có được con đường, những hạng người còn lại không dứt bỏ năng lực nỗi buồn, cũng không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy không dứt bỏ năng lực nỗi buồn, nhưng vẫn tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Ngoại trừ người có được con đường không trở lại và bậc A-la-hán, những hạng người còn lại không dứt bỏ năng lực nỗi buồn, cũng không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn dứt bỏ năng lực nỗi buồn. Ngoại trừ người có được con đường không trở lại và bậc A-la-hán, những hạng người còn lại không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-440
-
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không?
-Ba người có được con đường [dị bản (Pī.): tayo puggalā] không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn tu tập năng lực hiểu biết trọn vẹn. Ngoại trừ bốn người có được con đường [dị bản (Pī.): aṭṭhamakañca tayo maggasamaṅgino ca], những hạng người còn lại không tu tập năng lực biết được điều chưa từng biết, cũng không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám không tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Ngoại trừ bốn người có được con đường, những hạng người còn lại không tu tập năng lực hiểu biết trọn vẹn, cũng không tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Ngoại trừ người thứ tám và bậc A-la-hán, những hạng người còn lại không tu tập năng lực biết được điều chưa từng biết, cũng không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Ngoại trừ người thứ tám và bậc A-la-hán, những hạng người còn lại không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-441
-
-(a) Người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy không tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Ngoại trừ ba người có được con đường và bậc A-la-hán, những hạng người còn lại không tu tập năng lực hiểu biết trọn vẹn, cũng không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không?
-Ba người có được con đường không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực hiểu biết trọn vẹn. Ngoại trừ ba người có được con đường và bậc A-la-hán, những hạng người còn lại không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-442
-
-#### Mục về quá khứ ^6-10-20-0
-
-##### (a) Chiều thuận ^6-10-20-1-0
-
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(b) Còn người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không?
-Hai hạng người đã dứt bỏ năng lực nỗi buồn, nhưng chưa từng hiểu biết trọn vẹn năng lực mắt. Bậc A-la-hán đã dứt bỏ năng lực nỗi buồn, cũng đã hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không?
-Sáu hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng chưa từng hiểu biết trọn vẹn năng lực mắt. Bậc A-la-hán đã tu tập năng lực biết được điều chưa từng biết, cũng đã hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy đã hiểu biết trọn vẹn năng lực mắt, nhưng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Người nào đã tự mình chứng nghiệm thành quả tối thượng, thì người ấy đã hiểu biết trọn vẹn năng lực mắt, cũng đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Đúng vậy. (Phần dựa trên năng lực mắt) ^6-10-443
-
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không?
-Bốn hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng chưa từng dứt bỏ năng lực nỗi buồn. Ba hạng người đã tu tập năng lực biết được điều chưa từng biết, cũng đã dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người đã dứt bỏ năng lực nỗi buồn, nhưng chưa từng tu tập năng lực hiểu biết trọn vẹn. Bậc A-la-hán đã dứt bỏ năng lực nỗi buồn, cũng đã tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Ba hạng người đã dứt bỏ năng lực nỗi buồn, nhưng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Bậc A-la-hán đã dứt bỏ năng lực nỗi buồn, cũng đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không? Đúng vậy. (Phần dựa trên năng lực nỗi buồn) ^6-10-444
-
-(a) Người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không?
-Sáu hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng chưa từng tu tập năng lực hiểu biết trọn vẹn. Bậc A-la-hán đã tu tập năng lực biết được điều chưa từng biết, cũng đã tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(a) Người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bảy hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Bậc A-la-hán đã tu tập năng lực biết được điều chưa từng biết, cũng đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-445
-
-(a) Người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy đã tu tập năng lực hiểu biết trọn vẹn, nhưng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Người nào đã tự mình chứng nghiệm thành quả tối thượng, thì người ấy đã tu tập năng lực hiểu biết trọn vẹn, cũng đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-446
-
-##### (b) Chiều nghịch ^6-10-20-2-0
-
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Hai hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng đã từng dứt bỏ năng lực nỗi buồn. Sáu hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, cũng chưa từng dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng hiểu biết trọn vẹn năng lực mắt. Tám hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-447
-
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Bốn hạng người chưa từng dứt bỏ năng lực nỗi buồn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người chưa từng dứt bỏ năng lực nỗi buồn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Hai hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng dứt bỏ năng lực nỗi buồn. Sáu hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Ba hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng dứt bỏ năng lực nỗi buồn. Sáu hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-448
-
-(a) Người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Bảy hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-449
-
-(a) Người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không?
-Người nào tự mình chứng nghiệm thành quả tối thượng, thì người ấy chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực hiểu biết trọn vẹn. Tám hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-450
-
-#### Mục về tương lai ^6-10-21-0
-
-##### (a) Chiều thuận ^6-10-21-1-0
-
-(a) Người nào mà sẽ hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không?
-Hai hạng người sẽ hiểu biết trọn vẹn năng lực mắt, nhưng sẽ không dứt bỏ năng lực nỗi buồn. Năm hạng người sẽ hiểu biết trọn vẹn năng lực mắt, cũng sẽ dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà sẽ hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người sẽ hiểu biết trọn vẹn năng lực mắt, nhưng sẽ không tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ đạt được con đường, thì những người ấy sẽ hiểu biết trọn vẹn năng lực mắt, cũng sẽ tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà sẽ hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà sẽ hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng sẽ không hiểu biết trọn vẹn năng lực mắt. Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng sẽ hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-451
-
-(a) Người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không?
-Bốn hạng người sẽ dứt bỏ năng lực nỗi buồn, nhưng sẽ không tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ đạt được con đường, thì những người ấy sẽ dứt bỏ năng lực nỗi buồn, cũng sẽ tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không?
-Hai hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng sẽ không dứt bỏ năng lực nỗi buồn, năm hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, cũng sẽ dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không?
-Ba hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng sẽ không dứt bỏ năng lực nỗi buồn. Năm hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng sẽ dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-452
-
-(a) Người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng sẽ không tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ đạt được con đường, thì những người ấy sẽ tu tập năng lực hiểu biết trọn vẹn, cũng sẽ tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không?
-Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng sẽ không tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ đạt được con đường, thì những người ấy sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng sẽ tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-453
-
-(a) Người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không?
-Người có được con đường tối thượng sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng sẽ không tu tập năng lực hiểu biết trọn vẹn. Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng sẽ tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-454
-
-##### (b) Chiều nghịch ^6-10-21-2-0
-
-(a) Người nào mà sẽ không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(b) Còn người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không hiểu biết trọn vẹn năng lực mắt không?
-Hai hạng người sẽ không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ hiểu biết trọn vẹn năng lực mắt. Ba hạng người sẽ không dứt bỏ năng lực nỗi buồn, cũng sẽ không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà sẽ không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không hiểu biết trọn vẹn năng lực mắt không?
-Sáu hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ hiểu biết trọn vẹn năng lực mắt. Ba hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà sẽ không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà sẽ không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người có được con đường tối thượng sẽ không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người sẽ không hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy. (Phần dựa trên năng lực mắt) ^6-10-455
-
-(a) Người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không?
-Bốn hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ dứt bỏ năng lực nỗi buồn. Năm hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người sẽ không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Ba hạng người sẽ không dứt bỏ năng lực nỗi buồn, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Ba hạng người sẽ không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người sẽ không dứt bỏ năng lực nỗi buồn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không? Đúng vậy. (Phần dựa trên năng lực nỗi buồn) ^6-10-456
-
-(a) Người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Sáu hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Ba hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(a) Người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bảy hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-457
-
-(a) Người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Người có được con đường tối thượng sẽ không tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người sẽ không tu tập năng lực hiểu biết trọn vẹn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-458
-
-#### Mục về hiện tại và quá khứ ^6-10-22-0
-
-##### (a) Chiều thuận ^6-10-22-1-0
-
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(b) Còn người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không?
-Hai hạng người đã dứt bỏ năng lực nỗi buồn, nhưng không hiểu biết trọn vẹn năng lực mắt. Người có được con đường tối thượng đã dứt bỏ năng lực nỗi buồn, cũng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không?
-Sáu hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng không hiểu biết trọn vẹn năng lực mắt. Người có được con đường tối thượng đã tu tập năng lực biết được điều chưa từng biết, cũng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không. (Phần dựa trên năng lực mắt) ^6-10-459
-
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(b) Còn người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải dứt bỏ năng lực nỗi buồn không?
-Sáu hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng không dứt bỏ năng lực nỗi buồn. Người có được con đường không trở lại đã tu tập năng lực biết được điều chưa từng biết, cũng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không. (Phần dựa trên năng lực nỗi buồn) ^6-10-460
-
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không.
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không? Không. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-461
-
-(a) Người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà đã tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không? Không. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-462
-
-##### (b) Chiều nghịch ^6-10-22-2-0
-
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Hai hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng đã từng dứt bỏ năng lực nỗi buồn. Sáu hạng người không hiểu biết trọn vẹn năng lực mắt, cũng chưa từng dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người không hiểu biết trọn vẹn năng lực mắt, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không?
-Bậc A-la-hán không hiểu biết trọn vẹn năng lực mắt, nhưng đã từng tu tập năng lực hiểu biết trọn vẹn. Bảy hạng người không hiểu biết trọn vẹn năng lực mắt, cũng chưa từng tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Bảy hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán không hiểu biết trọn vẹn năng lực mắt, nhưng đã từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Tám hạng người không hiểu biết trọn vẹn năng lực mắt, cũng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Tám hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-463
-
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người không dứt bỏ năng lực nỗi buồn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Hai hạng người không dứt bỏ năng lực nỗi buồn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không?
-Bậc A-la-hán không dứt bỏ năng lực nỗi buồn, nhưng đã từng tu tập năng lực hiểu biết trọn vẹn. Bảy hạng người không dứt bỏ năng lực nỗi buồn, cũng chưa từng tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn dứt bỏ năng lực nỗi buồn. Bảy hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng không dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán không dứt bỏ năng lực nỗi buồn, nhưng đã từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Tám hạng người không dứt bỏ năng lực nỗi buồn, cũng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn dứt bỏ năng lực nỗi buồn. Tám hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-464
-
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không?
-Bậc A-la-hán không tu tập năng lực biết được điều chưa từng biết, nhưng đã từng tu tập năng lực hiểu biết trọn vẹn. Bảy hạng người không tu tập năng lực biết được điều chưa từng biết, cũng chưa từng tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Bảy hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng không tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán không tu tập năng lực biết được điều chưa từng biết, nhưng đã từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Tám [dị bản (Sī., Syā., Ka.): satta] hạng người không tu tập năng lực biết được điều chưa từng biết, cũng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không?
-Người thứ tám chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực biết được điều chưa từng biết. Tám hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-465
-
-(a) Người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán không tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Sáu [dị bản (Sī., Syā., Ka.): pañca] hạng người không tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không?
-Ba người có được con đường chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng vẫn tu tập năng lực hiểu biết trọn vẹn. Sáu [dị bản (Sī., Syā., Ka.): pañca] hạng người chưa từng tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng không tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-466
-
-#### Mục về hiện tại và tương lai ^6-10-23-0
-
-##### (a) Chiều thuận ^6-10-23-1-0
-
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không? Không.
-(b) Còn người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải hiểu biết trọn vẹn năng lực mắt không?
-Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng không hiểu biết trọn vẹn năng lực mắt. Người có được con đường tối thượng sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-467
-
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải dứt bỏ năng lực nỗi buồn không? Không.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không?
-Sáu hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng không dứt bỏ năng lực nỗi buồn. Người có được con đường không trở lại sẽ tu tập năng lực hiểu biết trọn vẹn, cũng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải dứt bỏ năng lực nỗi buồn không?
-Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng không dứt bỏ năng lực nỗi buồn. Người có được con đường không trở lại sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-468
-
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không?
-Sáu hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng không tu tập năng lực biết được điều chưa từng biết. Người thứ tám sẽ tu tập năng lực hiểu biết trọn vẹn, cũng tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực biết được điều chưa từng biết không?
-Bảy hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng không tu tập năng lực biết được điều chưa từng biết. Người thứ tám sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-469
-
-(a) Người nào mà tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Đúng vậy.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải tu tập năng lực hiểu biết trọn vẹn không?
-Năm hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng không tu tập năng lực hiểu biết trọn vẹn. Ba người có được con đường sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-470
-
-##### (b) Chiều nghịch ^6-10-23-2-0
-
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không?
-Năm hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ dứt bỏ năng lực nỗi buồn. Bốn hạng người không hiểu biết trọn vẹn năng lực mắt, cũng sẽ không dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng sẽ không dứt bỏ năng lực nỗi buồn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Bốn hạng người sẽ không dứt bỏ năng lực nỗi buồn, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không?
-Những người phàm phu nào sẽ đạt được con đường, thì những người ấy không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tu tập năng lực biết được điều chưa từng biết. Tám hạng người không hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Tám hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Bảy hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Hai hạng người không hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không?
-Người có được con đường tối thượng sẽ không tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn hiểu biết trọn vẹn năng lực mắt. Hai hạng người sẽ không tu tập năng lực hiểu biết trọn vẹn, cũng không hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà không hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bảy hạng người không hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người không hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không hiểu biết trọn vẹn năng lực mắt không? Đúng vậy. (Phần dựa trên năng lực mắt) ^6-10-471
-
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không?
-Những người phàm phu nào sẽ đạt được con đường, thì những người ấy không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tu tập năng lực biết được điều chưa từng biết. Tám hạng người không dứt bỏ năng lực nỗi buồn, cũng sẽ không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không?
-Người có được con đường không trở lại sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn dứt bỏ năng lực nỗi buồn. Tám hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng không dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Sáu hạng người không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Ba hạng người không dứt bỏ năng lực nỗi buồn, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không? Đúng vậy.
-(a) Người nào mà không dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bảy hạng người không dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người không dứt bỏ năng lực nỗi buồn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không dứt bỏ năng lực nỗi buồn không? Đúng vậy. (Phần dựa trên năng lực nỗi buồn) ^6-10-472
-
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Sáu hạng người không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Ba hạng người không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy.
-(a) Người nào mà không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bảy hạng người không tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người không tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực biết được điều chưa từng biết không? Đúng vậy. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-473
-
-(a) Người nào mà không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Năm hạng người không tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người không tu tập năng lực hiểu biết trọn vẹn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải không tu tập năng lực hiểu biết trọn vẹn không? Đúng vậy. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-474
-
-#### Mục về quá khứ và tương lai ^6-10-24-0
-
-##### (a) Chiều thuận ^6-10-24-1-0
-
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ dứt bỏ năng lực nỗi buồn không? Không.
-(b) Còn người nào mà sẽ dứt bỏ năng lực nỗi buồn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Không.
-(a) Người nào mà đã hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã hiểu biết trọn vẹn năng lực mắt không? Không. (Phần dựa trên năng lực mắt) ^6-10-475
-
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực biết được điều chưa từng biết không? Không.
-(b) Còn người nào mà sẽ tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không? Không.
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người đã dứt bỏ năng lực nỗi buồn, nhưng sẽ không tu tập năng lực hiểu biết trọn vẹn. Bậc không trở lại đã dứt bỏ năng lực nỗi buồn, cũng sẽ tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không?
-Sáu hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng chưa từng dứt bỏ năng lực nỗi buồn. Bậc không trở lại sẽ tu tập năng lực hiểu biết trọn vẹn, cũng đã dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà đã dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán đã dứt bỏ năng lực nỗi buồn, nhưng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Hai hạng người đã dứt bỏ năng lực nỗi buồn, cũng sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã dứt bỏ năng lực nỗi buồn không?
-Sáu hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng chưa từng dứt bỏ năng lực nỗi buồn. Hai hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng đã dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-476
-
-(a) Người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người đã tu tập năng lực biết được điều chưa từng biết, nhưng sẽ không tu tập năng lực hiểu biết trọn vẹn. Năm hạng người đã tu tập năng lực biết được điều chưa từng biết, cũng sẽ tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không?
-Hai hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, nhưng chưa từng tu tập năng lực biết được điều chưa từng biết. Ba hạng người sẽ tu tập năng lực hiểu biết trọn vẹn, cũng đã tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà đã tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Bậc A-la-hán đã tu tập năng lực biết được điều chưa từng biết, nhưng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Sáu hạng người đã tu tập năng lực biết được điều chưa từng biết, cũng sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực biết được điều chưa từng biết không?
-Hai hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng chưa từng tu tập năng lực biết được điều chưa từng biết. Sáu hạng người sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng đã tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-477
-
-(a) Người nào mà đã tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không? Không.
-(b) Còn người nào mà sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải đã tu tập năng lực hiểu biết trọn vẹn không? Không. (Phần dựa trên năng lực hiểu biết trọn vẹn) ^6-10-478
-
-##### (b) Chiều nghịch ^6-10-24-2-0
-
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không dứt bỏ năng lực nỗi buồn không?
-Năm hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ dứt bỏ năng lực nỗi buồn. Bốn hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, cũng sẽ không dứt bỏ năng lực nỗi buồn.
-(b) Còn người nào mà sẽ không dứt bỏ năng lực nỗi buồn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không?
-Bậc A-la-hán sẽ không dứt bỏ năng lực nỗi buồn, nhưng đã từng hiểu biết trọn vẹn năng lực mắt. Bốn hạng người sẽ không dứt bỏ năng lực nỗi buồn, cũng chưa từng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không?
-Những người phàm phu nào sẽ đạt được con đường, thì những người ấy chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tu tập năng lực biết được điều chưa từng biết. Tám hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không?
-Bậc A-la-hán sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng đã từng hiểu biết trọn vẹn năng lực mắt. Tám hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng chưa từng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Bảy hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Hai hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không?
-Bậc A-la-hán sẽ không tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng hiểu biết trọn vẹn năng lực mắt. Hai hạng người sẽ không tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng hiểu biết trọn vẹn năng lực mắt.
-(a) Người nào mà chưa từng hiểu biết trọn vẹn năng lực mắt, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Tám hạng người chưa từng hiểu biết trọn vẹn năng lực mắt, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng hiểu biết trọn vẹn năng lực mắt, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng hiểu biết trọn vẹn năng lực mắt không?
-Bậc A-la-hán sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng hiểu biết trọn vẹn năng lực mắt. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng hiểu biết trọn vẹn năng lực mắt. (Phần dựa trên năng lực mắt) ^6-10-479
-
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực biết được điều chưa từng biết không?
-Những người phàm phu nào sẽ đạt được con đường, thì những người ấy chưa từng dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tu tập năng lực biết được điều chưa từng biết. Sáu hạng người chưa từng dứt bỏ năng lực nỗi buồn, cũng sẽ không tu tập năng lực biết được điều chưa từng biết.
-(b) Còn người nào mà sẽ không tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Ba hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, nhưng đã từng dứt bỏ năng lực nỗi buồn. Sáu hạng người sẽ không tu tập năng lực biết được điều chưa từng biết, cũng chưa từng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Sáu hạng người chưa từng dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng dứt bỏ năng lực nỗi buồn, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Hai hạng người sẽ không tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng dứt bỏ năng lực nỗi buồn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng dứt bỏ năng lực nỗi buồn.
-(a) Người nào mà chưa từng dứt bỏ năng lực nỗi buồn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Sáu hạng người chưa từng dứt bỏ năng lực nỗi buồn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng dứt bỏ năng lực nỗi buồn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng dứt bỏ năng lực nỗi buồn không?
-Bậc A-la-hán sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng dứt bỏ năng lực nỗi buồn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng dứt bỏ năng lực nỗi buồn. (Phần dựa trên năng lực nỗi buồn) ^6-10-480
-
-(a) Người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tu tập năng lực hiểu biết trọn vẹn không?
-Hai hạng người chưa từng tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tu tập năng lực hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tu tập năng lực hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Hai hạng người sẽ không tu tập năng lực hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tu tập năng lực hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết.
-(a) Người nào mà chưa từng tu tập năng lực biết được điều chưa từng biết, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Hai hạng người chưa từng tu tập năng lực biết được điều chưa từng biết, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng tu tập năng lực biết được điều chưa từng biết, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực biết được điều chưa từng biết không?
-Bậc A-la-hán sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực biết được điều chưa từng biết. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực biết được điều chưa từng biết. (Phần dựa trên năng lực biết được điều chưa từng biết) ^6-10-481
-
-(a) Người nào mà chưa từng tu tập năng lực hiểu biết trọn vẹn, thì người ấy có phải sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn không?
-Tám hạng người chưa từng tu tập năng lực hiểu biết trọn vẹn, nhưng vẫn sẽ tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy chưa từng tu tập năng lực hiểu biết trọn vẹn, cũng sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn.
-(b) Còn người nào mà sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, thì người ấy có phải chưa từng tu tập năng lực hiểu biết trọn vẹn không?
-Bậc A-la-hán sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, nhưng đã từng tu tập năng lực hiểu biết trọn vẹn. Những người phàm phu nào sẽ không đạt được con đường, thì những người ấy sẽ không tự mình chứng nghiệm năng lực của người đã hiểu biết trọn vẹn, cũng chưa từng tu tập năng lực hiểu biết trọn vẹn. (Phần dựa trên năng lực hiểu biết trọn vẹn).
-Mục về sự hiểu biết trọn vẹn.
-Phần các cặp câu hỏi về các năng lực đã hoàn tất.
-Bộ “Các cặp câu hỏi” đã hoàn tất. ^6-10-482
+#### Phần hiện tại ^6-10-19-0
+
+##### (a) Thuận tùng ^6-10-19-1-0
+
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải biến tri nhĩ quyền không? Đúng vậy.
+(b) Còn người nào mà biến tri nhĩ quyền, thì người ấy có phải biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không.
+(b) Còn người nào mà đoạn trừ ưu quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà tu tập tri vị tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải biến tri nhãn quyền không?
+Hai hạng người tu tập tri dĩ tri quyền, nhưng không biến tri nhãn quyền. Người tề toàn đạo chí thượng tu tập tri dĩ tri quyền, cũng biến tri nhãn quyền.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà tác chứng tri cụ tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không. (Phần dựa trên nhãn quyền) ^6-10-435
+
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà tu tập tri vị tri quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không?
+Hai hạng người tu tập tri dĩ tri quyền, nhưng không đoạn trừ ưu quyền. Người tề toàn đạo bất lai tu tập tri dĩ tri quyền, cũng đoạn trừ ưu quyền.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà tác chứng tri cụ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không. (Phần dựa trên ưu quyền) ^6-10-436
+
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không.
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không. (Phần dựa trên tri vị tri quyền) ^6-10-437
+
+(a) Người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri dĩ tri quyền không? Không. (Phần dựa trên tri dĩ tri quyền) ^6-10-438
+
+##### (b) Đối lập ^6-10-19-2-0
+
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai không biến tri nhãn quyền, nhưng vẫn đoạn trừ ưu quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không biến tri nhãn quyền, cũng không đoạn trừ ưu quyền.
+(b) Còn người nào mà không đoạn trừ ưu quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng không đoạn trừ ưu quyền, nhưng vẫn biến tri nhãn quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không đoạn trừ ưu quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám không biến tri nhãn quyền, nhưng vẫn tu tập tri vị tri quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không biến tri nhãn quyền, cũng không tu tập tri vị tri quyền.
+(b) Còn người nào mà không tu tập tri vị tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng không tu tập tri vị tri quyền, nhưng vẫn biến tri nhãn quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không tu tập tri vị tri quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không?
+Hai hạng người không biến tri nhãn quyền, nhưng vẫn tu tập tri dĩ tri quyền. Ngoại trừ ba người tề toàn đạo, những hạng người còn lại không biến tri nhãn quyền, cũng không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải không biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải không tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy không biến tri nhãn quyền, nhưng vẫn tác chứng tri cụ tri quyền. Ngoại trừ người tề toàn đạo chí thượng và bậc A-la-hán, những hạng người còn lại không biến tri nhãn quyền, cũng không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà không tác chứng tri cụ tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng không tác chứng tri cụ tri quyền, nhưng vẫn biến tri nhãn quyền. Ngoại trừ người tề toàn đạo chí thượng và bậc A-la-hán, những hạng người còn lại không tác chứng tri cụ tri quyền, cũng không biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-439
+
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám không đoạn trừ ưu quyền, nhưng vẫn tu tập tri vị tri quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không đoạn trừ ưu quyền, cũng không tu tập tri vị tri quyền.
+(b) Còn người nào mà không tu tập tri vị tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai không tu tập tri vị tri quyền, nhưng vẫn đoạn trừ ưu quyền. Ngoại trừ hai người tề toàn đạo, những hạng người còn lại không tu tập tri vị tri quyền, cũng không đoạn trừ ưu quyền.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không?
+Hai hạng người không đoạn trừ ưu quyền, nhưng vẫn tu tập tri dĩ tri quyền. Ngoại trừ ba người tề toàn đạo, những hạng người còn lại không đoạn trừ ưu quyền, cũng không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải không tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy không đoạn trừ ưu quyền, nhưng vẫn tác chứng tri cụ tri quyền. Ngoại trừ người tề toàn đạo bất lai và bậc A-la-hán, những hạng người còn lại không đoạn trừ ưu quyền, cũng không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà không tác chứng tri cụ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai không tác chứng tri cụ tri quyền, nhưng vẫn đoạn trừ ưu quyền. Ngoại trừ người tề toàn đạo bất lai và bậc A-la-hán, những hạng người còn lại không tác chứng tri cụ tri quyền, cũng không đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-440
+
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không?
+Ba người tề toàn đạo [dị bản (Pī.): tayo puggalā] không tu tập tri vị tri quyền, nhưng vẫn tu tập tri dĩ tri quyền. Ngoại trừ bốn người tề toàn đạo [dị bản (Pī.): aṭṭhamakañca tayo maggasamaṅgino ca], những hạng người còn lại không tu tập tri vị tri quyền, cũng không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám không tu tập tri dĩ tri quyền, nhưng vẫn tu tập tri vị tri quyền. Ngoại trừ bốn người tề toàn đạo, những hạng người còn lại không tu tập tri dĩ tri quyền, cũng không tu tập tri vị tri quyền.
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải không tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy không tu tập tri vị tri quyền, nhưng vẫn tác chứng tri cụ tri quyền. Ngoại trừ người thứ tám và bậc A-la-hán, những hạng người còn lại không tu tập tri vị tri quyền, cũng không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà không tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám không tác chứng tri cụ tri quyền, nhưng vẫn tu tập tri vị tri quyền. Ngoại trừ người thứ tám và bậc A-la-hán, những hạng người còn lại không tác chứng tri cụ tri quyền, cũng không tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-441
+
+(a) Người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải không tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy không tu tập tri dĩ tri quyền, nhưng vẫn tác chứng tri cụ tri quyền. Ngoại trừ ba người tề toàn đạo và bậc A-la-hán, những hạng người còn lại không tu tập tri dĩ tri quyền, cũng không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà không tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không?
+Ba người tề toàn đạo không tác chứng tri cụ tri quyền, nhưng vẫn tu tập tri dĩ tri quyền. Ngoại trừ ba người tề toàn đạo và bậc A-la-hán, những hạng người còn lại không tác chứng tri cụ tri quyền, cũng không tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền) ^6-10-442
+
+#### Phần quá khứ ^6-10-20-0
+
+##### (a) Thuận tùng ^6-10-20-1-0
+
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải đã đoạn trừ ưu quyền không? Đúng vậy.
+(b) Còn người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải đã biến tri nhãn quyền không?
+Hai hạng người đã đoạn trừ ưu quyền, nhưng chưa từng biến tri nhãn quyền. Bậc A-la-hán đã đoạn trừ ưu quyền, cũng đã biến tri nhãn quyền.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải đã biến tri nhãn quyền không?
+Sáu hạng người đã tu tập tri vị tri quyền, nhưng chưa từng biến tri nhãn quyền. Bậc A-la-hán đã tu tập tri vị tri quyền, cũng đã biến tri nhãn quyền.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải đã biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy đã biến tri nhãn quyền, nhưng chưa từng tác chứng tri cụ tri quyền. Người nào đã tác chứng quả chí thượng, thì người ấy đã biến tri nhãn quyền, cũng đã tác chứng tri cụ tri quyền.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải đã biến tri nhãn quyền không? Đúng vậy. (Phần dựa trên nhãn quyền) ^6-10-443
+
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không?
+Bốn hạng người đã tu tập tri vị tri quyền, nhưng chưa từng đoạn trừ ưu quyền. Ba hạng người đã tu tập tri vị tri quyền, cũng đã đoạn trừ ưu quyền.
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không?
+Hai hạng người đã đoạn trừ ưu quyền, nhưng chưa từng tu tập tri dĩ tri quyền. Bậc A-la-hán đã đoạn trừ ưu quyền, cũng đã tu tập tri dĩ tri quyền.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không?
+Ba hạng người đã đoạn trừ ưu quyền, nhưng chưa từng tác chứng tri cụ tri quyền. Bậc A-la-hán đã đoạn trừ ưu quyền, cũng đã tác chứng tri cụ tri quyền.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không? Đúng vậy. (Phần dựa trên ưu quyền) ^6-10-444
+
+(a) Người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không?
+Sáu hạng người đã tu tập tri vị tri quyền, nhưng chưa từng tu tập tri dĩ tri quyền. Bậc A-la-hán đã tu tập tri vị tri quyền, cũng đã tu tập tri dĩ tri quyền.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy.
+(a) Người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không?
+Bảy hạng người đã tu tập tri vị tri quyền, nhưng chưa từng tác chứng tri cụ tri quyền. Bậc A-la-hán đã tu tập tri vị tri quyền, cũng đã tác chứng tri cụ tri quyền.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy. (Phần dựa trên tri vị tri quyền) ^6-10-445
+
+(a) Người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy đã tu tập tri dĩ tri quyền, nhưng chưa từng tác chứng tri cụ tri quyền. Người nào đã tác chứng quả chí thượng, thì người ấy đã tu tập tri dĩ tri quyền, cũng đã tác chứng tri cụ tri quyền.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Đúng vậy. (Phần dựa trên tri dĩ tri quyền) ^6-10-446
+
+##### (b) Đối lập ^6-10-20-2-0
+
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Hai hạng người chưa từng biến tri nhãn quyền, nhưng đã từng đoạn trừ ưu quyền. Sáu hạng người chưa từng biến tri nhãn quyền, cũng chưa từng đoạn trừ ưu quyền.
+(b) Còn người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Sáu hạng người chưa từng biến tri nhãn quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người chưa từng biến tri nhãn quyền, cũng chưa từng tu tập tri vị tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy chưa từng tác chứng tri cụ tri quyền, nhưng đã từng biến tri nhãn quyền. Tám hạng người chưa từng tác chứng tri cụ tri quyền, cũng chưa từng biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-447
+
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Bốn hạng người chưa từng đoạn trừ ưu quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người chưa từng đoạn trừ ưu quyền, cũng chưa từng tu tập tri vị tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Hai hạng người chưa từng tu tập tri dĩ tri quyền, nhưng đã từng đoạn trừ ưu quyền. Sáu hạng người chưa từng tu tập tri dĩ tri quyền, cũng chưa từng đoạn trừ ưu quyền.
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Ba hạng người chưa từng tác chứng tri cụ tri quyền, nhưng đã từng đoạn trừ ưu quyền. Sáu hạng người chưa từng tác chứng tri cụ tri quyền, cũng chưa từng đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-448
+
+(a) Người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Sáu hạng người chưa từng tu tập tri dĩ tri quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người chưa từng tu tập tri dĩ tri quyền, cũng chưa từng tu tập tri vị tri quyền.
+(a) Người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Bảy hạng người chưa từng tác chứng tri cụ tri quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người chưa từng tác chứng tri cụ tri quyền, cũng chưa từng tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-449
+
+(a) Người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không?
+Người nào tác chứng quả chí thượng, thì người ấy chưa từng tác chứng tri cụ tri quyền, nhưng đã từng tu tập tri dĩ tri quyền. Tám hạng người chưa từng tác chứng tri cụ tri quyền, cũng chưa từng tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền) ^6-10-450
+
+#### Phần vị lai ^6-10-21-0
+
+##### (a) Thuận tùng ^6-10-21-1-0
+
+(a) Người nào mà sẽ biến tri nhãn quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không?
+Hai hạng người sẽ biến tri nhãn quyền, nhưng sẽ không đoạn trừ ưu quyền. Năm hạng người sẽ biến tri nhãn quyền, cũng sẽ đoạn trừ ưu quyền.
+(b) Còn người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải sẽ biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà sẽ biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không?
+Sáu hạng người sẽ biến tri nhãn quyền, nhưng sẽ không tu tập tri vị tri quyền. Những phàm phu nào sẽ đạt được đạo, thì những người ấy sẽ biến tri nhãn quyền, cũng sẽ tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải sẽ biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà sẽ biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải sẽ biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà sẽ biến tri nhãn quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải sẽ biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng sẽ tác chứng tri cụ tri quyền, nhưng sẽ không biến tri nhãn quyền. Bảy hạng người sẽ tác chứng tri cụ tri quyền, cũng sẽ biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-451
+
+(a) Người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không?
+Bốn hạng người sẽ đoạn trừ ưu quyền, nhưng sẽ không tu tập tri vị tri quyền. Những phàm phu nào sẽ đạt được đạo, thì những người ấy sẽ đoạn trừ ưu quyền, cũng sẽ tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không?
+Hai hạng người sẽ tu tập tri dĩ tri quyền, nhưng sẽ không đoạn trừ ưu quyền, năm hạng người sẽ tu tập tri dĩ tri quyền, cũng sẽ đoạn trừ ưu quyền.
+(a) Người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không?
+Ba hạng người sẽ tác chứng tri cụ tri quyền, nhưng sẽ không đoạn trừ ưu quyền. Năm hạng người sẽ tác chứng tri cụ tri quyền, cũng sẽ đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-452
+
+(a) Người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không?
+Sáu hạng người sẽ tu tập tri dĩ tri quyền, nhưng sẽ không tu tập tri vị tri quyền. Những phàm phu nào sẽ đạt được đạo, thì những người ấy sẽ tu tập tri dĩ tri quyền, cũng sẽ tu tập tri vị tri quyền.
+(a) Người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không?
+Bảy hạng người sẽ tác chứng tri cụ tri quyền, nhưng sẽ không tu tập tri vị tri quyền. Những phàm phu nào sẽ đạt được đạo, thì những người ấy sẽ tác chứng tri cụ tri quyền, cũng sẽ tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-453
+
+(a) Người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không?
+Người tề toàn đạo chí thượng sẽ tác chứng tri cụ tri quyền, nhưng sẽ không tu tập tri dĩ tri quyền. Bảy hạng người sẽ tác chứng tri cụ tri quyền, cũng sẽ tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền) ^6-10-454
+
+##### (b) Đối lập ^6-10-21-2-0
+
+(a) Người nào mà sẽ không biến tri nhãn quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải sẽ không biến tri nhãn quyền không?
+Hai hạng người sẽ không đoạn trừ ưu quyền, nhưng vẫn sẽ biến tri nhãn quyền. Ba hạng người sẽ không đoạn trừ ưu quyền, cũng sẽ không biến tri nhãn quyền.
+(a) Người nào mà sẽ không biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải sẽ không biến tri nhãn quyền không?
+Sáu hạng người sẽ không tu tập tri vị tri quyền, nhưng vẫn sẽ biến tri nhãn quyền. Ba hạng người sẽ không tu tập tri vị tri quyền, cũng sẽ không biến tri nhãn quyền.
+(a) Người nào mà sẽ không biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà sẽ không biến tri nhãn quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Người tề toàn đạo chí thượng sẽ không biến tri nhãn quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người sẽ không biến tri nhãn quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải sẽ không biến tri nhãn quyền không? Đúng vậy. (Phần dựa trên nhãn quyền) ^6-10-455
+
+(a) Người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không?
+Bốn hạng người sẽ không tu tập tri vị tri quyền, nhưng vẫn sẽ đoạn trừ ưu quyền. Năm hạng người sẽ không tu tập tri vị tri quyền, cũng sẽ không đoạn trừ ưu quyền.
+(a) Người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Hai hạng người sẽ không đoạn trừ ưu quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Ba hạng người sẽ không đoạn trừ ưu quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Ba hạng người sẽ không đoạn trừ ưu quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người sẽ không đoạn trừ ưu quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không? Đúng vậy. (Phần dựa trên ưu quyền) ^6-10-456
+
+(a) Người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Sáu hạng người sẽ không tu tập tri vị tri quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Ba hạng người sẽ không tu tập tri vị tri quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không? Đúng vậy.
+(a) Người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Bảy hạng người sẽ không tu tập tri vị tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người sẽ không tu tập tri vị tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không? Đúng vậy. (Phần dựa trên tri vị tri quyền) ^6-10-457
+
+(a) Người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Người tề toàn đạo chí thượng sẽ không tu tập tri dĩ tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người sẽ không tu tập tri dĩ tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không? Đúng vậy. (Phần dựa trên tri dĩ tri quyền) ^6-10-458
+
+#### Phần hiện tại và quá khứ ^6-10-22-0
+
+##### (a) Thuận tùng ^6-10-22-1-0
+
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải đã đoạn trừ ưu quyền không? Đúng vậy.
+(b) Còn người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải biến tri nhãn quyền không?
+Hai hạng người đã đoạn trừ ưu quyền, nhưng không biến tri nhãn quyền. Người tề toàn đạo chí thượng đã đoạn trừ ưu quyền, cũng biến tri nhãn quyền.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải biến tri nhãn quyền không?
+Sáu hạng người đã tu tập tri vị tri quyền, nhưng không biến tri nhãn quyền. Người tề toàn đạo chí thượng đã tu tập tri vị tri quyền, cũng biến tri nhãn quyền.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không. (Phần dựa trên nhãn quyền) ^6-10-459
+
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải đã tu tập tri vị tri quyền không? Đúng vậy.
+(b) Còn người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải đoạn trừ ưu quyền không?
+Sáu hạng người đã tu tập tri vị tri quyền, nhưng không đoạn trừ ưu quyền. Người tề toàn đạo bất lai đã tu tập tri vị tri quyền, cũng đoạn trừ ưu quyền.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không. (Phần dựa trên ưu quyền) ^6-10-460
+
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không.
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không? Không. (Phần dựa trên tri vị tri quyền) ^6-10-461
+
+(a) Người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải đã tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà đã tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri dĩ tri quyền không? Không. (Phần dựa trên tri dĩ tri quyền) ^6-10-462
+
+##### (b) Đối lập ^6-10-22-2-0
+
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Hai hạng người không biến tri nhãn quyền, nhưng đã từng đoạn trừ ưu quyền. Sáu hạng người không biến tri nhãn quyền, cũng chưa từng đoạn trừ ưu quyền.
+(b) Còn người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải không biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Sáu hạng người không biến tri nhãn quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người không biến tri nhãn quyền, cũng chưa từng tu tập tri vị tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải không biến tri nhãn quyền không? Đúng vậy.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không?
+Bậc A-la-hán không biến tri nhãn quyền, nhưng đã từng tu tập tri dĩ tri quyền. Bảy hạng người không biến tri nhãn quyền, cũng chưa từng tu tập tri dĩ tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng chưa từng tu tập tri dĩ tri quyền, nhưng vẫn biến tri nhãn quyền. Bảy hạng người chưa từng tu tập tri dĩ tri quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không?
+Bậc A-la-hán không biến tri nhãn quyền, nhưng đã từng tác chứng tri cụ tri quyền. Tám hạng người không biến tri nhãn quyền, cũng chưa từng tác chứng tri cụ tri quyền.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng chưa từng tác chứng tri cụ tri quyền, nhưng vẫn biến tri nhãn quyền. Tám hạng người chưa từng tác chứng tri cụ tri quyền, cũng không biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-463
+
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Sáu hạng người không đoạn trừ ưu quyền, nhưng đã từng tu tập tri vị tri quyền. Hai hạng người không đoạn trừ ưu quyền, cũng chưa từng tu tập tri vị tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không?
+Bậc A-la-hán không đoạn trừ ưu quyền, nhưng đã từng tu tập tri dĩ tri quyền. Bảy hạng người không đoạn trừ ưu quyền, cũng chưa từng tu tập tri dĩ tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai chưa từng tu tập tri dĩ tri quyền, nhưng vẫn đoạn trừ ưu quyền. Bảy hạng người chưa từng tu tập tri dĩ tri quyền, cũng không đoạn trừ ưu quyền.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không?
+Bậc A-la-hán không đoạn trừ ưu quyền, nhưng đã từng tác chứng tri cụ tri quyền. Tám hạng người không đoạn trừ ưu quyền, cũng chưa từng tác chứng tri cụ tri quyền.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai chưa từng tác chứng tri cụ tri quyền, nhưng vẫn đoạn trừ ưu quyền. Tám hạng người chưa từng tác chứng tri cụ tri quyền, cũng không đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-464
+
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không?
+Bậc A-la-hán không tu tập tri vị tri quyền, nhưng đã từng tu tập tri dĩ tri quyền. Bảy hạng người không tu tập tri vị tri quyền, cũng chưa từng tu tập tri dĩ tri quyền.
+(b) Còn người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám chưa từng tu tập tri dĩ tri quyền, nhưng vẫn tu tập tri vị tri quyền. Bảy hạng người chưa từng tu tập tri dĩ tri quyền, cũng không tu tập tri vị tri quyền.
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không?
+Bậc A-la-hán không tu tập tri vị tri quyền, nhưng đã từng tác chứng tri cụ tri quyền. Tám [dị bản (Sī., Syā., Ka.): satta] hạng người không tu tập tri vị tri quyền, cũng chưa từng tác chứng tri cụ tri quyền.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không?
+Người thứ tám chưa từng tác chứng tri cụ tri quyền, nhưng vẫn tu tập tri vị tri quyền. Tám hạng người chưa từng tác chứng tri cụ tri quyền, cũng không tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-465
+
+(a) Người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng tác chứng tri cụ tri quyền không?
+Bậc A-la-hán không tu tập tri dĩ tri quyền, nhưng đã từng tác chứng tri cụ tri quyền. Sáu [dị bản (Sī., Syā., Ka.): pañca] hạng người không tu tập tri dĩ tri quyền, cũng chưa từng tác chứng tri cụ tri quyền.
+(b) Còn người nào mà chưa từng tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không?
+Ba người tề toàn đạo chưa từng tác chứng tri cụ tri quyền, nhưng vẫn tu tập tri dĩ tri quyền. Sáu [dị bản (Sī., Syā., Ka.): pañca] hạng người chưa từng tác chứng tri cụ tri quyền, cũng không tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền) ^6-10-466
+
+#### Phần hiện tại và vị lai ^6-10-23-0
+
+##### (a) Thuận tùng ^6-10-23-1-0
+
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không? Không.
+(b) Còn người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải biến tri nhãn quyền không? Không.
+(a) Người nào mà biến tri nhãn quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải biến tri nhãn quyền không?
+Bảy hạng người sẽ tác chứng tri cụ tri quyền, nhưng không biến tri nhãn quyền. Người tề toàn đạo chí thượng sẽ tác chứng tri cụ tri quyền, cũng biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-467
+
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải đoạn trừ ưu quyền không? Không.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không?
+Sáu hạng người sẽ tu tập tri dĩ tri quyền, nhưng không đoạn trừ ưu quyền. Người tề toàn đạo bất lai sẽ tu tập tri dĩ tri quyền, cũng đoạn trừ ưu quyền.
+(a) Người nào mà đoạn trừ ưu quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải đoạn trừ ưu quyền không?
+Bảy hạng người sẽ tác chứng tri cụ tri quyền, nhưng không đoạn trừ ưu quyền. Người tề toàn đạo bất lai sẽ tác chứng tri cụ tri quyền, cũng đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-468
+
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không?
+Sáu hạng người sẽ tu tập tri dĩ tri quyền, nhưng không tu tập tri vị tri quyền. Người thứ tám sẽ tu tập tri dĩ tri quyền, cũng tu tập tri vị tri quyền.
+(a) Người nào mà tu tập tri vị tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri vị tri quyền không?
+Bảy hạng người sẽ tác chứng tri cụ tri quyền, nhưng không tu tập tri vị tri quyền. Người thứ tám sẽ tác chứng tri cụ tri quyền, cũng tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-469
+
+(a) Người nào mà tu tập tri dĩ tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Đúng vậy.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải tu tập tri dĩ tri quyền không?
+Năm hạng người sẽ tác chứng tri cụ tri quyền, nhưng không tu tập tri dĩ tri quyền. Ba người tề toàn đạo sẽ tác chứng tri cụ tri quyền, cũng tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền) ^6-10-470
+
+##### (b) Đối lập ^6-10-23-2-0
+
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không?
+Năm hạng người không biến tri nhãn quyền, nhưng vẫn sẽ đoạn trừ ưu quyền. Bốn hạng người không biến tri nhãn quyền, cũng sẽ không đoạn trừ ưu quyền.
+(b) Còn người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng sẽ không đoạn trừ ưu quyền, nhưng vẫn biến tri nhãn quyền. Bốn hạng người sẽ không đoạn trừ ưu quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không?
+Những phàm phu nào sẽ đạt được đạo, thì những người ấy không biến tri nhãn quyền, nhưng vẫn sẽ tu tập tri vị tri quyền. Tám hạng người không biến tri nhãn quyền, cũng sẽ không tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng sẽ không tu tập tri vị tri quyền, nhưng vẫn biến tri nhãn quyền. Tám hạng người sẽ không tu tập tri vị tri quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Bảy hạng người không biến tri nhãn quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Hai hạng người không biến tri nhãn quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải không biến tri nhãn quyền không?
+Người tề toàn đạo chí thượng sẽ không tu tập tri dĩ tri quyền, nhưng vẫn biến tri nhãn quyền. Hai hạng người sẽ không tu tập tri dĩ tri quyền, cũng không biến tri nhãn quyền.
+(a) Người nào mà không biến tri nhãn quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Bảy hạng người không biến tri nhãn quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người không biến tri nhãn quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải không biến tri nhãn quyền không? Đúng vậy. (Phần dựa trên nhãn quyền) ^6-10-471
+
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không?
+Những phàm phu nào sẽ đạt được đạo, thì những người ấy không đoạn trừ ưu quyền, nhưng vẫn sẽ tu tập tri vị tri quyền. Tám hạng người không đoạn trừ ưu quyền, cũng sẽ không tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không?
+Người tề toàn đạo bất lai sẽ không tu tập tri vị tri quyền, nhưng vẫn đoạn trừ ưu quyền. Tám hạng người sẽ không tu tập tri vị tri quyền, cũng không đoạn trừ ưu quyền.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Sáu hạng người không đoạn trừ ưu quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Ba hạng người không đoạn trừ ưu quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không? Đúng vậy.
+(a) Người nào mà không đoạn trừ ưu quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Bảy hạng người không đoạn trừ ưu quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người không đoạn trừ ưu quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải không đoạn trừ ưu quyền không? Đúng vậy. (Phần dựa trên ưu quyền) ^6-10-472
+
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Sáu hạng người không tu tập tri vị tri quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Ba hạng người không tu tập tri vị tri quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không? Đúng vậy.
+(a) Người nào mà không tu tập tri vị tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Bảy hạng người không tu tập tri vị tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người không tu tập tri vị tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri vị tri quyền không? Đúng vậy. (Phần dựa trên tri vị tri quyền) ^6-10-473
+
+(a) Người nào mà không tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Năm hạng người không tu tập tri dĩ tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Hai hạng người không tu tập tri dĩ tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải không tu tập tri dĩ tri quyền không? Đúng vậy. (Phần dựa trên tri dĩ tri quyền) ^6-10-474
+
+#### Phần quá khứ và vị lai ^6-10-24-0
+
+##### (a) Thuận tùng ^6-10-24-1-0
+
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải sẽ đoạn trừ ưu quyền không? Không.
+(b) Còn người nào mà sẽ đoạn trừ ưu quyền, thì người ấy có phải đã biến tri nhãn quyền không? Không.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải đã biến tri nhãn quyền không? Không.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải đã biến tri nhãn quyền không? Không.
+(a) Người nào mà đã biến tri nhãn quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải đã biến tri nhãn quyền không? Không. (Phần dựa trên nhãn quyền) ^6-10-475
+
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri vị tri quyền không? Không.
+(b) Còn người nào mà sẽ tu tập tri vị tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không? Không.
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không?
+Hai hạng người đã đoạn trừ ưu quyền, nhưng sẽ không tu tập tri dĩ tri quyền. Bậc bất lai đã đoạn trừ ưu quyền, cũng sẽ tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không?
+Sáu hạng người sẽ tu tập tri dĩ tri quyền, nhưng chưa từng đoạn trừ ưu quyền. Bậc bất lai sẽ tu tập tri dĩ tri quyền, cũng đã đoạn trừ ưu quyền.
+(a) Người nào mà đã đoạn trừ ưu quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không?
+Bậc A-la-hán đã đoạn trừ ưu quyền, nhưng sẽ không tác chứng tri cụ tri quyền. Hai hạng người đã đoạn trừ ưu quyền, cũng sẽ tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải đã đoạn trừ ưu quyền không?
+Sáu hạng người sẽ tác chứng tri cụ tri quyền, nhưng chưa từng đoạn trừ ưu quyền. Hai hạng người sẽ tác chứng tri cụ tri quyền, cũng đã đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-476
+
+(a) Người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải sẽ tu tập tri dĩ tri quyền không?
+Hai hạng người đã tu tập tri vị tri quyền, nhưng sẽ không tu tập tri dĩ tri quyền. Năm hạng người đã tu tập tri vị tri quyền, cũng sẽ tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ tu tập tri dĩ tri quyền, thì người ấy có phải đã tu tập tri vị tri quyền không?
+Hai hạng người sẽ tu tập tri dĩ tri quyền, nhưng chưa từng tu tập tri vị tri quyền. Ba hạng người sẽ tu tập tri dĩ tri quyền, cũng đã tu tập tri vị tri quyền.
+(a) Người nào mà đã tu tập tri vị tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không?
+Bậc A-la-hán đã tu tập tri vị tri quyền, nhưng sẽ không tác chứng tri cụ tri quyền. Sáu hạng người đã tu tập tri vị tri quyền, cũng sẽ tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải đã tu tập tri vị tri quyền không?
+Hai hạng người sẽ tác chứng tri cụ tri quyền, nhưng chưa từng tu tập tri vị tri quyền. Sáu hạng người sẽ tác chứng tri cụ tri quyền, cũng đã tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-477
+
+(a) Người nào mà đã tu tập tri dĩ tri quyền, thì người ấy có phải sẽ tác chứng tri cụ tri quyền không? Không.
+(b) Còn người nào mà sẽ tác chứng tri cụ tri quyền, thì người ấy có phải đã tu tập tri dĩ tri quyền không? Không. (Phần dựa trên tri dĩ tri quyền) ^6-10-478
+
+##### (b) Đối lập ^6-10-24-2-0
+
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải sẽ không đoạn trừ ưu quyền không?
+Năm hạng người chưa từng biến tri nhãn quyền, nhưng vẫn sẽ đoạn trừ ưu quyền. Bốn hạng người chưa từng biến tri nhãn quyền, cũng sẽ không đoạn trừ ưu quyền.
+(b) Còn người nào mà sẽ không đoạn trừ ưu quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không?
+Bậc A-la-hán sẽ không đoạn trừ ưu quyền, nhưng đã từng biến tri nhãn quyền. Bốn hạng người sẽ không đoạn trừ ưu quyền, cũng chưa từng biến tri nhãn quyền.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không?
+Những phàm phu nào sẽ đạt được đạo, thì những người ấy chưa từng biến tri nhãn quyền, nhưng vẫn sẽ tu tập tri vị tri quyền. Tám hạng người chưa từng biến tri nhãn quyền, cũng sẽ không tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không?
+Bậc A-la-hán sẽ không tu tập tri vị tri quyền, nhưng đã từng biến tri nhãn quyền. Tám hạng người sẽ không tu tập tri vị tri quyền, cũng chưa từng biến tri nhãn quyền.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Bảy hạng người chưa từng biến tri nhãn quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Hai hạng người chưa từng biến tri nhãn quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không?
+Bậc A-la-hán sẽ không tu tập tri dĩ tri quyền, nhưng đã từng biến tri nhãn quyền. Hai hạng người sẽ không tu tập tri dĩ tri quyền, cũng chưa từng biến tri nhãn quyền.
+(a) Người nào mà chưa từng biến tri nhãn quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Tám hạng người chưa từng biến tri nhãn quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng biến tri nhãn quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng biến tri nhãn quyền không?
+Bậc A-la-hán sẽ không tác chứng tri cụ tri quyền, nhưng đã từng biến tri nhãn quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tác chứng tri cụ tri quyền, cũng chưa từng biến tri nhãn quyền. (Phần dựa trên nhãn quyền) ^6-10-479
+
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri vị tri quyền không?
+Những phàm phu nào sẽ đạt được đạo, thì những người ấy chưa từng đoạn trừ ưu quyền, nhưng vẫn sẽ tu tập tri vị tri quyền. Sáu hạng người chưa từng đoạn trừ ưu quyền, cũng sẽ không tu tập tri vị tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri vị tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Ba hạng người sẽ không tu tập tri vị tri quyền, nhưng đã từng đoạn trừ ưu quyền. Sáu hạng người sẽ không tu tập tri vị tri quyền, cũng chưa từng đoạn trừ ưu quyền.
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Sáu hạng người chưa từng đoạn trừ ưu quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng đoạn trừ ưu quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Hai hạng người sẽ không tu tập tri dĩ tri quyền, nhưng đã từng đoạn trừ ưu quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tu tập tri dĩ tri quyền, cũng chưa từng đoạn trừ ưu quyền.
+(a) Người nào mà chưa từng đoạn trừ ưu quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Sáu hạng người chưa từng đoạn trừ ưu quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng đoạn trừ ưu quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng đoạn trừ ưu quyền không?
+Bậc A-la-hán sẽ không tác chứng tri cụ tri quyền, nhưng đã từng đoạn trừ ưu quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tác chứng tri cụ tri quyền, cũng chưa từng đoạn trừ ưu quyền. (Phần dựa trên ưu quyền) ^6-10-480
+
+(a) Người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải sẽ không tu tập tri dĩ tri quyền không?
+Hai hạng người chưa từng tu tập tri vị tri quyền, nhưng vẫn sẽ tu tập tri dĩ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng tu tập tri vị tri quyền, cũng sẽ không tu tập tri dĩ tri quyền.
+(b) Còn người nào mà sẽ không tu tập tri dĩ tri quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Hai hạng người sẽ không tu tập tri dĩ tri quyền, nhưng đã từng tu tập tri vị tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tu tập tri dĩ tri quyền, cũng chưa từng tu tập tri vị tri quyền.
+(a) Người nào mà chưa từng tu tập tri vị tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Hai hạng người chưa từng tu tập tri vị tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng tu tập tri vị tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng tu tập tri vị tri quyền không?
+Bậc A-la-hán sẽ không tác chứng tri cụ tri quyền, nhưng đã từng tu tập tri vị tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tác chứng tri cụ tri quyền, cũng chưa từng tu tập tri vị tri quyền. (Phần dựa trên tri vị tri quyền) ^6-10-481
+
+(a) Người nào mà chưa từng tu tập tri dĩ tri quyền, thì người ấy có phải sẽ không tác chứng tri cụ tri quyền không?
+Tám hạng người chưa từng tu tập tri dĩ tri quyền, nhưng vẫn sẽ tác chứng tri cụ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy chưa từng tu tập tri dĩ tri quyền, cũng sẽ không tác chứng tri cụ tri quyền.
+(b) Còn người nào mà sẽ không tác chứng tri cụ tri quyền, thì người ấy có phải chưa từng tu tập tri dĩ tri quyền không?
+Bậc A-la-hán sẽ không tác chứng tri cụ tri quyền, nhưng đã từng tu tập tri dĩ tri quyền. Những phàm phu nào sẽ không đạt được đạo, thì những người ấy sẽ không tác chứng tri cụ tri quyền, cũng chưa từng tu tập tri dĩ tri quyền. (Phần dựa trên tri dĩ tri quyền).
+Phần biến tri.
+Quyền song đã hoàn tất.
+Bộ Song Đối đã hoàn tất. ^6-10-482

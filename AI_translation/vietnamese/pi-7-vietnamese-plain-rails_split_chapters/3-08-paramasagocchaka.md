@@ -1,566 +1,566 @@
-##### Nhóm về sự hiểu sai lệch ^7-3-1-8-0
+##### Chùm khinh thị ^7-3-1-8-0
 
-###### Bộ đôi về sự hiểu sai lệch ^7-3-1-8-1-0
+###### Nhị đề khinh thị ^7-3-1-8-1-0
 
-###### Mục về sự tùy thuộc ^7-3-1-8-2-0
+###### Phần liên quan ^7-3-1-8-2-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-3-0
+###### Thuận tùng theo duyên ^7-3-1-8-3-0
 
-###### Mục phân tích ^7-3-1-8-4-0
+###### Phần phân tích ^7-3-1-8-4-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-4-1-0
+####### *Nhân duyên* ^7-3-1-8-4-1-0
 
-Tùy thuộc vào hiện tượng là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào sự hiểu sai lệch mà có các khối gắn liền và vật chất do tâm sinh ra. (1) ^7-31-1
+Tùy thuộc vào pháp là khinh thị mà pháp không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào khinh thị mà có các uẩn tương ưng và sắc tâm. (1) ^7-31-1
 
-Tùy thuộc vào hiện tượng không phải là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến chúng sinh Vô Tưởng, các yếu tố cơ bản). (1)
-Tùy thuộc vào hiện tượng không phải là sự hiểu sai lệch mà hiện tượng là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối không phải là sự hiểu sai lệch mà có sự hiểu sai lệch. (2)
-Tùy thuộc vào hiện tượng không phải là sự hiểu sai lệch mà hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là sự hiểu sai lệch mà có ba khối, sự hiểu sai lệch và vật chất do tâm sinh ra… hai khối… (3) ^7-31-2
+Tùy thuộc vào pháp không phải là khinh thị mà pháp không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến chúng sinh Vô Tưởng, các đại hiển). (1)
+Tùy thuộc vào pháp không phải là khinh thị mà pháp là khinh thị sinh khởi do nhân duyên – tùy thuộc vào các uẩn không phải là khinh thị mà có khinh thị. (2)
+Tùy thuộc vào pháp không phải là khinh thị mà pháp là khinh thị và pháp không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là khinh thị mà có ba uẩn, khinh thị và sắc tâm… hai uẩn… (3) ^7-31-2
 
-Tùy thuộc vào hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không phải là sự hiểu sai lệch, cùng với sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối và… tùy thuộc vào sự hiểu sai lệch và các yếu tố cơ bản mà có vật chất do tâm sinh ra. (1) ^7-31-3
+Tùy thuộc vào pháp là khinh thị và pháp không phải là khinh thị mà pháp không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn không phải là khinh thị, cùng với khinh thị mà có ba uẩn và sắc tâm… hai uẩn và… tùy thuộc vào khinh thị và các đại hiển mà có sắc tâm. (1) ^7-31-3
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-5-0
+###### Thuận tùng theo duyên ^7-3-1-8-5-0
 
-####### *Mục đếm số* ^7-3-1-8-5-1-0
+####### *Phần đếm số* ^7-3-1-8-5-1-0
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có năm (ở mọi chỗ đều có năm), trường hợp điều kiện quả của nghiệp có một… trường hợp điều kiện chưa mất đi có năm.
-Chiều thuận. ^7-31-4
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có năm (ở mọi chỗ đều có năm), trường hợp dị thục quả duyên có một… trường hợp bất ly duyên có năm.
+Thuận tùng. ^7-31-4
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-6-0
+###### Đối lập theo duyên ^7-3-1-8-6-0
 
-###### Mục phân tích ^7-3-1-8-7-0
+###### Phần phân tích ^7-3-1-8-7-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-8-7-1-0
+####### *Phần phi nhân duyên* ^7-3-1-8-7-1-0
 
-Tùy thuộc vào hiện tượng không phải là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không phải là sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (cho đến chúng sinh Vô Tưởng) tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-31-5
+Tùy thuộc vào pháp không phải là khinh thị mà pháp không phải là khinh thị sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, không phải là khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… (cho đến chúng sinh Vô Tưởng) tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-31-5
 
-####### *Phần không do điều kiện đối tượng* ^7-3-1-8-7-2-0
+####### *Phần phi cảnh duyên* ^7-3-1-8-7-2-0
 
-Tùy thuộc vào hiện tượng là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào sự hiểu sai lệch mà có vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng không phải là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối không phải là sự hiểu sai lệch mà có vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (cho đến chúng sinh Vô Tưởng). (1)
-Tùy thuộc vào hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào sự hiểu sai lệch và các khối gắn liền mà có vật chất do tâm sinh ra. (1) ^7-31-6
+Tùy thuộc vào pháp là khinh thị mà pháp không phải là khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào khinh thị mà có sắc tâm. (1)
+Tùy thuộc vào pháp không phải là khinh thị mà pháp không phải là khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn không phải là khinh thị mà có sắc tâm; sát-na tục sinh… (cho đến chúng sinh Vô Tưởng). (1)
+Tùy thuộc vào pháp là khinh thị và pháp không phải là khinh thị mà pháp không phải là khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào khinh thị và các uẩn tương ưng mà có sắc tâm. (1) ^7-31-6
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-8-0
+###### Đối lập theo duyên ^7-3-1-8-8-0
 
-###### Mục đếm số ^7-3-1-8-9-0
+###### Phần đếm số ^7-3-1-8-9-0
 
 ####### *Đơn thuần* ^7-3-1-8-9-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có năm, trường hợp không do điều kiện sinh sau có năm, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có năm, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-7
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có năm, trường hợp phi hậu sinh duyên có năm, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có năm, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có năm, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-7
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-10-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-10-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-8-10-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-8-10-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm… trường hợp không do điều kiện quả của nghiệp có năm… trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có năm, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-8
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm… trường hợp phi dị thục quả duyên có năm… trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có năm, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-8
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-11-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-11-0
 
-####### *Bộ đôi khởi đầu bằng phần không do điều kiện gốc rễ* ^7-3-1-8-11-1-0
+####### *Bộ đôi khởi đầu bằng phần phi nhân duyên* ^7-3-1-8-11-1-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một, trường hợp điều kiện kế cận có một (ở mọi chỗ đều có một), trường hợp điều kiện chưa mất đi có một. ^7-31-9
+Do phi nhân duyên, trường hợp cảnh duyên có một, trường hợp vô gián duyên có một (ở mọi chỗ đều có một), trường hợp bất ly duyên có một. ^7-31-9
 
-###### Mục về sự cùng sinh ^7-3-1-8-12-0
+###### Phần đồng sinh ^7-3-1-8-12-0
 
-(Mục về sự cùng sinh cũng giống như mục về sự tùy thuộc.) ^7-U372
+(Phần đồng sinh cũng giống như phần liên quan.) ^7-U372
 
-###### Mục về sự làm điều kiện ^7-3-1-8-13-0
+###### Phần ỷ trượng ^7-3-1-8-13-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-14-0
+###### Thuận tùng theo duyên ^7-3-1-8-14-0
 
-###### Mục phân tích ^7-3-1-8-15-0
+###### Phần phân tích ^7-3-1-8-15-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-15-1-0
+####### *Nhân duyên* ^7-3-1-8-15-1-0
 
-Lấy hiện tượng là sự hiểu sai lệch làm điều kiện mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy sự hiểu sai lệch làm điều kiện mà có các khối gắn liền và vật chất do tâm sinh ra. (1)
-Lấy hiện tượng không phải là sự hiểu sai lệch làm điều kiện mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối không phải là sự hiểu sai lệch làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến các yếu tố cơ bản thuộc phần bên trong), lấy chỗ dựa làm điều kiện mà có các khối không phải là sự hiểu sai lệch. (1)
-Lấy hiện tượng không phải là sự hiểu sai lệch làm điều kiện mà hiện tượng là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy các khối không phải là sự hiểu sai lệch làm điều kiện mà có sự hiểu sai lệch, lấy chỗ dựa làm điều kiện mà có sự hiểu sai lệch. (2)
-Lấy hiện tượng không phải là sự hiểu sai lệch làm điều kiện mà hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối không phải là sự hiểu sai lệch làm điều kiện mà có ba khối, sự hiểu sai lệch và vật chất do tâm sinh ra… hai khối… lấy chỗ dựa làm điều kiện mà có sự hiểu sai lệch, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy chỗ dựa làm điều kiện mà có sự hiểu sai lệch và các khối gắn liền. (3) ^7-31-10
+Lấy pháp là khinh thị làm duyên mà pháp không phải là khinh thị sinh khởi do nhân duyên – lấy khinh thị làm duyên mà có các uẩn tương ưng và sắc tâm. (1)
+Lấy pháp không phải là khinh thị làm duyên mà pháp không phải là khinh thị sinh khởi do nhân duyên – lấy một uẩn không phải là khinh thị làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến các đại hiển nội), lấy vật làm duyên mà có các uẩn không phải là khinh thị. (1)
+Lấy pháp không phải là khinh thị làm duyên mà pháp là khinh thị sinh khởi do nhân duyên – lấy các uẩn không phải là khinh thị làm duyên mà có khinh thị, lấy vật làm duyên mà có khinh thị. (2)
+Lấy pháp không phải là khinh thị làm duyên mà pháp là khinh thị và pháp không phải là khinh thị sinh khởi do nhân duyên – lấy một uẩn không phải là khinh thị làm duyên mà có ba uẩn, khinh thị và sắc tâm… hai uẩn… lấy vật làm duyên mà có khinh thị, lấy các đại hiển làm duyên mà có sắc tâm, lấy vật làm duyên mà có khinh thị và các uẩn tương ưng. (3) ^7-31-10
 
-Lấy hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối không phải là sự hiểu sai lệch, cùng với sự hiểu sai lệch làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối và… lấy sự hiểu sai lệch và các khối gắn liền làm điều kiện mà có vật chất do tâm sinh ra, lấy sự hiểu sai lệch và các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra, lấy sự hiểu sai lệch và chỗ dựa làm điều kiện mà có các khối không phải là sự hiểu sai lệch (đã được tóm lược). (1) ^7-31-11
+Lấy pháp là khinh thị và pháp không phải là khinh thị làm duyên mà pháp không phải là khinh thị sinh khởi do nhân duyên – lấy một uẩn không phải là khinh thị, cùng với khinh thị làm duyên mà có ba uẩn và sắc tâm… hai uẩn và… lấy khinh thị và các uẩn tương ưng làm duyên mà có sắc tâm, lấy khinh thị và các đại hiển làm duyên mà có sắc tâm, lấy khinh thị và vật làm duyên mà có các uẩn không phải là khinh thị (đã được tóm lược). (1) ^7-31-11
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-16-0
+###### Thuận tùng theo duyên ^7-3-1-8-16-0
 
-####### *Mục đếm số* ^7-3-1-8-16-1-0
+####### *Phần đếm số* ^7-3-1-8-16-1-0
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có năm, trường hợp điều kiện chủ đạo có năm (ở mọi chỗ đều có năm), trường hợp điều kiện quả của nghiệp có một… trường hợp điều kiện chưa mất đi có năm. ^7-31-12
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có năm, trường hợp trưởng duyên có năm (ở mọi chỗ đều có năm), trường hợp dị thục quả duyên có một… trường hợp bất ly duyên có năm. ^7-31-12
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-17-0
+###### Đối lập theo duyên ^7-3-1-8-17-0
 
-###### Mục phân tích ^7-3-1-8-18-0
+###### Phần phân tích ^7-3-1-8-18-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-8-18-1-0
+####### *Phần phi nhân duyên* ^7-3-1-8-18-1-0
 
-Lấy hiện tượng không phải là sự hiểu sai lệch làm điều kiện mà hiện tượng không phải là sự hiểu sai lệch sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, không phải là sự hiểu sai lệch làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (cho đến chúng sinh Vô Tưởng) lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không phải là sự hiểu sai lệch; lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm (đã được tóm lược). ^7-31-13
+Lấy pháp không phải là khinh thị làm duyên mà pháp không phải là khinh thị sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, không phải là khinh thị làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… (cho đến chúng sinh Vô Tưởng) lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn vô nhân, không phải là khinh thị; lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử (đã được tóm lược). ^7-31-13
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-19-0
+###### Đối lập theo duyên ^7-3-1-8-19-0
 
-###### Mục đếm số ^7-3-1-8-20-0
+###### Phần đếm số ^7-3-1-8-20-0
 
 ####### *Đơn thuần* ^7-3-1-8-20-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm, trường hợp không do điều kiện kế cận có ba… trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có năm, trường hợp không do điều kiện sinh sau có năm, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có ba, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có năm, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-14
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm, trường hợp phi vô gián duyên có ba… trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có năm, trường hợp phi hậu sinh duyên có năm, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có ba, trường hợp phi dị thục quả duyên có năm, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có năm, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-14
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-21-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-21-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm (ở mọi chỗ nên được làm như vậy). ^7-31-15
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm (ở mọi chỗ nên được làm như vậy). ^7-31-15
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-22-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-22-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một. ^7-31-16
+Do phi nhân duyên, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một. ^7-31-16
 
-###### Mục về sự nương tựa ^7-3-1-8-23-0
+###### Phần y chỉ ^7-3-1-8-23-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện.) ^7-U373
+(Phần y chỉ giống như phần ỷ trượng.) ^7-U373
 
-###### Mục về sự hòa lẫn ^7-3-1-8-24-0
+###### Phần hòa hợp ^7-3-1-8-24-0
 
-Hòa lẫn với hiện tượng là sự hiểu sai lệch mà hiện tượng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – hòa lẫn với sự hiểu sai lệch mà có các khối gắn liền (năm câu hỏi nên được làm như vậy, chỉ trong phần phi vật chất, mục về sự hòa lẫn và mục về sự gắn liền cũng nên được làm như vậy). ^7-U374
+Hòa với pháp là khinh thị mà pháp không phải là khinh thị sinh khởi do nhân duyên – hòa với khinh thị mà có các uẩn tương ưng (năm câu hỏi nên được làm như vậy, chỉ trong phần phi sắc, phần hòa hợp và phần tương ưng cũng nên được làm như vậy). ^7-U374
 
-###### Mục hỏi đáp ^7-3-1-8-25-0
+###### Phần vấn đề ^7-3-1-8-25-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-26-0
+###### Thuận tùng theo duyên ^7-3-1-8-26-0
 
-###### Mục phân tích ^7-3-1-8-27-0
+###### Phần phân tích ^7-3-1-8-27-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-27-1-0
+####### *Nhân duyên* ^7-3-1-8-27-1-0
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không phải là sự hiểu sai lệch – các gốc rễ không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là sự hiểu sai lệch – các gốc rễ không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – các gốc rễ không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền, cho sự hiểu sai lệch và cho vật chất do tâm sinh ra. (3) ^7-31-17
+Pháp không phải là khinh thị làm duyên bằng nhân duyên cho pháp không phải là khinh thị – các nhân không phải là khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… (1)
+Pháp không phải là khinh thị làm duyên bằng nhân duyên cho pháp là khinh thị – các nhân không phải là khinh thị làm duyên bằng nhân duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng nhân duyên cho pháp là khinh thị và pháp không phải là khinh thị – các nhân không phải là khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng, cho khinh thị và cho sắc tâm. (3) ^7-31-17
 
-####### *Điều kiện đối tượng* ^7-3-1-8-27-2-0
+####### *Cảnh duyên* ^7-3-1-8-27-2-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng là sự hiểu sai lệch – lấy sự hiểu sai lệch làm đối tượng mà sự hiểu sai lệch sinh khởi. (Phần khởi đầu nên được làm) lấy sự hiểu sai lệch làm đối tượng mà các khối không phải là sự hiểu sai lệch sinh khởi. (Phần khởi đầu nên được làm) lấy sự hiểu sai lệch làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi. (3) ^7-31-18
+Pháp là khinh thị làm duyên bằng cảnh duyên cho pháp là khinh thị – lấy khinh thị làm cảnh mà khinh thị sinh khởi. (Phần khởi đầu nên được làm) lấy khinh thị làm cảnh mà các uẩn không phải là khinh thị sinh khởi. (Phần khởi đầu nên được làm) lấy khinh thị làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi. (3) ^7-31-18
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng không phải là sự hiểu sai lệch – bố thí… giới hạnh… thực hành ngày trai giới thì quán xét việc ấy, thỏa thích, vui thích, lấy việc ấy làm đối tượng mà sự tham đắm… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền thì quán xét tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, quán xét thành quả, quán xét Niết-bàn. Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến; các bậc thánh quán xét các phiền não không phải là sự hiểu sai lệch đã được dứt bỏ… quán xét các phiền não đã bị đè nén… trước đây… nhìn thấy rõ mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không phải là sự hiểu sai lệch, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực không có gì cả cho lĩnh vực không phải tri giác cũng không phải không tri giác… lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng là sự hiểu sai lệch – bố thí… giới hạnh… ngày trai giới… thỏa thích, vui thích việc ấy, lấy việc ấy làm đối tượng mà quan điểm sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch, lấy điều ấy làm đối tượng mà quan điểm sinh khởi. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – bố thí… giới hạnh… ngày trai giới… thỏa thích, vui thích việc ấy, lấy việc ấy làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch, lấy điều ấy làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi. (3) ^7-31-19
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên cho pháp không phải là khinh thị – bố thí… giới… thực hành bát quan trai thì phản khán việc ấy, thỏa thích, hân hoan, lấy việc ấy làm cảnh mà ái… hoài nghi… trạo cử… ưu sinh khởi; những việc đã khéo làm trước đây… sau khi xuất khỏi thiền thì phản khán thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, phản khán quả, phản khán Niết-bàn. Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn; các bậc thánh phản khán các phiền não không phải là khinh thị đã được đoạn trừ… phản khán các phiền não đã bị đè nén… trước đây… nhìn thấy rõ nhãn… vật, các uẩn không phải là khinh thị là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái… hoài nghi… trạo cử… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Bằng tha tâm thông mà biết tâm của người có được tâm không phải là khinh thị, không vô biên xứ cho thức vô biên xứ… vô sở hữu xứ cho phi tưởng phi phi tưởng xứ… sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn không phải là khinh thị làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên cho pháp là khinh thị – bố thí… giới… bát quan trai… thỏa thích, hân hoan việc ấy, lấy việc ấy làm cảnh mà kiến sinh khởi, trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn không phải là khinh thị, lấy điều ấy làm cảnh mà kiến sinh khởi. (2)
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên cho pháp là khinh thị và pháp không phải là khinh thị – bố thí… giới… bát quan trai… thỏa thích, hân hoan việc ấy, lấy việc ấy làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi, trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn không phải là khinh thị, lấy điều ấy làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi. (3) ^7-31-19
 
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng là sự hiểu sai lệch – lấy sự hiểu sai lệch và các khối gắn liền làm đối tượng mà sự hiểu sai lệch sinh khởi… có ba. ^7-31-20
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng cảnh duyên cho pháp là khinh thị – lấy khinh thị và các uẩn tương ưng làm cảnh mà khinh thị sinh khởi… có ba. ^7-31-20
 
-####### *Điều kiện chủ đạo* ^7-3-1-8-27-3-0
+####### *Trưởng duyên* ^7-3-1-8-27-3-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là sự hiểu sai lệch – lấy sự hiểu sai lệch làm điều trân trọng mà sự hiểu sai lệch sinh khởi… có ba (chỉ chủ đạo theo đối tượng nên được làm). ^7-31-21
+Pháp là khinh thị làm duyên bằng trưởng duyên cho pháp là khinh thị – lấy khinh thị làm điều tôn trọng mà khinh thị sinh khởi… có ba (chỉ cảnh trưởng nên được làm). ^7-31-21
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không phải là sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bố thí… giới hạnh… ngày trai giới… lấy việc ấy làm điều trân trọng mà quán xét, thỏa thích, vui thích, lấy việc ấy làm điều trân trọng mà sự tham đắm sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng… lấy thành quả làm điều trân trọng… lấy Niết-bàn làm điều trân trọng… Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả; lấy mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… lấy mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà quan điểm sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… lấy mắt… chỗ dựa, các khối không phải là sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự hiểu sai lệch và các khối gắn liền sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền, cho sự hiểu sai lệch và cho vật chất do tâm sinh ra. (3)
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng là sự hiểu sai lệch. Chủ đạo theo đối tượng – lấy sự hiểu sai lệch và các khối gắn liền làm điều trân trọng mà sự hiểu sai lệch… có ba. ^7-31-22
+Pháp không phải là khinh thị làm duyên bằng trưởng duyên cho pháp không phải là khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bố thí… giới… bát quan trai… lấy việc ấy làm điều tôn trọng mà phản khán, thỏa thích, hân hoan, lấy việc ấy làm điều tôn trọng mà ái sinh khởi, trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng… lấy quả làm điều tôn trọng… lấy Niết-bàn làm điều tôn trọng… Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả; lấy nhãn… vật, các uẩn không phải là khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái sinh khởi. Đồng sinh trưởng – trưởng không phải là khinh thị làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp không phải là khinh thị làm duyên bằng trưởng duyên cho pháp là khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… lấy nhãn… vật, các uẩn không phải là khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà kiến sinh khởi. Đồng sinh trưởng – trưởng không phải là khinh thị làm duyên bằng trưởng duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng trưởng duyên cho pháp là khinh thị và pháp không phải là khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… lấy nhãn… vật, các uẩn không phải là khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà khinh thị và các uẩn tương ưng sinh khởi. Đồng sinh trưởng – trưởng không phải là khinh thị làm duyên bằng trưởng duyên cho các uẩn tương ưng, cho khinh thị và cho sắc tâm. (3)
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng trưởng duyên cho pháp là khinh thị. Cảnh trưởng – lấy khinh thị và các uẩn tương ưng làm điều tôn trọng mà khinh thị… có ba. ^7-31-22
 
-####### *Điều kiện kế cận* ^7-3-1-8-27-4-0
+####### *Vô gián duyên* ^7-3-1-8-27-4-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng là sự hiểu sai lệch – sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa. (Phần khởi đầu nên được làm) sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối không phải là sự hiểu sai lệch sau, sau nữa; sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (Phần khởi đầu nên được làm) sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa và cho các khối gắn liền. (3) ^7-31-23
+Pháp là khinh thị làm duyên bằng vô gián duyên cho pháp là khinh thị – khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa. (Phần khởi đầu nên được làm) khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn không phải là khinh thị sau, sau nữa; khinh thị làm duyên bằng vô gián duyên cho sự xuất khỏi. (Phần khởi đầu nên được làm) khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa và cho các uẩn tương ưng. (3) ^7-31-23
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng không phải là sự hiểu sai lệch – các khối không phải là sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối không phải là sự hiểu sai lệch sau, sau nữa… sự thuận theo làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (Phần khởi đầu nên được làm) các khối không phải là sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa; sự hướng đến làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch. (Phần khởi đầu nên được làm) các khối không phải là sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa và cho các khối gắn liền; sự hướng đến làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch và cho các khối gắn liền. (3) ^7-31-24
+Pháp không phải là khinh thị làm duyên bằng vô gián duyên cho pháp không phải là khinh thị – các uẩn không phải là khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn không phải là khinh thị sau, sau nữa… thuận thứ làm duyên bằng vô gián duyên cho nhập thiền quả. (Phần khởi đầu nên được làm) các uẩn không phải là khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa; khai môn làm duyên bằng vô gián duyên cho khinh thị. (Phần khởi đầu nên được làm) các uẩn không phải là khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa và cho các uẩn tương ưng; khai môn làm duyên bằng vô gián duyên cho khinh thị và cho các uẩn tương ưng. (3) ^7-31-24
 
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng là sự hiểu sai lệch – sự hiểu sai lệch trước, trước nữa và các khối gắn liền làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa. (Phần khởi đầu nên được làm) sự hiểu sai lệch trước, trước nữa và các khối gắn liền làm điều kiện bằng điều kiện kế cận cho các khối không phải là sự hiểu sai lệch sau, sau nữa; sự hiểu sai lệch và các khối gắn liền làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (Phần khởi đầu nên được làm) sự hiểu sai lệch trước, trước nữa và các khối gắn liền làm điều kiện bằng điều kiện kế cận cho sự hiểu sai lệch sau, sau nữa và cho các khối gắn liền. (3) ^7-31-25
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng vô gián duyên cho pháp là khinh thị – khinh thị trước, trước nữa và các uẩn tương ưng làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa. (Phần khởi đầu nên được làm) khinh thị trước, trước nữa và các uẩn tương ưng làm duyên bằng vô gián duyên cho các uẩn không phải là khinh thị sau, sau nữa; khinh thị và các uẩn tương ưng làm duyên bằng vô gián duyên cho sự xuất khỏi. (Phần khởi đầu nên được làm) khinh thị trước, trước nữa và các uẩn tương ưng làm duyên bằng vô gián duyên cho khinh thị sau, sau nữa và cho các uẩn tương ưng. (3) ^7-31-25
 
-####### *Điều kiện kế cận liền ngay và các điều kiện khác* ^7-3-1-8-27-5-0
+####### *Đẳng vô gián duyên và các duyên khác* ^7-3-1-8-27-5-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận liền ngay cho hiện tượng là sự hiểu sai lệch… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện lẫn nhau… làm điều kiện bằng điều kiện nương tựa… có năm. ^7-31-26
+Pháp là khinh thị làm duyên bằng đẳng vô gián duyên cho pháp là khinh thị… làm duyên bằng đồng sinh duyên… làm duyên bằng hỗ tương duyên… làm duyên bằng y chỉ duyên… có năm. ^7-31-26
 
-####### *Điều kiện nương tựa mạnh mẽ* ^7-3-1-8-27-6-0
+####### *Cận y duyên* ^7-3-1-8-27-6-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự hiểu sai lệch… có ba. ^7-31-27
+Pháp là khinh thị làm duyên bằng cận y duyên cho pháp là khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – khinh thị làm duyên bằng cận y duyên cho khinh thị… có ba. ^7-31-27
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không phải là sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà bố thí… làm phát sinh thành tựu thiền… nuôi dưỡng sự kiêu mạn… nương tựa vào giới hạnh… trí tuệ… sự tham đắm… sự sân hận… sự si mê… sự kiêu mạn… sự mong ước… sự dễ chịu nơi thân… chỗ ở mà bố thí… làm phát sinh thành tựu thiền… sát hại sinh mạng… chia rẽ Tăng đoàn; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin… cho trí tuệ, cho sự tham đắm… cho sự mong ước… cho sự dễ chịu nơi thân… cho con đường, cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà chấp giữ quan điểm, nương tựa vào giới hạnh… trí tuệ, sự tham đắm… sự mong ước, sự dễ chịu nơi thân… chỗ ở mà chấp giữ quan điểm; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà chấp giữ quan điểm, nương tựa vào giới hạnh… chỗ ở mà chấp giữ quan điểm; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự hiểu sai lệch và cho các khối gắn liền. (3) ^7-31-28
+Pháp không phải là khinh thị làm duyên bằng cận y duyên cho pháp không phải là khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà bố thí… làm phát sinh nhập thiền… nuôi dưỡng mạn… nương tựa vào giới… tuệ… ái… sân… si… mạn… sự mong ước… lạc nơi thân… sàng tọa mà bố thí… làm phát sinh nhập thiền… sát sinh… chia rẽ Tăng đoàn; tín… sàng tọa làm duyên bằng cận y duyên cho tín… cho tuệ, cho ái… cho sự mong ước… cho lạc nơi thân… cho đạo, cho nhập thiền quả. (1)
+Pháp không phải là khinh thị làm duyên bằng cận y duyên cho pháp là khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà chấp giữ kiến, nương tựa vào giới… tuệ, ái… sự mong ước, lạc nơi thân… sàng tọa mà chấp giữ kiến; tín… sàng tọa làm duyên bằng cận y duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng cận y duyên cho pháp là khinh thị và pháp không phải là khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà chấp giữ kiến, nương tựa vào giới… sàng tọa mà chấp giữ kiến; tín… sàng tọa làm duyên bằng cận y duyên cho khinh thị và cho các uẩn tương ưng. (3) ^7-31-28
 
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch – ba loại nương tựa mạnh mẽ, sự hiểu sai lệch và các khối gắn liền làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự hiểu sai lệch… có ba. ^7-31-29
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng cận y duyên cho pháp là khinh thị – ba loại cận y, khinh thị và các uẩn tương ưng làm duyên bằng cận y duyên cho khinh thị… có ba. ^7-31-29
 
-####### *Điều kiện sinh trước* ^7-3-1-8-27-7-0
+####### *Tiền sinh duyên* ^7-3-1-8-27-7-0
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện sinh trước cho hiện tượng không phải là sự hiểu sai lệch – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không phải là sự hiểu sai lệch. (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện sinh trước cho hiện tượng là sự hiểu sai lệch – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà quan điểm sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện sinh trước cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho sự hiểu sai lệch và cho các khối gắn liền. (3) ^7-31-30
+Pháp không phải là khinh thị làm duyên bằng tiền sinh duyên cho pháp không phải là khinh thị – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái… hoài nghi… trạo cử… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Sắc xứ cho nhãn thức… xúc xứ cho thân thức… Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn không phải là khinh thị. (1)
+Pháp không phải là khinh thị làm duyên bằng tiền sinh duyên cho pháp là khinh thị – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà kiến sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng tiền sinh duyên cho pháp là khinh thị và pháp không phải là khinh thị – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho khinh thị và cho các uẩn tương ưng. (3) ^7-31-30
 
-####### *Điều kiện sinh sau và điều kiện thực hành* ^7-3-1-8-27-8-0
+####### *Hậu sinh duyên và trùng dụng duyên* ^7-3-1-8-27-8-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là sự hiểu sai lệch… có ba (những gì sinh ra sau nên được làm)… làm điều kiện bằng điều kiện thực hành… có chín. ^7-31-31
+Pháp là khinh thị làm duyên bằng hậu sinh duyên cho pháp không phải là khinh thị… có ba (những gì sinh ra sau nên được làm)… làm duyên bằng trùng dụng duyên… có chín. ^7-31-31
 
-####### *Điều kiện nghiệp* ^7-3-1-8-27-9-0
+####### *Nghiệp duyên* ^7-3-1-8-27-9-0
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, khác thời điểm. Cùng sinh – chủ ý không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… Khác thời điểm – chủ ý không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (Phần khởi đầu nên được làm) chủ ý không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho sự hiểu sai lệch. (Phần khởi đầu nên được làm) chủ ý không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho sự hiểu sai lệch, cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-31-32
+Pháp không phải là khinh thị làm duyên bằng nghiệp duyên cho pháp không phải là khinh thị – đồng sinh, dị thời. Đồng sinh – tư không phải là khinh thị làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… Dị thời – tư không phải là khinh thị làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (Phần khởi đầu nên được làm) tư không phải là khinh thị làm duyên bằng nghiệp duyên cho khinh thị. (Phần khởi đầu nên được làm) tư không phải là khinh thị làm duyên bằng nghiệp duyên cho khinh thị, cho các uẩn tương ưng và cho sắc tâm. (3) ^7-31-32
 
-####### *Điều kiện quả của nghiệp và các điều kiện khác* ^7-3-1-8-27-10-0
+####### *Dị thục quả duyên và các duyên khác* ^7-3-1-8-27-10-0
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện quả của nghiệp cho hiện tượng không phải là sự hiểu sai lệch… có một… làm điều kiện bằng điều kiện dưỡng chất… có ba, làm điều kiện bằng điều kiện năng lực… có ba… làm điều kiện bằng điều kiện tầng thiền… có ba.
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện con đường cho hiện tượng không phải là sự hiểu sai lệch – các chi phần của con đường vốn là sự hiểu sai lệch… (năm câu hỏi nên được làm như vậy) làm điều kiện bằng điều kiện gắn liền… có năm. ^7-31-33
+Pháp không phải là khinh thị làm duyên bằng dị thục quả duyên cho pháp không phải là khinh thị… có một… làm duyên bằng thực duyên… có ba, làm duyên bằng quyền duyên… có ba… làm duyên bằng thiền duyên… có ba.
+Pháp là khinh thị làm duyên bằng đạo duyên cho pháp không phải là khinh thị – các đạo chi vốn là khinh thị… (năm câu hỏi nên được làm như vậy) làm duyên bằng tương ưng duyên… có năm. ^7-31-33
 
-####### *Điều kiện không gắn liền* ^7-3-1-8-27-11-0
+####### *Bất tương ưng duyên* ^7-3-1-8-27-11-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh sau (đã được tóm lược). (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh trước, sinh sau (đã được tóm lược). (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng là sự hiểu sai lệch. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho sự hiểu sai lệch và cho các khối gắn liền. (3)
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh sau (đã được tóm lược). (1) ^7-31-34
+Pháp là khinh thị làm duyên bằng bất tương ưng duyên cho pháp không phải là khinh thị – đồng sinh, hậu sinh (đã được tóm lược). (1)
+Pháp không phải là khinh thị làm duyên bằng bất tương ưng duyên cho pháp không phải là khinh thị – đồng sinh, tiền sinh, hậu sinh (đã được tóm lược). (1)
+Pháp không phải là khinh thị làm duyên bằng bất tương ưng duyên cho pháp là khinh thị. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng bất tương ưng duyên cho pháp là khinh thị và pháp không phải là khinh thị. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho khinh thị và cho các uẩn tương ưng. (3)
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng bất tương ưng duyên cho pháp không phải là khinh thị – đồng sinh, hậu sinh (đã được tóm lược). (1) ^7-31-34
 
-####### *Điều kiện hiện diện* ^7-3-1-8-27-12-0
+####### *Hiện hữu duyên* ^7-3-1-8-27-12-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh sau. Cùng sinh – sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho các khối gắn liền và cho vật chất do tâm sinh ra. Sinh ra sau – sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. (1) ^7-31-35
+Pháp là khinh thị làm duyên bằng hiện hữu duyên cho pháp không phải là khinh thị – đồng sinh, hậu sinh. Đồng sinh – khinh thị làm duyên bằng hiện hữu duyên cho các uẩn tương ưng và cho sắc tâm. Hậu sinh – khinh thị làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. (1) ^7-31-35
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (đã được tóm lược). (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng là sự hiểu sai lệch – cùng sinh, sinh trước. Cùng sinh – các khối không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho sự hiểu sai lệch. Sinh trước – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà quan điểm sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh trước. Cùng sinh – một khối không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho ba khối, cho sự hiểu sai lệch và cho vật chất do tâm sinh ra… Sinh trước – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho sự hiểu sai lệch và cho các khối gắn liền. (3) ^7-31-36
+Pháp không phải là khinh thị làm duyên bằng hiện hữu duyên cho pháp không phải là khinh thị – đồng sinh, tiền sinh, hậu sinh, thực, quyền (đã được tóm lược). (1)
+Pháp không phải là khinh thị làm duyên bằng hiện hữu duyên cho pháp là khinh thị – đồng sinh, tiền sinh. Đồng sinh – các uẩn không phải là khinh thị làm duyên bằng hiện hữu duyên cho khinh thị. Tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà kiến sinh khởi, vật làm duyên bằng hiện hữu duyên cho khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng hiện hữu duyên cho pháp là khinh thị và pháp không phải là khinh thị – đồng sinh, tiền sinh. Đồng sinh – một uẩn không phải là khinh thị làm duyên bằng hiện hữu duyên cho ba uẩn, cho khinh thị và cho sắc tâm… Tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi, vật làm duyên bằng hiện hữu duyên cho khinh thị và cho các uẩn tương ưng. (3) ^7-31-36
 
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không phải là sự hiểu sai lệch – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực. Cùng sinh – một khối không phải là sự hiểu sai lệch, cùng với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối và… sự hiểu sai lệch và các khối gắn liền làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra; sự hiểu sai lệch và các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra; sự hiểu sai lệch và chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối không phải là sự hiểu sai lệch. Sinh ra sau – sự hiểu sai lệch và các khối gắn liền làm điều kiện bằng điều kiện hiện diện cho thân này đã sinh ra trước. Sinh ra sau – sự hiểu sai lệch, các khối gắn liền và thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – sự hiểu sai lệch, các khối gắn liền và năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (1) ^7-31-37
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng hiện hữu duyên cho pháp không phải là khinh thị – đồng sinh, tiền sinh, hậu sinh, thực, quyền. Đồng sinh – một uẩn không phải là khinh thị, cùng với khinh thị làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn và… khinh thị và các uẩn tương ưng làm duyên bằng hiện hữu duyên cho sắc tâm; khinh thị và các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm; khinh thị và vật làm duyên bằng hiện hữu duyên cho các uẩn không phải là khinh thị. Hậu sinh – khinh thị và các uẩn tương ưng làm duyên bằng hiện hữu duyên cho thân này đã sinh ra trước. Hậu sinh – khinh thị, các uẩn tương ưng và đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – khinh thị, các uẩn tương ưng và mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (1) ^7-31-37
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-28-0
+###### Thuận tùng theo duyên ^7-3-1-8-28-0
 
-###### Mục đếm số ^7-3-1-8-29-0
+###### Phần đếm số ^7-3-1-8-29-0
 
 ####### *Đơn thuần* ^7-3-1-8-29-1-0
 
-Trường hợp điều kiện gốc rễ có ba, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có chín, trường hợp điều kiện kế cận liền ngay có chín, trường hợp điều kiện cùng sinh có năm, trường hợp điều kiện lẫn nhau có năm, trường hợp điều kiện nương tựa có năm, trường hợp điều kiện nương tựa mạnh mẽ có chín, trường hợp điều kiện sinh trước có ba, trường hợp điều kiện sinh sau có ba, trường hợp điều kiện thực hành có chín, trường hợp điều kiện nghiệp có ba, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có ba, trường hợp điều kiện năng lực có ba, trường hợp điều kiện tầng thiền có ba, trường hợp điều kiện con đường có năm, trường hợp điều kiện gắn liền có năm, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có năm, trường hợp điều kiện vắng mặt có chín, trường hợp điều kiện đã mất đi có chín, trường hợp điều kiện chưa mất đi có năm.
-Chiều thuận. ^7-31-38
+Trường hợp nhân duyên có ba, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có chín, trường hợp đẳng vô gián duyên có chín, trường hợp đồng sinh duyên có năm, trường hợp hỗ tương duyên có năm, trường hợp y chỉ duyên có năm, trường hợp cận y duyên có chín, trường hợp tiền sinh duyên có ba, trường hợp hậu sinh duyên có ba, trường hợp trùng dụng duyên có chín, trường hợp nghiệp duyên có ba, trường hợp dị thục quả duyên có một, trường hợp thực duyên có ba, trường hợp quyền duyên có ba, trường hợp thiền duyên có ba, trường hợp đạo duyên có năm, trường hợp tương ưng duyên có năm, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có năm, trường hợp vô hữu duyên có chín, trường hợp ly duyên có chín, trường hợp bất ly duyên có năm.
+Thuận tùng. ^7-31-38
 
-####### *Phần trích xuất cho chiều nghịch* ^7-3-1-8-29-2-0
+####### *Phần trích xuất cho đối lập* ^7-3-1-8-29-2-0
 
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch. (1)
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là sự hiểu sai lệch. (2)
-Hiện tượng là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch. (3) ^7-31-39
+Pháp là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp là khinh thị. (1)
+Pháp là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp không phải là khinh thị. (2)
+Pháp là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp là khinh thị và pháp không phải là khinh thị. (3) ^7-31-39
 
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không phải là sự hiểu sai lệch. (1)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng là sự hiểu sai lệch. (2)
-Hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch. (3) ^7-31-40
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp không phải là khinh thị. (1)
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp là khinh thị. (2)
+Pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp là khinh thị và pháp không phải là khinh thị. (3) ^7-31-40
 
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch. (1)
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau cho hiện tượng không phải là sự hiểu sai lệch. (2)
-Hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng là sự hiểu sai lệch và hiện tượng không phải là sự hiểu sai lệch. (3) ^7-31-41
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp là khinh thị. (1)
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên cho pháp không phải là khinh thị. (2)
+Pháp là khinh thị và pháp không phải là khinh thị làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên cho pháp là khinh thị và pháp không phải là khinh thị. (3) ^7-31-41
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-30-0
+###### Đối lập theo duyên ^7-3-1-8-30-0
 
-###### Mục đếm số ^7-3-1-8-31-0
+###### Phần đếm số ^7-3-1-8-31-0
 
-Trường hợp không do điều kiện gốc rễ có chín, trường hợp không do điều kiện đối tượng có chín (ở mọi chỗ đều có chín), trường hợp không do điều kiện chưa mất đi có chín. ^7-31-42
+Trường hợp phi nhân duyên có chín, trường hợp phi cảnh duyên có chín (ở mọi chỗ đều có chín), trường hợp phi bất ly duyên có chín. ^7-31-42
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-32-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-32-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có ba, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có một, trường hợp không do điều kiện nương tựa mạnh mẽ có ba… trường hợp không do điều kiện con đường có ba, trường hợp không do điều kiện gắn liền có một, trường hợp không do điều kiện không gắn liền có ba, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-43
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có ba, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có một, trường hợp phi cận y duyên có ba… trường hợp phi đạo duyên có ba, trường hợp phi tương ưng duyên có một, trường hợp phi bất tương ưng duyên có ba, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-43
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-33-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-33-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có chín, trường hợp điều kiện chủ đạo có chín (ma trận của chiều thuận)… trường hợp điều kiện chưa mất đi có năm.
-Bộ đôi về sự hiểu sai lệch đã hoàn tất. ^7-31-44
+Do phi nhân duyên, trường hợp cảnh duyên có chín, trường hợp trưởng duyên có chín (mẫu đề của thuận tùng)… trường hợp bất ly duyên có năm.
+Nhị đề khinh thị đã hoàn tất. ^7-31-44
 
-###### Bộ đôi về những gì bị sự hiểu sai lệch nắm giữ ^7-3-1-8-34-0
+###### Nhị đề cảnh khinh thị ^7-3-1-8-34-0
 
-###### 1-7. Mục về sự tùy thuộc và các mục khác ^7-3-1-8-35-0
+###### 1-7. Phần liên quan và các phần khác ^7-3-1-8-35-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-36-0
+###### Thuận tùng theo duyên ^7-3-1-8-36-0
 
-###### Mục phân tích ^7-3-1-8-37-0
+###### Phần phân tích ^7-3-1-8-37-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-37-1-0
+####### *Nhân duyên* ^7-3-1-8-37-1-0
 
-Tùy thuộc vào hiện tượng bị sự hiểu sai lệch nắm giữ mà hiện tượng bị sự hiểu sai lệch nắm giữ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối bị sự hiểu sai lệch nắm giữ mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến các yếu tố cơ bản thuộc phần bên trong).
-Tùy thuộc vào hiện tượng bị sự hiểu sai lệch nắm giữ… (bộ đôi về những gì bị sự hiểu sai lệch nắm giữ: cũng như bộ đôi về thế gian trong bộ đôi xen giữa nhỏ, nên được làm như vậy, không có sự khác biệt).
-Bộ đôi về những gì bị sự hiểu sai lệch nắm giữ đã hoàn tất. ^7-31-45
+Tùy thuộc vào pháp là cảnh khinh thị mà pháp là cảnh khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến các đại hiển nội).
+Tùy thuộc vào pháp là cảnh khinh thị… (nhị đề cảnh khinh thị: cũng như nhị đề hiệp thế trong nhị đề đỉnh, nên được làm như vậy, không có sự khác biệt).
+Nhị đề cảnh khinh thị đã hoàn tất. ^7-31-45
 
-###### Bộ đôi về những gì gắn liền với sự hiểu sai lệch ^7-3-1-8-38-0
+###### Nhị đề tương ưng với khinh thị ^7-3-1-8-38-0
 
-###### Mục về sự tùy thuộc ^7-3-1-8-39-0
+###### Phần liên quan ^7-3-1-8-39-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-40-0
+###### Thuận tùng theo duyên ^7-3-1-8-40-0
 
-###### Mục phân tích ^7-3-1-8-41-0
+###### Phần phân tích ^7-3-1-8-41-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-41-1-0
+####### *Nhân duyên* ^7-3-1-8-41-1-0
 
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch mà hiện tượng gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với sự hiểu sai lệch mà có ba khối… hai khối… (1)
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối gắn liền với sự hiểu sai lệch mà có vật chất do tâm sinh ra. (2)
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch mà hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối gắn liền với sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… (3) ^7-31-46
+Tùy thuộc vào pháp tương ưng với khinh thị mà pháp tương ưng với khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với khinh thị mà có ba uẩn… hai uẩn… (1)
+Tùy thuộc vào pháp tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – tùy thuộc vào các uẩn tương ưng với khinh thị mà có sắc tâm. (2)
+Tùy thuộc vào pháp tương ưng với khinh thị mà pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn tương ưng với khinh thị mà có ba uẩn và sắc tâm… hai uẩn… (3) ^7-31-46
 
-Tùy thuộc vào hiện tượng không gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không gắn liền với sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… tùy thuộc vào các khối mà có chỗ dựa, tùy thuộc vào chỗ dựa mà có các khối, một yếu tố cơ bản… (1)
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối gắn liền với sự hiểu sai lệch, cùng với các yếu tố cơ bản mà có vật chất do tâm sinh ra (đã được tóm lược). (1) ^7-31-47
+Tùy thuộc vào pháp bất tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất tương ưng với khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… tùy thuộc vào các uẩn mà có vật, tùy thuộc vào vật mà có các uẩn, một đại hiển… (1)
+Tùy thuộc vào pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – tùy thuộc vào các uẩn tương ưng với khinh thị, cùng với các đại hiển mà có sắc tâm (đã được tóm lược). (1) ^7-31-47
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-42-0
+###### Thuận tùng theo duyên ^7-3-1-8-42-0
 
-###### Mục đếm số ^7-3-1-8-43-0
+###### Phần đếm số ^7-3-1-8-43-0
 
 ####### *Đơn thuần* ^7-3-1-8-43-1-0
 
-Trường hợp điều kiện gốc rễ có năm, trường hợp điều kiện đối tượng có hai, trường hợp điều kiện chủ đạo có năm, trường hợp điều kiện kế cận có hai, trường hợp điều kiện kế cận liền ngay có hai, trường hợp điều kiện cùng sinh có năm, trường hợp điều kiện lẫn nhau có hai, trường hợp điều kiện nương tựa có năm, trường hợp điều kiện nương tựa mạnh mẽ có hai, trường hợp điều kiện sinh trước có hai, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có năm, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có năm… trường hợp điều kiện con đường có năm, trường hợp điều kiện gắn liền có hai, trường hợp điều kiện không gắn liền có năm, trường hợp điều kiện hiện diện có năm, trường hợp điều kiện vắng mặt có hai, trường hợp điều kiện đã mất đi có hai, trường hợp điều kiện chưa mất đi có năm.
-Chiều thuận. ^7-31-48
+Trường hợp nhân duyên có năm, trường hợp cảnh duyên có hai, trường hợp trưởng duyên có năm, trường hợp vô gián duyên có hai, trường hợp đẳng vô gián duyên có hai, trường hợp đồng sinh duyên có năm, trường hợp hỗ tương duyên có hai, trường hợp y chỉ duyên có năm, trường hợp cận y duyên có hai, trường hợp tiền sinh duyên có hai, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có năm, trường hợp dị thục quả duyên có một, trường hợp thực duyên có năm… trường hợp đạo duyên có năm, trường hợp tương ưng duyên có hai, trường hợp bất tương ưng duyên có năm, trường hợp hiện hữu duyên có năm, trường hợp vô hữu duyên có hai, trường hợp ly duyên có hai, trường hợp bất ly duyên có năm.
+Thuận tùng. ^7-31-48
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-44-0
+###### Đối lập theo duyên ^7-3-1-8-44-0
 
-###### Mục phân tích ^7-3-1-8-45-0
+###### Phần phân tích ^7-3-1-8-45-0
 
-####### *Phần không do điều kiện gốc rễ* ^7-3-1-8-45-1-0
+####### *Phần phi nhân duyên* ^7-3-1-8-45-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi không do điều kiện gốc rễ – tùy thuộc vào một khối không có gốc rễ, không gắn liền với sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (cho đến chúng sinh Vô Tưởng) tùy thuộc vào các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. (1) ^7-31-49
+Tùy thuộc vào pháp bất tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do phi nhân duyên – tùy thuộc vào một uẩn vô nhân, bất tương ưng với khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… (cho đến chúng sinh Vô Tưởng) tùy thuộc vào các uẩn câu hành với hoài nghi hay câu hành với trạo cử mà có si câu hành với hoài nghi hay câu hành với trạo cử. (1) ^7-31-49
 
-####### *Phần không do điều kiện đối tượng* ^7-3-1-8-45-2-0
+####### *Phần phi cảnh duyên* ^7-3-1-8-45-2-0
 
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối gắn liền với sự hiểu sai lệch mà có vật chất do tâm sinh ra (đã được tóm lược). (1)
-Tùy thuộc vào hiện tượng không gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối không gắn liền với sự hiểu sai lệch mà có vật chất do tâm sinh ra (cho đến chúng sinh Vô Tưởng). (1)
-Tùy thuộc vào hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi không do điều kiện đối tượng – tùy thuộc vào các khối gắn liền với sự hiểu sai lệch, cùng với các yếu tố cơ bản mà có vật chất do tâm sinh ra (đã được tóm lược). (1) ^7-31-50
+Tùy thuộc vào pháp tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn tương ưng với khinh thị mà có sắc tâm (đã được tóm lược). (1)
+Tùy thuộc vào pháp bất tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn bất tương ưng với khinh thị mà có sắc tâm (cho đến chúng sinh Vô Tưởng). (1)
+Tùy thuộc vào pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị mà pháp bất tương ưng với khinh thị sinh khởi do phi cảnh duyên – tùy thuộc vào các uẩn tương ưng với khinh thị, cùng với các đại hiển mà có sắc tâm (đã được tóm lược). (1) ^7-31-50
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-46-0
+###### Đối lập theo duyên ^7-3-1-8-46-0
 
-###### Mục đếm số ^7-3-1-8-47-0
+###### Phần đếm số ^7-3-1-8-47-0
 
 ####### *Đơn thuần* ^7-3-1-8-47-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có bốn, trường hợp không do điều kiện sinh sau có năm, trường hợp không do điều kiện thực hành có năm, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có năm, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-51
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có bốn, trường hợp phi hậu sinh duyên có năm, trường hợp phi trùng dụng duyên có năm, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có năm, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-51
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-48-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-48-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có năm (nên đếm như vậy). ^7-31-52
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có năm (nên đếm như vậy). ^7-31-52
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-49-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-49-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một (đã được tóm lược), trường hợp điều kiện chưa mất đi có một. ^7-31-53
+Do phi nhân duyên, trường hợp cảnh duyên có một (đã được tóm lược), trường hợp bất ly duyên có một. ^7-31-53
 
-###### Mục về sự cùng sinh ^7-3-1-8-50-0
+###### Phần đồng sinh ^7-3-1-8-50-0
 
-(Mục về sự cùng sinh cũng giống như mục về sự tùy thuộc.) ^7-U375
+(Phần đồng sinh cũng giống như phần liên quan.) ^7-U375
 
-###### Mục về sự làm điều kiện ^7-3-1-8-51-0
+###### Phần ỷ trượng ^7-3-1-8-51-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-52-0
+###### Thuận tùng theo duyên ^7-3-1-8-52-0
 
-###### Mục phân tích ^7-3-1-8-53-0
+###### Phần phân tích ^7-3-1-8-53-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-53-1-0
+####### *Nhân duyên* ^7-3-1-8-53-1-0
 
-Lấy hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ… có ba (giống như mục về sự tùy thuộc).
-Lấy hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối không gắn liền với sự hiểu sai lệch làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến các yếu tố cơ bản thuộc phần bên trong) lấy chỗ dựa làm điều kiện mà có các khối không gắn liền với sự hiểu sai lệch. (1)
-Lấy hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối gắn liền với sự hiểu sai lệch. (2)
-Lấy hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy chỗ dựa làm điều kiện mà có các khối gắn liền với sự hiểu sai lệch, lấy các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (3) ^7-31-54
+Lấy pháp tương ưng với khinh thị làm duyên mà pháp tương ưng với khinh thị sinh khởi do nhân duyên… có ba (giống như phần liên quan).
+Lấy pháp bất tương ưng với khinh thị làm duyên mà pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – lấy một uẩn bất tương ưng với khinh thị làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến các đại hiển nội) lấy vật làm duyên mà có các uẩn bất tương ưng với khinh thị. (1)
+Lấy pháp bất tương ưng với khinh thị làm duyên mà pháp tương ưng với khinh thị sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tương ưng với khinh thị. (2)
+Lấy pháp bất tương ưng với khinh thị làm duyên mà pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – lấy vật làm duyên mà có các uẩn tương ưng với khinh thị, lấy các đại hiển làm duyên mà có sắc tâm. (3) ^7-31-54
 
-Lấy hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối gắn liền với sự hiểu sai lệch, cùng với chỗ dựa làm điều kiện mà có ba khối… hai khối… (1)
-Lấy hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy các khối gắn liền với sự hiểu sai lệch, cùng với các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra. (2)
-Lấy hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – lấy một khối gắn liền với sự hiểu sai lệch, cùng với chỗ dựa làm điều kiện mà có ba khối… hai khối… lấy các khối gắn liền với sự hiểu sai lệch, cùng với các yếu tố cơ bản làm điều kiện mà có vật chất do tâm sinh ra (đã được tóm lược). (3) ^7-31-55
+Lấy pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị làm duyên mà pháp tương ưng với khinh thị sinh khởi do nhân duyên – lấy một uẩn tương ưng với khinh thị, cùng với vật làm duyên mà có ba uẩn… hai uẩn… (1)
+Lấy pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị làm duyên mà pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – lấy các uẩn tương ưng với khinh thị, cùng với các đại hiển làm duyên mà có sắc tâm. (2)
+Lấy pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị làm duyên mà pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị sinh khởi do nhân duyên – lấy một uẩn tương ưng với khinh thị, cùng với vật làm duyên mà có ba uẩn… hai uẩn… lấy các uẩn tương ưng với khinh thị, cùng với các đại hiển làm duyên mà có sắc tâm (đã được tóm lược). (3) ^7-31-55
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-54-0
+###### Thuận tùng theo duyên ^7-3-1-8-54-0
 
-###### Mục đếm số ^7-3-1-8-55-0
+###### Phần đếm số ^7-3-1-8-55-0
 
 ####### *Đơn thuần* ^7-3-1-8-55-1-0
 
-Trường hợp điều kiện gốc rễ có chín, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có chín, trường hợp điều kiện kế cận có bốn, trường hợp điều kiện kế cận liền ngay có bốn, trường hợp điều kiện cùng sinh có chín, trường hợp điều kiện lẫn nhau có bốn, trường hợp điều kiện nương tựa có chín, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện sinh trước có bốn, trường hợp điều kiện thực hành có bốn, trường hợp điều kiện nghiệp có chín, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có chín… trường hợp điều kiện chưa mất đi có chín.
-Chiều thuận. ^7-31-56
+Trường hợp nhân duyên có chín, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có chín, trường hợp vô gián duyên có bốn, trường hợp đẳng vô gián duyên có bốn, trường hợp đồng sinh duyên có chín, trường hợp hỗ tương duyên có bốn, trường hợp y chỉ duyên có chín, trường hợp cận y duyên có bốn, trường hợp tiền sinh duyên có bốn, trường hợp trùng dụng duyên có bốn, trường hợp nghiệp duyên có chín, trường hợp dị thục quả duyên có một, trường hợp thực duyên có chín… trường hợp bất ly duyên có chín.
+Thuận tùng. ^7-31-56
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-56-0
+###### Đối lập theo duyên ^7-3-1-8-56-0
 
-####### *Mục phân tích* ^7-3-1-8-56-1-0
+####### *Phần phân tích* ^7-3-1-8-56-1-0
 
-Lấy hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện mà hiện tượng không gắn liền với sự hiểu sai lệch sinh khởi không do điều kiện gốc rễ – lấy một khối không có gốc rễ, không gắn liền với sự hiểu sai lệch làm điều kiện mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh không có gốc rễ… (cho đến chúng sinh Vô Tưởng) lấy lĩnh vực mắt làm điều kiện mà có thức qua mắt… lấy lĩnh vực thân làm điều kiện mà có thức qua thân, lấy chỗ dựa làm điều kiện mà có các khối không có gốc rễ, không gắn liền với sự hiểu sai lệch; lấy các khối có sự hoài nghi đi kèm hay có sự xao động đi kèm, cùng với chỗ dựa làm điều kiện mà có sự si mê có sự hoài nghi đi kèm hay có sự xao động đi kèm. ^7-31-57
+Lấy pháp bất tương ưng với khinh thị làm duyên mà pháp bất tương ưng với khinh thị sinh khởi do phi nhân duyên – lấy một uẩn vô nhân, bất tương ưng với khinh thị làm duyên mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh vô nhân… (cho đến chúng sinh Vô Tưởng) lấy nhãn xứ làm duyên mà có nhãn thức… lấy thân xứ làm duyên mà có thân thức, lấy vật làm duyên mà có các uẩn vô nhân, bất tương ưng với khinh thị; lấy các uẩn câu hành với hoài nghi hay câu hành với trạo cử, cùng với vật làm duyên mà có si câu hành với hoài nghi hay câu hành với trạo cử. ^7-31-57
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-57-0
+###### Đối lập theo duyên ^7-3-1-8-57-0
 
-###### Mục đếm số ^7-3-1-8-58-0
+###### Phần đếm số ^7-3-1-8-58-0
 
 ####### *Đơn thuần* ^7-3-1-8-58-1-0
 
-Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín, trường hợp không do điều kiện kế cận có ba, trường hợp không do điều kiện kế cận liền ngay có ba, trường hợp không do điều kiện lẫn nhau có ba, trường hợp không do điều kiện nương tựa mạnh mẽ có ba, trường hợp không do điều kiện sinh trước có bốn, trường hợp không do điều kiện sinh sau có chín, trường hợp không do điều kiện thực hành có chín, trường hợp không do điều kiện nghiệp có bốn, trường hợp không do điều kiện quả của nghiệp có chín, trường hợp không do điều kiện dưỡng chất có một, trường hợp không do điều kiện năng lực có một, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện gắn liền có ba, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có ba, trường hợp không do điều kiện đã mất đi có ba. ^7-31-58
+Trường hợp phi nhân duyên có một, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín, trường hợp phi vô gián duyên có ba, trường hợp phi đẳng vô gián duyên có ba, trường hợp phi hỗ tương duyên có ba, trường hợp phi cận y duyên có ba, trường hợp phi tiền sinh duyên có bốn, trường hợp phi hậu sinh duyên có chín, trường hợp phi trùng dụng duyên có chín, trường hợp phi nghiệp duyên có bốn, trường hợp phi dị thục quả duyên có chín, trường hợp phi thực duyên có một, trường hợp phi quyền duyên có một, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi tương ưng duyên có ba, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có ba, trường hợp phi ly duyên có ba. ^7-31-58
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-59-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-59-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có ba, trường hợp không do điều kiện chủ đạo có chín (nên đếm như vậy). ^7-31-59
+Do nhân duyên, trường hợp phi cảnh duyên có ba, trường hợp phi trưởng duyên có chín (nên đếm như vậy). ^7-31-59
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-60-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-60-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có một… trường hợp điều kiện chưa mất đi có một. ^7-31-60
+Do phi nhân duyên, trường hợp cảnh duyên có một… trường hợp bất ly duyên có một. ^7-31-60
 
-###### Mục về sự nương tựa ^7-3-1-8-61-0
+###### Phần y chỉ ^7-3-1-8-61-0
 
-(Mục về sự nương tựa giống như mục về sự làm điều kiện.) ^7-U376
+(Phần y chỉ giống như phần ỷ trượng.) ^7-U376
 
-###### Mục về sự hòa lẫn ^7-3-1-8-62-0
+###### Phần hòa hợp ^7-3-1-8-62-0
 
-####### *1-4. Chiều thuận theo điều kiện và các mục khác* ^7-3-1-8-62-1-0
+####### *1-4. Thuận tùng theo duyên và các mục khác* ^7-3-1-8-62-1-0
 
-Hòa lẫn với hiện tượng gắn liền với sự hiểu sai lệch mà hiện tượng gắn liền với sự hiểu sai lệch sinh khởi do điều kiện gốc rễ (đã được tóm lược). ^7-31-61
+Hòa với pháp tương ưng với khinh thị mà pháp tương ưng với khinh thị sinh khởi do nhân duyên (đã được tóm lược). ^7-31-61
 
 ####### *Đơn thuần* ^7-3-1-8-62-2-0
 
-Trường hợp điều kiện gốc rễ có hai (ở mọi chỗ đều có hai), trường hợp điều kiện quả của nghiệp có một… trường hợp điều kiện chưa mất đi có hai. Trường hợp không do điều kiện gốc rễ có một, trường hợp không do điều kiện chủ đạo có hai, trường hợp không do điều kiện sinh trước có hai, trường hợp không do điều kiện sinh sau có hai, trường hợp không do điều kiện thực hành có hai, trường hợp không do điều kiện nghiệp có hai, trường hợp không do điều kiện quả của nghiệp có hai, trường hợp không do điều kiện tầng thiền có một, trường hợp không do điều kiện con đường có một, trường hợp không do điều kiện không gắn liền có hai. ^7-31-62
+Trường hợp nhân duyên có hai (ở mọi chỗ đều có hai), trường hợp dị thục quả duyên có một… trường hợp bất ly duyên có hai. Trường hợp phi nhân duyên có một, trường hợp phi trưởng duyên có hai, trường hợp phi tiền sinh duyên có hai, trường hợp phi hậu sinh duyên có hai, trường hợp phi trùng dụng duyên có hai, trường hợp phi nghiệp duyên có hai, trường hợp phi dị thục quả duyên có hai, trường hợp phi thiền duyên có một, trường hợp phi đạo duyên có một, trường hợp phi bất tương ưng duyên có hai. ^7-31-62
 
-###### Mục về sự gắn liền ^7-3-1-8-63-0
+###### Phần tương ưng ^7-3-1-8-63-0
 
-(Hai cách đếm còn lại và các mục về sự gắn liền cũng nên được làm như vậy.) ^7-U377
+(Hai cách đếm còn lại và các phần tương ưng cũng nên được làm như vậy.) ^7-U377
 
-###### Mục hỏi đáp ^7-3-1-8-64-0
+###### Phần vấn đề ^7-3-1-8-64-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-65-0
+###### Thuận tùng theo duyên ^7-3-1-8-65-0
 
-###### Mục phân tích ^7-3-1-8-66-0
+###### Phần phân tích ^7-3-1-8-66-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-66-1-0
+####### *Nhân duyên* ^7-3-1-8-66-1-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng gắn liền với sự hiểu sai lệch – các gốc rễ gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền. (Phần khởi đầu nên được làm) các gốc rễ gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho vật chất do tâm sinh ra. (Phần khởi đầu nên được làm) các gốc rễ gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng không gắn liền với sự hiểu sai lệch – các gốc rễ không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (1) ^7-31-63
+Pháp tương ưng với khinh thị làm duyên bằng nhân duyên cho pháp tương ưng với khinh thị – các nhân tương ưng với khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng. (Phần khởi đầu nên được làm) các nhân tương ưng với khinh thị làm duyên bằng nhân duyên cho sắc tâm. (Phần khởi đầu nên được làm) các nhân tương ưng với khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp bất tương ưng với khinh thị làm duyên bằng nhân duyên cho pháp bất tương ưng với khinh thị – các nhân bất tương ưng với khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… (1) ^7-31-63
 
-####### *Điều kiện đối tượng* ^7-3-1-8-66-2-0
+####### *Cảnh duyên* ^7-3-1-8-66-2-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với sự hiểu sai lệch – thỏa thích, vui thích sự tham đắm, lấy điều ấy làm đối tượng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi; thỏa thích, vui thích các khối gắn liền với sự hiểu sai lệch, lấy điều ấy làm đối tượng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với sự hiểu sai lệch – các bậc thánh quán xét các phiền não gắn liền với sự hiểu sai lệch đã được dứt bỏ, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ các khối gắn liền với sự hiểu sai lệch là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm không gắn liền với sự hiểu sai lệch… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm gắn liền với sự hiểu sai lệch, các khối gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (2) ^7-31-64
+Pháp tương ưng với khinh thị làm duyên bằng cảnh duyên cho pháp tương ưng với khinh thị – thỏa thích, hân hoan ái, lấy điều ấy làm cảnh mà ái tương ưng với khinh thị sinh khởi; thỏa thích, hân hoan các uẩn tương ưng với khinh thị, lấy điều ấy làm cảnh mà ái tương ưng với khinh thị sinh khởi. (1)
+Pháp tương ưng với khinh thị làm duyên bằng cảnh duyên cho pháp bất tương ưng với khinh thị – các bậc thánh phản khán các phiền não tương ưng với khinh thị đã được đoạn trừ, biết các phiền não đã từng quen khởi lên trước đây, nhìn thấy rõ các uẩn tương ưng với khinh thị là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái bất tương ưng với khinh thị… hoài nghi… trạo cử… ưu sinh khởi; bằng tha tâm thông mà biết tâm của người có được tâm tương ưng với khinh thị, các uẩn tương ưng với khinh thị làm duyên bằng cảnh duyên cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (2) ^7-31-64
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng không gắn liền với sự hiểu sai lệch – bố thí… giới hạnh… thực hành ngày trai giới thì quán xét việc ấy, thỏa thích, vui thích, lấy việc ấy làm đối tượng mà sự tham đắm không gắn liền với sự hiểu sai lệch… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; những việc đã khéo làm trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì quán xét con đường, thành quả… Niết-bàn… Niết-bàn làm điều kiện bằng điều kiện đối tượng cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả, cho sự hướng đến; các bậc thánh quán xét các phiền não không gắn liền với sự hiểu sai lệch đã được dứt bỏ… quán xét các phiền não đã bị đè nén… trước đây… nhìn thấy rõ mắt… chỗ dựa, các khối không gắn liền với sự hiểu sai lệch là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm không gắn liền với sự hiểu sai lệch… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Bằng hiểu biết bao quát tâm mà biết tâm của người có được tâm không gắn liền với sự hiểu sai lệch, lĩnh vực không gian vô tận cho lĩnh vực thức vô tận… lĩnh vực không có gì cả cho lĩnh vực không phải tri giác cũng không phải không tri giác… lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm cho thức qua thân… các khối không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiểu biết về các loại thần thông, cho hiểu biết bao quát tâm, cho hiểu biết về sự nhớ lại các đời sống trước, cho hiểu biết về các chúng sinh đi theo nghiệp của mình, cho hiểu biết về phần tương lai, cho sự hướng đến. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng gắn liền với sự hiểu sai lệch – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối không gắn liền với sự hiểu sai lệch. Lấy điều ấy làm đối tượng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi. (2) ^7-31-65
+Pháp bất tương ưng với khinh thị làm duyên bằng cảnh duyên cho pháp bất tương ưng với khinh thị – bố thí… giới… thực hành bát quan trai thì phản khán việc ấy, thỏa thích, hân hoan, lấy việc ấy làm cảnh mà ái bất tương ưng với khinh thị… hoài nghi… trạo cử… ưu sinh khởi; những việc đã khéo làm trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì phản khán đạo, quả… Niết-bàn… Niết-bàn làm duyên bằng cảnh duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả, cho khai môn; các bậc thánh phản khán các phiền não bất tương ưng với khinh thị đã được đoạn trừ… phản khán các phiền não đã bị đè nén… trước đây… nhìn thấy rõ nhãn… vật, các uẩn bất tương ưng với khinh thị là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái bất tương ưng với khinh thị… hoài nghi… trạo cử… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Bằng tha tâm thông mà biết tâm của người có được tâm bất tương ưng với khinh thị, không vô biên xứ cho thức vô biên xứ… vô sở hữu xứ cho phi tưởng phi phi tưởng xứ… sắc xứ cho nhãn thức… xúc xứ cho thân thức… các uẩn bất tương ưng với khinh thị làm duyên bằng cảnh duyên cho thần túc thông, cho tha tâm thông, cho túc mạng thông, cho tùy nghiệp thông, cho vị lai thông, cho khai môn. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng cảnh duyên cho pháp tương ưng với khinh thị – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn bất tương ưng với khinh thị. Lấy điều ấy làm cảnh mà ái tương ưng với khinh thị sinh khởi. (2) ^7-31-65
 
-####### *Điều kiện chủ đạo* ^7-3-1-8-66-3-0
+####### *Trưởng duyên* ^7-3-1-8-66-3-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – lấy sự tham đắm làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi, lấy các khối gắn liền với sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không gắn liền với sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – lấy các khối gắn liền với sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm không gắn liền với sự hiểu sai lệch sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho vật chất do tâm sinh ra. (2)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (3) ^7-31-66
+Pháp tương ưng với khinh thị làm duyên bằng trưởng duyên cho pháp tương ưng với khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – lấy ái làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái tương ưng với khinh thị sinh khởi, lấy các uẩn tương ưng với khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái tương ưng với khinh thị sinh khởi. Đồng sinh trưởng – trưởng tương ưng với khinh thị làm duyên bằng trưởng duyên cho các uẩn tương ưng. (1)
+Pháp tương ưng với khinh thị làm duyên bằng trưởng duyên cho pháp bất tương ưng với khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – lấy các uẩn tương ưng với khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái bất tương ưng với khinh thị sinh khởi. Đồng sinh trưởng – trưởng tương ưng với khinh thị làm duyên bằng trưởng duyên cho sắc tâm. (2)
+Pháp tương ưng với khinh thị làm duyên bằng trưởng duyên cho pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị. Đồng sinh trưởng – trưởng tương ưng với khinh thị làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (3) ^7-31-66
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng không gắn liền với sự hiểu sai lệch – chủ đạo theo đối tượng, chủ đạo theo sự cùng sinh. Chủ đạo theo đối tượng – bố thí… giới hạnh… thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà quán xét, thỏa thích, vui thích, lấy việc ấy làm điều trân trọng mà sự tham đắm không gắn liền với sự hiểu sai lệch sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh sau khi xuất khỏi con đường thì lấy con đường làm điều trân trọng… thành quả… Niết-bàn… Niết-bàn làm điều kiện bằng điều kiện chủ đạo cho sự chuyển đổi dòng dõi, cho sự trong sạch, cho con đường, cho thành quả; lấy mắt… chỗ dựa, các khối không gắn liền với sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm không gắn liền với sự hiểu sai lệch sinh khởi. Chủ đạo theo sự cùng sinh – yếu tố chủ đạo không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho các khối gắn liền và cho vật chất do tâm sinh ra. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện chủ đạo cho hiện tượng gắn liền với sự hiểu sai lệch. Chủ đạo theo đối tượng – bố thí… giới hạnh… thực hành ngày trai giới thì lấy việc ấy làm điều trân trọng mà thỏa thích, vui thích, lấy việc ấy làm điều trân trọng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… lấy mắt… chỗ dựa, các khối không gắn liền với sự hiểu sai lệch làm điều trân trọng mà thỏa thích, vui thích, lấy điều ấy làm điều trân trọng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi. (2) ^7-31-67
+Pháp bất tương ưng với khinh thị làm duyên bằng trưởng duyên cho pháp bất tương ưng với khinh thị – cảnh trưởng, đồng sinh trưởng. Cảnh trưởng – bố thí… giới… thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà phản khán, thỏa thích, hân hoan, lấy việc ấy làm điều tôn trọng mà ái bất tương ưng với khinh thị sinh khởi, trước đây… sau khi xuất khỏi thiền… các bậc thánh sau khi xuất khỏi đạo thì lấy đạo làm điều tôn trọng… quả… Niết-bàn… Niết-bàn làm duyên bằng trưởng duyên cho chuyển tộc, cho dũ tịnh, cho đạo, cho quả; lấy nhãn… vật, các uẩn bất tương ưng với khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái bất tương ưng với khinh thị sinh khởi. Đồng sinh trưởng – trưởng bất tương ưng với khinh thị làm duyên bằng trưởng duyên cho các uẩn tương ưng và cho sắc tâm. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng trưởng duyên cho pháp tương ưng với khinh thị. Cảnh trưởng – bố thí… giới… thực hành bát quan trai thì lấy việc ấy làm điều tôn trọng mà thỏa thích, hân hoan, lấy việc ấy làm điều tôn trọng mà ái tương ưng với khinh thị sinh khởi, trước đây… sau khi xuất khỏi thiền… lấy nhãn… vật, các uẩn bất tương ưng với khinh thị làm điều tôn trọng mà thỏa thích, hân hoan, lấy điều ấy làm điều tôn trọng mà ái tương ưng với khinh thị sinh khởi. (2) ^7-31-67
 
-####### *Điều kiện kế cận và điều kiện kế cận liền ngay* ^7-3-1-8-66-4-0
+####### *Vô gián duyên và đẳng vô gián duyên* ^7-3-1-8-66-4-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với sự hiểu sai lệch – các khối gắn liền với sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối gắn liền với sự hiểu sai lệch sau, sau nữa. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng không gắn liền với sự hiểu sai lệch – các khối gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho sự xuất khỏi. (2) ^7-31-68
+Pháp tương ưng với khinh thị làm duyên bằng vô gián duyên cho pháp tương ưng với khinh thị – các uẩn tương ưng với khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn tương ưng với khinh thị sau, sau nữa. (1)
+Pháp tương ưng với khinh thị làm duyên bằng vô gián duyên cho pháp bất tương ưng với khinh thị – các uẩn tương ưng với khinh thị làm duyên bằng vô gián duyên cho sự xuất khỏi. (2) ^7-31-68
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng không gắn liền với sự hiểu sai lệch – các khối không gắn liền với sự hiểu sai lệch trước, trước nữa làm điều kiện bằng điều kiện kế cận cho các khối không gắn liền với sự hiểu sai lệch sau, sau nữa; sự thuận theo… làm điều kiện bằng điều kiện kế cận cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện kế cận cho hiện tượng gắn liền với sự hiểu sai lệch – sự hướng đến làm điều kiện bằng điều kiện kế cận cho các khối gắn liền với sự hiểu sai lệch… làm điều kiện bằng điều kiện kế cận liền ngay. (2) ^7-31-69
+Pháp bất tương ưng với khinh thị làm duyên bằng vô gián duyên cho pháp bất tương ưng với khinh thị – các uẩn bất tương ưng với khinh thị trước, trước nữa làm duyên bằng vô gián duyên cho các uẩn bất tương ưng với khinh thị sau, sau nữa; thuận thứ… làm duyên bằng vô gián duyên cho nhập thiền quả. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng vô gián duyên cho pháp tương ưng với khinh thị – khai môn làm duyên bằng vô gián duyên cho các uẩn tương ưng với khinh thị… làm duyên bằng đẳng vô gián duyên. (2) ^7-31-69
 
-####### *Điều kiện cùng sinh và các điều kiện khác* ^7-3-1-8-66-5-0
+####### *Đồng sinh duyên và các duyên khác* ^7-3-1-8-66-5-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện cùng sinh cho hiện tượng gắn liền với sự hiểu sai lệch… có năm… làm điều kiện bằng điều kiện lẫn nhau… có hai… làm điều kiện bằng điều kiện nương tựa… có bảy. ^7-31-70
+Pháp tương ưng với khinh thị làm duyên bằng đồng sinh duyên cho pháp tương ưng với khinh thị… có năm… làm duyên bằng hỗ tương duyên… có hai… làm duyên bằng y chỉ duyên… có bảy. ^7-31-70
 
-####### *Điều kiện nương tựa mạnh mẽ* ^7-3-1-8-66-6-0
+####### *Cận y duyên* ^7-3-1-8-66-6-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – sự tham đắm gắn liền với sự hiểu sai lệch… sự si mê… sự mong ước làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự tham đắm gắn liền với sự hiểu sai lệch… cho sự si mê… cho sự mong ước. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không gắn liền với sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào sự tham đắm gắn liền với sự hiểu sai lệch mà bố thí… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn; nương tựa vào sự si mê gắn liền với sự hiểu sai lệch… sự mong ước mà bố thí… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn, sát hại sinh mạng… chia rẽ Tăng đoàn; sự tham đắm gắn liền với sự hiểu sai lệch… sự si mê… sự mong ước làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin… cho trí tuệ, cho sự tham đắm… cho sự sân hận… cho sự si mê… cho sự kiêu mạn… cho sự mong ước… cho sự dễ chịu nơi thân… cho thành tựu thiền thuộc thành quả. (2) ^7-31-71
+Pháp tương ưng với khinh thị làm duyên bằng cận y duyên cho pháp tương ưng với khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – ái tương ưng với khinh thị… si… sự mong ước làm duyên bằng cận y duyên cho ái tương ưng với khinh thị… cho si… cho sự mong ước. (1)
+Pháp tương ưng với khinh thị làm duyên bằng cận y duyên cho pháp bất tương ưng với khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào ái tương ưng với khinh thị mà bố thí… làm phát sinh nhập thiền, nuôi dưỡng mạn; nương tựa vào si tương ưng với khinh thị… sự mong ước mà bố thí… làm phát sinh nhập thiền, nuôi dưỡng mạn, sát sinh… chia rẽ Tăng đoàn; ái tương ưng với khinh thị… si… sự mong ước làm duyên bằng cận y duyên cho tín… cho tuệ, cho ái… cho sân… cho si… cho mạn… cho sự mong ước… cho lạc nơi thân… cho nhập thiền quả. (2) ^7-31-71
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng không gắn liền với sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà bố thí… làm phát sinh thành tựu thiền, nuôi dưỡng sự kiêu mạn; nương tựa vào giới hạnh… trí tuệ, sự tham đắm… sự kiêu mạn… sự mong ước mà bố thí… làm phát sinh thành tựu thiền, sát hại sinh mạng… chia rẽ Tăng đoàn; nương tựa vào sự dễ chịu nơi thân… chỗ ở mà bố thí… chia rẽ Tăng đoàn; niềm tin… trí tuệ, sự tham đắm… sự kiêu mạn… sự mong ước… sự dễ chịu nơi thân… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho niềm tin… cho trí tuệ, cho sự tham đắm… cho sự kiêu mạn… cho sự mong ước… cho sự dễ chịu nơi thân… cho thành tựu thiền thuộc thành quả. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với sự hiểu sai lệch – nương tựa mạnh mẽ theo đối tượng, nương tựa mạnh mẽ theo sự kế cận, nương tựa mạnh mẽ tự nhiên… Nương tựa mạnh mẽ tự nhiên – nương tựa vào niềm tin mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi; nương tựa vào giới hạnh… chỗ ở mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi; niềm tin… chỗ ở làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho sự tham đắm gắn liền với sự hiểu sai lệch… cho sự mong ước. (2) ^7-31-72
+Pháp bất tương ưng với khinh thị làm duyên bằng cận y duyên cho pháp bất tương ưng với khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà bố thí… làm phát sinh nhập thiền, nuôi dưỡng mạn; nương tựa vào giới… tuệ, ái… mạn… sự mong ước mà bố thí… làm phát sinh nhập thiền, sát sinh… chia rẽ Tăng đoàn; nương tựa vào lạc nơi thân… sàng tọa mà bố thí… chia rẽ Tăng đoàn; tín… tuệ, ái… mạn… sự mong ước… lạc nơi thân… sàng tọa làm duyên bằng cận y duyên cho tín… cho tuệ, cho ái… cho mạn… cho sự mong ước… cho lạc nơi thân… cho nhập thiền quả. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng cận y duyên cho pháp tương ưng với khinh thị – cảnh cận y, vô gián cận y, thường cận y… Thường cận y – nương tựa vào tín mà ái tương ưng với khinh thị sinh khởi; nương tựa vào giới… sàng tọa mà ái tương ưng với khinh thị sinh khởi; tín… sàng tọa làm duyên bằng cận y duyên cho ái tương ưng với khinh thị… cho sự mong ước. (2) ^7-31-72
 
-####### *Điều kiện sinh trước* ^7-3-1-8-66-7-0
+####### *Tiền sinh duyên* ^7-3-1-8-66-7-0
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện sinh trước cho hiện tượng không gắn liền với sự hiểu sai lệch – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – nhìn thấy rõ mắt… chỗ dựa là vô thường… thỏa thích, vui thích, lấy điều ấy làm đối tượng mà sự tham đắm không gắn liền với sự hiểu sai lệch… sự hoài nghi… sự xao động… nỗi buồn sinh khởi; bằng thiên nhãn thấy hình sắc, bằng yếu tố thiên nhĩ nghe âm thanh. Lĩnh vực hình sắc cho thức qua mắt… lĩnh vực vật xúc chạm làm điều kiện bằng điều kiện sinh trước cho thức qua thân. Sinh trước theo chỗ dựa – lĩnh vực mắt cho thức qua mắt… lĩnh vực thân cho thức qua thân… chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối không gắn liền với sự hiểu sai lệch. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với sự hiểu sai lệch – sinh trước theo đối tượng, sinh trước theo chỗ dựa. Sinh trước theo đối tượng – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi. Sinh trước theo chỗ dựa – chỗ dựa làm điều kiện bằng điều kiện sinh trước cho các khối gắn liền với sự hiểu sai lệch. (2) ^7-31-73
+Pháp bất tương ưng với khinh thị làm duyên bằng tiền sinh duyên cho pháp bất tương ưng với khinh thị – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – nhìn thấy rõ nhãn… vật là vô thường… thỏa thích, hân hoan, lấy điều ấy làm cảnh mà ái bất tương ưng với khinh thị… hoài nghi… trạo cử… ưu sinh khởi; bằng thiên nhãn thấy sắc, bằng thiên nhĩ giới nghe thanh. Sắc xứ cho nhãn thức… xúc xứ làm duyên bằng tiền sinh duyên cho thân thức. Vật tiền sinh – nhãn xứ cho nhãn thức… thân xứ cho thân thức… vật làm duyên bằng tiền sinh duyên cho các uẩn bất tương ưng với khinh thị. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng tiền sinh duyên cho pháp tương ưng với khinh thị – cảnh tiền sinh, vật tiền sinh. Cảnh tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái tương ưng với khinh thị sinh khởi. Vật tiền sinh – vật làm duyên bằng tiền sinh duyên cho các uẩn tương ưng với khinh thị. (2) ^7-31-73
 
-####### *Điều kiện sinh sau và điều kiện thực hành* ^7-3-1-8-66-8-0
+####### *Hậu sinh duyên và trùng dụng duyên* ^7-3-1-8-66-8-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với sự hiểu sai lệch (đã được tóm lược). (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện sinh sau cho hiện tượng không gắn liền với sự hiểu sai lệch (đã được tóm lược). (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện thực hành cho hiện tượng gắn liền với sự hiểu sai lệch… có hai. ^7-31-74
+Pháp tương ưng với khinh thị làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với khinh thị (đã được tóm lược). (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng hậu sinh duyên cho pháp bất tương ưng với khinh thị (đã được tóm lược). (1)
+Pháp tương ưng với khinh thị làm duyên bằng trùng dụng duyên cho pháp tương ưng với khinh thị… có hai. ^7-31-74
 
-####### *Điều kiện nghiệp và các điều kiện khác* ^7-3-1-8-66-9-0
+####### *Nghiệp duyên và các duyên khác* ^7-3-1-8-66-9-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho hiện tượng gắn liền với sự hiểu sai lệch – chủ ý gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, khác thời điểm. Cùng sinh – chủ ý gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho vật chất do tâm sinh ra. Khác thời điểm – chủ ý gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (Phần khởi đầu nên được làm) chủ ý gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra. (3)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, khác thời điểm. Cùng sinh – chủ ý không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… Khác thời điểm – chủ ý không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện nghiệp cho các khối là quả của nghiệp và cho vật chất do nghiệp đã tạo sinh ra. (1)
-Làm điều kiện bằng điều kiện quả của nghiệp… có một, làm điều kiện bằng điều kiện dưỡng chất… có bốn, làm điều kiện bằng điều kiện năng lực… có bốn, làm điều kiện bằng điều kiện tầng thiền… có bốn, làm điều kiện bằng điều kiện con đường… có bốn, làm điều kiện bằng điều kiện gắn liền… có hai. ^7-31-75
+Pháp tương ưng với khinh thị làm duyên bằng nghiệp duyên cho pháp tương ưng với khinh thị – tư tương ưng với khinh thị làm duyên bằng nghiệp duyên cho các uẩn tương ưng. (1)
+Pháp tương ưng với khinh thị làm duyên bằng nghiệp duyên cho pháp bất tương ưng với khinh thị – đồng sinh, dị thời. Đồng sinh – tư tương ưng với khinh thị làm duyên bằng nghiệp duyên cho sắc tâm. Dị thời – tư tương ưng với khinh thị làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (Phần khởi đầu nên được làm) tư tương ưng với khinh thị làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm. (3)
+Pháp bất tương ưng với khinh thị làm duyên bằng nghiệp duyên cho pháp bất tương ưng với khinh thị – đồng sinh, dị thời. Đồng sinh – tư bất tương ưng với khinh thị làm duyên bằng nghiệp duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… Dị thời – tư bất tương ưng với khinh thị làm duyên bằng nghiệp duyên cho các uẩn là dị thục quả và cho sắc nghiệp. (1)
+Làm duyên bằng dị thục quả duyên… có một, làm duyên bằng thực duyên… có bốn, làm duyên bằng quyền duyên… có bốn, làm duyên bằng thiền duyên… có bốn, làm duyên bằng đạo duyên… có bốn, làm duyên bằng tương ưng duyên… có hai. ^7-31-75
 
-####### *Điều kiện không gắn liền* ^7-3-1-8-66-10-0
+####### *Bất tương ưng duyên* ^7-3-1-8-66-10-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, sinh sau (đã được tóm lược). (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, sinh trước, sinh sau (đã được tóm lược). (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện không gắn liền cho hiện tượng gắn liền với sự hiểu sai lệch. Sinh trước – chỗ dựa làm điều kiện bằng điều kiện không gắn liền cho các khối gắn liền với sự hiểu sai lệch. (1) ^7-31-76
+Pháp tương ưng với khinh thị làm duyên bằng bất tương ưng duyên cho pháp bất tương ưng với khinh thị – đồng sinh, hậu sinh (đã được tóm lược). (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng bất tương ưng duyên cho pháp bất tương ưng với khinh thị – đồng sinh, tiền sinh, hậu sinh (đã được tóm lược). (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng bất tương ưng duyên cho pháp tương ưng với khinh thị. Tiền sinh – vật làm duyên bằng bất tương ưng duyên cho các uẩn tương ưng với khinh thị. (1) ^7-31-76
 
-####### *Điều kiện hiện diện* ^7-3-1-8-66-11-0
+####### *Hiện hữu duyên* ^7-3-1-8-66-11-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với sự hiểu sai lệch – một khối gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối… (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với sự hiểu sai lệch – các khối gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. (Phần khởi đầu nên được làm.) (2)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch – một khối gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho ba khối và cho vật chất do tâm sinh ra… hai khối… (3) ^7-31-77
+Pháp tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp tương ưng với khinh thị – một uẩn tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn… (1)
+Pháp tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với khinh thị – các uẩn tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho sắc tâm. (Phần khởi đầu nên được làm.) (2)
+Pháp tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị – một uẩn tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho ba uẩn và cho sắc tâm… hai uẩn… (3) ^7-31-77
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, sinh trước, sinh sau, dưỡng chất, năng lực (đã được tóm lược). (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với sự hiểu sai lệch. Sinh trước – thỏa thích, vui thích mắt… chỗ dựa, lấy điều ấy làm đối tượng mà sự tham đắm gắn liền với sự hiểu sai lệch sinh khởi, chỗ dựa làm điều kiện bằng điều kiện hiện diện cho các khối gắn liền với sự hiểu sai lệch. (2) ^7-31-78
+Pháp bất tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với khinh thị – đồng sinh, tiền sinh, hậu sinh, thực, quyền (đã được tóm lược). (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp tương ưng với khinh thị. Tiền sinh – thỏa thích, hân hoan nhãn… vật, lấy điều ấy làm cảnh mà ái tương ưng với khinh thị sinh khởi, vật làm duyên bằng hiện hữu duyên cho các uẩn tương ưng với khinh thị. (2) ^7-31-78
 
-Hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng gắn liền với sự hiểu sai lệch – cùng sinh, sinh trước. Cùng sinh – một khối gắn liền với sự hiểu sai lệch, cùng với chỗ dựa làm điều kiện bằng điều kiện hiện diện cho ba khối… hai khối và… (1)
-Hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện hiện diện cho hiện tượng không gắn liền với sự hiểu sai lệch – cùng sinh, sinh sau, dưỡng chất, năng lực. Cùng sinh – các khối gắn liền với sự hiểu sai lệch, cùng với các yếu tố cơ bản làm điều kiện bằng điều kiện hiện diện cho vật chất do tâm sinh ra. Sinh ra sau – các khối gắn liền với sự hiểu sai lệch, cùng với thức ăn trong vai trò dưỡng chất làm điều kiện bằng điều kiện hiện diện cho thân này. Sinh ra sau – các khối gắn liền với sự hiểu sai lệch, cùng với năng lực sống thuộc vật chất làm điều kiện bằng điều kiện hiện diện cho vật chất do nghiệp đã tạo sinh ra. (2) ^7-31-79
+Pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp tương ưng với khinh thị – đồng sinh, tiền sinh. Đồng sinh – một uẩn tương ưng với khinh thị, cùng với vật làm duyên bằng hiện hữu duyên cho ba uẩn… hai uẩn và… (1)
+Pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị làm duyên bằng hiện hữu duyên cho pháp bất tương ưng với khinh thị – đồng sinh, hậu sinh, thực, quyền. Đồng sinh – các uẩn tương ưng với khinh thị, cùng với các đại hiển làm duyên bằng hiện hữu duyên cho sắc tâm. Hậu sinh – các uẩn tương ưng với khinh thị, cùng với đoàn thực làm duyên bằng hiện hữu duyên cho thân này. Hậu sinh – các uẩn tương ưng với khinh thị, cùng với mạng quyền sắc làm duyên bằng hiện hữu duyên cho sắc nghiệp. (2) ^7-31-79
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-67-0
+###### Thuận tùng theo duyên ^7-3-1-8-67-0
 
-###### Mục đếm số ^7-3-1-8-68-0
+###### Phần đếm số ^7-3-1-8-68-0
 
 ####### *Đơn thuần* ^7-3-1-8-68-1-0
 
-Trường hợp điều kiện gốc rễ có bốn, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có năm, trường hợp điều kiện kế cận có bốn, trường hợp điều kiện kế cận liền ngay có bốn, trường hợp điều kiện cùng sinh có năm, trường hợp điều kiện lẫn nhau có hai, trường hợp điều kiện nương tựa có bảy, trường hợp điều kiện nương tựa mạnh mẽ có bốn, trường hợp điều kiện sinh trước có hai, trường hợp điều kiện sinh sau có hai, trường hợp điều kiện thực hành có hai, trường hợp điều kiện nghiệp có bốn, trường hợp điều kiện quả của nghiệp có một, trường hợp điều kiện dưỡng chất có bốn, trường hợp điều kiện năng lực có bốn, trường hợp điều kiện tầng thiền có bốn, trường hợp điều kiện con đường có bốn, trường hợp điều kiện gắn liền có hai, trường hợp điều kiện không gắn liền có ba, trường hợp điều kiện hiện diện có bảy, trường hợp điều kiện vắng mặt có bốn, trường hợp điều kiện đã mất đi có bốn, trường hợp điều kiện chưa mất đi có bảy.
-Chiều thuận. ^7-31-80
+Trường hợp nhân duyên có bốn, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có năm, trường hợp vô gián duyên có bốn, trường hợp đẳng vô gián duyên có bốn, trường hợp đồng sinh duyên có năm, trường hợp hỗ tương duyên có hai, trường hợp y chỉ duyên có bảy, trường hợp cận y duyên có bốn, trường hợp tiền sinh duyên có hai, trường hợp hậu sinh duyên có hai, trường hợp trùng dụng duyên có hai, trường hợp nghiệp duyên có bốn, trường hợp dị thục quả duyên có một, trường hợp thực duyên có bốn, trường hợp quyền duyên có bốn, trường hợp thiền duyên có bốn, trường hợp đạo duyên có bốn, trường hợp tương ưng duyên có hai, trường hợp bất tương ưng duyên có ba, trường hợp hiện hữu duyên có bảy, trường hợp vô hữu duyên có bốn, trường hợp ly duyên có bốn, trường hợp bất ly duyên có bảy.
+Thuận tùng. ^7-31-80
 
-####### *Phần trích xuất cho chiều nghịch* ^7-3-1-8-68-2-0
+####### *Phần trích xuất cho đối lập* ^7-3-1-8-68-2-0
 
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ cho hiện tượng gắn liền với sự hiểu sai lệch. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp cho hiện tượng không gắn liền với sự hiểu sai lệch. (2)
-Hiện tượng gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện cùng sinh cho hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch. (3) ^7-31-81
+Pháp tương ưng với khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên cho pháp tương ưng với khinh thị. (1)
+Pháp tương ưng với khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên cho pháp bất tương ưng với khinh thị. (2)
+Pháp tương ưng với khinh thị làm duyên bằng đồng sinh duyên cho pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị. (3) ^7-31-81
 
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện cùng sinh… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước… làm điều kiện bằng điều kiện sinh sau… làm điều kiện bằng điều kiện nghiệp… làm điều kiện bằng điều kiện dưỡng chất… làm điều kiện bằng điều kiện năng lực cho hiện tượng không gắn liền với sự hiểu sai lệch. (1)
-Hiện tượng không gắn liền với sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng… làm điều kiện bằng điều kiện nương tựa mạnh mẽ… làm điều kiện bằng điều kiện sinh trước cho hiện tượng gắn liền với sự hiểu sai lệch. (2)
-Hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch cho hiện tượng gắn liền với sự hiểu sai lệch: cùng sinh, sinh trước. (1)
-Hiện tượng gắn liền với sự hiểu sai lệch và hiện tượng không gắn liền với sự hiểu sai lệch cho hiện tượng không gắn liền với sự hiểu sai lệch: cùng sinh, sinh sau, dưỡng chất, năng lực. (2) ^7-31-82
+Pháp bất tương ưng với khinh thị làm duyên bằng cảnh duyên… làm duyên bằng đồng sinh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên… làm duyên bằng hậu sinh duyên… làm duyên bằng nghiệp duyên… làm duyên bằng thực duyên… làm duyên bằng quyền duyên cho pháp bất tương ưng với khinh thị. (1)
+Pháp bất tương ưng với khinh thị làm duyên bằng cảnh duyên… làm duyên bằng cận y duyên… làm duyên bằng tiền sinh duyên cho pháp tương ưng với khinh thị. (2)
+Pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị cho pháp tương ưng với khinh thị: đồng sinh, tiền sinh. (1)
+Pháp tương ưng với khinh thị và pháp bất tương ưng với khinh thị cho pháp bất tương ưng với khinh thị: đồng sinh, hậu sinh, thực, quyền. (2) ^7-31-82
 
-###### Chiều nghịch theo điều kiện ^7-3-1-8-69-0
+###### Đối lập theo duyên ^7-3-1-8-69-0
 
-###### Mục đếm số ^7-3-1-8-70-0
+###### Phần đếm số ^7-3-1-8-70-0
 
 ####### *Đơn thuần* ^7-3-1-8-70-1-0
 
-Trường hợp không do điều kiện gốc rễ có bảy, trường hợp không do điều kiện đối tượng có bảy, trường hợp không do điều kiện chủ đạo có bảy, trường hợp không do điều kiện kế cận có bảy, trường hợp không do điều kiện kế cận liền ngay có bảy, trường hợp không do điều kiện cùng sinh có năm, trường hợp không do điều kiện lẫn nhau có năm, trường hợp không do điều kiện nương tựa có năm, trường hợp không do điều kiện nương tựa mạnh mẽ có bảy, trường hợp không do điều kiện sinh trước có sáu, trường hợp không do điều kiện sinh sau có bảy (ở mọi chỗ đều có bảy), trường hợp không do điều kiện con đường có bảy, trường hợp không do điều kiện gắn liền có năm, trường hợp không do điều kiện không gắn liền có bốn, trường hợp không do điều kiện hiện diện có bốn, trường hợp không do điều kiện vắng mặt có bảy, trường hợp không do điều kiện đã mất đi có bảy, trường hợp không do điều kiện chưa mất đi có bốn. ^7-31-83
+Trường hợp phi nhân duyên có bảy, trường hợp phi cảnh duyên có bảy, trường hợp phi trưởng duyên có bảy, trường hợp phi vô gián duyên có bảy, trường hợp phi đẳng vô gián duyên có bảy, trường hợp phi đồng sinh duyên có năm, trường hợp phi hỗ tương duyên có năm, trường hợp phi y chỉ duyên có năm, trường hợp phi cận y duyên có bảy, trường hợp phi tiền sinh duyên có sáu, trường hợp phi hậu sinh duyên có bảy (ở mọi chỗ đều có bảy), trường hợp phi đạo duyên có bảy, trường hợp phi tương ưng duyên có năm, trường hợp phi bất tương ưng duyên có bốn, trường hợp phi hiện hữu duyên có bốn, trường hợp phi vô hữu duyên có bảy, trường hợp phi ly duyên có bảy, trường hợp phi bất ly duyên có bốn. ^7-31-83
 
-###### Chiều thuận rồi nghịch theo điều kiện ^7-3-1-8-71-0
+###### Thuận tùng đối lập theo duyên ^7-3-1-8-71-0
 
-####### *Bộ đôi khởi đầu bằng điều kiện gốc rễ* ^7-3-1-8-71-1-0
+####### *Bộ đôi khởi đầu bằng nhân duyên* ^7-3-1-8-71-1-0
 
-Do điều kiện gốc rễ, trường hợp không do điều kiện đối tượng có bốn, trường hợp không do điều kiện chủ đạo có bốn, trường hợp không do điều kiện kế cận có bốn, trường hợp không do điều kiện kế cận liền ngay có bốn, trường hợp không do điều kiện lẫn nhau có hai, trường hợp không do điều kiện nương tựa mạnh mẽ có bốn (ở mọi chỗ đều có bốn), trường hợp không do điều kiện con đường có bốn, trường hợp không do điều kiện gắn liền có hai, trường hợp không do điều kiện không gắn liền có hai, trường hợp không do điều kiện vắng mặt có bốn, trường hợp không do điều kiện đã mất đi có bốn. ^7-31-84
+Do nhân duyên, trường hợp phi cảnh duyên có bốn, trường hợp phi trưởng duyên có bốn, trường hợp phi vô gián duyên có bốn, trường hợp phi đẳng vô gián duyên có bốn, trường hợp phi hỗ tương duyên có hai, trường hợp phi cận y duyên có bốn (ở mọi chỗ đều có bốn), trường hợp phi đạo duyên có bốn, trường hợp phi tương ưng duyên có hai, trường hợp phi bất tương ưng duyên có hai, trường hợp phi vô hữu duyên có bốn, trường hợp phi ly duyên có bốn. ^7-31-84
 
-###### Chiều nghịch rồi thuận theo điều kiện ^7-3-1-8-72-0
+###### Đối lập thuận tùng theo duyên ^7-3-1-8-72-0
 
-Không do điều kiện gốc rễ, trường hợp điều kiện đối tượng có bốn, trường hợp điều kiện chủ đạo có năm (ma trận của chiều thuận nên được làm)… trường hợp điều kiện chưa mất đi có bảy.
-Bộ đôi về những gì gắn liền với sự hiểu sai lệch đã hoàn tất. ^7-31-85
+Do phi nhân duyên, trường hợp cảnh duyên có bốn, trường hợp trưởng duyên có năm (mẫu đề của thuận tùng nên được làm)… trường hợp bất ly duyên có bảy.
+Nhị đề tương ưng với khinh thị đã hoàn tất. ^7-31-85
 
-###### Bộ đôi về những gì vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ ^7-3-1-8-73-0
+###### Nhị đề vừa là khinh thị vừa là cảnh khinh thị ^7-3-1-8-73-0
 
-###### Mục về sự tùy thuộc ^7-3-1-8-74-0
+###### Phần liên quan ^7-3-1-8-74-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-75-0
+###### Thuận tùng theo duyên ^7-3-1-8-75-0
 
-###### Mục phân tích ^7-3-1-8-76-0
+###### Phần phân tích ^7-3-1-8-76-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-76-1-0
+####### *Nhân duyên* ^7-3-1-8-76-1-0
 
-Tùy thuộc vào hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ mà hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào sự hiểu sai lệch mà có các khối gắn liền và vật chất do tâm sinh ra. (1)
-Tùy thuộc vào hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối… khoảnh khắc kết nối tái sinh… (cho đến các yếu tố cơ bản thuộc phần bên trong). (1)
-Tùy thuộc vào hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ sinh khởi do điều kiện gốc rễ – tùy thuộc vào các khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà có sự hiểu sai lệch. (2)
-Tùy thuộc vào hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ và hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà có ba khối, sự hiểu sai lệch và vật chất do tâm sinh ra… hai khối… (3)
-Tùy thuộc vào hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ và hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch mà hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch, cùng với sự hiểu sai lệch mà có ba khối và vật chất do tâm sinh ra… hai khối và… (đã được tóm lược). ^7-31-86
+Tùy thuộc vào pháp vừa là khinh thị vừa là cảnh khinh thị mà pháp là cảnh khinh thị nhưng không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào khinh thị mà có các uẩn tương ưng và sắc tâm. (1)
+Tùy thuộc vào pháp là cảnh khinh thị nhưng không phải là khinh thị mà pháp là cảnh khinh thị nhưng không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh khinh thị nhưng không phải là khinh thị mà có ba uẩn và sắc tâm… hai uẩn… sát-na tục sinh… (cho đến các đại hiển nội). (1)
+Tùy thuộc vào pháp là cảnh khinh thị nhưng không phải là khinh thị mà pháp vừa là khinh thị vừa là cảnh khinh thị sinh khởi do nhân duyên – tùy thuộc vào các uẩn là cảnh khinh thị nhưng không phải là khinh thị mà có khinh thị. (2)
+Tùy thuộc vào pháp là cảnh khinh thị nhưng không phải là khinh thị mà pháp vừa là khinh thị vừa là cảnh khinh thị và pháp là cảnh khinh thị nhưng không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh khinh thị nhưng không phải là khinh thị mà có ba uẩn, khinh thị và sắc tâm… hai uẩn… (3)
+Tùy thuộc vào pháp vừa là khinh thị vừa là cảnh khinh thị và pháp là cảnh khinh thị nhưng không phải là khinh thị mà pháp là cảnh khinh thị nhưng không phải là khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn là cảnh khinh thị nhưng không phải là khinh thị, cùng với khinh thị mà có ba uẩn và sắc tâm… hai uẩn và… (đã được tóm lược). ^7-31-86
 
-###### 2-6. Mục về sự cùng sinh, mục về sự làm điều kiện, mục về sự nương tựa, mục về sự hòa lẫn và mục về sự gắn liền ^7-3-1-8-77-0
+###### 2-6. Phần đồng sinh, phần ỷ trượng, phần y chỉ, phần hòa hợp và phần tương ưng ^7-3-1-8-77-0
 
-(Tất cả các mục: cũng như bộ đôi về sự hiểu sai lệch, nên được làm như vậy, không có sự khác biệt.) ^7-U378
+(Tất cả các phần: cũng như nhị đề khinh thị, nên được làm như vậy, không có sự khác biệt.) ^7-U378
 
-###### Mục hỏi đáp ^7-3-1-8-78-0
+###### Phần vấn đề ^7-3-1-8-78-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-79-0
+###### Thuận tùng theo duyên ^7-3-1-8-79-0
 
-###### Mục phân tích ^7-3-1-8-80-0
+###### Phần phân tích ^7-3-1-8-80-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-80-1-0
+####### *Nhân duyên* ^7-3-1-8-80-1-0
 
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch – các gốc rễ bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền và cho vật chất do tâm sinh ra; khoảnh khắc kết nối tái sinh… (1)
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ – các gốc rễ bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho sự hiểu sai lệch. (2)
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ và hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch – các gốc rễ bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện gốc rễ cho các khối gắn liền, cho sự hiểu sai lệch và cho vật chất do tâm sinh ra. (3) ^7-31-87
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho pháp là cảnh khinh thị nhưng không phải là khinh thị – các nhân là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng và cho sắc tâm; sát-na tục sinh… (1)
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho pháp vừa là khinh thị vừa là cảnh khinh thị – các nhân là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho khinh thị. (2)
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho pháp vừa là khinh thị vừa là cảnh khinh thị và pháp là cảnh khinh thị nhưng không phải là khinh thị – các nhân là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng nhân duyên cho các uẩn tương ưng, cho khinh thị và cho sắc tâm. (3) ^7-31-87
 
-####### *Điều kiện đối tượng* ^7-3-1-8-80-2-0
+####### *Cảnh duyên* ^7-3-1-8-80-2-0
 
-Hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ… có ba (nên được làm theo cách “lấy làm đối tượng”, giống như bộ đôi về sự hiểu sai lệch). ^7-31-88
+Pháp vừa là khinh thị vừa là cảnh khinh thị làm duyên bằng cảnh duyên cho pháp vừa là khinh thị vừa là cảnh khinh thị… có ba (nên được làm theo cách “lấy làm cảnh”, giống như nhị đề khinh thị). ^7-31-88
 
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch – bố thí… giới hạnh… thực hành ngày trai giới thì quán xét việc ấy, thỏa thích, vui thích, lấy việc ấy làm đối tượng mà sự tham đắm… sự hoài nghi, sự xao động, nỗi buồn sinh khởi, trước đây… sau khi xuất khỏi tầng thiền… các bậc thánh quán xét sự chuyển đổi dòng dõi, quán xét sự trong sạch, quán xét các phiền não đã được dứt bỏ… quán xét các phiền não đã bị đè nén… trước đây… nhìn thấy rõ mắt… chỗ dựa, các khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch là vô thường… nỗi buồn sinh khởi. Bằng thiên nhãn thấy hình sắc (tất cả nên được làm cho đến sự hướng đến). (1)
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch, lấy điều ấy làm đối tượng mà quan điểm sinh khởi. (2)
-Hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch làm điều kiện bằng điều kiện đối tượng cho hiện tượng vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ và hiện tượng bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch – bố thí… giới hạnh… ngày trai giới… trước đây… sau khi xuất khỏi tầng thiền… thỏa thích, vui thích mắt… chỗ dựa, các khối bị sự hiểu sai lệch nắm giữ nhưng không phải là sự hiểu sai lệch, lấy điều ấy làm đối tượng mà sự hiểu sai lệch và các khối gắn liền sinh khởi. (3)
-(Ba câu còn lại cũng nên được làm như vậy theo cách “lấy làm đối tượng”. Bộ đôi này giống như bộ đôi về sự hiểu sai lệch. Ở chỗ nào điều vượt thế gian không thể có thì ở chỗ ấy không nên được làm.)
-Bộ đôi về những gì vừa là sự hiểu sai lệch vừa bị sự hiểu sai lệch nắm giữ đã hoàn tất. ^7-31-89
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng cảnh duyên cho pháp là cảnh khinh thị nhưng không phải là khinh thị – bố thí… giới… thực hành bát quan trai thì phản khán việc ấy, thỏa thích, hân hoan, lấy việc ấy làm cảnh mà ái… hoài nghi, trạo cử, ưu sinh khởi, trước đây… sau khi xuất khỏi thiền… các bậc thánh phản khán chuyển tộc, phản khán dũ tịnh, phản khán các phiền não đã được đoạn trừ… phản khán các phiền não đã bị đè nén… trước đây… nhìn thấy rõ nhãn… vật, các uẩn là cảnh khinh thị nhưng không phải là khinh thị là vô thường… ưu sinh khởi. Bằng thiên nhãn thấy sắc (tất cả nên được làm cho đến khai môn). (1)
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng cảnh duyên cho pháp vừa là khinh thị vừa là cảnh khinh thị – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn là cảnh khinh thị nhưng không phải là khinh thị, lấy điều ấy làm cảnh mà kiến sinh khởi. (2)
+Pháp là cảnh khinh thị nhưng không phải là khinh thị làm duyên bằng cảnh duyên cho pháp vừa là khinh thị vừa là cảnh khinh thị và pháp là cảnh khinh thị nhưng không phải là khinh thị – bố thí… giới… bát quan trai… trước đây… sau khi xuất khỏi thiền… thỏa thích, hân hoan nhãn… vật, các uẩn là cảnh khinh thị nhưng không phải là khinh thị, lấy điều ấy làm cảnh mà khinh thị và các uẩn tương ưng sinh khởi. (3)
+(Ba câu còn lại cũng nên được làm như vậy theo cách “lấy làm cảnh”. Nhị đề này giống như nhị đề khinh thị. Ở chỗ nào điều siêu thế không thể có thì ở chỗ ấy không nên được làm.)
+Nhị đề vừa là khinh thị vừa là cảnh khinh thị đã hoàn tất. ^7-31-89
 
-###### Bộ đôi về những gì không gắn liền với sự hiểu sai lệch nhưng bị sự hiểu sai lệch nắm giữ ^7-3-1-8-81-0
+###### Nhị đề bất tương ưng với khinh thị nhưng là cảnh khinh thị ^7-3-1-8-81-0
 
-###### Mục về sự tùy thuộc ^7-3-1-8-82-0
+###### Phần liên quan ^7-3-1-8-82-0
 
-###### Chiều thuận theo điều kiện ^7-3-1-8-83-0
+###### Thuận tùng theo duyên ^7-3-1-8-83-0
 
-###### Mục phân tích ^7-3-1-8-84-0
+###### Phần phân tích ^7-3-1-8-84-0
 
-####### *Điều kiện gốc rễ* ^7-3-1-8-84-1-0
+####### *Nhân duyên* ^7-3-1-8-84-1-0
 
-Tùy thuộc vào hiện tượng không gắn liền với sự hiểu sai lệch nhưng bị sự hiểu sai lệch nắm giữ mà hiện tượng không gắn liền với sự hiểu sai lệch nhưng bị sự hiểu sai lệch nắm giữ sinh khởi do điều kiện gốc rễ – tùy thuộc vào một khối không gắn liền với sự hiểu sai lệch nhưng bị sự hiểu sai lệch nắm giữ mà có ba khối và vật chất do tâm sinh ra… hai khối…
-Tùy thuộc vào hiện tượng không gắn liền với sự hiểu sai lệch và không bị sự hiểu sai lệch nắm giữ mà hiện tượng không gắn liền với sự hiểu sai lệch và không bị sự hiểu sai lệch nắm giữ sinh khởi do điều kiện gốc rễ (đã được tóm lược).
-(Cũng như bộ đôi về thế gian trong bộ đôi xen giữa nhỏ, nên được làm như vậy, không có sự khác biệt.)
-Bộ đôi về những gì không gắn liền với sự hiểu sai lệch nhưng bị sự hiểu sai lệch nắm giữ đã hoàn tất.
-Nhóm về sự hiểu sai lệch đã hoàn tất. ^7-31-90
+Tùy thuộc vào pháp bất tương ưng với khinh thị nhưng là cảnh khinh thị mà pháp bất tương ưng với khinh thị nhưng là cảnh khinh thị sinh khởi do nhân duyên – tùy thuộc vào một uẩn bất tương ưng với khinh thị nhưng là cảnh khinh thị mà có ba uẩn và sắc tâm… hai uẩn…
+Tùy thuộc vào pháp bất tương ưng với khinh thị và phi cảnh khinh thị mà pháp bất tương ưng với khinh thị và phi cảnh khinh thị sinh khởi do nhân duyên (đã được tóm lược).
+(Cũng như nhị đề hiệp thế trong nhị đề đỉnh, nên được làm như vậy, không có sự khác biệt.)
+Nhị đề bất tương ưng với khinh thị nhưng là cảnh khinh thị đã hoàn tất.
+Chùm khinh thị đã hoàn tất. ^7-31-90
