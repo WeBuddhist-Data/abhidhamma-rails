@@ -82,3 +82,10 @@ python -I -X utf8 0-INBOX\temp\pipeline\check_chapter_ids.py <pali_split_dir> <r
 python -I -X utf8 0-INBOX\temp\pipeline\dashcheck.py <pali_file> <russian_file>
 ```
 check_chapter_ids prints OK; dashcheck shows equal line counts and 0 dash mismatches. For a partial sample, compare against the same Pāli lines (write them to a scratch file first). Also grep for «—», «ли» in questions, Latin words outside variant brackets, double blank lines.
+
+## Approved for pi-7 (2026-12-25)
+
+- upādārūpaṃ after cittasamuṭṭhānaṃ rūpaṃ, kaṭattārūpaṃ: «производная материальная форма, порождённая умом и порождённая совершёнными действиями».
+- pahātabbahetuka: «имеющее корни, устраняемые …» / «не имеющее корней, устраняемых …». Pi-1 to pi-3 still have «чьи корни (не) устраняются».
+- kusalākusala of one thing: «благое или неблагое». paccayavāra: «раздел об обусловленности». kāyikaṃ sukhaṃ: «телесное удовольствие». sīlaṃ samādiyati: «принимает нравственные обеты». pariyiṭṭhimūlakaṃ dukkhaṃ: «страдание, коренящееся в поисках».
+- "Not associated with neutral feeling": «не относящееся к «связанным с ни болезненным, ни приятным чувством»».

@@ -1,0 +1,25 @@
+---
+title: Отношения обусловленности - простой русский
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Paṭṭhānapāḷi
+root_text: 1-SOURCES/Text/pi-7.md
+category_id: MZUUxphQ0yFwLBon3Vng8
+license: public
+source: https://webuddhist.com
+source_split: AI_translation/pali/pi-7_split_chapters
+source_text_id: XtTiyeogM96K1Chqpbccr
+source_edition_id: 03TkdCHL1y2qqnI0aVBNG
+translation_of: XtTiyeogM96K1Chqpbccr
+language: Russian
+lang_tag: ru
+file_type: translation
+audience_profile: 4-SYSTEM/Skills/translation-pipeline/audience_profile/plain.md
+termbase: AI_translation/russian/pi-7-pali-russian-termbase-plain.md
+termbase_approved: 2026-12-25
+approach: "Claude, translated fresh from the Pāli with the termbase locked; one Russian sentence pattern for each Pāli sentence pattern in the whole book, the patterns and a sample approved by the user; every distinct sentence shape read by a second reader, and the decision list approved by the user"
+segment_ids: "^T-1 … ^7-74-92 (16249 blocks, matching the source)"
+chapters: preamble + 74 files (the conditions, the triads, the dyads, their combinations, and the negative Paṭṭhānas)
+split_chapters: AI_translation/russian/pi-7-russian-plain-rails_split_chapters
+generated: 2026-12-25
+status: draft
+---

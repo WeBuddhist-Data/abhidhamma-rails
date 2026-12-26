@@ -1,0 +1,25 @@
+1 ('uppajjantīnaṃ', 'upapajjantīnaṃ') ^6-10-206 ('10-03-indriyayamaka.md', 90) | paññindriyaṃ uppajjati Itthīnaṃ ñāṇasampayuttānaṃ uppajjantīnaṃ tāsaṃ tattha itthindriyañca uppajjati | 
+1 ('tattha', 'tassa') ^6-10-240 ('10-05-indriyayamaka.md', 10) | vā pana purisindriyaṃ uppajjittha tattha cakkhundriyaṃ uppajjitthāti Āmantā | 
+2 ('upapajjissati', 'uppajjissati') ^6-10-309 ('10-06-indriyayamaka.md', 220) | ca tesaṃ somanassindriyaṃ na upapajjissati Pacchimabhavikānaṃ ye ca arūpaṃ | ^6-3-212
+1 ('Pacchimacittasamaṅgīna', 'Pacchimacittasamaṅgīnaṃ') ^6-10-314 ('10-06-indriyayamaka.md', 283) | tesaṃ manindriyaṃ na uppajjissati Pacchimacittasamaṅgīna tesaṃ upekkhindriyañca na uppajjissati | 
+1 ('cavantāna', 'cavantānaṃ') ^6-10-361 ('10-08-indriyayamaka.md', 295) | Suddhāvāsānaṃ upapatticittassa bhaṅgakkhaṇe asaññasattā cavantāna tesaṃ tattha jīvitindriyañca na | 
+1 ('uppajjantānaṃ', 'upapajjantānaṃ') ^6-10-398 ('10-11-indriyayamaka.md', 93) | Pacchimabhavikānaṃ purisānaṃ uppajjantānaṃ ye ca purisā somanassena | 
+1 ('bhavissanti', 'bhāvessanti') ^6-10-452 ('10-13-indriyayamaka.md', 170) | pajahissanti pañca puggalā aññindriyañca bhavissanti domanassindriyañca pajahissanti | 
+1 ('anāgāmimaggasamaṅgi', 'Anāgāmimaggasamaṅgī') ^6-10-468 ('10-13-indriyayamaka.md', 313) | no ca domanassindriyaṃ pajahanti anāgāmimaggasamaṅgi aññindriyañca bhāvessanti domanassindriyañca pajahanti | 
+1 ('nirujjhattha', 'nirujjhittha') ^6-2-111 ('2-01-khandhayamaka.md', 963) | Asaññasatte tattha rūpakkhandho nirujjhattha no ca tattha vedanākkhandho | 
+45 ('nāyatanā', 'na āyatanā') ^6-3-5 ('3-01-ayatanayamaka.md', 98) | Kha nāyatanā na sotāyatanaṃ | ^6-3-5 ^6-3-5 ^6-3-5
+22 ('nāyatanaṃ', 'na āyatanaṃ') ^6-3-7 ('3-01-ayatanayamaka.md', 150) | Ka na cakkhu nāyatanaṃ | ^6-3-7 ^6-3-7 ^6-3-7
+1 ('nāyatanā', '') ^6-3-13 ('3-01-ayatanayamaka.md', 324) | Kha nāyatanā na sotāyananti Āmantā | 
+1 ('sotāyananti', 'āyatanā na sotāyatananti') ^6-3-13 ('3-01-ayatanayamaka.md', 324) | Kha nāyatanā na sotāyananti Āmantā | 
+10 ('Nāyatanā', 'Na āyatanā') ^6-3-13 ('3-01-ayatanayamaka.md', 327) | Nāyatanā na dhammāyatananti Āmantā | ^6-3-13 ^6-3-13 ^6-3-15
+12 ('nāyatananti', 'na āyatananti') ^6-3-15 ('3-01-ayatanayamaka.md', 353) | Ka na cakkhu nāyatananti | ^6-3-15 ^6-3-15 ^6-3-15
+1 ('uppajjittharūpāyatanañca', 'uppajjittha rūpāyatanañca') ^6-3-43 ('3-01-ayatanayamaka.md', 638) | asaññasattānaṃ tesaṃ tattha dhammāyatanañca uppajjittharūpāyatanañca uppajjittha Rūpāyatanamūlakaṃ 6 3 | 
+1 ('nirujjhatī ti', 'nirujjhatīti') ^6-3-131 ('3-04-ayatanayamaka.md', 101) | tassa tattha sotāyatanaṃ na nirujjhatī ti pe yassa yatthakampi yassakasadisaṃ | 
+1 ('parinibbāntānaṃ', 'parinibbantānaṃ') ^6-3-172 ('3-05-ayatanayamaka.md', 64) | tattha ghānāyatanaṃ nirujjhatīti Kāmāvacare parinibbāntānaṃ tesaṃ tattha pe | 
+1 ('tasaṃ', 'tesaṃ') ^6-3-244 ('3-06-ayatanayamaka.md', 287) | acakkhukānaṃ kāmāvacaraṃ upapajjantānaṃ arūpānaṃ tasaṃ tattha cakkhāyatanaṃ nuppajjati no | 
+1 ('jivha', 'jivhaṃ') ^6-4-15 ('4-dhatuyamaka.md', 253) | pe ghānaṃ ṭhapetvā pe jivha ṭhapetvā pe | 
+1 ('Cakkhu ca', 'Cakkhuñca') ^6-4-17 ('4-dhatuyamaka.md', 278) | dhātū na cakkhu dhātu Cakkhu ca dhātuñca ṭhapetvā avasesā na | 
+1 ('paṭilabhissānti', 'paṭilabhissanti') ^6-5-74 ('5-01-saccayamaka.md', 624) | Yassa cittassa anantarā aggamaggaṃ paṭilabhissānti ye caññe maggaṃ paṭilabhissanti | 
+1 ('asaññattā', 'asaññasattā') ^6-5-76 ('5-01-saccayamaka.md', 639) | cavantānaṃ pavatte cittassa bhaṅgakkhaṇe asaññattā cavantānaṃ arūpe aggamaggassa ca | 
+1 ('nirujjhiti', 'nirujjhati') ^6-5-125 ('5-02-saccayamaka.md', 259) | na nirujjhissati samudayasaccañca na nirujjhiti 6 5 125 | 
+1 ('ariyāpanne', 'apariyāpanne') ^6-7-130 ('7-04-anusayayamaka.md', 256) | Sveva puggalo dukkhāya vedanāya ariyāpanne so tato bhavarāgānusayena ca | 

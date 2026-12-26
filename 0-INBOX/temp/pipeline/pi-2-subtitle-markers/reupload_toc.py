@@ -10,12 +10,17 @@ sys.path.insert(0, str(REPO / "4-SYSTEM/Skills/library-upload/scripts"))
 from webuddhist import envs, payloads
 from webuddhist.api import ApiError, Client
 ENV = sys.argv[1]
-if ENV not in ("testing", "prod") or (ENV == "prod" and sys.argv[2:] != ["--confirm", "prod"]):
+if ENV not in ("testing", "prod") or (ENV == "prod" and sys.argv[2:4] != ["--confirm", "prod"]):
     sys.exit("usage: testing | prod --confirm prod")
 T = "3-TRANSFORMATIONS/Translations/"
 COPIES = [("hi", T + "hi-Contemporary-Hindi-Abhidhamma/pi-1-hindi-plain-subtitle.md", {"testing": "lkIzYLkgWHPkGJ3J7xHul", "prod": "jMfBXf76IMTMETbHKQHb7"}),
           ("mr", T + "mr-Contemporary-Marathi-Abhidhamma/pi-1-marathi-plain-subtitle.md", {"testing": "QOvaGYVK6IVuqppsOBcy1", "prod": "Gk0RU5pnYtpzvW40neXVK"}),
           ("en", T + "en-Contemporary-English-Abhidhamma/en-dhammasangani-ai-subtitle.md", {"testing": "Cjo4XWTtojEIDTBoUV2NU", "prod": "jmEnobZUU91yucW0YSoW1"})]
+if "--pi2" in sys.argv:
+    COPIES = [("hi", T + "hi-Contemporary-Hindi-Abhidhamma/pi-2-hindi-plain-subtitle.md", {"testing": "CuFjRu62MGos2O2uTpSjW", "prod": "yCDR8sKxGtWXJ1orPbiC2"}),
+              ("mr", T + "mr-Contemporary-Marathi-Abhidhamma/pi-2-marathi-plain-subtitle.md", {"testing": "rmPemJXs3b22Ddn8LNyb6", "prod": "A1yVxC3c54ylyuXm5rvVc"})]
+if "--only" in sys.argv:                                   # one language: --only hi
+    COPIES = [x for x in COPIES if x[0] == sys.argv[sys.argv.index("--only") + 1]]
 c = Client(envs.get(ENV))
 
 
@@ -40,7 +45,7 @@ for lang, note, ids in COPIES:
     want = payloads.build(path, "translation")["toc"]
     url = f"/v2/editions/{eid}/table-of-contents"
     old = get(url)
-    (W / "sub" / f"toc-{ENV}-{lang}-before.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
+    (W / "sub" / f"toc-{'pi2-' if '--pi2' in sys.argv else ''}{ENV}-{lang}-before.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
     for t in old:
         c.delete(f"/v2/table-of-contents/{t['id']}")
     try:

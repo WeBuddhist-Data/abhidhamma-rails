@@ -1,0 +1,6 @@
+# Later (each needs the user's go-ahead)
+
+- **anusayā bhaṅgā in the other languages** (pi-6 chapter 7, 162 times, ^6-7-332 to ^6-7-349): the aṭṭhakathā (`1-SOURCES/Commentaries/pi-yamaka-atthakatha.md` ^6-152, ^6-154) explains bhaṅgā as vibhajitabbā, "to be divided" into tendencies that lie dormant and that do not. **Done 2026-12-24** in English, Hindi, Marathi and Burmese; Vietnamese and Russian were right already. Thai (human translation) not looked at.
+- **Pāli misprint** ^6-3-118 «yassa =93 yattha»: "=93" is a leftover of a quotation mark (`1-SOURCES/Text/pi-6.md`, read-only).
+- **Bengali pi-6 subtitle copy** will need a Pāli `pi-6-subtitle.md`, as pi-5 does.
+- **Slips of the Pāli edition** (`1-SOURCES/Text/pi-6.md`, read-only; rendered as the word that is meant, listed in `work/slips.txt`): ^6-10-206 uppajjantīnaṃ (upapajjantīnaṃ), ^6-10-398 uppajjantānaṃ (upapajjantānaṃ), ^6-10-240 tattha (tassa, as in the question before it), ^6-10-309 and ^6-3-212 upapajjissati (uppajjissati), ^6-10-314 samaṅgīna, ^6-10-361 cavantāna, ^6-10-452 bhavissanti (bhāvessanti), ^6-2-111 nirujjhattha, ^6-3-13 sotāyananti, ^6-3-43 uppajjittharūpāyatanañca, ^6-3-131 nirujjhatī ti, ^6-3-172 parinibbāntānaṃ, ^6-3-244 tasaṃ, ^6-4-15 jivha, ^6-4-17 cakkhu ca, ^6-5-74 paṭilabhissānti, ^6-5-76 asaññattā, ^6-5-125 nirujjhiti, ^6-7-130 ariyāpanne (apariyāpanne).

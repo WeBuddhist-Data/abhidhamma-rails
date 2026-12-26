@@ -1,0 +1,1045 @@
+[
+ {
+  "file": "0-INBOX\\temp\\pipeline\\th-6-7-subtitle\\map1-th-2-thai_tipitaka-subtitle\\th-2-thai_tipitaka-subtitle-01.json",
+  "url": "https://studio.webuddhist.com/api/v1/cms/admin/id-remap/segments",
+  "status": 200,
+  "response": {
+   "requested": 500,
+   "updated_counts": {
+    "sub_tasks.segment_ids": 0,
+    "tag_segments": 0,
+    "bookmarks(VERSE)": 0,
+    "recitation_segment_play_times.segment_id": 377,
+    "live_edition_settings.segments": 0
+   },
+   "skipped": [
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "mQCzy9u9SsiqpXXuawWkI",
+      "new_id": "bzmbAhRwFf5NZtOVJhf6E",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "Y6NGc6WoApGAQNnIQRsvQ",
+      "new_id": "bzmbAhRwFf5NZtOVJhf6E",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "VMbTuAdxPwPkU0zBB699p",
+      "new_id": "bzmbAhRwFf5NZtOVJhf6E",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "r7HCo1vedtMnXcrVq0kqI",
+      "new_id": "RI2BYDtmk9SPW8vsisdg8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "UkBFqMGFXx2TWzqKFgy0D",
+      "new_id": "RI2BYDtmk9SPW8vsisdg8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "uW0h0VplOWmlt45oahDFU",
+      "new_id": "RI2BYDtmk9SPW8vsisdg8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "DmxWJH8Cjwp6TDaaTiTpN",
+      "new_id": "RI2BYDtmk9SPW8vsisdg8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "4UHDHFDy0Fr9Zx0RDwy5a",
+      "new_id": "6gGOuIP5iTa3dBpUvZFN8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "LoH9mWzAk1jFHmVuYLzCa",
+      "new_id": "6gGOuIP5iTa3dBpUvZFN8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "t8pcp0KfgQj6FO0WTm3uZ",
+      "new_id": "6gGOuIP5iTa3dBpUvZFN8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "QwxBIvrI4RhlRlRajzb8L",
+      "new_id": "6gGOuIP5iTa3dBpUvZFN8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "WmwmnflCLyGJe89CGyxyw",
+      "new_id": "2NTwxoozn6SIbmJrPH2ia",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "RLUuBorKZhQox1VT5Puum",
+      "new_id": "2NTwxoozn6SIbmJrPH2ia",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "KALQdAHUIA4WrhqAkIm3k",
+      "new_id": "cRVLdWV4m6bU2t04oEB6n",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "SJq91dcbSM399UQQgUqsC",
+      "new_id": "cRVLdWV4m6bU2t04oEB6n",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "fRQq4xRhSfoRwF38uPMeM",
+      "new_id": "MdXR2qeJ0rzz6rrmyrvGM",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "vvJdCgbwKHLrUDScRn2dz",
+      "new_id": "MdXR2qeJ0rzz6rrmyrvGM",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "I9N6X6sCgozi2NHJW1gIg",
+      "new_id": "MdXR2qeJ0rzz6rrmyrvGM",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "5DhZSfUf8AAoaPJh0fJQp",
+      "new_id": "MdXR2qeJ0rzz6rrmyrvGM",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "zmR3yznluA8bwkrwBct7H",
+      "new_id": "0odODirePXf9Yu8e3COsZ",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "dKkgyZgHFALauFoFv97jc",
+      "new_id": "398E7ydkUNKw83qrHyfkn",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "jjB2NPWDPIdhDOQ61Av1q",
+      "new_id": "398E7ydkUNKw83qrHyfkn",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "ZpzrM6alnaecdnuNrNRsT",
+      "new_id": "398E7ydkUNKw83qrHyfkn",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "56rxqLOnonU7RRdkX7jSw",
+      "new_id": "398E7ydkUNKw83qrHyfkn",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "VEA6vUE3e9DAoIM1HDQKJ",
+      "new_id": "P58n77J8b9syj60gTcHfy",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "nrXn1PyC4lXuhHKqUlDmO",
+      "new_id": "uqc77aAlysRsQUlL4qwn3",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "BmuVYw1BtvwyAt7ubiL6h",
+      "new_id": "uqc77aAlysRsQUlL4qwn3",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "mRymJhd4gQ4LaO9hHXomF",
+      "new_id": "uqc77aAlysRsQUlL4qwn3",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "4G3SnJ1igD1HvyIWoNRp0",
+      "new_id": "a8GQFvmTel32UTsOd3vwv",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "TLKI7DWZcails4TKGf5xM",
+      "new_id": "LM7Kd9C1oEua39VPGQvs8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "r5G7MfT0pzFRgOdQydJpO",
+      "new_id": "LM7Kd9C1oEua39VPGQvs8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "eA9vbxWSPxdukpdSp3C39",
+      "new_id": "ZiKEL9aJbxcJAcHylIz4y",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "onn6FZrIqiMx89jqI33Hz",
+      "new_id": "uCzeg7MwylpGD0nmPd8rL",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "qyCLjqMdUUlA0F99bKWqG",
+      "new_id": "lkxKO86THKOKIF0KyZe1J",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "IMULUTwi4TBXQAhxZmFgn",
+      "new_id": "5KrrdIrQKPL1nzEaTddDE",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "yiuJRwkjHv4HnxTeDgw3h",
+      "new_id": "rgGym6qg68YCHSLJ8HHPa",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "yIOADeYQyHxpQNU6M2QDm",
+      "new_id": "UjBgsf6phi2uxdgpRkldy",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "g5VV1mJYYxcuigXtkIh9S",
+      "new_id": "UjBgsf6phi2uxdgpRkldy",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "PtDcSDH05Zh70F2Mj0g5w",
+      "new_id": "35UiMfadBPVZ8n6U16uT3",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "WlZpDebINIqgFKFHcurKr",
+      "new_id": "35UiMfadBPVZ8n6U16uT3",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "t2tkdyRcxuK7XbFOM4GA0",
+      "new_id": "SO2PqAWDx9dmS6cjHi9QZ",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "DKM5GHyjbDmGBdxsHEteO",
+      "new_id": "vLqVwPuMPNNZD7jNCsZof",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "qBvH1tdIorxlkr3xPQ9gg",
+      "new_id": "TsqPCTMFOnZRgOmK5lI28",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "IRQtDhZX3vnMoEKFkqca1",
+      "new_id": "E5LrhjpmMhR70GILgyPbT",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "6524y0daANInDL7Lo7iNi",
+      "new_id": "E5LrhjpmMhR70GILgyPbT",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "zApV4vbIEKqJ1VLhX2wee",
+      "new_id": "hhDepKjimyKBtVs79H8Bv",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "TcILgxTplf7sYsEhMZgS0",
+      "new_id": "hhDepKjimyKBtVs79H8Bv",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "FKhExXWGoAcGu2c1Kuz2P",
+      "new_id": "5oYop560v9Fz2dkfWNh1K",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "wiI93oyxaF8TTdfPgFTpo",
+      "new_id": "5oYop560v9Fz2dkfWNh1K",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "h30eJ2jt6jt3vrEvDPLTj",
+      "new_id": "BP3Zud9i7DRnp0BYT2fsI",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "ase2h9Uatjgyixg8Albhv",
+      "new_id": "O7KwT7pYpSzJEFbZfdH4j",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "BJcuwRHH3yqpQq86mCe85",
+      "new_id": "0iFZgdxRoizht9j7mQdcX",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "T0Ucts30mvKMsLyLLds53",
+      "new_id": "0iFZgdxRoizht9j7mQdcX",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "f67aP52qnbZcQAKA0MFBE",
+      "new_id": "0iFZgdxRoizht9j7mQdcX",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "DBQPZZJAY73shEQNzK8O2",
+      "new_id": "0iFZgdxRoizht9j7mQdcX",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "4n1MKCv2GsO9ehXgdApj6",
+      "new_id": "ScvYbkj1QQhQTbQASFPH4",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "qUDFkJ1BuQnyKGaAsODgH",
+      "new_id": "ScvYbkj1QQhQTbQASFPH4",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "9MtSoks034asZnDjGX79S",
+      "new_id": "1pO7GvGFGOquCr4TGCcMZ",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "emR0REMHvE7iDhIlmm3Zo",
+      "new_id": "1pO7GvGFGOquCr4TGCcMZ",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "fU9BjIp0Gb6luHBQ73hWW",
+      "new_id": "88GOtbJzRgWoNhln2LGtv",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "2lOUkPRFlzmS6tp6stiMP",
+      "new_id": "yWxLrkdbDCGHANluEjYVG",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "nQ8hReyHr1KDSm2iDoJii",
+      "new_id": "OH1ovhb0uOXzHfmzvtZjf",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "efoIJYEYl84UZWnDkcMST",
+      "new_id": "OH1ovhb0uOXzHfmzvtZjf",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "BFloLQdHO2TnK9RxZlnPP",
+      "new_id": "JlMWlUyhMa0n47dJ9rj1A",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "vad3AjTAPbvaaBnZuyso6",
+      "new_id": "xDhZGF9KNOnWwXqP0r0qA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "D0pwTAhX5hgJajTa4815d",
+      "new_id": "xDhZGF9KNOnWwXqP0r0qA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "D251t2i1rJ22xcrcXxYpx",
+      "new_id": "xDhZGF9KNOnWwXqP0r0qA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "rgtegRg1cilye5PYpuROW",
+      "new_id": "xDhZGF9KNOnWwXqP0r0qA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "y5yaQ2Z1EZZGZIaOB14P1",
+      "new_id": "xDhZGF9KNOnWwXqP0r0qA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "iFERFSgrRL3FxgzRPucg6",
+      "new_id": "QGKZJFKRnlBthVdze8GUk",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "DAH85ItT3MoVbff9852hF",
+      "new_id": "QGKZJFKRnlBthVdze8GUk",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "yZ2mVL6SQ9fBObbiUZFYZ",
+      "new_id": "YK2kj8TvTR4WqDtNDt4Ew",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "7XtGM1tHIOHHM9c8YZwpO",
+      "new_id": "YK2kj8TvTR4WqDtNDt4Ew",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "wniIXOJtsGLBoSgjtdbIa",
+      "new_id": "YK2kj8TvTR4WqDtNDt4Ew",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "PjawMEUmDW19pdHXxCUJa",
+      "new_id": "nrUXqiqUuX1d1EDTSaD4R",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "2qhAzxdn2x04YmiV5tMSY",
+      "new_id": "oK9MMf6togy5pL4phzaF8",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "0BirkSIxb6q8kc18yOrpw",
+      "new_id": "fvGlO8348WvJVZsW0VbVK",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "QdVjoqtPVprDRB6231Vda",
+      "new_id": "fvGlO8348WvJVZsW0VbVK",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "WOuOtd5GAalsz1JBFZWzy",
+      "new_id": "vQHg4aS4VKfwOtKt42oVT",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "b6OJqbc5FSQtFsqLCm4zK",
+      "new_id": "rq5muWEdIg2gB9wGGARPh",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "4LaNP9xKC7G0k6IWcYS3S",
+      "new_id": "1uBlHqKHQYNk2XcM9BoDA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "Ef4Td2iw5fIbbO7EmeEXc",
+      "new_id": "1uBlHqKHQYNk2XcM9BoDA",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "XUVVvchc3HxjuPPprbPkN",
+      "new_id": "17b3JPzv7bufqgTAa8Se1",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "vsRO1EZqVKmQfl6NjSxlk",
+      "new_id": "17b3JPzv7bufqgTAa8Se1",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "G2MpsHLBlOTQdAdRtcpdn",
+      "new_id": "17b3JPzv7bufqgTAa8Se1",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "DLTYqbMjWRKs8FkPeB97o",
+      "new_id": "17b3JPzv7bufqgTAa8Se1",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "hqIbOaswaGzypSE8tVk6w",
+      "new_id": "17b3JPzv7bufqgTAa8Se1",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "ebNlOVclDo39MUhMzlpW3",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "9ESFiPCMFZ27ICsTHa3jo",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "poMcinnRlnXCffWHZFsnk",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "dvreFNmHAarr8u2JQ6w06",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "an8atcV2CTdMtjAKrLuly",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "OPrH8b4qRfVkgGXhdNLtr",
+      "new_id": "D71LuEsaFjMfua6rsaK6Q",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "K5c6QVKCYDLFAnWJu3JG5",
+      "new_id": "IuP99wYQBQjz4oLMiWBPB",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "ifmBIkuIcReHYkmRlkOR4",
+      "new_id": "IuP99wYQBQjz4oLMiWBPB",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "TOplJ2ciXT9IpMrtmI3uB",
+      "new_id": "IuP99wYQBQjz4oLMiWBPB",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "O150Pqf7pQjgdO0xuL4kV",
+      "new_id": "iQZfDwoiHFZUgQKCf2b0X",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "q1cWksysfTx7i8lOEo2Wf",
+      "new_id": "iQZfDwoiHFZUgQKCf2b0X",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "YXauEHM7oJRPfhkujRX2A",
+      "new_id": "iQZfDwoiHFZUgQKCf2b0X",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "KFq2OHF8Je5eJ6OWGKk8g",
+      "new_id": "iQZfDwoiHFZUgQKCf2b0X",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "SO9O8Vl5AtAnDpN7IpNaC",
+      "new_id": "iQZfDwoiHFZUgQKCf2b0X",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "N7mtUXWshuZXHjptvqxFS",
+      "new_id": "uqlLyHbXl4B3yjPAs14Ia",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "Om2qI38bexWb1OA4PJntb",
+      "new_id": "uqlLyHbXl4B3yjPAs14Ia",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "UM9g3q1L4hT6JIhrh4l6z",
+      "new_id": "uqlLyHbXl4B3yjPAs14Ia",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "7eTytcLZkWdfLDWsOUt6R",
+      "new_id": "YjxEWCBFVLszOBFvGg2Ls",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "scpWTPfFxTNPyRlkWFfl8",
+      "new_id": "YjxEWCBFVLszOBFvGg2Ls",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "CBuw7lRJ6X006fawgpPbX",
+      "new_id": "YjxEWCBFVLszOBFvGg2Ls",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "uZGSRl0LnAhfcWUVuekUl",
+      "new_id": "YjxEWCBFVLszOBFvGg2Ls",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "dFMFb6sX4vz6xYwvQZ9T6",
+      "new_id": "Ouh17wL2sDKs6IZXCL9ls",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "wDKWK6pLwViZX1BTpKXLs",
+      "new_id": "iQvB17VLQcYUvlsGtcuMm",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "uhpbJCvknZe1WrEwoCfnP",
+      "new_id": "iQvB17VLQcYUvlsGtcuMm",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "mnPa8rpZupfvcLAA19h5E",
+      "new_id": "dbYavUWK4hSHA5Ph9ucZc",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "lDibYvK49m6FkmfkLY1G0",
+      "new_id": "dbYavUWK4hSHA5Ph9ucZc",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    },
+    {
+     "table": "recitation_segment_play_times",
+     "reason": "duplicate (text_id, segment_id)",
+     "detail": {
+      "old_id": "AmIRlRQ6fpFoZwmpEn05A",
+      "new_id": "dbYavUWK4hSHA5Ph9ucZc",
+      "text_id": "XGZ2i29IN5IgvBeKRxKn4"
+     }
+    }
+   ]
+  }
+ }
+]

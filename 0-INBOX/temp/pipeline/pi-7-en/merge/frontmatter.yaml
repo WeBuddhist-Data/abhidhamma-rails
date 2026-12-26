@@ -1,0 +1,20 @@
+---
+title: The Book of Conditional Relations - Plain English
+translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]
+source_title: Paṭṭhānapāḷi
+source_file: 1-SOURCES/Text/pi-7.md
+source_split: AI_translation/pali/pi-7_split_chapters
+source_text_id: XtTiyeogM96K1Chqpbccr
+source_edition_id: 03TkdCHL1y2qqnI0aVBNG
+language: English
+lang_tag: en
+file_type: translation
+audience_profile: AI_translation/audience_profile/plain.md
+termbase: AI_translation/english/pi-7-pali-english-termbase-plain.md
+approach: "rails-verse-translator (AI_translation/skills/rails-verse-translator.md); translated fresh from the Pāli with the termbase treated as locked, every repeated sentence frame built by script so that the same Pāli always has the same English; nothing shortened; independent review against the Pāli; fixes and term changes approved by the user; the triads and pairs have the names of the English pi-1 matrix"
+segment_ids: "^T-1 … ^7-74-92 (16249 blocks, matching the source)"
+chapters: preamble + conditions + triads (22) + pairs (11 files) + pairs and triads combined (20 files) + the last part (20 files)
+split_chapters: AI_translation/english/pi-7-english-plain-rails_split_chapters
+generated: 2026-12-04
+status: draft
+---
