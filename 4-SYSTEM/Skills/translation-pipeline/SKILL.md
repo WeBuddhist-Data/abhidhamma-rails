@@ -33,7 +33,7 @@ Ask for any of the first four that is missing.
 
 The profiles say who the readers are and how the text should speak to them. Draft, termbase and final translation all follow the profile, and its name stands in every file name.
 
-`plain`, `children` and `scholars` fit any text. `tipitaka-practitioner` is for Hindi and Marathi readers of the Pāli canon. Each profile says at its top if it is only a draft; the annex says which are in use.
+`plain`, `children` and `scholars` fit any text. Each profile says at its top if it is only a draft; the annex says which are in use.
 
 A language without a style file gets one before step 2. Where a style file is older than a decision written here or in an approved termbase, the newer one wins.
 

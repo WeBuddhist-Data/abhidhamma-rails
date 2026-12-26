@@ -185,7 +185,7 @@ The `translation-pipeline` and `keyword-extractor` skills work for any root lang
 - **Root:** `<root>` = `pali`; `<text>` = `pi-1` to `pi-7`. The split chapters and the Pāli keyword lists of the `plain` profile exist for all seven books, in `AI_translation/pali/`.
 - **Tracks:** `3-TRANSFORMATIONS/Translations/<tag>-Contemporary-<Language>-Abhidhamma/`.
 - **Frontmatter:** `translator: Rails [op:Xz6QQW6yYdR111UgnnxJk]`, `category_id: MZUUxphQ0yFwLBon3Vng8`.
-- **Profiles:** `plain` is used for all translations so far. `tipitaka-practitioner` is a draft, so ask before using it. Finished translations point to the older copies in `AI_translation/audience_profile/`, so those stay; use and edit the ones in the skill.
+- **Profiles:** `plain` is used for all translations so far. Finished translations point to the older copies in `AI_translation/audience_profile/`, so those stay; use and edit the ones in the skill.
 - **Style files** exist for Burmese, English, Hindi, Marathi, Russian and Vietnamese (`0-INBOX/temp/pipeline/<lang>-style.md`). Model for a new one: `hindi-style.md`; for a review brief: `hindi-review-brief.md`, in the same folder.
 - **Short forms already decided.** Every other form, and every other language, is asked for:
 
